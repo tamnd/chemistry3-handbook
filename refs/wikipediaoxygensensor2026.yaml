@@ -1,0 +1,11 @@
+key: wikipediaoxygensensor2026
+type: web
+title: "Oxygen sensor"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Oxygen_sensor
+accessed: 2026-12-28
+open: true
+note: "Read for the zirconia sensor in cars."
+uses:
+  M2/11: "The form of the sensor, 0.2 V, 0.45 V and 0.8 V, about 316 degrees Celsius, and the first car in 1976."

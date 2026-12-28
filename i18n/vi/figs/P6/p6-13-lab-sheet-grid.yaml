@@ -1,0 +1,7 @@
+"How many neighbours agree?": "Bao nhiêu láng giềng cùng màu?"
+"0, 1 or 2": "0, 1 hoặc 2"
+"no throw": "không gieo"
+"turn it": "lật"
+"one six: turn it, else leave it": "một mặt sáu: lật, nếu không thì để yên"
+"two sixes: turn it, else leave it": "hai mặt sáu: lật, nếu không thì để yên"
+"Left a grid with the places 1 to 16, row by row. Outside, over each upper place stands the number of the lowest place of its column, and in the same way below, left and right. Right the rule: 0, 1 or 2 agree, turn without a die. 3 agree, turn after one six. 4 agree, turn after two sixes.": "Trái: một cái lưới với các ô từ 1 đến 16, hết hàng này đến hàng khác. Ở ngoài, trên mỗi ô của hàng đầu là số của ô thấp nhất trong cột ấy, và ở phía dưới, bên trái, bên phải cũng vậy. Phải: quy tắc. 0, 1 hoặc 2 láng giềng cùng màu thì lật mà không gieo. 3 cùng màu thì lật khi được một mặt sáu. 4 cùng màu thì lật khi được hai mặt sáu."

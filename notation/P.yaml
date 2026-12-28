@@ -2138,6 +2138,24 @@ symbols:
     concept: bending-energy
     volume: P8/09-shape-from-packing
     local: false
+  - latex: \Lambda
+    macro: ""
+    meaning: energy of one length of the edge of a sheet
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: R_1
+    macro: ""
+    meaning: radius of a flat disc above which the closed bag has less energy
+    concept: bending-energy
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: \tau
+    macro: ""
+    meaning: time after which a tangle of worms has forgotten its shape
+    concept: wormlike-micelle
+    volume: P8/09-shape-from-packing
+    local: true
   - latex: \eta
     macro: ""
     meaning: viscosity; the overpotential of P7 does not occur in P8

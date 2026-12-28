@@ -1,0 +1,16 @@
+key: zaichenko2026
+type: article
+authors: [Aleksandr Zaichenko, Holger F. Bettinger, Ivana Fleischer, Doreen Mollenhauer]
+title: "Multicenter Bonding in Wilkinson's Catalyst: A Theoretical Study from a Distorted Monomer to a Localized Dimer"
+journal: "The Journal of Physical Chemistry A"
+volume: 130
+number: 40
+pages: 7915-7927
+year: 2026
+doi: 10.1021/acs.jpca.6c04219
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13656780/
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The parts on the shape and on the crystals were read."
+uses:
+  I3/10: "The distances from rhodium to phosphorus and chlorine and the angles, from the X-ray work that the paper compares with."

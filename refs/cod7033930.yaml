@@ -9,3 +9,4 @@ open: true
 note: "From Y. Miyamoto and S. Takamizawa, Dalton Transactions 44, 2015, page 5688. The rings are disordered. The file says that the data are in the public domain. The entry 7033932 is a second crystal of the same paper."
 uses:
   I3/01: "The two sites of the ring with their shares 0.691 and 0.309, and the distances, computed from the record."
+  I3/09: "The mean distance from iron to carbon in the larger site, 204.5 pm, as computed for Chapter 1."

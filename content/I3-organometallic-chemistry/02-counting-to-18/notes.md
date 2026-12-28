@@ -40,7 +40,7 @@ The substances of this chapter are formulas and drawings. You need none of them,
 
 | Substance | Lines |
 | --- | --- |
-| nickel tetracarbonyl | a liquid whose vapour burns easily (H225); fatal if breathed in (H330) [@pubchem2026] |
+| nickel tetracarbonyl | a liquid whose vapour burns easily (H225); fatal if breathed in (H330); may harm an unborn child (H360); suspected of causing cancer (H351) [@pubchem2026] |
 | iron pentacarbonyl | burns easily (H225); fatal if swallowed, on the skin or breathed in (H300, H310, H330) [@pubchem2026] |
 | vanadium hexacarbonyl | toxic if swallowed (H301), fatal if breathed in (H330) [@pubchem2026] |
 | dimanganese decacarbonyl | toxic if swallowed, on the skin or breathed in (H301, H311, H331) [@pubchem2026] |
@@ -56,6 +56,6 @@ The substances of this chapter are formulas and drawings. You need none of them,
 
 - *No photographs.* All pictures of this chapter are drawn.
 - *The counts* are ours. A program computed them from the group, the neighbours and the charge, in two ways, and the table with the program is in the data folder `fifty-complexes`.
-- *The crystals* are from the Crystallography Open Database. We computed distances from the cell and the places of the atoms: $\ce{Mn2(CO)10}$ [@cod2103865], $\ce{Cr(CO)6}$ [@cod2204095], $\ce{CpMn(CO)3}$ [@cod1516366], $\ce{Os3(CO)12}$ [@cod4343647], $\ce{Fe2(CO)9}$ [@cod1010480], $\ce{[ReH9]^2-}$ [@cod1520899], nickelocene [@cod7033933], the platinum complex with ethene [@cod2216761] and palladium with two phosphines [@cod2000979]. Each file has its own terms. The entries 1516366, 4343647, 1010480, 1520899 and 7033933 say that their data are in the public domain. The entries 2103865, 2204095, 2216761 and 2000979 come from journals of the International Union of Crystallography. The files say that they may be used within the scientific community with credit to the paper: L. J. Farrugia, P. R. Mallinson and B. Stewart, Acta Crystallographica B 59, 2003, 234; B. N. Figgis and A. N. Sobolev, E 60, 2004, i93; N. M. Boag and others, E 63, 2007, m3103; M. Tanaka, C 48, 1992, 739.
+- *The crystals* are from the Crystallography Open Database. We computed distances from the cell and the places of the atoms: $\ce{Mn2(CO)10}$ [@cod2103865], $\ce{Cr(CO)6}$ [@cod2204095], $\ce{CpMn(CO)3}$ [@cod1516366], $\ce{Os3(CO)12}$ [@cod4343647], $\ce{[ReH9]^2-}$ [@cod1520899], nickelocene [@cod7033933], the platinum complex with ethene [@cod2216761] and palladium with two phosphines [@cod2000979]. Each file has its own terms. The entries 1516366, 4343647, 1520899 and 7033933 say that their data are in the public domain. The entries 2103865, 2204095, 2216761 and 2000979 come from journals of the International Union of Crystallography. The files say that they may be used within the scientific community with credit to the paper: L. J. Farrugia, P. R. Mallinson and B. Stewart, Acta Crystallographica B 59, 2003, 234; B. N. Figgis and A. N. Sobolev, E 60, 2004, i93; N. M. Boag and others, E 63, 2007, m3103; M. Tanaka, C 48, 1992, 739.
 - *The other shapes* are drawn by hand with typical distances. In @fig:ctn-opening, @fig:ctn-octahedron and @fig:ctn-tungsten they are models and no measured structures.
 - *The ladders* are sketches of an order. No height in them was measured or computed.

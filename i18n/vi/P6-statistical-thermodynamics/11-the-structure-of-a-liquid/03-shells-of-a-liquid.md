@@ -77,7 +77,7 @@ Argon lỏng ở 85 K. Các điểm: đo được. Đường liền: mô hình, 
 
 *Vị trí thì hơi sai.* Hai ngọn đồi đầu của mô hình đứng ở 0,376 và 0,716 nm. Hai ngọn đo được ở 0,364 và 0,699 nm. Vậy các nguyên tử của mô hình to quá 2 đến 3 %. Một đường cong khớp theo chất khí đã giữ lại một sai số nhỏ, và chất lỏng làm lộ nó ra.
 
-Còn một dấu hiệu nữa. Chương trình bắt đầu bằng một tinh thể rồi cho nó nóng chảy. Khi chúng tôi bắt đầu ở 85 K, tinh thể *không* chảy, và đường cong vẫn giữ những ngọn đồi cao của tinh thể. Chúng tôi phải làm nóng mô hình lên 300 K trước đã. Những nguyên tử hơi to quá thì có hơi ít chỗ quá ở khối lượng riêng này.
+Còn một dấu hiệu nữa. Chương trình bắt đầu bằng một tinh thể rồi cho nó nóng chảy. Khi chúng tôi bắt đầu ở 85 K, tinh thể *không* chảy, và đường cong vẫn giữ những ngọn đồi cao của tinh thể. Chúng tôi phải làm nóng mô hình lên 300 K trước đã. Những nguyên tử hơi to quá thì có quá ít chỗ ở khối lượng riêng này.
 
 Chúng tôi dùng mô hình cho những gì không phụ thuộc vào 3 % ấy: số láng giềng phân tán ra sao, và khi nhiệt độ thay đổi thì đường cong đi về phía nào. Chúng tôi không dùng nó cho vị trí của một đỉnh.
 

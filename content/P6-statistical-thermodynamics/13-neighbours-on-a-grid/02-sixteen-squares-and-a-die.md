@@ -58,7 +58,7 @@ On our grid only two costs are above zero: 4 and 8. That is so few that a die ca
 
 ::: example ex:nei-one-die (Which temperature has a die?)
 Do a turn that costs $4\varepsilon_\mathrm{n}$ only if you throw a six. This has the chance 1/6. The rule asks for
-$$ \mathrm{e}^{-4\varepsilon_\mathrm{n}/(kT)} = \frac16, \qquad\text{so}\qquad kT = \frac{4\varepsilon_\mathrm{n}}{\ln6} = 2.232\,\varepsilon_\mathrm{n}. $$
+$$ \mathrm{e}^{-4\varepsilon_\mathrm{n}/(kT)} = \frac16, \qquad\text{so}\qquad kT = \frac{4\varepsilon_\mathrm{n}}{\ln6} = \qty{2.232}{}\,\varepsilon_\mathrm{n}. $$
 
 *And a cost of 8?* The rule asks for $\mathrm{e}^{-8\varepsilon_\mathrm{n}/(kT)} = \left(\tfrac16\right)^2 = \tfrac1{36}$. That is two sixes in two throws. So one die is right for both.
 

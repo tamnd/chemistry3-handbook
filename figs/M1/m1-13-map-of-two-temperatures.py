@@ -18,7 +18,7 @@ def ten(c):
         y = 7.75 - 0.66 * k
         words(c, 0.1, y, name, pos="right")
         s.mark(c, y, glass, melt)
-    c.circle((9.6, 8.55), 0.13, fill="white", color=COLD, width=1.5)
-    words(c, 9.8, 8.55, "glass", COLD, "right")
-    c.circle((11.2, 8.55), 0.13, fill=HOT, color=HOT, width=1.0)
-    words(c, 11.4, 8.55, "melting", HOT, "right")
+    c.circle((9.25, 8.55), 0.13, fill="white", color=COLD, width=1.5)
+    words(c, 9.44, 8.55, "glass", COLD, "right")
+    c.circle((11.95, 8.55), 0.13, fill=HOT, color=HOT, width=1.0)
+    words(c, 12.13, 8.55, "melting", HOT, "right")

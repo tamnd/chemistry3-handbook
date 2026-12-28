@@ -1,0 +1,13 @@
+key: phdat2025
+type: data
+authors: [Felix Rummel, Patrick B. Warren, David J. Bray, Zeynep Sumer, Jonathan Booth, Ardita Shkurti, Richard L. Anderson]
+title: "Phase diagrams of surfactants in water as machine-readable tables (PhDat)"
+publisher: figshare
+year: 2025
+doi: 10.6084/m9.figshare.29071202
+url: https://doi.org/10.6084/m9.figshare.29071202
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Three maps out of it are in data/P8/soap-maps. The maps were read from printed diagrams, so a border can be off by about one percent or one degree."
+uses:
+  P8/09: "The maps of three soaps and water by share and temperature."

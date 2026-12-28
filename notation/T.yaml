@@ -1062,6 +1062,36 @@ symbols:
     concept: ""
     volume: T6/03-many-tanks-many-reactions
     local: true
+  - latex: f
+    macro: ""
+    meaning: "share of the rise in temperature that an exchanger gives back to the feed"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "heat that a cooled wall takes for each kelvin, divided by what the stream takes"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: T_\mathrm{w}
+    macro: ""
+    meaning: "temperature of the cooled wall"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "slope of the heat made at a steady state, in one problem; no selectivity"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: u
+    macro: ""
+    meaning: "degrees between the tank and its adiabatic line"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
   - latex: D_\mathrm{ax}
     macro: ""
     meaning: "dispersion coefficient along a vessel"
@@ -1136,7 +1166,7 @@ symbols:
     local: true
   - latex: a
     macro: ""
-    meaning: "surface between gas and liquid for each volume of the vessel"
+    meaning: "surface between gas and liquid for each volume of the bubbling mixture"
     concept: ""
     volume: T6/12-gas-and-liquid
     local: true
@@ -1146,6 +1176,48 @@ symbols:
     concept: hatta-number
     volume: T6/12-gas-and-liquid
     local: false
+  - latex: \varepsilon_\mathrm{g}
+    macro: ""
+    meaning: "share of the gas in a bubbling mixture"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: d
+    macro: ""
+    meaning: "diameter of a bubble; for bubbles of many sizes the mean that belongs to the surface"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: c_\mathrm{s}
+    macro: ""
+    meaning: "concentration of a gas in the liquid at the skin of a bubble, in balance with the gas"
+    concept: gas-absorption
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: c_\mathrm{b}
+    macro: ""
+    meaning: "concentration of a gas in the bulk of the liquid"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: "thickness of the film of liquid around a bubble"
+    concept: mass-transfer-coefficient
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: f_\mathrm{en}
+    macro: ""
+    meaning: "enhancement factor: flux with a reaction divided by the largest flux without one; books write $E$"
+    concept: enhancement-factor
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: c_\mathrm{R}
+    macro: ""
+    meaning: "concentration of the partner of the gas in the bulk"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
   - latex: a
     macro: ""
     meaning: "activity of a catalyst, always with its bracket as $a(t)$: rate now divided by the rate when it was fresh"

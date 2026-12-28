@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p5-03-many-directions from figs/P5/p5-03-many-directions.py, function draw; fig:rgd-many-directions -->
-<metadata id="m3-figure">{"name": "p5-03-many-directions", "source": "figs/P5/p5-03-many-directions.py", "function": "draw", "labels": ["fig:rgd-many-directions"], "sha256": "ffd4eddc79ac2c11788051117e24a503ff509a52753c25c3d3d65adfc40425eb", "kind": "drawing", "sidecar": "e3cf9cf8378e99014dfd7f01f1fcd5def234eef7c101a611a803413f8a41cacd", "alt": "Four groups of arrows that start from one point beside an upright axis. J = 0 has no arrow, only a point; J = 1 has three arrows, J = 2 five and J = 3 seven. In each group the arrows have the same length and point to heights that differ by one step."}</metadata>
+<metadata id="m3-figure">{"name": "p5-03-many-directions", "source": "figs/P5/p5-03-many-directions.py", "function": "draw", "labels": ["fig:rgd-many-directions"], "sha256": "ffd4eddc79ac2c11788051117e24a503ff509a52753c25c3d3d65adfc40425eb", "kind": "drawing", "sidecar": "a737e9d5e3a85e238f67a8259e3d252327ce2cabd807df1e0e340e6dbb111106", "alt": "Four groups of arrows that start from one point beside an upright axis. J = 0 has no arrow, only a point; J = 1 has three arrows, J = 2 five and J = 3 seven. In each group the arrows have the same length and point to heights that differ by one step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

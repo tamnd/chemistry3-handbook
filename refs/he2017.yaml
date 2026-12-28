@@ -1,0 +1,13 @@
+key: he2017
+type: article
+authors: ["Xingfeng He", "Yizhou Zhu", "Yifei Mo"]
+title: "Origin of fast ion diffusion in super-ionic conductors"
+journal: "Nature Communications"
+volume: "8"
+year: 2017
+pages: "15893"
+doi: "10.1038/ncomms15893"
+open: true
+note: "The abstract was read."
+uses:
+  M2/11: "In fast ion conductors several ions move together, and not one after the other."

@@ -1093,7 +1093,7 @@ Chapter numbers are those of this file. Some neighbours live elsewhere: titratio
 | Low-energy electron diffraction | P13, 3 | M22 |
 | Chemisorption bond and d-band model | P13, 7 | T5, T19 |
 | Potential energy surface for collisions | P14, 2 | Q2, Q6, P22 |
-| Conical intersection, first contact | P14, 12 | Q6, P24 |
+| Conical intersection, first contact | P9, 9 | P14, Q6, P24 |
 | Density matrix for spectroscopy | P15, 5; P16, 3 | P21, P26 |
 | Deficiency of a network | P17, 4 | X4, B6 |
 | Gillespie algorithm | P17, 10 | B14, F5 |

@@ -54,7 +54,7 @@ Lead harms the brain, and that of a child most of all [@atsdrlead2020].
 
 - *No photographs.* All pictures of this chapter are drawn.
 - *The crystals* are from the Crystallography Open Database. We computed distances and angles from the cell and the places of the atoms: $\ce{HMn(CO)5}$ [@cod4343805] and $\ce{K2ReH9}$ [@cod1520899]. Each file has its own terms, and the refs say what they are.
-- *Bond energies:* the heats of formation are from the WebBook of the National Institute of Standards and Technology of the USA [@nistwebbookalkyls2026]. The means were computed here.
+- *Bond energies:* the heats of formation are from the WebBook of the National Institute of Standards and Technology of the USA [@nistwebbookalkyls2026]. The means were computed here. The tables have several values for some substances, so the means in Chapter 9 of this volume lie about 2 kJ/mol higher.
 - *The hydride table* is from an open page that cites its papers [@wikipediatransitionmetalhydride2026]. We did not open these papers.
 - *Drawn from an idea:* the two valleys, the clouds of the held hydrogen, the crowd, the leaning chain and the prism of hexamethyltungsten. No height, length or place in them was measured.
 - *Invented:* the four compounds of @fig:mca-check-sort, the gases of @fig:mca-problem-gases and the bands of @exr:mca-read-the-lines.

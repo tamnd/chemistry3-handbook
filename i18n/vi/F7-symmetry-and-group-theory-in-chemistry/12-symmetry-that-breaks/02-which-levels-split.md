@@ -12,17 +12,17 @@ Cái bảng nói *rằng* một hàng tách ra. Nó không nói phần nào đi 
 
 Hãy lấy sáu phối tử như nhau rồi kéo hai phối tử trên $z$ ra xa. Phối tử ở xa hơn thì đẩy yếu hơn. Ta cho một phối tử trên $z$ chỉ tính là $w$ trong một bình phương, còn bốn phối tử kia vẫn tính là 1 như trước. Lúc đầu $w = 1$, và khi hai phối tử ấy đi hẳn thì $w = 0$.
 
-*Cặp.* Các thuỳ dài của $z^2$ chỉ vào hai phối tử đang đi xa, còn cái vòng của nó chạm vào bốn phối tử ở lại. Vậy độ mạnh của nó là $2w + 4\cdot\tfrac14 = 1 + 2w$. Lá cỏ $x^2-y^2$ chưa bao giờ gặp hai phối tử trên $z$ nên vẫn giữ số 3 (@ex:oct-square-strength).
+*Cặp.* Các thuỳ dài của $z^2$ hướng về hai phối tử đang đi xa, còn cái vòng của nó chạm vào bốn phối tử ở lại. Vậy độ mạnh của nó là $2w + 4\cdot\tfrac14 = 1 + 2w$. Lá cỏ $x^2-y^2$ chưa bao giờ gặp hai phối tử trên $z$ nên vẫn giữ số 3 (@ex:oct-square-strength).
 
 *Bộ ba.* Hãy cho các phối tử có thêm những đám mây ngang đầy, như nước hay chloride, với cú đẩy $e_\pi$ bằng một phần tư của $e_\sigma$. Lá cỏ $xy$ gặp bốn phối tử trong mặt phẳng và giữ $4e_\pi$. Mỗi lá $xz$ và $yz$ gặp hai phối tử trong mặt phẳng và hai phối tử trên $z$, nên có $(2 + 2w)\,e_\pi$.
 
 ::: figure fig:brk-five {fig=f7-12-five-levels-on-the-way width=1 interactive=five-levels-on-the-way}
-Năm mức d trong khi hai phối tử trên $z$ đi xa dần. Thước đo là cú đẩy $e_\sigma$ của một phối tử, và $e_\pi$ được lấy bằng một phần tư của nó. Các mức tách ra như thế nào là do bảng cho biết, còn chiều cao là do mô hình của Chương 11.
+Năm mức d trong khi hai phối tử trên $z$ đi xa dần. Thước đo là cú đẩy $e_\sigma$ của một phối tử, và $e_\pi$ được lấy bằng một phần tư của nó. Các mức tách ra như thế nào là do bảng cho biết, còn độ cao là do mô hình của Chương 11.
 :::
 
 Vậy đây là lời đáp cho phần dự đoán. $z^2$ đi xuống, vì các thuỳ dài của nó mất hai phối tử của mình. Nếu bạn đẩy hai phối tử trên $z$ *lại gần hơn*, thì $w$ lớn hơn 1, và $z^2$ đi lên trên $x^2-y^2$.
 
-Hãy so hình với bảng. Cặp tách thành hai mức đơn, bộ ba tách thành một và hai, còn $xz$ với $yz$ ở cùng nhau suốt đường. *Chừng ấy là chắc chắn.* Nó đúng cho mọi khoảng cách, mọi phối tử và mọi kim loại. Chiều cao là phần của mô hình.
+Hãy so hình với bảng. Cặp tách thành hai mức đơn, bộ ba tách thành một và hai, còn $xz$ với $yz$ ở cùng nhau suốt đường. *Chừng ấy là chắc chắn.* Nó đúng cho mọi khoảng cách, mọi phối tử và mọi kim loại. Độ cao của các mức là phần của mô hình.
 
 *Ở đầu bên phải của hình, $z^2$ gặp $xy$.* Tên của chúng là $\mathrm{a_{1g}}$ và $\mathrm{b_{2g}}$, nên không có gì đưa cái này thành cái kia. Chúng ở cùng một độ cao chỉ là tình cờ: với $e_\pi = \tfrac15 e_\sigma$ thì chúng không còn như vậy. Bạn đã gặp một sự tình cờ như thế ở @sec:oct-square.
 

@@ -1,0 +1,11 @@
+key: cod1509384
+type: web
+title: "Crystallography Open Database, entry 1509384: silver iodide, AgI"
+publisher: "Crystallography Open Database"
+year: 1977
+url: https://www.crystallography.net/cod/1509384.html
+accessed: 2026-12-28
+open: true
+note: "I m -3 m, a = 510.6 pm. After A. F. Wright and B. E. F. Fender, Journal of Physics C 10, 1977, pages 2261 to 2267, with neutrons on a powder."
+uses:
+  M2/11: "The cell of hot silver iodide."

@@ -12,3 +12,4 @@ open: true
 note: "The formulas for the volume and the length of a chain, after Tanford, and the borders of the packing number."
 uses:
   B1/11: "The size of a tail from its number of carbon atoms."
+  P8/09: "The volume and the length of a tail, for the packing number."

@@ -27,7 +27,8 @@ chbFigure("sort-the-salts", (function () {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], s = LIST[v.salt - 1], k, x, left;
       Object.keys(BANDS).forEach(function (n) {
         var a = at(BANDS[n][0]), b = at(BANDS[n][1]), on = +n === v.ions;
-        out.push('<rect x="' + a.toFixed(1) + '" y="' + TOP + '" width="' + (b - a).toFixed(1) + '" height="' + (AXIS - TOP) + '" fill="#94A3B8" fill-opacity="0.28" stroke="' + RED + '" stroke-width="' + (on ? 2 : 0) + '"/>',
+        out.push('<rect x="' + a.toFixed(1) + '" y="' + TOP + '" width="' + (b - a).toFixed(1) + '" height="' + (AXIS - TOP) + '" fill="' + (on ? RED : "#94A3B8") + '" fill-opacity="' + (on ? 0.16 : 0.28) + '"/>',
+          on ? '<rect x="' + a.toFixed(1) + '" y="' + (TOP - 5) + '" width="' + (b - a).toFixed(1) + '" height="5" fill="' + RED + '"/>' : "",
           word((a + b) / 2, 24, n, "middle", on ? "font-weight:bold;" + lit(RED) : ""));
       });
       out.push(word(at(168), 24, t.lang === "vi" ? "số ion" : "ions", "middle", "fill:#6B7280"));

@@ -2315,7 +2315,7 @@
   term:
     en: self-assembly
     vi: sự tự sắp xếp
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/01-three-shapes-from-one-number
   prerequisites: [micelle, gibbs-energy]
 - id: wormlike-micelle
   term:
@@ -2323,7 +2323,7 @@
     vi: mixen dạng sợi
   forms:
     en: [wormlike micelles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/02-worms
   prerequisites: [micelle, self-assembly]
 - id: lyotropic-liquid-crystal
   term:
@@ -2331,7 +2331,7 @@
     vi: tinh thể lỏng lyotropic
   forms:
     en: [lyotropic liquid crystals]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/03-crystals-that-flow
   prerequisites: [self-assembly]
 - id: vesicle
   term:
@@ -2339,13 +2339,13 @@
     vi: túi lipid
   forms:
     en: [vesicles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [self-assembly]
 - id: bending-energy
   term:
     en: bending energy
     vi: năng lượng uốn
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [vesicle]
 - id: microemulsion
   term:
@@ -2353,7 +2353,7 @@
     vi: vi nhũ tương
   forms:
     en: [microemulsions]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/05-clear-and-for-ever
   prerequisites: [micelle, interfacial-tension]
 - id: colloid
   term:

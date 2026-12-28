@@ -61,7 +61,7 @@ The name $\mathrm{E_g}$ stands in both examples, and it means two different thin
 
 ## The table of going down {#sec:brk-table}
 
-You can do this once for each row and for each smaller box, and write the results into a table. Books print such tables at the end. You have made two entries of the first column by hand. The figure makes a third one, and the program of this volume made all of them.
+You can do this once for each row and for each smaller box, and write the results into a table. Books print such tables at the end. You have made two entries in the column of the square by hand. The figure makes a third one, and the program of this volume made all of them.
 
 ::: figure fig:brk-by-hand {fig=f7-12-table-j-column-by-hand width=1}
 The row $\mathrm{T_{1u}}$ on its way to the square, with all steps: copy, multiply, add, divide.
