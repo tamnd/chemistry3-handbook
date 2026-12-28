@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-10-one-in-a-cell from figs/B3/b3-10-one-in-a-cell.py, function one_in_a_cell; fig:swi-one-in-a-cell -->
-<metadata id="m3-figure">{"name": "b3-10-one-in-a-cell", "source": "figs/B3/b3-10-one-in-a-cell.py", "function": "one_in_a_cell", "labels": ["fig:swi-one-in-a-cell"], "sha256": "ab4c480457714dee495890b0e6f27205df6981b8784ed3894700bcc626cbe7e3", "kind": "particles", "alt": "On the left a cell with one dot, 1.7 nanomoles in a litre. On the right a drop with one dot, 1.7 times ten to the minus twenty moles in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-one-in-a-cell", "source": "figs/B3/b3-10-one-in-a-cell.py", "function": "one_in_a_cell", "labels": ["fig:swi-one-in-a-cell"], "sha256": "e1133a303beb661607e5c9510d4dfc5ee58fb61f1dc0c37da3a6600a1097e62b", "kind": "particles", "alt": "On the left a cell with one dot, 1.7 nanomoles in a litre. On the right a drop with one dot, 1.7 times ten to the minus twenty moles in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure o2-02-check-which-glass from figs/O2/o2-02-check-which-glass.py, function which_glass; fig:add-check-glass -->
-<metadata id="m3-figure">{"name": "o2-02-check-which-glass", "source": "figs/O2/o2-02-check-which-glass.py", "function": "which_glass", "labels": ["fig:add-check-glass"], "sha256": "52e9dc921a0713a8769389b500f9c45b666df978124f3573915f5319c8e506f9", "kind": "particles", "sidecar": "6b66baf981ee656bc3cdfa2a44b3607e4f1a408b5aa439219ddc6dd25a28a475", "alt": "Three glasses with twenty dots each. Glass A has 4 full dots, glass B has 20 and glass C has 13. Below, in another order, are the molecules butane-2,3-dione, 2,2-dimethylpropanal and methanal. A full dot is a hydrate and a ring is a molecule with C=O."}</metadata>
+<metadata id="m3-figure">{"name": "o2-02-check-which-glass", "source": "figs/O2/o2-02-check-which-glass.py", "function": "which_glass", "labels": ["fig:add-check-glass"], "sha256": "111e1c018c5dde8a9cbf3d0a74e87645f347797f80e58071461da877359d9102", "kind": "particles", "sidecar": "6b66baf981ee656bc3cdfa2a44b3607e4f1a408b5aa439219ddc6dd25a28a475", "alt": "Three glasses with twenty dots each. Glass A has 4 full dots, glass B has 20 and glass C has 13. Below, in another order, are the molecules butane-2,3-dione, 2,2-dimethylpropanal and methanal. A full dot is a hydrate and a ring is a molecule with C=O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

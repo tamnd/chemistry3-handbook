@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure o1-11-three-natural-colours from figs/O1/o1-11-three-natural-colours.py, function three; fig:cjg-three-colours -->
-<metadata id="m3-figure">{"name": "o1-11-three-natural-colours", "source": "figs/O1/o1-11-three-natural-colours.py", "function": "three", "labels": ["fig:cjg-three-colours"], "sha256": "d3bdb914bfd38e88d905d85b93408ab63ff4f20d984839723707a6d5f411a0b2", "kind": "structure", "alt": "Three long skeletons under one another. Lycopene, an open chain, from tomatoes. Beta-carotene with a ring at each end, from carrots. Canthaxanthin, the same with a C=O group in each ring, from flamingos."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-three-natural-colours", "source": "figs/O1/o1-11-three-natural-colours.py", "function": "three", "labels": ["fig:cjg-three-colours"], "sha256": "1f1569b7712e6e303efb3fb9944e6c6753eab4deb15e38ca737f464a0a01711a", "kind": "structure", "alt": "Three long skeletons under one another. Lycopene, an open chain, from tomatoes. Beta-carotene with a ring at each end, from carrots. Canthaxanthin, the same with a C=O group in each ring, from flamingos."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

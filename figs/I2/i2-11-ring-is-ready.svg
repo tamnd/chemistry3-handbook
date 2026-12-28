@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i2-11-ring-is-ready from figs/I2/i2-11-ring.py, function ready; fig:che-ring-ready -->
-<metadata id="m3-figure">{"name": "i2-11-ring-is-ready", "source": "figs/I2/i2-11-ring.py", "function": "ready", "labels": ["fig:che-ring-ready"], "sha256": "1c752e2e647a6f7ffb65209e01cc1103d609930e60c2d885176a3bcca028d7f4", "kind": "drawing", "alt": "Two rows with three steps. The open chain with four hands has water at each hand, must lose it, must fold, and then holds. The closed ring has less water inside, needs no folding, and holds."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-ring-is-ready", "source": "figs/I2/i2-11-ring.py", "function": "ready", "labels": ["fig:che-ring-ready"], "sha256": "44a073777cc5f4960a24a529bcb785476bc1a8e7194ef69f7c60c81692812e33", "kind": "drawing", "alt": "Two rows with three steps. The open chain with four hands has water at each hand, must lose it, must fold, and then holds. The closed ring has less water inside, needs no folding, and holds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

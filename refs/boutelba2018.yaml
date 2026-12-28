@@ -11,3 +11,4 @@ open: true
 note: "Read in Europe PMC, PMC5998751. Licence CC BY 4.0. One slice for each thickness; masses and temperatures every 30 minutes in air of 51 °C and 1 m/s."
 uses:
   T2/11: "The masses and temperatures of three slices of potato, in data/T2/potato-slices."
+  T2/99: "The source of data/T2/potato-slices, on the page with the data."

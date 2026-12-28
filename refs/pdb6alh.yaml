@@ -1,0 +1,11 @@
+key: pdb6alh
+type: web
+title: "Structure of an E. coli RNA polymerase with its DNA and its message, entry 6ALH"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: "https://www.rcsb.org/structure/6ALH"
+accessed: 2026-12-28
+open: true
+note: "The structure file of J. Y. Kang and S. A. Darst, by electron microscopy, 4.4 angstroms. We counted the pairs and took the places of the strands. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  B3/06: "The two strands of DNA and the message inside the machine."

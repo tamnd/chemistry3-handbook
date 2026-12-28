@@ -70,7 +70,7 @@ Hiệp ước đã làm được bao nhiêu? Không ai đo được điều đã
 Lượng ozone trung bình của cả Trái Đất trong hai thế giới. Đường liền là mô hình không có hiệp ước, vẽ qua các giá trị mà các tác giả nêu trong bài [@newman2009]. Các chấm là thế giới thật của chúng ta, đo được [@nasaozonewatch2026].
 :::
 
-Trong mô hình này, đến năm 2020 thì 17 phần trăm lượng ozone của Trái Đất đã mất, và đến năm 2065 thì 67 phần trăm. Lỗ thủng trên phương nam kéo dài cả năm. Trong những năm 2050, ozone trên vùng nhiệt đới rơi vào một lỗ thủng của riêng nó. Vào giữa trưa mùa hè, ở vĩ độ trung bình phía bắc, chỉ số tia cực tím đến gần 15 vào năm 2040 và vượt 30 vào năm 2065. Mô hình đặt lúc da bắt đầu đỏ ở đó vào sau khoảng 5 phút, còn trong không khí mà ta có thì sau khoảng 15 phút. Không ai được dựa vào thời gian này, vì da mỗi người mỗi khác.
+Trong mô hình này, đến năm 2020 thì 17 phần trăm lượng ozone của Trái Đất đã mất, và đến năm 2065 thì 67 phần trăm. Lỗ thủng trên phương nam kéo dài cả năm. Trong những năm 2050, ozone trên vùng nhiệt đới rơi vào một lỗ thủng của riêng nó. Vào giữa trưa mùa hè, ở vĩ độ trung bình phía bắc, chỉ số tia tử ngoại đến gần 15 vào năm 2040 và vượt 30 vào năm 2065. Mô hình đặt lúc da bắt đầu đỏ ở đó vào sau khoảng 5 phút, còn trong không khí mà ta có thì sau khoảng 15 phút. Không ai được dựa vào thời gian này, vì da mỗi người mỗi khác.
 
 Mô hình không phải là số đo. Các tác giả giả định 3 phần trăm, và có lẽ dù không có hiệp ước thì người ta cũng đã dừng lại vào một lúc nào đó. Nhưng chiều hướng thì không có gì phải ngờ, và bạn có thể tự kiểm tra trong đầu. Một chất khí sống cả thế kỉ, với một nguồn cứ 23 năm lại tăng gấp đôi, thì không có mức nào để nó đứng yên.
 

@@ -1,0 +1,11 @@
+key: eurochlor2012
+type: report
+title: "Chlorine Industry Review 2011-2012"
+publisher: "Euro Chlor"
+year: 2012
+url: https://eurochlor.org/app/uploads/2019/04/2012-annualreview-final.pdf
+accessed: 2026-12-28
+open: true
+note: "A report of the makers of chlorine about themselves. Shares of the three kinds of cell in Europe in 2011, and the mercury plants of the world from 2002 to 2011."
+uses:
+  T4/07: "Shares of the cells in 2011, and how the plants with mercury became fewer."

@@ -1,0 +1,13 @@
+key: harley1987
+type: article
+authors: ["Calvin B. Harley", "Robert P. Reynolds"]
+title: "Analysis of E. coli promoter sequences"
+journal: "Nucleic Acids Research"
+volume: "15"
+year: 1987
+pages: "2343-2361"
+doi: 10.1093/nar/15.5.2343
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/06: "263 beginnings of genes under one another: the two boxes, the gap between them and the place of the first letter."

@@ -21,13 +21,13 @@ readout:
 say:
   nitrogen:
     en: "Two equal atoms. However long the bond is, plus and minus have the same middle. Nitrogen lets the light pass."
-    vi: "Hai nguyên tử giống nhau. Dù liên kết dài hay ngắn, điện tích dương và âm vẫn chung một tâm. Nitrogen để ánh sáng đi qua."
+    vi: "Hai nguyên tử giống nhau. Dù liên kết dài hay ngắn, điện tích dương và âm vẫn chung một tâm. Nitơ để ánh sáng đi qua."
   even:
     en: "Both sides do the same, so the two polar bonds still cancel. This swing takes no infrared light."
     vi: "Hai bên chuyển động như nhau, nên hai liên kết phân cực vẫn triệt tiêu nhau. Dao động này không hấp thụ ánh sáng hồng ngoại."
   rest:
     en: "For a moment the molecule passes through its place of rest, and the arrow is zero. Go on with the time."
-    vi: "Trong khoảnh khắc này phân tử đi qua vị trí cân bằng, và mũi tên bằng không. Hãy cho thời gian đi tiếp."
+    vi: "Trong khoảnh khắc này phân tử đi qua vị trí cân bằng, và mũi tên bằng 0. Hãy cho thời gian đi tiếp."
   bend:
     en: "The carbon is out of the line, and the arrow points from the minus to the plus. It turns round twelve parts later. This is the swing that takes the light of the ground."
     vi: "Carbon lệch khỏi đường thẳng, và mũi tên chỉ từ điện tích âm đến điện tích dương. Mười hai phần sau nó đổi chiều. Đây là dao động hấp thụ ánh sáng của mặt đất."

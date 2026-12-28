@@ -61,7 +61,7 @@ Liên kết giữa carbon và chlorine trong CFC-12 cần 334 kJ/mol.
 Trên cực Bắc có nhiều chlorine như trên cực Nam. Phần lớn các năm, phương bắc không có lỗ thủng tầng ozone.
 
 1. Hãy nêu bốn thứ phải gặp nhau, và với mỗi thứ, nói xem phương bắc có hay không.
-2. Mùa đông trung bình ở phương bắc nằm dưới 195 K trong khoảng 63 ngày, còn mùa đông 2024 sang 2025 là 96 ngày. Bạn chờ đợi điều gì cho ozone vào mùa xuân năm 2025, nhiều hơn hay ít hơn trung bình?
+2. Mùa đông trung bình ở phương bắc nằm dưới 195 K trong khoảng 63 ngày, còn mùa đông 2024 sang 2025 là 96 ngày. Bạn nghĩ ozone vào mùa xuân năm 2025 sẽ nhiều hơn hay ít hơn trung bình?
 3. Vào tháng Một, một đợt sóng ấm của thời tiết làm vỡ vòng gió. Điều này làm gì với ozone trong tháng Ba?
 4. Vì sao trong một mùa xuân *bình thường*, cột ozone trên phương bắc lại thuộc loại cao nhất thế giới?
 :::

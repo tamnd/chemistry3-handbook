@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-03-three-views-air from figs/E2/e2-03-weight.py, function views; fig:atm-three-views -->
-<metadata id="m3-figure">{"name": "e2-03-three-views-air", "source": "figs/E2/e2-03-weight.py", "function": "views", "labels": ["fig:atm-three-views"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "three-views", "sidecar": "7585ef42abb4046ddd10b13cdf334502cc6bd39c8189575b56492421bf098406", "alt": "Three panels. What you see: a blue sky with sun and clouds over a hill with a house. What the particles do: twelve molecules of nitrogen and three of oxygen, far apart, with arrows for their motion. What we write: 78 percent nitrogen, 21 percent oxygen, 0.9 percent argon, and p equals m g over A, so ten tonnes on a square metre."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-three-views-air", "source": "figs/E2/e2-03-weight.py", "function": "views", "labels": ["fig:atm-three-views"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "three-views", "sidecar": "56515a1f95613b4499dd1fff9b8987f84b1546b8bb62690a3a226d782a3e9b60", "alt": "Three panels. What you see: a blue sky with sun and clouds over a hill with a house. What the particles do: twelve molecules of nitrogen and three of oxygen, far apart, with arrows for their motion. What we write: 78 percent nitrogen, 21 percent oxygen, 0.9 percent argon, and p equals m g over A, so ten tonnes on a square metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

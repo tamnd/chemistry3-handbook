@@ -70,7 +70,7 @@ One service and three ways to it. The numbers under the boxes hang on our habits
 
 Where do the three numbers come from? Two sheets weigh 4 g, and new paper counts 1.35 kg for a kilogram, so 5.4 g. Warm air takes 1.5 kW for 20 s, which is 0.0083 kWh, so 1.5 g. The cloth towel is the interesting one. It weighs 100 g, we wash it after ten pairs of hands and dry it on a line, and it lives for a thousand. So each pair of hands carries a thousandth of the *making* and a tenth of a *wash*. That gives 2.2 g and 0.2 g.
 
-Is the air the winner? For our habits, yes. Somebody who takes one sheet gets 2.7 g for paper. Somebody who stands under the air for 40 s gets nearly 3 g. Then the paper has won. Each of the numbers is small, and the habit decides.
+Is the air the winner? For our habits, yes. Somebody who takes one sheet gets 2.7 g for paper. Somebody who stands under the air for 40 s gets nearly 3 g. Then the paper has won against the air, and the towel of cloth with 2.4 g is ahead of both. Each of the numbers is small, and the habit decides.
 
 One more thing is hidden in the word "service". Some people say that a towel must also leave no germs, and others that it must make no noise. These are parts of the quality. If you leave them out, write it down.
 

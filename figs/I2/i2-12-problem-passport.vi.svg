@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i2-12-problem-passport from figs/I2/i2-12-lab.py, function passport; fig:exg-passport -->
-<metadata id="m3-figure">{"name": "i2-12-problem-passport", "source": "figs/I2/i2-12-lab.py", "function": "passport", "labels": ["fig:exg-passport"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "structure", "sidecar": "700f3a9e09ebb9350b68b39aa84c7261ad4ca498caa87e6a228496adca9cb9ff", "alt": "Left: cobalt with five ammonia and one water at the corners of an octahedron, in brackets with the charge 3+. Right: a list. Formula, shape, low spin and the half-life of the water, 24.5 hours at 27 degrees, are filled in. Oxidation number, d electrons, mean stay and the stability constant are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-problem-passport", "source": "figs/I2/i2-12-lab.py", "function": "passport", "labels": ["fig:exg-passport"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "structure", "sidecar": "84f804290faca814564826e3dd5688fee628e5706991fd23a79bb7cc5dcc2764", "alt": "Left: cobalt with five ammonia and one water at the corners of an octahedron, in brackets with the charge 3+. Right: a list. Formula, shape, low spin and the half-life of the water, 24.5 hours at 27 degrees, are filled in. Oxidation number, d electrons, mean stay and the stability constant are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

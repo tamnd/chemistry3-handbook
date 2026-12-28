@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="163.52pt" viewBox="0 0 386.72 163.52">
 <!-- figure o2-14-why-it-is-flat from figs/O2/o2-14-why-it-is-flat.py, function flat; fig:ser-flat -->
-<metadata id="m3-figure">{"name": "o2-14-why-it-is-flat", "source": "figs/O2/o2-14-why-it-is-flat.py", "function": "flat", "labels": ["fig:ser-flat"], "sha256": "ef32c95ba38e4f6dd4913ffae78b52472a24901ca89c83938e26a82a5998418f", "kind": "structure", "sidecar": "0908589fff73a5961a144b589279b614dd3d442e88dfe320d2ced4ecb6d77bb5", "alt": "One link of a chain in two drawings with a double-headed arrow between them. Left: C=O with a single bond to a nitrogen atom that has a lone pair, and two curved arrows. Right: O with a minus, and a double bond between carbon and nitrogen with a plus. In both a coloured plate lies behind six atoms: O, C, N, H and the two carbon atoms with the side chains R."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-why-it-is-flat", "source": "figs/O2/o2-14-why-it-is-flat.py", "function": "flat", "labels": ["fig:ser-flat"], "sha256": "3fc08c5686b3859faa7d4ef251a8412ff19fcca05a17669bc260d0ff59dfcc66", "kind": "structure", "sidecar": "0908589fff73a5961a144b589279b614dd3d442e88dfe320d2ced4ecb6d77bb5", "alt": "One link of a chain in two drawings with a double-headed arrow between them. Left: C=O with a single bond to a nitrogen atom that has a lone pair, and two curved arrows. Right: O with a minus, and a double bond between carbon and nitrogen with a plus. In both a coloured plate lies behind six atoms: O, C, N, H and the two carbon atoms with the side chains R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
