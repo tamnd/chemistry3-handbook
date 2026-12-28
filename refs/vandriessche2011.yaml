@@ -1,0 +1,15 @@
+key: vandriessche2011
+type: article
+authors: [A. E. S. Van Driessche, J. M. García-Ruiz, K. Tsukamoto, L. D. Patiño-Lopez, H. Satoh]
+title: "Ultraslow growth rates of giant gypsum crystals"
+journal: Proceedings of the National Academy of Sciences
+volume: 108
+year: 2011
+pages: "15721-15726"
+doi: 10.1073/pnas.1105233108
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101/
+accessed: 2026-12-28
+open: true
+note: "Only the summary was read, in the service of Europe PMC. The slowest growth that was measured was 1.4 x 10^-5 nm in a second, at 55 degrees Celsius."
+uses:
+  E4/03: "How slowly gypsum grows in the water of the mine at Naica."
