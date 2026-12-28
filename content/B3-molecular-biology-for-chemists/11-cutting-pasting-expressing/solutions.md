@@ -60,7 +60,7 @@ CTGCAG, at letter 112; AGCT and TGCA.
 :::
 
 ::: answer exr:gtl-which-end
-Drawing 2; only there can the ligase work.
+Drawing 2; without trouble in case 2, in principle also in cases 1 and 4, and not in case 3.
 :::
 
 ::: solution exr:gtl-which-end
@@ -110,7 +110,7 @@ Maps 2 and 3 fit. They are the same map, seen from the two ends.
 ::: solution exr:gtl-rare-letters
 1. $0.3^4 \times 0.2^2 = 3.24 \times 10^{-4}$, so 324 places. With equal letters there are $10^6/4096 = 244$.
 2. CCCGGG: $0.2^6 = 6.4 \times 10^{-5}$, so 64 places. GCGGCCGC: $0.2^8 = 2.6 \times 10^{-6}$, so 2.6 places, and 15 with equal letters.
-3. The values are 2.44, 3.24, 3.50, 3.38 and 2.56 in units of $10^{-4}$. The best share is $x = 2/3$. This is no surprise: four of the six letters of the word are A or T.
+3. The values are 2.44, 3.24, 3.43, 3.38 and 2.56 in units of $10^{-4}$. The best share is $x = 2/3$. This is no surprise: four of the six letters of the word are A or T.
 4. A long word of G and C. Each letter of this kind makes the word five times as rare and not four times. In such a text the pieces between two places of GCGGCCGC have 390,000 pairs on average.
 :::
 
@@ -209,7 +209,7 @@ About 16; 16 to 17; 20 letters.
 :::
 
 ::: hint exr:gtl-count-the-bonds
-Write T (takes) and G (gives) for each of the three groups. Then look for the two places by which all four rows differ. For the third question count letter by letter.
+Write T (takes) and G (gives) for each of the three groups. Two of the four rows are alike. What else lies in the wide groove that could tell these two pairs apart? For the third question count letter by letter.
 :::
 
 ::: answer exr:gtl-count-the-bonds
