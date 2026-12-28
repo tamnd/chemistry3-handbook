@@ -65,7 +65,7 @@ In the 1960s two scientists, Rama Murthy and William Compston, measured pieces o
 Chondrule I of the meteorite Peace River has $x = 0.787$ and $y = 0.7478$. Chondrule III has $x = 0.478$ and $y = 0.7267$. When did they start?
 
 *The slope.*
-$$ s = \frac{0.7478 - 0.7267}{0.787 - 0.478} = \frac{0.0211}{0.309} = 0.0683. $$
+$$ s = \frac{\qty{0.7478}{} - \qty{0.7267}{}}{\qty{0.787}{} - \qty{0.478}{}} = \frac{\qty{0.0211}{}}{\qty{0.309}{}} = \qty{0.0683}{}. $$
 
 *The age.* $t = \ln(1.0683)/(1.395 \times 10^{-11}) = 4.7 \times 10^{9}$ years.
 
@@ -79,7 +79,7 @@ Fourteen samples of five meteorites with the best line. Open signs: one of the t
 :::
 
 Now all fourteen. The best line is the one of Volume F3 (@def:fit-best-line). It has the slope 0.0659 and meets the axis at 0.6997. So
-$$ t = \frac{\ln(1.0659)}{1.395 \times 10^{-11}} = 4.57 \times 10^{9}\ \text{years}. $$
+$$ t = \frac{\ln(\qty{1.0659}{})}{\qty{1.395e-11}{}} = \qty{4.57e9}{}\ \text{years}. $$
 You can do this sum yourself. The fourteen pairs and the sums stand on the milestone page of this volume (@lab:wea-a-date-and-a-rain).
 
 Think for a moment about what this is. Somebody took stones that had fallen from the sky, measured two ratios in each, and laid a ruler on the points. Out came the time when the solid pieces of the solar system formed. No one had to know what was in them at the start. The line says that too: 0.6997.
@@ -93,7 +93,7 @@ How far each sample lies above or below the best line, in units of 0.001. Comput
 :::
 
 The largest miss is 0.0049, and a typical one is 0.0029. So another set of fourteen samples would have given a slightly different line. How different? The scatter of the points gives the slope the standard uncertainty $u(s) = 0.0042$ (@der:fit-slope-error). For the age that means
-$$ u(t) = \frac{u(s)}{\lambda\,(1+s)} = \frac{0.0042}{1.395 \times 10^{-11} \times 1.066} = 0.28 \times 10^{9}\ \text{years}. $$ {#eq:wcl-doubt}
+$$ u(t) = \frac{u(s)}{\lambda\,(1+s)} = \frac{\qty{0.0042}{}}{\qty{1.395e-11}{} \times \qty{1.066}{}} = \qty{0.28e9}{}\ \text{years}. $$ {#eq:wcl-doubt}
 
 ::: figure fig:wcl-many-lines {fig=e4-07-many-lines-fit width=1 interactive=many-lines-fit}
 Twenty lines that fit the fourteen points about as well as the scatter allows, and the age of each. On screen a slider draws one after the other. A model: the lines are drawn by chance from the doubt of the slope and of the start.

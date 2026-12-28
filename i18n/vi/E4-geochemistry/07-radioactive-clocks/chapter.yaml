@@ -1,0 +1,11 @@
+title: Đồng hồ phóng xạ
+budget: 44
+concepts: [isochron, uranium-lead-dating, closure-temperature]
+figures: [e4-07-opening-grain-in-a-sandstone, e4-07-three-events-three-ages, e4-07-three-views-a-clock, e4-07-four-clocks, e4-07-check-age-of-what, e4-07-an-hourglass-with-sand-below, e4-07-one-number-two-ages, e4-07-check-which-guess, e4-07-each-point-climbs, e4-07-the-line-turns, e4-07-slope-to-age, e4-07-fourteen-samples, e4-07-misses-of-the-line, e4-07-many-lines-fit, e4-07-narrow-and-wide, e4-07-check-read-an-isochron, e4-07-uranium-has-a-seat, e4-07-two-clocks-agree, e4-07-lead-that-left, e4-07-zircon-with-rings, e4-07-check-do-they-agree, e4-07-atoms-that-wander, e4-07-a-rock-that-cools, e4-07-check-which-clock-was-reset, e4-07-eleven-thousand-halvings, e4-07-error-the-glass-must-be-empty, e4-07-summary-line-start-event, e4-07-problem-five-minerals, e4-07-problem-two-melts-mix]
+sources: [hsesilica2024, iaealivechart2026, kusiak2023, murthy1964, parker1967, shannon1976, snee2002, sutter1994, usgsage2007, wikipediaargonargon2026, wikipediaclosuretemperature2026, wikipediaearthage2026, wikipediaisochron2026, wikipediajackhills2026, wikipediaoldestrocks2026, wikipediapatterson2026, wikipediarubidiumstrontium2026, wikipediauraniumlead2026, wikipediazircon2026]
+sims: []
+data: [meteorites-rb-sr, uranium-and-rubidium, made-up-samples]
+source: content/E4-geochemistry/07-radioactive-clocks/chapter.yaml
+source_hash: "b4c86a7e"
+translator: agent:vi-2026-12
+reviewed_by: ""
