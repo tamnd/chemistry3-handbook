@@ -185,7 +185,7 @@ For (c) and (d) add up the errors of the right side and subtract those of the le
 :::
 
 ::: hint exr:lev-stretched-bond
-Think of $\ce{H2}$ first. One pair, two places to be, and each electron alone with its nucleus at the end.
+Think of $\ce{H2}$ first. One pair, two places to be, and one electron with each nucleus at the end.
 :::
 
 ::: solution exr:lev-stretched-bond

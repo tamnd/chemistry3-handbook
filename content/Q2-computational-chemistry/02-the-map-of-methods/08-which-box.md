@@ -31,4 +31,4 @@ Do your own work first. These are our numbers.
 
 {{LABANSWER}}
 
-**What the table cannot tell.** The structures are the same for all methods, so the errors belong to the energies alone. The nuclei hold still, in the reference too. And fifteen is a small number.
+**What the table cannot tell.** The structures are the same for all methods, so the errors belong only to the energies. The nuclei hold still, in the reference too. And fifteen is a small number.

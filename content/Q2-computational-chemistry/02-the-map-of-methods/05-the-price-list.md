@@ -16,7 +16,7 @@ The power $p$ is about 3 for a functional without exchange from HF when the push
 
 The growth of the price with a power of the size is called the **cost scaling** of the method. Bursch and others give the same powers for functionals: three without exchange from HF, four with it, and five when a part of MP2 is mixed in [@bursch2022].
 
-The powers hold for large molecules. A small molecule spends its time on other things: on reading the input, on the first guess, on the grid. And a very large one can do better than the power, because far parts of it do not feel each other and a good program skips them.
+The powers hold for large molecules. A small molecule spends its time on other things: on reading the input, on the first guess, on the grid. And one with thousands of atoms can do better than the power, because far parts of it do not feel each other and a good program skips them.
 
 ::: example ex:lev-twice-as-large (Twice as large)
 *A run took 10 minutes. How long does it take for a molecule that is twice as large, in the same kind of set?*

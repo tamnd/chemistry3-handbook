@@ -17,7 +17,7 @@ The famous case is B3LYP/6-31G*. Chemists have used this pair for decades. Kruse
 **What should you do instead?** Ask for the reason of a good number. If a better set makes the result worse, the first result was luck.
 
 ::: misconception mis:lev-functional-orbital (A functional is a kind of orbital)
-B3LYP and 6-31G* stand side by side in a name, and so they look like two things of one kind. The set says out of which functions the orbitals are made. The functional is a rule that turns the density into an energy (@def:lev-functional). You can use one functional with a hundred sets, and one set with a hundred functionals. They are two directions of the map (@fig:lev-two-axes).
+B3LYP and 6-31G* stand side by side in a name, and so they look like two things of one kind. The set says out of which functions the orbitals are made. The functional is a rule that turns the density into an energy (@def:lev-functional). You can use one functional with a hundred sets, and one set with a hundred functionals. They are two directions of the map (@sec:lev-two-savings).
 :::
 
 **What should you do instead?** Put a finger on the slash. Left of it stands how the electrons feel each other, and right of it what the orbitals are made of.

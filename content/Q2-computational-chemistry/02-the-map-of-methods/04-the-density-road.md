@@ -74,9 +74,7 @@ The newest form in our table is D4. Its $C_6$ depend on the charge that an atom 
 
 The hyphen in "B3LYP-D4" is this correction. A paper that says only "B3LYP" for two molecules side by side has left out the pull that holds them.
 
-::: note
-**Two roads, one difference in style.** The wave function road has a map: with more lifts and more functions it goes to the exact answer, and you can see how far you have come. The density road is much cheaper, and it has no such end. No one can say which functional is the next better one. You find out only by a test against known answers. This is why this volume measures errors all the time.
-:::
+**Two roads differ in style.** The wave function road has a map: with more lifts and more functions it goes to the exact answer, and you can see how far you have come. The density road is much cheaper, and it has no such end. No one can say which functional is the next better one. You find out only by a test against known answers. This is why this volume measures errors all the time.
 
 ::: check chk:lev-pull
 1. @fig:lev-pull shows four curves for a pair of argon atoms, without names. Which two methods could not have a valley of this kind?

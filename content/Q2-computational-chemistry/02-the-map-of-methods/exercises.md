@@ -45,7 +45,7 @@ For each pair say whether the method has the pull between two clouds that do not
 - *(c)* PBE-D4
 - *(d)* MP2
 - *(e)* ωB97X-V
-- *(f)* B3LYP in a very large set
+- *(f)* B3LYP in the largest set that you can pay for
 :::
 
 ## A pencil and a little time

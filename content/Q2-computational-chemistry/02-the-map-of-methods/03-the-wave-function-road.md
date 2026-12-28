@@ -18,7 +18,7 @@ If you take all of them, you have the best answer that the set can give. For 13 
 
 ## A small correction for each pair {#sec:lev-mp2}
 
-The first way asks: how much would each lifted pair bring if it was alone? Q1 has the answer for one lift (@prop:mis-two-by-two). With $K_{12}$ for the tie and $E_2 - E_1$ for the gap it is
+The first way asks: how much would each lifted pair bring if there was no other? Q1 has the answer for one lift (@prop:mis-two-by-two). With $K_{12}$ for the tie and $E_2 - E_1$ for the gap it is
 
 $$ E = \frac{E_1 + E_2}{2} - \sqrt{\Bigl(\frac{E_2 - E_1}{2}\Bigr)^2 + K_{12}^2} . $$
 
@@ -52,14 +52,14 @@ $$ E \approx E_1 - \frac{K_{12}^2}{E_2 - E_1} . $$ {#eq:lev-small-tie}
 Now do this for every pair and every pair of empty levels, and add it all up. This is the method of Møller and Plesset in the second order, *MP2* for short.
 
 ::: figure fig:lev-mp2 {fig=q2-02-mp2-in-one-picture width=1}
-MP2 in one picture. Each lift has a tie and a gap, and brings the square of the tie over the gap. MP2 adds all of them as if each was alone. The numbers are an example, in hartree for the ties and the gaps.
+MP2 in one picture. Each lift has a tie and a gap, and brings the square of the tie over the gap. MP2 adds all of them as if each was the only one. The numbers are an example, in hartree for the ties and the gaps.
 :::
 
 One thing is different from the example. The gap in MP2 comes from the levels of HF, those of the two empty places minus those of the two full ones. This is what makes it cheap: one HF run, and then one long sum with no further rounds. Q3 shows where the formula comes from.
 
 ## Let the lifts know of each other {#sec:lev-coupled}
 
-In MP2 each lift acts as if it was alone. But a pair that is lifted already cannot be lifted again, and a lift of one pair changes the gap for the next. *CCSD* takes this into account. It looks for the sizes of all single and double lifts together, round by round, until they fit each other. From the double lifts it also makes the products: two pairs lifted at the same time, each with its own size. The name means coupled cluster with singles and doubles.
+In MP2 each lift acts as if it was the only one. But a pair that is lifted already cannot be lifted again, and a lift of one pair changes the gap for the next. *CCSD* takes this into account. It looks for the sizes of all single and double lifts together, round by round, until they fit each other. From the double lifts it also makes the products: two pairs lifted at the same time, each with its own size. The name means coupled cluster with singles and doubles.
 
 What is still missing are lifts of three electrons that are not a product of smaller ones. One can put them into the rounds too, but this costs far too much for most molecules. So one computes them once at the end, with a formula like that of MP2. The round brackets in *CCSD(T)* say this: what stands in brackets comes from such a formula and not from the rounds [@wikipediacoupledcluster2026].
 
