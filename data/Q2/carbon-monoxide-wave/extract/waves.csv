@@ -1,0 +1,5 @@
+method,set,wave_per_cm
+HF,cc-pVTZ,2425
+PBE,cc-pVTZ,2127
+B3LYP,cc-pVTZ,2212
+CCSD(T),cc-pVTZ,2153
