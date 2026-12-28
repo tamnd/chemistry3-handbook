@@ -143,7 +143,7 @@ Look at @fig:sel-level-of-the-scarce-one and at @ex:sel-drop-by-drop. The partne
 
 - *(a)* Give the level of D while it is used up as fast as it comes.
 - *(b)* Show that the share of D that is lost is about $k'f/(k^2c_\mathrm{A}^2)$ at each moment.
-- *(c)* While A falls evenly from 2 to 1 mol/L, the mean of $1/c_\mathrm{A}^2$ is 0.5. Give the loss for a feed that takes $T$ minutes, with $k = 1$ and $k' = 4$ L/(mol min). Compare with the table of the example.
+- *(c)* While A falls evenly from 2 to 1 mol/L, the mean of $1/c_\mathrm{A}^2$ is 0.5. Give the loss for a feed that takes $t_\mathrm{f}$ minutes, with $k = 1$ and $k' = 4$ L/(mol min). Compare with the table of the example.
 - *(d)* How long must the feed take for a loss of 1 percent?
 - *(e)* On a cold day $k$ is ten times smaller. What does (a) say about the level of D for a feed over 50 minutes? Can (b) still be right?
 :::
