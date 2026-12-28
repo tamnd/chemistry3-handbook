@@ -21,7 +21,7 @@ This *transfer factor* has no unit, and it is no constant of nature. It belongs 
 
 *The stems and leaves.* $498 \times 3.8\times10^{-2} = 19$ Bq/kg.
 
-*Look back.* The soil has a hundred times more than the plant, and the leaves have six times as much as the grain. Of all the caesium in the ground 0.17 percent was in the plants at harvest. *99.8 percent stayed in the soil.*
+*Look back.* A kilogram of soil has 26 times as much as a kilogram of leaves and about 160 times as much as a kilogram of grain. Of all the caesium in the ground 0.17 percent was in the plants at harvest. *99.8 percent stayed in the soil.*
 :::
 
 If the gate is made for potassium, the potassium in the soil should matter. It does. In a Japanese forest young cypresses grew on ground with caesium from 2011. Some plots got potassium, others did not. After two seasons the needles with potassium had one eighth of the caesium-137 [@komatsu2017].

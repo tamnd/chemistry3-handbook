@@ -136,7 +136,7 @@ In the hungry one. The deposit is the same. Potassium is radioactive, but that i
 ::: solution exr:fal-bar-and-headline
 1. $4/9000 = 0.00044$, so 0.04 percent.
 2. Next to 41 the bar of 0.04 would be thinner than the line of the pencil. Write the number beside it, or draw 10,000 small squares and colour 4. An axis with steps of ten can show it too, but bars on such an axis have no honest foot. One should also say that the third bar stands for some years and the others for one.
-3. For example: "Sea food above the limit: 41 percent in 2011, 0.04 percent after 2015."
+3. For example: "Sea food above the limit: 41 percent in 2011, 0.04 percent from 2015 on."
 4. Among other things: how high the limit is, how far above it the samples were, where and which animals were caught, and how much of it was sold and eaten.
 :::
 
@@ -146,7 +146,7 @@ A thousandth. 50 Bq/m².
 
 ::: solution exr:fal-after-300-years
 1. $2^{-300/30.08} = 0.0010$, a thousandth.
-2. About 50 Bq/m². That is a fortieth of what the middle field of western Europe had in 2009, 2349 Bq/m².
+2. About 50 Bq/m². That is about a fiftieth of what the middle field of western Europe had in 2009, 2349 Bq/m².
 3. We have met grass, mushrooms, boars, reindeer and forests on land with a deposit. They live. That does not show that nothing has happened to them, and this chapter has not looked into it. "Dead" is no word for a measurement.
 4. For example: "After 300 years a thousandth of the caesium-137 is left. Whether people can live there before that is decided by the amount, the soil and the food."
 :::
