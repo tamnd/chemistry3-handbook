@@ -2987,7 +2987,7 @@
   term:
     en: radiometric dating
     vi: định tuổi bằng phóng xạ
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/01-what-starts-the-clock
   prerequisites: [decay-constant]
 - id: radiocarbon-age
   term:
@@ -2995,7 +2995,7 @@
     vi: tuổi carbon phóng xạ
   forms:
     en: [radiocarbon ages]
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/02-a-count-becomes-a-radiocarbon-age
   prerequisites: [radiometric-dating]
 - id: radiocarbon-calibration
   term:
@@ -3003,7 +3003,7 @@
     vi: hiệu chỉnh carbon phóng xạ
   forms:
     en: [radiocarbon calibrations]
-  home: P10/07-reading-old-things
+  home: P10/07-reading-old-things/03-the-curve
   prerequisites: [radiocarbon-age, counting-statistics]
 - id: carrier
   term:

@@ -1,0 +1,60 @@
+# P10, chapter 7. One radiocarbon age on the curve IntCal20 from 900 to 1 BC. All these years are alike before the count. The dark pieces hold the
+# likeliest years with 95 percent together. The numbers of the checks come from data/P10/intcal20/fetch.py. The still picture is
+# figs/P10/p10-07-one-count-two-dates.
+inputs:
+  - key: age
+    label: {en: "Radiocarbon age BP", vi: "Tuổi cacbon phóng xạ BP"}
+    min: 2200
+    max: 2500
+    step: 10
+    start: 2250
+  - key: u
+    label: {en: "Doubt of the age in years", vi: "Độ bất định của tuổi, năm"}
+    min: 15
+    max: 50
+    step: 5
+    start: 25
+readout:
+  - key: n
+    label: {en: "Pieces that hold 95 %", vi: "Số khoảng chứa 95%"}
+    digits: 0
+  - key: first
+    label: {en: "First year BC", vi: "Năm đầu, TCN"}
+    digits: 0
+  - key: last
+    label: {en: "Last year BC", vi: "Năm cuối, TCN"}
+    digits: 0
+  - key: years
+    label: {en: "Years in the pieces", vi: "Số năm trong các khoảng"}
+    digits: 0
+say:
+  one:
+    en: "One piece. The years in it share one level of the curve."
+    vi: "Một khoảng. Các năm trong đó nằm ở cùng một mức của đường cong."
+  two:
+    en: "Two pieces. The count meets the curve twice, and it cannot choose between them."
+    vi: "Hai khoảng. Phép đếm gặp đường cong hai lần và không thể chọn giữa hai khoảng."
+  more:
+    en: "Three pieces or more. The curve goes up and down through the band."
+    vi: "Ba khoảng hoặc hơn. Đường cong lên xuống nhiều lần qua dải."
+checks:
+  - in: {age: 2250, u: 25}
+    out: {n: 2, first: 389, last: 207, years: 145, say: two}
+  - in: {age: 2250, u: 15}
+    out: {n: 2, first: 388, last: 208, years: 123, say: two}
+  - in: {age: 2250, u: 50}
+    out: {n: 2, first: 398, last: 178, years: 211, say: two}
+  - in: {age: 2200, u: 50}
+    out: {n: 2, first: 389, last: 109, years: 273, say: two}
+  - in: {age: 2200, u: 15}
+    out: {n: 4, first: 359, last: 178, years: 155, say: more}
+  - in: {age: 2350, u: 25}
+    out: {n: 3, first: 513, last: 384, years: 110, say: more}
+  - in: {age: 2450, u: 25}
+    out: {n: 4, first: 751, last: 414, years: 293, say: more}
+  - in: {age: 2500, u: 50}
+    out: {n: 3, first: 789, last: 422, years: 340, say: more}
+  - in: {age: 2500, u: 15}
+    out: {n: 3, first: 770, last: 546, years: 172, say: more}
+  - in: {age: 2400, u: 30}
+    out: {n: 3, first: 731, last: 398, years: 195, say: more}

@@ -1,0 +1,34 @@
+code: E3
+title: Hoá học thực phẩm
+description: >-
+  Mật ong để được nhiều năm, còn sữa thì vài ngày, dù cả hai đều đầy đường và nước. Bánh mì để trong tủ lạnh lại mau cứng hơn. Quả táo cắt ra đã ngả nâu trong lúc bạn đi tìm cái đĩa. Tập này lấy từng điều ai cũng từng thấy, hỏi vì sao, rồi tính ra. Bạn gặp bốn phân tử có mặt trên mọi đĩa thức ăn, nước, tinh bột, chất béo và protein, và xem chúng làm gì trong chảo, trong hộp thiếc và trong cốc bia. Bạn tìm ra nóng thêm mười độ thì vỏ bánh sẫm màu nhanh hơn bao nhiêu, các giọt trong mayonnaise nhỏ đến đâu, và nguy cơ tăng 18 phần trăm nghĩa là bao nhiêu người. Một quy tắc trở lại ở trang nào cũng gặp: bao nhiêu, bao lâu, nóng đến đâu. Đây không phải sách nấu ăn, cũng không phải chế độ ăn kiêng, và không thứ gì của bài thực hành được đem ăn. Cuối cùng, bạn đưa ra ba dự đoán về thực phẩm, và nói rõ mỗi dự đoán không hứa điều gì.
+slug: food-chemistry
+level: undergraduate
+year: 3
+budget: 687                      # đếm trong bản thảo của cả tập (bản kế hoạch, Section 2.3): các chương 584, phần đầu 16, phần cuối 28, lời giải 58, bảng tra 1
+prerequisites: [B1]
+math3: []
+phys3: []
+cas: [17]
+units: SI
+lean_lib: E3
+status: draft                    # bản dịch của các chương đến lần lượt; chưa có người nào đọc tập này
+chapters:
+  - 01-water
+  - 02-sugars-and-starch
+  - 03-fats
+  - 04-proteins
+  - 05-browning
+  - 06-enzymes-at-work
+  - 07-oil-and-air
+  - 08-colour-on-the-plate
+  - 09-flavour
+  - 10-foams-emulsions-and-gels
+  - 11-preserving
+  - 12-fermented-food
+  - 13-additives-and-contaminants
+  - 14-food-and-health
+source: content/E3-food-chemistry/volume.yaml
+source_hash: 7e54ebc7
+translator: agent:vi-2026-12
+reviewed_by: ""
