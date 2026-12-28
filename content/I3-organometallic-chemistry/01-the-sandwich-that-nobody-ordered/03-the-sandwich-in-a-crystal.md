@@ -14,7 +14,7 @@ Ferrocene with the distances of the gas, the hydrogen atoms in the planes of the
 
 From these two numbers you get all the rest with a triangle. A ring of five with the side 144.0 pm has its corners at $144.0/(2 \sin 36°) = 122.5$ pm from its middle. Iron stands straight above this middle. So its height is
 
-$$\sqrt{206.4^2 - 122.5^2} = 166.1\ \text{pm}.$$
+$$\sqrt{\qty{206.4}{}^2 - \qty{122.5}{}^2} = \qty{166.1}{}\ \text{pm}.$$
 
 The two rings are twice as far apart, 332 pm. That is about the distance of two layers in graphite. The iron atom has just the size to fill the gap. This is luck, if you like, but a good deal hangs on it.
 

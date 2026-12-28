@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="118.87pt" viewBox="0 0 378.1 118.87">
 <!-- figure i3-01-check-the-formula from figs/I3/i3-01-tables.py, function check_formula; fig:snd-check-formula -->
-<metadata id="m3-figure">{"name": "i3-01-check-the-formula", "source": "figs/I3/i3-01-tables.py", "function": "check_formula", "labels": ["fig:snd-check-formula"], "sha256": "286fc80cfedd478285a96580b9229df6b06b903a2674a168906751c4e5cf3234", "kind": "graph", "alt": "Three bars for another solid: the metal 43.7 percent, carbon 51.9 percent, hydrogen 4.4 percent."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-check-the-formula", "source": "figs/I3/i3-01-tables.py", "function": "check_formula", "labels": ["fig:snd-check-formula"], "sha256": "20eec9cb429d8f5ff6ac5eba504368b64e128010f186a7f2fc9ef8f1c417c5d0", "kind": "graph", "alt": "Three bars for another solid: the metal 43.7 percent, carbon 51.9 percent, hydrogen 4.4 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

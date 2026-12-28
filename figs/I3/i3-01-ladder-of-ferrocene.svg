@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-01-ladder-of-ferrocene from figs/I3/i3-01-clouds.py, function ladder; fig:snd-ladder -->
-<metadata id="m3-figure">{"name": "i3-01-ladder-of-ferrocene", "source": "figs/I3/i3-01-clouds.py", "function": "ladder", "labels": ["fig:snd-ladder"], "sha256": "badc43be0f3deb2ea15f8de346bee9a3da0464c509b9ca85801a089e09575d5b", "kind": "orbital", "alt": "A ladder of eleven levels. Six low ones with a pair each, mostly on the rings. Three with a pair each, mostly on iron. A gap. Two with a star, empty."}</metadata>
+<metadata id="m3-figure">{"name": "i3-01-ladder-of-ferrocene", "source": "figs/I3/i3-01-clouds.py", "function": "ladder", "labels": ["fig:snd-ladder"], "sha256": "9fd4828ca1ebfd4bc619caa4a6421a876149375cad069e12d6b0d8ef3fa77e0a", "kind": "orbital", "alt": "A ladder of eleven levels. Six low ones with a pair each, mostly on the rings. Three with a pair each, mostly on iron. A gap. Two with a star, empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
