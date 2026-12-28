@@ -20,7 +20,7 @@ One thing is still missing. When a strand is left to itself, the voltage pulls i
 Take a current of 100 pA through a pore, and a strand that moves by 450 letters in a second. How many ions pass while one letter goes by?
 
 A current of $1.00 \times 10^{-10}$ A is $1.00 \times 10^{-10}$ C in a second. One ion with a single charge carries $1.602 \times 10^{-19}$ C. So $6.2 \times 10^8$ ions pass in a second, and
-$$ \frac{6.2 \times 10^8}{450} = 1.4 \times 10^6 $$
+$$ \frac{\qty{6.2}{} \times 10^8}{450} = \qty{1.4}{} \times 10^6 $$
 of them for one letter.
 :::
 
