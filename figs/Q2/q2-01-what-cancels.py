@@ -1,8 +1,7 @@
 """Q2, Chapter 1, fig:pln-what-cancels. Two total energies that fall a long way, and their difference that hardly moves."""
 from _q2_01 import FORCE, FULL, HF, HYBRID, KJ, MEASURED, computed, figure, frame, lines, math, page, rows
 
-NAMES = {"sto-3g": "STO-3G", "3-21g": "3-21G", "6-31g*": "6-31G*", "def2-svp": "def2-SVP", "cc-pvdz": "cc-pVDZ", "def2-tzvp": "def2-TZVP", "cc-pvtz": "cc-pVTZ",
-         "def2-qzvp": "def2-QZVP"}
+NAMES = {"sto-3g": "STO-3G", "3-21g": "3-21G", "6-31g*": "6-31G*", "def2-svp": "def2-SVP", "cc-pvdz": "cc-pVDZ", "def2-tzvp": "def2-TZVP", "cc-pvtz": "cc-pVTZ"}
 E = {(r["set"], r["structure"]): float(r["energy_Eh"]) for r in rows("Q2", "ethanol-and-ether", "extract", "energies.csv") if r["method"] == "HF"}
 
 
