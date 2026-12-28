@@ -1,0 +1,15 @@
+key: zabat2018
+type: article
+authors: [Michelle A. Zabat, William H. Sano, Jenna I. Wurster, Damien J. Cabral, Peter Belenky]
+title: "Microbial Community Analysis of Sauerkraut Fermentation Reveals a Stable and Rapidly Established Community"
+journal: "Foods"
+volume: 7
+number: 5
+year: 2018
+pages: "77"
+doi: 10.3390/foods7050077
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0, read in parts at Europe PMC. The order of the groups and the final pH below 3.6."
+uses:
+  E3/12: "The order of the groups in cabbage."

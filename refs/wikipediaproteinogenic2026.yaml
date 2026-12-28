@@ -9,3 +9,4 @@ open: true
 note: "Volume of each part in a chain, side chains, and pKa values of the free amino acids and of the side chains."
 uses:
   B1/03: "The volumes of the map, two pKa values of glycine, and the pKa of arginine in a chain."
+  E3/12: "The pKa 4.25 of the side chain of glutamic acid."

@@ -1,0 +1,15 @@
+key: kettner2013
+type: article
+authors: [Mattias Kettner, Frank Ramsthaler, Christian Juhnke, Roman Bux, Peter Schmidt]
+title: "A fatal case of CO2 intoxication in a fermentation tank"
+journal: "Journal of Forensic Sciences"
+volume: 58
+number: 2
+year: 2013
+pages: "556-558"
+doi: 10.1111/1556-4029.12058
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read."
+uses:
+  E3/12: "People have died in tanks with fermenting mash."
