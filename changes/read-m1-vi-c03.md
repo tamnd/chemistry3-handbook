@@ -1,0 +1,1 @@
+- Fixed: M1 Chapter 3, the description of the viscosity curve (it starts at 36,400, not 35,900), and small repairs in the Vietnamese text.

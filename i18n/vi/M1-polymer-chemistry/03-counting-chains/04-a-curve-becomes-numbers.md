@@ -95,7 +95,7 @@ Các giá trị của giấy chứng nhận được làm ra theo cách khác. C
 Giá trị nào là giá trị đúng? Ta có thể nói câu trả lời nào *không* tốt: câu trả lời có nhiều chữ số nhất. Nếu tổng của bạn cho 16 801 g/mol, thì hãy viết 17 000, và nói bạn đã cắt ra sao.
 
 ::: check chk:avg-one-strip
-@fig:avg-check-strip cho bốn dòng của một giấy chứng nhận bịa ra.
+@fig:avg-check-strip cho bốn dòng của một giấy chứng nhận do chúng tôi đặt ra.
 
 1. Phần nào của khối lượng nằm giữa dòng thứ hai và dòng thứ ba?
 2. Dải này có khối lượng mol ở giữa là bao nhiêu?
@@ -103,5 +103,5 @@ Giá trị nào là giá trị đúng? Ta có thể nói câu trả lời nào *
 :::
 
 ::: figure fig:avg-check-strip {fig=m1-03-check-one-strip width=1}
-Bốn dòng, ba dải. Các dòng là bịa ra, với những con số dễ.
+Bốn dòng, ba dải. Các dòng do chúng tôi đặt ra, với những con số dễ.
 :::
