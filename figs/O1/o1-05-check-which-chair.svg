@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure o1-05-check-which-chair from figs/O1/o1-05-check-which-chair.py, function which_chair; fig:trn-check-chair -->
-<metadata id="m3-figure">{"name": "o1-05-check-which-chair", "source": "figs/O1/o1-05-check-which-chair.py", "function": "which_chair", "labels": ["fig:trn-check-chair"], "sha256": "24cdd3ae2a5118a16ca892e06992e20b143faf26c98ae1a695d4844554c7190f", "kind": "drawing", "alt": "Four chairs. A has a methyl group that points outward, B an OH group that is upright, C an ethyl group that points outward, and D a tert-butyl group that is upright."}</metadata>
+<metadata id="m3-figure">{"name": "o1-05-check-which-chair", "source": "figs/O1/o1-05-check-which-chair.py", "function": "which_chair", "labels": ["fig:trn-check-chair"], "sha256": "26782ae44aa9419a9ffe5620493758ce3dfcbf320f36d57f6813ae7e1a382dd4", "kind": "drawing", "alt": "Four chairs. A has a methyl group that points outward, B an OH group that is upright, C an ethyl group that points outward, and D a tert-butyl group that is upright."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

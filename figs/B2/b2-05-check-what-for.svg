@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.12pt" height="169.27pt" viewBox="0 0 347.12 169.27">
 <!-- figure b2-05-check-what-for from figs/B2/b2-05-scenes.py, function what_for; fig:gly-check-what-for -->
-<metadata id="m3-figure">{"name": "b2-05-check-what-for", "source": "figs/B2/b2-05-scenes.py", "function": "what_for", "labels": ["fig:gly-check-what-for"], "sha256": "39f8291738a87e8728797953c00dcd76d8371b68568fa8341b81a8704e80ec5d", "kind": "drawing", "alt": "Left five jobs. A: the sugar cannot leave. B: a cut gives two equal lengths. C: from here on one kind only. D: a free phosphate gets a good seat. E: the phosphate sits on a locked molecule. Right five steps in the order 9, 5, 1, 6, 2."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-check-what-for", "source": "figs/B2/b2-05-scenes.py", "function": "what_for", "labels": ["fig:gly-check-what-for"], "sha256": "a54c6c6220442099847bb91f8d04e4ac8b30db5887e540316de7229a047a01f1", "kind": "drawing", "alt": "Left five jobs. A: the sugar cannot leave. B: a cut gives two equal lengths. C: from here on one kind only. D: a free phosphate gets a good seat. E: the phosphate sits on a locked molecule. Right five steps in the order 9, 5, 1, 6, 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

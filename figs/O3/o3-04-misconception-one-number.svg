@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o3-04-misconception-one-number from figs/O3/o3-04-misconception-one-number.py, function numbers; fig:sup-wrong-one-number -->
-<metadata id="m3-figure">{"name": "o3-04-misconception-one-number", "source": "figs/O3/o3-04-misconception-one-number.py", "function": "numbers", "labels": ["fig:sup-wrong-one-number"], "sha256": "934193568d4f34ea15c6e5408b3732bd80f031459dd6106f21bfa9847115c3a7", "kind": "structure", "alt": "Above, crossed out: tert-butanol with the single label acidity 19. Below, with a hook: tert-butanol with three labels, in water 19.2, in DMSO 32.2, in the gas 1568 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-misconception-one-number", "source": "figs/O3/o3-04-misconception-one-number.py", "function": "numbers", "labels": ["fig:sup-wrong-one-number"], "sha256": "997283865c00d615106644df8eb80a9abadfb99ee8d0f6e01b4ec7e7c0f37e83", "kind": "structure", "alt": "Above, crossed out: tert-butanol with the single label acidity 19. Below, with a hook: tert-butanol with three labels, in water 19.2, in DMSO 32.2, in the gas 1568 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

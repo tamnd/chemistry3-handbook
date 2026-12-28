@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-08-two-ways-to-count from figs/B2/b2-08-road.py, function two; fig:ket-two-counts -->
-<metadata id="m3-figure">{"name": "b2-08-two-ways-to-count", "source": "figs/B2/b2-08-road.py", "function": "two", "labels": ["fig:ket-two-counts"], "sha256": "caab65e08b98d6b64baba3e7209f74ae2bfb9c1f58412a53cd5b93b73a062f0c", "kind": "graph", "alt": "Two graphs for seven fatty acids. Left, the measured heat of burning against the number of carbon atoms, as filled dots from 4800 at 8 to 12574 kilojoules per mole at 20, with a straight line through the acids with 8, 12, 16 and 20. Right, the distance from this line in kilojoules per mole. The acid with 10 lies 10.5 below, the one with 14 lies 5.4 below and the one with 18 lies 5.7 above."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-two-ways-to-count", "source": "figs/B2/b2-08-road.py", "function": "two", "labels": ["fig:ket-two-counts"], "sha256": "f45447e7dc0f222d0969483d90722d470f65d7079b37726c5c6cf15e49d80a06", "kind": "graph", "alt": "Two graphs for seven fatty acids. Left, the measured heat of burning against the number of carbon atoms, as filled dots from 4800 at 8 to 12574 kilojoules per mole at 20, with a straight line through the acids with 8, 12, 16 and 20. Right, the distance from this line in kilojoules per mole. The acid with 10 lies 10.5 below, the one with 14 lies 5.4 below and the one with 18 lies 5.7 above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -65,7 +65,7 @@ chbFigure("protease-acts", (function () {
         if (s === 2) out.push(atom([146, 66], "H₂N", BROWN, "end"), bond([140, 66], [170, 49], BROWN, 9, 10), atom([170, 49], "R′", BROWN));
         if (s === 3) out.push(bond(C, [118, 146], BLUE, 0, 9), atom([112, 146], "OH", BLUE, "start"));
       }
-      out.push(text("lab", 106, 24, [vi ? "chuỗi nằm trong hốc" : "the chain in the pocket", vi ? "trạng thái giữa" : "the middle", vi ? "enzyme mang nhóm acyl" : "the acyl enzyme",
+      out.push(text("lab", 106, 24, [vi ? "mạch nằm trong hốc" : "the chain in the pocket", vi ? "trạng thái giữa" : "the middle", vi ? "enzyme mang nhóm acyl" : "the acyl enzyme",
         vi ? "trạng thái giữa, với nước" : "the middle, with water", vi ? "đầu C mới" : "a new C end"][s]));
       path = [];
       for (k = 0; k <= 160; k++) path.push(t.f2(px(k / 40)) + "," + t.f2(py(height(k / 40))));

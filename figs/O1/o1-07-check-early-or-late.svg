@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure o1-07-check-early-or-late from figs/O1/o1-07-check-early-or-late.py, function three; fig:hil-check-early-or-late -->
-<metadata id="m3-figure">{"name": "o1-07-check-early-or-late", "source": "figs/O1/o1-07-check-early-or-late.py", "function": "three", "labels": ["fig:hil-check-early-or-late"], "sha256": "e775782b25a312c8cd9a431d0290c9984b5162b4be02d1df32f6efcdcdf31d89", "kind": "energy-profile", "alt": "Three profiles. In a the end is as high as the start and the pass is in the middle. In b the end lies far below the start, with a low pass near the start. In c the end lies far above the start, with a high pass near the end."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-check-early-or-late", "source": "figs/O1/o1-07-check-early-or-late.py", "function": "three", "labels": ["fig:hil-check-early-or-late"], "sha256": "b8a7e149dec4e43695884a96bfe9d2c3f2c8de21a61a289e7857e4720d300458", "kind": "energy-profile", "alt": "Three profiles. In a the end is as high as the start and the pass is in the middle. In b the end lies far below the start, with a low pass near the start. In c the end lies far above the start, with a high pass near the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure a3-01-opening-two-screens from figs/A3/a3-01-opening-two-screens.py, function two; fig:ins-opening -->
-<metadata id="m3-figure">{"name": "a3-01-opening-two-screens", "source": "figs/A3/a3-01-opening-two-screens.py", "function": "two", "labels": ["fig:ins-opening"], "sha256": "9238d9ef38c0927375ef4ee33829e192e9c8b0362f9e82e87bf408e3667dec29", "kind": "drawing", "alt": "A bottle with pale blue water stands in the middle. An arrow goes from it to a large machine on the left, whose screen shows 0.2134, and another arrow to a small machine on the right, whose screen shows 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-opening-two-screens", "source": "figs/A3/a3-01-opening-two-screens.py", "function": "two", "labels": ["fig:ins-opening"], "sha256": "0c7f7b3e04e5dc9e5e180874f2c19669c3a016acb593eb1fc4503cc90bd101be", "kind": "drawing", "alt": "A bottle with pale blue water stands in the middle. An arrow goes from it to a large machine on the left, whose screen shows 0.2134, and another arrow to a small machine on the right, whose screen shows 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

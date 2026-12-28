@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure o1-07-answer-judge-profile from figs/O1/o1-07-answer-judge-profile.py, function three; fig:hil-answer-judge -->
-<metadata id="m3-figure">{"name": "o1-07-answer-judge-profile", "source": "figs/O1/o1-07-answer-judge-profile.py", "function": "three", "labels": ["fig:hil-answer-judge"], "sha256": "15ee38ff5a241d10b3fe3b449507d79ec00cff392308a1c78d5705cdf144e09c", "kind": "energy-profile", "alt": "The three profiles with marks. a is wrong: the cation has no valley. b is right. c is wrong: a ring marks the second pass, which is higher than the first."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-answer-judge-profile", "source": "figs/O1/o1-07-answer-judge-profile.py", "function": "three", "labels": ["fig:hil-answer-judge"], "sha256": "7607dadaada9c55d76f7236eca812beb8168e063d131059fd173d666c053736f", "kind": "energy-profile", "alt": "The three profiles with marks. a is wrong: the cation has no valley. b is right. c is wrong: a ring marks the second pass, which is higher than the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

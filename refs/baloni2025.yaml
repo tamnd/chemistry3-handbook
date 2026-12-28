@@ -1,0 +1,12 @@
+key: baloni2025
+type: article
+authors: [Beena Baloni, Maitrik Shah, Salim Abbasbhai Channiwala]
+title: "Experimental Study on Performance of Centrifugal Pump"
+journal: "Fluid Power 2025, University of Maribor Press"
+year: 2025
+pages: "317"
+doi: 10.18690/um.fs.7.2025.22
+open: true
+note: "Read. We read the numbers from the pictures 3, 4 and 5 by hand, so they have an error of a few percent. The paper does not say how its flow coefficient is defined, so we give shares of the best point."
+uses:
+  T2/06: "A measured pump curve, its efficiency at six speeds, and what the pump needs at its inlet."

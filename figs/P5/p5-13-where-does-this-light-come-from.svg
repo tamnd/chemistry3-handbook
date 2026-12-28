@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.72pt" height="236.65pt" viewBox="0 0 363.72 236.65">
 <!-- figure p5-13-where-does-this-light-come-from from figs/P5/p5-13-where-does-this-light-come-from.py, function draw; fig:sky-where-from -->
-<metadata id="m3-figure">{"name": "p5-13-where-does-this-light-come-from", "source": "figs/P5/p5-13-where-does-this-light-come-from.py", "function": "draw", "labels": ["fig:sky-where-from"], "sha256": "d550b60b3356ba7e6aecad8e05760112339e7ff3c0c2cbfc0fe630223aaea9d2", "kind": "three-views", "alt": "Three parts side by side. Left, the calculated heat light with a bite around 667, and three marks at 667, 727 and 900 per centimetre. In the middle, a column of air from 0 to 26 kilometres. The light at 900 starts at the ground with 288 kelvin, the one at 727 at 7 kilometres with 243 kelvin, and the one at 667 at 24 kilometres with 220 kelvin. Right, the molecules: at 900 nobody takes the light, at 727 a few, at 667 every one."}</metadata>
+<metadata id="m3-figure">{"name": "p5-13-where-does-this-light-come-from", "source": "figs/P5/p5-13-where-does-this-light-come-from.py", "function": "draw", "labels": ["fig:sky-where-from"], "sha256": "58555476e743b70e0c901d3c0610e2cc4f923f1239df4ca34e9cbce894dcf1e8", "kind": "three-views", "alt": "Three parts side by side. Left, the calculated heat light with a bite around 667, and three marks at 667, 727 and 900 per centimetre. In the middle, a column of air from 0 to 26 kilometres. The light at 900 starts at the ground with 288 kelvin, the one at 727 at 7 kilometres with 243 kelvin, and the one at 667 at 24 kilometres with 220 kelvin. Right, the molecules: at 900 nobody takes the light, at 727 a few, at 667 every one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -339,14 +339,14 @@
 <use xlink:href="#glyph-1-1" x="117.703" y="87.88"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-1-2" x="60.097" y="126.445"/>
-<use xlink:href="#glyph-1-3" x="64.261" y="126.445"/>
-<use xlink:href="#glyph-1-2" x="68.424" y="126.445"/>
+<use xlink:href="#glyph-1-2" x="71.816" y="134.257"/>
+<use xlink:href="#glyph-1-3" x="75.979" y="134.257"/>
+<use xlink:href="#glyph-1-2" x="80.142" y="134.257"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-4" x="43.001" y="160.326"/>
-<use xlink:href="#glyph-1-4" x="47.164" y="160.326"/>
-<use xlink:href="#glyph-1-2" x="51.327" y="160.326"/>
+<use xlink:href="#glyph-1-4" x="43.001" y="144.702"/>
+<use xlink:href="#glyph-1-4" x="47.164" y="144.702"/>
+<use xlink:href="#glyph-1-2" x="51.327" y="144.702"/>
 </g>
 <g fill="#9a3412">
 <use xlink:href="#glyph-0-4" x="273.556" y="176.128"/>

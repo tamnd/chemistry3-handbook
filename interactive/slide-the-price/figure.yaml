@@ -1,0 +1,48 @@
+# B3, chapter 2. In equilibrium at 37 degrees C the share of the wrong letter is f = 1/(1 + exp(price/RT)), with RT = 2.579 kJ/mol. Each of the 200 places has a number between 0 and 1,
+# drawn once by a rule (z = 16807 z mod 2147483647, from 20261), and is wrong when that number is below f. So the count goes up and down about its mean, 200 f.
+# The mark of the cell, 57.4 kJ/mol, is one error in 1000 copies of 4.64 million pairs (Niccum 2018). The still picture is figs/B3/b3-02-price-and-share.py.
+inputs:
+  - key: g
+    label: {en: "Price of the wrong pair", vi: "Giá của cặp sai"}
+    unit: "kJ/mol"
+    min: 0
+    max: 60
+    step: 0.5
+    start: 10.5
+readout:
+  - key: one
+    label: {en: "One wrong letter in", vi: "Một chữ sai trong số"}
+    digits: 0
+  - key: wrong
+    label: {en: "Wrong here", vi: "Số chỗ sai ở đây"}
+    digits: 0
+say:
+  free:
+    en: "The two letters cost the same, or nearly. Chance fills the places, as with a coin."
+    vi: "Hai chữ có giá bằng nhau, hoặc gần như thế. Sự ngẫu nhiên điền các chỗ, như khi tung đồng xu."
+  cheap:
+    en: "This is the price at the end of a strand. Many places are wrong."
+    vi: "Đây là giá ở đầu một mạch. Nhiều chỗ bị sai."
+  band:
+    en: "This is what a wrong pair costs inside a helix. Each 5.9 kJ/mol more makes the errors ten times rarer."
+    vi: "Đây là giá của một cặp sai bên trong chuỗi xoắn. Cứ thêm 5,9 kJ/mol thì lỗi hiếm đi mười lần."
+  beyond:
+    en: "No wrong pair costs so much. In 200 places you see no error any more, but in a text of millions there are still some."
+    vi: "Không cặp sai nào có giá cao như vậy. Trong 200 chỗ bạn không còn thấy lỗi, nhưng trong một văn bản hàng triệu chữ thì vẫn còn."
+  cell:
+    en: "Here is what a cell reaches. The pairing does not pay for it, so something else must."
+    vi: "Đây là mức mà một tế bào đạt được. Sự bắt cặp không trả nổi giá này, vậy phải có thứ khác trả."
+# Computed again in Python.
+checks:
+  - in: {g: 0}
+    out: {one: 2.0, mean: 100.0, wrong: 112.0, say: free}
+  - in: {g: 4}
+    out: {one: 5.716895256774489, mean: 34.98402384808452, wrong: 42.0, say: cheap}
+  - in: {g: 10.5}
+    out: {one: 59.66074983942643, mean: 3.352287735878091, wrong: 4.0, say: band}
+  - in: {g: 24}
+    out: {one: 11014.805292496749, mean: 0.018157379516843514, wrong: 0.0, say: band}
+  - in: {g: 40}
+    out: {one: 5452082.3117745165, mean: 3.6683231940220835e-05, wrong: 0.0, say: beyond}
+  - in: {g: 60}
+    out: {one: 12730442111.306057, mean: 1.571037346946322e-08, wrong: 0.0, say: cell}

@@ -1,0 +1,14 @@
+key: allawi1998ac
+type: article
+authors: ["Hatim T. Allawi", "John SantaLucia"]
+title: "Nearest-neighbor thermodynamics of internal A·C mismatches in DNA: sequence dependence and pH effects"
+journal: "Biochemistry"
+volume: "37"
+issue: "26"
+year: 1998
+pages: "9435-9444"
+doi: 10.1021/bi9803729
+open: false
+note: "Only the abstract was read, with the best and the worst neighbours of a pair A with C at pH 7."
+uses:
+  B3/02: "What a pair of A with C is worth among its neighbours."

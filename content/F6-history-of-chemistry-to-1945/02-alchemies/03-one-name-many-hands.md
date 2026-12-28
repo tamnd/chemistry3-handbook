@@ -76,7 +76,7 @@ Let us not forget to open them. Whoever wrote the Jabir texts did something that
 | metals | melts, can be hammered, shines, and rings when it is struck | gold, silver, copper, iron, tin, lead |
 | other bodies | cannot be hammered, but can be crushed to powder | mica, shells, onyx |
 
-: The three groups of substances in the Jabir texts [@haq1990, page 249; @plessnerjabir].
+: The three groups of substances in the Jabir texts [@haq1990, page 249] [@plessnerjabir].
 
 ::: figure fig:alc-tables-of-spirits {fig=f6-02-tables-of-spirits width=1}
 The three groups again, with the questions that lead to them, and the names of today beside the old ones. Mercury would not sit still in any group.

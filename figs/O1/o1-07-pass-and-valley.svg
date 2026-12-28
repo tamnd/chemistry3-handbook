@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure o1-07-pass-and-valley from figs/O1/o1-07-pass-and-valley.py, function walk; fig:hil-pass-and-valley -->
-<metadata id="m3-figure">{"name": "o1-07-pass-and-valley", "source": "figs/O1/o1-07-pass-and-valley.py", "function": "walk", "labels": ["fig:hil-pass-and-valley"], "sha256": "35e890b2a79c84331dc10ff665bf0b0dd29a952844077de4ed0f849baeb88057", "kind": "drawing", "alt": "Mountains with a walker on a pass at the left and a tent in a high valley at the right. From the walker arrows lead down on both sides. Beside the tent arrows lead back to the bottom of the valley."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-pass-and-valley", "source": "figs/O1/o1-07-pass-and-valley.py", "function": "walk", "labels": ["fig:hil-pass-and-valley"], "sha256": "d37c62bd0becaad31876b2c517e54349c4af730b7f183bb93554d19ddd9f6e65", "kind": "drawing", "alt": "Mountains with a walker on a pass at the left and a tent in a high valley at the right. From the walker arrows lead down on both sides. Beside the tent arrows lead back to the bottom of the valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

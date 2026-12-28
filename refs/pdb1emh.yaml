@@ -1,0 +1,11 @@
+key: pdb1emh
+type: web
+title: "Crystal structure of human uracil-DNA glycosylase bound to uncleaved substrate-containing DNA, entry 1EMH"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: "https://www.rcsb.org/structure/1EMH"
+accessed: 2026-12-27
+open: true
+note: "The structure file of S. S. Parikh and others, 2000. We measured the distances around the letter in the pocket. Data files of the archive are free of copyright, CC0 1.0."
+uses:
+  B3/05: "The letter that the enzyme turned out of the helix."

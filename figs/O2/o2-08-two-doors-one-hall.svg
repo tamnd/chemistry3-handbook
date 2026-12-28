@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure o2-08-two-doors-one-hall from figs/O2/o2-08-two-doors-one-hall.py, function hall; fig:mic-two-doors -->
-<metadata id="m3-figure">{"name": "o2-08-two-doors-one-hall", "source": "figs/O2/o2-08-two-doors-one-hall.py", "function": "hall", "labels": ["fig:mic-two-doors"], "sha256": "a3ceb3fdfc456637a14ba73bf1f5b55db20fbe05628db70ff66cc866dac7922b", "kind": "mechanism", "alt": "A long hall with four places in a row: O, C, C and C. Over the three carbon atoms and oxygen lie rounded clouds that touch, and an arrow over them points to oxygen with the word pull. Below the first carbon atom there is an open orange door with the word near, below the last one an open blue door with the word far. Below the carbon atom in the middle there is a wall. A pair of dots with an arrow stands before each door."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-two-doors-one-hall", "source": "figs/O2/o2-08-two-doors-one-hall.py", "function": "hall", "labels": ["fig:mic-two-doors"], "sha256": "78f6ca905f8b7d51c6cdfa5e31dd7dd73ea132f7fbd5795c004d0da4dca5beec", "kind": "mechanism", "alt": "A long hall with four places in a row: O, C, C and C. Over the three carbon atoms and oxygen lie rounded clouds that touch, and an arrow over them points to oxygen with the word pull. Below the first carbon atom there is an open orange door with the word near, below the last one an open blue door with the word far. Below the carbon atom in the middle there is a wall. A pair of dots with an arrow stands before each door."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

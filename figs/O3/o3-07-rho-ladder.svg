@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o3-07-rho-ladder from figs/O3/o3-07-rho-ladder.py, function rho_ladder; fig:ham-rho-ladder -->
-<metadata id="m3-figure">{"name": "o3-07-rho-ladder", "source": "figs/O3/o3-07-rho-ladder.py", "function": "rho_ladder", "labels": ["fig:ham-rho-ladder"], "sha256": "4a3c1871dc591dc64582bd073e03ce72e12a9394bb5f61790d9c5ddeefc79fde", "kind": "graph", "alt": "Bars for the slopes of ten reactions. Anilinium ions give a proton 2.77, ethyl benzoates with hydroxide 2.43, phenols give a proton 2.11, benzoic acids give a proton 1.00, phenylacetic acids give a proton 0.49, benzoic acids with methanol and acid minus 0.23, phenoxides with iodoethane minus 0.99, benzyl chlorides with water minus 2.18, anilines with benzoyl chloride minus 2.78, diphenylmethyl chlorides with ethanol minus 5.09."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-rho-ladder", "source": "figs/O3/o3-07-rho-ladder.py", "function": "rho_ladder", "labels": ["fig:ham-rho-ladder"], "sha256": "48840b8720bc4cf3ae935ae63b0152945dddbd3bf176f7acd6e16f3f033e186a", "kind": "graph", "alt": "Bars for the slopes of ten reactions. Anilinium ions give a proton 2.77, ethyl benzoates with hydroxide 2.43, phenols give a proton 2.11, benzoic acids give a proton 1.00, phenylacetic acids give a proton 0.49, benzoic acids with methanol and acid minus 0.23, phenoxides with iodoethane minus 0.99, benzyl chlorides with water minus 2.18, anilines with benzoyl chloride minus 2.78, diphenylmethyl chlorides with ethanol minus 5.09."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

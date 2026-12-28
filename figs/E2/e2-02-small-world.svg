@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-02-small-world from figs/E2/e2-02-ladders.py, function world; fig:mvl-small-world -->
-<metadata id="m3-figure">{"name": "e2-02-small-world", "source": "figs/E2/e2-02-ladders.py", "function": "world", "labels": ["fig:mvl-small-world"], "sha256": "51268e7a06da97b04c27cabbc1d5f7e2e39868c4e860368df44b7351376d4ffb", "kind": "drawing", "alt": "Twice the same small world: a box of air above a box of water and a box of soil. For DDT 0.16 percent are in the air, 3.3 percent in the water and 96.5 percent in the soil. For benzene 96.9 percent are in the air, 3.0 percent in the water and 0.04 percent in the soil."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-small-world", "source": "figs/E2/e2-02-ladders.py", "function": "world", "labels": ["fig:mvl-small-world"], "sha256": "8fb60315145c8a75464907e38cf19f3645f05fdbcc9b8e93c6b7699cbdb7d9e9", "kind": "drawing", "alt": "Twice the same small world: a box of air above a box of water and a box of soil. For DDT 0.16 percent are in the air, 3.3 percent in the water and 96.5 percent in the soil. For benzene 96.9 percent are in the air, 3.0 percent in the water and 0.04 percent in the soil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

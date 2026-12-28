@@ -1,0 +1,7 @@
+title: "Damage and Repair"
+budget: 40
+concepts: [mutation, dna-damage, pyrimidine-dimer, base-excision-repair]
+figures: [b3-05-before-or-after, b3-05-two-scatters, b3-05-photon-against-bond, b3-05-two-t-joined, b3-05-turn-the-kink, b3-05-light-through-air-and-skin, b3-05-check-window-glass, b3-05-summary-damage, b3-05-problem-a-family-tree, b3-05-one-oxygen-more, b3-05-turned-about-its-bond, b3-05-check-the-partner, b3-05-two-copyings-later, b3-05-damage-is-not-yet-a-mutation, b3-05-opening-ten-letters, b3-05-three-views-lost-letter, b3-05-off-falls-a-purine, b3-05-five-kinds-of-damage, b3-05-rate-and-count, b3-05-c-becomes-u, b3-05-slide-the-temperature, b3-05-why-t-and-not-u, b3-05-check-methyl-c, b3-05-cut-out-and-filled-in, b3-05-letter-turned-out, b3-05-bigger-patch, b3-05-mended-by-light, b3-05-check-which-repair, b3-05-data-cold-and-warm]
+sources: [allentoft2012, bellamy2007, greenspan2024, kim2022, kjaer2022, lewis2016, lindahl1993, luria1943, pdb1emh, pdb1ttd, smithknight2012, wikipediabaseexcision2026, wikipediadepurination2026, wikipediadnaoxidation2026, wikipedialuriadelbruck2026, wikipediaphotolyase2026, wikipediapyrimidinedimer2026, wikipediaultraviolet2026]
+sims: []
+data: [cold-and-warm, block-of-two-t]
