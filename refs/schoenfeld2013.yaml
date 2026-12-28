@@ -1,0 +1,15 @@
+key: schoenfeld2013
+type: article
+authors: [Jonathan D. Schoenfeld, John P. A. Ioannidis]
+title: "Is everything we eat associated with cancer? A systematic cookbook review"
+journal: "The American Journal of Clinical Nutrition"
+volume: 97
+number: 1
+year: 2013
+pages: "127-134"
+doi: 10.3945/ajcn.112.047142
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, at Europe PMC. 50 ingredients from a cookbook, 40 with at least one study on cancer; 191 of 264 single results speak of more or of less risk."
+uses:
+  E3/14: "Ingredients of a cookbook and what single studies say of them."
