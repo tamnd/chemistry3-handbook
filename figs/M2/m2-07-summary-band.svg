@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-07-summary-band from figs/M2/m2-07-summary-band.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-07-summary-band", "source": "figs/M2/m2-07-summary-band.py", "function": "summary", "labels": [], "sha256": "3185ae9b8fc8d534bbdf0bfdc6af5f92af9a35794334b61b7c8cb0905121dee5", "kind": "drawing", "alt": "Six small pictures between the same two dashed lines. Two atoms: two levels. Six: the levels of a ring. Many: thirty thin lines. A band: a rising curve over k. The density: a curve with horns at both ends. Two links: two curves with a gap between them. The lower half is filled everywhere."}</metadata>
+<!-- figure m2-07-summary-band from figs/M2/m2-07-summary-band.py, function summary; fig:rtb-summary -->
+<metadata id="m3-figure">{"name": "m2-07-summary-band", "source": "figs/M2/m2-07-summary-band.py", "function": "summary", "labels": ["fig:rtb-summary"], "sha256": "3185ae9b8fc8d534bbdf0bfdc6af5f92af9a35794334b61b7c8cb0905121dee5", "kind": "drawing", "alt": "Six small pictures between the same two dashed lines. Two atoms: two levels. Six: the levels of a ring. Many: thirty thin lines. A band: a rising curve over k. The density: a curve with horns at both ends. Two links: two curves with a gap between them. The lower half is filled everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

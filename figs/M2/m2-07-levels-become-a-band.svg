@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-07-levels-become-a-band from figs/M2/m2-07-levels-become-a-band.py, function become; no label -->
-<metadata id="m3-figure">{"name": "m2-07-levels-become-a-band", "source": "figs/M2/m2-07-levels-become-a-band.py", "function": "become", "labels": [], "sha256": "c0e7d0cc864baa28e6bf55cd44e413e6de0383aca8f823bed6d782722c61691a", "kind": "energy-profile", "alt": "Seven columns of levels for chains with 2, 3, 4, 6, 10, 20 and 40 atoms. All levels stay between two dashed lines at alpha plus 2 beta and alpha minus 2 beta. With 40 atoms the levels lie so close together, above all at the bottom and at the top, that they run into two dark edges."}</metadata>
+<!-- figure m2-07-levels-become-a-band from figs/M2/m2-07-levels-become-a-band.py, function become; fig:rtb-become -->
+<metadata id="m3-figure">{"name": "m2-07-levels-become-a-band", "source": "figs/M2/m2-07-levels-become-a-band.py", "function": "become", "labels": ["fig:rtb-become"], "sha256": "c9fa7668b228d4d6c1638138b9a96b697cfaafc830493c8f9d90492aad6915ed", "kind": "energy-profile", "alt": "Seven columns of levels for chains with 2, 3, 4, 6, 10, 20 and 40 atoms. All levels stay between two dashed lines at alpha plus 2 beta and alpha minus 2 beta. With 40 atoms the levels lie so close together, above all at the bottom and at the top, that they run into two dark edges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

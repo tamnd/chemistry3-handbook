@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-07-error-one-wide-level from figs/M2/m2-07-error-one-wide-level.py, function error; no label -->
-<metadata id="m3-figure">{"name": "m2-07-error-one-wide-level", "source": "figs/M2/m2-07-error-one-wide-level.py", "function": "error", "labels": [], "sha256": "1fb88d5eeffc80f3c6c332c9fb7fa5e510e1f31b050747e9c81e24fbf0449cc7", "kind": "drawing", "alt": "Left, crossed out: a thick grey block, called one level, with electrons that float in it. Right, with a tick: a ladder with thirty thin rungs between the same two ends, a few of them enlarged, each with two electrons."}</metadata>
+<!-- figure m2-07-error-one-wide-level from figs/M2/m2-07-error-one-wide-level.py, function error; fig:rtb-error -->
+<metadata id="m3-figure">{"name": "m2-07-error-one-wide-level", "source": "figs/M2/m2-07-error-one-wide-level.py", "function": "error", "labels": ["fig:rtb-error"], "sha256": "1fb88d5eeffc80f3c6c332c9fb7fa5e510e1f31b050747e9c81e24fbf0449cc7", "kind": "drawing", "alt": "Left, crossed out: a thick grey block, called one level, with electrons that float in it. Right, with a tick: a ladder with thirty thin rungs between the same two ends, a few of them enlarged, each with two electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

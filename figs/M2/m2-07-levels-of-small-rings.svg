@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-07-levels-of-small-rings from figs/M2/m2-07-levels-of-small-rings.py, function rings; no label -->
-<metadata id="m3-figure">{"name": "m2-07-levels-of-small-rings", "source": "figs/M2/m2-07-levels-of-small-rings.py", "function": "rings", "labels": [], "sha256": "fbb56096d3d6729dbf8b45d6304b4642d8f0043bb9f308fe51fe80287d1784d3", "kind": "energy-profile", "alt": "Four columns of levels for rings with 3, 4, 6 and 10 atoms, with the ring drawn below each. Each ring has its lowest level at alpha plus 2 beta. The rings with 4, 6 and 10 atoms have their highest level at alpha minus 2 beta, the ring of three stops at alpha minus beta. In between the levels are pairs."}</metadata>
+<!-- figure m2-07-levels-of-small-rings from figs/M2/m2-07-levels-of-small-rings.py, function rings; fig:rtb-small-rings -->
+<metadata id="m3-figure">{"name": "m2-07-levels-of-small-rings", "source": "figs/M2/m2-07-levels-of-small-rings.py", "function": "rings", "labels": ["fig:rtb-small-rings"], "sha256": "e0dfdda4a85ef568be44a5067ab5ed3cb900988013a30f20f5ad055ba4f2a572", "kind": "energy-profile", "alt": "Four columns of levels for rings with 3, 4, 6 and 10 atoms, with the ring drawn below each. Each ring has its lowest level at alpha plus 2 beta. The rings with 4, 6 and 10 atoms have their highest level at alpha minus 2 beta, the ring of three stops at alpha minus beta. In between the levels are pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -44,7 +44,7 @@ Does every solid have such horns at both ends? No. They belong to the chain, whe
 
 ## Fill it {#sec:rtb-fill}
 
-Now the electrons go in, two to a level, from below. Say each atom brings one electron. A chain of $N$ atoms has $N$ levels with $2N$ seats, and $N$ electrons take half of them. The band is **half filled**, and the filling stops at $\alpha$, right in the middle.
+Now the electrons go in, two to a level, from below. Say each atom brings one electron. A chain of $N$ atoms has $N$ levels with $2N$ seats, and $N$ electrons take half of them. The band is *half filled*, and the filling stops at $\alpha$, right in the middle.
 
 The place where it stops has a name in physics, the *Fermi level*. Remember it as the water line. Below it all seats are taken, above it all are free. In a half-filled band the next free seat lies 20,000 times closer than the thermal energy (@ex:rtb-step), so the electrons at the water line can go up at any time. Chapter 8 makes a wire out of this.
 

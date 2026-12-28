@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.42pt" height="216.64pt" viewBox="0 0 355.42 216.64">
-<!-- figure m2-07-long-short-long-short from figs/M2/m2-07-long-short-long-short.py, function rows; no label -->
-<metadata id="m3-figure">{"name": "m2-07-long-short-long-short", "source": "figs/M2/m2-07-long-short-long-short.py", "function": "rows", "labels": [], "sha256": "462a40388cac88139007c3898343b85273afceb180f4768964c1010bfb5efef9", "kind": "drawing", "alt": "Four rows. Row 1: eight atoms with equal links. Row 2: the same length, but the atoms stand in pairs, with a strong short link inside each pair and a weak long link between pairs. Row 3: like signs inside the pairs, unlike signs between them: this orbital goes down. Row 4: unlike signs inside the pairs, like signs between them: this orbital goes up."}</metadata>
+<!-- figure m2-07-long-short-long-short from figs/M2/m2-07-long-short-long-short.py, function rows; fig:rtb-long-short -->
+<metadata id="m3-figure">{"name": "m2-07-long-short-long-short", "source": "figs/M2/m2-07-long-short-long-short.py", "function": "rows", "labels": ["fig:rtb-long-short"], "sha256": "462a40388cac88139007c3898343b85273afceb180f4768964c1010bfb5efef9", "kind": "drawing", "alt": "Four rows. Row 1: eight atoms with equal links. Row 2: the same length, but the atoms stand in pairs, with a strong short link inside each pair and a weak long link between pairs. Row 3: like signs inside the pairs, unlike signs between them: this orbital goes down. Row 4: unlike signs inside the pairs, like signs between them: this orbital goes up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

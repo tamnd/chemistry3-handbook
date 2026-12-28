@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-07-check-half-filled from figs/M2/m2-07-check-half-filled.py, function check; no label -->
-<metadata id="m3-figure">{"name": "m2-07-check-half-filled", "source": "figs/M2/m2-07-check-half-filled.py", "function": "check", "labels": [], "sha256": "8586b0023f6c9cadf024a79f89e0848304c213d57317ab6ba66510d0797b45dd", "kind": "graph", "alt": "A curve of a band over k from 0 to pi over a, with four level lines. Line a meets the curve at a quarter of the way in k, line b at half, line c at three quarters, and line d at the end, at the top of the band."}</metadata>
+<!-- figure m2-07-check-half-filled from figs/M2/m2-07-check-half-filled.py, function check; fig:rtb-check-filled -->
+<metadata id="m3-figure">{"name": "m2-07-check-half-filled", "source": "figs/M2/m2-07-check-half-filled.py", "function": "check", "labels": ["fig:rtb-check-filled"], "sha256": "8586b0023f6c9cadf024a79f89e0848304c213d57317ab6ba66510d0797b45dd", "kind": "graph", "alt": "A curve of a band over k from 0 to pi over a, with four level lines. Line a meets the curve at a quarter of the way in k, line b at half, line c at three quarters, and line d at the end, at the top of the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

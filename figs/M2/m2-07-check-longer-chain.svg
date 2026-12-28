@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure m2-07-check-longer-chain from figs/M2/m2-07-check-longer-chain.py, function check; no label -->
-<metadata id="m3-figure">{"name": "m2-07-check-longer-chain", "source": "figs/M2/m2-07-check-longer-chain.py", "function": "check", "labels": [], "sha256": "7420f1a8eb7553aea0cf943b3b2d33357e559c6999c361c491e5cf2e08c6be96", "kind": "energy-profile", "alt": "Three columns of levels a to c around one dashed line. Column a has eight levels. Column b has sixteen levels and reaches about as far up and down as a. Column c has eight levels and reaches twice as far up and down as a."}</metadata>
+<!-- figure m2-07-check-longer-chain from figs/M2/m2-07-check-longer-chain.py, function check; fig:rtb-check-longer -->
+<metadata id="m3-figure">{"name": "m2-07-check-longer-chain", "source": "figs/M2/m2-07-check-longer-chain.py", "function": "check", "labels": ["fig:rtb-check-longer"], "sha256": "56522a24feff36a74010200f7da74652f6834eb890c6850a921f3ac173751011", "kind": "energy-profile", "alt": "Three columns of levels a to c around one dashed line. Column a has eight levels. Column b has sixteen levels and reaches about as far up and down as a. Column c has eight levels and reaches twice as far up and down as a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

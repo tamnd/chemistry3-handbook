@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure m2-07-ring-or-open-chain from figs/M2/m2-07-ring-or-open-chain.py, function both; no label -->
-<metadata id="m3-figure">{"name": "m2-07-ring-or-open-chain", "source": "figs/M2/m2-07-ring-or-open-chain.py", "function": "both", "labels": [], "sha256": "ec82022c72985497fa6522534da51fad7cad2ad3b82f55d90ff78f79bbde0d2c", "kind": "energy-profile", "alt": "Two columns of levels between the same dashed limits. Left, a ring of twenty atoms: one level on the lower limit, nine pairs, one level on the upper limit. Right, an open chain of twenty atoms: twenty single levels that begin a little above the lower limit and end a little below the upper one."}</metadata>
+<!-- figure m2-07-ring-or-open-chain from figs/M2/m2-07-ring-or-open-chain.py, function both; fig:rtb-ring-or-chain -->
+<metadata id="m3-figure">{"name": "m2-07-ring-or-open-chain", "source": "figs/M2/m2-07-ring-or-open-chain.py", "function": "both", "labels": ["fig:rtb-ring-or-chain"], "sha256": "70e35763c1de8c6e8feb9f0deac8a00064fb9245c0f1d833beee1ffe667b7259", "kind": "energy-profile", "alt": "Two columns of levels between the same dashed limits. Left, a ring of twenty atoms: one level on the lower limit, nine pairs, one level on the upper limit. Right, an open chain of twenty atoms: twenty single levels that begin a little above the lower limit and end a little below the upper one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

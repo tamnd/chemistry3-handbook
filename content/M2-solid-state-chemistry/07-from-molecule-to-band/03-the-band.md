@@ -41,7 +41,7 @@ The band of a chain. Each point of the curve is one orbital. Three of them are d
 :::
 
 ::: definition def:rtb-band (Energy band) {concept=energy-band lean="none: a definition of a word, with nothing to prove"}
-An **energy band** is the set of all levels that one kind of orbital makes when it sits on every atom, or on every cell, of a solid. Its **width** $W$ is the distance from the lowest of these levels to the highest.
+An **energy band** is the set of all levels that one kind of orbital makes when it sits on every atom, or on every cell, of a solid. Its *width* $W$ is the distance from the lowest of these levels to the highest.
 :::
 
 For the chain with one s orbital on each atom the width can be read from the formula:

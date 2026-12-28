@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure m2-07-check-ring-of-four from figs/M2/m2-07-check-ring-of-four.py, function check; no label -->
-<metadata id="m3-figure">{"name": "m2-07-check-ring-of-four", "source": "figs/M2/m2-07-check-ring-of-four.py", "function": "check", "labels": [], "sha256": "99a41f3fa2b93fabb6a98eb30d88601d13a4472c419da5ad95638437eba88fb8", "kind": "energy-profile", "alt": "Four columns a to d with four levels each, between dashed lines at alpha plus 2 beta, alpha and alpha minus 2 beta. Column a has four levels at equal distances. Column b has levels at 1.62 and 0.62 below and above alpha. Column c has one level at the bottom line, two at alpha and one at the top line. Column d has one at the bottom line, two halfway to alpha and one at alpha."}</metadata>
+<!-- figure m2-07-check-ring-of-four from figs/M2/m2-07-check-ring-of-four.py, function check; fig:rtb-check-four -->
+<metadata id="m3-figure">{"name": "m2-07-check-ring-of-four", "source": "figs/M2/m2-07-check-ring-of-four.py", "function": "check", "labels": ["fig:rtb-check-four"], "sha256": "fa36358b8712ad6b45fc3f6289c616224670b90069f64c52fe7dc4e66f800264", "kind": "energy-profile", "alt": "Four columns a to d with four levels each, between dashed lines at alpha plus 2 beta, alpha and alpha minus 2 beta. Column a has four levels at equal distances. Column b has levels at 1.62 and 0.62 below and above alpha. Column c has one level at the bottom line, two at alpha and one at the top line. Column d has one at the bottom line, two halfway to alpha and one at alpha."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

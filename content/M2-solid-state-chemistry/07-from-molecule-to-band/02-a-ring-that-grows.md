@@ -30,7 +30,7 @@ A real wire does not bite its own tail. It has two ends. Does this matter?
 Twenty atoms as a ring and as an open chain. The single levels stand at other places, but the two limits are the same.
 :::
 
-The rule for the open chain is also in Q1 (@eq:huc-chain): $E_j = \alpha + 2\beta\cos\frac{j\pi}{N+1}$. The atoms at the ends have only one neighbour, so the chain never quite gets to $\alpha + 2\beta$. For twenty atoms the lowest level is at $\alpha + 1.978\,\beta$. The pairs of the ring are gone, because in a chain with ends a wave runs to the end and comes back, and left and right are one and the same.
+The rule for the open chain is also in Q1 (@eq:huc-chain): $E_j = \alpha + 2\beta\cos\frac{j\pi}{N+1}$. The atoms at the ends have only one neighbour, so the chain never gets all the way to $\alpha + 2\beta$. For twenty atoms the lowest level is at $\alpha + 1.978\,\beta$. The pairs of the ring are gone, because in a chain with ends a wave runs to the end and comes back, and left and right are one and the same.
 
 So the chain has no pairs and does not touch the limits, and the ring has pairs and touches them. With twenty atoms you can see the difference, and with ten million nobody can. *From here on we take the ring when it is easier to count, and the chain when it is easier to draw.*
 
@@ -40,7 +40,7 @@ Open chains with 2 to 40 atoms. The dark levels hold electrons, if each atom bri
 
 Take out your prediction. A chain with ten atoms reaches from $\alpha + 1.919\,\beta$ to $\alpha - 1.919\,\beta$, and the distance is $3.84\,|\beta|$. A chain with a hundred atoms has $4.00\,|\beta|$. So the answer is "a little larger", and with each further atom the "little" gets smaller. The chain is ten times longer, and the ladder is 4 percent taller. All the new levels had to go *between* the old limits.
 
-Is this only a story about two letters? In 2017 a group in Delft built such chains [@girovsky2017]. They did it with a needle, on a sheet of copper that has a cover of chlorine atoms, one atom thick. Where one chlorine atom is missing there is a place for an electron. The needle sets such places in a row, one by one, and then measures the lowest level of the row. One place has its level about 3.4 eV above the zero of the experiment. In rows with the closest spacing the level sinks as the row grows, and from eight places on it stays at 3.10 eV. With twice the distance to the next place it stays at 3.35 eV, and three places are enough. The level sinks, and then it stops, as in @fig:rtb-become. You will use these numbers in the problems.
+Is this only a story about two letters? In 2017 a group in Delft built such chains [@girovsky2017]. They did it with a needle, on a sheet of copper that has a cover of chlorine atoms, one atom thick. Where one chlorine atom is missing there is a place for an electron. The needle sets such places in a row, one by one, and then measures the lowest level of the row. One place has its level about 3.4 eV above the zero of the experiment. (An electronvolt, eV, is a handy unit for a single electron. One eV for each particle is 96.485 kJ for a mole of them.) In rows with the closest spacing the level sinks as the row grows, and from eight places on it stays at 3.10 eV. With twice the distance to the next place it stays at 3.35 eV, and three places are enough. The level sinks, and then it stops, as in @fig:rtb-become. You will use these numbers in the problems.
 
 ::: check chk:rtb-longer-chain
 ::: figure fig:rtb-check-longer {fig=m2-07-check-longer-chain width=1}

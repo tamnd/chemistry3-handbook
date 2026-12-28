@@ -25,7 +25,7 @@ The width is $8|\beta|$, twice that of the chain, as each atom has twice as many
 Now open any paper on a solid. You will find a drawing with a dozen curves that cross like the lines of an underground map. Physicists call it a band structure, or, when they are tired, spaghetti. You have everything you need to read it. @fig:rtb-reading shows the crystal of silicon.
 
 ::: figure fig:rtb-reading {fig=m2-07-reading-a-band-picture width=1}
-The bands of silicon, filled ones dark and empty ones violet. We computed them from plane waves with three numbers for the pull of the atoms, taken from @zhu2026.
+The bands of silicon, filled ones dark and empty ones violet. We computed them from plane waves with three numbers for the pull of the atoms, taken from a recent paper [@zhu2026].
 :::
 
 Ask five questions, in this order.

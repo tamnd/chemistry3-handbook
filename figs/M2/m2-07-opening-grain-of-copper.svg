@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure m2-07-opening-grain-of-copper from figs/M2/m2-07-opening-grain-of-copper.py, function opening; fig:rtb-opening -->
-<metadata id="m3-figure">{"name": "m2-07-opening-grain-of-copper", "source": "figs/M2/m2-07-opening-grain-of-copper.py", "function": "opening", "labels": ["fig:rtb-opening"], "sha256": "aefe6593c84124e006c57981c365e29061f14224a37733111164739e5ba0d021", "kind": "drawing", "alt": "Three pictures with lines of a lens between them. Left: a grain of copper with an edge of about one millimetre, on a finger. Middle: a row of five atoms of copper, 256 pm from one to the next. Right: a ladder of levels between two dashed lines, and the rungs stand so close that they run together."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-opening-grain-of-copper", "source": "figs/M2/m2-07-opening-grain-of-copper.py", "function": "opening", "labels": ["fig:rtb-opening"], "sha256": "b76b78d4c03d95ce60c930a18d3fddc205b70537ce962cb257d9064321abf8c6", "kind": "drawing", "alt": "Three pictures with lines of a lens between them. Left: a grain of copper with an edge of about one millimetre, on a finger. Middle: a row of five atoms of copper, 256 pm from one to the next. Right: a ladder of levels between two dashed lines, and the rungs stand so close that they run together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

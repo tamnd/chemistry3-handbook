@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure m2-07-reading-a-band-picture from figs/M2/m2-07-reading-a-band-picture.py, function reading; no label -->
-<metadata id="m3-figure">{"name": "m2-07-reading-a-band-picture", "source": "figs/M2/m2-07-reading-a-band-picture.py", "function": "reading", "labels": [], "sha256": "89ced67fcabb3e1bfabc41f6cf0cba02ed0f1f99bb15aaa155be918ca9fa5e4b", "kind": "graph", "alt": "A printed band picture of silicon: many curves of energy in electronvolts, from minus 13 to 6, over an axis with the letters L, Gamma and X. The curves below zero are dark and filled, those above are violet and empty. A pale stripe between them is the gap. Five numbered marks point at the energy axis, the letters, the gap, the highest filled place at Gamma and the lowest empty place near X."}</metadata>
+<!-- figure m2-07-reading-a-band-picture from figs/M2/m2-07-reading-a-band-picture.py, function reading; fig:rtb-reading -->
+<metadata id="m3-figure">{"name": "m2-07-reading-a-band-picture", "source": "figs/M2/m2-07-reading-a-band-picture.py", "function": "reading", "labels": ["fig:rtb-reading"], "sha256": "89ced67fcabb3e1bfabc41f6cf0cba02ed0f1f99bb15aaa155be918ca9fa5e4b", "kind": "graph", "alt": "A printed band picture of silicon: many curves of energy in electronvolts, from minus 13 to 6, over an axis with the letters L, Gamma and X. The curves below zero are dark and filled, those above are violet and empty. A pale stripe between them is the gap. Five numbered marks point at the energy axis, the letters, the gap, the highest filled place at Gamma and the lowest empty place near X."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

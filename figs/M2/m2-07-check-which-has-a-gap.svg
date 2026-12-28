@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure m2-07-check-which-has-a-gap from figs/M2/m2-07-check-which-has-a-gap.py, function check; no label -->
-<metadata id="m3-figure">{"name": "m2-07-check-which-has-a-gap", "source": "figs/M2/m2-07-check-which-has-a-gap.py", "function": "check", "labels": [], "sha256": "1c8404b02b7e6c04bc3a91683cc18054d7fe2a1b6e8a882377449b569f484437", "kind": "drawing", "alt": "Three chains of eight atoms. Chain a is straight with equal links. Chain b is straight with thick short links and thin long links in turn. Chain c goes up and down in a zigzag, and all its links are equal."}</metadata>
+<!-- figure m2-07-check-which-has-a-gap from figs/M2/m2-07-check-which-has-a-gap.py, function check; fig:rtb-check-gap -->
+<metadata id="m3-figure">{"name": "m2-07-check-which-has-a-gap", "source": "figs/M2/m2-07-check-which-has-a-gap.py", "function": "check", "labels": ["fig:rtb-check-gap"], "sha256": "1c8404b02b7e6c04bc3a91683cc18054d7fe2a1b6e8a882377449b569f484437", "kind": "drawing", "alt": "Three chains of eight atoms. Chain a is straight with equal links. Chain b is straight with thick short links and thin long links in turn. Chain c goes up and down in a zigzag, and all its links are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

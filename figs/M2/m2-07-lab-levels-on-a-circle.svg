@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-07-lab-levels-on-a-circle from figs/M2/m2-07-lab-levels-on-a-circle.py, function lab; no label -->
-<metadata id="m3-figure">{"name": "m2-07-lab-levels-on-a-circle", "source": "figs/M2/m2-07-lab-levels-on-a-circle.py", "function": "lab", "labels": [], "sha256": "cab84166949a8639de1f1d5b6fcc96f3273cce8bac7c49943947d437c5ec6832", "kind": "drawing", "alt": "Left, a circle with an octagon that stands on a corner, and a ruler beside it with zero at the height of the centre and marks for 5 centimetres up and down. Dashed lines go from the corners to the ruler. Right, a strip of paper with six columns for 3, 4, 6, 8, 12 and 24 corners; the columns for 6 and 8 have their levels drawn, the others are empty."}</metadata>
+<!-- figure m2-07-lab-levels-on-a-circle from figs/M2/m2-07-lab-levels-on-a-circle.py, function lab; fig:rtb-lab-circle -->
+<metadata id="m3-figure">{"name": "m2-07-lab-levels-on-a-circle", "source": "figs/M2/m2-07-lab-levels-on-a-circle.py", "function": "lab", "labels": ["fig:rtb-lab-circle"], "sha256": "cab84166949a8639de1f1d5b6fcc96f3273cce8bac7c49943947d437c5ec6832", "kind": "drawing", "alt": "Left, a circle with an octagon that stands on a corner, and a ruler beside it with zero at the height of the centre and marks for 5 centimetres up and down. Dashed lines go from the corners to the ruler. Right, a strip of paper with six columns for 3, 4, 6, 8, 12 and 24 corners; the columns for 6 and 8 have their levels drawn, the others are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

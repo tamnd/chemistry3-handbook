@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure m2-07-square-net-of-orbitals from figs/M2/m2-07-square-net-of-orbitals.py, function net; no label -->
-<metadata id="m3-figure">{"name": "m2-07-square-net-of-orbitals", "source": "figs/M2/m2-07-square-net-of-orbitals.py", "function": "net", "labels": [], "sha256": "4245a288acc4d2ddbbd625c1a60109c76de06b81e82beac690f6229e8a9cacf6", "kind": "drawing", "alt": "Three square nets of sixteen round orbitals. Gamma: all have a plus, energy alpha plus 4 beta. X: the columns are plus and minus in turn, energy alpha. M: plus and minus like a chessboard, energy alpha minus 4 beta."}</metadata>
+<!-- figure m2-07-square-net-of-orbitals from figs/M2/m2-07-square-net-of-orbitals.py, function net; fig:rtb-net -->
+<metadata id="m3-figure">{"name": "m2-07-square-net-of-orbitals", "source": "figs/M2/m2-07-square-net-of-orbitals.py", "function": "net", "labels": ["fig:rtb-net"], "sha256": "4245a288acc4d2ddbbd625c1a60109c76de06b81e82beac690f6229e8a9cacf6", "kind": "drawing", "alt": "Three square nets of sixteen round orbitals. Gamma: all have a plus, energy alpha plus 4 beta. X: the columns are plus and minus in turn, energy alpha. M: plus and minus like a chessboard, energy alpha minus 4 beta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

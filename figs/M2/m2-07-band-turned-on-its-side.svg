@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-07-band-turned-on-its-side from figs/M2/m2-07-band-turned-on-its-side.py, function turned; no label -->
-<metadata id="m3-figure">{"name": "m2-07-band-turned-on-its-side", "source": "figs/M2/m2-07-band-turned-on-its-side.py", "function": "turned", "labels": [], "sha256": "890ebedbf80a3dd3662321cce7ee62df48ebb96ce7c2f1c9a0cd35e5abcf49ea", "kind": "graph", "alt": "Three drawings side by side with the same axis of energy. Left, forty dots on the curve of a band, with equal steps in k. Middle, the heights of the dots as short lines, which crowd at the bottom and at the top. Right, bars that count the lines in eight equal steps of energy: 9, 4, 4, 3, 3, 4, 4, 9."}</metadata>
+<!-- figure m2-07-band-turned-on-its-side from figs/M2/m2-07-band-turned-on-its-side.py, function turned; fig:rtb-turned -->
+<metadata id="m3-figure">{"name": "m2-07-band-turned-on-its-side", "source": "figs/M2/m2-07-band-turned-on-its-side.py", "function": "turned", "labels": ["fig:rtb-turned"], "sha256": "890ebedbf80a3dd3662321cce7ee62df48ebb96ce7c2f1c9a0cd35e5abcf49ea", "kind": "graph", "alt": "Three drawings side by side with the same axis of energy. Left, forty dots on the curve of a band, with equal steps in k. Middle, the heights of the dots as short lines, which crowd at the bottom and at the top. Right, bars that count the lines in eight equal steps of energy: 9, 4, 4, 3, 3, 4, 4, 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

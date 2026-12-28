@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-07-gap-opens from figs/M2/m2-07-gap-opens.py, function gap; no label -->
-<metadata id="m3-figure">{"name": "m2-07-gap-opens", "source": "figs/M2/m2-07-gap-opens.py", "function": "gap", "labels": [], "sha256": "d5c8aeba2c93604e3b9a853c5fbe6d4abf0ccbef14d230b0b37bacb6d9cb04e3", "kind": "graph", "alt": "Three drawings of energy over k for a chain that is described with two atoms in each step. With links of 2.0 and 2.0 electronvolts the two curves touch at the right. With 2.2 and 1.8 they leave a gap of 0.8 electronvolts. With 2.6 and 1.4 the gap is 2.4 electronvolts. The lower curve is filled."}</metadata>
+<!-- figure m2-07-gap-opens from figs/M2/m2-07-gap-opens.py, function gap; fig:rtb-gap -->
+<metadata id="m3-figure">{"name": "m2-07-gap-opens", "source": "figs/M2/m2-07-gap-opens.py", "function": "gap", "labels": ["fig:rtb-gap"], "sha256": "d5c8aeba2c93604e3b9a853c5fbe6d4abf0ccbef14d230b0b37bacb6d9cb04e3", "kind": "graph", "alt": "Three drawings of energy over k for a chain that is described with two atoms in each step. With links of 2.0 and 2.0 electronvolts the two curves touch at the right. With 2.2 and 1.8 they leave a gap of 0.8 electronvolts. With 2.6 and 1.4 the gap is 2.4 electronvolts. The lower curve is filled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

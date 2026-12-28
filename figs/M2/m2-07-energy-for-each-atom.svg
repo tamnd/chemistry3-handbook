@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m2-07-energy-for-each-atom from figs/M2/m2-07-energy-for-each-atom.py, function settles; fig:rtb-settles -->
-<metadata id="m3-figure">{"name": "m2-07-energy-for-each-atom", "source": "figs/M2/m2-07-energy-for-each-atom.py", "function": "settles", "labels": ["fig:rtb-settles"], "sha256": "05f4fe4446e8d81f48926b3cfe98b53b3d1d013beeda37db448c2f852dcfc516", "kind": "graph", "alt": "A graph of the energy won by each atom in units of beta against the number of atoms in the ring, from 4 to 40. The rings with 6, 10, 14 and so on lie above a dashed line at 1.273 and come down to it. The rings with 4, 8, 12 and so on lie below it and climb. From about twenty atoms on both rows hug the line."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-energy-for-each-atom", "source": "figs/M2/m2-07-energy-for-each-atom.py", "function": "settles", "labels": ["fig:rtb-settles"], "sha256": "673d7de0c2d6c0eb168b199e95263005497848bca9b847e19c9a3373f2da60d0", "kind": "graph", "alt": "A graph of the energy won by each atom in units of beta against the number of atoms in the ring, from 4 to 40. The rings with 6, 10, 14 and so on lie above a dashed line at 1.273 and come down to it. The rings with 4, 8, 12 and so on lie below it and climb. From about twenty atoms on both rows hug the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

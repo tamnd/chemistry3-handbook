@@ -22,7 +22,7 @@ $$ E c = \alpha c + \beta_1 c - \beta_2 c, \qquad E = \alpha + (\beta_1 - \beta_
 In the second orbital the signs are exchanged, and $E = \alpha - (\beta_1 - \beta_2)$. The distance of the two is
 $$ E_\mathrm{g} = 2|\beta_1 - \beta_2|. $$ {#eq:rtb-pair-gap}
 
-*Is there really nothing between them?* For any other wave the two links do not pull exactly against each other. If the wave turns by the angle $\theta$ from one pair to the next, the links add up like two arrows with the angle $\theta$ between them:
+*Is there nothing between them?* For any other wave the two links do not pull exactly against each other. If the wave turns by the angle $\theta$ from one pair to the next, the links add up like two arrows with the angle $\theta$ between them:
 $$ E = \alpha \pm \sqrt{\beta_1^2 + \beta_2^2 + 2\beta_1\beta_2\cos\theta}. $$ {#eq:rtb-pair-band}
 The root is shortest when the arrows point against each other, and then it is $|\beta_1 - \beta_2|$. So no level comes closer to $\alpha$ than this.
 

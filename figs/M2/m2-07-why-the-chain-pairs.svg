@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure m2-07-why-the-chain-pairs from figs/M2/m2-07-why-the-chain-pairs.py, function why; no label -->
-<metadata id="m3-figure">{"name": "m2-07-why-the-chain-pairs", "source": "figs/M2/m2-07-why-the-chain-pairs.py", "function": "why", "labels": [], "sha256": "4ced8cc54fc3e546b50fe9daa2d69a403f87c57750aa650541339a908055f29e", "kind": "graph", "alt": "A graph over the shift of the atoms, from pairs at the left through equal links in the middle to pairs the other way at the right. The energy of the electrons falls to both sides, the energy of the frame rises to both sides like a bowl, and their sum has a small hill in the middle and two lowest places at links of 1.1 and 0.9."}</metadata>
+<!-- figure m2-07-why-the-chain-pairs from figs/M2/m2-07-why-the-chain-pairs.py, function why; fig:rtb-why-pairs -->
+<metadata id="m3-figure">{"name": "m2-07-why-the-chain-pairs", "source": "figs/M2/m2-07-why-the-chain-pairs.py", "function": "why", "labels": ["fig:rtb-why-pairs"], "sha256": "4ced8cc54fc3e546b50fe9daa2d69a403f87c57750aa650541339a908055f29e", "kind": "graph", "alt": "A graph over the shift of the atoms, from pairs at the left through equal links in the middle to pairs the other way at the right. The energy of the electrons falls to both sides, the energy of the frame rises to both sides like a bowl, and their sum has a small hill in the middle and two lowest places at links of 1.1 and 0.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

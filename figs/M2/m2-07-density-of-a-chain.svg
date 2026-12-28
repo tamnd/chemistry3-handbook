@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure m2-07-density-of-a-chain from figs/M2/m2-07-density-of-a-chain.py, function density; no label -->
-<metadata id="m3-figure">{"name": "m2-07-density-of-a-chain", "source": "figs/M2/m2-07-density-of-a-chain.py", "function": "density", "labels": [], "sha256": "47704bb846d0b4ce92bf68ca4a81695b929b9e8012e834428799d208a6c0ea69", "kind": "graph", "alt": "A curve of the density of states, drawn to the right against the energy upwards. It is small in the middle, grows slowly and shoots to the right at both limits. The lower half is dark and marked as filled, up to the line at alpha. A mark at 1.9 beta says 3.2 times the middle."}</metadata>
+<!-- figure m2-07-density-of-a-chain from figs/M2/m2-07-density-of-a-chain.py, function density; fig:rtb-density -->
+<metadata id="m3-figure">{"name": "m2-07-density-of-a-chain", "source": "figs/M2/m2-07-density-of-a-chain.py", "function": "density", "labels": ["fig:rtb-density"], "sha256": "47704bb846d0b4ce92bf68ca4a81695b929b9e8012e834428799d208a6c0ea69", "kind": "graph", "alt": "A curve of the density of states, drawn to the right against the energy upwards. It is small in the middle, grows slowly and shoots to the right at both limits. The lower half is dark and marked as filled, up to the line at alpha. A mark at 1.9 beta says 3.2 times the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
