@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:atm-opening {fig=e2-03-opening-two-gases width=1}
-Hai chất khí trong cùng một căn phòng: oxygen, và đây đó một phân tử methane. Cùng nhau, chúng có thể thành nước và carbon dioxide. Vì sao chúng vẫn còn đây? Methane được vẽ nhiều quá mức thật rất nhiều. Hình vẽ.
+Hai chất khí trong cùng một căn phòng: oxygen, và đây đó một phân tử methane. Cùng nhau, chúng có thể thành nước và carbon dioxide. Vì sao chúng vẫn còn đây? Methane được vẽ nhiều hơn thật rất nhiều. Hình vẽ.
 :::
 
 Trên bếp, một ngọn lửa xanh nhỏ cháy dưới nồi canh. Thứ đang cháy là methane. Nó cháy trong oxygen của căn bếp. Từ hai chất ấy sinh ra carbon dioxide và nước, cùng với nhiều nhiệt đến mức nồi canh sôi lên.

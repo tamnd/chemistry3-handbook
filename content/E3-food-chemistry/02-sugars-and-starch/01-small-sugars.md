@@ -55,7 +55,7 @@ The mixture of equal parts is called *invert sugar* [@wikipediainvertsugar2026],
 What is in 100 g of honey. The other sugars are maltose, galactose and a rest of sucrose, 0.9 g. Numbers from FoodData Central [@usdafdc2025].
 :::
 
-Honey is a solution that is stranger than it looks. Its 17 g of water hold 82 g of sugars. A strong syrup with sucrose as its only sugar soon grows crystals. In honey two things help against it. Fructose is the most soluble of the common sugars. And several kinds are there at once, so they are in each other's way when a crystal begins.
+Honey is a solution that is stranger than it looks. Its 17 g of water hold 82 g of sugars. A strong syrup with sucrose as its only sugar soon grows crystals. (Why so little water also keeps the microbes away is in @sec:jam-two-jars.) In honey two things help against the crystals. Fructose is the most soluble of the common sugars. And several kinds are there at once, so they are in each other's way when a crystal begins.
 
 It does not always work. Many jars get cloudy after some months, and then hard. The crystals are glucose. Fructose stays in the liquid between them. @sec:sug-honey tells how the shares of glucose and water decide it.
 

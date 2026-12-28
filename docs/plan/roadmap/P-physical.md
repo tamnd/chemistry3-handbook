@@ -22,7 +22,7 @@ Lean checks the mathematics of the shelf and never the chemistry. The strongest 
 | P2 | General Chemistry: Reactions and Energy | undergraduate | 1 | P1 | 853 | Measure a rate law in the kitchen and predict a clock reaction |
 | P3 | Chemical Thermodynamics | undergraduate | 2 | P2, F1 | 772 | Compute an equilibrium constant from calorimeter data |
 | P4 | Chemical Kinetics | undergraduate | 2 | P2, F1 | 751 | Take a mechanism from a rate law, and an activation energy from 1921 data |
-| P5 | Molecular Spectroscopy | undergraduate | 3 | Q1, F7 | 440 | Read the bond length of HCl from its infrared lines |
+| P5 | Molecular Spectroscopy | undergraduate | 3 | Q1, F7 | 682 | Read the bond length of HCl from its infrared lines |
 | P6 | Statistical Thermodynamics | undergraduate | 3 | P3, Q1 | 671 | Compute an equilibrium constant from spectra alone |
 | P7 | Electrochemistry | undergraduate | 3 | P3, P4 | 653 | Predict the voltage of a cell to a millivolt |
 | P8 | Surface and Colloid Chemistry | undergraduate | 4 | P7 | 400 | Measure the surface area of a powder from gas uptake |
@@ -208,7 +208,7 @@ prereqs: [Q1, F7]
 math3: []
 phys3: [physics3:E3]
 cas: [73]
-pages: 440
+pages: 682
 status: planned
 ```
 

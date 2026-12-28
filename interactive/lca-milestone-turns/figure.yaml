@@ -1,0 +1,53 @@
+# T3, chapter 10. The milestone: 1 kg of product on two roads. Sums of formulas 515.0 and 266.3 g for 206.3 g, 6 and 3 steps with 90 percent,
+# 30 and 12 kg of solvent, 90 and 45 MJ. 2.0 kg CO2e for 1 kg of reagent, 4.4 for 1 kg of lost solvent (2.0 making, 2.4 burning), 0.07 for
+# 1 MJ. Only the formulas and the steps are real; the rest is our round numbers. The still picture is figs/T3/t3-10-lca-milestone-turns.py.
+inputs:
+  - key: old
+    label: {en: "Older road, solvent back, percent", vi: "Đường cũ, dung môi thu hồi, phần trăm"}
+    min: 0
+    max: 100
+    step: 1
+    start: 80
+  - key: recent
+    label: {en: "Road of 1992, solvent back, percent", vi: "Đường 1992, dung môi thu hồi, phần trăm"}
+    min: 0
+    max: 100
+    step: 1
+    start: 80
+readout:
+  - key: older
+    label: {en: "Older road", vi: "Đường cũ"}
+    unit: "kg"
+    digits: 1
+  - key: newer
+    label: {en: "Road of 1992", vi: "Đường 1992"}
+    unit: "kg"
+    digits: 1
+say:
+  newer:
+    en: "With these numbers the road of 1992 needs less."
+    vi: "Với những con số này, đường 1992 cần ít hơn."
+  older:
+    en: "With these numbers the older road needs less. The answer has turned over."
+    vi: "Với những con số này, đường cũ cần ít hơn. Câu trả lời đã đảo ngược."
+  tie:
+    en: "Both roads need the same, within 0.3 kg."
+    vi: "Hai đường cần như nhau, chênh dưới 0.3 kg."
+# From Python, twice: with the masses step by step, and from the straight lines through the two ends.
+checks:
+  - in: {old: 80, recent: 80}
+    out: {older: 42.094700513106, newer: 17.251395293788, say: newer}
+  - in: {old: 80, recent: 33}
+    out: {older: 42.094700513106, newer: 42.067395293788, say: tie}
+  - in: {old: 100, recent: 80}
+    out: {older: 15.694700513106, newer: 17.251395293788, say: older}
+  - in: {old: 0, recent: 0}
+    out: {older: 147.694700513106, newer: 59.491395293788, say: newer}
+  - in: {old: 0, recent: 100}
+    out: {older: 147.694700513106, newer: 6.691395293788, say: newer}
+  - in: {old: 100, recent: 0}
+    out: {older: 15.694700513106, newer: 59.491395293788, say: older}
+  - in: {old: 100, recent: 100}
+    out: {older: 15.694700513106, newer: 6.691395293788, say: newer}
+  - in: {old: 99, recent: 80}
+    out: {older: 17.014700513106, newer: 17.251395293788, say: tie}

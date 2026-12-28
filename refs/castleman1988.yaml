@@ -1,0 +1,14 @@
+key: castleman1988
+type: article
+authors: [Barry I. Castleman, Grace E. Ziem]
+title: "Corporate influence on threshold limit values"
+journal: American Journal of Industrial Medicine
+volume: 13
+number: 5
+year: 1988
+pages: "531-559"
+doi: 10.1002/ajim.4700130503
+open: false
+note: "Unpublished messages from companies were important for the limits of 104 substances, and for 15 of them the documentation rested on such messages only. Only the abstract was read, at Europe PMC."
+uses:
+  T3/02: "For 15 substances of a list of limits the reasons rested only on unpublished messages from companies."

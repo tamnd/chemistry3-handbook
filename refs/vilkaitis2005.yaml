@@ -1,0 +1,14 @@
+key: vilkaitis2005
+type: article
+authors: ["Giedrius Vilkaitis", "Isao Suetake", "Saulius Klimašauskas", "Shoji Tajima"]
+title: "Processive Methylation of Hemimethylated CpG Sites by Mouse Dnmt1 DNA Methyltransferase"
+journal: "Journal of Biological Chemistry"
+volume: "280"
+issue: "1"
+year: 2005
+pages: "64-72"
+doi: 10.1074/jbc.m411126200
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "The enzyme that copies the methyl mark, and its share of errors."

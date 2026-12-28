@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure b3-04-race-of-two-rates from figs/B3/b3-04-race-of-two-rates.py, function race; fig:rpl-race -->
-<metadata id="m3-figure">{"name": "b3-04-race-of-two-rates", "source": "figs/B3/b3-04-race-of-two-rates.py", "function": "race", "labels": ["fig:rpl-race"], "sha256": "7b0553e81e32c8925641aeff745d7c09c0f3779f2315634184395d8d0c71fb5f", "kind": "mechanism", "alt": "Two panels with a short helix and two arrows. At the right end a broad arrow goes on, 1000 in a second, and a thin one is cut, 50 in a second. At the wrong end a thin arrow goes on, 1 in a second, and a broad one is cut, 99 in a second."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-race-of-two-rates", "source": "figs/B3/b3-04-race-of-two-rates.py", "function": "race", "labels": ["fig:rpl-race"], "sha256": "457a054489798a53dca9afcf9567280c46e526e2ba86227ca13a8dab84f78ccb", "kind": "mechanism", "alt": "Two panels with a short helix and two arrows. At the right end a broad arrow goes on, 1000 in a second, and a thin one is cut, 50 in a second. At the wrong end a thin arrow goes on, 1 in a second, and a broad one is cut, 99 in a second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

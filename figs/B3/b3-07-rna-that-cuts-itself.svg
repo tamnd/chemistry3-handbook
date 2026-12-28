@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-07-rna-that-cuts-itself from figs/B3/b3-07-rna-that-cuts-itself.py, function rna_that_cuts_itself; fig:rnp-itself -->
-<metadata id="m3-figure">{"name": "b3-07-rna-that-cuts-itself", "source": "figs/B3/b3-07-rna-that-cuts-itself.py", "function": "rna_that_cuts_itself", "labels": ["fig:rnp-itself"], "sha256": "e3418d0139fd6226f11cdda342980c6e34f37a2f809c6f0c491df8aa4160223e", "kind": "drawing", "alt": "Three glasses with an RNA that has an intron. The first one also holds many proteins, the second one had its protein taken away, and in the third one the RNA was made in a glass by an enzyme that was then taken away. In all three the intron comes out."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-rna-that-cuts-itself", "source": "figs/B3/b3-07-rna-that-cuts-itself.py", "function": "rna_that_cuts_itself", "labels": ["fig:rnp-itself"], "sha256": "4af3c8f857bc33e3e4aa1d18d76cf1b30ab5863d82e52e37c73f92814b1a753f", "kind": "drawing", "alt": "Three glasses with an RNA that has an intron. The first one also holds many proteins, the second one had its protein taken away, and in the third one the RNA was made in a glass by an enzyme that was then taken away. In all three the intron comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

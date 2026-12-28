@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-11-check-chelate-or-ring from figs/I2/i2-11-ring.py, function pairs; fig:che-check-table -->
-<metadata id="m3-figure">{"name": "i2-11-check-chelate-or-ring", "source": "figs/I2/i2-11-ring.py", "function": "pairs", "labels": ["fig:che-check-table"], "sha256": "1c752e2e647a6f7ffb65209e01cc1103d609930e60c2d885176a3bcca028d7f4", "kind": "drawing", "sidecar": "6f1fb162a4ea3efe07968e9eb900b3975917fa5ad54b501a8d22c0499c2f0784", "alt": "Four pairs. A: four single dots at a metal against two bows. B: a chain with four hands against a closed ring with four hands. C: two ligands with two hands against one ligand with the same four hands. D: chloride against water at one place."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-check-chelate-or-ring", "source": "figs/I2/i2-11-ring.py", "function": "pairs", "labels": ["fig:che-check-table"], "sha256": "44a073777cc5f4960a24a529bcb785476bc1a8e7194ef69f7c60c81692812e33", "kind": "drawing", "sidecar": "6f1fb162a4ea3efe07968e9eb900b3975917fa5ad54b501a8d22c0499c2f0784", "alt": "Four pairs. A: four single dots at a metal against two bows. B: a chain with four hands against a closed ring with four hands. C: two ligands with two hands against one ligand with the same four hands. D: chloride against water at one place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

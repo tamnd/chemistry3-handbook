@@ -5,7 +5,7 @@ description: >-
 slug: molecular-spectroscopy
 level: undergraduate
 year: 3
-budget: 440                      # the plan expects 600 for the chapters and 698 in all; Chapters 3 and 5 are built and counted first (docs/plan/volumes/P5.md, Section 2.3)
+budget: 682
 prerequisites: [Q1, F7]
 math3: []
 phys3: [E3]
@@ -13,7 +13,7 @@ cas: [73]
 units: SI
 lean_lib: P5
 thermo: codata
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all chapters, the front matter and the back matter are here
 chapters:
   - 01-what-can-a-molecule-do-with-light
   - 02-who-may-jump

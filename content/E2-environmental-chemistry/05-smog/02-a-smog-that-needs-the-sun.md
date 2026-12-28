@@ -71,7 +71,7 @@ At 13 h there were 60 ppb of ozone, as a mean of the summer. How many micrograms
 A guess first: more than one microgram, and less than a milligram?
 
 The sum. One cubic metre of air holds
-$$ \frac{p}{RT} = \frac{101{,}325}{8.314\times 298.15} = 40.9\ \text{mol}. $$
+$$ \frac{p}{RT} = \frac{101{,}325}{\qty{8.314}{}\times \qty{298.15}{}} = \qty{40.9}{}\ \text{mol}. $$
 Of these, $60\times 10^{-9}\times 40.9 = 2.45\times 10^{-6}$ mol are ozone. With 48.0 g/mol this is 118 µg.
 
 *What this means:* for ozone at 25 °C, 1 ppb is 1.96 µg/m³. Rules in the United States are written in ppb or ppm, and many other countries write µg/m³. If you mix them up, you are wrong by a factor of two, and you will not notice.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i2-12-check-time-from-k from figs/I2/i2-12-clock.py, function check_time; fig:exg-check-time -->
-<metadata id="m3-figure">{"name": "i2-12-check-time-from-k", "source": "figs/I2/i2-12-clock.py", "function": "check_time", "labels": ["fig:exg-check-time"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "drawing", "sidecar": "6026e80a36494471abf76b514cc0d958178f6cbdf5c02bc9f354c97df3f2eb72", "alt": "A table with four lines and empty places for the mean stay and the half-life. a: 5.0 times ten to the minus 4 per second. b: 2.0 times ten to the 2. c: 2.0 times ten to the 3. d: 4.0 times ten to the minus 8."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-check-time-from-k", "source": "figs/I2/i2-12-clock.py", "function": "check_time", "labels": ["fig:exg-check-time"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "drawing", "sidecar": "16fc0bcb65e5e8a8f61249563f9c91a6d663b83603181faaf07d5084bc58e998", "alt": "A table with four lines and empty places for the mean stay and the half-life. a: 5.0 times ten to the minus 4 per second. b: 2.0 times ten to the 2. c: 2.0 times ten to the 3. d: 4.0 times ten to the minus 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure b3-02-price-and-share from figs/B3/b3-02-price-and-share.py, function price_and_share; fig:dhm-price-and-share -->
-<metadata id="m3-figure">{"name": "b3-02-price-and-share", "source": "figs/B3/b3-02-price-and-share.py", "function": "price_and_share", "labels": ["fig:dhm-price-and-share"], "sha256": "1b288eee1a9621391213053274f713f9d9649c4ee33a236895c43bb0cd2f1f9e", "kind": "graph", "alt": "A straight line falls over a logarithmic axis, from one half at no price to one in ten billion at 59 kilojoules per mole. A band from 8 to 24 marks what a wrong pair costs. A mark at 57, far to the right of the band, is what a cell reaches."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-price-and-share", "source": "figs/B3/b3-02-price-and-share.py", "function": "price_and_share", "labels": ["fig:dhm-price-and-share"], "sha256": "fa443a2d4f7c0d5188b7391d2b3c45300ff828f32b8cf1b146a125ceba038d56", "kind": "graph", "alt": "A straight line falls over a logarithmic axis, from one half at no price to one in ten billion at 59 kilojoules per mole. A band from 8 to 24 marks what a wrong pair costs. A mark at 57, far to the right of the band, is what a cell reaches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

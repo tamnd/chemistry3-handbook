@@ -1,0 +1,59 @@
+# T4, chapter 7. A model of the voltage of a cell: U = 2.40 + j (0.10 + 0.017 d), j in kA for each square metre, d the gap in mm.
+# One volt costs 756.05 kWh for a tonne of chlorine, 2 F / 70.90. The still picture is figs/T4/t4-07-volts-against-current.py.
+inputs:
+  - key: current
+    label: {en: "Current, kA for each square metre", vi: "Dòng điện, kA trên mỗi mét vuông"}
+    min: 1
+    max: 8
+    step: 0.5
+    start: 5
+  - key: gap
+    label: {en: "Gap between the electrodes, mm", vi: "Khe giữa hai điện cực, mm"}
+    min: 0
+    max: 4
+    step: 0.5
+    start: 2
+readout:
+  - key: volts
+    label: {en: "Voltage of the cell", vi: "Điện áp của bình"}
+    unit: "V"
+    digits: 2
+  - key: energy
+    label: {en: "Electricity for 1 t of chlorine", vi: "Điện cho 1 t clo"}
+    unit: "kWh"
+    digits: 0
+  - key: made
+    label: {en: "Chlorine from one square metre in a day", vi: "Clo từ một mét vuông trong một ngày"}
+    unit: "kg"
+    digits: 0
+  - key: lost
+    label: {en: "Part of the electricity that nature did not ask for", vi: "Phần điện mà tự nhiên không đòi hỏi"}
+    unit: "%"
+    digits: 0
+say:
+  slow:
+    en: "Slow and cheap: few volts, but little chlorine. You need many cells."
+    vi: "Chậm và rẻ: ít vôn, nhưng ít clo. Cần nhiều bình."
+  middle:
+    en: "Move the gap. The chlorine of the day stays the same, and only the bill changes."
+    vi: "Hãy đổi khe. Lượng clo trong ngày không đổi, chỉ hóa đơn điện thay đổi."
+  fast:
+    en: "Fast and dear: much chlorine from few cells, and each tonne takes more electricity."
+    vi: "Nhanh và đắt: nhiều clo từ ít bình, và mỗi tấn tốn nhiều điện hơn."
+checks:
+  - in: {current: 5, gap: 2}
+    out: {volts: 3.07, energy: 2321.03094819, made: 158.722571229, lost: 28.664495114, say: middle}
+  - in: {current: 1, gap: 0}
+    out: {volts: 2.5, energy: 1890.09034869, made: 31.7445142459, lost: 12.4, say: slow}
+  - in: {current: 1, gap: 4}
+    out: {volts: 2.568, energy: 1941.50080618, made: 31.7445142459, lost: 14.7196261682, say: slow}
+  - in: {current: 8, gap: 0}
+    out: {volts: 3.2, energy: 2419.31564633, made: 253.956113967, lost: 31.5625, say: fast}
+  - in: {current: 8, gap: 4}
+    out: {volts: 3.744, energy: 2830.5993062, made: 253.956113967, lost: 41.5064102564, say: fast}
+  - in: {current: 7, gap: 0}
+    out: {volts: 3.1, energy: 2343.71203238, made: 222.211599721, lost: 29.3548387097, say: fast}
+  - in: {current: 4, gap: 0}
+    out: {volts: 2.8, energy: 2116.90119053, made: 126.978056983, lost: 21.7857142857, say: middle}
+  - in: {current: 2.5, gap: 1.5}
+    out: {volts: 2.71375, energy: 2051.6930735, made: 79.3612856147, lost: 19.2998618148, say: slow}

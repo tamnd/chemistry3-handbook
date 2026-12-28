@@ -1,0 +1,14 @@
+key: wang2022soy
+type: article
+authors: ["Zhaojun Wang", "Lin Zeng", "Liwei Fu", "Qiuming Chen", "Zhiyong He", "Maomao Zeng", "Fang Qin", "Jie Chen"]
+title: "Effect of Ionic Strength on Heat-Induced Gelation Behavior of Soy Protein Isolates with Ultrasound Treatment"
+journal: "Molecules"
+volume: "27"
+year: 2022
+pages: "8221"
+doi: 10.3390/molecules27238221
+accessed: 2026-12-28
+open: true
+note: "Open, CC BY. Read in part: the microscope pictures of the gels and the water that they hold, with more and more salt."
+uses:
+  E3/04: "Salt makes the net of a protein gel coarser, and it holds less water."

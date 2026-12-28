@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b3-12-three-things-in-a-cycle from figs/B3/b3-12-three-things-in-a-cycle.py, function three_things; fig:pcr-three-things -->
-<metadata id="m3-figure">{"name": "b3-12-three-things-in-a-cycle", "source": "figs/B3/b3-12-three-things-in-a-cycle.py", "function": "three_things", "labels": ["fig:pcr-three-things"], "sha256": "1dee36b05cf2788090252fe79b5389429a410abe318dfd471b07bdcd7085e58b", "kind": "drawing", "alt": "Three panels. Apart: two strands without pairs between them. Find: a red primer sits on the lower strand and points to the right, a blue one sits on the upper strand and points to the left. Copy: from each primer a new strand grows along the old one, and there are two double strands."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-three-things-in-a-cycle", "source": "figs/B3/b3-12-three-things-in-a-cycle.py", "function": "three_things", "labels": ["fig:pcr-three-things"], "sha256": "952abb41e50ef34aeab24a2e434d93a9568124fb8cd438fe40f0e51108bac7ee", "kind": "drawing", "alt": "Three panels. Apart: two strands without pairs between them. Find: a red primer sits on the lower strand and points to the right, a blue one sits on the upper strand and points to the left. Copy: from each primer a new strand grows along the old one, and there are two double strands."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

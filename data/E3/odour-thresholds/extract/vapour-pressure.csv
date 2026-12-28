@@ -1,0 +1,14 @@
+name,cid,molar_mass,vapour_pressure_mmHg
+ethyl acetate,8857,88.11,93.2
+diacetyl,650,86.09,56.8
+ethyl butyrate,7762,116.16,12.8
+hexanal,6184,100.16,11.3
+limonene,22311,136.23,1.55
+furfuryl alcohol,7361,98.10,0.61
+linalool,6549,154.25,0.16
+guaiacol,460,124.14,0.103
+menthol,1254,156.26,0.0637
+cinnamaldehyde,637511,132.16,0.0289
+eugenol,3314,164.20,0.0221
+vanillin,1183,152.15,1.18e-4
+caffeine,2519,194.19,9.0e-7

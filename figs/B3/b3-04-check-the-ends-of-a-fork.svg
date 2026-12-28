@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure b3-04-check-the-ends-of-a-fork from figs/B3/b3-04-check-the-ends-of-a-fork.py, function check_ends; fig:rpl-check-ends -->
-<metadata id="m3-figure">{"name": "b3-04-check-the-ends-of-a-fork", "source": "figs/B3/b3-04-check-the-ends-of-a-fork.py", "function": "check_ends", "labels": ["fig:rpl-check-ends"], "sha256": "21470d6010bd907c938214aafa7b2d2b7dd94eccd84bf92e9da182312ad98a70", "kind": "mechanism", "alt": "A fork that opens towards the left. The right end of the upper old strand is called a, the left end of the long upper new strand b, the left end of the lower new piece near the fork c, and the right end of the lower old strand d. Only the two ends of the closed helix at the left are marked."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-check-the-ends-of-a-fork", "source": "figs/B3/b3-04-check-the-ends-of-a-fork.py", "function": "check_ends", "labels": ["fig:rpl-check-ends"], "sha256": "2b34342c014f9481fe3cd0b5855b52a38f20e71df855a31de0aa914c680f8633", "kind": "mechanism", "alt": "A fork that opens towards the left. The right end of the upper old strand is called a, the left end of the long upper new strand b, the left end of the lower new piece near the fork c, and the right end of the lower old strand d. Only the two ends of the closed helix at the left are marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

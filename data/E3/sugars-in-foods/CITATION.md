@@ -8,6 +8,8 @@ The book reference is `usdafdc2025` in `refs/usdafdc2025.yaml`.
 
 `extract/foods.csv` has nine foods. For each it gives what is in 100 g of the food as it is eaten: water, protein, fat, carbohydrate, ash, fibre, starch, five sugars, and three metals in milligrams. An empty field means that the record has no value. A zero is a zero of the record.
 
+White sugar, honey, jam and white bread also stand in `data/E3/foods-composition`. They are the same four records there, with the same numbers.
+
 `extract/portions.csv` has the mass of the household measures of the same nine records, such as a teaspoon or a slice. They are measures of the United States.
 
 The downloaded file `FoodData_Central_sr_legacy_food_csv_2018-04.zip` has the SHA-256 `b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0`.

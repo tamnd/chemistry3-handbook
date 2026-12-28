@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure e2-04-year-over-the-pole from figs/E2/e2-04-sky.py, function year_over; fig:ozn-year -->
-<metadata id="m3-figure">{"name": "e2-04-year-over-the-pole", "source": "figs/E2/e2-04-sky.py", "function": "year_over", "labels": ["fig:ozn-year"], "sha256": "ffdc47c7ef2bd5e3ffe42019bc5afdf5a1dd7a13c573c36b183f018025064ef4", "kind": "graph", "alt": "Three graphs under each other with the months of 2024. The coldest air falls below 195 K in May and rises above it in November. The hours of sun at 75 degrees south go to zero from May to early August. The lowest ozone is near 250 DU, falls from August to 107 DU on 5 October, and comes back above 220 DU in December."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-year-over-the-pole", "source": "figs/E2/e2-04-sky.py", "function": "year_over", "labels": ["fig:ozn-year"], "sha256": "23b8eb2e6157758a40f5c9d5d3a537e7c252638d4a1d8e5913bd987bf7a2fa81", "kind": "graph", "alt": "Three graphs under each other with the months of 2024. The coldest air falls below 195 K in May and rises above it in November. The hours of sun at 75 degrees south go to zero from May to early August. The lowest ozone is near 250 DU, falls from August to 107 DU on 5 October, and comes back above 220 DU in December."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

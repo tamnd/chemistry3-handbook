@@ -69,7 +69,7 @@ Các số đọc có sẵn là tự nghĩ ra.
 
 **Các hạt:** lên một tầng thì ở trên bạn có ít phân tử hơn, nên trọng lượng của chúng nhỏ hơn. Thứ bạn bỏ lại bên dưới là một tấm không khí dày 2,8 m. Trên mỗi mét vuông, nó nặng 3,4 kg.
 
-**Các kí hiệu:** đó là một lát của @eq:atm-slice. Với $\rho = 1{,}2$ kg/m³, bạn chờ đợi $1{,}2 \times 9{,}81 = 11{,}8$ Pa cho mỗi mét, tức 0,12 hPa.
+**Các kí hiệu:** đó là một lát của @eq:atm-slice. Với $\rho = 1{,}2$ kg/m³, ta tính trước được $1{,}2 \times 9{,}81 = 11{,}8$ Pa cho mỗi mét, tức 0,12 hPa.
 
 ## Phân tích {#sec:atm-stairs-analysis}
 
@@ -90,7 +90,7 @@ Các số trong bảng theo độ cao. Vòng rỗng: tự nghĩ ra, khi lên và
 
 ## Không thành công?
 
-Đây là những nguyên nhân mà chúng tôi chờ đợi, vì chưa ai gửi kết quả nào.
+Đây là những nguyên nhân mà chúng tôi dự đoán, vì chưa có bạn đọc nào gửi kết quả đến.
 
 - **Ứng dụng không hiện con số nào.** Nhiều điện thoại không có cảm biến này. Hãy dùng các số của chúng tôi.
 - **Các số khi lên và khi xuống cách xa nhau.** Thời tiết đang thay đổi. Khi sắp có bão, áp suất có thể giảm một hectopascal trong một giờ, bằng ba tầng nhà. Hãy làm lại vào một ngày yên tĩnh, và chỉ đọc cách một tầng một lần. Vẫn leo thong thả như trước.

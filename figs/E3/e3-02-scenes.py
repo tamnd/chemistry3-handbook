@@ -52,7 +52,7 @@ def opening(c):
             finger(c, x + 2.1, 3.0 if j == 0 else 3.36)
         else:
             c.text((x + 2.1, 4.8), r"\Huge ?", color=ink)
-        words(c, x + 2.12, 0.55, ("soft after a day", "firm after a day", "after a day?")[j])
+        words(c, x + 2.12, 0.55, ("soft after two days", "firm after two days", "after two days?")[j])
 
 
 @figure("e3-02-three-views-starch", size=(FULL, 2.6), kind="three-views",
