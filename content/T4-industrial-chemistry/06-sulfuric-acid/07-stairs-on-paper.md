@@ -6,9 +6,15 @@ title: Build the stairs on paper
 
 You need a sheet with squares, a pencil, a ruler and a strip of stiff paper. There is no substance in this lab.
 
-::: lab lab:cnt-stairs-on-paper (How many beds bring 98 percent?) {kind=activity materials=none}
+::: lab lab:cnt-stairs-on-paper (How many beds bring 98 percent?) {kind=activity kit=kitchen,models adult=true materials="paper 3 pieces, scissors 1 piece"}
 
 **Guess first.** Write down how many beds the gas needs for a conversion of 98 percent, if its trioxide stays in it all the time.
+
+::: safety
+- *Scissors* cut. Take blunt ones. A child cuts only beside an adult, and nobody walks with open scissors.
+- *Afterwards* the strips go into the paper bin, the scissors go back to their place, and you wash your hands.
+- *Call for help at once* when somebody chokes or cannot breathe. Emergency number: ______
+:::
 
 **Draw the map.** Put the temperature on the level axis, from 400 to 640 °C, 1 cm for 20 K. Put the conversion on the upright axis, from 0 to 100 percent, 1 cm for 5 percent. The table gives the conversion on the curve in percent. Now draw the curve of our gas from the row "ours". The row "washed" is for the second round.
 
