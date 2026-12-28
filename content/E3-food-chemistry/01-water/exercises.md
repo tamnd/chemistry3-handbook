@@ -65,7 +65,7 @@ For @exr:jam-half-sugar. The water activity of sucrose in water, computed with @
 
 1. Compute the activity of the honey. Compare with the measured 0.53 to 0.60.
 2. The jar stands open in a damp kitchen and takes up 5 g of water. Compute the activity again. How many percent of water does the honey have now?
-3. Do the same for 20 g and for 60 g of water in all.
+3. Do the same when it has taken up 20 g of water in all, and when it has taken up 60 g.
 4. Which lines of @fig:jam-limits does the honey pass on this way?
 5. The water comes from the air, and it comes in from above. Why can the honey at the top begin to work while the mean of the jar is still far from the line?
 :::

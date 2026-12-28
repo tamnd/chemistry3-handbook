@@ -1,0 +1,11 @@
+key: ukfactors2026
+type: web
+title: "Greenhouse gas reporting: conversion factors 2026"
+publisher: "Department for Energy Security and Net Zero, United Kingdom"
+year: 2026
+url: https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026
+accessed: 2026-12-27
+open: true
+note: "Published 11 June 2026, revised 31 July 2026. The factor of electricity is 26 percent lower than in 2025, mostly because of a cleaner grid, and the data are now one year old and not two. The numbers of 2020 and 2024 in our table come from the pages of those years."
+uses:
+  T3/10: "The same factor in another edition of the table."

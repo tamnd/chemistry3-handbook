@@ -1,5 +1,5 @@
 # E3, chapter 2, section 2. The double helix of starch in a grain, one ball for each unit of glucose. Six units make one turn of a strand, 2.1 nanometres, and the
-# pair is 1.05 nanometres wide (tetlow2020). The balls lie on two parallel screws half a turn apart: a model for the eye and not a measured structure.
+# pair is 1.05 nanometres wide (tetlow2020). The balls lie on two parallel left-handed screws (butler2026starch) half a turn apart: a model for the eye and not a measured structure.
 # The still picture is figs/E3/e3-02-chains.py (e3-02-helix-of-amylose).
 uses: space
 inputs:

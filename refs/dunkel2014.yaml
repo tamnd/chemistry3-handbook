@@ -1,0 +1,14 @@
+key: dunkel2014
+type: article
+authors: [Andreas Dunkel, Martin Steinhaus, Matthias Kotthoff, Bettina Nowak, Dietmar Krautwurst, Peter Schieberle, Thomas Hofmann]
+title: "Nature's Chemical Signatures in Human Olfaction: A Foodborne Perspective for Future Biotechnology"
+journal: "Angewandte Chemie International Edition"
+volume: 53
+number: 28
+year: 2014
+pages: "7124-7143"
+doi: 10.1002/anie.201309508
+open: false
+note: "Only the abstract was read. About 230 key odorants out of about 10,000 volatile substances of foods, and 3 to 40 of them in one food."
+uses:
+  E3/09: "How many of the volatile substances of foods carry the smell."

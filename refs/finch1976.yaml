@@ -1,0 +1,14 @@
+key: finch1976
+type: article
+authors: ["J T Finch", "A Klug"]
+title: "Solenoidal model for superstructure in chromatin"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "73"
+issue: "6"
+year: 1976
+pages: "1897-1901"
+doi: 10.1073/pnas.73.6.1897
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "The model of a fibre of 30 nm."

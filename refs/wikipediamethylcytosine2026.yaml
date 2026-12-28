@@ -1,0 +1,11 @@
+key: wikipediamethylcytosine2026
+type: web
+title: "5-Methylcytosine"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/5-Methylcytosine
+accessed: 2026-12-27
+open: true
+note: "Read in parts: the discovery and the way of the enzyme."
+uses:
+  B3/03: "The methyl group on C, how an enzyme puts it there, and when it was found."

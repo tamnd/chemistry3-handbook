@@ -1,0 +1,1 @@
+- Fixed: A data program of T2 Chapter 12 has no long dash any more.

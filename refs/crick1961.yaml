@@ -1,0 +1,13 @@
+key: crick1961
+type: article
+authors: ["F. H. C. Crick", "Leslie Barnett", "S. Brenner", "R. J. Watts-Tobin"]
+title: "General Nature of the Genetic Code for Proteins"
+journal: "Nature"
+volume: "192"
+year: 1961
+pages: "1227-1232"
+doi: 10.1038/1921227a0
+open: false
+note: "Known by its title only. The account of the work is that of the page on the experiment in Wikipedia."
+uses:
+  B3/08: "Named as the first paper on words of three letters."

@@ -1,0 +1,56 @@
+# T4, chapter 6. Four beds that go to the curve of equilibrium, for a gas with 10 % of sulfur dioxide and 11 % of oxygen at 1 bar.
+# a, b, c, d are the temperatures in front of the beds. In a bed the gas gets warmer by 0.10 * 98890 / 33 K for the whole way, in a cooler the
+# conversion stays. A bed that starts above the curve is left out: it changes nothing here. The numbers are those of figs/T4/_t4_06.py.
+# The still picture is figs/T4/t4-06-build-the-stairs.
+inputs:
+  - key: a
+    label: {en: "In front of bed 1, °C", vi: "Trước tầng 1, °C"}
+    min: 420
+    max: 500
+    step: 10
+    start: 420
+  - key: b
+    label: {en: "In front of bed 2, °C", vi: "Trước tầng 2, °C"}
+    min: 420
+    max: 500
+    step: 10
+    start: 480
+  - key: c
+    label: {en: "In front of bed 3, °C", vi: "Trước tầng 3, °C"}
+    min: 420
+    max: 500
+    step: 10
+    start: 480
+  - key: d
+    label: {en: "In front of bed 4, °C", vi: "Trước tầng 4, °C"}
+    min: 420
+    max: 500
+    step: 10
+    start: 480
+readout:
+  - key: end
+    label: {en: "Conversion at the end in percent", vi: "Độ chuyển hóa ở cuối, %"}
+    digits: 1
+  - key: left
+    label: {en: "Left over in percent", vi: "Còn lại, %"}
+    digits: 1
+  - key: hot
+    label: {en: "Hottest place in °C", vi: "Chỗ nóng nhất, °C"}
+    digits: 0
+say:
+  hot:
+    en: "One bed gets hotter than 620 °C. The melt on its grains suffers."
+    vi: "Có một tầng nóng quá 620 °C. Lớp muối nóng chảy trên hạt của nó bị hại."
+  good:
+    en: "This is close to the wall. No fifth bed would bring much more."
+    vi: "Đã gần sát bức tường. Thêm tầng thứ năm cũng không được bao nhiêu."
+  low:
+    en: "Look at the last coolers. If they cool further, the end gets higher."
+    vi: "Hãy nhìn các bộ làm nguội cuối. Nếu chúng làm nguội sâu hơn, điểm cuối sẽ cao hơn."
+checks:
+  - in: {a: 420, b: 480, c: 480, d: 480}
+    out: {end: 94.55263901507098, left: 5.44736098492902, hot: 614.9550316659763, say: low}
+  - in: {a: 420, b: 440, c: 440, d: 430}
+    out: {end: 98.20300325662163, left: 1.7969967433783722, hot: 614.9550316659763, say: good}
+  - in: {a: 450, b: 440, c: 440, d: 430}
+    out: {end: 98.1691438149933, left: 1.8308561850066951, hot: 629.9852082308066, say: hot}

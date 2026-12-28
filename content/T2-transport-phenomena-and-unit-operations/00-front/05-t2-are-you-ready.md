@@ -14,7 +14,7 @@ Twelve questions, a sheet of paper and a calculator, about forty minutes. They c
 
 **From Volume P3**
 
-6. A liquid has equal amounts of A and B. Alone, A would have a vapour pressure of 100 kPa and B one of 40 kPa. How large is the pressure over the mixture, and what is the share of A in the vapour? (@eq:mix-total)
+6. A liquid has equal amounts of A and B. Pure A would have a vapour pressure of 100 kPa and B one of 40 kPa. How large is the pressure over the mixture, and what is the share of A in the vapour? (@eq:mix-total)
 7. Under pure carbon dioxide at 1.0 bar a litre of water at 25 °C holds 1.5 g of the gas. How much does it hold at 0.10 bar? (@law:mix-henry)
 8. Salt water has 0.50 mol/L of table salt. Which pressure stops the water that comes through a wall that lets only water pass, at 25 °C? (@eq:osm-van-t-hoff)
 9. Half a mole of one ideal gas mixes with half a mole of another one at 25 °C. Does the free energy go up or down, and by how much? (@sec:mix-g-of-mixing)

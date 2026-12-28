@@ -1,0 +1,65 @@
+# B3, chapter 8. The standard table, the same as data/B3/genetic-code/extract/words.csv. The still picture is figs/B3/b3-08-wheel-with-side-chains.py.
+inputs:
+  - key: first
+    label: {en: "First letter: 1 U, 2 C, 3 A, 4 G, 0 open", vi: "Chữ thứ nhất: 1 U, 2 C, 3 A, 4 G, 0 để trống"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: second
+    label: {en: "Second letter: 1 U, 2 C, 3 A, 4 G, 0 open", vi: "Chữ thứ hai: 1 U, 2 C, 3 A, 4 G, 0 để trống"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: third
+    label: {en: "Third letter: 1 U, 2 C, 3 A, 4 G, 0 open", vi: "Chữ thứ ba: 1 U, 2 C, 3 A, 4 G, 0 để trống"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: words
+    label: {en: "Words that are still possible", vi: "Số từ còn có thể"}
+    digits: 0
+  - key: meanings
+    label: {en: "Meanings that are still possible, with stop", vi: "Số nghĩa còn có thể, kể cả dừng"}
+    digits: 0
+say:
+  start:
+    en: "Nothing is chosen: 64 words and 21 meanings. Which letter tells you most? Try the second one first."
+    vi: "Chưa chọn chữ nào: 64 từ và 21 nghĩa. Chữ nào cho biết nhiều nhất? Hãy thử chữ thứ hai trước."
+  some:
+    en: "Look at the colours that are left. Are the side chains of one kind?"
+    vi: "Hãy nhìn các màu còn lại. Các mạch bên có cùng một loại không?"
+  oily:
+    en: "U stands in the middle. All side chains that are left are oily."
+    vi: "U đứng ở giữa. Mọi mạch bên còn lại đều kỵ nước."
+  enough:
+    en: "Two letters are enough here. The third one may be what it likes."
+    vi: "Ở đây hai chữ là đủ. Chữ thứ ba là gì cũng được."
+  third:
+    en: "Here the third letter decides. Is it enough to know whether it is one of U and C, or one of A and G?"
+    vi: "Ở đây chữ thứ ba quyết định. Chỉ cần biết nó thuộc nhóm U và C hay nhóm A và G thì đã đủ chưa?"
+  done:
+    en: "One word and one meaning. Now change only the third letter. Does the meaning change?"
+    vi: "Một từ và một nghĩa. Giờ hãy chỉ đổi chữ thứ ba. Nghĩa có đổi không?"
+  stop:
+    en: "This is a stop word. No amino acid belongs to it, and the chain ends."
+    vi: "Đây là một từ dừng. Không có axit amin nào ứng với nó, và chuỗi kết thúc."
+# Counted by hand in the square of the chapter.
+checks:
+  - in: {first: 0, second: 0, third: 0}
+    out: {words: 64, meanings: 21, say: start}
+  - in: {first: 0, second: 1, third: 0}
+    out: {words: 16, meanings: 5, say: oily}
+  - in: {first: 1, second: 0, third: 0}
+    out: {words: 16, meanings: 7, say: some}
+  - in: {first: 2, second: 1, third: 0}
+    out: {words: 4, meanings: 1, say: enough}
+  - in: {first: 3, second: 1, third: 0}
+    out: {words: 4, meanings: 2, say: third}
+  - in: {first: 3, second: 1, third: 4}
+    out: {words: 1, meanings: 1, say: done}
+  - in: {first: 1, second: 4, third: 3}
+    out: {words: 1, meanings: 1, say: stop}

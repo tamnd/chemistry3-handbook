@@ -1,0 +1,11 @@
+key: epaap421995
+type: report
+title: "AP 42, Fifth Edition, Volume I, Section 8.10: Sulfuric Acid"
+publisher: "U.S. Environmental Protection Agency"
+year: 1995
+url: https://www.epa.gov/sites/default/files/2020-09/documents/8.10_sulfuric_acid.pdf
+accessed: 2026-12-28
+open: true
+note: "Compilation of air pollutant emission factors, section of July 1993, printed again in January 1995. A table of sulfur dioxide in kg for each tonne of acid against the conversion."
+uses:
+  T4/06: "What the chimney gives for each tonne of acid, the limit for new plants, and why a mist of acid is hard to catch."
