@@ -1,7 +1,7 @@
 ---
 title: Ba trường hợp
 source: content/A3-instrumental-analysis/14-choose-your-instrument/04-three-cases.md
-source_hash: 5374b28c
+source_hash: e810dbd3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Các loại trà xanh trong một nghiên cứu năm 2025 có từ 11 đến 28 
 *Giới hạn.* Một lít gấp năm lần 200 mL, nên các loại trà có 55 đến 140 mg/L. Ngay cả loại nhạt nhất cũng gấp $55/0{,}13 = 420$ lần giới hạn. Giới hạn không quan trọng ở đây. Một cái cột có giới hạn thấp hơn mười lần sẽ cho cùng một câu trả lời.
 
 *Chuỗi các bước.* Bảng kê sai số của chúng tôi là một mô hình: 1 phần trăm cho thể tích của cốc, 1 phần trăm cho phần nhỏ, 2 phần trăm cho đường chuẩn, 1 phần trăm cho diện tích. Các bình phương cộng lại (@sec:pre-squares):
-$$ u = \sqrt{1^2 + 1^2 + 2^2 + 1^2} = 2.6\ \text{phần trăm} . $$
+$$ u = \sqrt{1^2 + 1^2 + 2^2 + 1^2} = \qty{2.6}{}\ \text{phần trăm} . $$
 
 *Câu trả lời.* Con số ấy thấp hơn 10 phần trăm nhiều, nên một lượt đo cho cốc trà và một đường chuẩn là đủ. Làm thêm lượt thứ hai vẫn là khôn ngoan. Nó không làm con số tốt lên bao nhiêu, nhưng nó bắt được một lần lỡ tay.
 
@@ -67,7 +67,7 @@ Một đồng năm xu của Hoa Kỳ nặng 5,000 g, và luật quy định nó 
 *Nickel.* $5{,}000 \times 0{,}25 = 1{,}25$ g.
 
 *Độ sâu.* Tia X của nickel phải đi ra xuyên qua lớp kim loại ở phía trên. Một gam hợp kim này trên một xentimét vuông làm chúng yếu đi như một tấm lọc mạnh: bảng của NIST cho 62 cm²/g ở 7,48 keV [@hubbell2004]. Với 8,93 g/cm³, độ sâu mà từ đó còn một phần $1/e$ đi ra được là
-$$ \frac{1}{62 \times 8.93} = 0.0018\ \text{cm} = 18\ \text{µm} . $$
+$$ \frac{1}{62 \times \qty{8.93}{}} = \qty{0.0018}{}\ \text{cm} = 18\ \text{µm} . $$
 
 *Đọc kết quả.* Chín phần mười tín hiệu đến từ 41 µm ở trên cùng. Đồng xu dày 1,95 mm, nên máy thấy khoảng một phần năm mươi của nó. Với một đồng xu từ ngoài vào trong đều như nhau thì thế là đủ. Với một đồng xu có nhiều lớp thì đó là một cái bẫy.
 :::

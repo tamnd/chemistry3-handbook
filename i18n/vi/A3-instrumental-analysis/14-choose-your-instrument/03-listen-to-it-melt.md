@@ -1,7 +1,7 @@
 ---
 title: Lắng nghe nó nóng chảy
 source: content/A3-instrumental-analysis/14-choose-your-instrument/03-listen-to-it-melt.md
-source_hash: 92924be5
+source_hash: 2894cccf
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ x_\text{melt} = \frac{x\,n}{F\,n} = \frac{x}{F} . $$
 Benzoic acid tinh khiết nóng chảy ở 395,52 K, và việc ấy cần 18,0 kJ/mol [@linstrom2026]. Một phần trăm số phân tử là phân tử lạ. Điểm cuối của sự nóng chảy ở đâu, và chỗ chảy một nửa ở đâu?
 
 *Hệ số:*
-$$ \frac{R\,T_0^2}{\Delta H} = \frac{8.314 \times 395.52^2}{18{,}000} = 72.3\ \text{K} . $$
+$$ \frac{R\,T_0^2}{\Delta H} = \frac{\qty{8.314}{} \times \qty{395.52}{}^2}{\qty{18000}{}} = \qty{72.3}{}\ \text{K} . $$
 
 *Điểm cuối* thấp hơn $72{,}3 \times 0{,}01 = 0{,}72$ K, tức là ở 394,80 K.
 

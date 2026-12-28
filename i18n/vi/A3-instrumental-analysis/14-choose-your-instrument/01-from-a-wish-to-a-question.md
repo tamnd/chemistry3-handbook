@@ -1,7 +1,7 @@
 ---
 title: Từ một mong muốn đến một câu hỏi
 source: content/A3-instrumental-analysis/14-choose-your-instrument/01-from-a-wish-to-a-question.md
-source_hash: e5b36eaf
+source_hash: de561123
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Trong một nghiên cứu năm 2025, cùng một loại trà xanh được pha h
 
 Bao nhiêu cốc? Giả sử một cốc phân tán 12,7 phần trăm, và toàn bộ phần việc với máy có sai số 3 phần trăm (một mô hình). Trung bình của $n$ cốc có sai số
 
-$$ u = \sqrt{\frac{12.7^2}{n} + 3^2}\ \text{phần trăm}. $$ {#eq:pik-cups}
+$$ u = \sqrt{\frac{\qty{12.7}{}^2}{n} + 3^2}\ \text{phần trăm}. $$ {#eq:pik-cups}
 
 Một cốc cho 13 phần trăm, hai cốc cho 9,5, bốn cốc cho 7,0 và chín cốc cho 5,2. Nếu ± 10 phần trăm là đủ thì hai cốc là được. Con số phân tán này lấy từ *một* cặp cốc, nên bản thân nó cũng chỉ là một chỉ dẫn thô.
 
