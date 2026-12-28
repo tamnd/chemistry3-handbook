@@ -132,7 +132,7 @@ def kinds(c):
            ("after", r"$\mathrm{M{-}CO{-}CH_3}$", r"$\mathrm{M{-}CH_2{-}CH_2{-}H}$"),
            ("the two ends sit on", bold("one") + " carbon atom", bold("two") + " neighbours"),
            ("four atoms in a plane?", "not asked for", "yes"), ("count and empty place", r"$-2$, one place", r"$-2$, one place"),
-           ("the way back", "loss of CO", "beta elimination")], 0.79)
+           ("the way back", "the group walks back", "beta elimination")], 0.79)
 
 
 @figure("i3-08-why-co-goes-in-once", size=(FULL, 2.5), aspect="auto", kind="energy-profile",

@@ -16,6 +16,7 @@ chbFigure("film-of-the-methyl-group", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var gone = v.step > 1 && v.place === 1, walk = v.story === 1, say, share = 100;
+      if (v.step > 1) share = v.place % 2 ? 25 : 50;   // places 2 and 4 are mirror images of each other
       if (v.step === 1) say = "start";
       else if (v.step === 2) say = gone ? "hole-mark" : "hole";
       else if (v.step === 3) say = walk ? "walks" : "moves";

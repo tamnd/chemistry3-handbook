@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure i3-08-four-in-one-plane from figs/I3/i3-08-alkene.py, function plane; fig:mig-plane -->
-<metadata id="m3-figure">{"name": "i3-08-four-in-one-plane", "source": "figs/I3/i3-08-alkene.py", "function": "plane", "labels": ["fig:mig-plane"], "sha256": "03d9470820f419596d2916e90378c0bf7f48eee8c6884c450ede86763dbc8ac9", "kind": "mechanism", "alt": "Three frames. A metal with a hydrogen atom, and beside it a double line of two carbon atoms. In the middle frame the four atoms make a square with broken lines. In the last frame the metal and the hydrogen atom sit on the two carbon atoms."}</metadata>
+<metadata id="m3-figure">{"name": "i3-08-four-in-one-plane", "source": "figs/I3/i3-08-alkene.py", "function": "plane", "labels": ["fig:mig-plane"], "sha256": "e5ec27fa546b1e4341b60506b4d78b66da93886a192f23f332a22e3eb0a42aa7", "kind": "mechanism", "alt": "Three frames. A metal with a hydrogen atom, and beside it a double line of two carbon atoms. In the middle frame the four atoms make a square with broken lines. In the last frame the metal and the hydrogen atom sit on the two carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

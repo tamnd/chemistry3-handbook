@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-Take out your prediction. The heavy carbon atom from outside sits *beside* the acetyl group, on the metal. If you wrote "in it", the word insertion has led you there, as it leads nearly everybody who trusts a name. One marked atom was enough to throw this story over.
+Take out your prediction. The heavy carbon atom from outside sits *beside* the acetyl group, on the metal. If you wrote "in it", the word insertion may have led you there, as a name can do. One marked atom was enough to throw this story over.
 
 And the two that were left? They were told apart on the way back. A quarter of the marks stood opposite the methyl group, and only a methyl group that walks can put them there.
 
