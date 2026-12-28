@@ -16,7 +16,7 @@ Bài báo năm 1936 của Flory nói về các mạch lớn lên từng bước 
 
 ## Những đầu dây còn thừa
 
-- *Thị trấn.* Thị trấn có 100 000 người là bịa ra, và các con số của nó cũng vậy. Chúng chỉ cho thấy độ phân tán lớn cỡ nào.
+- *Thị trấn.* Thị trấn 100 000 người và các con số của nó do chúng tôi đặt ra. Chúng chỉ cho thấy độ phân tán lớn cỡ nào.
 - *Gam nylon.* Phép đếm cho 37 đơn vị coi $p = 0{,}99$ là chính xác. Nếu $p$ là 0,9901 thì số đếm nhỏ hơn khoảng 1,6 phần trăm. Vậy định luật chính xác hơn nhiều so với hiểu biết của ta về $p$. Một phần trong một trăm triệu chỉ là độ phân tán do ngẫu nhiên.
 - *Các đơn vị có cùng khối lượng.* Nylon có hai loại đơn vị với khối lượng khác nhau. Chúng tôi lấy khối lượng trung bình cho cả hai.
 - *Vòng.* Một mạch có thể cắn đuôi của chính nó. Định luật không đếm các vòng, và trong nhựa nóng chảy chúng là một phần nhỏ. Trong một dung dịch loãng thì chúng nhiều.
