@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:aga-study
 1. A, C and E. C has room to spare: these shapes lie 20 to 25 kJ/mol up, and an error of 2 does not bring them back. B has three digits, and one kilojoule moves the first one (@ex:aga-one-kilojoule). D is wrong: the jet was cold, and most shapes had slid into other valleys before anybody looked.
-2. That the column is the energy at rest. With the smallest motion of the nuclei and in $G$ at 298 K shape I is lower. The bar is missing, too.
+2. A share at 298 K comes from $G$ and not from the energy at rest. With $G$ the family of II has 29 of 100, and shape I has 50. The sentence does not say which energy was used, and the bar is missing, too.
 3. No. The constants hang on the places of the atoms, and they test the shape. A method can have good shapes and poor energies.
 4. It is not wrong as long as it says how it searched. It is now known to be incomplete, and the shares must be made again if the new shape lies low.
 :::
