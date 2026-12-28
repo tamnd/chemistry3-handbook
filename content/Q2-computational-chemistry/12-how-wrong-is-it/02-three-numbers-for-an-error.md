@@ -103,7 +103,7 @@ Which of the two methods in @fig:err-two-heaps would you take? The first one. It
 
 Your friend has one new molecule, and she wants to know how far off her number may be. The mean absolute error is not the answer. About half of all errors are larger than it, because it is a kind of middle. In our list, 36 of 74 errors are larger than 3.0 kJ/mol.
 
-Two chemists have looked at this with care for functionals. They took the errors of nine functionals, and for each one the share of the errors that stay below the MAE lay between 63 and 76 percent [@pernot2018]. So a friend who takes the MAE for the largest error is wrong in one case of three or four. Tell her the size that 95 of 100 errors do not pass. For our list that is 6.4 kJ/mol, about twice the MAE.
+Two chemists have looked at this with care for functionals. They took the errors per atom of nine functionals, and for each one the share of the errors that stay below the MAE lay between 63 and 76 percent [@pernot2018]. So a friend who takes the MAE for the largest error is wrong in one case of three or four. Tell her the size that 95 of 100 errors do not pass. For our list that is 6.4 kJ/mol, about twice the MAE.
 
 There is a second lesson in the same paper. Here are five of the nine functionals. The list has the energies that take more than 200 molecules apart into atoms, and we changed the unit to kJ/mol.
 

@@ -37,7 +37,7 @@ Go back to @fig:err-points-and-line. The MAE of 3.0 kJ/mol belongs to all 74 mol
 The errors of all 74 molecules, kind by kind. The dashed line is the mean absolute error of the whole list. It fits none of the kinds but one.
 :::
 
-The program is excellent for benzene and its chains and six times worse than that, or more, for alcohols. The number 3.0 describes neither. It describes how many of each kind we happened to put into the list. With fewer esters and more alcohols the same program would have an MAE of 4.
+The program is excellent for benzene and its chains and more than ten times worse than that for alcohols. The number 3.0 describes neither. It describes how many of each kind we happened to put into the list. With fewer esters and more alcohols the same program would have an MAE of 4.
 
 So there is something to win. Nearly all of the error belongs to the *kind* and not to the molecule. For each molecule, take the mean error of the others of its kind and subtract it. The mean absolute error falls from 3.0 to 0.7 kJ/mol. Nobody has touched the program for that. We have only used what the list knows.
 

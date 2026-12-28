@@ -151,7 +151,7 @@ title: Solutions
 
 *(b)* There is no single right answer. We would ask for the reaction that was left out. If its error was large, all other numbers of the paragraph change.
 
-*(c)* For example: "For 13 reactions of small organic molecules [*list invented*] the mean error is +0.8, the mean absolute error 1.9 and the worst case 6.0 kcal/mol [*invented*]. The worst case is the reaction with a doubtful measured value; without it the numbers are 0.8, 1.6 and 3.1 [*invented*]. No reaction with a metal was tested."
+*(c)* For example: "For 13 reactions of small organic molecules [*list invented*] the mean error is +1.2, the mean absolute error 1.9 and the worst case +6.0 kcal/mol [*invented*]. The worst case is the reaction with a doubtful measured value; without it the numbers are 0.8, 1.6 and 3.1 [*invented*]. No reaction with a metal was tested."
 :::
 
 ## Three stars
@@ -167,7 +167,7 @@ For (d) add the squares of the two uncertainties, and set the difference 0.4 equ
 
 *(c)* $0.755/\sqrt n = 0.1$ gives $n = 57$. Many test lists in papers are shorter than this.
 
-*(d)* The uncertainties are $0.755 \times 3.0/\sqrt n$ and $0.755 \times 3.4/\sqrt n$, together $3.43/\sqrt n$. Twice this must be 0.4, so $\sqrt n = 17$ and $n \approx 290$.
+*(d)* The uncertainties are $0.755 \times 3.0/\sqrt n$ and $0.755 \times 3.4/\sqrt n$, together $3.42/\sqrt n$. Twice this must be 0.4, so $\sqrt n = 17$ and $n \approx 290$.
 
 *(e)* A reaction that is hard for one method is often hard for the other as well. The errors go together, and in the difference of the two sizes for *each reaction* a large part goes out. So far fewer cases are enough. It is the friend with the same tape on both sides.
 :::
@@ -231,5 +231,5 @@ Every carbon atom has four bonds. If you add them all, the $\ce{C-C}$ bonds are 
 
 *(d)* No. The groups of a long chain are near each other, and in the small molecules on the other side there are no such pairs. The method leaves out something that holds the chain together. So the chain comes out too high in energy and too weakly bound, and the more so the longer it is.
 
-*(e)* Draw the error of the reaction in (c) against $n$. If the method has only the first error, the points lie on a level line at zero. If it has the second one, they lie on a line that rises with $n$.
+*(e)* Draw the error of the reaction in (c) against $n$. If the method has only the first error, the points lie on a level line at zero. If it has the second one, they go away from zero, further with each $n$. Here they go down: the long chain stands on the left and comes out too high, so the computed energy of reaction is too low.
 :::

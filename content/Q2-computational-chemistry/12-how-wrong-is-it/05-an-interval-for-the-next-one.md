@@ -70,7 +70,7 @@ And now the warning. Make the interval from the ten alkanes, $+1.5 \pm 1.7$, and
 You will see another bar in many papers. It is $t\,s/\sqrt n$, the uncertainty of the *mean* error. For our list it is ±0.8 kJ/mol, and "$1.3 \pm 0.8$" looks fine. What happens if a reader takes this for the range of the next molecule?
 
 ::: figure fig:err-short-bar {fig=q2-12-error-mean-is-the-next width=1}
-A wrong bar, shown on purpose. The narrow band is the uncertainty of the mean error, ±0.8 kJ/mol, and only 17 of the 74 molecules lie in it. The wide band, ±6.9 kJ/mol, is the right one for a new molecule.
+A wrong bar, shown on purpose. The narrow band is the uncertainty of the mean error, ±0.8 kJ/mol, and only 17 of the 74 molecules lie in it. The wide band, ±6.9 kJ/mol, is the right one for a new molecule. Here it holds all 74, because each of them helped to make it. In the test above each molecule was left out in its turn, and there 73 of 74 held.
 :::
 
 Then he is wrong for 57 of 74 molecules. The narrow bar in @fig:err-short-bar is no mistake of arithmetic. It answers another question, "How well do we know the mean?" So when you read "x ± y", ask first what y is.
@@ -94,7 +94,7 @@ func Next(d []float64, t float64) (middle, half float64) {
 
 Often the energy is only a step on the way. What becomes of its bar?
 
-*In a difference.* You want to know how much more an alcohol A likes water than an alcohol B. The mean error of the kind goes out, because both have it. The scatter does not. By @law:err-difference with $r = 0$ for what is left, the half width of the difference is $\sqrt2$ times the one of a single error, $2.14 \times 0.51 \times \sqrt 2 = 1.6$ kJ/mol. If the computed difference is 1.0 kJ/mol, you cannot say which one likes water more.
+*In a difference.* You want to know how much more an alcohol A likes water than an alcohol B. The mean error of the kind goes out, because both have it. The scatter does not. By @law:err-difference with $r = 0$ for what is left, the half width of the difference is $\sqrt2$ times the one of a single error, $2.145 \times 0.512 \times \sqrt 2 = 1.55$ kJ/mol, or about 1.6. If the computed difference is 1.0 kJ/mol, you cannot say which one likes water more.
 
 ::: figure fig:err-difference-bar {fig=q2-12-error-bar-of-a-difference width=1}
 Two alcohols with their bars, and the bar of the difference below them. It reaches over zero, so the order of the two is open.

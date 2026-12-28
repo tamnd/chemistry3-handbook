@@ -41,7 +41,7 @@ One sentence with five parts. Leave one out, and a question stays open.
 Answer them with the book closed, a day from now. If one does not come, go to the section in brackets.
 
 1. Name the four reasons for a gap between a computed and a tabulated number. (@sec:err-four-ways)
-2. Which of the four numbers do you give to somebody with one new molecule? (@sec:err-tell-a-friend)
+2. What do you tell somebody with one new molecule, and why not the mean absolute error? (@sec:err-tell-a-friend)
 3. Why can two numbers that are wrong by 6.7 kJ/mol give a difference that is right? (@sec:err-two-wrong)
 4. What makes the mean over many kinds of molecules a poor number? (@sec:err-lists-hide)
 5. The list becomes a hundred times longer. What becomes smaller, and what does not? (@sec:err-next-one)
