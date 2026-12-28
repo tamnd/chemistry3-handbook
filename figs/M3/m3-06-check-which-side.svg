@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m3-06-check-which-side from figs/M3/m3-06-check-which-side.py, function two; fig:jnc-check-side -->
-<metadata id="m3-figure">{"name": "m3-06-check-which-side", "source": "figs/M3/m3-06-check-which-side.py", "function": "two", "labels": ["fig:jnc-check-side"], "sha256": "34084f7f99dfa3adc21c0d696c766bdd6cff7796850e57dd3612b08113b2491b", "kind": "apparatus", "alt": "Two circuits, each with a source below and a crystal with two halves above. In circuit 1 the plus wire goes to the half marked p and the minus wire to the half marked n. In circuit 2 the plus wire goes to the half marked n and the minus wire to the half marked p."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-check-which-side", "source": "figs/M3/m3-06-check-which-side.py", "function": "two", "labels": ["fig:jnc-check-side"], "sha256": "ce597682973871ba4454fafc8964152648eca16ad698a2c7a6d9d371c9eff33a", "kind": "apparatus", "alt": "Two circuits, each with a source below and a crystal with two halves above. In circuit 1 the plus wire goes to the half marked p and the minus wire to the half marked n. In circuit 2 the plus wire goes to the half marked n and the minus wire to the half marked p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

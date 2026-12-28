@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.19pt" height="207.8pt" viewBox="0 0 363.19 207.8">
 <!-- figure m3-06-levels-of-a-foreign-atom from figs/M3/m3-06-levels-of-a-foreign-atom.py, function two; fig:jnc-levels -->
-<metadata id="m3-figure">{"name": "m3-06-levels-of-a-foreign-atom", "source": "figs/M3/m3-06-levels-of-a-foreign-atom.py", "function": "two", "labels": ["fig:jnc-levels"], "sha256": "eb10cb6a278ba5c931f279db0a7cd8a95a6575c144188e641a5b01f74c1ba251", "kind": "graph", "alt": "Two pairs of bands. In the n-type crystal four levels with a plus in a square lie just below the upper band, and four blue electrons are in the upper band. In the p-type crystal four levels with a minus in a square lie just above the lower band, and four empty rings are in the lower band."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-levels-of-a-foreign-atom", "source": "figs/M3/m3-06-levels-of-a-foreign-atom.py", "function": "two", "labels": ["fig:jnc-levels"], "sha256": "86652241dcbee6b7cb36d9311fdbba4b51d970e0a0e358395bb868d82615f9b8", "kind": "graph", "alt": "Two pairs of bands. In the n-type crystal four levels with a plus in a square lie just below the upper band, and four blue electrons are in the upper band. In the p-type crystal four levels with a minus in a square lie just above the lower band, and four empty rings are in the lower band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

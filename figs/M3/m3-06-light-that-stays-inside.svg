@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m3-06-light-that-stays-inside from figs/M3/m3-06-light-that-stays-inside.py, function rays; fig:jnc-escape -->
-<metadata id="m3-figure">{"name": "m3-06-light-that-stays-inside", "source": "figs/M3/m3-06-light-that-stays-inside.py", "function": "rays", "labels": ["fig:jnc-escape"], "sha256": "819ca8c106943d29c86b075cea0b7e691002fbdfdba4253e90d3ca7b7e13d29e", "kind": "drawing", "alt": "A block of crystal with a flat upper face and a bright point below it. Rays within a narrow cone of 24.6 degrees around the upright pass the face and bend outward. Rays that come in flatter are thrown back into the crystal."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-light-that-stays-inside", "source": "figs/M3/m3-06-light-that-stays-inside.py", "function": "rays", "labels": ["fig:jnc-escape"], "sha256": "a3716faf2174bf700d1562075d452cb10447b271ff1f8eb63eff096eeef3af65", "kind": "drawing", "alt": "A block of crystal with a flat upper face and a bright point below it. Rays within a narrow cone of 24.6 degrees around the upright pass the face and bend outward. Rays that come in flatter are thrown back into the crystal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

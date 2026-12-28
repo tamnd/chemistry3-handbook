@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure m3-06-pure-or-doped-with-heat from figs/M3/m3-06-pure-or-doped-with-heat.py, function heat; fig:jnc-heat -->
-<metadata id="m3-figure">{"name": "m3-06-pure-or-doped-with-heat", "source": "figs/M3/m3-06-pure-or-doped-with-heat.py", "function": "heat", "labels": ["fig:jnc-heat"], "sha256": "f1c2fa6421dea6ef85cd09282e17920f9675b738e1ab0162a1f637331aab2557", "kind": "graph", "alt": "Electrons in a cubic centimetre against temperature from 30 to 900 kelvin. The line of the pure crystal rises steeply from far below. The line with donors rises at the cold end, is flat at ten to the sixteenth from about 100 to 600 kelvin, and then joins the other line. A grey bar marks the weather from minus 10 to plus 40 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-pure-or-doped-with-heat", "source": "figs/M3/m3-06-pure-or-doped-with-heat.py", "function": "heat", "labels": ["fig:jnc-heat"], "sha256": "f54716095fb90957f6cb307830df88ebb1b3406a17df4b4c804bf66c63f72ad5", "kind": "graph", "alt": "Electrons in a cubic centimetre against temperature from 30 to 900 kelvin. The line of the pure crystal rises steeply from far below. The line with donors rises at the cold end, is flat at ten to the sixteenth from about 100 to 600 kelvin, and then joins the other line. A grey bar marks the weather from minus 10 to plus 40 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

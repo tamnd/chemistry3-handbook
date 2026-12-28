@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-06-light-in-light-out from figs/M3/m3-06-light-in-light-out.py, function both; fig:jnc-in-and-out -->
-<metadata id="m3-figure">{"name": "m3-06-light-in-light-out", "source": "figs/M3/m3-06-light-in-light-out.py", "function": "both", "labels": ["fig:jnc-in-and-out"], "sha256": "37419e3934d7f6b5fe49d987228c9698986b08a9a75785237587059b96d8524b", "kind": "graph", "alt": "Two pictures of a full lower band and an empty upper band. Left, a wavy arrow comes in and an electron goes up over the gap, leaving an empty ring. Right, an electron at the bottom of the upper band falls into a ring at the top of the lower band, and a wavy arrow goes out."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-light-in-light-out", "source": "figs/M3/m3-06-light-in-light-out.py", "function": "both", "labels": ["fig:jnc-in-and-out"], "sha256": "ab99c5ffee8f80f16694ff87b16d6eb9f191340d5b5546beae011d711d573775", "kind": "graph", "alt": "Two pictures of a full lower band and an empty upper band. Left, a wavy arrow comes in and an electron goes up over the gap, leaving an empty ring. Right, an electron at the bottom of the upper band falls into a ring at the top of the lower band, and a wavy arrow goes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

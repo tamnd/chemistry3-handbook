@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure m3-06-lab-pairs from figs/M3/m3-06-lab-pairs.py, function boards; fig:jnc-lab-pairs -->
-<metadata id="m3-figure">{"name": "m3-06-lab-pairs", "source": "figs/M3/m3-06-lab-pairs.py", "function": "boards", "labels": ["fig:jnc-lab-pairs"], "sha256": "5041050816ec742b0881e7d0c119567ea0e67f6491b327ab7e8fd264252f3f15", "kind": "structure", "alt": "Two boards, each with a thick upright line in the middle. Game one has ten columns on each side, with one minus sign in each on the left and one ring in each on the right. Game two has five columns on each side with four minus signs or four rings in each."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-lab-pairs", "source": "figs/M3/m3-06-lab-pairs.py", "function": "boards", "labels": ["fig:jnc-lab-pairs"], "sha256": "ed37e57a0b84b24b913b47c1a978f52aae8529d8c4a878966bacfeee3e853620", "kind": "structure", "alt": "Two boards, each with a thick upright line in the middle. Game one has ten columns on each side, with one minus sign in each on the left and one ring in each on the right. Game two has five columns on each side with four minus signs or four rings in each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-06-where-the-gap-hides from figs/M3/m3-06-where-the-gap-hides.py, function hides; fig:jnc-hides -->
-<metadata id="m3-figure">{"name": "m3-06-where-the-gap-hides", "source": "figs/M3/m3-06-where-the-gap-hides.py", "function": "hides", "labels": ["fig:jnc-hides"], "sha256": "a1febd470d9defe1d3c7e9c40363c1f4d35e3de320e6dd312cb7f5f959332cbe", "kind": "graph", "alt": "The current of a model diode in milliamperes against the voltage from 2.1 to 2.8 volts. The curve leaves zero without a corner and gets steep. Three marks on the voltage axis: 2.24 for the first light in a dark room, 2.36 in a bright room, 2.45 where the straight part meets zero. A dashed line at 2.65 marks the gap."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-where-the-gap-hides", "source": "figs/M3/m3-06-where-the-gap-hides.py", "function": "hides", "labels": ["fig:jnc-hides"], "sha256": "6bee246fbd9291aea8e974b0d1b9c152f38b11272d536f1d91e82afcfb79759a", "kind": "graph", "alt": "The current of a model diode in milliamperes against the voltage from 2.1 to 2.8 volts. The curve leaves zero without a corner and gets steep. Three marks on the voltage axis: 2.24 for the first light in a dark room, 2.36 in a bright room, 2.45 where the straight part meets zero. A dashed line at 2.65 marks the gap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

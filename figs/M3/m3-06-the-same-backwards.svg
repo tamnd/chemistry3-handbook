@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-06-the-same-backwards from figs/M3/m3-06-the-same-backwards.py, function twice; fig:jnc-backwards -->
-<metadata id="m3-figure">{"name": "m3-06-the-same-backwards", "source": "figs/M3/m3-06-the-same-backwards.py", "function": "twice", "labels": ["fig:jnc-backwards"], "sha256": "216831e5e1cd740e8afa604494cfdb634cd09cdc02e3ec883664c331f0155d9c", "kind": "graph", "alt": "Two pairs of bands with the n-type side on the left. Left, a lamp: the step is small, an electron and an electron hole come from both sides, meet in the middle, and a wavy arrow goes out. Right, a solar cell: the step is high, a wavy arrow comes in and makes a pair, and the electron goes down to the left, the electron hole up to the right."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-the-same-backwards", "source": "figs/M3/m3-06-the-same-backwards.py", "function": "twice", "labels": ["fig:jnc-backwards"], "sha256": "76e595f79cc0efedf996506c04de5268430c73845d2d4112b3c8fdd4664fa7bf", "kind": "graph", "alt": "Two pairs of bands with the n-type side on the left. Left, a lamp: the step is small, an electron and an electron hole come from both sides, meet in the middle, and a wavy arrow goes out. Right, a solar cell: the step is high, a wavy arrow comes in and makes a pair, and the electron goes down to the left, the electron hole up to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

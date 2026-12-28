@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-06-count-the-photons from figs/M3/m3-06-count-the-photons.py, function count; fig:jnc-count -->
-<metadata id="m3-figure">{"name": "m3-06-count-the-photons", "source": "figs/M3/m3-06-count-the-photons.py", "function": "count", "labels": ["fig:jnc-count"], "sha256": "9aa0016bee2a5fcc9e44e95e6a0f691db11c0dea53cbbb340dbffccceaca8792", "kind": "drawing", "alt": "Ten blue dots in a row go into a clear lamp, and ten come out. Five wavy blue arrows leave upward. A bar below shows the energy: 27 milliwatts of light, a little less than half, and 33 milliwatts of heat."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-count-the-photons", "source": "figs/M3/m3-06-count-the-photons.py", "function": "count", "labels": ["fig:jnc-count"], "sha256": "094d1ad131cc44661e14ef11fe43c81464ba98fe9252baf62cc58d12df810507", "kind": "drawing", "alt": "Ten blue dots in a row go into a clear lamp, and ten come out. Five wavy blue arrows leave upward. A bar below shows the energy: 27 milliwatts of light, a little less than half, and 33 milliwatts of heat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

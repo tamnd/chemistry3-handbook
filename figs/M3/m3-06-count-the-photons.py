@@ -1,6 +1,19 @@
 """M3, Chapter 6, fig:jnc-count. Ten electrons, five photons, and where the energy goes (@ex:jnc-photons)."""
 
-from _m3_06 import ELECTRON, FILL, FULL, GLOW, METAL, dot, figure, lamp, page, say, visible, wave
+from _m3_06 import (
+    ELECTRON,
+    FILL,
+    FULL,
+    GLOW,
+    METAL,
+    dot,
+    figure,
+    lamp,
+    page,
+    say,
+    visible,
+    wave,
+)
 
 COLOURS = "real"
 LIGHT = 0.5 * 2.67 / 3.0

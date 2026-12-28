@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m3-06-check-donor-or-acceptor from figs/M3/m3-06-check-donor-or-acceptor.py, function rows; fig:jnc-check-donor -->
-<metadata id="m3-figure">{"name": "m3-06-check-donor-or-acceptor", "source": "figs/M3/m3-06-check-donor-or-acceptor.py", "function": "rows", "labels": ["fig:jnc-check-donor"], "sha256": "f01199aac39abd6d3b7f79aecb64fa93a73b66b078f68ea09ad197e9224ae29c", "kind": "structure", "alt": "Four rows. Each has a foreign atom on the left, an arrow, and the atom whose seat it takes on the right, with the outer electrons as dots. Arsenic with five in a seat of silicon with four. Gallium with three in a seat of silicon with four. Germanium with four in a seat of silicon with four. Sulfur with six in a seat of arsenic with five."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-check-donor-or-acceptor", "source": "figs/M3/m3-06-check-donor-or-acceptor.py", "function": "rows", "labels": ["fig:jnc-check-donor"], "sha256": "c77f2336ff9530814fc555f7bdc12059df35ef8f91d6d2c489a544127eb520a9", "kind": "structure", "alt": "Four rows. Each has a foreign atom on the left, an arrow, and the atom whose seat it takes on the right, with the outer electrons as dots. Arsenic with five in a seat of silicon with four. Gallium with three in a seat of silicon with four. Germanium with four in a seat of silicon with four. Sulfur with six in a seat of arsenic with five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

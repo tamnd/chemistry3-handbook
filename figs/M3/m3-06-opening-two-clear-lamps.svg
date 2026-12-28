@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-06-opening-two-clear-lamps from figs/M3/m3-06-opening-two-clear-lamps.py, function two; fig:jnc-opening -->
-<metadata id="m3-figure">{"name": "m3-06-opening-two-clear-lamps", "source": "figs/M3/m3-06-opening-two-clear-lamps.py", "function": "two", "labels": ["fig:jnc-opening"], "sha256": "98faf3ece2375812345e2cfa29054e54a60015c43b9371d6b2da7f752650fe9c", "kind": "drawing", "alt": "Two diodes of the same shape stand side by side. Both caps are clear and colourless. In the left one a small point shines red, in the right one a small point shines blue. Under the left one stands 1.78 volts, under the right one 2.45 volts."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-opening-two-clear-lamps", "source": "figs/M3/m3-06-opening-two-clear-lamps.py", "function": "two", "labels": ["fig:jnc-opening"], "sha256": "9ac75317ce94ea4697909bbba01c95abe69320efe57f88f8b99d019d27d07be9", "kind": "drawing", "alt": "Two diodes of the same shape stand side by side. Both caps are clear and colourless. In the left one a small point shines red, in the right one a small point shines blue. Under the left one stands 1.78 volts, under the right one 2.45 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

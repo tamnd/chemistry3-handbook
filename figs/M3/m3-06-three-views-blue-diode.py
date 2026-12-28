@@ -1,6 +1,21 @@
 """M3, Chapter 6, fig:jnc-three-views. A blue diode for the eye, as atoms and on paper."""
 
-from _m3_06 import ATOM, BACK, ELECTRON, FILL, FULL, HOLE, dot, figure, lamp, page, rungs, say, visible, wave
+from _m3_06 import (
+    ATOM,
+    BACK,
+    ELECTRON,
+    FILL,
+    FULL,
+    HOLE,
+    dot,
+    figure,
+    lamp,
+    page,
+    rungs,
+    say,
+    visible,
+    wave,
+)
 
 COLOURS = "real"
 GA, N = "#C9B8E8", "#5B8DEF"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.3pt" height="151.47pt" viewBox="0 0 357.3 151.47">
 <!-- figure m3-06-colour-is-an-energy from figs/M3/m3-06-colour-is-an-energy.py, function strip_of_light; fig:jnc-colour-energy -->
-<metadata id="m3-figure">{"name": "m3-06-colour-is-an-energy", "source": "figs/M3/m3-06-colour-is-an-energy.py", "function": "strip_of_light", "labels": ["fig:jnc-colour-energy"], "sha256": "b820aca69ee78339d145302b8895f129a499499faf03240dfbcf61b264239b96", "kind": "spectrum", "alt": "A strip of light from violet at 400 nanometres to red at 700. Above it the wavelength has equal steps. Below it the marks for 3.0, 2.75, 2.5, 2.25, 2.0 and 1.8 electronvolts get further apart to the right. Four lines mark the diodes: blue at 467, green at 567, orange at 586 and red at 623 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-colour-is-an-energy", "source": "figs/M3/m3-06-colour-is-an-energy.py", "function": "strip_of_light", "labels": ["fig:jnc-colour-energy"], "sha256": "e4df4cfe3d92d9742fc445883ccab517cbe7a1706ca8372feb4e0f07cda2c245", "kind": "spectrum", "alt": "A strip of light from violet at 400 nanometres to red at 700. Above it the wavelength has equal steps. Below it the marks for 3.0, 2.75, 2.5, 2.25, 2.0 and 1.8 electronvolts get further apart to the right. Four lines mark the diodes: blue at 467, green at 567, orange at 586 and red at 623 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

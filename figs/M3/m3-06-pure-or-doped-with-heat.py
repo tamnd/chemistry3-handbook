@@ -3,7 +3,21 @@
 The pure crystal has n_i = 1e10 (T/300)^(3/2) exp(-(E_g/2k)(1/T - 1/300)). The donors, 1e16 in 1 cm3, hold their electrons with 0.045 eV.
 """
 
-from _m3_06 import BACK, BOND, ELECTRON, FULL, KB, OWN, figure, note, np, page, pl, say, tint
+from _m3_06 import (
+    BACK,
+    BOND,
+    ELECTRON,
+    FULL,
+    KB,
+    OWN,
+    figure,
+    note,
+    np,
+    page,
+    pl,
+    say,
+    tint,
+)
 
 GAP, HOLD, DONORS, SEATS = 1.12, 0.045, 1e16, 2.8e19                   # eV, eV, per cm3, per cm3 at 300 K
 

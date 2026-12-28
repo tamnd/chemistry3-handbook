@@ -1,6 +1,18 @@
 """M3, Chapter 6, fig:jnc-escape. Rays from one point below a flat face of a crystal with the index 2.4: inside the cone of 24.6 degrees they leave."""
 
-from _m3_06 import ANTI, BACK, CRYSTAL, ELECTRON, FULL, GLOW, MARK, figure, math, page, say
+from _m3_06 import (
+    ANTI,
+    BACK,
+    CRYSTAL,
+    ELECTRON,
+    FULL,
+    GLOW,
+    MARK,
+    figure,
+    math,
+    page,
+    say,
+)
 
 INDEX = 2.4
 LIMIT = math.degrees(math.asin(1 / INDEX))

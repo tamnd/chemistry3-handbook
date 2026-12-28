@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m3-06-problem-string-of-lamps from figs/M3/m3-06-problem-string-of-lamps.py, function string; fig:jnc-problem-string -->
-<metadata id="m3-figure">{"name": "m3-06-problem-string-of-lamps", "source": "figs/M3/m3-06-problem-string-of-lamps.py", "function": "string", "labels": ["fig:jnc-problem-string"], "sha256": "9d1e8f0cf44388681c651f25c8bf79282e92242e2fe5b469bb40981a5de92daa", "kind": "apparatus", "alt": "A circuit with a source of 12 volts at the bottom. In the upper wire stand a resistor and then three signs for lamps, each marked with 3.0 volts. All point from plus to minus."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-problem-string-of-lamps", "source": "figs/M3/m3-06-problem-string-of-lamps.py", "function": "string", "labels": ["fig:jnc-problem-string"], "sha256": "80c393767a1a79cbee834d86152a106a50e430f7c3bcc0936ddec67e0b111904", "kind": "apparatus", "alt": "A circuit with a source of 12 volts at the bottom. In the upper wire stand a resistor and then three signs for lamps, each marked with 3.0 volts. All point from plus to minus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

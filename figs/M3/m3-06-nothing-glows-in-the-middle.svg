@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m3-06-nothing-glows-in-the-middle from figs/M3/m3-06-nothing-glows-in-the-middle.py, function meeting; fig:jnc-nothing-glows -->
-<metadata id="m3-figure">{"name": "m3-06-nothing-glows-in-the-middle", "source": "figs/M3/m3-06-nothing-glows-in-the-middle.py", "function": "meeting", "labels": ["fig:jnc-nothing-glows"], "sha256": "4ec9518cb6498b05dc912da35d807eeee88e0394a2a255126724f3e48a3fcf2b", "kind": "drawing", "alt": "A long crystal, n-type on the left and p-type on the right, with a wire at each end. Blue dots move from the left to the middle, rings from the right to the middle. Only in a thin bright layer at the border dots and rings meet, and wavy blue arrows leave there. The two thick parts are dark."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-nothing-glows-in-the-middle", "source": "figs/M3/m3-06-nothing-glows-in-the-middle.py", "function": "meeting", "labels": ["fig:jnc-nothing-glows"], "sha256": "dd400b0d83abb4221219b9f7012cec48c69209f92ae7ec724ca1439ba99a014e", "kind": "drawing", "alt": "A long crystal, n-type on the left and p-type on the right, with a wire at each end. Blue dots move from the left to the middle, rings from the right to the middle. Only in a thin bright layer at the border dots and rings meet, and wavy blue arrows leave there. The two thick parts are dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

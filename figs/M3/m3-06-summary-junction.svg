@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure m3-06-summary-junction from figs/M3/m3-06-summary-junction.py, function summary; fig:jnc-summary -->
-<metadata id="m3-figure">{"name": "m3-06-summary-junction", "source": "figs/M3/m3-06-summary-junction.py", "function": "summary", "labels": ["fig:jnc-summary"], "sha256": "1376b0cc9f0b6d722a86471e12137944dd08e7bc6240e8d723d6223cd695229c", "kind": "drawing", "alt": "Five small pictures. Foreign atoms: phosphorus with an extra electron, boron with an electron hole. Border: a crystal with an empty zone and ions in it. Voltage: a small step in two bands, and an electron that goes over it. Colour: the gap of a mixture bends down over the colours. Count: ten electrons and five photons at a lamp."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-summary-junction", "source": "figs/M3/m3-06-summary-junction.py", "function": "summary", "labels": ["fig:jnc-summary"], "sha256": "ed308550611a594756749eca084d9e157975a6d3224cc44552147861a2d3e76f", "kind": "drawing", "alt": "Five small pictures. Foreign atoms: phosphorus with an extra electron, boron with an electron hole. Border: a crystal with an empty zone and ions in it. Voltage: a small step in two bands, and an electron that goes over it. Colour: the gap of a mixture bends down over the colours. Count: ten electrons and five photons at a lamp."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

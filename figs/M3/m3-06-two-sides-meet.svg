@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure m3-06-two-sides-meet from figs/M3/m3-06-two-sides-meet.py, function meet; fig:jnc-two-sides -->
-<metadata id="m3-figure">{"name": "m3-06-two-sides-meet", "source": "figs/M3/m3-06-two-sides-meet.py", "function": "meet", "labels": ["fig:jnc-two-sides"], "sha256": "e93ad64223cc0c14ef81a26b675af550cc737d28b93c003538d8143e405c0d68", "kind": "particles", "alt": "Five rows show the same crystal with seven columns on each side of a border. At the start each left column has a plus in a square and a blue dot, each right column a minus in a square and a ring. From row to row the dots and rings next to the border vanish in pairs. In the last two rows three columns on each side have only squares: plus on the left, minus on the right."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-two-sides-meet", "source": "figs/M3/m3-06-two-sides-meet.py", "function": "meet", "labels": ["fig:jnc-two-sides"], "sha256": "fd6ee6c831787d5593b657b4baee62bac1c15ae1c65d6158510f3a3f77c3c532", "kind": "particles", "alt": "Five rows show the same crystal with seven columns on each side of a border. At the start each left column has a plus in a square and a blue dot, each right column a minus in a square and a ring. From row to row the dots and rings next to the border vanish in pairs. In the last two rows three columns on each side have only squares: plus on the left, minus on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

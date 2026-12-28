@@ -1,6 +1,20 @@
 """M3, Chapter 6, fig:jnc-one-way. The current of the ideal junction at 300 K, in units of the small stream."""
 
-from _m3_06 import ANTI, ELECTRON, FULL, MARK, MINUS_SIGN, VT, figure, math, note, np, page, pl, say
+from _m3_06 import (
+    ANTI,
+    ELECTRON,
+    FULL,
+    MARK,
+    MINUS_SIGN,
+    VT,
+    figure,
+    math,
+    note,
+    np,
+    page,
+    pl,
+    say,
+)
 
 
 def current(u):

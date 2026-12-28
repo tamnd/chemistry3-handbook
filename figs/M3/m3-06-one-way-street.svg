@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure m3-06-one-way-street from figs/M3/m3-06-one-way-street.py, function street; fig:jnc-one-way -->
-<metadata id="m3-figure">{"name": "m3-06-one-way-street", "source": "figs/M3/m3-06-one-way-street.py", "function": "street", "labels": ["fig:jnc-one-way"], "sha256": "623e017133c3ac3944c413ce21187da9aa1e7e2a19f998490cffefa7f82e095d", "kind": "graph", "alt": "The current in units of the small stream against the voltage from minus 0.2 to plus 0.12 volt. On the left the curve lies flat at minus 1, just below zero. It passes through zero at no voltage and then shoots up, to 47 at 0.1 volt."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-one-way-street", "source": "figs/M3/m3-06-one-way-street.py", "function": "street", "labels": ["fig:jnc-one-way"], "sha256": "cb388a2c0c04dd7a7b6c1b9e23a1db5e35338aab8713beb5a396a4bc9a84a014", "kind": "graph", "alt": "The current in units of the small stream against the voltage from minus 0.2 to plus 0.12 volt. On the left the curve lies flat at minus 1, just below zero. It passes through zero at no voltage and then shoots up, to 47 at 0.1 volt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

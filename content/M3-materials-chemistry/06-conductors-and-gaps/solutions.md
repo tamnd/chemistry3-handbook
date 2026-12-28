@@ -70,7 +70,7 @@ $5 \times 10^{13}$ atoms, 0.9 ng, one in fifty million.
 :::
 
 ::: answer exr:jnc-four-in-order
-Infrared, orange, green, violet. The violet lamp begins near 2.85 V.
+Infrared, orange, green, violet. The violet lamp begins near 2.86 V.
 :::
 
 ::: solution exr:jnc-four-in-order

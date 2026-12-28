@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m3-06-check-mix-a-colour from figs/M3/m3-06-check-mix-a-colour.py, function read; fig:jnc-check-mix -->
-<metadata id="m3-figure">{"name": "m3-06-check-mix-a-colour", "source": "figs/M3/m3-06-check-mix-a-colour.py", "function": "read", "labels": ["fig:jnc-check-mix"], "sha256": "938920a8b39b13ced0a37de0af12a876366e5111d89764cb62516d81dfe19664", "kind": "graph", "alt": "The gap of the model against the share of indium from 0 to 0.5. The line falls from 3.42 to 1.70 electronvolts and bends a little. A level dashed line stands at 2.38 electronvolts, the energy of a photon of 520 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-check-mix-a-colour", "source": "figs/M3/m3-06-check-mix-a-colour.py", "function": "read", "labels": ["fig:jnc-check-mix"], "sha256": "878084fc0d2adbcc1668b69017ddd4759b9bea5074eb6d090869e5acd87a273c", "kind": "graph", "alt": "The gap of the model against the share of indium from 0 to 0.5. The line falls from 3.42 to 1.70 electronvolts and bends a little. A level dashed line stands at 2.38 electronvolts, the energy of a photon of 520 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-06-error-coloured-plastic from figs/M3/m3-06-error-coloured-plastic.py, function plastic; fig:jnc-error-plastic -->
-<metadata id="m3-figure">{"name": "m3-06-error-coloured-plastic", "source": "figs/M3/m3-06-error-coloured-plastic.py", "function": "plastic", "labels": ["fig:jnc-error-plastic"], "sha256": "7b215ce7a71f19f6a75250fb9718a3030080a1749dbdf8e7e167a84ba371a052", "kind": "drawing", "alt": "Left, crossed out: a chip with white light under a red cap, and red light comes out. Right: two lamps, one with a clear cap and one with a red cap. In both the chip itself glows red, and red light comes out."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-error-coloured-plastic", "source": "figs/M3/m3-06-error-coloured-plastic.py", "function": "plastic", "labels": ["fig:jnc-error-plastic"], "sha256": "a7b43657ea238931516f2d9dc0ed0cc1e1bdcde7abf3723eee9d0ef8ec6af247", "kind": "drawing", "alt": "Left, crossed out: a chip with white light under a red cap, and red light comes out. Right: two lamps, one with a clear cap and one with a red cap. In both the chip itself glows red, and red light comes out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

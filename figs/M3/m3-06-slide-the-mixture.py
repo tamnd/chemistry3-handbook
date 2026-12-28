@@ -1,6 +1,21 @@
 """M3, Chapter 6, fig:jnc-slide. The gap of indium gallium nitride against the share of indium: the line, the bent line, and two lamps."""
 
-from _m3_06 import BACK, BEND, ELECTRON, FULL, MARK, ev, figure, mix, np, page, pl, say, tint, visible
+from _m3_06 import (
+    BACK,
+    BEND,
+    ELECTRON,
+    FULL,
+    MARK,
+    ev,
+    figure,
+    mix,
+    np,
+    page,
+    pl,
+    say,
+    tint,
+    visible,
+)
 
 COLOURS = "real"
 LAMPS = ((0.15, 435, "435 nm"), (0.25, 530, "530 nm"))                 # gorczyca2026

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m3-06-one-in-a-million from figs/M3/m3-06-one-in-a-million.py, function curve; fig:jnc-one-in-a-million -->
-<metadata id="m3-figure">{"name": "m3-06-one-in-a-million", "source": "figs/M3/m3-06-one-in-a-million.py", "function": "curve", "labels": ["fig:jnc-one-in-a-million"], "sha256": "4320897443709560c28b40239787fddcdc46cf4a4ca1368f23fd3bb2fda0ce10", "kind": "graph", "alt": "The electrons in a cubic centimetre, from ten to the ninth to ten to the twentieth, against the share of donors, from ten to the minus fifteenth to ten to the minus third. The curve is flat at ten to the tenth on the left and then rises as a straight line. A dot marks one in a million, with five times ten to the sixteenth electrons."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-one-in-a-million", "source": "figs/M3/m3-06-one-in-a-million.py", "function": "curve", "labels": ["fig:jnc-one-in-a-million"], "sha256": "916592fd053e6e03fdf3dd1dd963a3bc328eeb901d45959f1b972fee8aaa740d", "kind": "graph", "alt": "The electrons in a cubic centimetre, from ten to the ninth to ten to the twentieth, against the share of donors, from ten to the minus fifteenth to ten to the minus third. The curve is flat at ten to the tenth on the left and then rises as a straight line. A dot marks one in a million, with five times ten to the sixteenth electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

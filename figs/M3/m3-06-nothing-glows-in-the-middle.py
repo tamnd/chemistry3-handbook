@@ -1,6 +1,26 @@
 """M3, Chapter 6, fig:jnc-nothing-glows. A diode from the side: carriers come from both wires and meet in one thin layer."""
 
-from _m3_06 import ATOM, BACK, ELECTRON, FILL, FULL, GLOW, HOLE, MAIN, METAL, N_SIDE, P_SIDE, dot, figure, np, page, pl, say, visible, wave
+from _m3_06 import (
+    ATOM,
+    BACK,
+    ELECTRON,
+    FILL,
+    FULL,
+    GLOW,
+    HOLE,
+    MAIN,
+    METAL,
+    N_SIDE,
+    P_SIDE,
+    dot,
+    figure,
+    np,
+    page,
+    pl,
+    say,
+    visible,
+    wave,
+)
 
 COLOURS = "real"
 

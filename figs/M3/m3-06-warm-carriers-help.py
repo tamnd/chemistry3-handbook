@@ -1,6 +1,19 @@
 """M3, Chapter 6, fig:jnc-warm. The bands of the blue diode at 2.45 V: a step of about 0.2 eV is left, and warm electrons climb it."""
 
-from _m3_06 import ELECTRON, FULL, HOLE, axis, bands, dot, figure, note, page, say, visible, wave
+from _m3_06 import (
+    ELECTRON,
+    FULL,
+    HOLE,
+    axis,
+    bands,
+    dot,
+    figure,
+    note,
+    page,
+    say,
+    visible,
+    wave,
+)
 
 COLOURS = "real"
 

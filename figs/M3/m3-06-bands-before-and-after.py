@@ -3,7 +3,20 @@
 Silicon with 1e17 foreign atoms on both sides: the step is 0.83 V high and the zone 147 nm wide. The voltages are -1 V, 0 and +0.6 V. The window is 400 nm wide.
 """
 
-from _m3_06 import ELECTRON, FULL, HOLE, axis, bands, dot, figure, note, page, say, step, width
+from _m3_06 import (
+    ELECTRON,
+    FULL,
+    HOLE,
+    axis,
+    bands,
+    dot,
+    figure,
+    note,
+    page,
+    say,
+    step,
+    width,
+)
 
 EV, NM = 1.05, 3.3 / 400                                                # cm for 1 eV, cm for 1 nm
 CASES = [(-1.0, "backward, 1 V", 1.0), (0.0, "no voltage", 5.05), (0.6, "forward, 0.6 V", 9.1)]

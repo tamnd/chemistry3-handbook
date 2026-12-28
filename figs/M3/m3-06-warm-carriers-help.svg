@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.86pt" height="234.07pt" viewBox="0 0 372.86 234.07">
 <!-- figure m3-06-warm-carriers-help from figs/M3/m3-06-warm-carriers-help.py, function warm; fig:jnc-warm -->
-<metadata id="m3-figure">{"name": "m3-06-warm-carriers-help", "source": "figs/M3/m3-06-warm-carriers-help.py", "function": "warm", "labels": ["fig:jnc-warm"], "sha256": "e76d1d8ce4d973a0337a7348eed1d3bfa57360be037cca8a02b784335ab3016e", "kind": "graph", "alt": "Two bands with a wide gap and a small step in the middle. Many blue dots sit at the bottom of the upper band on the left. One has climbed the step of 0.2 electronvolt. On the right it falls over the whole gap of 2.65 electronvolts into a ring, and a blue wavy arrow leaves."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-warm-carriers-help", "source": "figs/M3/m3-06-warm-carriers-help.py", "function": "warm", "labels": ["fig:jnc-warm"], "sha256": "4a73cd3b11062149a50ce45abf7412a8fa6ea542bb260e0d234a9a518a24561a", "kind": "graph", "alt": "Two bands with a wide gap and a small step in the middle. Many blue dots sit at the bottom of the upper band on the left. One has climbed the step of 0.2 electronvolt. On the right it falls over the whole gap of 2.65 electronvolts into a ring, and a blue wavy arrow leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

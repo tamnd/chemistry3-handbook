@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m3-06-empty-zone from figs/M3/m3-06-empty-zone.py, function zone; fig:jnc-empty-zone -->
-<metadata id="m3-figure">{"name": "m3-06-empty-zone", "source": "figs/M3/m3-06-empty-zone.py", "function": "zone", "labels": ["fig:jnc-empty-zone"], "sha256": "b48841ec2b34e843fcb6a9c5b1ca10318db14c87365005bea0965d3dc7c4e764", "kind": "graph", "alt": "The width of the empty zone in nanometres against the number of foreign atoms in a cubic centimetre, both in powers of ten. The line falls from about 1240 nanometres at ten to the fifteenth to 17 at ten to the nineteenth. A dot marks 147 nanometres at ten to the seventeenth."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-empty-zone", "source": "figs/M3/m3-06-empty-zone.py", "function": "zone", "labels": ["fig:jnc-empty-zone"], "sha256": "c04b6f869dbfa964254c28204577df35c97b6d0e1dbb4ea1461f3b5013b0e45c", "kind": "graph", "alt": "The width of the empty zone in nanometres against the number of foreign atoms in a cubic centimetre, both in powers of ten. The line falls from about 1240 nanometres at ten to the fifteenth to 17 at ten to the nineteenth. A dot marks 147 nanometres at ten to the seventeenth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.81pt" height="219.39pt" viewBox="0 0 372.81 219.39">
 <!-- figure m3-06-bands-before-and-after from figs/M3/m3-06-bands-before-and-after.py, function three; fig:jnc-bands -->
-<metadata id="m3-figure">{"name": "m3-06-bands-before-and-after", "source": "figs/M3/m3-06-bands-before-and-after.py", "function": "three", "labels": ["fig:jnc-bands"], "sha256": "87730e5f264542d580fc2cbc6186d62001672e865ed31ae75e15042c28015a6a", "kind": "graph", "alt": "Three pairs of bands, each with the n-type side on the left. With a backward voltage of 1 volt both bands climb a high wide step to the right. Without a voltage the step is lower. With 0.6 volt forward it is small and narrow. Blue dots sit at the bottom of the upper band on the left, rings at the top of the lower band on the right."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-bands-before-and-after", "source": "figs/M3/m3-06-bands-before-and-after.py", "function": "three", "labels": ["fig:jnc-bands"], "sha256": "7ede3766ef4fc5be57107005fcf5c9cce14f3def2471a5197c505ae4c8b2b37e", "kind": "graph", "alt": "Three pairs of bands, each with the n-type side on the left. With a backward voltage of 1 volt both bands climb a high wide step to the right. Without a voltage the step is lower. With 0.6 volt forward it is small and narrow. Blue dots sit at the bottom of the upper band on the left, rings at the top of the lower band on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

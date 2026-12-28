@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure m3-06-slide-the-mixture from figs/M3/m3-06-slide-the-mixture.py, function slide; fig:jnc-slide -->
-<metadata id="m3-figure">{"name": "m3-06-slide-the-mixture", "source": "figs/M3/m3-06-slide-the-mixture.py", "function": "slide", "labels": ["fig:jnc-slide"], "sha256": "e6d695c187ed801229857a47b04fb517089601bda261d7ad03e51dc999df61f8", "kind": "graph", "alt": "The gap in electronvolts from 3.42 without indium to 0.70 with indium only. A dashed line joins the ends straight, and a full line sags below it, to 1.70 in the middle. Two dots mark lamps: 15 percent indium with 435 nanometres on the bent line, 25 percent with 530 nanometres a little below it."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-slide-the-mixture", "source": "figs/M3/m3-06-slide-the-mixture.py", "function": "slide", "labels": ["fig:jnc-slide"], "sha256": "9689883fd28886ff42fa61db22608a4b28ea7b6b5f977a7dcfda137246891628", "kind": "graph", "alt": "The gap in electronvolts from 3.42 without indium to 0.70 with indium only. A dashed line joins the ends straight, and a full line sags below it, to 1.70 in the middle. Two dots mark lamps: 15 percent indium with 435 nanometres on the bent line, 25 percent with 530 nanometres a little below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

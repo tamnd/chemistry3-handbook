@@ -1,6 +1,19 @@
 """M3, Chapter 6, fig:jnc-one-in-a-million. Electrons in silicon at 300 K against the share of donors, both axes in powers of ten."""
 
-from _m3_06 import ANTI, ELECTRON, FULL, MARK, N_SI, OWN, figure, note, np, page, pl, say
+from _m3_06 import (
+    ANTI,
+    ELECTRON,
+    FULL,
+    MARK,
+    N_SI,
+    OWN,
+    figure,
+    note,
+    np,
+    page,
+    pl,
+    say,
+)
 
 
 def electrons(share):

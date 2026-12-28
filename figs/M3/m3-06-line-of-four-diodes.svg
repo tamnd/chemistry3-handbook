@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure m3-06-line-of-four-diodes from figs/M3/m3-06-line-of-four-diodes.py, function line; fig:jnc-line -->
-<metadata id="m3-figure">{"name": "m3-06-line-of-four-diodes", "source": "figs/M3/m3-06-line-of-four-diodes.py", "function": "line", "labels": ["fig:jnc-line"], "sha256": "fd30bf739ac397f4a4099f23c11229cb78a82517e5a0708eadeec658e3fb3885", "kind": "graph", "alt": "The voltage of the first glow against the photon energy, both from 1.6 to 2.8. Four dots, red, orange, green and blue, lie close to a straight line with the slope 1. A second line, 0.20 volt higher, shows where the voltage would be as large as the photon energy."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-line-of-four-diodes", "source": "figs/M3/m3-06-line-of-four-diodes.py", "function": "line", "labels": ["fig:jnc-line"], "sha256": "912d06f7b49af7fff6c81908d33b28e7a785ffc9bb98debade1b17a3336d40b3", "kind": "graph", "alt": "The voltage of the first glow against the photon energy, both from 1.6 to 2.8. Four dots, red, orange, green and blue, lie close to a straight line with the slope 1. A second line, 0.20 volt higher, shows where the voltage would be as large as the photon energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

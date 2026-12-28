@@ -1,6 +1,18 @@
 """M3, Chapter 6, fig:jnc-in-and-out. The same gap takes a photon and gives a photon."""
 
-from _m3_06 import ELECTRON, FULL, HOLE, axis, dot, figure, page, rungs, say, visible, wave
+from _m3_06 import (
+    ELECTRON,
+    FULL,
+    HOLE,
+    axis,
+    dot,
+    figure,
+    page,
+    rungs,
+    say,
+    visible,
+    wave,
+)
 
 COLOURS = "real"
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m3-06-one-more-one-less from figs/M3/m3-06-one-more-one-less.py, function both; fig:jnc-one-more -->
-<metadata id="m3-figure">{"name": "m3-06-one-more-one-less", "source": "figs/M3/m3-06-one-more-one-less.py", "function": "both", "labels": ["fig:jnc-one-more"], "sha256": "c2ef014c0b73218a3c58ae97e368ab44ce6008857fc62d7f6f321f9927172e5c", "kind": "structure", "alt": "Two atoms, each with four silicon neighbours and two electrons on each bond. The left one is phosphorus: five outer electrons and 15 protons, and one blue electron sits beside the bonds. The right one is boron: three outer electrons and 5 protons, and one bond has an empty ring in place of an electron."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-one-more-one-less", "source": "figs/M3/m3-06-one-more-one-less.py", "function": "both", "labels": ["fig:jnc-one-more"], "sha256": "111fa946916cc082602c3ee52303e3fd6f7a4d2cfefe0c06da90bed9dc7003f6", "kind": "structure", "alt": "Two atoms, each with four silicon neighbours and two electrons on each bond. The left one is phosphorus: five outer electrons and 15 protons, and one blue electron sits beside the bonds. The right one is boron: three outer electrons and 5 protons, and one bond has an empty ring in place of an electron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

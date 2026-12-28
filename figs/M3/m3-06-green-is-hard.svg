@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-06-green-is-hard from figs/M3/m3-06-green-is-hard.py, function green; fig:jnc-green -->
-<metadata id="m3-figure">{"name": "m3-06-green-is-hard", "source": "figs/M3/m3-06-green-is-hard.py", "function": "green", "labels": ["fig:jnc-green"], "sha256": "655b756fe42e84c2cb862aa39411de4dc006211842edc960b969d6a370da8f2e", "kind": "graph", "alt": "Photons for 100 electrons against the wavelength from 370 to 700 nanometres. Between 415 and 471 the dots lie from 75 to 92. Around 527 they lie from 42 to 79. Beyond 600 all lie between 1 and 11."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-green-is-hard", "source": "figs/M3/m3-06-green-is-hard.py", "function": "green", "labels": ["fig:jnc-green"], "sha256": "22dbbb4fb96ad20e74ebd1b9542cbde3b1e5ea6da5e419e576e99164aa296c68", "kind": "graph", "alt": "Photons for 100 electrons against the wavelength from 370 to 700 nanometres. Between 415 and 471 the dots lie from 75 to 92. Around 527 they lie from 42 to 79. Beyond 600 all lie between 1 and 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

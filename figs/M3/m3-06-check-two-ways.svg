@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m3-06-check-two-ways from figs/M3/m3-06-check-two-ways.py, function four; fig:jnc-check-two-ways -->
-<metadata id="m3-figure">{"name": "m3-06-check-two-ways", "source": "figs/M3/m3-06-check-two-ways.py", "function": "four", "labels": ["fig:jnc-check-two-ways"], "sha256": "ce5f7bb691328eef9bec94731f68bf1011565137a625bf38fc0658b2f20615f7", "kind": "graph", "alt": "The voltage of the first glow against the photon energy. A line has the slope 1 and lies 0.2 volt too low. Four open rings: A at 1.9 electronvolts and 1.72 volts, B at 2.2 and 1.98, C at 2.5 and 1.70, D at 2.75 and 2.57."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-check-two-ways", "source": "figs/M3/m3-06-check-two-ways.py", "function": "four", "labels": ["fig:jnc-check-two-ways"], "sha256": "dce5080c0f013d8ae7f6026ce5df7cb61d344e9348e6bb69c0903e83fb2e8424", "kind": "graph", "alt": "The voltage of the first glow against the photon energy. A line has the slope 1 and lies 0.2 volt too low. Four open rings: A at 1.9 electronvolts and 1.72 volts, B at 2.2 and 1.98, C at 2.5 and 1.70, D at 2.75 and 2.57."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

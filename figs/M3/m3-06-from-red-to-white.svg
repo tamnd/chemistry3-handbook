@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-06-from-red-to-white from figs/M3/m3-06-from-red-to-white.py, function years; fig:jnc-timeline -->
-<metadata id="m3-figure">{"name": "m3-06-from-red-to-white", "source": "figs/M3/m3-06-from-red-to-white.py", "function": "years", "labels": ["fig:jnc-timeline"], "sha256": "c69e4158c9c0f0253c8e212965186ffe2a7e768e0f3455dd439bfdac31612d5a", "kind": "structure", "alt": "A line of years from 1900 to 2020 with eight marks. 1907 a crystal glows, 1920s Losev studies it, 1951 carriers explain it, 1962 infrared and then red, late 1960s red and green for sale, 1986 good gallium nitride, 1994 bright blue, 2014 Nobel Prize for blue."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-from-red-to-white", "source": "figs/M3/m3-06-from-red-to-white.py", "function": "years", "labels": ["fig:jnc-timeline"], "sha256": "9c87276816146f8c68d30be8183dc498289b49d62514b3c836dd716f8770c59f", "kind": "structure", "alt": "A line of years from 1900 to 2020 with eight marks. 1907 a crystal glows, 1920s Losev studies it, 1951 carriers explain it, 1962 infrared and then red, late 1960s red and green for sale, 1986 good gallium nitride, 1994 bright blue, 2014 Nobel Prize for blue."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

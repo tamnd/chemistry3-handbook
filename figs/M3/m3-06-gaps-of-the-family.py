@@ -4,7 +4,26 @@ Gaps in eV near 300 K from strehlow1973 and, for GaN and InN, talwar2025. For Al
 wikipedialatticeconstant2026: sqrt(3)/4 of the edge for zinc blende, sqrt(3/8) of the short edge for wurtzite.
 """
 
-from _m3_06 import ANTI, BACK, CELL, ELECTRON, FULL, GAN, GAP, INN, MARK, SECOND, ev, figure, math, page, pl, say, tint, visible
+from _m3_06 import (
+    ANTI,
+    BACK,
+    CELL,
+    ELECTRON,
+    FULL,
+    GAN,
+    GAP,
+    INN,
+    MARK,
+    SECOND,
+    ev,
+    figure,
+    math,
+    page,
+    pl,
+    say,
+    tint,
+    visible,
+)
 
 COLOURS = "real"
 WZ, ZB = math.sqrt(3 / 8) * 100, math.sqrt(3) / 4 * 100                # pm for 1 angstrom of the edge

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure m3-06-gaps-of-the-family from figs/M3/m3-06-gaps-of-the-family.py, function family; fig:jnc-family -->
-<metadata id="m3-figure">{"name": "m3-06-gaps-of-the-family", "source": "figs/M3/m3-06-gaps-of-the-family.py", "function": "family", "labels": ["fig:jnc-family"], "sha256": "8d9ca07c4bde1893db79a759ae9c584cf18d3d2cc93b93a08977a6e5be4950e2", "kind": "graph", "alt": "The gap in electronvolts against the distance between neighbours in picometres. The nitrides stand on the left: aluminium nitride at 5.8, gallium nitride at 3.4, indium nitride at 0.7. On the right are gallium phosphide at 2.2 as a square, gallium arsenide at 1.4, indium phosphide at 1.3 and indium arsenide at 0.4. A band of colours runs from 1.8 to 3.1."}</metadata>
+<metadata id="m3-figure">{"name": "m3-06-gaps-of-the-family", "source": "figs/M3/m3-06-gaps-of-the-family.py", "function": "family", "labels": ["fig:jnc-family"], "sha256": "765e6d4fe7e4c66be2caac88d3dcf36b7c36c7d2c4cd9cb43d78d4a4b991973c", "kind": "graph", "alt": "The gap in electronvolts against the distance between neighbours in picometres. The nitrides stand on the left: aluminium nitride at 5.8, gallium nitride at 3.4, indium nitride at 0.7. On the right are gallium phosphide at 2.2 as a square, gallium arsenide at 1.4, indium phosphide at 1.3 and indium arsenide at 0.4. A band of colours runs from 1.8 to 3.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

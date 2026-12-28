@@ -3,7 +3,21 @@
 The two currents for the eye are invented. The third rule is the tangent at 10 mA, followed back to zero.
 """
 
-from _m3_06 import ANTI, ELECTRON, FULL, HOLE, MARK, VT, figure, math, note, np, page, pl, say
+from _m3_06 import (
+    ANTI,
+    ELECTRON,
+    FULL,
+    HOLE,
+    MARK,
+    VT,
+    figure,
+    math,
+    note,
+    np,
+    page,
+    pl,
+    say,
+)
 
 EG, A, R = 2.65, 8.4, 10.0
 
