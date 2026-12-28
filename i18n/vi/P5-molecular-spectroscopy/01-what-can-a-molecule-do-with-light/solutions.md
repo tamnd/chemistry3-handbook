@@ -128,7 +128,7 @@ Các con số là 1385 K cho dao động uốn, 8,0 K cho bậc quay và 37 700 
 :::
 
 ::: hint exr:wlt-turn-it-over
-$-\log_{10}$ của một nửa, một phần mười và một phần trăm là bao nhiêu? Và lượng chất gấp ba làm gì với một lôgarit loại này?
+$-\log_{10}$ của một nửa, một phần mười và một phần trăm là bao nhiêu? Và lượng chất gấp ba làm gì với một logarit loại này?
 :::
 
 ::: solution exr:wlt-turn-it-over

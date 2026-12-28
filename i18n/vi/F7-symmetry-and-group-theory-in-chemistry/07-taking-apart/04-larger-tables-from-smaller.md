@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Bảng của hình bát diện có một trăm con số. Trong mục này và mục sau, bạn sẽ viết ra tất cả, và bạn cần hai ý tưởng: bốn dụng cụ ở @sec:chr-four-tools, và mẹo thêm một dấu ở @sec:chr-one-more-sign. Học thuộc lòng các con số ấy thì phí công.
 
-## Cũng những con số ấy cho những phép khác {#sec:apt-same-numbers}
+## Vẫn những con số ấy, cho những phép khác {#sec:apt-same-numbers}
 
 Hãy lấy một cái chong chóng ba cánh, dọc theo mỗi cánh có trục của một phép quay nửa vòng. Nó có các phép $E$, hai phép quay và ba phép quay nửa vòng, và ô của nó là $\mathrm{D_3}$. Ammonia có $E$, hai phép quay và ba phép gương. Hãy viết bảng các phép cho cả hai, và đặt các phép quay nửa vòng vào chỗ của các phép gương: hai cái bảng là một. Các đặc biểu suy ra từ bảng các phép. Vậy $\mathrm{D_3}$ có các con số của $\mathrm{C_{3v}}$, và không phải tính gì cả.
 
@@ -50,7 +50,7 @@ Hai thứ có tám phép trong năm lớp: một hình chóp đáy vuông, và a
 Bảng của hình vuông phẳng, kèm dụng cụ đã cho mỗi hàng. Nửa bên phải và nửa phía dưới là bản chép, và chỉ khối của các hàng u có dấu ngược lại.
 :::
 
-Vì sao có hai hàng mang chữ $\mathrm{B}$? Cả hai đều đổi dấu khi quay một phần tư vòng. Chúng khác nhau ở chỗ các đường số không nằm.
+Vì sao có hai hàng mang chữ $\mathrm{B}$? Cả hai đều đổi dấu khi quay một phần tư vòng. Chúng khác nhau ở vị trí của những đường mà trên đó đám mây bằng 0.
 
 ::: figure fig:apt-two-b {fig=f7-07-two-kinds-of-b width=1}
 Hai đám mây trên một hình vuông. Đám mây $x^2 - y^2$ hướng về bốn đỉnh, còn đám mây $xy$ hướng vào giữa chúng. Phép quay nửa vòng quanh đường thẳng nối hai đỉnh để yên đám mây thứ nhất và đảo ngược đám mây thứ hai. Cộng và trừ ở đây là dấu của một hàm số, không phải điện tích.

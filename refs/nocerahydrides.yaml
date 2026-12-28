@@ -1,0 +1,12 @@
+key: nocerahydrides
+type: web
+authors: [Daniel G. Nocera]
+title: "Hydride and dihydrogen complexes, Lecture 11 of 5.03, Inorganic Chemistry"
+publisher: Massachusetts Institute of Technology
+year: 2026
+url: https://web.mit.edu/5.03/www/notes/hydride_dihydrogen.pdf
+accessed: 2026-12-28
+open: true
+note: "Notes of a lecture. The year is the year of reading, for the file has none."
+uses:
+  I3/05: "Two orbitals at the held hydrogen molecule, and the numbers of the tungsten complex: 84 pm, 2690 per centimetre, 33 hertz."

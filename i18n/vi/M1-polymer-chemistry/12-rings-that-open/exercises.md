@@ -51,7 +51,7 @@ Có người đã giữ những mạch đang sống của một chất vòng m�
 :::
 
 ::: figure fig:rop-problem-line {fig=m1-12-problem-line-of-a-ring width=1}
-Cho @exr:rop-line-of-a-ring. Logarit của lượng vòng còn lại, tính bằng mol/L, theo 1000 chia cho nhiệt độ tính bằng kelvin. Dữ liệu đặt ra.
+Cho @exr:rop-line-of-a-ring. Logarit của lượng vòng còn lại, tính bằng mol/L, theo 1000 chia cho nhiệt độ tính bằng kelvin. Dữ liệu do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:rop-ring-with-two {level=2 kind=derivation views=true}
@@ -71,7 +71,7 @@ Một mẫu polylactide được làm với 500 phân tử lactide (lactit) cho 
 :::
 
 ::: exercise exr:rop-trace-of-water {level=2 kind=computation}
-Một bình chứa 1,00 kg lactide và cứ 1000 vòng thì có một phân tử chất khởi đầu. Người làm chờ đợi 2000 đơn vị trong mỗi mạch. Nhưng lactide hơi ẩm và đem theo 0,10 g nước. Mỗi phân tử nước cũng bắt đầu một mạch. Bây giờ các mạch dài bao nhiêu? Bao nhiêu miligam nước thì làm độ dài còn một nửa?
+Một bình chứa 1,00 kg lactide và cứ 1000 vòng thì có một phân tử chất khởi đầu. Người làm dự tính 2000 đơn vị trong mỗi mạch. Nhưng lactide hơi ẩm và đem theo 0,10 g nước. Mỗi phân tử nước cũng bắt đầu một mạch. Bây giờ các mạch dài bao nhiêu? Bao nhiêu miligam nước thì làm độ dài còn một nửa?
 :::
 
 ## Cho một buổi tối dài

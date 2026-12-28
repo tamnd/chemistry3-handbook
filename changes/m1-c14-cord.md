@@ -1,1 +1,0 @@
-- Safety: M1 Chapter 14 asks nobody to bend an old lamp cord, and the problem on the plastic of one week leaves sharp things, cleaners and medicines where they are.

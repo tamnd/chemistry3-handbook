@@ -6,7 +6,7 @@ title: A Hill by Hand
 
 ## The question
 
-A formula for a crowd is easy to believe and hard to feel. So make the crowd yourself. In which turning state are most of the carbon monoxide molecules at 100 K? That is −173 °C.
+A formula for a crowd is easy to believe and hard to feel. So make the crowd yourself. Which turning state holds the most carbon monoxide molecules at 100 K? That is −173 °C.
 
 Write two predictions before you start. The top of the hill lies at $J$ = ______. In the lowest state, $J$ = 0, are ______ percent of the molecules.
 

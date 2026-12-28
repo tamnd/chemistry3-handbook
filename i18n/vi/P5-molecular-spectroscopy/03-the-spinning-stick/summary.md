@@ -15,10 +15,10 @@ Từ một chiếc lược đến năm câu trả lời. Trên mỗi mũi tên l
 - *Cái thang và chiếc lược.* Các mức của một cây gậy quay là $\tilde BJ(J+1)$, nên khoảng cách của chúng lớn dần. Ánh sáng chỉ nhìn thấy các bước, và mỗi lần các bước lớn thêm cùng một lượng. Vì thế chiếc lược đều (@law:rgd-lines).
 - *Một cây thước.* Khoảng cách của các răng là $2\tilde B$. Nó cho moment quán tính, và với hai nguyên tử thì cho độ dài liên kết (@eq:rgd-length).
 - *Một nhiệt kế.* Một mức cao có nhiều hướng và ít phân tử cho mỗi hướng. Đám đông có đỉnh ở chỗ hai điều ấy cân nhau, và răng dài nhất xuất phát từ một mức còn cao hơn (@der:rgd-strongest).
-- *Hai độ dài.* Một chiếc lược cho một con số. Thay đổi một neutron thì có con số thứ hai, hay vị trí của một nguyên tử (@eq:rgd-where-is-it).
+- *Hai độ dài.* Một chiếc lược cho một con số. Thay một nguyên tử bằng đồng vị khác thì có con số thứ hai, hay vị trí của chính nguyên tử ấy (@eq:rgd-where-is-it).
 - *Độ dài là gì.* Các lối đi khác nhau ở chữ số thứ ba hoặc thứ tư, vì trong cùng một thung lũng, mỗi phân tử dao động theo cách riêng của nó (@sec:rgd-pairs-disagree).
 - *Các hình dạng.* Cây gậy và con quay có chiếc lược đều, và răng của con quay thì bị tách. Quả cầu không có răng nào. Phân tử méo có một rừng vạch (@sec:rgd-three-axes).
-- *Một điện trường.* Nó dời vạch đi theo bình phương của độ mạnh, và độ dời cho lưỡng cực (@eq:rgd-field).
+- *Một điện trường.* Nó làm vạch dời đi, độ dời tỉ lệ với bình phương của điện trường, và từ độ dời ta biết lưỡng cực (@eq:rgd-field).
 - *Độ dãn.* Các răng từ từ xích lại gần nhau. Từ đó bạn biết liên kết cứng đến đâu mà không cần thấy nó dao động (@law:rgd-stretching).
 
 ## Các công thức và giới hạn của chúng
@@ -41,7 +41,7 @@ Có ba con số đáng thuộc lòng. Vạch đầu tiên của carbon monoxide 
 
 | Người ta nói | Điều đúng là |
 | ------------------------------ | ------------------------------------------ |
-| "Các vạch cách đều, vậy các mức cũng thế." | Các bước giữa các mức mới lớn lên đều đặn (@sec:rgd-equal-steps). |
+| "Các vạch cách đều, vậy các mức cũng thế." | Các mức thì không; chỉ các bước giữa chúng lớn dần đều đặn (@sec:rgd-equal-steps). |
 | "Vạch đầu tiên mạnh nhất." | Chỉ trong một chất khí rất lạnh (@sec:rgd-first-strongest). |
 | "Khoảng cách của các vạch là $\tilde B$." | Nó là $2\tilde B$. |
 | "Cây gậy là một lò xo." | Mỗi mô hình trả lời câu hỏi riêng của nó (@sec:rgd-stick-or-spring). |

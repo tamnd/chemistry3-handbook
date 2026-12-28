@@ -1,1 +1,0 @@
-- Fixed: F6 Chapter 2, a table names both of its sources; the second one stood there as a raw key.

@@ -1,7 +1,7 @@
 ---
 title: Cây gậy quay
 source: content/P5-molecular-spectroscopy/03-the-spinning-stick/index.md
-source_hash: 8aa55fbe
+source_hash: 929e79b5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Bốn vạch của carbon monoxide, ở 115, 231, 346 và 461 GHz [@jplco2026]. Chúng đứng như răng của một chiếc lược. Ở dưới là phân tử, và khoảng cách giữa hai răng cho biết khoảng cách giữa hai nguyên tử của nó.
 :::
 
-Giữa các vì sao có những đám mây lạnh và tối. Gần như toàn bộ khí ở đó là hydrogen, và hydrogen thì im lặng. Nhưng từ năm 1970, các kính thiên văn vô tuyến nghe được một chất khí khác trong đó, carbon monoxide [@wikipediamolecularcloud2026]. Nó lên tiếng ở 115 GHz. Trong phòng thí nghiệm, một ống kín chứa cùng chất khí ấy, đặt trước một máy thu vô tuyến, cũng lấy đi sóng vô tuyến ở 115 GHz, và cả ở 231, 346 và 461.
+Giữa các vì sao có những đám mây lạnh và tối. Gần như toàn bộ khí ở đó là hydrogen, và hydrogen thì im lặng. Nhưng từ năm 1970, các kính thiên văn vô tuyến nghe được một chất khí khác trong đó, carbon monoxide [@wikipediamolecularcloud2026]. Nó lên tiếng ở 115 GHz. Trong phòng thí nghiệm, một ống kín chứa chính chất khí ấy, đặt trước một máy thu vô tuyến, cũng lấy đi sóng vô tuyến ở 115 GHz, và cả ở 231, 346 và 461.
 
 Hãy nhìn bốn con số này. Bước nào cũng dài bằng bước trước. Đó là một chiếc lược, và nó còn kéo dài mãi.
 
@@ -24,7 +24,7 @@ Sau chương này, bạn có thể:
 
 - tìm độ dài của một liên kết từ một hay hai vạch, và nói đó là độ dài nào;
 - nói vì sao các vạch cách đều nhau dù các mức thì không;
-- nói phần lớn phân tử ở trạng thái quay nào, và vì sao vạch mạnh nhất lại là một vạch khác;
+- nói trạng thái quay nào có nhiều phân tử nhất, và vì sao vạch mạnh nhất lại xuất phát từ một trạng thái khác;
 - tìm hai độ dài chưa biết nhờ những phân tử có đồng vị khác;
 - nhìn hình dạng của một phân tử mà nói chiếc lược của nó trông ra sao, và vì sao methane không có lược;
 - giải thích một điện trường cho ta lưỡng cực bằng cách nào, và quay nhanh thì liên kết ra sao.

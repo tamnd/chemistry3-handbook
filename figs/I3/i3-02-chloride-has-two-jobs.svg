@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i3-02-chloride-has-two-jobs from figs/I3/i3-02-neutral.py, function chloride; fig:ctn-chloride -->
-<metadata id="m3-figure">{"name": "i3-02-chloride-has-two-jobs", "source": "figs/I3/i3-02-neutral.py", "function": "chloride", "labels": ["fig:ctn-chloride"], "sha256": "1317ad6160fcaf708129914e2b1aacf09f88de84a9d67f94e3eb1fa1fe9a472e", "kind": "structure", "alt": "Two platinum atoms with two chlorine atoms between them. Each platinum has an ethene and a chlorine at the end. In the bridge each chlorine has a line to one metal, 233 pm, and an arrow to the other, 237 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-chloride-has-two-jobs", "source": "figs/I3/i3-02-neutral.py", "function": "chloride", "labels": ["fig:ctn-chloride"], "sha256": "bb3182cb9661aa25fa727d39c6163fb2fa72657e8d1c69b8aee77381eb09945f", "kind": "structure", "alt": "Two platinum atoms with two chlorine atoms between them. Each platinum has an ethene and a chlorine at the end. In the bridge each chlorine has a line to one metal, 233 pm, and an arrow to the other, 237 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

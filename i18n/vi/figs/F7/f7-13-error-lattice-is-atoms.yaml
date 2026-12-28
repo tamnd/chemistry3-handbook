@@ -1,0 +1,4 @@
+"On the left a honeycomb with an atom on each corner. An arrow from an atom to its neighbour is marked as wrong. On the right the atoms have two colours, and arrows join only atoms of one colour. They are marked as right.": "Bên trái là một tổ ong với một nguyên tử ở mỗi góc. Một mũi tên từ một nguyên tử đến láng giềng của nó bị đánh dấu là sai. Bên phải, các nguyên tử có hai màu, và các mũi tên chỉ nối những nguyên tử cùng một màu. Chúng được đánh dấu là đúng."
+"no step": "không"
+"a neighbour above or one below": "láng giềng ở trên hoặc ở dưới"
+"steps join atoms of one kind": "bước nối các nguyên tử cùng loại"

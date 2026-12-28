@@ -1,0 +1,1 @@
+- Fixed: I3, Chapter 8: the film of the methyl group shows the share of the molecules that look like the frame in all four frames, a table says that the group walks back, and two sentences say what the page has.
