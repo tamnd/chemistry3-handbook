@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure m2-00-one-cell-five-numbers from figs/M2/m2-00-one-cell-five-numbers.py, function draw; fig:m2-one-cell-five-numbers -->
-<metadata id="m3-figure">{"name": "m2-00-one-cell-five-numbers", "source": "figs/M2/m2-00-one-cell-five-numbers.py", "function": "draw", "labels": ["fig:m2-one-cell-five-numbers"], "sha256": "9c1ca84db3db77f4b1c50844e5471bd1a6f456e6332c8ee723955ce711248a62", "kind": "structure", "alt": "In the middle one cell of salt, a cube with small sodium ions and large chloride ions and the edge 564.01 picometres. Lines go to five boxes: a ruler for atoms, 282.0 picometres from ion to ion; a scale, 2.164 grams per cubic centimetre; a detector, a line at 31.70 degrees; a sum of charges, minus 861 kilojoules per mole; and a count, 1.2 times ten to the eighteen ions in a grain of 0.3 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m2-00-one-cell-five-numbers", "source": "figs/M2/m2-00-one-cell-five-numbers.py", "function": "draw", "labels": ["fig:m2-one-cell-five-numbers"], "sha256": "b3452f9ad21882a144f10020c7d2f9b1278203503c5364cf9226641320b3b322", "kind": "structure", "alt": "In the middle one cell of salt, a cube with small sodium ions and large chloride ions and the edge 564.01 picometres. Lines go to five boxes: a ruler for atoms, 282.0 picometres from ion to ion; a scale, 2.164 grams per cubic centimetre; a detector, a line at 31.70 degrees; a sum of charges, minus 861 kilojoules per mole; and a count, 1.2 times ten to the eighteen ions in a grain of 0.3 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

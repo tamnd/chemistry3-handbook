@@ -71,7 +71,7 @@ The digits come from a program that throws a die. It was the first list that it 
 | 9 | −2 | 2 | 4 | −1 | 5 |
 | 10 | 1 | 0 | 1 | 1 | 5 |
 
-*Without a field.* The mean of the squares is 13.4. The law says 16, one for each hop. With only ten walks this is good agreement. In nine of ten labs the mean will lie between 9.2 and 24.4. A typical distance is $\sqrt{16} = 4$ steps, although the empty place made 16.
+*Without a field.* The mean of the squares is 13.4. The law says 16, one for each hop. With only ten walks this is good agreement. In nine of ten labs the mean will lie between 8.8 and 24.9. A typical distance is $\sqrt{16} = 4$ steps, although the empty place made 16.
 
 *Look at single walks.* Two of them ended one step from the start, and one is more than six steps away. No walk tells you what the next one will do.
 

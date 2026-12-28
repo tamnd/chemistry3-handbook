@@ -5,7 +5,7 @@ title: Symbols
 The table lists the quantities of this volume with their symbols, their SI units and the chapter where they come in. The chapters often use handier units: picometres for a distance, g/cm³ for a density, electronvolts for a gap and gigapascals for a pressure.
 
 | Symbol | Quantity | SI unit | Chapter |
-| :--------------- | :------------------------------------------ | :------------------ | --: |
+| :--------------- | :------------------------------------ | :----------------- | --------: |
 | $a$, $b$, $c$ | the three edges of the cell | m | 1 |
 | $\alpha$, $\beta$, $\gamma$ | the three angles of the cell | rad, printed in degrees | 1 |
 | $(x, y, z)$ | a place in the cell, as shares of the edges | none | 1 |

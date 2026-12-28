@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m2-11-spread-of-many-walks from figs/M2/m2-11-steps.py, function many; fig:hop-clouds -->
-<metadata id="m3-figure">{"name": "m2-11-spread-of-many-walks", "source": "figs/M2/m2-11-steps.py", "function": "many", "labels": ["fig:hop-clouds"], "sha256": "d8665a30ddd1686c094aa30eec1ccf719ade33ac086cc5c19e4d8cc25e235b05", "kind": "story", "alt": "Three clouds of 200 points each on the same scale, after 10, 40 and 160 hops. Each cloud has a dashed ring at the square root of the number of hops, 3.2, 6.3 and 12.6 steps. Four times more hops make the cloud twice as wide."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-spread-of-many-walks", "source": "figs/M2/m2-11-steps.py", "function": "many", "labels": ["fig:hop-clouds"], "sha256": "55ed9277ca6eff7e56b9cf38c2ff2fa7f8d853b73a1f3cf6c06a74efdde3db22", "kind": "story", "alt": "Three clouds of 200 points each on the same scale, after 10, 40 and 160 hops. Each cloud has a dashed ring at the square root of the number of hops, 3.2, 6.3 and 12.6 steps. Four times more hops make the cloud twice as wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

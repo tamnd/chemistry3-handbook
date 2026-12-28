@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.12pt" height="255.82pt" viewBox="0 0 376.12 255.82">
 <!-- figure m2-00-chapter-graph from figs/M2/m2-00-chapter-graph.py, function views; fig:m2-chapter-graph -->
-<metadata id="m3-figure">{"name": "m2-00-chapter-graph", "source": "figs/M2/m2-00-chapter-graph.py", "function": "views", "labels": ["fig:m2-chapter-graph"], "sha256": "d10e0e0be25092e0375f158b1de587ef24061ca28394837eb97716dca633eb04", "kind": "map", "alt": "A list of the fourteen chapters in five parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 3 to 4, 1 to 5, 4 to 6, 7 to 8, 9 to 10, 9 to 11, 11 to 12, 4 to 13, 4 to 14. Four columns on the right mark four ways: the whole book; structures, with Chapters 1, 2, 3, 4, 5, 13 and 14; electrons, with 1, 7, 8 and 13; faults and ions, with 1, 4, 9, 10, 11 and 12."}</metadata>
+<metadata id="m3-figure">{"name": "m2-00-chapter-graph", "source": "figs/M2/m2-00-chapter-graph.py", "function": "views", "labels": ["fig:m2-chapter-graph"], "sha256": "68e0895154b41327a19634dd00072f2146c8e920ae5f7a832d9f053db12d5fde", "kind": "map", "alt": "A list of the fourteen chapters in five parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 3 to 4, 1 to 5, 4 to 6, 7 to 8, 9 to 10, 9 to 11, 11 to 12, 4 to 13, 4 to 14. Four columns on the right mark four ways: the whole book; structures, with Chapters 1, 2, 3, 4, 5, 13 and 14; electrons, with 1, 7, 8 and 13; faults and ions, with 1, 4, 9, 10, 11 and 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

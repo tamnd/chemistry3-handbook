@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m2-00-two-ways-to-draw-a-cell from figs/M2/m2-00-two-ways-to-draw-a-cell.py, function draw; fig:m2-two-ways-to-draw-a-cell -->
-<metadata id="m3-figure">{"name": "m2-00-two-ways-to-draw-a-cell", "source": "figs/M2/m2-00-two-ways-to-draw-a-cell.py", "function": "draw", "labels": ["fig:m2-two-ways-to-draw-a-cell"], "sha256": "020a91f074e82d6e8aca4f0d873860d7783668cbc81bdb9d530d54ff1f4315b2", "kind": "structure", "alt": "The same cell of salt three times. Left, small balls at the places of the ions with the box around them, and one sees through. Middle, balls as large as the ions, which touch and hide the inside. Right, only the box and one body in its middle, an octahedron with chloride ions at its six corners and a sodium ion inside."}</metadata>
+<metadata id="m3-figure">{"name": "m2-00-two-ways-to-draw-a-cell", "source": "figs/M2/m2-00-two-ways-to-draw-a-cell.py", "function": "draw", "labels": ["fig:m2-two-ways-to-draw-a-cell"], "sha256": "d25eb1cfdb837c3905a0b09089639c467653f1dc1b34fea05930994e23067130", "kind": "structure", "alt": "The same cell of salt three times. Left, small balls at the places of the ions with the box around them, and one sees through. Middle, balls as large as the ions, which touch and hide the inside. Right, only the box and one body in its middle, an octahedron with chloride ions at its six corners and a sodium ion inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
