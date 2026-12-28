@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure q2-07-check-share from figs/Q2/q2-07-check-share.py, function check; fig:cnf-check-share -->
-<metadata id="m3-figure">{"name": "q2-07-check-share", "source": "figs/Q2/q2-07-check-share.py", "function": "check", "labels": ["fig:cnf-check-share"], "sha256": "370a58563e401cc521093883ae28e51b0bfbbbc46de6efae7c5f03feb5ad20ff", "kind": "graph", "alt": "On the left are three levels: P at 0 kJ/mol with one line, Q at 1.0 with two lines and R at 4.0 with four lines. On the right are three boxes with the shares 43, 32 and 25 percent, with a question mark at each."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-check-share", "source": "figs/Q2/q2-07-check-share.py", "function": "check", "labels": ["fig:cnf-check-share"], "sha256": "8fd2dc281c47f314381773071db7e128f7801df08d426314fc1c794a0ec0d010", "kind": "graph", "alt": "On the left are three levels: P at 0 kJ/mol with one line, Q at 1.0 with two lines and R at 4.0 with four lines. On the right are three boxes with the shares 43, 32 and 25 percent, with a question mark at each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

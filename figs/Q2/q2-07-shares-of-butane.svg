@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure q2-07-shares-of-butane from figs/Q2/q2-07-shares-of-butane.py, function share; fig:cnf-shares-t -->
-<metadata id="m3-figure">{"name": "q2-07-shares-of-butane", "source": "figs/Q2/q2-07-shares-of-butane.py", "function": "share", "labels": ["fig:cnf-shares-t"], "sha256": "a17b49c9b7d93b080f434012696beeec89371130e05d6f3fbc77af7e8548b356", "kind": "graph", "alt": "A graph with the temperature from 0 to 1200 K to the right and the share of anti butane from 0 to 100 percent upwards. The line starts at 100 percent, falls through 93 percent at 100 K, 60 percent at 298 K and 41 percent at 1000 K, and comes near to a dashed line at 33 percent."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-shares-of-butane", "source": "figs/Q2/q2-07-shares-of-butane.py", "function": "share", "labels": ["fig:cnf-shares-t"], "sha256": "66495a4eb2436686f1176f244f9b2a5600e3cc2d7fa1822e152135d6ac26fbd3", "kind": "graph", "alt": "A graph with the temperature from 0 to 1200 K to the right and the share of anti butane from 0 to 100 percent upwards. The line starts at 100 percent, falls through 93 percent at 100 K, 60 percent at 298 K and 41 percent at 1000 K, and comes near to a dashed line at 33 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

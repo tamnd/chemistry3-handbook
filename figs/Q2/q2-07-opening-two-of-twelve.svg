@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure q2-07-opening-two-of-twelve from figs/Q2/q2-07-opening-two-of-twelve.py, function opening; fig:cnf-opening -->
-<metadata id="m3-figure">{"name": "q2-07-opening-two-of-twelve", "source": "figs/Q2/q2-07-opening-two-of-twelve.py", "function": "opening", "labels": ["fig:cnf-opening"], "sha256": "7c32883b5db4f52342920a5e66e7e8b7ce22785e2abb811f5eb4df61299b457c", "kind": "drawing", "alt": "On the left a narrow opening sends out a thin beam in which four single molecules of alanine fly far from each other. A blue wave crosses the beam. On the right stand twelve boxes in three rows. Two of them are filled and carry the names I and IIa. The other ten are empty and carry a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-opening-two-of-twelve", "source": "figs/Q2/q2-07-opening-two-of-twelve.py", "function": "opening", "labels": ["fig:cnf-opening"], "sha256": "12463181d21d64361594110715287cfa6eb8007581ff94343df008ed9869cc5c", "kind": "drawing", "alt": "On the left a narrow opening sends out a thin beam in which four single molecules of alanine fly far from each other. A blue wave crosses the beam. On the right stand twelve boxes in three rows. Two of them are filled and carry the names I and IIa. The other ten are empty and carry a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

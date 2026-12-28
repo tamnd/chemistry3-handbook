@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure q2-07-one-start-one-shape from figs/Q2/q2-07-one-start-one-shape.py, function starts; fig:cnf-one-start -->
-<metadata id="m3-figure">{"name": "q2-07-one-start-one-shape", "source": "figs/Q2/q2-07-one-start-one-shape.py", "function": "starts", "labels": ["fig:cnf-one-start"], "sha256": "c2517fc335822a14ba7ef1648f87570adcb709353d7d9f057530e04a2f3aaa4e", "kind": "graph", "alt": "A graph with the number of the start from 1 to 100 to the right and the energy of the valley from 0 to 30 kJ/mol upwards. One hundred circles lie on six lines between 16.7 and 27.0 kJ/mol. The lines carry 24, 24, 24, 14, 8 and 6 circles. Two dashed lines near 0 kJ/mol have no circle."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-one-start-one-shape", "source": "figs/Q2/q2-07-one-start-one-shape.py", "function": "starts", "labels": ["fig:cnf-one-start"], "sha256": "77e8fae6e4fbe68e13ad9cd45b0a8968df00d25b043014e05ba3b3cd1491a12e", "kind": "graph", "alt": "A graph with the number of the start from 1 to 100 to the right and the energy of the valley from 0 to 30 kJ/mol upwards. One hundred circles lie on six lines between 16.7 and 27.0 kJ/mol. The lines carry 24, 24, 24, 14, 8 and 6 circles. Two dashed lines near 0 kJ/mol have no circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

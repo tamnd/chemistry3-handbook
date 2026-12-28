@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure q2-07-same-or-not from figs/Q2/q2-07-same-or-not.py, function same; fig:cnf-same-or-not -->
-<metadata id="m3-figure">{"name": "q2-07-same-or-not", "source": "figs/Q2/q2-07-same-or-not.py", "function": "same", "labels": ["fig:cnf-same-or-not"], "sha256": "7c29e5f59caa6d44f6a6510eeb8f17b656d6cd37c127dbc579eeddbe91de2da5", "kind": "drawing", "alt": "Three pairs of chains of four carbon atoms. In the first pair the two chains lie on each other, with a small shift. In the second pair the last atom of one chain points to the reader and that of the other away from the reader. In the third pair one chain is flat and stretched and the other one is bent."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-same-or-not", "source": "figs/Q2/q2-07-same-or-not.py", "function": "same", "labels": ["fig:cnf-same-or-not"], "sha256": "bf4a6dff7cd0bb0fe43bb3a4ec6645c24d2d62cf1f2bde696064ee0f4cfbe38d", "kind": "drawing", "alt": "Three pairs of chains of four carbon atoms. In the first pair the two chains lie on each other, with a small shift. In the second pair the last atom of one chain points to the reader and that of the other away from the reader. In the third pair one chain is flat and stretched and the other one is bent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

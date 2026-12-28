@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure q2-07-window-of-energy from figs/Q2/q2-07-window-of-energy.py, function window; fig:cnf-window -->
-<metadata id="m3-figure">{"name": "q2-07-window-of-energy", "source": "figs/Q2/q2-07-window-of-energy.py", "function": "window", "labels": ["fig:cnf-window"], "sha256": "b6643f2eade8daf4424e52e673d89216780c099d570e8f0f8474f4f53bff050e", "kind": "graph", "alt": "A graph with the energy by MMFF94 from 0 to 60 kJ/mol to the right and the energy by GFN2-xTB from 0 to 35 upwards, with a circle for each of eleven shapes. A shaded strip from 0 to 12 holds only shapes 1 and 2, at 10.3 and 12.6 upwards. Shape 4, the lowest one by GFN2-xTB, lies at 17.3 to the right. A dashed line at 27 to the right has shapes 3 to 8 before it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-window-of-energy", "source": "figs/Q2/q2-07-window-of-energy.py", "function": "window", "labels": ["fig:cnf-window"], "sha256": "3bbfee215f2292b65cf1ae543bcce37b498b794b60dcb4a01f8441ee888aa0f9", "kind": "graph", "alt": "A graph with the energy by MMFF94 from 0 to 60 kJ/mol to the right and the energy by GFN2-xTB from 0 to 35 upwards, with a circle for each of eleven shapes. A shaded strip from 0 to 12 holds only shapes 1 and 2, at 10.3 and 12.6 upwards. Shape 4, the lowest one by GFN2-xTB, lies at 17.3 to the right. A dashed line at 27 to the right has shapes 3 to 8 before it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

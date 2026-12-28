@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure q2-07-mirror-shapes-count from figs/Q2/q2-07-mirror-shapes-count.py, function mirror; fig:cnf-mirror -->
-<metadata id="m3-figure">{"name": "q2-07-mirror-shapes-count", "source": "figs/Q2/q2-07-mirror-shapes-count.py", "function": "mirror", "labels": ["fig:cnf-mirror"], "sha256": "c5ee7a73bca47e2bd1db04c04d5a18e0ae36af9e46fed4be9482b08114c79d9a", "kind": "molecule-3d", "alt": "Two butane molecules as balls and sticks with a dashed upright line between them. The right one is the mirror image of the left one. Under them stand plus 60 degrees and minus 60 degrees, and over the line stands the same energy."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-mirror-shapes-count", "source": "figs/Q2/q2-07-mirror-shapes-count.py", "function": "mirror", "labels": ["fig:cnf-mirror"], "sha256": "faea6ac5ddc0caca3e66adbb35acfbb5100e20daf08ba6057a056684b62aa163", "kind": "molecule-3d", "alt": "Two butane molecules as balls and sticks with a dashed upright line between them. The right one is the mirror image of the left one. Under them stand plus 60 degrees and minus 60 degrees, and over the line stands the same energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

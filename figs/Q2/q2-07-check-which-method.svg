@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure q2-07-check-which-method from figs/Q2/q2-07-check-which-method.py, function which; fig:cnf-check-method -->
-<metadata id="m3-figure">{"name": "q2-07-check-which-method", "source": "figs/Q2/q2-07-check-which-method.py", "function": "which", "labels": ["fig:cnf-check-method"], "sha256": "d570f7f10577e2bac1718401f8962c13564cc9bc91c0b1af0ce09aaa5ffcfeaa", "kind": "graph", "alt": "A graph of the energy of butane against the angle of its middle bond from 0 to 180 degrees, with three curves. Curve A falls from 14.8 at 0 degrees to about 2 at 75 degrees, has a low hill of 4.4 at 120 degrees and no deep valley at 60. Curve B starts at 16.6, has a valley of 2.9 near 60 degrees and a top of 15.2 at 120. Curve C starts at 13.7, is zero at 60 degrees, has a top of 13.7 at 120 and is zero at 180."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-check-which-method", "source": "figs/Q2/q2-07-check-which-method.py", "function": "which", "labels": ["fig:cnf-check-method"], "sha256": "9f59f42aff745ee6c6496a38a062bead2ce06ed0b3c31ea94e2fc40a43c4ecbb", "kind": "graph", "alt": "A graph of the energy of butane against the angle of its middle bond from 0 to 180 degrees, with three curves. Curve A falls from 14.8 at 0 degrees to about 2 at 75 degrees, has a low hill of 4.4 at 120 degrees and no deep valley at 60. Curve B starts at 16.6, has a valley of 2.9 near 60 degrees and a top of 15.2 at 120. Curve C starts at 13.7, is zero at 60 degrees, has a top of 13.7 at 120 and is zero at 180."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

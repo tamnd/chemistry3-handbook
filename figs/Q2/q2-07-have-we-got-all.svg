@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure q2-07-have-we-got-all from figs/Q2/q2-07-have-we-got-all.py, function got; fig:cnf-got-all -->
-<metadata id="m3-figure">{"name": "q2-07-have-we-got-all", "source": "figs/Q2/q2-07-have-we-got-all.py", "function": "got", "labels": ["fig:cnf-got-all"], "sha256": "b954fbc0482bdd7660d9c1c02eaacc7c212869eac613eddd048eb9517788aafd", "kind": "graph", "alt": "A graph with the number of tries from 0 to 100 to the right and the number of different shapes from 0 to 12 upwards. The line of the list by rule climbs in steps to 11 at try 31 and ends at try 36. The line of the list by chance climbs to 5 at try 11 and to 6 at try 42, and then it stays flat up to try 100."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-have-we-got-all", "source": "figs/Q2/q2-07-have-we-got-all.py", "function": "got", "labels": ["fig:cnf-got-all"], "sha256": "282b8b6d31c50ff83b22cd6ecd560c22748f0ac28b9139b9b4a85fae0896a035", "kind": "graph", "alt": "A graph with the number of tries from 0 to 100 to the right and the number of different shapes from 0 to 12 upwards. The line of the list by rule climbs in steps to 11 at try 31 and ends at try 36. The line of the list by chance climbs to 5 at try 11 and to 6 at try 42, and then it stays flat up to try 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

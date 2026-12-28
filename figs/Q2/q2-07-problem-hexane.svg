@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure q2-07-problem-hexane from figs/Q2/q2-07-problem-hexane.py, function hexane; fig:cnf-problem-hexane -->
-<metadata id="m3-figure">{"name": "q2-07-problem-hexane", "source": "figs/Q2/q2-07-problem-hexane.py", "function": "hexane", "labels": ["fig:cnf-problem-hexane"], "sha256": "3fd5761f34b8fcb75ec08ea0b4592be09020a2c1025183b44dd02389c748ee16", "kind": "graph", "alt": "Bars for the shares of seven kinds of shapes of hexane, in percent, by the reference, MMFF94 and GFN2-xTB. No bend: 21, 29, 22. One bend at an end: 31, 34, 33. One in the middle: 15, 16, 18. Two neighbours: 17, 11, 12. Two ends equal: 6, 5, 7. Two ends opposite: 5, 4, 6. Three equal: 5, 2, 2."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-problem-hexane", "source": "figs/Q2/q2-07-problem-hexane.py", "function": "hexane", "labels": ["fig:cnf-problem-hexane"], "sha256": "5e08ec0b315f6ec8d6c2a9b1f379544aab8b62be3ac3014544bf83c3e36aaed8", "kind": "graph", "alt": "Bars for the shares of seven kinds of shapes of hexane, in percent, by the reference, MMFF94 and GFN2-xTB. No bend: 21, 29, 22. One bend at an end: 31, 34, 33. One in the middle: 15, 16, 18. Two neighbours: 17, 11, 12. Two ends equal: 6, 5, 7. Two ends opposite: 5, 4, 6. Three equal: 5, 2, 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

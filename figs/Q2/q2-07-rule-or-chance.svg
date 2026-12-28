@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure q2-07-rule-or-chance from figs/Q2/q2-07-rule-or-chance.py, function maps; fig:cnf-rule-chance -->
-<metadata id="m3-figure">{"name": "q2-07-rule-or-chance", "source": "figs/Q2/q2-07-rule-or-chance.py", "function": "maps", "labels": ["fig:cnf-rule-chance"], "sha256": "59f91e759d5130d575b8fefb50c971df98d77ccc9cafa210c9d0da26d9bceda4", "kind": "drawing", "alt": "Two square maps with the same five coloured regions, each with a cross at its lowest point. The left map has 36 dots in six rows of six. The right map has 36 dots by chance: some lie close together, and there are holes without a dot."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-rule-or-chance", "source": "figs/Q2/q2-07-rule-or-chance.py", "function": "maps", "labels": ["fig:cnf-rule-chance"], "sha256": "378597eecb4873e74e8bd64354fe0c8c127eff86ad95288ea25ee66a10694907", "kind": "drawing", "alt": "Two square maps with the same five coloured regions, each with a cross at its lowest point. The left map has 36 dots in six rows of six. The right map has 36 dots by chance: some lie close together, and there are holes without a dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure q2-07-two-bonds-to-hold from figs/Q2/q2-07-two-bonds-to-hold.py, function hold; fig:cnf-two-bonds -->
-<metadata id="m3-figure">{"name": "q2-07-two-bonds-to-hold", "source": "figs/Q2/q2-07-two-bonds-to-hold.py", "function": "hold", "labels": ["fig:cnf-two-bonds"], "sha256": "4bc15cc5598a50c746ca0d3d6b9cfd9c10e683fdda57c7a80c9250e769610157", "kind": "molecule-3d", "alt": "Two shapes of alanine as balls and sticks. In shape I two dashed lines go from the two hydrogen atoms of the nitrogen to one oxygen atom, with the lengths 2.70 and 2.88 angstroms. In shape IIa one dashed line goes from the hydrogen atom of the acid group to the nitrogen, with 1.96 angstroms."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-two-bonds-to-hold", "source": "figs/Q2/q2-07-two-bonds-to-hold.py", "function": "hold", "labels": ["fig:cnf-two-bonds"], "sha256": "c982539d833f84d22ccf64b1295c271d389976e115a9f11bac1fa9ec3a4014ac", "kind": "molecule-3d", "alt": "Two shapes of alanine as balls and sticks. In shape I two dashed lines go from the two hydrogen atoms of the nitrogen to one oxygen atom, with the lengths 2.70 and 2.88 angstroms. In shape IIa one dashed line goes from the hydrogen atom of the acid group to the nitrogen, with 1.96 angstroms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure q2-07-third-shape-slides-away from figs/Q2/q2-07-third-shape-slides-away.py, function slide; fig:cnf-slides -->
-<metadata id="m3-figure">{"name": "q2-07-third-shape-slides-away", "source": "figs/Q2/q2-07-third-shape-slides-away.py", "function": "slide", "labels": ["fig:cnf-slides"], "sha256": "2aad6de9b5722a28e7385562232cbc9eb05a7e05a22e4330f452a8dde15c513f", "kind": "energy-profile", "alt": "A graph with the angle of the bond to the acid group from minus 180 to 180 degrees to the right and the energy from 0 to 10 kJ/mol upwards. The deep valley of shape I lies near minus 15 degrees. At both ends lies a second valley at 4.9 kJ/mol. The pass on the left is 6.9 high and the one on the right 7.8. An arrow goes from the second valley over the left pass down to shape I."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-third-shape-slides-away", "source": "figs/Q2/q2-07-third-shape-slides-away.py", "function": "slide", "labels": ["fig:cnf-slides"], "sha256": "f52e7a66036187bcbe5c4ad829cd278ae74375a8ab86cd5a755cf12f285be6e1", "kind": "energy-profile", "alt": "A graph with the angle of the bond to the acid group from minus 180 to 180 degrees to the right and the energy from 0 to 10 kJ/mol upwards. The deep valley of shape I lies near minus 15 degrees. At both ends lies a second valley at 4.9 kJ/mol. The pass on the left is 6.9 high and the one on the right 7.8. An arrow goes from the second valley over the left pass down to shape I."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

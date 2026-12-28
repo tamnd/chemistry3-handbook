@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure q2-07-check-count-the-shapes from figs/Q2/q2-07-check-count-the-shapes.py, function count; fig:cnf-check-count -->
-<metadata id="m3-figure">{"name": "q2-07-check-count-the-shapes", "source": "figs/Q2/q2-07-check-count-the-shapes.py", "function": "count", "labels": ["fig:cnf-check-count"], "sha256": "426f8695ba0937b039eb862b4c6d9c2af53ee0aa221c9798ce42217e675b66e2", "kind": "molecule-3d", "alt": "Three molecules as balls and sticks, marked A, B and C. A has three carbon atoms in a row. B has two carbon atoms and one oxygen atom that carries a hydrogen atom. C has six carbon atoms in a zigzag."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-check-count-the-shapes", "source": "figs/Q2/q2-07-check-count-the-shapes.py", "function": "count", "labels": ["fig:cnf-check-count"], "sha256": "ea22a25fe6c4ea47757036ee1d9045ea69fe38704b1df1b9a8fdcf208dc664e7", "kind": "molecule-3d", "alt": "Three molecules as balls and sticks, marked A, B and C. A has three carbon atoms in a row. B has two carbon atoms and one oxygen atom that carries a hydrogen atom. C has six carbon atoms in a zigzag."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.92pt" height="190.87pt" viewBox="0 0 339.92 190.87">
 <!-- figure q2-07-problem-axial from figs/Q2/q2-07-problem-axial.py, function two; fig:cnf-problem-axial -->
-<metadata id="m3-figure">{"name": "q2-07-problem-axial", "source": "figs/Q2/q2-07-problem-axial.py", "function": "two", "labels": ["fig:cnf-problem-axial"], "sha256": "aa07cb853ecd693763e0bef90937b142d5fe96cce57449548f6f5afe2bd62259", "kind": "molecule-3d", "alt": "Two chairs of methylcyclohexane as balls and sticks. On the left the methyl group points outward, away from the ring. On the right it stands upright, and its hydrogen atoms are near two hydrogen atoms that also stand upright on the same side of the ring."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-problem-axial", "source": "figs/Q2/q2-07-problem-axial.py", "function": "two", "labels": ["fig:cnf-problem-axial"], "sha256": "b4c47b53a6ee4f3b3d78a6e4bb8794b50a7ddf0c051c6c737002d5da479d315d", "kind": "molecule-3d", "alt": "Two chairs of methylcyclohexane as balls and sticks. On the left the methyl group points outward, away from the ring. On the right it stands upright, and its hydrogen atoms are near two hydrogen atoms that also stand upright on the same side of the ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

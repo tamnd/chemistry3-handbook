@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure q2-07-error-lowest-is-all from figs/Q2/q2-07-error-lowest-is-all.py, function lowest; fig:cnf-lowest -->
-<metadata id="m3-figure">{"name": "q2-07-error-lowest-is-all", "source": "figs/Q2/q2-07-error-lowest-is-all.py", "function": "lowest", "labels": ["fig:cnf-lowest"], "sha256": "d0b75b7e9b818d332399f8fa4d0b3bf737e363b4489b7b961dbb7901ed3c837d", "kind": "graph", "alt": "Four pairs of bars. The share of the lowest shape is 60 percent for butane, 40 for pentane, 26 for hexane and 17 for heptane. The share of all other shapes grows from 40 to 83 percent."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-error-lowest-is-all", "source": "figs/Q2/q2-07-error-lowest-is-all.py", "function": "lowest", "labels": ["fig:cnf-lowest"], "sha256": "70f31c85e38851450f4dfff67eebcc504e0f140c3dd7b4515bba507a729c10b4", "kind": "graph", "alt": "Four pairs of bars. The share of the lowest shape is 60 percent for butane, 40 for pentane, 26 for hexane and 17 for heptane. The share of all other shapes grows from 40 to 83 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

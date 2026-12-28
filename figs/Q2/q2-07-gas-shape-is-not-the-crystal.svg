@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure q2-07-gas-shape-is-not-the-crystal from figs/Q2/q2-07-gas-shape-is-not-the-crystal.py, function two; fig:cnf-gas-crystal -->
-<metadata id="m3-figure">{"name": "q2-07-gas-shape-is-not-the-crystal", "source": "figs/Q2/q2-07-gas-shape-is-not-the-crystal.py", "function": "two", "labels": ["fig:cnf-gas-crystal"], "sha256": "08d1ce5edeb59269bb16d8920728fd9310cfdf7849f041fdc5b9b36571532ade", "kind": "drawing", "alt": "On the left, in the crystal, alanine with three hydrogen atoms at the nitrogen and none at the oxygen. The nitrogen side has a plus sign and the oxygen side a minus sign, and signs of the opposite charge of the neighbours stand around it. On the right, in the gas, one alanine molecule with no neighbour, and dashed lines between its own parts."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-gas-shape-is-not-the-crystal", "source": "figs/Q2/q2-07-gas-shape-is-not-the-crystal.py", "function": "two", "labels": ["fig:cnf-gas-crystal"], "sha256": "9bbfa155a6405011df8223244469a2aecf1aa6c621ad9cdccf6e3815965ddb78", "kind": "drawing", "alt": "On the left, in the crystal, alanine with three hydrogen atoms at the nitrogen and none at the oxygen. The nitrogen side has a plus sign and the oxygen side a minus sign, and signs of the opposite charge of the neighbours stand around it. On the right, in the gas, one alanine molecule with no neighbour, and dashed lines between its own parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure q2-07-three-views-alanine from figs/Q2/q2-07-three-views-alanine.py, function views; fig:cnf-three-views -->
-<metadata id="m3-figure">{"name": "q2-07-three-views-alanine", "source": "figs/Q2/q2-07-three-views-alanine.py", "function": "views", "labels": ["fig:cnf-three-views"], "sha256": "f30db3db24603d5b68de88b204c3f730375e95ae66616c83ea88d1f8a74b137b", "kind": "three-views", "alt": "Three pictures side by side. First a small heap of white powder on a dish. Then two molecules of alanine as balls and sticks in two shapes. Then a table with a line for each shape: I with 0.0, II minus with 2.9, II with 3.3 and III minus with 5.0 kJ/mol, and dots for eight more lines."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-three-views-alanine", "source": "figs/Q2/q2-07-three-views-alanine.py", "function": "views", "labels": ["fig:cnf-three-views"], "sha256": "8915eff734648493c50b3317d0f6b96d18e2844f43aeb234362577c225554f20", "kind": "three-views", "alt": "Three pictures side by side. First a small heap of white powder on a dish. Then two molecules of alanine as balls and sticks in two shapes. Then a table with a line for each shape: I with 0.0, II minus with 2.9, II with 3.3 and III minus with 5.0 kJ/mol, and dots for eight more lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

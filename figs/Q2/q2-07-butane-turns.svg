@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure q2-07-butane-turns from figs/Q2/q2-07-butane-turns.py, function turns; fig:cnf-turns -->
-<metadata id="m3-figure">{"name": "q2-07-butane-turns", "source": "figs/Q2/q2-07-butane-turns.py", "function": "turns", "labels": ["fig:cnf-turns"], "sha256": "62233c701a5d5c73de0b4e5323e12d619a0f9e86e2cd77ee57da135c99795e8a", "kind": "energy-profile", "alt": "A graph with the angle of the middle bond of butane from minus 180 to 180 degrees and the energy from 0 to 22 kJ/mol. A black line with valleys at both ends, anti, and at plus and minus 65 degrees, gauche, has its top at 0 degrees with 17. Open teal circles follow it and lie higher at the top, with 21. A red dot on the line at 90 degrees belongs to the carbon chain drawn beside it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-butane-turns", "source": "figs/Q2/q2-07-butane-turns.py", "function": "turns", "labels": ["fig:cnf-turns"], "sha256": "d81b5a465859ea505c7b5ec543b39d2fcd774b62c7ad5146a4bc3c6c6ba79641", "kind": "energy-profile", "alt": "A graph with the angle of the middle bond of butane from minus 180 to 180 degrees and the energy from 0 to 22 kJ/mol. A black line with valleys at both ends, anti, and at plus and minus 65 degrees, gauche, has its top at 0 degrees with 17. Open teal circles reach 21 at the top, and only 11 at the two passes at the sides, where the line has 15. A red dot on the line at 90 degrees belongs to the carbon chain drawn beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

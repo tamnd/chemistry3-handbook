@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure q2-07-error-into-share from figs/Q2/q2-07-error-into-share.py, function errors; fig:cnf-error-share -->
-<metadata id="m3-figure">{"name": "q2-07-error-into-share", "source": "figs/Q2/q2-07-error-into-share.py", "function": "errors", "labels": ["fig:cnf-error-share"], "sha256": "a5d5a366358780daf43d8109e1a463544ad41a571423ea86cebdab53fbffb02f", "kind": "graph", "alt": "Three bars over a scale of the share from 0 to 100 percent, with an upright line at 60.4 percent. The bar for an error of 1 kJ/mol goes from 50 to 69 percent, the one for 2 from 40 to 77, and the one for 4 from 23 to 88."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-error-into-share", "source": "figs/Q2/q2-07-error-into-share.py", "function": "errors", "labels": ["fig:cnf-error-share"], "sha256": "1bae2e5277426eadf38c207e889c28c113e15e4353bbdec49bfedf060b4b93ec", "kind": "graph", "alt": "Three bars over a scale of the share from 0 to 100 percent, with an upright line at 60.4 percent. The bar for an error of 1 kJ/mol goes from 50 to 69 percent, the one for 2 from 40 to 77, and the one for 4 from 23 to 88."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

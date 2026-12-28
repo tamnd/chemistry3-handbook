@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.87pt" viewBox="0 0 378.1 165.87">
 <!-- figure q2-07-bump-takes-one-out from figs/Q2/q2-07-bump-takes-one-out.py, function bump; fig:cnf-bump -->
-<metadata id="m3-figure">{"name": "q2-07-bump-takes-one-out", "source": "figs/Q2/q2-07-bump-takes-one-out.py", "function": "bump", "labels": ["fig:cnf-bump"], "sha256": "413729ec6c256873ca677e83a7b5237274e1b302b0f1c2df54d0396161a3b88b", "kind": "drawing", "alt": "Two chains of five carbon atoms, each with its two ends at the foot of the picture and a large circle around each end. In the chain plus plus the ends are 3.53 angstroms apart and the circles only just touch. In the chain plus minus they are 2.50 angstroms apart and the circles overlap by much."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-bump-takes-one-out", "source": "figs/Q2/q2-07-bump-takes-one-out.py", "function": "bump", "labels": ["fig:cnf-bump"], "sha256": "3aa7580df962411fa8536a0aa878c5ed6d123ae3edc5e31f63c3297b0d52bfe7", "kind": "drawing", "alt": "Two chains of five carbon atoms, each with its two ends at the foot of the picture and a large circle around each end. In the chain plus plus the ends are 3.53 angstroms apart and the circles only just touch. In the chain plus minus they are 2.50 angstroms apart and the circles overlap by much."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

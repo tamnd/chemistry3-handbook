@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure q2-07-count-with-equals from figs/Q2/q2-07-count-with-equals.py, function equals; fig:cnf-equals -->
-<metadata id="m3-figure">{"name": "q2-07-count-with-equals", "source": "figs/Q2/q2-07-count-with-equals.py", "function": "equals", "labels": ["fig:cnf-equals"], "sha256": "fc7f9b4de2c253a981a4d5d4666832576893a18854fef0d49c5ce446a10a2894", "kind": "drawing", "alt": "Four frames with chains of five carbon atoms. The first frame has one chain, a a, a flat zigzag. The second has four chains, a plus, plus a, a minus and minus a. An equals sign joins those that are the same chain read from the other end, and dashed lines join mirror images. The third frame has plus plus and its mirror image minus minus. The fourth has plus minus and minus plus with an equals sign."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-count-with-equals", "source": "figs/Q2/q2-07-count-with-equals.py", "function": "equals", "labels": ["fig:cnf-equals"], "sha256": "b92b843e4dd7b378690a6a4839ddefae1827a2442f20f17d837a1b3f708e3351", "kind": "drawing", "alt": "Four frames with chains of five carbon atoms. The first frame has one chain, a a, a flat zigzag. The second has four chains, a plus, plus a, a minus and minus a. An equals sign joins those that are the same chain read from the other end, and dashed lines join mirror images. The third frame has plus plus and its mirror image minus minus. The fourth has plus minus and minus plus with an equals sign."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure q2-07-error-optimizer-finds-lowest from figs/Q2/q2-07-error-optimizer-finds-lowest.py, function ends; fig:cnf-optimizer -->
-<metadata id="m3-figure">{"name": "q2-07-error-optimizer-finds-lowest", "source": "figs/Q2/q2-07-error-optimizer-finds-lowest.py", "function": "ends", "labels": ["fig:cnf-optimizer"], "sha256": "c117349d9303a7629b53438f997327d0cb8d23172a289499955d65aafe920924", "kind": "energy-profile", "alt": "The curve of butane from minus 30 to 210 degrees with three starts. A start at 20 degrees goes down to gauche at 65 degrees. A start at 105 degrees also goes down to gauche. A start at 135 degrees goes down to the deeper valley anti at 180 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-error-optimizer-finds-lowest", "source": "figs/Q2/q2-07-error-optimizer-finds-lowest.py", "function": "ends", "labels": ["fig:cnf-optimizer"], "sha256": "2e6193053d33342c4873ac196eae4c91cfc1a01d2c2f3e2d99fe5facd9d09446", "kind": "energy-profile", "alt": "The curve of butane from minus 30 to 210 degrees with three starts. A start at 20 degrees goes down to gauche at 65 degrees. A start at 105 degrees also goes down to gauche. A start at 135 degrees goes down to the deeper valley anti at 180 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

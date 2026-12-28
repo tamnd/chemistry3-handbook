@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.55pt" height="212.47pt" viewBox="0 0 364.55 212.47">
 <!-- figure q2-07-mixture-lies-lower from figs/Q2/q2-07-mixture-lies-lower.py, function mixture; fig:cnf-mixture-lower -->
-<metadata id="m3-figure">{"name": "q2-07-mixture-lies-lower", "source": "figs/Q2/q2-07-mixture-lies-lower.py", "function": "mixture", "labels": ["fig:cnf-mixture-lower"], "sha256": "da8c1358feb97110a8d5478ebbbee7da0d7cd6f333b91a634ad384ee46b50610", "kind": "energy-profile", "alt": "Levels of energy above the anti shape of butane. Anti lies at 0 and carries 60 percent, two gauche shapes lie at 2.76 kJ/mol and carry 20 percent each. The mean energy of the mixture lies at 1.09. From there an arrow of 2.35 goes down to the Gibbs energy of the mixture at minus 1.25."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-mixture-lies-lower", "source": "figs/Q2/q2-07-mixture-lies-lower.py", "function": "mixture", "labels": ["fig:cnf-mixture-lower"], "sha256": "3533c9aacc1b6e79600102bf92e4d3c9987e7da52bcfa15c1c6ff6e43aa60ac3", "kind": "energy-profile", "alt": "Levels of energy above the anti shape of butane. Anti lies at 0 and carries 60 percent, two gauche shapes lie at 2.76 kJ/mol and carry 20 percent each. The mean energy of the mixture lies at 1.09. From there an arrow of 2.35 goes down to the Gibbs energy of the mixture at minus 1.25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

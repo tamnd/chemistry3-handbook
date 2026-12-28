@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure q2-07-lab-table-of-angles from figs/Q2/q2-07-lab-table-of-angles.py, function sheet; fig:cnf-lab-sheet -->
-<metadata id="m3-figure">{"name": "q2-07-lab-table-of-angles", "source": "figs/Q2/q2-07-lab-table-of-angles.py", "function": "sheet", "labels": ["fig:cnf-lab-sheet"], "sha256": "d3a634d5a589e0d2f78e5e0bf171b2968e71f6c8cb5634c591fe60db633d25cb", "kind": "drawing", "alt": "An empty table with three columns for the choice at the first bond and three rows for the choice at the second bond: a, plus and minus. Each of the nine cells has a line for the distance from ball 1 to ball 5 and a small box for a bump."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-lab-table-of-angles", "source": "figs/Q2/q2-07-lab-table-of-angles.py", "function": "sheet", "labels": ["fig:cnf-lab-sheet"], "sha256": "f8ec6a2c2848f22a18e1835946150006237380325a05243685f0eb59cf223790", "kind": "drawing", "alt": "An empty table with three columns for the choice at the first bond and three rows for the choice at the second bond: a, plus and minus. Each of the nine cells has a line for the distance from ball 1 to ball 5 and a small box for a bump."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

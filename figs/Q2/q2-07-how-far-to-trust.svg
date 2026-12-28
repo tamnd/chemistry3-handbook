@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure q2-07-how-far-to-trust from figs/Q2/q2-07-how-far-to-trust.py, function trust; fig:cnf-trust -->
-<metadata id="m3-figure">{"name": "q2-07-how-far-to-trust", "source": "figs/Q2/q2-07-how-far-to-trust.py", "function": "trust", "labels": ["fig:cnf-trust"], "sha256": "33e68fcfc9c0bfe56be2b43ae313c3647c4e0233ed32c13e3cdc127682f491be", "kind": "graph", "alt": "A graph of errors from minus 2 to plus 11 kJ/mol for fifteen shapes. For the nine shapes without a bump the orange squares lie between 0.4 and 3.3 and the teal circles between minus 0.4 and 2.1. For the six shapes with a bump the squares rise from 4.1 to 10.3, and the circles lie between minus 1.8 and minus 0.1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-how-far-to-trust", "source": "figs/Q2/q2-07-how-far-to-trust.py", "function": "trust", "labels": ["fig:cnf-trust"], "sha256": "10ead074a8d6545581b76f02e2492c9a16ec1f64bfe232a32e41127d44943593", "kind": "graph", "alt": "A graph of errors from minus 2 to plus 11 kJ/mol for fifteen shapes. For the nine shapes without a bump the orange squares lie between 0.4 and 3.3 and the teal circles between minus 0.4 and 2.1. For the six shapes with a bump the squares rise from 4.1 to 10.3, and the circles lie between minus 1.8 and minus 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

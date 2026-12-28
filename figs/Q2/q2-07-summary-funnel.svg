@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure q2-07-summary-funnel from figs/Q2/q2-07-summary-funnel.py, function steps; fig:cnf-summary -->
-<metadata id="m3-figure">{"name": "q2-07-summary-funnel", "source": "figs/Q2/q2-07-summary-funnel.py", "function": "steps", "labels": ["fig:cnf-summary"], "sha256": "b2c0310aeaae68deff56eb1c45cd86996909f518b9d9aa8fae34f1d72d19a58a", "kind": "drawing", "alt": "Four boxes in a row, joined by arrows. Count: three to the power n choices, fewer shapes. Search: by rule or by chance. Sort: a cheap method, then a good one. Weigh: copies and Gibbs energy. An arrow from the last box leads to the words: a mean that you can compare with a measurement."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-summary-funnel", "source": "figs/Q2/q2-07-summary-funnel.py", "function": "steps", "labels": ["fig:cnf-summary"], "sha256": "e54c4f621f3df42e30b4847b133c2e779733242b218dd6dc335ee6a8020f447d", "kind": "drawing", "alt": "Four boxes in a row, joined by arrows. Count: three to the power n choices, fewer shapes. Search: by rule or by chance. Sort: a cheap method, then a good one. Weigh: copies and Gibbs energy. An arrow from the last box leads to the words: a mean that you can compare with a measurement."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

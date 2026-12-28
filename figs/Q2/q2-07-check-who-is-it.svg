@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="100.87pt" viewBox="0 0 378.1 100.87">
 <!-- figure q2-07-check-who-is-it from figs/Q2/q2-07-check-who-is-it.py, function who; fig:cnf-check-who -->
-<metadata id="m3-figure">{"name": "q2-07-check-who-is-it", "source": "figs/Q2/q2-07-check-who-is-it.py", "function": "who", "labels": ["fig:cnf-check-who"], "sha256": "e359c6a9394f27875bd0bf80d66f310b0d1237e988c984f5d207bb94b1842aef", "kind": "drawing", "alt": "A table with three constants in MHz in each row. Measured: 4973.05, 3228.34, 2307.81. Candidate A, computed: 5061.61, 3070.85, 2273.39. Candidate B, computed: 4972.03, 3192.26, 2326.00."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-check-who-is-it", "source": "figs/Q2/q2-07-check-who-is-it.py", "function": "who", "labels": ["fig:cnf-check-who"], "sha256": "b8c81ae241f29cabbdcaaeafa7fcfc2689a8b61f576232999bffaaa2d1cbc5e3", "kind": "drawing", "alt": "A table with three constants in MHz in each row. Measured: 4973.05, 3228.34, 2307.81. Candidate A, computed: 5061.61, 3070.85, 2273.39. Candidate B, computed: 4972.03, 3192.26, 2326.00."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

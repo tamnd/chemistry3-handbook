@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure q2-07-many-poor-against-one-good from figs/Q2/q2-07-many-poor-against-one-good.py, function crowd; fig:cnf-many-poor -->
-<metadata id="m3-figure">{"name": "q2-07-many-poor-against-one-good", "source": "figs/Q2/q2-07-many-poor-against-one-good.py", "function": "crowd", "labels": ["fig:cnf-many-poor"], "sha256": "e7b7d8e76e3ecf83a7276eb6493ed5395acbb090bd3cac5bd07c06a5d8995f07", "kind": "graph", "alt": "On the left are levels of energy: one line at 0 kJ/mol and a row of twenty short lines at 5 kJ/mol. On the right are two bars: the one low shape has 27 percent of the molecules, and the twenty high shapes together have 73 percent."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-many-poor-against-one-good", "source": "figs/Q2/q2-07-many-poor-against-one-good.py", "function": "crowd", "labels": ["fig:cnf-many-poor"], "sha256": "adc4a4bfc84bbcddc4ed59ecb0045eda9decf47fedaacea7440e35deda1bc60a", "kind": "graph", "alt": "On the left are levels of energy: one line at 0 kJ/mol and a row of twenty short lines at 5 kJ/mol. On the right are two bars: the one low shape has 27 percent of the molecules, and the twenty high shapes together have 73 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

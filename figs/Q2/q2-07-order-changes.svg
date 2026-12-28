@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure q2-07-order-changes from figs/Q2/q2-07-order-changes.py, function order; fig:cnf-order -->
-<metadata id="m3-figure">{"name": "q2-07-order-changes", "source": "figs/Q2/q2-07-order-changes.py", "function": "order", "labels": ["fig:cnf-order"], "sha256": "463948cf34c47034dc594c75e3b4b9339b192c0f997773c7b690234d204cfcca", "kind": "graph", "alt": "Two columns of energies with a line for each of eleven shapes of alanine. On the left, by MMFF94, shapes 1 and 2 lie at 0.0 and 0.1 kJ/mol, shapes 3 to 8 between 16.7 and 27.0, and 9 to 11 between 41.7 and 58.0. On the right, by GFN2-xTB, shape 4 is the lowest one, shapes 1 and 2 lie at 10.3 and 12.6, and the lines of 1, 2 and 4 cross. Shape 6 ends at the place of 4, and 11 at the place of 10."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-order-changes", "source": "figs/Q2/q2-07-order-changes.py", "function": "order", "labels": ["fig:cnf-order"], "sha256": "57cf4504e8cb3085cd6c5a17499fbf92b1b90ff1540511efdb1de00348b564ab", "kind": "graph", "alt": "Two columns of energies with a line for each of eleven shapes of alanine. On the left, by MMFF94, shapes 1 and 2 lie at 0.0 and 0.1 kJ/mol, shapes 3 to 8 between 16.7 and 27.0, and 9 to 11 between 41.7 and 58.0. On the right, by GFN2-xTB, shape 4 is the lowest one, shapes 1 and 2 lie at 10.3 and 12.6, and the lines of 1, 2 and 4 cross. Shape 6 ends at the place of 4, and 11 at the place of 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -305,7 +305,7 @@
 <use xlink:href="#glyph-0-6" x="91.444" y="142.376"/>
 <use xlink:href="#glyph-0-21" x="95.603" y="142.376"/>
 <use xlink:href="#glyph-0-19" x="99.763" y="142.376"/>
-<use xlink:href="#glyph-0-16" x="101.731" y="142.376"/>
+<use xlink:href="#glyph-0-6" x="101.731" y="142.376"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-11" x="58.866" y="131.46"/>

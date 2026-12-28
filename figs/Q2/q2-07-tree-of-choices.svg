@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="230.47pt" viewBox="0 0 378.1 230.47">
 <!-- figure q2-07-tree-of-choices from figs/Q2/q2-07-tree-of-choices.py, function tree; fig:cnf-tree -->
-<metadata id="m3-figure">{"name": "q2-07-tree-of-choices", "source": "figs/Q2/q2-07-tree-of-choices.py", "function": "tree", "labels": ["fig:cnf-tree"], "sha256": "5ade0a6eba7ff4197a15e0c69112056b4277dcf8aa5f1e2318b59576ec708e3e", "kind": "drawing", "alt": "A tree that grows to the right. From one point three branches go out, named plus, a and minus. Each end branches into three again, five times. Under the tree stand the numbers of ends: 3, 9, 27, 81 and 243, with the names butane, pentane, hexane, heptane and octane. One path, a a a a a, is drawn thick."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-tree-of-choices", "source": "figs/Q2/q2-07-tree-of-choices.py", "function": "tree", "labels": ["fig:cnf-tree"], "sha256": "e331379b98ea0e143daec945195edb9e279630ea1f9e4df063d389a29fd2f304", "kind": "drawing", "alt": "A tree that grows to the right. From one point three branches go out, named plus, a and minus. Each end branches into three again, five times. Under the tree stand the numbers of ends: 3, 9, 27, 81 and 243, with the names butane, pentane, hexane, heptane and octane. One path, a a a a a, is drawn thick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

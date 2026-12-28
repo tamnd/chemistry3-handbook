@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure q2-07-check-when-to-stop from figs/Q2/q2-07-check-when-to-stop.py, function stop; fig:cnf-check-stop -->
-<metadata id="m3-figure">{"name": "q2-07-check-when-to-stop", "source": "figs/Q2/q2-07-check-when-to-stop.py", "function": "stop", "labels": ["fig:cnf-check-stop"], "sha256": "358f1a56ee7be826664ab4649b485b73f79ca2d1bac3a61cb48970ac44232d41", "kind": "graph", "alt": "A graph with the number of tries from 0 to 100 to the right and the number of different shapes from 0 to 24 upwards. Line A climbs to 7 at try 22 and then stays flat. Line B climbs all the time and has 21 shapes at try 98."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-check-when-to-stop", "source": "figs/Q2/q2-07-check-when-to-stop.py", "function": "stop", "labels": ["fig:cnf-check-stop"], "sha256": "d64418df7efeaf63292b93f2395ebd4d0e51e1d35a0fce3ca220e1f3bb901869", "kind": "graph", "alt": "A graph with the number of tries from 0 to 100 to the right and the number of different shapes from 0 to 24 upwards. Line A climbs to 7 at try 22 and then stays flat. Line B climbs all the time and has 21 shapes at try 98."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

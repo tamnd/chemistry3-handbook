@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure q2-07-three-terms-of-a-turn from figs/Q2/q2-07-three-terms-of-a-turn.py, function terms; fig:cnf-three-terms -->
-<metadata id="m3-figure">{"name": "q2-07-three-terms-of-a-turn", "source": "figs/Q2/q2-07-three-terms-of-a-turn.py", "function": "terms", "labels": ["fig:cnf-three-terms"], "sha256": "baa290cd1023e650631ec6718210aa1cf56c43b46eacc422d2ffdd2c89d111a6", "kind": "graph", "alt": "A graph with the angle of the middle bond of butane from minus 180 to 180 degrees to the right and the energy from 0 to 18 kJ/mol upwards. The black fitted curve has a top of 16.6 at 0 degrees, tops of 15.2 at 120 degrees and valleys of 2.9 near 60 degrees. A curve with three equal hills of 13.7, a flat one with one hill of 2.9 and one with two hills of 0.5 stand under it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-three-terms-of-a-turn", "source": "figs/Q2/q2-07-three-terms-of-a-turn.py", "function": "terms", "labels": ["fig:cnf-three-terms"], "sha256": "72d4ce530d4307de241a527d89bef075d073f4fd77a8ea8db4dc3846866ea957", "kind": "graph", "alt": "A graph with the angle of the middle bond of butane from minus 180 to 180 degrees to the right and the energy from 0 to 18 kJ/mol upwards. The black fitted curve has a top of 16.6 at 0 degrees, tops of 15.2 at 120 degrees and valleys of 2.9 near 60 degrees. A curve with three equal hills of 13.7, a flat one with one hill of 2.9 and one with two hills of 0.5 stand under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

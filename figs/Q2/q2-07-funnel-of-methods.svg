@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure q2-07-funnel-of-methods from figs/Q2/q2-07-funnel-of-methods.py, function funnel; fig:cnf-funnel -->
-<metadata id="m3-figure">{"name": "q2-07-funnel-of-methods", "source": "figs/Q2/q2-07-funnel-of-methods.py", "function": "funnel", "labels": ["fig:cnf-funnel"], "sha256": "966912de5355778150a48a8379f6764b29fe2633dfa0b02b3b0f0429a5442b0e", "kind": "drawing", "alt": "A funnel that gets narrower from the top to the foot, in four layers: 136 starts, 11 valleys of MMFF94, 9 valleys of GFN2-xTB, and the energies of B3LYP-D4 at the narrow end. On the left stands what each step does, on the right how long one shape takes: a small part of a second, some seconds, many minutes."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-funnel-of-methods", "source": "figs/Q2/q2-07-funnel-of-methods.py", "function": "funnel", "labels": ["fig:cnf-funnel"], "sha256": "1d77aa63e0adaddf9324faef94ecfa6cbd9b2c6270e5d8f88da0379629eb0a82", "kind": "drawing", "alt": "A funnel that gets narrower from the top to the foot, in four layers: 136 starts, 11 valleys of MMFF94, 9 valleys of GFN2-xTB, and the energies of B3LYP-D4 at the narrow end. On the left stands what each step does, on the right how long one shape takes: a small part of a second, some seconds, many minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

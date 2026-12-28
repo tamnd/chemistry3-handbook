@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure q2-07-shapes-of-alanine from figs/Q2/q2-07-shapes-of-alanine.py, function nine; fig:cnf-shapes -->
-<metadata id="m3-figure">{"name": "q2-07-shapes-of-alanine", "source": "figs/Q2/q2-07-shapes-of-alanine.py", "function": "nine", "labels": ["fig:cnf-shapes"], "sha256": "1facce57678cc179654ab14a995731a59223765427ff9836323b2848a6ebb486", "kind": "molecule-3d", "alt": "Nine shapes of alanine as balls and sticks in three rows, with their energies in kJ/mol: shape 4 with 0.0, 3 with 4.9, 8 with 5.3, 7 with 8.5, 1 with 10.3, 2 with 12.6, 5 with 13.1, 10 with 25.5 and 9 with 33.2. Dashed lines join hydrogen atoms with the oxygen or nitrogen atom that holds them."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-shapes-of-alanine", "source": "figs/Q2/q2-07-shapes-of-alanine.py", "function": "nine", "labels": ["fig:cnf-shapes"], "sha256": "6ebb9d40f75e1a040a78f7d7b1f61368ba0c05c002faa5f822cae69dabe9454e", "kind": "molecule-3d", "alt": "Nine shapes of alanine as balls and sticks in three rows, with their energies in kJ/mol: shape 4 with 0.0, 3 with 4.9, 8 with 5.3, 7 with 8.5, 1 with 10.3, 2 with 12.6, 5 with 13.0, 10 with 25.5 and 9 with 33.2. Dashed lines join hydrogen atoms with the oxygen or nitrogen atom that holds them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure q2-07-lab-chain-of-clay from figs/Q2/q2-07-lab-chain-of-clay.py, function clays; fig:cnf-lab-chain -->
-<metadata id="m3-figure">{"name": "q2-07-lab-chain-of-clay", "source": "figs/Q2/q2-07-lab-chain-of-clay.py", "function": "clays", "labels": ["fig:cnf-lab-chain"], "sha256": "723a2b9ace3e2e525787fca7c2c81ad80c965627e935ce60c465189d826de7dd", "kind": "drawing", "alt": "Two chains of five balls of clay, joined by toothpicks and numbered 1 to 5. The left chain is a flat zigzag, and a strip of paper named anti, 15.1 cm, reaches from ball 1 to ball 4. In the right chain the first bond is turned, ball 1 has moved out of the plane, and a shorter strip named gauche, 11.5 cm, reaches from ball 1 to ball 4."}</metadata>
+<metadata id="m3-figure">{"name": "q2-07-lab-chain-of-clay", "source": "figs/Q2/q2-07-lab-chain-of-clay.py", "function": "clays", "labels": ["fig:cnf-lab-chain"], "sha256": "a270c67c6a6079d639b9706435f7c0024301c350ec580bcccee3adcd8332477c", "kind": "drawing", "alt": "Two chains of five balls of clay, joined by toothpicks and numbered 1 to 5. The left chain is a flat zigzag, and a strip of paper named anti, 15.1 cm, reaches from ball 1 to ball 4. In the right chain the first bond is turned, ball 1 has moved out of the plane, and a shorter strip named gauche, 11.5 cm, reaches from ball 1 to ball 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
