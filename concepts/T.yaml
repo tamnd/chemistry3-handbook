@@ -888,7 +888,7 @@
     vi: số lần dùng hoà vốn
   forms:
     en: [break-even numbers of uses]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/02-how-often
   prerequisites: [functional-unit]
 - id: allocation
   term:
@@ -896,7 +896,7 @@
     vi: phân bổ
   forms:
     en: [allocations]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/03-one-plant-three-products
   prerequisites: [life-cycle-inventory]
 - id: regrettable-substitution
   term:
