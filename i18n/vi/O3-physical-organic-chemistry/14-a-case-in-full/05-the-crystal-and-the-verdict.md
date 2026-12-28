@@ -1,7 +1,7 @@
 ---
 title: Tinh thể và phán quyết
 source: content/O3-physical-organic-chemistry/14-a-case-in-full/05-the-crystal-and-the-verdict.md
-source_hash: ae8218a0
+source_hash: 86521ce2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Còn con số 350? Ai đúng về chiếc đồng hồ? Năm 1997, Peter Schrein
 
 Nhưng hãy nhìn hai con số cạnh nhau! Trong thung lũng, chiếc cầu đáng giá 59 kJ/mol, mà đồng hồ chỉ cho thấy không quá 15. Năm 1983, ngay trong tên bài báo, Brown đã hỏi năng lượng của chiếc cầu nằm ở đâu, nếu các tốc độ cho thấy ít như thế. Đó là một câu hỏi hay, và bài báo năm 1997 trả lời nó qua hai bước.
 
-*Bước thứ nhất.* Ion ở đèo *exo* gần như đã là ion có cầu: chỉ còn thiếu 5 kJ/mol. Nhưng ion ở đèo *endo* cũng không phải là ion cổ điển. Nó đã uốn đi được một phần đường, và điều đó làm nó bền thêm 18 kJ/mol. Vậy hai ion ở hai ngọn đèo chênh nhau 31 kJ/mol chứ không phải 59.
+*Bước thứ nhất.* Ion ở đèo *exo* gần như đã là ion có cầu: chỉ còn thiếu 5,4 kJ/mol. Nhưng ion ở đèo *endo* cũng không phải là ion cổ điển. Nó đã uốn đi được một phần đường, và nằm cao hơn ion có cầu 36,8 kJ/mol. Vậy hai ion ở hai ngọn đèo chênh nhau $36{,}8 - 5{,}4 = 31{,}4$ kJ/mol chứ không phải 59.
 
 *Bước thứ hai.* Ở phía *endo*, nhóm rời bị giữ chặt hơn. Điều đó lấy đi thêm một nửa nữa, và còn lại 15,5 kJ/mol.
 

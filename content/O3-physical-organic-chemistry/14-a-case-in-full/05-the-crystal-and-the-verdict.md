@@ -46,7 +46,7 @@ And the factor of 350? Who was right about the clock? In 1997 Peter Schreiner, S
 
 But look at the two numbers together! The bridge is worth 59 kJ/mol in the valley, and the clock showed no more than 15. In 1983 Brown had asked in his title where the energy of the bridge was, if the rates show so little of it. That was a good question, and the paper of 1997 answers it in two steps.
 
-*First step.* The ion at the *exo* pass is almost the bridged ion: only 5 kJ/mol are missing. But the ion at the *endo* pass is not the classical one either. It has already bent a part of the way, and this makes it 18 kJ/mol more stable. So the two ions at the passes differ by 31 kJ/mol and not by 59.
+*First step.* The ion at the *exo* pass is almost the bridged ion: only 5.4 kJ/mol are missing. But the ion at the *endo* pass is not the classical one either. It has already bent a part of the way, and it lies 36.8 kJ/mol above the bridged ion. So the two ions at the passes differ by $36.8 - 5.4 = 31.4$ kJ/mol and not by 59.
 
 *Second step.* On the *endo* side the group that leaves is held more strongly. This takes away another half, and 15.5 kJ/mol are left.
 
