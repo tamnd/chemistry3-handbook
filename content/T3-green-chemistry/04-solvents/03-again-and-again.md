@@ -18,7 +18,7 @@ The rest, $1 - r$, is lost and must be bought.
 One kilogram at 90 percent. In each turn a tenth of what is left goes on the heap. After ten turns a third of it still works.
 :::
 
-Follow one kilogram. In the first turn all of it works. In the second turn 0.9 kg of it work, in the third 0.81 kg. It gets less and less, but it never quite ends. How much work does it do in all?
+Follow one kilogram. In the first turn all of it works. In the second turn 0.9 kg of it work, in the third 0.81 kg. It gets less and less, but it never ends. How much work does it do in all?
 
 ::: theorem thm:svt-turns (Turns of a solvent) {lean="none: the sum of a geometric series, shown in the text"}
 When the share $r$ comes back each time and is as good as new, one kilogram of solvent does the work of
