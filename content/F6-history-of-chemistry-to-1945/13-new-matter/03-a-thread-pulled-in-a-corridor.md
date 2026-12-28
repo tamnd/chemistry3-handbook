@@ -57,7 +57,7 @@ Hill's thread had one bad habit: it melted at so low a temperature that you coul
 ::: example ex:nmt-units-in-nylon (How long is a chain of nylon?)
 In this nylon the piece that repeats is $\ce{C12H22N2O2}$, with a molar mass of 226.3 g/mol [@wikipedianylon662026]. Say that a chain has the same 12,000 g/mol as Hill's record of 1930. How many repeats are in it?
 
-$$\frac{12{,}000}{226.3} = 53$$
+$$\frac{\qty{12000}{}}{\qty{226.3}{}} = 53$$
 
 *Check:* 53 repeats are far fewer than the 1470 pieces of rubber in @ex:nmt-units-in-rubber, but a repeat is larger here. Compare the atoms: $53 \times 38$ is about 2000. This is ten times more than "one to two hundred", and each join was made by a reaction that everybody knew. And one more look: 12,000 is more than twice the number at which, by Wieland's advice, molecules end.
 :::
