@@ -58,13 +58,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lef-which-remembers
-*(a)* Không. Một quả cầu nhìn từ hướng nào cũng thế, nên chỉ có một cách.
+*(a)* Bằng không. Một quả cầu nhìn từ hướng nào cũng thế, nên chỉ có một cách.
 
 *(b)* Nhiều nhất $R\ln2 = 5{,}76$ J/(K mol). Câu hỏi là nằm sai cách có tốn nhiều không, và ở đây thì tốn ít.
 
-*(c)* Không. Từng có hai cách, nhưng nằm sai cách thì tốn nhiều, và tinh thể tìm được trật tự ở 98 K, khi các phân tử vẫn còn quay được.
+*(c)* Bằng không. Từng có hai cách, nhưng nằm sai cách thì tốn nhiều, và tinh thể tìm được trật tự ở 98 K, khi các phân tử vẫn còn quay được.
 
-*(d)* Không. Quay nửa vòng thì phân tử lại y như trước. Hai cách mà không ai phân biệt được thì là một.
+*(d)* Bằng không. Quay nửa vòng thì phân tử lại y như trước. Hai cách mà không ai phân biệt được thì là một.
 
 *(e)* Có một phần, và ta không đếm được. Thuỷ tinh không có mạng, nên chỉ hỏi một phân tử nằm ở chỗ của nó ra sao thì chưa đủ.
 :::
