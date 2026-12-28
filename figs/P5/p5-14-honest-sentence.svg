@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure p5-14-honest-sentence from figs/P5/p5-14-honest-sentence.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-honest-sentence", "source": "figs/P5/p5-14-honest-sentence.py", "function": "draw", "labels": [], "sha256": "646a1548eaeeb25f1a843ca2545dbd1f29b2dfeed50a40a1feea5453f8df50aa", "kind": "drawing", "alt": "Four rows. It is not there, with a cross: nobody can know this. Not found, with a grey bar: how hard did you look. Not found, and less than 0.12 units, with a hook: now it is a number. The same with the line, the noise and the rule, with two hooks: somebody else can test it."}</metadata>
+<!-- figure p5-14-honest-sentence from figs/P5/p5-14-honest-sentence.py, function draw; fig:unk-honest -->
+<metadata id="m3-figure">{"name": "p5-14-honest-sentence", "source": "figs/P5/p5-14-honest-sentence.py", "function": "draw", "labels": ["fig:unk-honest"], "sha256": "02504d61cc6704dce265943eb48281ef21c2fc85c5b3d9672cbf1b6060acfcfc", "kind": "drawing", "alt": "Four rows. It is not there, with a cross: nobody can know this. Not found, with a grey bar: how hard did you look. Not found, and less than 0.12 units, with a hook: now it is a number. The same with the line, the noise and the rule, with two hooks: somebody else can test it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure p5-14-score-is-not-a-chance from figs/P5/p5-14-score-is-not-a-chance.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-score-is-not-a-chance", "source": "figs/P5/p5-14-score-is-not-a-chance.py", "function": "draw", "labels": [], "sha256": "a791d893bf51379852cf82a2ce3fab3ed7b24e3e429cf5717402a8294d20bccd", "kind": "graph", "alt": "Match numbers against the amount of water of the room. The solid curve of carbon monoxide begins at 0.98 and falls to 0.30. The dashed curve of water begins near zero and rises to 0.95. They cross where the water is about half as strong as the gas. Nitrous oxide stays near 0.2."}</metadata>
+<!-- figure p5-14-score-is-not-a-chance from figs/P5/p5-14-score-is-not-a-chance.py, function draw; fig:unk-score -->
+<metadata id="m3-figure">{"name": "p5-14-score-is-not-a-chance", "source": "figs/P5/p5-14-score-is-not-a-chance.py", "function": "draw", "labels": ["fig:unk-score"], "sha256": "fc875a388479520b96509ec1b0051df9ca5465eb46c61fd3c501e7dacd9de0d9", "kind": "graph", "alt": "Match numbers against the amount of water of the room. The solid curve of carbon monoxide begins at 0.98 and falls to 0.30. The dashed curve of water begins near zero and rises to 0.95. They cross where the water is about half as strong as the gas. Nitrous oxide stays near 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

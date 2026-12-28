@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.21pt" height="180.27pt" viewBox="0 0 364.21 180.27">
-<!-- figure p5-14-teeth-as-a-ruler from figs/P5/p5-14-teeth-as-a-ruler.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-teeth-as-a-ruler", "source": "figs/P5/p5-14-teeth-as-a-ruler.py", "function": "draw", "labels": [], "sha256": "d59f93264c5d74feecb5b0251f041100d1eb3b8e291ffb38e9f84d140a74152f", "kind": "graph", "alt": "A strip with teeth from 2060 to 2140. Below it lies a ruler with a mark each 4.1, and each mark stands under a tooth. A second ruler with a mark each 5 meets a tooth only now and then."}</metadata>
+<!-- figure p5-14-teeth-as-a-ruler from figs/P5/p5-14-teeth-as-a-ruler.py, function draw; fig:unk-teeth-as-a-ruler -->
+<metadata id="m3-figure">{"name": "p5-14-teeth-as-a-ruler", "source": "figs/P5/p5-14-teeth-as-a-ruler.py", "function": "draw", "labels": ["fig:unk-teeth-as-a-ruler"], "sha256": "6dc1fef6b226b89f654e8db6e98beca39418f5d29da6bd526cd1369e95d93889", "kind": "graph", "alt": "A strip with teeth from 2060 to 2140. Below it lies a ruler with a mark each 4.1, and each mark stands under a tooth. A second ruler with a mark each 5 meets a tooth only now and then."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

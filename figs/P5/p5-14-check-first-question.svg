@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.78pt" height="176.9pt" viewBox="0 0 364.78 176.9">
-<!-- figure p5-14-check-first-question from figs/P5/p5-14-check-first-question.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-check-first-question", "source": "figs/P5/p5-14-check-first-question.py", "function": "draw", "labels": [], "sha256": "804a64e868180e2ccd1124e928de69c7c2f294f21ece87cb23077866111a2921", "kind": "graph", "alt": "Three spectra of one gas between 2080 and 2200. X jumps up and down so much that teeth can hardly be told from noise. Y has a flat bottom at zero where the teeth should be, with some teeth at the edges. Z has clean teeth that end above zero."}</metadata>
+<!-- figure p5-14-check-first-question from figs/P5/p5-14-check-first-question.py, function draw; fig:unk-check-first -->
+<metadata id="m3-figure">{"name": "p5-14-check-first-question", "source": "figs/P5/p5-14-check-first-question.py", "function": "draw", "labels": ["fig:unk-check-first"], "sha256": "15acae677e2efcb1501d636f95bc40acf86001b26d1e4f6d309b38c395bbea09", "kind": "graph", "alt": "Three spectra of one gas between 2080 and 2200. X jumps up and down so much that teeth can hardly be told from noise. Y has a flat bottom at zero where the teeth should be, with some teeth at the edges. Z has clean teeth that end above zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

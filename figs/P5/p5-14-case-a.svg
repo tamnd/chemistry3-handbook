@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure p5-14-case-a from figs/P5/p5-14-case-a.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-case-a", "source": "figs/P5/p5-14-case-a.py", "function": "draw", "labels": [], "sha256": "0c22fdf343e994ef6995551e49224654b15c5db8c6a5711bc3ed3b52f75d598d", "kind": "graph", "alt": "The strip of bottle A from 2096 to 2192. Two brackets with ten steps each, from 2099.1 to 2139.4 and from 2154.6 to 2190.0. Between them a hole at 2143, and no deep place in it."}</metadata>
+<!-- figure p5-14-case-a from figs/P5/p5-14-case-a.py, function draw; fig:unk-case-a -->
+<metadata id="m3-figure">{"name": "p5-14-case-a", "source": "figs/P5/p5-14-case-a.py", "function": "draw", "labels": ["fig:unk-case-a"], "sha256": "b912c3a60ad671ebda1fa10acdc7adc326b87af297e18683ccf3ebd2b3271c31", "kind": "graph", "alt": "The strip of bottle A from 2096 to 2192. Two brackets with ten steps each, from 2099.1 to 2139.4 and from 2154.6 to 2190.0. Between them a hole at 2143, and no deep place in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

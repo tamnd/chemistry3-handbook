@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure p5-14-water-of-the-room from figs/P5/p5-14-water-of-the-room.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "p5-14-water-of-the-room", "source": "figs/P5/p5-14-water-of-the-room.py", "function": "draw", "labels": [], "sha256": "a2fd8d5fca7e979ce1ea156a8fa06e72170ee50aae1ca5d8102a2e88ce07543a", "kind": "graph", "alt": "Two strips, from 3360 to 3660 and from 3670 to 4050, full of lines at places with no order. One mark at 3698 has the words carbon dioxide."}</metadata>
+<!-- figure p5-14-water-of-the-room from figs/P5/p5-14-water-of-the-room.py, function draw; fig:unk-water -->
+<metadata id="m3-figure">{"name": "p5-14-water-of-the-room", "source": "figs/P5/p5-14-water-of-the-room.py", "function": "draw", "labels": ["fig:unk-water"], "sha256": "e5b323d8084d7a796729a8a70623e968673a8f019126437c6bfc4d06c97e4551", "kind": "graph", "alt": "Two strips, from 3360 to 3660 and from 3670 to 4050, full of lines at places with no order. One mark at 3698 has the words carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
