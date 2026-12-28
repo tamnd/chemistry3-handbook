@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.18pt" height="208.87pt" viewBox="0 0 353.18 208.87">
 <!-- figure i3-10-rhodium-with-three-phosphines from figs/I3/i3-10-drawings.py, function complex_; fig:hyg-red-complex -->
-<metadata id="m3-figure">{"name": "i3-10-rhodium-with-three-phosphines", "source": "figs/I3/i3-10-drawings.py", "function": "complex_", "labels": ["fig:hyg-red-complex"], "sha256": "8ac676f692d1a0577a3b6829f44d7fd5ddd6552883988875a7083f9e9652fb3b", "kind": "molecule-3d", "alt": "A metal atom in the middle with chlorine and three phosphorus atoms round it in a bent square. Each phosphorus atom carries three rings of six carbon atoms. The rings crowd each other."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-rhodium-with-three-phosphines", "source": "figs/I3/i3-10-drawings.py", "function": "complex_", "labels": ["fig:hyg-red-complex"], "sha256": "0657db1a9cd4518460d8f05b97d1c1f7e46de03f01e0a02c5f2dcfdae53bbd0a", "kind": "molecule-3d", "alt": "A metal atom in the middle with chlorine and three phosphorus atoms round it in a bent square. Each phosphorus atom carries three rings of six carbon atoms. The rings crowd each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

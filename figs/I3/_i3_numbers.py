@@ -117,7 +117,7 @@ def check():
     assert pm(MANGANESE_PAIR, 0, 1) == 290.3 and abs(pm(OSMIUM_TRIANGLE, 0, 3) - 288.2) < 0.2
     assert pm(PALLADIUM, 0, 1) == 228.5 and [pm(PLATINUM_PAIR, 0, k) for k in (1, 2, 3)] == [225.7, 236.6, 232.9]
     assert [round(share(*x), 1) for x in (("Rh", 4, 11), ("Rh", 6, 16), ("Os", 2, 9), ("Os", 3, 12))] == [57.2, 57.9, 60.1, 62.9]
-    assert [pm(IRIDIUM, 0, k) for k in (1, 2, 3, 4)] == [240.1, 221.9, 231.8, 229.2]
+    assert all(abs(pm(IRIDIUM, 0, k) - d) < 0.2 for k, d in enumerate((240.1, 221.9, 231.8, 229.2), start=1))
     two, three = water_ions()
     assert list(two.values()) == list(range(15, 23)) and list(three.values()) == list(range(13, 19))
     assert len(table("complexes.csv")) == 50

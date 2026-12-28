@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-10-check-which-hand from figs/I3/i3-10-hills.py, function check_hand; fig:hyg-check-hand -->
-<metadata id="m3-figure">{"name": "i3-10-check-which-hand", "source": "figs/I3/i3-10-hills.py", "function": "check_hand", "labels": ["fig:hyg-check-hand"], "sha256": "344c2754168ba2a6d82f0a453801fa718eec6329a1be36251de744b0e6dde5bf", "kind": "energy-profile", "alt": "Two valleys with a low hill between them. X on the left lies at 0 and its pass at 50. Y on the right lies at 5 and its pass at 47. Beyond the pass of X stands R, beyond that of Y stands S."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-check-which-hand", "source": "figs/I3/i3-10-hills.py", "function": "check_hand", "labels": ["fig:hyg-check-hand"], "sha256": "035b8ef4f8236e7fca74dc40a578a34ed9af3a6c217f8c80442edfba17db50fc", "kind": "energy-profile", "alt": "Two valleys with a low hill between them. X on the left lies at 0 and its pass at 50. Y on the right lies at 5 and its pass at 47. Beyond the pass of X stands R, beyond that of Y stands S."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

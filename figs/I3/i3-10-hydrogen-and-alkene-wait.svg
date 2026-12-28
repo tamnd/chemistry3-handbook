@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-10-hydrogen-and-alkene-wait from figs/I3/i3-10-drawings.py, function wait; fig:hyg-wait -->
-<metadata id="m3-figure">{"name": "i3-10-hydrogen-and-alkene-wait", "source": "figs/I3/i3-10-drawings.py", "function": "wait", "labels": ["fig:hyg-wait"], "sha256": "8ac676f692d1a0577a3b6829f44d7fd5ddd6552883988875a7083f9e9652fb3b", "kind": "particles", "alt": "A closed box with eight molecules of hydrogen and eight molecules of ethene, apart from each other and in no order."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-hydrogen-and-alkene-wait", "source": "figs/I3/i3-10-drawings.py", "function": "wait", "labels": ["fig:hyg-wait"], "sha256": "0657db1a9cd4518460d8f05b97d1c1f7e46de03f01e0a02c5f2dcfdae53bbd0a", "kind": "particles", "alt": "A closed box with eight molecules of hydrogen and eight molecules of ethene, apart from each other and in no order."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

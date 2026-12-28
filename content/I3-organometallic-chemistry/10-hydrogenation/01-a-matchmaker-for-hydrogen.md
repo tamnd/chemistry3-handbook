@@ -52,7 +52,7 @@ There is a second condition, and a count does not show it. The hydrogen atom and
 
 Now look at the red complex. Rhodium stands in the middle of a square, with one chlorine and three phosphines round it. It has 16 electrons. A flat square of a metal with eight d electrons is content with 16 (@sec:ctn-square). Above and below the square there would be room, but the three phosphines are large. They crowd each other so much that the square is bent.
 
-::: figure fig:hyg-red-complex {fig=i3-10-rhodium-with-three-phosphines width=1}
+::: figure fig:hyg-red-complex {fig=i3-10-rhodium-with-three-phosphines width=1 interactive=rhodium-with-three-phosphines}
 The complex in space, without the hydrogen atoms. You see the iridium partner, from the record of a crystal in the public domain [@cod4102955]. The rhodium complex has the same build, and its paper calls the two forms of the crystals alike [@goodman2010rhodium].
 :::
 

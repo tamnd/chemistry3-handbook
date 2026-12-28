@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="187.27pt" viewBox="0 0 377.85 187.27">
 <!-- figure i3-10-rare-one-wins from figs/I3/i3-10-hills.py, function rare; fig:hyg-rare -->
-<metadata id="m3-figure">{"name": "i3-10-rare-one-wins", "source": "figs/I3/i3-10-hills.py", "function": "rare", "labels": ["fig:hyg-rare"], "sha256": "344c2754168ba2a6d82f0a453801fa718eec6329a1be36251de744b0e6dde5bf", "kind": "energy-profile", "alt": "Two valleys in the middle with a low hill between them. The left valley is 5.7 kJ per mol deeper. The pass on the right is 11.4 kJ per mol lower than the pass on the left."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-rare-one-wins", "source": "figs/I3/i3-10-hills.py", "function": "rare", "labels": ["fig:hyg-rare"], "sha256": "035b8ef4f8236e7fca74dc40a578a34ed9af3a6c217f8c80442edfba17db50fc", "kind": "energy-profile", "alt": "Two valleys in the middle with a low hill between them. The left valley is 5.7 kJ per mol deeper. The pass on the right is 11.4 kJ per mol lower than the pass on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

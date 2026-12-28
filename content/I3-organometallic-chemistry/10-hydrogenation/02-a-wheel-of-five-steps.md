@@ -28,7 +28,7 @@ Look at the words. The definition does not say that the species of a cycle have 
 
 ## Turn it {#sec:hyg-turn-it}
 
-::: figure fig:hyg-turn {fig=i3-10-turn-the-hydrogen-wheel width=1}
+::: figure fig:hyg-turn {fig=i3-10-turn-the-hydrogen-wheel width=1 interactive=turn-the-hydrogen-wheel}
 One turn. On the page you see the station where the metal is full. In the moving picture you go from station to station.
 :::
 

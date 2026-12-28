@@ -35,7 +35,7 @@ $$\text{rate} \approx \frac{k\,K\,[\mathrm{Rh}]}{[\mathrm{P}]}.$$
 
 Twice the phosphine, half the speed. The exponent of $[\mathrm{P}]$ is −1. This is **an order of minus one**, and you now know what it says: before the slow step *one phosphine has to go*.
 
-::: figure fig:hyg-slide {fig=i3-10-more-phosphine-less-speed width=1}
+::: figure fig:hyg-slide {fig=i3-10-more-phosphine-less-speed width=1 interactive=more-phosphine-less-speed}
 On the left the speed, on the right the share of the metal that waits and the share that works. In the moving picture you add phosphine. Computed from @eq:hyg-rate.
 :::
 

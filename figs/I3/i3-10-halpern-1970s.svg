@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.67pt" height="176.47pt" viewBox="0 0 374.67 176.47">
 <!-- figure i3-10-halpern-1970s from figs/I3/i3-10-drawings.py, function halpern; fig:hyg-halpern -->
-<metadata id="m3-figure">{"name": "i3-10-halpern-1970s", "source": "figs/I3/i3-10-drawings.py", "function": "halpern", "labels": ["fig:hyg-halpern"], "sha256": "8ac676f692d1a0577a3b6829f44d7fd5ddd6552883988875a7083f9e9652fb3b", "kind": "story", "alt": "Two liquids in two pistons are pushed together and mix at one point. They run on through a tube. A beam of light goes through the tube to an eye of an instrument, and a curve of the light against time stands beside it."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-halpern-1970s", "source": "figs/I3/i3-10-drawings.py", "function": "halpern", "labels": ["fig:hyg-halpern"], "sha256": "0657db1a9cd4518460d8f05b97d1c1f7e46de03f01e0a02c5f2dcfdae53bbd0a", "kind": "story", "alt": "Two liquids in two pistons are pushed together and mix at one point. They run on through a tube. A beam of light goes through the tube to an eye of an instrument, and a curve of the light against time stands beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

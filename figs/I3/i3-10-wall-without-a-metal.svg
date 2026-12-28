@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-10-wall-without-a-metal from figs/I3/i3-10-hills.py, function wall; fig:hyg-wall -->
-<metadata id="m3-figure">{"name": "i3-10-wall-without-a-metal", "source": "figs/I3/i3-10-hills.py", "function": "wall", "labels": ["fig:hyg-wall"], "sha256": "344c2754168ba2a6d82f0a453801fa718eec6329a1be36251de744b0e6dde5bf", "kind": "energy-profile", "alt": "Two energy profiles from the alkene and hydrogen down to the alkane, 136 kJ per mol lower. Without a metal there is one hill of at least 133 kJ per mol. With the metal there are several low hills, and the highest pass lies 77 above the start."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-wall-without-a-metal", "source": "figs/I3/i3-10-hills.py", "function": "wall", "labels": ["fig:hyg-wall"], "sha256": "035b8ef4f8236e7fca74dc40a578a34ed9af3a6c217f8c80442edfba17db50fc", "kind": "energy-profile", "alt": "Two energy profiles from the alkene and hydrogen down to the alkane, 136 kJ per mol lower. Without a metal there is one hill of at least 133 kJ per mol. With the metal there are several low hills, and the highest pass lies 77 above the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -176,28 +176,28 @@
 <use xlink:href="#glyph-0-9" x="308.948" y="16.213"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-0" x="60.252" y="125.984"/>
-<use xlink:href="#glyph-1-1" x="64.338" y="125.984"/>
+<use xlink:href="#glyph-1-0" x="43.657" y="125.984"/>
+<use xlink:href="#glyph-1-1" x="47.744" y="125.984"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-2" x="69.399" y="125.984"/>
-<use xlink:href="#glyph-1-3" x="71.76" y="125.984"/>
-<use xlink:href="#glyph-1-0" x="75.757" y="125.984"/>
-<use xlink:href="#glyph-1-4" x="79.844" y="125.984"/>
-<use xlink:href="#glyph-1-1" x="83.331" y="125.984"/>
+<use xlink:href="#glyph-1-2" x="52.805" y="125.984"/>
+<use xlink:href="#glyph-1-3" x="55.166" y="125.984"/>
+<use xlink:href="#glyph-1-0" x="59.163" y="125.984"/>
+<use xlink:href="#glyph-1-4" x="63.249" y="125.984"/>
+<use xlink:href="#glyph-1-1" x="66.736" y="125.984"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-5" x="88.392" y="125.984"/>
-<use xlink:href="#glyph-1-6" x="92.55" y="125.984"/>
-<use xlink:href="#glyph-1-6" x="96.708" y="125.984"/>
+<use xlink:href="#glyph-1-5" x="71.798" y="125.984"/>
+<use xlink:href="#glyph-1-6" x="75.956" y="125.984"/>
+<use xlink:href="#glyph-1-6" x="80.114" y="125.984"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-7" x="103.102" y="125.984"/>
-<use xlink:href="#glyph-1-8" x="107.68" y="125.984"/>
-<use xlink:href="#glyph-1-9" x="110.559" y="125.984"/>
-<use xlink:href="#glyph-1-10" x="113.448" y="125.984"/>
-<use xlink:href="#glyph-1-11" x="120.512" y="125.984"/>
-<use xlink:href="#glyph-1-2" x="125.019" y="125.984"/>
+<use xlink:href="#glyph-1-7" x="86.507" y="125.984"/>
+<use xlink:href="#glyph-1-8" x="91.086" y="125.984"/>
+<use xlink:href="#glyph-1-9" x="93.965" y="125.984"/>
+<use xlink:href="#glyph-1-10" x="96.853" y="125.984"/>
+<use xlink:href="#glyph-1-11" x="103.917" y="125.984"/>
+<use xlink:href="#glyph-1-2" x="108.424" y="125.984"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="141.233" y="179.386"/>

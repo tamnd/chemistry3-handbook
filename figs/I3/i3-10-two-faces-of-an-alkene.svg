@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure i3-10-two-faces-of-an-alkene from figs/I3/i3-10-drawings.py, function faces; fig:hyg-faces -->
-<metadata id="m3-figure">{"name": "i3-10-two-faces-of-an-alkene", "source": "figs/I3/i3-10-drawings.py", "function": "faces", "labels": ["fig:hyg-faces"], "sha256": "8ac676f692d1a0577a3b6829f44d7fd5ddd6552883988875a7083f9e9652fb3b", "kind": "structure", "alt": "The alkene 2-phenylbut-1-ene from its two faces. From above the way from the benzene ring to the ethyl group and to the CH2 end goes with the clock, and hydrogen on this face gives the S hand. From below it goes against the clock, and hydrogen on this face gives the R hand."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-two-faces-of-an-alkene", "source": "figs/I3/i3-10-drawings.py", "function": "faces", "labels": ["fig:hyg-faces"], "sha256": "0657db1a9cd4518460d8f05b97d1c1f7e46de03f01e0a02c5f2dcfdae53bbd0a", "kind": "structure", "alt": "The alkene 2-phenylbut-1-ene from its two faces. From above the way from the benzene ring to the ethyl group and to the CH2 end goes with the clock, and hydrogen on this face gives the S hand. From below it goes against the clock, and hydrogen on this face gives the R hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
