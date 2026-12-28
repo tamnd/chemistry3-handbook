@@ -1162,19 +1162,19 @@
   term:
     en: C1 chemistry
     vi: hoá học C1
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/01-one-carbon-at-a-time
   prerequisites: [synthesis-gas]
 - id: methanol-synthesis
   term:
     en: methanol synthesis
     vi: tổng hợp methanol
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/02-methanol
   prerequisites: [synthesis-gas, synthesis-loop]
 - id: carbonylation
   term:
     en: carbonylation
     vi: carbonyl hoá
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/04-two-carbons-meet
   prerequisites: [methanol-synthesis, eighteen-electron-rule]
 - id: industrial-cluster
   term:

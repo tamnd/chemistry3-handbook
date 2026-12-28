@@ -24,7 +24,7 @@ Methanol looks, smells and tastes nearly like the alcohol of drinks. This makes 
 Methanol climbs the ladder in the body, too. The liver turns it into formaldehyde and then into formic acid. This stops the cells from using oxygen, and the nerve of the eye suffers first.
 :::
 
-@fig:mtl-poison-in-the-body shows where the harm comes from. The liver treats methanol as it treats the alcohol of drinks, with the same enzymes. From ethanol they make acetic acid, which the body burns. From methanol they make formaldehyde and at once *formic acid*. The body gets rid of formic acid only slowly. It blocks the last step of breathing in the cells, and the nerve of the eye cannot live with that [@wikipediamethanol2026].
+@fig:mtl-poison-in-the-body shows where the harm comes from. The liver treats methanol as it treats the alcohol of drinks, with the same enzymes. From ethanol they make acetic acid, which the body burns. From methanol they make formaldehyde and at once *formic acid*. The body gets rid of formic acid only slowly. It blocks the last step of breathing in the cells, and the nerve of the eye cannot live with that [@wikipediamethanol2026; @njmethanol2016].
 
 This takes hours. *Whoever has swallowed methanol may feel well at first and needs a hospital at once.* There are antidotes, and early they can save the sight and the life [@wikipediamethanol2026]. The number of your emergency service belongs beside the telephone.
 
