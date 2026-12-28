@@ -1,0 +1,41 @@
+# E3, chapter 8. Myoglobin with oxygen (1MBO), to turn. The still picture is figs/E3/e3-08-myoglobin-in-space.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: cover
+    label: {en: "Balls between you and the iron", vi: "Số quả cầu giữa bạn và nguyên tử sắt"}
+    digits: 0
+  - key: bond
+    label: {en: "From the iron to the oxygen atom beside it", vi: "Từ sắt đến nguyên tử oxygen bên cạnh"}
+    unit: "Å"
+    digits: 1
+say:
+  open:
+    en: "From here almost nothing stands in front of the iron. You look into the pocket."
+    vi: "Từ đây gần như không có gì chắn trước nguyên tử sắt. Bạn đang nhìn vào trong túi."
+  some:
+    en: "Some amino acids stand in front of the iron. Turn on and look for the open side of the pocket."
+    vi: "Một vài amino acid chắn trước nguyên tử sắt. Hãy xoay tiếp và tìm phía mở của túi."
+  deep:
+    en: "The iron lies deep behind the chain. From this side the pocket is closed."
+    vi: "Nguyên tử sắt nằm sâu sau chuỗi. Từ phía này, túi đóng kín."
+# From a second program (Python with numpy). A ball counts when it is nearer to the eye than the iron and less than 5 Å beside the line of sight.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {cover: 1, bond: 1.8244999315, say: open}
+  - in: {turn: -20, tilt: -20}
+    out: {cover: 0, bond: 1.8244999315, say: open}
+  - in: {turn: -50, tilt: 45}
+    out: {cover: 13, bond: 1.8244999315, say: deep}

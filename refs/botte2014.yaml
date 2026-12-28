@@ -1,0 +1,12 @@
+key: botte2014
+type: article
+authors: [Gerardine G. Botte]
+title: "Electrochemical Manufacturing in the Chemical Industry"
+publisher: "The Electrochemical Society Interface"
+year: 2014
+url: https://www.electrochem.org/dl/interface/fal/fal14/fal14_p049_055.pdf
+accessed: 2026-12-28
+open: true
+note: "Pages 49 and 50 were read: voltage, current and electricity of a modern cell with a membrane, the electricity in the 1950s and in 1998, and the part of the voltage that is lost in the metal."
+uses:
+  T4/07: "The volts of a real cell with a membrane, and what they cost."

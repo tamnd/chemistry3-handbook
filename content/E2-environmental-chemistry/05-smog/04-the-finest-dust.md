@@ -30,7 +30,7 @@ A cubic metre of air has 10 µg of dust in it. All grains are balls of 0.3 µm, 
 A guess first: less than one, about a hundred, or a million?
 
 The sum. One ball has the volume
-$$ V = \frac{\pi}{6}\,(0.3\times 10^{-4}\ \text{cm})^3 = 1.41\times 10^{-14}\ \text{cm}^3, $$
+$$ V = \frac{\pi}{6}\,(\qty{0.3e-4}{}\ \text{cm})^3 = \qty{1.41e-14}{}\ \text{cm}^3, $$
 and the mass $2.1\times 10^{-14}$ g. In one cubic centimetre of air are $10\times 10^{-6}\ \text{g}/10^{6} = 10^{-11}$ g. So there are $10^{-11}/(2.1\times 10^{-14}) = 470$ grains.
 
 *What this means:* clean-looking air has hundreds of grains in each thimble. If the same 10 µg were grains of 10 µm, there would be 13 of them in a whole litre.

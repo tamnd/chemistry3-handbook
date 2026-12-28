@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-10-check-four-cases from figs/B3/b3-10-check-four-cases.py, function four_cases; fig:swi-check-cases -->
-<metadata id="m3-figure">{"name": "b3-10-check-four-cases", "source": "figs/B3/b3-10-check-four-cases.py", "function": "four_cases", "labels": ["fig:swi-check-cases"], "sha256": "e8aed7cd2a62fc2f5a0f998a6758864e72dc1227b20052c82a43aa0afe0081c8", "kind": "graph", "alt": "Bars for two genes in four cases. Gene X makes next to nothing without T, a little with T and much with S and T. Gene Y makes much without S and next to nothing with S, whether T is there or not."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-check-four-cases", "source": "figs/B3/b3-10-check-four-cases.py", "function": "four_cases", "labels": ["fig:swi-check-cases"], "sha256": "28b99dfb2c6075a20b7d2826c80d9c8cd9a9fbd29c4705711ca95e9534c9175d", "kind": "graph", "alt": "Bars for two genes in four cases. Gene X makes next to nothing without T, a little with T and much with S and T. Gene Y makes much without S and next to nothing with S, whether T is there or not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

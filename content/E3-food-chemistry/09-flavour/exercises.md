@@ -57,7 +57,7 @@ Six substances of the coffee from @sec:nos-order, with their amounts and with th
 In a test with three cups 21 of 40 people find the odd cup. The numbers are made up.
 
 - *(a)* How many right answers does luck give on the average?
-- *(b)* Use the bars of @fig:nos-chance. How often do 21 or more come by luck? The bars from 21 to 25 are 0.0060, 0.0024, 0.0008, 0.0003 and 0.0001.
+- *(b)* Use the bars of @fig:nos-chance. How often do 21 or more come by luck? The bars from 21 to 25 are 0.0057, 0.0024, 0.0010, 0.0003 and 0.0001.
 - *(c)* A colleague writes "21 people can tell the drinks apart". Correct the sentence, and estimate the right number.
 - *(d)* In another test 21 of 63 people were right. What do you say?
 :::

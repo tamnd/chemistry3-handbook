@@ -10,3 +10,4 @@ open: true
 note: "The page and three of its tables: plastic production from 1950 to 2019, what became of the waste of 2019, and the mean product lifetime (from Geyer 2017). Licence CC BY 4.0. The numbers after 2015 go back to a report of the OECD of 2022, which we did not open."
 uses:
   M1/14: "How much plastic was made in each year, the fate of the waste of 2019, and how long things are in use."
+  T3/07: "460 million tonnes of plastic in 2019."

@@ -633,7 +633,7 @@
   term:
     en: myoglobin
     vi: myoglobin
-  home: E3/08-colour
+  home: E3/08-colour-on-the-plate/01-one-ring-four-colours
   prerequisites: [protein]
 - id: anthocyanin
   term:
@@ -641,7 +641,7 @@
     vi: anthocyanin
   forms:
     en: [anthocyanins]
-  home: E3/08-colour
+  home: E3/08-colour-on-the-plate/03-red-violet-blue-yellow
   prerequisites: [chromophore]
 - id: carotenoid
   term:
@@ -649,7 +649,7 @@
     vi: carotenoid
   forms:
     en: [carotenoids]
-  home: E3/08-colour
+  home: E3/08-colour-on-the-plate/04-orange-that-loves-fat
   prerequisites: [chromophore]
 - id: flavour
   term:
@@ -678,20 +678,20 @@
   term:
     en: joining of drops
     vi: sự hợp nhất giọt
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/03-four-ways-to-fall-apart
   prerequisites: [emulsion, surface-tension]
 - id: overrun
   term:
     en: overrun
     vi: độ nở
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/05-air-in-a-net
 - id: d-value
   term:
     en: decimal reduction time
     vi: thời gian giảm mười lần
   forms:
     en: [decimal reduction times, D value]
-  home: E3/11-preserving
+  home: E3/11-preserving/02-a-tenth-each-time
   prerequisites: [half-life]
 - id: z-value
   term:
@@ -699,7 +699,7 @@
     vi: giá trị z
   forms:
     en: [z values]
-  home: E3/11-preserving
+  home: E3/11-preserving/03-nine-degrees-more
   prerequisites: [d-value]
 - id: f-value
   term:
@@ -707,7 +707,7 @@
     vi: giá trị F
   forms:
     en: [F values]
-  home: E3/11-preserving
+  home: E3/11-preserving/03-nine-degrees-more
   prerequisites: [z-value]
 - id: hurdle
   term:
@@ -715,7 +715,7 @@
     vi: rào cản
   forms:
     en: [hurdles]
-  home: E3/11-preserving
+  home: E3/11-preserving/06-many-low-hurdles
   prerequisites: [water-activity]
 - id: starter-culture
   term:

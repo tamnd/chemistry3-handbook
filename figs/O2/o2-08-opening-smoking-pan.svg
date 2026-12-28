@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure o2-08-opening-smoking-pan from figs/O2/o2-08-opening-smoking-pan.py, function opening; fig:mic-opening -->
-<metadata id="m3-figure">{"name": "o2-08-opening-smoking-pan", "source": "figs/O2/o2-08-opening-smoking-pan.py", "function": "opening", "labels": ["fig:mic-opening"], "sha256": "ceaf7de5a8ffdc41a8bad0e55a35f4eb3aa31fd8b04adf6640d3d14cd71670fb", "kind": "drawing", "alt": "Left, a black pan stands on a cooker that is switched off, and a blue haze rises from it to an open window. Right, in a field of its own, one molecule of the haze in letters: CH2, a double line, CH, a line, CH with a double line to O."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-opening-smoking-pan", "source": "figs/O2/o2-08-opening-smoking-pan.py", "function": "opening", "labels": ["fig:mic-opening"], "sha256": "b7e4ad3338b752696f8152b7d0a7c2e36932bebf50b54e198090f29bcbce0cae", "kind": "drawing", "alt": "Left, a black pan stands on a cooker that is switched off, and a blue haze rises from it to an open window. Right, in a field of its own, one molecule of the haze in letters: CH2, a double line, CH, a line, CH with a double line to O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

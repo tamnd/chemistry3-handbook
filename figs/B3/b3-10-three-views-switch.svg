@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b3-10-three-views-switch from figs/B3/b3-10-three-views-switch.py, function three_views; fig:swi-three-views -->
-<metadata id="m3-figure">{"name": "b3-10-three-views-switch", "source": "figs/B3/b3-10-three-views-switch.py", "function": "three_views", "labels": ["fig:swi-three-views"], "sha256": "290fb53c9d387fd59e82791f5fa7eeba762bb05a9f4278862adab10d9a5e736e", "kind": "three-views", "alt": "Three panels. For the eye: a clear glass without milk sugar and a yellow one with it. The molecule: a protein of two chains with two heads on DNA. On paper: a bar that is dark for 94 percent, the time when the place is taken, and light for 6 percent, when it is free."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-three-views-switch", "source": "figs/B3/b3-10-three-views-switch.py", "function": "three_views", "labels": ["fig:swi-three-views"], "sha256": "286d9f0f0e74a59d8d984b357e51db3aae01ce4743e69357641b55537545559a", "kind": "three-views", "alt": "Three panels. For the eye: a clear glass without milk sugar and a yellow one with it. The molecule: a protein of two chains with two heads on DNA. On paper: a bar that is dark for 94 percent, the time when the place is taken, and light for 6 percent, when it is free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

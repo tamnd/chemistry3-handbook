@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-12-data-real-curves from figs/B3/b3-12-data-real-curves.py, function real_curves; fig:pcr-real-curves -->
-<metadata id="m3-figure">{"name": "b3-12-data-real-curves", "source": "figs/B3/b3-12-data-real-curves.py", "function": "real_curves", "labels": ["fig:pcr-real-curves"], "sha256": "cd60bbc210f89e24078c40d3d88424de3daecca7b36989f6c1fde4c994c2b4e5", "kind": "graph", "alt": "Twelve curves in six pairs on a log scale against the cycle. Each climbs along a straight piece and bends over between 0.8 and 1.7. The pair with the most copies at the start climbs first, near cycle 9, the pair with the fewest near cycle 26. A red line at 0.1 crosses all of them."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-data-real-curves", "source": "figs/B3/b3-12-data-real-curves.py", "function": "real_curves", "labels": ["fig:pcr-real-curves"], "sha256": "5acae49ce026a11f6647d83a4fd2991b04dab3f04fb7e3d39af2f1ebf437cbf6", "kind": "graph", "alt": "Twelve curves in six pairs on a log scale against the cycle. Each climbs along a straight piece and bends over between 0.8 and 1.7. The pair with the most copies at the start climbs first, near cycle 9, the pair with the fewest near cycle 26. A red line at 0.1 crosses all of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

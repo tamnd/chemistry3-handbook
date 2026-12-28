@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="79.27pt" viewBox="0 0 378.1 79.27">
 <!-- figure i2-12-check-labile-or-inert from figs/I2/i2-12-electrons.py, function check; fig:exg-check-labile -->
-<metadata id="m3-figure">{"name": "i2-12-check-labile-or-inert", "source": "figs/I2/i2-12-electrons.py", "function": "check", "labels": ["fig:exg-check-labile"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "structure", "sidecar": "464cac4c33a610aeb5125f5af59cecc67068b82868e92b2f95ab05f783270088", "alt": "Five cards: 1 vanadium(II) with six water, 2 vanadium(III) with six water, 3 iron(II) with six water and high spin, 4 cobalt(III) with six ammonia and low spin, 5 copper(II) with six water."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-check-labile-or-inert", "source": "figs/I2/i2-12-electrons.py", "function": "check", "labels": ["fig:exg-check-labile"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "structure", "sidecar": "c768c8d8b6be62ff452cdffa17f6b4269a372123067d33f5ca2e177f6973683d", "alt": "Five cards: 1 vanadium(II) with six water, 2 vanadium(III) with six water, 3 iron(II) with six water and high spin, 4 cobalt(III) with six ammonia and low spin, 5 copper(II) with six water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

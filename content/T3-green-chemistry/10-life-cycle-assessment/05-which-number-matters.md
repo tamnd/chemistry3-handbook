@@ -30,7 +30,7 @@ This happens whenever two inputs are *multiplied*. So change the two largest inp
 
 A change of 25 percent for each input is a rough tool. The mass of the shirt is known to one percent, from any kitchen scale. The factor of the cloth comes from one old study, and it could be wrong by half. An input deserves your time when two things come together. It must be *large*, and it must be *badly known*.
 
-How well do we know our own inputs? The washing machines and dryers of real homes were measured in the United Kingdom: 0.54 kWh for a wash and 1.41 kWh for a turn of the dryer, on average. The labels of the same machines had promised 1.07 and 3.60 kWh [@hes2014]. The labels are for a full machine, and in life it is seldom full. In another test, dryers with a heat pump took 1.4 to 2.1 kWh for a full load, and dryers that heat with a wire 4.5 to 5.5 kWh [@nea2024]. So the 0.50 kWh for a kilogram in our account can be off by a factor of two or more, in both directions.
+How well do we know our own inputs? The washing machines and dryers of real homes were measured in the United Kingdom: 0.54 kWh for a wash and 1.41 kWh for a turn of the dryer, on average. The labels of the same machines had promised 1.07 and 3.60 kWh [@hes2014]. The survey gives two reasons. The labels are for a full machine, and in life it is seldom full. And the label of a washing machine is for 60 °C, while most washes ran at 40 °C or less. The makers' own papers give 1.4 to 2.1 kWh for a full load in a dryer with a heat pump, and 4.5 to 5.5 kWh in one that heats with a wire [@nea2024]. These are promises too, and nobody measured them in a home. So the 0.50 kWh for a kilogram in our account can be too large by a factor of two or more, and too small by about a third.
 
 ## A hill in place of a point {#sec:lca-hill}
 
@@ -52,7 +52,7 @@ Three accounts, each about one cotton shirt.
 | Account | From where to where | kg CO₂e |
 | ------------------------------- | ---------------------------------- | ---: |
 | ours, factors of 2025 | field to shop | 3.35 |
-| a study of 2021, a shirt of 154 g [@schmutz2021] | field to shop | 3.0 |
+| a study of 2021, a shirt of 154 g [@schmutz2021] | field to finished shirt | 3.0 |
 | the same study | with 44 washes, dried in the air, electricity of Switzerland | 3.7 |
 | a study of 2026, usual factories [@feichtinger2026] | making only | 5.5 to 7.1 |
 
@@ -62,7 +62,7 @@ The last number is nearly twice as large as the first. Who made a mistake?
 
 *Is it the same thing?* Our shirt weighs 150 g and theirs 154. We do not know the mass in the study of 2026. A shirt of 250 g would explain a good part of the gap.
 
-*Is it the same line?* Ours stops at the shop.
+*Is it the same line?* Ours stops at the shop. The study of 2021 has the way to the shop as a step of its own, and it is less than 5 percent.
 
 *Is it the same grid?* A mill that spins with electricity from coal counts more than a mill with water power. The study of 2026 compares places, and for factories with nearly no handwork it finds 1.5 to 3.8 kg.
 

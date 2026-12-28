@@ -53,7 +53,7 @@ On a sunny day light splits a part $J = 8\times 10^{-3}$ of the $\ce{NO2}$ in ea
 A guess first: Is it nearer to 1 ppb or to 1000?
 
 The sum. For a ratio of 1
-$$ [\mathrm{O_3}] = \frac{8\times 10^{-3}}{1.8\times 10^{-14}} = 4.4\times 10^{11}\ \text{molecules in 1 cm}^3. $$
+$$ [\mathrm{O_3}] = \frac{8\times 10^{-3}}{\qty{1.8e-14}{}} = \qty{4.4e11}{}\ \text{molecules in 1 cm}^3. $$
 At 25 °C and 1 atm there are $2.46\times 10^{19}$ molecules of air in this volume. So the share is $1.8\times 10^{-8}$, or 18 ppb. With a ratio of 3 it is three times as much, 54 ppb.
 
 *What this means:* a number from a laboratory and a number from a light meter give the ozone of a street. And they give the right size: a few tens of ppb, not one and not a thousand.

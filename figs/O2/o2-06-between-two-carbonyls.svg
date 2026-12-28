@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="120.32pt" viewBox="0 0 386.72 120.32">
 <!-- figure o2-06-between-two-carbonyls from figs/O2/o2-06-between-two-carbonyls.py, function three; fig:alp-between -->
-<metadata id="m3-figure">{"name": "o2-06-between-two-carbonyls", "source": "figs/O2/o2-06-between-two-carbonyls.py", "function": "three", "labels": ["fig:alp-between"], "sha256": "764f31244064773144feaea81876d12b9c00f446a2a536e120b004cac269d0f9", "kind": "structure", "alt": "Three drawings of one ion with the sign with two heads between them. In the first the minus is on the left oxygen atom, in the second on the carbon atom in the middle, in the third on the right oxygen atom. Curved arrows show how the pairs move."}</metadata>
+<metadata id="m3-figure">{"name": "o2-06-between-two-carbonyls", "source": "figs/O2/o2-06-between-two-carbonyls.py", "function": "three", "labels": ["fig:alp-between"], "sha256": "c2056988651d618355989afcf22f863e880ce4348530b76419b895bd3fa71871", "kind": "structure", "alt": "Three drawings of one ion with the sign with two heads between them. In the first the minus is on the left oxygen atom, in the second on the carbon atom in the middle, in the third on the right oxygen atom. Curved arrows show how the pairs move."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

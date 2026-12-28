@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
 <!-- figure b3-03-check-find-the-page from figs/B3/b3-03-check-find-the-page.py, function find; fig:pkg-check-page -->
-<metadata id="m3-figure">{"name": "b3-03-check-find-the-page", "source": "figs/B3/b3-03-check-find-the-page.py", "function": "find", "labels": ["fig:pkg-check-page"], "sha256": "d979404c2c479940a562a79a94dbaf3eb4b081abed853a21b601a762a9dc78a0", "kind": "drawing", "alt": "A thread with four beads. A red page P lies on the free thread between the first two beads. Q lies on the front of the third bead. R lies where the thread leaves the fourth bead. A round searcher, a little wider than a page is long, stands above."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-check-find-the-page", "source": "figs/B3/b3-03-check-find-the-page.py", "function": "find", "labels": ["fig:pkg-check-page"], "sha256": "f8ebffeb78660350f0df9ad8e776d74465aff36ee59bfd25d50882c5b7b1f47a", "kind": "drawing", "alt": "A thread with four beads. A red page P lies on the free thread between the first two beads. Q lies on the front of the third bead. R lies where the thread leaves the fourth bead. A round searcher, a little wider than a page is long, stands above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
