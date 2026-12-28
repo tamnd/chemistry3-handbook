@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure p5-03-data-ocs-table from figs/P5/p5-03-data-ocs-table.py, function draw; fig:rgd-data-table -->
-<metadata id="m3-figure">{"name": "p5-03-data-ocs-table", "source": "figs/P5/p5-03-data-ocs-table.py", "function": "draw", "labels": ["fig:rgd-data-table"], "sha256": "20d274a0cf447b811f5eea3ce044e09933d1cfd9f080fa5355b68cc4c8661523", "kind": "drawing", "sidecar": "4369b0d729e00f5a5b78d688dfb7082e521c5b88c75f9ad5b89fea050c313413", "alt": "A table with five rows. Common molecule: B 6081.492 megahertz, first line 12,162.98. With sulfur-34: 5932.838 and 11,865.68. With sulfur-33: 6004.922 and 12,009.84. With carbon-13: 6061.925 and 12,123.85. With oxygen-18: 5704.861 and 11,409.72."}</metadata>
+<metadata id="m3-figure">{"name": "p5-03-data-ocs-table", "source": "figs/P5/p5-03-data-ocs-table.py", "function": "draw", "labels": ["fig:rgd-data-table"], "sha256": "20d274a0cf447b811f5eea3ce044e09933d1cfd9f080fa5355b68cc4c8661523", "kind": "drawing", "sidecar": "27cd901d66727110a9320bea54137bad0b7cf6338b6eeadd3b17d1d390f10b30", "alt": "A table with five rows. Common molecule: B 6081.492 megahertz, first line 12,162.98. With sulfur-34: 5932.838 and 11,865.68. With sulfur-33: 6004.922 and 12,009.84. With carbon-13: 6061.925 and 12,123.85. With oxygen-18: 5704.861 and 11,409.72."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

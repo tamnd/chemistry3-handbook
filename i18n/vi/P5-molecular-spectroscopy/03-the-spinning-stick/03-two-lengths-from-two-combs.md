@@ -41,7 +41,7 @@ Phân tử thường gặp có $B$ = 6081,492 MHz. Với ³⁴S, con số là 59
 
 Trước hết là ước đoán. Liên kết đôi carbon-oxygen trong carbon dioxide dài 116 pm. Lưu huỳnh lớn hơn oxygen.
 
-*Các moment quán tính.* Tính bằng đơn vị khối lượng nguyên tử, picômét và mêgahéc thì $I = 5{,}053790\times 10^{9}/B$. Vậy hai moment là 831 011 và 851 834 u pm², và $\Delta I$ = 20 822 u pm².
+*Các moment quán tính.* Tính bằng đơn vị khối lượng nguyên tử, picômét và megahéc thì $I = 5{,}053790\times 10^{9}/B$. Vậy hai moment là 831 011 và 851 834 u pm², và $\Delta I$ = 20 822 u pm².
 
 *Lưu huỳnh ở đâu?* $M$ = 59,967 u và $\Delta m$ = 1,99580 u, nên khối lượng rút gọn của phần thêm vào là 1,93151 u. Khi ấy $z_\mathrm{S}^2 = 20\,822/1{,}93151 = 10\,780$, và $z_\mathrm{S}$ = 103,83 pm.
 

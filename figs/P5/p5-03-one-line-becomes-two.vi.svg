@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure p5-03-one-line-becomes-two from figs/P5/p5-03-one-line-becomes-two.py, function draw; fig:rgd-one-becomes-two -->
-<metadata id="m3-figure">{"name": "p5-03-one-line-becomes-two", "source": "figs/P5/p5-03-one-line-becomes-two.py", "function": "draw", "labels": ["fig:rgd-one-becomes-two"], "sha256": "66600d287aebb91601603f51446bcb822309612ba95234959c14e063d7f18554", "kind": "graph", "sidecar": "75941d6e5d908e343b3331991cfb15bd0ad891935137329cd5abdb81e26e36c0", "alt": "The shift of the line in megahertz against the square of the field, from 0 to 1. Two straight lines begin at zero. The upper one reaches 5.7 megahertz, the lower one 2.5 megahertz."}</metadata>
+<metadata id="m3-figure">{"name": "p5-03-one-line-becomes-two", "source": "figs/P5/p5-03-one-line-becomes-two.py", "function": "draw", "labels": ["fig:rgd-one-becomes-two"], "sha256": "66600d287aebb91601603f51446bcb822309612ba95234959c14e063d7f18554", "kind": "graph", "sidecar": "ff88ae3b4f1d52d59a6198afac471d96fb1c056a21b5b315ee87a989a93c10ef", "alt": "The shift of the line in megahertz against the square of the field, from 0 to 1. Two straight lines begin at zero. The upper one reaches 5.7 megahertz, the lower one 2.5 megahertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -30,7 +30,7 @@ Bảng của bài thực hành. Hai hàng đã điền, và mười hai hàng đ
 6. **Tất cả cộng lại.** Cộng cột thứ năm. Đó là tổng theo các trạng thái.
 7. **Phần trăm.** Chia mỗi số của cột thứ năm cho tổng ấy.
 8. **Ngọn đồi.** Vẽ số phần trăm theo $J$, mỗi hàng một cột đứng.
-9. **Khí ấm hơn.** Bây giờ hãy vẽ bằng đường đứt nét, *không* lập bảng mới, điều bạn dự đoán ở 200 K. Sau đó chỉ tính ba điểm của nó: $J$ = 0, đỉnh mà bạn dự đoán, và $J$ = 13.
+9. **Khí ấm hơn.** Bây giờ hãy vẽ bằng nét đứt, *không* lập bảng mới, điều bạn dự đoán ở 200 K. Sau đó chỉ tính ba điểm của nó: $J$ = 0, đỉnh mà bạn dự đoán, và $J$ = 13.
 
 :::
 

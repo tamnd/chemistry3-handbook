@@ -24,7 +24,7 @@ Năm loại carbonyl sulfide. Các hằng số $B$ của trạng thái thấp nh
 
 Các khối lượng tính bằng u: ¹⁶O 15,99491; ¹⁸O 17,99916; ¹²C đúng bằng 12; ¹³C 13,00335; ³²S 31,97207; ³⁴S 33,96787.
 
-1. **Các moment.** Tính $I = 5{,}053790\times 10^{9}/B$ cho phân tử thường gặp và cho các phân tử có ³⁴S, ¹³C và ¹⁸O. Với $B$ tính bằng mêgahéc, $I$ có đơn vị u pm². Giữ bảy chữ số, vì bạn sẽ cần các hiệu.
+1. **Các moment.** Tính $I = 5{,}053790\times 10^{9}/B$ cho phân tử thường gặp và cho các phân tử có ³⁴S, ¹³C và ¹⁸O. Với $B$ tính bằng megahéc, $I$ có đơn vị u pm². Giữ bảy chữ số, vì bạn sẽ cần các hiệu.
 2. **Các hiệu.** Lấy từng moment trong ba moment kia trừ đi moment của phân tử thường gặp.
 3. **Ba câu hỏi cho ba nguyên tử.** Dùng @eq:rgd-where-is-it để tính $z_\mathrm{S}$, $z_\mathrm{C}$ và $z_\mathrm{O}$. Khối lượng $M$ của phân tử thường gặp là 59,96699 u.
 4. **Câu trả lời thứ nhất.** Oxygen và carbon đứng ở một phía của khối tâm, còn lưu huỳnh ở phía kia. Tính O-C bằng $z_\mathrm{O} - z_\mathrm{C}$ và C-S bằng $z_\mathrm{C} + z_\mathrm{S}$.

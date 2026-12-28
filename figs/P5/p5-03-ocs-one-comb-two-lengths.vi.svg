@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p5-03-ocs-one-comb-two-lengths from figs/P5/p5-03-ocs-one-comb-two-lengths.py, function draw; fig:rgd-ocs-unknown -->
-<metadata id="m3-figure">{"name": "p5-03-ocs-one-comb-two-lengths", "source": "figs/P5/p5-03-ocs-one-comb-two-lengths.py", "function": "draw", "labels": ["fig:rgd-ocs-unknown"], "sha256": "0965145e2818682b2c89f44b923538e4b8845eddcef795a2d25ad8ff11713515", "kind": "structure", "sidecar": "e3ae2f56755f725c694231f62b9f718d65fb28bcb2db75de6ca7acd510349e19", "alt": "Oxygen, carbon and sulfur in a row. Two double arrows above the bonds carry the names r1 and r2 with a question mark. Below, a mark shows the middle of mass between carbon and sulfur. At the right stands the one known number, B = 6081.492 megahertz."}</metadata>
+<metadata id="m3-figure">{"name": "p5-03-ocs-one-comb-two-lengths", "source": "figs/P5/p5-03-ocs-one-comb-two-lengths.py", "function": "draw", "labels": ["fig:rgd-ocs-unknown"], "sha256": "0965145e2818682b2c89f44b923538e4b8845eddcef795a2d25ad8ff11713515", "kind": "structure", "sidecar": "25982e56e0890c4e3961870474a7e4f804596ebb867899b25a8cadb1d9927cac", "alt": "Oxygen, carbon and sulfur in a row. Two double arrows above the bonds carry the names r1 and r2 with a question mark. Below, a mark shows the middle of mass between carbon and sulfur. At the right stands the one known number, B = 6081.492 megahertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
