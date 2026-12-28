@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
-<!-- figure q2-01-check-which-is-lower from figs/Q2/q2-01-check-which-is-lower.py, function lower; no label -->
-<metadata id="m3-figure">{"name": "q2-01-check-which-is-lower", "source": "figs/Q2/q2-01-check-which-is-lower.py", "function": "lower", "labels": [], "sha256": "40eff532764d0131eeb1e67d25534a946c47fea30a40456c42345d18e1db70fb", "kind": "drawing", "alt": "Two cards. Left, a molecule of water with E = -76.03 hartree. Right, a molecule of ethanol with E = -154.09 hartree. Between them stands a question mark."}</metadata>
+<!-- figure q2-01-check-which-is-lower from figs/Q2/q2-01-check-which-is-lower.py, function lower; fig:pln-which-is-lower -->
+<metadata id="m3-figure">{"name": "q2-01-check-which-is-lower", "source": "figs/Q2/q2-01-check-which-is-lower.py", "function": "lower", "labels": ["fig:pln-which-is-lower"], "sha256": "40eff532764d0131eeb1e67d25534a946c47fea30a40456c42345d18e1db70fb", "kind": "drawing", "alt": "Two cards. Left, a molecule of water with E = -76.03 hartree. Right, a molecule of ethanol with E = -154.09 hartree. Between them stands a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

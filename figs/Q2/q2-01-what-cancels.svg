@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure q2-01-what-cancels from figs/Q2/q2-01-what-cancels.py, function cancels; no label -->
-<metadata id="m3-figure">{"name": "q2-01-what-cancels", "source": "figs/Q2/q2-01-what-cancels.py", "function": "cancels", "labels": [], "sha256": "cc56b40ccb29e92f4a8c92fecb9c869d72350a9dbee4677b530a21c7b48dc2e3", "kind": "graph", "alt": "Two graphs with one line for each of seven sets of functions, from STO-3G at the top to cc-pVQZ at the bottom. Left, the total energies of ethanol and ether above the lowest one, from 0 to 6000 kilojoules per mole. The two marks of a line lie side by side, near 5300 for STO-3G, near 2450 for 3-21G and below 260 for the others. Right, ether minus ethanol on a scale from -10 to 60. It is -3.2, 24.9, 28.9, 42.1, 42.9, 43.1 and 44.0. A dashed line marks the measured heat, 49.9."}</metadata>
+<!-- figure q2-01-what-cancels from figs/Q2/q2-01-what-cancels.py, function cancels; fig:pln-what-cancels -->
+<metadata id="m3-figure">{"name": "q2-01-what-cancels", "source": "figs/Q2/q2-01-what-cancels.py", "function": "cancels", "labels": ["fig:pln-what-cancels"], "sha256": "cc56b40ccb29e92f4a8c92fecb9c869d72350a9dbee4677b530a21c7b48dc2e3", "kind": "graph", "alt": "Two graphs with one line for each of seven sets of functions, from STO-3G at the top to cc-pVQZ at the bottom. Left, the total energies of ethanol and ether above the lowest one, from 0 to 6000 kilojoules per mole. The two marks of a line lie side by side, near 5300 for STO-3G, near 2450 for 3-21G and below 260 for the others. Right, ether minus ethanol on a scale from -10 to 60. It is -3.2, 24.9, 28.9, 42.1, 42.9, 43.1 and 44.0. A dashed line marks the measured heat, 49.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
