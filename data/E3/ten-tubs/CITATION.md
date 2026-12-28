@@ -4,7 +4,7 @@ Invented for this book. Nothing in this folder is measured, no tub was bought, a
 
 ## What the numbers are
 
-Ten labels of tubs of ice cream: volume, mass, fat and a price in made-up coins. They have the sizes and the overruns that real tubs can have, from 25 to 129 percent, but they are the labels of no product. Label T6 is wrong on purpose: its mass and its volume cannot both be right.
+Ten labels of tubs of ice cream: volume, mass, fat and a price in made-up coins. They are the labels of no product. We chose overruns from 25 to 129 percent. For comparison: one study measured about 50 percent, and 62 percent in one case, for ice cream with 6 percent of fat (Hossain and others 2021, <https://doi.org/10.3390/foods10061433>). We have no source for the overruns of tubs in a shop. Label T6 is wrong on purpose: its mass and its volume cannot both be right.
 
 | File | What it holds |
 | --- | --- |

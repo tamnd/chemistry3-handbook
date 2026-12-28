@@ -61,7 +61,7 @@ So if an emulsion parts faster than your sum says, look for clusters.
 ## Join {#sec:yol-join}
 
 ::: definition def:yol-coalescence (Coalescence) {lean="none: a definition"}
-**Joining of drops**, or **coalescence**, is what happens when the film between two drops tears and their insides run together to one drop.
+**Joining of drops**, or *coalescence*, is what happens when the film between two drops tears and their insides run together to one drop.
 :::
 
 This is the only one of the four ways in which a skin breaks. And it does not go back. To get the small drops again, somebody has to do the work of the whisk once more, and there must be enough skin.
