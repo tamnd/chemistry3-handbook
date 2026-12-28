@@ -18,7 +18,7 @@ There is, and it is only one of several. This chapter has soot, beer, cream, jel
 Three views of one thing. Left, a foam in a glass. In the middle, one of its films: two layers of soap, and water between them. Right, the push between the two faces, which keeps the film from closing.
 :::
 
-At the very end the guards themselves join hands, and a glass of water stands up as a jelly.
+At the end the guards themselves join hands, and a glass of water stands up as a jelly.
 
 ## Goals
 

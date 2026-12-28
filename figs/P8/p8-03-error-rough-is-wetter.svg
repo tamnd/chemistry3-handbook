@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure p8-03-error-rough-is-wetter from figs/P8/p8-03-error-rough-is-wetter.py, function rough; fig:wtn-error-rough-is-wetter -->
-<metadata id="m3-figure">{"name": "p8-03-error-rough-is-wetter", "source": "figs/P8/p8-03-error-rough-is-wetter.py", "function": "rough", "labels": ["fig:wtn-error-rough-is-wetter"], "sha256": "37060a7e8a32f1bd68ef26d05fb3c321a0f6659e7430de6af77dbfc906231042", "kind": "drawing", "alt": "Left, a flat drop on hills of glass. The water has filled the valleys below it, and the angle that is seen is 26 degrees. Right, a drop of the same volume on the same hills of wax. It is nearly a ball with 154 degrees and lies on the tops, with air below."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-error-rough-is-wetter", "source": "figs/P8/p8-03-error-rough-is-wetter.py", "function": "rough", "labels": ["fig:wtn-error-rough-is-wetter"], "sha256": "ab26b4e1e450add9f46852518a3744d72e04883155a7a6878dcd022a7a34afc1", "kind": "drawing", "alt": "Left, a flat drop on hills of glass. The water has filled the valleys below it, and the angle that is seen is 26 degrees. Right, a drop of the same volume on the same hills of wax. It is nearly a ball with 154 degrees and lies on the tops, with air below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

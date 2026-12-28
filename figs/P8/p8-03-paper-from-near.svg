@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure p8-03-paper-from-near from figs/P8/p8-03-paper-from-near.py, function paper; fig:wtn-paper-from-near -->
-<metadata id="m3-figure">{"name": "p8-03-paper-from-near", "source": "figs/P8/p8-03-paper-from-near.py", "function": "paper", "labels": ["fig:wtn-paper-from-near"], "sha256": "8c9af21cd64829301ac794c091fb1de07829e38fb6ab1b74f9a82f4d084382b1", "kind": "drawing", "alt": "Left, flat fibres cross each other in all directions. Water has filled the gaps on the left up to an uneven front, and an arrow winds through the gaps. Right, the simple picture: five straight tubes side by side, each full up to the same front."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-paper-from-near", "source": "figs/P8/p8-03-paper-from-near.py", "function": "paper", "labels": ["fig:wtn-paper-from-near"], "sha256": "5d35e6a383c1fcfaaa8fec4dd27b62c5624ddded4416c8838f8e937be49bd88f", "kind": "drawing", "alt": "Left, flat fibres cross each other in all directions. Water has filled the gaps on the left up to an uneven front, and an arrow winds through the gaps. Right, the simple picture: five straight tubes side by side, each full up to the same front."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

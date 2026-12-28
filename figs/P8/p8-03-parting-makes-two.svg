@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.43pt" height="187.27pt" viewBox="0 0 369.43 187.27">
 <!-- figure p8-03-parting-makes-two from figs/P8/p8-03-parting-makes-two.py, function parting; fig:wtn-parting-makes-two -->
-<metadata id="m3-figure">{"name": "p8-03-parting-makes-two", "source": "figs/P8/p8-03-parting-makes-two.py", "function": "parting", "labels": ["fig:wtn-parting-makes-two"], "sha256": "0d9f58c63c9a30db45d33d00e685f3bc19f93a734c5200182037e58345ec0325", "kind": "drawing", "alt": "Two rows. Above, a block of water lies on a solid, and an arrow leads to the same two blocks with air between them. One interface has become two surfaces. Below, one block of water is parted, and two surfaces of water appear."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-parting-makes-two", "source": "figs/P8/p8-03-parting-makes-two.py", "function": "parting", "labels": ["fig:wtn-parting-makes-two"], "sha256": "74d3db35971cc1fac9610d3c9a00e47511c66c1771da60640b2ac4aa7ab87d35", "kind": "drawing", "alt": "Two rows. Above, a block of water lies on a solid, and an arrow leads to the same two blocks with air between them. One interface has become two surfaces. Below, one block of water is parted, and two surfaces of water appear."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

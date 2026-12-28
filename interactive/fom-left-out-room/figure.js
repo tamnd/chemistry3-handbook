@@ -20,7 +20,7 @@ chbFigure("fom-left-out-room", (function () {
     if (Math.abs(a - 152) > 36 || Math.abs(b - 138) > 76) SPOTS.push([a, b]);
   }
   /* The order in which they come: 17 places on each time, so that few coils are spread over the field, too. */
-  SPOTS = SPOTS.map(function (p, k) { return [k < 3 ? k : 3 + (k * 17) % (SPOTS.length - 3), p]; }).sort(function (p, q) { return p[0] - q[0]; }).map(function (p) { return p[1]; });
+  SPOTS = SPOTS.map(function (p, k) { return [(k * 17 + 11) % SPOTS.length, p]; }).sort(function (p, q) { return p[0] - q[0]; }).map(function (p) { return p[1]; });
   function coil(x, y, k) {
     var s = "M" + x.toFixed(1) + " " + y.toFixed(1), n, u, q;
     for (n = 1; n < 16; n++) { u = 2.4 * n + k; q = 13 * Math.sqrt(n / 16); s += " L" + (x + q * Math.cos(u)).toFixed(1) + " " + (y + q * Math.sin(u)).toFixed(1); }

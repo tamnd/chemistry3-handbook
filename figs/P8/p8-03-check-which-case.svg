@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.14pt" height="100.87pt" viewBox="0 0 355.14 100.87">
 <!-- figure p8-03-check-which-case from figs/P8/p8-03-check-which-case.py, function which; fig:wtn-check-which-case -->
-<metadata id="m3-figure">{"name": "p8-03-check-which-case", "source": "figs/P8/p8-03-check-which-case.py", "function": "which", "labels": ["fig:wtn-check-which-case"], "sha256": "0b29bda88ec2e1d87333cee576e767f0dcc75244b88a7e15c2bdda0781410129", "kind": "drawing", "alt": "Four floors from the side. A has high steep hills, and 60 degrees on a smooth piece. B has the same hills, and 105 degrees. C has low flat waves, and 110 degrees. D has many fine steep hills, and 80 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-check-which-case", "source": "figs/P8/p8-03-check-which-case.py", "function": "which", "labels": ["fig:wtn-check-which-case"], "sha256": "f7986e9d1d3119722bbf9bd234178f0bcfe96642e9a28e6b479144150845c0ef", "kind": "drawing", "alt": "Four floors from the side. A has high steep hills, and 60 degrees on a smooth piece. B has the same hills, and 105 degrees. C has low flat waves, and 110 degrees. D has many fine steep hills, and 80 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

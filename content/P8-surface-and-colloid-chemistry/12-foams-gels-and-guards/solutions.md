@@ -137,7 +137,7 @@ title: Solutions
 :::
 
 ::: solution exr:fom-salt-in-milk
-*(a)* Salt shortens the reach of the charge, and the grains of clay meet and clump. The hairs of the casein stand in the water also when salt is there. *(b)* Acid takes the charge from the hairs. They no longer like the water and lie down, the coat is gone, and the milk makes flakes. With clay, vinegar does a part of what salt does, since it also brings ions. *(c)* Now the coat is cut off. What is left is a ball with a small charge, and then salt matters. In cheese it is calcium that helps the shorn balls to meet. *(d)* "If one spoon of salt clears the glass, a charge stood guard. If nothing happens, look for a coat." It is a hint and no proof. Very small or very heavy grains can fool you.
+*(a)* Salt shortens the reach of the charge, and the grains of clay meet and clump. The hairs of the casein stand in the water also when salt is there. *(b)* Acid takes the charge from the hairs. They no longer like the water and lie down, the coat is gone, and the milk makes flakes. With clay, vinegar does a part of what salt does, since it also brings ions. *(c)* Now the coat is cut off. What is left is a ball with a small charge, and then salt matters. In cheese it is calcium that helps the shorn balls to meet. *(d)* "If one spoon of salt clears the glass, a charge stood guard. If nothing happens, look for a coat." It is a hint and no proof. Grains that are tiny, and grains that are heavy, can fool you.
 :::
 
 ::: answer exr:fom-gram-of-gelatine

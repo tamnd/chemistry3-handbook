@@ -53,7 +53,7 @@ The share has its limits all the same. Equal balls that lie as close as they can
 ::: misconception mis:fom-jelly-is-gelatine (A jelly is mostly gelatine)
 It stands, so it is a solid. A solid must be made of solid stuff.
 
-A dessert jelly has about 3 g of gelatine in 100 g. The rest is water, or water with sugar. If you could take one molecule of each kind and lay them side by side, you would count about 200,000 molecules of water for each chain of gelatine. What stands is the *net*, and what fills the glass is the water.
+A dessert jelly has about 3 g of gelatine in 100 g. The rest is water, or water with sugar. If you could take one molecule of each kind and lay them side by side, you would count about 200,000 molecules of water for each chain of gelatine. What stands is the *net*, and what fills the glass is the water (@sec:fom-little-is-enough).
 
 *A better sentence:* a jelly is a glass of water with a net in it.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-03-ink-on-two-papers from figs/P8/p8-03-ink-on-two-papers.py, function ink; fig:wtn-ink-on-two-papers -->
-<metadata id="m3-figure">{"name": "p8-03-ink-on-two-papers", "source": "figs/P8/p8-03-ink-on-two-papers.py", "function": "ink", "labels": ["fig:wtn-ink-on-two-papers"], "sha256": "9b33e1ef416633596a2e3df15bf689887fc2a5ffadfbc169967ceeefdf93f5d0", "kind": "drawing", "alt": "Left, a line of ink on a paper towel: from above it has feathers on both sides, and from the side the ink has gone deep and far into the paper. Right, the same line on writing paper: from above its sides are straight, and from the side it lies as a low cap on the paper."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-ink-on-two-papers", "source": "figs/P8/p8-03-ink-on-two-papers.py", "function": "ink", "labels": ["fig:wtn-ink-on-two-papers"], "sha256": "368a9ea8bbe4d5c4b436c90caddb87b3fa4e0ef1169cd0a82ff1c7dc23a0f5e7", "kind": "drawing", "alt": "Left, a line of ink on a paper towel: from above it has feathers on both sides, and from the side the ink has gone deep and far into the paper. Right, the same line on writing paper: from above its sides are straight, and from the side it lies as a low cap on the paper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -195,7 +195,7 @@ Two ways to build a box from balls: threads along the edges, and walls. For @exr
 :::
 
 ::: exercise exr:fom-nano-cream {level=3 kind=context}
-**"Nano goes deeper."** An invented leaflet says: "Our new cream has nano drops of only 100 nm. So it goes deeper and works fifty times better."
+*"Nano goes deeper."* An invented leaflet says: "Our new cream has nano drops of only 100 nm. So it goes deeper and works fifty times better."
 
 - *(a)* Compare the skin of the drops in 1 mL of oil for 100 nm and for 5.0 µm. Where could the fifty come from?
 - *(b)* What does this number say on how deep anything goes?

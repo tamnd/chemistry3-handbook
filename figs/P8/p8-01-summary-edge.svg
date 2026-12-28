@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p8-01-summary-edge from figs/P8/p8-01-summary-edge.py, function summary; fig:dro-summary-edge -->
-<metadata id="m3-figure">{"name": "p8-01-summary-edge", "source": "figs/P8/p8-01-summary-edge.py", "function": "summary", "labels": ["fig:dro-summary-edge"], "sha256": "481bab5fec1bdb9b8680836ce1afc9c4c32bd9b5d93eedc13d4f3461dd3ab24d", "kind": "drawing", "alt": "A map. A missing neighbour leads to the price gamma of an edge, and the price leads to a pull along the edge. From there four arrows go down to small pictures: a round drop beside a flat puddle, a drop that lets go of a tube, a film that takes in heat, and a lens of oil on water."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-summary-edge", "source": "figs/P8/p8-01-summary-edge.py", "function": "summary", "labels": ["fig:dro-summary-edge"], "sha256": "4e94b0f362f65017d48217ca4bf2ed267fed9bb91481bba64013961a4a920e35", "kind": "drawing", "alt": "A map. A missing neighbour leads to the price gamma of an edge, and the price leads to a pull along the edge. From there four arrows go down to small pictures: a round drop beside a flat puddle, a drop that lets go of a tube, a film that takes in heat, and a lens of oil on water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

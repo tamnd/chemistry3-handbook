@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.11pt" height="198.07pt" viewBox="0 0 352.11 198.07">
 <!-- figure p8-03-weight-flattens from figs/P8/p8-03-weight-flattens.py, function weight; fig:wtn-weight-flattens -->
-<metadata id="m3-figure">{"name": "p8-03-weight-flattens", "source": "figs/P8/p8-03-weight-flattens.py", "function": "weight", "labels": ["fig:wtn-weight-flattens"], "sha256": "d371fe80e2ab90d4c1839e1248a71ea239b805bbb44513a108e4af23edb159c5", "kind": "graph", "alt": "The angle from the formula against the true angle from 20 to 160 degrees. A straight grey line is a drop without weight. Three curves lie below it: at 160 degrees a drop of 10 cubic millimetres gives 144, one of 20 gives 138 and one of 50 gives 128."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-weight-flattens", "source": "figs/P8/p8-03-weight-flattens.py", "function": "weight", "labels": ["fig:wtn-weight-flattens"], "sha256": "88592159c1765e4b214926b83d2d27d010f26a713323a59a1fdc249492b7aeb3", "kind": "graph", "alt": "The angle from the formula against the true angle from 20 to 160 degrees. A straight grey line is a drop without weight. Three curves lie below it: at 160 degrees a drop of 10 cubic millimetres gives 144, one of 20 gives 138 and one of 50 gives 128."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

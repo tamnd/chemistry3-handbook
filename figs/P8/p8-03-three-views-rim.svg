@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.93pt" height="162.07pt" viewBox="0 0 367.93 162.07">
 <!-- figure p8-03-three-views-rim from figs/P8/p8-03-three-views-rim.py, function three_views; fig:wtn-three-views-rim -->
-<metadata id="m3-figure">{"name": "p8-03-three-views-rim", "source": "figs/P8/p8-03-three-views-rim.py", "function": "three_views", "labels": ["fig:wtn-three-views-rim"], "sha256": "0b2b75e4eb180cdfd6ef91f2e10627a05e964bc133794a82daf603f856c43f81", "kind": "three-views", "alt": "Three pictures side by side. Left, a drop on a floor with a small frame round its rim. Middle, the frame enlarged: rows of round water molecules end in a wedge on a row of grey atoms of the solid, with air above. Right, three arrows from one point: gamma s g to the left, gamma s l to the right, gamma up and to the right at the angle theta c."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-three-views-rim", "source": "figs/P8/p8-03-three-views-rim.py", "function": "three_views", "labels": ["fig:wtn-three-views-rim"], "sha256": "088235d6615ebde1de709acccc0565c1ed2732fb16c76202efd957f9bbb5e73c", "kind": "three-views", "alt": "Three pictures side by side. Left, a drop on a floor with a small frame round its rim. Middle, the frame enlarged: rows of round water molecules end in a wedge on a row of grey atoms of the solid, with air above. Right, three arrows from one point: gamma s g to the left, gamma s l to the right, gamma up and to the right at the angle theta c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

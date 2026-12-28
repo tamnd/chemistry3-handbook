@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p8-03-two-ways-to-sit from figs/P8/p8-03-two-ways-to-sit.py, function two_ways; fig:wtn-two-ways-to-sit -->
-<metadata id="m3-figure">{"name": "p8-03-two-ways-to-sit", "source": "figs/P8/p8-03-two-ways-to-sit.py", "function": "two_ways", "labels": ["fig:wtn-two-ways-to-sit"], "sha256": "bf1d5eedc36a2016dc89499147ddc3965c238770f3c648b1fc29450df2c6011a", "kind": "drawing", "alt": "Twice the same floor with posts. On the left the water has gone down into the valleys and touches the whole floor. On the right the water lies on the tops of the posts, and below it there is air in the valleys."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-two-ways-to-sit", "source": "figs/P8/p8-03-two-ways-to-sit.py", "function": "two_ways", "labels": ["fig:wtn-two-ways-to-sit"], "sha256": "0e3c59fefa80afacb07e57d97e79c09b82f9d3bb02fcd0abe346a67540edcd72", "kind": "drawing", "alt": "Twice the same floor with posts. On the left the water has gone down into the valleys and touches the whole floor. On the right the water lies on the tops of the posts, and below it there is air in the valleys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

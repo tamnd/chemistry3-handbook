@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.45pt" height="195.81pt" viewBox="0 0 345.45 195.81">
 <!-- figure p8-03-rise-against-radius from figs/P8/p8-03-rise-against-radius.py, function rise; fig:wtn-rise-against-radius -->
-<metadata id="m3-figure">{"name": "p8-03-rise-against-radius", "source": "figs/P8/p8-03-rise-against-radius.py", "function": "rise", "labels": ["fig:wtn-rise-against-radius"], "sha256": "e57a1098d4f65514f08f01a21aaba850ca942915efe120281b6e0ae43f332f53", "kind": "graph", "alt": "Height of water against the radius of the tube, both axes in steps of ten. A straight line falls from 149 metres at 0.1 micrometre to 15 millimetres at 1 millimetre. Marks lie at 0.15 micrometre and 100 metres, at 32 micrometres and 46 centimetres, at 54 micrometres and 28 centimetres, and at 0.5 millimetre and 30 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-rise-against-radius", "source": "figs/P8/p8-03-rise-against-radius.py", "function": "rise", "labels": ["fig:wtn-rise-against-radius"], "sha256": "cf9c15154979334223d9c0ba280964c89700588abdd793c3fe3f257683c4d741", "kind": "graph", "alt": "Height of water against the radius of the tube, both axes in steps of ten. A straight line falls from 149 metres at 0.1 micrometre to 15 millimetres at 1 millimetre. Marks lie at 0.15 micrometre and 100 metres, at 32 micrometres and 46 centimetres, at 54 micrometres and 28 centimetres, and at 0.5 millimetre and 30 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

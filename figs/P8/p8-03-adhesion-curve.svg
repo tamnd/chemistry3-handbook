@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.19pt" height="140.22pt" viewBox="0 0 342.19 140.22">
 <!-- figure p8-03-adhesion-curve from figs/P8/p8-03-adhesion-curve.py, function adhesion; fig:wtn-adhesion-curve -->
-<metadata id="m3-figure">{"name": "p8-03-adhesion-curve", "source": "figs/P8/p8-03-adhesion-curve.py", "function": "adhesion", "labels": ["fig:wtn-adhesion-curve"], "sha256": "aa5b32fe9c93f0ce19e9bd83ac69e2b097f928f412c1a012e78d014e80f95bc9", "kind": "graph", "alt": "The work of adhesion of water against the contact angle. The curve falls from 145 millijoules for each square metre at 0 degrees to 0 at 180 degrees. On it lie glass at 44 degrees and 125, acrylic glass at 78 and 88, nylon at 91 and 71, and Teflon at 107 and 51."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-adhesion-curve", "source": "figs/P8/p8-03-adhesion-curve.py", "function": "adhesion", "labels": ["fig:wtn-adhesion-curve"], "sha256": "d43d68008b978aefc984af153338fdcf1ae53e0957effb4534fd7c78b289f403", "kind": "graph", "alt": "The work of adhesion of water against the contact angle. The curve falls from 145 millijoules for each square metre at 0 degrees to 0 at 180 degrees. On it lie glass at 44 degrees and 125, acrylic glass at 78 and 88, nylon at 91 and 71, and Teflon at 107 and 51."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

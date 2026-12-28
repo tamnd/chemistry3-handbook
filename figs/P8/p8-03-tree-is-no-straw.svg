@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.2pt" height="212.67pt" viewBox="0 0 366.2 212.67">
 <!-- figure p8-03-tree-is-no-straw from figs/P8/p8-03-tree-is-no-straw.py, function tree; fig:wtn-tree-is-no-straw -->
-<metadata id="m3-figure">{"name": "p8-03-tree-is-no-straw", "source": "figs/P8/p8-03-tree-is-no-straw.py", "function": "tree", "labels": ["fig:wtn-tree-is-no-straw"], "sha256": "83cf13bbb8b89a9c9f081616b0c04a772531a8cf36a1e2b3bab9cf61d31cff19", "kind": "drawing", "alt": "Left, a tall tree with a blue line of water from the roots to a leaf. Middle, a piece of a pipe from the trunk: it is wide and full of water, and there is no surface in it. Right, the wall of a cell in the leaf from near: water between fine threads, with a small hollow surface in each gap, and air above."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-tree-is-no-straw", "source": "figs/P8/p8-03-tree-is-no-straw.py", "function": "tree", "labels": ["fig:wtn-tree-is-no-straw"], "sha256": "af62ba44de70b04b7cb63add8986625e1aa3fa06359aa736892de96b28bac484", "kind": "drawing", "alt": "Left, a tall tree with a blue line of water from the roots to a leaf. Middle, a piece of a pipe from the trunk: it is wide and full of water, and there is no surface in it. Right, the wall of a cell in the leaf from near: water between fine threads, with a small hollow surface in each gap, and air above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

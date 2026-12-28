@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354pt" height="194.47pt" viewBox="0 0 354 194.47">
 <!-- figure p8-03-stays-or-runs from figs/P8/p8-03-stays-or-runs.py, function stays; fig:wtn-stays-or-runs -->
-<metadata id="m3-figure">{"name": "p8-03-stays-or-runs", "source": "figs/P8/p8-03-stays-or-runs.py", "function": "stays", "labels": ["fig:wtn-stays-or-runs"], "sha256": "a4adee8c2dea035177fbc8c4fb4112033f02f2cd1d526c2ba5997596a36c98a9", "kind": "graph", "alt": "The largest drop on a vertical wall in cubic millimetres against the difference of the two cosines, from 0 to 0.8. The curve bends upwards from 0 to about 38. Teflon lies at 0.34 and 7, acrylic glass at 0.28 and 7.4, nylon at 0.63 and 25. Below the curve a drop stays, above it a drop runs."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-stays-or-runs", "source": "figs/P8/p8-03-stays-or-runs.py", "function": "stays", "labels": ["fig:wtn-stays-or-runs"], "sha256": "5aa6b2b2c280c82eced3294059b0a80522f2345dc7905941db9c30efe2acd30a", "kind": "graph", "alt": "The largest drop on a vertical wall in cubic millimetres against the difference of the two cosines, from 0 to 0.8. The curve bends upwards from 0 to about 38. Teflon lies at 0.34 and 7, acrylic glass at 0.28 and 7.4, nylon at 0.63 and 25. Below the curve a drop stays, above it a drop runs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
