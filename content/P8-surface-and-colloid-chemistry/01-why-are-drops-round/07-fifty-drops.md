@@ -22,12 +22,12 @@ Read this first. The lab uses only water. The dangers are a squirt, a wet floor 
 
 - **Who:** an adult takes part, mixes the warm water and fills the syringe. No child under six and no pet is in the room, because small parts can choke them.
 - **Eyes:** both wear safety glasses while the syringe is in use, because a hard push makes it squirt. It points down into the cup.
-- **Warm water:** at most 50 °C, because hotter water burns the skin quickly. It comes from the tap, never from a kettle or a stove. Read the thermometer before you put a hand or the syringe into the water.
+- **Warm water:** at most 50 °C, because hotter water burns the skin quickly. It comes from the tap, never from a kettle or a stove. Some taps are hotter, so the adult puts cold water into the cup first and adds warm water until the thermometer shows 50 °C or less. Only then a hand or the syringe goes near it.
 - **The syringe:** it is new and never had a needle. A small cap on its tip goes into the bin at once, because a small child can choke on it. Write "lab" on the syringe. It never goes back to food or medicine.
 - **The wet floor:** wipe up a spill at once, because a wet floor is slippery.
-- **Scale and thermometer:** use no scale with a cable, because water and the socket must stay apart. A small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after the lab the scale and the thermometer go where no small child can reach them.
-- **Drink:** write "lab, do not drink" on the cups. Nobody drinks this water, because it has been through the lab syringe.
-- **Throw away:** all the water goes into the sink.
+- **Scale and thermometer:** use no scale with a cable, because water and the socket must stay apart. Use a thermometer without mercury, because one with mercury can break. A small child who swallows a button battery can be badly hurt within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed, and after the lab the scale and the thermometer go where no small child can reach them.
+- **Drink:** write "lab, do not drink" on the cups before the first water goes in, because one of them stands in the fridge. Nobody drinks this water.
+- **Throw away:** all the water goes into the sink. Keep the cups and the syringe for the next lab, or put them into the plastic collection. They never hold food, drink or medicine again.
 - **If something goes wrong:** when somebody chokes or has swallowed a battery, call the emergency number of your country at once, and do not make the person vomit. Write it here before you start: ______
 
 :::
