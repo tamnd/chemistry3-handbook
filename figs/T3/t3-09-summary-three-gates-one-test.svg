@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
-<!-- figure t3-09-summary-three-gates-one-test from figs/T3/t3-09-summary-three-gates-one-test.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "t3-09-summary-three-gates-one-test", "source": "figs/T3/t3-09-summary-three-gates-one-test.py", "function": "summary", "labels": [], "sha256": "68ad967aca0ec2127461fb83f3370f32752bb0471c923d18e0c7f2eda86b18fe", "kind": "drawing", "alt": "Two panels. On the left, headed design, a molecule meets three gates in a row named reach, uptake and act; the middle gate is shut, so the molecule cannot pass and no harm follows. On the right, headed judge, a test box takes molecules in and sorts them into finds and clears, with a note that it gives a rate of error, never a verdict."}</metadata>
+<!-- figure t3-09-summary-three-gates-one-test from figs/T3/t3-09-summary-three-gates-one-test.py, function summary; fig:dlt-summary -->
+<metadata id="m3-figure">{"name": "t3-09-summary-three-gates-one-test", "source": "figs/T3/t3-09-summary-three-gates-one-test.py", "function": "summary", "labels": ["fig:dlt-summary"], "sha256": "68ad967aca0ec2127461fb83f3370f32752bb0471c923d18e0c7f2eda86b18fe", "kind": "drawing", "alt": "Two panels. On the left, headed design, a molecule meets three gates in a row named reach, uptake and act; the middle gate is shut, so the molecule cannot pass and no harm follows. On the right, headed judge, a test box takes molecules in and sorts them into finds and clears, with a note that it gives a rate of error, never a verdict."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
