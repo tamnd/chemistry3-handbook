@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t4-12-one-number-decides from figs/T4/t4-12-one-number-decides.py, function way; fig:mtl-one-number-decides -->
-<metadata id="m3-figure">{"name": "t4-12-one-number-decides", "source": "figs/T4/t4-12-one-number-decides.py", "function": "way", "labels": ["fig:mtl-one-number-decides"], "sha256": "e106151b42afeccb73461a5a8d581c892a1d7dd113bbf6c811ec4524eff1e09c", "kind": "graph", "alt": "A graph of the share of the mass in percent against the chance alpha from 0 to 1. Methane falls from 100 percent to 0. C2 to C4 has its highest point, 57 percent, near 0.46. C5 to C11 has its highest point, 48 percent, near 0.76. C12 to C20 has its highest point, 30 percent, near 0.88. The share above C20 is near 0 up to 0.7 and then rises steeply to 100 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-one-number-decides", "source": "figs/T4/t4-12-one-number-decides.py", "function": "way", "labels": ["fig:mtl-one-number-decides"], "sha256": "bec046ba94fc341dffe3e65a000d3fc2080b0375b22b815ceba0d4395ebd70a6", "kind": "graph", "alt": "A graph of the share of the mass in percent against the chance alpha from 0 to 1. Methane falls from 100 percent to 0. C2 to C4 has its highest point, 57 percent, near 0.46. C5 to C11 has its highest point, 48 percent, near 0.76. C12 to C20 has its highest point, 30 percent, near 0.88. The share above C20 is near 0 up to 0.7 and then rises steeply to 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -290,46 +290,45 @@
 <use xlink:href="#glyph-0-5" x="238.879" y="120.661"/>
 <use xlink:href="#glyph-0-5" x="243.031" y="120.661"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 296.87 164.5 L 255.93 164.5 C 255.39 164.5 254.94 164.95 254.94 165.49 L 254.94 177.4 C 254.94 177.95 255.39 178.39 255.93 178.39 L 296.87 178.39 C 297.41 178.39 297.86 177.95 297.86 177.4 L 297.86 165.49 C 297.86 164.95 297.41 164.5 296.87 164.5 Z M 296.87 164.5 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 235.4 175.4 L 194.47 175.4 C 193.92 175.4 193.48 175.84 193.48 176.39 L 193.48 188.3 C 193.48 188.85 193.92 189.29 194.47 189.29 L 235.4 189.29 C 235.95 189.29 236.39 188.85 236.39 188.3 L 236.39 176.39 C 236.39 175.84 235.95 175.4 235.4 175.4 Z M 235.4 175.4 "/>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-21" x="256.43" y="173.629"/>
-<use xlink:href="#glyph-0-5" x="262.2" y="173.629"/>
-<use xlink:href="#glyph-0-1" x="266.352" y="173.629"/>
-</g>
-<g fill="#b45309">
-<use xlink:href="#glyph-0-12" x="272.738" y="173.629"/>
-<use xlink:href="#glyph-0-13" x="275.56" y="173.629"/>
+<use xlink:href="#glyph-0-21" x="194.963" y="184.527"/>
+<use xlink:href="#glyph-0-5" x="200.733" y="184.527"/>
+<use xlink:href="#glyph-0-1" x="204.886" y="184.527"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-0-21" x="282.294" y="173.629"/>
-<use xlink:href="#glyph-0-1" x="288.063" y="173.629"/>
-<use xlink:href="#glyph-0-0" x="292.216" y="173.629"/>
+<use xlink:href="#glyph-0-12" x="211.271" y="184.527"/>
+<use xlink:href="#glyph-0-13" x="214.093" y="184.527"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 317.84 95.49 L 279.17 95.49 C 278.62 95.49 278.18 95.94 278.18 96.48 L 278.18 108.39 C 278.18 108.94 278.62 109.39 279.17 109.39 L 317.84 109.39 C 318.39 109.39 318.84 108.94 318.84 108.39 L 318.84 96.48 C 318.84 95.94 318.39 95.49 317.84 95.49 Z M 317.84 95.49 "/>
-<g fill="#86198f">
-<use xlink:href="#glyph-0-9" x="279.668" y="104.623"/>
-<use xlink:href="#glyph-0-23" x="283.749" y="104.623"/>
+<g fill="#b45309">
+<use xlink:href="#glyph-0-21" x="220.827" y="184.527"/>
+<use xlink:href="#glyph-0-1" x="226.597" y="184.527"/>
+<use xlink:href="#glyph-0-0" x="230.749" y="184.527"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 323.18 71.07 L 284.51 71.07 C 283.96 71.07 283.52 71.52 283.52 72.06 L 283.52 83.97 C 283.52 84.52 283.96 84.96 284.51 84.96 L 323.18 84.96 C 323.73 84.96 324.17 84.52 324.17 83.97 L 324.17 72.06 C 324.17 71.52 323.73 71.07 323.18 71.07 Z M 323.18 71.07 "/>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-13" x="288.242" y="104.623"/>
-</g>
-<g fill="#86198f">
-<use xlink:href="#glyph-0-24" x="292.689" y="104.623"/>
+<use xlink:href="#glyph-0-9" x="285.004" y="80.2"/>
+<use xlink:href="#glyph-0-23" x="289.086" y="80.2"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-11" x="297.056" y="104.623"/>
+<use xlink:href="#glyph-0-13" x="293.578" y="80.2"/>
 </g>
 <g fill="#86198f">
-<use xlink:href="#glyph-0-21" x="303.272" y="104.623"/>
-<use xlink:href="#glyph-0-1" x="309.042" y="104.623"/>
-<use xlink:href="#glyph-0-0" x="313.195" y="104.623"/>
+<use xlink:href="#glyph-0-24" x="298.025" y="80.2"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 281.17 182.85 L 265.76 182.85 C 265.21 182.85 264.77 183.3 264.77 183.84 L 264.77 195.75 C 264.77 196.3 265.21 196.75 265.76 196.75 L 281.17 196.75 C 281.72 196.75 282.16 196.3 282.16 195.75 L 282.16 183.84 C 282.16 183.3 281.72 182.85 281.17 182.85 Z M 281.17 182.85 "/>
+<g fill="#86198f">
+<use xlink:href="#glyph-0-11" x="302.393" y="80.2"/>
+</g>
+<g fill="#86198f">
+<use xlink:href="#glyph-0-21" x="308.609" y="80.2"/>
+<use xlink:href="#glyph-0-1" x="314.378" y="80.2"/>
+<use xlink:href="#glyph-0-0" x="318.531" y="80.2"/>
+</g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="266.252" y="191.981"/>
-<use xlink:href="#glyph-0-6" x="270.405" y="191.981"/>
-<use xlink:href="#glyph-0-25" x="272.37" y="191.981"/>
-<use xlink:href="#glyph-0-3" x="276.523" y="191.981"/>
+<use xlink:href="#glyph-0-0" x="266.252" y="114.929"/>
+<use xlink:href="#glyph-0-6" x="270.405" y="114.929"/>
+<use xlink:href="#glyph-0-25" x="272.37" y="114.929"/>
+<use xlink:href="#glyph-0-3" x="276.523" y="114.929"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-7" x="262.495" y="17.83"/>

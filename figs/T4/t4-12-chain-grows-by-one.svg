@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t4-12-chain-grows-by-one from figs/T4/t4-12-chain-grows-by-one.py, function way; fig:mtl-chain-grows-by-one -->
-<metadata id="m3-figure">{"name": "t4-12-chain-grows-by-one", "source": "figs/T4/t4-12-chain-grows-by-one.py", "function": "way", "labels": ["fig:mtl-chain-grows-by-one"], "sha256": "30ae7ec96f9648b37c1abb339ee737c6cd3b9b0e57b7f85b970a0f8c571718a9", "kind": "graph", "alt": "Above, chains of one, two, three and four carbon atoms lie on a metal. An arrow with alpha leads from each to the next, and an arrow with one minus alpha leads up and away. Below, a bar graph of the share by number for lengths of 1 to 12 carbon atoms at alpha 0.76: 24 percent, then 18, 14, 11 and so on, each bar 0.76 times as high as the one before."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-chain-grows-by-one", "source": "figs/T4/t4-12-chain-grows-by-one.py", "function": "way", "labels": ["fig:mtl-chain-grows-by-one"], "sha256": "f125a1e1375b6cd21c6e1e47b8b03ba43ce978c47573a59a6c717f2ad2522d7f", "kind": "graph", "alt": "Above, chains of one, two, three and four carbon atoms lie on a metal. An arrow with alpha leads from each to the next, and an arrow with one minus alpha leads up and away. Below, a bar graph of the share by number for lengths of 1 to 12 carbon atoms at alpha 0.76: 24 percent, then 18, 14, 11 and so on, each bar 0.76 times as high as the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -246,14 +246,14 @@
 <use xlink:href="#glyph-0-5" x="357.497" y="86.401"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-4" x="339.862" y="20.861"/>
-<use xlink:href="#glyph-0-1" x="342.224" y="20.861"/>
-<use xlink:href="#glyph-0-3" x="346.224" y="20.861"/>
-<use xlink:href="#glyph-0-6" x="350.313" y="20.861"/>
+<use xlink:href="#glyph-0-4" x="294.807" y="38.597"/>
+<use xlink:href="#glyph-0-1" x="297.169" y="38.597"/>
+<use xlink:href="#glyph-0-3" x="301.169" y="38.597"/>
+<use xlink:href="#glyph-0-6" x="305.258" y="38.597"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-1" x="354.697" y="20.861"/>
-<use xlink:href="#glyph-0-7" x="358.696" y="20.861"/>
+<use xlink:href="#glyph-0-1" x="309.642" y="38.597"/>
+<use xlink:href="#glyph-0-7" x="313.641" y="38.597"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-8" x="28.197" y="218.895"/>
@@ -368,25 +368,21 @@
 <use xlink:href="#glyph-0-22" x="103.572" y="131.489"/>
 <use xlink:href="#glyph-0-7" x="108.421" y="131.489"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 58.11 134.79 L 48.79 134.79 C 48.25 134.79 47.8 135.23 47.8 135.79 L 47.8 147.71 C 47.8 148.26 48.25 148.71 48.79 148.71 L 58.11 148.71 C 58.66 148.71 59.1 148.26 59.1 147.71 L 59.1 135.79 C 59.1 135.23 58.66 134.79 58.11 134.79 Z M 58.11 134.79 "/>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-10" x="49.291" y="143.936"/>
-<use xlink:href="#glyph-0-12" x="53.451" y="143.936"/>
+<use xlink:href="#glyph-0-10" x="49.291" y="142.832"/>
+<use xlink:href="#glyph-0-12" x="53.451" y="142.832"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 83.4 151.48 L 74.08 151.48 C 73.53 151.48 73.09 151.92 73.09 152.47 L 73.09 164.4 C 73.09 164.95 73.53 165.39 74.08 165.39 L 83.4 165.39 C 83.95 165.39 84.39 164.95 84.39 164.4 L 84.39 152.47 C 84.39 151.92 83.95 151.48 83.4 151.48 Z M 83.4 151.48 "/>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-9" x="74.579" y="160.624"/>
-<use xlink:href="#glyph-0-16" x="78.74" y="160.624"/>
+<use xlink:href="#glyph-0-9" x="74.579" y="159.521"/>
+<use xlink:href="#glyph-0-16" x="78.74" y="159.521"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 108.71 164.15 L 99.4 164.15 C 98.85 164.15 98.4 164.59 98.4 165.14 L 98.4 177.07 C 98.4 177.62 98.85 178.07 99.4 178.07 L 108.71 178.07 C 109.26 178.07 109.71 177.62 109.71 177.07 L 109.71 165.14 C 109.71 164.59 109.26 164.15 108.71 164.15 Z M 108.71 164.15 "/>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-9" x="99.895" y="173.297"/>
-<use xlink:href="#glyph-0-12" x="104.056" y="173.297"/>
+<use xlink:href="#glyph-0-9" x="99.895" y="172.194"/>
+<use xlink:href="#glyph-0-12" x="104.056" y="172.194"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 134 173.77 L 124.69 173.77 C 124.14 173.77 123.69 174.21 123.69 174.76 L 123.69 186.69 C 123.69 187.24 124.14 187.69 124.69 187.69 L 134 187.69 C 134.55 187.69 135 187.24 135 186.69 L 135 174.76 C 135 174.21 134.55 173.77 134 173.77 Z M 134 173.77 "/>
 <g fill="#0f6868">
-<use xlink:href="#glyph-0-9" x="125.183" y="182.914"/>
-<use xlink:href="#glyph-0-9" x="129.344" y="182.914"/>
+<use xlink:href="#glyph-0-9" x="125.183" y="181.839"/>
+<use xlink:href="#glyph-0-9" x="129.344" y="181.839"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-18" x="282.831" y="128.746"/>

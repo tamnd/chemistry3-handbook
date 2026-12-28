@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t4-12-opening-two-vinegars from figs/T4/t4-12-opening-two-vinegars.py, function way; fig:mtl-opening-two-vinegars -->
-<metadata id="m3-figure">{"name": "t4-12-opening-two-vinegars", "source": "figs/T4/t4-12-opening-two-vinegars.py", "function": "way", "labels": ["fig:mtl-opening-two-vinegars"], "sha256": "d0c6e57294b9d30db3664d9f7b3304044787d3fc49a1b849e2d716f43dd72258", "kind": "drawing", "alt": "Left a jar of vinegar on a kitchen table beside a bunch of grapes. Right a plant with towers and round tanks at a harbour with a ship. Between them one molecule of acetic acid, with a line to each side."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-opening-two-vinegars", "source": "figs/T4/t4-12-opening-two-vinegars.py", "function": "way", "labels": ["fig:mtl-opening-two-vinegars"], "sha256": "49b73694fdb6554c15cffa370cf271a3ae7ccff2b757ee63a33048c1adcb4f0b", "kind": "drawing", "alt": "Left a jar of vinegar on a kitchen table beside a bunch of grapes. Right a plant with towers and round tanks at a harbour with a ship. Between them one molecule of acetic acid, with a line to each side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -125,7 +125,7 @@
 <path fill="#ffffff" d="M 197.17 64.41 C 197.17 62.29 195.45 60.57 193.32 60.57 C 191.2 60.57 189.48 62.29 189.48 64.41 C 189.48 66.54 191.2 68.26 193.32 68.26 C 195.45 68.26 197.17 66.54 197.17 64.41 Z M 197.17 64.41 "/>
 <path fill="#c30503" stroke-width="0.399" stroke="#1f2328" stroke-miterlimit="10" d="M 211.58 -91.76 C 211.58 -85.5 206.5 -80.42 200.24 -80.42 C 193.98 -80.42 188.9 -85.5 188.9 -91.76 C 188.9 -98.02 193.98 -103.1 200.24 -103.1 C 206.5 -103.1 211.58 -98.02 211.58 -91.76 Z M 211.58 -91.76 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="#ffffff" d="M 197.17 94.03 C 197.17 91.91 195.45 90.19 193.32 90.19 C 191.2 90.19 189.48 91.91 189.48 94.03 C 189.48 96.16 191.2 97.88 193.32 97.88 C 195.45 97.88 197.17 96.16 197.17 94.03 Z M 197.17 94.03 "/>
-<path fill="none" stroke-width="1.196" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 133.29 -76.9 L 153.52 -76.9 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 133.29 -76.9 L 146.78 -76.9 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 227.74 -76.9 L 247.98 -76.9 " transform="matrix(0.997, 0, 0, -0.997, -6.319, 2.549)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="45.818" y="17.367"/>

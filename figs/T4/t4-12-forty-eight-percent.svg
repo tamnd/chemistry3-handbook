@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t4-12-forty-eight-percent from figs/T4/t4-12-forty-eight-percent.py, function way; fig:mtl-forty-eight-percent -->
-<metadata id="m3-figure">{"name": "t4-12-forty-eight-percent", "source": "figs/T4/t4-12-forty-eight-percent.py", "function": "way", "labels": ["fig:mtl-forty-eight-percent"], "sha256": "caff98753f8fb130c438d96bc412a184abd579d47e14ade2ad8db358d92716c2", "kind": "graph", "alt": "A bar graph of the share of the mass for chains of 1 to 30 carbon atoms at alpha 0.76. The bars rise from 6 percent at one carbon atom to 9.5 percent at three and four, and then fall slowly to nearly nothing at 30. The bars from 5 to 11 are teal and add up to 48 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-forty-eight-percent", "source": "figs/T4/t4-12-forty-eight-percent.py", "function": "way", "labels": ["fig:mtl-forty-eight-percent"], "sha256": "bac7cb17a9c064ce2a797707af6816da5dabc1be431541086b8887797f16baf5", "kind": "graph", "alt": "A bar graph of the share of the mass for chains of 1 to 30 carbon atoms at alpha 0.76. The bars rise from 6 percent at one carbon atom to 10 percent at three and four, and then fall slowly to nearly nothing at 30. The bars from 5 to 11 are teal and add up to 48 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

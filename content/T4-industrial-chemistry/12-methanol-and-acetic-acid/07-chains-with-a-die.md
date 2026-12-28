@@ -4,7 +4,7 @@ title: Chains with a die
 
 A metal that makes chains does not plan them. It only decides again and again: one more, or stop. A die can do this, too. So you can make a mixture like the one of a plant at a table, and weigh it by counting squares.
 
-::: lab lab:mtl-chains-with-a-die (How much comes from chance alone?) {kind=activity kit=kitchen materials="dice 1 piece, paper 2 pieces"}
+::: lab lab:mtl-chains-with-a-die (How much can chance do by itself?) {kind=activity kit=kitchen materials="dice 1 piece, paper 2 pieces"}
 
 **Not yet tested by a person.** We played it with a small program. The time is a guess: 30 minutes for each rule.
 

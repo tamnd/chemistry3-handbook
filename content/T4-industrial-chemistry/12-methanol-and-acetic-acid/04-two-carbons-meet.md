@@ -16,7 +16,7 @@ Methanol has 32.04 g/mol, carbon monoxide 28.01 and acetic acid 60.05. One tonne
 *Look back.* The two add up to 1.00 t. *Every atom that goes in is in the product.* There is no water and no salt left over, unlike in most reactions of organic chemistry. The heat is $135/60.05 = 2.25$ GJ for a tonne.
 :::
 
-## Why they do not do it alone {#sec:mtl-problem}
+## Why they do not meet by themselves {#sec:mtl-problem}
 
 If it is so easy on paper and gives heat, why does a bottle of methanol under carbon monoxide do nothing at all? Because both partners are content. The carbon of methanol holds its oxygen atom firmly, and carbon monoxide has one of the strongest bonds there are. If they bump into each other, they bounce off.
 

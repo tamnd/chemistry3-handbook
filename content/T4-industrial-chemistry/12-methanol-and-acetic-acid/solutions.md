@@ -33,7 +33,7 @@ title: Answers
 ::: answer chk:chains-from-one-carbon
 1. 0.5.
 2. The mean is $1/(1-\alpha) = 10$, so $\alpha = 0.9$.
-3. "Is this what leaves the metal, or have you cut wax afterwards?" With one chance for all lengths 48 percent is the end. If it is really one step, the chains must know how long they are. Then you want to know how.
+3. "Is this what leaves the metal, or have you cut wax afterwards?" With one chance for all lengths 48 percent is the end. If it is one step, the chains must know how long they are. Then you want to know how.
 :::
 
 ::: answer chk:without-a-gas-field
@@ -246,7 +246,7 @@ Count carbon atoms for *(a)*. For *(b)* look for the oxygen atoms: which molecul
 
 *(c)* 9.7 of the 10 went through and came out as they were. The share of methanol fell by 2 points. In the account the dioxide is mostly a passenger. But the account knows only the beginning and the end. Perhaps methanol was made from dioxide all the time, and monoxide with water made new dioxide.
 
-*(d)* $0.3/49.8 = 0.006$ and $24.6/16.3 = 1.5$. With dioxide alone the copper stands in gas with 250 times as much water for each methanol. This is what makes it old.
+*(d)* $0.3/49.8 = 0.006$ and $24.6/16.3 = 1.5$. With nothing but dioxide the copper stands in gas with 250 times as much water for each methanol. This is what makes it old.
 
 *(e)* One. The monoxide goes round until it is methanol, too. Then the sum is @eq:mtl-from-dioxide, with one water for each methanol.
 
