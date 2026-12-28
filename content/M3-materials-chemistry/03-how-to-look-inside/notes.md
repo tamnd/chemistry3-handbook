@@ -20,7 +20,7 @@ X-ray tubes and beams of electrons stand in closed machines, and trained people 
 
 ## Where it goes
 
-In Chapter 11 the plate is made in four ways, and the four letters come back. In Chapter 2 grains and borders have their measures. How the instruments work and how they are calibrated is told in A3, for instance in @def:pik-calorimetry. Diffraction on one crystal, with every atom in its place, is S14.
+In Chapter 11 the plate is made in four ways, and the four letters come back. Grains and borders have their measures in Chapter 2 (@def:spo-grain). How the instruments work and how they are calibrated is told in A3, for instance in @def:pik-calorimetry. Diffraction on one crystal, with every atom in its place, is S14.
 
 A border: M2 measures the size of small crystals with the same law (@law:pdr-width). There the question was why a line has a width. Here it was what the width tells you about a powder that somebody sends you.
 

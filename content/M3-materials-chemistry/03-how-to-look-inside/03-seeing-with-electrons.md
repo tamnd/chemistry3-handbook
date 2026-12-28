@@ -94,7 +94,7 @@ One field, two counters. On the left the slow electrons show borders and holes. 
 
 One more thing happens with the plate. It is an insulator, and the electrons of the beam stay on it. After a moment it is charged, and it pushes the beam away. So the people in the laboratory cover such a sample with a film of metal or carbon before they look. It works, and it has a price that you will pay in the next section but one: whatever is in the film will turn up in the X-ray lines.
 
-Now read the second letter. It shows grains of a few micrometres with straight borders, packed closely, and small dark holes here and there. No fibres, no layers. It is a solid that was a powder once and has grown together. In Chapter 2 you can read how people measure such grains. What the grains are made of, the picture does not say. The same picture could be of magnesium oxide, or of a good porcelain.
+Now read the second letter. It shows grains of a few micrometres with straight borders, packed closely, and small dark holes here and there. No fibres, no layers. It is a solid that was a powder once and has grown together. How people measure such grains you can read in @sec:spo-how-many-grains. What the grains are made of, the picture does not say. The same picture could be of magnesium oxide, or of a good porcelain.
 
 ::: figure fig:lok-check-picture {fig=m3-03-check-which-picture width=1}
 For @chk:lok-picture. Two pictures of one plate, drawn by us.
