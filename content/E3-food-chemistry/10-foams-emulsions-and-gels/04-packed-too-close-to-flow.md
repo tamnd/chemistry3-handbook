@@ -40,9 +40,9 @@ That gives the answers for the kitchen.
 An emulsion has 80 mL of oil in 100 mL, in drops of 3.4 µm. Suppose that all the water lies in even films on the drops. How thick are they?
 
 The area of the drops is
-$$ A = \frac{6 \times 80\times10^{-6}\ \text{m}^3}{3.4\times10^{-6}\ \text{m}} = 141\ \text{m}^2 . $$
+$$ A = \frac{6 \times 80\times10^{-6}\ \text{m}^3}{\qty{3.4e-6}{}\ \text{m}} = 141\ \text{m}^2 . $$
 The 20 mL of water on this area are a layer of
-$$ \frac{20\times10^{-6}\ \text{m}^3}{141\ \text{m}^2} = 1.4\times10^{-7}\ \text{m} = 0.14\ \text{µm} . $$
+$$ \frac{20\times10^{-6}\ \text{m}^3}{141\ \text{m}^2} = \qty{1.4e-7}{}\ \text{m} = \qty{0.14}{}\ \text{µm} . $$
 Two drops share a film, so it is twice as thick, 0.28 µm. That is less than one tenth of a drop, and still a hundred skins thick.
 
 *How true is it?* In a real one more of the water sits in the corners where three drops meet, and the films are thinner than this.
@@ -56,7 +56,7 @@ Somebody has measured the other direction. The emulsion of @fig:yol-micrograph b
 
 ::: example ex:yol-heap (How high can it stand?)
 A step of a soft solid begins to sink into itself when the push of its own weight, $\varrho g h$, gets about as large as the push at which it flows. How high is a step of the fresh emulsion, and of the stirred one? Take 940 kg/m³.
-$$ h = \frac{99\ \text{Pa}}{940\ \text{kg/m}^3 \times 9.81\ \text{m/s}^2} = 0.011\ \text{m} . $$
+$$ h = \frac{99\ \text{Pa}}{940\ \text{kg/m}^3 \times \qty{9.81}{}\ \text{m/s}^2} = \qty{0.011}{}\ \text{m} . $$
 So about 1 cm. With 27 Pa it is 3 mm.
 
 *What this means.* The first one stands on a plate as a soft heap. The second one runs flat. Nobody added or took anything. This is a rough rule and good to a factor of two.

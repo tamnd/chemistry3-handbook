@@ -22,7 +22,7 @@ Let two drops of oil touch in clean water. They run into one. Why? A border betw
 
 How much does it cost? For one oil without any help the measured value was 22 mN/m, which is the same as 22 mJ for each square metre [@liu2024granules]. Now cut a cup of oil into drops of 3 µm. In the next section you find that they have 400 m² of border. That makes
 
-$$ 400\ \text{m}^2 \times 0.022\ \text{J/m}^2 = 8.8\ \text{J}. $$
+$$ 400\ \text{m}^2 \times \qty{0.022}{}\ \text{J/m}^2 = \qty{8.8}{}\ \text{J}. $$
 
 This is little. It would lift one kilogram by 0.9 m. An arm that whisks for five minutes with 10 watts does 3000 J of work, hundreds of times more, and nearly all of it ends as heat. So the cost is no obstacle to making drops. But it is the reason why they do not stay. The drops lie 8.8 J up the hill, and each time two of them join, they go down a step.
 
