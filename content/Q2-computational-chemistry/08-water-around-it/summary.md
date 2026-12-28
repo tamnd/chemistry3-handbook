@@ -2,9 +2,9 @@
 title: Summary
 ---
 
-You can put water around a molecule in three ways: as a smooth body, as a few molecules by the piece, or as a full box (@fig:sur-summary).
+You can put water around a molecule in three ways: as a smooth body, as a few molecules by the piece, or as a full box (@fig:sur-three-waters-one-page).
 
-::: figure fig:sur-summary {fig=q2-08-summary-three-ways width=1}
+::: figure fig:sur-three-waters-one-page {fig=q2-08-summary-three-ways width=1}
 The chapter on one page: three kinds of water, what each one knows, and which error to expect.
 :::
 

@@ -12,11 +12,11 @@ What comes out is what went in. Only a marked chlorine atom could tell you that 
 
 Now look at two heights. In the gas the top of the pass lies about 12 kJ/mol above the two free partners [@parthiban2001]. In water it lies 111 kJ/mol above them [@tiradorives2019]. The first number is an energy and the second a Gibbs energy, which also pays for bringing two partners together. @sec:sur-two-curves says what lies between the two. It is far too small to close the gap. With 1 mol/L of chloride in water, half of the molecules are still waiting after more than a month. Yet the partners are the same, and so is the way over the pass. Not one bond is different. **What does the water do?**
 
-::: figure fig:sur-three-views {fig=q2-08-three-views-salt-water width=1}
+::: figure fig:sur-salt-in-a-glass {fig=q2-08-three-views-salt-water width=1}
 An ion in water in three views. You see salt that disappears in a glass. Around one ion the water molecules turn their hydrogen side to it. And a formula has one charge, one radius and one number for the whole liquid.
 :::
 
-A first thought is that water is in the way, and the partners must push through a crowd. A crowd makes each meeting later. It does not make a hill higher. So the water has to be a partner in the energy. You met this idea in O3 as Model B (@sec:ipr-two-models), and there you read the size from clocks. In this chapter you compute it. The right view of @fig:sur-three-views is where we begin, because it is so simple that you can do it on paper. For how far it gets, you may be surprised.
+A first thought is that water is in the way, and the partners must push through a crowd. A crowd makes each meeting later. It does not make a hill higher. So the water has to be a partner in the energy. You met this idea in O3 as Model B (@sec:ipr-two-models), and there you read the size from clocks. In this chapter you compute it. The right view of @fig:sur-salt-in-a-glass is where we begin, because it is so simple that you can do it on paper. For how far it gets, you may be surprised.
 
 ## Goals
 
