@@ -6,7 +6,7 @@ We have a claim: element 114 is a lead that behaves like a noble gas. We have at
 
 ## Warm at the start, cold at the end {#sec:edg-channel}
 
-You let the atom choose its own place. The channel is flat, a few centimetres wide, and coated with gold. Its first half has the temperature of a room. In the second half it gets colder and colder, down to far below −100 °C. A slow stream of gas pushes everything from the warm end to the cold one.
+You let the atom choose its own place. The channel is flat, about one centimetre wide [@yakushev2026], and coated with gold. Its first half has the temperature of a room. In the second half it gets colder and colder, down to far below −100 °C. A slow stream of gas pushes everything from the warm end to the cold one.
 
 An atom that holds on to gold strongly stops at once, at the entrance. One that holds on weakly touches the gold and leaves it, again and again, and travels on with the gas. But the further it comes, the colder the wall. On a cold wall even a weak hold is enough. So each kind of atom has its own place to stop, and the place says how strong the hold is.
 
@@ -14,7 +14,7 @@ An atom that holds on to gold strongly stops at once, at the entrance. One that 
 The channel, seen from the side. Gold at the temperature of a room in the first half, colder and colder gold in the second. Below about −80 °C a thin layer of ice covers the gold. The walls are made of small counters that feel a decay, one behind the other.
 :::
 
-Three old friends were sent through the same kind of channel to give the scale. *Lead* stops at the entrance. It even stays on quartz glass, where most atoms do not. *Mercury* runs over quartz without stopping and sits down on gold, at the temperature of a room. *Radon*, the noble gas, takes no notice of warm gold. It comes to the cold end, and only there some of it stays [@yakushev2022].
+Three old friends were sent through the same kind of channel to give the scale. *Lead* stops at the entrance. It does so even when the entrance is quartz glass. *Mercury* runs over quartz without stopping and sits down on gold, at the temperature of a room. *Radon*, the noble gas, takes no notice of warm gold. It comes to the cold end, and only there some of it stays [@yakushev2022].
 
 So before the first atom of flerovium arrives we know how to read the answer. At the entrance and also on quartz: like lead. At the entrance on gold only: like mercury. At the cold end: like radon.
 

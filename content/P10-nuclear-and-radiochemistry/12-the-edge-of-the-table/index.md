@@ -2,7 +2,7 @@
 title: The Edge of the Table
 ---
 
-A channel as long as a hand is wide is lined with gold. It is as warm as a room at one end and colder than any winter at the other. Into this channel comes a gas, and in the gas there is, now and then, a single atom of element 114. It flies along, touches the gold, leaves it again, touches it once more. Somewhere it stays, and a moment later it is gone. All that is left is a click, and another click from the same place.
+A flat channel, no wider than a finger, is lined with gold. It is as warm as a room at one end and colder than any winter at the other. Into this channel comes a gas, and in the gas there is, now and then, a single atom of element 114. It flies along, touches the gold, leaves it again, touches it once more. Somewhere it stays, and a moment later it is gone. All that is left is a click, and another click from the same place.
 
 In three long runs with this channel people counted eight such atoms. Not eight grams. Eight.
 

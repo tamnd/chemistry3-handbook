@@ -45,7 +45,7 @@ An atom of flerovium lives for two seconds. That sounds like no time for anythin
 
 *The gap is our assumption.* It has the right size, and we use it for all sums of this chapter.
 
-*Speed.* The mean speed is $\bar v = \sqrt{8RT/(\pi M)}$, with $M$ as the molar mass this time, 0.289 kg/mol (@sec:one-molecule-on-its-way). So $\bar v = \sqrt{8 \times 8.314 \times 294 / (3.142 \times 0.289)} = 147$ m/s. A heavy atom is a slow one, and still it is as fast as a racing car.
+*Speed.* The mean speed is $\bar v = \sqrt{8RT/(\pi M)}$, with $M$ as the molar mass this time, 0.289 kg/mol (@sec:one-molecule-on-its-way). So $\bar v = \sqrt{8 \times 8.314 \times 294 / (3.142 \times 0.289)} = 147$ m/s. A heavy atom is a slow one, and still it is faster than a racing car.
 
 *Way.* Between two flat walls an atom covers on average twice the gap from one touch to the next, because it flies at a slant. That is 2 mm.
 
@@ -76,7 +76,7 @@ Six questions that chemists ask of a new element. Three of them have an answer f
 
 *Which molecule is it?* Until a short time ago nobody could answer this. One saw an atom arrive, and what hung on it had to be guessed. In 2025 a group reported molecules of nobelium, element 102, that they had weighed one by one [@pore2025]. The mass says what is on the atom.
 
-And who tells us that the atom was there at all? The atom does, when it dies. Its decay sends out an alpha particle with an energy that fits this nucleus and no other. This is the last thing the atom does, and it is the only thing that we see.
+And who tells us that the atom was there at all? The atom does, when it dies. Its decay sends out an alpha particle. The energy, the time and the clicks that follow at the same place tell together which nucleus it was (@sec:edg-decay-tells). This is the last thing the atom does, and it is the only thing that we see.
 
 ::: check chk:edg-one-atom
 1. @fig:edg-check-one lists six words. Which of them make sense for a single atom?
