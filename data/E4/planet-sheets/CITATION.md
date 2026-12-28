@@ -14,6 +14,7 @@ Three sources stand in this folder.
 | `extract/cores.csv` | The share of the core in the mass, the FeO of the mantle in percent and the share of iron in the whole body, for six bodies, each with its uncertainty, from Table 1 of the paper. |
 | `extract/whole-earth.csv` | Seven elements of the whole Earth in percent by mass, from Table 4 of the paper. |
 | `extract/turning.csv` | The turning number (moment of inertia factor) and the radius of the core, from the encyclopedia. |
+| `extract/airs.csv` | Sunlight, albedo, black body temperature, mean temperature of the ground, gravity, speed to leave, pressure, mass of the air, mean molar mass and the main gases of five bodies, from the sheets of NASA. An empty cell means that there is no such number or that the sheet does not give one. |
 
 ## Uncertainty
 
@@ -22,3 +23,6 @@ Three sources stand in this folder.
 - The central values of Mars do not fit together: they would give a core with 104 percent iron. Inside of the uncertainties they do.
 - The core of Venus has no radius here. The turning number of Venus is too uncertain for one.
 - The sheet of Mars still has an older radius for its core, 1830 km, and says in a note that newer results are smaller.
+- The black body temperatures of the sheets differ from the sum with sunlight and albedo by up to 1.1 K, for the Earth. The sheets do not say how they were computed.
+- The pressure of Mars goes from 4.0 to 8.7 millibar with the seasons. The file holds the value at the mean radius, 6.36. The gases of the Earth are those of dry air.
+- The pressure of the Earth gives 5.27 × 10¹⁸ kg of air and the sheet has 5.1. Land stands higher than the sea, so the mean pressure at the ground is lower than at the shore.

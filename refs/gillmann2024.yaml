@@ -1,0 +1,12 @@
+key: gillmann2024
+type: preprint
+authors: ["Cedric Gillmann", "Giada N. Arney", "Guillaume Avice", "M. D. Dyar", "Gregor J. Golabek", "Anna J. P. Gülcher", "Natasha M. Johnson", "Maxence Lefèvre", "Thomas Widemann"]
+title: "Venus"
+publisher: arXiv
+year: 2024
+doi: "10.48550/arXiv.2404.07669"
+url: "https://arxiv.org/abs/2404.07669"
+open: true
+note: "A chapter of an encyclopedia on the air, the rocks and the history of Venus. Read in parts on 2026-12-28."
+uses:
+  E4/14: "The deuterium of Venus, 120,000 permil more than in our sea, the water in its air, and the sentence that there is no agreement about its history."

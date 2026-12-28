@@ -1,0 +1,11 @@
+key: wikipediavenus2026
+type: web
+title: "Venus"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Venus
+accessed: 2026-12-28
+open: true
+note: "The size of the planet, its clouds and its ground."
+uses:
+  E4/14: "The clouds of sulfuric acid, and the gas at the ground as a supercritical fluid."

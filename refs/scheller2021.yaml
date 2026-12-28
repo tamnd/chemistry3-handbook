@@ -1,0 +1,12 @@
+key: scheller2021
+type: report
+authors: ["E. L. Scheller", "B. L. Ehlmann", "Renyu Hu", "D. J. Adams", "Y. L. Yung"]
+title: "Long-Term Drying of Mars Caused by Sequestration of Ocean-Scale Volumes of Water in the Crust"
+publisher: "52nd Lunar and Planetary Science Conference"
+number: "Abstract 1666"
+year: 2021
+url: "https://www.hou.usra.edu/meetings/lpsc2021/pdf/1666.pdf"
+open: true
+note: "Two pages on the water of Mars: how much there was, how much is bound in minerals, and how easily deuterium leaves. Read on 2026-12-28."
+uses:
+  E4/14: "The old and the present water of Mars as a layer, its deuterium, and the ease with which deuterium leaves, 0.005 to 0.32 of that of hydrogen."

@@ -1,0 +1,14 @@
+key: gillmann2022
+type: article
+authors: ["Cedric Gillmann", "M. J. Way", "Guillaume Avice", "Doris Breuer", "Gregor J. Golabek", "Dennis Höning", "Joshua Krissansen-Totton", "Helmut Lammer", "Joseph G. O'Rourke", "Moa Persson", "Ana-Catalina Plesa", "Arnaud Salvador", "Manuel Scherf", "Mikhail Y. Zolotov"]
+title: "The Long-Term Evolution of the Atmosphere of Venus: Processes and Feedback Mechanisms"
+journal: "Space Science Reviews"
+volume: "218"
+pages: "56"
+year: 2022
+doi: "10.1007/s11214-022-00924-0"
+url: "https://elib.dlr.de/192468/1/s11214-022-00924-0.pdf"
+open: true
+note: "A review of how Venus may have lost its water, with three stories that all fit. Read in parts on 2026-12-28. Licence CC BY 4.0."
+uses:
+  E4/14: "Three stories of the water of Venus, how much water the ratio of deuterium allows, what became of the oxygen, and why the calcite reaction may fit by accident."

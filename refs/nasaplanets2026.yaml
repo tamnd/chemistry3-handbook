@@ -9,3 +9,4 @@ open: true
 note: "Mass, size and mean density of the planets and of the Moon, side by side, with a page for each body behind it."
 uses:
   E4/01: "Mass, mean radius and mean density of Mercury, Venus, the Earth, the Moon and Mars, in data/E4/planet-sheets."
+  E4/14: "Sunlight, escape speed and thin gas of Mercury and of the Moon, in data/E4/planet-sheets."

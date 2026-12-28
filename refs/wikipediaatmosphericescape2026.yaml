@@ -1,0 +1,11 @@
+key: wikipediaatmosphericescape2026
+type: web
+title: "Atmospheric escape"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Atmospheric_escape
+accessed: 2026-12-28
+open: true
+note: "The ways in which gases leave a planet, with rates for the Earth, Venus and Mars."
+uses:
+  E4/14: "The ways in which a gas leaves a planet, with rates of today."

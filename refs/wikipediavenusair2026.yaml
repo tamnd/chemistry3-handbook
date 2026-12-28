@@ -1,0 +1,11 @@
+key: wikipediavenusair2026
+type: web
+title: "Atmosphere of Venus"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Atmosphere_of_Venus
+accessed: 2026-12-28
+open: true
+note: "The gases, the missing magnetic field, and the loss of ions to the solar wind."
+uses:
+  E4/14: "The gases of the lower air of Venus, its missing magnetic field and the ions that leave."

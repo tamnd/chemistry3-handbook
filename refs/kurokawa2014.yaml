@@ -1,0 +1,12 @@
+key: kurokawa2014
+type: preprint
+authors: ["H. Kurokawa", "M. Sato", "M. Ushioda", "T. Matsuyama", "R. Moriwaki", "J. M. Dohm", "T. Usui"]
+title: "Evolution of water reservoirs on Mars: Constraints from hydrogen isotopes in martian meteorites"
+publisher: arXiv
+year: 2014
+doi: "10.48550/arXiv.1403.4211"
+url: "https://arxiv.org/abs/1403.4211"
+open: true
+note: "How much water Mars lost before and after 4.1 billion years ago, from the deuterium in meteorites. Read in parts on 2026-12-28."
+uses:
+  E4/14: "The water that Mars lost in two times of its history, with 0.016 for the ease of deuterium."
