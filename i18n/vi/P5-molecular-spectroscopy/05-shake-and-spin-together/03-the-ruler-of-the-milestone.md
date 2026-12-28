@@ -26,7 +26,7 @@ Vậy từ $v$ = 0 bạn đi lùi nửa bậc, và bạn đứng ở đáy, nơi
 Nhưng vì sao hằng số lại nhỏ đi? Thung lũng dốc đứng ở phía khoảng cách ngắn và thoai thoải ở phía khoảng cách dài (Chương 4). Một phân tử dao động mạnh hơn thì đi vào thêm một chút và đi ra xa thêm *nhiều*. Tính trung bình, liên kết của nó dài hơn. Với một lò xo hoàn hảo, thung lũng giống nhau ở hai phía. Khi ấy liên kết không dài ra, và phần còn lại thậm chí mang dấu ngược lại. Phần mất đi $\tilde\alpha_\mathrm{e}$ là dấu vết của thung lũng méo.
 
 ::: figure fig:hcl-band-to-bond {fig=p5-05-from-band-to-bond width=1}
-Đường đi từ mười chín vạch đến một độ dài. Mỗi ô chỉ cần ô đứng trước nó. Các khối lượng chỉ vào cuộc ở cuối.
+Đường đi từ mười chín vạch đến một độ dài. Mỗi ô chỉ cần ô đứng trước nó. Đến cuối, các khối lượng mới vào cuộc.
 :::
 
 ::: example ex:hcl-length (Độ dài của liên kết)

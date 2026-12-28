@@ -14,7 +14,7 @@ Một màu cho một sóng. Nếu ánh sáng có hai màu thì sao? Đầu dò k
 Ánh sáng 2000 cm⁻¹, ánh sáng 2400 cm⁻¹, và cái mà đầu dò viết ra khi cả hai đến cùng một lúc. Đã bỏ phần không đổi. Tính ra.
 :::
 
-Ở $\delta = 0$ cả hai sóng đều ở đỉnh. Rồi sóng nhanh hơn chạy lên trước. Ở 12,5 µm nó đi trước nửa sóng. Sóng này lên trong khi sóng kia xuống, và tổng nằm yên. Ở 25 µm nó đi trước trọn một sóng, và tổng lại lớn như lúc đầu. Bạn đã biết điều này từ hai nốt tạo thành phách (@sec:wav-beats). Khoảng cách giữa hai chỗ mạnh là một chia cho hiệu của hai số sóng, ở đây là $1/400$ cm = 25 µm.
+Ở $\delta = 0$ cả hai sóng đều ở đỉnh. Rồi sóng nhanh hơn chạy lên trước. Ở 12,5 µm nó đi trước nửa sóng. Sóng này lên trong khi sóng kia xuống, và tổng nằm yên. Ở 25 µm nó đi trước trọn một sóng, và tổng lại lớn như lúc đầu. Bạn đã biết điều này từ hai nốt tạo thành phách (@sec:wav-beats). Khoảng cách giữa hai chỗ mạnh bằng 1 chia cho hiệu của hai số sóng, ở đây là $1/400$ cm = 25 µm.
 
 Hãy nhớ lấy con số này. *Hai màu đứng sát nhau cần một quãng đường dài thì tín hiệu mới cho thấy chúng là hai.* @sec:ftr-out-of-step biến điều đó thành một quy tắc.
 
@@ -30,7 +30,7 @@ Mỗi màu góp vào đó một sóng. Số sóng quyết định sóng ấy dao
 
 $S(\tilde\nu)$ là cái ta muốn có: phổ. $I(\delta)$ là cái ta nhận được: *giao thoa đồ*, như F5 gọi. Ta thường nói đơn giản là *tín hiệu thô*.
 
-Vì sao tín hiệu thô có một cú vọt? Hãy đặt hai mươi sóng của hai mươi màu cái này trên cái kia (@fig:ftr-twenty). Ở $\delta = 0$ sóng nào cũng ở đỉnh, bất kể màu nào, vì hai đường không hơn kém nhau thì chẳng ai lệch nhịp được. Xa hơn một chút, có sóng lên, có sóng xuống, và chúng dập tắt nhau. *Có một chỗ mà mọi màu đều đồng ý, và chỉ một chỗ.* Đó là cú vọt.
+Vì sao tín hiệu thô có một cú vọt? Hãy xếp hai mươi sóng của hai mươi màu thành từng hàng, hàng này ở phía trên hàng kia (@fig:ftr-twenty). Ở $\delta = 0$ sóng nào cũng ở đỉnh, bất kể màu nào, vì hai đường không hơn kém nhau thì chẳng ai lệch nhịp được. Xa hơn một chút, có sóng lên, có sóng xuống, và chúng dập tắt nhau. *Có một chỗ mà mọi màu đều đồng ý, và chỉ một chỗ.* Đó là cú vọt.
 
 ::: figure fig:ftr-twenty {fig=p5-12-everything-meets-in-the-middle width=1}
 Hai mươi màu giữa 800 và 4000 cm⁻¹, mỗi màu một đường, và tổng của chúng ở bên dưới. Tính ra.
@@ -49,12 +49,12 @@ Tín hiệu thô với tên của từng phần. Bên trái là 0,1 mm đầu ti
 :::
 
 ::: figure fig:ftr-gas-or-not {fig=p5-12-gas-in-the-small-waves width=1}
-Một đoạn của tín hiệu thô ở xa cú vọt, khi có hydrogen chloride và khi không có. Không có chất khí thì đường nằm phẳng. Có chất khí thì có những gói sóng, cứ khoảng 0,5 mm một gói. Các độ cao là vài phần nghìn của một phần nghìn cú vọt. Tính ra.
+Một đoạn của tín hiệu thô ở xa cú vọt, khi có hydrogen chloride và khi không có. Không có chất khí thì đường nằm phẳng. Có chất khí thì có những gói sóng, cứ khoảng 0,5 mm một gói. Các độ cao chỉ cỡ vài phần triệu độ cao của cú vọt. Tính ra.
 :::
 
 Các gói trong @fig:ftr-gas-or-not là chiếc lược của hydrogen chloride, nghe như một phách. Hai răng cạnh nhau trong chiếc lược cách nhau khoảng 20 cm⁻¹. Vậy mọi răng lại cùng nhịp sau $1/20$ cm, tức là nửa milimét, và ở đó chúng cộng lại thành một gói. Bạn có thể đo khoảng cách của các răng từ tín hiệu thô mà chẳng cần máy tính. (Hãy thử với hai gói đầu tiên. Sau hai gói ấy, các gói chạy lẫn vào nhau. Các răng của dãy bên trái cách nhau khoảng 23 cm⁻¹ và của dãy bên phải khoảng 18, nên hai dãy lệch nhịp nhau. Ngay gói thứ hai đã có hai cái bướu.)
 
-Bây giờ cũng rõ vì sao các vạch của một *chất lỏng* là việc nhanh hơn. Dải của chúng rộng, chừng mười số sóng. Một dải như thế là một đám đông màu, không phải một màu. Các sóng của nó dập tắt nhau trong vòng một milimét, và sau đó tấm gương có thể về nhà.
+Bây giờ cũng rõ vì sao các vạch của một *chất lỏng* là việc nhanh hơn. Dải của chúng rộng, chừng mười cm⁻¹. Một dải như thế là một đám đông màu, không phải một màu. Các sóng của nó dập tắt nhau trong vòng một milimét, và sau đó tấm gương có thể về nhà.
 
 ::: experiment xp:ftr-gas-library (Tín hiệu của một cái máy thật)
 Cục Bảo vệ Môi trường Hoa Kỳ giữ một thư viện phổ hồng ngoại của các chất khí, và giữ cả các tín hiệu thô [@epaftir2026]. Với mỗi phổ có một tín hiệu khi chất khí ở trong chùm sáng và một tín hiệu với *chính cái ống ấy đã được bơm rỗng*. Ai không tin cái phổ làm sẵn thì có thể làm lại nó từ hai tín hiệu. Chương trình mà cục này đã dùng cũng nằm trên trang ấy.

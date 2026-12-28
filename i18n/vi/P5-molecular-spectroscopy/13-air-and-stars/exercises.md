@@ -58,7 +58,7 @@ Một đám mây có 15 K.
 Hai đám mây tự nghĩ ra. Ở đám mây A, ánh sáng của vạch thứ hai gấp 20 lần ánh sáng của vạch thứ nhất, ở đám mây B gấp 24 lần. (Hãy giả định rằng cả hai đám mây đều loãng đối với ánh sáng của chính chúng.)
 
 - *(a)* Hãy tính cả hai nhiệt độ.
-- *(b)* Mỗi tỉ số không chắc chắn 5 phần trăm. Mỗi nhiệt độ không đảm bảo bao nhiêu?
+- *(b)* Mỗi tỉ số không chắc chắn 5 phần trăm. Mỗi nhiệt độ không chắc chắn bao nhiêu?
 - *(c)* Vì sao cặp vạch này là một nhiệt kế tồi cho một chất khí 100 K? Bạn sẽ lấy những vạch nào?
 :::
 
@@ -100,7 +100,7 @@ Một đám mây cho thấy vạch thứ nhất của carbon monoxide ở 115,23
 ::: exercise exr:sky-spectrum-to-heights {level=2 kind=data}
 **Từ độ cao đến phổ rồi quay lại.** Hãy lấy một ngày trung bình: 288 K ở mặt đất, cứ lên một kilômét thì bớt 6,5 độ cho đến 11 km, rồi 217 K.
 
-- *(a)* Các trạm cuối của một hành tinh tự nghĩ ra có không khí như ta là: 0 km ở 900 cm⁻¹, 3 km ở 750, 9 km ở 700, 14 km ở 667. Hãy tính bốn nhiệt độ và vẽ chúng theo số sóng.
+- *(a)* Các trạm cuối của một hành tinh tự nghĩ ra có không khí như của ta là: 0 km ở 900 cm⁻¹, 3 km ở 750, 9 km ở 700, 14 km ở 667. Hãy tính bốn nhiệt độ và vẽ chúng theo số sóng.
 - *(b)* Bây giờ đi ngược lại: các cột cho thấy 278 K, 230 K và 217 K. Ánh sáng đến từ những độ cao nào?
 - *(c)* Với một trong ba nhiệt độ ấy, bạn không thể nêu ra *một* độ cao. Đó là nhiệt độ nào, và vì sao?
 - *(d)* Giữa các cột có dải của một chất khí hiếm che mất một nửa mặt đất. Ánh sáng của nó đến từ 9 km. Vì sao quy tắc ở *(b)* cho một độ cao sai với dải này?
@@ -130,7 +130,7 @@ Logarit của @law:sky-wings-and-logarithm đến từ đôi cánh giảm theo n
 Một cái vòng khí mỏng quay với tốc độ $V$, và ta nhìn nó từ phía mép. Chất khí trải đều dọc theo vòng. Một mẩu ở góc $\varphi$, tính từ hướng về phía ta, có tốc độ $v = V\sin\varphi$ dọc theo đường nhìn của ta.
 
 - *(a)* Hãy chứng tỏ rằng ánh sáng cho mỗi bậc của $v$ đi theo $1/\sqrt{V^2 - v^2}$.
-- *(b)* Ở phía đang đến, phần nào của cái vòng có tốc độ giữa $0{,}9\,V$ và $V$? Hãy so sánh với phần có tốc độ giữa 0 và $0{,}1\,V$.
+- *(b)* Ở phía đang đến, bao nhiêu phần của cái vòng có tốc độ giữa $0{,}9\,V$ và $V$? Hãy so sánh với phần có tốc độ giữa 0 và $0{,}1\,V$.
 - *(c)* Cái vòng bị nghiêng, nên ta nhìn nó ở góc $i$ so với trục của nó. Bây giờ hai cái sừng ở đâu?
 - *(d)* Một cái đĩa đầy, trong đó mọi phần khí có cùng tốc độ $V$ dù cách tâm bao xa: nó có sừng không?
 :::

@@ -59,7 +59,7 @@ $$ E_\mathrm{vertical} \approx -\varepsilon. $$ {#eq:pes-minus-the-level}
 Đây là @law:scf-koopmans của Q1, đọc từ phía bên kia. Vế trái là đo được. Vế phải đến từ một mô hình trong đó mỗi electron chuyển động trong trường trung bình của các electron khác.
 
 ::: figure fig:pes-level-against-price {fig=p5-11-level-against-price width=1}
-Nước: mức tính ra, với dấu trừ, so với cái giá đo được [@marie2024]. Các mức là của Q1. Trên đường thẳng, hai giá trị bằng nhau. Cả bốn điểm đều nằm trên đường ấy.
+Nước: mức tính ra, với dấu trừ, so với cái giá đo được [@marie2024]. Các mức là của Q1. Trên đường thẳng, hai giá trị bằng nhau. Cả bốn điểm đều nằm cao hơn đường ấy.
 :::
 
 Vì sao cả bốn mức đều đòi quá nhiều? Mô hình lấy một electron ra và giữ mọi electron khác ở chỗ cũ. Các electron thật thì không chờ. Một lực đẩy đã mất, nên chúng dịch lại gần lỗ trống hơn. Việc ấy giải phóng năng lượng, và photon phải trả ít hơn.
@@ -68,7 +68,7 @@ Vì sao cả bốn mức đều đòi quá nhiều? Mô hình lấy một electr
 Điều mô hình bỏ qua. Trái: tất cả các electron trước đó. Giữa: một electron đã đi, và các electron khác ở yên, như trong mô hình. Phải: các electron khác đã dịch lại gần hơn, và ion nằm thấp hơn. Các đám mây là vẽ phỏng.
 :::
 
-Với các electron ở sâu nhất, điều này đáng kể nhất. Trong neon, mức đòi 892 eV, và cái giá đo được là 870 eV. Chín electron kia dồn lại gần trong lúc electron ra đi, và việc này tiết kiệm 22 eV.
+Với các electron ở sâu nhất, điều này có tác dụng mạnh nhất. Trong neon, mức đòi 892 eV, và cái giá đo được là 870 eV. Chín electron kia dồn lại gần trong lúc electron ra đi, và việc này tiết kiệm 22 eV.
 
 Mô hình có một chỗ khuyết thứ hai, và nó tác động theo chiều ngược lại. Các electron thật tránh nhau nhiều hơn mô hình biết. Nhờ đó một cặp được lợi về năng lượng, và nó mất phần lợi ấy khi một trong hai electron ra đi. Điều đó làm cái giá thật cao hơn. Với các electron ngoài, hai sai số triệt tiêu nhau một phần, nên mức chỉ lệch ít, và ở vài phân tử nó thậm chí còn đòi quá ít.
 

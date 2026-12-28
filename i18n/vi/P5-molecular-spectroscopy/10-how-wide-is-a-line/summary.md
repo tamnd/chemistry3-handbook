@@ -33,7 +33,7 @@ Bốn lí do của một bề rộng. Với mỗi lí do: cái gì gây ra nó, 
 | $2^{-(2u)^2}$ và $1/(1+(2u)^2)$ | @eq:wid-shapes | chỉ một lí do tác động |
 | $\Gamma \approx 0{,}53\,\Gamma_\text{gặp} + \sqrt{0{,}22\,\Gamma_\text{gặp}^2 + \Gamma_\mathrm{D}^2}$ | @eq:wid-both | chuyển động và các cuộc gặp cùng lúc, đúng đến một phần trăm |
 
-Có ba con số đáng thuộc lòng. Một thời gian sống 1 ps tạo ra khoảng 5 cm⁻¹. Ở áp suất thường, một vạch của một phân tử nhỏ rộng khoảng một phần mười số sóng. Và chuyển động tạo ra vài phần triệu của số sóng.
+Có ba con số đáng thuộc lòng. Một thời gian sống 1 ps tạo ra khoảng 5 cm⁻¹. Ở áp suất thường, một vạch của một phân tử nhỏ rộng khoảng một phần mười cm⁻¹. Và chuyển động tạo ra vài phần triệu của số sóng.
 
 ## Những chỗ hay sai
 

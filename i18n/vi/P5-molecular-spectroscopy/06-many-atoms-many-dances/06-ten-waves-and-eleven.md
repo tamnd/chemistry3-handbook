@@ -19,7 +19,7 @@ Dải giấy có 42 ô. Hãy viết ra hai dự đoán trước khi bắt đầu
 Bạn cần một cây bút chì, giấy kẻ ô và một cái thước. Công việc mất khoảng 30 phút. @fig:nmd-lab-sheet cho thấy cách trình bày tờ giấy.
 
 ::: figure fig:nmd-lab-sheet {fig=p5-06-lab-two-pendulums-on-paper width=1}
-Tờ giấy của bài thực hành: hai dải dài, mỗi dải 42 ô, dải này nằm trên dải kia. Những điểm đầu tiên đã được vẽ.
+Tờ giấy của bài thực hành: hai dải dài, mỗi dải 42 ô, dải này ở phía trên dải kia. Những điểm đầu tiên đã được vẽ.
 :::
 
 Điệu múa cùng nhịp làm cả hai liên kết chuyển động giống nhau. Điệu múa ngược nhau làm chúng chuyển động trái chiều nhau. Vậy liên kết thứ nhất có $A + B$, còn liên kết thứ hai có $A - B$. Đây là cả hai điệu múa từ ô 0 đến ô 21:

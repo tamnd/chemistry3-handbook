@@ -43,7 +43,7 @@ $$ \tilde\omega_\mathrm ex_\mathrm e = \tilde\nu_1 - \tfrac12\tilde\nu_2, \qquad
 
 *Kết quả tìm thấy.* Chúng đứng ở 8346,8 và 10 922,8. Dự báo lệch một phần vạn cho ba bậc và ba phần vạn cho bốn bậc.
 
-*Nhìn lại.* Một công thức có hai hằng số khớp với bốn vạch. Nó đã có thể hỏng, và nó không hỏng. Lên cao hơn thì nó hỏng, như bạn sẽ thấy.
+*Nhìn lại.* Một công thức có hai hằng số khớp với bốn vạch. Nó hoàn toàn có thể hỏng, vậy mà không hỏng. Lên cao hơn thì nó hỏng, như bạn sẽ thấy.
 :::
 
 ::: figure fig:shk-forecast {fig=p5-04-forecast-and-finding width=1}

@@ -31,7 +31,7 @@ Câu này đến từ một định luật mà bạn đã học kĩ: độ hấp
 ::: misconception mis:wid-exact-colour (Mỗi thứ ánh sáng có đúng một màu)
 "Ánh sáng 500 nm" nghe chính xác như một số nhà. Về câu này chúng tôi cũng không tìm thấy nghiên cứu nào.
 
-Chỉ một sóng không bao giờ chấm dứt mới có đúng một màu. Một chớp sáng 10 fs ngắn đến nỗi ánh sáng của nó trải trên hàng trăm số sóng hoặc hơn. Không ai chế tạo được một chớp ngắn hơn mà lại có màu thuần hơn. Không có đủ sóng cho việc ấy (@sec:wid-counting-waves).
+Chỉ một sóng không bao giờ chấm dứt mới có đúng một màu. Một chớp sáng 10 fs ngắn đến nỗi ánh sáng của nó trải trên hàng trăm cm⁻¹ hoặc hơn. Không ai chế tạo được một chớp ngắn hơn mà lại có màu thuần hơn. Không có đủ sóng cho việc ấy (@sec:wid-counting-waves).
 
 *Một câu tốt hơn:* ánh sáng có một màu ở giữa và một bề rộng, và nó kéo dài càng ngắn thì bề rộng phải càng lớn.
 :::

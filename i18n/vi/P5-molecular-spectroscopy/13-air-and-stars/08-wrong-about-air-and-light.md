@@ -19,7 +19,7 @@ Hãy nhìn vết cắn trên Nam Cực. Nó không có ở đó (@sec:sky-bite-i
 :::
 
 ::: figure fig:sky-wrong-lid {fig=p5-13-wrong-lid width=1}
-Hai dự đoán cho ánh sáng ở 667 cm⁻¹ trên băng lạnh bằng không khí ở phía trên nó. Với một tấm gương thì không có gì lọt qua: một cái hố sâu. Với không khí nhận và phát thì không có hố nào. Phổ đo được không có hố.
+Hai dự đoán cho ánh sáng ở 667 cm⁻¹ trên băng lạnh ngang với không khí ở phía trên nó. Với một tấm gương thì không có gì lọt qua: một cái hố sâu. Với không khí nhận và phát thì không có hố nào. Phổ đo được không có hố.
 :::
 
 ## Đen là đen? {#sec:sky-black-is-black}

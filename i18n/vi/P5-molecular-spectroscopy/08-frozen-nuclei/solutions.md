@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:fcp-hot-row
-1. Các dải ở 17 674; 17 765 và 17 854 cm⁻¹. Mỗi dải có một bên kia trong dãy còn lại, cao hơn khoảng 214 cm⁻¹.
+1. Các dải ở 17 674; 17 765 và 17 854 cm⁻¹. Mỗi dải ghép cặp với một dải trong dãy còn lại, cao hơn khoảng 214 cm⁻¹.
 2. Dải ở 17 765 cm⁻¹. Hiệu là 214 cm⁻¹.
 3. Tỉ số của hai đám đông đi từ 0,353 xuống 0,216. Vậy các dải nóng yếu đi theo thừa số 0,61.
 :::
@@ -115,7 +115,7 @@ reviewed_by: ""
 ::: solution exr:fcp-valleys-and-back
 - *(a)* Thung lũng trên nằm về bên phải. Mũi tên đi thẳng đứng lên và gặp bức tường trái ở chỗ cao hơn đáy $\bar v = (13{,}9/8{,}0)^2 = 3{,}0$ bậc, hay 2400 cm⁻¹. Liên kết bắt đầu ở độ dài cũ của nó, mà bây giờ là độ dài ngắn nhất. Nó dài ra, đi qua độ dài nghỉ mới sau 13,9 pm, và quay lại khi đã dài hơn lúc trước 27,8 pm.
 - *(b)* Cả hai thung lũng có cùng nửa bậc ở đáy, nên dải đầu tiên ở 25 000 cm⁻¹. Giữa dãy cao hơn ba bậc, ở 27 400 cm⁻¹. Các trọng số là 0,05; 0,15; 0,22; 0,22; 0,17 và 0,10.
-- *(c)* $0{,}30/0{,}61 = 0{,}49$, nên $\bar v$ là một nửa. Độ dời là $2 \cdot 4{,}0 \cdot \sqrt{0{,}5} = 5{,}7$ pm. Hai thung lũng đứng gần như ngay trên nhau.
+- *(c)* $0{,}30/0{,}61 = 0{,}49$, nên $\bar v$ là một nửa. Độ dời là $2 \cdot 4{,}0 \cdot \sqrt{0{,}5} = 5{,}7$ pm. Thung lũng này đứng gần như ngay phía trên thung lũng kia.
 - *(d)* Chiều dời. Thung lũng trên có thể ở bên phải hoặc bên trái 5,7 pm.
 :::
 

@@ -26,7 +26,7 @@ $$ \Delta\tilde\nu_\text{đỉnh} = \sqrt{8\tilde B\,\frac{kT}{hc}}. $$ {#eq:hcl
 
 ## Từ diện tích đến nhiệt độ {#sec:hcl-area}
 
-Một cách tốt hơn thì dùng từng chiếc răng. Độ mạnh của một vạch thuộc nhánh R là tích của ba thứ: có bao nhiêu phân tử ở $J$, phần nào trong số đó đi vào R, và một photon của màu này đáng giá bao nhiêu.
+Một cách tốt hơn thì dùng từng chiếc răng. Độ mạnh của một vạch thuộc nhánh R là tích của ba thứ: có bao nhiêu phân tử ở $J$, bao nhiêu phần trong số đó đi vào R, và một photon của màu này đáng giá bao nhiêu.
 $$ A_\mathrm{R}(J) \propto \underbrace{(2J+1)\,\mathrm{e}^{-hc\tilde F(J)/kT}}_\text{đám đông} \times \underbrace{\frac{J+1}{2J+1}}_\text{phần} \times\ \tilde\nu . $$
 Thừa số $2J + 1$ triệt tiêu. Hãy đưa $J+1$ và $\tilde\nu$ sang vế kia rồi lấy logarit:
 $$ \ln\frac{A_\mathrm{R}(J)}{(J+1)\,\tilde\nu} = \text{hằng số} - \frac{hc}{kT}\,\tilde F(J). $$ {#eq:hcl-boltzmann-plot}

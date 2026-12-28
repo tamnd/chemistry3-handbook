@@ -26,7 +26,7 @@ Từ các hạt nhân chậm đến một dãy dải, và từ dãy ấy đến 
 | Công thức | Số | Đúng khi |
 | -------------------------------------- | ------------ | ------------------------------ |
 | $\mu_{v'v''} \approx \mu\,\langle v'\vert v''\rangle$ | @eq:fcp-split | độ mạnh của bước nhảy ít thay đổi trên một đám mây |
-| $\sum_{v'} \lvert\langle v'\vert v''\rangle\rvert^2 = 1$ | @eq:fcp-sum | luôn luôn, kể cả các trạng thái trên chỗ chấm dứt |
+| $\sum_{v'} \lvert\langle v'\vert v''\rangle\rvert^2 = 1$ | @eq:fcp-sum | luôn luôn, kể cả các trạng thái cao hơn chỗ chấm dứt |
 | $\bar v = (\Delta R/2\sigma)^2$ | @eq:fcp-mean | hai lò xo như nhau |
 | $P_v = \mathrm{e}^{-\bar v}\,\bar v^{\,v}/v!$ | @eq:fcp-poisson | hai lò xo như nhau, các phân tử lạnh |
 | $\sigma_{\tilde\nu} = g\,\sigma$ | @eq:fcp-wall | bức tường thẳng trên bề rộng của đám mây |

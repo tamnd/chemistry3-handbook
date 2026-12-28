@@ -17,7 +17,7 @@ reviewed_by: ""
 ::: answer chk:sky-does-this-gas-matter
 1. W. Hai đầu của nó như nhau, nên điện tích không đung đưa. Đó là nitơ.
 2. X. Đó là sulfur hexafluoride (lưu huỳnh hexaflorua). Dải của nó mạnh, và nằm ngay giữa cửa sổ, nơi mặt đất phát ra nhiều ánh sáng và không có ai khác lấy.
-3. Y là hydrogen chloride. Ở 2886 cm⁻¹ một vật 288 K gần như không phát ra ánh sáng, còn ở các vạch quay tít bên trái thì đã có nước của không khí.
+3. Y là hydrogen chloride. Ở 2886 cm⁻¹ một vật 288 K gần như không phát ra ánh sáng, còn ở các vạch quay trong vùng hồng ngoại xa thì đã có nước của không khí.
 4. W, với 78 trong 100 phân tử. Điều đó không làm thay đổi gì. Z là nitrous oxide.
 :::
 
@@ -97,8 +97,8 @@ reviewed_by: ""
 
 ::: solution exr:sky-speed-of-a-cloud
 - *(a)* Cả hai vạch cho 98,8 km/s. Cả hai đều quá thấp, nên đám mây đi ra xa.
-- *(b)* Một vạch đơn lẻ có thể là vạch của một phân tử khác đang đứng yên. Hai vạch bị dời cùng một phần, vạch này ở tần số gấp đôi vạch kia, cho bạn biết đó là carbon monoxide.
-- *(c)* Hai vạch không quyết định được điều này. Cả hai tần số đều tỉ lệ với $\tilde B$, nên một $\tilde B$ nhỏ hơn cũng dời chúng cùng một phần. Có những thứ khác giúp ta. Các phân tử khác trong chính đám mây ấy có cùng tốc độ, còn những đám mây khác nhau có tốc độ khác nhau, ở cả hai phía của số 0.
+- *(b)* Một vạch đơn lẻ có thể là vạch của một phân tử khác đang đứng yên. Hai vạch bị dời theo cùng một tỉ lệ, vạch này ở tần số gấp đôi vạch kia, cho bạn biết đó là carbon monoxide.
+- *(c)* Hai vạch không quyết định được điều này. Cả hai tần số đều tỉ lệ với $\tilde B$, nên một $\tilde B$ nhỏ hơn cũng dời chúng theo cùng một tỉ lệ. Có những thứ khác giúp ta. Các phân tử khác trong chính đám mây ấy có cùng tốc độ, còn những đám mây khác nhau có tốc độ khác nhau, ở cả hai phía của số 0.
 - *(d)* Không có gì mà ta thấy được. Độ dời chỉ tính chuyển động dọc theo đường nhìn của ta.
 :::
 

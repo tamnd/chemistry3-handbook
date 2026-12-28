@@ -14,7 +14,7 @@ reviewed_by: ""
 
 Bây giờ hãy nhìn hình. Đó vẫn là chất khí ấy trong ánh sáng ấy. Nhưng lần này bạn thấy cái mà đầu dò thấy, trước khi có máy tính nào đụng đến. Có một cú vọt cao. Bên cạnh nó đường gần như nằm phẳng, và chỉ khi phóng to một nghìn lần, bạn mới thấy những gợn sóng nhỏ, lộn xộn. Các vạch đâu? Các vạch sinh đôi đâu? Chẳng có gì trong đó trông giống một phổ.
 
-Vậy mà *mọi thứ* đều ở trong ấy. Từng vạch của dải, từng vạch sinh đôi, vị trí của chúng đến một phần trăm của một số sóng: tất cả nằm trong những gợn sóng nhỏ này. Cái máy hoàn toàn không đo phổ. Nó đo cái này, và một phép cộng làm nốt phần còn lại.
+Vậy mà *mọi thứ* đều ở trong ấy. Từng vạch của dải, từng vạch sinh đôi, vị trí của chúng chính xác đến 0,01 cm⁻¹: tất cả nằm trong những gợn sóng nhỏ này. Cái máy hoàn toàn không đo phổ. Nó đo cái này, và một phép cộng làm nốt phần còn lại.
 
 Bản thân cái máy thì đơn giản đến gần như quá mức. Nó có một thanh nóng đỏ, một tấm chia ánh sáng làm hai, hai tấm gương và một đầu dò. Đầu dò không phân biệt được màu này với màu kia. Nó chỉ nói có bao nhiêu ánh sáng, của mọi màu gộp lại. Một trong hai tấm gương dời đi khoảng hai xentimét. Chỉ có thế. Làm sao từ đó lại ra một phổ có sáu mươi nghìn điểm?
 
