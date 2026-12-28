@@ -12,7 +12,7 @@ In a liquid each molecule changes its neighbours all the time. A partner comes b
 
 So this chapter is about a *distance*. Two white powders, magnesium oxide and aluminium oxide, would lose energy if they became one solid. At room temperature they never do. It looks as if they did not want to. You will compute that they do want to, and then you will compute how long the way is.
 
-After that the whole craft of making solids falls into place. Grind the powder fine. Mix the ions while they still swim. Let a hot liquid or a gas carry them. Or let most of them stay where they are, and exchange the rest. Each of these ways is an answer to one question: how do you make the way short?
+After that the whole craft of making solids falls into place. People grind the powder fine. They mix the ions while these still swim. They let a hot liquid or a gas carry them. Or they let most of them stay where they are, and exchange the rest. Each of these ways is an answer to one question: how do you make the way short?
 
 ::: figure fig:mks-three-views {fig=m2-12-three-views-spinel-grows width=1}
 A solid from two solids in three views. For the eye a white powder stays a white powder. For the ions a layer grows between two grains. On paper it is one line. The middle picture has the secret of this chapter in it.

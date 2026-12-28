@@ -66,7 +66,7 @@ And the outside is mostly air. Two hard grains touch at a few points (@fig:mks-t
 Two powders, well mixed. Red marks show where a grain of one kind touches a grain of the other kind. Everywhere else there is air.
 :::
 
-You can make more of these points. Grind the powders, and mix them. Press them to a tablet. All this helps. But there is a wall that it does not take away, and it is built by the reaction itself.
+In a laboratory people make more of these points. They grind the powders, mix them and press them to a tablet. (This is no work for a kitchen. Fine dust, and dust of quartz above all, harms the lungs, and nobody grinds a stone at home.) All this helps. But there is a wall that it does not take away, and it is built by the reaction itself.
 
 ## The first layer {#sec:mks-first-layer}
 

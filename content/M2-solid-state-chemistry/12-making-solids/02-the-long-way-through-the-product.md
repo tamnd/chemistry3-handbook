@@ -113,5 +113,5 @@ Grain and time for one powder. One point is known.
 1. In @fig:mks-check-half a powder with grains of 10 µm needs 14 hours. Which of the marks a, b and c belongs to grains of 5 µm?
 2. A layer grew to 3.0 µm in 9 hours. How thick was it after 1 hour, and how thick will it be after 36 hours?
 3. Somebody stops the reaction halfway, grinds the powder again and goes on. Why does this help, although no grain gets much smaller?
-4. You want the reaction done ten times sooner. You can grind. How fine?
+4. A laboratory wants the same reaction done ten times sooner, and only the size of the grains can change. How fine must they be?
 :::

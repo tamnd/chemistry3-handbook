@@ -7,7 +7,7 @@ We searched for studies on what learners think about reactions between solids, a
 ::: misconception mis:mks-solids-do-not-react (Solids do not react with each other)
 What would you see after a hundred years, and what after a hundred million?
 
-They do react, and mostly the way is too long. In 1 µm of a layer you would see nothing with your eyes. In rocks, where there is time and heat, coats of new minerals lie around old ones (@sec:mks-who-walks). The old Latin sentence fell at the end of the 19th century, when it was measured that gold walks through solid lead [@mehrer2009].
+They do react, and mostly the way is too long. In 1 µm of a layer you would see nothing with your eyes. In rocks, where there is time and heat, coats of new minerals lie around old ones (@sec:mks-who-walks). The old Latin sentence fell at the end of the 19th century, when it was measured that gold walks through solid lead [@mehrer2009]. (Lead is a poison, and nobody has to repeat this.)
 :::
 
 ::: misconception mis:mks-oxygen-walks (Oxygen has to go from one oxide to the other)

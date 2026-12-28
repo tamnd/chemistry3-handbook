@@ -2,7 +2,7 @@
 title: Keep the frame
 ---
 
-There is a way that is shorter than all others. Leave nearly all atoms where they are. Take out only those that sit loosely, and put others in. Then nobody has to build a crystal, for it is there already.
+There is a way that is shorter than all others. Nearly all atoms stay where they are. Only those that sit loosely go out, and others come in. Then nobody has to build a crystal, for it is there already.
 
 ## Ions that sit loosely {#sec:mks-loose}
 
@@ -30,7 +30,7 @@ And something had to give way. When the potassium oxide has left, about 32 perce
 
 ## Solids that no heat gives {#sec:mks-heat-destroys}
 
-Heat this $\ce{TiO2}$(B), and it turns into anatase [@wallenberg1990]. So it is not the most stable form. Like diamond at the pressure of the air it lives behind a hill (@fig:mks-heat).
+In the heat this $\ce{TiO2}$(B) turns into anatase [@wallenberg1990]. So it is not the most stable form. Like diamond at the pressure of the air it lives behind a hill (@fig:mks-heat).
 
 ::: figure fig:mks-heat {fig=m2-12-a-solid-that-heat-destroys width=1}
 Two ways down from the layers. The gentle way stops in a high valley. The hot way has the strength to go on, over the next hill, and there the wanted solid is lost. A picture without a scale.

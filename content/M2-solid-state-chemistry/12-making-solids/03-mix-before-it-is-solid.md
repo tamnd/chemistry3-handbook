@@ -2,7 +2,7 @@
 title: Mix before it is solid
 ---
 
-You can grind a powder for an hour, and the grains are still a thousand cells wide. There is a limit, for small grains stick together, and the mill itself leaves its dirt in the powder. So turn the question round. Why make two solids first and mix them afterwards? Mix the ions while they still swim.
+A mill can run for an hour, and the grains are still a thousand cells wide. There is a limit, for small grains stick together, and the mill itself leaves its dirt in the powder. So turn the question round. Why make two solids first and mix them afterwards? Mix the ions while they still swim.
 
 ## The ladder of distances {#sec:mks-ladder}
 
