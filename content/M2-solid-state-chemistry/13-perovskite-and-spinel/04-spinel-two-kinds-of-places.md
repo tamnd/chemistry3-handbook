@@ -54,8 +54,8 @@ $$ d_6 = a\sqrt{\left(\tfrac12-u\right)^2+2\left(u-\tfrac14\right)^2} . $$ {#eq:
 *The question.* How large are the two kinds of places in spinel, in magnesium chromite and in magnetite?
 
 *Spinel* has $a = 808.36$ pm and $u = 0.2617$ [@cod9002044]. So
-$$ d_4 = 1.7321\cdot0.1367\cdot\qty{808.36}{pm} = \qty{191.4}{pm} , $$
-$$ d_6 = \qty{808.36}{pm}\cdot\sqrt{0.2383^2+2\cdot0.0117^2} = \qty{193.1}{pm} . $$
+$$ d_4 = \qty{1.7321}{}\cdot\qty{0.1367}{}\cdot\qty{808.36}{pm} = \qty{191.4}{pm} , $$
+$$ d_6 = \qty{808.36}{pm}\cdot\sqrt{\qty{0.2383}{}^2+2\cdot\qty{0.0117}{}^2} = \qty{193.1}{pm} . $$
 
 *The three of them.*
 
