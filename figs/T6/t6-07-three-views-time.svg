@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
-<!-- figure t6-07-three-views-time from figs/T6/t6-07-three-views-time.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-three-views-time", "source": "figs/T6/t6-07-three-views-time.py", "function": "way", "labels": [], "sha256": "68180fffa7099ba5479cb0b2b57565744e6392e5966a3b5874f9edef53cb2518", "kind": "three-views", "alt": "Three views of the time in a vessel. What you see: a tank with a drop of colour that has just fallen in. What the molecules do: five molecules, each with its own clock, which show five different times. What the symbols say: the curve E of t with an area of one."}</metadata>
+<!-- figure t6-07-three-views-time from figs/T6/t6-07-three-views-time.py, function way; fig:rtd-three-views-time -->
+<metadata id="m3-figure">{"name": "t6-07-three-views-time", "source": "figs/T6/t6-07-three-views-time.py", "function": "way", "labels": ["fig:rtd-three-views-time"], "sha256": "68180fffa7099ba5479cb0b2b57565744e6392e5966a3b5874f9edef53cb2518", "kind": "three-views", "alt": "Three views of the time in a vessel. What you see: a tank with a drop of colour that has just fallen in. What the molecules do: five molecules, each with its own clock, which show five different times. What the symbols say: the curve E of t with an area of one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

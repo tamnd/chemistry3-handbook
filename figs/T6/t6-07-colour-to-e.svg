@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-07-colour-to-e from figs/T6/t6-07-colour-to-e.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-colour-to-e", "source": "figs/T6/t6-07-colour-to-e.py", "function": "way", "labels": [], "sha256": "d2b9c522b538087a73b5f0f86fb6be16124bafb7ce9d5e2ab890c77ceb3eb7c6", "kind": "graph", "alt": "Two graphs of the same shape. Left: grams in a litre at the outlet against the time in minutes, 0, 6, 10, 8, 6, 4, 3, 2, 1, 0, with an area of 40 gram minutes in a litre. Right: every value divided by 40, with the top at 0.25 for each minute and an area of one."}</metadata>
+<!-- figure t6-07-colour-to-e from figs/T6/t6-07-colour-to-e.py, function way; fig:rtd-colour-to-e -->
+<metadata id="m3-figure">{"name": "t6-07-colour-to-e", "source": "figs/T6/t6-07-colour-to-e.py", "function": "way", "labels": ["fig:rtd-colour-to-e"], "sha256": "d2b9c522b538087a73b5f0f86fb6be16124bafb7ce9d5e2ab890c77ceb3eb7c6", "kind": "graph", "alt": "Two graphs of the same shape. Left: grams in a litre at the outlet against the time in minutes, 0, 6, 10, 8, 6, 4, 3, 2, 1, 0, with an area of 40 gram minutes in a litre. Right: every value divided by 40, with the top at 0.25 for each minute and an area of one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

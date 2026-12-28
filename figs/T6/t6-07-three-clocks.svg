@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t6-07-three-clocks from figs/T6/t6-07-three-clocks.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-three-clocks", "source": "figs/T6/t6-07-three-clocks.py", "function": "way", "labels": [], "sha256": "1d0093fc3c1123654bbb1b8b9db44e8b3f7069e63c8207e7aa41854d9548b919", "kind": "drawing", "alt": "Three cards. The clock of the pump: volume over flow gives the space time tau, one number for the vessel. The clock of one molecule: it starts at the inlet and stops at the outlet, and it differs from molecule to molecule. The mean: six small clocks with six times, and their mean is t bar."}</metadata>
+<!-- figure t6-07-three-clocks from figs/T6/t6-07-three-clocks.py, function way; fig:rtd-three-clocks -->
+<metadata id="m3-figure">{"name": "t6-07-three-clocks", "source": "figs/T6/t6-07-three-clocks.py", "function": "way", "labels": ["fig:rtd-three-clocks"], "sha256": "1d0093fc3c1123654bbb1b8b9db44e8b3f7069e63c8207e7aa41854d9548b919", "kind": "drawing", "alt": "Three cards. The clock of the pump: volume over flow gives the space time tau, one number for the vessel. The clock of one molecule: it starts at the inlet and stops at the outlet, and it differs from molecule to molecule. The mean: six small clocks with six times, and their mean is t bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

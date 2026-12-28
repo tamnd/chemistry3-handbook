@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-07-error-mean-for-all from figs/T6/t6-07-error-mean-for-all.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-error-mean-for-all", "source": "figs/T6/t6-07-error-mean-for-all.py", "function": "way", "labels": [], "sha256": "84886f0b2029522490e333b3c5e8cde7ee2d9331d4555eab9e463afbd54e6151", "kind": "drawing", "alt": "Two panels. The first, crossed out: six drops with six clocks that all show four hours. The second: six drops with six clocks that show 25 minutes, 1.2, 2.1, 3.6, 5.9 and 10.8 hours. Their mean is four hours."}</metadata>
+<!-- figure t6-07-error-mean-for-all from figs/T6/t6-07-error-mean-for-all.py, function way; fig:rtd-error-mean-for-all -->
+<metadata id="m3-figure">{"name": "t6-07-error-mean-for-all", "source": "figs/T6/t6-07-error-mean-for-all.py", "function": "way", "labels": ["fig:rtd-error-mean-for-all"], "sha256": "84886f0b2029522490e333b3c5e8cde7ee2d9331d4555eab9e463afbd54e6151", "kind": "drawing", "alt": "Two panels. The first, crossed out: six drops with six clocks that all show four hours. The second: six drops with six clocks that show 25 minutes, 1.2, 2.1, 3.6, 5.9 and 10.8 hours. Their mean is four hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

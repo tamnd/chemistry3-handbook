@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure t6-07-check-name-the-face from figs/T6/t6-07-check-name-the-face.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-check-name-the-face", "source": "figs/T6/t6-07-check-name-the-face.py", "function": "way", "labels": [], "sha256": "a2fc7ecfbb951ddd6eca85c2bf5a6f9d2f73cfdb2037e9ed9bf6750f46c981ca", "kind": "graph", "alt": "Four curves E of t without names, all with a mark at one space time. P is a narrow hill round the mark. Q falls from the start. R stays at zero up to half of the mark, jumps up and falls with a tail. S climbs from zero to a low wide hill before the mark."}</metadata>
+<!-- figure t6-07-check-name-the-face from figs/T6/t6-07-check-name-the-face.py, function way; fig:rtd-check-name-the-face -->
+<metadata id="m3-figure">{"name": "t6-07-check-name-the-face", "source": "figs/T6/t6-07-check-name-the-face.py", "function": "way", "labels": ["fig:rtd-check-name-the-face"], "sha256": "a2fc7ecfbb951ddd6eca85c2bf5a6f9d2f73cfdb2037e9ed9bf6750f46c981ca", "kind": "graph", "alt": "Four curves E of t without names, all with a mark at one space time. P is a narrow hill round the mark. Q falls from the start. R stays at zero up to half of the mark, jumps up and falls with a tail. S climbs from zero to a low wide hill before the mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

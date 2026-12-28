@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t6-07-columns from figs/T6/t6-07-columns.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-columns", "source": "figs/T6/t6-07-columns.py", "function": "way", "labels": [], "sha256": "d60a75b5b130d86a0c57dca913fbd419a351ea39eb68c2426f5859b7cc70ca4a", "kind": "drawing", "alt": "A table with the columns t, c, t times c, and t squared times c, for the minutes 0 to 9. The sums are 40, 134 and 584. Beside the table stand three results: 40 is the area, 134 over 40 is the mean of 3.35 minutes, 584 over 40 minus the mean squared is 3.38, and its root is the spread of 1.84 minutes."}</metadata>
+<!-- figure t6-07-columns from figs/T6/t6-07-columns.py, function way; fig:rtd-columns -->
+<metadata id="m3-figure">{"name": "t6-07-columns", "source": "figs/T6/t6-07-columns.py", "function": "way", "labels": ["fig:rtd-columns"], "sha256": "d60a75b5b130d86a0c57dca913fbd419a351ea39eb68c2426f5859b7cc70ca4a", "kind": "drawing", "alt": "A table with the columns t, c, t times c, and t squared times c, for the minutes 0 to 9. The sums are 40, 134 and 584. Beside the table stand three results: 40 is the area, 134 over 40 is the mean of 3.35 minutes, 584 over 40 minus the mean squared is 3.38, and its root is the spread of 1.84 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-07-lab-three-cups from figs/T6/t6-07-lab-three-cups.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-lab-three-cups", "source": "figs/T6/t6-07-lab-three-cups.py", "function": "way", "labels": [], "sha256": "0d54e57df1ba6ec3dfcdb43db082bb6919714f8c573d4fd668fa86d375aa7f53", "kind": "apparatus", "alt": "Three cups in a row on a tray, after four rounds: the first one is pale, the second and the third are darker. Four arrows with numbers show one round: first a small cup of the third goes to the sink, then one of the second goes into the third, then one of the first into the second, and last one of clear water into the first. Each cup has a label with LAB, which stands for: lab, do not drink."}</metadata>
+<!-- figure t6-07-lab-three-cups from figs/T6/t6-07-lab-three-cups.py, function way; fig:rtd-lab-three-cups -->
+<metadata id="m3-figure">{"name": "t6-07-lab-three-cups", "source": "figs/T6/t6-07-lab-three-cups.py", "function": "way", "labels": ["fig:rtd-lab-three-cups"], "sha256": "0d54e57df1ba6ec3dfcdb43db082bb6919714f8c573d4fd668fa86d375aa7f53", "kind": "apparatus", "alt": "Three cups in a row on a tray, after four rounds: the first one is pale, the second and the third are darker. Four arrows with numbers show one round: first a small cup of the third goes to the sink, then one of the second goes into the third, then one of the first into the second, and last one of clear water into the first. Each cup has a label with LAB, which stands for: lab, do not drink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

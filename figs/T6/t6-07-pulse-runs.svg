@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-07-pulse-runs from figs/T6/t6-07-pulse-runs.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-pulse-runs", "source": "figs/T6/t6-07-pulse-runs.py", "function": "way", "labels": [], "sha256": "d784992094e535dabbbcb10f7a0c12f10f5cc506f5a1e200ecd29ad38eaba30e", "kind": "graph", "alt": "Three graphs of what leaves a vessel after a pulse, with the part shaded that has left after half a space time. A tank: the curve starts at its highest point and falls, 39 of 100 are out. Three tanks in a row: a hill, 19 of 100 are out. A tube: a single line at one space time, nobody is out."}</metadata>
+<!-- figure t6-07-pulse-runs from figs/T6/t6-07-pulse-runs.py, function way; fig:rtd-pulse-runs -->
+<metadata id="m3-figure">{"name": "t6-07-pulse-runs", "source": "figs/T6/t6-07-pulse-runs.py", "function": "way", "labels": ["fig:rtd-pulse-runs"], "sha256": "d784992094e535dabbbcb10f7a0c12f10f5cc506f5a1e200ecd29ad38eaba30e", "kind": "graph", "alt": "Three graphs of what leaves a vessel after a pulse, with the part shaded that has left after half a space time. A tank: the curve starts at its highest point and falls, 39 of 100 are out. Three tanks in a row: a hill, 19 of 100 are out. A tube: a single line at one space time, nobody is out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

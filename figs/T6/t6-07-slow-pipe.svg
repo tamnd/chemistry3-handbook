@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-07-slow-pipe from figs/T6/t6-07-slow-pipe.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-slow-pipe", "source": "figs/T6/t6-07-slow-pipe.py", "function": "way", "labels": [], "sha256": "6ad6d5f02684656477f9c449723520e7a55d4a1b134340e8fac7c52b24fcca50", "kind": "drawing", "alt": "Two pictures of one pipe. At the start a coloured disc of water fills the pipe from wall to wall. Later the disc has become a long thin bullet: its tip in the middle has moved two lengths, while the mean of the water has moved one, and its edges still stick to the wall. Arrows of different length show the speeds, zero at the wall and twice the mean in the middle."}</metadata>
+<!-- figure t6-07-slow-pipe from figs/T6/t6-07-slow-pipe.py, function way; fig:rtd-slow-pipe -->
+<metadata id="m3-figure">{"name": "t6-07-slow-pipe", "source": "figs/T6/t6-07-slow-pipe.py", "function": "way", "labels": ["fig:rtd-slow-pipe"], "sha256": "6ad6d5f02684656477f9c449723520e7a55d4a1b134340e8fac7c52b24fcca50", "kind": "drawing", "alt": "Two pictures of one pipe. At the start a coloured disc of water fills the pipe from wall to wall. Later the disc has become a long thin bullet: its tip in the middle has moved two lengths, while the mean of the water has moved one, and its edges still stick to the wall. Arrows of different length show the speeds, zero at the wall and twice the mean in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

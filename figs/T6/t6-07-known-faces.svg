@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
-<!-- figure t6-07-known-faces from figs/T6/t6-07-known-faces.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-known-faces", "source": "figs/T6/t6-07-known-faces.py", "function": "way", "labels": [], "sha256": "9843b64627ef0e1a586b9adb305849bed8bac2c85d4217ac50b81c1f8bb5680b", "kind": "graph", "alt": "Four rows, each with a vessel, its curve and two numbers. One stirred tank: the curve falls from the start, 39 of 100 have left at one half of the space time and 63 at one. Three tanks in a row: a hill, 19 and 58. A tube: a needle, 0, and all at one. A flow in layers: a sharp edge at one half and a tail, 0 and 75."}</metadata>
+<!-- figure t6-07-known-faces from figs/T6/t6-07-known-faces.py, function way; fig:rtd-known-faces -->
+<metadata id="m3-figure">{"name": "t6-07-known-faces", "source": "figs/T6/t6-07-known-faces.py", "function": "way", "labels": ["fig:rtd-known-faces"], "sha256": "9843b64627ef0e1a586b9adb305849bed8bac2c85d4217ac50b81c1f8bb5680b", "kind": "graph", "alt": "Four rows, each with a vessel, its curve and two numbers. One stirred tank: the curve falls from the start, 39 of 100 have left at one half of the space time and 63 at one. Three tanks in a row: a hill, 19 and 58. A tube: a needle, 0, and all at one. A flow in layers: a sharp edge at one half and a tail, 0 and 75."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

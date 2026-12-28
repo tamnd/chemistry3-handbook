@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.92pt" height="190.45pt" viewBox="0 0 368.92 190.45">
-<!-- figure t6-07-short-cut from figs/T6/t6-07-short-cut.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-short-cut", "source": "figs/T6/t6-07-short-cut.py", "function": "way", "labels": [], "sha256": "03d64a32ae02748ec1333781571609ca684c7a04e3dbe1743db3284945920439", "kind": "apparatus", "alt": "Left: a vessel with the inlet and the outlet both close to the top. A thick red stream runs straight from one to the other, and a thin one goes down and round. Right: the curve E of t. A high thin needle stands at the start with the words: the short cut. After it comes the slow fall of a tank."}</metadata>
+<!-- figure t6-07-short-cut from figs/T6/t6-07-short-cut.py, function way; fig:rtd-short-cut -->
+<metadata id="m3-figure">{"name": "t6-07-short-cut", "source": "figs/T6/t6-07-short-cut.py", "function": "way", "labels": ["fig:rtd-short-cut"], "sha256": "03d64a32ae02748ec1333781571609ca684c7a04e3dbe1743db3284945920439", "kind": "apparatus", "alt": "Left: a vessel with the inlet and the outlet both close to the top. A thick red stream runs straight from one to the other, and a thin one goes down and round. Right: the curve E of t. A high thin needle stands at the start with the words: the short cut. After it comes the slow fall of a tank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

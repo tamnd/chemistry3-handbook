@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-07-balance-point from figs/T6/t6-07-balance-point.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-balance-point", "source": "figs/T6/t6-07-balance-point.py", "function": "way", "labels": [], "sha256": "d81def688925df3a1335ec0e51b9fb5432845a6d3ce89ec16ad9975788c847dd", "kind": "drawing", "alt": "The shape of E of t cut out of card, with a flat lower edge from 0 to 9 minutes. The tip of a finger holds it at 3.35 minutes, and it lies level. The highest point of the card is at 2 minutes, to the left of the finger."}</metadata>
+<!-- figure t6-07-balance-point from figs/T6/t6-07-balance-point.py, function way; fig:rtd-balance-point -->
+<metadata id="m3-figure">{"name": "t6-07-balance-point", "source": "figs/T6/t6-07-balance-point.py", "function": "way", "labels": ["fig:rtd-balance-point"], "sha256": "d81def688925df3a1335ec0e51b9fb5432845a6d3ce89ec16ad9975788c847dd", "kind": "drawing", "alt": "The shape of E of t cut out of card, with a flat lower edge from 0 to 9 minutes. The tip of a finger holds it at 3.35 minutes, and it lies level. The highest point of the card is at 2 minutes, to the left of the finger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

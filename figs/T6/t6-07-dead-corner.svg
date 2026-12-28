@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t6-07-dead-corner from figs/T6/t6-07-dead-corner.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-dead-corner", "source": "figs/T6/t6-07-dead-corner.py", "function": "way", "labels": [], "sha256": "137f8c331c4a72278d27b4dda91b8db831609a565412c38143026c7d4004feff", "kind": "apparatus", "alt": "Left: a vessel with a stream that turns through the upper part. The lower corners are grey and have the words: dead corner. Right: two curves E of t. The dashed one is the whole tank with the mean at one. The full one starts higher and falls faster; its mean stands at 0.75."}</metadata>
+<!-- figure t6-07-dead-corner from figs/T6/t6-07-dead-corner.py, function way; fig:rtd-dead-corner -->
+<metadata id="m3-figure">{"name": "t6-07-dead-corner", "source": "figs/T6/t6-07-dead-corner.py", "function": "way", "labels": ["fig:rtd-dead-corner"], "sha256": "137f8c331c4a72278d27b4dda91b8db831609a565412c38143026c7d4004feff", "kind": "apparatus", "alt": "Left: a vessel with a stream that turns through the upper part. The lower corners are grey and have the words: dead corner. Right: two curves E of t. The dashed one is the whole tank with the mean at one. The full one starts higher and falls faster; its mean stands at 0.75."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

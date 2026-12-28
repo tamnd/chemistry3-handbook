@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-07-tank-of-drinking-water from figs/T6/t6-07-tank-of-drinking-water.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-tank-of-drinking-water", "source": "figs/T6/t6-07-tank-of-drinking-water.py", "function": "way", "labels": [], "sha256": "7b89dc399f6e9f89204df568ba5f8b1f3f6b98f0ce73671c1688971d27dcdf46", "kind": "drawing", "alt": "Two basins seen from above. In the empty one the stream runs from the inlet on the left straight to the outlet on the right, and the water in the four corners stands. In the other one five walls, each open at one end, force the stream to go up and down six times."}</metadata>
+<!-- figure t6-07-tank-of-drinking-water from figs/T6/t6-07-tank-of-drinking-water.py, function way; fig:rtd-tank-of-drinking-water -->
+<metadata id="m3-figure">{"name": "t6-07-tank-of-drinking-water", "source": "figs/T6/t6-07-tank-of-drinking-water.py", "function": "way", "labels": ["fig:rtd-tank-of-drinking-water"], "sha256": "7b89dc399f6e9f89204df568ba5f8b1f3f6b98f0ce73671c1688971d27dcdf46", "kind": "drawing", "alt": "Two basins seen from above. In the empty one the stream runs from the inlet on the left straight to the outlet on the right, and the water in the four corners stands. In the other one five walls, each open at one end, force the stream to go up and down six times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

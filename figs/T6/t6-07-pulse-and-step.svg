@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.11pt" height="246.15pt" viewBox="0 0 370.11 246.15">
-<!-- figure t6-07-pulse-and-step from figs/T6/t6-07-pulse-and-step.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-pulse-and-step", "source": "figs/T6/t6-07-pulse-and-step.py", "function": "way", "labels": [], "sha256": "47756e76b50328b577428bb9c3214644a30d4249d3f370fb6bf2d569a06a195e", "kind": "apparatus", "alt": "Two rows. The pulse: a drop of colour falls into the clear feed at one moment; the feed shows a needle, and the outlet shows a hill with a tail. The step: from one moment on the feed is coloured; the feed shows a stair, and the outlet climbs slowly up to the same height."}</metadata>
+<!-- figure t6-07-pulse-and-step from figs/T6/t6-07-pulse-and-step.py, function way; fig:rtd-pulse-and-step -->
+<metadata id="m3-figure">{"name": "t6-07-pulse-and-step", "source": "figs/T6/t6-07-pulse-and-step.py", "function": "way", "labels": ["fig:rtd-pulse-and-step"], "sha256": "47756e76b50328b577428bb9c3214644a30d4249d3f370fb6bf2d569a06a195e", "kind": "apparatus", "alt": "Two rows. The pulse: a drop of colour falls into the clear feed at one moment; the feed shows a needle, and the outlet shows a hill with a tail. The step: from one moment on the feed is coloured; the feed shows a stair, and the outlet climbs slowly up to the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

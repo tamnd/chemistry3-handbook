@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-07-opening-drop-under-the-tap from figs/T6/t6-07-opening-drop-under-the-tap.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-opening-drop-under-the-tap", "source": "figs/T6/t6-07-opening-drop-under-the-tap.py", "function": "way", "labels": [], "sha256": "be6a785dd3be695bda97c7fec47b31833684cc0aff3a6f80efaae89786548c5b", "kind": "drawing", "alt": "Four pictures of one pot under a running tap, with water that runs over the rim. At the start all the colour is in the pot, and it is dark. After one pot of water 37 of 100 parts of the colour are left, after two 14, after three 5. The water gets paler and never becomes fully clear."}</metadata>
+<!-- figure t6-07-opening-drop-under-the-tap from figs/T6/t6-07-opening-drop-under-the-tap.py, function way; fig:rtd-opening-drop-under-the-tap -->
+<metadata id="m3-figure">{"name": "t6-07-opening-drop-under-the-tap", "source": "figs/T6/t6-07-opening-drop-under-the-tap.py", "function": "way", "labels": ["fig:rtd-opening-drop-under-the-tap"], "sha256": "be6a785dd3be695bda97c7fec47b31833684cc0aff3a6f80efaae89786548c5b", "kind": "drawing", "alt": "Four pictures of one pot under a running tap, with water that runs over the rim. At the start all the colour is in the pot, and it is dark. After one pot of water 37 of 100 parts of the colour are left, after two 14, after three 5. The water gets paler and never becomes fully clear."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

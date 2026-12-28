@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t6-07-lab-one-cup from figs/T6/t6-07-lab-one-cup.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-lab-one-cup", "source": "figs/T6/t6-07-lab-one-cup.py", "function": "way", "labels": [], "sha256": "b571721d6dd3ceea844fe3b0ad6db28eeca0fd6abfd88bd321a3e73d8b882d51", "kind": "apparatus", "alt": "A tray on a table. On white paper stand the working cup and three cups to compare with. They have the labels one half, one quarter and one eighth, and each is paler than the one before. A small measuring cup with a line takes water out of the working cup for the sink, and a cup with clear water stands ready. Each cup has a label with LAB, which stands for: lab, do not drink."}</metadata>
+<!-- figure t6-07-lab-one-cup from figs/T6/t6-07-lab-one-cup.py, function way; fig:rtd-lab-one-cup -->
+<metadata id="m3-figure">{"name": "t6-07-lab-one-cup", "source": "figs/T6/t6-07-lab-one-cup.py", "function": "way", "labels": ["fig:rtd-lab-one-cup"], "sha256": "b571721d6dd3ceea844fe3b0ad6db28eeca0fd6abfd88bd321a3e73d8b882d51", "kind": "apparatus", "alt": "A tray on a table. On white paper stand the working cup and three cups to compare with. They have the labels one half, one quarter and one eighth, and each is paler than the one before. A small measuring cup with a line takes water out of the working cup for the sink, and a cup with clear water stands ready. Each cup has a label with LAB, which stands for: lab, do not drink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
-<!-- figure t6-07-e-and-f from figs/T6/t6-07-e-and-f.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-e-and-f", "source": "figs/T6/t6-07-e-and-f.py", "function": "way", "labels": [], "sha256": "5444fce39b0e35bff06fe4d34cd37a298f7e1018e773e9298008e624c2775498", "kind": "graph", "alt": "Two graphs of the invented pulse. Left: E of t with the area up to three minutes shaded; it is 0.50. Right: F of t, which climbs from 0 to 1 and has the height 0.50 at three minutes. The area above F, up to the line at one, has pale stripes and the words: this area is the mean time."}</metadata>
+<!-- figure t6-07-e-and-f from figs/T6/t6-07-e-and-f.py, function way; fig:rtd-e-and-f -->
+<metadata id="m3-figure">{"name": "t6-07-e-and-f", "source": "figs/T6/t6-07-e-and-f.py", "function": "way", "labels": ["fig:rtd-e-and-f"], "sha256": "5444fce39b0e35bff06fe4d34cd37a298f7e1018e773e9298008e624c2775498", "kind": "graph", "alt": "Two graphs of the invented pulse. Left: E of t with the area up to three minutes shaded; it is 0.50. Right: F of t, which climbs from 0 to 1 and has the height 0.50 at three minutes. The area above F, up to the line at one, has pale stripes and the words: this area is the mean time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

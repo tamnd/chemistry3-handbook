@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t6-07-check-read-f from figs/T6/t6-07-check-read-f.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-check-read-f", "source": "figs/T6/t6-07-check-read-f.py", "function": "way", "labels": [], "sha256": "5e8091374c47187d07056f155d4a6c89ec342882dbb06980f70c1f4f56199b7e", "kind": "graph", "alt": "A curve F of t on a grid, from 0 to 40 minutes. It climbs in the shape of an S: about 0.26 at 5 minutes, 0.59 at 10, 0.91 at 20, and close to 1 from 30 on."}</metadata>
+<!-- figure t6-07-check-read-f from figs/T6/t6-07-check-read-f.py, function way; fig:rtd-check-read-f -->
+<metadata id="m3-figure">{"name": "t6-07-check-read-f", "source": "figs/T6/t6-07-check-read-f.py", "function": "way", "labels": ["fig:rtd-check-read-f"], "sha256": "5e8091374c47187d07056f155d4a6c89ec342882dbb06980f70c1f4f56199b7e", "kind": "graph", "alt": "A curve F of t on a grid, from 0 to 40 minutes. It climbs in the shape of an S: about 0.26 at 5 minutes, 0.59 at 10, 0.91 at 20, and close to 1 from 30 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

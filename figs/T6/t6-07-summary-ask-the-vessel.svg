@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-07-summary-ask-the-vessel from figs/T6/t6-07-summary-ask-the-vessel.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-summary-ask-the-vessel", "source": "figs/T6/t6-07-summary-ask-the-vessel.py", "function": "way", "labels": [], "sha256": "8d4e9ca7cf1733856dad16d40369d6ce64a4f9bbc73365e13be9b3e225bf8df2", "kind": "story", "alt": "Five cards with arrows between them. One: a drop of tracer goes in at zero. Two: the outlet is measured until it is clear, a hill c of t. Three: divided by its area it is E of t. Four: three numbers are read, the share found, the mean and the spread. Five: compare the mean with the space time, and the form with the known faces."}</metadata>
+<!-- figure t6-07-summary-ask-the-vessel from figs/T6/t6-07-summary-ask-the-vessel.py, function way; fig:rtd-summary-ask-the-vessel -->
+<metadata id="m3-figure">{"name": "t6-07-summary-ask-the-vessel", "source": "figs/T6/t6-07-summary-ask-the-vessel.py", "function": "way", "labels": ["fig:rtd-summary-ask-the-vessel"], "sha256": "8d4e9ca7cf1733856dad16d40369d6ce64a4f9bbc73365e13be9b3e225bf8df2", "kind": "story", "alt": "Five cards with arrows between them. One: a drop of tracer goes in at zero. Two: the outlet is measured until it is clear, a hill c of t. Three: divided by its area it is E of t. Four: three numbers are read, the share found, the mean and the spread. Five: compare the mean with the space time, and the form with the known faces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

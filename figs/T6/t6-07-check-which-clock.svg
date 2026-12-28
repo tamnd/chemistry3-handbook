@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure t6-07-check-which-clock from figs/T6/t6-07-check-which-clock.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-check-which-clock", "source": "figs/T6/t6-07-check-which-clock.py", "function": "way", "labels": [], "sha256": "ade65788fdd666ee316c123f28c2773d5abbf0addcc2a3a2f964de74bda11d1c", "kind": "drawing", "alt": "Four sentences with an empty box each. 1: the pool holds 300 cubic metres, and 50 run through it in an hour. 2: this leaf was in the pool for two days. 3: the water of the pool stays for six hours on average. 4: a drop of dye came out of the pool after four minutes."}</metadata>
+<!-- figure t6-07-check-which-clock from figs/T6/t6-07-check-which-clock.py, function way; fig:rtd-check-which-clock -->
+<metadata id="m3-figure">{"name": "t6-07-check-which-clock", "source": "figs/T6/t6-07-check-which-clock.py", "function": "way", "labels": ["fig:rtd-check-which-clock"], "sha256": "ade65788fdd666ee316c123f28c2773d5abbf0addcc2a3a2f964de74bda11d1c", "kind": "drawing", "alt": "Four sentences with an empty box each. 1: the pool holds 300 cubic metres, and 50 run through it in an hour. 2: this leaf was in the pool for two days. 3: the water of the pool stays for six hours on average. 4: a drop of dye came out of the pool after four minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

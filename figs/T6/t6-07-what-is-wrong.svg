@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-07-what-is-wrong from figs/T6/t6-07-what-is-wrong.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-what-is-wrong", "source": "figs/T6/t6-07-what-is-wrong.py", "function": "way", "labels": [], "sha256": "4756593fd8d7df60509de8bf03e0a0917f84fcde815e4465b9a4e386c05b4eb1", "kind": "graph", "alt": "F of t of a sick tank and of a healthy one. The healthy one, dashed, starts at zero. The sick one starts at 0.2, the share of the short cut, and climbs to one a little above the other. The area between the sick curve and the line at one is 0.75, the share of the volume that works."}</metadata>
+<!-- figure t6-07-what-is-wrong from figs/T6/t6-07-what-is-wrong.py, function way; fig:rtd-what-is-wrong -->
+<metadata id="m3-figure">{"name": "t6-07-what-is-wrong", "source": "figs/T6/t6-07-what-is-wrong.py", "function": "way", "labels": ["fig:rtd-what-is-wrong"], "sha256": "4756593fd8d7df60509de8bf03e0a0917f84fcde815e4465b9a4e386c05b4eb1", "kind": "graph", "alt": "F of t of a sick tank and of a healthy one. The healthy one, dashed, starts at zero. The sick one starts at 0.2, the share of the short cut, and climbs to one a little above the other. The area between the sick curve and the line at one is 0.75, the share of the volume that works."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

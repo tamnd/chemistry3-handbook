@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t6-07-sheffield-one from figs/T6/t6-07-sheffield-one.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-sheffield-one", "source": "figs/T6/t6-07-sheffield-one.py", "function": "way", "labels": [], "sha256": "f2faeda29b4ca8f7a46c131ca9ac70ee0cd0c50432ae9afa5fb5aef3c3be452f", "kind": "graph", "alt": "Measured salt in the outlet of one stirred laboratory tank over ten minutes. The points climb within twenty seconds to ten grams in a litre, fall to a third within a minute, and then make a long low tail. A dashed curve shows the ideal tank with all the salt mixed in: it starts at 6.7 and falls slowly, and it is lower than the points at first and higher later."}</metadata>
+<!-- figure t6-07-sheffield-one from figs/T6/t6-07-sheffield-one.py, function way; fig:rtd-sheffield-one -->
+<metadata id="m3-figure">{"name": "t6-07-sheffield-one", "source": "figs/T6/t6-07-sheffield-one.py", "function": "way", "labels": ["fig:rtd-sheffield-one"], "sha256": "f2faeda29b4ca8f7a46c131ca9ac70ee0cd0c50432ae9afa5fb5aef3c3be452f", "kind": "graph", "alt": "Measured salt in the outlet of one stirred laboratory tank over ten minutes. The points climb within twenty seconds to ten grams in a litre, fall to a third within a minute, and then make a long low tail. A dashed curve shows the ideal tank with all the salt mixed in: it starts at 6.7 and falls slowly, and it is lower than the points at first and higher later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

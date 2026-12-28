@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t6-07-crowd-at-a-museum from figs/T6/t6-07-crowd-at-a-museum.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-crowd-at-a-museum", "source": "figs/T6/t6-07-crowd-at-a-museum.py", "function": "way", "labels": [], "sha256": "6baa31b596a7942611d85ce6b5bc4d2d5246011ccfccb1fbed3eadb8a5acac9a", "kind": "graph", "alt": "Twelve bars for twelve visitors who stay 5, 10, 15, 20, 30, 40, 50, 60, 80, 110, 180 and 240 minutes. A dashed line stands at the mean of 70 minutes. Eight of the twelve bars end before the line, and no bar ends at it."}</metadata>
+<!-- figure t6-07-crowd-at-a-museum from figs/T6/t6-07-crowd-at-a-museum.py, function way; fig:rtd-crowd-at-a-museum -->
+<metadata id="m3-figure">{"name": "t6-07-crowd-at-a-museum", "source": "figs/T6/t6-07-crowd-at-a-museum.py", "function": "way", "labels": ["fig:rtd-crowd-at-a-museum"], "sha256": "6baa31b596a7942611d85ce6b5bc4d2d5246011ccfccb1fbed3eadb8a5acac9a", "kind": "graph", "alt": "Twelve bars for twelve visitors who stay 5, 10, 15, 20, 30, 40, 50, 60, 80, 110, 180 and 240 minutes. A dashed line stands at the mean of 70 minutes. Eight of the twelve bars end before the line, and no bar ends at it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

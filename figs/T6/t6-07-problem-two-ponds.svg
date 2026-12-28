@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-07-problem-two-ponds from figs/T6/t6-07-problem-two-ponds.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-problem-two-ponds", "source": "figs/T6/t6-07-problem-two-ponds.py", "function": "way", "labels": [], "sha256": "46a4c27f24ab7a9efdab842acc6910bddf0916dcac6efe63b12b4ab79b2401f3", "kind": "drawing", "alt": "A stream of 10 cubic metres in an hour comes from the left and parts into two equal arms. The upper arm runs through a small pond of 100 cubic metres, the lower one through a large pond of 700. Behind the ponds the arms meet again, and one stream leaves."}</metadata>
+<!-- figure t6-07-problem-two-ponds from figs/T6/t6-07-problem-two-ponds.py, function way; fig:rtd-problem-two-ponds -->
+<metadata id="m3-figure">{"name": "t6-07-problem-two-ponds", "source": "figs/T6/t6-07-problem-two-ponds.py", "function": "way", "labels": ["fig:rtd-problem-two-ponds"], "sha256": "46a4c27f24ab7a9efdab842acc6910bddf0916dcac6efe63b12b4ab79b2401f3", "kind": "drawing", "alt": "A stream of 10 cubic metres in an hour comes from the left and parts into two equal arms. The upper arm runs through a small pond of 100 cubic metres, the lower one through a large pond of 700. Behind the ponds the arms meet again, and one stream leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

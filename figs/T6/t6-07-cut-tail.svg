@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-07-cut-tail from figs/T6/t6-07-cut-tail.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-cut-tail", "source": "figs/T6/t6-07-cut-tail.py", "function": "way", "labels": [], "sha256": "2cdba2121e3c6fb1573f8932c13505efa116041ab3852ad652fe7e1f22fd621f", "kind": "graph", "alt": "The curve of a stirred tank, which falls from one, with time in units of the space time. The record ends at two. The part up to there is shaded, it holds 86 percent of the pulse, and its mean stands at 0.69. The tail after two is open, and the true mean stands at one."}</metadata>
+<!-- figure t6-07-cut-tail from figs/T6/t6-07-cut-tail.py, function way; fig:rtd-cut-tail -->
+<metadata id="m3-figure">{"name": "t6-07-cut-tail", "source": "figs/T6/t6-07-cut-tail.py", "function": "way", "labels": ["fig:rtd-cut-tail"], "sha256": "2cdba2121e3c6fb1573f8932c13505efa116041ab3852ad652fe7e1f22fd621f", "kind": "graph", "alt": "The curve of a stirred tank, which falls from one, with time in units of the space time. The record ends at two. The part up to there is shaded, it holds 86 percent of the pulse, and its mean stands at 0.69. The tail after two is open, and the true mean stands at one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

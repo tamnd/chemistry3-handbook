@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-07-layered-curve from figs/T6/t6-07-layered-curve.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-layered-curve", "source": "figs/T6/t6-07-layered-curve.py", "function": "way", "labels": [], "sha256": "198e85f865a90f8a72429428986a10f1d36b784615b381ad6ea17145243e4639", "kind": "graph", "alt": "E of t for the flow in layers. Nothing comes before one half of the space time. Then the curve jumps to four and falls, first fast and then slowly. Three quarters of the area lie before one. For comparison the curve of the tank starts at one and falls slowly, and the tube has its needle at one."}</metadata>
+<!-- figure t6-07-layered-curve from figs/T6/t6-07-layered-curve.py, function way; fig:rtd-layered-curve -->
+<metadata id="m3-figure">{"name": "t6-07-layered-curve", "source": "figs/T6/t6-07-layered-curve.py", "function": "way", "labels": ["fig:rtd-layered-curve"], "sha256": "198e85f865a90f8a72429428986a10f1d36b784615b381ad6ea17145243e4639", "kind": "graph", "alt": "E of t for the flow in layers. Nothing comes before one half of the space time. Then the curve jumps to four and falls, first fast and then slowly. Three quarters of the area lie before one. For comparison the curve of the tank starts at one and falls slowly, and the tube has its needle at one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

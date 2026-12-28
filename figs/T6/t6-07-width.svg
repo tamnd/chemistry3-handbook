@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-07-width from figs/T6/t6-07-width.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-width", "source": "figs/T6/t6-07-width.py", "function": "way", "labels": [], "sha256": "ac77007c0e78d1926df5fa17f27078b5d6bf86d43457322d4d57cf6fe7f5c3fb", "kind": "graph", "alt": "Two curves E of t with the same mean of ten minutes. One is narrow and high, with a spread of 2.2 minutes to each side. The other is low and wide, with a spread of 7.1 minutes; it begins at once and has a long tail to the right."}</metadata>
+<!-- figure t6-07-width from figs/T6/t6-07-width.py, function way; fig:rtd-width -->
+<metadata id="m3-figure">{"name": "t6-07-width", "source": "figs/T6/t6-07-width.py", "function": "way", "labels": ["fig:rtd-width"], "sha256": "ac77007c0e78d1926df5fa17f27078b5d6bf86d43457322d4d57cf6fe7f5c3fb", "kind": "graph", "alt": "Two curves E of t with the same mean of ten minutes. One is narrow and high, with a spread of 2.2 minutes to each side. The other is low and wide, with a spread of 7.1 minutes; it begins at once and has a long tail to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

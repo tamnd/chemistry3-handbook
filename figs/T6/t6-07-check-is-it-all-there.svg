@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t6-07-check-is-it-all-there from figs/T6/t6-07-check-is-it-all-there.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-07-check-is-it-all-there", "source": "figs/T6/t6-07-check-is-it-all-there.py", "function": "way", "labels": [], "sha256": "387523e8043b48acf1efa480480a2341a6b195667f22b142fba25f99c13f06a5", "kind": "graph", "alt": "Two records of 20 minutes. P climbs to its top at 4 minutes and is back at the line of clear water at the end. Q climbs to its top at 8 minutes and still has more than half of its height when the record ends at 20 minutes."}</metadata>
+<!-- figure t6-07-check-is-it-all-there from figs/T6/t6-07-check-is-it-all-there.py, function way; fig:rtd-check-is-it-all-there -->
+<metadata id="m3-figure">{"name": "t6-07-check-is-it-all-there", "source": "figs/T6/t6-07-check-is-it-all-there.py", "function": "way", "labels": ["fig:rtd-check-is-it-all-there"], "sha256": "387523e8043b48acf1efa480480a2341a6b195667f22b142fba25f99c13f06a5", "kind": "graph", "alt": "Two records of 20 minutes. P climbs to its top at 4 minutes and is back at the line of clear water at the end. Q climbs to its top at 8 minutes and still has more than half of its height when the record ends at 20 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
