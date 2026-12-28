@@ -45,9 +45,9 @@ Now go from the cluster to the liquid. You need a cycle again, and each step has
 
 1. *Build the cluster in the gas.* $\ce{Cl-} + n\,\ce{H2O} \to \ce{Cl(H2O)}_n^-$. The energy falls. But $n$ free molecules lose their freedom, so the warm part of the Gibbs energy rises. Each of the $n$ molecules also has to be pressed from 1 bar to 1 mol/L, and this is worth 7.96 kJ/mol for each one, in favour of the cluster.
 2. *Put the cluster into the smooth body.* It is a larger ion now, so it gains less than the bare ion would.
-3. *Take the $n$ molecules out of liquid water.* You did not find them in the gas. In water they were held by their neighbours, and one litre of water has 55.3 moles of them. For each molecule this costs its own energy of hydration, and another $RT\ln 55.3 = \qty{9.95}{kJ/mol}$.
+3. *Take the $n$ molecules out of liquid water.* You did not find them in the gas. In water they were held by their neighbours, so each one costs its own energy of hydration with the sign turned. A part comes back. One litre of water has 55.3 moles of them and not one, and it is easy to take from a full shelf. This is worth $RT\ln 55.3 = \qty{9.95}{kJ/mol}$ for each molecule, in favour of the cluster.
 
-The sum of the three steps is $\Delta G_\mathrm{hyd}$ of the ion. If you forget the 55.3, you lose 10 kJ/mol for each molecule. With six of them that is 60 kJ/mol.
+The sum of the three steps is $\Delta G_\mathrm{hyd}$ of the ion. If you forget the 55.3, the result comes out 10 kJ/mol too high for each molecule. With six of them that is 60 kJ/mol.
 :::
 
 ::: figure fig:sur-sum-with-n-waters {fig=q2-08-sum-with-n-waters width=1}
@@ -112,5 +112,5 @@ Five tasks. For each one, choose the smooth body, a few molecules by the piece, 
 1. Choose for the five tasks of @fig:sur-check-smooth-or-pieces, with one reason each.
 2. In step 2 of @ex:sur-cycle the cluster gains less from the smooth body than the bare ion. How does the ball of Born explain this?
 3. In @fig:sur-sum-with-n-waters the line is not flat. Which of the two is wrong, the ion or the calculation? How do you know?
-4. A friend took six water molecules from the gas and forgot that water is a liquid. By about how much is the result too low, for each molecule?
+4. A friend took the six water molecules from a gas with 1 mol/L and forgot step 3. The vapour over water at 25 °C has 0.00128 mol/L. By how much is his result too low, for each molecule?
 :::
