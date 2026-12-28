@@ -46,7 +46,7 @@ Our formula says 41 layers for the first dark coat, and she found 39. So the sta
 
 She also changed the acid. Chains of 16, 18 and 20 carbon atoms gave 2.15, 2.44 and 2.74 nm. Two more carbon atoms make the layer 0.30 nm thicker, that is 0.15 nm for each CH₂. A stretched tail has 1.67 nm with 12 carbon atoms and 2.17 nm with 16, that is 0.13 nm for each (B1, Chapter 11). So the chains in the pile stand upright, or nearly so. She read this off with a yellow lamp and much patience.
 
-There was a use in it as well. A coat of a quarter wave takes light away from the reflection, and what does not come back goes through. The coat on a good lens works in this way. Today it is not made of fat, because you can wipe fat off with a finger.
+There was a use in it as well. A coat of a quarter wave takes light away from the reflection, and what does not come back goes through. The coat on the lens of a camera works in this way. Today it is not made of fat but often of magnesium fluoride, because that is hard and does not rub off [@wikipediaantireflective2026].
 
 ## A cell gives its skin {#sec:lyr-a-cell-gives-its-skin}
 

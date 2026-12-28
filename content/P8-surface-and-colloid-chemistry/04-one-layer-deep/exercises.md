@@ -31,7 +31,7 @@ Four molecules, A to D, drawn as standing or bent chains with their heads down.
 :::
 
 ::: exercise exr:lyr-salt-water {level=1 kind=data}
-In 1891 Agnes Pockels measured a full solution of table salt. The weight that lifted her disc was 1.154 of the weight on water [@pockels1891]. (a) Such a solution has about 5.4 mol/L. What do 1.6 mN/m for each mole in a litre predict for the ratio? (b) Which sign has the surface excess? (c) How much salt is missing at the top, in mol/m²? (d) She pushed the surface together as far as she could, and the weight stayed the same. Why does the salt behave so differently from a fat?
+In 1891 Agnes Pockels measured a full solution of table salt. The weight that lifted her disc was 1.154 of the weight on water [@pockels1891]. (a) Such a solution has about 5.4 mol/L [@wikipediasaltwaterdata2026]. What do 1.6 mN/m for each mole in a litre predict for the ratio? (b) Which sign has the surface excess? (c) How much salt is missing at the top, in mol/m²? (d) She pushed the surface together as far as she could, and the weight stayed the same. Why does the salt behave so differently from a fat?
 :::
 
 ## Two ideas in each {#sec:lyr-two-ideas}

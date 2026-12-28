@@ -5,14 +5,14 @@ title: Notes
 ## Who found it?
 
 ::: note {for=history}
-Franklin's letter was printed in the *Philosophical Transactions* of 1774. He tells of the spoon and of the half acre on page 449, and he does not divide [@franklin1774]. The division came more than a hundred years later. Rayleigh did it in 1890 with a bath, and Agnes Pockels had started before him, at the age of about 20, without telling anybody. Her letter of January 1891 has the trough with the moving strip, the fall of the tension at a certain area, the wave that dies, and the sentence that the surface can take up more of a substance than the inside. It is a page and a half long [@pockels1891]. In 1917 Irving Langmuir showed with her tool that the molecules stand upright [@langmuir1917]. He got the Nobel Prize in Chemistry in 1932. Pockels got an honorary doctor's degree in the same year [@gdchpockels2026]. The tool is often called the Langmuir trough.
+Franklin's letter was printed in the *Philosophical Transactions* of 1774. He tells of the spoon and of the half acre on page 449, and he does not divide [@franklin1774]. The division came more than a hundred years later. Rayleigh did it in 1890 with a bath, and Agnes Pockels had started before him, at the age of about 20, without telling anybody. Her letter of January 1891 has the trough with the moving strip, the fall of the tension at a certain area, the wave that dies, and the sentence that the surface can take up more of a substance than the inside. It is a page and a half long [@pockels1891]. In 1917 Irving Langmuir showed with her tool that the molecules stand upright [@langmuir1917]. He got the Nobel Prize in Chemistry in 1932 [@langmuir1932]. Pockels got an honorary doctor's degree in the same year [@gdchpockels2026]. The tool is often called the Langmuir trough.
 
 Of Gorter and Grendel's paper we have read the abstract, and the story of its errors in a later review [@gorter1925; @wang2013]. Of the paper of 1997 on the coffee ring we have seen only the title, and we tell its content from a review [@deegan1997; @mathijssen2023].
 :::
 
 ## What the simple story leaves out
 
-- *Tilted chains.* The chains in a solid layer do not always stand upright. Many layers have a slant of some tens of degrees, and with more pressure they stand up. The area at the first contact is then larger than the ground of the chain.
+- *Tilted chains.* The chains in a solid layer do not always stand upright. In layers of fatty acids at a middle pressure they lean, and at a high pressure they stand up [@fazio1997]. The area at the first contact is then larger than the ground of the chain.
 - *The heads.* We drew them as red balls. The kind of the head, its charge, and what is dissolved in the water change the curve a good deal. Blodgett needed calcium in the water, for example.
 - *The place of the surface.* We cut two columns with an equal amount of *water*. Other books cut in another way and get other numbers for one substance. The slope of the tension is the same.
 - *Concentration for activity.* The equation of Gibbs asks for the chemical potential. We put in $RT\ln c$. For sodium dodecyl sulfate this moves the area by about 4 percent (@sec:lyr-compare-the-slope).

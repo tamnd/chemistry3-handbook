@@ -88,7 +88,7 @@ If the surface of the drop has less tension at the rim than at the top, it runs 
 
 There is a second way, and it needs no flow. Take long grains, three and a half times as long as thick, instead of balls. They still ride to the surface of the drop. But there each long grain bends the water around it, and two bent places attract each other. The grains make a loose net at the surface, and the net does not get to the rim [@yunker2011]. The spot dries even. Add a little soap, and the ring is back.
 
-Who cares about a stain? Everyone who prints. Ink is a drop with grains in it, and a letter that is dark only at its edge is a bad letter.
+Who cares about a stain? People who print, because they need an even coat [@yunker2011]. Ink is a drop with grains in it, and a letter that is dark only at its edge is a bad letter.
 
 ::: check chk:pulled-by-a-difference
 1. Three drops of water stand in a row and touch. The middle one gets a little soap. Which way does the surface run?
