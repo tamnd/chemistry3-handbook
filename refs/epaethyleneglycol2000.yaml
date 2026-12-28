@@ -1,0 +1,11 @@
+key: epaethyleneglycol2000
+type: web
+title: "Ethylene Glycol: Hazard Summary"
+publisher: "U.S. Environmental Protection Agency"
+year: 2000
+url: https://www.epa.gov/sites/default/files/2016-09/documents/ethylene-glycol.pdf
+accessed: 2026-12-28
+open: true
+note: "Made in April 1992, updated in January 2000. Used as antifreeze in cooling systems. A large amount that is swallowed acts on the nerves, then on the heart and the lungs, and later on the kidneys."
+uses:
+  T4/10: "Coolant is poisonous to drink."
