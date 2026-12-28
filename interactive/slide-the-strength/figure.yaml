@@ -2,7 +2,7 @@
 # photon has the energy of one bond. The still picture is figs/I3/i3-14-ways-to-break.py, i3-14-slide-the-strength.
 inputs:
   - key: strength
-    label: {en: "Strength of the bond", vi: "Độ bền của liên kết"}
+    label: {en: "Strength of the bond", vi: "Độ mạnh của liên kết"}
     unit: kJ/mol
     min: 40
     max: 200
@@ -10,7 +10,7 @@ inputs:
     start: 131
 readout:
   - key: log
-    label: {en: "Power of ten of the half-life in seconds", vi: "Luỹ thừa của mười của chu kì bán rã tính bằng giây"}
+    label: {en: "Power of ten of the half-life in seconds", vi: "Luỹ thừa của mười của chu kì bán huỷ tính bằng giây"}
     unit: ""
     digits: 1
   - key: wave

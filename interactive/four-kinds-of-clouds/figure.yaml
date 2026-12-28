@@ -15,16 +15,16 @@ readout:
 say:
   sigma:
     en: "Head to head: the cloud lies on the line between the metals. There is one of this kind."
-    vi: "Đầu đối đầu: đám mây nằm trên đường nối hai kim loại. Chỉ có một đám mây loại này."
+    vi: "Đầu gặp đầu: đám mây nằm trên đường nối hai kim loại. Chỉ có một đám mây loại này."
   pi:
     en: "Side to side: one half above the line, one below, with different signs."
-    vi: "Cạnh kề cạnh: một nửa ở trên đường nối, một nửa ở dưới, khác dấu nhau."
+    vi: "Sườn kề sườn: một nửa ở trên đường nối, một nửa ở dưới, khác dấu nhau."
   pi2:
     en: "The same once more, a quarter turn on: one half in front, one behind."
     vi: "Lại như thế, nhưng quay một phần tư vòng: một nửa ở phía trước, một nửa ở phía sau."
   delta:
     en: "Face to face: four leaves of one metal look at four leaves of the other. They hardly meet, so this pair holds least."
-    vi: "Mặt đối mặt: bốn cánh của kim loại này nhìn vào bốn cánh của kim loại kia. Chúng hầu như không chạm nhau, nên cặp này giữ yếu nhất."
+    vi: "Mặt đối mặt: bốn thuỳ của kim loại này nhìn vào bốn thuỳ của kim loại kia. Chúng hầu như không chạm nhau, nên cặp này giữ yếu nhất."
 checks:
   - in: {step: 1}
     out: {pairs: 1, say: sigma}
