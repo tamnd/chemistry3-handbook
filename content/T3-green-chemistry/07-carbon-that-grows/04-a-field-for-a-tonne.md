@@ -27,7 +27,7 @@ One hectare in a hundred squares of 10 m by 10 m. The crop of 34 of them gives o
 
 Is half a pitch much? For one tonne it is little. But people do not make one tonne. Ethene is made in amounts of the order of 100 million tonnes a year, our round number. From cane this would take 34 million hectares, or 2.2 percent of all the cropland of the world [@owidcropland2026]. And all plastics together were 460 million tonnes in 2019 [@owidplastic2026]. If each tonne needed as much land as ethene from good cane, this would be one field in ten.
 
-Today the number is far smaller. A trade group of the makers counts 0.79 million hectares for all plastics from plants, or 0.016 percent of the farmland of the world [@siracusa2020]. Both statements are right. One speaks about what is, and the other one about what a promise would cost.
+The land in use is far smaller. A review of 2020 repeats the count of a trade group of the makers: 0.79 million hectares for all plastics from plants, or 0.016 percent of the farmland of the world [@siracusa2020]. The review does not say for which year. Both statements are right. One speaks about what is, and the other one about what a promise would cost.
 
 ## Fields and years {#sec:cgr-fields-and-years}
 
@@ -86,7 +86,7 @@ The account of one hectare over 100 years, with our round numbers. A line below 
 
 Our round numbers are not wild ones. A group computed the debt for fuels from crops on cleared rainforest, peat, savanna and grass. It was 17 to 420 times the saving of one year [@fargione2008]. Another group asked what happens if maize for fuel takes a field in the United States and farmers elsewhere clear land for the missing food. Their model of the world's farming gave 167 years [@searchinger2008]. This is a model with many guesses inside, and people still argue about the number. Nobody argues about the question.
 
-And for polyethylene? Two researchers in Sweden compared the plastic from cane with the one from oil. The change of land decided the result. In their worst case it more than doubled the climate number of the plastic from cane [@liptow2012]. Even where no tree falls, the ground can lose. In Brazil soils under cane lost 1.3 tonnes of carbon on a hectare each year [@franco2015].
+And for polyethylene? Two researchers in Sweden compared the plastic from cane with the one from oil. The change of land decided the result. In their worst case it more than doubled the climate number of the plastic from cane [@liptow2012]. Even where no tree falls, the ground can lose. In Brazil a study compared old pasture with fields where cane had taken its place. Over 20 years the soil under the cane lost 1.3 tonnes of carbon on a hectare each year [@franco2015].
 
 ::: figure fig:cgr-check-field {fig=t3-07-check-field-or-forest width=1}
 Two invented projects on one hectare each. The curves show the sum of what was lost and won.

@@ -1,0 +1,16 @@
+key: welton2015
+type: article
+title: "Solvents and sustainable chemistry"
+authors: [Tom Welton]
+journal: Proceedings of the Royal Society A
+year: 2015
+volume: 471
+number: 2183
+pages: "20150502"
+doi: 10.1098/rspa.2015.0502
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4685879/
+accessed: 2026-12-28
+open: true
+note: "Read in full, licence CC BY 4.0. Table 1 of this review prints the common ranking that a project of firms and universities made in 2014 from the guides of several makers of medicines. We take the ranking from here and did not read the paper of 2014 itself. The share of solvent in a medicine, 1300 litres and 7 litres for one kilogram, and the story of the coffee are reported in it from other papers."
+uses:
+  T3/04: "The common list of 2014, the first guides, the rule for burning or bringing back, the coffee without caffeine, and solids that react without a liquid."

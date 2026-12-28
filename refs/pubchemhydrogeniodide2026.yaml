@@ -1,0 +1,11 @@
+key: pubchemhydrogeniodide2026
+type: web
+title: "PubChem, compound 24841, hydrogen iodide"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/24841
+accessed: 2026-12-28
+open: true
+note: "The GHS classification: causes severe skin burns and eye damage (H314)."
+uses:
+  T4/12: "The hazard of hydrogen iodide."

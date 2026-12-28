@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-04-check-north from figs/E2/e2-04-sky.py, function north; fig:ozn-check-north -->
-<metadata id="m3-figure">{"name": "e2-04-check-north", "source": "figs/E2/e2-04-sky.py", "function": "north", "labels": ["fig:ozn-check-north"], "sha256": "ffdc47c7ef2bd5e3ffe42019bc5afdf5a1dd7a13c573c36b183f018025064ef4", "kind": "graph", "alt": "Two curves of the coldest air at 50 hPa through one winter. The south falls below 195 K in the middle of May and stays there until the middle of October. The north, moved by half a year, is below 195 K only from the middle of December to the middle of February, and only by about 3 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-check-north", "source": "figs/E2/e2-04-sky.py", "function": "north", "labels": ["fig:ozn-check-north"], "sha256": "23b8eb2e6157758a40f5c9d5d3a537e7c252638d4a1d8e5913bd987bf7a2fa81", "kind": "graph", "alt": "Two curves of the coldest air at 50 hPa through one winter. The south falls below 195 K in the middle of May and stays there until the middle of October. The north, moved by half a year, is below 195 K only from the middle of December to the middle of February, and only by about 3 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -14,3 +14,4 @@ open: true
 note: "Read in the copy of PubMed Central. Licence CC BY 4.0. The data set loading-curves of T2 is its table of parameters."
 uses:
   T2/12: "How much carbon dioxide and nitrogen a zeolite and a carbon hold, and when the gas leaves a bed."
+  T2/99: "The source of data/T2/loading-curves, on the page with the data."

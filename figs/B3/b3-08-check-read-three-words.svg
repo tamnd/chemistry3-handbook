@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure b3-08-check-read-three-words from figs/B3/b3-08-check-read-three-words.py, function check_read; fig:cdn-check-read -->
-<metadata id="m3-figure">{"name": "b3-08-check-read-three-words", "source": "figs/B3/b3-08-check-read-three-words.py", "function": "check_read", "labels": ["fig:cdn-check-read"], "sha256": "be408cbbccae7396d9ee935d8b54ffd8d423a3fee44017a295ff103946b31607", "kind": "drawing", "alt": "A message from 5 prime to 3 prime: GAU CUG AAA, with a frame under each word and an empty bead below. At the right four blocks of the square: words that begin with GA, CU, AA and UA."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-check-read-three-words", "source": "figs/B3/b3-08-check-read-three-words.py", "function": "check_read", "labels": ["fig:cdn-check-read"], "sha256": "9f44c40ed2856dffe507461dd8d037eca4a4ef377ce534dc96aaab63282e6574", "kind": "drawing", "alt": "A message from 5 prime to 3 prime: GAU CUG AAA, with a frame under each word and an empty bead below. At the right four blocks of the square: words that begin with GA, CU, AA and UA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

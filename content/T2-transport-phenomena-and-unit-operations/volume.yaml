@@ -5,7 +5,7 @@ description: >-
 slug: transport-phenomena-and-unit-operations
 level: undergraduate
 year: 3
-budget: 577                      # from the built Chapters 1 and 8; the parts stand in the plan, Section 2.3
+budget: 606                      # chapters 514, front matter 14, back matter 22, solutions 54 and index 2, all counted in a built draft
 prerequisites: [T1, P3]
 math3: []
 phys3: []
@@ -13,7 +13,7 @@ cas: [48]
 units: SI
 lean_lib: T2
 thermo: codata
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # every chapter has its folder now, but no person has tested the labs yet; remove this line for the release
 chapters:
   - 01-why-stir
   - 02-viscosity-and-momentum

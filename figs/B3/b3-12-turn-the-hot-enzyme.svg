@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure b3-12-turn-the-hot-enzyme from figs/B3/b3-12-turn-the-hot-enzyme.py, function hot_enzyme; fig:pcr-hot-enzyme -->
-<metadata id="m3-figure">{"name": "b3-12-turn-the-hot-enzyme", "source": "figs/B3/b3-12-turn-the-hot-enzyme.py", "function": "hot_enzyme", "labels": ["fig:pcr-hot-enzyme"], "sha256": "ab3a520199f2fc6d157c55d80395070869ff99700113daa64c7e37af1cf620a9", "kind": "molecule-3d", "alt": "On the left a protein as a winding pale green band with a groove. An orange and a blue strand with their pairs lie in it. On the right the next letter close up as balls and sticks: its ring, its sugar and three phosphorus atoms, two green metal ions beside them, and the orange end of the primer."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-turn-the-hot-enzyme", "source": "figs/B3/b3-12-turn-the-hot-enzyme.py", "function": "hot_enzyme", "labels": ["fig:pcr-hot-enzyme"], "sha256": "8e6d6dab533e1daa8f8337693ec683b56d499ad4134268f81c36a4a79163d60d", "kind": "molecule-3d", "alt": "On the left a protein as a winding pale green band with a groove. An orange and a blue strand with their pairs lie in it. On the right the next letter close up as balls and sticks: its ring, its sugar and three phosphorus atoms, two green metal ions beside them, and the orange end of the primer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

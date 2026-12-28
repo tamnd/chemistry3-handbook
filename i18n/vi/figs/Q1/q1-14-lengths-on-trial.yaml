@@ -1,0 +1,4 @@
+"For five molecules the error of the computed length in picometres. One determinant is always too short: hydrogen by 0.7, nitrogen by 3, carbon monoxide by 2.4, hydrogen fluoride by 1.9, fluorine by 8. Coupled clusters lie within one picometre of the zero line.": "Sai số của độ dài tính được cho năm phân tử, theo picomet. Một định thức luôn cho kết quả quá ngắn: hydrogen 0,7; nitrogen 3; carbon monoxide 2,4; hydrogen fluoride 1,9; fluorine 8. Chùm tương tác nằm cách đường không trong vòng một picomet."
+"one determinant\\strut": "một định thức\\strut"
+"coupled clusters\\strut": "chùm tương tác\\strut"
+"computed length minus measured length, in pm\\strut": "độ dài tính trừ độ dài đo, pm\\strut"

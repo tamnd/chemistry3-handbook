@@ -14,7 +14,7 @@ Năm công việc, năm hộ chiếu. Ở mỗi hàng, ô mà công việc phụ
 
 - *Bốn câu hỏi* là đủ để hiểu một phức chất đang làm việc: láng giềng là ai, khe rộng bao nhiêu, các spin đứng thế nào, phối tử được giữ chặt đến đâu và trong bao lâu.
 - *Mực* phụ thuộc vào một electron mà không khí lấy của sắt(II). Màu đen là sự chuyển điện tích ở 550 đến 580 nm, khoảng 214 kJ/mol. Cũng chính sự đổi mức ấy của sắt, cùng với acid, cắt giấy.
-- *Màu lam* phụ thuộc vào một electron mà ánh sáng đưa từ sắt(II) có carbon vây quanh sang sắt(III) có nitrogen vây quanh: 700 nm, 171 kJ/mol, qua 508 pm.
+- *Màu lam* phụ thuộc vào một electron mà ánh sáng đưa từ sắt(II) có carbon vây quanh sang sắt(III) có nitơ vây quanh: 700 nm, 171 kJ/mol, qua 508 pm.
 - *Platinum* phụ thuộc vào thời gian và vị trí. Chloride bên ngoài nói có bao nhiêu phần mở ($K_1/[\ce{Cl-}]$), chu kì bán huỷ 12 giờ nói khi nào, và hai chỗ trống cạnh nhau với tới hai láng giềng trên DNA.
 - *Chất tương phản* phụ thuộc vào bảy spin độc thân và vào thời gian theo hai nghĩa: nước phải thay chín triệu lần mỗi giây, còn kim loại phải ở lại hàng năm.
 - *Kim loại tự do* đi theo dấu căn: $\sqrt{c/K}$. Và hằng số trên 10²² không ngăn được một mạch hở buông ra.

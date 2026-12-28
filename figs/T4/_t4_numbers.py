@@ -1,6 +1,7 @@
 """The shared numbers of T4 (docs/plan/volumes/T4.md, section 3.2). A chapter takes its numbers from this file. What can be
-computed is computed here, and an `assert` compares it with the plan. Gases are ideal gases, and the heat capacities do not
-change with the temperature: so every curve from here is a model, and the page says so.
+computed is computed here, and an `assert` compares it with the plan. Gases are ideal gases. For reforming, shift and the
+cracking of ethane the heat capacities follow the temperature, for the other reactions they stay at their value at 25 °C. So every curve from here is a
+model, and the page says so.
 """
 
 import math
@@ -41,11 +42,51 @@ def turning(name):
     return 1000 * h / s
 
 
+# The heat capacity in J/(K mol) is A + B t + C t² + D t³ + E/t² with t = T/1000 K (NIST Chemistry WebBook, read on 2026-12-28): (up to
+# this temperature in K, A, B, C, D, E). The row of steam begins at 500 K and is used from 25 °C on, where it gives 33.6 J/(K mol).
+# For ethane the WebBook has a table and no formula: its row is our fit to the 14 values from 298.15 to 1500 K, good to 0.15 J/(K mol).
+WARM = {"H2": ((1000, 33.066178, -11.363417, 11.432816, -2.772874, -0.158558), (2500, 18.563083, 12.257357, -2.859786, 0.268238, 1.977990)),
+        "CO": ((1300, 25.56759, 6.096130, 4.054656, -2.671301, 0.131021),), "CO2": ((1200, 24.99735, 55.18696, -33.69137, 7.948387, -0.136638), (6000, 58.16639, 2.720074,
+        -0.492289, 0.038844, -6.447293)), "CH4": ((1300, -0.703029, 108.4773, -42.52157, 5.862788, 0.678565),), "H2O": ((1700, 30.09200, 6.832514, 6.793435, -2.534480, 0.082139),),
+        "C2H4": ((1200, -6.387880, 184.4019, -112.9718, 28.49593, 0.315540), (6000, 106.5104, 13.73260, -2.628481, 0.174595, -26.14469)),
+        "C2H6": ((1500, -6.366589, 212.168091, -103.069262, 19.500175, 0.374805),)}
+
+
+def warmed(gas, kelvin):
+    """What a mole of the gas gains from 25 °C on: heat in J, and entropy in J/K."""
+    heat = gain = 0
+    low = 298.15
+    for top, a, b, c, d, e in WARM[gas]:
+        high = min(top, kelvin)
+        if low < high or kelvin < 298.15:
+            u, v = low / 1000, high / 1000
+            heat += 1000 * (a * (v - u) + b * (v**2 - u**2) / 2 + c * (v**3 - u**3) / 3 + d * (v**4 - u**4) / 4 - e * (1 / v - 1 / u))
+            gain += a * math.log(v / u) + b * (v - u) + c * (v**2 - u**2) / 2 + d * (v**3 - u**3) / 3 - e * (1 / v**2 - 1 / u**2) / 2
+            low = high
+        if kelvin <= top:
+            break
+    assert low == kelvin, (gas, kelvin)
+    return heat, gain
+
+
+def reaction_heat(name, celsius):
+    """The heat of the reaction in kJ/mol at a temperature. Only for reactions whose gases all stand in WARM."""
+    return standard(name)[0] + sum(n * warmed(g, celsius + 273.15)[0] for g, n in REACTION[name].items()) / 1000
+
+
 def constant(name, celsius, capacity=True):
-    """The equilibrium constant at a temperature, for a standard pressure of 1 bar."""
+    """The equilibrium constant at a temperature, for a standard pressure of 1 bar. capacity: True takes heat capacities that follow the
+    temperature where the table WARM has them, "fixed" takes those of 25 °C, False takes none.
+    """
     h, s, c = standard(name)
-    t, c = celsius + 273.15, c if capacity else 0
-    return math.exp(-(1000 * h + c * (t - 298.15) - t * (s + c * math.log(t / 298.15))) / (R * t))
+    t = celsius + 273.15
+    if capacity is True and all(g in WARM for g in REACTION[name]):
+        gains = [(n, warmed(g, t)) for g, n in REACTION[name].items()]
+        heat, entropy = (sum(n * w[k] for n, w in gains) for k in (0, 1))
+    else:
+        c = c if capacity else 0
+        heat, entropy = c * (t - 298.15), c * math.log(t / 298.15)
+    return math.exp(-(1000 * h + heat - t * (s + entropy)) / (R * t))
 
 
 def root(f, a, b):
@@ -96,9 +137,10 @@ def reformer(celsius, bar, steam):
     return x, shifted(x), 3 * x + shifted(x)
 
 
-assert [round(reformer(t, 25, 3)[0], 2) for t in (750, 850, 900)] == [0.62, 0.87, 0.94]
-assert [round(reformer(850, 25, s)[0], 2) for s in (2, 4)] == [0.77, 0.93] and round(reformer(850, 1, 3)[0], 2) == 1
-assert [float(f"{constant('shift', t):.2g}") for t in (400, 850)] == [11, 0.66] and round(constant("shift", 200)) == 231 and round(constant("shift", 350), 1) == 19.5
+assert [round(reformer(t, 25, 3)[0], 2) for t in (750, 850, 900)] == [0.56, 0.80, 0.89]
+assert [round(reformer(850, 25, s)[0], 2) for s in (2, 4)] == [0.69, 0.87] and round(reformer(850, 1, 3)[0], 2) == 1
+assert [float(f"{constant('shift', t):.2g}") for t in (400, 850)] == [12, 0.91] and round(constant("shift", 200)) == 236 and round(constant("shift", 350), 1) == 21.1
+assert round(constant("reforming", 850)) == 524 and [round(constant("reforming", 850, how)) for how in ("fixed", False)] == [1171, 42] and round(reaction_heat("reforming", 850)) == 227
 
 
 # ------------------------------------------------------------------------------------------ table D, sulfur dioxide
@@ -164,10 +206,12 @@ def methanol(celsius, bar, carbon="CO"):
     return root(lambda x: x * x * (4 - 2 * x) ** 2 - k * (1 - x) * (3 - 3 * x) ** 3, 0, 1)
 
 
-for celsius, row in {700: (0.35, 0.40, 0.44), 800: (0.67, 0.72, 0.75), 850: (0.80, 0.83, 0.85), 900: (0.88, 0.90, 0.92)}.items():
+for celsius, row in {700: (0.31, 0.35, 0.39), 800: (0.59, 0.65, 0.68), 850: (0.73, 0.77, 0.80), 900: (0.83, 0.86, 0.88)}.items():
     assert all(abs(ethane(celsius, steam=s) - x) < 0.0051 for s, x in zip((0, 0.5, 1), row, strict=True)), (celsius, [ethane(celsius, steam=s) for s in (0, 0.5, 1)])
 for celsius, bar, x, y in ((200, 50, 0.80, 0.33), (250, 50, 0.52, 0.21), (250, 100, 0.71, 0.32), (300, 50, 0.19, 0.13), (350, 300, 0.49, 0.32)):
     assert abs(methanol(celsius, bar) - x) < 0.0051 and abs(methanol(celsius, bar, "CO2") - y) < 0.0051, (celsius, bar)
+
+assert round(constant("ethene", 850), 2) == 2.24 and round(root(lambda t: constant("ethene", t) - 1, 600, 1000)) == 794 and round(reaction_heat("ethene", 850), 1) == 143.9
 
 # ------------------------------------------------------------------------------------------ table I, real plants (plan, table I; the writer opens each source)
 PLANTS = {"ammonia GJ/t": (27, 36), "ethene t CO2/t": (1.0, 1.6), "caustic soda kWh/t": 2500}

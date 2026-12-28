@@ -1,0 +1,11 @@
+way,stirred_in,hours,retained_percent
+"added to boiling liquid, taken from the heat",yes,,85
+flamed,,,75
+"no heat, stored overnight",,,70
+baked,no,0.417,45
+baked or simmered,yes,0.25,40
+baked or simmered,yes,0.5,35
+baked or simmered,yes,1.0,25
+baked or simmered,yes,1.5,20
+baked or simmered,yes,2.0,10
+baked or simmered,yes,2.5,5

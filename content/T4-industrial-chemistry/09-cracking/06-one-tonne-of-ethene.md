@@ -9,13 +9,13 @@ Now we can write the account. Volume T4 does it for each large product in the sa
 ::: example ex:crk-one-tonne (The least for one tonne)
 *The question.* What does one tonne of ethene need at the least, if every ethane becomes ethene?
 
-*The moles.* 1 t of ethene is $10^6/28.05 = 35\,650$ mol.
+*The moles.* 1 t of ethene is $10^6/28.05 = 35{,}650$ mol.
 
 *The ethane.* The same number of moles, times 30.07 g, is 1.07 t.
 
 *The hydrogen.* The same number of moles, times 2.016 g, is 72 kg. It comes out as well.
 
-*The heat.* $35\,650\times136.9$ kJ is $4.9\times10^6$ kJ, or 4.9 GJ. That is 1360 kWh.
+*The heat.* $35{,}650\times136.9$ kJ is $4.9\times10^6$ kJ, or 4.9 GJ. That is 1360 kWh.
 
 *Look back.* If methane is burned for this heat, it gives 0.27 t of carbon dioxide. But the hydrogen in the products would give 8.6 GJ when it burns, and no carbon dioxide at all. On paper the reaction could heat itself.
 :::
@@ -30,7 +30,7 @@ A real plant needs 1.3 t of ethane, because some of it becomes something else. A
 
 ## Where the heat goes {#sec:crk-where-the-heat-goes}
 
-Why so much more? The reaction takes only a part of the heat. The gas and the steam have to be heated too, and so has the air of the flame. Then the columns want their cold. @fig:crk-where-the-heat-goes shows the account of 1997.
+Why so much more? The reaction takes only a part of the heat. The gas and the steam have to be heated too, and so has the air of the flame. Then the columns need their cold. @fig:crk-where-the-heat-goes shows the account of 1997.
 
 ::: figure fig:crk-where-the-heat-goes {fig=t4-09-where-the-heat-goes width=1}
 The energy for one tonne of ethene, as an average of plants in the United States in 1997, without the energy that stays in the feed. Data: Table 2-1 of [@doeethylene2000], in new units.

@@ -1,0 +1,38 @@
+# T4, chapter 12. The share of the mass for each chain length, w(n) = n (1 - a)^2 a^(n - 1), and the five groups of the table in the
+# text. The groups come from the sums S(m) = (1 + m (1 - a)) a^m. The still picture is figs/T4/t4-12-one-number-decides.
+inputs:
+  - key: a
+    label: {en: "Chance to grow α", vi: "Xác suất mạch dài thêm α"}
+    min: 0.4
+    max: 0.96
+    step: 0.02
+    start: 0.76
+readout:
+  - key: petrol
+    label: {en: "C5 to C11, percent of the mass", vi: "C5 đến C11, % khối lượng"}
+    digits: 1
+  - key: mean
+    label: {en: "Mean number of carbon atoms in a chain", vi: "Số nguyên tử carbon trung bình của một mạch"}
+    digits: 1
+say:
+  short:
+    en: "Most chains leave early. You get gases more than anything else."
+    vi: "Phần lớn các mạch rời đi sớm. Sản phẩm chủ yếu là chất khí."
+  petrol:
+    en: "This is the region of petrol. And still more than half of the mass is something else."
+    vi: "Đây là vùng của xăng. Vậy mà hơn một nửa khối lượng vẫn là thứ khác."
+  between:
+    en: "The best case for petrol is behind you. Diesel and wax grow."
+    vi: "Bạn đã đi qua điểm tốt nhất cho xăng. Phần dầu diesel và sáp tăng lên."
+  wax:
+    en: "Now it is mostly wax. A plant cuts it afterwards into the lengths that it wants."
+    vi: "Bây giờ phần lớn là sáp. Sau đó nhà máy cắt sáp thành các độ dài mong muốn."
+checks:
+  - in: {a: 0.5}
+    out: {petrol: 18.4326171875, mean: 2, say: short}
+  - in: {a: 0.76}
+    out: {petrol: 47.60498661757478, mean: 4.166666666666667, say: petrol}
+  - in: {a: 0.86}
+    out: {petrol: 36.992156067698566, mean: 7.142857142857142, say: between}
+  - in: {a: 0.94}
+    out: {petrol: 12.767368636631886, mean: 16.666666666666654, say: wax}

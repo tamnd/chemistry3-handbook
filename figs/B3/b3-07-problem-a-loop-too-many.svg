@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure b3-07-problem-a-loop-too-many from figs/B3/b3-07-problem-a-loop-too-many.py, function problem_a_loop_too_many; fig:rnp-problem-loops -->
-<metadata id="m3-figure">{"name": "b3-07-problem-a-loop-too-many", "source": "figs/B3/b3-07-problem-a-loop-too-many.py", "function": "problem_a_loop_too_many", "labels": ["fig:rnp-problem-loops"], "sha256": "cb92b5089df65b7500e2063903c997fb4d91d54a62ce31246d9aa423436dceba", "kind": "drawing", "alt": "A gene and a message run side by side and are joined by short bars in five places. Between them the gene stands out in three loops above. Below, the message stands out in one small loop."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-problem-a-loop-too-many", "source": "figs/B3/b3-07-problem-a-loop-too-many.py", "function": "problem_a_loop_too_many", "labels": ["fig:rnp-problem-loops"], "sha256": "93da11b83074910c51a63d11f048ea27a2a00d42a4a62155ff3176e32191e297", "kind": "drawing", "alt": "A gene and a message run side by side and are joined by short bars in five places. Between them the gene stands out in three loops above. Below, the message stands out in one small loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

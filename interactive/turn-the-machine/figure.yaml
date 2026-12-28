@@ -1,0 +1,48 @@
+# B3, chapter 6. The strands of the entry 6ALH in the RNA polymerase of E. coli. Places from data/B3/reading-machine/extract, rounded to one angstrom. The still picture is figs/B3/b3-06-turn-the-machine.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+  - key: cloud
+    label: {en: "Protein: 0 hidden, 1 shown", vi: "Protein: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: bend
+    label: {en: "Bend between the two helices, as it looks from here", vi: "Góc gập giữa hai chuỗi xoắn, nhìn từ đây"}
+    unit: "degrees"
+    digits: 0
+say:
+  straight:
+    en: "From here the path of the DNA looks nearly straight. That is only your point of view. Turn on, and the bend comes back."
+    vi: "Nhìn từ đây, đường đi của DNA gần như thẳng. Đó chỉ là do góc nhìn. Hãy xoay tiếp, chỗ gập sẽ hiện ra."
+  bent:
+    en: "The helix comes in on one side and leaves in another direction. In space the bend is about 65 degrees."
+    vi: "Chuỗi xoắn đi vào ở một phía và đi ra theo hướng khác. Trong không gian, góc gập khoảng 65 độ."
+  sharp:
+    en: "From here the bend looks sharper than it is. In space it is about 65 degrees."
+    vi: "Nhìn từ đây, chỗ gập có vẻ gắt hơn thực tế. Trong không gian, nó chỉ khoảng 65 độ."
+# From a second program (Python), which finds the angle in the flat picture.
+checks:
+  - in: {turn: 0, tilt: 0, cloud: 1}
+    out: {bend: 65.58761438481861, say: bent}
+  - in: {turn: 90, tilt: 0, cloud: 1}
+    out: {bend: 42.687978886528484, say: bent}
+  - in: {turn: -80, tilt: 10, cloud: 0}
+    out: {bend: 17.616572988050656, say: straight}
+  - in: {turn: -60, tilt: 30, cloud: 0}
+    out: {bend: 6.599136239368817, say: straight}
+  - in: {turn: 45, tilt: -30, cloud: 0}
+    out: {bend: 69.09510922772189, say: bent}

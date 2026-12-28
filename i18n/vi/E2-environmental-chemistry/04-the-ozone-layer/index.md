@@ -10,7 +10,7 @@ reviewed_by: ""
 Một căn lều trên băng ở Nam Cực, một máy đo nhìn lên trời, và một cuốn sổ. Cứ đến tháng Mười, con số lại được chép vào. Các con số ở đây là số tròn, tự nghĩ ra. Còn sự giảm thì có thật. Hình vẽ.
 :::
 
-Năm 1956, một nhóm người dựng một căn lều trên băng, ở rìa châu Nam Cực. Nơi ấy tên là Halley Bay. Từ năm 1957, họ chĩa một máy đo lên bầu trời ở đó. Máy nhận hai màu tia cực tím của Mặt Trời: một màu bị ozone chặn lại, và một màu gần như không bị chặn. Từ hai màu ấy, máy cho biết trên đầu có bao nhiêu ozone.
+Năm 1956, một nhóm người dựng một căn lều trên băng, ở rìa châu Nam Cực. Nơi ấy tên là Halley Bay. Từ năm 1957, họ chĩa một máy đo lên bầu trời ở đó. Máy nhận hai màu tia tử ngoại của Mặt Trời: một màu bị ozone chặn lại, và một màu gần như không bị chặn. Từ hai màu ấy, máy cho biết trên đầu có bao nhiêu ozone.
 
 Năm này qua năm khác, có người chép con số vào sổ. Vào mùa xuân của phương nam, tức tháng Mười, con số là khoảng 300. Đơn vị thì chưa quan trọng. Rồi các con số bắt đầu tụt xuống. Lúc đầu không ai chắc được, vì bầu trời chẳng bao giờ giống nhau hai lần. Đến đầu những năm 1980, chúng thấp hơn mọi con số người ta từng thấy.
 

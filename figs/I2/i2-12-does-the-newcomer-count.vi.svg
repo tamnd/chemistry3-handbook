@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-12-does-the-newcomer-count from figs/I2/i2-12-ways.py, function newcomer; fig:exg-newcomer -->
-<metadata id="m3-figure">{"name": "i2-12-does-the-newcomer-count", "source": "figs/I2/i2-12-ways.py", "function": "newcomer", "labels": ["fig:exg-newcomer"], "sha256": "5550d38988308da141bdae9c58a3babf45b4dafa0af2dadadc065a5030c4b5ca", "kind": "graph", "sidecar": "9ce2ba41ec5286ffb4f5fddfc1da234e1ec7a6bb1cb302017375589c337fa2ae", "alt": "Two graphs of the rate against the concentration of the newcomer. Left, one out first: one flat line for Y and Z. Right, one in first: two lines through zero, the one for Y three times as steep as the one for Z."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-does-the-newcomer-count", "source": "figs/I2/i2-12-ways.py", "function": "newcomer", "labels": ["fig:exg-newcomer"], "sha256": "5550d38988308da141bdae9c58a3babf45b4dafa0af2dadadc065a5030c4b5ca", "kind": "graph", "sidecar": "6d4d05695800ea1ae954d36b81a8fae6360669493370e2297c4098ab36641eef", "alt": "Two graphs of the rate against the concentration of the newcomer. Left, one out first: one flat line for Y and Z. Right, one in first: two lines through zero, the one for Y three times as steep as the one for Z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

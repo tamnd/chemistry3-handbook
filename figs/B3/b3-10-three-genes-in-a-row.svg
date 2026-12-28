@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure b3-10-three-genes-in-a-row from figs/B3/b3-10-three-genes-in-a-row.py, function three_genes; fig:swi-three-genes -->
-<metadata id="m3-figure">{"name": "b3-10-three-genes-in-a-row", "source": "figs/B3/b3-10-three-genes-in-a-row.py", "function": "three_genes", "labels": ["fig:swi-three-genes"], "sha256": "d10ce98635aa53880e9100f83eeade689503505434437d8a3587e63f118a69b9", "kind": "drawing", "alt": "A line of DNA with four genes as arrows. On the left the gene of the repressor with its own promoter. Then a promoter, a small place, and the genes of the splitting enzyme, the door and a third protein, 3072, 1251 and 609 letters long. One long message lies under the three."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-three-genes-in-a-row", "source": "figs/B3/b3-10-three-genes-in-a-row.py", "function": "three_genes", "labels": ["fig:swi-three-genes"], "sha256": "240c241c102345a32569198c2c3046b78a3f88946adc2348a482a298de8fefc4", "kind": "drawing", "alt": "A line of DNA with four genes as arrows. On the left the gene of the repressor with its own promoter. Then a promoter, a small place, and the genes of the splitting enzyme, the door and a third protein, 3072, 1251 and 609 letters long. One long message lies under the three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

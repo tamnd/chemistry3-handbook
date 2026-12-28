@@ -3,7 +3,7 @@ chbFigure("ring-count", (function () {
   var W = 440, H = 230, BLUE = "#1D4ED8", INK = "#5A6470";
   var HEAPS = { "0,1": "ortho", "0,2": "meta", "0,3": "para", "0,1,2": "row", "0,1,3": "steps", "0,2,4": "second" };
   var WORDS = { ortho: ["neighbours", "cạnh nhau"], meta: ["one between", "cách một chỗ"], para: ["opposite", "đối diện"],
-    row: ["three in a row", "ba chỗ liền nhau"], steps: ["steps 1, 2, 3", "bước 1, 2, 3"], second: ["every second", "cách đều nhau"] };
+    row: ["three in a row", "ba dấu liền nhau"], steps: ["steps 1, 2, 3", "bước 1, 2, 3"], second: ["every second", "cách đều nhau"] };
 
   function byNumber(a, b) { return a - b; }
   /* the smallest name of a pattern among all its turns, and those of its back */

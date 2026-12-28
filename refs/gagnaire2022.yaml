@@ -1,0 +1,14 @@
+key: gagnaire2022
+type: article
+authors: [Valérie Gagnaire, Xavier Lecomte, Romain Richoux, Magali Genay, Julien Jardin, Valérie Briard-Bion, Jean-René Kerjean, Anne Thierry]
+title: "Little Impact of NaCl Reduction in Swiss-Type Cheese"
+journal: "Frontiers in Nutrition"
+volume: 9
+year: 2022
+pages: "888179"
+doi: 10.3389/fnut.2022.888179
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0, read in parts at Europe PMC. The pH of the cheese at one day and at 48 days."
+uses:
+  E3/12: "The pH of a cheese with holes."

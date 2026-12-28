@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.31pt" height="165.67pt" viewBox="0 0 374.31 165.67">
 <!-- figure b3-08-error-key-and-lock from figs/B3/b3-08-error-key-and-lock.py, function key_and_lock; fig:cdn-error -->
-<metadata id="m3-figure">{"name": "b3-08-error-key-and-lock", "source": "figs/B3/b3-08-error-key-and-lock.py", "function": "key_and_lock", "labels": ["fig:cdn-error"], "sha256": "e96e2f7b98204755133116e7c5c8ae007e58e8f78d33112015bf7af6ddaf9957", "kind": "drawing", "alt": "Left, crossed out: a message with the word UUU in a hollow, and phenylalanine sits in the hollow like a key in a lock. Right: a transfer RNA holds the word with the three letters AAA, and phenylalanine hangs at the other end, far away from the message."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-error-key-and-lock", "source": "figs/B3/b3-08-error-key-and-lock.py", "function": "key_and_lock", "labels": ["fig:cdn-error"], "sha256": "8c3711688d90ab278f3bc404baae13195664b69e9a01533d67c95fbec54c9038", "kind": "drawing", "alt": "Left, crossed out: a message with the word UUU in a hollow, and phenylalanine sits in the hollow like a key in a lock. Right: a transfer RNA holds the word with the three letters AAA, and phenylalanine hangs at the other end, far away from the message."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -31,7 +31,7 @@ The cards to copy. A dot is a single electron. A card with a dot can never lie s
 
 With the first rule two dice show the same number once in six throws. So a chain lasts six rounds in the mean. Two radicals make two ethene in each round, and that gives 12 ethene for each start. Your five starts will scatter widely. One of them may end after the first round, and another one may last for fifteen.
 
-With the second rule a chain lasts 36 rounds in the mean, and one start gives 72 ethene.
+With the second rule a chain lasts 36 rounds in the mean, and one start gives 72 ethene. You stop the longest ones after 60 rounds, so your own mean will lie nearer to 29 rounds and 59 ethene.
 
 Now look at the use of the ethane. With the first rule one start uses 1 ethane to begin, 2 for the methyl radicals and 12 for the rounds, together 15. So 12 of 15, or 80 percent, become ethene. With the second rule it is 72 of 75, or 96 percent. *The rarer the radicals, the cleaner the product.* Only the starts and the ends make other things.
 
