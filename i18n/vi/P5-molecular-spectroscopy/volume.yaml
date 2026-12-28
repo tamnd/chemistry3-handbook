@@ -1,0 +1,22 @@
+code: P5
+title: Phổ học phân tử
+description: >-
+  Một ngọn đèn có đủ mọi màu chiếu qua một cái ống chứa chất khí trong suốt, và ở sau ống có vài màu rất chính xác bị yếu đi. Vì sao chỉ những màu ấy? Trong tập này, một vạch ánh sáng trở thành cây thước, cân lò xo và nhiệt kế. Từ các chỗ khuyết trong một dải, bạn đo liên kết của hydrogen chloride (hiđro clorua), dài 127,5 pm, mà không chạm vào phân tử nào, và bạn giải thích vì sao dải ấy có một lỗ trống ở giữa, và vì sao mỗi vạch có một vạch sinh đôi nhỏ. Rồi bạn xem carbon dioxide (cacbon đioxit) nhảy múa thế nào, vì sao chiếc lá có màu xanh lục, vì sao hơi iodine (iot) có màu tím, và một electron rời nitơ (nitrogen) nhanh đến đâu. Bạn học xem tấm gương di chuyển trong máy có liên quan gì đến độ chi tiết của một phổ. Cuối cùng, chính những vạch ấy cho bạn biết nhiệt của Trái Đất thoát ra không gian thế nào và một đám mây giữa các vì sao lạnh đến đâu. Bạn gọi tên những chất khí đã mất nhãn, và nói phổ không chứng minh điều gì.
+slug: molecular-spectroscopy
+level: undergraduate
+year: 3
+budget: 682
+prerequisites: [Q1, F7]
+math3: []
+phys3: [E3]
+cas: [73]
+units: SI
+lean_lib: P5
+thermo: codata
+status: draft                    # các chương đến lần lượt
+chapters:
+  - 01-what-can-a-molecule-do-with-light
+source: content/P5-molecular-spectroscopy/volume.yaml
+source_hash: 68504fd6
+translator: agent:vi-2026-12
+reviewed_by: ""
