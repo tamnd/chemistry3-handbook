@@ -28,7 +28,7 @@ All of these roads can be used in both directions with light. So after a while t
 
 This section tells about molecules. It has no advice about the sun, a lamp or a tablet. Such questions go to a doctor.
 
-## A slip in an encyclopedia {#sec:rcl-an-error}
+## A slip in an encyclopedia {#sec:rcl-a-slip}
 
 Look at the closing to lumisterol with the rule in your hand. The encyclopedia pages on previtamin D₃ and on lumisterol say that the ends turn against each other [@wikipediaprevitamind2026; @wikipedialumisterol2026]. Can this be true?
 
@@ -36,7 +36,7 @@ There are six electrons and a photon. The fourth orbital decides, with three cha
 
 And there is a second witness, the shape. The two corners of the bond carry two marks, a hydrogen atom and a methyl group. In the provitamin these marks are on different sides of the ring. If you turn both ends the same way, you get different sides. In lumisterol *both* corners are mirrored, so says the encyclopedia itself. Mirror both, and the marks are on different sides again. A turn against each other would mirror only one of the corners and put the two marks on the same side.
 
-So the closing to lumisterol is a turn the same way, once like the hands of a clock and once against them. That gives the two rings, provitamin and lumisterol. The word on the two pages does not fit the shape on the same pages. We think it is a slip. You can find such a thing with two strips of paper.
+So the closing to lumisterol is a turn the same way, once like the hands of a clock and once against them. That gives the two rings, provitamin and lumisterol. There is a third witness too. In 1961 Egbert Havinga wrote about this field that light closes the chain with a turn the same way, and warmth with a turn against each other [@wikipediawoodwardhoffmann2026]. The word on the two pages does not fit the shape on the same pages. We think it is a slip. You can find such a thing with two strips of paper.
 
 ::: check chk:rcl-read-the-map
 1. Which arrows in @fig:rcl-map stop in the dark, and which one goes on?

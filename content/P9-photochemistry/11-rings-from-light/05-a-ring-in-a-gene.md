@@ -27,7 +27,7 @@ How fast is it? One group sent a flash of 272 nm, far shorter than a picosecond,
 
 *Work.* Only T: $1000 \times 0.05 = 50$ rings, and 950 other endings. DNA from cells: about 1 ring, and about 999 other endings.
 
-*Result.* The yield of the ring is 0.05 in the strand of T and about 0.001 in DNA. Almost all of the rest becomes warmth within picoseconds.
+*Result.* The quantum yield $\Phi$ of the ring is 0.05 in the strand of T and about 0.001 in DNA. Almost all of the rest becomes warmth within picoseconds.
 
 *Check.* DNA has fewer places with two such neighbours than a strand of only T, and they are held more tightly. A smaller yield fits this. But the numbers belong to ultraviolet light of the main band, and for another wavelength they can be others.
 :::

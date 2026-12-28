@@ -61,10 +61,10 @@ What happens if a molecule in the dark turns its ends the wrong way? The rule sa
 It is a mountain. Follow the two electrons of the second orbital while the ends turn against each other. Their two end lobes meet with opposite signs. The bond that should grow gets a node, and the energy goes up and up. Only if the pair changes into another orbital does it come down again. The top of this mountain is high, and molecules in a warm flask take the lower pass, where both ends turn the same way.
 
 ::: figure fig:rcl-valley {fig=p9-11-valley-over-the-mountain width=1}
-Two energy curves while the ends turn against each other. The lower curve has a mountain in the middle. The upper curve has a valley just over it. A sketch and not a calculation: there are no numbers on it.
+Two energy curves while the ends turn against each other. The lower curve has a mountain in the middle. The upper curve has a valley at the same place. A sketch and not a calculation: there are no numbers on it.
 :::
 
-Now look at the upper curve in @fig:rcl-valley. It belongs to the molecule with a star. Here the ends agree, so there is no mountain. There is a valley, and it lies just over the top of the mountain below. The excited molecule slides into it. In the valley the two curves come so close that the molecule falls to the lower one, without light. Chapter 9 tells how this works.
+Now look at the upper curve in @fig:rcl-valley. It belongs to the molecule with a star. Here the ends agree, so there is no mountain. There is a valley, and it lies at the same turn as the top of the mountain. The excited molecule slides into it. In the valley the two curves come so close that the molecule falls to the lower one, without light. Chapter 9 tells how this works.
 
 Where does it land? On the top of a mountain. From there it can roll to either side. On one side it is the ring, and on the other side it is the chain again. So a part of the photons is lost, even if everything goes by the rule. *The signs choose the road. They do not promise that each photon arrives.*
 
@@ -74,7 +74,7 @@ Somebody has watched. The molecule was a ring of six, cyclohexa-1,3-diene. It op
 
 *In light.* A review collects experiments and calculations on this ring. The photon drives the ends to turn the same way, and after about 80 fs the molecule is back on the lower curve [@deb2011].
 
-*Hot, and without a star.* In 2023 a group used a flash of light only as a heater. The molecule lost its star and was very hot for a moment, and then it opened. The signals fitted a turn against each other [@sekikawa2023].
+*Hot, and without a star.* In 2023 a group used a flash of light only as a heater. The molecule lost its star, had much warmth in it for a moment, and then it opened. The signals fitted a turn against each other [@sekikawa2023].
 
 It is the same ring in both cases, and it opens to the same chain. Only the wave that decides is another one.
 
