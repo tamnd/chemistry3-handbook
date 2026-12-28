@@ -9,3 +9,4 @@ open: true
 note: "Mass of a ribosome 2.7 million g/mol; about 20 amino acids in a second at fast growth; 72,000 ribosomes at a doubling time of 24 minutes."
 uses:
   B1/01: "Mass, number and speed of the ribosomes."
+  B3/09: "How many ribosomes a cell of E. coli has."

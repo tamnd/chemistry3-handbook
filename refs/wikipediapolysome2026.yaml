@@ -1,0 +1,11 @@
+key: wikipediapolysome2026
+type: web
+title: "Polysome"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Polysome"
+accessed: 2026-12-28
+open: true
+note: "Many ribosomes on one message, and the first pictures."
+uses:
+  B3/09: "Many ribosomes on one message."

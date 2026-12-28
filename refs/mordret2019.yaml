@@ -1,0 +1,13 @@
+key: mordret2019
+type: article
+authors: ["E. Mordret", "O. Dahan", "O. Asraf", "R. Rak", "A. Yehonadav", "G. D. Barnabas", "J. Cox", "T. Geiger", "A. B. Lindner", "Y. Pilpel"]
+title: "Systematic detection of amino acid substitutions in proteomes reveals mechanistic basis of ribosome errors and selection for translation fidelity"
+journal: "Molecular Cell"
+volume: "75"
+year: 2019
+pages: "427-441.e5"
+doi: 10.1016/j.molcel.2019.06.041
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Wrong amino acids that were found by their mass; most come from a wrong pair of word and transfer RNA."

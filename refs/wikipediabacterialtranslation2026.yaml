@@ -1,0 +1,11 @@
+key: wikipediabacterialtranslation2026
+type: web
+title: "Bacterial translation"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Bacterial_translation"
+accessed: 2026-12-28
+open: true
+note: "How close two ribosomes can sit on one message."
+uses:
+  B3/09: "Two ribosomes on a message are at least 35 letters apart."

@@ -1,0 +1,13 @@
+key: miller1970
+type: article
+authors: ["O. L. Miller", "B. A. Hamkalo", "C. A. Thomas"]
+title: "Visualization of bacterial genes in action"
+journal: "Science"
+volume: "169"
+year: 1970
+pages: "392-395"
+doi: 10.1126/science.169.3943.392
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Ribosomes on a message that is still being copied."
