@@ -1,0 +1,7 @@
+# Licence
+
+Read on 2026-12-28.
+
+- Both reports are works of employees of the U.S. Geological Survey. A work of the United States Government has no copyright in the United States (17 U.S.C. 105). The rule in other countries can differ.
+- We do not copy the reports here. The numbers are typed, and a measured number is a fact.
+- `fetch.py` and the files of `extract/` and `typed-again/` are part of Chemistry 3.0 and have the licences of this repository: `LICENSE-CODE` for the program and `LICENSE` for the rest.
