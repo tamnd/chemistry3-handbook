@@ -1,0 +1,5 @@
+"A graph of the energy above the end against the number of the calculation, 1 to 37. The energy falls fast to 1 kJ/mol and then slowly. A red mark at calculation 9 stands at 0.7 kJ/mol, and a green mark at calculation 37 stands at zero.": "Một đồ thị năng lượng so với điểm cuối theo số thứ tự của lần tính, từ 1 đến 37. Năng lượng giảm nhanh xuống 1 kJ/mol rồi giảm chậm. Một dấu đỏ ở lần tính 9 nằm ở 0,7 kJ/mol, và một dấu xanh lục ở lần tính 37 nằm ở không."
+"number of the calculation": "số thứ tự của lần tính"
+"energy above the end, kJ/mol": "cao hơn điểm cuối, kJ/mol"
+"loose marks: the end after 9, still 0.7 too high": "mốc lỏng: dừng sau 9 lần, còn cao hơn 0.7"
+"the usual marks: the end after 37": "mốc thông thường: dừng sau 37 lần"

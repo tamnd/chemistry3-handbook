@@ -1,0 +1,8 @@
+"A table with the columns molecule, atoms, coordinates, shifts and turns, and free numbers. Water: 3, 9, 6, 3. Ammonia: 4, 12, 6, and an empty box. Carbon dioxide, straight: 3, 9, and two empty boxes. Butane: 14, 42, 6, and an empty box.": "Một bảng có các cột phân tử, nguyên tử, toạ độ, phép dời và phép quay, và số tự do. Nước: 3, 9, 6, 3. Ammonia: 4, 12, 6 và một ô trống. Carbon dioxide, phân tử thẳng: 3, 9 và hai ô trống. Butane: 14, 42, 6 và một ô trống."
+"molecule": "phân tử"
+"atoms": "nguyên tử"
+"coordinates": "toạ độ"
+"shifts, turns": "dời, quay"
+"free": "tự do"
+"water": "nước"
+"carbon dioxide, a straight molecule": "carbon dioxide, phân tử thẳng"

@@ -1,0 +1,6 @@
+"A graph of the height above the end against the number of the step, with a factor of 100 between the lines of the grid. The walk that learns falls like a stone and ends after 9 steps. The search along the line ends after 53 steps, and the fixed factor goes down on a straight line to 160 steps.": "Một đồ thị độ cao so với điểm cuối theo số thứ tự của bước, giữa hai đường lưới liền nhau là một thừa số 100. Chuyến đi biết học rơi như hòn đá và kết thúc sau 9 bước. Cách tìm dọc theo đường thẳng kết thúc sau 53 bước, còn thừa số cố định đi xuống theo một đường thẳng đến 160 bước."
+"number of the step": "số thứ tự của bước"
+"height above the left valley": "độ cao so với thung lũng trái"
+"fixed factor 0.0002: 160 steps": "thừa số cố định 0.0002: 160 bước"
+"search along the line: 53": "tìm dọc theo đường thẳng: 53"
+"walk that learns: 9": "chuyến đi biết học: 9"

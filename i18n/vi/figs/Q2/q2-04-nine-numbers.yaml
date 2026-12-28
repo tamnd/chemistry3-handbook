@@ -1,0 +1,4 @@
+"Left, a table with the slopes of the energy of water in x, y and z. Oxygen: minus 0.1383, minus 0.1383, 0. First hydrogen: 0.1292, 0.0091, 0. Second hydrogen: 0.0091, 0.1292, 0. Right, the molecule with an angle of 90 degrees. The arrow of the oxygen atom goes to the upper right, and those of the hydrogen atoms go back to the oxygen atom.": "Bên trái, một bảng độ dốc của năng lượng của nước theo x, y và z. Oxygen: âm 0,1383, âm 0,1383, 0. Hydrogen thứ nhất: 0,1292, 0,0091, 0. Hydrogen thứ hai: 0,0091, 0,1292, 0. Bên phải, phân tử với góc 90 độ. Mũi tên của nguyên tử oxygen đi lên phía trên bên phải, còn mũi tên của các nguyên tử hydrogen quay về phía nguyên tử oxygen."
+"atom": "nguyên tử"
+"slopes in $E_\\mathrm{h}$/bohr": "độ dốc theo $E_\\mathrm{h}$/bohr"
+"forces: the arrows go downhill": "lực: các mũi tên đi xuống dốc"

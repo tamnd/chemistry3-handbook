@@ -22,7 +22,7 @@ The energy of water while one $\ce{O-H}$ bond is pulled, and the parabola that h
 *The two slopes.* They are −0.0641 $E_\mathrm{h}$/bohr at 90 pm and +0.0527 $E_\mathrm{h}$/bohr at 100 pm. One goes down to the right and the other one up. So the bottom lies between them.
 
 *The curvature.* The way is $10/52.918 = 0.1890$ bohr. From @eq:min-two-slopes:
-$$ b = \frac{0.0527 - (-0.0641)}{0.1890} = 0.618\,E_\mathrm{h}/\mathrm{bohr}^2. $$
+$$ b = \frac{\qty{0.0527}{} - (\qty{-0.0641}{})}{\qty{0.1890}{}} = \qty{0.618}{}\,E_\mathrm{h}/\mathrm{bohr}^2. $$
 
 *The bottom.* The slope at 100 pm has to fall by 0.0527 to become zero. This takes $0.0527/0.618 = 0.0853$ bohr, or 4.5 pm. So the bottom should be at 95.5 pm.
 
@@ -54,7 +54,7 @@ The Hessian of water at its best shape, as coloured squares. HF/cc-pVDZ, compute
 *You stand at (−0.60, 1.40) on the test surface. The slopes are $g_x = -16.83$ and $g_y = -16.42$, and the curvatures are $b_{xx} = 2202$, $b_{xy} = -1814$ and $b_{yy} = 2195$. Where does the step of Newton lead?*
 
 *Two equations.* From @eq:min-newton:
-$$ 2202\,s_x - 1814\,s_y = 16.83, \qquad -1814\,s_x + 2195\,s_y = 16.42. $$
+$$ 2202\,s_x - 1814\,s_y = \qty{16.83}{}, \qquad -1814\,s_x + 2195\,s_y = \qty{16.42}{}. $$
 
 *Solve them.* Add the two. This gives $388\,s_x + 381\,s_y = 33.25$. The two numbers in front are nearly equal, and so are the two equations, so try $s_x = s_y$. Then $s = 33.25/769 = 0.0432$.
 
@@ -185,7 +185,7 @@ Height above the left valley against the step number for the three walks from (�
 *After its eighth step from (−1.00, 0.80) the walker believes that the curvatures are 2225.2 along $x$, 2237.5 along $y$, and −1826.8 mixed. How good is this?*
 
 *The two main directions.* For a symmetric table with nearly equal numbers $p$ in the corners and $q$ beside them, the main directions are the two diagonals, and their curvatures are $p + q$ and $p - q$. With the mean $p = 2231.4$ this gives
-$$ 2231.4 - 1826.8 = 404.6, \qquad 2231.4 + 1826.8 = 4058.2. $$
+$$ \qty{2231.4}{} - \qty{1826.8}{} = \qty{404.6}{}, \qquad \qty{2231.4}{} + \qty{1826.8}{} = \qty{4058.2}{}. $$
 
 *Compare with the truth.* A direct calculation at the bottom gives 410.5 and 4068.2. The guess is right to about one percent, and it began with 1000 for both.
 

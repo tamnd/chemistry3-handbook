@@ -62,7 +62,7 @@ Where the ground is steep the step is long, and where it is flat the step is sho
 *Guess.* Which way will the step go: to the left and up on the map, or to the right and down?
 
 *Step 1.* Multiply both slopes by −0.0002:
-$$ s_x = -0.0002 \times 46.3 = -0.0093, \qquad s_y = -0.0002 \times (-148.8) = +0.0298. $$
+$$ s_x = \qty{-0.0002}{} \times \qty{46.3}{} = \qty{-0.0093}{}, \qquad s_y = \qty{-0.0002}{} \times (\qty{-148.8}{}) = +\qty{0.0298}{}. $$
 You stand at (−1.0093, 0.8298). It is up on the map and down on the land.
 
 *What should happen to the height?* For a small step the change of the height is slope times step, added over both directions: $46.3 \times (-0.0093) + (-148.8) \times 0.0298 = -4.9$. The program gives −69.43 for the new place, which is 4.8 lower. The rule kept its promise almost in full.
@@ -185,7 +185,7 @@ Each step multiplies your distance by the same number, $1 - tb$. If it is 0.5, y
 *The left valley has the curvature 4068 across and 410 along. Which factor is too large? And why does the walk need so many steps?*
 
 *Across the valley.* The number $1 - tb$ must lie between −1 and 1, so $tb$ must be below 2:
-$$ t < \frac{2}{4068} = 0.00049. $$
+$$ t < \frac{2}{4068} = \qty{0.00049}{}. $$
 This is the wall. The factor 0.00045 lies a little below it and 0.00050 a little above.
 
 *Along the valley.* Take $t = 0.0002$. Here each step multiplies the distance by $1 - 0.0002 \times 410 = 0.918$. You lose 8 percent of the way in each step.

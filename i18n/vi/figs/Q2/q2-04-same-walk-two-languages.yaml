@@ -1,0 +1,5 @@
+"Two graphs of the energy above the end against the number of the calculation, with powers of ten. For ethanol the walk with internal names is below 1 kJ/mol after 4 calculations and the two plain ones after 7 and 10. For butane the walk with internal names is there after 8 calculations, and the plain walks after 31 and 32.": "Hai đồ thị của năng lượng so với điểm cuối theo số thứ tự của lần tính, với các luỹ thừa của mười. Với ethanol, chuyến đi dùng các tên nội xuống dưới 1 kJ/mol sau 4 lần tính, còn hai chuyến dùng toạ độ thường sau 7 và 10 lần. Với butane, chuyến dùng các tên nội đến đó sau 8 lần tính, còn các chuyến thường sau 31 và 32 lần."
+"internal names": "các tên nội"
+"$x$, $y$, $z$, equal first guess": "$x$, $y$, $z$, đoán đầu như nhau"
+"number of the calculation": "số thứ tự của lần tính"
+"energy above the lowest end, kJ/mol": "cao hơn điểm cuối thấp nhất, kJ/mol"

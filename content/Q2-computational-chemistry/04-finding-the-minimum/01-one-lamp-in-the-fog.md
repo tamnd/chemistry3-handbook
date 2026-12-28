@@ -30,7 +30,7 @@ The slopes of the bad water molecule as a program prints them, in $E_\mathrm{h}$
 *A test that costs nothing.* Add the three numbers along $x$: $-0.1383 + 0.1292 + 0.0091 = 0.0000$. All forces of a free molecule add to zero. If they did not, the molecule could fly away by its own push.
 
 *How strong?* One $E_\mathrm{h}$/bohr is 82.4 nanonewtons. So the bond pulls with
-$$ 0.129 \times \qty{82.4}{nN} = \qty{10.6}{nN}. $$
+$$ \qty{0.129}{} \times \qty{82.4}{nN} = \qty{10.6}{nN}. $$
 It is a small number, but a proton has little mass. Without the rest of the molecule this force would give it $6 \times 10^{18}$ metres per second for each second.
 :::
 
@@ -54,7 +54,7 @@ The energy of water while one $\ce{O-H}$ bond is pulled. Two points close togeth
 *The way.* One bohr is 52.918 pm. From 98 to 102 pm it is $4/52.918 = 0.07559$ bohr.
 
 *The slope.* The energies differ by 0.003951 $E_\mathrm{h}$, so
-$$ g = \frac{0.003951}{0.07559} = 0.0523\,E_\mathrm{h}/\mathrm{bohr}. $$
+$$ g = \frac{\qty{0.003951}{}}{\qty{0.07559}{}} = \qty{0.0523}{}\,E_\mathrm{h}/\mathrm{bohr}. $$
 
 *Compare.* The program gives 0.0527 for the slope at 100 pm. We are off by one percent, because the curve bends between the two points. With points 0.4 pm apart the error would be a hundred times smaller. But then the two energies differ only in the fourth decimal, and the program must compute them with great care.
 :::

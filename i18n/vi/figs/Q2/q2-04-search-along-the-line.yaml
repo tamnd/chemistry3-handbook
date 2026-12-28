@@ -1,0 +1,6 @@
+"A curve of the height against the length of the step along the direction downhill. It falls from the start to a lowest place and rises again on the other side. A try far out on the right stands higher than the start and is crossed out. The second try has half the length. It stands below the start and is taken.": "Một đường cong của độ cao theo độ dài của bước đi dọc theo hướng xuống dốc. Nó giảm từ chỗ xuất phát xuống một chỗ thấp nhất rồi lại lên ở phía bên kia. Lần thử ở xa về bên phải cao hơn chỗ xuất phát và bị gạch chéo. Lần thử thứ hai dài bằng một nửa. Nó nằm thấp hơn chỗ xuất phát và được nhận."
+"height": "độ cao"
+"length of the step along the direction downhill": "độ dài của bước đi dọc theo hướng xuống dốc"
+"start, −122.2": "xuất phát, −122.2"
+"try 1: −106.0, too high": "thử 1: −106.0, quá cao"
+"try 2: −130.5, taken": "thử 2: −130.5, nhận"

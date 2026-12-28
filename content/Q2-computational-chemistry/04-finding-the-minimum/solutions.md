@@ -208,7 +208,7 @@ Near $\varphi = 0$ is $1 - \cos 3\varphi \approx 9\varphi^2/2$. And 100 pm are 1
 
 ::: solution exr:min-floppy-stop
 *(a)* $E \approx \tfrac12 \times \tfrac92 B\varphi^2$, so the curvature is $4.5\,B = \qty{54}{kJ/mol}$ for each radian squared, or $54/2625.5 = 0.02057\,E_\mathrm{h}$. One radian is an arc of 1.8897 bohr, so
-$$ b = \frac{0.02057}{1.8897^2} = 0.00576\,E_\mathrm{h}/\mathrm{bohr}^2. $$
+$$ b = \frac{\qty{0.02057}{}}{\qty{1.8897}{}^2} = \qty{0.00576}{}\,E_\mathrm{h}/\mathrm{bohr}^2. $$
 
 *(b)* $0.00045/0.00576 = 0.0781$ bohr, which is $0.0781/1.8897 = 0.0413$ rad or 2.4°. The energy that is left is $0.00045^2/(2 \times 0.00576) = 1.76 \times 10^{-5}\,E_\mathrm{h}$ or 0.05 kJ/mol. You do not need to care.
 

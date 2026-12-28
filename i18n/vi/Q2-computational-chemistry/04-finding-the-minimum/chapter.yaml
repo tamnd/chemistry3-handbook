@@ -1,0 +1,10 @@
+title: "Đi tìm cực tiểu"
+budget: 48
+concepts: [geometry-optimization, hessian, quasi-newton-method, convergence-criterion]
+figures: [q2-04-opening-hill-in-fog, q2-04-three-views-forces, q2-04-nine-numbers, q2-04-forces-sum-to-zero, q2-04-slope-as-a-difference, q2-04-price-of-a-slope, q2-04-check-which-way, q2-04-map-of-the-test-surface, q2-04-test-surface-in-space, q2-04-three-steps-by-hand, q2-04-steps-against-factor, q2-04-to-and-fro, q2-04-choose-the-step, q2-04-search-along-the-line, q2-04-check-crawl-or-jump, q2-04-parabola-that-fits, q2-04-curvature-matrix-of-water, q2-04-one-jump-if-it-is-a-bowl, q2-04-where-newton-goes-wrong, q2-04-three-walks-race, q2-04-learn-the-bowl, q2-04-check-two-slopes-one-bend, q2-04-stiff-and-soft, q2-04-twist-in-plain-coordinates, q2-04-names-for-a-shape, q2-04-ring-has-too-many-names, q2-04-same-walk-two-languages, q2-04-check-count-the-numbers, q2-04-when-to-stop, q2-04-stopped-too-early, q2-04-straight-water-stays, q2-04-bowl-ridge-top, q2-04-list-of-waves-as-a-test, q2-04-push-it-off-the-ridge, q2-04-check-minimum-or-not, q2-04-five-starts-three-valleys, q2-04-basins-as-colours, q2-04-error-found-the-structure, q2-04-lengths-against-measured, q2-04-why-too-short, q2-04-measured-length-has-a-name, q2-04-lab-map-to-walk-on, q2-04-summary-start-walk-test, q2-04-problem-which-walk, q2-04-problem-an-optimizer-that-fails]
+data: [muller-brown, walks]
+sources: [cameobutane2026, cameoethanol2026, cccbdb2022, geometricdocs2026, huberherzberg2026, nistgeometry2022, pal2024, pubchemammonia2026, pubchemmethanol2026, sun2026, wikipediabfgs2026, wikipediacyclohexane2026, wikipediahessian2026]
+source: content/Q2-computational-chemistry/04-finding-the-minimum/chapter.yaml
+source_hash: "02e74486"
+translator: agent:vi-2026-12
+reviewed_by: ""

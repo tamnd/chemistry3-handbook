@@ -1,0 +1,5 @@
+"A graph of the number of steps against the factor. Five points fall from 319 steps at 0.0001 to 67 steps at 0.00045. A dashed upright line stands at 0.00049. To the right of it there are three crosses at the top: no walk settles there.": "Một đồ thị của số bước theo thừa số. Năm điểm giảm từ 319 bước ở 0,0001 xuống 67 bước ở 0,00045. Một đường nét đứt thẳng đứng nằm ở 0,00049. Bên phải nó có ba dấu chéo ở trên cùng: ở đó không chuyến đi nào đứng yên."
+"factor $t$, in units of 0.0001": "thừa số $t$, tính theo đơn vị 0.0001"
+"steps": "số bước"
+"not settled after 1000 steps": "chưa đứng yên sau 1000 bước"
+"dashed curve: twice the factor, half the steps": "nét đứt: tỉ lệ nghịch với $t$"
