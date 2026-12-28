@@ -2,7 +2,7 @@
 title: Tables
 ---
 
-Nine tables that several chapters share. One program computes Tables A, B, C, D, G and H from the heats of formation and the entropies of one collection [@wagman1968]. In Table A the heat and the entropy of a reaction are fixed. In B, D and H the heat capacities of 25 °C are added, and in C and G heat capacities that change with the temperature. The gases are ideal in all of them, and no catalyst and no clock is in them. They say how far a reaction *can* go. A plant stops earlier.
+Nine tables that several chapters share. One program computes Tables A, B, C, D, G and H from the heats of formation and the entropies of one collection [@wagman1968]. In Table A the heat and the entropy of a reaction are fixed. In B, D and H the heat capacities of 25 °C are added, and in C and G heat capacities that change with the temperature, from the pages of the NIST Chemistry WebBook [@nistheats2026; @nistmethane2026; @nistcarbonmonoxide2026; @linstrom2026]. The gases are ideal in all of them, and no catalyst and no clock is in them. They say how far a reaction *can* go. A plant stops earlier.
 
 ## A. Nine reactions and where they turn {#sec:t4-table-turning}
 
@@ -20,7 +20,7 @@ At 25 °C and 1 bar, for the equation as it is written, all substances as gases.
 | $\ce{CO + 2H2 <=> CH3OH}$ | −90.1 | −219.2 | 411 | 138 | 12 |
 | $\ce{CO2 + 3H2 <=> CH3OH + H2O}$ | −49.0 | −177.2 | 276 | 3 | 12 |
 
-A minus sign in the second column says that the reaction gives heat, and then it goes far *below* $T_1$. With a plus sign it goes far *above* it. The heat and the entropy are kept fixed here. With heat capacities that change with the temperature, three rows move: reforming reaches $K = 1$ at 619 °C, ethane at 794 °C, and the shift at 822 °C.
+A minus sign in the second column says that the reaction gives heat, and then it goes far *below* $T_1$. With a plus sign it goes far *above* it. The heat and the entropy are kept fixed here. With heat capacities that change with the temperature, all these places move. We have computed three of them: reforming reaches $K = 1$ at 619 °C, ethane at 794 °C, and the shift at 822 °C.
 
 ## B. Ammonia at equilibrium {#sec:t4-table-ammonia}
 
@@ -68,12 +68,12 @@ Share of the sulfur dioxide that is trioxide at equilibrium, at 1 bar, from a ga
 | ethene | 233.9 | 2025 | [@wikipediaethylene2026] |
 | chlorine | 112 | 2025 | [@wikipediachlorine2026] |
 | hydrogen | over 100 | 2025 | [@wikipediahydrogenproduction2026] |
-| methanol | 97 | 2024 | [@methanex2024] |
+| methanol, used | 97 | 2024 | [@methanex2024] |
 | sulfur | 85 | 2024 | [@usgssulfur2025] |
 | soda ash | 73 | 2024 | [@usgssodaash2025] |
 | potash, counted as $\ce{K2O}$ | 48 | 2024 | [@usgspotash2025] |
 | PET | 31 | 2025 | [@wikipediapetplastic2026] |
-| phenol | 10.8 | 2022 | [@wikipediacumeneprocess2026] |
+| phenol, by the cumene process | 10.8 | 2022 | [@wikipediacumeneprocess2026] |
 | ethanal | 0.44 | 2013 | [@wikipediaacetaldehyde2026] |
 
 Take these numbers as rough ones. Another count has 185 million tonnes of ammonia [@schueth2026] and 162 million tonnes of ethene for 2020 [@meng2023]. The hydrogen for ammonia is inside the line for hydrogen, and the ammonia for nitric acid is inside the line for ammonia. So nobody should add the column up.

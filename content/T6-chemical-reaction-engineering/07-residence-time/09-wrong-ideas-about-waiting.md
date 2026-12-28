@@ -35,7 +35,7 @@ The idea does harm where the early ones matter. A water works that trusts the me
 
 **Why it feels right.** On the screen the line has gone down, and the rest is as thin as the line itself. And four digits look like care.
 
-**What is wrong.** The thin rest lasts long, and the time is a factor in the mean. A record that ends after two space times has a mean that is a third too small (@sec:rtd-tail). In the tests from Sheffield between 37 and 58 percent of the salt was never found, and a step of the zero that you can hardly see on paper moved the mean by a quarter (@sec:rtd-data-compare).
+**What is wrong.** The thin rest lasts long, and the time is a factor in the mean. A record that ends after two space times has a mean that is a third too small (@sec:rtd-tail). In the tests from Sheffield between 37 and 58 percent of the salt was never found, and a step of the zero that you can hardly see on paper moved the mean by a fifth (@sec:rtd-data-change).
 
 **A test.** A report says: "The mean residence time is 72.6 s." Which two numbers do you ask for before you use it?
 :::

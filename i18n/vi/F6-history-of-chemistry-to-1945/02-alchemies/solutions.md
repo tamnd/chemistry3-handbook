@@ -178,7 +178,7 @@ Mỗi manh mối nói về một câu, về một bản chép hoặc về một 
 
 ::: solution exr:alc-contradiction
 1. (A) cho "không sớm hơn khoảng 900". (B) cho "không muộn hơn 880". (C) cho "không muộn hơn 1100". A và B không để lại năm nào cả.
-2. Chẳng hạn: về sau có người thêm vào đoạn trích cuốn sách năm 900. Hoặc người viết chết năm 880 trích một tác phẩm cổ hơn, và cuốn sách của chúng ta cũng lấy câu ấy từ đó. Hoặc có hai cuốn sách cùng một tên. Hoặc một trong hai năm, 900 hoặc 880, là sai, có lẽ vì một cách tính năm khác.
+2. Chẳng hạn: về sau có người thêm vào đoạn trích cuốn sách năm 900. Hoặc người viết mất năm 880 trích một tác phẩm cổ hơn, và cuốn sách của chúng ta cũng lấy câu ấy từ đó. Hoặc có hai cuốn sách cùng một tên. Hoặc một trong hai năm, 900 hoặc 880, là sai, có lẽ vì một cách tính năm khác.
 3. Với đoạn thêm vào: một bản chép thứ hai không có đoạn ấy, hoặc một chỗ giọng văn đổi khác. Với tác phẩm cổ hơn: cũng câu ấy trong một cuốn sách thứ ba. Với hai cuốn sách: một danh sách có hai mục. Với năm sai: người ta biết năm 880 bằng cách nào, và từ ai.
 4. "Trước 1100. Giữa 880 và 900, các manh mối nói ngược nhau." Không in một năm duy nhất. Một cái bảng nói thẳng chỗ cãi nhau thì tốt hơn một cái bảng trơn tru.
 :::

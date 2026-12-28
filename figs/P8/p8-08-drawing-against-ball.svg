@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure p8-08-drawing-against-ball from figs/P8/p8-08-drawing-against-ball.py, function against; fig:mcl-drawing-against-ball -->
-<metadata id="m3-figure">{"name": "p8-08-drawing-against-ball", "source": "figs/P8/p8-08-drawing-against-ball.py", "function": "against", "labels": ["fig:mcl-drawing-against-ball"], "sha256": "e527b1035e23bb01d7ef7ea27395de779967231b4b2988080d2f2d6a15bd9f0d", "kind": "particles", "alt": "Left, a star: eighteen straight tails run from one point to eighteen heads that stand evenly. Three crosses: straight tails, one point in the middle, a closed wall of heads. Right, a ball closer to the real one: the tails are bent, some of them end near the outside, and there are gaps between the heads where water touches a tail."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-drawing-against-ball", "source": "figs/P8/p8-08-drawing-against-ball.py", "function": "against", "labels": ["fig:mcl-drawing-against-ball"], "sha256": "6e9da25574310aeb3a2a134b1bfcb3174beafb6705ff1653641406278622d40c", "kind": "particles", "alt": "Left, a star: eighteen straight tails run from one point to eighteen heads that stand evenly. Three crosses: straight tails, one point in the middle, a closed wall of heads. Right, a ball closer to the real one: the tails are bent, some of them end near the outside, and there are gaps between the heads where water touches a tail."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

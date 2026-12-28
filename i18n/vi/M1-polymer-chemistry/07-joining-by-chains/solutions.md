@@ -53,7 +53,7 @@ Số lần ra đời giảm còn một phần tư, mực còn một nửa, thờ
 :::
 
 ::: solution exr:rdc-read-the-bars
-$4{,}0\times10^{17}/3{,}0\times10^{16} = 13$ monomer cho một phân tử chất khơi mào. $3{,}0\times10^{16}/1{,}8\times10^{10} = 1{,}7\times10^{6}$ phân tử chất khơi mào cho một mạch đang sống. Các thanh đi theo từng bước mười lần. Độ dài trên đó cho biết số chữ số 0 chứ không phải con số. Một thanh dài bằng một nửa ứng với căn bậc hai.
+$4{,}0\times10^{17}/3{,}0\times10^{16} = 13$ monomer cho một phân tử chất khơi mào. $3{,}0\times10^{16}/1{,}8\times10^{10} = 1{,}7\times10^{6}$ phân tử chất khơi mào cho một mạch đang sống. Trên trục, mỗi bước là gấp mười lần. Độ dài trên đó cho biết số chữ số 0 chứ không phải con số. Một thanh dài bằng một nửa ứng với căn bậc hai.
 :::
 
 ## Hai ý cùng một lúc
@@ -67,7 +67,7 @@ $[\mathrm{M}\bullet] = 3{,}86\times10^{-4}/1597 = \qty{2.42e-7}{mol/L}$. $\tau =
 :::
 
 ::: solution exr:rdc-pause
-Khoảng lặng kéo dài 40 min, tức là 2400 s. Trong thời gian ấy $7{,}0\times10^{-7}\times2400 = \qty{1.7e-3}{mol/L}$ gốc tự do đã ra đời, và lượng chất ức chế cũng bằng thế. Khi nó đã hết, cái bình này có cùng số lần ra đời và cùng monomer như bình kia, nên có cùng tốc độ. Nếu cứ ba gốc chỉ có một bị bắt thì lúc nào cũng có mạch đang sống, nhưng ít hơn. Đường cong không có đoạn nằm ngang. Nó đi lên ngay từ đầu với độ dốc nhỏ hơn, và về sau độ dốc tăng lên. Đó là một chất làm chậm.
+Khoảng lặng kéo dài 40 phút, tức là 2400 s. Trong thời gian ấy $7{,}0\times10^{-7}\times2400 = \qty{1.7e-3}{mol/L}$ gốc tự do đã ra đời, và lượng chất ức chế cũng bằng thế. Khi nó đã hết, cái bình này có cùng số lần ra đời và cùng monomer như bình kia, nên có cùng tốc độ. Nếu cứ ba gốc chỉ có một bị bắt thì lúc nào cũng có mạch đang sống, nhưng ít hơn. Đường cong không có đoạn nằm ngang. Nó đi lên ngay từ đầu với độ dốc nhỏ hơn, và về sau độ dốc tăng lên. Đó là một chất làm chậm.
 :::
 
 ::: solution exr:rdc-three-arrows

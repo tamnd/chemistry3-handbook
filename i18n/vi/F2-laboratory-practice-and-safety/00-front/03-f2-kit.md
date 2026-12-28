@@ -13,7 +13,7 @@ Tập này có mười bốn bài thực hành ở nhà. Hai bài chỉ cần đ
 @fig:f2-kit-matrix cho thấy chương nào dùng thứ gì. Bạn chỉ mua những thứ mà các chương của bạn cần.
 
 ::: figure fig:f2-kit-matrix {fig=f2-00-kit-matrix width=1.0}
-Bộ đồ dùng cho các bài thực hành ở nhà. Một chấm to nghĩa là có bài trong chương ấy dùng thứ này. Cột cuối cho lượng cần để làm mỗi bài một lần, đã làm tròn lên. Không có trong hình: nước, kính bảo hộ cho từng người ngồi ở bàn, cốc và bát nhựa, thìa, đĩa cũ, giấy bếp, giấy trắng và kéo.
+Bộ đồ dùng cho các bài thực hành ở nhà. Một chấm to nghĩa là có bài trong chương ấy dùng thứ này. Cột cuối cho lượng cần để làm mỗi bài một lần, đã làm tròn lên. Không có trong hình: nước, kính bảo hộ cho từng người ngồi ở bàn, cốc nhựa, đĩa nhựa rộng và bát nhựa, thìa, đĩa cũ, giấy bếp, giấy trắng và kéo.
 :::
 
 | Bộ | Gồm những gì cho tập này | Chúng tôi ước tính |
