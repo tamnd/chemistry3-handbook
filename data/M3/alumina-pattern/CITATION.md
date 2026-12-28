@@ -1,10 +1,10 @@
 # Citation
 
-- H. E. Swanson, M. I. Cook, T. Isaacs and E. H. Evans, *Standard X-ray Diffraction Powder Patterns*, National Bureau of Standards Circular 539, volume 9, 1960, page 3: alumina. The reference of the book is `swanson1960`.
-- The same series, volume II, 1953, page 52, calcite (`swanson1953`); volume III, 1954, pages 25 and 54, quartz and aragonite (`swanson1954`); volume V, 1955, pages 22 and 23, chromium oxide (`swanson1955a`); volume 6, 1956, page 31, magnesium hydroxide (`swanson1956`).
-- *X-ray Data Booklet*, Lawrence Berkeley National Laboratory, Table 1-2 (`xraybooklet2026`).
+- H. E. Swanson, M. I. Cook, T. Isaacs and E. H. Evans, *Standard X-ray Diffraction Powder Patterns*, National Bureau of Standards Circular 539, volume 9, 1960, page 3: alumina, doi:10.6028/NBS.CIRC.539v9. The reference of the book is `swanson1960`.
+- The same series, volume II, 1953, page 52, calcite (`swanson1953`, doi:10.6028/NBS.CIRC.539v2); volume III, 1954, pages 25 and 54, quartz and aragonite (`swanson1954`, doi:10.6028/NBS.CIRC.539v3); volume V, 1955, pages 22 and 23, chromium oxide (`swanson1955a`, doi:10.6028/NBS.CIRC.539v5); volume 6, 1956, page 31, magnesium hydroxide (`swanson1956`, doi:10.6028/NBS.CIRC.539v6).
+- *X-ray Data Booklet*, Lawrence Berkeley National Laboratory, Table 1-2 (`xraybooklet2026`), https://xdb.lbl.gov/Section1/Table_1-2.pdf.
 - X-ray Transition Energies Database, NIST (`nistxray2026`), for the second value of aluminium.
-- V. G. Tsirelson and co-workers, *physica status solidi (a)* 87, 1985, 425 to 433, through record 1000017 of the Crystallography Open Database (`cod1000017`).
+- V. G. Tsirelson and co-workers, *physica status solidi (a)* 87, 1985, 425 to 433, through record 1000017 of the Crystallography Open Database (`cod1000017`), https://www.crystallography.net/cod/1000017.html.
 
 ## Files
 
