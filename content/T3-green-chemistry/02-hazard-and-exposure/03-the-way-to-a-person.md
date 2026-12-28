@@ -12,7 +12,7 @@ You know the four doors from F2: breath, skin, mouth and eye (@sec:rsk-three-lin
 
 ## What flies {#sec:hzx-what-evaporates}
 
-Right above a liquid the air is full. Its share of vapour is the [[vapour pressure>]] divided by the pressure of the air. A vapour of 1 mbar in air of 1000 mbar is one part in a thousand, or 1000 parts in a million (ppm).
+Right above a liquid the air is full. Its share of vapour is the [[vapour-pressure>]] divided by the pressure of the air. A vapour of 1 mbar in air of 1000 mbar is one part in a thousand, or 1000 parts in a million (ppm).
 
 That is the most that this air can hold, and no room has it everywhere. But it is a fair number for comparing liquids. Divide it by the limit, and you have a quotient for the worst place in the room, directly over the open can:
 

@@ -9,7 +9,7 @@ Two of these four ideas have been studied with thousands of people. For the othe
 
 **Why it feels right.** People have eaten plants for ever, and factories have made mistakes. You read four of them in Chapter 1.
 
-**What is wrong.** A plant cannot run away, so it defends itself with chemistry. By one estimate more than 99.9 percent, by mass, of all substances against insects that Americans eat were made by the plants themselves [@bast2023]. And a molecule carries no memory. The body meets its shape and its dose, and neither of them says where it was made (@fig:hzx-error-natural-and-made).
+**What is wrong.** A plant cannot run away, so it defends itself with chemistry. By one estimate more than 99.9 percent, by mass, of all substances against insects that Americans eat were made by the plants themselves [@bast2023]. And a molecule carries no memory. The body meets its shape and its dose, and neither of them says where it was made (@fig:hzx-error-natural-and-made). So the question is the one of @sec:hzx-property-or-story: how much, which way, for how long?
 
 **How common it is.** In a survey most of the people asked did not know how alike natural and synthetic substances are [@saleh2019]. Another study told people that both versions of a thing were chemically the same. Most of those who had chosen the natural one still chose it [@rozin2004]. So it is more than a gap in knowledge. For many it is a value, and a table does not change a value.
 
@@ -51,7 +51,7 @@ What is known and what is drawn. The points on the right are counted cases, inve
 
 **Why it feels right.** The equipment is good. In a test it holds back 99.9 percent.
 
-**What is wrong.** The test takes place on the days when it is worn. Five forgotten days in a hundred undo the last two nines (@ex:hzx-a-glove-that-is-off). It also protects one person. The one at the next table, the drain and the river have no mask.
+**What is wrong.** The test takes place on the days when it is worn. Five forgotten days in a hundred undo the last two nines (@ex:hzx-a-glove-that-is-off, @sec:hzx-five-steps). It also protects one person. The one at the next table, the drain and the river have no mask.
 
 **A test.** Look at @fig:hzx-how-each-step-fails. Which steps still work at three in the morning, when the only person in the hall has fallen asleep?
 :::

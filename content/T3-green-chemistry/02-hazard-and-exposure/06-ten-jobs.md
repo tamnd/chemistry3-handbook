@@ -7,9 +7,9 @@ Your home is full of substances with a job. Most of them have introduced themsel
 ::: lab lab:hzx-ten-jobs (Ten jobs without a name) {kind=activity materials=none}
 **Question.** What are the substances in ten packs there for, and which of the jobs could go away?
 
-**You need.** Ten closed or empty packs that an adult has chosen, a pen, and a sheet with four columns: *pack*, *substance*, *job*, *needed?*
+**You need.** Ten closed packs that an adult has chosen, a pen, and a sheet with four columns: *pack*, *substance*, *job*, *needed?*
 
-**Safety.** An adult chooses the packs and stands by. Good ones are food, soap, washing powder in its box, toothpaste, a pack of paint for children. Medicines, drain and oven cleaners, garden products, spray cans and everything with the skull or the corrosion picture stay where they are. The packs stay closed. Nothing is opened, smelled, tasted or mixed, and nothing is taken out. If a pack leaks, put it down, tell the adult, and wash your hands. Wash them at the end in any case. The poison centre of your country has a telephone number; let the adult write it on the sheet before you begin.
+**Safety.** An adult chooses the packs and stands by. Good ones are food, soap, washing powder in its box, a pack of paint for children. Medicines, drain and oven cleaners, garden products, spray cans and everything with the skull or the corrosion picture stay where they are. The packs stay closed. Nothing is opened, smelled, tasted or mixed, and nothing is taken out. If a pack leaks, put it down, tell the adult, and wash your hands. Wash them at the end in any case. The poison centre of your country has a telephone number; let the adult write it on the sheet before you begin.
 
 **Do this.**
 

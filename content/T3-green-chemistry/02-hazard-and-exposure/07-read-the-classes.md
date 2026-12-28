@@ -9,15 +9,15 @@ The European Union keeps a list of substances with their official hazard classes
 
 **The data.** The table has seven solvents that stand in the list of the European regulation [@clp2026, Annex VI]. Beside them are the boiling point and the vapour pressure at 20 °C [@pubchem2026]. We typed both off for F2, and they are in the folders `data/F2/ghs-registry` and `data/F2/solvent-table`. The sentences are shortened. Two kinds of extra sentences, which begin with EUH, are left out.
 
-| Solvent | Boils at | Vapour pressure at 20 °C | What the official classes say |
+| Solvent | Boils at, °C | kPa at 20 °C | What the official classes say |
 | ----------- | ----: | ----: | --------------------------------------------- |
-| diethyl ether | 35 °C | 58.6 kPa | burns extremely easily; harmful if swallowed; dizziness |
-| dichloromethane | 40 °C | 47.4 kPa | suspected of causing cancer |
-| acetone | 56 °C | 24 kPa | burns easily; irritates the eyes; dizziness |
-| methanol | 65 °C | 12.9 kPa | burns easily; toxic by mouth, skin and breath; damages organs |
-| hexane | 69 °C | 17 kPa | burns easily; can be fatal in the lungs if swallowed; irritates the skin; dizziness; suspected of harming fertility; damages organs after long exposure; harms life in water for long |
-| ethyl acetate | 77 °C | 10 kPa | burns easily; irritates the eyes; dizziness |
-| ethanol | 78 °C | 5.8 kPa | burns easily |
+| diethyl ether | 35 | 58.6 | burns extremely easily; harmful if swallowed; dizziness |
+| dichloromethane | 40 | 47.4 | suspected of causing cancer |
+| acetone | 56 | 24 | burns easily; irritates the eyes; dizziness |
+| methanol | 65 | 12.9 | burns easily; toxic by mouth, skin and breath; damages organs |
+| hexane | 69 | 17 | burns easily; can be fatal in the lungs if swallowed; irritates the skin; dizziness; suspected of harming fertility; damages organs after long exposure; harms life in water for long |
+| ethyl acetate | 77 | 10 | burns easily; irritates the eyes; dizziness |
+| ethanol | 78 | 5.8 | burns easily |
 
 **Safety.** This is work with a table. Bottles with these names stay closed and where they are.
 

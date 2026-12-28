@@ -251,7 +251,7 @@ At least 5000 m³, or 100 fillings: 200 hours closed, 10 hours open. For 5 g it 
 :::
 
 ::: solution exr:hzx-air-for-a-paint
-*(a)* $500{,}000\ \text{mg}/(100\ \text{mg/m³}) = 5000$ m³. The room holds 50 m³, so that is 100 fillings.
+*(a)* 500,000 mg divided by 100 mg/m³ is 5000 m³. The room holds 50 m³, so that is 100 fillings.
 
 *(b)* $100/0.5 = 200$ hours, more than eight days. $100/10 = 10$ hours.
 

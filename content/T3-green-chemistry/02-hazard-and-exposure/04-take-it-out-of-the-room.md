@@ -6,7 +6,7 @@ Now you know how much is too much, and by which door it comes. What do you do ab
 
 ## Five steps, once more {#sec:hzx-five-steps}
 
-F2 has built the [[hierarchy of controls>]] with an iron pot on a shaky shelf (@sec:eha-five-steps). Here are the five steps with the badly closed can.
+F2 has built the [[hierarchy-of-controls>]] with an iron pot on a shaky shelf (@sec:eha-five-steps). Here are the five steps with the badly closed can.
 
 ::: figure fig:hzx-ladder-of-five {fig=t3-02-ladder-of-five width=1}
 Five steps for one can. The first step is wide, because it carries everybody at any time. The last one is narrow, because it carries one person for as long as he thinks of it.
