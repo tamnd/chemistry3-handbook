@@ -73,7 +73,7 @@ Các đường cong là tính ra, còn các chấm được đo năm 1923. Trong
 | tính ra, phần trăm | 3,68 | 9,71 | 14,51 | 23,34 |
 | đo được chia cho tính ra | 1,05 | 1,04 | 1,04 | 1,07 |
 
-Từ ba con số cho 25 °C, bạn đã đi đến 400 °C và 100 atm, và chỉ lệch 4 đến 7 phần trăm của giá trị. Đó là một thắng lợi. Nhưng cả bốn số đo đều *cao hơn* số tính ra, và trong @fig:hab-against-temperature, chấm nào từ 375 °C trở đi cũng nằm trên đường của nó. (Hai chấm ở 10 atm ngoài cùng bên trái, ở 325 và 350 °C, nằm dưới đường chỉ một sợi tóc.) Một sai lệch lúc nào cũng nghiêng về một phía thì không phải là xui. Nó có lí do, và lí do ấy đáng đi tìm.
+Từ ba con số cho 25 °C, bạn đã đi đến 400 °C và 100 atm, và chỉ lệch 4 đến 7 phần trăm của giá trị. Đó là một thắng lợi. Nhưng cả bốn số đo đều *cao hơn* số tính ra, và trong @fig:hab-against-temperature, chấm nào từ 375 °C trở đi cũng nằm cao hơn đường của nó. (Hai chấm ở 10 atm ngoài cùng bên trái, ở 325 và 350 °C, nằm dưới đường chỉ một sợi tóc.) Một sai lệch lúc nào cũng nghiêng về một phía thì không phải là xui. Nó có lí do, và lí do ấy đáng đi tìm.
 
 ::: figure fig:hab-ideal-and-measured {fig=t4-04-ideal-and-measured width=1}
 Phần đo được chia cho phần tính ra. Nếu phép tính hoàn hảo thì mọi chấm đều nằm trên vạch thấp nhất.
