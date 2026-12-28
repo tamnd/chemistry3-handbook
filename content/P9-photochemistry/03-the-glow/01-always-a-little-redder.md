@@ -67,7 +67,7 @@ Is there never an exception? For the tops of the bands, hardly. For a *single* p
 A nanometre is not worth the same everywhere. In the ultraviolet 30 nm are a large step in energy, and in the red they are a small one. @fig:glo-two-units shows one shift of 1,500 cm⁻¹ at four places of the spectrum. In nanometres it grows from 14 to 82.
 
 ::: figure fig:glo-two-units {fig=p9-03-shift-in-two-units width=1}
-The same shift of 1,500 cm⁻¹ at four places. The left scale shows it in wavenumbers, where all four bars are equal. The right scale shows it in nanometres.
+The same shift of 1,500 cm⁻¹ at four places. Left, in wavenumbers, all four bars are equal. Right, in nanometres, they grow.
 :::
 
 So when two dyes are compared, compare wavenumbers. When you choose a filter for an instrument, take nanometres, for this is what is printed on filters.

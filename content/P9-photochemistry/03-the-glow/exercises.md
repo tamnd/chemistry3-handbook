@@ -154,7 +154,7 @@ For @exr:glo-triangle-band. An invented band.
 :::
 
 ::: figure fig:glo-problem-moving {fig=p9-03-problem-moving-glow width=1}
-For @exr:glo-moving-glow. The dots are the invented measurements of the table.
+For @exr:glo-moving-glow. The open rings are the invented measurements of the table.
 :::
 
 ::: exercise exr:glo-shadow-does-not-fit {level=3 kind=data}

@@ -55,7 +55,7 @@ Notice what happened to the Stokes shift. It is measured from top to top. In thi
 Here is a test that needs no numbers. Draw both curves on an axis of wavenumbers, and fold the paper along the crossing. If the rule holds, the curves fall on each other.
 
 ::: figure fig:glo-fold {fig=p9-03-fold-the-paper width=1 interactive=fold-the-paper}
-The glow of the yellow and of the blue protein, folded over on the way in. The curves are measured [@fpbasespectra2026]. The yellow one fits well, down to its shoulder. The blue one fits in the place of its hills and not in their heights, and far to the left the way in has light that the mirror does not have. In the reader you move the fold line.
+The glow of the yellow and of the blue protein, folded over on the way in. The curves are measured [@fpbasespectra2026]. The yellow one fits well, down to its shoulder. The blue one fits in the place of its hills and not in their heights, and beyond 24,000 cm⁻¹ the way in is much stronger than the folded glow. In the reader you move the fold line.
 :::
 
 The yellow protein is nearly perfect. The top, the shoulder, even the slope come out right. The blue one has its hills in the right places, but not with the right heights. And at 400 nm the way in is still strong, where the folded glow has almost ended. Nobody should be surprised. The rule assumed two equal springs, one kind of step and a molecule that keeps still. A dye has dozens of ways to shake.
