@@ -34,7 +34,7 @@ $\Delta$ is the distance of the two lowest levels of the atom [@nistatomiclevels
 
 | Atom at the edge | squared | $\tau_\mathrm{T}$ by the rule | $\tau_\mathrm{T}$ by the repaired rule | measured |
 | --- | ---: | ---: | ---: | ---: |
-| Fluorine | 0.0120 | 0.52 s | 0.34 s | 1.0 s |
+| Fluorine | 0.0120 | 0.52 s | 0.35 s | 1.0 s |
 | Chlorine | 0.0573 | 0.11 s | 0.10 s | not in the paper |
 | Bromine | 1 | 6.3 ms | 6.3 ms | 6.3 ms |
 | Iodine | 4.26 | 1.5 ms | 1.5 ms | not in the paper |

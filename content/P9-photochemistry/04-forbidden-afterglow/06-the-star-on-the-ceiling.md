@@ -72,7 +72,7 @@ Only one of the two is safe by itself. Think of the NPB in its hard plastic. It 
 *Three words that sound alike.* A *phosphor* is a solid that turns one light into another, and it needs no afterglow at all. The yellow powder in a white lamp must not have one. *Phosphorescence* is light with a change of spin, and in older books and in shops it is each light that stays. *Phosphorus* is an element, which glows in air in the dark because its vapour reacts with oxygen (@sec:pho-what-glows). All three come from the Greek for "bringer of light", and none of them contains either of the others.
 :::
 
-How does the electron get from the trap to the centre? Must it go through the band, or can it step over when the two are close? Which fault is the trap in strontium aluminate, a missing oxygen atom or the dysprosium? In 2010 there were at least four models, and the measurements could not decide between them [@eeckhout2010]. Nine years later the matter was still under discussion [@yang2019]. The toy on the ceiling is ahead of the theory.
+How does the electron get from the trap to the centre? Must it go through the band, or can it step over when the two are close? Which fault is the trap in strontium aluminate, a missing oxygen atom or the dysprosium? In 2010 there were at least four models, and the measurements could not decide between them [@eeckhout2010]. Nine years later the matter was still under discussion [@du2019]. The toy on the ceiling is ahead of the theory.
 
 ## Check yourself
 
