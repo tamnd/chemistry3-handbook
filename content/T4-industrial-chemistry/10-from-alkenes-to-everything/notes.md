@@ -40,7 +40,7 @@ The Wacker process is a good place to teach the difference between a reagent and
 
 ## Where it goes
 
-Chapter 11 takes benzene, and with it the unit of the foam cup. Chapter 12 makes acetic acid from methanol with a second dissolved metal, and there the customer of ethanal goes. Chapter 13 asks where ethene can come from without oil. Volume M1 has the chains, Volume T5 has silver as a surface, and I3 counts the electrons round a metal.
+Chapter 11 takes benzene, and with it the unit of the foam cup. Chapter 12 makes acetic acid from methanol with a second dissolved metal, and there the customer of ethanal goes. Chapter 12 shows a way to ethene that needs no oil, by way of methanol, and Chapter 13 asks what hydrogen from water would cost. Volume M1 has the chains, Volume T5 has silver as a surface, and I3 counts the electrons round a metal.
 
 ## Other books
 

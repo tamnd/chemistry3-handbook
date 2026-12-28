@@ -32,7 +32,7 @@ The two labs use paper and a pencil, and nobody has tested them with a class.
 
 ## Where it goes
 
-Chapter 8 fills the other two numbers of the bag. Chapter 14 comes back to stores beside a town and asks who must be told. What nitrate does in a lake is told in Volume E2, and what nitrous oxide does in the air in Volume E1. The other road to nitrogen, with bacteria and without a flame, was in Chapter 4 (@sec:hab-same-end).
+Chapter 8 fills the other two numbers of the bag. Chapter 14 comes back to stores beside a town and asks who must be told. What nitrate does in a lake is told in Volume E2, and what nitrous oxide does in the air in Volume E5. The other road to nitrogen, with bacteria and without a flame, was in Chapter 4 (@sec:hab-same-end).
 
 ## Talk about it
 
