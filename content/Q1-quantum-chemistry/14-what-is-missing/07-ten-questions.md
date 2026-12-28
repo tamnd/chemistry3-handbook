@@ -10,7 +10,7 @@ A chemist does not ask for "the correlation energy". A chemist asks for a colour
 
 ::: lab lab:mis-ten-questions (Which volume do you open?) {kind=activity materials=none}
 
-You need a pencil and a sheet of paper. In a group, write each question on a slip of its own. It uses no chemical. Keep the pencil and the slips away from a child under six years, because a small child can choke on them.
+You need a pencil and a sheet of paper. In a group, write each question on a slip of its own. Keep the pencil and the slips away from a child under six years, because a small child can choke on them.
 
 **The volumes.**
 
