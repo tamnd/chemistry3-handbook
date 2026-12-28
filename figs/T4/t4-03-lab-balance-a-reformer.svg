@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure t4-03-lab-balance-a-reformer from figs/T4/t4-03-lab-balance-a-reformer.py, function way; fig:rfm-lab-cards -->
-<metadata id="m3-figure">{"name": "t4-03-lab-balance-a-reformer", "source": "figs/T4/t4-03-lab-balance-a-reformer.py", "function": "way", "labels": ["fig:rfm-lab-cards"], "sha256": "3d2ff8d13cc21fd138aa09af5c367a9626c456fa5f30d40cfef3da6ab8ff1799", "kind": "drawing", "alt": "A sheet with three fields. On the left lie three cards of methane and nine of water. An arrow leads to the field after the reformer, with three cards of carbon monoxide, three cards of three hydrogen and six of water. A second arrow leads to the field after the shift, with three cards of carbon dioxide, three cards of three hydrogen, three cards of one hydrogen and three of water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-lab-balance-a-reformer", "source": "figs/T4/t4-03-lab-balance-a-reformer.py", "function": "way", "labels": ["fig:rfm-lab-cards"], "sha256": "6d014f591776b4c5c1aae3c7e13144c8277600ab233ea1e66b25406872ef099b", "kind": "drawing", "alt": "A sheet with three fields. On the left lie three cards of methane and nine of water. An arrow leads to the field after the reformer, with three cards of carbon monoxide, three cards of three hydrogen and six of water. A second arrow leads to the field after the shift, with three cards of carbon dioxide, three cards of three hydrogen, three cards of one hydrogen and three of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

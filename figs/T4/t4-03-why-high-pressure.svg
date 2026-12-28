@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.38pt" height="190.19pt" viewBox="0 0 368.38 190.19">
 <!-- figure t4-03-why-high-pressure from figs/T4/t4-03-why-high-pressure.py, function way; fig:rfm-why-pressure -->
-<metadata id="m3-figure">{"name": "t4-03-why-high-pressure", "source": "figs/T4/t4-03-why-high-pressure.py", "function": "way", "labels": ["fig:rfm-why-pressure"], "sha256": "f578d7d566ecdf05fb86ed210ded3debc977d85c7a3615693805b98bb4111403", "kind": "drawing", "alt": "Two ways to a gas at 25 bar, with the least work for one mole of methane. Press first: one mole of methane takes 8 kilojoules, and three moles of liquid water take a tenth of a kilojoule. Press later: four moles of hydrogen take 32 kilojoules. But at 25 bar 80 percent of the methane reacts, and at 1 bar nearly all."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-why-high-pressure", "source": "figs/T4/t4-03-why-high-pressure.py", "function": "way", "labels": ["fig:rfm-why-pressure"], "sha256": "8d5c5847d8e91a83cc8fc6fe51bc42a2feb87134463c9d3046b13da3e9dd4d5f", "kind": "drawing", "alt": "Two ways to a gas at 25 bar, with the least work for one mole of methane. Press first: one mole of methane takes 8 kilojoules, and three moles of liquid water take a tenth of a kilojoule. Press later: four moles of hydrogen take 32 kilojoules. But at 25 bar 80 percent of the methane reacts, and at 1 bar nearly all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

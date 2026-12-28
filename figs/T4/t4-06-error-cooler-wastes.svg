@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="227.07pt" viewBox="0 0 372.43 227.07">
 <!-- figure t4-06-error-cooler-wastes from figs/T4/t4-06-error-cooler-wastes.py, function way; fig:cnt-error-cooler-wastes -->
-<metadata id="m3-figure">{"name": "t4-06-error-cooler-wastes", "source": "figs/T4/t4-06-error-cooler-wastes.py", "function": "way", "labels": ["fig:cnt-error-cooler-wastes"], "sha256": "32cdd8bac3bc1ded25d078c861b7121296d3f237d4e1aae1adf22343e91eedd5", "kind": "graph", "alt": "Two maps side by side with the same falling curve. On the left, marked with a cross, one tall bed without coolers: the line starts at 420 degrees Celsius and stops on the curve at 65 percent. On the right, marked with a hook, four beds with coolers: the staircase with the same slope ends at 98.2 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-error-cooler-wastes", "source": "figs/T4/t4-06-error-cooler-wastes.py", "function": "way", "labels": ["fig:cnt-error-cooler-wastes"], "sha256": "c91a2cbdd429275cf8b591d79d3c7745fd13665c2c7f1400780cd75862a1fe3c", "kind": "graph", "alt": "Two maps side by side with the same falling curve. On the left, marked with a cross, one tall bed without coolers: the line starts at 420 degrees Celsius and stops on the curve at 65 percent. On the right, marked with a hook, four beds with coolers: the staircase with the same slope ends at 98.2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

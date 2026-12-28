@@ -87,7 +87,7 @@ def six(c):
 def stairs(c):
     page(c, FULL, 2.8)
     p = Plot(c, (0.9, 0.9, 13.3, 6.3), (0, 100), (0, 100))
-    p.axes((), (), "", "free energy at 20 °C")
+    p.axes((), (), "", "free energy at 0 °C")
     x = np.linspace(0, 97, 600)
     base = 80 - 18 / (1 + np.exp(-(x - 17.5) / 1.6)) - 20 / (1 + np.exp(-(x - 42) / 1.6)) - 28 / (1 + np.exp(-(x - 69) / 1.6))
     bump = 11 * np.exp(-((x - 13.0) / 3.2) ** 2) + 21 * np.exp(-((x - 38.5) / 3.6) ** 2) + 34 * np.exp(-((x - 65.0) / 4.2) ** 2)

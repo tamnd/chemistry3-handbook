@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t4-07-three-kinds-of-cell from figs/T4/t4-07-three-kinds-of-cell.py, function f; fig:brn-kinds -->
-<metadata id="m3-figure">{"name": "t4-07-three-kinds-of-cell", "source": "figs/T4/t4-07-three-kinds-of-cell.py", "function": "f", "labels": ["fig:brn-kinds"], "sha256": "262847aea82db8ecc62dad6ec52da3c87881c3048295e9c3417c9319bebfb264", "kind": "drawing", "alt": "Three cells side by side. First: a mat of fibres in the middle, salt water seeps through it, below it the words soda with salt in it, asbestos dust. Second: a stream of mercury at the bottom carries sodium into a second vessel, below it mercury gets lost. Third: a thin sheet, only sodium passes, below it needs clean salt water."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-three-kinds-of-cell", "source": "figs/T4/t4-07-three-kinds-of-cell.py", "function": "f", "labels": ["fig:brn-kinds"], "sha256": "3de8f88335996edc8d3bf376c8b5e40fc0c4dc924ca4e695919ec7b847295cd5", "kind": "drawing", "alt": "Three cells side by side. First: a mat of fibres in the middle, salt water seeps through it, below it the words soda with salt in it, asbestos dust. Second: a stream of mercury at the bottom carries sodium into a second vessel, below it mercury gets lost. Third: a thin sheet, only sodium passes, below it needs clean salt water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

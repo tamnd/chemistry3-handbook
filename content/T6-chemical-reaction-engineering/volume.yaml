@@ -1,0 +1,30 @@
+code: T6
+title: Chemical Reaction Engineering
+description: >-
+  A molecule goes into a vessel and comes out changed, or it comes out as it was. What does it meet inside, and for how long? This volume asks the same question of a stirred tank, a tube, a bed of grains, a pore and a bubble. You draw the way of a few molecules first, then you write one balance, and then you compute one vessel to the end. You will see why the same reaction needs a tank more than twenty times as large as a tube, why a warm vessel can have two answers to the same settings, and why a large vessel cannot get rid of the heat that a small one loses without help. You take a curve of salt that somebody measured at the outlet of a real vessel and say what the vessel will do, with the range that such a curve allows. The volume explains reactors. It does not teach how to run one.
+slug: chemical-reaction-engineering
+level: undergraduate
+year: 4
+budget: 420                      # the number of the catalogue; the plan needs more and gets a new number from the built Chapters 1 and 7 (plan, Section 2.3)
+prerequisites: [T2, P4]
+math3: [C1]
+phys3: []
+cas: [48, 67]
+units: SI
+lean_lib: T6
+thermo: nbs270
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-tank-or-tube
+  - 02-rate-from-data
+  - 03-many-tanks-many-reactions
+  - 04-reactors-with-heat
+  - 05-two-steady-states
+  - 06-runaway
+  - 07-residence-time
+  - 08-mixing-models
+  - 09-inside-a-pellet
+  - 10-outside-a-pellet
+  - 11-packed-fluid-and-trickle-beds
+  - 12-gas-and-liquid
+  - 13-reactors-that-forget

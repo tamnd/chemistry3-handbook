@@ -58,7 +58,7 @@ Trung bình là 15, với độ phân tán $\tfrac12\sqrt{30} = 2{,}7$. Ở đâ
 *(c)* Mỗi hình là một cách, và hai hình có cùng một xác suất. Theo nghĩa này thì bạn ấy sai. Còn *số chỉ* "bên trái có 4" có xác suất gấp 6,25 lần số chỉ "bên trái có 6", vì số hình thuộc về nó nhiều gấp 6,25 lần. Theo nghĩa này thì bạn ấy đúng.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:thr-four-shares
 *(a)* $-(\tfrac12\ln\tfrac12 + \tfrac14\ln\tfrac14 + 2\times\tfrac18\ln\tfrac18) = 1{,}213$. Tính theo $\ln2$ thì là $\tfrac12\times1 + \tfrac14\times2 + \tfrac14\times3 = 1{,}75$. Trung bình bạn cần 1,75 câu hỏi loại "có hay không" để tìm ra trạng thái của một vật. Trước hết hỏi "trạng thái 1 phải không?", rồi "trạng thái 2 phải không?", rồi "trạng thái 3 phải không?".

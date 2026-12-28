@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t4-08-sulfate-way from figs/T4/t4-08-sulfate-way.py, function f; fig:ore-sulfate -->
-<metadata id="m3-figure">{"name": "t4-08-sulfate-way", "source": "figs/T4/t4-08-sulfate-way.py", "function": "f", "labels": ["fig:ore-sulfate"], "sha256": "8d2690652d05bf5dd12bcc9639840baaab25f22e1e30300b0b9316ca0c4ea22d", "kind": "drawing", "alt": "Bands whose widths are masses. In from the left: 1.90 tonnes of ilmenite, 2.46 of sulfuric acid and 1.35 of water. Out to the right: 1.00 tonne of white pigment on top, 3.48 tonnes of green iron salt, and 1.23 tonnes of thin acid."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-sulfate-way", "source": "figs/T4/t4-08-sulfate-way.py", "function": "f", "labels": ["fig:ore-sulfate"], "sha256": "d9276262b802ca0709c712f6838e0c35b6b0407443b4879979c9376c145608a4", "kind": "drawing", "alt": "Bands whose widths are masses. In from the left: 1.90 tonnes of ilmenite, 2.46 of sulfuric acid and 1.35 of water. Out to the right: 1.00 tonne of white pigment on top, 3.48 tonnes of green iron salt, and 1.23 tonnes of thin acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

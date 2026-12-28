@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure t4-08-reserves-went-up from figs/T4/t4-08-reserves-went-up.py, function f; fig:ore-went-up -->
-<metadata id="m3-figure">{"name": "t4-08-reserves-went-up", "source": "figs/T4/t4-08-reserves-went-up.py", "function": "f", "labels": ["fig:ore-went-up"], "sha256": "788363ee2371583a86d3fdbaf49ef6b83d4f26aba033eb67d1837afdec41b994", "kind": "graph", "alt": "Four bars for the reserve of phosphate rock in billion tonnes: sheet of 2000: 12, 2020: 69, 2022: 71, 2025: 74. At the right a thin bar: 4.7, all rock that was dug between the first sheet and the last."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-reserves-went-up", "source": "figs/T4/t4-08-reserves-went-up.py", "function": "f", "labels": ["fig:ore-went-up"], "sha256": "49dcf65e4008b304edc9f5f059508e7cc8e11c79f6b508c1aaf6029c1816675b", "kind": "graph", "alt": "Four bars for the reserve of phosphate rock in billion tonnes: sheet of 2000: 12, 2020: 69, 2022: 71, 2025: 74. At the right a thin bar: 4.7, all rock that was dug between the first sheet and the last."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

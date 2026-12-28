@@ -1,0 +1,16 @@
+key: rayan2020
+type: article
+authors: [Ahmed Rayan, Noha Morsy]
+title: "Thermal inactivation kinetics of peroxidase and polyphenol oxidase from pomegranate arils (Punica granatum L. cv. Wonderful)"
+journal: "Journal of Food Biochemistry"
+volume: "44"
+number: "10"
+year: 2020
+pages: "e13428"
+doi: "10.1111/jfbc.13428"
+url: "https://doi.org/10.1111/jfbc.13428"
+accessed: 2026-12-28
+open: false
+note: "The summary was read, the paper was not: best temperature 25 °C with pyrogallol, activation energy 113 kJ/mol for the loss."
+uses:
+  E3/06: "The browning enzyme of the pomegranate."

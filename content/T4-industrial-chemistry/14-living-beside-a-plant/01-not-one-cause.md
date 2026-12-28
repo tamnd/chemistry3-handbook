@@ -40,7 +40,7 @@ Zone A had 736 residents, and all of them had to go. Zone B had 4,737. They coul
 
 ## Five things that should have held {#sec:rtk-five-off}
 
-In the night from 2 to 3 December 1984 a poisonous gas came out of a tank at Bhopal in India. The plant made pesticides, and the gas was methyl isocyanate. It burns the eyes and the lungs [@wikipediabhopal2026]. About 200,000 people breathed it [@murthy2014]. The counts of the dead go from 2,259 to more than 8,000, and it depends on who counted and until when [@wikipediabhopal2026].
+In the night from 2 to 3 December 1984 a poisonous gas came out of a tank at Bhopal in India. The plant made pesticides, and the gas was methyl isocyanate. It burns the eyes and the lungs [@wikipediabhopal2026]. About 200,000 people breathed it [@murthy2014]. The official count of those who died at once is 2,259. A clinic in the city estimates 8,000 deaths in the first weeks and 8,000 more since then [@wikipediabhopal2026]. So it depends on who counted, and until when.
 
 This plant had what a plant needs to keep such a gas inside. @fig:rtk-five-systems-off says in which state it was.
 
@@ -62,7 +62,7 @@ One insurer had looked at the firm, found faults that were not repaired, and end
 
 ## The same five lines {#sec:rtk-five-lines}
 
-Four places, four decades, four countries' laws. Put them into the same five lines, and they begin to look alike.
+Four places in four countries, over about forty years. Put them into the same five lines, and they begin to look alike.
 
 | | Flixborough, 1974 | Seveso, 1976 | Bhopal, 1984 | West, 2013 |
 | :------------- | :----------------- | :----------------- | :----------------- | :----------------- |

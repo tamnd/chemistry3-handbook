@@ -1,0 +1,14 @@
+key: velders2007
+type: "article"
+authors: ["Guus J. M. Velders", "Stephen O. Andersen", "John S. Daniel", "David W. Fahey", "Mack McFarland"]
+title: "The importance of the Montreal Protocol in protecting climate"
+journal: "Proceedings of the National Academy of Sciences"
+volume: 104
+number: 12
+pages: "4814-4819"
+year: 2007
+doi: "10.1073/pnas.0610328104"
+open: true
+note: "The abstract was read."
+uses:
+  T3/12: "The treaty also helped the climate."

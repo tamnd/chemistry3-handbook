@@ -8,7 +8,7 @@ title: The kit and the rules
 
 | Lab | Things |
 | ---------------------------- | -------------------------------------------- |
-| one bowl, three groups (@lab:btl-one-bowl-three-groups) | two open bowls, water, 100 g of table salt, a spoon, a measuring jug, a kitchen scale, scissors, a tray, eight pieces of clean stiff packaging, two pairs of safety glasses |
+| one bowl, three groups (@lab:btl-one-bowl-three-groups) | two open bowls, water, 100 g of table salt, a spoon, a measuring jug, a kitchen scale, scissors, a tray with an edge, a towel, eight pieces of clean stiff packaging, two pairs of safety glasses, paper, a pencil |
 | a band on a stand (@lab:hrd-band-on-a-stand) | two new thin rubber bands, ten sheets of card, a small paper bag with a cord, a heavy chair with an open back, some books for its seat, a cushion, a ruler, a pencil, two pairs of safety glasses |
 | chance with digits (@lab:flr-chance-with-digits), arms on paper (@lab:gel-arms-on-paper), a life by dice (@lab:rdc-life-by-dice) | paper, a pencil, one die |
 

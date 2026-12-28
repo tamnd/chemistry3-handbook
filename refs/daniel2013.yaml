@@ -1,0 +1,16 @@
+key: daniel2013
+type: article
+authors: [Roy M Daniel, Michael J Danson]
+title: "Temperature and the catalytic activity of enzymes: a fresh understanding"
+journal: "FEBS Letters"
+volume: "587"
+number: "17"
+year: 2013
+pages: "2738-2743"
+doi: "10.1016/j.febslet.2013.06.027"
+url: "https://doi.org/10.1016/j.febslet.2013.06.027"
+accessed: 2026-12-28
+open: false
+note: "The summary was read, the paper was not: a step between the active and the lost enzyme, which can go back."
+uses:
+  E3/06: "The race is not the whole story of the hill."

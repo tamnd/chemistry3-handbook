@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure t4-10-selectivity-and-carbon from figs/T4/t4-10-selectivity-and-carbon.py, function views; fig:ole-selectivity-and-carbon -->
-<metadata id="m3-figure">{"name": "t4-10-selectivity-and-carbon", "source": "figs/T4/t4-10-selectivity-and-carbon.py", "function": "views", "labels": ["fig:ole-selectivity-and-carbon"], "sha256": "8f023c3ab02b8014b4fffe02bb1488537ad908fbec8c13c53236c646f850c50f", "kind": "graph", "alt": "Two falling curves against the selectivity from 60 to 100 percent. Ethene falls from 1.06 to 0.64 tonnes, with 0.80 at 80 percent and 0.71 at 90. Carbon dioxide falls from 1.33 tonnes to zero, with 0.50 at 80 percent and 0.22 at 90."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-selectivity-and-carbon", "source": "figs/T4/t4-10-selectivity-and-carbon.py", "function": "views", "labels": ["fig:ole-selectivity-and-carbon"], "sha256": "731c7a873d31c2f2e3d0612b1a655e568ef8ef18ba2a2e34fdd38aab138ca22f", "kind": "graph", "alt": "Two falling curves against the selectivity from 60 to 100 percent. Ethene falls from 1.06 to 0.64 tonnes, with 0.80 at 80 percent and 0.71 at 90. Carbon dioxide falls from 1.33 tonnes to zero, with 0.50 at 80 percent and 0.22 at 90."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

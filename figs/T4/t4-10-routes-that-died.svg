@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.97pt" height="255.67pt" viewBox="0 0 358.97 255.67">
 <!-- figure t4-10-routes-that-died from figs/T4/t4-10-routes-that-died.py, function views; fig:ole-routes-that-died -->
-<metadata id="m3-figure">{"name": "t4-10-routes-that-died", "source": "figs/T4/t4-10-routes-that-died.py", "function": "views", "labels": ["fig:ole-routes-that-died"], "sha256": "0a8c68143c3840bb249d3bc8bef03704d96bc700d613d14384f2c7ad1ba58da7", "kind": "graph", "alt": "A time line from 1910 to today with six products, each with an old way and a newer one. Ethylene oxide over chlorine from 1914, over silver from 1937. Ethanol with sulfuric acid from 1930, directly from 1947. Ethanal with mercury from 1932 to 1968, with palladium from 1960. Butanal with cobalt from 1938, with rhodium since the 1970s. Vinyl acetate and vinyl chloride first from acetylene, then from ethene, with soft ends."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-routes-that-died", "source": "figs/T4/t4-10-routes-that-died.py", "function": "views", "labels": ["fig:ole-routes-that-died"], "sha256": "6c0a081c664b011b4441a256170ba184adc3361822d8afd5011cab6222b5c7bf", "kind": "graph", "alt": "A time line from 1910 to today with six products, each with an old way and a newer one. Ethylene oxide over chlorine from 1914, over silver from 1937. Ethanol with sulfuric acid from 1930, directly from 1947. Ethanal with mercury from 1932 to 1968, with palladium from 1960. Butanal with cobalt from 1938, with rhodium since the 1970s. Vinyl acetate and vinyl chloride first from acetylene, then from ethene, with soft ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

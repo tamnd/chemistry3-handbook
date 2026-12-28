@@ -3,52 +3,52 @@
 uses: space
 inputs:
   - key: pairs
-    label: {en: "Shared pairs: 1 for chlorine, 2 for oxygen", vi: "Số cặp dùng chung: 1 cho chlorine, 2 cho oxygen"}
+    label: {en: "Shared pairs: 1 for chlorine, 2 for oxygen", vi: "Số cặp chung: 1 cho chlorine, 2 cho oxygen"}
     min: 1
     max: 2
     step: 1
     start: 1
   - key: apart
-    label: {en: "Pull the cubes apart, in percent", vi: "Kéo hai khối ra xa, theo phần trăm"}
+    label: {en: "Pull the cubes apart, in percent", vi: "Kéo hai hình lập phương ra xa, tính bằng phần trăm"}
     min: 0
     max: 100
     step: 5
     start: 100
   - key: turn
-    label: {en: "Turn, in degrees", vi: "Xoay, theo độ"}
+    label: {en: "Turn, in degrees", vi: "Xoay, tính bằng độ"}
     min: -180
     max: 180
     step: 5
     start: 20
   - key: tilt
-    label: {en: "Tilt, in degrees", vi: "Nghiêng, theo độ"}
+    label: {en: "Tilt, in degrees", vi: "Nghiêng, tính bằng độ"}
     min: -90
     max: 90
     step: 5
     start: 15
 readout:
   - key: all
-    label: {en: "Outer electrons of the pair of atoms", vi: "Số electron ngoài của cả hai nguyên tử"}
+    label: {en: "Outer electrons of the pair of atoms", vi: "Số electron ngoài cùng của cả hai nguyên tử"}
     digits: 0
   - key: shared
     label: {en: "Electrons that count for both", vi: "Số electron tính cho cả hai"}
     digits: 0
   - key: each
-    label: {en: "Electrons at each cube", vi: "Số electron ở mỗi khối"}
+    label: {en: "Electrons at each cube", vi: "Số electron ở mỗi hình lập phương"}
     digits: 0
 say:
   edge:
     en: "One edge, two shared electrons. Count the corners of each cube: eight and eight, with only 14 electrons."
-    vi: "Một cạnh, hai electron dùng chung. Hãy đếm các đỉnh của mỗi khối: tám và tám, chỉ với 14 electron."
+    vi: "Một cạnh, hai electron chung. Hãy đếm các góc của mỗi hình: tám và tám, chỉ với 14 electron."
   face:
     en: "One face, four shared electrons. Each cube has eight, with only 12 electrons."
-    vi: "Một mặt, bốn electron dùng chung. Mỗi khối có tám, chỉ với 12 electron."
+    vi: "Một mặt, bốn electron chung. Mỗi hình có tám, chỉ với 12 electron."
   open-edge:
     en: "Seven and seven. Each cube has one empty corner. Push them together."
-    vi: "Bảy và bảy. Mỗi khối có một đỉnh trống. Hãy đẩy chúng lại gần nhau."
+    vi: "Bảy và bảy. Mỗi hình có một góc trống. Hãy đẩy chúng lại gần nhau."
   open-face:
     en: "Six and six. Each cube has two empty corners. Push them together."
-    vi: "Sáu và sáu. Mỗi khối có hai đỉnh trống. Hãy đẩy chúng lại gần nhau."
+    vi: "Sáu và sáu. Mỗi hình có hai góc trống. Hãy đẩy chúng lại gần nhau."
 # Counted by hand from the description in the paper: 7 and 7 electrons, 6 and 6 electrons.
 checks:
   - in: {pairs: 1, apart: 0, turn: 20, tilt: 15}

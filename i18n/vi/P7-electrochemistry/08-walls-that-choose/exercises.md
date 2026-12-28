@@ -45,7 +45,7 @@ Lấy một bức tường mất $8\times10^{-11}$ mol $\ce{K+}$ trên mỗi xen
 :::
 
 ::: exercise exr:wal-flux-and-voltage {level=2 kind=data views=true}
-Hãy dùng @fig:wal-flux-against-voltage. (a) Đọc các điện áp mà ở đó từng đường trong ba đường cắt mức không, và nói bằng lời mỗi điện áp có nghĩa gì. (b) Đọc cả hai thông lượng ở −78 mV. Bạn nhận ra điều gì? (c) Một tế bào mở thêm cửa, và $P_{\ce{Na}}$ tăng gấp đôi. Vẽ đường mới của ion sodium và tổng mới. Điểm không dời về phía nào? (d) Tính nó bằng @eq:wal-goldman rồi so với hình bạn vẽ.
+Hãy dùng @fig:wal-flux-against-voltage. (a) Đọc các điện áp mà ở đó từng đường trong ba đường cắt mức 0, và nói bằng lời mỗi điện áp có nghĩa gì. (b) Đọc cả hai thông lượng ở −78 mV. Bạn nhận ra điều gì? (c) Một tế bào mở thêm cửa, và $P_{\ce{Na}}$ tăng gấp đôi. Vẽ đường mới của ion sodium và tổng mới. Điểm không dời về phía nào? (d) Tính nó bằng @eq:wal-goldman rồi so với hình bạn vẽ.
 :::
 
 ::: exercise exr:wal-where-are-the-volts {level=2 kind=estimation}
@@ -59,7 +59,7 @@ Hãy dùng @fig:wal-flux-against-voltage. (a) Đọc các điện áp mà ở đ
 ## Bài dài {#sec:wal-longer-ones}
 
 ::: exercise exr:wal-flux-in-a-field {level=3 kind=derivation}
-Hãy suy ra @eq:wal-flux-plus. Một ion có một điện tích dương đi qua một bức tường dày $d$. Điện thế đi theo một đường thẳng từ $\Delta\varphi$ ở bên trong xuống không ở bên ngoài. Ở mỗi độ sâu $x$, ion vừa toả ra vừa bị điện trường đẩy:
+Hãy suy ra @eq:wal-flux-plus. Một ion có một điện tích dương đi qua một bức tường dày $d$. Điện thế đi theo một đường thẳng từ $\Delta\varphi$ ở bên trong xuống 0 ở bên ngoài. Ở mỗi độ sâu $x$, ion vừa toả ra vừa bị điện trường đẩy:
 $$ J = -D\Bigl(\frac{\mathrm{d}c}{\mathrm{d}x} - \frac{u}{d}\,c\Bigr). $$
 Ở trạng thái dừng, $J$ như nhau ở mọi độ sâu. Trong tường, sát mặt nước, nồng độ bằng $\beta$ lần nồng độ trong nước. (a) Giải ra $c(x)$. (b) Dùng hai đầu để tìm $J$. (c) $P$ viết theo $D$, $\beta$ và $d$ là gì? (d) Thử kết quả ở $u = 0$ và ở một $u$ dương lớn, rồi nói bằng lời chuyện gì xảy ra ở đó.
 :::

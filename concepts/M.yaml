@@ -310,7 +310,7 @@
     vi: mạng Bravais
   forms:
     en: [Bravais lattices]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/02-seven-systems-fourteen-lattices
   prerequisites: [primitive-cell, plane-lattice]
 - id: screw-axis
   term:
@@ -318,7 +318,7 @@
     vi: trục xoắn
   forms:
     en: [screw axes]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/03-turn-and-climb
   prerequisites: [symmetry-operation, bravais-lattice]
 - id: glide-plane
   term:
@@ -326,7 +326,7 @@
     vi: mặt trượt
   forms:
     en: [glide planes]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/03-turn-and-climb
   prerequisites: [symmetry-operation, bravais-lattice]
 - id: space-group
   term:
@@ -334,7 +334,7 @@
     vi: nhóm không gian
   forms:
     en: [space groups]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/04-reading-a-symbol
   prerequisites: [plane-group, screw-axis, glide-plane]
 - id: asymmetric-unit
   term:
@@ -342,7 +342,7 @@
     vi: đơn vị bất đối xứng
   forms:
     en: [asymmetric units]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/05-one-molecule-fills-the-cell
   prerequisites: [space-group, fractional-coordinate]
 - id: packing-fraction
   term:
@@ -458,7 +458,7 @@
     vi: vùng năng lượng
   forms:
     en: [energy bands]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/03-the-band
   prerequisites: [molecular-orbital, huckel-method, metallic-bond]
 - id: density-of-states
   term:
@@ -466,7 +466,7 @@
     vi: mật độ trạng thái
   forms:
     en: [densities of states]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/04-where-the-levels-crowd
   prerequisites: [energy-band]
 - id: band-gap
   term:
@@ -474,7 +474,7 @@
     vi: vùng cấm
   forms:
     en: [band gaps]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/05-a-chain-that-pairs
   prerequisites: [energy-band]
 - id: peierls-distortion
   term:
@@ -482,7 +482,7 @@
     vi: biến dạng Peierls
   forms:
     en: [Peierls distortions]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/05-a-chain-that-pairs
   prerequisites: [band-gap, jahn-teller-theorem]
 - id: valence-band
   term:

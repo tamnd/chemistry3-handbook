@@ -1,0 +1,14 @@
+key: ye2015
+type: "article"
+authors: ["Xiaoyun Ye", "Lee-Yang Wong", "Josh Kramer", "Xiaoliu Zhou", "Tao Jia", "Antonia M. Calafat"]
+title: "Urinary Concentrations of Bisphenol A and Three Other Bisphenols in Convenience Samples of U.S. Adults during 2000-2014"
+journal: "Environmental Science & Technology"
+volume: 49
+number: 19
+pages: "11834-11839"
+year: 2015
+doi: "10.1021/acs.est.5b02135"
+open: false
+note: "The abstract was read. 616 samples from eight years between 2000 and 2014, United States."
+uses:
+  T3/12: "An earlier look at the same change."

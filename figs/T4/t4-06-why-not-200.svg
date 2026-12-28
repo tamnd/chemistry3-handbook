@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t4-06-why-not-200 from figs/T4/t4-06-why-not-200.py, function way; fig:cnt-why-not-200 -->
-<metadata id="m3-figure">{"name": "t4-06-why-not-200", "source": "figs/T4/t4-06-why-not-200.py", "function": "way", "labels": ["fig:cnt-why-not-200"], "sha256": "fac8a9019f7e242407c6177137a6dce1d9e81a90e76809c4da781c8069730609", "kind": "graph", "alt": "A graph from 200 to 750 degrees Celsius with two curves. The conversion at equilibrium stays near 100 percent up to 400 degrees and then falls to 26 percent at 750. The speed is nearly zero at 200 and at 300 degrees and climbs steeply from about 400 degrees on. The parts below 420 and above 620 degrees are grey. Between them is the window in which the catalyst works."}</metadata>
+<metadata id="m3-figure">{"name": "t4-06-why-not-200", "source": "figs/T4/t4-06-why-not-200.py", "function": "way", "labels": ["fig:cnt-why-not-200"], "sha256": "fbd6a5afabac050fe9fb5dde819268084fa3cbd984e8918c86d33c9614f6ee7e", "kind": "graph", "alt": "A graph from 200 to 750 degrees Celsius with two curves. The conversion at equilibrium stays near 100 percent up to 400 degrees and then falls to 26 percent at 750. The speed is nearly zero at 200 and at 300 degrees and climbs steeply from about 400 degrees on. The parts below 420 and above 620 degrees are grey. Between them is the window in which the catalyst works."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

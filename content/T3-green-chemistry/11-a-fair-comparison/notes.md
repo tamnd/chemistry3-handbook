@@ -22,7 +22,7 @@ Three years later the same question was computed again with newer habits [@uknap
 
 *From tables.* The factors of the United Kingdom are those of 2025 [@ukfactors2025]. Puerto Rico is from the table eGRID for 2023 [@egrid2023].
 
-*Computed.* All ties, all shares, and the counts of pairs. We found each tie a second time by adding use after use, and we checked the counts of pairs with 200,000 pairs of random numbers.
+*Computed.* All ties, all shares, and the counts of pairs. We found each tie a second time by adding use after use, and we checked the counts of pairs with 200,000 pairs of random numbers. We also drew the inputs of the report on hands again, 400,000 times, with the grid of the making held fixed. The counts were 1.1, 4.2 and 37 of 100 pairs, where the report has 1.3, 4.5 and 37.
 
 *Simulated.* The two hills and the two clouds of points, with a fixed start.
 
