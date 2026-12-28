@@ -30,7 +30,7 @@ chbFigure("time-against-grain", (function () {
       for (k = -5; k <= 14; k += 5) out += seg(X, py(k), px(-2), py(k), 'stroke="#9CA3AF" stroke-width="' + (k === -5 ? 1 : 0.4) + '"') + word(X - 6, py(k) + 4, k === 0 ? "1" : '10<tspan font-size="75%" dy="-5">' + (k < 0 ? "\u2212" : "") + Math.abs(k) + "</tspan>", "end");
       for (k = 0; k < 7; k++) out += seg(px(k - 8), Y, px(k - 8), Y + 5, 'stroke="#9CA3AF" stroke-width="1"') + (SIZES[k] ? word(px(k - 8), Y + 19, SIZES[k], "middle") : "");
       MARKS.forEach(function (q) { var h = py(Math.log(q[0]) / Math.LN10); out += seg(X, h, px(-2), h, ink("stroke", "#B45309") + ' stroke-width="0.7" stroke-dasharray="4 4"') + word(px(-2) + 6, h + 4, q[vi ? 2 : 1]); });
-      out += word(X, 18, vi ? "thời gian, s" : "time in s") + word(px(-2), Y + 42, vi ? "bề rộng của hạt" : "size of the grain", "end");
+      out += word(X, 18, vi ? "thời gian, s" : "time in s") + word(px(-2), Y + 42, vi ? "cỡ hạt" : "size of the grain", "end");
       if (v.d !== -15) out += seg(px(-8), py(power(-8, -15)), px(-2), py(power(-2, -15)), 'stroke="#9CA3AF" stroke-width="1.6" stroke-dasharray="6 5"');
       out += seg(px(-8), py(power(-8, v.d)), px(-2), py(power(-2, v.d)), ink("stroke", "#0F6868") + ' stroke-width="2.6"');
       x = px(v.a); y = py(m.power);
