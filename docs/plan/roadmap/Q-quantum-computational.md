@@ -682,7 +682,7 @@ Chapter numbers are those of this file. Some neighbours live elsewhere: Franck-C
 | Friction and recrossing (Kramers) | Q6, 4 | P20, Q12 |
 | RRKM theory | Q6, 5 | P20, E5 |
 | Tunnelling corrections to a rate | Q6, 6 | O3, B6, Q16 |
-| Conical intersections | Q6, 8 | P9, P24, Q8 |
+| Conical intersections, first contact | P9, 9 | Q6 (calculation, 8), P14, P24, Q8 |
 | Surface hopping | Q6, 10 | P24, Q8 |
 | Polarization and dispersion | Q7, 3 and 4 | P8, O12, Q4 |
 | Nature of the hydrogen bond | Q7, 7 | B7, O12, P23 |

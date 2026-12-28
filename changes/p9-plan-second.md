@@ -1,0 +1,1 @@
+- Fixed: the plan of P9 after its second reading: the home of the conical intersection, the order for reading, a source for the bond energy of acetone, three waiting times, and two archives that did not hold what the plan said.
