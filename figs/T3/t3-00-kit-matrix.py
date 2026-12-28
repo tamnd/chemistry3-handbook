@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 ALL = set(range(1, 13))
 GROUPS = [("for the labs on paper and with data", [
-              ("paper, pencil, ruler", ALL, "some sheets"), ("calculator", ALL - {2, 12}, "1"), ("a page on a screen, or printed", ALL - {4}, "1"),
+              ("paper, pencil, ruler", ALL, "some sheets"), ("calculator", ALL - {2}, "1"), ("a page on a screen, or printed", ALL - {4}, "1"),
               ("paper cards", {1, 3, 4, 5, 8}, "a few; 10; 12; 16; 12"), ("scissors", {1, 3, 4, 5, 8}, "1")]),
           ("for the labs with things of the home", [
               ("table salt", {3, 4}, "10 g; 30 g"), ("washed play sand from a shop", {3, 4}, "100 g; 300 g"), ("cold tap water", {3, 4}, "100 mL; 400 mL"),
@@ -20,7 +20,7 @@ DX, DY = 0.46, 0.40
 
 
 @figure("t3-00-kit-matrix", size=(FULL, 3.55), aspect="auto", kind="map",
-        alt="A table of dots with sixteen rows of things against the twelve chapters. Paper and pencil serve in all chapters, a calculator in all but 2 and 12, and a page on a screen in all but 4. "
+        alt="A table of dots with sixteen rows of things against the twelve chapters. Paper and pencil serve in all chapters, a calculator in all but 2, and a page on a screen in all but 4. "
             "Cards and scissors serve in 1, 3, 4, 5 and 8. Salt, sand, cold water, plastic jars and a wide dish serve only in 3 and 4, and a coffee filter in 3. "
             "The scale and the safety glasses serve in 3, 4 and 10, dice in 9, clean packs in 10, and a bag in 11.")
 def matrix(c):
