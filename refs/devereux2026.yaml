@@ -1,0 +1,10 @@
+key: devereux2026
+type: preprint
+authors: [Harvey L. Devereux, Margaret-Ann Withington, Alin M. Elena, Cillian Cockrell, Kostya Trachenko]
+title: "Dynamics and transport in LiF using classical and machine learned interatomic potentials"
+year: 2026
+url: https://arxiv.org/abs/2611.21900
+open: true
+note: "Read in arXiv 2611.21900: Table 1, the constants of push and clouds for LiF."
+uses:
+  M2/06: "The constants of push and clouds in LiF."

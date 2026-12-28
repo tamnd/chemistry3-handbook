@@ -1,0 +1,7 @@
+title: Stacking Oranges
+budget: 42
+concepts: [close-packing, packing-fraction, stacking-sequence, polytype]
+figures: [m2-03-opening-pile-of-oranges, m2-03-three-views-copper, m2-03-square-and-hexagon, m2-03-a-cube-of-balls, m2-03-check-how-full, m2-03-places-b-and-c, m2-03-third-layer-has-a-choice, m2-03-letters-of-a-stack, m2-03-twelve-neighbours-twice, m2-03-check-write-the-letters, m2-03-cube-in-the-stack, m2-03-why-seventy-four, m2-03-body-centred-touch, m2-03-four-fractions, m2-03-metals-in-the-table, m2-03-axis-ratio-of-metals, m2-03-radius-to-density, m2-03-check-which-metal, m2-03-sixty-letters, m2-03-a-fault-in-the-stack, m2-03-two-stacks-almost-equal, m2-03-kepler-to-computer, m2-03-pour-and-shake, m2-03-order-against-fill, m2-03-sweets-fill-better, m2-03-lab-cup-of-salt, m2-03-error-one-third-layer, m2-03-problem-layer-of-coins, m2-03-problem-stack-strip, m2-03-summary-stacking]
+sims: []
+data: [M2/polytypes, M2/metal-cells]
+sources: [cod1509138, cod2106203, cod2106204, cod2106205, cod2106999, cod2310812, cod2310813, cod2310814, cod2310815, cod5000216, cod8103827, cod9012001, donev2004, hales2017, hubbell2004, poisoncontrol2026, poisoncontrolbattery2026, poisoncontrolfirstaid2026, song2008, swanson1953, swanson1953a, swanson1954, swanson1955, swanson1955a, torquato2000, wagman1968, wikipediaclosepacking2026, wikipediacobalt2026, wikipediaironallotropes2026, wikipediakeplerconjecture2026, wikipediametalstructures2026, wikipediapolonium2026, wikipediarandomclosepack2026, wikipediasicpolymorphs2026, wikipediastackingfault2026]

@@ -85,7 +85,7 @@ Một phân tử có một trạng thái ở không và hai trạng thái có n�
 :::
 
 ::: exercise exr:prt-oxygen-room {level=2 kind=data}
-**Đây có phải là một phép thử không?** Các bảng của Cục Tiêu chuẩn Quốc gia Hoa Kì ghi nhiệt dung của oxygen ở 25 °C là 7,016 cal/(mol K), với 4,184 J cho một calo [@wagman1968].
+**Đây có phải là một phép thử không?** Các bảng của Cục Tiêu chuẩn Quốc gia Hoa Kỳ ghi nhiệt dung của oxygen ở 25 °C là 7,016 cal/(mol K), với 4,184 J cho một calo [@wagman1968].
 
 *(a)* Viết nó theo $R$ rồi trừ đi $\tfrac72R$.
 

@@ -2,13 +2,13 @@
 # have the mean half-lives of the study in Ronneby: PFOA 2.7 years, PFOS 3.4 and PFHxS 5.3. The still picture is figs/E2/e2-11-graphs.py (tap).
 inputs:
   - key: half
-    label: {en: "Half-life, years", vi: "Chu kỳ bán rã, năm"}
+    label: {en: "Half-life, years", vi: "Chu kì bán huỷ, năm"}
     min: 1
     max: 15
     step: 0.1
     start: 3.4
   - key: time
-    label: {en: "Time after the source was shut, years", vi: "Thời gian sau khi nguồn đã khoá, năm"}
+    label: {en: "Time after the source was shut, years", vi: "Thời gian sau khi nguồn bị đóng, năm"}
     min: 0
     max: 30
     step: 0.5
@@ -19,22 +19,22 @@ readout:
     unit: "%"
     digits: 1
   - key: passed
-    label: {en: "Half-lives that have passed", vi: "Số chu kỳ bán rã đã qua"}
+    label: {en: "Half-lives that have passed", vi: "Số chu kì bán huỷ đã qua"}
     unit: ""
     digits: 1
 say:
   start:
     en: "The source is shut now. All of it is still there. Move the time."
-    vi: "Nguồn vừa khoá. Tất cả vẫn còn đó. Hãy kéo thanh thời gian."
+    vi: "Nguồn vừa đóng. Tất cả vẫn còn đó. Hãy kéo thanh thời gian."
   more:
     en: "Less than one half-life has passed, so more than half is left. Clean water does not mean clean blood."
-    vi: "Chưa qua hết một chu kỳ bán rã, nên còn hơn một nửa. Nước đã sạch không có nghĩa là máu đã sạch."
+    vi: "Chưa qua hết một chu kì bán huỷ, nên còn hơn một nửa. Nước đã sạch không có nghĩa là máu đã sạch."
   less:
     en: "Each mark at the lower edge is one more half-life, and each one takes half of what was left."
-    vi: "Mỗi vạch ở mép dưới là thêm một chu kỳ bán rã, và mỗi chu kỳ lấy đi một nửa phần còn lại."
+    vi: "Mỗi vạch ở mép dưới là thêm một chu kì bán huỷ, và mỗi chu kì lấy đi một nửa phần còn lại."
   little:
     en: "Less than 5 percent is left. The curve comes ever closer to zero, and this formula never reaches it."
-    vi: "Còn chưa tới 5 phần trăm. Đường cong ngày càng gần số không, và công thức này không bao giờ chạm tới nó."
+    vi: "Còn chưa tới 5 phần trăm. Đường cong ngày càng gần 0, và công thức này không bao giờ đi tới đó."
 # From another program, with 30 digits: 100 * exp(-ln 2 * time / half).
 checks:
   - in: {half: 3.4, time: 0}

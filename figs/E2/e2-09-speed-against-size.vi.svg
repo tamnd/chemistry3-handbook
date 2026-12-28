@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-09-speed-against-size from figs/E2/e2-09-graphs.py, function size; fig:tap-speed-against-size -->
-<metadata id="m3-figure">{"name": "e2-09-speed-against-size", "source": "figs/E2/e2-09-graphs.py", "function": "size", "labels": ["fig:tap-speed-against-size"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "a568938203ead1c2b0b15abe870a96784b7960b6b100b68505be40d94083bf92", "alt": "Speed of sinking against diameter, both in powers of ten. Two straight lines of the same slope. The line of rock is about 160 times above the line of a loose floc. A dashed level line marks 0.23 millimetres in a second. A dot for clay of 1 micrometre lies far below it, a dot for a floc of 500 micrometres above it."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-speed-against-size", "source": "figs/E2/e2-09-graphs.py", "function": "size", "labels": ["fig:tap-speed-against-size"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "c7ae66a76a137cbff721ade26739bf92dc043b827942944d3678a0780aa83031", "alt": "Speed of sinking against diameter, both in powers of ten. Two straight lines of the same slope. The line of rock is about 160 times above the line of a loose floc. A dashed level line marks 0.23 millimetres in a second. A dot for clay of 1 micrometre lies far below it, a dot for a floc of 500 micrometres above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

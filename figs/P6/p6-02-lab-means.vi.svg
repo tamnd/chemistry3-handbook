@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p6-02-lab-means from figs/P6/p6-02-lab-means.py, function f; fig:bol-lab-means -->
-<metadata id="m3-figure">{"name": "p6-02-lab-means", "source": "figs/P6/p6-02-lab-means.py", "function": "f", "labels": ["fig:bol-lab-means"], "sha256": "f87fe46966d60683d5d7700486a9ec0ac27c356af81326c43553750ea9cafc26", "kind": "graph", "sidecar": "a5de1ade1064747df48f46ec2a12c441ed7ec4269d1d0ad26c8cc18baabf4749", "alt": "Six bars for the expected numbers of players: 2.31, 1.82, 1.43, 1.11, 0.86 and 2.48, each with a thin line for the stray. Crosses mark the means of the ten notes: 2.4, 1.9, 1.5, 1.0, 0.6 and 2.6."}</metadata>
+<metadata id="m3-figure">{"name": "p6-02-lab-means", "source": "figs/P6/p6-02-lab-means.py", "function": "f", "labels": ["fig:bol-lab-means"], "sha256": "f87fe46966d60683d5d7700486a9ec0ac27c356af81326c43553750ea9cafc26", "kind": "graph", "sidecar": "18c685993619596e050b0518b03f6af612e70585cb8b7ab77747184912bd92db", "alt": "Six bars for the expected numbers of players: 2.31, 1.82, 1.43, 1.11, 0.86 and 2.48, each with a thin line for the stray. Crosses mark the means of the ten notes: 2.4, 1.9, 1.5, 1.0, 0.6 and 2.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

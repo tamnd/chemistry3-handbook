@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure b3-11-error-word-processor from figs/B3/b3-11-error-word-processor.py, function error; fig:gtl-error -->
-<metadata id="m3-figure">{"name": "b3-11-error-word-processor", "source": "figs/B3/b3-11-error-word-processor.py", "function": "error", "labels": ["fig:gtl-error"], "sha256": "7c7dda942a1a14f44c9103a811becbe2bb3481e513f849f6b50c9b3df422c779", "kind": "story", "alt": "Left: a line of letters with a cursor that puts a word in, crossed out. Right: many short pieces of DNA in two colours that lie in all directions. Two of them have met with their free ends, arrows show that they come and go, and a ligase is near."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-error-word-processor", "source": "figs/B3/b3-11-error-word-processor.py", "function": "error", "labels": ["fig:gtl-error"], "sha256": "684bdf7c2182df8aeb80c86ba58189fb3a2b9c22e5a24e5dede79818009507c4", "kind": "story", "alt": "Left: a line of letters with a cursor that puts a word in, crossed out. Right: many short pieces of DNA in two colours that lie in all directions. Two of them have met with their free ends, arrows show that they come and go, and a ligase is near."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

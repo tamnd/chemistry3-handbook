@@ -1,0 +1,11 @@
+key: mathworldbenson2026
+type: web
+title: "Benson's Formula"
+publisher: Wolfram MathWorld
+year: 2026
+url: https://mathworld.wolfram.com/BensonsFormula.html
+accessed: 2026-12-28
+open: true
+note: "The page gives the short formula and the name of Benson. The page has no year of its own, so the year is the year of reading."
+uses:
+  M2/06: "The short formula and its name."

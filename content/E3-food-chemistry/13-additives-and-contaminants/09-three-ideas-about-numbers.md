@@ -7,7 +7,7 @@ For the first two ideas there are studies, and we name them. For the third we lo
 ::: misconception mis:enm-numbers-are-poison (E numbers mark poisons)
 A label has six E numbers, and its neighbour has none. Which of the two would you buy, and why?
 
-In a survey of 1037 people in the United Arab Emirates nearly half, 46 percent, were not sure whether the additives that are allowed are safe [@osaili2023]. This is no silly question. But the number is the wrong place to look for the answer. It says that a substance was judged and got a job. Vitamin C has one, and so has oxygen. The poison of a mould has none (@sec:enm-front-door).
+In a survey of 1037 people in the United Arab Emirates nearly half, 46 percent, were not sure whether the additives that are allowed are safe, and about 61 percent believed that all additives do harm [@osaili2023]. It is no silly question. But the number is the wrong place to look for the answer. It says that a substance was judged and got a job. Vitamin C has one, and so has oxygen. The poison of a mould has none (@sec:enm-front-door).
 :::
 
 ::: figure fig:enm-error {fig=e3-13-error-numbers-are-poison width=1}

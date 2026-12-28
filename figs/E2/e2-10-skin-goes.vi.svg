@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-10-skin-goes from figs/E2/e2-10-pipes.py, function goes; fig:hgm-skin-goes -->
-<metadata id="m3-figure">{"name": "e2-10-skin-goes", "source": "figs/E2/e2-10-pipes.py", "function": "goes", "labels": ["fig:hgm-skin-goes"], "sha256": "76973a2bdc2a2d3e7e96e51cc0a4c43e06180079f5f08f250e3dc3a8392cba8e", "kind": "drawing", "sidecar": "c4567d8cbe00c4b9db0e4af626d9d557cbce2d94a0c0687d9023815e7db1d56d", "alt": "Four pictures of the wall of a pipe. With phosphate: a thick skin and one lead dot in the water. After the switch: a thinner skin, no phosphate, five dots. Half a year later: the skin has gaps, flakes swim in the water, 13 dots. With phosphate again: a thin skin that covers the wall, four dots."}</metadata>
+<metadata id="m3-figure">{"name": "e2-10-skin-goes", "source": "figs/E2/e2-10-pipes.py", "function": "goes", "labels": ["fig:hgm-skin-goes"], "sha256": "76973a2bdc2a2d3e7e96e51cc0a4c43e06180079f5f08f250e3dc3a8392cba8e", "kind": "drawing", "sidecar": "80da62afb910e56cb53571ac92036a20b5c4a6481fc5b1c1d5e83c6ddb4d83b5", "alt": "Four pictures of the wall of a pipe. With phosphate: a thick skin and one lead dot in the water. After the switch: a thinner skin, no phosphate, five dots. Half a year later: the skin has gaps, flakes swim in the water, 13 dots. With phosphate again: a thin skin that covers the wall, four dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

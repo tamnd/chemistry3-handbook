@@ -1,0 +1,11 @@
+key: cod2106205
+type: web
+title: "Crystallography Open Database, entry 2106205: cadmium iodide, 20 layers"
+publisher: Crystallography Open Database
+year: 1971
+url: https://www.crystallography.net/cod/2106205.html
+accessed: 2026-12-28
+open: true
+note: "a = 4.24 Å, c = 68.35 Å, 20 layers of iodine in the cell. The entry takes it from L. Gulzari, G. K. Chadha and G. C. Trigunayat, Acta Crystallographica B 27, 1971, pages 2293 to 2298."
+uses:
+  M2/03: "A long stack of cadmium iodide in letters."

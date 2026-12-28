@@ -1,0 +1,37 @@
+title: Tank or Tube
+budget: 40
+concepts: [batch-reactor, stirred-tank-reactor, plug-flow-reactor, space-time, damkohler-number]
+figures:
+  - t6-01-opening-pot-and-pipe
+  - t6-01-three-views-vessel
+  - t6-01-three-vessels
+  - t6-01-way-of-five-molecules
+  - t6-01-like-what
+  - t6-01-check-which-vessel
+  - t6-01-box-of-a
+  - t6-01-feed-jumps-down
+  - t6-01-check-corner-of-a-tank
+  - t6-01-tank-against-chances
+  - t6-01-time-is-place
+  - t6-01-one-slice
+  - t6-01-slice-that-travels
+  - t6-01-tank-and-tube
+  - t6-01-table-of-slices
+  - t6-01-inverse-rate
+  - t6-01-two-areas
+  - t6-01-how-much-larger
+  - t6-01-check-equal-areas
+  - t6-01-valley-in-the-curve
+  - t6-01-tank-then-tube
+  - t6-01-place-the-cut
+  - t6-01-slowed-by-itself
+  - t6-01-gas-that-pushes
+  - t6-01-gas-time
+  - t6-01-map-of-choice
+  - t6-01-lab-squares
+  - t6-01-error-inlet-corner
+  - t6-01-problem-three-curves
+  - t6-01-summary-two-shapes
+sims: []
+data: []
+sources: [davis2003, epagreatlakes2026, prince2010]

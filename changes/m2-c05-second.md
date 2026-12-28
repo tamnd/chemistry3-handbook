@@ -1,0 +1,1 @@
+- Fixed: M2 Chapter 5 names the electrons of the bonds as the cause of the faint line 222 of silicon, after the second reading.

@@ -1,7 +1,7 @@
 ---
 title: Ba ngọn đèn nhỏ
 source: content/Q1-quantum-chemistry/02-waves-in-boxes/07-three-small-lamps.md
-source_hash: 0b5df85f
+source_hash: 33a02d16
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Thuốc nhuộm lấy đi một photon và nâng một electron lên. Một ng�
 
 Hãy viết dự đoán trước khi bắt đầu: đèn đỏ cần chừng ______ vôn, đèn xanh lam cần chừng ______ vôn, vì ______.
 
-::: lab lab:box-three-leds (Một photon lớn cỡ nào) {kind=home kit=light,electric adult=true materials="led 3 piece, resistor 5 pieces, battery-1-5-v 2 pieces"}
+::: lab lab:box-three-leds (Một photon lớn cỡ nào) {kind=home kit=light,electric adult=true materials="led 3 piece, resistor 5 pieces, battery-1-5-v 2 pieces, multimeter 1 piece"}
 
 Bạn thắp ba ngọn đèn nhỏ, lần lượt từng ngọn, và đọc một điện áp. Hãy dành một giờ cho việc này. Nếu bạn dưới 14 tuổi, phải có một người lớn ở bên cạnh suốt buổi.
 

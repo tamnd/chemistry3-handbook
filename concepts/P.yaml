@@ -2017,7 +2017,7 @@
   term:
     en: surface energy
     vi: năng lượng bề mặt
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/01-missing-neighbours
   prerequisites: [surface-tension]
 - id: capillary-length
   term:
@@ -2025,13 +2025,13 @@
     vi: độ dài mao dẫn
   forms:
     en: [capillary lengths]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/03-how-large-is-round
   prerequisites: [surface-tension]
 - id: surface-entropy
   term:
     en: surface entropy
     vi: entropy bề mặt
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/05-warm-surfaces
   prerequisites: [surface-energy, entropy]
 - id: interfacial-tension
   term:
@@ -2039,7 +2039,7 @@
     vi: sức căng liên diện
   forms:
     en: [interfacial tensions]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/06-liquid-on-liquid
   prerequisites: [surface-tension]
 - id: spreading-coefficient
   term:
@@ -2047,7 +2047,7 @@
     vi: hệ số lan
   forms:
     en: [spreading coefficients]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/06-liquid-on-liquid
   prerequisites: [interfacial-tension]
 - id: laplace-pressure
   term:
@@ -2101,19 +2101,19 @@
   term:
     en: Young equation
     vi: phương trình Young
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [interfacial-tension]
 - id: wetting
   term:
     en: wetting
     vi: sự thấm ướt
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/01-three-edges-meet
   prerequisites: [young-equation, spreading-coefficient]
 - id: work-of-adhesion
   term:
     en: work of adhesion
     vi: công bám dính
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/02-the-price-of-parting
   prerequisites: [young-equation]
 - id: superhydrophobic-surface
   term:
@@ -2121,19 +2121,19 @@
     vi: bề mặt siêu kị nước
   forms:
     en: [superhydrophobic surfaces]
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/03-rough-can-be-dry
   prerequisites: [wetting]
 - id: contact-angle-hysteresis
   term:
     en: contact angle hysteresis
     vi: độ trễ góc tiếp xúc
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/04-a-drop-that-stays
   prerequisites: [wetting]
 - id: capillary-rise
   term:
     en: capillary rise
     vi: sự dâng mao dẫn
-  home: P8/03-wet-or-not-wet
+  home: P8/03-wet-or-not-wet/05-water-climbs
   prerequisites: [laplace-pressure, wetting]
 - id: monolayer
   term:
@@ -2167,19 +2167,19 @@
   term:
     en: adsorption
     vi: sự hấp phụ
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/01-land-and-leave
   prerequisites: [intermolecular-force]
 - id: desorption
   term:
     en: desorption
     vi: sự giải hấp
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/01-land-and-leave
   prerequisites: [adsorption]
 - id: surface-coverage
   term:
     en: surface coverage
     vi: độ che phủ bề mặt
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/01-land-and-leave
   prerequisites: [adsorption]
 - id: langmuir-isotherm
   term:
@@ -2187,7 +2187,7 @@
     vi: đường đẳng nhiệt Langmuir
   forms:
     en: [Langmuir isotherms]
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/02-half-full-and-nearly-full
   prerequisites: [surface-coverage, chemical-equilibrium]
 - id: isosteric-heat
   term:
@@ -2195,13 +2195,13 @@
     vi: nhiệt hấp phụ đẳng lượng
   forms:
     en: [isosteric heats]
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/04-how-hot-is-a-seat
   prerequisites: [langmuir-isotherm, enthalpy]
 - id: competitive-adsorption
   term:
     en: competitive adsorption
     vi: hấp phụ cạnh tranh
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/05-two-for-one-seat
   prerequisites: [langmuir-isotherm]
 - id: freundlich-isotherm
   term:
@@ -2209,7 +2209,7 @@
     vi: đường đẳng nhiệt Freundlich
   forms:
     en: [Freundlich isotherms]
-  home: P8/05-seats-for-molecules
+  home: P8/05-seats-for-molecules/06-seats-that-differ
   prerequisites: [langmuir-isotherm]
 - id: multilayer-adsorption
   term:
@@ -2361,43 +2361,43 @@
     vi: hệ keo
   forms:
     en: [colloids]
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/01-neither-dissolved-nor-lying
   prerequisites: [surface-energy]
 - id: brownian-motion
   term:
     en: Brownian motion
     vi: chuyển động Brown
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/03-the-dance
   prerequisites: [random-walk, colloid]
 - id: gravitational-length
   term:
     en: gravitational length
     vi: độ dài trọng trường
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/04-a-thin-atmosphere
   prerequisites: [boltzmann-distribution, colloid]
 - id: tyndall-effect
   term:
     en: Tyndall effect
     vi: hiệu ứng Tyndall
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/05-light-that-turns-aside
   prerequisites: [colloid]
 - id: rayleigh-scattering
   term:
     en: Rayleigh scattering
     vi: tán xạ Rayleigh
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/05-light-that-turns-aside
   prerequisites: [tyndall-effect]
 - id: dynamic-light-scattering
   term:
     en: dynamic light scattering
     vi: tán xạ ánh sáng động
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/06-size-from-a-flicker
   prerequisites: [brownian-motion, rayleigh-scattering]
 - id: polydispersity
   term:
     en: polydispersity
     vi: độ đa phân tán
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/07-three-tools-three-sizes
   prerequisites: [colloid]
 - id: hamaker-constant
   term:

@@ -1,0 +1,1 @@
+- Fixed: P7 Chapter 9, the title of an example promised an hour and its table ends at a hundred seconds; in the Vietnamese solutions, the late current lies above the square root law, not on it.

@@ -32,7 +32,7 @@ chbFigure("set-the-half-life", (function () {
       out += line("", x, Y0, x, y, ' stroke-width="1" ' + ink("stroke", RED)) + line("", X0, y, x, y, ' stroke-width="1" ' + ink("stroke", RED));
       out += '<circle r="4.5" ' + ink("fill", RED) + ' cx="' + t.f2(x) + '" cy="' + t.f2(y) + '"/>';
       out += text("num", X1, 52, vi ? "nét đứt, từ trái sang: PFOA, PFOS, PFHxS" : "dashed, from the left: PFOA, PFOS, PFHxS", "end");
-      return out + text("num", X0, 20, vi ? "phần trăm còn lại" : "percent left", "start") + text("num", X1, 258, vi ? "năm sau khi nguồn đã khoá" : "years after the source was shut", "end");
+      return out + text("num", X0, 20, vi ? "phần trăm còn lại" : "percent left", "start") + text("num", X1, 258, vi ? "số năm sau khi nguồn bị đóng" : "years after the source was shut", "end");
     },
   };
 })());

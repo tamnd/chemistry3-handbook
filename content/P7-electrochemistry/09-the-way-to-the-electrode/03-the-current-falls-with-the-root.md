@@ -66,11 +66,11 @@ $$ j = \frac{zFDc^*}{\delta} = zFc^*\sqrt{\frac{D}{\pi t}}. $$ {#eq:way-cottrell
 This **Cottrell equation** holds for a flat electrode in a still liquid with much extra salt, as long as the layer is thin compared with the plate and with the vessel. We print the size of $j$; for a reduction it is negative.
 :::
 
-::: example ex:way-table-e (From a hundredth of a second to an hour)
+::: example ex:way-table-e (From a hundredth of a second to a hundred seconds)
 Compute $j$ and $\delta$ for our partner after 1 s and after 100 s.
 
 *One second.* $\delta = \sqrt{\pi\times7\times10^{-10}\times1} = 4.69\times10^{-5}$ m, so 47 µm. With 1 mmol/L = 1 mol/m³,
-$$ j = \frac{96{,}485\times7\times10^{-10}\times1}{4.69\times10^{-5}} = \qty{1.44}{A/m^2} = 0.144\ \text{mA/cm}^2. $$
+$$ j = \frac{\qty{96485}{}\times7\times10^{-10}\times1}{\qty{4.69}{}\times10^{-5}} = \qty{1.44}{A/m^2} = \qty{0.144}{}\ \text{mA/cm}^2. $$
 
 *A hundred seconds.* The root of 100 is 10. The layer is ten times thicker, 0.47 mm, and the current ten times smaller, 14.4 µA/cm².
 

@@ -1,0 +1,17 @@
+key: jasper1972
+type: article
+authors: [Joseph J. Jasper]
+title: "The Surface Tension of Pure Liquid Compounds"
+journal: Journal of Physical and Chemical Reference Data
+volume: 1
+number: 4
+pages: "841-1010"
+year: 1972
+doi: 10.1063/1.3253106
+url: https://srd.nist.gov/jpcrdreprint/1.3253106.pdf
+accessed: 2026-12-28
+open: true
+note: "Tables of the surface tension of about 2200 pure liquids, most as a straight line in the temperature. Used for mercury, 490.6 minus 0.2049 for each °C, for glycerol trioleate, 36.03 minus 0.0699, and for glycerol trioctanoate, 30.25 minus 0.05208, all in mN/m."
+uses:
+  P8/01: "The tension of mercury, of the main fat of olive oil and of a fat with shorter chains."
+  P8/03: "The tension of mercury, for the level in a glass tube."

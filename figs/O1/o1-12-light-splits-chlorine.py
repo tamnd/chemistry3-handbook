@@ -26,7 +26,7 @@ def colour(nm):
              (575, (0.93, 0.85, 0.15)), (605, (0.95, 0.55, 0.12)), (640, (0.85, 0.2, 0.15)), (700, (0.55, 0.08, 0.08))]
     xs = [s for s, _ in stops]
     rgb = [np.interp(nm, xs, [v[i] for _, v in stops]) for i in range(3)]
-    return "#%02X%02X%02X" % tuple(int(255 * v) for v in rgb)
+    return "#%02X%02X%02X" % tuple(int(round(255 * v, 6)) for v in rgb)
 
 
 @figure("o1-12-light-splits-chlorine", size=(FULL, H), aspect="auto", kind="drawing",

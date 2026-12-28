@@ -1,0 +1,41 @@
+# Q2, chapter 9. The four stations of a force field that learns from calculations with electrons, one after the other. Station 5 is the way
+# back when the answer at station 4 is no. The still picture is figs/Q2/q2-09-field-from-learning.py.
+inputs:
+  - key: at
+    label: {en: "Station, 1 to 5", vi: "Chặng, từ 1 đến 5"}
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+readout:
+  - key: electrons
+    label: {en: "Electrons in the calculation here (1: yes, 0: no)", vi: "Phép tính ở đây có electron (1: có, 0: không)"}
+    unit: ""
+    digits: 0
+say:
+  compute:
+    en: "First come many small shapes. A quantum method gives the energy and the pushes of each. This is the dear part."
+    vi: "Trước hết là nhiều hình dạng nhỏ. Một phương pháp lượng tử cho năng lượng và lực của từng hình. Đây là phần tốn kém."
+  match:
+    en: "A function with very many numbers is matched to these energies and pushes. No spring and no cosine was written down first."
+    vi: "Một hàm với rất nhiều con số được khớp với các năng lượng và lực đó. Không ai viết sẵn lò xo hay hàm cosin nào."
+  move:
+    en: "The function moves the balls of a run, one step at a time, as in this chapter."
+    vi: "Hàm này đẩy các quả cầu của một lần chạy, từng bước một, như trong chương này."
+  ask:
+    en: "At each step comes the question of this chapter: is this shape like those of the match? If yes, the run goes on."
+    vi: "Ở mỗi bước lại có câu hỏi của chương này: hình dạng này có giống các hình đã dùng để khớp không? Nếu có, chạy tiếp."
+  back:
+    en: "If no, the shape goes back to station 1. It is computed with electrons and joins the others."
+    vi: "Nếu không, hình dạng đó trở về chặng 1. Nó được tính với electron và nhập vào các hình khác."
+checks:
+  - in: {at: 1}
+    out: {electrons: 1, say: compute}
+  - in: {at: 2}
+    out: {electrons: 0, say: match}
+  - in: {at: 3}
+    out: {electrons: 0, say: move}
+  - in: {at: 4}
+    out: {electrons: 0, say: ask}
+  - in: {at: 5}
+    out: {electrons: 1, say: back}

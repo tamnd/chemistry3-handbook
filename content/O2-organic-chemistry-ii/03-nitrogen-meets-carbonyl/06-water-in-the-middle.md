@@ -8,7 +8,7 @@ title: Water in the Middle
 
 An amine and an aldehyde become one molecule, and water comes out. Which atoms are in the water, and can you put them back so that you cannot tell that anything has happened?
 
-::: lab lab:imi-water-in-the-middle (Cut the water out) {kind=activity materials=none}
+::: lab lab:imi-water-in-the-middle (Cut the water out) {kind=activity kit=models adult=true materials="scissors 1 piece"}
 
 This takes about 20 minutes. Use blunt scissors, and cut away from your fingers. A child cuts with an adult beside it. Keep the slips away from small children who put things into their mouth.
 

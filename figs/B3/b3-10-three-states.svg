@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-10-three-states from figs/B3/b3-10-three-states.py, function three_states; fig:swi-three-states -->
-<metadata id="m3-figure">{"name": "b3-10-three-states", "source": "figs/B3/b3-10-three-states.py", "function": "three_states", "labels": ["fig:swi-three-states"], "sha256": "e57ceb05ee4e3821bd615de9aadeb76156aad09ba2fc2278b527cdada21e2c57", "kind": "drawing", "alt": "Three panels. The empty start of the gene with weight 1 and a share of 12 percent. The polymerase on it with weight 0.05 and 0.6 percent. The repressor on it with weight 7.1 and 87 percent. Bars show the shares."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-three-states", "source": "figs/B3/b3-10-three-states.py", "function": "three_states", "labels": ["fig:swi-three-states"], "sha256": "8d9f9fc126ac897cf8e0eb90df53a12a144070f9095e0f2659a0439ec05866ba", "kind": "drawing", "alt": "Three panels. The empty start of the gene with weight 1 and a share of 12 percent. The polymerase on it with weight 0.05 and 0.6 percent. The repressor on it with weight 7.1 and 87 percent. Bars show the shares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
