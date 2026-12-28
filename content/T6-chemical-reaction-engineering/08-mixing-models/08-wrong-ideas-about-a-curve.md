@@ -21,7 +21,7 @@ Three ideas sit in the way of this chapter. We found no study that counts how co
 
 **What is wrong.** Two kinds of thing are missing. For a reaction that is not of first order the curve does not say who met whom, and two vessels with one curve give two results (@sec:mdl-tank-and-tube-again). And for each order the curve itself is in doubt, as long as salt and time are missing in it (@sec:mdl-first-the-account). @fig:mdl-error-one-number shows the four digits beside what they are worth.
 
-**A test.** Somebody reads 0.7166 to you. Which digit of it would you defend with your own money?
+**A test.** Somebody reads 0.7275 to you. Which digit of it would you defend with your own money?
 :::
 
 ::: figure fig:mdl-error-one-number {fig=t6-08-error-one-number width=1}

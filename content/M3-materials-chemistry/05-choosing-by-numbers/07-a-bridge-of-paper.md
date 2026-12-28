@@ -20,7 +20,7 @@ You need a helper and about 40 minutes. The time is our guess. Read the safety b
 - **Count.** Count the coins before the lab and after it. Coins: ______ before, ______ after. Look under the table at the end, too.
 - **Cutting.** An adult cuts the strips of paper before the lab begins. In the lab nobody cuts anything.
 - **Low and light.** The bridge is at most 5 cm above the table, and it carries coins only, 20 at most. Nobody puts a hand, a glass or anything heavy on it, and nobody stands or sits on a bridge of this kind in any size.
-- **Wear:** nothing special. Nothing splashes or flies. Wash your hands at the end, because coins pass through many hands.
+- **Wear:** safety glasses are not needed, because nothing splashes or flies. Wash your hands at the end, because coins pass through many hands.
 - **Throw away:** the paper goes to the waste paper. The coins go back to the purse.
 - **If something goes wrong:** when somebody cannot breathe or has something stuck in the throat, call the emergency number of your country at once. Write the number here before you start: ______
 

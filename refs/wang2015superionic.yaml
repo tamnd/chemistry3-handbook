@@ -1,0 +1,12 @@
+key: wang2015superionic
+type: article
+authors: ["Yan Wang", "William Davidson Richards", "Shyue Ping Ong", "Lincoln J. Miara", "Jae Chul Kim", "Yifei Mo", "Gerbrand Ceder"]
+title: "Design principles for solid-state lithium superionic conductors"
+journal: "Nature Materials"
+volume: "14 (10)"
+year: 2015
+pages: "1026-1031"
+doi: "10.1038/nmat4369"
+note: "Only the title was read."
+uses:
+  M2/11: "A paper for further reading on which frames let ions through."

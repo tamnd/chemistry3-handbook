@@ -1,1 +1,0 @@
-- Changed: The page budget of B1 is counted in the draft of the whole volume: 654 pages, of which 556 are the fourteen chapters, 38 the front matter, the back matter and the index, and 60 the solutions.

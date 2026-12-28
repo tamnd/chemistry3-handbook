@@ -9,3 +9,4 @@ open: true
 note: "Seventeen records of one crystal of quartz between 298 and 1078 K, P 32 2 1 up to 838 K and P 62 2 2 from 848 K. The entries take them from K. Kihara, An X-ray study of the temperature dependence of the quartz structure, European Journal of Mineralogy 2, 1990, pages 63 to 77. The paper was not opened. The files may be used if the paper is named."
 uses:
   M2/14: "The cells and the turn of the tetrahedra of quartz against temperature, in data/M2/quartz-cells."
+  M2/99: "A line in the list of the data, Appendix H."

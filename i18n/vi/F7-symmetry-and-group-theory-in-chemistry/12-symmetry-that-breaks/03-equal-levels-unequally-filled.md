@@ -62,7 +62,7 @@ Trái: một mức đơn thì phẳng ở chỗ hình dạng đều. Phải: ở
 
 *Chúng có độ dốc không?* Hãy đặt số vào. Một phối tử đi ra một bước nhỏ thì tính ít hơn $a$, và một phối tử đi vào một bước thì tính nhiều hơn $a$. Hai phối tử trên $z$ đi ra hai bước, nên mỗi phối tử tính là $1 - 2aq$. Mỗi phối tử trong bốn phối tử kia tính là $1 + aq$. Các độ mạnh là
 $$ z^2:\ 2(1 - 2aq) + 4\cdot\tfrac14(1 + aq) = 3 - 3aq, \qquad x^2-y^2:\ 4\cdot\tfrac34(1 + aq) = 3 + 3aq . $$ {#eq:brk-two-slopes}
-Hai độ dốc ngược nhau, đúng như chúng phải thế, và chúng khác 0, vì phối tử ở xa hơn thì đẩy yếu hơn. Đối xứng cho phép có độ dốc, và cú đẩy tạo ra nó.
+Hai độ dốc ngược nhau, đúng như phải thế, và chúng khác 0, vì phối tử ở xa hơn thì đẩy yếu hơn. Đối xứng cho phép có độ dốc, và cú đẩy tạo ra nó.
 
 ::: example ex:brk-square-of-e (Vẫn điều ấy, từ hàng nhân với hàng)
 *Khi nào đối xứng cho phép có độ dốc?* Năng lượng của một electron trong orbital $f$ thay đổi một lượng bằng tổng trên toàn không gian của $f \cdot (\text{cú đẩy của hình mẫu}) \cdot f$. Một tổng như thế bằng 0, trừ khi tích có hàng thứ nhất bên trong. Vậy hình mẫu phải có một hàng nằm trong $f$ nhân $f$ (@prop:apt-only-with-itself).
@@ -87,14 +87,14 @@ Tích $\mathrm{E}\times\mathrm{E}$ có một phần thứ ba, $\mathrm{A_2}$ (@e
 Bây giờ hãy ghép hai điều lại. Một electron trong cặp có thể chọn mức đi xuống. Đó là mức nào trong hai mức thì không quan trọng, vì hình dạng có thể dài ra hoặc dẹt đi. Với một electron, ở hình dạng đều có một độ dốc, đi xuống về cả hai phía. Một hình dạng đứng trên dốc thì không ở lại.
 
 ::: law law:brk-jahn-teller (Định lí Jahn-Teller) {lean="none: phần chữ chứng minh nó cho cặp trong hình bát diện và kể lại phần còn lại"}
-Hãy lấy một phân tử trong một hình dạng mà ở đó các electron có hai hoặc nhiều trạng thái cùng năng lượng, và các trạng thái ấy bằng nhau vì các phép của hình dạng đưa chúng vào nhau. Nếu các nguyên tử không nằm hết trên một đường thẳng, thì hình dạng này không phải là hình dạng có năng lượng thấp nhất. Các nguyên tử rời nó để đến một hình dạng có ít phép hơn.
+Hãy lấy một phân tử trong một hình dạng mà ở đó các electron có hai hoặc nhiều trạng thái cùng năng lượng, và các trạng thái ấy bằng nhau vì các phép của hình dạng đưa trạng thái này thành trạng thái kia. Nếu các nguyên tử không nằm hết trên một đường thẳng, thì hình dạng này không phải là hình dạng có năng lượng thấp nhất. Các nguyên tử rời nó để đến một hình dạng có ít phép hơn.
 :::
 
 Với một ngăn gồm các mức bằng nhau, bạn có những trạng thái như thế khi ngăn được *điền không đều*: với một hoặc ba electron trong một cặp, và với một, hai, bốn hoặc năm electron trong một bộ ba.
 
 Đó là **định lí Jahn-Teller**. Bài báo đầu tiên về nó ra năm 1937 [@jahnteller1937], và một bài giảng ngày nay nhắc lại lời phát biểu cũ: mọi cấu hình không thẳng đều không bền đối với một trạng thái có các mức bằng nhau đến từ các orbital [@ceulemans2023].
 
-*Trang này chỉ ra được điều gì, và điều gì thì không?* Với cặp $\mathrm{e_g}$ trong hình bát diện, lập luận đã đầy đủ. Bạn có hình mẫu, có hai độ dốc ngược nhau, và có lí do vì sao chúng khác 0. Với mọi hình dạng khác, bạn sẽ cần hai điều. Trong mỗi nhóm, mỗi hàng có hai hoặc ba thành viên cần một hình mẫu dịch chuyển nằm trong các tích của nó, và độ dốc không được tình cờ bằng 0. Jahn và Teller đã đi qua từng nhóm một. Một chứng minh chung đến về sau [@tscheuschner1997]. Cuốn sách này không nhắc lại cả hai.
+*Trang này chỉ ra được điều gì, và điều gì thì không?* Với cặp $\mathrm{e_g}$ trong hình bát diện, lập luận đã đầy đủ. Bạn có hình mẫu, có hai độ dốc ngược nhau, và có lí do vì sao chúng khác 0. Với mọi hình dạng khác, bạn sẽ cần hai điều. Trong mỗi nhóm, mỗi hàng có hai hoặc ba thành viên cần một hình mẫu dịch chuyển nằm trong các tích của nó, và độ dốc không được tình cờ bằng 0. Jahn và Teller đã đi qua từng nhóm một. Một chứng minh chung đến về sau [@tscheuschner1997]. Cuốn sách này không nhắc lại chứng minh nào trong hai chứng minh ấy.
 
 *Định luật có ba giới hạn.*
 
@@ -106,7 +106,7 @@ Với một ngăn gồm các mức bằng nhau, bạn có những trạng thái 
 Một phân tử thẳng uốn sang trái và sang phải. Một phép nửa vòng quanh trục của nó đưa hình này thành hình kia, và đưa mỗi thành viên của cặp vào chính nó, chỉ có thể khác dấu.
 :::
 
-Vì sao phân tử thẳng lại khác? Hãy lấy một phân tử thẳng có một cặp mức bằng nhau, chẳng hạn hai đám mây ngang $\mathrm p_x$ và $\mathrm p_y$. Hãy uốn nó sang phải một đoạn $q$. Bây giờ làm một phép nửa vòng quanh trục cũ. Nó uốn sang trái cũng một đoạn $q$. Phép nửa vòng đã đổi dấu cả hai đám mây ngang, và một orbital bị đổi dấu vẫn là orbital ấy với cùng năng lượng. Vậy mỗi mức có cùng năng lượng ở $q$ và ở $-q$. Đường cong của nó giống nhau ở hai bên, và không có độ dốc ở giữa. Trong hình bát diện không phép nào làm được điều này. Không phép nào biến hình bát diện dài thành hình bát diện dẹt.
+Vì sao phân tử thẳng lại khác? Hãy lấy một phân tử thẳng có một cặp mức bằng nhau, chẳng hạn hai đám mây ngang $\mathrm p_x$ và $\mathrm p_y$. Hãy uốn nó sang phải một đoạn $q$. Bây giờ làm một phép nửa vòng quanh trục cũ. Khi ấy nó uốn sang trái, vẫn đúng một đoạn $q$. Phép nửa vòng đã đổi dấu cả hai đám mây ngang, và một orbital bị đổi dấu vẫn là orbital ấy với cùng năng lượng. Vậy mỗi mức có cùng năng lượng ở $q$ và ở $-q$. Đường cong của nó giống nhau ở hai bên, và không có độ dốc ở giữa. Trong hình bát diện không phép nào làm được điều này. Không phép nào biến hình bát diện dài thành hình bát diện dẹt.
 
 Một phân tử thẳng vẫn có thể uốn vì một lí do khác. Chỉ là lúc bắt đầu nó không có độ dốc.
 
@@ -129,7 +129,7 @@ $$ q_0 = \frac{A}{k} . $$
 :::
 
 ::: figure fig:brk-spring {fig=f7-12-slope-and-spring width=1 interactive=slope-and-spring}
-Năng lượng $-A|q| + \tfrac12kq^2$ theo hình dạng. Ở hình dạng đều, đường cong có một góc nhọn hướng lên. Các chỗ thấp nhất nằm ở $q = A/k$ về cả hai phía.
+Năng lượng $-A|q| + \tfrac12kq^2$ theo hình dạng. Ở hình dạng đều, đường cong có một đỉnh nhọn hướng lên. Các chỗ thấp nhất nằm ở $q = A/k$ về cả hai phía.
 :::
 
 ::: example ex:brk-slope-and-spring (Số cho một độ dốc và một lò xo)
@@ -152,7 +152,7 @@ Nhưng hàng $\mathrm{E_g}$ là một cặp, nên có cả một mặt phẳng g
 
 Bây giờ hãy đi quanh điểm giữa ở một khoảng cách cố định. Ở mỗi hướng, một hỗn hợp nào đó của $z^2$ và $x^2-y^2$ đi xuống với cùng một độ dốc. Vậy năng lượng chỉ phụ thuộc vào khoảng cách đến điểm giữa. Nó trông như một cái mũ: ở giữa có một chóp nhọn, quanh chóp là một cái vòng. *Nếu chỉ có thế, hình bát diện có thể đi quanh vòng mà không tốn gì.*
 
-Nhưng không chỉ có thế. Những số hạng nhỏ mà ta đã bỏ qua nâng cái vòng lên ở vài chỗ và hạ nó xuống ở vài chỗ khác. Các phép đưa ba hình bát diện dài vào nhau, nên chúng vẫn bằng nhau. Nằm xen giữa là ba hình dẹt, ở 60°, 180° và 300°. Ba hình dẹt cũng bằng nhau.
+Nhưng không chỉ có thế. Những số hạng nhỏ mà ta đã bỏ qua nâng cái vòng lên ở vài chỗ và hạ nó xuống ở vài chỗ khác. Các phép đưa hình bát diện dài này thành hình kia, nên ba hình ấy vẫn bằng nhau. Nằm xen giữa là ba hình dẹt, ở 60°, 180° và 300°. Ba hình dẹt cũng bằng nhau.
 
 ::: figure fig:brk-hat {fig=f7-12-hat-with-three-dips width=1 interactive=hat-with-three-dips}
 Năng lượng theo hai cách đổi dạng. Hình bát diện đều là chóp nhọn ở giữa. Trên cái vòng có ba chỗ trũng, mỗi chỗ cho một hình bát diện dài, và ba cái đèo, mỗi đèo cho một hình dẹt. Chiều cao là của một mô hình với những con số do chúng tôi chọn.

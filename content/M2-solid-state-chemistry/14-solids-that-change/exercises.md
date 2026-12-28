@@ -132,7 +132,7 @@ A cube has 48 moves that leave it as it is, rotations and mirrors together. A bo
 :::
 
 ::: exercise exr:flp-price-of-a-crack {level=3 kind=estimation}
-A crack runs through a ceramic with grains that can change. The changed zone reaches 0.6 µm to each side of the crack, and three tenths of it are such grains [@evans1980]. Each grain grows by 5 percent.
+A crack runs through a ceramic with grains that can change. Three tenths of the changed zone are such grains, and its width is 0.6 µm [@evans1980]. We take this as the reach to *each* side of the crack. Each grain grows by 5 percent.
 
 1. How many cm³ of changed grains does one square metre of crack leave behind?
 2. By how many cm³ do they grow together?

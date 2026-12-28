@@ -62,7 +62,7 @@ def rare(c):
     Y = two_ways(c, (0, gap), (own, own - less + gap), ("the common one", "the rare one"))
     c.segment((2.6, Y(own)), (10.8, Y(own)), color=SHORE, width=0.9, dash="dashed")
     span(c, 10.8, Y(own - less + gap) + 0.08, Y(own), "11.4 lower", hue=OTHER)
-    c.segment((5.4, Y(0)), (7.6, Y(0)), color=SHORE, width=0.9, dash="dashed")
+    c.segment((5.4, Y(0)), (7.1, Y(0)), color=SHORE, width=0.9, dash="dashed")
     c.segment((7.4, Y(gap)), (8.1, Y(gap)), color=SHORE, width=0.9, dash="dashed")
     say(c, 8.3, Y(gap) - 0.8, "5.7 higher", color=OTHER)
     say(c, 1.3, Y(own) + 0.4, "little product", color="mutedtext")

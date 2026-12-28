@@ -1,0 +1,8 @@
+ligand,upper,lower,mean,gap,kCO,source
+PF3,2090,2055,2067,35,1725,eliasmetalcarbonyls
+PCl3,2040,1991,2007,49,1628,eliasmetalcarbonyls
+P(OMe)3,1977,1888,1918,89,1486,eliasmetalcarbonyls
+PPh3,1934,1835,1868,99,1410,eliasmetalcarbonyls
+CH3CN,1915,1783,1827,132,1350,eliasmetalcarbonyls
+dien,1898,1758,1805,140,1317,eliasmetalcarbonyls
+pyridine,1888,1746,1793,142,1301,eliasmetalcarbonyls

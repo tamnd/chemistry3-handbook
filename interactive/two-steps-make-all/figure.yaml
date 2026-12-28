@@ -30,18 +30,18 @@ readout:
     label: {en: "Area between the arrows, in cells", vi: "Diện tích giữa hai mũi tên, tính bằng ô"}
     digits: 0
   - key: share
-    label: {en: "Share of the points that they reach, percent", vi: "Phần số điểm mà chúng tới được, phần trăm"}
+    label: {en: "Share of the points that they reach, percent", vi: "Phần các điểm mà chúng đến được, phần trăm"}
     digits: 1
 say:
   all:
     en: "The area is one cell, and the two steps reach every point. This pair is as good as any other."
-    vi: "Diện tích là một ô, và hai bước tới được mọi điểm. Cặp này tốt như mọi cặp khác."
+    vi: "Diện tích là một ô, và hai bước đến được mọi điểm. Cặp này tốt như bất kì cặp nào khác."
   miss:
     en: "The area is larger than one cell. The open points are never reached. One of them lies in the yellow box or on its rim."
-    vi: "Diện tích lớn hơn một ô. Các điểm rỗng không bao giờ tới được. Một điểm như thế nằm trong hộp vàng hoặc trên cạnh của nó."
+    vi: "Diện tích lớn hơn một ô. Không bao giờ đến được các điểm rỗng. Một điểm như thế nằm trong hộp vàng hoặc trên cạnh của hộp."
   line:
     en: "The two arrows lie on one line, or one of them has no length. They make no net. Change one of them."
-    vi: "Hai mũi tên nằm trên một đường thẳng, hoặc một mũi tên có độ dài không. Chúng không tạo thành lưới. Hãy đổi một mũi tên."
+    vi: "Hai mũi tên nằm trên một đường thẳng, hoặc một mũi tên có độ dài bằng 0. Chúng không làm thành lưới. Hãy đổi một mũi tên."
 checks:
   - in: {p: 1, q: 0, r: 0, s: 1}
     out: {area: 1, share: 100, say: all}

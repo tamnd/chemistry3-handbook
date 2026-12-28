@@ -1,0 +1,15 @@
+key: puxty2025
+type: article
+authors: [Graeme Puxty, Marcel Maeder, Thomas Moore]
+title: "The Chemistry and Thermodynamics of Point Source CO2 Capture by Liquid Chemical Absorption and Its Impact on Process Performance"
+journal: Chemical Reviews
+volume: 125
+number: 22
+year: 2025
+pages: "10956-10993"
+doi: 10.1021/acs.chemrev.5c00377
+accessed: 2026-12-28
+open: true
+note: "CC BY-NC-ND. Read in parts: the process, the reactions and the section on mass transfer. The Hatta numbers and the limits are computed by the authors. No figure is copied, and the handbook gives no strength of a solution."
+uses:
+  T6/12: "Hatta numbers and limits of three liquids that wash carbon dioxide, what stirring brings there, the enhancement factor, and the mixture of a slow and a fast partner."

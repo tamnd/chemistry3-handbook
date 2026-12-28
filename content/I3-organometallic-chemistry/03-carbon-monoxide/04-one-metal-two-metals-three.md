@@ -45,10 +45,12 @@ You see a band at 1780 in a spectrum, and you write "bridge" beside it. Ask two 
 ## Iron with three bridges {#sec:cbo-three-bridges}
 
 ::: figure fig:cbo-iron {fig=i3-03-iron-with-three-bridges width=1 interactive=iron-with-three-bridges}
-$\ce{Fe2(CO)9}$, drawn from a crystal of 1939 [@cod1010480]. Three carbon monoxide stand between the two iron atoms, and three more at each end. In the moving form you turn it, and you see the three bridges stand round the middle like the blades of a propeller.
+$\ce{Fe2(CO)9}$, drawn from a crystal of 1939 [@cod1010480]. The shape is right, and the lengths are not. Three carbon monoxide stand between the two iron atoms, and three more at each end. In the moving form you turn it, and you see the three bridges stand round the middle like the blades of a propeller.
 :::
 
-$\ce{Fe2(CO)9}$ has six ends and three bridges. In the crystal the distance from iron to the carbon atom is 178 pm for a bridge and 188 pm for an end. That surprises most people: the shared carbon atom is *nearer* to each of its two metals. The measurement is from 1939, and it was one of the first of its kind. Newer ones exist, and we have not seen them, so do not lean on the last digit.
+$\ce{Fe2(CO)9}$ has six ends and three bridges. In the crystal of 1939 the distance from iron to the carbon atom comes out as 178 pm for a bridge and 188 pm for an end. So the shared carbon atom would be *nearer* to each of its two metals. Would you have believed it? In 1974 the crystal was measured once more: 202 pm for a bridge, 184 for an end, and 252 pm from iron to iron in place of 246 [@reinhold2007]. The order is turned round. A carbon atom that two metals share is *further* away from each of them.
+
+The old crystal had the shape right, and that is what you turn in the picture. It had the lengths wrong, by up to 24 pm. So ask two things about each length that you read: how old it is, and whether somebody has measured it again.
 
 Do you see what it means for a chemist without a crystal? A substance with the shares of $\ce{Fe2(CO)9}$ shows bands in the range of the ends *and* one in the range of the bridges. If the second one were missing, the picture with three bridges would be in trouble. In trouble, and not refuted. Why this is not the same, the next section tells.
 

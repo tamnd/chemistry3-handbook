@@ -1398,7 +1398,7 @@
     vi: số Hatta
   forms:
     en: [Hatta numbers]
-  home: T6/12-gas-and-liquid
+  home: T6/12-gas-and-liquid/03-reacting-on-the-way
   prerequisites: [gas-absorption, mass-transfer-coefficient]
 - id: enhancement-factor
   term:
@@ -1406,7 +1406,7 @@
     vi: hệ số tăng cường
   forms:
     en: [enhancement factors]
-  home: T6/12-gas-and-liquid
+  home: T6/12-gas-and-liquid/03-reacting-on-the-way
   prerequisites: [hatta-number]
 - id: catalyst-deactivation
   term:

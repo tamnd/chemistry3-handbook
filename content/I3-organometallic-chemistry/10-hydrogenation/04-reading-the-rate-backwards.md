@@ -124,7 +124,7 @@ And the alkene? In one table the rate constants at 25 °C, all in the same unit,
 Rate constants for six kinds of alkene with the red complex, on a ladder of factors of ten. R is a chain of carbon atoms.
 :::
 
-From the first to the last it is a factor of 50, or 9.9 kJ/mol. What do the slow ones have in common? Room, or the want of it. The alkene has to lie down between two large phosphines, and each group on it is in the way. A chemist can use this. If a molecule has two double bonds, one with few groups and one with many, hydrogen goes to the first one, and the second stays.
+From the first to the last it is a factor of 50, or 9.9 kJ/mol. Cyclohexene has two groups and still stands first. In a ring the two groups are tied back, and we take this as the likely reason. What do the slow ones have in common? Room, or the want of it. The alkene has to lie down between two large phosphines, and each group on it is in the way. A chemist can use this. If a molecule has two double bonds, one with few groups and one with many, hydrogen goes to the first one, and the second stays.
 
 But do not say "the smaller, the faster". Ethene has no groups at all, and it is slow [@watsonhydrogenation2013]. It sits down so firmly on $\ce{RhClL2}$ that hydrogen gets no place. The complex with ethene is a guest beside the road. Here you see the same thing for the third time: what holds too well, waits.
 

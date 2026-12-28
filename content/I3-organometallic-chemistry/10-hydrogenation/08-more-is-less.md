@@ -2,7 +2,7 @@
 title: More Is Less
 ---
 
-Eight runs lie on the table. Somebody has changed one thing at a time, and once two things. You get the table and no more. What waits in the flask, and what works?
+Eight runs lie on the table. Somebody has changed one thing at a time, and in the last two runs two things. You get the table and no more. What waits in the flask, and what works?
 
 ## The question {#sec:hyg-runs-question}
 
@@ -19,7 +19,7 @@ The eight computed runs. An empty square has the same value as run 1.
 1. Compare run 2 with run 1. What does twice the rhodium do? If the rate goes up by a factor $f$ when the amount doubles, the order is $\log_2 f$, that is, $\ln f/\ln 2$.
 2. Do the same for hydrogen (run 3), for the alkene (run 4) and for phosphine (runs 5 and 6). For run 6 the amount is four times as large, so divide by $\ln 4$.
 3. Round each order to the nearest whole number, and write down how far you had to round.
-4. Look at run 7. Alkene and phosphine have both doubled. What do you find, and what does it say about the way in which the two stand in the law?
+4. Look at run 7. Alkene and phosphine have both doubled. What do you find, and what does it say about the way in which the two stand in the law? Keep run 8 for the end.
 5. Draw one divided by the rate against the amount of phosphine divided by the amount of alkene. For run 2 divide the rate by 2 first. Put a straight line through the points. Read off where it meets the upright axis.
 6. The value on the axis, divided by the value of the line at 1, is the share of the rhodium that works in run 1. How large is it, and how sure are you?
 7. Write down the formula of the species that waits. Which count does it have? Would you find it with an instrument that shows each complex?
@@ -41,6 +41,8 @@ The eight computed runs. An empty square has the same value as run 1.
 $$\text{rate} = \frac{k[\mathrm{Rh}]}{1 + 9\,[\mathrm{P}]/[\mathrm{S}]}$$
 
 *Run 7* has the rate of run 1. The law knows only the *quotient* of phosphine and alkene. The two fight for one place on the metal, and if both double, the fight ends as before.
+
+*Run 8* is a test, because we have not used it yet. Four times the alkene and twice the hydrogen should give $10/(1 + 9/4) = 3.08$ by this law. The table has 3.02, and 2 in 100 is the size of its errors.
 
 *Why 0.88 and not 1?* Because not all of the metal waits. If one in ten already works, twice the alkene cannot double it to more than the metal has. A rounded order is a hint that the law has an end on that side.
 

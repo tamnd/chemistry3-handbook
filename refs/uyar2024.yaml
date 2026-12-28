@@ -1,0 +1,15 @@
+key: uyar2024
+type: article
+authors: [Basar Uyar, Moussa Djibrine Ali, Gülsüm Ebru Ozer Uyar]
+title: "Design parameters comparison of bubble column, airlift and stirred tank photobioreactors for microalgae production"
+journal: Bioprocess and Biosystems Engineering
+volume: 47
+number: 2
+year: 2024
+pages: "195"
+doi: 10.1007/s00449-023-02952-8
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read in parts: bubble sizes from photographs, the coefficient of three vessels at the same flow of air, and a correlation for the power of a stirrer, whose source was not opened."
+uses:
+  T6/12: "Fine and coarse bubbles from the same air and what they bring, and the fit of the coefficient against the power."

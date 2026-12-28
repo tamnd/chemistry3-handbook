@@ -1,0 +1,45 @@
+# M3, chapter 4. A wide plate with an oval hole 20 mm across, pulled up and down. The lines are lines of equal carried force of the exact solution for an elastic plate;
+# the still picture is figs/M3/m3-04-lines-of-force-round-a-hole.py. The factor is 1 + 2 a/b, and the radius at the end of an ellipse is b squared over a.
+inputs:
+  - key: height
+    label: {en: "Height of the hole, % of its width", vi: "Chiều cao của lỗ, % của chiều rộng"}
+    min: 5
+    max: 100
+    step: 5
+    start: 100
+readout:
+  - key: factor
+    label: {en: "Stress at the edge, times the stress far away", vi: "Ứng suất ở mép, số lần ứng suất ở xa"}
+    digits: 1
+  - key: radius
+    label: {en: "Radius at the end of the hole", vi: "Bán kính ở đầu lỗ"}
+    unit: "mm"
+    digits: 3
+say:
+  circle:
+    en: "A round hole. The lines of force walk round it, and at its two sides the plate bears three times as much. The size of the hole does not matter."
+    vi: "Lỗ tròn. Các đường lực đi vòng quanh lỗ, và ở hai bên lỗ tấm vật liệu chịu gấp ba lần. Lỗ to hay nhỏ không quan trọng."
+  oval:
+    en: "The hole is as wide as before, but its ends are sharper. The lines have to turn more quickly, and they crowd there."
+    vi: "Lỗ vẫn rộng như trước, nhưng hai đầu nhọn hơn. Các đường lực phải rẽ gấp hơn và chen nhau ở đó."
+  slit:
+    en: "Now the hole is nearly a slit. Less material is missing than in the round hole, and yet the edge bears many times more."
+    vi: "Bây giờ lỗ gần như một khe hẹp. Vật liệu bị khoét đi ít hơn lỗ tròn, vậy mà mép lỗ phải chịu nhiều hơn hẳn."
+# A second calculation: with the radius at the end, factor = 1 + 2 sqrt(a/r), a = 10 mm.
+checks:
+  - in: {height: 100}
+    out: {factor: 3, radius: 10, say: circle}
+  - in: {height: 95}
+    out: {factor: 3.10526315789, radius: 9.025, say: oval}
+  - in: {height: 50}
+    out: {factor: 5, radius: 2.5, say: oval}
+  - in: {height: 40}
+    out: {factor: 6, radius: 1.6, say: oval}
+  - in: {height: 25}
+    out: {factor: 9, radius: 0.625, say: oval}
+  - in: {height: 20}
+    out: {factor: 11, radius: 0.4, say: slit}
+  - in: {height: 10}
+    out: {factor: 21, radius: 0.1, say: slit}
+  - in: {height: 5}
+    out: {factor: 41, radius: 0.025, say: slit}

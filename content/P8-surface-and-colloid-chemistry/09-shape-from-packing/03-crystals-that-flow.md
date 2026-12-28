@@ -30,7 +30,7 @@ How do you see an order that is only nanometres large? By what it does to light.
 Two crossed films. With water or a pile of balls between them it stays dark. A stack of sheets turns the swing of the light, and some of it passes, with colours that depend on the thickness.
 :::
 
-Water between the films changes nothing, for it is the same in all directions. A stack of sheets is not. Light that swings along the sheets travels a little faster or slower than light that swings across them. So the swing comes out turned, and a part of the light passes the second film. For the honeycomb of rods it is the same. *But a cubic pile of balls stays dark*, because it looks the same along its three directions. A drop between two films, and you know already whether you have to think of balls or not. This was the light in the slime under your soap.
+Water between the films changes nothing, for it is the same in all directions. A stack of sheets is not. Light that swings along the sheets travels a little faster or slower than light that swings across them. So the swing comes out turned, and a part of the light passes the second film. For the honeycomb of rods it is the same. *But a cubic pile of balls stays dark*, because it looks the same along its three directions. So a bright drop is no pile of balls. A dark drop says less: a stack whose sheets all lie flat on the glass is dark, too, for light that goes straight through the sheets swings along them in each direction. Push such a drop a little, and it may light up. This was the light in the slime under your soap.
 
 ## A map to walk on {#sec:pck-map}
 

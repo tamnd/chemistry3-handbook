@@ -86,7 +86,7 @@ Now compare with what people measured, turned to our direction [@cascella2025].
 | $\ce{C2H5MgBr}$ | THF | 0.20 to 0.60 | 39 to 53 % |
 | $\ce{C6H5MgBr}$ | THF | 0.13 to 0.27 | 49 to 58 % |
 
-Table: Constants of the Schlenk equilibrium. Where two values stand, different methods or different groups of people gave them. We computed the shares with @eq:slk-share.
+Table: Constants of the Schlenk equilibrium for bromides. Where two values stand, different methods or different groups of people gave them. We computed the shares with @eq:slk-share.
 
 In ether nine out of ten follow the label. In THF it is about half, and that is what chance would give. Look also at the spread: for the same bromide in the same solvent two measurements with heat differ by a factor of three. These constants are known roughly, and a share with three digits would be a lie.
 
@@ -116,7 +116,7 @@ A sketch of the signal of R at two temperatures. In the cold the groups stay lon
 
 "One signal, so one substance." You know from A2 why this does not follow. When two places change faster than the instrument can tell them apart, their signals run together into one at the mean place (@sec:exh-slow-middle-fast). One signal means *one kind, or several that change fast*. A thesis from Caltech shows it with cadmium, a relative of zinc: a mixture of methylcadmium bromide with its partners had one signal at room temperature, and distinct signals at −100 °C [@winokur1969].
 
-There was a time when people went wrong here in the other direction. In 1957 a group mixed diethylmagnesium with magnesium bromide whose magnesium was radioactive, and looked for the label on the other side. They found no exchange. So they wrote the reagent as one particle, $\ce{R2Mg.MgX2}$, in which the two magnesium atoms do not change roles. Then others counted particles, and that did not fit. The leader of the first group did his own experiment once more. This time the label spread evenly over both. Only one impure sort of metal still gave no exchange [@winokur1969]. One hidden cause was enough, and it took an experiment of another kind to make people look for it. The thesis tells it without a word of blame, and so do we.
+There was a time when people went wrong here in the other direction. In 1957 a group mixed diethylmagnesium with magnesium bromide whose magnesium was radioactive, and looked for the label on the other side. They found no exchange. A second sort of magnesium, from another source, *did* change places, and they blamed impurities in it [@winokur1969]. So they wrote the reagent as one particle, $\ce{R2Mg.MgX2}$, in which the two magnesium atoms do not change roles. Then others counted particles, and that did not fit. The leader of the first group did his own experiment once more. This time the label spread evenly over both. Only one impure sort of metal still gave no exchange [@winokur1969]. So there was an impurity, it seems, but in the sort that said no. It took an experiment of another kind to make people look for it there. The thesis tells it without a word of blame, and so do we.
 
 ## Why O2 could be so calm {#sec:slk-calm}
 

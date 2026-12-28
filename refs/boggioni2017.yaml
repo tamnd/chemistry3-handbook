@@ -1,0 +1,14 @@
+key: boggioni2017
+type: article
+authors: [Laura Boggioni, Massimiliano Cornelio, Simona Losio, Abbas Razavi, Incoronata Tritto]
+title: "Propene Polymerization with C1-Symmetric Fluorenyl-Metallocene Catalysts"
+journal: "Polymers"
+year: 2017
+volume: "9"
+number: "11"
+pages: "581"
+doi: "10.3390/polym9110581"
+open: true
+note: "Read in part, for Tables 1 and 2, the places of the pentads and the ends of the chains. CC BY 4.0."
+uses:
+  I3/12: "The places of the pentads in a carbon spectrum, eleven samples with temperature, mass, spread and four pentads, and how these chains end."

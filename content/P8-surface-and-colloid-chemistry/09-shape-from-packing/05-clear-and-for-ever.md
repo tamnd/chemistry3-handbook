@@ -37,7 +37,7 @@ Each new drop makes new area, and area costs $\gamma$ (@fig:pck-why-it-lasts). I
 *Look back.* An ordinary soap lowers the price by ten, and the drop is still far too dear. It lives only because it cannot find its way back. *At a hundredth of a millinewton the drop costs less than its freedom is worth.* Then nothing has to push. The drops come by themselves.
 :::
 
-Is there a tension as small as this? Yes: between oil and water with a microemulsion 0.01 to 0.001 mN/m are reported [@leng2024], more than ten thousand times less than between oil and clean water.
+Is there a tension as small as this? Yes: between oil and water with a microemulsion 0.01 to 0.001 mN/m are reported [@leng2024]. Between oil and clean water it is about 50 mN/m, so this is five thousand to fifty thousand times less.
 
 ::: figure fig:pck-why-it-lasts {fig=p8-09-why-it-lasts width=1}
 The price of the surface of one drop with a radius of 10 nm against the tension, computed. The band marks what the disorder can pay, up to about 10 $k_\mathrm{B}T$.
