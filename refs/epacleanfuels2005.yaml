@@ -1,0 +1,11 @@
+key: epacleanfuels2005
+type: report
+title: "Proposed Clean Fuels Refinery, Draft Environmental Impact Statement, Appendix A: Overview of Petroleum Refining"
+publisher: "U.S. Environmental Protection Agency"
+year: 2005
+url: https://www.epa.gov/sites/default/files/documents/AppendixA_Overview_of_Petroleum_Ref.pdf
+accessed: 2026-12-28
+open: true
+note: "Read: pages A-2 and A-3. The picture has the products of the tower from the top to the bottom: gas, naphtha, gasoline, kerosene, gas oil or diesel, lubricating oil, heavy gas oil, residual. A tower under vacuum often follows."
+uses:
+  T2/09: "The order of the products in the first tower of a refinery."
