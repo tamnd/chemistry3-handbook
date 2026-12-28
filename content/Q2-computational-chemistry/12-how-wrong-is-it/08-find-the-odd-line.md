@@ -2,7 +2,7 @@
 title: Find the odd line
 ---
 
-**An activity on paper.** It takes about 40 minutes, alone or with a friend. No person has tried it for us yet.
+**An activity on paper.** It takes about 40 minutes, for one person or for two. No person has tried it for us yet.
 
 ## The question
 

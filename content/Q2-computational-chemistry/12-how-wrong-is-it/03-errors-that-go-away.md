@@ -89,7 +89,7 @@ The reference has 3394.2, −363.1 and −21.3 kJ/mol for the three, from the se
 
 {{THREEREAD}}
 
-There is a trap in this success. The reaction with equal bonds asks the method for very little. Its whole energy is 21 kJ/mol, and a method that says "zero" is wrong by only 21. All the chemistry has gone into the measured heats of the other three molecules. That is fine, as long as you say it.
+There is a trap in this success. The reaction with equal bonds asks little of the method. Its whole energy is 21 kJ/mol, and a method that says "zero" is wrong by only 21. All the chemistry has gone into the measured heats of the other three molecules. That is fine, as long as you say it.
 
 ## Errors that grow {#sec:err-that-grow}
 

@@ -73,7 +73,7 @@ You want the heat of formation of acetone, $\ce{(CH3)2CO}$, in the gas. (Acetone
 - *(a)* Count the bonds of each type in acetone, in acetaldehyde $\ce{CH3CHO}$ and in formaldehyde $\ce{H2CO}$.
 - *(b)* Build a reaction from these three molecules that has the same number of bonds of each type on both sides.
 - *(c)* A data bank gives the heats of formation −170.7 ± 1.5 kJ/mol for acetaldehyde [@cccbdbethanal2022] and −108.7 ± 0.5 kJ/mol for formaldehyde [@cccbdbmethanal2022], both at 298.15 K. A computer gives you the heat of your reaction as $x$. Write the heat of formation of acetone as a formula with $x$.
-- *(d)* How large is the uncertainty of your answer that comes from the two measured heats alone?
+- *(d)* How large is the uncertainty of your answer that comes from the two measured heats, without the error of $x$?
 - *(e)* The measured value for acetone is −217.1 kJ/mol [@cccbdbacetone2022]. Which $x$ should the computer find?
 :::
 

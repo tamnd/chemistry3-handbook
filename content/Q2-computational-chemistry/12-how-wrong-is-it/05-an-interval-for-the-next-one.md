@@ -6,7 +6,7 @@ All numbers so far looked back, at molecules that somebody has measured. But you
 
 ## Where will the next one fall? {#sec:err-next-one}
 
-You take the same bus every day and write down how late it is. After three weeks a friend asks, "How late will it be tomorrow?" You would not answer with the mean alone. You would say, "Between two and nine minutes, I should think." Your list tells you where the middle is and how wide the range must be.
+You take the same bus every day and write down how late it is. After three weeks a friend asks, "How late will it be tomorrow?" You would not answer with the mean and nothing else. You would say, "Between two and nine minutes, I should think." Your list tells you where the middle is and how wide the range must be.
 
 For a method the list has the errors $d_1 \dots d_n$. Take their mean and their standard deviation $s$ (@def:sca-standard-deviation). The new error will scatter round the middle, and the middle itself is not known exactly, because it comes from $n$ cases only.
 
@@ -61,7 +61,7 @@ Each point is the error of one molecule. The bar behind it is the interval that 
 
 Of the 74 intervals 70 hold. That is 95 of 100, as promised. With one interval for the whole list, $+1.3 \pm 6.9$ kJ/mol, 73 of 74 hold. So both are honest. But for an alcohol the interval of its own kind is six times as narrow, and only that one is of much use.
 
-Look at the four that fell outside: pent-1-ene, hexylbenzene, decan-1-ol and decan-2-one. Three of them stand at or near the end of their series, with the longest chains. The error drifts slowly with the length, and at the end it has drifted out of the bar. The bag was not quite the same bag. The formula cannot see that. A graph can.
+Look at the four that fell outside: pent-1-ene, hexylbenzene, decan-1-ol and decan-2-one. Three of them stand at or near the end of their series, with the longest chains. The error drifts slowly with the length, and at the end it has drifted out of the bar. The bag was not the same bag any more. The formula cannot see that. A graph can.
 
 And now the warning. Make the interval from the ten alkanes, $+1.5 \pm 1.7$, and use it for the other kinds. It holds for none of the ten alkenes and for none of the 15 alcohols. For the esters it holds in 3 of 21 cases. The formula did nothing wrong. We broke its first condition.
 

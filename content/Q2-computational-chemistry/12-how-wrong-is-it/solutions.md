@@ -8,14 +8,14 @@ title: Solutions
 1. A and D are fair. B compares an energy $E$ with a Gibbs energy. C compares a perfect spring with a band. E has two temperatures. F has a molecule in the gas on one side and a liquid on the other.
 2. $d = -3$. Turn the sign of every number before you copy it into your list.
 3. The program answers for a perfect spring, so $d = 2450 - 2358.6 = +91$ cm⁻¹. Beside the band it would look like +120.
-4. The measurement knows nature with all its small effects, and only it can show that a whole theory leaves something out. The calculation can have the same frozen structure as yours, so the gap is the error of the method alone.
+4. The measurement knows nature with all its small effects, and only it can show that a whole theory leaves something out. The calculation can have the same frozen structure as yours, so the gap is the error of the method and of nothing else.
 :::
 
 ::: answer chk:err-numbers
 1. ME $= 0$, MAE $= 10/4 = 2.5$, RMSE $= \sqrt{34/4} = 2.9$, and the worst case is 4.
 2. The first person adds up many molecules, so the errors with different signs cancel, and he needs the ME. The second has one molecule and needs the worst case, or the size that 95 of 100 errors do not pass. The third wants to know a usual error and takes the MAE.
 3. All errors have the same sign, plus. The method is always too high. If the errors are also nearly equal, take 5.0 off, or use the method for differences only.
-4. The errors of both methods for each of the 15 molecules. Look at the difference of the two sizes for each molecule and at the scatter of these differences. Two mean values alone cannot decide it, because each is uncertain by about 0.6.
+4. The errors of both methods for each of the 15 molecules. Look at the difference of the two sizes for each molecule and at the scatter of these differences. Two mean values are not enough to decide it, because each is uncertain by about 0.6.
 :::
 
 ::: answer chk:err-cancels
