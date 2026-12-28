@@ -10,7 +10,7 @@ A ring of detectors has written down thirty pairs of numbers, and nothing else. 
 
 *The question.* Where in the ring are the two sources, and which lines are false?
 
-*You need* a sheet of paper, a pencil and a ruler. A pair of compasses helps, or a plate to draw round. This is work on paper, and no radioactive material belongs to it.
+*You need* a sheet of paper, a pencil and a ruler. A plate to draw round helps. This is work on paper, and no radioactive material belongs to it.
 
 ::: figure fig:pet-sheet-ring {fig=p10-13-sheet-with-a-ring width=1}
 The ring of the lab. Forty detectors, with number 40 at the top, stand round a circle with a radius of 4 cm. The line of pair 1 is drawn. Copy the ring, or draw your own: each step is 9 degrees.
