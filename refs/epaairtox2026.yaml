@@ -6,6 +6,6 @@ year: 2026
 url: https://www.epa.gov/AirToxScreen/airtoxscreen-glossary-terms
 accessed: 2026-12-28
 open: true
-note: "The entries hazard index and hazard quotient were read."
+note: "The entries hazard index, hazard quotient and lifetime cancer risk were read."
 uses:
   T3/02: "What a hazard quotient above and below 1 says, and when quotients may be added."

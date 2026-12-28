@@ -1,0 +1,11 @@
+key: dukes2026
+type: web
+title: "Digest of United Kingdom Energy Statistics, chapter 5, electricity: table 5.1"
+publisher: "Department for Energy Security and Net Zero, United Kingdom"
+year: 2026
+url: https://www.gov.uk/government/statistics/electricity-chapter-5-digest-of-united-kingdom-energy-statistics-dukes
+accessed: 2026-12-28
+open: true
+note: "Published 30 July 2026. Open Government Licence v3.0."
+uses:
+  T3/06: "Electricity of the United Kingdom in 2025: demand 323,031 GWh, the chemical industry 13,315 GWh."

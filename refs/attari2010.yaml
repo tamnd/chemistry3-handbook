@@ -1,0 +1,14 @@
+key: attari2010
+type: article
+authors: [Shahzeen Z. Attari, Michael L. DeKay, Cliff I. Davidson, Wändi Bruine de Bruin]
+title: "Public perceptions of energy consumption and savings"
+journal: Proceedings of the National Academy of Sciences
+volume: 107
+issue: 37
+year: 2010
+pages: "16054-16059"
+doi: 10.1073/pnas.1001509107
+open: true
+note: "A survey of 505 people through the internet. Only the abstract was read, at Europe PMC."
+uses:
+  T3/06: "What people name as the best way to save energy, and by how much they guess too low: a factor of 2.8 on average for 15 activities."
