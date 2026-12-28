@@ -1,0 +1,13 @@
+key: nobeljoliotcurie1935
+type: web
+authors: ["Irène Joliot-Curie"]
+last_names: [Joliot-Curie]
+title: "Artificial Production of Radioactive Elements (Nobel Lecture, December 12, 1935)"
+publisher: "The Nobel Foundation"
+year: 1935
+url: "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/lecture/"
+accessed: 2026-12-28
+open: true
+note: "The activity that goes on when the source is away, and its half-lives."
+uses:
+  P10/10: "The counter that went on clicking, and the new way of making radioactive elements."
