@@ -1,7 +1,7 @@
 ---
 title: Bột chàm trước khi có nhà máy
 source: content/F6-history-of-chemistry-to-1945/10-colour-and-money/03-indigo-before-the-works.md
-source_hash: 270dab87
+source_hash: 4ab0037b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Bengal và miền bắc bán 8 000 000 lb được £2 000 000. Madras bán 2 20
 
 Một bảng Anh có 20 shilling (s).
 
-$$\frac{2{,}000{,}000 \times 20}{8{,}000{,}000} = 5.0 \text{ s} \qquad \frac{400{,}000 \times 20}{2{,}200{,}000} = 3.6 \text{ s}$$
+$$\frac{\qty{2000000}{} \times 20}{\qty{8000000}{}} = \qty{5.0}{} \text{ s} \qquad \frac{\qty{400000}{} \times 20}{\qty{2200000}{}} = \qty{3.6}{} \text{ s}$$
 
 Với Trung Mĩ, 2 250 000 lb được £600 000, bạn tính ra 5,3 shilling.
 

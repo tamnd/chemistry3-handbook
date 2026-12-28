@@ -1,7 +1,7 @@
 ---
 title: Màu xanh của năm 1897
 source: content/F6-history-of-chemistry-to-1945/10-colour-and-money/05-the-blue-of-1897.md
-source_hash: 37ff209c
+source_hash: 9dc5ea07
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,19 +35,19 @@ Màu xanh của cây có tốt hơn vì nó là tự nhiên không? Hãy nói b�
 ::: example ex:dye-land-lost (Diện tích và buôn bán không giảm như nhau)
 *Diện tích.* Trong năm năm từ 1893 đến 1898, Ấn Độ có trung bình 1 406 000 acre chàm. Năm 1900 còn 964 000.
 
-$$1 - \frac{964{,}000}{1{,}406{,}000} = 0.31$$
+$$1 - \frac{\qty{964000}{}}{\qty{1406000}{}} = \qty{0.31}{}$$
 
 Diện tích giảm 31 phần trăm.
 
 *Buôn bán.* Niên vụ 1895-96, nước này xuất khẩu 187 000 hundredweight (cwt), và niên vụ 1899-1900 là 111 000.
 
-$$1 - \frac{111{,}000}{187{,}000} = 0.41$$
+$$1 - \frac{\qty{111000}{}}{\qty{187000}{}} = \qty{0.41}{}$$
 
 Xuất khẩu giảm 41 phần trăm. Vì sao không giảm bằng nhau?
 
 *Con số thứ ba.* Sản lượng bằng diện tích nhân năng suất. Các bảng chính thức của Ấn Độ in diện tích và sản lượng cho từng năm [@indiacrops1913]. Từ 1895-96 đến 1899-1900, diện tích còn 0,726 lần so với trước. Năm đầu, một acre cho 15,1 lb thuốc nhuộm, năm cuối 12,2 lb, vậy năng suất còn 0,807 lần.
 
-$$0.726 \times 0.807 = 0.586$$
+$$\qty{0.726}{} \times \qty{0.807}{} = \qty{0.586}{}$$
 
 Đó là mức giảm 41 phần trăm. Mùa màng xấu, và bản tường thuật có nói điều đó.
 
@@ -67,7 +67,7 @@ Bạn có thể tra theo một cách ngắn hơn nhiều. Một bộ bách khoa 
 ::: example ex:dye-two-sources (Bảy nghìn hay một triệu?)
 *Đưa về cùng đơn vị.* Một acre là 0,004047 km². Vậy 1 406 000 acre của uỷ ban là
 
-$$1{,}406{,}000 \times 0.004047 = 5690 \text{ km}^2.$$
+$$\qty{1406000}{} \times \qty{0.004047}{} = 5690 \text{ km}^2.$$
 
 Bách khoa toàn thư ghi 7000. Con số ấy gấp 1,23 lần. Có con số nào sai không?
 
