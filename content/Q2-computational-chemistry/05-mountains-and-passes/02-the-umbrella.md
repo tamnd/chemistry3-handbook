@@ -90,7 +90,7 @@ Table: Height of the pass of ammonia in kJ/mol. The reference is 21.1.
 
 Read the figure from left to right. The first three sets have no d functions on nitrogen, and their answers are wild. {{NO_D}} A small set cannot be excused with "small sets give small errors".
 
-Why does this one molecule react so strongly? In the flat shape the lone pair is a clean p orbital, half above and half below the plane. A small set can draw that. In the bent shape the lone pair has to lean to one side and the bonds to the other. For this the p orbital must be bent, and the d functions are the tool for it (@sec:lev-recipes). Take them away, and the *bent* shape is drawn badly, so its energy is too high. The valley rises and the pass stays. Then the pass seems low.
+Why does this one molecule react so strongly? In the flat shape the lone pair is a clean p orbital, half above and half below the plane. A small set can draw that. In the bent shape the lone pair has to lean to one side and the bonds to the other. For this the p orbital must be bent, and the d functions are the tool for it (@sec:lev-recipes). Take them away, and the *bent* shape is drawn badly, so its energy is too high. The valley rises and the pass stays. Then the pass seems low. STO-3G is a different case. It has only one function for each orbital of the shell, so it draws both shapes badly, and the difference of two large errors can have either sign.
 
 ::: law law:sad-both-shapes (Two shapes, one tool) {lean="none: a rule of experience for differences of energies"}
 The height of a pass is a difference. It is good if the method and the set describe the valley and the pass *equally well*. If one of the two needs something that the set does not have, the error goes into the difference with its full size.
