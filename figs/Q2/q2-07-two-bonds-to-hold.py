@@ -13,5 +13,5 @@ def hold(c):
     for x, name, say in ((3.4, "shape I", "2.70 and 2.88 Å"), (10.1, "shape IIa", "1.96 Å")):
         words(c, x, 6.6, name)
         words(c, x, 0.95, say, color=HYBRID)
-    lines(c, 3.4, 0.45, "two long bonds N–H to O", color=GREY)
-    lines(c, 10.1, 0.45, "one short bond O–H to N", color=GREY)
+    lines(c, 3.4, 0.45, "two long bonds N\u2013H to O", color=GREY)
+    lines(c, 10.1, 0.45, "one short bond O\u2013H to N", color=GREY)
