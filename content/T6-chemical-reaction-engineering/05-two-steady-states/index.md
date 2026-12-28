@@ -40,9 +40,9 @@ After this chapter you can:
 
 Compare. In question 1 one half has reacted. In question 2 the mixture has 330 K. In question 3 the constant is about half as large, 0.0045 with a barrier of 80 kJ/mol. In question 4 the curve climbs by 2.3 for each degree. Read the box for each one that did not come easily.
 
-> **The tank.** For first order the tank has $X = k\tau/(1 + k\tau)$ (@eq:tnk-tank-first). All of the tank has the conversion of its outlet.
+> **The tank.** For first order the tank has $X = k\tau/(1 + k\tau)$, @eq:tnk-tank-first. All of the tank has the conversion of its outlet.
 
-> **The line.** Without a wall that lets heat pass, $T = T_0 + X\,\Delta T_\mathrm{ad}$ (@eq:wrm-adiabatic-line). The rise $\Delta T_\mathrm{ad}$ belongs to the feed (@def:wrm-adiabatic-rise).
+> **The line.** Without a wall that lets heat pass, $T = T_0 + X\,\Delta T_\mathrm{ad}$, @eq:wrm-adiabatic-line. The rise $\Delta T_\mathrm{ad}$ belongs to the feed (@def:wrm-adiabatic-rise).
 
 > **The law of Arrhenius.** $k = A\,e^{-E_\mathrm{a}/RT}$, with $T$ in kelvin (@law:fas-arrhenius).
 

@@ -29,13 +29,13 @@ The ruler of the first lab at a feed of 300 K. A strip of clear film with a line
 
 ## What the ruler should say {#sec:hys-ruler-find}
 
-Cover this part until you have both roads.
+Cover this part until you have both roads. The rows give the temperature of the tank on the way up and on the way down, in kelvin.
 
 <!-- chb:allow H003 one table: the temperature of the tank on the two roads -->
 | feed in K | 265 | 270 | 275 | 280 | 285 | 290 | 295 | 300 | 305 | 310 | 315 | 320 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| on the way up | 265 | 270 | 275 | 280 | 285 | 290 | 296 | 301 | 308 | 316 | 434 | 440 |
-| on the way down | 265 | 270 | 387 | 395 | 402 | 408 | 413 | 419 | 424 | 429 | 434 | 440 |
+| up | 265 | 270 | 275 | 280 | 285 | 290 | 296 | 301 | 308 | 316 | 434 | 440 |
+| down | 265 | 270 | 387 | 395 | 402 | 408 | 413 | 419 | 424 | 429 | 434 | 440 |
 
 A pencil is off by 3 or 4 K, and near the edges by 10. That is good work.
 
@@ -72,7 +72,7 @@ You need squared paper and a pencil. A calculator helps.
 
 **By hand.** Do four steps for the start Q. Read $p$ between two columns when you need it.
 
-**With the table.** Now go to @sec:hys-steps-find. A computer has done thirty steps for all five. Draw the map, with $T$ from 300 to 440 K to the right and $X$ from 0 to 1 upwards. Draw the five roads into it, each with its own mark. Put in the slanted line from (300, 0) to (420, 1).
+**With the table.** Now go to the table "Five roads" below. A computer has done thirty steps for all five. Draw the map, with $T$ from 300 to 440 K to the right and $X$ from 0 to 1 upwards. Draw the five roads into it, each with its own mark. Put in the slanted line from (300, 0) to (420, 1).
 
 **Your own start.** Choose a start with $X = 0$ and a temperature between 330 and 345 K. Follow it for as many steps as you need to see where it goes.
 :::

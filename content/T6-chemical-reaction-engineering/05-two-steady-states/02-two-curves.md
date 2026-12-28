@@ -34,12 +34,12 @@ This curve is an S (@fig:hys-heat-made). It lies nearly flat, climbs steeply aro
 Why it is an S. The thin line is the heat with a tank that is always full of A. The dashed line is the most that the feed can give.
 :::
 
-Here are the numbers. You need them again for the lab.
+Here is the heat made at each temperature, in kelvin. You need them again for the lab.
 
 <!-- chb:allow H003 one series: the points of one curve, for the pencil -->
 | $T$ in K | 300 | 310 | 320 | 330 | 340 | 350 | 360 | 370 | 380 | 390 | 400 | 420 | 440 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| heat made in K | 1.2 | 3.4 | 8.5 | 19 | 37 | 60 | 82 | 98 | 108 | 113 | 116 | 119 | 120 |
+| made | 1.2 | 3.4 | 8.5 | 19 | 37 | 60 | 82 | 98 | 108 | 113 | 116 | 119 | 120 |
 
 ::: example ex:hys-one-point-of-the-s (One point of the S)
 *The question.* The table says 37 K at 340 K. Where does this come from?

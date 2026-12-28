@@ -16,7 +16,7 @@ We need one tank with numbers. They are round, and we invented them. The tank st
 
 The stirrer is fast. So the whole tank has one temperature $T$ and one conversion $X$, and the stream that leaves has the same two.
 
-Two things must fit together. The *clock* says how much of A reacts while it is in the tank (@eq:tnk-tank-first). The *heat* says how warm the tank gets from this (@eq:wrm-adiabatic-line):
+Two things must fit together. The *clock* says how much of A reacts while it is in the tank, by @eq:tnk-tank-first. The *heat* says how warm the tank gets from this, by @eq:wrm-adiabatic-line:
 $$ X = \frac{k\tau}{1 + k\tau}, \qquad T = T_0 + X\,\Delta T_\mathrm{ad} . $$ {#eq:hys-both}
 
 In the first equation $k$ depends on $T$. So each equation needs the answer of the other one. The reaction needs warmth to run, and the warmth comes from the reaction.

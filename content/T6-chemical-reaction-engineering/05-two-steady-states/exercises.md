@@ -27,7 +27,7 @@ Somebody has written down five moments of our tank with a feed of 300 K. The rea
 | 5 | 418.7 | 0.99 |
 
 - *(a)* Which moments fit to the line, $T = 300 + 120X$?
-- *(b)* Which of them fit to the clock? The clock wants 0.68 at 360 K and 0.94 at 390 K.
+- *(b)* Which of them fit to the clock? The clock gives 0.68 at 360 K and 0.94 at 390 K.
 - *(c)* Which moments are steady states? Which of these will still be there tomorrow?
 - *(d)* What does the tank do next at moment 3?
 :::
@@ -69,13 +69,13 @@ Our tank gets a feed of 280 K. Work with the table of @sec:hys-heat-made, and us
 :::
 
 ::: exercise exr:hys-read-a-loop {level=2 kind=data}
-The feed of another tank was warmed in steps of 5 K and then cooled again. At each step somebody waited until nothing changed. The numbers are invented, in kelvin.
+The feed of another tank was warmed in steps of 5 K and then cooled again. At each step somebody waited until nothing changed. The two rows give the temperature of the tank on the way up and on the way down. The numbers are invented, in kelvin.
 
 <!-- chb:allow H003 one table: a loop of invented readings -->
 | feed | 320 | 325 | 330 | 335 | 340 | 345 | 350 |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
-| on the way up | 321 | 327 | 333 | 340 | 348 | 421 | 427 |
-| on the way down | 321 | 398 | 405 | 411 | 416 | 421 | 427 |
+| up | 321 | 327 | 333 | 340 | 348 | 421 | 427 |
+| down | 321 | 398 | 405 | 411 | 416 | 421 | 427 |
 
 - *(a)* Draw the loop. Between which two feeds does the tank light, and between which two does it go out?
 - *(b)* At which feeds does its past decide?

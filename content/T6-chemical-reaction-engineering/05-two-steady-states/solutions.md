@@ -64,11 +64,11 @@ With 265 K the made heat is always smaller. With 300 K it is larger at 380 K onl
 ::: solution exr:hys-name-the-state
 *(a)* $300 + 120X$ gives 301.2, 381.6, 390, 342 and 418.8 K. Moments 1, 3, 4 and 5 fit, within the digits given. Moment 2 does not.
 
-*(b)* Moment 2 fits, and moment 3 does not, for the clock wants 0.94 there. The others are the three states of @ex:hys-three-states, so they fit.
+*(b)* Moment 2 fits, and moment 3 does not, for the clock gives 0.94 there. The others are the three states of @ex:hys-three-states, so they fit.
 
 *(c)* A steady state needs both: moments 1, 4 and 5. Moment 4 is the middle state, and it will not last.
 
-*(d)* The clock wants more conversion than there is. So more A reacts than comes in, and the tank gets warmer. It goes up the line to 418.7 K.
+*(d)* The clock gives more conversion than there is. So more A reacts than comes in, and the tank gets warmer. It goes up the line to 418.7 K.
 :::
 
 ::: solution exr:hys-two-degrees-each-way
