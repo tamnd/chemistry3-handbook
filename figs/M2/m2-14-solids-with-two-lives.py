@@ -2,7 +2,7 @@
 
 from _m2_14 import COLD, FULL, HOT, MAIN, SECOND, figure, math, page, say, tint
 
-ROWS = (("barium titanate", ((183, 278, 393), None), "turned a little", (COLD, SECOND, "#6D28D9", HOT)),
+ROWS = (("barium titanate", ((183, 278, 393), None), "shifted a little", (COLD, SECOND, "#6D28D9", HOT)),
         ("tin", ((286.4,), 505.1), "all bonds new", (COLD, HOT)),
         ("sulfur", ((368.7,), 388.4), "all molecules move", (COLD, HOT)),
         ("quartz", ((846.2,), 1143), "turned a little", (COLD, HOT)),
