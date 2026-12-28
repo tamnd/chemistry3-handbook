@@ -1,0 +1,12 @@
+key: nobelrutherford1908
+type: web
+authors: [Ernest Rutherford]
+title: "The chemical nature of the alpha particles from radioactive substances, Nobel lecture of 11 December 1908"
+publisher: The Nobel Foundation
+year: 1908
+url: https://www.nobelprize.org/prizes/chemistry/1908/rutherford/lecture/
+accessed: 2026-12-28
+open: true
+note: "Read as the web page of the lecture."
+uses:
+  P10/01: "The names alpha and beta, the charge for each gram, the glass tube of Rutherford and Royds, the gas of thorium, and the helium of radium."
