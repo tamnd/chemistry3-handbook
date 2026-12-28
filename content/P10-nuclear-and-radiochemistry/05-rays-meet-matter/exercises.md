@@ -53,7 +53,7 @@ Four beams and four layers, for @exr:rys-four-layers. The half layer stands belo
 ## Two ideas together
 
 ::: figure fig:rys-problem-counts {fig=p10-05-problem-six-counts width=1}
-Six invented counts behind water, on a scale in steps of ten, for @exr:rys-six-counts. The bars are the square roots of the counts.
+Six invented counts behind water, on a scale in steps of ten, for @exr:rys-six-counts. The bars are the square roots of the counts, and they hardly stick out of the rings.
 :::
 
 ::: exercise exr:rys-six-counts {level=2 kind=data}
