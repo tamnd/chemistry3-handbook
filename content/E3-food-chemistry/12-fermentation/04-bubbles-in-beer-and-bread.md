@@ -30,14 +30,14 @@ For each alcohol there is one $\ce{CO2}$. That makes 0.856 mol, or 37.7 g. At 25
 
 21 litres of gas from one litre of beer. In the glass there are only a few of them. The rest left the vat during the days of the work.
 
-That is a danger, and it has killed people. **Carbon dioxide has no smell that warns you, and it is heavier than air.** One litre of it weighs 1.8 g, and one litre of air 1.2 g. It collects in vats and in cellars where wine or beer is made. A worker climbed into a tank to clean it and fell down. A second one went in to help, and he died [@kettner2013]. There are more such reports [@pedersen1982]. Nobody goes into such a place without a measurement of the air, also not to save somebody. One calls for help from outside.
+That is a danger, and it has killed people. Carbon dioxide has no smell that warns you, and it is heavier than air. One litre of it weighs 1.8 g, and one litre of air 1.2 g. It collects in vats and in cellars where wine or beer is made. A worker climbed into a tank to clean it and fell down. A second one went in to help, and he died [@kettner2013]. There are more such reports [@pedersen1982]. Nobody goes into such a place without a measurement of the air, also not to save somebody. One calls for help from outside.
 
 ## The same gram in a dough {#sec:mbc-gas-in-dough}
 
 In a dough nobody waits for days. A small part of the sugar is enough.
 
 ::: figure fig:mbc-gas {fig=e3-12-gas-in-dough width=1}
-One gram of glucose and the gas that comes from it, drawn to the same scale. The sugar is a cube with an edge of 0.86 cm. The gas at 35 °C is a cube with an edge of 6.6 cm.
+One gram of glucose and the gas that comes from it, drawn to the same scale. The sugar is a cube with an edge of 0.9 cm. The gas at 35 °C is a cube with an edge of 6.6 cm.
 :::
 
 One gram of glucose gives 0.28 L of gas at 35 °C. It goes into bubbles that were there before. The kneading has folded small bubbles of air into the dough, and the gluten keeps the gas in, as the skin of a balloon does. So the air makes the *places*, and the yeast makes the *gas*.
