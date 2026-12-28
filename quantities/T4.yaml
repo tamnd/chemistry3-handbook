@@ -87,6 +87,11 @@
   dim: I T N^-1
   unit: C/mol
   home: T4/07-salt-chlorine-and-soda
+- symbol: f_I
+  name: share of the current that is used
+  dim: 1
+  unit: 1
+  home: T4/07-salt-chlorine-and-soda
 - symbol: t_\mathrm{c}
   name: contact time
   dim: T

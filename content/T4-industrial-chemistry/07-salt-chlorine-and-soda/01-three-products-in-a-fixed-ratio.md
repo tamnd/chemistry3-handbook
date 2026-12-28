@@ -31,7 +31,7 @@ The *chlor-alkali process* splits a strong solution of salt in water with an ele
 A word about words, for "soda" means two things in this trade. *Caustic soda* is sodium hydroxide, $\ce{NaOH}$, the soda of this cell. *Soda ash* is sodium carbonate, $\ce{Na2CO3}$, the soda of glass and of washing powder, and it comes in @sec:brn-stank. Where only "soda" stands in this section, it is the caustic one.
 
 ::: figure fig:brn-steps {fig=t4-07-count-by-steps interactive=count-the-pairs width=1}
-The same cell, one pair of electrons after another. The counter below shows that no step gives chlorine alone. In the online book the slider moves the steps. The printed page shows the cell after three of them.
+The same cell, one pair of electrons after another. The counter below shows that no step gives only chlorine. In the online book the slider moves the steps. The printed page shows the cell after three of them.
 :::
 
 Try to cheat in @fig:brn-steps. Stop after the chlorine and leave out the soda. You cannot, for a step that takes electrons away without bringing them somewhere is no step. This is the whole answer to the opening question. Chlorine has two twins, and they are born in the same moment.
@@ -56,7 +56,7 @@ And water: two moles are used up, $36.03/70.90 = \qty{0.508}{t}$. Test the sum. 
 The account of one tonne of chlorine, as you will meet it for each product of this volume. The masses are computed from the equation. The electricity is computed for the least voltage, and @sec:brn-volts tells what a real cell takes.
 :::
 
-In @sec:brn-count one word was hidden: co-product. The three products have the same rank. The equation does not say which one was wanted. If a works throws the hydrogen away, then hydrogen is waste *there*. Next door it may be the fuel for the boiler. The equation is the same, and the word changes with the person who buys.
+The word for this is *co-product*. The three products have the same rank. The equation does not say which one was wanted. If a works throws the hydrogen away, then hydrogen is waste *there*. Next door it may be the fuel for the boiler. The equation is the same, and the word changes with the person who buys.
 
 ## Two prices, one cell {#sec:brn-market}
 
@@ -86,4 +86,4 @@ The works made 300 t of chlorine a day, and all of it went to the maker of pipes
 3. The paper mill needs 300 t of soda a day. How much of it must come from somewhere else? Name one place from which soda could come without chlorine. (You may guess. @sec:brn-ring gives the answer.)
 :::
 
-At home chlorine meets you in one place: bleach is made from it, by plants. Bleach has one rule, and it has no exception. **It is never mixed with anything**, with no other cleaner, no acid and no ammonia. People have died from such mixtures in kitchens and bathrooms [@njbleach2026]. A bottle of bleach is made to be used alone, as its label says, with a window open.
+At home chlorine meets you in one place: bleach is made from it, by plants. Bleach has one rule, and it has no exception. **It is never mixed with anything**, with no other cleaner, no acid and no ammonia. People have died from such mixtures in kitchens and bathrooms [@njbleach2026]. Bleach is used by itself, as its label says, with a window open.

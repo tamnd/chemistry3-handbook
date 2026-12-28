@@ -45,7 +45,7 @@ Nearly nobody wanted hydrochloric acid. So it went up the chimney and came down 
 Compute what this means. With 0.69 t for each tonne this is up to 138,000 tonnes of acid gas in a year, if nothing is held back.
 
 ::: figure fig:brn-chimney {fig=t4-07-chimney-and-orchard width=1}
-A town with a soda works before and after the law of 1863. The tower does no magic: water runs down in it, and the gas dissolves on its way up. After the law at most 5 of 100 parts could leave [@wikipedialeblanc2026]. Drawn.
+A town with a soda works before and after the law of 1863. What the tower does is simple: water runs down in it, and the gas dissolves on its way up. After the law at most 5 of 100 parts could leave [@wikipedialeblanc2026]. Drawn.
 :::
 
 The cure was not hard. Hydrogen chloride dissolves in water like few other gases, so one lets it rise through a tower in which water runs down. Such towers were known. But a tower costs money, and a neighbour's orchard does not stand in the books of a works. (T1 calls this an external cost, @def:cos-external.) So a law had to put it there. The *Alkali Act* of 1863 said: at least 95 percent of the acid must be held back [@wikipedialeblanc2026]. And it did a second thing, and this may have been the better idea. It gave the law one inspector with four helpers. The first was the chemist Robert Angus Smith. They went to the works, measured, and came again [@wikipediaalkaliact2026].

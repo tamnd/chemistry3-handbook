@@ -37,7 +37,7 @@ The *Solvay process* makes soda ash from salt and limestone. Ammonia goes round 
 The same ring, box by box, with a purse for the atoms. In the online book a slider moves from box to box and shows what the purse holds after each. The printed page shows the state after the tower.
 :::
 
-What did the ammonia *do*, if it comes back unchanged? It took the acid. Carbon dioxide in water is a weak acid, and it gives very few hydrogencarbonate ions as long as nothing takes the $\ce{H+}$ away. Ammonia takes it and becomes $\ce{NH4+}$. Later the lime takes it from there. So the ammonia carries hydrogen ions from the tower to the lime, trip after trip, like a truck. The strong base, lime, does the work at the end. It just cannot do it in the tower, for there it would throw the carbonate down as limestone, and we would be back at the start.
+What did the ammonia *do*, if it comes back unchanged? It took the acid. Carbon dioxide in water is a weak acid, and it gives few hydrogencarbonate ions as long as nothing takes the $\ce{H+}$ away. Ammonia takes it and becomes $\ce{NH4+}$. Later the lime takes it from there. So the ammonia carries hydrogen ions from the tower to the lime, trip after trip, like a truck. The strong base, lime, does the work at the end. It just cannot do it in the tower, for there it would throw the carbonate down as limestone, and we would be back at the start.
 
 ## Why does just this salt fall out? {#sec:brn-falls-out}
 
@@ -47,7 +47,7 @@ In the tower four kinds of ions swim in one water: $\ce{Na+}$, $\ce{NH4+}$, $\ce
 How much of each salt dissolves in 100 g of water. Sodium hydrogencarbonate is the lowest by far. Data: [@wikipediasolubilitytable2026].
 :::
 
-Table salt and ammonium chloride dissolve well, 36 and 37 grams at 20 °C. Ammonium hydrogencarbonate gives 22 grams. Sodium hydrogencarbonate, which you know as baking soda, gives only 10. Turn this into moles, and use the solubility product (@eq:sto-ksp). A salt that is alone in its water has as many plus as minus, so the product is the square of its solubility:
+Table salt and ammonium chloride dissolve well, 36 and 37 grams at 20 °C. Ammonium hydrogencarbonate gives 22 grams. Sodium hydrogencarbonate, which you know as baking soda, gives only 10. Turn this into moles, and use the solubility product (@eq:sto-ksp). A salt that has the water for itself has as many plus as minus, so the product is the square of its solubility:
 
 | Salt | g in 100 g of water, 20 °C | mol in 1 kg of water | product |
 | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ In China Hou Debang turned this around in the 1930s. He did not free the ammonia
 
 The best way to make a thing may be not to make it. In dry places old lakes have left a mineral that is nearly soda: trona, $\ce{Na2CO3.NaHCO3.2H2O}$. In 1938 a huge bed of it was found under Wyoming. One digs it out or dissolves it in the ground, heats it, cleans it, and has soda ash:
 
-$$ \ce{2(Na2CO3.NaHCO3.2H2O) -> 3Na2CO3 + CO2 + 5H2O} $$ {#eq:brn-trona}
+$$ \ce{2Na2CO3.NaHCO3.2H2O -> 3Na2CO3 + CO2 + 5H2O} $$ {#eq:brn-trona}
 
 One tonne of soda takes 1.42 t of trona and gives off 0.14 t of carbon dioxide by this equation, besides that of the fire. There is no calcium chloride. The works in New York closed in 1986, and Wyoming was the reason [@wikipedialeblanc2026].
 
@@ -100,7 +100,7 @@ In 2024 the world made about 73 million tonnes of soda ash. 24 of them came out 
 What the soda ash of the United States was used for in 2024. Data: [@usgssodaash2025].
 :::
 
-Nearly half of it becomes glass (@fig:brn-uses). Sand alone melts only at a white heat, and soda brings this down. So the next time you look out of a window, you look through salt that has changed its partner.
+Nearly half of it becomes glass (@fig:brn-uses). Pure sand melts only at a white heat, and soda brings this down. So the next time you look out of a window, you look through salt that has changed its partner.
 
 ::: check chk:brn-ring-check (Follow one atom)
 1. A sodium ion enters the works as salt. Name the boxes through which it goes, and say as what it leaves.

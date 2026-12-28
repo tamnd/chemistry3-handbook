@@ -33,16 +33,16 @@ The time is not in it, and neither is the size of the cell. That is good news: y
 ::: example ex:brn-one-volt (What does one volt cost?)
 Take one volt and a perfect use of the current, $f_I = 1$. For chlorine $z = 2$ and $M = \qty{70.90}{g/mol}$:
 
-$$ e = \frac{2 \cdot \qty{96485}{C/mol} \cdot \qty{1}{V}}{\qty{70.90}{g/mol}} = \qty{2722}{J/g} = \qty{2.722}{GJ/t} = \qty{756}{kWh/t}. $$
+$$ e = \frac{2 \cdot \qty{96485}{C/mol} \cdot \qty{1}{V}}{\qty{70.90}{g/mol}} = \qty{2722}{J/g} = \qty{2.722}{GJ/t} = 756\ \text{kWh/t}. $$
 
 One kilowatt-hour is 3.6 MJ, hence the last step. So *each volt costs 756 kWh for a tonne of chlorine*. At the least voltage of 2.19 V these are 1656 kWh, and at 3.0 V they are 2268 kWh. The least is 73 percent of the real one.
 
-For a tonne of caustic soda the same volt costs less, because more than one tonne comes with the chlorine: $756/1.128 = \qty{670}{kWh/t}$.
+For a tonne of caustic soda the same volt costs less, because more than one tonne comes with the chlorine: $756/1.128 = 670\ \text{kWh/t}$.
 
 *Look back.* One cell, one bill, and two numbers for it. Whoever says "2000 kWh for a tonne" must say *of what*. In this trade most reports count for one tonne of caustic soda.
 :::
 
-Try it on a real cell. A paper from 2014 gives for a modern one 3.10 V and 2130 kWh for a tonne of sodium hydroxide [@botte2014]. With one hundred percent of the current it would be $3.10 \cdot 670 = \qty{2077}{kWh}$. So $f_I = 2077/2130 = 0.975$. Of forty electrons one is lost. Here you see the few hydroxide ions that push through the wall the wrong way (@sec:brn-choose). Nobody told us their number. We found it in two others.
+Try it on a real cell. A paper from 2014 gives for a modern one 3.10 V and 2130 kWh for a tonne of sodium hydroxide [@botte2014]. With one hundred percent of the current it would be $3.10 \cdot 670 = 2077\ \text{kWh}$. So $f_I = 2077/2130 = 0.975$. Of forty electrons one is lost. Here you see the few hydroxide ions that push through the wall the wrong way (@sec:brn-choose). Nobody told us their number. We found it in two others.
 
 ## Where do the volts go? {#sec:brn-volts}
 
@@ -85,7 +85,7 @@ Three cells and the meters on them. All three have the same size, and in all of 
 How much is this for the whole world?
 
 ::: example ex:brn-world (All cells of the world)
-Take 112 million tonnes of chlorine for 2025 [@wikipediachlorine2026] and about 2500 kWh for a tonne of caustic soda [@wikipediachloralkali2026]. With the chlorine come $112 \cdot 1.128 = 126$ million tonnes of soda. They need $126 \cdot 10^6 \cdot 2500 = 3.16 \cdot 10^{11}$ kWh, or \qty{316}{TWh} in one year. That is a power of 36 gigawatts, all day and all night, as from three dozen large power stations.
+Take 112 million tonnes of chlorine for 2025 [@wikipediachlorine2026] and about 2500 kWh for a tonne of caustic soda [@wikipediachloralkali2026]. With the chlorine come $112 \cdot 1.128 = 126$ million tonnes of soda. They need $126 \cdot 10^6 \cdot 2500 = 3.16 \cdot 10^{11}$ kWh, or 316\ \text{TWh} in one year. That is a power of 36 gigawatts, all day and all night, as from three dozen large power stations.
 
 *Look back.* This is our round number and no count. Not all chlorine comes from such cells, and the newer ones take less than 2500 kWh. It says how large the thing is, within some tens of percent.
 :::
@@ -96,6 +96,6 @@ Such a customer matters to a power grid. When the wind blows at night there is t
 A day with cheap, middle and dear hours, and two ways to run a cell: always at 5 kA/m², or at 7, 5 and 3. Both make the same amount in the day. Prices invented, voltages from the model of @fig:brn-slide.
 :::
 
-Compute it for a tonne of soda. The steady cell has 2.90 V all day, so $2.90 \cdot 670 = \qty{1943}{kWh}$, at a mean price of 77 euros for a megawatt-hour: 149 euros. The other cell has 3.10 V in the cheap hours, 2.90 V in the middle and 2.70 V in the dear ones. Most of its soda is made in the cheap hours, though. Its mean voltage, weighted by the current, is 2.95 V, and so it takes 1979 kWh, which is *more*. But it pays only 115 euros.
+Compute it for a tonne of soda. The steady cell has 2.90 V all day, so $2.90 \cdot 670 = 1943\ \text{kWh}$, at a mean price of 77 euros for a megawatt-hour: 149 euros. The other cell has 3.10 V in the cheap hours, 2.90 V in the middle and 2.70 V in the dear ones. Most of its soda is made in the cheap hours, though. Its mean voltage, weighted by the current, is 2.95 V, and so it takes 1979 kWh, which is *more*. But it pays only 115 euros.
 
 So the cell that follows the grid wastes 2 percent of its electricity and saves 23 percent of its money. There is a limit: chlorine is not stored in large amounts, so whoever takes it must be able to follow, too. And the plates and the wall must bear the up and down for years. Chapter 13 comes back to plants that follow the grid.

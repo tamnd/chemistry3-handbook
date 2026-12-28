@@ -50,13 +50,13 @@ Inside a cell with a membrane. Sodium ions cross. Chloride ions stay on the left
 An *ion-exchange membrane* is a sheet of plastic with charged groups that are fixed to its chains. Ions of the opposite charge can move through it from group to group. Ions of the same charge are pushed back.
 :::
 
-The plastic is a cousin of Teflon. Side chains hang on its main chain, and at the end of each there is a group $\ce{-SO3-}$ [@wikipedianafion2026]. This minus is tied to the chain and cannot leave. Now the sheet as a whole must be neutral. So for each fixed minus there is a sodium ion in the water between the chains, and this one is free (@fig:brn-charges).
+The plastic is a cousin of Teflon. Side chains hang on its main chain, and at the end of each there is a group $\ce{SO3-}$ [@wikipedianafion2026]. This minus is tied to the chain and cannot leave. Now the sheet as a whole must be neutral. So for each fixed minus there is a sodium ion in the water between the chains, and this one is free (@fig:brn-charges).
 
 ::: figure fig:brn-charges {fig=t4-07-wall-with-charges width=1}
 A piece of the membrane, much larger. The minus signs hang on the chains. Between them runs a street of water in which sodium ions step from one minus to the next. A chloride ion at the door meets only its own sign. Drawn.
 :::
 
-What happens to a chloride ion that wants to go in? It would stand among fixed charges of its own sign. Volume P7 worked this out for a wall in a living cell, where large ions cannot leave (@def:wal-donnan-equilibrium). The rule is the same here: the more fixed charge there is in the wall, the fewer ions of that sign get in. The sheet is full of it. So the current in the wall is carried by the sodium alone, or nearly.
+What happens to a chloride ion that wants to go in? It would stand among fixed charges of its own sign. Volume P7 worked this out for a wall in a living cell, where large ions cannot leave (@def:wal-donnan-equilibrium). The rule is the same here: the more fixed charge there is in the wall, the fewer ions of that sign get in. The sheet is full of it. So the current in the wall is carried by the sodium, or nearly all of it.
 
 Nearly, because the wall is not perfect. On the right the soda is strong, and a few hydroxide ions push through the wall to the left. Each of them is one electron that was paid for and gives no soda. We come back to these few in @sec:brn-law.
 
