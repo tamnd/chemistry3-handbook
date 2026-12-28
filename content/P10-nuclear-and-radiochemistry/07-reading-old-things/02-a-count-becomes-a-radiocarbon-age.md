@@ -2,7 +2,7 @@
 title: A count becomes a radiocarbon age
 ---
 
-How do you get from ticks of a counter to a number of years? In three steps: a count, a share, and an age. The third step holds a surprise. Laboratories use a half-life in it that they know to be wrong by two percent. They do it on purpose, and it does no harm.
+How do you get from the ticks of a counter to an age in years? In three steps: a count, a share, and an age. The third step holds a surprise. Laboratories use a half-life in it that they know to be wrong by two percent. They do it on purpose, and it does no harm.
 
 ## Where the atoms come from {#sec:old-from-the-air}
 
@@ -55,7 +55,7 @@ How many atoms of each isotope are in one gram of living carbon. Each step of th
 
 ## The share that is left {#sec:old-share}
 
-No laboratory works out how many atoms or decays it *really* had. Too much is unknown: the share that the counter sees, the losses on the way. Instead it measures two things in the same machine on the same day, the sample and a *standard*. What is unknown is the same for both, and it cancels in the quotient. You know this trick from every calibration (@sec:cal-order).
+No laboratory works out how many atoms or decays the sample *had*. Too much is unknown: the share that the counter sees, the losses on the way. Instead it measures two things in the same machine on the same day, the sample and a *standard*. What is unknown is the same for both, and it cancels in the quotient. You know this trick from every calibration (@sec:cal-order).
 
 ::: figure fig:old-check-age-from-share {fig=p10-07-check-age-from-share width=1}
 Four samples and the standard, counted in one invented machine. The background is already taken off.

@@ -44,7 +44,7 @@ The argon that a lava has collected, for each atom of potassium-40, against its 
 
 Can one tell the two apart? The atoms of argon-40 look the same, wherever they come from. But air has a companion for them. For each 296 atoms of argon-40 it brings one of argon-36, and the decay of potassium makes no argon-36 at all [@wikipediapotassiumargon2026]. *Count the argon-36, multiply by 296, and take the result off.* It is the background of this method, just as you subtract the background of a counter.
 
-There is a second check, and it is about the start. Did all the gas really leave the melt? Lava that comes out at the bottom of the sea sets within minutes, under the weight of the water. Some of it was known to be young, and it still showed up to 43 million years, because old argon had been locked in [@wikipediapotassiumargon2026]. So one tests several minerals of the same lava. If they started from zero, they agree. If a rock was warm again later, gas got out, and the age is too young. Again there are two faults, with two directions.
+There is a second check, and it is about the start. Did all the gas leave the melt? Lava that comes out at the bottom of the sea sets within minutes, under the weight of the water. Some of it was known to be young, and it still showed up to 43 million years, because old argon had been locked in [@wikipediapotassiumargon2026]. So one tests several minerals of the same lava. If they started from zero, they agree. If a rock was warm again later, gas got out, and the age is too young. Again there are two faults, with two directions.
 
 ## Which clock for which age? {#sec:old-which-clock}
 

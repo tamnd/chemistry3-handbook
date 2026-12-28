@@ -71,7 +71,7 @@ Both ratios in one figure. A crystal that lost nothing lies on the curve, at its
 
 Now lead gets lost. If a third goes out, both ratios fall by a third. The point moves straight toward the corner where both are zero. It leaves the curve and comes to lie below it.
 
-This gives you a gift. *The direction of the straight line is not changed by the loss.* So draw a line from the corner through your bad point and go on until it meets the curve. There stands the true age, in spite of the loss. It works if the lead went out recently, all at once. After an old loss the clocks have gone on running, and the line starts from another point of the curve, at the time of the loss. Several crystals of one rock that lost different parts lie on one straight line. Its upper end is the birth of the crystals [@wikipediauraniumlead2026]. How one works with it is told in Volume E10.
+This gives you a gift. *The direction of the straight line is not changed by the loss.* So draw a line from the corner through your bad point and go on until it meets the curve. There stands the true age, in spite of the loss. It works if the lead went out a short time ago, all at once. After an old loss the clocks have gone on running, and the line starts from another point of the curve, at the time of the loss. Several crystals of one rock that lost different parts lie on one straight line. Its upper end is the birth of the crystals [@wikipediauraniumlead2026]. How one works with it is told in Volume E10.
 
 A chemist can also help the crystal beforehand. The damaged parts dissolve more easily than the sound ones. So the laboratory takes away the bad skin and measures only what is left. A piece that has kept its lead gives two clocks that agree.
 

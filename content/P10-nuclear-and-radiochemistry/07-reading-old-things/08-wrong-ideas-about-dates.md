@@ -7,7 +7,7 @@ We found no study about these four ideas. They are our own reading of what goes 
 ::: misconception mis:old-age-is-calendar (A radiocarbon age is a calendar age)
 **The idea.** The laboratory writes 2,250 BP. So the thing is 2,250 years old, or was in 1950.
 
-**Why it feels right.** It is a number of years, and it says "before present". The unit is the one on a birthday card.
+**Why it feels right.** It is counted in years, and it says "before present". The unit is the one on a birthday card.
 
 **What is wrong.** The number is a share in another form. It would be a time if the air had always been the same and if the half-life in it were the true one. Neither holds (@sec:old-share-to-age). Only the curve makes years of it, and @fig:old-the-curve-and-the-straight-line shows how far the two run apart: 800 years for wood that is 8,000 years old.
 
@@ -17,7 +17,7 @@ We found no study about these four ideas. They are our own reading of what goes 
 You are far past it. The number was right, and you read it with the wrong scale.
 
 ::: figure fig:old-error-date-on-a-label {fig=p10-07-error-date-on-a-label width=1}
-The idea and the truth. Left, a bone that carries its year on a label. Right, what is really there: a count, an event and a history of the air.
+The idea and the truth. Left, a bone that carries its year on a label. Right, what is there: a count, an event and a history of the air.
 :::
 
 ::: misconception mis:old-two-ranges (Two ranges mean a bad laboratory)
@@ -39,7 +39,7 @@ There are two places at this height, one on each side. What helps is another que
 
 **What is wrong.** A stone never lived and never took carbon from the air as food. And a dinosaur is far too old. After ten half-lives, 57,000 years, a thousandth is left. The last dinosaurs lived more than a thousand times longer ago than that. Of a whole gram of living carbon, with its $6\times10^{10}$ atoms of carbon-14, *not one* would be left after 36 half-lives, and that is 205,000 years. Such bones are dated through the ash above and below them (@sec:old-only-a-tenth). @fig:old-which-clock-for-which-age shows which clock reaches where.
 
-**A test.** You want to know how long a journey over the ocean takes, and you have an hourglass for eggs. When you look at it after three weeks, what does it tell you?
+**A test.** You want to know how long a ship needs to cross the ocean, and you have an hourglass for eggs. When you look at it after three weeks, what does it tell you?
 :::
 
 That more than four minutes have gone by.

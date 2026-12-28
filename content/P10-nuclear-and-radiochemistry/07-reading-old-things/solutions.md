@@ -18,7 +18,7 @@ title: Answers
 :::
 
 ::: answer chk:the-curve
-1. S, on the steep piece, gets one short range of about 35 years. T gets one long one of about 100 years. U gets three pieces, because the curve goes up and down at this height. *A steep curve makes a short range:* the same band of radiocarbon years covers few calendar years.
+1. S, on the steep piece, gets one short range of about 35 years. T gets one long one of about 100 years. U gets three pieces, because the curve goes up and down at this height. (Splinters with less than two percent are left out here.) *A steep curve makes a short range:* the same band of radiocarbon years covers few calendar years.
 2. He takes a radiocarbon age for a time, and then he takes one number for a range. The curve has 2,209 in the year 300 BC. So 300 BC is possible, but it is only two fifths as likely as 260 BC.
 3. No. The more likely range holds 64 percent. The words "95 percent" belong to both together.
 :::

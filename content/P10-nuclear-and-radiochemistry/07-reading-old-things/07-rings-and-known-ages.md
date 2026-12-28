@@ -6,7 +6,7 @@ title: Rings, and things of known age
 
 ## Four trees on strips of paper {#sec:old-lab-rings}
 
-Can you really find a year by laying pieces of wood side by side? It sounds like a trick with much good will in it. Try it with four trees. They are invented, and they all stood through the same summers.
+Can you find a year by laying pieces of wood side by side? It sounds like a trick with much good will in it. Try it with four trees. They are invented, and they all stood through the same summers.
 
 Guess first. Each strip has 30 rings. How long will the common row be: 30 years, 120, or something between?
 
@@ -19,7 +19,7 @@ Rings of four invented trees. The oldest ring is on the left. A dark edge on the
 :::
 
 1. Cut out the strips K, L, M and N along their long edges.
-2. Look for very narrow rings. They are the summers without rain. Mark them with a pencil dot.
+2. Look for the narrowest rings. They are the summers without rain. Mark them with a pencil dot.
 3. Take L and one other strip. Lay them edge to edge, one above the other, so that the old end is on the left in both. Shift the upper strip ring by ring. Do the dots meet? Do wide rings meet wide ones?
 4. If at least eight rings meet and all of them agree, you have found the place. Fix the strips with tape on the second sheet. If not, try the next strip.
 5. Go on until all four are in one row.

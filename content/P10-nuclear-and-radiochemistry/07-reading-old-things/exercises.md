@@ -70,7 +70,7 @@ A zircon has 0.255 atoms of lead-206 for each atom of uranium-238 and 4.316 atom
 
 - *(a)* Compute both ages.
 - *(b)* Draw the point into @fig:old-line-of-agreement, and draw a line from the corner through it. Where does it meet the curve?
-- *(c)* Suppose that the lead went out recently. How old is the crystal, and which part of its lead is gone?
+- *(c)* Suppose that the lead went out a short time ago. How old is the crystal, and which part of its lead is gone?
 :::
 
 ::: exercise exr:old-two-ways-out {level=2 kind=derivation}
