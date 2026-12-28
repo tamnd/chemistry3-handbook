@@ -73,33 +73,33 @@ The law speaks of a closed cup. In an open one the air moves, and what has left 
 
 Now pour milk into the drink. Milk has small drops of fat in it, and many odorants prefer fat to water. They go into the drops. The air does not see them there: only what is left free in the water counts. How much is left?
 
-Take one litre of a drink. A part $\phi$ of its volume is fat, and $1-\phi$ is water. The odorant has the concentration $c_\mathrm{water}$ in the water and $K$ times as much in the fat. The whole amount per litre is $c_0$:
+Take one litre of a drink. A part $\varphi$ of its volume is fat, and $1-\varphi$ is water. The odorant has the concentration $c_\mathrm{water}$ in the water and $K_\mathrm{fw}$ times as much in the fat. The whole amount per litre is $c_0$:
 
-$$ c_0 = (1-\phi)\,c_\mathrm{water} + \phi\,K\,c_\mathrm{water} . $$
+$$ c_0 = (1-\varphi)\,c_\mathrm{water} + \varphi\,K_\mathrm{fw}\,c_\mathrm{water} . $$
 
 We solve for $c_\mathrm{water}$, put it into @eq:nos-air-over-food and compare with a drink without fat, where $c_\mathrm{water} = c_0$:
 
-$$ \frac{c_\mathrm{air}(\phi)}{c_\mathrm{air}(0)} = \frac{1}{1 - \phi + K\phi} . $$ {#eq:nos-fat}
+$$ \frac{c_\mathrm{air}(\varphi)}{c_\mathrm{air}(0)} = \frac{1}{1 - \varphi + K_\mathrm{fw}\varphi} . $$ {#eq:nos-fat}
 
 ::: example ex:nos-fat (Three percent of fat)
-*An odorant prefers fat to water by a factor $K = 100$. How much is left in the air above a drink with 3 % of fat by volume?*
+*An odorant prefers fat to water by a factor $K_\mathrm{fw} = 100$. How much is left in the air above a drink with 3 % of fat by volume?*
 
 $$ \frac{1}{0.97 + 100 \times 0.03} = \frac{1}{3.97} = 0.25 . $$
 
 A quarter is left. The fat is only 3 % of the drink, and it holds three quarters of the odorant.
 
-*Check.* With $K = 1$ the fat would be no better and no worse than water, and @eq:nos-fat gives 1, as it should. With no fat it gives 1 for every $K$.
+*Check.* With $K_\mathrm{fw} = 1$ the fat would be no better and no worse than water, and @eq:nos-fat gives 1, as it should. With no fat it gives 1 for every $K_\mathrm{fw}$.
 :::
 
 ::: figure fig:nos-fat {fig=e3-09-fat-holds-it-back width=1}
-The share that is left in the air when a drink has fat in it, for four odorants. Computed from @eq:nos-fat. As a model for $K$ we took the measured ratio between octanol and water, because it is known for many substances.
+The share that is left in the air when a drink has fat in it, for four odorants. Computed from @eq:nos-fat. As a model for $K_\mathrm{fw}$ we took the measured ratio between octanol and water, because it is known for many substances.
 :::
 
-For real odorants we need $K$. It is seldom measured for milk fat, but the ratio between octanol and water is known for many substances and serves as a model. For hexanal it is 60, for linalool 930, for limonene 37,000 and for diacetyl 0.046 [@pubchem2026]. @fig:nos-fat shows what follows. In full milk with 3.5 % of fat the air keeps one third of the hexanal, 3 % of the linalool, and less than one part in a thousand of the limonene. The diacetyl does not care. It likes water better, and with fat in the drink its place in the water even gets a little smaller. So it has 3 % *more* in the air.
+For real odorants we need $K_\mathrm{fw}$. It is seldom measured for milk fat, but the ratio between octanol and water is known for many substances and serves as a model. For hexanal it is 60, for linalool 930, for limonene 37,000 and for diacetyl 0.046 [@pubchem2026]. @fig:nos-fat shows what follows. In full milk with 3.5 % of fat the air keeps one third of the hexanal, 3 % of the linalool, and less than one part in a thousand of the limonene. The diacetyl does not care. It likes water better, and with fat in the drink its place in the water even gets a little smaller. So it has 3 % *more* in the air.
 
-This is why a recipe cannot swap cream for water and keep its smell. The fat is a store. It holds the odorant back in the cup, and in the mouth it gives it off slowly. The smell from the front gets weaker, and the smell from behind lasts longer. And a mixture of odorants does not only get weaker. Its *pattern* shifts, because each substance has its own $K$. Vanilla ice with more fat is not the same ice with less smell. It is another smell.
+This is why a recipe cannot swap cream for water and keep its smell. The fat is a store. It holds the odorant back in the cup, and in the mouth it gives it off slowly. The smell from the front gets weaker, and the smell from behind lasts longer. And a mixture of odorants does not only get weaker. Its *pattern* shifts, because each substance has its own $K_\mathrm{fw}$. Vanilla ice with more fat is not the same ice with less smell. It is another smell.
 
-Proteins and starch can hold odorants too, as @sec:nos-chilli will show for one of them. For them there is no simple number like $K$.
+Proteins and starch can hold odorants too, as @sec:nos-chilli will show for one of them. For them there is no simple number like $K_\mathrm{fw}$.
 
 ::: figure fig:nos-check-cup {fig=e3-09-check-which-cup width=1}
 Three closed cups with the same number of odorant molecules, twelve in each. Where they sit is left out. For the check questions.
@@ -108,7 +108,7 @@ Three closed cups with the same number of odorant molecules, twelve in each. Whe
 ::: check chk:nos-air
 1. @fig:nos-check-cup shows three closed cups with the same amount of an odorant that prefers fat. Cup A has water at 10 °C, cup B water at 50 °C, cup C milk at 10 °C. Put them in the order of the amount in the air.
 2. Salt has no smell. Give the reason with one word from this section.
-3. An odorant has $K = 0.05$ for fat over water. A cook adds fat. Does the smell above the drink get weaker?
+3. An odorant has $K_\mathrm{fw} = 0.05$ for fat over water. A cook adds fat. Does the smell above the drink get weaker?
 :::
 
 **If it were not there.** Without the step into the air a kitchen would have no smell at all. Food would still have a flavour, but only for as long as it is in the mouth, and nobody would come when dinner is ready.

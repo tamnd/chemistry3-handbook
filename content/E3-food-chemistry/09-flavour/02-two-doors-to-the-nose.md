@@ -46,11 +46,11 @@ Even 400 is a small number. There are many thousands of volatile substances. If 
 Three odorants and twelve receptors. Each odorant wakes several receptors, and each receptor answers to more than one odorant. The three patterns are different. An invented example.
 :::
 
-Count what this gives. With 12 receptors that are either on or off there are $2^{12} = 4096$ patterns. With 400 there are more patterns than there are atoms in the universe that we can see. Nobody can tell so many smells apart, because similar patterns look alike to the brain, and nobody knows how many the real limit allows. But the lesson stands: a small set of letters is enough for many words.
+Count what this gives. With 12 receptors that are either on or off there are $2^{12} = 4096$ patterns. With 400 there are $2^{400}$, and this is a number with 121 digits. Nobody can tell so many smells apart, because similar patterns look alike to the brain, and nobody knows how many the real limit allows. But the lesson stands: a small set of letters is enough for many words.
 
 The pattern explains two more things. A mixture has a pattern of its own, and the brain reads it as one picture. This is why coffee smells of coffee and not of thirty substances. And the pattern can change with the amount. A little of a substance wakes the one receptor that fits best, and much of it wakes others too. So a substance can smell pleasant when it is thin and bad when it is strong.
 
-By the way, people often say that humans have a poor nose. This is an old idea, and a review of 2017 finds that it does not hold. For some substances people are as good as dogs or mice, for others they are worse [@mcgann2017].
+By the way, people often say that humans have a poor nose. This is an old idea, and a review of 2017 finds that it does not hold. There are smells for which people are more sensitive than dogs and rats [@mcgann2017].
 
 ::: figure fig:nos-check-menu {fig=e3-09-check-taste-or-smell width=1}
 Six words from a menu, for the check questions below.
@@ -58,7 +58,7 @@ Six words from a menu, for the check questions below.
 
 ::: check chk:nos-doors
 1. Look at the six words in @fig:nos-check-menu. Which of them can a person with a blocked nose still report?
-2. You hold your nose shut and chew a sweet with strawberry flavour. Which part of the flavour is left? Why does the rest come back when you let go and breathe out? (Answer it at the desk.)
+2. A child with a cold eats a sweet with strawberry flavour. Which part of the flavour is left? A day later the nose opens. By which way does the rest come back, and with which breath?
 3. Suppose that each receptor took exactly one kind of molecule. How many smells could people tell apart, if only one receptor rings at a time?
 :::
 

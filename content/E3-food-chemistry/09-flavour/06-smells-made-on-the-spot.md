@@ -2,7 +2,7 @@
 title: Smells Made on the Spot
 ---
 
-Hold a clove of garlic that has not been peeled or cut. It has almost no smell. Cut it, and the whole kitchen knows. The knife has not opened a bottle of perfume, for there was none in the clove. The smell did not exist before the cut. So what did the knife do?
+A clove of garlic that has not been peeled or cut has almost no smell. When a cook cuts it, the whole kitchen knows. The knife has not opened a bottle of perfume, for there was none in the clove. The smell did not exist before the cut. So what did the knife do?
 
 ## A clove with two rooms {#sec:nos-garlic}
 
@@ -20,7 +20,7 @@ The net equation in structures. Two molecules of alliin and one of water give on
 
 $$ \ce{2 C6H11NO3S + H2O -> C6H10OS2 + 2 C3H3O3- + 2 NH4+} $$ {#eq:nos-allicin}
 
-Count the atoms once, it is worth it. On both sides there are 12 carbon, 24 hydrogen, 2 nitrogen, 7 oxygen and 2 sulfur atoms. And look at what has happened to the charges. Alliin has a plus and a minus in one molecule and stays in the water. Allicin has neither, and half of the mass is gone to the other products. Now it can leave.
+Count the atoms once, it is worth it. On both sides there are 12 carbon, 24 hydrogen, 2 nitrogen, 7 oxygen and 2 sulfur atoms. And look at what has happened to the charges. Alliin has a plus and a minus in one molecule and stays in the water. Allicin has neither, and more than half of the mass is gone to the other products. Now it can leave.
 
 How much can this be? Take a clove of 4 g with 1 % of alliin. The number is made up, for the sake of the arithmetic. This is 40 mg, and with 177.2 g/mol it is 0.226 mmol. Two alliin give one allicin, so we get 0.113 mmol. With 162.3 g/mol this is 18 mg. A few milligrams of something with a low threshold fill a kitchen.
 
@@ -42,7 +42,7 @@ Everything that slows one of the four steps helps. A sharp knife breaks fewer ce
 
 ## The pattern behind it {#sec:nos-on-the-spot}
 
-Garlic and onion are not alone with this trick. In mustard seeds the store is called *sinigrin*, a sugar with sulfur in it, and the enzyme is *myrosinase*. The two are kept in different cells. The dry ground powder has hardly any sharpness. With water the enzyme starts to work, and allyl isothiocyanate comes free [@wikipediamyrosinase2026; @wikipediaallylisothiocyanate2026].
+Garlic and onion are not the only ones with this trick. In mustard seeds the store is called *sinigrin*, a sugar with sulfur in it, and the enzyme is *myrosinase*. The two are kept in different cells. The dry ground powder has hardly any sharpness. With water the enzyme starts to work, and allyl isothiocyanate comes free [@wikipediamyrosinase2026; @wikipediaallylisothiocyanate2026].
 
 Vanilla does it slowly. In the green pod the vanillin is tied to a glucose, and the green pod does not smell of vanilla. Glucose has many OH groups, so the pair cannot fly. While the pods are cured, for weeks, an enzyme cuts the glucose off. A cured pod has about 2 % of vanillin in its dry mass [@wikipediavanillin2026].
 

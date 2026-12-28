@@ -47,7 +47,7 @@ The answers are these. In question 1 it is the first cup, a thousand times as ma
 
 ## Predict
 
-Several hundred volatile substances fly out of a cup of coffee. Some laboratories tried to build the smell again from bottles. How many of these substances does one need, until people say that the mixture smells very much like coffee: 5, 30, or all of them?
+Several hundred volatile substances fly out of a cup of coffee. Chemists tried to build the smell again from bottles. How many of these substances does one need, until people say that the mixture smells like the real coffee: 5, 30, or all of them?
 
 And a second question. Would you take the substances with the largest amounts?
 

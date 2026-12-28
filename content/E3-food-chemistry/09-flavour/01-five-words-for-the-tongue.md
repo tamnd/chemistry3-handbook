@@ -48,7 +48,7 @@ You do not need chemistry to be careful with this map. You only need to ask what
 
 ## How much the tongue needs {#sec:nos-tongue-needs}
 
-The tongue is not very sharp. People notice table sugar in water from about 10 mmol/L on [@wikipediataste2026]. This is $0.010 \times 342 = \qty{3.4}{g/L}$, or nearly one gram in a glass of 250 mL. Bitter is sharper. Quinine, the bitter substance of tonic water, is noticed from about 8 µmol/L on. With 324 g/mol this is 2.6 mg/L, about a thousand times less by mass.
+The tongue is not a sharp instrument. People notice table sugar in water from about 10 mmol/L on [@wikipediataste2026]. This is $0.010 \times 342 = \qty{3.4}{g/L}$, or nearly one gram in a glass of 250 mL. Bitter is sharper. Quinine, the bitter substance of tonic water, is noticed from about 8 µmol/L on. With 324 g/mol this is 2.6 mg/L, about a thousand times less by mass.
 
 Keep these two numbers in mind, a few grams and a few milligrams in a litre. In @sec:nos-threshold the nose will need nanograms.
 
@@ -56,7 +56,7 @@ Keep these two numbers in mind, a few grams and a few milligrams in a litre. In 
 1. Sodium chloride tastes salty, and sodium glutamate has the same sodium ion. Why does it taste of more than salt?
 2. A person says: "Aspartame is sweet, so it must be a sugar." What is wrong?
 3. Sugar is not sweet on a dry tongue. What is missing?
-4. An apple is sweet and sour. A pear is sweet and sour. How can you tell them apart with your eyes closed?
+4. An apple is sweet and a little sour, and so is a pear. The tongue uses the same two words for both. What else tells a person which of the two it is?
 :::
 
 **If it were not there.** Take the pockets away and keep the channels. The mouth would still report salt and acid. Milk, bread and broth would say almost nothing. And the warning that many people get from a bitter leaf would be gone.

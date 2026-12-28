@@ -28,7 +28,7 @@ $$ 1.2 \times 10^{10} \text{ molecules.} $$
 *Check.* Twelve billion is a lot, although 3 ng in a kilogram is three parts in a million million. Few molecules by weight are still many by number. And only a small part of them ever leaves the water and gets to the patch in the nose.
 :::
 
-Now a warning. Two thresholds of one substance can differ by far more than you would accept for a boiling point. Table A comes from a coffee paper and table B from a paper on peanut oil, both for water, and both papers name the same handbook. For 2,3,5-trimethylpyrazine, a smell of roasted nuts, one says 0.022 mg/kg and the other one 1.5 mg/L [@chen2025coffee; @sun2024peanut]. This is a factor of 68. A review on tea looked at the published thresholds of 560 substances. For 203 of them the highest was more than ten times the lowest, and for linalool the two were apart by a factor of 260,000 [@xie2026tea].
+Now a warning. Two thresholds of one substance can differ by far more than you would accept for a boiling point. One list stands in a coffee paper and another one in a paper on peanut oil. Both are for water, and both papers name the same handbook. For 2,3,5-trimethylpyrazine, a smell of roasted nuts, one says 0.022 mg/kg and the other one 1.5 mg/L [@chen2025coffee; @sun2024peanut]. This is a factor of 68. A review on tea looked at the published thresholds of 560 substances. For 203 of them the highest was more than ten times the lowest, and for linalool the two were apart by a factor of 260,000 [@xie2026tea].
 
 Why? Because this number is not a property of the molecule only. It depends on the people, their age, their training and their genes. It depends on the question: "Do you notice something?" gives a lower number than "What is it?". It depends on the medium and on how the sample was offered. This is why a group in Munich measured the thresholds of 84 food odorants again with one method [@czerny2008]. When you compare thresholds, take them from one list, and even then trust only a big difference.
 
@@ -58,7 +58,7 @@ One µg in a gram is the same as 1 mg in a kilogram, so we can divide at once.
 
 The least abundant of the four leads the list. Furaneol smells of caramel, and people notice it at a two-hundredth of what they need of furfuryl alcohol.
 
-*Check.* Look at the units before you believe the numbers. The amounts are for dry *powder*, and the thresholds are for *water*. The two do not belong to the same medium, and @eq:nos-oav asks for it. In the cup the powder is spread through about 15 to 20 times its weight of water, and not everything goes over. Of the substances that like water 75 to 100 % go into the cup, of those that do not only 10 to 25 % [@semmelroch1996]. So all four values are too high for the drink. The big step between first and last stays. The small step between 31 and 15 may not.
+*Check.* Look at the units before you believe the numbers. The amounts are for dry *powder*, and the thresholds are for *water*. The two do not belong to the same medium, and @eq:nos-oav asks for it. In the cup the powder meets many times its weight of water, and not everything goes over. Of the substances that like water 75 to 100 % go into the cup, of those that do not only 10 to 25 % [@semmelroch1996]. So all four values are too high for the drink. The big step between first and last stays. The small step between 31 and 15 may not.
 :::
 
 ::: figure fig:nos-amount {fig=e3-09-amount-is-not-smell width=1}
@@ -67,7 +67,7 @@ Six substances of the same coffee twice. Left, the amounts. Right, the odour act
 
 ## Thirty that carry the smell {#sec:nos-key-odorants}
 
-Now the bet from the start of the chapter. In 1999 Czerny, Mayer and Grosch mixed 27 odorants in oil and water, in the amounts that they had measured in a roasted coffee. The mixture smelled very much like the real one [@czerny1999]. Not 5, and not all. About thirty.
+Now the bet from the start of the chapter. In 1999 Czerny, Mayer and Grosch mixed 27 odorants in oil and water, in the amounts that they had measured in a roasted coffee. The mixture came close to the real one [@czerny1999]. Not 5, and not all. About thirty.
 
 ::: figure fig:nos-key {fig=e3-09-key-odorants width=1}
 From all volatile substances of foods to the ones that carry a smell, in three steps. The numbers are from a review of 2014 and from the coffee paper of 1999 [@dunkel2014; @czerny1999].
@@ -104,4 +104,4 @@ Four invented substances with their amounts and thresholds, for the check questi
 4. The two carvones have the same vapour pressure. Which other property of them must be different in the nose?
 :::
 
-**If it were not there.** Without thresholds that differ so much, the substance with the largest amount would always win. Coffee, roasted nuts and bread share many of their most abundant volatile substances. They would smell far more alike.
+**If it were not there.** Without thresholds that differ so much, the substance with the largest amount would always win. Trimethylpyrazine is in the coffee and also in the peanut oil of this section. Foods that share their big substances would smell far more alike.
