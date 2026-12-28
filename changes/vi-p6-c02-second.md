@@ -1,0 +1,1 @@
+- Fixed: Four places in the Vietnamese Chapter 2 of P6 are clearer, among them the point that lies above the line.
