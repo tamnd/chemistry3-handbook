@@ -1,0 +1,56 @@
+# P10, Chapter 5. The attenuation coefficient of water and lead for each gram, and the shares of the three endings, from 20 to 10,000 keV. The slider goes in equal steps on a scale in steps of ten: energy = 20 * 500^(step/100) keV.
+# Cubic curves on both logarithms through single values of nistxcom2026, with the step of lead at 88 keV from hubbell2004, as in the still picture, figs/P10/p10-05-endings.py. The checks were computed in Python.
+inputs:
+  - key: step
+    label: {en: "Energy of the photon, from low to high", vi: "Năng lượng của photon, từ thấp đến cao"}
+    min: 0
+    max: 100
+    step: 1
+    start: 56
+readout:
+  - key: energy
+    label: {en: "Energy, keV", vi: "Năng lượng, keV"}
+    digits: 0
+  - key: water
+    label: {en: "Water, cm² for each gram", vi: "Nước, cm² cho mỗi gam"}
+    digits: 3
+  - key: lead
+    label: {en: "Lead, cm² for each gram", vi: "Chì, cm² cho mỗi gam"}
+    digits: 3
+  - key: ratio
+    label: {en: "A gram of lead against a gram of water, times", vi: "Một gam chì so với một gam nước, gấp"}
+    digits: 1
+say:
+  low:
+    en: "Photons with little energy. In water and in lead one electron mostly takes all."
+    vi: "Photon có năng lượng nhỏ. Trong nước và trong chì, thường một electron nhận hết."
+  all:
+    en: "In lead one electron mostly takes all. In water it mostly takes a part."
+    vi: "Trong chì, thường một electron nhận hết. Trong nước, nó thường chỉ nhận một phần."
+  part:
+    en: "In both one electron mostly takes a part. For each gram the two are not far apart."
+    vi: "Trong cả hai, thường một electron nhận một phần. Tính theo mỗi gam, hai chất không khác nhau nhiều."
+  pair:
+    en: "In lead most photons now end as a pair. In water most of them still give a part to an electron."
+    vi: "Trong chì, phần lớn photon giờ kết thúc bằng một cặp. Trong nước, phần lớn vẫn trao một phần cho một electron."
+checks:
+  - in: {step: 56}
+    out: {energy: 649.311654492, water: 0.086509367, lead: 0.113346078, ratio: 1.310217396, say: part}
+  - in: {step: 0}
+    out: {energy: 20.000000000, water: 0.809800000, lead: 86.370000000, ratio: 106.655964436, say: low}
+  - in: {step: 5}
+    out: {energy: 27.288426606, water: 0.508408045, lead: 38.548637022, ratio: 75.822240386, say: low}
+  - in: {step: 23}
+    out: {energy: 83.520502128, water: 0.179883806, lead: 2.181155676, ratio: 12.125358711, say: all}
+  - in: {step: 24}
+    out: {energy: 88.875651372, water: 0.177044139, lead: 7.491593086, ratio: 42.314832445, say: all}
+  - in: {step: 40}
+    out: {energy: 240.224886796, water: 0.128424917, lead: 0.651877694, ratio: 5.075944035, say: all}
+  - in: {step: 54}
+    out: {energy: 573.421269666, water: 0.091386696, lead: 0.132918903, ratio: 1.454466660, say: part}
+  - in: {step: 70}
+    out: {energy: 1549.918987548, water: 0.056562216, lead: 0.051219250, ratio: 0.905538249, say: part}
+  - in: {step: 88}
+    out: {energy: 4743.769729400, water: 0.031112139, lead: 0.042582415, ratio: 1.368675246, say: part}
+  - in: {step: 100}
+    out: {energy: 10000.000000000, water: 0.022190000, lead: 0.049720000, ratio: 2.240648941, say: pair}

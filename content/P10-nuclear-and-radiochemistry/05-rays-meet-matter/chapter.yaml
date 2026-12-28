@@ -1,6 +1,6 @@
 title: Rays Meet Matter
 budget: 42
 concepts: [radiation-range, half-value-layer, photoelectric-effect, compton-scattering]
-figures: []
+figures: [p10-05-opening-paper-stops-the-fast-one, p10-05-three-views-a-shield, p10-05-tearing-off-electrons, p10-05-ladder-of-electronvolts, p10-05-how-many-pairs, p10-05-check-pairs-or-energy, p10-05-alpha-against-the-crowd, p10-05-loss-along-the-way, p10-05-tracks-in-a-cloud-chamber, p10-05-skin-lung-paper, p10-05-check-outside-or-inside, p10-05-beta-goes-zigzag, p10-05-rays-from-braking, p10-05-which-layer-first, p10-05-matter-meets-antimatter, p10-05-check-order-of-layers, p10-05-photons-in-layers, p10-05-half-layers-of-two-materials, p10-05-wall-or-lottery, p10-05-error-thick-enough, p10-05-narrow-and-broad, p10-05-check-how-much-passes, p10-05-three-endings, p10-05-who-rules-where, p10-05-why-lead, p10-05-peak-and-edge-explained, p10-05-check-which-ending, p10-05-square-of-the-distance, p10-05-three-ways-to-get-less, p10-05-lab-two-lines, p10-05-lab-read-the-tracks, p10-05-summary-range-and-half, p10-05-problem-sixteen-centimetres, p10-05-problem-four-layers, p10-05-problem-six-counts, p10-05-problem-four-photons, p10-05-problem-two-energies, p10-05-problem-own-photons]
 data: [P10/rys-counts, P10/rys-tracks]
 sources: [cfr201003, cloudylabs2014, compton1927, encinabaranda2026, hubbell2004, krajcarbronic2008, millar1996, niststar2026, nistxcom2026, wikipediacloudchamber2026, wikipediastratumcorneum2026]
