@@ -12,7 +12,7 @@ A plant makes acetic acid from methanol and carbon monoxide. In the vessel there
 
 $$\ce{CH3OH + CO -> CH3COOH}$$
 
-Now somebody wants more acid in an hour. What would you turn up? The food, of course: methanol and carbon monoxide are what the acid is made of.
+Now somebody wants more acid in an hour. What would you turn up? The food, you may say: methanol and carbon monoxide are what the acid is made of.
 
 He doubles the methanol. Nothing happens. He doubles the pressure of carbon monoxide. Nothing happens. He doubles the rhodium, and the speed doubles. He doubles the iodomethane, and the speed doubles again.
 
