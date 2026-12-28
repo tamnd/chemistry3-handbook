@@ -48,7 +48,7 @@ say:
     vi: "Không có độ dốc. Hình dạng đều nằm trong thung lũng của lò xo."
   peak:
     en: "This is the regular shape. The curve has a corner here, and it goes down on both sides."
-    vi: "Đây là hình dạng đều. Đường cong có một góc nhọn ở đây, và nó đi xuống ở cả hai phía."
+    vi: "Đây là hình dạng đều. Đường cong có một đỉnh nhọn ở đây, và nó đi xuống ở cả hai phía."
   valley:
     en: "The shape lies in a valley. The spring has taken back one half of what the slope gave."
     vi: "Hình dạng nằm trong một thung lũng. Lò xo đã lấy lại một nửa của những gì độ dốc cho."

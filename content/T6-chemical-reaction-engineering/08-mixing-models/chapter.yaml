@@ -1,0 +1,39 @@
+title: Mixing Models
+budget: 46
+concepts: [axial-dispersion, segregated-flow]
+figures:
+  - t6-08-opening-one-curve-three-answers
+  - t6-08-three-views-bags
+  - t6-08-bags-on-a-belt
+  - t6-08-product-of-two
+  - t6-08-sum-in-a-table
+  - t6-08-faster-reaction
+  - t6-08-check-early-ones
+  - t6-08-spread-to-tanks
+  - t6-08-fit-the-row
+  - t6-08-half-a-tank
+  - t6-08-sheffield-row
+  - t6-08-check-n-below-one
+  - t6-08-walk-along-the-tube
+  - t6-08-peclet-family
+  - t6-08-open-or-closed
+  - t6-08-two-models-compare
+  - t6-08-check-long-thin
+  - t6-08-pieces
+  - t6-08-two-faults-one-number
+  - t6-08-pieces-to-curve
+  - t6-08-early-or-late
+  - t6-08-mixed-or-in-bags
+  - t6-08-order-decides
+  - t6-08-check-does-it-care
+  - t6-08-what-was-found
+  - t6-08-lab-sand-column
+  - t6-08-lab-row-of-cups
+  - t6-08-error-one-number
+  - t6-08-milestone-curve
+  - t6-08-range-not-point
+  - t6-08-problem-which-pieces
+  - t6-08-summary-curve-to-range
+sims: []
+data: [T6/sheffield-tracer]
+sources: [bangert2026, bangertdata2026, davis2003, rodriguesrtd2021, cox2022, poisoncontrol2026, poisoncontrolfirstaid2026]

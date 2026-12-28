@@ -1,0 +1,1 @@
+- Fixed: A patch release comes to main also when a file of it changed on main during the tests, and the tests do not run a second time.

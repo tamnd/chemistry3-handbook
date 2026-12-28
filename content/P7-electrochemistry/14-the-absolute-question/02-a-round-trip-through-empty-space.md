@@ -53,10 +53,10 @@ The sum after each step, for two values of the last step. It climbs to 1517 kJ/m
 
 ::: example ex:abs-round-trip (Two values for the last step)
 *With* $\alpha = \qty{-11.28}{eV}$, or $-1088.4$ kJ/mol [@jinnouchi2025]:
-$$ 203.3 + 1313.8 - 1088.4 = \qty{428.7}{kJ/mol}, \qquad \frac{428{,}700}{96{,}485} = \qty{4.44}{V}. $$
+$$ \qty{203.3}{} + \qty{1313.8}{} - \qty{1088.4}{} = \qty{428.7}{kJ/mol}, \qquad \frac{\qty{428700}{}}{\qty{96485}{}} = \qty{4.44}{V}. $$
 
 *With* −1104.5 kJ/mol [@stroh2026]:
-$$ 203.3 + 1313.8 - 1104.5 = \qty{412.5}{kJ/mol}, \qquad \frac{412{,}500}{96{,}485} = \qty{4.28}{V}. $$
+$$ \qty{203.3}{} + \qty{1313.8}{} - \qty{1104.5}{} = \qty{412.5}{kJ/mol}, \qquad \frac{\qty{412500}{}}{\qty{96485}{}} = \qty{4.28}{V}. $$
 
 *Look at the size.* The first two terms are the same in both lines, and they are well known. The whole quarrel about 0.17 V sits in the last one, and there it is 1.5 percent.
 :::

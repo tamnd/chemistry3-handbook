@@ -1,1 +1,0 @@
-- Changed: O1, Chapter 6: the problem on the chlorides of 1937 now also uses the limits of 1953 for the pure hand, in English and in Vietnamese.

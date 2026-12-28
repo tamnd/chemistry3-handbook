@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure i3-02-lewis-behind-the-octet from figs/I3/i3-02-clouds.py, function octet; fig:ctn-octet -->
-<metadata id="m3-figure">{"name": "i3-02-lewis-behind-the-octet", "source": "figs/I3/i3-02-clouds.py", "function": "octet", "labels": ["fig:ctn-octet"], "sha256": "1653784cdd0c8844c153e2a73d174bd196c69107c9aa92950403d50914e34dec", "kind": "drawing", "alt": "Two rows of boxes. For carbon one s and three p, four boxes and eight seats. For chromium five d, one s and three p, nine boxes and 18 seats."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-lewis-behind-the-octet", "source": "figs/I3/i3-02-clouds.py", "function": "octet", "labels": ["fig:ctn-octet"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "drawing", "alt": "Two rows of boxes. For carbon one s and three p, four boxes and eight seats. For chromium five d, one s and three p, nine boxes and 18 seats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

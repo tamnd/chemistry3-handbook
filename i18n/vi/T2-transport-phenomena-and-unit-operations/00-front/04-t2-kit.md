@@ -48,7 +48,7 @@ Hãy đọc các quy tắc này một lần cùng với những người sẽ �
 
 - **Gọi số cấp cứu ngay lập tức** nếu có người khó thở hoặc gọi không tỉnh. Cũng làm như vậy nếu có người đã nuốt phải, hoặc có thể đã nuốt phải, một viên pin. Không đợi đến khi có dấu hiệu, và không gây nôn cho người ấy [@poisoncontrolfirstaid2026].
 - **Nước nóng lên da:** đưa chỗ bỏng vào dưới vòi nước mát đang chảy trong 20 phút. Không dùng nước đá, không bôi bơ [@nhsburns2026]. Nếu trẻ em bị bỏng, nếu vết bỏng rộng hoặc ở mặt, hãy gọi số cấp cứu hoặc hỏi bác sĩ ngay.
-- **Có người uống nước muối,** nhiều hơn một chút nếm thử: gọi trung tâm chống độc ngay, cả khi người ấy thấy khoẻ.
+- **Có người uống nước muối,** chứ không chỉ nếm thử: gọi trung tâm chống độc ngay, cả khi người ấy thấy khoẻ.
 - **Cát, muối hay si-rô vào mắt:** rửa ngay với thật nhiều nước đang chảy, và không dụi. Nếu sau đó vẫn đau thì phải để bác sĩ khám.
 - **Không chắc thì gọi.**
 

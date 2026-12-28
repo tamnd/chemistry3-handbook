@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-13-one-curve-of-heat-flow from figs/M1/m1-13-one-curve-of-heat-flow.py, function one; fig:hrd-one-curve-of-heat-flow -->
-<metadata id="m3-figure">{"name": "m1-13-one-curve-of-heat-flow", "source": "figs/M1/m1-13-one-curve-of-heat-flow.py", "function": "one", "labels": ["fig:hrd-one-curve-of-heat-flow"], "sha256": "f98743b4bfb51f8a011cc2fec7eca6ea9a674bf03a95b7de56082cf6811bdfbd", "kind": "graph", "alt": "Heat flow against the temperature from 40 to 280 degrees Celsius. The line is level, goes up a small step at 75, has a peak downwards at 133 with the area 27.6 joules per gram, and a peak upwards at 248 with the area 31.8 joules per gram."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-one-curve-of-heat-flow", "source": "figs/M1/m1-13-one-curve-of-heat-flow.py", "function": "one", "labels": ["fig:hrd-one-curve-of-heat-flow"], "sha256": "9758ba3ce5482bb20a9216ec09f22b38b72d001f4cbcedb587d5c39b591907c1", "kind": "graph", "alt": "Heat flow against the temperature from 40 to 280 degrees Celsius. The line is level, goes up a small step at 75, has a peak downwards at 133 with the area 27.6 joules per gram, and a peak upwards at 248 with the area 31.8 joules per gram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -324,18 +324,18 @@
 <use xlink:href="#glyph-1-9" x="267.211" y="50.434"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-23" x="243.36" y="70.461"/>
-<use xlink:href="#glyph-1-22" x="247.515" y="70.461"/>
-<use xlink:href="#glyph-1-25" x="251.669" y="70.461"/>
-<use xlink:href="#glyph-1-30" x="253.635" y="70.461"/>
+<use xlink:href="#glyph-1-23" x="236.609" y="70.461"/>
+<use xlink:href="#glyph-1-22" x="240.764" y="70.461"/>
+<use xlink:href="#glyph-1-25" x="244.918" y="70.461"/>
+<use xlink:href="#glyph-1-30" x="246.884" y="70.461"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-27" x="260.023" y="70.461"/>
-<use xlink:href="#glyph-1-28" x="262.9" y="70.461"/>
-<use xlink:href="#glyph-1-18" x="265.786" y="70.461"/>
+<use xlink:href="#glyph-1-27" x="253.272" y="70.461"/>
+<use xlink:href="#glyph-1-28" x="256.149" y="70.461"/>
+<use xlink:href="#glyph-1-18" x="259.035" y="70.461"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-11" x="272.487" y="70.461"/>
-<use xlink:href="#glyph-1-12" x="274.908" y="70.461"/>
+<use xlink:href="#glyph-1-11" x="265.736" y="70.461"/>
+<use xlink:href="#glyph-1-12" x="268.157" y="70.461"/>
 </g>
 </svg>

@@ -1,0 +1,45 @@
+# I3, chapter 7. Hydrogen comes to a square iridium complex. The first and the last picture have typical distances, the way between them is drawn. The still
+# picture is figs/I3/i3-07-hydrogen.py, i3-07-h2-comes-in.
+uses: space
+inputs:
+  - key: way
+    label: {en: "How far the step has gone, percent", vi: "Bước đã đi được bao xa, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: hh
+    label: {en: "From hydrogen to hydrogen, drawn", vi: "Từ hydrogen đến hydrogen, trên hình vẽ"}
+    unit: "pm"
+    digits: 0
+  - key: mh
+    label: {en: "From iridium to each hydrogen, drawn", vi: "Từ iridium đến mỗi hydrogen, trên hình vẽ"}
+    unit: "pm"
+    digits: 0
+say:
+  far:
+    en: "Hydrogen is still a molecule, and the four neighbours of the metal lie in a square."
+    vi: "Hydrogen vẫn còn là một phân tử, và bốn láng giềng của kim loại nằm trong một hình vuông."
+  triangle:
+    en: "Three atoms in a triangle: two new bonds begin while the old one is still there. Carbon monoxide and iodide bend away."
+    vi: "Ba nguyên tử trong một tam giác: hai liên kết mới bắt đầu khi liên kết cũ vẫn còn. Carbon monoxide và iodide nghiêng ra xa."
+  arrived:
+    en: "Six neighbours. The two hydrogen atoms stand side by side, and the two phosphorus atoms are still opposite each other."
+    vi: "Sáu láng giềng. Hai nguyên tử hydrogen đứng cạnh nhau, và hai nguyên tử phosphorus vẫn đối diện nhau."
+# A second calculation with w = way/100: half the distance H-H is 0.37 + 0.77 w^3 and the height of the pair is 1.14 + 1.86 (1 - w)^2, in angstroms.
+checks:
+  - in: {way: 0, turn: 25}
+    out: {hh: 74, mh: 302.273055366, say: far}
+  - in: {way: 50, turn: 0}
+    out: {hh: 93.25, mh: 167.135096928, say: triangle}
+  - in: {way: 65, turn: -40}
+    out: {hh: 116.29225, mh: 148.630777693, say: triangle}
+  - in: {way: 100, turn: 25}
+    out: {hh: 228, mh: 161.220346111, say: arrived}

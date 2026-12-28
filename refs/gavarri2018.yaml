@@ -12,3 +12,4 @@ open: true
 note: "Read in parts in the copy 1712.03741 of arXiv: the share of empty places against the pressure of oxygen after the measurements of P. Vallet and co-workers, the slopes at 1273 K, the range of temperature, and the clusters found by Roth, by Koch and Cohen and by later groups. The curves of the chapter are computed from the equations of Vallet as printed there."
 uses:
   M2/10: "The empty places in wüstite against the pressure of oxygen, and the clusters in it."
+  M2/99: "The open question on the groups of gaps in the oxide of iron."

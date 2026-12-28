@@ -10,7 +10,7 @@ reviewed_by: ""
 Hai cái ống, chỉ vẽ ra chứ không dựng thật. Cùng một ánh sáng hồng ngoại đi vào cả hai. Sau ống nitơ, ánh sáng đến nơi trọn vẹn. Sau ống carbon monoxide, ánh sáng ở gần 4,7 µm bị thiếu.
 :::
 
-Hãy nghĩ đến hai cái ống kín, to bằng nhau. Một ống có nitơ, ống kia có carbon monoxide. Vào cả hai là ánh sáng của cùng một ngọn đèn ấm, thứ ánh sáng mà không con mắt nào thấy được. Đó là hồng ngoại.
+Hãy nghĩ đến hai cái ống kín, to bằng nhau. Một ống có nitơ, ống kia có carbon monoxide. Chiếu vào cả hai là ánh sáng của cùng một ngọn đèn ấm, thứ ánh sáng mà không con mắt nào thấy được. Đó là hồng ngoại.
 
 Nitơ để cho tất cả đi qua. Một máy đo đặt sau ống này không phân biệt được nó với một ống rỗng. Ở ống kia, ánh sáng có một chỗ khuyết, gần 4,7 µm, và chỉ cần một lượng khí nhỏ là đủ.
 

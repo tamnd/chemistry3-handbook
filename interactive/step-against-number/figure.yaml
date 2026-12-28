@@ -20,10 +20,10 @@ readout:
     unit: "cm⁻¹"
     digits: 1
   - key: zero
-    label: {en: "The line meets zero at the number", vi: "Đường thẳng gặp số không tại số"}
+    label: {en: "The line meets zero at the number", vi: "Đường thẳng gặp số 0 ở số"}
     digits: 1
   - key: left
-    label: {en: "Shaded area", vi: "Diện tích tô màu"}
+    label: {en: "Shaded area", vi: "Diện tích tô bóng"}
     unit: "cm⁻¹"
     digits: 0
   - key: bond

@@ -1,0 +1,10 @@
+key: arzigian1980
+type: thesis
+authors: ["James S. Arzigian"]
+title: "Silver diffusion and isotope effect in silver rubidium iodide"
+year: 1980
+doi: "10.2172/5344405"
+note: "The abstract was read."
+uses:
+  M2/11: "A hill of 0.11 eV for silver ions in RbAg4I5, and many ions that move together."
+  M2/99: "The hill in a rubidium silver iodide, in the table of ions that walk."

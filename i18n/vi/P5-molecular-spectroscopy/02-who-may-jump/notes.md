@@ -54,4 +54,4 @@ Vướng mắc thứ hai là từ "chuyển mức". Nghe như một chuyện x�
 
 1. "Chẳng có ai cấm nó cả." Trong khoa học, còn những từ nào nghe như luật của con người? Bạn có muốn thay chúng không?
 2. Một danh sách các vạch có vài vạch chưa ai đo. Danh sách ấy nên nói gì về chúng, và điều đó quan trọng với ai?
-3. Một nguyên tử ở 21 cm chờ trung bình 11 triệu năm. "Trung bình" nghĩa là gì với một nguyên tử mà bây giờ bạn đang nhìn?
+3. Một nguyên tử phát vạch 21 cm chờ trung bình 11 triệu năm. "Trung bình" nghĩa là gì với một nguyên tử mà bây giờ bạn đang nhìn?

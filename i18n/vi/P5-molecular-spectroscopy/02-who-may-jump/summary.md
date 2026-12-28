@@ -16,7 +16,7 @@ Từ trường của ánh sáng đến một quy tắc, và từ một quy tắc
 - *Ba cách đung đưa.* Lưỡng cực có sẵn lúc nghỉ đung đưa khi phân tử quay. Lưỡng cực thay đổi theo liên kết đung đưa khi phân tử dao động. Một đám mây đung đưa khi một electron nhảy (@sec:jmp-turn-it, @sec:jmp-shake-it, @sec:jmp-lift-one).
 - *Vì sao là một hiệu.* Một trạng thái thì đứng yên. Trạng thái trộn của hai trạng thái sóng sánh với tần số $(E_2 - E_1)/h$, và đây là tần số của vạch (@eq:jmp-beat).
 - *Một con số.* Đám mây sóng sánh xa đến đâu, đó là moment lưỡng cực chuyển mức, một tích phân có ba thừa số (@def:jmp-transition-dipole).
-- *Con số ấy làm gì.* Bình phương của nó làm nên diện tích của vạch và tốc độ của đường đi xuống. Màu có mặt với luỹ thừa ba, nên các năng lượng cao rơi nhanh (@der:jmp-life).
+- *Con số ấy làm gì.* Bình phương của nó làm nên diện tích của vạch và tốc độ của đường đi xuống. Màu có mặt với luỹ thừa ba, nên các trạng thái năng lượng cao rơi xuống nhanh (@der:jmp-life).
 - *Các quy tắc.* Mỗi quy tắc là một danh sách các số 0. Chẵn đi sang lẻ, lò xo đi một bậc, cây gậy đi một bậc, và spin giữ nguyên (@fig:jmp-rules).
 - *Bị cấm.* Số 0 thuộc về một mô hình. Các phân tử bên cạnh, điện trường, tứ cực, nam châm, dao động và sự ghép spin-quỹ đạo làm cửa hé ra một khe. Khi ấy một đường dài hoặc một thời gian dài làm vạch hiện ra (@sec:jmp-weak).
 
@@ -31,7 +31,7 @@ Từ trường của ánh sáng đến một quy tắc, và từ một quy tắc
 | diện tích $= 2\pi^2\tilde\nu\lvert\mu\rvert^2/3\varepsilon_0hc$ | @eq:jmp-area | mọi hướng, trạng thái dưới đầy, trạng thái trên trống |
 | $q\psi_v = \sqrt{\tfrac{v+1}2}\,\psi_{v+1} + \sqrt{\tfrac v2}\,\psi_{v-1}$ | @eq:jmp-spring | một lò xo hoàn hảo |
 
-Có hai con số đáng thuộc lòng. Một electron ở trên cao rơi xuống trong vài nanogiây. Một liên kết đang dao động mà không ai chạm vào thì chờ nhiều miligiây.
+Có hai con số đáng thuộc lòng. Một electron ở trên cao rơi xuống trong vài nanô giây. Một liên kết đang dao động mà không ai chạm vào thì chờ nhiều mili giây.
 
 ## Hay nhầm ở đâu
 

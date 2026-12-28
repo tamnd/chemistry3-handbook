@@ -1,1 +1,0 @@
-- Added: O2 in Vietnamese, Chapter 8 "Conjugate Addition", and four back pages: the tables, the glossary, the sheet of all reactions, and the credits.

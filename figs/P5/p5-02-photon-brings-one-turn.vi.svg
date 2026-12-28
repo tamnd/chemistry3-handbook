@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.84pt" height="162.27pt" viewBox="0 0 364.84 162.27">
 <!-- figure p5-02-photon-brings-one-turn from figs/P5/p5-02-photon-brings-one-turn.py, function draw; fig:jmp-one-turn -->
-<metadata id="m3-figure">{"name": "p5-02-photon-brings-one-turn", "source": "figs/P5/p5-02-photon-brings-one-turn.py", "function": "draw", "labels": ["fig:jmp-one-turn"], "sha256": "b0b87451c8edf9e984e134ceec9a8578e6b4f956f48e4ed1582c536d00bad8b6", "kind": "drawing", "sidecar": "cf1253bca58fdb05a1052e7eb6fdb95dadab554f2a7ab57acf660aa15c648d0b", "alt": "Three pictures. A green arrow of two units stands for the turning before. An orange arrow of one unit is the photon. In the first it points the same way, and the sum is three units. In the second it points back, and the sum is one unit. In the third it stands aside, and the sum is two units in a new direction, crossed out for a stick."}</metadata>
+<metadata id="m3-figure">{"name": "p5-02-photon-brings-one-turn", "source": "figs/P5/p5-02-photon-brings-one-turn.py", "function": "draw", "labels": ["fig:jmp-one-turn"], "sha256": "b0b87451c8edf9e984e134ceec9a8578e6b4f956f48e4ed1582c536d00bad8b6", "kind": "drawing", "sidecar": "f9a5c2d0e249868d95da042e22b07742fca9731c52f0c32e0405b2117da864c3", "alt": "Three pictures. A green arrow of two units stands for the turning before. An orange arrow of one unit is the photon. In the first it points the same way, and the sum is three units. In the second it points back, and the sum is one unit. In the third it stands aside, and the sum is two units in a new direction, crossed out for a stick."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

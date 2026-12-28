@@ -494,13 +494,13 @@
     vi: carbonyl kim loại
   forms:
     en: [metal carbonyls]
-  home: I3/03-carbon-monoxide
+  home: I3/03-carbon-monoxide/01-nickel-as-a-gas
   prerequisites: [ligand, electron-count]
 - id: back-bonding
   term:
     en: back bonding
     vi: liên kết cho ngược
-  home: I3/03-carbon-monoxide
+  home: I3/03-carbon-monoxide/02-giving-and-taking
   prerequisites: [pi-acceptor-ligand, metal-carbonyl]
 - id: hapticity
   term:
@@ -524,7 +524,7 @@
     vi: phức hydride
   forms:
     en: [hydride complexes]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/03-a-hydrogen-on-a-metal
   prerequisites: [hydride, electron-count]
 - id: dihydrogen-complex
   term:
@@ -532,7 +532,7 @@
     vi: phức dihydrogen
   forms:
     en: [dihydrogen complexes]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/03-a-hydrogen-on-a-metal
   prerequisites: [metal-hydride-complex]
 - id: metal-carbene
   term:
@@ -540,7 +540,7 @@
     vi: phức carbene
   forms:
     en: [metal carbenes]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/04-fischers-carbon
   prerequisites: [electron-count]
 - id: agostic-interaction
   term:
@@ -548,7 +548,7 @@
     vi: tương tác agostic
   forms:
     en: [agostic interactions]
-  home: I3/05-alkyls-carbenes-and-hydrides
+  home: I3/05-alkyls-carbenes-and-hydrides/05-schrocks-carbon
   prerequisites: [electron-count]
 - id: cone-angle
   term:
@@ -556,7 +556,7 @@
     vi: góc nón
   forms:
     en: [cone angles]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/03-a-cone-round-a-phosphine
   prerequisites: [ligand]
 - id: electronic-parameter
   term:
@@ -564,7 +564,7 @@
     vi: thông số điện tử của phối tử
   forms:
     en: [electronic parameters]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/02-the-band-as-a-ruler
   prerequisites: [back-bonding]
 - id: bite-angle
   term:
@@ -572,7 +572,7 @@
     vi: góc càng
   forms:
     en: [bite angles]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/04-a-map-with-two-axes
   prerequisites: [chelate-effect]
 - id: n-heterocyclic-carbene
   term:
@@ -580,7 +580,7 @@
     vi: carbene dị vòng nitrogen
   forms:
     en: [N-heterocyclic carbenes]
-  home: I3/06-phosphines-and-carbenes
+  home: I3/06-phosphines-and-carbenes/05-a-carbon-with-a-free-pair
   prerequisites: [ligand]
 - id: oxidative-addition
   term:
@@ -588,7 +588,7 @@
     vi: cộng oxi hoá
   forms:
     en: [oxidative additions]
-  home: I3/07-oxidative-addition-and-reductive-elimination
+  home: I3/07-oxidative-addition-and-reductive-elimination/01-a-gas-in-a-gas-out
   prerequisites: [oxidation-number, vacant-site]
 - id: reductive-elimination
   term:
@@ -596,7 +596,7 @@
     vi: tách khử
   forms:
     en: [reductive eliminations]
-  home: I3/07-oxidative-addition-and-reductive-elimination
+  home: I3/07-oxidative-addition-and-reductive-elimination/05-the-way-back-out
   prerequisites: [oxidative-addition]
 - id: migratory-insertion
   term:
@@ -604,7 +604,7 @@
     vi: chèn di chuyển
   forms:
     en: [migratory insertions]
-  home: I3/08-insertion-and-elimination
+  home: I3/08-insertion-and-elimination/01-two-neighbours-become-one
   prerequisites: [metal-carbonyl, vacant-site]
 - id: beta-hydride-elimination
   term:
@@ -612,13 +612,13 @@
     vi: tách β-hydride
   forms:
     en: [beta eliminations]
-  home: I3/08-insertion-and-elimination
+  home: I3/08-insertion-and-elimination/05-the-way-back-and-the-walk
   prerequisites: [metal-hydride-complex, vacant-site]
 - id: schlenk-equilibrium
   term:
     en: Schlenk equilibrium
     vi: cân bằng Schlenk
-  home: I3/09-polar-metals
+  home: I3/09-polar-metals/04-what-is-a-grignard-reagent
   prerequisites: [equilibrium-constant]
 - id: transmetalation
   term:
@@ -626,7 +626,7 @@
     vi: chuyển kim loại
   forms:
     en: [transmetalations]
-  home: I3/09-polar-metals
+  home: I3/09-polar-metals/05-handing-carbon-over
   prerequisites: [electron-count]
 - id: catalytic-cycle
   term:
@@ -634,14 +634,14 @@
     vi: chu trình xúc tác
   forms:
     en: [catalytic cycles]
-  home: I3/10-hydrogenation
+  home: I3/10-hydrogenation/02-a-wheel-of-five-steps
   prerequisites: [oxidative-addition, reductive-elimination]
 - id: off-cycle-species
   term:
     en: species beside the cycle
   forms:
     en: [off-cycle species]
-  home: I3/10-hydrogenation
+  home: I3/10-hydrogenation/03-what-was-in-the-flask
   prerequisites: [catalytic-cycle]
 - id: metallocene-catalyst
   term:
@@ -649,8 +649,28 @@
     vi: xúc tác metallocen
   forms:
     en: [metallocene catalysts]
-  home: I3/12-making-chains
+  home: I3/12-making-chains/03-two-tilted-rings
   prerequisites: [sandwich-complex, tacticity]
+- id: single-site-catalyst
+  term:
+    en: single-site catalyst
+    vi: xúc tác một loại tâm
+  forms:
+    en: [single-site catalysts]
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [metallocene-catalyst]
+- id: site-control
+  term:
+    en: site control
+    vi: điều khiển bởi tâm xúc tác
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [tacticity]
+- id: chain-end-control
+  term:
+    en: chain-end control
+    vi: điều khiển bởi đầu mạch
+  home: I3/12-making-chains/03-two-tilted-rings
+  prerequisites: [tacticity]
 - id: olefin-metathesis
   term:
     en: olefin metathesis

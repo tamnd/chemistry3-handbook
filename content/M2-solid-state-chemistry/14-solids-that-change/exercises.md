@@ -29,7 +29,7 @@ Four changes, each with one fact:
 
 - *a*: cristobalite becomes smaller at about 250 °C on each cooling, and nobody can prevent it.
 - *b*: diamond turns to graphite only when it is made extremely hot.
-- *c*: barium titanate at 120 °C. The small ion moves by a few picometres.
+- *c*: barium titanate at 120 °C. On cooling, the small ion moves by about 14 pm.
 - *d*: quartz turns to coesite in a rock on which a meteorite falls, and the coesite is still there today.
 
 1. Which ones are a turn, and which ones a break?
@@ -132,7 +132,7 @@ A cube has 48 moves that leave it as it is, rotations and mirrors together. A bo
 :::
 
 ::: exercise exr:flp-price-of-a-crack {level=3 kind=estimation}
-A crack runs through a ceramic with grains that can change. The changed zone reaches 0.6 µm to each side of the crack, and three tenths of it are such grains [@evans1980]. Each grain grows by 5 percent.
+A crack runs through a ceramic with grains that can change. Three tenths of the changed zone are such grains, and its width is 0.6 µm [@evans1980]. We take this as the reach to *each* side of the crack. Each grain grows by 5 percent.
 
 1. How many cm³ of changed grains does one square metre of crack leave behind?
 2. By how many cm³ do they grow together?

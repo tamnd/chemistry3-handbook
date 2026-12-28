@@ -1,0 +1,16 @@
+key: staub2023
+type: article
+authors: [Ruben Staub, Philippe Gantzer, Yu Harabuchi, Satoshi Maeda, Alexandre Varnek]
+title: "Challenges for Kinetics Predictions via Neural Network Potentials: A Wilkinson's Catalyst Case"
+journal: "Molecules"
+volume: 28
+number: 11
+pages: 4477
+year: 2023
+doi: 10.3390/molecules28114477
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10254369/
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The abstract and the parts on the order of the steps were read."
+uses:
+  I3/10: "A computation with small phosphines finds an order of steps that is not the one of the book."

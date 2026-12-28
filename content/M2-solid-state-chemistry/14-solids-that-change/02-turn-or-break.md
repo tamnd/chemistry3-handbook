@@ -26,7 +26,7 @@ How far does an atom travel in all this? From room temperature to the hot form a
 A change from one form of a solid into another is a **displacive transition** when each atom keeps its neighbours and moves by less than the length of a bond.
 :::
 
-What *does* change is the symmetry. The cold crystal looks the same after a third of a turn about the main axis. The hot one looks the same after a sixth. Look at the wide ring in the middle of each picture and turn it in your mind by 60 degrees. In the hot form it fits. In the cold form a tetrahedron that leans to the left would have to lie on one that leans to the right.
+What *does* change is the symmetry. The cold crystal looks the same after a third of a turn about the main axis. The hot one looks the same after a sixth. Look at the wide ring in the middle of each picture and turn it in your mind by 60 degrees. In the hot form it fits. (Only the shades change places, because each turn goes with a step up along the axis, as in every screw, @def:rpt-screw.) In the cold form a tetrahedron that leans to the left would have to lie on one that leans to the right.
 
 ::: example ex:flp-quartz-step (A plate made of quartz only)
 *Quartz grows in length by 0.45 percent at 573 °C [@wikipediaquartzinversion2026]. Take a plate of 20 cm that is quartz only. How much wider does it get, and what does its volume do?*
