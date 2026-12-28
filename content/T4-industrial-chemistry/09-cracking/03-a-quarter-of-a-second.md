@@ -60,7 +60,7 @@ The half-life of ethane between 600 and 900 °C, in the model. Each line of the 
 
 Now put everything into one picture: the way forth, the way back, and the slow way on to soot. @fig:crk-stop-in-time does it for a gas at 850 °C.
 
-::: figure fig:crk-stop-in-time {fig=t4-09-stop-in-time width=1 interactive=stop-in-time}
+::: figure fig:crk-stop-in-time {fig=t4-09-stop-in-time width=1 interactive=end-of-the-tube}
 100 molecules of ethane at 850 °C and 2 bar, with half a molecule of steam for each. The curves are a model: the rate of ethane is @eq:crk-model-rate, and the rate of the soot is invented, so that the picture has the right shape. The dotted line is the end of the tube.
 :::
 
