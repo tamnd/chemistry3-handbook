@@ -3,7 +3,7 @@ title: Membranes and Adsorbers
 ---
 
 ::: figure fig:mbr-opening-two-bars {fig=t2-12-opening-two-bars width=1}
-Two prices for the same cubic metre of fresh water from the sea. The upper bar is the heat that boils the water away. The least work is so small at this scale that you need the lens to see it.
+Two prices for the same cubic metre of fresh water from the sea. The upper bar is the heat that boils the water away. The least work is so small at this scale that you need the lens. In the lens, forty times larger, are the least work and, as a pale bar, what a real plant takes.
 :::
 
 On a hot coast a pump hums behind a wall. Sea water goes in on one side of the hall, and fresh water comes out on the other. For each cubic metre, a thousand litres, the plant takes about 3 kWh of electricity [@gude2020]. With this energy a kettle boils water for thirty litres of tea.
