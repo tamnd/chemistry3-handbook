@@ -22,13 +22,13 @@ readout:
 say:
   one:
     en: "One spring only. The caesium of the tests decays, a half in 30 years."
-    vi: "Chỉ có một mùa xuân. Xesi từ các vụ thử phân rã, một nửa trong 30 năm."
+    vi: "Chỉ có một mùa xuân. Caesium từ các vụ thử phân rã, một nửa trong 30 năm."
   two:
     en: "Two springs in one soil. Both parts shrink by the same factor, so the share of each stays as it is."
-    vi: "Hai mùa xuân trong một lớp đất. Cả hai phần giảm theo cùng một hệ số, nên tỉ phần của mỗi phần giữ nguyên."
+    vi: "Hai mùa xuân trong một lớp đất. Cả hai phần giảm theo cùng một hệ số, nên tỉ lệ của mỗi phần giữ nguyên."
   half:
     en: "Less than a half of the sum of 1986 is left. The share of each part is still the same as in 1986."
-    vi: "Còn lại chưa tới một nửa tổng lượng của năm 1986. Tỉ phần của mỗi phần vẫn như năm 1986."
+    vi: "Còn lại chưa tới một nửa tổng lượng của năm 1986. Tỉ lệ của mỗi phần vẫn như năm 1986."
 checks:
   - in: {year: 1963}
     out: {old: 3.855323130853, fresh: 0.000000000000, share: 0.000000000000, say: one}
