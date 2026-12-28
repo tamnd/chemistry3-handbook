@@ -69,7 +69,7 @@ Một phức có hai carbon monoxide cho hai dải. Dải ở con số cao hơn 
 
 *Tính ra.* Thường thì chuyển động cùng nhịp có con số cao hơn. Vậy $\cot^2(\theta/2) = 0{,}70$, $\cot(\theta/2) = 0{,}837$, $\theta/2 = 50{,}1°$ và $\theta = 100°$.
 
-*Chắc đến đâu?* Nếu đọc được các độ mạnh đến một phần mười thì tỉ số nằm giữa 0,63 và 0,77, còn góc nằm giữa 97° và 103°.
+*Chắc đến đâu?* Nếu đọc được các độ mạnh với sai số một phần mười thì tỉ số nằm giữa 0,63 và 0,77, còn góc nằm giữa 97° và 103°.
 
 *Nhìn lại.* Một phổ đã cho ta một góc, mà không ai phải nuôi một tinh thể. Nhưng mô hình nói rằng mỗi lưỡng cực nằm dọc theo liên kết của nó và hai carbon monoxide giống nhau. Nếu một trong hai có láng giềng đối diện khác với phân tử kia thì phép tính sai.
 :::
@@ -106,7 +106,7 @@ Ba dải của $\ce{Mo(CO)3(OS(CH3)2)3}$ ở thể rắn, với hai khoảng cá
 
 Những người làm ra chất này đã nuôi một tinh thể, và tinh thể nói *fac*. Trong tinh thể, phân tử không nằm giữa những thứ xung quanh đều đặn. Ba carbon monoxide của nó không còn giống nhau, và hai kiểu trước kia có cùng một nhịp thì bây giờ có hai nhịp. Dải thấp hơn đã tách ra.
 
-Không có tinh thể thì có thấy được điều đó không? Hãy nhìn hai khoảng cách. Hai dải thấp hơn cách nhau 26, còn dải trên cao hơn chúng 140. Trông như *fac* có một dải bị gãy làm đôi. Và hãy nhìn các độ mạnh. Trong *mer*, có hai carbon monoxide đối diện nhau. Khi cả ba dao động cùng nhịp, mũi tên của hai phân tử ấy triệt tiêu nhau, và cái còn lại thì yếu. Vì thế trong *mer*, dải cao nhất là dải yếu. Ở đây nó mạnh. Hai nhân chứng nói *fac* và một nhân chứng nói *mer*, và lời của nhân chứng một mình ấy giải thích được.
+Không có tinh thể thì có thấy được điều đó không? Hãy nhìn hai khoảng cách. Hai dải thấp hơn cách nhau 26, còn dải trên cao hơn chúng 140. Trông như *fac* có một dải bị gãy làm đôi. Và hãy nhìn các độ mạnh. Trong *mer*, có hai carbon monoxide đối diện nhau. Khi cả ba dao động cùng nhịp, mũi tên của hai phân tử ấy triệt tiêu nhau, và cái còn lại thì yếu. Vì thế trong *mer*, dải cao nhất là dải yếu. Ở đây nó mạnh. Hai nhân chứng nói *fac* và một nhân chứng nói *mer*, và lời của nhân chứng đơn độc ấy có thể giải thích được.
 
 Vậy từ các dải bạn được phép nói gì? F7 có câu ấy, và ở đây nó đúng từng chữ:
 

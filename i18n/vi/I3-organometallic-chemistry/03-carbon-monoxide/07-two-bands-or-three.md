@@ -47,7 +47,7 @@ Tờ giấy. Bên trên là năm hình dạng có sáu đỉnh; đỉnh đặc l
 
 1. Vo đất nặn thành một viên tròn. Để một người lớn cắt mỗi ống hút làm đôi, và đếm đủ sáu đoạn.
 2. Ấn sáu đoạn vào viên đất nặn: trên và dưới, trái và phải, trước và sau. Đặt viên đất nặn trên một tờ giấy sao cho nó không đổ.
-3. Gập một mẩu giấy lên đầu mỗi ống hút là một carbon monoxide. Để trống các đầu dành cho L.
+3. Gập một mẩu giấy lên đầu của mỗi đoạn ống hút đóng vai một carbon monoxide. Để trống các đầu dành cho L.
 4. Đi qua năm hình dạng với một mô hình, bằng cách chuyển các mẩu giấy sang chỗ khác. Làm các bước từ 2 đến 8 của cách dùng giấy với nó.
 5. Đếm lại đủ sáu đoạn.
 
@@ -71,7 +71,7 @@ Table: Năm hình dạng, đếm bằng các cặp và các đỉnh lẻ.
 
 *Thẻ B.* Hai dải, 1934 và 1835, và dải thấp hơn mạnh khoảng gấp đôi. Đó là *fac*, và chất ấy là $\ce{Mo(CO)3(PPh3)3}$. Có thể nào nó là *mer* với một dải yếu mà không ai thấy không? Trong *mer*, dải trên cùng là dải yếu. Ở đây dải trên cùng có một nửa độ mạnh của dải kia. Vậy các độ mạnh chống lại điều đó.
 
-*Thẻ C.* Ba dải, và dải cao nhất yếu. *Mer*. Có ba dải thì *fac* bị bác bỏ, trừ khi có một chỗ rò. *Cis* có thể đang giấu một dải thứ tư, nên nếu bạn đã viết "*mer* hoặc *cis*" thì bạn đúng, và bạn cần công thức của chất để đi tiếp. Chúng tôi tính ra tấm thẻ này. Nó không phải là phổ đo được, và chúng tôi không tìm thấy phổ mở nào của một phức *mer* để đặt vào chỗ của nó.
+*Thẻ C.* Ba dải, và dải cao nhất yếu. *Mer*. Có ba dải thì *fac* bị bác bỏ, trừ khi có một chỗ rò. *Cis* có thể đang giấu một dải thứ tư, nên nếu bạn đã viết "*mer* hoặc *cis*" thì bạn đúng, và bạn cần công thức của chất để đi tiếp. Chúng tôi tính ra tấm thẻ này. Nó không phải là phổ đo được, và chúng tôi không tìm thấy phổ đo nào được công bố mở của một phức *mer* để đặt vào chỗ của nó.
 
 *Thẻ D.* Ba dải: 1890, 1750, 1724. Đây là cái bẫy. Con số nói *mer*. Nhưng cả ba đều mạnh, kể cả dải trên cùng, và hai dải thấp hơn chỉ cách nhau 26, với một khoảng cách 140 ở phía trên. Đó là *fac* có một dải bị tách, và tinh thể đã cho thấy điều đó (@sec:cbo-three-bands).
 
