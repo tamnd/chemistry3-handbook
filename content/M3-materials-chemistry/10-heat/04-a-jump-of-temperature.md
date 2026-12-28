@@ -22,7 +22,7 @@ This also tells you why cooling is worse than heating. When cold glass meets hot
 
 ## How large a jump? {#sec:xpn-jump}
 
-Take the worst case. The skin takes the new temperature at once, and the body has not noticed yet. The skin is held back by the strain $\alpha_\mathrm{L}\Delta T$. In a thin rod the stress would be $E\alpha_\mathrm{L}\Delta T$ (@eq:xpn-walls). But a skin is held in two directions at the same time. A solid that is pulled in one direction gets thinner in the other one, and here it may not do this either. So it needs more stress for the same strain, by the factor $1/(1-\nu)$ with Poisson's number $\nu$ (Chapter 4). Set this stress equal to the strength $\sigma_\mathrm{m}$, and solve for the jump:
+Take the worst case. The skin takes the new temperature at once, and the body has not noticed yet. The skin is held back by the strain $\alpha_\mathrm{L}\Delta T$. In a thin rod the stress would be $E\alpha_\mathrm{L}\Delta T$ @eq:xpn-walls. But a skin is held in two directions at the same time. A solid that is pulled in one direction gets thinner in the other one, and here it may not do this either. So it needs more stress for the same strain, by the factor $1/(1-\nu)$ with Poisson's number $\nu$ (Chapter 4). Set this stress equal to the strength $\sigma_\mathrm{m}$, and solve for the jump:
 
 $$ \Delta T = \frac{\sigma_\mathrm{m}\,(1-\nu)}{E\,\alpha_\mathrm{L}} . $$ {#eq:xpn-shock}
 

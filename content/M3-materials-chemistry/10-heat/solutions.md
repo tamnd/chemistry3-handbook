@@ -188,7 +188,7 @@ Write $s = C - \ln n$. Then $n = \mathrm{e}^{C-s}$, and you look for the largest
 :::
 
 ::: hint exr:xpn-coat
-The drop is $J_q d/\lambda_\mathrm{th}$ (@eq:cdc-slab). For *(d)* think of @sec:xpn-tied.
+The drop is $J_q d/\lambda_\mathrm{th}$ @eq:cdc-slab. For *(d)* think of @sec:xpn-tied.
 :::
 
 ::: answer exr:xpn-coat

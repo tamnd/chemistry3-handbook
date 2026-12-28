@@ -12,11 +12,11 @@ Three questions to a solid, and what follows when two of them meet.
 
 - **Hold.** One mole of atoms in a warm solid takes up about 24.9 J/K (@law:xpn-dulong-petit). By the gram light atoms win. By the litre most solids are alike.
 - **Lead.** Electrons and vibrations carry heat. In a metal both conductivities go together (@law:xpn-wiedemann-franz). Foreign atoms, borders of grains and disorder stop the vibrations.
-- **A handle.** Heat dies away over the length $\ell = \sqrt{\lambda_\mathrm{th}A/(hu)}$ (@eq:xpn-decay). A handle that is twice as good needs a solid with a quarter of the conductivity.
-- **Grow.** A solid grows because its bonds are valleys that lean (@eq:xpn-middle). Strong bonds grow less.
-- **Not allowed to grow.** Then there is a stress of $E\alpha_\mathrm{L}\Delta T$, and it does not depend on the length (@eq:xpn-walls). Two strips that are tied together bow (@eq:xpn-strip).
-- **A jump.** A solid stands about $\sigma_\mathrm{m}(1-\nu)/(E\alpha_\mathrm{L})$ (@eq:xpn-shock). Between glasses the expansion decides.
-- **A voltage.** A leg between warm and cold gives $\alpha_\mathrm{S}$ for each kelvin. Its quality is $zT = \alpha_\mathrm{S}^2\kappa T/\lambda_\mathrm{th}$ (@eq:xpn-zt), and its numbers hang together.
+- **A handle.** Heat dies away over the length $\ell = \sqrt{\lambda_\mathrm{th}A/(hu)}$ @eq:xpn-decay. A handle that is twice as good needs a solid with a quarter of the conductivity.
+- **Grow.** A solid grows because its bonds are valleys that lean @eq:xpn-middle. Strong bonds grow less.
+- **Not allowed to grow.** Then there is a stress of $E\alpha_\mathrm{L}\Delta T$, and it does not depend on the length @eq:xpn-walls. Two strips that are tied together bow @eq:xpn-strip.
+- **A jump.** A solid stands about $\sigma_\mathrm{m}(1-\nu)/(E\alpha_\mathrm{L})$ @eq:xpn-shock. Between glasses the expansion decides.
+- **A voltage.** A leg between warm and cold gives $\alpha_\mathrm{S}$ for each kelvin. Its quality is $zT = \alpha_\mathrm{S}^2\kappa T/\lambda_\mathrm{th}$ @eq:xpn-zt, and its numbers hang together.
 
 ## What goes wrong, and what helps
 
