@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t3-09-check-nothing-found from figs/T3/t3-09-check-nothing-found.py, function check; no label -->
-<metadata id="m3-figure">{"name": "t3-09-check-nothing-found", "source": "figs/T3/t3-09-check-nothing-found.py", "function": "check", "labels": [], "sha256": "193b3c392b24e912ac40e41cce9d29dee78ff46e64f35ffa62c21f6e0c23625d", "kind": "drawing", "alt": "Two report cards side by side, each with an empty tick box. The left card reads zero of twenty tests found a sign. The right card reads zero of a hundred tests found a sign. The question above asks which report is the stronger one."}</metadata>
+<!-- figure t3-09-check-nothing-found from figs/T3/t3-09-check-nothing-found.py, function check; fig:dlt-check-nothing-found -->
+<metadata id="m3-figure">{"name": "t3-09-check-nothing-found", "source": "figs/T3/t3-09-check-nothing-found.py", "function": "check", "labels": ["fig:dlt-check-nothing-found"], "sha256": "fbcd2765d1790ca4c5738f7882d8b02a33fd6e5eaa03d8dc76516dfd3f609d54", "kind": "drawing", "alt": "Two report cards side by side, each with an empty tick box. The left card reads zero of twenty tests found a sign. The right card reads zero of a hundred tests found a sign. The question above asks which report is the stronger one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,7 +9,7 @@ from chb.figlib import figure
 @figure("t3-09-rare-makes-weak", size=(5.3, 2.9), kind="graph", aspect="auto",
         alt="A rising curve. Across: how common harm is, from rare on the left to common on the right, on a scale of powers of ten. "
             "Up: the worth of a yes, the share of alarms that are right, from 0 to 1. Two points are marked: at one harmful in fifty "
-            "the worth is low, about 7 percent; at one in ten it is about 31 percent. The same test, worth less when harm is rarer.")
+            "the worth is low, about 7.5 percent; at one in ten it is about 31 percent. The same test, worth less when harm is rarer.")
 def rare(c):
     page(c, 5.3, 2.9)
     p = Paper(c, (2.4, 12.6), (1.7, 6.6), (0.01, 0.5), (0.0, 1.0), xlog=True)

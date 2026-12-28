@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure t3-09-look-here-first from figs/T3/t3-09-look-here-first.py, function look; fig:dlt-look-here -->
-<metadata id="m3-figure">{"name": "t3-09-look-here-first", "source": "figs/T3/t3-09-look-here-first.py", "function": "look", "labels": ["fig:dlt-look-here"], "sha256": "9fdd733ec5a507bd1c8afd403031b26db1882690b4028efd18797604b4f62a69", "kind": "drawing", "alt": "Three marks side by side. Left, a short wall with one gap and a single dot passing through it. Middle, a card with a plain ring drawn on it and the word ask below. Right, a two-by-two table: the columns are truth, harmful or not, the rows are the answer, said harmful or said not; two cells carry a tick and two carry a cross."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-look-here-first", "source": "figs/T3/t3-09-look-here-first.py", "function": "look", "labels": ["fig:dlt-look-here"], "sha256": "f955b9373d693e921e07fc1b9909e6f48bfa54587877ff7195d00c92aa3f23c9", "kind": "drawing", "alt": "Three marks side by side. Left, a short wall with one gap and a single dot passing through it. Middle, a card with a plain ring drawn on it and the word ask below. Right, a two-by-two table: the columns are truth, harmful or not, the rows are the answer, said harmful or said not; two cells carry a tick and two carry a cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

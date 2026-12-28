@@ -20,7 +20,7 @@ def check(c):
         words(c, x0 + j * pitch, 6.6, t, size="small")
     for i, claim in enumerate(claims):
         y = 5.7 - 1.3 * i
-        words(c, 0.4, y, claim, pos="left")
+        words(c, 0.4, y, claim, pos="right")
         for j in range(3):
             cx = x0 + j * pitch
             c.rounded_rect(cx - half, y - half, cx + half, y + half, 0.08, color=GREY, width=0.9)

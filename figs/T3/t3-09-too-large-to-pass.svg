@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t3-09-too-large-to-pass from figs/T3/t3-09-too-large-to-pass.py, function large; fig:dlt-too-large-to-pass -->
-<metadata id="m3-figure">{"name": "t3-09-too-large-to-pass", "source": "figs/T3/t3-09-too-large-to-pass.py", "function": "large", "labels": ["fig:dlt-too-large-to-pass"], "sha256": "fdabe7e21c6677d629b390d90c34bbcfa209eb077720631fae4eb147bc9ea2b2", "kind": "drawing", "alt": "Two rows, each a wall with a narrow gate. Top: a single small dot passes through the gate to the far side. Bottom: the same dot now tied to a long chain; the whole thing is wider than the gate and stays on the near side. A drawing."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-too-large-to-pass", "source": "figs/T3/t3-09-too-large-to-pass.py", "function": "large", "labels": ["fig:dlt-too-large-to-pass"], "sha256": "fe89e525e9d0835e232b2663626daafb67671f6b911e3ead9f76e6923f04a017", "kind": "drawing", "alt": "Two rows, each a wall with a narrow gate. Top: a single small dot passes through the gate to the far side. Bottom: the same dot now tied to a long chain; the whole thing is wider than the gate and stays on the near side. A drawing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.36pt" height="212.47pt" viewBox="0 0 377.36 212.47">
-<!-- figure t3-09-zero-of-twenty from figs/T3/t3-09-zero-of-twenty.py, function zero; no label -->
-<metadata id="m3-figure">{"name": "t3-09-zero-of-twenty", "source": "figs/T3/t3-09-zero-of-twenty.py", "function": "zero", "labels": [], "sha256": "f63a6837b8ec572b0115efed24db08320257cb9e1ab0957ff867188ee20d3634", "kind": "graph", "alt": "A falling curve. Across: the number of tests that found no sign, from ten to a hundred. Up: the largest share of harm that still fits zero signs, from none to about a third. The more tests with nothing found, the smaller the share that could be hiding, but it never reaches zero. Points are marked at twenty tests, about 14 percent, and a hundred tests, about 3 percent. A lighter dashed line is the quick rule, three over the number of tests. All computed."}</metadata>
+<!-- figure t3-09-zero-of-twenty from figs/T3/t3-09-zero-of-twenty.py, function zero; fig:dlt-zero-of-twenty -->
+<metadata id="m3-figure">{"name": "t3-09-zero-of-twenty", "source": "figs/T3/t3-09-zero-of-twenty.py", "function": "zero", "labels": ["fig:dlt-zero-of-twenty"], "sha256": "d662e8aa38f5e8153aeac6f36fbef2559b32c582395b7edccdc9a53e93abf304", "kind": "graph", "alt": "A falling curve. Across: the number of tests that found no sign, from ten to a hundred. Up: the largest share of harm that still fits zero signs, from none to about a third. The more tests with nothing found, the smaller the share that could be hiding, but it never reaches zero. Points are marked at twenty tests, about 14 percent, and a hundred tests, about 3 percent. A lighter dashed line is the quick rule, three over the number of tests. All computed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -274,28 +274,28 @@
 <use xlink:href="#glyph-0-4" x="364.356" y="139.869"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-26" x="229.057" y="99.829"/>
-<use xlink:href="#glyph-0-11" x="233.556" y="99.829"/>
-<use xlink:href="#glyph-0-14" x="238.305" y="99.829"/>
-<use xlink:href="#glyph-0-24" x="240.729" y="99.829"/>
-<use xlink:href="#glyph-0-27" x="244.557" y="99.829"/>
-<use xlink:href="#glyph-0-28" x="249.137" y="99.829"/>
+<use xlink:href="#glyph-0-26" x="172.787" y="118.972"/>
+<use xlink:href="#glyph-0-11" x="177.286" y="118.972"/>
+<use xlink:href="#glyph-0-14" x="182.036" y="118.972"/>
+<use xlink:href="#glyph-0-24" x="184.459" y="118.972"/>
+<use xlink:href="#glyph-0-27" x="188.287" y="118.972"/>
+<use xlink:href="#glyph-0-28" x="192.867" y="118.972"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-17" x="254.226" y="99.829"/>
+<use xlink:href="#glyph-0-17" x="197.956" y="118.972"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-10" x="260.621" y="99.829"/>
+<use xlink:href="#glyph-0-10" x="204.351" y="118.972"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-29" x="265.075" y="99.829"/>
+<use xlink:href="#glyph-0-29" x="208.805" y="118.972"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-5" x="269.449" y="99.829"/>
-<use xlink:href="#glyph-0-18" x="273.447" y="99.829"/>
+<use xlink:href="#glyph-0-5" x="213.179" y="118.972"/>
+<use xlink:href="#glyph-0-18" x="217.177" y="118.972"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-12" x="279.001" y="99.829"/>
+<use xlink:href="#glyph-0-12" x="222.731" y="118.972"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-24" x="147.595" y="200.719"/>

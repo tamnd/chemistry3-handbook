@@ -20,7 +20,7 @@ def check(c):
         words(c, x0 + j * pitch, 5.9, t, size="small")
     for i, row in enumerate(rows):
         y = 5.1 - 1.2 * i
-        words(c, 0.4, y, row, pos="left")
+        words(c, 0.4, y, row, pos="right")
         for j in range(2):
             cx = x0 + j * pitch
             c.rounded_rect(cx - half, y - half, cx + half, y + half, 0.08, color=GREY, width=0.9)

@@ -824,7 +824,7 @@
     vi: dấu hiệu cảnh báo trong cấu trúc
   forms:
     en: [structural alerts]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/02-warnings-in-a-formula
   prerequisites: [functional-group, hazard]
 - id: predictive-value
   term:
@@ -832,7 +832,7 @@
     vi: giá trị dự báo của phép thử
   forms:
     en: [predictive value, predictive values]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/04-what-a-test-is-worth
   prerequisites: []
 - id: functional-unit
   term:

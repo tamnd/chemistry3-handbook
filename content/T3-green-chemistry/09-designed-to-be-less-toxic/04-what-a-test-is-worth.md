@@ -40,7 +40,7 @@ The same thousand molecules in the four fields of a yes-or-no test (@fig:det-fou
 The culprit is the $s$ in the formula, and it is worth feeling how it bites. When harm is rare, the harmful molecules the test can truly ring are few, while the harmless molecules it can falsely ring are many. The false alarms drown the true ones, however good the test. Make harm rarer and the same test grows weaker.
 
 ::: figure fig:dlt-rare-makes-weak {fig=t3-09-rare-makes-weak width=1}
-One fixed test, finding 80 and clearing 80 of 100, against how common harm is. When one molecule in ten is harmful, a yes is worth 31 percent. When only one in fifty is harmful, the same test, its yes is worth about 7.5 percent. The rarer the harm, the weaker the yes. Computed from the formula.
+One fixed test, finding 80 and clearing 80 of 100, against how common harm is. When one molecule in ten is harmful, a yes is worth 31 percent. When only one in fifty is harmful, a yes of the same test is worth about 7.5 percent. The rarer the harm, the weaker the yes. Computed from the formula.
 :::
 
 This is the trap of the whole chapter. In a large library of new molecules, the ones that truly act are usually a small share, so a yes from a flag or a program is weak almost by nature, no matter how clever the tool looks. That is why @def:dlt-structural-alert called an alert a question: the number behind the question is usually small.

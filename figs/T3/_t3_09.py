@@ -132,20 +132,29 @@ def thousand(c, x, y, harmful, found, false_alarm, cols=50, step=0.2, r=0.07):
     """A thousand marks in rows: harmful ones as filled dots, harmless as rings; a ring round a mark means the test said yes.
     harmful, found (of the harmful) and false_alarm (of the harmless) are counts. Gives the lowest y used."""
     n = 1000
-    i = 0
 
     def place(k):
         return x + (k % cols) * step, y - (k // cols) * step
 
+    # Scatter the harmful marks, the missed ones and the false alarms through the grid with a fixed
+    # shuffle, so the alarm rings neither clump into a band nor line up into stripes.
+    order = list(range(n))
+    s = 2026
+    for i in range(n - 1, 0, -1):
+        s = (1103515245 * s + 12345) & 0x7fffffff
+        j = s % (i + 1)
+        order[i], order[j] = order[j], order[i]
+    harm_set = set(order[:harmful])
+    missed = set(order[:harmful - found])                    # a subset of the harmful
+    false_set = set(order[harmful:harmful + false_alarm])
     for k in range(n):
         p = place(k)
-        is_harm = k < harmful
+        is_harm = k in harm_set
         c.circle(p, r, fill="ink" if is_harm else None, color="ink", width=0.7)
-        said_yes = (is_harm and k < found) or (not is_harm and k - harmful < false_alarm)
+        said_yes = (is_harm and k not in missed) or (not is_harm and k in false_set)
         if said_yes:
             c.circle(p, r + 0.028, fill=None, color=ASK, width=0.9, layer=MARK)
-        i = k
-    return y - (i // cols) * step
+    return y - ((n - 1) // cols) * step
 
 
 class Paper:

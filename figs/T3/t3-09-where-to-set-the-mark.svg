@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.44pt" height="205.27pt" viewBox="0 0 350.44 205.27">
 <!-- figure t3-09-where-to-set-the-mark from figs/T3/t3-09-where-to-set-the-mark.py, function mark; fig:dlt-where-to-set-the-mark -->
-<metadata id="m3-figure">{"name": "t3-09-where-to-set-the-mark", "source": "figs/T3/t3-09-where-to-set-the-mark.py", "function": "mark", "labels": ["fig:dlt-where-to-set-the-mark"], "sha256": "150fd2e7fb0653ffdf93302d4742ddcd9dc74bd599eee546cc9798af12ab8b36", "kind": "graph", "alt": "Two curves against the position of a mark, from cautious on the left to eager on the right. One curve, finds, rises from low to high: an eager test catches more harmful ones. The other, clears, falls from high to low: an eager test wrongly flags more harmless ones. They cross in the middle. No mark makes both high at once. Invented."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-where-to-set-the-mark", "source": "figs/T3/t3-09-where-to-set-the-mark.py", "function": "mark", "labels": ["fig:dlt-where-to-set-the-mark"], "sha256": "8086d07d1b8a6dc867979dd1f415e9b51f1d5953f182c248e7a7da69faa688f9", "kind": "graph", "alt": "Two curves against the position of a mark, from cautious on the left to eager on the right. One curve, finds, rises from low to high: an eager test catches more harmful ones. The other, clears, falls from high to low: an eager test wrongly flags more harmless ones. They cross in the middle. No mark makes both high at once. Invented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

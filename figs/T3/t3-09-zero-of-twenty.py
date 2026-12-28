@@ -24,5 +24,5 @@ def zero(c):
         c.circle((px, py), 0.12, fill=col, color=col, width=1.0)
         words(c, px + (0.2 if n == 20 else 0.0), py + 0.45, lab, colour=col, size="small",
               pos="right" if n == 20 else "center")
-    words(c, *p.at(70, 0.145), "quick: 3 over n", colour=GREY, size="small")
+    words(c, *p.at(52, rule_of_three(52)[0] + 0.045), "quick: 3 over n", colour=GREY, size="small")
     says(c, 13.2, 0.4, "computed at about 95 percent confidence, no real substance")

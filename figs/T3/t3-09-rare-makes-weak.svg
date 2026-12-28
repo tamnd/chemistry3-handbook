@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t3-09-rare-makes-weak from figs/T3/t3-09-rare-makes-weak.py, function rare; fig:dlt-rare-makes-weak -->
-<metadata id="m3-figure">{"name": "t3-09-rare-makes-weak", "source": "figs/T3/t3-09-rare-makes-weak.py", "function": "rare", "labels": ["fig:dlt-rare-makes-weak"], "sha256": "008df107132f63ed457286d85e45129416aeef1df9617e3c5fa12d066c7b640d", "kind": "graph", "alt": "A rising curve. Across: how common harm is, from rare on the left to common on the right, on a scale of powers of ten. Up: the worth of a yes, the share of alarms that are right, from 0 to 1. Two points are marked: at one harmful in fifty the worth is low, about 7 percent; at one in ten it is about 31 percent. The same test, worth less when harm is rarer."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-rare-makes-weak", "source": "figs/T3/t3-09-rare-makes-weak.py", "function": "rare", "labels": ["fig:dlt-rare-makes-weak"], "sha256": "c3f6dadb4d0e2b40971ba83cebad8ffeef5b46b80ce421d58378bba79c8b04f0", "kind": "graph", "alt": "A rising curve. Across: how common harm is, from rare on the left to common on the right, on a scale of powers of ten. Up: the worth of a yes, the share of alarms that are right, from 0 to 1. Two points are marked: at one harmful in fifty the worth is low, about 7.5 percent; at one in ten it is about 31 percent. The same test, worth less when harm is rarer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

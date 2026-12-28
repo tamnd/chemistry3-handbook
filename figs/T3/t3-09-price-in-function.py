@@ -22,7 +22,7 @@ def price(c):
     gy = 1.0 - 0.95 * gx ** 2
     px, py = p.at(gx, gy)
     c.circle((px, py), 0.12, fill=RIGHT, color=RIGHT, width=1.0)
-    words(c, px + 2.6, py + 0.35, "a small push, little lost", colour=RIGHT, size="small")
+    words(c, px + 0.25, py + 0.55, "a small push, little lost", colour=RIGHT, size="small", pos="right")
     # the costly end
     fx, fy = p.at(0.9, 1.0 - 0.95 * 0.9 ** 2)
     c.circle((fx, fy), 0.11, fill=WATER, color=WATER, width=1.0)

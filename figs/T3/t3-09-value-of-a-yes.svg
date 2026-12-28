@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.56pt" height="174.06pt" viewBox="0 0 354.56 174.06">
 <!-- figure t3-09-value-of-a-yes from figs/T3/t3-09-value-of-a-yes.py, function value; fig:dlt-value-of-a-yes -->
-<metadata id="m3-figure">{"name": "t3-09-value-of-a-yes", "source": "figs/T3/t3-09-value-of-a-yes.py", "function": "value", "labels": ["fig:dlt-value-of-a-yes"], "sha256": "491c74603d936adf50ee58dc459bbd4efb7a1f7f358835cd18223c93e6451592", "kind": "drawing", "alt": "Two bars, each a hundred units wide. Top bar, of every hundred the test calls harmful: about 31 are truly harmful (the worth of a yes) and 69 are false alarms. Bottom bar, of every hundred it calls safe: about 97 are truly safe (the worth of a no) and 3 are missed. The worth of a yes is far smaller than the worth of a no, because harm is rare."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-value-of-a-yes", "source": "figs/T3/t3-09-value-of-a-yes.py", "function": "value", "labels": ["fig:dlt-value-of-a-yes"], "sha256": "2347487de53a7e36a31efee37298b582aab64cb452f1a8b7316aa3c05ed512ab", "kind": "drawing", "alt": "Two bars, each a hundred units wide. Top bar, of every hundred the test calls harmful: about 31 are truly harmful (the worth of a yes) and 69 are false alarms. Bottom bar, of every hundred it calls safe: about 97 are truly safe (the worth of a no) and 3 are missed. The worth of a yes is far smaller than the worth of a no, because harm is rare."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

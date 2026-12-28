@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t3-09-three-views-uptake from figs/T3/t3-09-three-views-uptake.py, function views; fig:dlt-three-views -->
-<metadata id="m3-figure">{"name": "t3-09-three-views-uptake", "source": "figs/T3/t3-09-three-views-uptake.py", "function": "views", "labels": ["fig:dlt-three-views"], "sha256": "2405f2e41acf96ba0d444c0caefa248c82092da63431f84c4bb48d75d2446ae9", "kind": "three-views", "alt": "Three panels. Left, three everyday things stacked: a glass, a hand, a lung, the ways a molecule reaches and enters a person. Middle, a wall with a gap: a single small dot passes through, a short string of joined dots does not. Right, three boxes in a row joined by arrows, labelled reach, uptake and act, each box with a small cross that can strike it out."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-three-views-uptake", "source": "figs/T3/t3-09-three-views-uptake.py", "function": "views", "labels": ["fig:dlt-three-views"], "sha256": "1852379b98796cb0bca7b4af497f5f9a49270226cc821dcf92a6d67d7791e990", "kind": "three-views", "alt": "Three panels. Left, three everyday things stacked: a glass, a hand, a lung, the ways a molecule reaches and enters a person. Middle, a wall with a gap: a single small dot passes through, a short string of joined dots does not. Right, three boxes in a row joined by arrows, labelled reach, uptake and act, each box with a small cross that can strike it out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

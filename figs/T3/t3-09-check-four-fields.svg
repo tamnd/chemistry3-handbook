@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-09-check-four-fields from figs/T3/t3-09-check-four-fields.py, function fields; fig:dlt-check-four-fields -->
-<metadata id="m3-figure">{"name": "t3-09-check-four-fields", "source": "figs/T3/t3-09-check-four-fields.py", "function": "fields", "labels": ["fig:dlt-check-four-fields"], "sha256": "c692c2b9d851ac9143da64e94095e9b3e847ba7037eb4bd8a0013b4648eb1165", "kind": "drawing", "alt": "A two-by-two table. Columns: harmful, not. Rows: said harmful, said not. Top left, truly harmful and caught: 80, a hook. Top right, harmless but wrongly flagged: 180, a cross. Bottom left, harmful but missed: 20, a cross. Bottom right, harmless and cleared: 720, a hook. Invented round numbers."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-check-four-fields", "source": "figs/T3/t3-09-check-four-fields.py", "function": "fields", "labels": ["fig:dlt-check-four-fields"], "sha256": "d01c77feccd6df58bcd187587e7f01749264503c601690393e1687c165e273ff", "kind": "drawing", "alt": "A two-by-two table. Columns: harmful, not. Rows: said harmful, said not. Top left, truly harmful and caught: 80, a hook. Top right, harmless but wrongly flagged: 180, a cross. Bottom left, harmful but missed: 20, a cross. Bottom right, harmless and cleared: 720, a hook. Invented round numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

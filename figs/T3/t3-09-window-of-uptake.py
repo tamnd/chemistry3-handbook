@@ -6,7 +6,8 @@ from chb.figlib import FILL, figure
 
 
 @figure("t3-09-window-of-uptake", size=(5.3, 3.3), kind="graph",
-        alt="A graph. The across axis is how fat-loving the molecule is, as log K ow from minus two to six. The up axis is the size "
+        alt="A graph. The across axis is how fat-loving the molecule is, the ratio K ow on a scale of powers of ten from 0.01 to a "
+            "million. The up axis is the size "
             "of the molecule, from small to about 1200 daltons. A pale rounded window sits in the lower middle: inside it uptake is "
             "good. Three regions outside are named: too fond of water on the left, too fond of fat on the right, too large along "
             "the top. Three dots sit inside the window and three outside it.",
@@ -17,7 +18,7 @@ def window(c):
     poly = [(-0.5, 60), (0.0, 520), (1.0, 820), (2.5, 900), (3.8, 760), (4.3, 420), (4.0, 60)]
     c.polygon([p.at(u, v) for u, v in poly], fill=tint(SMALL, 0.85), color=ASK, width=1.2, layer=FILL)
     words(c, *p.at(1.9, 420), "uptake is good", colour=ASK)
-    p.bottom([-2, 0, 2, 4, 6], "how fat-loving: $\\log K_\\mathrm{ow}$",
+    p.bottom([-2, 0, 2, 4, 6], "how fat-loving: $K_\\mathrm{ow}$",
              names=["0.01", "1", "100", "10,000", "$10^6$"])
     p.left([0, 500, 1000], "size, daltons")
     # names of the outside regions

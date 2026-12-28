@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t3-09-gate-by-gate from figs/T3/t3-09-gate-by-gate.py, function gatebygate; fig:dlt-gate-by-gate -->
-<metadata id="m3-figure">{"name": "t3-09-gate-by-gate", "source": "figs/T3/t3-09-gate-by-gate.py", "function": "gatebygate", "labels": ["fig:dlt-gate-by-gate"], "sha256": "1ca8ab82d8abae094b574376bde9e1d125cfdffd3f8d84e5f1efb07e815f09da", "kind": "drawing", "alt": "Three narrow walls stand in a row, each with one gap, labelled reach, uptake and act, with the word and between them. A single dot travels left to right and passes through all three gaps to a label harm on the far right. Below, a second row shows the middle gate closed with a cross, and there the dot stops before it and no harm follows."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-gate-by-gate", "source": "figs/T3/t3-09-gate-by-gate.py", "function": "gatebygate", "labels": ["fig:dlt-gate-by-gate"], "sha256": "35e5e47a116ef58326f47a1de5435fa7ddb19fab0235ebf60a5f3d4f1f8b5dc7", "kind": "drawing", "alt": "Three narrow walls stand in a row, each with one gap, labelled reach, uptake and act, with the word and between them. A single dot travels left to right and passes through all three gaps to a label harm on the far right. Below, a second row shows the middle gate closed with a cross, and there the dot stops before it and no harm follows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
