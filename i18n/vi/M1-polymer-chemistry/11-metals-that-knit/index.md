@@ -46,7 +46,7 @@ Sau chương này bạn có thể:
 2. Bạn tung một đồng xu năm lần. Khả năng cả năm lần cùng ra một mặt là bao nhiêu?
 3. Trong một mạch polypropylene, "đầu nối đuôi" nghĩa là gì? (Chương 7 của tập này.)
 
-Các câu trả lời là: một nguyên tử mà khi đổi chỗ hai nhóm của nó thì được một phân tử khác, và muốn thế bạn phải bẻ gãy liên kết; một phần mười sáu; và các nhóm methyl đứng cách một nguyên tử carbon (cacbon) lại có một nhóm, không bao giờ ở hai nguyên tử cạnh nhau.
+Các câu trả lời là: một nguyên tử mà khi đổi chỗ hai nhóm của nó thì được một phân tử khác, và muốn thế bạn phải bẻ gãy liên kết; một phần mười sáu; và cứ hai nguyên tử carbon (cacbon) của mạch thì một nguyên tử mang nhóm methyl, không bao giờ hai nguyên tử cạnh nhau cùng mang.
 
 Nếu câu trả lời thứ hai của bạn là một phần ba mươi hai, hãy nghĩ lại. Lần tung đầu muốn ra mặt nào cũng được. Chỉ bốn lần sau phải ra theo nó.
 
