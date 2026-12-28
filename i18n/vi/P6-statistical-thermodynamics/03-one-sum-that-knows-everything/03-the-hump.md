@@ -67,7 +67,7 @@ Một phép đo ở chân không phân biệt được nó đang thấy cái nà
 
 Liên kết của $\ce{O2}$ có bậc thứ nhất là 2239 K. Con số này đến từ ánh sáng: một bảng của Huber và Herzberg, đọc giống như với iodine [@huberherzberg2026]. Ở nhiệt độ phòng, gần như mọi phân tử ở bậc thấp nhất. Vậy dao động hầu như không thêm gì vào nhiệt dung, và một chất khí gồm những cặp nguyên tử như thế phải có $\tfrac72R$ ở áp suất cố định: $\tfrac52R$ cho bay và quay, và một $R$ cho việc đẩy không khí ra (@eq:acc-cp-cv). Ở đây, ta coi $\tfrac52R$ là một điều đo được, và Chương 5 sẽ tìm ra lí do.
 
-Năm 1947, Wacker, Cheney và Scott cho oxygen chảy qua một cái lò sưởi và đo lượng nhiệt cho mỗi kelvin ở ba nhiệt độ [@wacker1947]. Họ làm thế để thử bộ dụng cụ của mình, vì nhiệt dung của oxygen đã biết từ phổ. Ta lật ngược lại, dùng cái lò sưởi của họ để thử phép đếm. Họ tìm được *nhiều hơn* $\tfrac72R$, nhiều nhất là 2,3 phần trăm, và càng nóng thì càng nhiều hơn.
+Năm 1947, Wacker, Cheney và Scott cho oxygen chảy qua một dây đốt và đo lượng nhiệt cho mỗi kelvin ở ba nhiệt độ [@wacker1947]. Họ làm thế để thử bộ dụng cụ của mình, vì nhiệt dung của oxygen đã biết từ phổ. Ta lật ngược lại, dùng dây đốt của họ để thử phép đếm. Họ tìm được *nhiều hơn* $\tfrac72R$, nhiều nhất là 2,3 phần trăm, và càng nóng thì càng nhiều hơn.
 
 ::: example ex:prt-oxygen (Hai phân tử trong một nghìn)
 Ở $T = \qty{363.15}{K}$, thừa số của bậc thứ nhất là
@@ -83,7 +83,7 @@ Vậy dao động thêm vào 0,080 $R$. (Phần $(1+\mathrm{e}^{-x})^2$ ở mẫ
 | Thang, tính bằng $R$ | 0,0085 | 0,0402 | 0,0802 |
 | Đo được, trừ $\tfrac72R$, tính bằng $R$ | 0,0088 | 0,0423 | 0,0798 |
 
-*Nhìn lại.* Các tác giả ước lượng sai số xác suất chừng 0,07 %, ở đây là 0,0025 $R$. Cả ba điểm đều khớp trong phạm vi ấy. Một con số đến từ ánh sáng, con số kia đến từ một cái lò sưởi.
+*Nhìn lại.* Các tác giả ước lượng sai số xác suất chừng 0,07 %, ở đây là 0,0025 $R$. Cả ba điểm đều khớp trong phạm vi ấy. Một con số đến từ ánh sáng, con số kia đến từ một dây đốt.
 :::
 
 ::: figure fig:prt-oxygen {fig=p6-03-oxygen-starts-to-shake width=1}

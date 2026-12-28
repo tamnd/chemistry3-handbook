@@ -56,7 +56,7 @@ Entropy của hai trạng thái theo nhiệt độ, từ không đến $R\ln2$. 
 Nhiệt dung của hai trạng thái chia cho $T$. Diện tích từ không đến 300 K là entropy, 5,60 J/(K mol). Lát thứ nhất, đến 50 K, chiếm hơn hai phần năm.
 :::
 
-Bốn lát là 2,37; 2,12; 0,91 và 0,20 J/(K mol). Tổng là 5,60, đúng con số lúc trước. Đây không phải là phép thử với thiên nhiên. Đường cong được tính từ cũng cái $q$ ấy, và không có lò sưởi nào ở đó. Điều nó nói là hai con đường đến entropy chỉ là một. Với cái bướu, điều này có ích. *Toàn bộ diện tích dưới $C/T$ là $R\ln2$ cho hai trạng thái,* dù khoảng cách lớn hay nhỏ. Một nhà hoá học đo cái bướu của một tinh thể, chia cho $T$ và tìm được diện tích 5,76 J/(K mol). Vậy là chị biết mỗi phân tử đã có hai trạng thái để chọn.
+Bốn lát là 2,37; 2,12; 0,91 và 0,20 J/(K mol). Tổng là 5,60, đúng con số lúc trước. Đây không phải là phép thử với thiên nhiên. Đường cong được tính từ cũng cái $q$ ấy, và không có dây đốt nào ở đó. Điều nó nói là hai con đường đến entropy chỉ là một. Với cái bướu, điều này có ích. *Toàn bộ diện tích dưới $C/T$ là $R\ln2$ cho hai trạng thái,* dù khoảng cách lớn hay nhỏ. Một nhà hoá học đo cái bướu của một tinh thể, chia cho $T$ và tìm được diện tích 5,76 J/(K mol). Vậy là chị biết mỗi phân tử đã có hai trạng thái để chọn.
 
 ## Năng lượng Helmholtz {#sec:prt-helmholtz}
 
