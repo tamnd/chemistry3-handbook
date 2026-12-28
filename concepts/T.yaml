@@ -964,7 +964,7 @@
     vi: khí tổng hợp
   forms:
     en: [syngas]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/01-two-gases-in-one-pipe
   prerequisites: [feedstock]
 - id: steam-reforming
   term:
@@ -972,19 +972,19 @@
     vi: reforming hơi nước
   forms:
     en: [steam reformer]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/02-steam-against-methane
   prerequisites: [synthesis-gas, chemical-equilibrium]
 - id: water-gas-shift
   term:
     en: water-gas shift
     vi: phản ứng chuyển hoá CO bằng hơi nước
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/03-the-shift
   prerequisites: [synthesis-gas, equilibrium-constant]
 - id: autothermal-operation
   term:
     en: operation that feeds its own heat
     vi: vận hành tự cấp nhiệt
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/04-a-fire-inside
   prerequisites: [steam-reforming, energy-balance]
 - id: haber-bosch-process
   term:

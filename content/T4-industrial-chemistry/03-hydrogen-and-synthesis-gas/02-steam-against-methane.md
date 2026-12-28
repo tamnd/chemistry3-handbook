@@ -7,7 +7,7 @@ Methane is a quiet molecule. It has four strong bonds and no weak place. Steam i
 ## Two signs {#sec:rfm-two-signs}
 
 ::: definition def:rfm-steam-reforming (Steam reforming) {lean="none: a definition, with nothing to prove"}
-*Steam reforming* is the reaction of a hydrocarbon with steam to hydrogen and carbon monoxide. For methane it is
+**Steam reforming** is the reaction of a hydrocarbon with steam to hydrogen and carbon monoxide. For methane it is
 $$ \ce{CH4 + H2O <=> CO + 3 H2} , \qquad \Delta H^\circ = \qty{+206.1}{kJ/mol} , \quad \Delta S^\circ = \qty{+214.6}{J/(K.mol)} . $$ {#eq:rfm-reforming}
 :::
 
@@ -33,8 +33,9 @@ If both are positive, the products win above $T_1$. If both are negative, they w
 
 The proof is one line. $K = 1$ means $\ln K = 0$, so $\Delta G^\circ = 0$, and $\Delta H^\circ = T\,\Delta S^\circ$.
 
-::: example ex:rfm-where-it-turns (Where does it turn?)
-*The question.* At which temperature does reforming turn round?
+::: example ex:rfm-where-it-turns (Where does it turn?) {assume="constant-H-S"}
+*The question.* At which temperature does this reaction turn round?
+$$ \ce{CH4(g) + H2O(g) <=> CO(g) + 3 H2(g)} $$
 
 *The numbers.* $\Delta H^\circ = 206.1$ kJ/mol $= 206\,100$ J/mol, and $\Delta S^\circ = 214.6$ J/(K mol).
 

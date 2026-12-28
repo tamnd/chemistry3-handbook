@@ -21,7 +21,7 @@ chbFigure("rfm-steam-helps", (function () {
   }
   function root(f, a, b) {
     var up = f(a) > 0, i, c;
-    for (i = 0; i < 100; i++) { c = (a + b) / 2; if ((f(c) > 0) === up) a = c; else b = c; }
+    for (i = 0; i < 48; i++) { c = (a + b) / 2; if ((f(c) > 0) === up) a = c; else b = c; }
     return (a + b) / 2;
   }
   function constants(celsius) {

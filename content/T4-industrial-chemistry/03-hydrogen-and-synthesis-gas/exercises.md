@@ -92,7 +92,7 @@ The world makes about 185 million tonnes of ammonia in a year [@schueth2026].
 
 - *(a)* Guess first: is the hydrogen in it a third, a sixth or a tenth of this mass?
 - *(b)* Compute the hydrogen.
-- *(c)* If all of it came from methane and nothing were lost, how much carbon dioxide would it be, from the equation alone and with the fire?
+- *(c)* If all of it came from methane and nothing were lost, how much carbon dioxide would it be, first from the equation and then with the fire?
 - *(d)* Another source gives 240 million tonnes of ammonia for 2023. How much hydrogen is that? Name two reasons why two honest sources can differ so much.
 :::
 
@@ -140,7 +140,7 @@ A table of $\ln K$, made with heat capacities that follow the temperature, has b
 
 - *(a)* Compute for both rows the slope between each pair of neighbours, and make a heat of reaction of it. That gives twice seven heats.
 - *(b)* In which row does a heat jump, and at which temperature? Why do *two* heats go wrong and not one?
-- *(c)* What should the number be? Find it from its two neighbours alone.
+- *(c)* What should the number be? Find it from its two neighbours only.
 - *(d)* What kind of typing fault may it have been?
 - *(e)* The heats of reforming grow from left to right. Is that a fault too?
 - *(f)* Would you have seen the fault in a graph of $K$ against the temperature with an ordinary axis?

@@ -54,9 +54,9 @@ The way of the carbon. The bands are drawn to scale by the carbon in them.
 The box of one tonne, filled for this chapter.
 :::
 
-Look at the last line on the left of @fig:rfm-one-tonne: 120 GJ go in with the methane. And one tonne of hydrogen gives 120 GJ when it burns. Is this chance? No. We took methane and water of 25 °C, lost nothing, and ended at 25 °C. The energy had no other place to go. So by the energy alone nothing is won and nothing is lost. What changed is where the carbon is: before, it was in the fuel, and now it is in the chimney of the plant and not in that of the customer.
+Look at the last line on the left of @fig:rfm-one-tonne: 120 GJ go in with the methane. And one tonne of hydrogen gives 120 GJ when it burns. Is this chance? No. We took methane and water of 25 °C, lost nothing, and ended at 25 °C. The energy had no other place to go. So in energy nothing is won and nothing is lost. What changed is where the carbon is: before, it was in the fuel, and now it is in the chimney of the plant and not in that of the customer.
 
-Real plants need more. Well over a hundred million tonnes of hydrogen were made in the world in 2025 [@wikipediahydrogenproduction2026], and the carbon dioxide of the hydrogen of 2021 was put at 915 Mt [@wikipediahydrogeneconomy2026]. Hydrogen from natural gas alone stood for 1.8 percent of all the greenhouse gases that people sent into the air in that year [@wikipediahydrogeneconomy2026].
+Real plants need more. Well over a hundred million tonnes of hydrogen were made in the world in 2025 [@wikipediahydrogenproduction2026], and the carbon dioxide of the hydrogen of 2021 was put at 915 Mt [@wikipediahydrogeneconomy2026]. The hydrogen from natural gas stood for 1.8 percent of all the greenhouse gases that people sent into the air in that year [@wikipediahydrogeneconomy2026].
 
 ## Can one catch it? {#sec:rfm-catch}
 

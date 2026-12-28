@@ -54,7 +54,7 @@ Hydrogen has no colour, and a molecule of it does not know its origin. The names
 
 With blue hydrogen there are two questions. One is how much is caught. The other one looks backwards: methane itself warms the air, molecule for molecule about 30 times as much as carbon dioxide (@sec:ghg-others), and what leaks on the way from the well never reaches the plant and stands in no bill of the plant.
 
-And one sentence for every colour: hydrogen that leaks makes an explosive mixture with air, it has no smell, and its flame is hard to see [@wikipediahydrogensafety2026]. So a plant with hydrogen belongs in the hands of people who learned it, and there is no experiment with hydrogen in this chapter.
+And one sentence for every colour: hydrogen burns, it has no smell, and its flame is hard to see [@wikipediahydrogensafety2026]. So a plant with hydrogen belongs in the hands of people who learned it, and there is no experiment with hydrogen in this chapter.
 
 ::: check chk:rfm-other
 1. Biogas from a farm is methane too. Does the equation with it have less carbon dioxide? And what is different all the same?

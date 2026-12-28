@@ -75,6 +75,6 @@ Do your own drawing first.
 
 Is this much or little? It depends on the question. "Does this reaction need a fire?" All three answers say yes. "How much methane is left?" With the first number you would build the wrong plant, and with the second one you would promise too much. *A rough number is good for a direction and bad for a size.* And a correction is not yet the truth because it is a correction. Ask what it still leaves out.
 
-**What is still missing.** At 25 bar gases are not quite ideal, and a real tube does not quite come to rest. We have left both out. So our curves are models.
+**What is still missing.** At 25 bar gases are no longer ideal, and a real tube stops a little before it comes to rest. We have left both out. So our curves are models.
 
 **If your numbers are far away.** $\ln K$ is a thousand times too small: the heat was in kJ and $R$ in J. All points lie on one steep curve: you took degrees Celsius for $T$. The shift has the wrong sign: you took "in, less out".

@@ -13,7 +13,7 @@ A vessel with a flame at the top and a bed of nickel below. The thick lining kee
 Methane, steam and a little oxygen come in at the top (@fig:rfm-fire-inside). A part of the methane burns. That makes the gas hot. Below the flame, in the bed, the rest of the methane reacts with steam and takes this heat up again. When the gas leaves, it still has 950 to 1100 °C [@wikipediasteamreforming2026], hotter than a tube of steel would bear. The vessel has a wall, too, but no heat has to go through it. So it can be thick, and lined with stone inside.
 
 ::: definition def:rfm-autothermal-operation (Autothermal operation) {lean="none: a definition, with nothing to prove"}
-A reactor works *autothermally* if a reaction that gives heat and a reaction that takes heat run in the same vessel, and the first one pays for the second one, so that no heat comes from outside.
+*Autothermal operation* is **operation that feeds its own heat**: a reaction that gives heat and a reaction that takes heat run in the same vessel, and the first one pays for the second one, so that no heat comes from outside.
 :::
 
 *Auto* means "self", and *thermal* means "with heat". It heats itself.

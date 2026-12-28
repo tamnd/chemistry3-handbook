@@ -46,12 +46,12 @@ The first round. In each field there are twelve cards, and the atoms are the sam
 1. Put three CH₄ and nine H₂O into the first field. Count the atoms and write them into the table below.
 2. *Box 1.* Take one CH₄ and one H₂O to the bank, and bring one CO and one card "3 H₂" in return. Do this three times. Move all that is left into the second field. Count the atoms.
 3. *Box 2.* Take one CO and one H₂O to the bank, and bring one CO₂ and one H₂ in return. Do this three times. Move everything into the third field, and count.
-4. *Washing.* Take the water out, and then the carbon dioxide. Lay each of them on its own heap. What is left on the sheet?
+4. *Washing.* Take the H₂O cards out, and then the CO₂ cards. Lay each kind on its own heap. What is left on the sheet?
 
 **Round 2. One molecule does not react.** Begin again with the same twelve cards. This time box 1 works only *two* times. After it one CH₄ goes on through the plant. Box 2 now works two times.
 
 5. Count the atoms after each box.
-6. Do the washing again. Water goes, carbon dioxide goes. What is left on the sheet now?
+6. Do the washing again. The H₂O cards go, and the CO₂ cards go. What is left on the sheet now?
 
 | | C | H | O |
 | --- | --- | --- | --- |

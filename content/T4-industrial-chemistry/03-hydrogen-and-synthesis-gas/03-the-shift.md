@@ -7,7 +7,7 @@ The gas from the tube has hydrogen in it, and it also has carbon monoxide. For a
 ## One more hydrogen {#sec:rfm-one-more}
 
 ::: definition def:rfm-water-gas-shift (Water-gas shift) {lean="none: a definition, with nothing to prove"}
-The *water-gas shift* is the reaction of carbon monoxide with steam to carbon dioxide and hydrogen:
+The **water-gas shift** is the reaction of carbon monoxide with steam to carbon dioxide and hydrogen:
 $$ \ce{CO + H2O <=> CO2 + H2} , \qquad \Delta H^\circ = \qty{-41.2}{kJ/mol} , \quad \Delta S^\circ = \qty{-42.1}{J/(K.mol)} . $$ {#eq:rfm-shift}
 :::
 
