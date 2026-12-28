@@ -33,7 +33,7 @@ A tonne of quicklime. On the left stands the idea, on the right the sum.
 
 **Why it feels right.** The sentence about the water is true, and a flame of hydrogen is hot.
 
-**What is wrong.** There is no well in the story. Nearly all hydrogen is made, and the making takes more energy than the burning gives back. A tonne of ammonia from water takes 8.9 MWh and gives 5.2 (@ex:twn-green-ammonia). Hydrogen carries energy, as a battery does. The question is always what filled it.
+**What is wrong.** There is no well in the story. Nearly all hydrogen is made, and the making takes more energy than the burning gives back. A tonne of ammonia from water takes 8.9 MWh and gives 5.2 (@ex:twn-green-ammonia, @sec:twn-hydrogen). Hydrogen carries energy, as a battery does. The question is always what filled it.
 
 **A test.** A town plans a power station that runs on hydrogen from water. The current for the water comes from the same grid. What does it get?
 :::

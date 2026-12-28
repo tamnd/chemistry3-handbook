@@ -21,7 +21,7 @@ You need about 50 minutes. You also need two narrow plastic bowls in which the c
 - **Small children and pets:** no child under six years and no pet is in the room until all is put away.
 - **The floor:** work on the tray. Wipe up water at once, because people slip on it.
 - **The thermometer:** take one without mercury. It can have a button battery. The lid stays closed and it lies where no small child can reach it, because a swallowed battery burns the throat within two hours [@poisoncontrolbattery2026]. Never use a thermometer with a cable to a socket near water.
-- **Afterwards:** the water goes into the sink. Wash your hands.
+- **Afterwards:** the water goes into the sink. The cup and the bowls go into a box for the next lab, or into the waste bin for plastic. Wash your hands.
 - **If something goes wrong:** cool a burn with cool water from the tap and call for help. Emergency number: ______ Poison centre: ______
 
 :::

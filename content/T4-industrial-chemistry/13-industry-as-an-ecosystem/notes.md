@@ -42,4 +42,4 @@ Chapter 14 comes back to neighbours, and asks what they must know from each othe
 2. A country without a price on carbon dioxide says: "You became rich without paying for it, and now we shall pay." What do you answer, and which number would you look up before?
 3. A firm gives its waste steam to a school and prints it on each bag that it sells. Is this a reason to praise it? What else would you ask?
 
-*Something to show:* hang a large map of an invented town on a wall, with the twelve cards of @lab:twn-cards-of-a-town as houses and wool as pipes. Each visitor may cut one thread and must say who stops. Children cut only beside an adult.
+*Something to show:* hang a large map of an invented town on a wall, with the eleven cards of @lab:twn-cards-of-a-town as houses and wool as pipes. Each visitor may cut one thread and must say who stops. Children cut only beside an adult.
