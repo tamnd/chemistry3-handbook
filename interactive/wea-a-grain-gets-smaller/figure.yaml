@@ -15,13 +15,13 @@ inputs:
     start: 30
 readout:
   - key: andesine
-    label: {en: "Andesine, mm", vi: "Andesin, mm"}
+    label: {en: "Andesine, mm", vi: "Andesine, mm"}
     digits: 2
   - key: albite
-    label: {en: "Albite, mm", vi: "Albit, mm"}
+    label: {en: "Albite, mm", vi: "Albite, mm"}
     digits: 2
   - key: muscovite
-    label: {en: "Muscovite, mm", vi: "Muscovit, mm"}
+    label: {en: "Muscovite, mm", vi: "Muscovite, mm"}
     digits: 2
 say:
   start:
@@ -29,13 +29,13 @@ say:
     vi: "Ngày đầu tiên. Cả ba hạt to bằng nhau."
   all-there:
     en: "All three are still there. Andesine has lost the most."
-    vi: "Cả ba vẫn còn. Andesin mất nhiều nhất."
+    vi: "Cả ba vẫn còn. Andesine mất nhiều nhất."
   first-gone:
     en: "The andesine is gone. A grain twice as large would last twice as long."
-    vi: "Andesin đã hết. Hạt to gấp đôi sẽ tồn tại lâu gấp đôi."
+    vi: "Andesine đã hết. Hạt to gấp đôi sẽ tồn tại lâu gấp đôi."
   two-gone:
     en: "Both feldspars are gone. The pale mica is still there."
-    vi: "Cả hai fenspat đã hết. Mica sáng màu vẫn còn."
+    vi: "Cả hai feldspar đã hết. Mica sáng màu vẫn còn."
   all-gone:
     en: "All three are gone. Small grains do not last."
     vi: "Cả ba đã hết. Hạt nhỏ không tồn tại lâu."

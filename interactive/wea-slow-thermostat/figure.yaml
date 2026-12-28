@@ -15,7 +15,7 @@ inputs:
     start: 100
 readout:
   - key: weather
-    label: {en: "Silicates take up, times the old loss", vi: "Silicat lấy đi, so với trước, lần"}
+    label: {en: "Silicates take up, times the old loss", vi: "Silicate lấy đi, so với trước, lần"}
     digits: 2
   - key: gap
     label: {en: "Gain minus loss", vi: "Phần thêm trừ phần mất"}
@@ -26,13 +26,13 @@ say:
     vi: "Phần thêm và phần mất bằng nhau. Không khí không đổi."
   start:
     en: "The volcanoes have changed. The weathering has not felt it yet."
-    vi: "Núi lửa đã thay đổi. Phong hóa chưa cảm nhận được."
+    vi: "Núi lửa đã thay đổi. Phong hoá chưa cảm nhận được."
   more:
     en: "Carbon dioxide piles up, the Earth gets warmer, and the weathering runs after the gain."
-    vi: "Carbon dioxide tích lại, Trái Đất ấm lên, và phong hóa đuổi theo phần thêm."
+    vi: "Carbon dioxide tích lại, Trái Đất ấm lên, và phong hoá đuổi theo phần thêm."
   less:
     en: "Carbon dioxide falls, the Earth gets colder, and the weathering slows down."
-    vi: "Carbon dioxide giảm, Trái Đất lạnh đi, và phong hóa chậm lại."
+    vi: "Carbon dioxide giảm, Trái Đất lạnh đi, và phong hoá chậm lại."
   near:
     en: "Loss and gain are nearly equal again, with a new amount of gas in the air."
     vi: "Phần mất và phần thêm lại gần bằng nhau, với một lượng khí mới trong không khí."

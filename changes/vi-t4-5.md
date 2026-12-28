@@ -1,0 +1,1 @@
+- Added: Chapter 5 of T4, "Nitric Acid and Fertilizer", in Vietnamese ("Nitric acid và phân bón"), with its figures. Small repairs in English as well: Sections 5.1 and 5.2. A LaTeX draft of the chapter (44 pages) was built and every page was looked at.

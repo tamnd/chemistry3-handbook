@@ -23,7 +23,7 @@ chbFigure("wea-slow-thermostat", (function () {
       }
       function px(u) { return X0 + (X1 - X0) * u / TOP; }
       function py(w) { return Y0 - (Y0 - Y1) * w / 2; }
-      out += box(14, 92, vi ? "CO₂" : "CO₂", GREY) + box(166, 122, vi ? "nóng và mưa" : "warmth, rain", "#B45309") + box(348, 114, vi ? "phong hóa" : "weathering", ROCK);
+      out += box(14, 92, vi ? "CO₂" : "CO₂", GREY) + box(166, 122, vi ? "ấm và mưa" : "warmth, rain", "#B45309") + box(348, 114, vi ? "phong hoá" : "weathering", ROCK);
       out += '<path d="M108 35H164M290 35H346M405 54V84H60V56" fill="none" stroke="' + GREY + '" stroke-width="1.8"/>' + tip(164, 35, 0) + tip(346, 35, 0) + tip(60, 54, -90);
       out += sign(134, 35, false) + sign(316, 35, false) + sign(232, 84, true);
       for (k = 0; k <= 2; k += 0.5) {
@@ -35,7 +35,7 @@ chbFigure("wea-slow-thermostat", (function () {
       out += '<line x1="' + X0 + '" y1="' + f1(py(v.volcano)) + '" x2="' + X1 + '" y2="' + f1(py(v.volcano)) + '" stroke-width="2.2" stroke-dasharray="7 4" style="' + ink("stroke", HOT) + '"/>';
       out += '<polyline points="' + pts.join(" ") + '" fill="none" stroke-width="2.6" style="' + ink("stroke", ROCK) + '"/>';
       out += '<circle cx="' + f1(px(v.time)) + '" cy="' + f1(py(m.weather)) + '" r="5.5" style="' + ink("fill", ROCK) + '"/>';
-      out += text(X0, 122, vi ? "- - thêm từ núi lửa" : "- - gain from volcanoes", 'style="' + ink("fill", HOT) + '"') + text(X1, 122, vi ? "mất do phong hóa" : "loss by weathering", 'text-anchor="end" style="' + ink("fill", ROCK) + '"');
+      out += text(X0, 122, vi ? "- - thêm từ núi lửa" : "- - gain from volcanoes", 'style="' + ink("fill", HOT) + '"') + text(X1, 122, vi ? "mất do phong hoá" : "loss by weathering", 'text-anchor="end" style="' + ink("fill", ROCK) + '"');
       return out + text(X0 - 30, 144, vi ? "so với trước, lần" : "times the old flow") + text(X1, Y0 + 38, vi ? "nghìn năm" : "thousand years", 'text-anchor="end"');
     }
   };

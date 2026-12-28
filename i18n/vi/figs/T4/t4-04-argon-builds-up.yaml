@@ -1,0 +1,7 @@
+"rounds of the gas": "số vòng khí đã đi"
+"argon in the loop, percent": "argon trong vòng, phần trăm"
+"no purge": "không xả"
+"2 percent purged": "xả 2 phần trăm"
+"5 percent purged": "xả 5 phần trăm"
+"computed, 1 percent in the fresh gas": "tính ra, khí mới có 1 phần trăm"
+"A graph of the argon before the converter in percent against the number of rounds from 0 to 100. Without a purge the line climbs from 1 percent to 13 and goes on. With a purge of 2 percent it bends and stays below 8. With 5 percent it stays below 4.": "Đồ thị lượng argon trước tháp tổng hợp, tính bằng phần trăm, theo số vòng từ 0 đến 100. Khi không xả, đường leo từ 1 phần trăm lên 13 và còn đi tiếp. Khi xả 2 phần trăm, đường cong lại và ở dưới 8. Khi xả 5 phần trăm, đường ở dưới 4."

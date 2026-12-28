@@ -45,7 +45,7 @@ The pair needs a meeting during the life of the star. So everything from the las
 
 *Work.* Half of them meet when $k_\mathrm{q}\tau_0[\mathrm{Q}] = 1$, as for each other partner. Without air
 
-$$ [\mathrm{Q}] = \frac{1}{(1 \times 10^{10}\ \mathrm{L/(mol\,s)})(332 \times 10^{-9}\ \mathrm{s})} = 3.0 \times 10^{-4}\ \mathrm{mol/L} . $$
+$$ [\mathrm{Q}] = \frac{1}{(1 \times 10^{10}\ \mathrm{L/(mol\,s)})(332 \times 10^{-9}\ \mathrm{s})} = \qty{3.0}{} \times 10^{-4}\ \mathrm{mol/L} . $$
 
 This is 0.3 mmol/L. With air the lifetime is 17 times shorter, so the solution must be 17 times stronger, about 5 mmol/L.
 

@@ -1,0 +1,61 @@
+# E4, chapter 4. The melting map of diopside and anorthite with a lever on it. The reader moves the temperature and the rock.
+# The melt beside crystals of a mineral: x = exp(-H/R (1/T - 1/Tm)), the ideal liquidus. Then percent by mass, and share of melt = arm to the crystals / whole length.
+# Heats, melting points and masses are those of data/E4/melting-of-minerals. The still picture is figs/E4/e4-04-map.py (lever on a line).
+inputs:
+  - key: temperature
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 1300
+    max: 1560
+    step: 5
+    start: 1350
+  - key: rock
+    label: {en: "Anorthite in the rock", vi: "Anorthite trong đá"}
+    unit: "%"
+    min: 5
+    max: 95
+    step: 5
+    start: 20
+readout:
+  - key: share
+    label: {en: "Share of melt", vi: "Phần nóng chảy"}
+    digits: 2
+  - key: melt
+    label: {en: "Anorthite in the melt", vi: "Anorthite trong phần nóng chảy"}
+    unit: "%"
+    digits: 1
+say:
+  solid:
+    en: "All of the rock is solid. No recipe melts below 1337 °C."
+    vi: "Toàn bộ đá còn rắn. Không công thức nào nóng chảy dưới 1337 °C."
+  diopside:
+    en: "Crystals of diopside stand beside the melt. The melt has more anorthite than the rock."
+    vi: "Tinh thể diopside nằm cạnh phần nóng chảy. Phần nóng chảy có nhiều anorthite hơn đá."
+  anorthite:
+    en: "Crystals of anorthite stand beside the melt. The melt has less anorthite than the rock."
+    vi: "Tinh thể anorthite nằm cạnh phần nóng chảy. Phần nóng chảy có ít anorthite hơn đá."
+  liquid:
+    en: "The last crystal is gone. The melt has the recipe of the rock."
+    vi: "Tinh thể cuối cùng đã biến mất. Phần nóng chảy có đúng công thức của đá."
+# By hand: at 1350 °C the melt beside diopside has 28.9 percent of anorthite. A rock with 20 percent has the share 20 / 28.9 = 0.69.
+checks:
+  - in: {temperature: 1300, rock: 20}
+    out: {share: 0, melt: 0, say: solid}
+  - in: {temperature: 1340, rock: 20}
+    out: {share: 0.587654297984, melt: 34.0336147776, say: diopside}
+  - in: {temperature: 1350, rock: 20}
+    out: {share: 0.693147409311, melt: 28.8538912955, say: diopside}
+  - in: {temperature: 1360, rock: 20}
+    out: {share: 0.859659072255, melt: 23.2650368565, say: diopside}
+  - in: {temperature: 1370, rock: 20}
+    out: {share: 1, melt: 20, say: liquid}
+  - in: {temperature: 1340, rock: 60}
+    out: {share: 0.629593527713, melt: 36.4669453555, say: anorthite}
+  - in: {temperature: 1400, rock: 60}
+    out: {share: 0.80488496514, melt: 50.303457348, say: anorthite}
+  - in: {temperature: 1440, rock: 60}
+    out: {share: 1, melt: 60, say: liquid}
+  - in: {temperature: 1450, rock: 80}
+    out: {share: 0.557124703847, melt: 64.1013944241, say: anorthite}
+  - in: {temperature: 1500, rock: 90}
+    out: {share: 0.497174950147, melt: 79.8863559054, say: anorthite}

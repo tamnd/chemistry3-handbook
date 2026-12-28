@@ -1,0 +1,5 @@
+"temperature, °C": "nhiệt độ, °C"
+"conversion, percent": "độ chuyển hoá, phần trăm"
+"from 420 °C": "từ 420 °C"
+"computed": "tính ra"
+"The map of conversion against temperature. A dashed line from 420 degrees to the curve at 615 degrees is the bed of before. Three lines start at 450 degrees. A is steeper and meets the curve at a higher conversion, near 75 percent. B is parallel to the dashed line and meets the curve at a lower conversion, near 60 percent. C leans much more and meets the curve near 40 percent.": "Bản đồ độ chuyển hoá theo nhiệt độ. Một đường đứt nét đi từ 420 độ đến đường cong ở 615 độ là tầng lúc trước. Ba đường bắt đầu ở 450 độ. A dốc hơn và gặp đường cong ở độ chuyển hoá cao hơn, gần 75 phần trăm. B song song với đường đứt nét và gặp đường cong ở độ chuyển hoá thấp hơn, gần 60 phần trăm. C ngả nhiều hơn hẳn và gặp đường cong gần 40 phần trăm."

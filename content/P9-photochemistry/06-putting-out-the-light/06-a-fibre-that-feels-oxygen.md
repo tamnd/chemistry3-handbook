@@ -33,7 +33,7 @@ Without the last term it is @eq:qch-lifetimes, with the pressure $p$ in the plac
 
 *Work.* Turn @eq:qch-fibre around:
 
-$$ p = \frac{1}{k}\left(\frac{A}{\tau - f} - 1\right) = \frac{1}{0.05753}\left(\frac{86.79}{47.9 - 7.5} - 1\right) = 20\ \mathrm{mmHg} . $$
+$$ p = \frac{1}{k}\left(\frac{A}{\tau - f} - 1\right) = \frac{1}{\qty{0.05753}{}}\left(\frac{\qty{86.79}{}}{\qty{47.9}{} - \qty{7.5}{}} - 1\right) = 20\ \mathrm{mmHg} . $$
 
 In the same way 94.3 µs gives 0, and 16.5 µs gives 150 mmHg.
 

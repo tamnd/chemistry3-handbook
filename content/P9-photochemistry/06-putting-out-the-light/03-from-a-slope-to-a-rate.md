@@ -27,7 +27,7 @@ For acetone in helium we stop here. The archive that we opened has no lifetime o
 
 *Work.* By @eq:qch-rate-from-slope
 
-$$ k_\mathrm{q} = \frac{100\ \mathrm{L/mol}}{19.3 \times 10^{-9}\ \mathrm{s}} = 5.2 \times 10^{9}\ \mathrm{L/(mol\,s)} . $$
+$$ k_\mathrm{q} = \frac{100\ \mathrm{L/mol}}{\qty{19.3}{} \times 10^{-9}\ \mathrm{s}} = \qty{5.2}{} \times 10^{9}\ \mathrm{L/(mol\,s)} . $$
 
 The limit from @eq:cro-limit is $7.4 \times 10^{9}$ L/(mol s). The ratio is $5.2/7.4 = 0.70$.
 
@@ -45,7 +45,7 @@ How can an ion find a molecule within 19 ns? That sounds like no time at all. Le
 
 *Work.* A random walk typically ends $\sqrt{6Dt}$ away from its start:
 
-$$ \sqrt{6 \times (2 \times 10^{-9}\ \mathrm{m^2/s})(19.3 \times 10^{-9}\ \mathrm{s})} = 1.5 \times 10^{-8}\ \mathrm{m} = 15\ \mathrm{nm} . $$
+$$ \sqrt{6 \times (2 \times 10^{-9}\ \mathrm{m^2/s})(\qty{19.3}{} \times 10^{-9}\ \mathrm{s})} = \qty{1.5}{} \times 10^{-8}\ \mathrm{m} = 15\ \mathrm{nm} . $$
 
 At 10 mmol/L there are 10 mol in a cubic metre, that is $6.0 \times 10^{24}$ ions. Each one has a cube of $1.66 \times 10^{-25}\ \mathrm{m^3}$ for itself, with an edge of 5.5 nm.
 

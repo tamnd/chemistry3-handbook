@@ -1,0 +1,8 @@
+"model": "mô hình"
+"hall X": "nhà X"
+"wide door": "cửa rộng"
+"hall Y": "nhà Y"
+"a wall": "bức tường"
+"hall Z": "nhà Z"
+"In the rooms: people of 100. At an exit: how many of 100 leave in a minute.": "Trong phòng: số người trên 100. Ở lối ra: mỗi phút bao nhiêu trong 100 người ra."
+"Three halls with two rooms each. Hall X: 80 of 100 people in the left room and 20 in the right one, a wide door, exits with 1 and 16 of 100 per minute. Hall Y: the same shares and exits, and a wall without a door. Hall Z: 70 and 30, a wide door, and 5 of 100 at each exit.": "Ba ngôi nhà, mỗi nhà có hai phòng. Nhà X: 80 trong 100 người ở phòng trái và 20 ở phòng phải, cửa rộng, các lối ra cho 1 và 16 trong 100 người mỗi phút. Nhà Y: vẫn các phần và các lối ra ấy, và một bức tường không có cửa. Nhà Z: 70 và 30, cửa rộng, và mỗi lối ra cho 5 trong 100."

@@ -880,25 +880,25 @@
   term:
     en: solidus and liquidus
     vi: đường rắn và đường lỏng
-  home: E4/04-melting
+  home: E4/04-melting/02-two-minerals-melt-early
   prerequisites: [phase-diagram, eutectic]
 - id: partial-melting
   term:
     en: partial melting
     vi: nóng chảy từng phần
-  home: E4/04-melting
+  home: E4/04-melting/03-the-first-drops
   prerequisites: [solidus-and-liquidus]
 - id: decompression-melting
   term:
     en: decompression melting
     vi: nóng chảy do giảm áp
-  home: E4/04-melting
+  home: E4/04-melting/04-three-ways-without-a-fire
   prerequisites: [partial-melting, clapeyron-equation]
 - id: crystal-fractionation
   term:
     en: crystal fractionation of a melt
     vi: phân dị kết tinh
-  home: E4/04-melting
+  home: E4/04-melting/05-crystals-that-leave
   prerequisites: [solidus-and-liquidus]
 - id: trace-element
   term:

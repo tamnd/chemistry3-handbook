@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e4-09-slow-thermostat from figs/E4/e4-09-brake.py, function loop; fig:wea-thermostat -->
-<metadata id="m3-figure">{"name": "e4-09-slow-thermostat", "source": "figs/E4/e4-09-brake.py", "function": "loop", "labels": ["fig:wea-thermostat"], "sha256": "c4954c4a3c09fd14cce3633e2ba8553deb00b5c45289cb70aa399c5450198e59", "kind": "drawing", "alt": "A loop of four cards. More carbon dioxide gives a warmer Earth with a plus, this gives more rain and quicker reactions with a plus, this gives more weathering of silicates with a plus, and this gives less carbon dioxide with a minus. Volcanoes add carbon dioxide from outside."}</metadata>
+<metadata id="m3-figure">{"name": "e4-09-slow-thermostat", "source": "figs/E4/e4-09-brake.py", "function": "loop", "labels": ["fig:wea-thermostat"], "sha256": "0ffb3979c99b4b9e13be924bc3b65bad7a93e8eeee4eaab0ba8f0cb93432911a", "kind": "drawing", "alt": "A loop of four cards. More carbon dioxide gives a warmer Earth with a plus, this gives more rain and quicker reactions with a plus, this gives more weathering of silicates with a plus, and this gives less carbon dioxide with a minus. Volcanoes add carbon dioxide from outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
