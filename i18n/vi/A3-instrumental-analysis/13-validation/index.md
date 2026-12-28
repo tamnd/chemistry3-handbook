@@ -40,7 +40,7 @@ Sau chương này bạn có thể:
 
 Bạn cần sáu phép thử và biểu đồ kiểm soát của A1 (@sec:qua-six-tests, @def:qua-control-chart), độ lặp lại và độ đúng của F3 (@def:tru-conditions, @def:tru-trueness), lượng nhỏ nhất (@def:det-quantification) và một pic với các đĩa của nó (@law:clm-plates).
 
-1. Một cái cân chỉ 50,2, 50,1 và 50,2 g cho một khối lượng 50,0 g. Độ chệch hay độ phân tán của nó đáng lo hơn?
+1. Một cái cân hiện 50,2; 50,1 và 50,2 g cho một khối lượng 50,0 g. Độ chệch hay độ phân tán của nó đáng lo hơn?
 2. Hai số đọc, mỗi số phân tán 3. Hiệu của chúng phân tán bao nhiêu?
 3. Một biểu đồ kiểm soát có giới hạn ở hai độ lệch chuẩn. Một phương pháp tốt rơi ra ngoài thường xuyên đến mức nào?
 4. Một pic ra ở 4,0 phút và rộng 0,2 phút ở nửa chiều cao. Cột có bao nhiêu đĩa?
