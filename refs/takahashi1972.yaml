@@ -1,0 +1,12 @@
+key: takahashi1972
+type: article
+authors: ["Takehiko Takahashi", "Shoichiro Ikeda", "Osamu Yamamoto"]
+title: "Solid-State Ionics: Solids with High Ionic Conductivity in the Systems Silver Iodide-Silver Oxyacid Salts"
+journal: "Journal of The Electrochemical Society"
+volume: "119 (4)"
+year: 1972
+pages: "477"
+doi: "10.1149/1.2404235"
+note: "The abstract was read."
+uses:
+  M2/11: "A solid with a transport number of 1.00 for silver, measured with the method of Tubandt, and 0.09 S/cm at 25 degrees Celsius."

@@ -43,7 +43,7 @@ def summary(c):
     say(c, 2.0, 1.05, r"16 electrons, $\mathrm{d}^8$")
     say(c, 11.45, 1.55, "X and Y side by side")
     say(c, 11.45, 1.05, r"18 electrons, $\mathrm{d}^6$")
-    say(c, 6.75, 0.4, "The name tells the result. The way there is one of three, and only an experiment tells which.", color="mutedtext")
+    say(c, 6.75, 0.4, "The name tells the result. Only an experiment tells the way.", color="mutedtext")
 
 
 def pressures(c, lines):
