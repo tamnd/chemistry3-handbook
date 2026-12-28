@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p10-06-hundred-people from figs/P10/p10-06-line.py, function hundred; fig:dse-hundred-people -->
-<metadata id="m3-figure">{"name": "p10-06-hundred-people", "source": "figs/P10/p10-06-line.py", "function": "hundred", "labels": ["fig:dse-hundred-people"], "sha256": "f0a620ca84ff24e3a252f1f3e991f470f0073a334d55310bf098e32b17b961f6", "kind": "particles", "alt": "A hundred small signs of people in five rows of twenty. Thirty-nine are dark grey. One is an open sign with a ring around it. Sixty are pale."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-hundred-people", "source": "figs/P10/p10-06-line.py", "function": "hundred", "labels": ["fig:dse-hundred-people"], "sha256": "84cee446270a22c51c3da125673920eda144414559870ccacad4f28a13ce6651", "kind": "particles", "alt": "A hundred small signs of people in five rows of twenty. Thirty-nine are dark grey. One is an open sign with a ring around it. Sixty are pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="212.67pt" viewBox="0 0 370.05 212.67">
 <!-- figure p10-06-four-lines-to-zero from figs/P10/p10-06-line.py, function four; fig:dse-four-lines -->
-<metadata id="m3-figure">{"name": "p10-06-four-lines-to-zero", "source": "figs/P10/p10-06-line.py", "function": "four", "labels": ["fig:dse-four-lines"], "sha256": "1ca4f71cfdfdad072c2446c4ff39460ed7537cabb2b9879734faa230abd2d367", "kind": "graph", "alt": "Extra chance against dose. At the right three points with bars. From them four lines lead to zero through a grey part without good data: A straight; B flat at first and then steeper; C zero up to a threshold and then rising; D above the straight line at small doses."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-four-lines-to-zero", "source": "figs/P10/p10-06-line.py", "function": "four", "labels": ["fig:dse-four-lines"], "sha256": "84cee446270a22c51c3da125673920eda144414559870ccacad4f28a13ce6651", "kind": "graph", "alt": "Extra chance against dose. At the right three points with bars. From them four lines lead to zero through a grey part without good data: A straight; B flat at first and then steeper; C zero up to a threshold and then rising; D above the straight line at small doses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

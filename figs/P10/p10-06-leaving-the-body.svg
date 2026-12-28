@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p10-06-leaving-the-body from figs/P10/p10-06-outside.py, function leaving; fig:dse-leaving -->
-<metadata id="m3-figure">{"name": "p10-06-leaving-the-body", "source": "figs/P10/p10-06-outside.py", "function": "leaving", "labels": ["fig:dse-leaving"], "sha256": "83bfc63bc2dd8c4d83c04b7200e205d1eb993f557fea15efd8d0010ea583bec8", "kind": "graph", "alt": "Share that is left against the time in days. Three falling curves from 100 percent: decay only, half after 10 days; the body only, half after 5 days; both together, half after 3.3 days, the lowest curve."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-leaving-the-body", "source": "figs/P10/p10-06-outside.py", "function": "leaving", "labels": ["fig:dse-leaving"], "sha256": "18d2883582971aff71fe3d631d2d00a2327e62b2ce40eb68c558571bed9f4236", "kind": "graph", "alt": "Share that is left against the time in days. Three falling curves from 100 percent: decay only, half after 10 days; the body only, half after 5 days; both together, half after 3.3 days, the lowest curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

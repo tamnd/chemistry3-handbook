@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p10-06-potassium-has-a-level from figs/P10/p10-06-ladder.py, function level; fig:dse-potassium-level -->
-<metadata id="m3-figure">{"name": "p10-06-potassium-has-a-level", "source": "figs/P10/p10-06-ladder.py", "function": "level", "labels": ["fig:dse-potassium-level"], "sha256": "c4a831d690aa4f7ba953d2b8d5e9dc44cc609a8b822f644c94677090bb87495d", "kind": "drawing", "alt": "Two tubs with an overflow at the same height. Into the left one a thin stream runs, into the right one a thick stream. The water stands at the same level in both. From the right one more water runs out at the overflow."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-potassium-has-a-level", "source": "figs/P10/p10-06-ladder.py", "function": "level", "labels": ["fig:dse-potassium-level"], "sha256": "d877ee4ae627e09b545f2ac81f005eb8aba2897287017039c9a967b7d119e5ae", "kind": "drawing", "alt": "Two tubs with an overflow at the same height. Into the left one a thin stream runs, into the right one a thick stream. The water stands at the same level in both. From the right one more water runs out at the overflow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

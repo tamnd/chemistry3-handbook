@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p10-06-opening-three-labels from figs/P10/p10-06-stone.py, function opening; fig:dse-opening-labels -->
-<metadata id="m3-figure">{"name": "p10-06-opening-three-labels", "source": "figs/P10/p10-06-stone.py", "function": "opening", "labels": ["fig:dse-opening-labels"], "sha256": "69c5c25eb4d55eb3521fd58b89f0fb5f1ca4512137b413d1fb1fbba916a0b33a", "kind": "drawing", "alt": "A stone behind the glass of a museum case. Beside it stand three labels: 5000 becquerel; 0.02 milligray in a year; 0.02 millisievert in a year."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-opening-three-labels", "source": "figs/P10/p10-06-stone.py", "function": "opening", "labels": ["fig:dse-opening-labels"], "sha256": "71cfa9277a5d730474223f6002d28aec16bddeca5fbe7d13a7299a468c8acbb1", "kind": "drawing", "alt": "A stone behind the glass of a museum case. Beside it stand three labels: 5000 becquerel; 0.02 milligray in a year; 0.02 millisievert in a year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

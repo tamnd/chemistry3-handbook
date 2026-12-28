@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.64pt" height="122.67pt" viewBox="0 0 357.64 122.67">
 <!-- figure p10-06-error-three-names-for-one from figs/P10/p10-06-stone.py, function ruler; fig:dse-error-ruler -->
-<metadata id="m3-figure">{"name": "p10-06-error-three-names-for-one", "source": "figs/P10/p10-06-stone.py", "function": "ruler", "labels": ["fig:dse-error-ruler"], "sha256": "69c5c25eb4d55eb3521fd58b89f0fb5f1ca4512137b413d1fb1fbba916a0b33a", "kind": "drawing", "alt": "A ruler with three scales, becquerel, gray and sievert, as inch and centimetre stand on one ruler. The whole ruler is crossed out in red."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-error-three-names-for-one", "source": "figs/P10/p10-06-stone.py", "function": "ruler", "labels": ["fig:dse-error-ruler"], "sha256": "71cfa9277a5d730474223f6002d28aec16bddeca5fbe7d13a7299a468c8acbb1", "kind": "drawing", "alt": "A ruler with three scales, becquerel, gray and sievert, as inch and centimetre stand on one ruler. The whole ruler is crossed out in red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

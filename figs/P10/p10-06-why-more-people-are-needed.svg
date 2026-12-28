@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.48pt" height="205.47pt" viewBox="0 0 369.48 205.47">
 <!-- figure p10-06-why-more-people-are-needed from figs/P10/p10-06-line.py, function needed; fig:dse-people-needed -->
-<metadata id="m3-figure">{"name": "p10-06-why-more-people-are-needed", "source": "figs/P10/p10-06-line.py", "function": "needed", "labels": ["fig:dse-people-needed"], "sha256": "f0a620ca84ff24e3a252f1f3e991f470f0073a334d55310bf098e32b17b961f6", "kind": "graph", "alt": "Number of people against the dose, both on powers of ten. A falling straight line goes from about a hundred million people at 1 millisievert to about ten thousand at 100 millisievert."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-why-more-people-are-needed", "source": "figs/P10/p10-06-line.py", "function": "needed", "labels": ["fig:dse-people-needed"], "sha256": "84cee446270a22c51c3da125673920eda144414559870ccacad4f28a13ce6651", "kind": "graph", "alt": "Number of people against the dose, both on powers of ten. A falling straight line goes from about a hundred million people at 1 millisievert to about ten thousand at 100 millisievert."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

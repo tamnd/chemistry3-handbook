@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p10-06-check-wash-or-wait from figs/P10/p10-06-outside.py, function wash; fig:dse-check-wash -->
-<metadata id="m3-figure">{"name": "p10-06-check-wash-or-wait", "source": "figs/P10/p10-06-outside.py", "function": "wash", "labels": ["fig:dse-check-wash"], "sha256": "83bfc63bc2dd8c4d83c04b7200e205d1eb993f557fea15efd8d0010ea583bec8", "kind": "drawing", "alt": "A table with four cases and four empty columns: more distance, washing or leaving it, waiting, nothing at all. The cases: an X-ray lamp stands in a hall and is switched on; dust with a half-life of 30 years lies on a glove; a spot with a half-life of two hours is on the floor of a closed room; a crate went through a beam yesterday."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-check-wash-or-wait", "source": "figs/P10/p10-06-outside.py", "function": "wash", "labels": ["fig:dse-check-wash"], "sha256": "18d2883582971aff71fe3d631d2d00a2327e62b2ce40eb68c558571bed9f4236", "kind": "drawing", "alt": "A table with four cases and four empty columns: more distance, washing or leaving it, waiting, nothing at all. The cases: an X-ray lamp stands in a hall and is switched on; dust with a half-life of 30 years lies on a glove; a spot with a half-life of two hours is on the floor of a closed room; a crate went through a beam yesterday."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

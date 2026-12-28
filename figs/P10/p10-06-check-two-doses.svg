@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.65pt" height="176.67pt" viewBox="0 0 366.65 176.67">
 <!-- figure p10-06-check-two-doses from figs/P10/p10-06-ladder.py, function two; fig:dse-check-two-doses -->
-<metadata id="m3-figure">{"name": "p10-06-check-two-doses", "source": "figs/P10/p10-06-ladder.py", "function": "two", "labels": ["fig:dse-check-two-doses"], "sha256": "c4a831d690aa4f7ba953d2b8d5e9dc44cc609a8b822f644c94677090bb87495d", "kind": "graph", "alt": "Dose in each hour against the time, 0 to 12 hours. Person P: 4 microsievert in each hour, from hour 2 to hour 4. Person Q: 1 microsievert in each hour, all the 12 hours. The ground has a net of squares, each one is 1 microsievert."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-check-two-doses", "source": "figs/P10/p10-06-ladder.py", "function": "two", "labels": ["fig:dse-check-two-doses"], "sha256": "d877ee4ae627e09b545f2ac81f005eb8aba2897287017039c9a967b7d119e5ae", "kind": "graph", "alt": "Dose in each hour against the time, 0 to 12 hours. Person P: 4 microsievert in each hour, from hour 2 to hour 4. Person Q: 1 microsievert in each hour, all the 12 hours. The ground has a net of squares, each one is 1 microsievert."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

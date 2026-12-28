@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p10-06-check-what-does-the-line-say from figs/P10/p10-06-line.py, function sentences; fig:dse-check-line -->
-<metadata id="m3-figure">{"name": "p10-06-check-what-does-the-line-say", "source": "figs/P10/p10-06-line.py", "function": "sentences", "labels": ["fig:dse-check-line"], "sha256": "f0a620ca84ff24e3a252f1f3e991f470f0073a334d55310bf098e32b17b961f6", "kind": "drawing", "alt": "A table with four sentences and an empty column. One: half the dose is half the chance. Two: in groups with much dose there were more cancers. Three: this small dose gave your uncle his cancer. Four: it is proved that nothing happens below 1 millisievert."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-check-what-does-the-line-say", "source": "figs/P10/p10-06-line.py", "function": "sentences", "labels": ["fig:dse-check-line"], "sha256": "84cee446270a22c51c3da125673920eda144414559870ccacad4f28a13ce6651", "kind": "drawing", "alt": "A table with four sentences and an empty column. One: half the dose is half the chance. Two: in groups with much dose there were more cancers. Three: this small dose gave your uncle his cancer. Four: it is proved that nothing happens below 1 millisievert."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

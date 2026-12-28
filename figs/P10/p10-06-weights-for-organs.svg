@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p10-06-weights-for-organs from figs/P10/p10-06-weights.py, function organs; fig:dse-weights-organs -->
-<metadata id="m3-figure">{"name": "p10-06-weights-for-organs", "source": "figs/P10/p10-06-weights.py", "function": "organs", "labels": ["fig:dse-weights-organs"], "sha256": "4b04d156ccaa3eed052d5ef838dd3abc13f35dcb2fd28ef6e4e893df5d09c4e2", "kind": "graph", "alt": "A bar of one hundred percent in fifteen pieces. Six pieces of 12 percent: lungs, stomach, colon, red marrow, breast, and all others together. One piece of 8 percent: the glands for egg cells and sperm. Four pieces of 4 percent: bladder, gullet, liver, thyroid. Four pieces of 1 percent: bone surface, brain, salivary glands, skin."}</metadata>
+<metadata id="m3-figure">{"name": "p10-06-weights-for-organs", "source": "figs/P10/p10-06-weights.py", "function": "organs", "labels": ["fig:dse-weights-organs"], "sha256": "c15a6044ee32a421471e3c3f9e62fd11769d0bfe64e87f5ecd04e717150b7bde", "kind": "graph", "alt": "A bar of one hundred percent in fifteen pieces. Six pieces of 12 percent: lungs, stomach, colon, red marrow, breast, and all others together. One piece of 8 percent: the glands for egg cells and sperm. Four pieces of 4 percent: bladder, gullet, liver, thyroid. Four pieces of 1 percent: bone surface, brain, salivary glands, skin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

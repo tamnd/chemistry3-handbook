@@ -19,7 +19,7 @@ No radioactive material, no chemical, no heat and no sharp tool is used, so ther
 - **A sum is no advice.** Nobody leaves out an examination, a treatment, a medicine, a flight or a repair of the house because of this sum, and nobody asks for one because of it. A scan that a doctor has ordered has a reason, and the reason is not on this sheet.
 - Questions about an examination go to the people who treat you. Questions about radon, food or an accident go to the radiation authority of your country. Write its telephone number or page here: ______
 - **Do not go and look for sources.** The lab uses numbers from tables, and nothing else.
-- **For the hands and the room.** No glasses and no gloves are needed, and nothing has to be aired. The pencil is out of the reach of children under six. The sheet goes into a private drawer or, torn up, into the paper bin.
+- **For the hands and the room.** Safety glasses and gloves are not needed, and nothing has to be aired. Keep the pencil out of the reach of children under six. At the end put the sheet into a private drawer, or tear it up and throw it away with the waste paper.
 - **If something goes wrong:** if somebody chokes or cannot breathe, call the emergency number at once. If somebody has swallowed something that could be a poison, call the poison centre. Write both numbers here before you start: ______ and ______
 
 :::
