@@ -34,7 +34,7 @@ A hundred decays of potassium-40: 89 end as calcium-40 and 11 as argon-40. Value
 
 ::: example ex:clk-potassium-shares (Eleven atoms of argon)
 In the banana of @ex:clk-banana 13.4 atoms of potassium-40 decay in each second. How many become argon?
-$$ 0.1072\times \qty{13.4}{Bq} = \qty{1.4}{Bq}, \qquad 0.8928\times \qty{13.4}{Bq} = \qty{12.0}{Bq}. $$
+$$ \qty{0.1072}{}\times \qty{13.4}{Bq} = \qty{1.4}{Bq}, \qquad \qty{0.8928}{}\times \qty{13.4}{Bq} = \qty{12.0}{Bq}. $$
 In a hundred seconds some 144 atoms of argon are made, and 1196 of calcium.
 
 *What if only one exit were open?* Then the half-life would be longer. With only the first exit it would be $1.248/0.8928 = 1.40$ billion years, and with only the second one $1.248/0.1072 = 11.6$ billion years. Nobody sees these two times in any sample. They are only another way to write $\lambda_1$ and $\lambda_2$.

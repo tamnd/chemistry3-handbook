@@ -72,7 +72,7 @@ The mother has dropped out of the time. *Only the half-life of the daughter says
 Radon gathers above radium that is shut in. How much of it can there be above one gram, and when is it there?
 
 *At most* the radon has the activity of the radium, $3.66\times 10^{10}$ Bq. The number of its atoms is this times its mean life of 5.51 days, which is $4.76\times 10^{5}$ s:
-$$ N = 3.66\times 10^{10}\ \mathrm{s}^{-1}\times 4.76\times 10^{5}\ \mathrm{s} = 1.74\times 10^{16}. $$
+$$ N = \qty{3.66e10}{}\ \mathrm{s}^{-1}\times \qty{4.76e5}{}\ \mathrm{s} = \qty{1.74e16}{}. $$
 That is $2.9\times 10^{-8}$ mol. As a gas at 0 °C and 1 atm, with 22.4 L/mol, it fills 0.65 mm³, a grain of sand.
 
 *When?* $1 - (1/2)^{t/3.822\,\mathrm{d}} = 0.99$ gives $t = 3.822\ \mathrm{d}\times\log_2 100 = 25.4$ days.

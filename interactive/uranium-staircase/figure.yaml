@@ -3,7 +3,7 @@
 # so the alphas are (238 - A)/4 and the betas are Z - 92 + 2 alphas.
 inputs:
   - key: stair
-    label: {en: "Stair, from uranium-238 (1) to lead-206 (15)", vi: "Bậc thang, từ uranium-238 (1) tới lead-206 (15)"}
+    label: {en: "Stair, from uranium-238 (1) to lead-206 (15)", vi: "Bậc thang, từ uranium-238 (1) tới chì-206 (15)"}
     min: 1
     max: 15
     step: 1
@@ -46,16 +46,16 @@ say:
     vi: "Polonium-218 phát ra một hạt alpha. Chu kì bán rã 3,097 phút."
   stair-9:
     en: "Lead-214 sends out a beta particle. Half-life 27.06 minutes."
-    vi: "Lead-214 phát ra một hạt beta. Chu kì bán rã 27,06 phút."
+    vi: "Chì-214 phát ra một hạt beta. Chu kì bán rã 27,06 phút."
   stair-10:
     en: "Bismuth-214 sends out a beta particle. Half-life 19.71 minutes."
     vi: "Bismuth-214 phát ra một hạt beta. Chu kì bán rã 19,71 phút."
   stair-11:
     en: "Polonium-214 sends out an alpha particle. Half-life 163.5 microseconds."
-    vi: "Polonium-214 phát ra một hạt alpha. Chu kì bán rã 163,5 micrô giây."
+    vi: "Polonium-214 phát ra một hạt alpha. Chu kì bán rã 163,5 micrôgiây."
   stair-12:
     en: "Lead-210 sends out a beta particle. Half-life 22.20 years."
-    vi: "Lead-210 phát ra một hạt beta. Chu kì bán rã 22,20 năm."
+    vi: "Chì-210 phát ra một hạt beta. Chu kì bán rã 22,20 năm."
   stair-13:
     en: "Bismuth-210 sends out a beta particle. Half-life 5.012 days."
     vi: "Bismuth-210 phát ra một hạt beta. Chu kì bán rã 5,012 ngày."
@@ -64,7 +64,7 @@ say:
     vi: "Polonium-210 phát ra một hạt alpha. Chu kì bán rã 138,4 ngày."
   stair-15:
     en: "Lead-206 is stable. After 8 alphas and 6 betas the staircase ends."
-    vi: "Lead-206 bền. Sau 8 hạt alpha và 6 hạt beta, cầu thang kết thúc."
+    vi: "Chì-206 bền. Sau 8 hạt alpha và 6 hạt beta, cầu thang kết thúc."
 checks:
   - in: {stair: 1}
     out: {protons: 92, neutrons: 146, mass: 238, alphas: 0, betas: 0, say: stair-1}
