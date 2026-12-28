@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.7pt" viewBox="0 0 378.1 212.7">
-<!-- figure m3-04-check-which-crack from figs/M3/m3-04-check-which-crack.py, function which; no label -->
-<metadata id="m3-figure">{"name": "m3-04-check-which-crack", "source": "figs/M3/m3-04-check-which-crack.py", "function": "which", "labels": [], "sha256": "548abd6e0555569b117051e81bc65f28249dd0777797a10f6dee83ada1a20517", "kind": "graph", "alt": "The half length of the largest crack that stays against the stress, for an aluminium alloy with 24 megapascal root metre. The curve falls from 24 millimetres at 87 megapascals over 8 at 150 to 3 at 250 megapascals. Three points: A at 100 megapascals and 10 millimetres, B at 200 megapascals and 8 millimetres, C at 250 megapascals and 2 millimetres."}</metadata>
+<!-- figure m3-04-check-which-crack from figs/M3/m3-04-check-which-crack.py, function which; fig:tou-check-which-crack -->
+<metadata id="m3-figure">{"name": "m3-04-check-which-crack", "source": "figs/M3/m3-04-check-which-crack.py", "function": "which", "labels": ["fig:tou-check-which-crack"], "sha256": "a4c895fba669f7e0a1e019d64086dbab88c49ea3fb3f2591181de6f44fb6ca4c", "kind": "graph", "alt": "The half length of the largest crack that stays against the stress, for an aluminium alloy with 24 megapascal root metre. The curve falls from 24 millimetres at 87 megapascals over 8 at 150 to 3 at 250 megapascals. Three points: A at 100 megapascals and 10 millimetres, B at 200 megapascals and 8 millimetres, C at 250 megapascals and 2 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -297,13 +297,13 @@
 <use xlink:href="#glyph-0-5" x="259.571" y="70.284"/>
 </g>
 <g fill="#b91c1c">
-<use xlink:href="#glyph-1-0" x="149.889" y="111.403"/>
+<use xlink:href="#glyph-1-0" x="137.446" y="118.982"/>
 </g>
 <g fill="#b91c1c">
-<use xlink:href="#glyph-1-1" x="252.532" y="122.234"/>
+<use xlink:href="#glyph-1-1" x="240.089" y="129.785"/>
 </g>
 <g fill="#b91c1c">
-<use xlink:href="#glyph-1-2" x="303.429" y="154.671"/>
+<use xlink:href="#glyph-1-2" x="291.014" y="162.25"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-19" x="157.198" y="205.542"/>

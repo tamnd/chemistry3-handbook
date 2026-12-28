@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.16pt" height="205.27pt" viewBox="0 0 374.16 205.27">
-<!-- figure m3-04-thin-means-short-cracks from figs/M3/m3-04-thin-means-short-cracks.py, function thin_glass; no label -->
-<metadata id="m3-figure">{"name": "m3-04-thin-means-short-cracks", "source": "figs/M3/m3-04-thin-means-short-cracks.py", "function": "thin_glass", "labels": [], "sha256": "2869df8a221195166e1889d0d939a5a5fb5a147f7c52252dc17908f4f7a7c8e8", "kind": "drawing", "alt": "Two pairs of pictures. Left the cross section of the rod, 1.02 millimetres thick, and a lens on its edge that shows a crack 6 micrometres deep. Right the cross section of the thinnest thread, 3.3 micrometres thick, and a lens on its edge that shows a crack 16 nanometres deep, about 60 atoms. In both the crack is about half a percent of the thickness."}</metadata>
+<!-- figure m3-04-thin-means-short-cracks from figs/M3/m3-04-thin-means-short-cracks.py, function thin_glass; fig:tou-thin-means-short -->
+<metadata id="m3-figure">{"name": "m3-04-thin-means-short-cracks", "source": "figs/M3/m3-04-thin-means-short-cracks.py", "function": "thin_glass", "labels": ["fig:tou-thin-means-short"], "sha256": "2869df8a221195166e1889d0d939a5a5fb5a147f7c52252dc17908f4f7a7c8e8", "kind": "drawing", "alt": "Two pairs of pictures. Left the cross section of the rod, 1.02 millimetres thick, and a lens on its edge that shows a crack 6 micrometres deep. Right the cross section of the thinnest thread, 3.3 micrometres thick, and a lens on its edge that shows a crack 16 nanometres deep, about 60 atoms. In both the crack is about half a percent of the thickness."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

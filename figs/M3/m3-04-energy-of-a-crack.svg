@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.5pt" viewBox="0 0 378.1 241.5">
-<!-- figure m3-04-energy-of-a-crack from figs/M3/m3-04-energy-of-a-crack.py, function energy; no label -->
-<metadata id="m3-figure">{"name": "m3-04-energy-of-a-crack", "source": "figs/M3/m3-04-energy-of-a-crack.py", "function": "energy", "labels": [], "sha256": "19728e908108ecf02d465e282e720fb97c1382e2b3c7f0771441c486cbd2d807", "kind": "energy-profile", "alt": "Energy in millijoules for each metre of thickness against the half length of a crack in micrometres, for glass that is pulled with 50 megapascals. The cost of the new surface is a straight line that rises. The gain is a parabola that falls below zero. Their sum rises, has a top of 0.58 at 72 micrometres, and falls after it. Left of the top the crack stays, right of it the crack runs."}</metadata>
+<!-- figure m3-04-energy-of-a-crack from figs/M3/m3-04-energy-of-a-crack.py, function energy; fig:tou-energy-of-a-crack -->
+<metadata id="m3-figure">{"name": "m3-04-energy-of-a-crack", "source": "figs/M3/m3-04-energy-of-a-crack.py", "function": "energy", "labels": ["fig:tou-energy-of-a-crack"], "sha256": "efb2e0c264cb3ad4e3e285e2b46626e6617179a9aa5f5d2d8a134b0a51de4d74", "kind": "energy-profile", "alt": "Energy in millijoules for each metre of thickness against the half length of a crack in micrometres, for glass that is pulled with 50 megapascals. The cost of the new surface is a straight line that rises. The gain is a parabola that falls below zero. Their sum rises, has a top of 0.58 at 72 micrometres, and falls after it. Left of the top the crack stays, right of it the crack runs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -306,34 +306,34 @@
 <use xlink:href="#glyph-0-10" x="213.398" y="55.683"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-12" x="85.658" y="178.925"/>
-<use xlink:href="#glyph-0-7" x="90.131" y="178.925"/>
-<use xlink:href="#glyph-0-18" x="94.218" y="178.925"/>
-<use xlink:href="#glyph-0-11" x="96.643" y="178.925"/>
-<use xlink:href="#glyph-0-24" x="101.491" y="178.925"/>
+<use xlink:href="#glyph-0-12" x="69.086" y="178.925"/>
+<use xlink:href="#glyph-0-7" x="73.559" y="178.925"/>
+<use xlink:href="#glyph-0-18" x="77.647" y="178.925"/>
+<use xlink:href="#glyph-0-11" x="80.071" y="178.925"/>
+<use xlink:href="#glyph-0-24" x="84.919" y="178.925"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-13" x="106.581" y="178.925"/>
-<use xlink:href="#glyph-0-6" x="109.407" y="178.925"/>
-<use xlink:href="#glyph-0-10" x="114.22" y="178.925"/>
+<use xlink:href="#glyph-0-13" x="90.009" y="178.925"/>
+<use xlink:href="#glyph-0-6" x="92.835" y="178.925"/>
+<use xlink:href="#glyph-0-10" x="97.648" y="178.925"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-27" x="120.454" y="178.925"/>
-<use xlink:href="#glyph-0-8" x="125.097" y="178.925"/>
-<use xlink:href="#glyph-0-7" x="127.458" y="178.925"/>
-<use xlink:href="#glyph-0-13" x="131.546" y="178.925"/>
-<use xlink:href="#glyph-0-10" x="134.373" y="178.925"/>
+<use xlink:href="#glyph-0-27" x="103.883" y="178.925"/>
+<use xlink:href="#glyph-0-8" x="108.525" y="178.925"/>
+<use xlink:href="#glyph-0-7" x="110.887" y="178.925"/>
+<use xlink:href="#glyph-0-13" x="114.975" y="178.925"/>
+<use xlink:href="#glyph-0-10" x="117.801" y="178.925"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-16" x="140.608" y="178.925"/>
+<use xlink:href="#glyph-0-16" x="124.036" y="178.925"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-10" x="143.873" y="178.925"/>
-<use xlink:href="#glyph-0-8" x="147.871" y="178.925"/>
-<use xlink:href="#glyph-0-7" x="150.233" y="178.925"/>
-<use xlink:href="#glyph-0-28" x="154.32" y="178.925"/>
-<use xlink:href="#glyph-0-10" x="158.704" y="178.925"/>
-<use xlink:href="#glyph-0-23" x="162.702" y="178.925"/>
+<use xlink:href="#glyph-0-10" x="127.301" y="178.925"/>
+<use xlink:href="#glyph-0-8" x="131.299" y="178.925"/>
+<use xlink:href="#glyph-0-7" x="133.661" y="178.925"/>
+<use xlink:href="#glyph-0-28" x="137.749" y="178.925"/>
+<use xlink:href="#glyph-0-10" x="142.132" y="178.925"/>
+<use xlink:href="#glyph-0-23" x="146.13" y="178.925"/>
 </g>
 <g fill="#b91c1c">
 <use xlink:href="#glyph-0-23" x="231.186" y="107.294"/>
