@@ -44,7 +44,7 @@ Two gifts in one moment. Left, the pair of the hydrogen molecule leans into the 
 
 *The second gift* goes from metal to hydrogen. A full d cloud has two lobes with opposite signs, and they fit exactly on the empty cloud of hydrogen, the one with a star. Each bit of electron that arrives there pushes the two hydrogen atoms apart.
 
-You know this pair of gifts already. Carbon monoxide does the same with a metal, and so does ethene (Chapter 4). There the bond gets weaker and stays. Here there was only one bond, and when the second gift is large enough, nothing is left of it. If the metal is poorer in electrons, the second gift is small, and the hydrogen molecule can stay whole on the metal. That happens too, and Chapter 5 tells its story.
+You know this pair of gifts already. Carbon monoxide does the same with a metal (@sec:cbo-take), and so does ethene (@sec:hap-takes). There the bond gets weaker and stays. Here there was only one bond, and when the second gift is large enough, nothing is left of it. If the metal is poorer in electrons, the second gift is small, and the hydrogen molecule can stay whole on the metal. That happens too, and Chapter 5 tells its story.
 
 The two gifts also explain the fourth condition of Section 1. A metal that is rich in electrons and holds them loosely gives the second gift more easily.
 
