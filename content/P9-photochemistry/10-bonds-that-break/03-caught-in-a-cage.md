@@ -32,7 +32,7 @@ What makes a cage strong? A review of 2024 collects the evidence [@qiu2024].
 
 - *A thick liquid.* The slower the neighbours move, the longer the pair stays together. When a liquid is cooled, and once more when it freezes, more pairs close again.
 - *A wall of another kind.* In water with soap the radicals sit inside a tiny ball of soap molecules. With short soap chains, six carbon atoms long, about 4 of 100 pairs closed in the ball. With chains of fourteen carbon atoms it was about 50.
-- *The spin of the pair.* Two radicals make a bond only when their two spins are opposite. After a change of spin in the excited molecule they are born *parallel*. Such a pair has to wait until one spin has turned, and in the meantime it may lose each other. For one ketone in benzene only 4 of 100 pairs closed in the cage.
+- *The spin of the pair.* Two radicals make a bond only when their two spins are opposite. After a change of spin in the excited molecule they are born *parallel*. Such a pair has to wait until one spin has turned, and in the meantime the two may lose each other. For one ketone in benzene only 4 of 100 pairs closed in the cage.
 
 The third point may surprise you. Two radicals side by side, each with a single electron, and they do *not* join? They cannot, for a pair in one bond has opposite spins (@law:orb-spin-pair). So one can tell from the products whether the bond opened before or after the change of spin. Chapter 4 follows such changes.
 
