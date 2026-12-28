@@ -1,0 +1,16 @@
+key: mayrhofer2026
+type: article
+authors: [Michael Peter Mayrhofer, Philipp Kiesslich, Andreas Taras, Vlad-Alexandru Silvestru]
+title: "Reuse potential of insulating glass units based on in-situ measurements and comparative calculations"
+journal: Glass Structures & Engineering
+volume: 11
+number: 2
+year: 2026
+pages: 16
+doi: 10.1007/s40940-026-00329-3
+url: https://doi.org/10.1007/s40940-026-00329-3
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Double windows and facades built or renewed between 1967 and 2013, measured in their houses: loss of heat, share of visible light, films and gas in the gap."
+uses:
+  M3/09: "Measured windows of 1967 and 1995, beside the computed ones."
