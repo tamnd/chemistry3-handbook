@@ -39,12 +39,12 @@ So the two signals divide the work. The hairpin pulls, and the row of U has noth
 
 ::: check chk:trx-no-hairpin
 ::: figure fig:trx-check-hairpin {fig=b3-06-check-remove-the-hairpin width=1}
-Three ends of a message, invented. Each has a run of G and C, a loop and a tail. In two of them something was changed.
+Three ends of a message, invented. All three are drawn upright, as if their arms had paired. In two of them something was changed.
 :::
 
 1. Which of the three messages comes off well?
 2. What is missing in each of the other two?
-3. In message c four letters were changed, and still it holds only U in the tail. Which four letters would you change so that it works again, without going back to a?
+3. In message c four letters of the right arm were changed. Leave this arm as it is. Which four letters of the other arm would you change so that it works again?
 :::
 
 There is a second way in *E. coli*. A protein called rho sits down on the message, runs after the machine and pulls the message off when it catches up [@wikipediabacterialtranscription2026]. In human cells the end is made in another way again: the message is *cut*, while the machine is still running on (@sec:rnp-cap-and-tail).

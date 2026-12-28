@@ -27,8 +27,8 @@ def look(c, x, y, scale, turn, tilt, cloud):
     for chain, ink in INKS.items():
         sugar = {n: turned(p, turn, tilt) for ch, n, a, p in rows if ch == chain and a == "C1'"}
         tip = {n: turned(p, turn, tilt) for ch, n, a, p in rows if ch == chain and a in ("N1", "N3")}
-        for n in sugar:
-            a, b = sugar[n], tip[n]
+        for n, a in sugar.items():
+            b = tip[n]
             parts.append((a[2] + 40, "band", a, b, tint(ink, 0.35), 1.6))
         parts += [(z + 40, *more) for z, *more in band([(n, sugar[n]) for n in sorted(sugar)], ink, 3.0)]
     mg = next(turned(p, turn, tilt) for ch, n, a, p in rows if a == "MG")

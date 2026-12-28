@@ -1,6 +1,6 @@
 """B3, Chapter 6, fig:trx-three-views. A cell with dots of light, the bubble with its message, and the time for 1431 letters at 50 letters in a second (BioNumbers: 40 to 80)."""
 
-from _b3 import GREY, page, tint
+from _b3 import GREY, page
 from _b3_01 import panel, words
 from _b3_06 import RNA, lane, polymerase
 from _b3_strand import end
@@ -30,4 +30,3 @@ def three_views(c):
     words(c, 11.5, 3.6, "50 letters in a second")
     words(c, 11.5, 2.7, "= 29 seconds")
     words(c, 11.5, 0.65, "one gene, one copy")
-    _ = tint

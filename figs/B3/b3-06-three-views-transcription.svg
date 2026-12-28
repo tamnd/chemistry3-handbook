@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure b3-06-three-views-transcription from figs/B3/b3-06-three-views-transcription.py, function three_views; no label -->
-<metadata id="m3-figure">{"name": "b3-06-three-views-transcription", "source": "figs/B3/b3-06-three-views-transcription.py", "function": "three_views", "labels": [], "sha256": "5eb5c05ecea33d54c037920f2cdec86988dd6c4f2da8d7e3ae9183baf6c2b44e", "kind": "three-views", "alt": "Three panels. For the eye: a dark field with a cell, and in the cell some dots of light. The molecules: two strands of DNA that part in the middle, a machine around the open part, and a purple thread that comes out of it. On paper: 1431 letters divided by 50 letters in a second make 29 seconds."}</metadata>
+<!-- figure b3-06-three-views-transcription from figs/B3/b3-06-three-views-transcription.py, function three_views; fig:trx-three-views -->
+<metadata id="m3-figure">{"name": "b3-06-three-views-transcription", "source": "figs/B3/b3-06-three-views-transcription.py", "function": "three_views", "labels": ["fig:trx-three-views"], "sha256": "e90cbea8a8cbc22b0a25c29ee104f93af911887ed98c8793c3f80b917763b547", "kind": "three-views", "alt": "Three panels. For the eye: a dark field with a cell, and in the cell some dots of light. The molecules: two strands of DNA that part in the middle, a machine around the open part, and a purple thread that comes out of it. On paper: 1431 letters divided by 50 letters in a second make 29 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

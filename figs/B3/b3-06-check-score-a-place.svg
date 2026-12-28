@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.88pt" height="122.47pt" viewBox="0 0 365.88 122.47">
 <!-- figure b3-06-check-score-a-place from figs/B3/b3-06-check-score-a-place.py, function check_score; fig:trx-check-score -->
-<metadata id="m3-figure">{"name": "b3-06-check-score-a-place", "source": "figs/B3/b3-06-check-score-a-place.py", "function": "check_score", "labels": ["fig:trx-check-score"], "sha256": "4ec3d52454bd42c18000f15714143c10481fbb781b18e6aae1d146d08910f5da", "kind": "drawing", "alt": "Left, a ruler with the letters T, A, T, A, A, T and under them the points 8, 9, 5, 6, 5, 9. Right, three places. a: T A T A C T. b: A A T A A C. c: T A C G T T."}</metadata>
+<metadata id="m3-figure">{"name": "b3-06-check-score-a-place", "source": "figs/B3/b3-06-check-score-a-place.py", "function": "check_score", "labels": ["fig:trx-check-score"], "sha256": "a7a5fd0eeb5284016325428467d42aa594a2cfcce4ecf66d9290a3122d129b14", "kind": "drawing", "alt": "Left, a ruler with the letters T, A, T, A, A, T and under them the points 8, 9, 5, 6, 5, 9. Right, three places. a: T A T A C T. b: A A T A A C. c: T A C G T T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

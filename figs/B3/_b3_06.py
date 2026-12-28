@@ -13,8 +13,20 @@ import math
 
 from _b3 import DNA, GREY, PROTEIN, RNA, tint
 from _b3_01 import words
-from _b3_numbers import piece
-from _b3_strand import APART, PITCH, base, end, partner, phosphate, strand, sugar
+from _b3_numbers import PARTNER, piece
+from _b3_strand import (
+    APART,
+    BONE,
+    FILL,
+    PITCH,
+    SIGN,
+    base,
+    end,
+    partner,
+    phosphate,
+    strand,
+    sugar,
+)
 
 PRINTED, READ, MACHINE, SIGMA, FACTOR = "#8FA8E3", DNA, PROTEIN, "#B45309", "#4D7C0F"
 LEFT, RIGHT_BOX = "TTGACA", "TATAAT"               # the two boxes, near letter -35 and near letter -10
@@ -33,6 +45,61 @@ PAGE = (                                           # invented: the page of the p
     "AGTGAGTGCTCGCCTGGGGGGAGCATGCCTCTCTATAATAACCGGGTGCG", "CAAAACCTATCATTAGATACCCTGGGCCCCCAGCCAACCTTTAGGTGAAC", "GCGCCAAGTCAAATTTTTACAAGTCAAGGACTTTTGTAGATAATACGGTG",
     "GAGGGGCCGATCCACCGGCCATGTCTGAATCGAGCCTGAATGGCGGCTTC", "ATAGCGATAACACAATAGCGATCTAACCTCAGTCTTTGTTATCCTGGTCC", "GGATGAAAGAGCTTTGGCAGAGACTGTATAGGAGTCAGAGCCTTACTCAT")
 SEARCH = "TTCCCCCAGTATATAATCCTCGAATGTAGATCGATCTAGC" "CCTCCATTGACTTACGATGCTCACTGTCGTATAATAACGC" "CACCGTCGAGCAGAAGCTTGTTTGACAGTTCGCGAGCCTG"        # invented: the text of a problem
+
+
+STEPS = {"AA": -0.7, "AC": -1.5, "AG": -1.3, "AU": -0.4, "CA": -1.2, "CC": -1.7, "CG": -1.4, "CU": -0.4, "GA": -1.5, "GC": -2.0, "GG": -2.3, "GU": -1.4, "UA": -0.5,
+         "UC": -1.4, "UG": -1.6, "UU": 0.2}           # kcal/mol at 37 degrees and 0.1 mol/L of salt, RNA on DNA (Banerjee 2020)
+ENDS = {"a": ("GCGGCC", "UAAU", "GGCCGC", "UUUUUUU"), "b": ("GCGGCC", "UAAU", "GGCCGC", "ACGACUG"), "c": ("GCGGCC", "UAAU", "GCGGCC", "UUUUUUU")}      # invented
+
+
+def pairs(left, right):
+    """The number of pairs when two arms of a message fold onto each other."""
+    return sum(PARTNER[a] == b.replace("U", "T") for a, b in zip(left, reversed(right), strict=True))
+
+
+def tile(c, x, y, a, s=0.36, size="scriptsize"):
+    c.rounded_rect(x - s / 2, y - s / 2, x + s / 2, y + s / 2, 0.04, fill=FILL[a], color=BONE, width=0.5)
+    words(c, x, y, a, colour=SIGN[a], size=size)
+
+
+def hairpin(c, x, y, left, loop, right, tail, s=0.42, bars=True, start=2, apart=1.5):
+    """The end of a message with an upright arm; (x, y) is the first letter of the tail. Gives the x of the letters of the tail."""
+    a, b = x - s - apart * s, x - s
+    n = len(left)
+    c.path([(a - (start + 1.6) * s, y), (a - s, y), (a, y + s), (a, y + n * s)], color=RNA, width=1.8)
+    top = y + (n + 1) * s
+    ring = [((a + b) / 2 + 0.95 * apart * s * math.cos(t), top + 1.05 * s + 0.95 * apart * s * math.sin(t)) for t in (math.pi * (1.22 - 1.44 * k / (len(loop) - 1)) for k in range(len(loop)))]
+    c.path([(a, y + n * s), *ring, (b, y + n * s)], color=RNA, width=1.8)
+    c.path([(b, y + n * s), (b, y + s), (x, y), (x + (len(tail) - 1) * s, y)], color=RNA, width=1.8)
+    for k in range(n):
+        v = y + (k + 1) * s
+        if bars and PARTNER[left[k]] == right[n - 1 - k].replace("U", "T"):
+            c.segment((a, v), (b, v), color=BONE, width=1.4)
+        tile(c, a, v, left[k])
+        tile(c, b, v, right[n - 1 - k])
+    for q, letter in zip(ring, loop, strict=True):
+        tile(c, *q, letter)
+    out = [x + k * s for k in range(len(tail))]
+    for u, letter in zip(out, tail, strict=True):
+        tile(c, u, y, letter)
+    end(c, a - (start + 1.6) * s, y, "5", "left")
+    return out
+
+
+def double(c, pts, colour=READ, width=4.2):
+    """DNA from far away: one line with a pale core, so that it still has two strands."""
+    curve(c, pts, colour, width)
+    curve(c, pts, "#DCE4F7", 0.4 * width)
+
+
+def bead(c, x, y, r=0.62, colour="#9CA3AF"):
+    """A bead of protein with 1.67 turns of DNA; its thread comes in at the lower left and goes out at the lower right."""
+    c.circle((x, y), r, fill=tint(colour, 0.35), color=colour, width=1.0)
+    t0, t1 = math.radians(-120), math.radians(-120 - 1.67 * 360)
+    way = [(x + (r + 0.05 + 0.26 * k / 90) * math.cos(t0 + (t1 - t0) * k / 90), y + (r + 0.05 + 0.26 * k / 90) * math.sin(t0 + (t1 - t0) * k / 90)) for k in range(91)]
+    c.path(way, color=READ, width=3.4)
+    c.path(way, color="#DCE4F7", width=1.3)
+    return way
 
 
 def fit(a, b):
@@ -60,6 +127,8 @@ assert all(len(r) == 50 for r in PAGE) and both(PAGE[3], 10) == (5, 5) and both(
 assert sum(both(r, k)[1] >= 4 for r in PAGE for k in range(1, 23)) == 12
 assert len(SEARCH) == 120 and both(SEARCH, 47) == (5, 6) and max(sum(both(SEARCH, k)) for k in range(1, 93) if k != 47) == 6
 assert [points(s) for s in ("TATACT", "AATAAC", "TACGTT", RIGHT_BOX)] == [37, 25, 26, 42]
+assert [pairs(v[0], v[2]) for v in ENDS.values()] == [6, 6, 2] and pairs("GGCCGC", ENDS["c"][2]) == 6
+assert 40 < -4.184 * (sum(STEPS["GGAGAGGUA"[k:k + 2]] for k in range(8)) + 2.0) < 43 and round(4.184 * (8 * STEPS["UU"] + 2.6)) == 18
 assert round(chance(6)) == 2266 and round(chance(12), 2) == 0.55 and round(chance(17, HUMAN), 2) == 0.36
 
 
@@ -158,4 +227,4 @@ def field(c, x0, x1, y, colour, h=0.42, pale=0.78):
     c.rounded_rect(x0, y - h / 2, x1, y + h / 2, 0.06, fill=tint(colour, pale), color=None)
 
 
-__all__ = ["APART", "BEGINNINGS", "FACTOR", "GREY", "HUMAN", "LEFT", "MACHINE", "PAGE", "PITCH", "PLACES", "PRINTED", "READ", "RIGHT_BOX", "RNA", "SEARCH", "SHARES", "SIGMA", "base", "both", "bubble", "chance", "curve", "field", "first_letters", "fit", "lane", "mono", "phosphate", "points", "polymerase", "sugar"]
+__all__ = ["APART", "BEGINNINGS", "ENDS", "FACTOR", "GREY", "HUMAN", "LEFT", "MACHINE", "PAGE", "PITCH", "PLACES", "PRINTED", "READ", "RIGHT_BOX", "RNA", "SEARCH", "SHARES", "SIGMA", "STEPS", "base", "bead", "both", "bubble", "chance", "curve", "double", "field", "first_letters", "fit", "hairpin", "lane", "mono", "pairs", "phosphate", "points", "polymerase", "sugar", "tile"]
