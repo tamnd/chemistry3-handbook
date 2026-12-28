@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 20
   - key: w
-    label: {en: "Wrong letters that are let through, at most", vi: "Số chữ sai được bỏ qua, nhiều nhất"}
+    label: {en: "Wrong letters that are let through, at most", vi: "Số chữ sai được cho qua, nhiều nhất"}
     min: 0
     max: 4
     step: 1
@@ -22,21 +22,21 @@ inputs:
     start: 2
 readout:
   - key: texts
-    label: {en: "Different texts that pass", vi: "Số đoạn chữ khác nhau được cho qua"}
+    label: {en: "Different texts that pass", vi: "Số văn bản khác nhau được cho qua"}
     digits: 0
   - key: power
-    label: {en: "Power of ten of the expected number", vi: "Số mũ của 10 trong số chỗ trông đợi"}
+    label: {en: "Power of ten of the expected number", vi: "Số mũ của 10 trong số chỗ dự kiến"}
     digits: 1
 say:
   rare:
     en: "Less than one place in ten such DNAs. Chance is hardly a danger here."
-    vi: "Chưa đến một chỗ trong mười DNA như thế. Ở đây sự tình cờ hầu như không đáng ngại."
+    vi: "Chưa đến một chỗ trong mười DNA như thế. Ở đây sự ngẫu nhiên hầu như không đáng ngại."
   some:
     en: "About one place. You cannot say beforehand whether there is one."
     vi: "Khoảng một chỗ. Bạn không thể nói trước là có hay không."
   many:
     en: "Many places fit by chance. A protein with this rule would cut a DNA of this length often."
-    vi: "Nhiều chỗ khớp do tình cờ. Một protein theo luật này sẽ cắt DNA dài như thế nhiều lần."
+    vi: "Nhiều chỗ khớp do ngẫu nhiên. Một protein theo luật này sẽ cắt DNA dài như thế nhiều lần."
 # Computed a second time in Python.
 checks:
   - in: {k: 20, w: 0, g: 2}

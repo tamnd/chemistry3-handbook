@@ -37,7 +37,7 @@ chbFigure("helix-opens", (function () {
       if (v.n && v.n < 20) out += line(mid(a), R + 9, mid(a - 1), F - 9, RNA, 1.4);
       out += text(X0 + 24 * P, 28, "GG") + text(X0 + 27 * P, 28, "3\u2032", "end") + text(X0, 28, "5\u2032", "start");
       out += line(X0 + 22 * P, 24, X0 + 17 * P, 24, GG, 2) + '<path d="M ' + f1(X0 + 16.4 * P) + ' 24 l 11 -5 l 0 10 Z" ' + ink("fill", GG) + "/>" + text(X0 + 16 * P, 28, vi ? "xoắn mở theo hướng này" : "the helix opens this way", "end");
-      out += text(X0 + 22.4 * P, L + 4, vi ? "đổi bạn cặp" : "changes", "start") + text(X0 + 22.4 * P, R + 4, vi ? "mạch RNA" : "the RNA", "start");
+      out += text(X0 + 22.4 * P, L + 4, vi ? "đổi mạch" : "changes", "start") + text(X0 + 22.4 * P, R + 4, vi ? "mạch RNA" : "the RNA", "start");
       if (no >= 0) out += text(mid(no), 200, vi ? "chữ sai" : "wrong letter") + line(mid(no), 188, mid(no), F + 11, RED, 1.4);
       return out;
     },

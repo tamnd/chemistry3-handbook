@@ -16,7 +16,7 @@ Let us first be strict. All twenty letters must fit, and the two fixed letters m
 *The first step.* One place in 16 has GG at the right distance. That leaves $3.8\times10^{8}$.
 
 *The second step.* Each letter fits by chance once in four times, and twenty letters together once in $4^{20}=1.1\times10^{12}$ times. So we expect
-$$ \frac{3.8\times10^{8}}{1.1\times10^{12}} = 3.5\times10^{-4} $$
+$$ \frac{\qty{3.8}{}\times10^{8}}{\qty{1.1}{}\times10^{12}} = \qty{3.5}{}\times10^{-4} $$
 places.
 
 *What does it mean?* You would have to search 2900 such genomes to find one place by chance. *Against an exact match by chance, twenty letters are enough.*
