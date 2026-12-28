@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F6-history-of-chemistry-to-1945/14-who-is-missing/solutions.md
-source_hash: e707ba5a
+source_hash: 14083078
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:wim-door
-(a) Ở cửa thứ hai, bản in. Công việc đã được làm, và Boyle có kể rằng có người làm, nhưng không cái tên nào được in ra. (b) Ở cửa thứ ba, trích dẫn. Tên có trên bài báo, và bài giảng đã không chép lại. (c) Ở cửa thứ nhất. Không tìm được công việc nào của bà, và về sau có tìm nữa cũng không giúp được. (d) Ở cửa thứ tư. Bài nào cũng có ba cái tên, còn tấm áp phích chỉ đủ chỗ cho một.
+(a) Ở cửa thứ hai, bản in. Công việc đã được làm, và Boyle có kể rằng có người làm, nhưng không cái tên nào được in ra. (b) Ở cửa thứ ba, trích dẫn. Tên có trên bài báo, và bài giảng đã không chép lại. (c) Ở cửa thứ nhất. Không tìm được công việc nào của bà, và về sau có tìm nữa cũng không giúp được. (d) Ở cửa thứ tư. Bài nào cũng có bốn cái tên, còn tấm áp phích chỉ đủ chỗ cho một.
 :::
 
 ::: answer chk:wim-forbidden
