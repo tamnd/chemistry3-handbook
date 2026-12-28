@@ -29,7 +29,7 @@ say:
     vi: "Các bậc thang bám theo đường cong. Các phần trăm vẫn nhảy, vì cả một bậc nằm trong hoặc nằm ngoài giới hạn."
   many:
     en: "The bars nearly fill the curve. The bell has 68.3 percent within one s and 95.4 within two."
-    vi: "Các cột gần như lấp đầy đường cong. Đường cong chuông có 68.3 phần trăm trong vòng một s và 95.4 trong vòng hai s."
+    vi: "Các cột gần như lấp đầy đường cong. Đường cong chuông có 68,3 phần trăm trong vòng một s và 95,4 trong vòng hai s."
 # By hand for 10 coins: s = sqrt(10)/2 = 1.58; 672 of 1024 ways are within one s and 1002 within two.
 checks:
   - in: {n: 2}
