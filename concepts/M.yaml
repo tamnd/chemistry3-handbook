@@ -458,7 +458,7 @@
     vi: vùng năng lượng
   forms:
     en: [energy bands]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/03-the-band
   prerequisites: [molecular-orbital, huckel-method, metallic-bond]
 - id: density-of-states
   term:
@@ -466,7 +466,7 @@
     vi: mật độ trạng thái
   forms:
     en: [densities of states]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/04-where-the-levels-crowd
   prerequisites: [energy-band]
 - id: band-gap
   term:
@@ -474,7 +474,7 @@
     vi: vùng cấm
   forms:
     en: [band gaps]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/05-a-chain-that-pairs
   prerequisites: [energy-band]
 - id: peierls-distortion
   term:
@@ -482,7 +482,7 @@
     vi: biến dạng Peierls
   forms:
     en: [Peierls distortions]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/05-a-chain-that-pairs
   prerequisites: [band-gap, jahn-teller-theorem]
 - id: valence-band
   term:
