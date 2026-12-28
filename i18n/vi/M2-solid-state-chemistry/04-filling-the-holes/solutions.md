@@ -232,7 +232,7 @@ Với câu *(b)*, hãy tưởng tượng 100 ion kim loại và cho cả hai quy
 ::: solution exr:hol-two-of-three
 *(a)* Ủng hộ việc bỏ: cứ ba lần thì nó sai một, mà trông lại giống một lời giải thích. Phản đối: nó dễ tính, nó dạy hình học của các hốc, và nó cho một điều đoán đầu tiên mà ta biết tốt đến đâu.
 
-*(b)* Quy tắc ấy đúng với 60 phần trăm mà không dùng đến một bán kính nào. Khi đó 66 phần trăm chỉ tốt hơn một chút. Phải so một quy tắc với cách đoán tốt nhất mà không cần biết gì, chứ không phải so với số không. (Con số 60 phần trăm là bịa ra cho câu hỏi này.)
+*(b)* Quy tắc ấy đúng với 60 phần trăm mà không dùng đến một bán kính nào. Khi đó 66 phần trăm chỉ tốt hơn một chút. Phải so một quy tắc với cách đoán tốt nhất mà không cần biết gì, chứ không phải so với số 0. (Con số 60 phần trăm là bịa ra cho câu hỏi này.)
 
 *(c)* Kém hơn, vì sulfide có đám mây to và mềm, và ngay ở ZnS và CdS các bán kính đã lệch rồi. Đây là một lời dự đoán, không phải một kết quả.
 
