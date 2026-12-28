@@ -40,7 +40,7 @@ Với NAD⁺ và NADH, hãy lấy tỉ số 1000. Các giá trị chuẩn tính 
 Cái thang cho bước 5. Mỗi vạch của lưới gấp mười lần vạch trước. Hãy chép lại, hoặc vẽ ngay vào sách.
 :::
 
-Để thử trước khi sang bước 4: bước 2 của sự đường phân có 0,32, và bước 3 có 0,00068.
+Để thử lại kết quả của việc số 4: bước 2 của sự đường phân có $Q/K'$ là 0,32, và bước 3 có 0,00068.
 
 ## Phân tích {#sec:trf-lab-analysis}
 

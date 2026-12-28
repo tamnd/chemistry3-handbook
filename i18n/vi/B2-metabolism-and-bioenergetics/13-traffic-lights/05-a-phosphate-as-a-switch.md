@@ -44,7 +44,7 @@ Các tầng còn có ích một chỗ nữa. Mỗi tầng có phosphatase riêng
 ## Những cái cổng trên tấm bản đồ {#sec:trf-map}
 
 ::: figure fig:trf-map {fig=b2-13-map-gates width=1}
-Tấm bản đồ của tập này với các cổng của nó. Các thanh chắn đứng ở chỗ một con đường có enzyme riêng. Cặp giữa đường và glucose 6-phosphate cũng có hai enzyme, nhưng ở đó không đủ chỗ cho thanh chắn. Ở mỗi cặp thanh chắn, lối này mở khi lối kia đóng.
+Tấm bản đồ của tập này với các cổng của nó. Các thanh chắn đứng ở chỗ một con đường có enzyme riêng. Cặp giữa ô "đường, tinh bột" và glucose 6-phosphate cũng có hai enzyme, nhưng ở đó không đủ chỗ cho thanh chắn. Ở mỗi cặp thanh chắn, lối này mở khi lối kia đóng.
 :::
 
 @fig:trf-map cho thấy các cổng của chương này đứng ở đâu. Bạn thấy chúng ở chỗ một con đường bắt đầu, ở chỗ hai con đường rẽ nhau, và ở chỗ đường xuống với đường lên dùng enzyme khác nhau. Có ba cách để xoay một cái cổng, và chúng có ba tốc độ. Một vị khách ngồi xuống: cách này nhanh nhất. Một nhóm phosphate được gắn vào: cách này chậm hơn và giữ lâu hơn. Và tế bào có thể làm ra nhiều hay ít enzyme hơn. Cách này chậm nhất, vì phải đọc một gene và dựng một chuỗi.

@@ -89,7 +89,7 @@ Trong lá gan này, ATP cho −47,4 kJ/mol và GTP cho −46,9 kJ/mol. Cộng l�
 :::
 
 ::: figure fig:trf-idle-circle {fig=b2-13-idle-circle width=1}
-Cả hai con đường cùng mở. Đường đi một vòng rồi về lại như cũ. Mỗi vòng có bốn nhóm phosphate đi vào ở một bên, và chỉ có nhiệt đi ra.
+Cả hai con đường cùng mở. Phân tử đường đi một vòng rồi về lại như cũ. Mỗi vòng có bốn nhóm phosphate đi vào ở một bên, và chỉ có nhiệt đi ra.
 :::
 
 Một chuyến đi vòng như thế gọi là một [chu trình vô ích]{.idx}. Cái tên hơi bất công. Trong tế bào có xảy ra một chuyến đi vòng nhỏ ở bước 3, và nó có ích: khi cả hai enzyme cùng chạy một chút, một thay đổi nhỏ ở mỗi enzyme làm phần chênh thay đổi nhiều. Vài loài vật tự sưởi ấm bằng một vòng tròn như vậy [@wikipediafutilecycle2026]. Nhưng một chuyến đi vòng trọn vẹn trong gan thì chỉ đốt mất ATP của nó.
