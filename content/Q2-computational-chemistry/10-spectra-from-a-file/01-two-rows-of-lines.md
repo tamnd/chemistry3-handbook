@@ -94,7 +94,7 @@ The third column is the longest one in practice. One entry deserves a name.
 The program takes the valley of the energy as a perfect bowl. In such a bowl each motion swings on its own, and light can only take it one step up. So the file never has an overtone, a sum of two motions, or a pair of bands that have shared their strength.
 :::
 
-You know these three from P5: the overtone (@def:shk-overtone), the sum, and the Fermi pair (@def:nmd-fermi-pair). *A measured band without a computed partner is therefore no proof of an impurity.* The weak band of acetone near 3400 cm⁻¹ is one of them: it stands at about twice the C=O band.
+You know these three from P5: the overtone (@def:shk-overtone), the sum, and the Fermi pair (@def:nmd-fermi-pair). *A measured band without a computed partner is therefore no proof of an impurity.* The weak band of acetone near 3400 cm⁻¹ is an overtone. It stands at about twice the C=O band.
 
 ::: experiment xp:irn-bands-without-a-line (A band at twice the wave)
 Hudson and others measured a film of solid acetone near 10 K [@hudson2018acetone]. Its C=O band stands at 1712 cm⁻¹, with a height of 0.548. A clean, weak band stands at 3400 cm⁻¹, with a height of 0.0071, which is 1/77 of the first. Twice 1712 is 3424, so the weak band lies 24 cm⁻¹ under the double. (We read the numbers from the authors' data file, Q2/frozen-films.)
