@@ -1,0 +1,13 @@
+key: teng2018
+type: article
+authors: ["Haotian Teng", "Minh Duc Cao", "Michael B. Hall", "Tania Duarte", "Sheng Wang", "Lachlan J. M. Coin"]
+title: "Chiron: translating nanopore raw signal directly into nucleotide sequence using deep learning"
+journal: "GigaScience"
+volume: "7"
+year: 2018
+pages: "giy037"
+doi: "10.1093/gigascience/giy037"
+open: true
+note: "Read in parts. CC BY."
+uses:
+  B3/13: "Speeds, readings in a second, and the letters around the narrow place."

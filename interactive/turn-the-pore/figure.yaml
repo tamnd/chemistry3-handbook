@@ -1,0 +1,50 @@
+# B3, chapter 13. The entry 4UV3 of the Protein Data Bank: the pore CsgG, nine chains. The still picture is figs/B3/b3-13-turn-the-pore.py.
+# The free width of 0.93 nm was measured in the entry: 1.27 nm from atom centre to atom centre, less the size of two atoms.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 10
+  - key: show
+    label: {en: "Show: 0 all, 1 without four chains, 2 the hole", vi: "Hiện: 0 tất cả, 1 bỏ bốn chuỗi, 2 lỗ hẹp"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: along
+    label: {en: "Angle between your view and the axis of the pore", vi: "Góc giữa hướng nhìn và trục của lỗ"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "Nine threads, one like the other. Turn by 40 degrees, and the picture is the same again."
+    vi: "Chín sợi giống hệt nhau. Xoay 40 độ thì hình lại trùng với chính nó."
+  open:
+    en: "Four chains are taken away. Now you see the room inside, and the orange side chains where it is narrow."
+    vi: "Bốn chuỗi đã được bỏ đi. Giờ bạn thấy khoang bên trong, và các nhánh bên màu cam ở chỗ hẹp."
+  through:
+    en: "You look through the hole. A single strand fits, and a double strand of 2 nm does not."
+    vi: "Bạn đang nhìn xuyên qua lỗ. Mạch đơn lọt được, còn mạch kép rộng 2 nm thì không."
+  hole:
+    en: "Three side chains from each of nine copies, so 27. Tilt until you look along the axis."
+    vi: "Chín bản sao, mỗi bản ba nhánh bên, vậy là 27. Hãy nghiêng cho đến khi bạn nhìn dọc theo trục."
+# The angle is 90 minus the size of the tilt; done again by hand.
+checks:
+  - in: {turn: 20, tilt: 10, show: 0}
+    out: {along: 80, say: side}
+  - in: {turn: 0, tilt: 90, show: 0}
+    out: {along: 0, say: through}
+  - in: {turn: 60, tilt: -20, show: 1}
+    out: {along: 70, say: open}
+  - in: {turn: 0, tilt: 30, show: 2}
+    out: {along: 60, say: hole}

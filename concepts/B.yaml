@@ -984,7 +984,7 @@
   term:
     en: DNA sequencing
     vi: sự giải trình tự DNA
-  home: B3/13-sequencing
+  home: B3/13-sequencing/01-stop-at-a-letter
   prerequisites: [dna-polymerase]
 - id: sequencing-read
   term:
@@ -992,13 +992,13 @@
     vi: đoạn đọc
   forms:
     en: [sequencing reads]
-  home: B3/13-sequencing
+  home: B3/13-sequencing/02-a-film-of-a-thousand-million-dots
   prerequisites: [dna-sequencing]
 - id: sequencing-coverage
   term:
     en: sequencing coverage
     vi: độ phủ khi giải trình tự
-  home: B3/13-sequencing
+  home: B3/13-sequencing/04-how-often-must-you-look
   prerequisites: [sequencing-read]
 - id: crispr
   term:
