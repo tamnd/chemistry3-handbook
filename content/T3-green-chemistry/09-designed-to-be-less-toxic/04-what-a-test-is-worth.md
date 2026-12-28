@@ -19,7 +19,7 @@ $$ \frac{80}{260} = 0.308, $$
 about 31 percent. The molecule the test shouted at is more likely harmless than harmful. The number has a name.
 
 ::: definition def:dlt-predictive-value (Predictive value of a yes) {lean="none: a definition, with nothing to prove"}
-The **predictive value of a yes** is the share of the molecules a test calls harmful that truly are harmful. Write $f$ for how often it *finds* harm (the share of harmful molecules it calls harmful), $c$ for how often it *clears* the harmless (the share of harmless it calls harmless), and $s$ for how common harm is (the share of all molecules that are harmful). Then the predictive value of a yes is the count of true alarms over the count of all alarms.
+The **predictive value of a test** for a *yes* is the share of the molecules it calls harmful that truly are harmful. Write $f$ for how often it *finds* harm (the share of harmful molecules it calls harmful), $c$ for how often it *clears* the harmless (the share of harmless it calls harmless), and $s$ for how common harm is (the share of all molecules that are harmful). Then the predictive value of a yes is the count of true alarms over the count of all alarms.
 :::
 
 Putting the four counts into symbols gives the rule you will reach for every time.

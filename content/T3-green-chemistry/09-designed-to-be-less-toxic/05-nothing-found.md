@@ -30,7 +30,7 @@ So the honest shape of a *no* is a bound, not a zero. "We ran twenty tests and f
 
 ## And most substances are never tested
 
-There is a last, larger silence. For a yes or a no to mean anything, a test had to be run, and for a great many substances none has been. When Judson and others gathered what the public record held on 9912 chemicals in the environment, drawing on more than two hundred sources, about a third had nothing at all, and only about a quarter had high-quality studies of their harm.
+There is a last, larger silence. For a yes or a no to mean anything, a test had to be run, and for a great many substances none has been. When Judson and others gathered what the public record held on 9912 chemicals in the environment, drawing on more than two hundred sources, about a third had nothing at all, and only about a quarter had high-quality studies of their harm [@judson2009].
 
 ::: figure fig:dlt-known-and-not-known {fig=t3-09-known-and-not-known width=1}
 Of 9912 chemicals in the environment, about a quarter had high-quality studies of their harm, a middle part had some information, and about a third had little or none in any public source. Counted by Judson and others 2009. A drawing.

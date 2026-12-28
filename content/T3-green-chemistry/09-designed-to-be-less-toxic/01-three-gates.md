@@ -2,7 +2,7 @@
 title: Three gates
 ---
 
-Harm from a molecule is not one event. It is a chain of three, and the chain breaks if any one link is missing. The molecule must **reach** a person. It must be **taken up**, past the skin or the wall of the gut or the lung, into the body. And once inside it must **act** on something there. Reach, uptake, act. Between each pair stands the small word *and*.
+Harm from a molecule is not one event. It is a chain of three, and the chain breaks if any one link is missing. The molecule must *reach* a person. It must be *taken up*, past the skin or the wall of the gut or the lung, into the body. And once inside it must *act* on something there. Reach, uptake, act. Between each pair stands the small word *and*.
 
 ::: figure fig:dlt-gate-by-gate {fig=t3-09-gate-by-gate width=1}
 The three gates in a row. A molecule does harm only if it passes the first *and* the second *and* the third. Close any one gate, and the molecule is quiet, even when it has not changed. A drawing.
