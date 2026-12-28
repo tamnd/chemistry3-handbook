@@ -21,7 +21,7 @@ Bạn cần 60 mảnh giấy vuông, cỡ móng tay cái, một tờ giấy, ké
 - **Vật nhỏ.** Mảnh giấy có thể lọt vào miệng trẻ nhỏ. Không có trẻ dưới sáu tuổi và không có con vật nào trong phòng. Hãy đếm đủ 60 mảnh trước khi làm và đếm lại khi xong.
 - **Kéo thì sắc.** Hãy cắt trên bàn và hướng lưỡi kéo ra xa các ngón tay.
 - *Không ăn và không đun thứ gì,* nên bạn không cần kính bảo hộ.
-- **Bỏ đi:** các mảnh giấy và tờ giấy cho vào thùng giấy, hoặc cất vào phong bì để dùng lần sau.
+- **Bỏ đi:** các mảnh giấy và tờ giấy cho vào thùng rác dành cho giấy, hoặc cất vào phong bì để dùng lần sau.
 - *Nếu có người nuốt phải một mảnh giấy và bị ho hoặc khó thở,* hãy gọi số cấp cứu của nước bạn ngay (@sec:b2-first-aid). **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113.
 
 :::
