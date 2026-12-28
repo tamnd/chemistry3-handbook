@@ -58,7 +58,7 @@ What does the number mean? Put $\varepsilon = 1$ into the equation. $E$ is the s
 
 *The stress.* The area is $\tfrac{\pi}{4}\times1.00^2 = \qty{0.785}{mm^2}$. So $\sigma = 98.1/0.785 = \qty{125}{MPa}$.
 
-*The strain.* $\varepsilon = \sigma/E = 125/200\,000 = 0.00062$, or 0.062 percent.
+*The strain.* $\varepsilon = \sigma/E = 125/200{,}000 = 0.00062$, or 0.062 percent.
 
 *The way.* $\Delta L = 0.00062\times\qty{2.00}{m} = \qty{1.25}{mm}$.
 

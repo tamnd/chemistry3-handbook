@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 29,832 |
+| undergraduate | 48 | 30,106 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 109,591 |
+| total | 248 | 109,865 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,624 |
 | [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 12,120 |
-| [M Polymers and materials](M-materials.md) | 24 | 10,536 |
+| [M Polymers and materials](M-materials.md) | 24 | 10,810 |
 | [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 9,101 |
 | [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,988 |
 | [X Frontiers](X-frontiers.md) | 9 | 3,660 |
@@ -137,7 +137,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 556 |
 | [T4](T-technology.md#t4-industrial-chemistry) | Industrial Chemistry | T1, I1, O2 |  |  | 706 |
 
-### Year 4 (14 volumes, 7,020 pages)
+### Year 4 (14 volumes, 7,294 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -151,7 +151,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [B4](B-biochemistry.md#b4-chemical-biology) | Chemical Biology | B3, O2 |  |  | 440 |
 | [B5](B-biochemistry.md#b5-medicinal-chemistry) | Medicinal Chemistry | B2, O3 |  |  | 460 |
 | [M2](M-materials.md#m2-solid-state-chemistry) | Solid State Chemistry | I2, P3 | A3 |  | 692 |
-| [M3](M-materials.md#m3-materials-chemistry) | Materials Chemistry | M1, M2 |  |  | 460 |
+| [M3](M-materials.md#m3-materials-chemistry) | Materials Chemistry | M1, M2 |  |  | 734 |
 | [E4](E-environment-food.md#e4-geochemistry) | Geochemistry | I1, P3 |  |  | 420 |
 | [T5](T-technology.md#t5-catalysis) | Catalysis | I2, O3 |  |  | 420 |
 | [T6](T-technology.md#t6-chemical-reaction-engineering) | Chemical Reaction Engineering | T2, P4 | C1 |  | 626 |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m3-03-check-sort-questions from figs/M3/m3-03-questions.py, function sort; fig:lok-check-sort -->
-<metadata id="m3-figure">{"name": "m3-03-check-sort-questions", "source": "figs/M3/m3-03-questions.py", "function": "sort", "labels": ["fig:lok-check-sort"], "sha256": "b6d04d50703dec061199da9f9562c71236f3dd721ce53409949d6e0141de494d", "kind": "drawing", "alt": "A table with five questions on the left and four empty columns: lines of a powder, X-ray lines of the elements, picture, and balance in an oven."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-check-sort-questions", "source": "figs/M3/m3-03-questions.py", "function": "sort", "labels": ["fig:lok-check-sort"], "sha256": "1645c0dec1f44d007a4acd0b3dd72d36e404e74dd79bd8e13540a65228195430", "kind": "drawing", "alt": "A table with five questions on the left and four empty columns: lines of a powder, X-ray lines of the elements, picture, and balance in an oven."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -408,20 +408,19 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-25" x="65.389" y="150.465"/>
 <use xlink:href="#glyph-0-36" x="69.548" y="150.465"/>
+<use xlink:href="#glyph-0-22" x="73.708" y="150.465"/>
+<use xlink:href="#glyph-0-36" x="75.675" y="150.465"/>
+<use xlink:href="#glyph-0-36" x="79.835" y="150.465"/>
+<use xlink:href="#glyph-0-36" x="83.994" y="150.465"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-36" x="75.944" y="150.465"/>
-<use xlink:href="#glyph-0-36" x="80.103" y="150.465"/>
-<use xlink:href="#glyph-0-36" x="84.263" y="150.465"/>
+<use xlink:href="#glyph-0-17" x="90.39" y="150.465"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="90.658" y="150.465"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="95.042" y="150.465"/>
-<use xlink:href="#glyph-0-0" x="99.55" y="150.465"/>
-<use xlink:href="#glyph-0-13" x="101.911" y="150.465"/>
-<use xlink:href="#glyph-0-4" x="104.738" y="150.465"/>
-<use xlink:href="#glyph-0-24" x="108.227" y="150.465"/>
+<use xlink:href="#glyph-0-5" x="94.773" y="150.465"/>
+<use xlink:href="#glyph-0-0" x="99.282" y="150.465"/>
+<use xlink:href="#glyph-0-13" x="101.643" y="150.465"/>
+<use xlink:href="#glyph-0-4" x="104.47" y="150.465"/>
+<use xlink:href="#glyph-0-24" x="107.958" y="150.465"/>
 </g>
 </svg>

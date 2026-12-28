@@ -103,7 +103,7 @@ Total: 15 volumes, 9,666 pages.
 | 2 | M2 Solid State Chemistry | 692 | 26 | I2, P3 |
 | 3 | O4 Organic Synthesis | 480 | 24 | O3, A2 |
 | 4 | Q2 Computational Chemistry | 440 | 23 | P6, F5 |
-| 5 | M3 Materials Chemistry | 460 | 23 | M1, M2 |
+| 5 | M3 Materials Chemistry | 734 | 23 | M1, M2 |
 | 6 | I3 Organometallic Chemistry | 440 | 14 | I2, O2 |
 | 7 | T6 Chemical Reaction Engineering | 626 | 11 | T2, P4 |
 | 8 | P10 Nuclear and Radiochemistry | 400 | 10 | P4, A1 |
@@ -114,7 +114,7 @@ Total: 15 volumes, 9,666 pages.
 | 13 | T5 Catalysis | 420 | 8 | I2, O3 |
 | 14 | O5 Heterocyclic Chemistry | 420 | 6 | O3 |
 
-Total: 14 volumes, 7,020 pages.
+Total: 14 volumes, 7,294 pages.
 
 ### Phase 7: graduate
 

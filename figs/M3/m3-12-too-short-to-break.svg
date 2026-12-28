@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure m3-12-too-short-to-break from figs/M3/m3-12-too-short-to-break.py, function three; fig:ply-short -->
-<metadata id="m3-figure">{"name": "m3-12-too-short-to-break", "source": "figs/M3/m3-12-too-short-to-break.py", "function": "three", "labels": ["fig:ply-short"], "sha256": "017821e28134230f11a4e04c14e2eede372daadb9a4b65c139e67e7e2ba9e98e", "kind": "graph", "alt": "The stress along three fibres, as a share of their strength. A fibre of a quarter of the critical length: a small triangle up to a quarter. One critical length: a triangle that just reaches the strength in the middle. Four critical lengths: a rise, a long flat top at the strength, a fall. The dashed level line is the strength."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-too-short-to-break", "source": "figs/M3/m3-12-too-short-to-break.py", "function": "three", "labels": ["fig:ply-short"], "sha256": "d70d6dc262d516df708ef78652e3803b87f965e65092d82bd6a1543f7a875427", "kind": "graph", "alt": "The stress along three fibres, as a share of their strength. A fibre of a quarter of the critical length: a small triangle up to a quarter. One critical length: a triangle that just reaches the strength in the middle. Four critical lengths: a rise, a long flat top at the strength, a fall. The dashed level line is the strength."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

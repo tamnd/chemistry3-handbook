@@ -16,7 +16,7 @@ def views(c):
     r = program().rupture()
     assert len(r) == 23
     col = {650: PULL, 700: CERAMIC, 750: CRACK}
-    at = logs(c, (1.5, 1.7, 6.6, 7.1), (100, 1e5), (0, 500), ((2, "100"), (3, "1000"), (4, "10 000"), (5, "")), (0, 100, 200, 300, 400, 500), "hours until it breaks", "stress in MPa", log=False)
+    at = logs(c, (1.5, 1.7, 6.6, 7.1), (100, 1e5), (0, 500), ((2, "100"), (3, "1000"), (4, "10,000"), (5, "")), (0, 100, 200, 300, 400, 500), "hours until it breaks", "stress in MPa", log=False)
     to = plot(c, (8.0, 1.7, 13.0, 7.1), (20, 26), (0, 500), range(20, 26, 1), (0, 100, 200, 300, 400, 500), "the number $P$, in thousands", "stress in MPa", grid=True)
     for T in col:
         pts = [(h, s) for k, s, h in r if round(k - 273.15) == T]

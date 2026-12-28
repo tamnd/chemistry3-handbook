@@ -11,3 +11,4 @@ open: true
 note: "Read in Europe PMC (PMC13607754). CC BY. The authors warn that the step from 135 to 100 degrees Celsius crosses a second melting near 125."
 uses:
   M3/13: "Oven tests of a plastic, the factor to a lower temperature and its danger; the data set M3/fatigue-naca."
+  M3/99: "A line in the list of the data, on the page of credits."
