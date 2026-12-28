@@ -1,0 +1,15 @@
+key: zuorro2021
+type: article
+authors: [Antonio Zuorro]
+title: "Water Activity Prediction in Sugar and Polyol Systems Using Theoretical Molecular Descriptors"
+journal: "International Journal of Molecular Sciences"
+volume: 22
+number: "20"
+pages: "11044"
+year: 2021
+doi: 10.3390/ijms222011044
+url: https://doi.org/10.3390/ijms222011044
+open: true
+note: "Fits the constant of Norrish to measured water activities: 6.777 for sucrose, 2.920 for glucose and 2.351 for fructose. The equation holds up to about 60 percent of sucrose by mass."
+uses:
+  E3/01: "The equation of Norrish and its constants for three sugars."

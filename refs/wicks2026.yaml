@@ -1,0 +1,15 @@
+key: wicks2026
+type: article
+authors: [Cameron J. Wicks, Bradley W. Bolling, Kailey E. Komnick, Richard W. Hartel]
+title: "Polyphenols Affect Physicochemical Properties of Ice Cream"
+journal: "Journal of Food Science"
+volume: 91
+number: "11"
+pages: "e71634"
+year: 2026
+doi: 10.1111/1750-3841.71634
+url: https://doi.org/10.1111/1750-3841.71634
+open: true
+note: "Measures the ice crystals of an ice cream while its freezer swings between −9.4 and −14.3 °C. Without an addition the mean size went from 36.4 µm to 67.9 µm in four weeks."
+uses:
+  E3/01: "The size of ice crystals in a freezer that gets warmer and colder."

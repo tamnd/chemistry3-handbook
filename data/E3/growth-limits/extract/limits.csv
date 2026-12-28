@@ -1,0 +1,16 @@
+microbe,lowest_water_activity,note
+Campylobacter jejuni,0.987,
+Clostridium botulinum E and non-proteolytic B and F,0.97,
+Vibrio cholerae,0.97,
+Shigella,0.96,
+Vibrio vulnificus,0.96,
+Escherichia coli,0.95,pathogenic strains
+Yersinia enterocolitica,0.945,
+Salmonella,0.94,
+Vibrio parahaemolyticus,0.94,
+Clostridium botulinum A and proteolytic B and F,0.935,
+Clostridium perfringens,0.93,
+Bacillus cereus,0.92,
+Listeria monocytogenes,0.92,
+Staphylococcus aureus growth,0.83,
+Staphylococcus aureus toxin,0.85,the poison is made
