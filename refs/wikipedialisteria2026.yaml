@@ -1,0 +1,11 @@
+key: wikipedialisteria2026
+type: web
+title: "Listeria monocytogenes"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Listeria_monocytogenes
+accessed: 2026-12-28
+open: true
+note: "The version of 18 November 2026. A bacterium that grows in the cold, and foods in which it was found."
+uses:
+  E3/11: "Growth in a refrigerator, and soft cheese."

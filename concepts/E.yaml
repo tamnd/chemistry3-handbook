@@ -691,7 +691,7 @@
     vi: thời gian giảm mười lần
   forms:
     en: [decimal reduction times, D value]
-  home: E3/11-preserving
+  home: E3/11-preserving/02-a-tenth-each-time
   prerequisites: [half-life]
 - id: z-value
   term:
@@ -699,7 +699,7 @@
     vi: giá trị z
   forms:
     en: [z values]
-  home: E3/11-preserving
+  home: E3/11-preserving/03-nine-degrees-more
   prerequisites: [d-value]
 - id: f-value
   term:
@@ -707,7 +707,7 @@
     vi: giá trị F
   forms:
     en: [F values]
-  home: E3/11-preserving
+  home: E3/11-preserving/03-nine-degrees-more
   prerequisites: [z-value]
 - id: hurdle
   term:
@@ -715,7 +715,7 @@
     vi: rào cản
   forms:
     en: [hurdles]
-  home: E3/11-preserving
+  home: E3/11-preserving/06-many-low-hurdles
   prerequisites: [water-activity]
 - id: starter-culture
   term:
