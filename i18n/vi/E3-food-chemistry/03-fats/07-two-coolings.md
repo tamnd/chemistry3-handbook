@@ -55,7 +55,7 @@ Kế hoạch của bài thực hành. Hai cốc chỉ khác nhau từ sau bướ
 10. Ấn từ dưới lên để đẩy mỗi miếng ra khỏi cốc, và cho nó trượt vào một túi riêng. Đóng các túi lại.
 11. *Độ bóng.* Giữ các túi cạnh nhau dưới một ngọn đèn. Cho mỗi miếng một số từ 0, xỉn, đến 3, như gương.
 12. *Tiếng tách.* Đưa túi lại gần tai và bẻ miếng sô-cô-la qua lớp túi cho đến khi nó gãy. Có tiếng không? Cạnh có thẳng không?
-13. *Nóng chảy.* Lấy một phần to bằng hạt đậu, vẫn ở trong túi, giữa hai ngón tay. Đếm số giây cho đến khi bạn ấn dẹt được nó. Làm với A, B và C bằng cùng hai ngón tay ấy, và giữa hai lần thì đợi một phút.
+13. *Nóng chảy.* Lấy một phần to bằng viên bi nhỏ, vẫn ở trong túi, giữa hai ngón tay. Đếm số giây cho đến khi bạn ấn dẹt được nó. Làm với A, B và C bằng cùng hai ngón tay ấy, và giữa hai lần thì đợi một phút.
 
 | Miếng | Độ bóng, 0 đến 3 | Tiếng và cạnh | Số giây đến khi dẹt |
 | --- | --- | --- | --- |

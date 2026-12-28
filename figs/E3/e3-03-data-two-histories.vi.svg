@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e3-03-data-two-histories from figs/E3/e3-03-endings.py, function histories; fig:snp-histories -->
-<metadata id="m3-figure">{"name": "e3-03-data-two-histories", "source": "figs/E3/e3-03-endings.py", "function": "histories", "labels": ["fig:snp-histories"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "graph", "sidecar": "1bf7355ee11547138d33f3d366b82eb45b7182ecc005a7da701143ef2ff9758e", "alt": "Four pairs of bars, the heat in joules that melts one gram of cocoa butter. With no rest, held at 0, 5, 15 and 25 degrees: 89, 96, 102 and 55. Rested for 40 hours at 26 degrees: 140, 148, 134 and 130. Below the bars stand the crystals: alpha, then beta prime, then beta for the first, and beta each time for the second."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-data-two-histories", "source": "figs/E3/e3-03-endings.py", "function": "histories", "labels": ["fig:snp-histories"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "graph", "sidecar": "dd7c8e8ff8acb8b43b39fd787bdcc58310534cdb8dfc01adeb4ddaf6cec5516b", "alt": "Four pairs of bars, the heat in joules that melts one gram of cocoa butter. With no rest, held at 0, 5, 15 and 25 degrees: 89, 96, 102 and 55. Rested for 40 hours at 26 degrees: 140, 148, 134 and 130. Below the bars stand the crystals: alpha, then beta prime, then beta for the first, and beta each time for the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

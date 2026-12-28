@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e3-03-problem-two-fats from figs/E3/e3-03-endings.py, function two_fats; fig:snp-tropics -->
-<metadata id="m3-figure">{"name": "e3-03-problem-two-fats", "source": "figs/E3/e3-03-endings.py", "function": "two_fats", "labels": ["fig:snp-tropics"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "graph", "sidecar": "1bf7355ee11547138d33f3d366b82eb45b7182ecc005a7da701143ef2ff9758e", "alt": "The solid share of two fats at 20, 25, 30, 35 and 40 degrees. P has 75, 65, 40, 2 and 0 percent. Q has 85, 80, 70, 45 and 5 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-problem-two-fats", "source": "figs/E3/e3-03-endings.py", "function": "two_fats", "labels": ["fig:snp-tropics"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "graph", "sidecar": "dd7c8e8ff8acb8b43b39fd787bdcc58310534cdb8dfc01adeb4ddaf6cec5516b", "alt": "The solid share of two fats at 20, 25, 30, 35 and 40 degrees. P has 75, 65, 40, 2 and 0 percent. Q has 85, 80, 70, 45 and 5 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

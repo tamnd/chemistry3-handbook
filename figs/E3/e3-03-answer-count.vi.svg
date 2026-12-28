@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.33pt" height="165.96pt" viewBox="0 0 360.33 165.96">
 <!-- figure e3-03-answer-count from figs/E3/e3-03-endings.py, function answer; fig:snp-count-all -->
-<metadata id="m3-figure">{"name": "e3-03-answer-count", "source": "figs/E3/e3-03-endings.py", "function": "answer", "labels": ["fig:snp-count-all"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "drawing", "sidecar": "1bf7355ee11547138d33f3d366b82eb45b7182ecc005a7da701143ef2ff9758e", "alt": "Three rows with six fats each. Each fat is written with three letters. The middle letter is P in the first row, S in the second and O in the third. The outer pairs in the six columns are P P, S S, O O, P S, P O and S O."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-answer-count", "source": "figs/E3/e3-03-endings.py", "function": "answer", "labels": ["fig:snp-count-all"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "drawing", "sidecar": "dd7c8e8ff8acb8b43b39fd787bdcc58310534cdb8dfc01adeb4ddaf6cec5516b", "alt": "Three rows with six fats each. Each fat is written with three letters. The middle letter is P in the first row, S in the second and O in the third. The outer pairs in the six columns are P P, S S, O O, P S, P O and S O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e3-03-problem-three-powders from figs/E3/e3-03-endings.py, function powders; fig:snp-powders -->
-<metadata id="m3-figure">{"name": "e3-03-problem-three-powders", "source": "figs/E3/e3-03-endings.py", "function": "powders", "labels": ["fig:snp-powders"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "spectrum", "sidecar": "1bf7355ee11547138d33f3d366b82eb45b7182ecc005a7da701143ef2ff9758e", "alt": "Three lines of X-ray strength against the angle from 1 to 3 degrees, one above the other. Powder 1 has one peak at 1.96 degrees. Powder 2 has a tall peak at 1.38 and a small one at 2.75 degrees. Powder 3 has three peaks, at 1.38, 1.96 and 2.75 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-problem-three-powders", "source": "figs/E3/e3-03-endings.py", "function": "powders", "labels": ["fig:snp-powders"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "spectrum", "sidecar": "dd7c8e8ff8acb8b43b39fd787bdcc58310534cdb8dfc01adeb4ddaf6cec5516b", "alt": "Three lines of X-ray strength against the angle from 1 to 3 degrees, one above the other. Powder 1 has one peak at 1.96 degrees. Powder 2 has a tall peak at 1.38 and a small one at 2.75 degrees. Powder 3 has three peaks, at 1.38, 1.96 and 2.75 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

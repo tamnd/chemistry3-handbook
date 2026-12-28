@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e3-03-summary-packing from figs/E3/e3-03-endings.py, function summary; fig:snp-summary -->
-<metadata id="m3-figure">{"name": "e3-03-summary-packing", "source": "figs/E3/e3-03-endings.py", "function": "summary", "labels": ["fig:snp-summary"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "drawing", "sidecar": "1bf7355ee11547138d33f3d366b82eb45b7182ecc005a7da701143ef2ff9758e", "alt": "Four pictures joined by arrows. A fat molecule as a tuning fork; a stack of forks three chains thick; long crystals that lie close together; and a bar that broke with a clean edge."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-summary-packing", "source": "figs/E3/e3-03-endings.py", "function": "summary", "labels": ["fig:snp-summary"], "sha256": "407c5481ac39f1aa89ebc1a6817c966811798ac85d79c1369e322dbeadf6d146", "kind": "drawing", "sidecar": "dd7c8e8ff8acb8b43b39fd787bdcc58310534cdb8dfc01adeb4ddaf6cec5516b", "alt": "Four pictures joined by arrows. A fat molecule as a tuning fork; a stack of forks three chains thick; long crystals that lie close together; and a bar that broke with a clean edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
