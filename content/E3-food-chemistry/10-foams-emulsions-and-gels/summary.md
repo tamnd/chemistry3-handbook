@@ -11,7 +11,7 @@ Eight soft foods, sorted by what is in small pieces and what is outside. Below e
 - *A skin, not a solution.* The oil in a mayonnaise is oil in drops. Lecithin and protein lie around each drop and keep it from joining (@sec:yol-skin).
 - *Small drops have a large area.* $A = 3V/r$: a cup of oil in drops of 3 µm has 400 m². One yolk has five times the skin for it (@law:yol-area, @sec:yol-enough).
 - *Four ways to end.* Rise, stick, join, feed. Only joining breaks the skin (@fig:yol-four-ways).
-- *Rising goes with the square of the size.* Milk from the shop has no cream on top, because its drops are ten times smaller (@law:yol-creaming).
+- *Rising goes with the square of the size.* Milk from the shop has no cream on top, because its drops are five to ten times smaller (@law:yol-creaming).
 - *A small drop is pressed harder* than a large one, so small ones feed large ones (@law:yol-pressure).
 - *A crowd is stiff.* From about 64 percent of drops on, none can move away, and the mixture stands (@sec:yol-more-oil).
 - *A foam needs a net.* In egg white it is protein, and heat makes it firm. In cream it is fat that has joined half-way, and warmth takes it away (@sec:yol-warm-or-cold).
