@@ -28,13 +28,13 @@ def way(c):
             c.path([(5.5, y + 1.42), (5.5, y + 0.25), (7.0, y + 0.25)], color=LINE, width=0.9)
             c.path([(5.5 + 1.4 * i / 30, y + 0.25 + 1.1 * f(i / 30)) for i in range(31)], color=REAL, width=2.0)
         if kind in ("tube", "both"):
-            tube(c, 7.9 if kind == "tube" else 8.95, y + 0.8, length=1.0 if kind == "tube" else 0.6, h=0.4, reach=0.12, left=lambda s: math.exp(-2 * s))
+            tube(c, 7.9 if kind == "tube" else 9.05, y + 0.8, length=1.0 if kind == "tube" else 0.55, h=0.4, reach=0.12, left=lambda s: math.exp(-2 * s))
         if kind in ("both", "two", "tank"):
             tank(c, {"both": 7.6, "two": 7.75, "tank": 8.3}[kind], y + 0.17, w=0.75, h=0.75, reach=0.22, stir=False, arrows=False, left=0.35)
         if kind == "two":
             tube(c, 8.75, y + 0.5, length=0.75, h=0.35, reach=0.12, left=lambda s: 0.35 - 0.3 * s)
         if kind == "both":
-            words(c, 8.62, y + 0.75, "or")
+            words(c, 8.5, y + 0.75, "or")
         if kind == "batch":
             batch(c, 8.3, y + 0.22, w=0.85, h=0.95, stir=False)
         words(c, 9.75, y + 0.8, pick, pos="right", colour={"tube": TUBE, "tank": TANK}.get(kind, "ink"))

@@ -68,7 +68,7 @@ A tube has a reaction of second order with $\mathrm{Da} = kc_0\tau = 2$. Cut it 
 - *Symbols:* with the rate at the start of a slice, the share $s$ becomes $s - 0.4s^2$. What does it become with the rate at the end?
 - *Curve:* compute both rows of a table and draw them with the true curve $s = 1/(1+\mathrm{Da})$. Where does the true end lie between your two ends?
 - *Particles:* begin with 100 A in the first slice. How many have reacted after each slice in the first row? Why do these numbers get smaller faster than for first order?
-- *(d)* How can you see from the two rows alone that five slices are too few?
+- *(d)* How can you see from nothing but the two rows that five slices are too few?
 :::
 
 ::: exercise exr:tnk-washing-up {level=2 kind=estimation}

@@ -41,7 +41,7 @@ Cover this part until you have your numbers.
 | curve 2, tank | 18 | 49 | 99 |
 | curve 2, tube | 24 | 37 | 45 |
 
-*With the cut at 0.4* the tank of curve 2 has 14.5 squares and the tube 16.8. The sum is 31, less than each of them needs alone. The best cut is at 0.44. It saves a tenth of a square, and no pencil can see this.
+*With the cut at 0.4* the tank of curve 2 has 14.5 squares and the tube 16.8. The sum is 31, less than either vessel needs by itself. The best cut is at 0.44. It saves a tenth of a square, and no pencil can see this.
 
 *How exact are you?* A careful counter is right within one or two squares. That is 5 or 10 percent, and in the first week of a project nobody knows a rate better than that.
 

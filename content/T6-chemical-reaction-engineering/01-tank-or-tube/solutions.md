@@ -43,19 +43,61 @@ title: Answers
 ## First steps
 
 ::: answer exr:tnk-one-and-four
-*(a)* 0.50 and 0.632. *(b)* 0.80 and 0.982. *(c)* 0.040 mol/L in the tank, 0.0037 mol/L in the tube. *(d)* By a factor of 11.
+*(a)* 0.50 and 0.632. *(b)* 0.80 and 0.982. *(c)* 0.040 and 0.0037 mol/L. *(d)* By a factor of 11.
+:::
+
+::: solution exr:tnk-one-and-four
+*(a)* and *(b)* @eq:tnk-tank-first gives $1/2$ and $4/5$. @eq:tnk-tube-first gives $1-\mathrm{e}^{-1} = 0.632$ and $1-\mathrm{e}^{-4} = 0.982$.
+
+*(c)* What is left is one fifth of 0.20 mol/L in the tank, 0.040. In the tube it is $0.0183\times0.20 = \qty{0.0037}{mol/L}$.
+
+*(d)* $0.200/0.0183 = 11$.
+
+*Look back.* 80 and 98 percent look like neighbours. What is left over does not.
 :::
 
 ::: answer exr:tnk-batch-for-a-tube
-*(a)* 36 L. *(b)* No. The 12 minutes belong to a mixture that begins rich. For first order, $kt = \ln(1/0.3) = 1.20$, so $k = \qty{0.100}{min^{-1}}$. A tank needs $0.7/0.3 = 2.33$ chances, and this is 23 minutes or 70 L. *(c)* The temperature, the light at each place, and what else is in the water. For an order other than one also the concentration of the dye. *(d)* The volume is four times as large, so each slice stays 48 minutes. For first order $0.3^4 = 0.008$ of the dye is left. But a wide tube is darker in the middle, so *(c)* is broken.
+*(a)* 36 L. *(b)* No. For first order it needs 70 L. *(c)* Temperature, light, and what else is in the water. *(d)* The time becomes 48 minutes, and much less dye is left.
+:::
+
+::: solution exr:tnk-batch-for-a-tube
+*(a)* 12 minutes at 3 L/min bring 36 L.
+
+*(b)* The 12 minutes belong to a mixture that begins rich and gets thin. A tank is thin all the time. For first order $kt = \ln(1/0.3) = 1.20$, so $k = \qty{0.100}{min^{-1}}$. A tank needs $0.7/0.3 = 2.33$ chances. This takes 23 minutes and 70 L.
+
+*(c)* The temperature, the light at each place, and what else is in the water. For an order other than one also the concentration of the dye in the feed.
+
+*(d)* The volume is four times as large, so each slice stays for 48 minutes. For first order $0.3^4 = 0.008$ of the dye is left. But light gets less far into a wide tube, so *(c)* is broken, and the true number is larger.
+
+*Look back.* A time from a flask is worth something only together with the list of *(c)*.
 :::
 
 ::: answer exr:tnk-units
-*(a)* mol/(L min), 1/min and L/(mol min). *(b)* $r_0 = kc_0^{\,n}$, so $\mathrm{Da} = \tau k c_0^{\,n}/c_0 = kc_0^{\,n-1}\tau$. The unit of $k$ is always (mol/L)$^{1-n}$/min, and the two other factors take it away. *(c)* Nothing is wrong. He needs the concentration of the feed. With 1 mol/L it is $\mathrm{Da} = 3$, and with 0.01 mol/L only 0.03.
+*(a)* mol/(L min), 1/min and L/(mol min). *(b)* See the solution. *(c)* Nothing is wrong, but the concentration of the feed is missing.
+:::
+
+::: solution exr:tnk-units
+*(a)* The rate is always in mol/(L min). Divide by nothing, by mol/L or by (mol/L)$^2$.
+
+*(b)* $r_0 = kc_0^{\,n}$, so $\mathrm{Da} = \tau kc_0^{\,n}/c_0 = kc_0^{\,n-1}\tau$. The unit of $k$ is (mol/L)$^{1-n}$/min. The factor $c_0^{\,n-1}$ takes the first part away, and $\tau$ the minutes.
+
+*(c)* For second order $k\tau$ has the unit L/mol, so the line is fine. With 1 mol/L in the feed $\mathrm{Da} = 3$. With 0.01 mol/L it is only 0.03, and hardly anything reacts.
+
+*Look back.* A number with a unit is a question that waits for one more number.
 :::
 
 ::: answer exr:tnk-read-the-chances
-*Curve:* 1.5 and 0.9. The gap is widest near 2.5, and it is 20 points there. *Symbols:* $0.6/0.4 = 1.50$ and $\ln(1/0.4) = 0.916$. The gap is $\frac{1}{1+k\tau} - \mathrm{e}^{-k\tau}$, and its slope is zero where $\mathrm{e}^{-k\tau} = 1/(1+k\tau)^2$. At 2.5 the two sides are 0.082 and 0.082. *Particles:* five filled circles for the tank. For the tube 3.7, so draw four.
+*Curve:* 1.5 and 0.9, and the gap is widest near 2.5. *Symbols:* 1.50 and 0.916. *Particles:* five filled circles for the tank and four for the tube.
+:::
+
+::: solution exr:tnk-read-the-chances
+*Curve.* At 2.5 chances the tube has 92 percent and the tank 71. The gap is 20 points.
+
+*Symbols.* $0.6/0.4 = 1.50$ and $\ln(1/0.4) = 0.916$. The gap is $\frac{1}{1+k\tau} - \mathrm{e}^{-k\tau}$. Its slope is zero where $\mathrm{e}^{-k\tau} = 1/(1+k\tau)^2$. At 2.5 both sides are 0.082.
+
+*Particles.* The tank leaves 5.0 of ten, and the tube 3.7. You cannot draw 0.7 of a circle, so draw four, or draw a hundred circles.
+
+*Look back.* With few chances and with many, the two vessels are close to each other. They differ most in the middle.
 :::
 
 ## Two ideas at once
@@ -205,7 +247,7 @@ The product of two numbers with a fixed sum is largest when they are equal.
 
 *(d)* For $b = 0.5$ the bottom is at $X = 0$. The curve only rises, and one tube is best. In words: you bring the helpers with the feed, so nobody has to wait for them. A recycle can do this.
 
-*(e)* The tank needs $0.444\times3.60 = 1.60$, the tube behind it 2.31. Together 3.91, and one tube alone needs 4.51. For $b = 0.01$ the numbers are 4.17 and 6.80.
+*(e)* The tank needs $0.444\times3.60 = 1.60$, the tube behind it 2.31. Together 3.91, and one tube by itself needs 4.51. For $b = 0.01$ the numbers are 4.17 and 6.80.
 
 *Look back.* The poorer the feed is in helpers, the more the tank is worth.
 :::

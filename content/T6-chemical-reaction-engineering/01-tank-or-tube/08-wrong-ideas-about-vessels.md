@@ -35,7 +35,7 @@ There is a true part in the wrong idea. If the reaction is so fast that it is ov
 
 **Why it feels right.** Two ovens bake twice as many loaves. Two workers dig nearly twice as much.
 
-**What is wrong.** Two ovens get twice as much dough. Here the feed stays the same, and only the vessel grows. The new litre gets what the old one has left over. For first order, a tank of twice the volume goes from 60 percent to 75, and a tube of twice the length from 60 to 84 (@eq:tnk-tank-first, @eq:tnk-tube-first).
+**What is wrong.** Two ovens get twice as much dough. Here the feed stays the same, and only the vessel grows (@sec:tnk-twice-the-pot). The new litre gets what the old one has left over. For first order, a tank of twice the volume goes from 60 percent to 75, and a tube of twice the length from 60 to 84 (@eq:tnk-tank-first, @eq:tnk-tube-first).
 
 **A test.** What must you change together with the volume, so that you do get twice the product at the same conversion?
 :::
