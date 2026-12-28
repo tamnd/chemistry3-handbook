@@ -23,7 +23,7 @@ chbFigure("cbr-turns-to-grams", (function () {
       out += '<path d="M' + X0 + " " + t.f2(py(log(grams(1, v.mass)))) + "L" + X1 + " " + t.f2(py(log(grams(5, v.mass)))) + '" style="fill:none;stroke:' + ink(MASS) + ';stroke-width:2.2"/>';
       var x = px(v.power), y = py(log(m.grams)), right = v.power > 3.6;
       out += '<path d="M' + t.f2(x) + " " + Y0 + "V" + t.f2(y) + '" style="fill:none;stroke:' + ink(MASS) + ';stroke-width:1;stroke-dasharray:3 3"/><circle cx="' + t.f2(x) + '" cy="' + t.f2(y) + '" r="6" style="fill:' + MASS + '"/>';
-      out += text(Math.round(x + (right ? 8 : 10)), Math.round(y - 10), short(m.grams) + " g", right ? "end" : "start", MASS);
+      out += text(Math.round(x + (right ? 8 : 10)), Math.round(y - (right ? 25 : 10)), short(m.grams) + " g", right ? "end" : "start", MASS);
       out += text(X0 - 50, 296, vi ? "đá phía sau kim loại" : "rock behind the metal", "start", GONE);
       out += '<rect x="' + (X0 - 50) + '" y="304" width="' + t.f2(Math.max(m.rock / 42600 * 420, 1)) + '" height="16" style="fill:' + GONE + ";fill-opacity:.3;stroke:" + ink(GONE) + '"/>';
       return out + text(X1, 296, m.rock.toFixed(m.rock < 10 ? 1 : 0) + " kg", "end", GONE);
