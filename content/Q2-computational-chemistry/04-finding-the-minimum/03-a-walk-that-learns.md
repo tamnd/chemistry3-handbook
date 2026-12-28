@@ -60,7 +60,7 @@ $$ 2202\,s_x - 1814\,s_y = 16.83, \qquad -1814\,s_x + 2195\,s_y = 16.42. $$
 
 *Check in the first equation.* $(2202 - 1814) \times 0.0432 = 16.8$. It fits.
 
-*Compare.* The new place is (−0.5568, 1.4432). The bottom lies at (−0.5582, 1.4417). You were 0.059 away, and now it is 0.002. A step along the slope with the best factor would have left you with more than half of the way.
+*Compare.* The new place is (−0.5568, 1.4432). The bottom lies at (−0.5582, 1.4417). You were 0.059 away, and now it is 0.002. The largest factor that the steep side allows in @ex:min-step-too-long, 0.00045, would have left you with 82 percent of the way.
 :::
 
 ::: figure fig:min-one-jump {fig=q2-04-one-jump-if-it-is-a-bowl width=1}

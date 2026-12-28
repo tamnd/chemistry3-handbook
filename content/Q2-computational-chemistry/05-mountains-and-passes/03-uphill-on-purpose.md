@@ -6,13 +6,13 @@ For ammonia we were lucky. The symmetry told us where the pass is, and we had on
 
 ## Up or down is the wrong question {#sec:sad-up-or-down}
 
-We go back to the test surface of Chapter 4, because there you can check every step by hand (@fig:sad-map). It has three valleys, two passes and no peak. The heights have no unit, and it is no molecule.
+We go back to the test surface of Chapter 4 (@eq:min-muller-brown), because there you can check every step by hand (@fig:sad-map). It has three valleys, two passes and no peak. The heights have no unit, and it is no molecule.
 
 ::: figure fig:sad-map {fig=q2-05-map-of-the-test-surface width=1}
 The test surface of Müller and Brown [@pal2024], with its three valleys and two passes. The short lines at the passes show the two main directions: solid where the ground falls, dashed where it rises.
 :::
 
-The first idea is to turn the rule of Chapter 4 around. If the way against the slope leads into a valley, does the way *along* the slope lead to a pass? We tried it from twelve places close to the left valley. Six walks ran up to the far right corner of the map and six over the upper edge. None came to a pass, and none came near one. The slope points away from the axis of the valley and up the nearest wall. The road to the pass goes along the *bottom* of the valley, where the ground rises least.
+The first idea is to turn the rule of @law:min-steepest around. If the way against the slope leads into a valley, does the way *along* the slope lead to a pass? We tried it from twelve places close to the left valley. Six walks ran up to the far right corner of the map and six over the upper edge. None came to a pass, and none came near one. The slope points away from the axis of the valley and up the nearest wall. The road to the pass goes along the *bottom* of the valley, where the ground rises least.
 
 So look at the other rule, the one of the walker in the fog. Go up where it is most gentle, and stay at the bottom in the other direction. For this you have to know the two directions. The Hessian gives them.
 
@@ -72,7 +72,7 @@ The ground along the soft direction of the high pass, and the parabola with the 
 
 ## The walk {#sec:sad-the-walk}
 
-Here is the rule as a program. `Bend` and `Main` are from Chapter 4 and give the curvatures. `Split` makes the two directions. The angle `turn` is the angle of the stiff direction.
+Here is the rule as a program. `Bend` and `Main` stand beside `At` in the folder `examples/Q2/surface` and give the curvatures. `Split` makes the two directions. The angle `turn` is the angle of the stiff direction.
 
 ```go file=examples/Q2/pass/pass.go region=split
 // Split gives two directions at a place: along the first the land bends

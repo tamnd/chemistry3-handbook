@@ -3,7 +3,7 @@ from _q2_04 import FORCE, FULL, HYBRID, STRUT, box, figure, lines, math, np, pag
 
 
 @figure("q2-04-measured-length-has-a-name", size=(FULL, 2.8), kind="graph",
-        alt="A valley that is steep on the left and flat on the right, with a level a little above the bottom. A grey hill on the level shows where the nuclei are. Its middle lies to the right of the lowest point. Two dashed lines go down: the lowest point, 112.83 pm, and the mean over the swing, 113.09 pm for carbon monoxide.")
+        alt="A valley that is steep on the left and flat on the right, with a level a little above the bottom. A grey hill on the level shows where the nuclei are. Its middle lies to the right of the lowest point. Two dashed lines go down: the lowest point, 112.83 pm, and the mean over the swing, a little longer. The example is carbon monoxide.")
 def drawing(c):
     page(c, FULL, 2.8)
     a, d, x0, y0 = 0.42, 5.4, 4.2, 1.75                       # a Morse curve with few levels, so that the swing can be seen
@@ -26,7 +26,7 @@ def drawing(c):
     c.text((x0 - 0.12, 0.72), STRUT + "lowest point", pos="left", gap=0)
     c.text((x0 - 0.12, 0.28), STRUT + "112.83 pm", pos="left", gap=0)
     c.text((x0 + mean + 0.1, 0.72), STRUT + "mean over the swing", pos="right", gap=0, color=FORCE)
-    c.text((x0 + mean + 0.1, 0.28), STRUT + "113.09 pm", pos="right", gap=0, color=FORCE)
+    c.text((x0 + mean + 0.1, 0.28), STRUT + "a little longer", pos="right", gap=0, color=FORCE)
     c.text((x0 + turn[1] + 0.35, y0 + level - 0.02), STRUT + "lowest vibration", pos="right", gap=0, color=HYBRID)
     lines(c, 1.35, y0 + level + 1.3, "grey: where", "the nuclei are", color="muted")
     lines(c, 11.4, 1.2, "carbon monoxide;", "the swing is drawn", "too wide", color="muted")

@@ -76,7 +76,7 @@ Ethanol and butane walk to the nearest valley from the same start, each in three
 
 Butane has five atoms more than ethanol. With internal names that costs one more calculation until the stop. In $x$, $y$ and $z$ it costs about four times as many until the last 1 kJ/mol. The reason is in the start. Our rough butane is twisted out of shape, and its long chain must turn round soft bonds.
 
-The two walks in $x$, $y$ and $z$ are nearly alike, although one program is much more careful than the other. (The third walk stops earlier because its stopping rule is looser. It ends 0.08 kJ/mol too high for ethanol and 0.18 kJ/mol for butane.) So the cleverness of the rule did little here, and the language did nearly everything.
+The two walks in $x$, $y$ and $z$ are nearly alike, although one program is much more careful than the other. (The third walk stops earlier because its stopping rule is looser. It ends 0.08 kJ/mol too high for ethanol and 0.18 kJ/mol for butane.) So the cleverness of the rule did little here. The language did nearly everything, together with the better first guess that comes with it.
 
 For you this has a practical side. If a walk takes 150 steps and does not end, look at the coordinates before you blame the method. Two molecules that only lean on each other have no bond between them, and then the names say nothing about how one lies on the other. The program that we use adds six more numbers for each molecule in such a case, three shifts and three turns [@geometricdocs2026].
 

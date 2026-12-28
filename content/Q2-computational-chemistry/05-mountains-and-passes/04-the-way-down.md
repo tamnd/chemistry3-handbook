@@ -6,7 +6,7 @@ You have found a pass. The list shows one letter i, and the picture looks like t
 
 ## Let it run {#sec:sad-let-it-run}
 
-Stand on the pass and take a small step along the direction in which the ground falls. Now there is a slope, and you can follow it. Go a short piece against the slope, look at the new slope, go again. This is the plain walk of Chapter 4 with small steps of equal length. It ends in a valley. Then go back to the pass and start to the other side.
+Stand on the pass and take a small step along the direction in which the ground falls. Now there is a slope, and you can follow it. Go a short piece against the slope, look at the new slope, go again. This is the plain walk of @alg:min-steepest with small steps of equal length. It ends in a valley. Then go back to the pass and start to the other side.
 
 ::: figure fig:sad-both-sides {fig=q2-05-way-down-both-sides width=1}
 The steepest way down from the high pass of the test surface, to both sides. One way ends in the left valley and the other in the middle one. There is a dot after each piece of 0.1.
