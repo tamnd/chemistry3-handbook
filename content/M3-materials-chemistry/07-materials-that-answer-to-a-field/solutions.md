@@ -169,9 +169,11 @@ Cold hands can indeed work badly. The reason is the skin and the glove, and not 
 Both are right. With oxygen included, $P = 0.18$ C/m².
 :::
 
-::: solution exr:fie-which-ion-stays
-*A hint first.* Write the sum for three ions and add $t$ to each.
+::: hint exr:fie-which-ion-stays
+Write the sum for three ions and add $t$ to each.
+:::
 
+::: solution exr:fie-which-ion-stays
 1. $q_1s_1 + q_2s_2 + \dots$
 2. It becomes $q_1(s_1 + t) + q_2(s_2 + t) + \dots = (q_1s_1 + q_2s_2 + \dots) + t\,(q_1 + q_2 + \dots)$. The last bracket is the charge of the cell, and it is zero.
 3. Only shifts *against each other* count, so it does not matter which ion you hold.
@@ -183,9 +185,11 @@ Both are right. With oxygen included, $P = 0.18$ C/m².
 From 2.3 m³ of air down to 21 cm³ of silica.
 :::
 
-::: solution exr:fie-energy-in-a-drawing
-*A hint first.* A third of the field is a ninth of the energy.
+::: hint exr:fie-energy-in-a-drawing
+A third of the field is a ninth of the energy.
+:::
 
+::: solution exr:fie-energy-in-a-drawing
 1. The field of the table is the one that breaks. A part must live for years, get warm and have some bad spots.
 2. With @eq:fie-energy:
 
@@ -207,9 +211,11 @@ From 2.3 m³ of air down to 21 cm³ of silica.
 At 63 °C. At 65 °C it blinks 4.3 times in a second. Y5V fits.
 :::
 
-::: solution exr:fie-half-of-it
-*A hint first.* Between two points a straight line is good enough.
+::: hint exr:fie-half-of-it
+Between two points a straight line is good enough.
+:::
 
+::: solution exr:fie-half-of-it
 1. The curve falls all the way, and most steeply between 45 and 65 °C.
 2. From 55 to 65 °C it falls by 15 nF. The 50 is 12 below 62, so $55 + 10 \times 12/15 = 63$ °C.
 3. $2 \times 100/47 = 4.3$.
@@ -221,9 +227,11 @@ At 63 °C. At 65 °C it blinks 4.3 times in a second. Y5V fits.
 290 MV/m. Real crystals need a hundredth of it or less, because no cell turns on its own.
 :::
 
-::: solution exr:fie-two-valleys-one-hill
-*A hint first.* The derivation in Volume M2 gives $s_0^2 = A/2B$ and $D = A^2/4B$.
+::: hint exr:fie-two-valleys-one-hill
+The derivation in Volume M2 gives $s_0^2 = A/2B$ and $D = A^2/4B$.
+:::
 
+::: solution exr:fie-two-valleys-one-hill
 1. Put $s = us_0$ into $E$: $-As_0^2u^2 + Bs_0^4u^4 = -\dfrac{A^2}{2B}u^2 + \dfrac{A^2}{4B}u^4 = D(-2u^2 + u^4)$.
 2. The whole curve tips. The valley along the field gets deeper. The other one gets shallower and moves toward the middle, and at last it is a slope without a bottom.
 3. The slope is $D(-4u + 4u^3) - p\mathcal{E}$. For $u < 0$ the first part is largest where its own slope $-4 + 12u^2$ is zero, at $u = -1/\sqrt3$. There it is $D\left(\dfrac{4}{\sqrt3} - \dfrac{4}{3\sqrt3}\right) = \dfrac{8}{3\sqrt3}D$. If $p\mathcal{E}$ is larger, the slope is nowhere zero.
@@ -236,9 +244,11 @@ At 63 °C. At 65 °C it blinks 4.3 times in a second. Y5V fits.
 About 1250, 12 and 380 electrons.
 :::
 
-::: solution exr:fie-count-electrons
-*A hint first.* $Q = CU$, and then divide by the charge of one electron.
+::: hint exr:fie-count-electrons
+$Q = CU$, and then divide by the charge of one electron.
+:::
 
+::: solution exr:fie-count-electrons
 1. $0.2 \times 10^{-15}/(1.602 \times 10^{-19}) = 1250$.
 2. $0.0019 \times 10^{-15}/(1.602 \times 10^{-19}) = 12$.
 3. $\sqrt{1.381 \times 10^{-23} \times 300 \times 8.85 \times 10^{-13}} = 6.1 \times 10^{-17}$ C, which are 380 electrons.

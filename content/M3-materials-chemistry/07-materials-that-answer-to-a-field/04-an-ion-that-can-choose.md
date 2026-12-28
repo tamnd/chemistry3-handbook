@@ -42,7 +42,7 @@ Because no cell is on its own. The plus end of one cell pulls the minus end of t
 
 ## Blocks {#sec:fie-blocks}
 
-A crystal of barium titanate comes from the oven and gets cool. Its cells choose, and in one place they choose up, in another place down or to the side. A region in which all of them point one way is called a [[ferroic-domain|domain]]. Chapter 8 tells more about domains, with magnets.
+A crystal of barium titanate comes from the oven and gets cool. Its cells choose, and in one place they choose up, in another place down or to the side. A region in which all of them point one way is called a *domain*. Chapter 8 tells more about domains, with magnets.
 
 ::: figure fig:fie-blocks {fig=m3-07-blocks-of-one-direction width=1}
 Domains in a drawn crystal: fresh from the oven, in a strong field, and after the field is gone.

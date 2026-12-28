@@ -16,13 +16,14 @@ An adult and you, about 30 minutes. You need the phone that you use every day, t
 
 Read this first. The lab uses paper, cloth, a pencil and a whole phone. The dangers are a phone with a damaged battery, a cut from the edge of a sheet, and a call or a purchase that nobody meant.
 
-- **Which phone:** only your own, whole and dry. If it has a crack, feels hot, or its back is bent or swollen, do not do this lab. Then its battery may be damaged, and that can end in a fire. Leave the phone alone, do not press on it and do not charge it, and tell an adult, who asks the shop or the maker for help.
+- **Which phone:** only your own, whole and dry. If it has a crack, feels hot, or its back is bent or swollen, do not do this lab. Then its battery may be damaged, and that can end in a fire. Do not press on it and do not charge it. Tell an adult, who asks the shop or the maker for help.
 - **Closed:** nobody opens the phone, takes off its back or puts anything into its openings.
 - **Dry:** no water and no drink on the table. Water in a phone can harm the battery.
 - **On the glass:** only your fingertip, the flat blunt end of the pencil, one layer of cloth, and paper. No metal, no foil, no point and no knife. A scratch in the glass is the start of a crack.
 - **Which program:** the adult opens an empty page of a program for notes or drawings. No call, no message and no shop is open, because a line can press a button.
 - **Who:** no child under six and no pet is at the table. Pick up the sheets by their flat side, for an edge can cut.
-- **Afterwards:** the paper goes back to the pile or into the paper recycling. Then you wash your hands.
+- **Eyes:** safety glasses are not needed, for nothing is broken or bent, and nothing flies.
+- **Throw away:** the paper goes back to the pile or into the paper recycling. Then you wash your hands.
 - **If something goes wrong:** if the phone gets hot, smells or smokes, go away from it, close the door and call the emergency number from another phone: ______. For a cut that does not stop bleeding, call a doctor: ______.
 
 :::

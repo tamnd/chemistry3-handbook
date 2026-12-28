@@ -6,7 +6,7 @@ Two flat plates of metal stand close together, and a battery is joined to them. 
 
 ## A number for each solid {#sec:fie-a-number}
 
-The number that tells how much more charge the plates take is the **relative permittivity** $\varepsilon_\mathrm{r}$. For a layer that fills the whole space between the plates
+The number that tells how much more charge the plates take is the *relative permittivity* $\varepsilon_\mathrm{r}$. For a layer that fills the whole space between the plates
 $$ C = \frac{\varepsilon_0 \varepsilon_\mathrm{r} A}{d} . $$ {#eq:fie-capacitor}
 Empty space has $\varepsilon_\mathrm{r} = 1$, and air has 1.0006. Polyethylene, the plastic of thin bags, has 2.25 [@wikipediapermittivity2026]. With plates of 1 cm², a sheet of 0.1 mm and a battery of 9 V there are 80 pC on each plate in air, and 179 pC with the plastic between them.
 
