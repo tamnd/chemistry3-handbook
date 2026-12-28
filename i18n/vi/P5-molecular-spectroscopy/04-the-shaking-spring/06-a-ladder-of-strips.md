@@ -28,7 +28,7 @@ Hãy đọc phần này trước. Ở đây mối nguy hiểm là cái kéo và 
 - **Hồ dán:** dùng hồ khô để dán giấy, không dùng loại keo nào khác. Hồ không được vào miệng hay vào mắt.
 - **Mắt và tay:** không cần kính bảo hộ, vì không có gì bắn ra và không có gì bay. Cuối cùng hãy rửa tay.
 - **Trẻ nhỏ:** hãy làm bài này ở nơi không trẻ nào dưới sáu tuổi với tới kéo, hồ và các dải giấy.
-- **Dọn dẹp:** giấy được bỏ vào chỗ thu giấy tái chế.
+- **Dọn dẹp:** khi vứt giấy, hãy bỏ vào thùng thu giấy tái chế.
 - **Nếu có chuyện:** ấn một miếng vải sạch lên vết cắt nhỏ và giữ chặt. Nếu sau mười phút máu chưa ngừng, hoặc nếu vết cắt rộng, hãy đến bác sĩ. Khi vết cắt chảy máu nhiều, hãy gọi số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
