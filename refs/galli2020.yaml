@@ -14,3 +14,4 @@ open: true
 note: "CC BY 4.0. Read as a whole without the list of references: the pull, the push, the condition for the critical concentration, the table of critical concentrations of many grains and salts, and how well the rule of 25 mV does."
 uses:
   P8/11: "The two parts of the energy, the critical concentrations of two latexes in many salts, and how far the theory is off."
+  P8/12: "What the authors print for the critical salt of two latexes, computed and measured."

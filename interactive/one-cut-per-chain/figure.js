@@ -33,7 +33,7 @@ chbFigure("one-cut-per-chain", (function () {
         [0, 5, 10].forEach(function (x) { out.push(text(px(x0, x), BASE + 17, String(x))); });
         out.push(text(x0 + WIDE / 2, BASE + 38, vi ? "số lần cắt cho mỗi mạch" : "cuts for each chain"));
       });
-      out.push(text(LEFT, 24, vi ? "độ dài, lúc đầu số = 1" : "averages, first number = 1", "start"), text(RIGHT, 24, "Đ", "start"));
+      out.push(text(LEFT, 24, vi ? "trung bình; theo số lúc đầu = 1" : "averages, first number = 1", "start"), text(RIGHT, 24, "Đ", "start"));
       out.push(curve(LEFT, d, 0, "", 2, "none", 1), curve(LEFT, d, 1, INKS[d - 1], 2, "none", 1));
       [1, 2, 3].forEach(function (k) { out.push(curve(RIGHT, k, 2, INKS[k - 1], k === d ? 2.4 : 1.2, DASH[k - 1], k === d ? 1 : 0.6)); });
       out.push(dot(LEFT, now[1], INKS[d - 1]), dot(LEFT, now[0], ""), dot(RIGHT, now[2], INKS[d - 1]));

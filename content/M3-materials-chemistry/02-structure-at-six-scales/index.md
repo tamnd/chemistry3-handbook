@@ -33,7 +33,7 @@ After this chapter you can:
 3. What makes a solid a crystal: flat shining faces, or something else?
 4. You toss a coin 100 times. How far from 50 is the number of heads, as a rule?
 
-Compare your answers. In question 1 it is four steps, from $10^{-2}$ m to $10^{-6}$ m. In question 2 the cell weighs $\qty{1.85e-22}{g}$ and has $\qty{2.36e-23}{cm^3}$, so the density is 7.9 g/cm³, nearly eight times that of water. In question 3 it is the inner order, a pattern that repeats. In question 4 it is about 5. If one of them surprised you, read the box that belongs to it.
+Compare your answers. In question 1 it is four steps, from $10^{-2}$ m to $10^{-6}$ m. In question 2 the cell weighs $\qty{1.85e-22}{g}$ and has $\qty{2.36e-23}{cm^3}$, so the density is 7.8 g/cm³, nearly eight times that of water. In question 3 it is the inner order, a pattern that repeats. In question 4 it is about 5. If one of them surprised you, read the box that belongs to it.
 
 > **Steps of ten.** A millimetre is $10^{-3}$ m, a micrometre $10^{-6}$ m and a nanometre $10^{-9}$ m. From each of them to the next there are three steps of ten.
 
