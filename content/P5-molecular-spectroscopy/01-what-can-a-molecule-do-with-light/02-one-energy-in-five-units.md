@@ -24,7 +24,7 @@ So a wavenumber is an energy that has been divided by $hc$, and $hc$ is the same
 
 There is a rule that you can do in your head. A centimetre has 10,000 micrometres, so
 
-$$ \lambda\ \text{in micrometres} \times \tilde\nu\ \text{in cm}^{-1} = 10{,}000 . $$ {#eq:wlt-ten-thousand}
+$$ \lambda\ \text{in micrometres} \times \tilde\nu\ \text{in cm}^{-1} = \qty{10000}{} . $$ {#eq:wlt-ten-thousand}
 
 At 2000 cm⁻¹ the wave is 5 µm long. At 1000 cm⁻¹ it is 10 µm.
 
