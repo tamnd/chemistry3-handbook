@@ -1,1 +1,0 @@
-- Changed: Chapters 2 and 5 of volume B2 use standard values from open papers in place of values read on a site whose search is closed to programs; the sums are computed again.
