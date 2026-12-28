@@ -25,7 +25,7 @@ Count the pushes. In helium there are two protons and one pair. In iron there ar
 
 *The model.* Take the charge as spread evenly over a ball of radius $R$. Two unit charges at the distance $r$ have the energy $1.44\ \mathrm{MeV\,fm}/r$. For two points anywhere in the ball the mean of $1/r$ is $1.2/R$. So
 
-$$E_\mathrm{C} = \frac{Z(Z-1)}{2} \times \frac{1.2 \times 1.44\ \mathrm{MeV\,fm}}{R}.$$
+$$E_\mathrm{C} = \frac{Z(Z-1)}{2} \times \frac{\qty{1.2}{} \times \qty{1.44}{}\ \mathrm{MeV\,fm}}{R}.$$
 
 *The numbers.* The radius follows from measured charge radii [@iaealivechart2026].
 

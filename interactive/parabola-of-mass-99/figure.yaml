@@ -14,7 +14,7 @@ readout:
     unit: MeV
     digits: 3
   - key: step
-    label: {en: "Energy set free by the next step", vi: "Năng lượng tỏa ra ở bước tiếp theo"}
+    label: {en: "Energy set free by the next step", vi: "Năng lượng toả ra ở bước tiếp theo"}
     unit: MeV
     digits: 2
 say:

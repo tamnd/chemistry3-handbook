@@ -74,7 +74,7 @@ To the left of the band a nucleus has a proton too many. This proton must become
 
 *The positron.* The nucleus sends out a positron, β⁺, the counterpart of the electron with a positive charge (@sec:dec-three-kinds). This way has a price. Count the electrons: the daughter atom has one fewer than the mother. So one electron is left over, and one positron has been made. These are two electron masses, 1.022 MeV:
 
-$$Q_{\beta^+} = (m_\mathrm{mother} - m_\mathrm{daughter})\,c^2 - 1.022\ \mathrm{MeV}.$$
+$$Q_{\beta^+} = (m_\mathrm{mother} - m_\mathrm{daughter})\,c^2 - \qty{1.022}{}\ \mathrm{MeV}.$$
 
 *The capture.* The nucleus can also take in one of its own electrons. Nothing must be made then but a neutrino, and the mother needs only to be heavier than the daughter.
 
