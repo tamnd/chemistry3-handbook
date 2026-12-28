@@ -1,0 +1,41 @@
+# M2, chapter 12. A model: t = a^2 / 2D for a grain with the width a. The still picture is figs/M2/m2-12-time-against-grain.py.
+inputs:
+  - key: a
+    label: {en: "Grain in m, as a power of ten", vi: "Bề rộng hạt tính bằng m, số mũ của 10"}
+    min: -8
+    max: -2
+    step: 0.25
+    start: -5
+  - key: d
+    label: {en: "Diffusion coefficient in m²/s, as a power of ten", vi: "Hệ số khuếch tán tính bằng m²/s, số mũ của 10"}
+    min: -18
+    max: -12
+    step: 0.5
+    start: -15
+readout:
+  - key: grain
+    label: {en: "Grain in µm", vi: "Bề rộng hạt, µm"}
+    digits: 2
+  - key: power
+    label: {en: "Time in s, as a power of ten", vi: "Thời gian tính bằng s, số mũ của 10"}
+    digits: 1
+say:
+  quick:
+    en: "Less than a minute. Here the walk no longer sets the time, and something else will."
+    vi: "Chưa đến một phút. Ở đây quãng đường đi không còn quyết định thời gian nữa, mà là một điều khác."
+  wait:
+    en: "Between a minute and a year. A step to a grain ten times smaller makes it a hundred times shorter."
+    vi: "Từ một phút đến một năm. Hạt nhỏ đi mười lần thì thời gian ngắn đi một trăm lần."
+  never:
+    en: "More than a year. Nobody waits for this. The grain must be smaller, or the ions must walk faster."
+    vi: "Hơn một năm. Chẳng ai chờ được. Hạt phải nhỏ hơn, hoặc ion phải đi nhanh hơn."
+# Computed with a second program.
+checks:
+  - in: {a: -5, d: -15}
+    out: {grain: 10.0, power: 4.698970004336, say: wait}
+  - in: {a: -8, d: -15}
+    out: {grain: 0.01, power: -1.301029995664, say: quick}
+  - in: {a: -2, d: -15}
+    out: {grain: 10000.0, power: 10.69897000434, say: never}
+  - in: {a: -6.25, d: -17.5}
+    out: {grain: 0.5623413251903, power: 4.698970004336, say: wait}
