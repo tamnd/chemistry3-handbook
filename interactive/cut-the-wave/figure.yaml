@@ -2,31 +2,31 @@
 # The still picture is figs/P5/p5-10-cut-the-wave.py.
 inputs:
   - key: life
-    label: {en: "Life of the swing, units of time", vi: "Thời gian sống của dao động, đơn vị thời gian"}
+    label: {en: "Life of the swing, units of time", vi: "Thời gian sống của độ rung, đơn vị thời gian"}
     min: 0.1
     max: 2
     step: 0.1
     start: 0.5
 readout:
   - key: swings
-    label: {en: "Swings in one life", vi: "Số dao động trong một thời gian sống"}
+    label: {en: "Swings in one life", vi: "Số lượt rung trong một thời gian sống"}
     digits: 0
   - key: width
-    label: {en: "Width at half height", vi: "Độ rộng ở nửa chiều cao"}
+    label: {en: "Width at half height", vi: "Bề rộng ở nửa độ cao"}
     digits: 2
 say:
   short:
     en: "Hardly a swing or two, and it is over. The tone could be nearly anything near 10."
-    vi: "Mới lắc một hai cái đã tắt. Tần số có thể là gần như bất cứ số nào quanh 10."
+    vi: "Mới rung một hai lượt đã tắt. Nốt có thể là gần như bất cứ số nào quanh 10."
   middle:
     en: "The wave lives a little longer, and the hill pulls in its sides. Its middle has not moved."
-    vi: "Sóng sống lâu hơn một chút, ngọn đồi thu hai sườn lại. Đỉnh vẫn đứng yên một chỗ."
+    vi: "Sóng sống lâu hơn một chút, và ngọn đồi thu hai bên lại. Điểm giữa của nó vẫn ở yên."
   long:
     en: "Ten swings and more to count, and the tone gets sharp."
-    vi: "Đếm được từ mười dao động, tần số trở nên sắc nét."
+    vi: "Có mười lượt hoặc hơn để đếm, và nốt trở nên sắc nét."
   longest:
     en: "Twenty swings in one life. The hill is thin, but it still has a width. Which wave would have none?"
-    vi: "Hai mươi dao động trong một thời gian sống. Đồi đã mảnh, nhưng vẫn còn độ rộng. Sóng nào thì không có?"
+    vi: "Hai mươi lượt trong một thời gian sống. Ngọn đồi mảnh, nhưng vẫn có bề rộng. Sóng nào thì không có?"
 # Computed in Python from the same rule.
 checks:
   - in: {life: 0.1}
