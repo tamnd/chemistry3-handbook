@@ -1,0 +1,1 @@
+- Safety: the three labs with dry yeast in P2 (Chapters 3 and 7) and P4 (Chapter 11), and the kit pages of both volumes, now say that a person with an allergy to yeast or to moulds stays out of the room, and when to call the emergency number. In English and in Vietnamese.
