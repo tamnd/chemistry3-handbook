@@ -131,7 +131,7 @@ I14|Single-Molecule Magnets and Molecular Qubits|research||400|I8,I9,P15|||77
 I15|High-Pressure Chemistry|research||380|I5,M2||C7|78,69,75
 O1|Organic Chemistry I|undergraduate|1|778|F4,P1|||21,23
 O2|Organic Chemistry II|undergraduate|2|500|O1,P2|||21,25
-O3|Physical Organic Chemistry|undergraduate|3|440|O2,P4|||22
+O3|Physical Organic Chemistry|undergraduate|3|686|O2,P4|||22
 O4|Organic Synthesis|undergraduate|4|480|O3,A2|||21,23,24
 O5|Heterocyclic Chemistry|undergraduate|4|420|O3|||27,28
 O6|Stereochemistry and Conformation|graduate||400|O4|||22,24
@@ -379,6 +379,7 @@ PAGES_FROM_DRAFTS = {
  "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
  "E2": "counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3).",
  "M1": "counted in the draft of the whole volume: 14 chapters 522, front matter 18, back matter with the index 28, solutions 56 (docs/plan/volumes/M1.md, section 2.3).",
+ "O3": "counted in the draft of the whole volume: 14 chapters 582, front matter 16, back matter 28, index 2, solutions 58 (docs/plan/volumes/O3.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [

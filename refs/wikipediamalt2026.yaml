@@ -1,0 +1,11 @@
+key: wikipediamalt2026
+type: web
+title: "Malt"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Malt
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the enzymes of sprouting grain that cut starch."
+uses:
+  E3/12: "The enzymes of malt."

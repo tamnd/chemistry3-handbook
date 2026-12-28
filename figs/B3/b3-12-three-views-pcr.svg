@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-12-three-views-pcr from figs/B3/b3-12-three-views-pcr.py, function three_views; fig:pcr-three-views -->
-<metadata id="m3-figure">{"name": "b3-12-three-views-pcr", "source": "figs/B3/b3-12-three-views-pcr.py", "function": "three_views", "labels": ["fig:pcr-three-views"], "sha256": "c403a4ed0baebe6f59128174276d3148ad848180ae227ad1cf578def4fea8306", "kind": "three-views", "alt": "Three panels. For the eye: a small tube with a clear liquid, and after many cycles the same tube glows green. The molecules: two long strands lie apart, a short primer sits on each of them, and a new strand grows from each primer. On paper: the light against the cycle stays flat for twenty cycles, then climbs and bends over."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-three-views-pcr", "source": "figs/B3/b3-12-three-views-pcr.py", "function": "three_views", "labels": ["fig:pcr-three-views"], "sha256": "c679285b1efeebe5c3ceb992aeb0306c853464de64100082600e65d2fee2a0d7", "kind": "three-views", "alt": "Three panels. For the eye: a small tube with a clear liquid, and after many cycles the same tube glows green. The molecules: two long strands lie apart, a short primer sits on each of them, and a new strand grows from each primer. On paper: the light against the cycle stays flat for twenty cycles, then climbs and bends over."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

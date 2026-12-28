@@ -1,0 +1,12 @@
+key: ncivinylchloride2024
+type: web
+title: "Vinyl Chloride"
+publisher: National Cancer Institute
+year: 2024
+url: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/vinyl-chloride
+accessed: 2026-12-28
+open: true
+note: "Updated on 13 June 2024. A colourless gas that burns easily, used to make PVC. It raises the risk of a rare cancer of the liver and of other cancers. The page says that PVC itself is not a known or suspected cause of cancer."
+uses:
+  T4/02: "Vinyl chloride causes cancer, and PVC itself is not known to."
+  T4/10: "The sentence of harm on vinyl chloride, and the difference between the gas and the plastic."

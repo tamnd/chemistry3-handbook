@@ -227,7 +227,7 @@ Humps 131, 153, 104, 54, 75, 117 and 116 kJ/mol. The gap of nickel comes out as 
 
 If you read the points from the figure, 5 kJ/mol more or less are in order.
 
-3. $126.2/11.96 \times 1000/1.2 = \qty{8800}{cm^-1}$ with water, and 8100 with chloride. Chloride makes the smaller gap, as in the row of Chapter 5. But the two differ by 8 kJ/mol in the hump, and that is not much more than what the pencil line and the old numbers can be wrong by. For vanadium the gap with water is 12,600, and here we find 10,700, again smaller. For titanium we have nothing to compare.
+3. $126.2/11.96 \times 1000/1.2 = \qty{8800}{cm^-1}$ with water, and 8100 with chloride. Chloride makes the smaller gap, as in the row of Chapter 5. But the two differ by only about 10 kJ/mol in the hump, and that is not much more than what the pencil line and the old numbers can be wrong by. For vanadium the gap with water is 12,600, and here we find 10,700, again smaller. For titanium we have nothing to compare.
 4. @sec:hmp-ninth. Chromium(II) has one electron on the upper shelf and copper(II) three. When the octahedron stretches, they win something on top, and the count with one gap leaves it out. So all of the hump is put on the gap, and the gap comes out too large.
 5. It touches the right half, because the line from manganese to zinc ends at a point that belongs to another shape. Zinc chloride is found with four neighbours, and so this form is the one that gives out more heat. With six neighbours the point of zinc would lie lower. Then the line would be lower too, and all humps from iron to copper would be *larger*, the one of copper most of all, since it stands nearest to zinc. By how much, the table cannot say.
 :::

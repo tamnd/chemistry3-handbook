@@ -12,3 +12,4 @@ open: true
 note: "Open, CC BY. Read in part: the table of the pH at which skim milk begins to set."
 uses:
   E3/04: "The pH at which milk begins to set, with and without heating before."
+  E3/12: "The pH at which heated milk begins to set."

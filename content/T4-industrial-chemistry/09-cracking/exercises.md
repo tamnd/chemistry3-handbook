@@ -40,7 +40,7 @@ A plant makes 1.0 t of ethene from ethane.
 :::
 
 ::: exercise exr:crk-one-bar {level=1 kind=computation}
-Ethane stands at 850 °C without steam, until nothing changes any more. No soot forms. $K = 3.49$ with pressures in bar.
+Ethane stands at 850 °C without steam, until nothing changes any more. No soot forms. $K = 2.24$ with pressures in bar.
 
 - *(a)* Which share becomes ethene at 1 bar? Use @eq:crk-steam.
 - *(b)* Which share at 4 bar?
@@ -122,7 +122,7 @@ $$b = \frac{k_1}{k_1 - k_2}\left(\mathrm{e}^{-k_2 t} - \mathrm{e}^{-k_1 t}\right
 
 - *(a)* Show that B is largest at $t = \ln(k_1/k_2)/(k_1 - k_2)$.
 - *(b)* Compute this time and the largest share for $k_1 = 10$ s⁻¹ and $k_2 = 0.80$ s⁻¹.
-- *(c)* @fig:crk-stop-in-time has nearly the same two constants at 850 °C. There the top is at 0.23 s and at 69 percent. Which part of the truth is missing in your formula?
+- *(c)* @fig:crk-stop-in-time has nearly the same two constants at 850 °C. There the top is at 0.21 s and at 65 percent. Which part of the truth is missing in your formula?
 - *(d)* Both constants double. What happens to the best moment, and what to the largest share?
 :::
 

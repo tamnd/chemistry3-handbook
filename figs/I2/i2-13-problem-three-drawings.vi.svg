@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i2-13-problem-three-drawings from figs/I2/i2-13-problems.py, function drawings; fig:wrk-three-drawings -->
-<metadata id="m3-figure">{"name": "i2-13-problem-three-drawings", "source": "figs/I2/i2-13-problems.py", "function": "drawings", "labels": ["fig:wrk-three-drawings"], "sha256": "315d5ec68e8db2aa3b56ff008b60a5c214da9dcf33dda108f13d7ed7fb8ff5c4", "kind": "particles", "sidecar": "a26f9f6cdcbd8b743504898d21b74ec0afcb4aa207a0678afda4af962bd6f40b", "alt": "Three drawings. A: a large disc in a bowl that is open at the top, one water in the opening, with arrows to and fro. B: the bowl is closed all round, the waters stay outside. C: the bowl stands empty, and the disc lies among waters."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-problem-three-drawings", "source": "figs/I2/i2-13-problems.py", "function": "drawings", "labels": ["fig:wrk-three-drawings"], "sha256": "6504c004d06df1534459f890b54734c395462ff3aa8f265f751eebe4a26760ab", "kind": "particles", "sidecar": "917ad137c0bb36a7fea48e83919fd8ef5c624e78e778df6e2b5d85d8b3c5206d", "alt": "Three drawings. A: a large disc in a bowl that is open at the top, one water in the opening, with arrows to and fro. B: the bowl is closed all round, the waters stay outside. C: the bowl stands empty, and the disc lies among waters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

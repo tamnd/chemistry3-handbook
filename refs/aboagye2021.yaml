@@ -1,0 +1,16 @@
+key: aboagye2021
+type: article
+title: "Systems level roadmap for solvent recovery and reuse in industries"
+authors: [Emmanuel A. Aboagye, John D. Chea, Kirti M. Yenkie]
+journal: iScience
+year: 2021
+volume: 24
+number: 10
+pages: "103114"
+doi: 10.1016/j.isci.2021.103114
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8479785/
+accessed: 2026-12-28
+open: true
+note: "Read in parts, licence CC BY-NC-ND 4.0: the history, the methods of separation and the examples. Distillation is the method in most use and needs much energy, and skins that let one liquid through need less."
+uses:
+  T3/04: "That solvents have been brought back since the late 1930s, for profit, and which methods are in use."

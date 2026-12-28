@@ -1,0 +1,14 @@
+key: palanisamy2024
+type: article
+authors: [Suguna Palanisamy, Avtar Singh, Bin Zhang, Qiancheng Zhao, Soottawat Benjakul]
+title: "Effects of Different Phenolic Compounds on the Redox State of Myoglobin and Prevention of Discoloration, Lipid and Protein Oxidation of Refrigerated Longtail Tuna (Thunnus tonggol) Slices"
+journal: "Foods"
+volume: 13
+number: 8
+year: 2024
+pages: "1238"
+doi: 10.3390/foods13081238
+open: true
+note: "CC BY 4.0. We use only the wavelengths of the three forms. The equations of the paper give impossible values for a pure form, so there may be a printing error in them."
+uses:
+  E3/08: "The wavelengths where the three forms of myoglobin take up light."

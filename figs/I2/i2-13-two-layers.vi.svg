@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i2-13-two-layers from figs/I2/i2-13-oil.py, function layers; fig:wrk-two-layers -->
-<metadata id="m3-figure">{"name": "i2-13-two-layers", "source": "figs/I2/i2-13-oil.py", "function": "layers", "labels": ["fig:wrk-two-layers"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "particles", "sidecar": "da02be3538d7f93cd7a7a16700f60c6d8ca94eceb44fa32f476d6d479bb2b260", "alt": "A wide vessel with blue water below and yellow oil above. In the oil hands with tails, each with an H. At the border a metal ion comes up from the water, two H plus go down. In the oil above, one metal between two hands, the tails outside."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-two-layers", "source": "figs/I2/i2-13-oil.py", "function": "layers", "labels": ["fig:wrk-two-layers"], "sha256": "9c9d634c8d04b561386cd7b8c9ef705d1628d0b321424ae0391c86da7d7e73b3", "kind": "particles", "sidecar": "fe1c23a171e727db064f8b7eb9f5fce00abb5564b48643a9b45267bc87408523", "alt": "A wide vessel with blue water below and yellow oil above. In the oil hands with tails, each with an H. At the border a metal ion comes up from the water, two H plus go down. In the oil above, one metal between two hands, the tails outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

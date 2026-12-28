@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure b3-10-opening-nobody-at-home from figs/B3/b3-10-opening-nobody-at-home.py, function opening; fig:swi-opening -->
-<metadata id="m3-figure">{"name": "b3-10-opening-nobody-at-home", "source": "figs/B3/b3-10-opening-nobody-at-home.py", "function": "opening", "labels": ["fig:swi-opening"], "sha256": "e1fa8225fe0a78e044e656b534af3f13a021208623183faa2fc2e7ed6828e799", "kind": "drawing", "alt": "A long cell in the middle. On its left are single rings, the grape sugar, and on its right pairs of rings, the milk sugar. In the cell are a thread of DNA, some small dots and a large question mark."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-opening-nobody-at-home", "source": "figs/B3/b3-10-opening-nobody-at-home.py", "function": "opening", "labels": ["fig:swi-opening"], "sha256": "10d33dede8c37af07918efe7883b16a39cea82101d99641b8230bc9c849b1477", "kind": "drawing", "alt": "A long cell in the middle. On its left are single rings, the grape sugar, and on its right pairs of rings, the milk sugar. In the cell are a thread of DNA, some small dots and a large question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

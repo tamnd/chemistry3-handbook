@@ -6,7 +6,7 @@ title: Notes
 
 Three kinds of numbers stand in this chapter, and you should keep them apart.
 
-*From tables.* The heats and entropies of ethane, ethene, ethyne, hydrogen and carbon come from the tables of the project. The equilibria are computed from them, with a small program that is part of the project. It takes the heat of the reaction as constant. That moves $T_1$ by some ten degrees.
+*From tables.* The heats and entropies of ethane, ethene, ethyne, hydrogen and carbon come from the tables of the project. The equilibria are computed from them, with a small program that is part of the project. For ethane, ethene and hydrogen the heat capacities follow the temperature, from the formulas and the table of the NIST Chemistry WebBook [@linstrom2026]. For ethane it has only a table, and we laid a formula through it. In our first print they did not follow the temperature, and all shares were several percent too high. A reader found it. The 4.9 GJ for one tonne belong to 25 °C. At 850 °C the reaction takes 143.9 kJ/mol, or 5.1 GJ.
 
 *From a model of ours.* The rate of ethane in @eq:crk-model-rate is chosen so that the times have the right size. The rate of the soot is invented. So @fig:crk-stop-in-time has the right *shape*, and its percentages belong to nobody's plant.
 

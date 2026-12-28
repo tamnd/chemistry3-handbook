@@ -1,0 +1,42 @@
+# E3, chapter 12, section 2. The pH of milk with a starter culture against the time. The points are published for the milk of sheep (carboni2026):
+# pH 6.38 at the start, 5.60 after 163 minutes and 4.67 after 280 minutes. The curve is a model of this book that we drew through them:
+# pH = 4.2 + 2.2 (1 - exp(-exp(-(t - 2.72)/1.37))). The unsplit share of lactic acid is 1/(1 + 10^(pH - 3.86)).
+# The grey band from 5.2 to 4.6 is where milk sets. It is a fact about dairies and no recipe. The still picture is figs/E3/e3-12-ph-of-setting-milk.py.
+inputs:
+  - key: time
+    label: {en: "Hours after the starter came in", vi: "Số giờ sau khi cho men vào"}
+    min: 0
+    max: 10
+    step: 0.25
+    start: 4
+readout:
+  - key: ph
+    label: {en: "pH of the milk (model)", vi: "pH của sữa (mô hình)"}
+    digits: 2
+  - key: whole
+    label: {en: "Lactic acid that is not split", vi: "Phần axit lactic chưa phân li"}
+    unit: "%"
+    digits: 1
+say:
+  early:
+    en: "The bacteria are few and have to grow. The milk is still a liquid."
+    vi: "Vi khuẩn còn ít và phải sinh sôi. Sữa vẫn còn lỏng."
+  falling:
+    en: "The pH falls fast. The casein balls lose their charge, but they still swim."
+    vi: "pH giảm nhanh. Các hạt casein mất dần điện tích nhưng vẫn còn trôi."
+  setting:
+    en: "In the grey band the balls join to a net, and the milk sets."
+    vi: "Trong dải xám, các hạt nối thành lưới và sữa đông lại."
+  set:
+    en: "The net stands. More and more of the acid is not split, and it slows the bacteria down."
+    vi: "Lưới đã đứng vững. Ngày càng nhiều axit chưa phân li, và nó làm vi khuẩn chậm lại."
+# Computed apart with Python. At 4 hours by hand: exp(-1.28/1.37) = 0.393, 1 - exp(-0.393) = 0.325, pH = 4.2 + 0.715 = 4.91.
+checks:
+  - in: {time: 0}
+    out: {ph: 6.3984867760789115, whole: 0.2885746306264128, say: early}
+  - in: {time: 4}
+    out: {ph: 4.9147261450657584, whole: 8.10178871746125, say: setting}
+  - in: {time: 3}
+    out: {ph: 5.426342374496732, whole: 2.642571340228701, say: falling}
+  - in: {time: 7}
+    out: {ph: 4.294652956105226, whole: 26.87791654229828, say: set}

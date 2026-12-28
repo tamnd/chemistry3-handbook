@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="193.39pt" viewBox="0 0 378.1 193.39">
 <!-- figure i2-11-ring-size-and-strength from figs/I2/i2-11-hand.py, function ring_size; fig:che-ring-size -->
-<metadata id="m3-figure">{"name": "i2-11-ring-size-and-strength", "source": "figs/I2/i2-11-hand.py", "function": "ring_size", "labels": ["fig:che-ring-size"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "sidecar": "b9b378a867ff83b0669e785213d3e4fb6c0314b9379abe9ec3811215985a221d", "alt": "Logarithm of the constant against the atoms in the ring. Nickel: 5.19 at five, 4.39 at six. Magnesium: 3.56, 2.86, 2.27 at five, six, seven. Calcium: 3.19, 2.43, 2.34 and 2.19 at five, six, seven and nine. Acetate without a ring lies between 1.18 and 1.37."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-ring-size-and-strength", "source": "figs/I2/i2-11-hand.py", "function": "ring_size", "labels": ["fig:che-ring-size"], "sha256": "ac5b8abb41258b6bbfc0de06dce51bb2da67f20404d88fdd6ce8a948af5b62cb", "kind": "graph", "sidecar": "de309dda497f00ef53644c7c9517af14dbc00ea4be4ca4aee94908497e7a1dec", "alt": "Logarithm of the constant against the atoms in the ring. Nickel: 5.19 at five, 4.39 at six. Magnesium: 3.56, 2.86, 2.27 at five, six, seven. Calcium: 3.19, 2.43, 2.34 and 2.19 at five, six, seven and nine. Acetate without a ring lies between 1.18 and 1.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

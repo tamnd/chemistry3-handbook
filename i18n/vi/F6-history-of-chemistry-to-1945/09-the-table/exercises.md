@@ -144,7 +144,7 @@ Có 63 lá bài với trọng lượng từ 1 đến 210. Giả sử có ngườ
 1. Từ 63 lá bài, bạn tạo được bao nhiêu cặp? Tính trung bình thì điểm giữa của một cặp vào khoảng 88. Khoảng 1 phần trăm về cả hai phía của nó rộng bao nhiêu?
 2. Tính trung bình thì trên một đơn vị trọng lượng có bao nhiêu lá bài? Vậy có bao nhiêu lá rơi vào khoảng của một cặp?
 3. Ước lượng số nhóm ba mà lá ở giữa lệch không quá 1 phần trăm so với trung bình. So nó với con số đếm được ở @sec:crd-islands.
-4. Một gia đình có khoảng năm thành viên. Từ năm thành viên, bạn tạo được bao nhiêu nhóm ba, và trong một gia đình bạn chờ đợi bao nhiêu nhóm trong đó khớp do tình cờ? Điều này nói gì để bênh vực Döbereiner?
+4. Một gia đình có khoảng năm thành viên. Từ năm thành viên, bạn tạo được bao nhiêu nhóm ba, và trong một gia đình bạn nghĩ bao nhiêu nhóm trong đó sẽ khớp do tình cờ? Điều này nói gì để bênh vực Döbereiner?
 :::
 
 ::: exercise exr:crd-defend-newlands (Đứng lên giữa phòng họp) {level=3 kind=context}

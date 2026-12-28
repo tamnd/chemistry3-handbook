@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-10-share-of-the-time from figs/B3/b3-10-share-of-the-time.py, function share_of_time; fig:swi-share-of-the-time -->
-<metadata id="m3-figure">{"name": "b3-10-share-of-the-time", "source": "figs/B3/b3-10-share-of-the-time.py", "function": "share_of_time", "labels": ["fig:swi-share-of-the-time"], "sha256": "80549d8c6c2bb1812053e637093198d50b3974c66e34a2063e5dcfe338e79bce", "kind": "graph", "alt": "Two strips for 100 minutes. In the upper one, with one repressor, dark and light pieces of some minutes change, and 37 minutes are light. In the lower one, with ten repressors, nearly all is dark, with narrow light gaps, 6 minutes in all."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-share-of-the-time", "source": "figs/B3/b3-10-share-of-the-time.py", "function": "share_of_time", "labels": ["fig:swi-share-of-the-time"], "sha256": "08da33e9db189918198cb76c3280ecbd1f2ba3c4a6882768c0f994d6a67138c0", "kind": "graph", "alt": "Two strips for 100 minutes. In the upper one, with one repressor, dark and light pieces of some minutes change, and 37 minutes are light. In the lower one, with ten repressors, nearly all is dark, with narrow light gaps, 6 minutes in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

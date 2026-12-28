@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-12-check-half-life from figs/I2/i2-12-needle.py, function check; fig:exg-check-half-life -->
-<metadata id="m3-figure">{"name": "i2-12-check-half-life", "source": "figs/I2/i2-12-needle.py", "function": "check", "labels": ["fig:exg-check-half-life"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "graph", "sidecar": "611bbb532640a31851b6b4968944c1a46453d28b358f2c9c7efa07e314e0e690", "alt": "Three small graphs of the part left against the minutes from 0 to 40. K falls to one half at 10, one quarter at 20, one eighth at 30. L falls to one half at 5 and to one quarter only at 25. M stays high at first, and then falls."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-check-half-life", "source": "figs/I2/i2-12-needle.py", "function": "check", "labels": ["fig:exg-check-half-life"], "sha256": "a3f3bda53a70ab8b92a45d8394c8055c1bf0323b00c222ac4cfe3710358e7457", "kind": "graph", "sidecar": "1c9bb6875316f040cafc5e1680c4a425d64e7226dd1065754ee23664bd637f7d", "alt": "Three small graphs of the part left against the minutes from 0 to 40. K falls to one half at 10, one quarter at 20, one eighth at 30. L falls to one half at 5 and to one quarter only at 25. M stays high at first, and then falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i2-11-opening-two-nickel-ions from figs/I2/i2-11-opening.py, function opening; fig:che-opening -->
-<metadata id="m3-figure">{"name": "i2-11-opening-two-nickel-ions", "source": "figs/I2/i2-11-opening.py", "function": "opening", "labels": ["fig:che-opening"], "sha256": "467680570421979050b2ccd5d62b4fc495671d09459e17714cb3d1700d6d45da", "kind": "molecule-3d", "sidecar": "b1bd14811371dba05669934e576340adbdec124f3aee189c52cbfc62579946b5", "alt": "Two nickel ions in space. Left: six separate nitrogen atoms of ammonia at the corners of an octahedron, 212.6 pm from nickel. Right: six nitrogen atoms of three en, joined in pairs by two carbon atoms each, 213.2 pm from nickel."}</metadata>
+<metadata id="m3-figure">{"name": "i2-11-opening-two-nickel-ions", "source": "figs/I2/i2-11-opening.py", "function": "opening", "labels": ["fig:che-opening"], "sha256": "467680570421979050b2ccd5d62b4fc495671d09459e17714cb3d1700d6d45da", "kind": "molecule-3d", "sidecar": "6dda179399c8f81ef0facd0c2802e6cc86a913cf91b7056fced3fb5eb425932b", "alt": "Two nickel ions in space. Left: six separate nitrogen atoms of ammonia at the corners of an octahedron, 212.6 pm from nickel. Right: six nitrogen atoms of three en, joined in pairs by two carbon atoms each, 213.2 pm from nickel."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

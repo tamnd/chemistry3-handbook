@@ -89,4 +89,4 @@ Do your own work first.
 
 *When to change.* In April the old walls cost 3000 euros extra, less than the 5000 of a month of life. In May it was 11,000. The shift sees this at the end of May. A change at the beginning of June would have saved the extra cost of June to September, 111,000 euros, and it would have used up four months of the new walls earlier, 20,000 euros. That leaves about 90,000 euros. Our sentence would be: "We waited four months too long, and it cost us 90,000 euros."
 
-What was it? The program let calcium into the salt water from May on. New walls help only if somebody finds out where it came from. The data cannot tell you this. For it, somebody must go and look.
+What was it? The program let calcium into the salt water from May on, and in October all the walls were new. New walls help only if somebody finds out where it came from. The data cannot tell you this. For it, somebody must go and look.

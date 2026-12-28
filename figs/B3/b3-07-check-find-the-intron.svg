@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="162.07pt" viewBox="0 0 377.76 162.07">
 <!-- figure b3-07-check-find-the-intron from figs/B3/b3-07-check-find-the-intron.py, function find_the_intron; fig:rnp-check-find -->
-<metadata id="m3-figure">{"name": "b3-07-check-find-the-intron", "source": "figs/B3/b3-07-check-find-the-intron.py", "function": "find_the_intron", "labels": ["fig:rnp-check-find"], "sha256": "06f31e715d1f751401a155d99043db1608e7855b026f1913d581b0b1a9536f8b", "kind": "drawing", "alt": "A strand of 18 letters, TCAGGTAACGTTTAGCTA, and below it a shorter strand of seven letters, UCAGCUA."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-check-find-the-intron", "source": "figs/B3/b3-07-check-find-the-intron.py", "function": "find_the_intron", "labels": ["fig:rnp-check-find"], "sha256": "2f37eae9ec08351c2e449325acb94772c1b70c5f2905bf250b431b62904d6d89", "kind": "drawing", "alt": "A strand of 18 letters, TCAGGTAACGTTTAGCTA, and below it a shorter strand of seven letters, UCAGCUA."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

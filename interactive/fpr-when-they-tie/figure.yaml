@@ -1,0 +1,52 @@
+# T3, chapter 11. A lasting cup against paper cups of 0.030 kg CO2e each. The tie is making / (0.030 - wash), and it exists only if the wash is
+# smaller than a paper cup. Our round numbers. The still picture is figs/T3/t3-11-fpr-when-they-tie.py.
+inputs:
+  - key: make
+    label: {en: "Making the lasting cup, kg CO₂e", vi: "Làm ra chiếc cốc dùng lâu, kg CO₂e"}
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.4
+  - key: wash
+    label: {en: "One wash, g CO₂e", vi: "Một lần rửa, g CO₂e"}
+    min: 0
+    max: 35
+    step: 1
+    start: 10
+readout:
+  - key: pay
+    label: {en: "One instalment: paper cup minus wash", vi: "Một lần trả: cốc giấy trừ lần rửa"}
+    unit: "g"
+    digits: 0
+  - key: last
+    label: {en: "The lasting cup after 100 uses", vi: "Chiếc cốc dùng lâu sau 100 lần"}
+    unit: "kg"
+    digits: 2
+  - key: paper
+    label: {en: "Paper cups for 100 uses", vi: "Cốc giấy cho 100 lần"}
+    unit: "kg"
+    digits: 2
+say:
+  soon:
+    en: "The lines cross within the picture. After the tie the lasting cup is ahead."
+    vi: "Hai đường cắt nhau trong hình. Sau điểm hoà vốn, chiếc cốc dùng lâu có lợi hơn."
+  late:
+    en: "The lines do cross, but behind the right edge. Will the cup live so long?"
+    vi: "Hai đường có cắt nhau, nhưng ở ngoài mép phải. Chiếc cốc có sống lâu đến thế không?"
+  never:
+    en: "One wash counts as much as a paper cup or more. There is no tie."
+    vi: "Một lần rửa tính bằng hoặc hơn một chiếc cốc giấy. Không có điểm hoà vốn."
+# From Python, twice: as making / (once - wash), and by adding use after use until the lasting cup is not above the paper cups.
+checks:
+  - in: {make: 0.4, wash: 10}
+    out: {pay: 20, last: 1.4, paper: 3, say: soon}
+  - in: {make: 0.3, wash: 28}
+    out: {pay: 2, last: 3.1, paper: 3, say: late}
+  - in: {make: 1, wash: 0}
+    out: {pay: 30, last: 1, paper: 3, say: soon}
+  - in: {make: 1, wash: 20}
+    out: {pay: 10, last: 3, paper: 3, say: soon}
+  - in: {make: 0.1, wash: 30}
+    out: {pay: 0, last: 3.1, paper: 3, say: never}
+  - in: {make: 1, wash: 35}
+    out: {pay: -5, last: 4.5, paper: 3, say: never}

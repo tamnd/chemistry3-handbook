@@ -1,0 +1,11 @@
+key: wikipediacas92026
+type: web
+title: "Cas9"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Cas9
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the size of the protein, the two parts that cut, and the shape of the cut."
+uses:
+  B3/14: "The two parts that cut, and that the cut is mostly blunt."

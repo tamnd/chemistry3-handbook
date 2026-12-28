@@ -15,7 +15,7 @@ $$ \frac{n}{n_0} = \mathrm{e}^{-kt}, \qquad\text{and the half-life is}\qquad t_{
 
 For $k$ we need a number, and we have to be honest about it. We found no open table with measured constants that we could print. So we use a *model* of our own:
 
-$$ k = 4.5\times10^{13}\ \text{s}^{-1}\cdot \mathrm{e}^{-272\,000/(RT)}, $$ {#eq:crk-model-rate}
+$$ k = 4.5\times10^{13}\ \text{s}^{-1}\cdot \mathrm{e}^{-272{,}000/(RT)}, $$ {#eq:crk-model-rate}
 
 with $RT$ in J/mol. It is chosen so that it gives the right size: seconds at 700 °C and hundredths of a second at 850. Do not take it for a measured law.
 
@@ -24,7 +24,7 @@ with $RT$ in J/mol. It is chosen so that it gives the right size: seconds at 700
 
 *The plan.* Put the temperature in kelvin into @eq:crk-model-rate, and divide $\ln 2$ by $k$.
 
-*For 850 °C.* $T = 1123$ K, and $272\,000/(8.314\times1123.15) = 29.13$. So $k = 4.5\times10^{13}\times\mathrm{e}^{-29.13} = 10.1$ s⁻¹, and the half-life is $0.693/10.1 = 0.069$ s.
+*For 850 °C.* $T = 1123$ K, and $272{,}000/(8.314\times1123.15) = 29.13$. So $k = 4.5\times10^{13}\times\mathrm{e}^{-29.13} = 10.1$ s⁻¹, and the half-life is $0.693/10.1 = 0.069$ s.
 
 *The four together.*
 
@@ -51,9 +51,9 @@ The half-life of ethane between 600 and 900 °C, in the model. Each line of the 
 
 *The numbers.* The exponents are 1.01, 2.02 and 4.03, so 64, 87 and 98 percent have reacted.
 
-*Is this possible?* No. @ex:crk-steam says that ethane at 850 °C and 2 bar can go to 80 percent, or to 85 with steam. 98 percent lies above the end of the road.
+*Is this possible?* No. @ex:crk-steam says that ethane at 850 °C and 2 bar can go to 73 percent, or to 80 with steam. 87 and 98 percent lie above the end of the road.
 
-*Look back.* The law of @prop:crk-first-order has a condition: the way back must not count. At 0.1 s this is nearly true. At 0.4 s it is false. When a computed number passes the equilibrium, the formula has left its field, and the arithmetic will not warn you.
+*Look back.* The law of @prop:crk-first-order has a condition: the way back must not count. At 0.1 s this is roughly true. At 0.2 s it is false. When a computed number passes the equilibrium, the formula has left its field, and the arithmetic will not warn you.
 :::
 
 ## Ethene is a station {#sec:crk-station}
@@ -64,7 +64,7 @@ Now put everything into one picture: the way forth, the way back, and the slow w
 100 molecules of ethane at 850 °C and 2 bar, with half a molecule of steam for each. The curves are a model: the rate of ethane is @eq:crk-model-rate, and the rate of the soot is invented, so that the picture has the right shape. The dotted line is the end of the tube.
 :::
 
-Read the curve of ethene from the left. First it climbs steeply. Then ethane runs short, and the way back slows the climb. At about a quarter of a second it stands on top, at 69 of 100. After that it *falls*, because ethene now goes to soot faster than ethane replaces it. After half a second 59 are left, and after two seconds 22.
+Read the curve of ethene from the left. First it climbs steeply. Then ethane runs short, and the way back slows the climb. At 0.21 s it stands on top, at 65 of 100. After that it *falls*, because ethene now goes to soot faster than ethane replaces it. After half a second 54 are left, and after two seconds 22.
 
 So the answer to the question of the chapter is: **less.** Twice the time does not give twice the ethene, and also not a little more. The gas has passed its station.
 
@@ -72,7 +72,7 @@ So the answer to the question of the chapter is: **less.** Twice the time does n
 
 Real furnaces do not wait for the top. Shortly before it, much ethane still comes out, but this ethane is not lost. It goes round again (@sec:crk-goes-back). The ethene that has become soot is lost. So the plant stops early. In our examples it stops when 65 percent of the ethane has reacted.
 
-And why not cooler and longer? Move the temperature in the figure. At 800 °C the best moment is at 0.7 s, and it gives 58 of 100. At 900 °C it is at 0.08 s and gives 77. In the model both reactions get faster with the heat, but the good one gains more, because its hill is higher. So a cracker is as hot as its steel allows, and as short as its cooler allows.
+And why not cooler and longer? Move the temperature in the figure. At 800 °C the best moment is at 0.6 s, and it gives 53 of 100. At 900 °C it is at 0.07 s and gives 74. In the model both reactions get faster with the heat, but the good one gains more, because its hill is higher. So a cracker is as hot as its steel allows, and as short as its cooler allows.
 
 ## Stop! {#sec:crk-quench}
 
@@ -108,7 +108,7 @@ For question 3. The ethene from one tube, against the time in the tube, drawn as
 
 ::: check chk:a-quarter-of-a-second
 1. At one temperature the half-life is 0.10 s. How much ethane is left after 0.3 s, if the way back does not count?
-2. Your formula says that 99 percent of the ethane has reacted. The equilibrium allows 80 percent. Which of the two is wrong, and why?
+2. Your formula says that 99 percent of the ethane has reacted. The equilibrium allows 73 percent. Which of the two is wrong, and why?
 3. A tube ends at A, B or C in @fig:crk-check-stay-longer. Where does the most ethene come out? Where would a plant stop that can send its ethane round again?
 4. Why does a quench work, although it does not take any molecule away?
 :::

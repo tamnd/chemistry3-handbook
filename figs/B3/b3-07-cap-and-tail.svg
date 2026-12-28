@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure b3-07-cap-and-tail from figs/B3/b3-07-cap-and-tail.py, function cap_and_tail; fig:rnp-cap-tail -->
-<metadata id="m3-figure">{"name": "b3-07-cap-and-tail", "source": "figs/B3/b3-07-cap-and-tail.py", "function": "cap_and_tail", "labels": ["fig:rnp-cap-tail"], "sha256": "f64a018fe2e3983c37bd4c163747188072b1c9d2adb729e0de3ebe641ae4bb23", "kind": "structure", "alt": "On the left the cap: a sugar with G that stands upside down, three phosphates in a row, and the first sugar of the message. Both sugars hold the phosphates with their carbon atom 5 prime. On the right the end of the message: sugars with the base A, one below the other, and a free OH group at the last one."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-cap-and-tail", "source": "figs/B3/b3-07-cap-and-tail.py", "function": "cap_and_tail", "labels": ["fig:rnp-cap-tail"], "sha256": "340016d5cb66b8561efff68cc08162348d7c8771513a11fc1ece0bcf1f3b0521", "kind": "structure", "alt": "On the left the cap: a sugar with G that stands upside down, three phosphates in a row, and the first sugar of the message. Both sugars hold the phosphates with their carbon atom 5 prime. On the right the end of the message: sugars with the base A, one below the other, and a free OH group at the last one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

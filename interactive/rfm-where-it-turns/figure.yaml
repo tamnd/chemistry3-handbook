@@ -1,0 +1,61 @@
+# T4, chapter 3. Two numbers, the heat and the entropy, give a line, and the line says when a reaction goes. The still picture is figs/T4/t4-03-where-it-turns.py.
+inputs:
+  - key: heat
+    label: {en: "Heat of the reaction, ΔH°", vi: "Nhiệt của phản ứng, ΔH°"}
+    unit: "kJ/mol"
+    min: -250
+    max: 250
+    step: 5
+    start: 205
+  - key: entropy
+    label: {en: "Entropy of the reaction, ΔS°", vi: "Entropy của phản ứng, ΔS°"}
+    unit: "J/(K mol)"
+    min: -250
+    max: 250
+    step: 5
+    start: 215
+readout:
+  - key: cool
+    label: {en: "ΔG° at 25 °C, kJ/mol", vi: "ΔG° ở 25 °C, kJ/mol"}
+    digits: 0
+  - key: hot
+    label: {en: "ΔG° at 1000 °C, kJ/mol", vi: "ΔG° ở 1000 °C, kJ/mol"}
+    digits: 0
+say:
+  hot:
+    en: "It takes heat and makes more disorder. The products win when it is hot enough."
+    vi: "Phản ứng thu nhiệt và làm tăng độ hỗn loạn. Sản phẩm thắng khi đủ nóng."
+  cold:
+    en: "It gives heat and loses disorder. The products win when it is cool enough."
+    vi: "Phản ứng tỏa nhiệt và làm giảm độ hỗn loạn. Sản phẩm thắng khi đủ nguội."
+  always:
+    en: "Heat and entropy vote for the same side. The products win at each temperature."
+    vi: "Nhiệt và entropy cùng ủng hộ một phía. Sản phẩm thắng ở mọi nhiệt độ."
+  never:
+    en: "Heat and entropy both vote against it. The products win at no temperature."
+    vi: "Cả nhiệt và entropy đều chống lại. Sản phẩm không thắng ở nhiệt độ nào."
+  even:
+    en: "Nothing votes. K is 1 at each temperature."
+    vi: "Không bên nào có ưu thế. K bằng 1 ở mọi nhiệt độ."
+# From a Python program, with ΔG° = ΔH° - T ΔS°. By hand: 205 - 298.15 x 0.215 = 140.9.
+checks:
+  - in: {heat: 205, entropy: 215}
+    out: {cool: 140.89775, hot: -68.72725, say: hot}
+  - in: {heat: -40, entropy: -40}
+    out: {cool: -28.074, hot: 10.926, say: cold}
+  - in: {heat: -200, entropy: 100}
+    out: {cool: -229.815, hot: -327.315, say: always}
+  - in: {heat: 130, entropy: -150}
+    out: {cool: 174.7225, hot: 320.9725, say: never}
+  - in: {heat: 0, entropy: 0}
+    out: {cool: 0, hot: 0, say: even}
+  - in: {heat: 250, entropy: -250}
+    out: {cool: 324.5375, hot: 568.2875, say: never}
+  - in: {heat: -250, entropy: -250}
+    out: {cool: -175.4625, hot: 68.2875, say: cold}
+  - in: {heat: 0, entropy: 120}
+    out: {cool: -35.778, hot: -152.778, say: always}
+  - in: {heat: 75, entropy: 0}
+    out: {cool: 75, hot: 75, say: never}
+  - in: {heat: -45, entropy: -100}
+    out: {cool: -15.185, hot: 82.315, say: cold}

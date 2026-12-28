@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure b3-02-check-add-the-steps from figs/B3/b3-02-check-add-the-steps.py, function add_the_steps; fig:dhm-check-add -->
-<metadata id="m3-figure">{"name": "b3-02-check-add-the-steps", "source": "figs/B3/b3-02-check-add-the-steps.py", "function": "add_the_steps", "labels": ["fig:dhm-check-add"], "sha256": "a325002194f621e2c74fcc7e4bd25a1cc68754179fdbc4d84320e87ef74a206c", "kind": "drawing", "alt": "Two short helices. P has the upper strand C T T T G C, and Q has C T C T A C. Under each letter stands its partner."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-check-add-the-steps", "source": "figs/B3/b3-02-check-add-the-steps.py", "function": "add_the_steps", "labels": ["fig:dhm-check-add"], "sha256": "4b9389f9f14cacd1b3f6ada90733ff8498a3a95f5fec04d1f795f11f718fb818", "kind": "drawing", "alt": "Two short helices. P has the upper strand C T T T G C, and Q has C T C T A C. Under each letter stands its partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

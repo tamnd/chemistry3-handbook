@@ -178,7 +178,7 @@ Một dung dịch nickel(II) có 0,10 mol/L ammonia *tự do*. Người ta cho e
 :::
 
 ::: exercise exr:che-ball-and-chain {level=3 kind=estimation}
-Trong mô hình ở @sec:che-where, khoảng cách trung bình giữa hai nguyên tử nitơ là 316 pm với mạch hai nguyên tử carbon, 465 pm với bốn và 710 pm với tám. Mô hình cho 7,8, 1,5 và 0,17 mol/L tại chỗ của kim loại.
+Trong mô hình ở @sec:che-where, khoảng cách trung bình giữa hai nguyên tử nitơ là 316 pm với mạch hai nguyên tử carbon, 465 pm với bốn và 710 pm với tám. Mô hình cho 7,8; 1,5 và 0,17 mol/L tại chỗ của kim loại.
 
 1. Hãy quên mô hình đi. Đặt một bàn tay vào quả cầu có bán kính bằng khoảng cách trung bình, như trong ước lượng đầu tiên của phần ấy. Quả cầu cho ra bao nhiêu với ba mạch?
 2. Từ hai đến tám nguyên tử carbon, quả cầu giảm bao nhiêu lần, và mô hình giảm bao nhiêu lần?

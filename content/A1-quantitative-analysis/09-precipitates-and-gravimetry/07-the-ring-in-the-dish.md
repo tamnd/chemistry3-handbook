@@ -14,7 +14,7 @@ Write your prediction down first. The ions of my label add up to ______ mg in a 
 Two light dishes with labels under one roof of paper. One gets the water, and the other one stays empty and feels the same days. A drawing.
 :::
 
-::: lab lab:grv-ring-in-the-dish (The ring in the dish) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, paper 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:grv-ring-in-the-dish (The ring in the dish) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, paper 1 piece, plastic-dish 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 You let a still mineral water dry in the air, three times in the same dish, and weigh the ring that it leaves. The work takes a few minutes on each of some days. An adult is there while you work.
 
