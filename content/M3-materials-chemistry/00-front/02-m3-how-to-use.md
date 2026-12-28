@@ -48,7 +48,7 @@ A problem with ★ asks for one idea. With ★★ it joins two of them or brings
 
 Two kinds of problem come back in each chapter.
 
-**A part has a job.** You get a part. You write its function, its limit, its aim and what is free, and then you choose with a number. A short one: *a shelf of wood may sag by 3 mm under ten books. It should be as light as possible.* Function: carry books between two walls. Limit: 3 mm. Aim: small mass. Free: the thickness. A shelf is a plate that bends, so the number to compare is $E^{1/3}/\rho$ (@eq:idx-m3). Pine has 4.56 and the aluminium alloy 1.51, so the plate of pine is about three times lighter. It is also much thicker, and you should say that.
+**A part has a job.** You get a part. You write its function, its limit, its aim and what is free, and then you choose with a number. A short one: *a shelf of wood may sag by 3 mm under ten books. It should be as light as possible.* Function: carry books between two walls. Limit: 3 mm. Aim: small mass. Free: the thickness. A shelf is a plate that bends, so the number to compare is $E^{1/3}/\rho$ @eq:idx-m3. Pine has 4.56 and the aluminium alloy 1.51, so the plate of pine is about three times lighter. It is also much thicker, and you should say that.
 
 **Check a sentence.** You get a sentence that somebody could have said. We invented it, and no firm is meant. You say what is right in it, you compute, and you write a better one. A short one: *"This blade is of titanium, so it is as hard as a diamond."* What is right: some titanium alloys are strong. But strong is no word about scratching, and a name is no number. A better sentence: "This blade is of a titanium alloy that gives way at 827 MPa, and nobody has told me how hard it is."
 

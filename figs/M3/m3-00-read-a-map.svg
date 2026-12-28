@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
-<!-- figure m3-00-read-a-map from figs/M3/m3-00-read-a-map.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "m3-00-read-a-map", "source": "figs/M3/m3-00-read-a-map.py", "function": "draw", "labels": [], "sha256": "cc48aa3429a7527cc7e8792dd9f72db713bc647497d050044d073a5938a41dc8", "kind": "map", "alt": "A map with density from 0.1 to 20 g/cm³ to the right and modulus from 1 to 1000 GPa upwards, both with powers of ten. Dots stand for steel, titanium, aluminium, magnesium, pine and carbon fibre in resin. A pale field holds the metals. A line with the slope 2 goes through aluminium; pine and carbon fibre lie above it. Four numbers mark what to read: the axis, a dot, the field and the line."}</metadata>
+<!-- figure m3-00-read-a-map from figs/M3/m3-00-read-a-map.py, function draw; fig:m3-read-a-map -->
+<metadata id="m3-figure">{"name": "m3-00-read-a-map", "source": "figs/M3/m3-00-read-a-map.py", "function": "draw", "labels": ["fig:m3-read-a-map"], "sha256": "cc48aa3429a7527cc7e8792dd9f72db713bc647497d050044d073a5938a41dc8", "kind": "map", "alt": "A map with density from 0.1 to 20 g/cm³ to the right and modulus from 1 to 1000 GPa upwards, both with powers of ten. Dots stand for steel, titanium, aluminium, magnesium, pine and carbon fibre in resin. A pale field holds the metals. A line with the slope 2 goes through aluminium; pine and carbon fibre lie above it. Four numbers mark what to read: the axis, a dot, the field and the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

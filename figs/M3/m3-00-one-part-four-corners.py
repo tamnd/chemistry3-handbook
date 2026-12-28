@@ -10,7 +10,7 @@ assert (round(WIDE, 1), round(MASS), round(STRESS)) == (12.3, 30, 201), (WIDE, M
 E, RHO, YIELD = SOLID["Al"]["E"], SOLID["Al"]["rho"], SOLID["Al"]["strength"]
 assert (E, RHO, YIELD) == (68.3, 2.71, 248)
 LINES = {"process": (r"cooled fast, then kept warm",), "structure": ("tiny guests of magnesium", "and silicon in each grain"),
-         "property": (f"stiff: {E} GPa, light: {RHO} g/cm³", f"gives way at {YIELD:.0f} MPa"), "performance": (f"a tube of {MASS:.0f} g",)}
+         "property": (f"stiff {E} GPa, {RHO} g/cm³", f"gives way at {YIELD:.0f} MPa"), "performance": (f"a tube of {MASS:.0f} g",)}
 
 
 @figure("m3-00-one-part-four-corners", size=(FULL, H), aspect="auto", kind="map",
@@ -20,4 +20,5 @@ def draw(c):
     page(c, FULL, H)
     corners(c, 6.67, 3.5, 4.35, 2.6, LINES, w=4.5, h=1.5)
     pole(c, 5.1, 8.2, 3.35, sag=0.22, thick=0.16, ink=METAL, push=0.6)
-    words(c, 6.67, 2.62, "100 N and 10 mm", colour=PULL)
+    words(c, 6.05, 2.62, "100 N", colour=PULL)
+    words(c, 7.33, 2.62, "10 mm", colour=PULL)

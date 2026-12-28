@@ -15,9 +15,9 @@ First the question, then the machine. This is the order of Chapter 3, and people
 | How large are the grains? | 10 nm to 100 µm | an electron microscope that scans (@sec:lok-two-ways) | the inside; the picture sees one place |
 | What lies between two grains? | 0.1 to 10 nm | an electron microscope that shines through a thin piece | what the rest of the part is like |
 | How large is a share of the area? | any picture | points on a grid (@sec:spo-points) | more digits than the count allows |
-| How many holes are in it? | whole piece | mass, size and the density of the crystal (@eq:spo-porosity) | where the holes are, and their shape |
+| How many holes are in it? | whole piece | mass, size and the density of the crystal @eq:spo-porosity | where the holes are, and their shape |
 | How stiff, how strong? | a whole bar | a pull until it breaks (@sec:tou-three-words) | the strength of the next bar; the modulus only with a good gauge |
-| How tough? | a bar with a crack of known length | the stress at which the crack runs (@eq:tou-k) | anything when the crack is too short |
+| How tough? | a bar with a crack of known length | the stress at which the crack runs @eq:tou-k | anything when the crack is too short |
 | How long will it last? | many equal bars | thousands or millions of loads, or a long steady one | the life of one bar (@sec:tir-four-equal-bars) |
 | How wide is the gap? | the crystal | the colour of its light, and the voltage of the first glow (@sec:jnc-two-ways) | the same number twice; the second is lower |
 

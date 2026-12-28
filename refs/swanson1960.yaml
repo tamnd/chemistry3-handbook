@@ -12,3 +12,4 @@ open: true
 note: "Page 3 has alpha aluminium oxide: the cell, 4.758 and 12.991 angstroms at 26 degrees Celsius, the density 3.987 grams per cubic centimetre, and 45 lines with their strengths."
 uses:
   M3/03: "The lines and the cell of alumina, in data/M3/alumina-pattern."
+  M3/99: "A line in the list of the data, on the page of credits."

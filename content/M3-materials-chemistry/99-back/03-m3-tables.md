@@ -29,7 +29,7 @@ The first column is the weak one. All steels have a modulus near 200 GPa, so 247
 The six solids of the poles first. The last two columns are for the bet of Chapter 5: a round pole on supports 50 cm apart, which bends by 10 mm under 100 N.
 
 | Solid | Density / g/cm³ | Modulus / GPa | Strength / MPa | Thickness / mm | Mass / g |
-| :------------------------ | ---: | ---: | ---: | ---: | ---: |
+| :-------------------------- | ---------: | ---------: | -----------------: | ----------: | -------: |
 | steel 1025 | 7.86 | 200 | 248, yields | 7.2 | 159 |
 | titanium alloy Ti-6Al-4V | 4.43 | 110 | 827, yields | 8.3 | 121 |
 | aluminium alloy 6061-T6 | 2.71 | 68.3 | 248, yields | 9.4 | 94 |
@@ -40,7 +40,7 @@ The six solids of the poles first. The last two columns are for the bet of Chapt
 And the others of the map:
 
 | Solid | Density / g/cm³ | Modulus / GPa | Strength / MPa |
-| :------------------------ | ---: | ---: | ---: |
+| :------------------------ | -------------: | -------------: | --------------------: |
 | copper, soft | 8.92 | 110 | 70, yields |
 | alumina | 3.98 | 416 | 267, breaks |
 | window glass | 2.53 | 47.7 to 83.6 | 41, breaks |
@@ -61,7 +61,7 @@ The metals are from a handbook for aircraft [@milhdbk1994a; @milhdbk1994b], the 
 
 Bars that were pulled and pushed by equal amounts until they broke [@grover1951]. Each line is the life of one bar. The next bar may live twice as long, or half as long (@ex:tir-scatter).
 
-| Highest stress / MPa | Loads, aluminium alloy 24S-T3 |
+| Highest stress / MPa | Loads, aluminium 24S-T3 |
 | ---: | ---: |
 | 345 | 13,100 |
 | 276 | 53,000 |
@@ -117,7 +117,7 @@ For crystals with two indices the table has the one for the ordinary ray.
 
 ## F. Magnets {#sec:m3-table-magnets}
 
-The limit is what the saturation allows at best (@eq:dom-limit). The last two columns say what the magnets of a certain time reached. The numbers are from [@skomski2001; @jones2022; @constantinides2012; @sagawa1984].
+The limit is what the saturation allows at best @eq:dom-limit. The last two columns say what the magnets of a certain time reached. The numbers are from [@skomski2001; @jones2022; @constantinides2012; @sagawa1984].
 
 | Solid | $\mu_0 M_\mathrm{s}$ / T | Order ends / °C | Limit / kJ/m³ | $H_\mathrm{c}$ / kA/m | Reached / kJ/m³ |
 | :---------------- | ---: | ---: | ---: | ---: | ---: |
@@ -149,7 +149,7 @@ Near room temperature, where nothing else is said. $\lambda_\mathrm{th}$ says ho
 | acrylic plastic | 0.17 to 0.20 | 75 |
 | mahogany, across the grain | 0.16 | |
 
-Sources: [@ho1972; @munro1997; @duarte2021; @shelton1934; @hust1984; @corning2015; @schott2026; @corruccini1961; @wikipediathermalconductivities2026; @wikipediasodalimeglass2026]. With a strength of 45 MPa the sudden jump that a glass bears is about 54 K for soda-lime, 173 K for borosilicate and 1000 K for fused silica (@eq:xpn-shock). A scratch makes all three numbers smaller.
+Sources: [@ho1972; @munro1997; @duarte2021; @shelton1934; @hust1984; @corning2015; @schott2026; @corruccini1961; @wikipediathermalconductivities2026; @wikipediasodalimeglass2026]. With a strength of 45 MPa the sudden jump that a glass bears is about 54 K for soda-lime, 173 K for borosilicate and 1000 K for fused silica @eq:xpn-shock. A scratch makes all three numbers smaller.
 
 ## H. Griffith's threads {#sec:m3-table-threads}
 

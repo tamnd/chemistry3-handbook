@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure m3-08-mass-shares from figs/M3/m3-08-energy.py, function mass; fig:dom-mass-shares -->
-<metadata id="m3-figure">{"name": "m3-08-mass-shares", "source": "figs/M3/m3-08-energy.py", "function": "mass", "labels": ["fig:dom-mass-shares"], "sha256": "4da1d3162ac71b8f817d6bfb4df6a13739a7b43f10f93b0e6a3c20aafc71b4e0", "kind": "graph", "alt": "One hundred small squares. Seventy-two of them are iron, twenty-seven neodymium and one is boron."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-mass-shares", "source": "figs/M3/m3-08-energy.py", "function": "mass", "labels": ["fig:dom-mass-shares"], "sha256": "96f701b1f77078b089347a0d298c9e09ed0ade2776d8724b85685d5353599554", "kind": "graph", "alt": "One hundred small squares. Seventy-two of them are iron, twenty-seven neodymium and one is boron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

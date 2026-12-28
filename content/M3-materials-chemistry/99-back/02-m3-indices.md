@@ -23,7 +23,7 @@ See how the exponent changes with what is free. In job 1 a rod of twice the sect
 
 ## The first five jobs in numbers {#sec:m3-indices-numbers}
 
-The units are those of the tables: GPa for the modulus, MPa for the strength, g/cm³ and MJ/kg. A number of this table means nothing by itself. Only the ratio of two numbers in one column tells you something: twice the number, half the mass, or half the bill.
+The units are those of the tables: GPa for the modulus, MPa for the strength, g/cm³ and MJ/kg. One number of this table by itself means nothing. Only the ratio of two numbers in one column tells you something: twice the number, half the mass, or half the bill.
 
 | Solid | 1, $E/\rho$ | 2, $E^{1/2}/\rho$ | 3, $E^{1/3}/\rho$ | 4, $\sigma_\mathrm{y}^{2/3}/\rho$ | 5, $E^{1/2}/(\rho H_\mathrm{m})$ |
 | :---------------- | -----: | -----: | -----: | -----: | -----: |
@@ -42,6 +42,6 @@ The first column is a surprise that you may have met in Chapter 5: four metals, 
 
 - **The solid must first pass the limits.** An index orders those that are allowed. A pole of pine wins job 5, and in a wet cellar it is still out.
 - **A formula knows one way to fail.** A pole that is stiff enough can still stay bent, so check job 4 after job 2 (@sec:idx-tube). A tube with a thin wall folds before either of them speaks.
-- **A crack changes the question.** With a crack of known length the stress that a part bears goes with $K_\mathrm{Ic}$ and no longer with the strength (@eq:tou-k).
+- **A crack changes the question.** With a crack of known length the stress that a part bears goes with $K_\mathrm{Ic}$ and no longer with the strength @eq:tou-k.
 - **Differences below about ten percent are no differences.** In the class of Chapter 4 two bars of one copper gave 88 and 78 GPa (Table A).
 - **Two aims need a price.** How many coins may one gram cost? @sec:idx-price shows how to go on when nobody can tell.

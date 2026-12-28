@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="255.82pt" viewBox="0 0 371.18 255.82">
-<!-- figure m3-00-chapter-graph from figs/M3/m3-00-chapter-graph.py, function views; no label -->
-<metadata id="m3-figure">{"name": "m3-00-chapter-graph", "source": "figs/M3/m3-00-chapter-graph.py", "function": "views", "labels": [], "sha256": "9241f011d45f5767ecbcc975c2169d91bdddbdc7fb7af6f470a0971334788e94", "kind": "map", "alt": "A list of the fourteen chapters in five parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 5, 4 to 5, 2 to 11, 4 to 12, 4 to 13, 5 to 14. Four columns on the right mark four ways: the whole book; what carries, with 1, 2, 4, 5, 12, 13; what answers, with 1, 6, 7, 8, 9, 10; making and living, with 1, 2, 3, 11, 13, 14."}</metadata>
+<!-- figure m3-00-chapter-graph from figs/M3/m3-00-chapter-graph.py, function views; fig:m3-chapter-graph -->
+<metadata id="m3-figure">{"name": "m3-00-chapter-graph", "source": "figs/M3/m3-00-chapter-graph.py", "function": "views", "labels": ["fig:m3-chapter-graph"], "sha256": "9241f011d45f5767ecbcc975c2169d91bdddbdc7fb7af6f470a0971334788e94", "kind": "map", "alt": "A list of the fourteen chapters in five parts, with a dot for each one. Lines on the left join a chapter to a later one that uses it: 1 to 5, 4 to 5, 2 to 11, 4 to 12, 4 to 13, 5 to 14. Four columns on the right mark four ways: the whole book; what carries, with 1, 2, 4, 5, 12, 13; what answers, with 1, 6, 7, 8, 9, 10; making and living, with 1, 2, 3, 11, 13, 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

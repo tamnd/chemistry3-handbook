@@ -60,7 +60,7 @@ The table lists the quantities of this volume with their symbols, their SI units
 | the index y or m at $\sigma$ | the stress where a bar begins to stay longer, and the highest stress that it bears |
 | the index f or m at $E$ | the modulus of the fibre, and of the matrix around it |
 | the index m at $T$ and at $H$ | the melting temperature, and the energy behind one kilogram |
-| the signs ∥ and ⊥ at $E$ | along the fibres, and across them (@eq:ply-along, @eq:ply-across) |
+| the signs ∥ and ⊥ at $E$ | along the fibres, and across them @eq:ply-along, @eq:ply-across |
 | $E^{1/2}$, $E^{1/3}$ | the square root and the cube root of the modulus |
 | 6061-T6, AZ31B-H24 | the name of an alloy, and after the hyphen what was done to it |
 | 24S-T3, SAE 4130 | names of the forties, still in the sources of Chapter 13 |

@@ -13,7 +13,7 @@ These four are photographs.
 | a hand rail with a coat of zinc (@fig:spo-zinc-on-a-rail) | TMg, 2008, Wikimedia Commons | public domain |
 | a granite from Sardinia (@fig:spo-phases-you-can-see) | The stone gate, 2018, Wikimedia Commons | CC BY-SA 4.0; the shape is changed |
 | pearlite in steel, seen with electrons (@fig:spo-pearlite) | Michelshock, McGill University, 2009, Wikimedia Commons | public domain |
-| a pedal crank that broke | Lokilech, 2007, Wikimedia Commons | CC BY-SA 3.0; made smaller, and our copy has the same licence |
+| a pedal crank that broke (@fig:tir-broken-crank) | Lokilech, 2007, Wikimedia Commons | CC BY-SA 3.0; made smaller, and our copy has the same licence |
 
 The text has the licence CC BY-NC-SA 4.0: share it and change it, name the source, do not sell it, and pass it on under the same terms.
 
@@ -62,4 +62,4 @@ Not all the volumes behind these doors are written yet. The plan of the series i
 - *Can a crystal turn a third of the sunlight into a current?* Volume M14 computes the limit.
 - *Which cement has a smaller bill?* Volume M24 continues Chapter 14 for the material that people use most.
 
-Or stay in the kitchen. You began this volume on its floor, with a cup, a spoon and a lid that all fell down. Take the three once more. You can now say of each one what it must do, which limit it must keep, what you want little of, and what is still free. Then turn the cup round. If there is a small crack at the handle, you know what to ask next.
+Or stay in the kitchen, where the phone fell on the floor in the first chapter. Take a cup, a spoon and a lid out of the cupboard. You can now say of each one what it must do, which limit it must keep, what you want little of, and what is still free. Then turn the cup round. If there is a small crack at the handle, you know what to ask next.
