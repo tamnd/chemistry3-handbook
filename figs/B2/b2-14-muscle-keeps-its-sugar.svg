@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-14-muscle-keeps-its-sugar from figs/B2/b2-14-muscle-keeps-its-sugar.py, function f; fig:bdy-muscle-keeps -->
-<metadata id="m3-figure">{"name": "b2-14-muscle-keeps-its-sugar", "source": "figs/B2/b2-14-muscle-keeps-its-sugar.py", "function": "f", "labels": ["fig:bdy-muscle-keeps"], "sha256": "73da115c516dfbb6ea72322e747a03d5f48510ac3a176fa9fb34b638a16155a3", "kind": "story", "alt": "Two cells side by side. In the liver cell glucose 6-phosphate loses its phosphate, and glucose leaves through a door into the blood. In the muscle cell the phosphate stays, no door fits, and the molecule goes down a stair to pyruvate."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-muscle-keeps-its-sugar", "source": "figs/B2/b2-14-muscle-keeps-its-sugar.py", "function": "f", "labels": ["fig:bdy-muscle-keeps"], "sha256": "fb395621eecec13c1fe051a459a275755162598419273cf9bd9f41b45417215d", "kind": "story", "alt": "Two cells side by side. In the liver cell glucose 6-phosphate loses its phosphate, and glucose leaves through a door into the blood. In the muscle cell the phosphate stays, no door fits, and the molecule goes down a stair to pyruvate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

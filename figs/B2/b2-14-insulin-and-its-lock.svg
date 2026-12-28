@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure b2-14-insulin-and-its-lock from figs/B2/b2-14-insulin-and-its-lock.py, function f; fig:bdy-insulin-lock -->
-<metadata id="m3-figure">{"name": "b2-14-insulin-and-its-lock", "source": "figs/B2/b2-14-insulin-and-its-lock.py", "function": "f", "labels": ["fig:bdy-insulin-lock"], "sha256": "73ec1b5c9f65860980cf32c06fea2917e0c26bc6aac90c64729144ed986dd94c", "kind": "molecule-3d", "alt": "A long grey line folds into a large body, the piece of the receptor, with one more short grey line beside insulin. Insulin sits at one end: a short blue chain and a short orange chain, tied by three yellow bonds between sulfur atoms."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-insulin-and-its-lock", "source": "figs/B2/b2-14-insulin-and-its-lock.py", "function": "f", "labels": ["fig:bdy-insulin-lock"], "sha256": "9d5566c271195506a50c95fea007e1efa39f4e980745f7766145b82a20cd6cc1", "kind": "molecule-3d", "alt": "A long grey line folds into a large body, the piece of the receptor, with one more short grey line beside insulin. Insulin sits at one end: a short blue chain and a short orange chain, tied by three yellow bonds between sulfur atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

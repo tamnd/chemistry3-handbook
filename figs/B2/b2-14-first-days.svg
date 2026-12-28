@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-14-first-days from figs/B2/b2-14-first-days.py, function f; fig:bdy-first-days -->
-<metadata id="m3-figure">{"name": "b2-14-first-days", "source": "figs/B2/b2-14-first-days.py", "function": "f", "labels": ["fig:bdy-first-days"], "sha256": "5e2c368510c38c516f277d1439fb543d7bf5bebf95d6078d556cf0a22e5d5530", "kind": "graph", "alt": "Left, three bars: 41, 71 and 92 percent of the glucose is newly built after 12, 20 and 40 hours. Right, two lines from the start to the end of six days: glucose falls from 5.4 to 3.8 mmol/L, and 3-hydroxybutyrate rises from 0.07 to 4.0 mmol/L."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-first-days", "source": "figs/B2/b2-14-first-days.py", "function": "f", "labels": ["fig:bdy-first-days"], "sha256": "a0aa07a5d2a0531f486bbaeb6c38e5889f3ab15054d753a704a09f1e0ee6a784", "kind": "graph", "alt": "Left, three bars: 41, 71 and 92 percent of the glucose is newly built after 12, 20 and 40 hours. Right, two lines from the start to the end of six days: glucose falls from 5.4 to 3.8 mmol/L, and 3-hydroxybutyrate rises from 0.07 to 4.0 mmol/L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

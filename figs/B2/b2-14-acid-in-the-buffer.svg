@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-14-acid-in-the-buffer from figs/B2/b2-14-acid-in-the-buffer.py, function f; fig:bdy-acid -->
-<metadata id="m3-figure">{"name": "b2-14-acid-in-the-buffer", "source": "figs/B2/b2-14-acid-in-the-buffer.py", "function": "f", "labels": ["fig:bdy-acid"], "sha256": "3dd58c40f644ad4d66154fcbbe511c375e8623d0dd872a602752153db3985a35", "kind": "graph", "alt": "Two curves of the pH against the acid that comes in, from 0 to 22 mmol/L. Both start at 7.40. With the lungs the curve falls slowly to 7.0 at 14 and then steeply. In the closed bottle it falls at once below 7 and ends near 5."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-acid-in-the-buffer", "source": "figs/B2/b2-14-acid-in-the-buffer.py", "function": "f", "labels": ["fig:bdy-acid"], "sha256": "2132af2eb3ffbf7c9bdb9fedcf96e53b531018fbeed07fa1adb507b742f49c50", "kind": "graph", "alt": "Two curves of the pH against the acid that comes in, from 0 to 22 mmol/L. Both start at 7.40. With the lungs the curve falls slowly to 7.0 at 14 and then steeply. In the closed bottle it falls at once below 7 and ends near 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

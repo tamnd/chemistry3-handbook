@@ -13,7 +13,7 @@ def f(c):
     page(c, FULL, H)
     panel(c, 0.15, 0.2, 9.2, 6.9, GREY, k=0.96)
     panel(c, 9.4, 0.2, 13.3, 6.9, GREY, k=0.96)
-    r, step = 0.105, 0.23
+    r = 0.105
 
     def row(p, q, n, end=False):
         for i in range(1, n + 1):

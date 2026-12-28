@@ -7,7 +7,7 @@ In thirteen chapters we have drawn one map, as if one cell had it all. No cell o
 ## Who has which street {#sec:bdy-who-has-what}
 
 ::: figure fig:bdy-five-organs {fig=b2-14-five-organs-one-map width=1}
-The map of the volume, cut into five organs. The same small map stands in each of them. A dark street is there, and a pale one is missing. One arrow stands for many steps.
+The map of the volume, cut into five organs. The same small map stands in each of them. A dark street is there, and a pale one is missing. One arrow stands for many steps. The way of nitrogen is left out.
 :::
 
 Start with the poorest one.
@@ -25,7 +25,7 @@ A word on size. The brain has about 2 percent of the mass of a body and uses abo
 ## What travels {#sec:bdy-what-travels}
 
 ::: figure fig:bdy-what-travels {fig=b2-14-what-travels width=1}
-Six molecules in the blood, and where they come from and go to. The arrow of ketone bodies is thin after a meal and wide after some days without food.
+Six molecules in the blood, and where they come from and go to. Ketone bodies have two arrows: a thin one for the hours after a meal, and a wide one for some days without food.
 :::
 
 Six small molecules carry carbon from organ to organ (@fig:bdy-what-travels).
@@ -59,7 +59,7 @@ The same molecule in two cells. The liver takes the phosphate off, and glucose g
 
 One can watch this from outside. A strong magnet can count the glycogen in a living person without a needle. In nine men it was measured at eight in the evening and at six in the morning. In the liver it fell from 245 to 185 mmol/L. In the calf it was 86 and then 88 [@iwayama2021]. The night had cost the liver a quarter of its store, and the muscle nothing that could be seen.
 
-So the answer to the prediction is **B**. The muscle gives no glucose to the spoon. It can help in a roundabout way. It can send lactate or alanine, and the liver builds glucose from their carbon.
+So the answer to the prediction is B. The muscle gives no glucose to the spoon. It can help in a roundabout way. It can send lactate or alanine, and the liver builds glucose from their carbon.
 
 That looks like a fault, and it may be the point. A muscle that lends its glycogen to the blood has none when it must run. The liver is the bank, and the muscle keeps its purse closed.
 

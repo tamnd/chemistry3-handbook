@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-14-branch-by-branch from figs/B2/b2-14-branch-by-branch.py, function f; fig:bdy-branches -->
-<metadata id="m3-figure">{"name": "b2-14-branch-by-branch", "source": "figs/B2/b2-14-branch-by-branch.py", "function": "f", "labels": ["fig:bdy-branches"], "sha256": "fbf48477fbaaf4cb0d49b1f6d207d6a6e2db7b0916677c35c3da3e4a1ead7c5a", "kind": "structure", "alt": "Left, a tree of small hexagons: one chain at the bottom carries two, each of these two more, and so on, so that eight chains end at the top with eight red ends. Right, a thread of the same number of units in bends, with one red end."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-branch-by-branch", "source": "figs/B2/b2-14-branch-by-branch.py", "function": "f", "labels": ["fig:bdy-branches"], "sha256": "468b48dc1c8d785448585c4933b1d64cd43c94e420264b15045b03a2cb42a132", "kind": "structure", "alt": "Left, a tree of small hexagons: one chain at the bottom carries two, each of these two more, and so on, so that eight chains end at the top with eight red ends. Right, a thread of the same number of units in bends, with one red end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

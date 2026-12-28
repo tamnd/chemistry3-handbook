@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-14-cori-circle from figs/B2/b2-14-cori-circle.py, function f; fig:bdy-cori -->
-<metadata id="m3-figure">{"name": "b2-14-cori-circle", "source": "figs/B2/b2-14-cori-circle.py", "function": "f", "labels": ["fig:bdy-cori"], "sha256": "cdbb187bbb34c171272010338e4749d7da2ca6c5ef1165509b427bd49b31b898", "kind": "mechanism", "alt": "A circle through two boxes. In the muscle, right, glucose becomes two lactate and 2 ATP are won. The blood carries the lactate to the liver, left. There glucose is built from it, and 6 phosphates are paid. The blood carries it back."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-cori-circle", "source": "figs/B2/b2-14-cori-circle.py", "function": "f", "labels": ["fig:bdy-cori"], "sha256": "f747fe6eedde9e11aad032b90d00196ec6bd934072ccefdba8004077a03196e6", "kind": "mechanism", "alt": "A circle through two boxes. In the muscle, right, glucose becomes two lactate and 2 ATP are won. The blood carries the lactate to the liver, left. There glucose is built from it, and 6 phosphates are paid. The blood carries it back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

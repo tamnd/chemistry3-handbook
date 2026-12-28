@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-14-signal-missing-map from figs/B2/b2-14-signal-missing-map.py, function f; fig:bdy-signal-missing -->
-<metadata id="m3-figure">{"name": "b2-14-signal-missing-map", "source": "figs/B2/b2-14-signal-missing-map.py", "function": "f", "labels": ["fig:bdy-signal-missing"], "sha256": "9bb65194d912ef63f520c4a631bf9f414d7938e4b0bd065fb4a40ad856d0c206", "kind": "map", "alt": "The map of metabolism. The way of sugar into the cell is barred: doors closed. Wide are the way from glycogen, the way up and out as sugar, and the street from fat over the acetyl group to ketone bodies. Red arrows point up at sugar, fatty acids and ketone bodies. Words: this needs a doctor."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-signal-missing-map", "source": "figs/B2/b2-14-signal-missing-map.py", "function": "f", "labels": ["fig:bdy-signal-missing"], "sha256": "d39584dfc923d85daa91942e6b993a972f639ae42a0ff94a5f9347aef1c74dff", "kind": "map", "alt": "The map of metabolism. The way of sugar into the cell is barred: doors closed. Wide are the way from glycogen, the way up and out as sugar, and the street from fat over the acetyl group to ketone bodies. Red arrows point up at sugar, fatty acids and ketone bodies. Words: this needs a doctor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

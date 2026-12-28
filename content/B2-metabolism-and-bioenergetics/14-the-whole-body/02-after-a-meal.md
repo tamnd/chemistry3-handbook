@@ -41,7 +41,7 @@ When glucose rises, certain cells in the pancreas notice it, and they let *insul
 A muscle cell has a protein on its outside that insulin fits, the *insulin receptor*. When insulin sits down on it, something changes on the *inside* of the wall, and one enzyme calls the next one, as in @sec:trf-stages.
 
 ::: figure fig:bdy-insulin-lock {fig=b2-14-insulin-and-its-lock interactive=insulin-and-its-lock width=1}
-Insulin on a piece of its receptor. Each line follows the chain from amino acid to amino acid. The two chains of insulin are in colour, and the piece of the receptor is grey. Drawn from the crystal 4OGA [@pdb4oga].
+Insulin on two pieces of its receptor. Each line follows a chain from amino acid to amino acid. The two chains of insulin are in colour, and the pieces of the receptor are grey. Other proteins of the crystal are left out. Drawn from the entry 4OGA [@pdb4oga].
 :::
 
 What does the call reach? Glucose cannot go through the oil of a cell wall. It needs a door. The door of muscle and fat cells is a protein with the name GLUT4. When there is little insulin, most of these doors are not in the wall at all. They sit inside, in small bubbles of membrane. The call sends the bubbles to the wall. They melt into it, and now the doors stand where they are of use [@wikipediaglut42026].
@@ -77,7 +77,7 @@ A usual model of a grain has chains of 13 units, two new chains on each old one,
 When the trees of the liver are full, the liver can turn the rest into fat, and fat tissue keeps it [@wikipediainsulin2026]. That road goes in one direction only. From acetyl groups there is no way back to sugar (@sec:ket-count-carbon).
 
 ::: figure fig:bdy-after-a-meal {fig=b2-14-after-a-meal-map width=1}
-The map some time after a meal. The wide streets are open: from sugar to glycogen, through glycolysis to the acetyl group, and from fat to its store.
+The map some time after a meal. The wide streets are open: from sugar to glycogen, through glycolysis to the acetyl group, and from fatty acids to the store of fat.
 :::
 
 ::: check chk:bdy-after-a-meal

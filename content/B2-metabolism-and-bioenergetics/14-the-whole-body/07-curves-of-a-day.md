@@ -41,7 +41,7 @@ A test for step 4: the steepest rise of A is 12.2 mmol.
 
 ## The analysis {#sec:bdy-lab-analysis}
 
-6. At the very top of a hill the curve is level. What do you know about the two flows there?
+6. At the top of a hill the curve is level. What do you know about the two flows there?
 7. The curve of A falls by 1.75 g in half an hour. Can you say how much went out of the blood in this time?
 8. In the data of A there is a jump from 78 to 95 mg/dL within five minutes, at 7:01. Name two possible reasons. Which one can you test with the curve?
 9. Write three sentences: what the curves show, what you had to assume, and what they do not say.

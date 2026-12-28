@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure b2-14-error-brain-eats-fat from figs/B2/b2-14-error-brain-eats-fat.py, function f; fig:bdy-brain-fat -->
-<metadata id="m3-figure">{"name": "b2-14-error-brain-eats-fat", "source": "figs/B2/b2-14-error-brain-eats-fat.py", "function": "f", "labels": ["fig:bdy-brain-fat"], "sha256": "ffc0e67dbdc06b2f1565ac3f6619851918bb364455fa1d7e1601062e62203a00", "kind": "story", "alt": "Fat tissue at the left. A dashed way for long fatty acids runs to the brain at the right and ends at a red cross. A second way runs down to the liver, and from there small ketone bodies reach the brain."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-error-brain-eats-fat", "source": "figs/B2/b2-14-error-brain-eats-fat.py", "function": "f", "labels": ["fig:bdy-brain-fat"], "sha256": "6c996ef4e8b0154b25a93cc656e80fd36208c880db4ae5d8408ee02694d45537", "kind": "story", "alt": "Fat tissue at the left. A dashed way for long fatty acids runs to the brain at the right and ends at a red cross. A second way runs down to the liver, and from there small ketone bodies reach the brain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

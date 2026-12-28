@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-14-three-views-morning from figs/B2/b2-14-three-views-morning.py, function f; fig:bdy-three-views -->
-<metadata id="m3-figure">{"name": "b2-14-three-views-morning", "source": "figs/B2/b2-14-three-views-morning.py", "function": "f", "labels": ["fig:bdy-three-views"], "sha256": "faaff202e910ee2f5cb0b02bbfa0ad187a369e63f0d9490507123aa2caeeab6c", "kind": "three-views", "alt": "Three panels. A person sits up in bed beside a window with a low sun. A liver cell cuts single hexagons off a tree of glycogen, and they leave through a door. A tank with a steady level, an arrow in and an equal arrow out."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-three-views-morning", "source": "figs/B2/b2-14-three-views-morning.py", "function": "f", "labels": ["fig:bdy-three-views"], "sha256": "db6f4b1f243608dfa371365c8fe7ede9b6c19abd44e72aae63376d12e504a532", "kind": "three-views", "alt": "Three panels. A person sits up in bed beside a window with a low sun. A liver cell cuts single hexagons off a tree of glycogen, and they leave through a door. A tank with a steady level, an arrow in and an equal arrow out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

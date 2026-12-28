@@ -8,13 +8,13 @@ The day of the example person hangs on one message. What does the map look like 
 
 Go through @def:bdy-insulin-action and turn each part around.
 
-- *The doors stay inside.* Muscle and fat take up little glucose, though the blood is full of it. Glucose **rises**.
+- *The doors stay inside.* Muscle and fat take up little glucose, though the blood is full of it. Glucose rises.
 - *The liver does not hear that the stores should fill.* It goes on cutting glycogen and building glucose. It pours more into a bath that is full.
-- *Fat tissue lets go without a brake.* Fatty acids **rise**.
-- *The liver burns what comes and cannot burn it all.* It makes ketone bodies, more than muscle and brain can use. They **rise** as well.
+- *Fat tissue lets go without a brake.* Fatty acids rise.
+- *The liver burns what comes and cannot burn it all.* It makes ketone bodies, more than muscle and brain can use. They rise as well.
 
 ::: figure fig:bdy-signal-missing {fig=b2-14-signal-missing-map width=1}
-The map when insulin is missing. One gate is closed, and three molecules rise. This is an illness, and it **needs a doctor**.
+The map when insulin is missing. One gate is closed, and three molecules rise. This is an illness, and it needs a doctor.
 :::
 
 It is a strange picture. The body has the map of a long hunger, and at the same time its blood is full of sugar. An old saying calls it *hunger in the midst of plenty*. No street is broken. All enzymes are there. Only the message is missing that says: a meal has come.
@@ -51,7 +51,7 @@ The name of this state is *diabetic ketoacidosis*. It threatens life, and it is 
 
 ## A message in a bottle {#sec:bdy-1922}
 
-Until 1922 nobody could give the message back. On 11 January of that year a boy of 14 years, Leonard Thompson, lay dying in a hospital in Toronto and got the first injection of insulin. The extract was not pure enough, and he reacted badly. James Collip worked on it for twelve days. The second injection, on 23 January, helped [@wikipediainsulin2026]. Since then insulin as a medicine has saved the lives of very many people, and its dose is a matter for a doctor.
+Until 1922 nobody could give the message back. On 11 January of that year a boy of 14 years, Leonard Thompson, lay dying in a hospital in Toronto and got the first injection of insulin. The extract was not pure enough, and he reacted badly. James Collip worked on it for twelve days. The second injection, on 23 January, helped [@wikipediainsulin2026]. Since then insulin as a medicine has saved the lives of many people, and its dose is a matter for a doctor.
 
 Why must it be injected? Insulin is a protein. In the gut it would be cut into amino acids like the protein of a bean.
 
@@ -60,7 +60,7 @@ In the more common form of the illness, type 2, insulin is there, but the cells 
 ## Four hours on one map {#sec:bdy-four-hours}
 
 ::: figure fig:bdy-four-hours {fig=b2-14-four-hours-one-map interactive=four-hours-one-map width=1}
-One map in four hours: after a meal, on a run, in the morning, and without insulin. The streets are the same each time. Only the gates differ.
+One map in four hours: after a meal, on a run, in the morning, and without insulin. The streets are the same each time. Only the gates differ. A wide arrow is a wide street, drawn by eye and not measured.
 :::
 
 This is the picture that the volume was made for. Go through it with a finger, one hour after the other. For each hour ask three things. Where does the carbon come from? Where do the electrons go? Who pays with ATP?

@@ -5,7 +5,7 @@ title: Summary
 No cell has the whole map. Five organs share it, the blood connects them, and one message says whether the stores fill or empty. @fig:bdy-summary has it on one page.
 
 ::: figure fig:bdy-summary {fig=b2-14-summary-body width=1}
-The chapter in one picture: five organs around the blood, and what each of them gives and takes in four hours of a day.
+The chapter in one picture: what each of five organs takes from the blood and gives to it, in four hours of a day.
 :::
 
 1. The blood of the example person holds one spoon of glucose, 4.5 g. The brain would use it up in 54 minutes (@ex:bdy-spoon).

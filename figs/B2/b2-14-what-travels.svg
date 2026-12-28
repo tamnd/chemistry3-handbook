@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="264.32pt" viewBox="0 0 386.72 264.32">
 <!-- figure b2-14-what-travels from figs/B2/b2-14-what-travels.py, function f; fig:bdy-what-travels -->
-<metadata id="m3-figure">{"name": "b2-14-what-travels", "source": "figs/B2/b2-14-what-travels.py", "function": "f", "labels": ["fig:bdy-what-travels"], "sha256": "8c88dce57938572c25d70a93b51eec61d62d6ac2ef19c7365ed2051c7efea4b1", "kind": "structure", "alt": "Six panels, one for each molecule in the blood, with its structure, the organs it comes from on the left and the organs it goes to on the right."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-what-travels", "source": "figs/B2/b2-14-what-travels.py", "function": "f", "labels": ["fig:bdy-what-travels"], "sha256": "27c74aa8759a61ea1b3c2d65a56c085e39ef6b4c5f95cd1c9b0b7b6ca57b4f32", "kind": "structure", "alt": "Six panels, one for each molecule in the blood, with its structure, the organs it comes from on the left and the organs it goes to on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

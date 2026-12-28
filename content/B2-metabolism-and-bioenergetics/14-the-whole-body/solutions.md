@@ -13,7 +13,7 @@ title: Solutions
 :::
 
 ::: answer chk:bdy-run
-(1) Phosphocreatine is the curve that starts at the top and falls. Oxygen is the one that starts at zero and rises to the end. Lactate rises, has a top and falls. (2) At about 17 seconds. (3) A slower one. At one minute the oxygen pays 63 percent here and 78 percent in our model.
+(1) Phosphocreatine is P: it starts at the top and falls. Oxygen is R: it starts near zero and rises to the end. Lactate is Q: it rises, has a top and falls. (2) At about 17 seconds. (3) A slower one. At one minute the oxygen pays 63 percent here and 78 percent in our model.
 :::
 
 ::: answer chk:bdy-night
@@ -80,7 +80,7 @@ The other circle brings back carbon. This one brings back carbon *and* carries n
 ::: solution exr:bdy-winter-sleep
 Wide are the streets of fat: from the store to the acetyl groups, the circle, the chain, and the small street to ketone bodies. Fat pays, and its glycerol gives some glucose. Water comes from burning fat (@sec:ket-no-water).
 
-An animal that passes no urine cannot get rid of urea, and it cannot afford to lose nitrogen. So the nitrogen must go back into amino acids. Our cells cannot take urea apart. Some other living thing would have to do it for the animal, or the animal must make very little urea. The drawing should show nitrogen in a circle and not on a way out.
+An animal that passes no urine cannot get rid of urea, and it cannot afford to lose nitrogen. So the nitrogen must go back into amino acids. Our cells cannot take urea apart. Some other living thing would have to do it for the animal, or the animal must make hardly any urea. The drawing should show nitrogen in a circle and not on a way out.
 :::
 
 ::: solution exr:bdy-phosphate-at-the-wall

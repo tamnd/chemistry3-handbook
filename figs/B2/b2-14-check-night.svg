@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure b2-14-check-night from figs/B2/b2-14-check-night.py, function f; fig:bdy-check-night -->
-<metadata id="m3-figure">{"name": "b2-14-check-night", "source": "figs/B2/b2-14-check-night.py", "function": "f", "labels": ["fig:bdy-check-night"], "sha256": "6ebb3feeb362b17521dd86fadbe2d223b59e06afeebced879f8e4c68cb52d7fc", "kind": "drawing", "alt": "Four numbered lines. 1: fatty acids go from fat tissue to the liver. 2: lactate goes from the red blood cells to the liver. 3: glucose goes from the muscle to the blood. 4: glucose goes from the liver to the brain."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-check-night", "source": "figs/B2/b2-14-check-night.py", "function": "f", "labels": ["fig:bdy-check-night"], "sha256": "cf02e2ad87df3b83155c59f2c3d02d6cff98bab5e5763bb62551bd33f95d54e1", "kind": "drawing", "alt": "Four numbered lines. 1: fatty acids go from fat tissue to the liver. 2: lactate goes from the red blood cells to the liver. 3: glucose goes from the muscle to the blood. 4: glucose goes from the liver to the brain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

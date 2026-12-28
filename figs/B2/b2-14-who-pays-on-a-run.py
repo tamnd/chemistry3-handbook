@@ -1,6 +1,6 @@
 """B2, Chapter 14, who pays on a run."""
 
-from _b2_14 import CARBON, PHOSPHATE, curve, graph, math, page, payers, sugar, words
+from _b2_14 import CARBON, PHOSPHATE, curve, graph, math, page, payers, words
 
 from chb.figlib import FULL, figure
 

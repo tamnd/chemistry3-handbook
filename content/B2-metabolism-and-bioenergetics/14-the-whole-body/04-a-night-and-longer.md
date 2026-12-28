@@ -9,13 +9,13 @@ The gut is empty. No glucose comes from there any more. Now the insulin is low, 
 The liver cuts its glycogen, takes the phosphate off and gives glucose to the blood. How long can it do this?
 
 ::: example ex:bdy-liver-store (How long does the liver last?)
-A liver holds 100 to 120 g of glycogen [@wikipediaglycogen2026]. The brain uses 5 g of glucose in an hour. How long could this store feed the brain alone?
+A liver holds 100 to 120 g of glycogen [@wikipediaglycogen2026]. The brain uses 5 g of glucose in an hour. How long could this store feed the brain, if nothing else took from it?
 
 *Estimate.* About 100 g and 5 g an hour: 20 hours. That is a day and not a week.
 
 *Solution.* Cutting a unit off takes in water, so 162 g of glycogen give 180 g of glucose. The store is worth 111 to 133 g. With @eq:bdy-store the time is 22 to 27 h.
 
-*Check.* Studies find the liver empty after 24 to 36 hours without food [@kolnes2025]. Red blood cells and others take glucose as well, so the store alone should end earlier. It lasts longer than it should. So something else must give glucose too.
+*Check.* Studies find the liver empty after 24 to 36 hours without food [@kolnes2025]. Red blood cells and others take glucose as well, so the store by itself should end earlier. It lasts longer than it should. So something else must give glucose too.
 :::
 
 This other thing is the way up (@def:trf-gluconeogenesis). It does not wait until the store is empty. In volunteers without food newly built glucose was 41 percent of all glucose that was made after 12 hours, 71 percent after 20 hours and 92 percent after 40 hours [@wikipediacoricycle2026].
@@ -46,7 +46,7 @@ How many days would 12 kg of fat last at 10 MJ a day?
 
 *Check.* The glycogen of all organs lasts 0.9 days. The ratio is 50 to 1.
 
-*What the number does not say.* It is a sum about a store and **no advice**. A body needs more than kilojoules: water, salts, vitamins, protein. Some organs need glucose, and fat gives nearly none. A person who does not eat is in danger long before this sum is at its end.
+*What the number does not say.* It is a sum about a store and no advice. A body needs more than kilojoules: water, salts, vitamins, protein. Some organs need glucose, and fat gives nearly none. A person who does not eat is in danger long before this sum is at its end.
 :::
 
 The third line of the table is a trap. *Protein is no store.* No protein lies in the body waiting to be burned. Each one is a machine, a rope or a carrier in use. Who burns it takes the house apart to heat the stove.
@@ -58,7 +58,7 @@ And there is the difficulty. After a day the brain still needs over 100 g of glu
 In Chapter 8 you met the answer. The liver turns fatty acids into small acids that dissolve and that the brain can burn (@sec:ket-travellers). Doctors have followed this in volunteers.
 
 ::: figure fig:bdy-first-days {fig=b2-14-first-days width=1}
-The first days without food. Left: the share of the glucose that is newly built [@wikipediacoricycle2026]. Right: glucose and 3-hydroxybutyrate in the blood of 13 volunteers before and after six days [@kolnes2025]. Doctors looked at these volunteers every day. Nobody tries it.
+The first days without food. Left: the share of the glucose that is newly built [@wikipediacoricycle2026]. Right: glucose and 3-hydroxybutyrate in the blood of 13 volunteers before and after six days [@kolnes2025]. The dashed lines only join the two measured points. Doctors looked at these volunteers every day. Nobody tries it.
 :::
 
 After six days without food glucose had gone from 5.4 to 3.8 mmol/L. The 3-hydroxybutyrate had gone from 0.07 to 4.0 mmol/L [@kolnes2025]. So the small acid from fat had overtaken the sugar.

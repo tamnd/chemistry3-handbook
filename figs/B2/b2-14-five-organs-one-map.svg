@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.18pt" height="239.49pt" viewBox="0 0 350.18 239.49">
 <!-- figure b2-14-five-organs-one-map from figs/B2/b2-14-five-organs-one-map.py, function f; fig:bdy-five-organs -->
-<metadata id="m3-figure">{"name": "b2-14-five-organs-one-map", "source": "figs/B2/b2-14-five-organs-one-map.py", "function": "f", "labels": ["fig:bdy-five-organs"], "sha256": "5af21592002c51051b0e3a49896713ddcac9222a827347618cb7ce4619e10acd", "kind": "map", "alt": "Five panels with the same small map of nine stations. In the red blood cell only glucose, pyruvate and lactate are dark. In the brain the way from glucose and ketone bodies to the fire. In muscle nearly all. In fat tissue the store of fat. In the liver all but the use of ketone bodies."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-five-organs-one-map", "source": "figs/B2/b2-14-five-organs-one-map.py", "function": "f", "labels": ["fig:bdy-five-organs"], "sha256": "73b987bbdb1b49e8c9efd0a9ace92569a2ebf955d8fb1423f0b57c92ae399a45", "kind": "map", "alt": "Five panels with the same small map of nine stations. In the red blood cell only glucose, pyruvate and lactate are dark. In the brain the way from glucose and ketone bodies to the fire. In muscle nearly all. In fat tissue the store of fat. In the liver all but the use of ketone bodies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

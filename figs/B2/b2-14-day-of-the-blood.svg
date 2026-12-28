@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="184.87pt" viewBox="0 0 365.91 184.87">
 <!-- figure b2-14-day-of-the-blood from figs/B2/b2-14-day-of-the-blood.py, function f; fig:bdy-day-of-the-blood -->
-<metadata id="m3-figure">{"name": "b2-14-day-of-the-blood", "source": "figs/B2/b2-14-day-of-the-blood.py", "function": "f", "labels": ["fig:bdy-day-of-the-blood"], "sha256": "21d6c5d47dc6f645857f7c6bc4bceb4584a358fb19b22629abff4229ad82b4d9", "kind": "graph", "alt": "The glucose of one volunteer from midnight to midnight. The curve is flat near 4.4 mmol/L until about seven, jumps to a sharp hill, falls, and has more hills during the day."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-day-of-the-blood", "source": "figs/B2/b2-14-day-of-the-blood.py", "function": "f", "labels": ["fig:bdy-day-of-the-blood"], "sha256": "f46ba06395e9558e7106994835b8553a186ddc0e7d788e48607a20d8a4072426", "kind": "graph", "alt": "The glucose of one volunteer from midnight to midnight. The curve is flat near 4.4 mmol/L until about seven, jumps to a sharp hill, falls, and has more hills during the day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

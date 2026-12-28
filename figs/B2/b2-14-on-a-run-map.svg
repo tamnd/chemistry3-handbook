@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-14-on-a-run-map from figs/B2/b2-14-on-a-run-map.py, function f; fig:bdy-run-map -->
-<metadata id="m3-figure">{"name": "b2-14-on-a-run-map", "source": "figs/B2/b2-14-on-a-run-map.py", "function": "f", "labels": ["fig:bdy-run-map"], "sha256": "c0ca44a4eb9faeff7caf1f9c566ab8b959445ab35867ef1f8b41fc5d6d7dd205", "kind": "map", "alt": "The map of metabolism. Wide are the way from glycogen to glucose 6-phosphate, glycolysis, the way to lactate, the way to the acetyl group, the citric acid cycle, the respiratory chain, the synthase, and the street from fat over fatty acids to the acetyl group."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-on-a-run-map", "source": "figs/B2/b2-14-on-a-run-map.py", "function": "f", "labels": ["fig:bdy-run-map"], "sha256": "f5a3118ced59497455d50755e30623d0480f067a135cf2e962287f573ca91aa0", "kind": "map", "alt": "The map of metabolism. Wide are the way from glycogen to glucose 6-phosphate, glycolysis, the way to lactate, the way to the acetyl group, the citric acid cycle, the respiratory chain, the synthase, and the street from fat over fatty acids to the acetyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

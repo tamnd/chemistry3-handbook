@@ -1,6 +1,6 @@
 """B2, Chapter 14, opening spoon of sugar."""
 
-from _b2_14 import day, page, panel, spoon, words
+from _b2_14 import page, panel, spoon, words
 
 from chb.figlib import FULL, figure
 

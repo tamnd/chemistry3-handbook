@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.91pt" height="240.59pt" viewBox="0 0 361.91 240.59">
 <!-- figure b2-14-after-a-meal-map from figs/B2/b2-14-after-a-meal-map.py, function f; fig:bdy-after-a-meal -->
-<metadata id="m3-figure">{"name": "b2-14-after-a-meal-map", "source": "figs/B2/b2-14-after-a-meal-map.py", "function": "f", "labels": ["fig:bdy-after-a-meal"], "sha256": "b10efb850b11cd7db45c308089ac94a7daad8bbef8d2f3bc1d51613419801e8a", "kind": "map", "alt": "The map of metabolism of this volume. Wide are the way from sugar to glucose 6-phosphate and into glycogen, glycolysis, the way to the acetyl group, the citric acid cycle, the respiratory chain and the synthase, and the street from fat to its store."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-after-a-meal-map", "source": "figs/B2/b2-14-after-a-meal-map.py", "function": "f", "labels": ["fig:bdy-after-a-meal"], "sha256": "333ff17b06200757b61362e6380f1b7d5779cb974650bdc08e5f891693e1678c", "kind": "map", "alt": "The map of metabolism of this volume. Wide are the way from sugar to glucose 6-phosphate and into glycogen, glycolysis, the way to the acetyl group, the citric acid cycle, the respiratory chain and the synthase, and the street from fat to its store."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.88pt" height="184.87pt" viewBox="0 0 365.88 184.87">
 <!-- figure b2-14-brain-changes-fuel from figs/B2/b2-14-brain-changes-fuel.py, function f; fig:bdy-brain-fuel -->
-<metadata id="m3-figure">{"name": "b2-14-brain-changes-fuel", "source": "figs/B2/b2-14-brain-changes-fuel.py", "function": "f", "labels": ["fig:bdy-brain-fuel"], "sha256": "724af4747b47f292efbf9f79e3e455e4b3c3825dd7168f4e880b38bb334ba303", "kind": "graph", "alt": "Three pairs of bars, grams in 12 hours. At the start 61 of glucose and 2 of ketone bodies. After 3 days 41 and 21. After 6 weeks, in another study, 21.5 and 18.5."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-brain-changes-fuel", "source": "figs/B2/b2-14-brain-changes-fuel.py", "function": "f", "labels": ["fig:bdy-brain-fuel"], "sha256": "86446836398f15af7880b255f0f4c562106b49dc99cfff57db6643c3c17a335b", "kind": "graph", "alt": "Three pairs of bars, grams in 12 hours. At the start 61 of glucose and 2 of ketone bodies. After 3 days 41 and 21. After 6 weeks, in another study, 21.5 and 18.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

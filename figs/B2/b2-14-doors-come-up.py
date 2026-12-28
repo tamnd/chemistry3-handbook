@@ -1,6 +1,5 @@
 """B2, Chapter 14, doors come up."""
 
-from _b2_13 import balls
 from _b2_14 import BLOOD, DOOR, GREY, INSULIN, page, sugar, tint, words
 
 from chb.figlib import FULL, figure

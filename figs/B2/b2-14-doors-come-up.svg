@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-14-doors-come-up from figs/B2/b2-14-doors-come-up.py, function f; fig:bdy-doors -->
-<metadata id="m3-figure">{"name": "b2-14-doors-come-up", "source": "figs/B2/b2-14-doors-come-up.py", "function": "f", "labels": ["fig:bdy-doors"], "sha256": "c70747c30f19c3c3d5dbbb1b5ab82df368d2579ffcdb67535c480a8ef1baf135", "kind": "story", "alt": "Two pieces of a muscle cell under a wall. Left, no insulin on the receptor: five doors sit in bubbles inside, one in the wall, and much glucose stays outside. Right, insulin sits on the receptor, five doors stand in the wall, and glucose is inside the cell."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-doors-come-up", "source": "figs/B2/b2-14-doors-come-up.py", "function": "f", "labels": ["fig:bdy-doors"], "sha256": "873a6d2cbb97e09d2aa76c5ea58568a625141d0fd6c495f18dcdd9d2231d10e6", "kind": "story", "alt": "Two pieces of a muscle cell under a wall. Left, no insulin on the receptor: five doors sit in bubbles inside, one in the wall, and much glucose stays outside. Right, insulin sits on the receptor, five doors stand in the wall, and glucose is inside the cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

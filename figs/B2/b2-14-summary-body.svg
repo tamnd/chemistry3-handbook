@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.47pt" height="242.12pt" viewBox="0 0 366.47 242.12">
 <!-- figure b2-14-summary-body from figs/B2/b2-14-summary-body.py, function f; fig:bdy-summary -->
-<metadata id="m3-figure">{"name": "b2-14-summary-body", "source": "figs/B2/b2-14-summary-body.py", "function": "f", "labels": ["fig:bdy-summary"], "sha256": "27c9090c4b43577e266f7c462575d259bbc4e9104cb33579ee775376ba1e7d13", "kind": "story", "alt": "A grid of five organs and four hours. Green arrows into a field show what the organ takes from the blood, and red arrows out of it what it gives. The liver takes glucose after a meal and gives it in the other three hours. The red cells take glucose and give lactate each time."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-summary-body", "source": "figs/B2/b2-14-summary-body.py", "function": "f", "labels": ["fig:bdy-summary"], "sha256": "a5af2245ecd98a27e63641ad4d91a0e7af617fa210eef18f14b1f9ad784231ad", "kind": "story", "alt": "A grid of five organs and four hours. Green arrows into a field show what the organ takes from the blood, and red arrows out of it what it gives. The liver takes glucose after a meal and gives it in the other three hours. The red cells take glucose and give lactate each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

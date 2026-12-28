@@ -11,7 +11,7 @@ import math
 from functools import cache
 from pathlib import Path
 
-from _b2 import CARBON, ELECTRON, GIBBS, GREY, PHOSPHATE, PROTON, RIGHT, STRUT, WRONG, atp, cross, hook, page, proton, tint
+from _b2 import CARBON, ELECTRON, GIBBS, GREY, PHOSPHATE, PROTON, RIGHT, WRONG, atp, cross, hook, page, proton, tint
 from _b2_13 import CLOSED, SWEET, bend, blunt, curve, dot, graph, lines, panel, sugar, words
 from _b2_map import STREETS, Map, way
 
@@ -189,7 +189,64 @@ def door(c, x, y, h=0.62, open_=True, colour=DOOR):
         c.rounded_rect(x - 0.17, y + s * 0.11 if s > 0 else y - h / 2, x + 0.17, y + h / 2 if s > 0 else y - 0.11, 0.06, fill=tint(colour, 0.35), color=colour, width=1.0)
 
 
-__all__ = ["BLOOD", "BRAIN", "BRAIN_MAP", "BUBBLE", "CARBON", "CLOSED", "DATA", "DOOR", "ELECTRON", "FAT", "FAT_INK", "GIBBS", "GREY", "INSULIN", "LIVER", "LIVER_INK",
-           "MARK", "MEAL", "MISSING", "MORNING", "MUSCLE", "MUSCLE_INK", "ORGANS", "PHOSPHATE", "PROTON", "RED", "RIGHT", "RUN", "SPOON", "STORES", "SWEET", "WRONG",
-           "atp", "bend", "big", "blocked", "blunt", "cross", "curve", "day", "door", "dot", "graph", "hook", "ICONS", "NODES", "icon", "lines", "math", "mini", "page", "panel", "payers", "proton",
-           "rise", "spoon", "sugar", "tint", "words"]
+__all__ = [
+    "BLOOD",
+    "BRAIN",
+    "BRAIN_MAP",
+    "BUBBLE",
+    "CARBON",
+    "CLOSED",
+    "DATA",
+    "DOOR",
+    "ELECTRON",
+    "FAT",
+    "FAT_INK",
+    "GIBBS",
+    "GREY",
+    "ICONS",
+    "INSULIN",
+    "LIVER",
+    "LIVER_INK",
+    "MARK",
+    "MEAL",
+    "MISSING",
+    "MORNING",
+    "MUSCLE",
+    "MUSCLE_INK",
+    "NODES",
+    "ORGANS",
+    "PHOSPHATE",
+    "PROTON",
+    "RED",
+    "RIGHT",
+    "RUN",
+    "SPOON",
+    "STORES",
+    "SWEET",
+    "WRONG",
+    "atp",
+    "bend",
+    "big",
+    "blocked",
+    "blunt",
+    "cross",
+    "curve",
+    "day",
+    "door",
+    "dot",
+    "graph",
+    "hook",
+    "icon",
+    "lines",
+    "math",
+    "mini",
+    "page",
+    "panel",
+    "payers",
+    "proton",
+    "rise",
+    "spoon",
+    "sugar",
+    "tint",
+    "words",
+]

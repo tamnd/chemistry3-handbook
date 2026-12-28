@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-14-data-one-day from figs/B2/b2-14-data-one-day.py, function f; fig:bdy-data-one-day -->
-<metadata id="m3-figure">{"name": "b2-14-data-one-day", "source": "figs/B2/b2-14-data-one-day.py", "function": "f", "labels": ["fig:bdy-data-one-day"], "sha256": "0b7ca0a6247e8b5120e02c65fae0847fce94bce901defc86887b375b6ac4f70f", "kind": "graph", "alt": "Two curves of glucose against the hour. A is flat near 4.3 mmol/L until seven and has several hills in the day. B lies near 5 at night and has other hills."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-data-one-day", "source": "figs/B2/b2-14-data-one-day.py", "function": "f", "labels": ["fig:bdy-data-one-day"], "sha256": "732480ba5116df711c7e75f2b8d6e7b857dca9158bda105ee13d3f58ec4cb96b", "kind": "graph", "alt": "Two curves of glucose against the hour. A is flat near 4.3 mmol/L until seven and has several hills in the day. B lies near 5 at night and has other hills."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

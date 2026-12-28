@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-14-lab-tokens from figs/B2/b2-14-lab-tokens.py, function f; fig:bdy-lab-tokens -->
-<metadata id="m3-figure">{"name": "b2-14-lab-tokens", "source": "figs/B2/b2-14-lab-tokens.py", "function": "f", "labels": ["fig:bdy-lab-tokens"], "sha256": "73551b66d11d07228c0ff0b4ea8a2e54353630f62e451c6e6ac7d8c62441b546", "kind": "apparatus", "alt": "A sheet of paper with six fields. Blood in the middle holds five round tokens G. Liver three G, muscle four G, fat eight square tokens F. Brain and red cells are empty. A row of cut tokens and a pencil lie beside it."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-lab-tokens", "source": "figs/B2/b2-14-lab-tokens.py", "function": "f", "labels": ["fig:bdy-lab-tokens"], "sha256": "e16e85ffe471e433bde7044ef15f44d5f5110e1547662722e27356e5d131cc7a", "kind": "apparatus", "alt": "A sheet of paper with six fields. Blood in the middle holds five round tokens G. Liver three G, muscle four G, fat eight square tokens F. Brain and red cells are empty. A row of cut tokens and a pencil lie beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

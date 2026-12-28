@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-14-who-pays-on-a-run from figs/B2/b2-14-who-pays-on-a-run.py, function f; fig:bdy-who-pays -->
-<metadata id="m3-figure">{"name": "b2-14-who-pays-on-a-run", "source": "figs/B2/b2-14-who-pays-on-a-run.py", "function": "f", "labels": ["fig:bdy-who-pays"], "sha256": "8543cd805fb20376b9a9c3d0811db3d0e6eadda3455efa0e11697323ea3f1a56", "kind": "graph", "alt": "Four curves against the time from 1 second to 30 minutes, one step for a factor of ten. Phosphocreatine falls from 0.90 to zero within a minute. Lactate has a hill near 18 seconds. Oxygen from sugar rises to three quarters, and oxygen from fat to one quarter."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-who-pays-on-a-run", "source": "figs/B2/b2-14-who-pays-on-a-run.py", "function": "f", "labels": ["fig:bdy-who-pays"], "sha256": "d60d79ba88928664ce5608a0c104a2b50af88f4432423976accd66aeaa591434", "kind": "graph", "alt": "Four curves against the time from 1 second to 30 minutes, one step for a factor of ten. Phosphocreatine falls from 0.90 to zero within a minute. Lactate has a hill near 18 seconds. Oxygen from sugar rises to three quarters, and oxygen from fat to one quarter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

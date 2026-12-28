@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure b2-14-four-hours-one-map from figs/B2/b2-14-four-hours-one-map.py, function f; fig:bdy-four-hours -->
-<metadata id="m3-figure">{"name": "b2-14-four-hours-one-map", "source": "figs/B2/b2-14-four-hours-one-map.py", "function": "f", "labels": ["fig:bdy-four-hours"], "sha256": "214db2d9ac5a62ed1822a5195601db936cd849babee7d12ee25cf2fcde175ec6", "kind": "map", "alt": "Four panels with the same small map of nine stations. After a meal glucose goes to glycogen and to the fire, and fatty acids go to fat. On a run glycogen and fat go to the fire and lactate appears. In the morning glycogen and pyruvate give glucose, and fat burns. Without insulin the same as in the morning, and glucose, fatty acids and ketone bodies are red."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-four-hours-one-map", "source": "figs/B2/b2-14-four-hours-one-map.py", "function": "f", "labels": ["fig:bdy-four-hours"], "sha256": "d73f519a6ac8a62e11621348970c61b02ac3bed1f60cf4bdaa273c5f823bddb0", "kind": "map", "alt": "Four panels with the same small map of nine stations. After a meal glucose goes to glycogen and to the fire, and fatty acids go to fat. On a run glycogen and fat go to the fire and lactate appears. In the morning glycogen and pyruvate give glucose, and fat burns. Without insulin the same as in the morning, and glucose, fatty acids and ketone bodies are red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

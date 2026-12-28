@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure b2-14-check-organs from figs/B2/b2-14-check-organs.py, function f; fig:bdy-check-organs -->
-<metadata id="m3-figure">{"name": "b2-14-check-organs", "source": "figs/B2/b2-14-check-organs.py", "function": "f", "labels": ["fig:bdy-check-organs"], "sha256": "dedaf086d861092a174f358ed9b2f061867e1e083485434a9b2ebf1228400229", "kind": "drawing", "alt": "A table with five lines, red blood cell, brain, muscle, fat tissue, liver, and four columns, mitochondria, a large store of glycogen, makes ketone bodies, gives glucose to the blood. Eleven fields are filled, and nine have a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-check-organs", "source": "figs/B2/b2-14-check-organs.py", "function": "f", "labels": ["fig:bdy-check-organs"], "sha256": "507c97dc2736ffd5ee2d2daaad2776442f62d56a6090835698314b226be876dc", "kind": "drawing", "alt": "A table with five lines, red blood cell, brain, muscle, fat tissue, liver, and four columns, mitochondria, a large store of glycogen, makes ketone bodies, gives glucose to the blood. Eleven fields are filled, and nine have a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-14-morning-map from figs/B2/b2-14-morning-map.py, function f; fig:bdy-morning-map -->
-<metadata id="m3-figure">{"name": "b2-14-morning-map", "source": "figs/B2/b2-14-morning-map.py", "function": "f", "labels": ["fig:bdy-morning-map"], "sha256": "0a0fd6598bc82c085a1c30afb0c9aafa3264ad9cfe8894cd1da5cc73ec67a384", "kind": "map", "alt": "The map of metabolism. Wide are the way from glycogen to glucose 6-phosphate and out as sugar, the way up from pyruvate, the street from fat to the acetyl group, the citric acid cycle and the chain. A thin street leads to ketone bodies."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-morning-map", "source": "figs/B2/b2-14-morning-map.py", "function": "f", "labels": ["fig:bdy-morning-map"], "sha256": "c10f2343382c489cc5091f31357203b291065cb26bcb99c0a81abb84fa1cdd1f", "kind": "map", "alt": "The map of metabolism. Wide are the way from glycogen to glucose 6-phosphate and out as sugar, the way up from pyruvate, the street from fat to the acetyl group, the citric acid cycle and the chain. A thin street leads to ketone bodies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-14-check-after-a-meal from figs/B2/b2-14-check-after-a-meal.py, function f; fig:bdy-check-meal -->
-<metadata id="m3-figure">{"name": "b2-14-check-after-a-meal", "source": "figs/B2/b2-14-check-after-a-meal.py", "function": "f", "labels": ["fig:bdy-check-meal"], "sha256": "b5f80758b0ff0f4502d7e2e116639f5ebc80b71ba0da8fc7e22d86c91ef4f1fe", "kind": "story", "alt": "Two rows of two cells. State 1: a muscle cell with two doors in its wall and four in bubbles, and a liver cell that gives glucose to the blood from a small tree. State 2: a muscle cell with six doors in the wall and glucose going in, and a liver cell that takes glucose and has a large tree."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-check-after-a-meal", "source": "figs/B2/b2-14-check-after-a-meal.py", "function": "f", "labels": ["fig:bdy-check-meal"], "sha256": "6d1f9cdb93b849e8ceb48f841eb25d84d062f820111245e29a0b7fe1d959d2ab", "kind": "story", "alt": "Two rows of two cells. State 1: a muscle cell with two doors in its wall and four in bubbles, and a liver cell that gives glucose to the blood from a small tree. State 2: a muscle cell with six doors in the wall and glucose going in, and a liver cell that takes glucose and has a large tree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

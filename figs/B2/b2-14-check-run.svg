@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-14-check-run from figs/B2/b2-14-check-run.py, function f; fig:bdy-check-run -->
-<metadata id="m3-figure">{"name": "b2-14-check-run", "source": "figs/B2/b2-14-check-run.py", "function": "f", "labels": ["fig:bdy-check-run"], "sha256": "f1987f34301965a0a2d0065b0d956b33e3e2ee5b595f17537b99161856286257", "kind": "graph", "alt": "Three curves without names against the time on an axis of factors of ten. One falls from near 1 to zero, one has a hill near half a minute, and one rises."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-check-run", "source": "figs/B2/b2-14-check-run.py", "function": "f", "labels": ["fig:bdy-check-run"], "sha256": "85bedf51b4a0d4b531f69f89702704346379617c4e0d522ed9fd4bbea58a0218", "kind": "graph", "alt": "Three curves without names against the time on an axis of factors of ten. One falls from near 1 to zero, one has a hill near half a minute, and one rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

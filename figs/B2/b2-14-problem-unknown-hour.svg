@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-14-problem-unknown-hour from figs/B2/b2-14-problem-unknown-hour.py, function f; fig:bdy-unknown-hour -->
-<metadata id="m3-figure">{"name": "b2-14-problem-unknown-hour", "source": "figs/B2/b2-14-problem-unknown-hour.py", "function": "f", "labels": ["fig:bdy-unknown-hour"], "sha256": "63eb1a4eef11bc4dc8cd546354c3c66bc361cf285f543bf071a656bd58d40f3f", "kind": "map", "alt": "The map of metabolism without a title. Wide are the way from glycogen to glucose 6-phosphate, glycolysis, the way to lactate, the way to the acetyl group, the citric acid cycle, the chain, the synthase, and the street from fat to the acetyl group."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-problem-unknown-hour", "source": "figs/B2/b2-14-problem-unknown-hour.py", "function": "f", "labels": ["fig:bdy-unknown-hour"], "sha256": "2be3cd6c6abd590a111b0ca8d406f505e9fa89562f6ffd2dd0cf19c651e465d9", "kind": "map", "alt": "The map of metabolism without a title. Wide are the way from glycogen to glucose 6-phosphate, glycolysis, the way to lactate, the way to the acetyl group, the citric acid cycle, the chain, the synthase, and the street from fat to the acetyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
