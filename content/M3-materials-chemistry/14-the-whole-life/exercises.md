@@ -167,7 +167,7 @@ An old window has two bare panes. A new one of 1.5 m² has a film of silver insi
 How much neodymium lies in the small devices of a town with 100,000 people? A phone has 0.050 g and a notebook 2.14 g [@buchert2012].
 
 1. Guess the number of phones, in pockets and in drawers, and the number of notebooks. Compute the mass of neodymium.
-2. How much energy stands behind it, with 344 MJ/kg [@nuss2014]? Give it in litres of petrol for each person, too.
+2. How much energy stands behind it, with 344 MJ/kg [@nuss2014]? This is the number for the oxide, so your result is a lower limit. Give it in litres of petrol for each person, too.
 3. Which of your guesses matters, and which one could be wrong by a factor of three without any harm?
 4. The energy is small. Give two reasons why somebody could still want this metal back.
 5. What would have to change in the notebooks, so that the magnets come out in one piece? Say it as a line of a job and not as a way to do it. Nobody opens a device for this problem.

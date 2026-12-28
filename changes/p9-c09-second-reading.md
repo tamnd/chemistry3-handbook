@@ -1,0 +1,1 @@
+- Fixed: P9 Chapter 9 names the two characters in the solution of "There and back" as the section does, gives the reason of the low yield of the 9-10 cousin as its authors give it, and says what the words "keep the character" mean for a molecule on the upper curve.
