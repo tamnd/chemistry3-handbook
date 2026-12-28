@@ -10,7 +10,7 @@ But look at the molecule. Hydrogen has two equal ends. Iodomethane has not. Its 
 
 Does the metal have such a pair? Yes. A flat square with eight d electrons has a full cloud that stands up out of the plane. So the metal can do what a hydroxide ion does.
 
-::: figure fig:oxa-behind {fig=i3-07-attack-from-behind width=1}
+::: figure fig:oxa-behind {fig=i3-07-attack-from-behind width=1 interactive=iodomethane-from-behind}
 Iodomethane and the ion $\ce{[Rh(CO)2I2]^-}$. First rhodium, carbon and iodine stand in one line. Then methyl has a bond to rhodium, and iodide is free. At the end iodide takes the empty place on the other side. The places are drawn as the model foretells them. The station in the middle belongs to the model.
 :::
 
@@ -27,7 +27,7 @@ A path of this kind can be tested. Nobody can watch it, but it leaves marks.
 
 *First, the rate law.* If the slow half needs one metal complex and one iodomethane, the rate has to double when either of the two is doubled.
 
-::: law law:oxa-rate-of-two (Two partners meet) {evidence=lab:oxa-wrong-exponent lean="none: a rate law that was found by experiment"}
+::: law law:oxa-rate-of-two (Two partners meet) {evidence=lab:oxa-does-not-fit lean="none: a rate law that was found by experiment"}
 For iodomethane, or another partner RX that comes by such a path, the rate is
 $$
 \text{rate} = k\,[\mathrm{M}]\,[\mathrm{RX}].

@@ -598,13 +598,13 @@
     vi: chất dẫn ion nhanh
   forms:
     en: [fast ion conductors]
-  home: M2/11-ions-that-walk
+  home: M2/11-ions-that-walk/04-solids-that-flow-inside
   prerequisites: [ion-hopping]
 - id: ion-hopping
   term:
     en: hopping of ions
     vi: sự nhảy của ion
-  home: M2/11-ions-that-walk
+  home: M2/11-ions-that-walk/01-a-hill-between-two-places
   prerequisites: [vacancy, activation-energy, random-walk]
 - id: solid-state-reaction
   term:

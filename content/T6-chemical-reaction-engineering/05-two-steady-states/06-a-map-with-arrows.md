@@ -83,4 +83,4 @@ And yet the tank does not settle (@fig:hys-swinging-tank). It swings between 350
 
 Volume P4 has the same picture for a flask that changes its colour like a clock (@sec:osc-all-ways). There two substances chase each other. Here it is a substance and the heat. In Chapter 2 somebody asked why a tank with a good pump could go up and down for ever. This is one answer.
 
-So our list is complete. A tank with one feed can have one state or three. The outer ones can last, and the middle one cannot. And with a cooled wall it may have no state that lasts at all, only a ring.
+So our list is complete for a tank with this one reaction, whose speed grows with A. Such a tank can have one state or three for one feed. The outer ones can last, and the middle one cannot. And with a cooled wall it may have no state that lasts at all, only a ring.

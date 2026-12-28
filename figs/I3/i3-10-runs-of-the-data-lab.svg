@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-10-runs-of-the-data-lab from figs/I3/i3-10-tables.py, function runs; fig:hyg-runs -->
-<metadata id="m3-figure">{"name": "i3-10-runs-of-the-data-lab", "source": "figs/I3/i3-10-tables.py", "function": "runs", "labels": ["fig:hyg-runs"], "sha256": "eb9ea59302cfb0a2be7b9ed273c8ba19c841eeb7c4617b0e152894ee2c510dd1", "kind": "graph", "alt": "A table of eight computed runs with the amounts of rhodium, hydrogen, alkene and phosphine and the rate. Run 1 has 1 for all and the rate 0.98. The rates of runs 2 to 8 are 2.01, 0.98, 1.80, 0.54, 0.28, 1.00 and 3.02."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-runs-of-the-data-lab", "source": "figs/I3/i3-10-tables.py", "function": "runs", "labels": ["fig:hyg-runs"], "sha256": "b96b46391ff2cfd827238e5075afd15db3b8fa67bc835a3b8b5d59609faf0b57", "kind": "graph", "alt": "A table of eight computed runs with the amounts of rhodium, hydrogen, alkene and phosphine and the rate. Run 1 has 1 for all and the rate 0.98. The rates of runs 2 to 8 are 2.01, 0.98, 1.80, 0.54, 0.28, 1.00 and 3.02."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

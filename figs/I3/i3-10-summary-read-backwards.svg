@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-10-summary-read-backwards from figs/I3/i3-10-tables.py, function summary; fig:hyg-summary -->
-<metadata id="m3-figure">{"name": "i3-10-summary-read-backwards", "source": "figs/I3/i3-10-tables.py", "function": "summary", "labels": ["fig:hyg-summary"], "sha256": "eb9ea59302cfb0a2be7b9ed273c8ba19c841eeb7c4617b0e152894ee2c510dd1", "kind": "drawing", "alt": "Three rows. More of something and faster: order one, the waiting species does not have it yet. More and slower: order minus one, the waiting species has one too many. More and no change: order zero, it has it already, or it comes after the pass."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-summary-read-backwards", "source": "figs/I3/i3-10-tables.py", "function": "summary", "labels": ["fig:hyg-summary"], "sha256": "b96b46391ff2cfd827238e5075afd15db3b8fa67bc835a3b8b5d59609faf0b57", "kind": "drawing", "alt": "Three rows. More of something and faster: order one, the waiting species does not have it yet. More and slower: order minus one, the waiting species has one too many. More and no change: order zero, it has it already, or it comes after the pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

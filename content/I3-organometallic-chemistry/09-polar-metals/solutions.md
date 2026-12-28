@@ -175,9 +175,9 @@ They expected the label on both sides. "No exchange" is easier to get by acciden
 
 ::: solution exr:slk-label-on-magnesium
 1. If the groups change places in both directions, each magnesium atom is now a bromide and now an ethyl compound. After some time the label is spread evenly.
-2. Conclusion: the groups do not change places, and the reagent is one particle $\ce{R2Mg.MgX2}$. Assumption: the materials do not contain anything that changes the result.
+2. Conclusion: the groups do not change places, and the reagent is one particle $\ce{R2Mg.MgX2}$. Assumption: the sort that shows no exchange is the clean one, and the other sort is spoiled.
 3. "No exchange." A hidden brake gives it. A full and even spread needs the exchange itself, unless somebody mixes up the samples.
-4. For example, do the experiment with a second sort of magnesium from another source. Or begin with a mixture in which the exchange must have happened, made with the same metal, and see that the method finds it. *Look back.* A "no" needs a control that shows that a "yes" was possible.
+4. For example, add a little of the sort without exchange to the sort with exchange. If the exchange stops, the brake is in the first sort. If it goes on, something in the second sort may drive it. Or make both sorts pure and do the experiment again. *Look back.* A "no" needs a control that shows that a "yes" was possible. Here the "yes" was on the table already, and it was explained away.
 :::
 
 ::: answer exr:slk-even
@@ -213,12 +213,12 @@ Ask for each of the three people: which number do I need in the next minute? The
 :::
 
 ::: answer exr:slk-better-label
-There is no single right label. C is best for the sum, B for the speed, and for the fire none of them. The missing line is the danger. B becomes wrong first.
+There is no single right label. C is best for the sum, B for the speed, and for the fire none of them. The missing line is the danger. B becomes wrong in the cold, A and C when THF is added.
 :::
 
 ::: solution exr:slk-better-label
 1. Who plans a sum needs the amount of carbon that can be handed over: C, and A does it too. Who measures a speed must know which particles are there: B. Who must put out a fire needs none of these numbers. He needs to know that the liquid burns easily and reacts with water with violence.
-2. B, in both cases. The constant changes with the temperature and with the solvent. When THF is added, the concentration in A and C gets smaller too, but in a way that one can compute. In B the numbers 50 : 25 : 25 stay about the same in thinner THF, since the volume cancels, and change if a different solvent is added.
+2. In the cold room B, for the constant changes with the temperature. When more THF is added, A and C: their 1.0 mol/L gets smaller, in a way that one can compute. The numbers 50 : 25 : 25 of B stay about the same, since the volume cancels. With a different solvent they would change.
 3. The hazard statements, in letters that one can read from a distance: extremely flammable liquid, reacts with water, burns skin and eyes. The date is a good second.
 4. One proposal: "DANGER. Burns. No water. Ethylmagnesium bromide in THF. 1.0 mol/L ethyl groups to hand over. Tested on: ____." *Look back.* A is what is printed on real bottles, and it is not a lie. It is an address (@sec:slk-calm). Views differ on how much a label should say. That it must not hide the danger is the one point without two views.
 :::

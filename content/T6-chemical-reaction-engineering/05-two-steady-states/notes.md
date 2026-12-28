@@ -20,7 +20,7 @@ We looked for a study of how learners take the idea of two steady states, and we
 
 ## What is missing
 
-The space in the tank is one point here, with one temperature. In a tube with grains a hot zone can wander, and that belongs to Chapter 11. How one *holds* a tank on a place where it would not stay by itself is the art of control, in Volume T8. Nothing in this chapter says how a real vessel is started. That is work for people who know the vessel, its cooling and its relief.
+The space in the tank is one point here, with one temperature. A tube with grains can have a hot spot in the bed, and Chapter 11 shows how it comes about. Such a hot place can also wander, and we do not follow it there. How one *holds* a tank on a place where it would not stay by itself is the art of control, in Volume T8. Nothing in this chapter says how a real vessel is started. That is work for people who know the vessel, its cooling and its relief.
 
 ## Words that sound alike
 

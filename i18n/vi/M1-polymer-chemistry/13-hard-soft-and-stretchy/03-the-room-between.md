@@ -56,15 +56,15 @@ Quy tắc nói gì về năm chất dẻo trong nước 100 °C. Đọc từ t�
 Một căn phòng cũng có thể lạnh. Ngăn đá có −18 °C. Với chiếc túi thì điều này thay đổi ít, vì nó vẫn ở xa trên sự chuyển thuỷ tinh của mình. Nhưng polypropylene chuyển thuỷ tinh ở khoảng 0 °C, nên trong ngăn đá một chiếc hộp bằng chất này ở phía bên kia. Bây giờ đám rối là thuỷ tinh, và chiếc hộp bị rơi có thể vỡ. Trong bếp thì nó đã chỉ cong đi.
 
 ::: example ex:hrd-rubber-in-the-cold (Ba thứ cao su trong mùa đông)
-Bekkedahl đã đo cao su được buộc bằng những lượng lưu huỳnh khác nhau. Với 2 phần trăm lưu huỳnh đã liên kết, sự chuyển thuỷ tinh ở −72 °C, như ở cao su sạch. Với 4 phần trăm nó ở −62, và với 6 phần trăm ở −53 [@bekkedahl1934]. Thứ nào trong ba thứ vẫn là cao su ở −40 °C, và thứ nào ở −60?
+Bekkedahl đã đo cao su được buộc bằng những lượng lưu huỳnh khác nhau. Với 2 phần trăm lưu huỳnh đã liên kết, sự chuyển thuỷ tinh ở −72 °C, như ở cao su sạch. Với 4 phần trăm nó ở −62, và với 6 phần trăm ở −53 [@bekkedahl1934]. Mẫu nào trong ba mẫu vẫn là cao su ở −40 °C, và mẫu nào ở −60?
 
-Ở −40 °C cả ba đều ở trên sự chuyển thuỷ tinh của mình. Nhưng thứ thứ ba chỉ ở trên 13 độ, trong vùng da thuộc. Ở −60 °C hai thứ đầu còn ở trên 12 và 2 độ, và thứ thứ ba là thuỷ tinh.
+Ở −40 °C cả ba đều ở trên sự chuyển thuỷ tinh của mình. Nhưng mẫu thứ ba chỉ ở trên 13 độ, trong vùng da thuộc. Ở −60 °C hai mẫu đầu còn ở trên 12 và 2 độ, còn mẫu thứ ba là thuỷ tinh.
 
 Nơi lạnh nhất mà một thứ cao su còn làm việc được không phải là $T_\mathrm{g}$ của nó. Nơi ấy cao hơn vài chục độ.
 :::
 
 ::: figure fig:hrd-check-foretell {fig=m1-13-check-foretell width=0.95}
-Bốn chất dẻo E, F, G và H, với nhiệt độ chuyển thuỷ tinh và nhiệt độ nóng chảy của chúng. Các giá trị bịa ra. Vạch đứt là một căn phòng 20 °C.
+Bốn chất dẻo E, F, G và H, với nhiệt độ chuyển thuỷ tinh và nhiệt độ nóng chảy của chúng. Các giá trị do chúng tôi đặt ra. Vạch đứt là một căn phòng 20 °C.
 :::
 
 ::: check chk:hrd-room-between

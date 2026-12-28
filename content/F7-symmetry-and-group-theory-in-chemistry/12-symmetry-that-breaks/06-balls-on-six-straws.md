@@ -40,7 +40,7 @@ The small balls are the ligands. The middle of each one is now about 6 cm from t
 **Take moves away.**
 
 6. Turn small balls 1 and 6 a little while you push them in, until they cover the inner marks. They are now 4 cm from the middle. Measure the twelve lengths again, and sort them into heaps of equal ones.
-7. Which moves are left? In how many other ways could you have pushed in two opposite small balls? Write both numbers down.
+7. Which moves are left? In how many ways can you push in two opposite small balls, this way included? Write both numbers down.
 8. Push all small balls back to the outer marks. Do the same for one small ball, then for two neighbours, then for three small balls that belong to one face.
 
 | Small balls pushed in | twelve lengths, in heaps | moves left | ways |

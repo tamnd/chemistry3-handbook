@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-10-wall-without-a-metal from figs/I3/i3-10-hills.py, function wall; fig:hyg-wall -->
-<metadata id="m3-figure">{"name": "i3-10-wall-without-a-metal", "source": "figs/I3/i3-10-hills.py", "function": "wall", "labels": ["fig:hyg-wall"], "sha256": "035b8ef4f8236e7fca74dc40a578a34ed9af3a6c217f8c80442edfba17db50fc", "kind": "energy-profile", "alt": "Two energy profiles from the alkene and hydrogen down to the alkane, 136 kJ per mol lower. Without a metal there is one hill of at least 133 kJ per mol. With the metal there are several low hills, and the highest pass lies 77 above the start."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-wall-without-a-metal", "source": "figs/I3/i3-10-hills.py", "function": "wall", "labels": ["fig:hyg-wall"], "sha256": "d068d105bac430b1512889f14998e8a2987f8e17d8cd41f70ab4d68f06030cc4", "kind": "energy-profile", "alt": "Two energy profiles from the alkene and hydrogen down to the alkane, 136 kJ per mol lower. Without a metal there is one hill of at least 133 kJ per mol. With the metal there are several low hills, and the highest pass lies 77 above the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Một chuỗi mắt xích
 source: content/P6-statistical-thermodynamics/12-ups-and-downs/03-a-chain-of-links.md
-source_hash: 057d3331
+source_hash: f40caf3b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

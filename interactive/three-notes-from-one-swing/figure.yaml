@@ -3,13 +3,13 @@
 # figs/P5/p5-07-three-notes-from-one-swing.py.
 inputs:
   - key: part
-    label: {en: "How much the cloud breathes, %", vi: "Đám mây co giãn bao nhiêu, %"}
+    label: {en: "How much the cloud breathes, %", vi: "Đám mây thở bao nhiêu, %"}
     min: 0
     max: 80
     step: 5
     start: 60
   - key: fast
-    label: {en: "Swings of the light in one dance", vi: "Số dao động của ánh sáng trong một điệu múa"}
+    label: {en: "Swings of the light in one dance", vi: "Số lượt đung đưa của ánh sáng trong một điệu múa"}
     min: 4
     max: 12
     step: 0.2
@@ -30,10 +30,10 @@ readout:
 say:
   one:
     en: "The cloud does not breathe. There is one note, the light of the lamp."
-    vi: "Đám mây không co giãn. Chỉ có một nốt, là ánh sáng của đèn."
+    vi: "Đám mây không thở. Chỉ có một nốt, là ánh sáng của đèn."
   three:
     en: "The cloud breathes. Two new notes stand beside the lamp, each one beat of the dance away."
-    vi: "Đám mây co giãn. Hai nốt mới đứng cạnh ánh sáng của đèn, mỗi nốt cách đúng một nhịp của điệu múa."
+    vi: "Đám mây thở. Hai nốt mới đứng cạnh ánh sáng của đèn, mỗi nốt cách đúng một nhịp của điệu múa."
 # From Python: the heights are found by projecting the product curve on each of the three beats, over ten dances.
 checks:
   - in: {part: 0, fast: 10.6}

@@ -10,14 +10,14 @@ reviewed_by: ""
 Một cây bút chì đứng trên đầu nhọn, một cây bút chì vừa bắt đầu đổ, và cái vòng gồm mọi chỗ mà nó có thể nằm lại.
 :::
 
-Hãy nghĩ đến một cây bút chì đứng thẳng trên đầu nhọn. Nhìn từ phía trước, từ bên cạnh hay từ phía sau, nó đều trông như nhau. Không có gì bảo nó phải đổ về đâu. Rồi nó đổ. Bây giờ nó nằm trên bàn và chỉ về một hướng, và hướng này khác mọi hướng còn lại.
+Hãy nghĩ đến một cây bút chì đứng thẳng trên đầu nhọn. Nhìn từ phía trước, từ bên cạnh hay từ phía sau, nó đều trông như nhau. Không có gì bảo nó phải đổ về đâu. Rồi nó đổ. Bây giờ nó nằm trên bàn và trỏ về một hướng, và hướng này khác mọi hướng còn lại.
 
 *Ai đã chọn hướng ấy?* Không ai cả. Một làn hơi thở là đủ. Các quy tắc ở mọi phía đều như nhau, trước khi đổ cũng như sau khi đổ. Nhưng cây bút chì không nằm ở mọi phía. Nó nằm ở một phía.
 
 Một số phân tử cũng làm như vậy. Các nguyên tử của chúng có thể ngồi trong hình dạng có nhiều phép nhất, vậy mà chúng không ở lại đó. Trong hình dạng ấy chúng đứng trên đỉnh đồi chứ không nằm trong thung lũng. Chúng tự rời khỏi đó.
 
 ::: figure fig:brk-three-views {fig=f7-12-three-views-blue-solution width=1}
-Một ion đồng với sáu phân tử nước, ba lần. Một dung dịch màu xanh dương trong cái bình đóng kín có nhãn; một ion với hai láng giềng ở xa và bốn láng giềng ở gần; và hai hàng mà cặp mức d phía trên tách ra thành. Màu là màu của ion này [@wikipediametalaquo2026]. Trong nước, chưa ai xác định dứt khoát hình dạng chính xác. Hình vẽ cho thấy hình dạng thường gặp trong tinh thể [@wikipediajahnteller2026].
+Một ion đồng với sáu phân tử nước, vẽ ba lần. Một dung dịch màu xanh dương trong cái bình đóng kín có nhãn; một ion với hai láng giềng ở xa và bốn láng giềng ở gần; và hai hàng mà cặp mức d phía trên tách ra thành. Màu là màu của ion này [@wikipediametalaquo2026]. Trong nước, chưa ai xác định dứt khoát hình dạng chính xác. Hình vẽ cho thấy hình dạng thường gặp trong tinh thể [@wikipediajahnteller2026].
 :::
 
 Trong bảng tuần hoàn, nickel đứng ở một bên của đồng, còn kẽm đứng ở bên kia. Hãy đặt từng kim loại trong ba kim loại ấy vào cùng một loại tinh thể, với sáu phân tử nước xung quanh. Nickel giữ cả sáu ở gần như cùng một khoảng cách, và kẽm cũng vậy. Đồng thì giữ hai phân tử ở xa hơn hai phân tử khác 23 pm. Vì sao lại là đồng? Bạn có thể tìm ra câu trả lời bằng một danh sách electron và một cột của một cái bảng.

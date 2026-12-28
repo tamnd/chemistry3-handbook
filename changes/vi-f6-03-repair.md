@@ -1,1 +1,0 @@
-- Fixed: the Vietnamese lab "violets of today" (F6 Chapter 3) says clearly when the emergency number comes first, and it lists the plastic cups. The notes and the page budget follow the English.

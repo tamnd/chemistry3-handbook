@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-10-three-tests-one-step from figs/I3/i3-10-tables.py, function tests; fig:hyg-tests -->
-<metadata id="m3-figure">{"name": "i3-10-three-tests-one-step", "source": "figs/I3/i3-10-tables.py", "function": "tests", "labels": ["fig:hyg-tests"], "sha256": "eb9ea59302cfb0a2be7b9ed273c8ba19c841eeb7c4617b0e152894ee2c510dd1", "kind": "drawing", "alt": "A table with four tests. More phosphine, slower: a phosphine leaves before the pass, and not which complex it leaves. More hydrogen, no change: the waiting species has it already or it comes later, and not that hydrogen plays no part. Groups that push electrons, faster: a rich metal helps, and not at which step. More groups on the alkene, slower: room matters, and not that the smallest is the fastest."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-three-tests-one-step", "source": "figs/I3/i3-10-tables.py", "function": "tests", "labels": ["fig:hyg-tests"], "sha256": "b96b46391ff2cfd827238e5075afd15db3b8fa67bc835a3b8b5d59609faf0b57", "kind": "drawing", "alt": "A table with four tests. More phosphine, slower: a phosphine leaves before the pass, and not which complex it leaves. More hydrogen, no change: the waiting species has it already or it comes later, and not that hydrogen plays no part. Groups that push electrons, faster: a rich metal helps, and not at which step. More groups on the alkene, slower: room matters, and not that the smallest is the fastest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

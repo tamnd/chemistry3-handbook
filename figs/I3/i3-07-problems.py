@@ -8,10 +8,10 @@ from chb.figlib import FULL, figure, tint
 GAS = [tuple(float(r[k]) for k in ("pressure_bar", "k_observed_per_s", "error")) for r in data("hydrogen.csv")]
 
 
-@figure("i3-07-page-with-a-wrong-number", size=(FULL, 2.5), aspect="auto", kind="drawing",
+@figure("i3-07-number-that-does-not-fit", size=(FULL, 2.5), aspect="auto", kind="drawing",
         alt="A sheet with numbers for two rhodium complexes. The ion with two carbon monoxide: 50 and minus 165, at 185 degrees 0.046, at 25 degrees 2.7 times ten "
             "to the minus five. The complex with dppms: 41 and minus 166, 0.43, and 1.1 times ten to the minus four. Below, a remark: about 40 times larger.")
-def wrong(c):
+def sheet(c):
     page(c, FULL, 2.5)
     rows(c, 0.2, 6.1, (4.9, 4.1, 4.06), [
         ["iodomethane and", ce("[Rh(CO)2I2]^-"), ce("[RhI(CO)(dppms)]")],
@@ -43,7 +43,7 @@ def summary(c):
     say(c, 2.0, 1.05, r"16 electrons, $\mathrm{d}^8$")
     say(c, 11.45, 1.55, "X and Y side by side")
     say(c, 11.45, 1.05, r"18 electrons, $\mathrm{d}^6$")
-    say(c, 6.75, 0.4, "The name tells the result. The way there is one of three, and only an experiment tells which.", color="mutedtext")
+    say(c, 6.75, 0.4, "The name tells the result. Only an experiment tells the way.", color="mutedtext")
 
 
 def pressures(c, lines):

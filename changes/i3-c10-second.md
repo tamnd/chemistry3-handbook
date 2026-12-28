@@ -1,0 +1,2 @@
+- Fixed: I3 Chapter 10. A phosphine leaves the red complex about 1.5 times in a second, not 1.6. The last run of the data lab is now used, as a test of the law.
+- Added: in I3 Chapter 10, the complex with two phosphines was made by a flash of light and followed; a word on why cyclohexene stands first; links to the three steps in Chapters 7 and 8.

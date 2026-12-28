@@ -1,0 +1,1 @@
+- Fixed: Volume F7 in Vietnamese, Chapters 7, 9 and 12: sentences and words of moving figures that were hard to follow or could be read wrongly are repaired after the second reading.

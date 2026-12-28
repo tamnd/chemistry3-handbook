@@ -1,0 +1,7 @@
+"wound links in the piece": "số mắt xích trong đoạn xoắn"
+"weight": "trọng số"
+"the dear start": "lúc bắt đầu: đắt"
+"each link pays 1.4": "mỗi mắt xích trả lại 1,4"
+"21 links": "21 mắt xích"
+"loose thread: 1": "sợi lỏng: 1"
+"Number of wound links from 0 to 30, weight from 0.001 to 100 in powers of ten. At 0 links the weight is 1. With the first link it falls to 0.0014, and then it rises on a straight line of dots and passes 1 at 21 links.": "Số mắt xích xoắn từ 0 đến 30, trọng số từ 0,001 đến 100 theo luỹ thừa của mười. Ở 0 mắt xích, trọng số là 1. Với mắt xích đầu tiên, nó tụt xuống 0,0014, rồi đi lên theo một hàng chấm thẳng và vượt qua 1 ở 21 mắt xích."
