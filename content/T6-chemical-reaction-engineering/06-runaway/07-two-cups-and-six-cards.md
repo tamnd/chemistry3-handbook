@@ -10,7 +10,7 @@ The first lab shows the half of the chapter that is safe to touch: a large body 
 
 **Guess first.** One cup has 50 mL of warm water and one has 400 mL. The small one needs 20 minutes to cool down to some temperature. How long does the large one need to come to the same temperature? ______
 
-::: lab lab:rwy-two-cups (Which cup stays warm longer?) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="safety-glasses 2 pieces, warm-water 550 mL, water 200 mL, plastic-cup 2 pieces, measuring-jug 1 piece, tray 1 piece, thermometer 1 piece"}
+::: lab lab:rwy-two-cups (Which cup stays warm longer?) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="safety-glasses 2 pieces, warm-water 500 mL, water 200 mL, plastic-cup 2 pieces, measuring-jug 1 piece, tray 1 piece, thermometer 1 piece"}
 
 Nothing in this lab makes heat. It is water that cools, and it is no trial of a runaway. An adult mixes the water, reads the thermometer and pours. Plan an hour.
 
