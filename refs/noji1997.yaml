@@ -1,0 +1,14 @@
+key: noji1997
+type: article
+authors: [Hiroyuki Noji, Ryohei Yasuda, Masasuke Yoshida, Kazuhiko Kinosita]
+title: "Direct observation of the rotation of F1-ATPase"
+journal: Nature
+volume: 386
+year: 1997
+doi: "10.1038/386299a0"
+url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/386299a0&resultType=core
+accessed: 2026-12-26
+open: true
+note: "Only the abstract was read."
+uses:
+  B2/11: "The head turns its shaft when it splits ATP: seen under a microscope."

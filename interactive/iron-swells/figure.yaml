@@ -2,6 +2,8 @@
 # 2300187 (high spin, made by light), rounded to 1 pm, without hydrogen. A half turn about the upright axis of the molecule brings it on itself, so one
 # half stands in the script. Iron to nitrogen in the records: 193.7, 198.0, 199.3 pm, mean 197.0; and 208.3, 220.1, 221.6 pm, mean 216.7. Between the
 # two the places are mixed in proportion: by hand at one half (197.0 + 216.67) / 2 = 206.8 pm, and 4 x 0.5 = 2 single electrons on the mean.
+# Source of the places: entries 2300187 and 2300188 of the Crystallography Open Database, from the article of V. Legrand and others, Journal of Applied Crystallography 40, 2007, pages 1076 to 1088, doi 10.1107/S0021889807040149.
+# Licence of the places: not the licence of this book. The files say: "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 uses: space
 inputs:
   - key: share

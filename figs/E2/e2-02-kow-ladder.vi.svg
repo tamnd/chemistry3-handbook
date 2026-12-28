@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure e2-02-kow-ladder from figs/E2/e2-02-ladders.py, function fat; fig:mvl-kow-ladder -->
-<metadata id="m3-figure">{"name": "e2-02-kow-ladder", "source": "figs/E2/e2-02-ladders.py", "function": "fat", "labels": ["fig:mvl-kow-ladder"], "sha256": "51268e7a06da97b04c27cabbc1d5f7e2e39868c4e860368df44b7351376d4ffb", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "A scale of powers of ten from 0.1 to 10 to the 7. Propanone stands at 0.58, phenol at 29, benzene at 135, naphthalene at 2000, tetrachloroethene at 2500, hexachlorobenzene at 540,000 and DDT at 8 million."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-kow-ladder", "source": "figs/E2/e2-02-ladders.py", "function": "fat", "labels": ["fig:mvl-kow-ladder"], "sha256": "8fb60315145c8a75464907e38cf19f3645f05fdbcc9b8e93c6b7699cbdb7d9e9", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "A scale of powers of ten from 0.1 to 10 to the 7. Propanone stands at 0.58, phenol at 29, benzene at 135, naphthalene at 2000, tetrachloroethene at 2500, hexachlorobenzene at 540,000 and DDT at 8 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

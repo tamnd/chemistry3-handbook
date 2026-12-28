@@ -1,0 +1,11 @@
+key: nndbdna2026
+type: web
+title: "DNA hairpin loops, in: Nearest Neighbor Database"
+publisher: "Mathews group, University of Rochester"
+year: 2026
+url: "https://rna.urmc.rochester.edu/NNDB/dna/dna_hairpin_loops.html"
+accessed: 2026-12-27
+open: true
+note: "The page and its tables were read: a loop of three or four letters costs 3.4 kcal/mol at 37 degrees C in 1 mol/L of salt."
+uses:
+  B3/12: "What a loop costs when a primer folds back on itself."

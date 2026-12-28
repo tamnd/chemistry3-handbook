@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure e2-02-check-last from figs/E2/e2-02-ladders.py, function last; fig:mvl-check-last -->
-<metadata id="m3-figure">{"name": "e2-02-check-last", "source": "figs/E2/e2-02-ladders.py", "function": "last", "labels": ["fig:mvl-check-last"], "sha256": "51268e7a06da97b04c27cabbc1d5f7e2e39868c4e860368df44b7351376d4ffb", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "Percent left against the time from 0 to 60 days. Curve A falls to 50 at 10 days and to 25 at 20 days. Curve B falls to 50 at 30 days and to 25 at 60 days."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-check-last", "source": "figs/E2/e2-02-ladders.py", "function": "last", "labels": ["fig:mvl-check-last"], "sha256": "8fb60315145c8a75464907e38cf19f3645f05fdbcc9b8e93c6b7699cbdb7d9e9", "kind": "graph", "sidecar": "c3815844bd587101d7e2fa48b064fb4c80efa09897c0f35b5209490d08c653e4", "alt": "Percent left against the time from 0 to 60 days. Curve A falls to 50 at 10 days and to 25 at 20 days. Curve B falls to 50 at 30 days and to 25 at 60 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

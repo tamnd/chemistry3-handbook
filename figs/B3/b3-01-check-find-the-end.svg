@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure b3-01-check-find-the-end from figs/B3/b3-01-check-find-the-end.py, function check_find_the_end; fig:tfp-check-end -->
-<metadata id="m3-figure">{"name": "b3-01-check-find-the-end", "source": "figs/B3/b3-01-check-find-the-end.py", "function": "check_find_the_end", "labels": ["fig:tfp-check-end"], "sha256": "abcd502aef6c9faf772e58d91e571d403807130328725c6f8be623cbc9f626da", "kind": "drawing", "alt": "Two strands of twelve pairs. The upper one reads A, T, G, G, C, C, C, T, G, T, G, G and begins with a mark 5 prime at the left. The lower one ends with 3 prime at the left. At the right ends the letters a above and b below stand for the missing marks."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-check-find-the-end", "source": "figs/B3/b3-01-check-find-the-end.py", "function": "check_find_the_end", "labels": ["fig:tfp-check-end"], "sha256": "b67e4cc293510af1c22460aa4a3fb5bd1a5ac043c2479000802c1fa95b9f0c58", "kind": "drawing", "alt": "Two strands of twelve pairs. The upper one reads A, T, G, G, C, C, C, T, G, T, G, G and begins with a mark 5 prime at the left. The lower one ends with 3 prime at the left. At the right ends the letters a above and b below stand for the missing marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

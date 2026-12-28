@@ -84,7 +84,7 @@ Tính bằng g/mol, từ các giá trị rút gọn của nguyên tử khối ch
 
 ## Các con số của một cái chuông {#sec:f5-bell}
 
-Cho một pic Gauss có chiều cao $h$ và bề rộng $\sigma$ (@sec:pks-limits). Diện tích của nó là 2,5066 $h\sigma$, và bề rộng ở nửa chiều cao là 2,3548 $\sigma$. Cột cuối dành cho cái nền vẽ thẳng từ chân này sang chân kia: nó cắt mất cả một ít ở đáy.
+Cho một pic Gauss có chiều cao $h$ và bề rộng $\sigma$ (@sec:pks-limits). Diện tích của nó là 2,5066 $h\sigma$, và bề rộng ở nửa chiều cao là 2,3548 $\sigma$. Cột cuối dành cho cái nền vẽ thẳng từ chân này sang chân kia: nó còn cắt mất thêm một ít ở đáy.
 
 | Giới hạn | Phần diện tích ở bên trong, với nền thật | Với cái nền từ chân sang chân |
 | :----------- | -----------------: | -----------------: |

@@ -1,7 +1,7 @@
 ---
 title: Hình ảnh, dữ liệu và từ đây đi tiếp
 source: content/F4-the-language-of-chemistry-names-formulas-and-structures/99-back/05-f4-credits.md
-source_hash: 79874a3f
+source_hash: cf3b6f49
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,6 +46,8 @@ Các bài thực hành với dữ liệu và một số hình dùng danh sách v
 | `old-names` | ba mươi tên cũ ngày nay vẫn dùng | 10 | PubChem, của U.S. National Library of Medicine |
 | `ten-labels` | mười từ trong các danh sách thành phần, và mỗi từ là chất gì | 9 | PubChem, của U.S. National Library of Medicine |
 | `werner-miolati-1894` | dung dịch của các phức chất dẫn điện tốt đến đâu | 4 | [@wernermiolati1894] |
+
+Vị trí các nguyên tử của acetic acid trong `acetate-bonds` theo điều kiện của bản ghi gốc, không theo giấy phép của cuốn sách này. Đó là bản ghi 2008187 của Crystallography Open Database, lấy từ bài báo của R. Boese, D. Bläser, R. Latz và A. Bäumen, *Acta Crystallographica C* 55, 1999. Tệp của bản ghi như thế viết (bằng tiếng Anh): "The file may be used within the scientific community so long as proper attribution is given to the journal article from which the data were obtained."
 
 Phần lớn các danh sách này được giữ gọn gàng nhờ những người mà không ai nhìn thấy. Người thì sửa một hồ sơ của PubChem, người thì gửi một tinh thể vào cơ sở dữ liệu mở, người thì thêm tên của chì trong thứ tiếng của mình. Nếu bạn tìm thấy một lỗi trong danh sách như thế, hãy báo cho họ. Đó là một việc đầu tay rất tốt cho người học hoá.
 

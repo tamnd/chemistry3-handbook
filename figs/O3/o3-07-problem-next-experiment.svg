@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure o3-07-problem-next-experiment from figs/O3/o3-07-problem-next-experiment.py, function next_experiment; fig:ham-problem-next -->
-<metadata id="m3-figure">{"name": "o3-07-problem-next-experiment", "source": "figs/O3/o3-07-problem-next-experiment.py", "function": "next_experiment", "labels": ["fig:ham-problem-next"], "sha256": "1e845066507de287dfeb35e86353372e820658ea5fc15c72dd9bf92c86e883e0", "kind": "graph", "alt": "A model with seven points against sigma. They rise from para OCH3 over para CH3, meta CH3 and none to para Cl, and then they bend down over para CF3 to para NO2. Only one of the seven guests, CH3 at minus 0.07, is in meta."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-problem-next-experiment", "source": "figs/O3/o3-07-problem-next-experiment.py", "function": "next_experiment", "labels": ["fig:ham-problem-next"], "sha256": "51ad1a59951ca08c9257948f1a58deacca16c9a5a7c36790e8f0183b3a9bb8c7", "kind": "graph", "alt": "A model with seven points against sigma. They rise from para OCH3 over para CH3, meta CH3 and none to para Cl, and then they bend down over para CF3 to para NO2. Only one of the seven guests, CH3 at minus 0.07, is in meta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,59 @@
+# B3, chapter 4. The working place of the human DNA polymerase beta, entry 2FMS; places from data/B3/copying-machines/extract/pocket.csv. The still picture is
+# figs/B3/b3-04-turn-the-working-place.py. The angle is the one between the view and the line from the 3' oxygen to the first phosphorus.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 0
+  - key: show
+    label: {en: "Show: 0 all, 1 no side chains, 2 no ions", vi: "Hiện: 0 tất cả, 1 bỏ mạch bên, 2 bỏ cả ion"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the line from oxygen to phosphorus", vi: "Góc giữa hướng nhìn và đường nối oxygen với phosphorus"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "Left the end of the strand, right the new letter. The red line is the bond that is not there yet. Now turn."
+    vi: "Bên trái là đầu của mạch, bên phải là chữ mới. Đường đỏ là liên kết chưa hình thành. Giờ hãy xoay."
+  between:
+    en: "Turn on until the red line is only a point."
+    vi: "Xoay tiếp cho đến khi đường đỏ chỉ còn là một điểm."
+  line:
+    en: "You look along the way of the step. The oxygen, the phosphorus and the bridge that breaks lie nearly on one line."
+    vi: "Bạn đang nhìn dọc theo đường đi của phản ứng. Oxygen, phosphorus và cầu nối sắp đứt nằm gần như thẳng hàng."
+  bare:
+    en: "Without the side chains. Each ion touches the letter, and one of them also touches the end of the strand."
+    vi: "Không còn mạch bên. Mỗi ion đều chạm vào chữ mới, và một trong hai ion còn chạm vào đầu của mạch."
+  none:
+    en: "Without the ions. The strand and the charged phosphates stand face to face, and nothing holds them there."
+    vi: "Không còn ion. Đầu mạch và các nhóm phosphate mang điện đứng đối mặt, và không có gì giữ chúng lại."
+# From a second program (Python): the angle is acos(|sin(turn) cos(tilt)|).
+checks:
+  - in: {turn: 0, tilt: 0, show: 0}
+    out: {angle: 90.0, say: side}
+  - in: {turn: 45, tilt: 20, show: 0}
+    out: {angle: 48.35885673209022, say: between}
+  - in: {turn: 90, tilt: 0, show: 0}
+    out: {angle: 0.0, say: line}
+  - in: {turn: 30, tilt: -40, show: 1}
+    out: {angle: 67.47898788188901, say: bare}
+  - in: {turn: -60, tilt: 60, show: 2}
+    out: {angle: 64.34109372674472, say: none}
+  - in: {turn: -90, tilt: 90, show: 0}
+    out: {angle: 90.0, say: side}
+  - in: {turn: -85, tilt: 4, show: 2}
+    out: {angle: 6.399949259540594, say: line}

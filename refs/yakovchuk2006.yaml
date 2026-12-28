@@ -1,0 +1,14 @@
+key: yakovchuk2006
+type: article
+authors: ["Peter Yakovchuk", "Ekaterina Protozanova", "Maxim D. Frank-Kamenetskii"]
+title: "Base-stacking and base-pairing contributions into thermal stability of the DNA double helix"
+journal: "Nucleic Acids Research"
+volume: "34"
+issue: "2"
+year: 2006
+pages: "564-574"
+doi: 10.1093/nar/gkj454
+open: true
+note: "Read on PubMed Central: the method with a nick and a gap in a gel, Table 1 with stacking and pairing at three temperatures and two salts, and the discussion."
+uses:
+  B3/02: "What stacking and pairing are worth, and how salt changes the stacking."

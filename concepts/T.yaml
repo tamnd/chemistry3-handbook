@@ -478,7 +478,7 @@
     vi: hệ số ma sát
   forms:
     en: [friction factors]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/02-one-chart-for-all-pipes
   prerequisites: [reynolds-number, shear-stress]
 - id: pump-curve
   term:
@@ -486,13 +486,13 @@
     vi: đường đặc tính bơm
   forms:
     en: [pump curves]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/03-a-pump-meets-a-pipe
   prerequisites: [friction-factor]
 - id: cavitation
   term:
     en: cavitation
     vi: sự xâm thực
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/04-why-you-cannot-suck-from-the-moon
   prerequisites: [vapour-pressure, pump-curve]
 - id: packed-bed
   term:
@@ -500,7 +500,7 @@
     vi: tầng hạt cố định
   forms:
     en: [packed beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/05-a-bed-of-grains
   prerequisites: [friction-factor]
 - id: fluidized-bed
   term:
@@ -508,13 +508,13 @@
     vi: tầng sôi
   forms:
     en: [fluidized beds]
-  home: T2/06-pipes-pumps-and-packed-beds
+  home: T2/06-pipes-pumps-and-packed-beds/06-when-the-bed-begins-to-float
   prerequisites: [packed-bed, settling-velocity]
 - id: counter-current-flow
   term:
     en: counter-current flow
     vi: dòng ngược chiều
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/01-milk-heats-milk
   prerequisites: [energy-balance]
 - id: overall-heat-transfer-coefficient
   term:
@@ -522,7 +522,7 @@
     vi: hệ số truyền nhiệt tổng
   forms:
     en: [overall coefficients, overall heat transfer coefficient]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/02-the-largest-resistance-wins
   prerequisites: [heat-transfer-coefficient, thermal-resistance]
 - id: log-mean-temperature-difference
   term:
@@ -530,7 +530,7 @@
     vi: hiệu nhiệt độ trung bình logarit
   forms:
     en: [log mean temperature difference]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [counter-current-flow, overall-heat-transfer-coefficient]
 - id: transfer-unit
   term:
@@ -538,13 +538,13 @@
     vi: đơn vị truyền
   forms:
     en: [transfer units]
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/03-how-large-must-it-be
   prerequisites: [log-mean-temperature-difference]
 - id: fouling
   term:
     en: fouling
     vi: sự bám cặn
-  home: T2/07-heat-exchangers
+  home: T2/07-heat-exchangers/04-dirt-that-grows
   prerequisites: [overall-heat-transfer-coefficient]
 - id: vapour-liquid-diagram
   term:
@@ -582,7 +582,7 @@
   term:
     en: minimum reflux
     vi: hồi lưu tối thiểu
-  home: T2/09-distillation
+  home: T2/09-distillation/04-two-edges
   prerequisites: [operating-line, reflux-ratio]
 - id: stage-efficiency
   term:
@@ -590,7 +590,7 @@
     vi: hiệu suất bậc
   forms:
     en: [stage efficiencies]
-  home: T2/09-distillation
+  home: T2/09-distillation/06-a-tray-is-not-a-stage
   prerequisites: [equilibrium-stage]
 - id: azeotrope
   term:
@@ -598,19 +598,19 @@
     vi: hỗn hợp đẳng phí
   forms:
     en: [azeotropes]
-  home: T2/09-distillation
+  home: T2/09-distillation/07-where-the-curve-crosses
   prerequisites: [vapour-liquid-diagram, relative-volatility]
 - id: gas-absorption
   term:
     en: absorption of a gas
     vi: sự hấp thụ khí
-  home: T2/10-absorption-and-extraction
+  home: T2/10-absorption-and-extraction/01-wash-a-gas
   prerequisites: [henry-law, equilibrium-stage]
 - id: flooding
   term:
     en: flooding
     vi: sự sặc
-  home: T2/10-absorption-and-extraction
+  home: T2/10-absorption-and-extraction/06-too-much-gas
   prerequisites: [packed-bed, gas-absorption]
 - id: filter-cake
   term:
@@ -634,19 +634,19 @@
     vi: công tách tối thiểu
   forms:
     en: [minimum work of separation]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/01-the-lowest-price
   prerequisites: [chemical-potential]
 - id: reverse-osmosis
   term:
     en: reverse osmosis
     vi: sự thẩm thấu ngược
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/02-push-against-the-salt
   prerequisites: [osmotic-pressure]
 - id: concentration-polarization
   term:
     en: concentration polarization
     vi: phân cực nồng độ
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/03-salt-piles-up
   prerequisites: [stagnant-film, reverse-osmosis]
 - id: breakthrough-curve
   term:
@@ -654,7 +654,7 @@
     vi: đường cong thoát
   forms:
     en: [breakthrough curves]
-  home: T2/12-membranes-and-adsorbers
+  home: T2/12-membranes-and-adsorbers/05-a-front-that-walks
   prerequisites: [packed-bed]
 
 # T3 Green Chemistry
@@ -662,7 +662,7 @@
   term:
     en: atom economy
     vi: mức tiết kiệm nguyên tử
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/01-atoms-that-leave
   prerequisites: [chemical-equation, molar-mass]
 - id: life-cycle-assessment
   term:
@@ -676,7 +676,7 @@
   term:
     en: green chemistry
     vi: hoá học xanh
-  home: T3/01-what-went-wrong
+  home: T3/01-what-went-wrong/04-catch-it-or-do-not-make-it
   prerequisites: [hazard]
 - id: twelve-principles
   term:
@@ -684,7 +684,7 @@
     vi: mười hai nguyên tắc của hoá học xanh
   forms:
     en: [twelve principles]
-  home: T3/01-what-went-wrong
+  home: T3/01-what-went-wrong/05-twelve-questions
   prerequisites: [green-chemistry]
 - id: hazard-quotient
   term:
@@ -712,7 +712,7 @@
   term:
     en: reaction mass efficiency
     vi: hiệu suất khối lượng phản ứng
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/02-yield-is-not-enough
   prerequisites: [atom-economy, yield]
 - id: e-factor
   term:
@@ -720,7 +720,7 @@
     vi: hệ số E
   forms:
     en: [E factors]
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/03-the-heap
   prerequisites: [atom-economy, yield]
 - id: process-mass-intensity
   term:
@@ -728,7 +728,7 @@
     vi: cường độ khối lượng quy trình
   forms:
     en: [process mass intensities]
-  home: T3/03-counting-atoms
+  home: T3/03-counting-atoms/04-what-did-you-count
   prerequisites: [e-factor]
 - id: hansen-parameters
   term:
@@ -785,7 +785,7 @@
 - id: biogenic-carbon
   term:
     en: biogenic carbon
-    vi: cacbon có nguồn gốc sinh học
+    vi: carbon có nguồn gốc sinh học
   home: T3/07-carbon-that-grows
   prerequisites: [biomass-feedstock, isotope]
 - id: platform-molecule
@@ -869,7 +869,7 @@
 - id: carbon-footprint
   term:
     en: carbon footprint
-    vi: dấu chân cacbon
+    vi: dấu chân carbon
   forms:
     en: [carbon footprints]
   home: T3/10-life-cycle-assessment
@@ -1054,19 +1054,19 @@
   term:
     en: contact process
     vi: quá trình tiếp xúc
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/02-three-steps-three-heats
   prerequisites: [chemical-equilibrium, catalyst]
 - id: interstage-absorption
   term:
     en: absorption between two beds
     vi: hấp thụ trung gian
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/05-taking-the-product-away
   prerequisites: [contact-process, gas-absorption]
 - id: heat-integration
   term:
     en: heat integration
     vi: tích hợp nhiệt
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/06-a-power-station-that-makes-acid
   prerequisites: [energy-balance, counter-current-flow]
 - id: chlor-alkali-process
   term:
@@ -1097,7 +1097,7 @@
 - id: superphosphate
   term:
     en: superphosphate
-    vi: superphosphat
+    vi: superphosphate
   home: T4/08-phosphorus-potash-and-titanium-white
   prerequisites: [contact-process]
 - id: phosphogypsum
@@ -1109,20 +1109,20 @@
 - id: chloride-process
   term:
     en: chloride process for titanium dioxide
-    vi: quá trình clorua
+    vi: quá trình chloride
   home: T4/08-phosphorus-potash-and-titanium-white
   prerequisites: [recycle]
 - id: steam-cracking
   term:
     en: steam cracking
     vi: cracking hơi nước
-  home: T4/09-cracking
+  home: T4/09-cracking/01-a-chain-in-a-tube
   prerequisites: [radical, chain-reaction, feedstock]
 - id: quench
   term:
     en: quench
     vi: làm lạnh đột ngột
-  home: T4/09-cracking
+  home: T4/09-cracking/03-a-quarter-of-a-second
   prerequisites: [steam-cracking]
 - id: cracking-severity
   term:
@@ -1130,7 +1130,7 @@
     vi: độ khắc nghiệt của cracking
   forms:
     en: [cracking severity]
-  home: T4/09-cracking
+  home: T4/09-cracking/04-what-naphtha-gives
   prerequisites: [steam-cracking, selectivity]
 - id: wacker-process
   term:
@@ -1147,7 +1147,7 @@
 - id: btx
   term:
     en: BTX aromatics
-    vi: nhóm BTX (benzen, toluen, xylen)
+    vi: nhóm BTX (benzene, toluene, xylene)
   forms:
     en: [BTX]
   home: T4/11-aromatics-dyes-and-intermediates
@@ -1155,7 +1155,7 @@
 - id: cumene-process
   term:
     en: cumene process
-    vi: quá trình cumen
+    vi: quá trình cumene
   home: T4/11-aromatics-dyes-and-intermediates
   prerequisites: [btx, co-product]
 - id: c1-chemistry

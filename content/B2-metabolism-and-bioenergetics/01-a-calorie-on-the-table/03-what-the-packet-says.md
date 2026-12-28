@@ -61,7 +61,7 @@ So a fifth of the heat goes away with the urea.
 
 What works for alanine works for protein. Atwater measured it. For each gram of nitrogen that leaves in this way, 33 kJ leave with it [@wikipediaatwater2026]. A protein has 16 percent of nitrogen, one gram in 6.25 g. So each gram of protein sends away $33/6.25 = 5.3$ kJ. From 23.0 kJ/g for the protein of milk, 17.7 are left. A part of the protein in food is not taken up at all, and the factor 17 is what one can expect.
 
-The flame and the body have the same start here and not the same end. This is not a small print of the law. It *is* the law, and it has just found a molecule for us. In Chapter 11 you will see how the urea is made, and that even this costs something.
+The flame and the body have the same start here and not the same end. This is not a small print of the law. It *is* the law, and it has just found a molecule for us. In Chapter 9 you will see how the urea is made, and that even this costs something.
 
 ## What a label cannot say {#sec:nut-label-limits}
 

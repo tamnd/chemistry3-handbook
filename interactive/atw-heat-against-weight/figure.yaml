@@ -8,30 +8,30 @@ inputs:
     step: 1
     start: 0
   - key: step
-    label: {en: "Part of the weight of 1814: 0 is 1/4, 1 is 1/2, 2 is 3/4, 3 is all", vi: "Phần của khối lượng năm 1814: 0 là 1/4, 1 là 1/2, 2 là 3/4, 3 là tất cả"}
+    label: {en: "Part of the weight of 1814: 0 is 1/4, 1 is 1/2, 2 is 3/4, 3 is all", vi: "Phần của trọng lượng năm 1814: 0 là 1/4, 1 là 1/2, 2 là 3/4, 3 là tất cả"}
     min: 0
     max: 3
     step: 1
     start: 3
 readout:
   - key: weight
-    label: {en: "Weight of the atom, oxygen = 16", vi: "Khối lượng nguyên tử, oxygen = 16"}
+    label: {en: "Weight of the atom, oxygen = 16", vi: "Trọng lượng của nguyên tử, oxygen = 16"}
     unit: ""
     digits: 1
   - key: product
-    label: {en: "Heat times weight", vi: "Nhiệt dung riêng nhân khối lượng"}
+    label: {en: "Heat times weight", vi: "Nhiệt dung riêng nhân trọng lượng"}
     unit: ""
     digits: 1
 say:
   fits:
     en: "The point lies on the curve. The heat accepts this weight."
-    vi: "Điểm nằm trên đường cong. Nhiệt chấp nhận khối lượng này."
+    vi: "Điểm nằm trên đường cong. Nhiệt chấp nhận trọng lượng này."
   low:
     en: "The point lies under the curve. This weight is too small for the heat. Try another step."
-    vi: "Điểm nằm dưới đường cong. Khối lượng này quá nhỏ so với nhiệt. Hãy thử bước khác."
+    vi: "Điểm nằm phía dưới đường cong. Trọng lượng này quá nhỏ so với nhiệt. Hãy thử bậc khác."
   high:
     en: "The point lies over the curve. This weight is too large for the heat. Try another step."
-    vi: "Điểm nằm trên cao so với đường cong. Khối lượng này quá lớn so với nhiệt. Hãy thử bước khác."
+    vi: "Điểm nằm phía trên đường cong. Trọng lượng này quá lớn so với nhiệt. Hãy thử bậc khác."
 # Worked out by a short Python script, and the four lines that fit also by hand.
 checks:
   - in: {metal: 0, step: 0}

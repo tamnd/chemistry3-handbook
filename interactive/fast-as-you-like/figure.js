@@ -39,9 +39,9 @@ chbFigure("fast-as-you-like", (function () {
         else out.push('<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="13" ' + ink("fill", OLD) + "/>");
       }
       out.push('<circle cx="92" cy="84" r="23" fill="#CBD5E1" stroke="#475569"/>', '<text x="92" y="89" text-anchor="middle" font-size="15" fill="#1F2328">' + name(ion) + "</text>");
-      out.push(text("num", 190, 34, (vi ? "lưu trung bình: " : "mean stay: ") + word + long(1 / ion[2], t), "start"));
-      out.push(text("num", 190, 56, (vi ? "nửa đời: " : "half-life: ") + word + long(Math.LN2 / ion[2], t), "start"));
-      out.push(text("num", 190, 78, (vi ? "thời gian chọn: " : "chosen time: ") + long(Math.pow(10, v.t), t), "start"));
+      out.push(text("num", 190, 34, (vi ? "ở lại trung bình: " : "mean stay: ") + word + long(1 / ion[2], t), "start"));
+      out.push(text("num", 190, 56, (vi ? "chu kì bán huỷ: " : "half-life: ") + word + long(Math.LN2 / ion[2], t), "start"));
+      out.push(text("num", 190, 78, (vi ? "thời gian đã chọn: " : "chosen time: ") + long(Math.pow(10, v.t), t), "start"));
       out.push('<circle cx="197" cy="106" r="6" ' + ink("fill", OLD) + "/>", text("num", 210, 110, vi ? "nước ban đầu" : "the first water", "start"));
       out.push('<rect x="191" y="122" width="12" height="12" rx="2" ' + ink("fill", NEW) + "/>", text("num", 210, 132, vi ? "nước mới" : "new water", "start"));
       // The line of times.
@@ -56,8 +56,8 @@ chbFigure("fast-as-you-like", (function () {
       out.push(line("axis", x, Y - 9, x, Y - 20), '<text x="' + a.toFixed(1) + '" y="' + (Y - 25) + '" text-anchor="middle" font-size="14" ' + ink("fill", hue) + ">" + name(ion) + "</text>");
       x = px(v.t);
       out.push('<line x1="' + x.toFixed(1) + '" y1="' + (Y - 58) + '" x2="' + x.toFixed(1) + '" y2="' + Y + '" stroke-width="2" stroke-dasharray="5 4" ' + ink("stroke", NEW) + "/>");
-      out.push(text("num", Math.min(Math.max(x, 58), W - 58), Y - 65, vi ? "thời gian chọn" : "chosen time", "middle", " " + ink("fill", NEW)));
-      out.push(text("num", X + WIDE, H - 10, vi ? "thời gian lưu trung bình" : "mean stay", "end"));
+      out.push(text("num", Math.min(Math.max(x, 58), W - 58), Y - 65, vi ? "thời gian đã chọn" : "chosen time", "middle", " " + ink("fill", NEW)));
+      out.push(text("num", X + WIDE, H - 10, vi ? "thời gian ở lại trung bình" : "mean stay", "end"));
       return out.join("");
     },
   };

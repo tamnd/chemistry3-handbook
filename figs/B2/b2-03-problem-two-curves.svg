@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.54pt" height="190.87pt" viewBox="0 0 351.54 190.87">
 <!-- figure b2-03-problem-two-curves from figs/B2/b2-03-store.py, function two; fig:adp-problem-curves -->
-<metadata id="m3-figure">{"name": "b2-03-problem-two-curves", "source": "figs/B2/b2-03-store.py", "function": "two", "labels": ["fig:adp-problem-curves"], "sha256": "7e5c6852051e9c9893b4cb5bb6cc238d9dfe05aa6e799d4ff7384a02a2f18a85", "kind": "graph", "alt": "A graph over twelve seconds. One line starts at 35.7 millimoles for one litre, falls straight to 15.8 at eight seconds and then less steeply to 10.8 at twelve seconds. The other one stays a little above 8."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-problem-two-curves", "source": "figs/B2/b2-03-store.py", "function": "two", "labels": ["fig:adp-problem-curves"], "sha256": "6d6b69455c7c17834be6cc3b73d215bfcd6915729806dc0ea00b4bf70c484f06", "kind": "graph", "alt": "A graph over twelve seconds. One line starts at 35.7 millimoles for one litre, falls straight to 15.8 at eight seconds and then less steeply to 10.8 at twelve seconds. The other one stays a little above 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

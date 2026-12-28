@@ -1,0 +1,13 @@
+key: schmucker2000
+type: article
+authors: ["Dietmar Schmucker", "James C. Clemens", "Huidy Shu", "Carolyn A. Worby", "Jian Xiao", "Marco Muda", "Jack E. Dixon", "S. Lawrence Zipursky"]
+title: "Drosophila Dscam Is an Axon Guidance Receptor Exhibiting Extraordinary Molecular Diversity"
+journal: "Cell"
+volume: "101"
+year: 2000
+pages: "671-684"
+doi: 10.1016/S0092-8674(00)80878-8
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "One gene of a fly with 38,016 possible messages."

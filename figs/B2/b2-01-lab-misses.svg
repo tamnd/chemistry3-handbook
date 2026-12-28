@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-01-lab-misses from figs/B2/b2-01-lab.py, function misses; fig:nut-lab-misses -->
-<metadata id="m3-figure">{"name": "b2-01-lab-misses", "source": "figs/B2/b2-01-lab.py", "function": "misses", "labels": ["fig:nut-lab-misses"], "sha256": "5a80397452cdca12f6c2d623682433020ad7e46c96f607e753e014495bbf0e0b", "kind": "graph", "alt": "A graph of the printed energy against the computed one, both from 0 to 2500 kilojoules, with a line where both are equal. Four open rings stand on the line or close to it: milk at 269, sugar at 1700, oats a little above it at 1580 against 1500, crisps at 2244 against 2212. The gum stands far below the line, at 650 against 1105."}</metadata>
+<metadata id="m3-figure">{"name": "b2-01-lab-misses", "source": "figs/B2/b2-01-lab.py", "function": "misses", "labels": ["fig:nut-lab-misses"], "sha256": "a322440f2c3037bd7676bba742f154d31e783f68ed3eef9cc325aa15e7ff0cb9", "kind": "graph", "alt": "A graph of the printed energy against the computed one, both from 0 to 2500 kilojoules, with a line where both are equal. Four open rings stand on the line or close to it: milk at 269, sugar at 1700, oats a little above it at 1580 against 1500, crisps at 2244 against 2212. The gum stands far below the line, at 650 against 1105."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

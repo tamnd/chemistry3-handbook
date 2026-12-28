@@ -75,7 +75,7 @@ The bend is at 3 h with $X_\mathrm{c} = 0.35$, and $X^*$ is about 0.05. The spee
 :::
 
 ::: answer exr:scd-wood-in-the-year
-About 1.2 kg of water; to about 9 percent; the salt melts, and the wood only swells.
+About 1.2 kg of water; to about 9 percent; the salt becomes a brine, and the wood only swells.
 :::
 
 ::: solution exr:scd-wood-in-the-year
@@ -83,7 +83,7 @@ About 1.2 kg of water; to about 9 percent; the salt melts, and the wood only swe
 
 *(b)* To about 9 percent of the dry mass. Then the boards have nothing to give and nothing to take in such a room.
 
-*(c)* Above 75 percent the salt takes water from the air until it melts into a brine [@greenspan1977]. Wood does not melt, because its water sits between fibres that do not dissolve. It only swells.
+*(c)* Above 75 percent the salt takes water from the air until it has dissolved to a brine [@greenspan1977]. This is dissolving and not melting. Wood does not become a liquid, because its water sits between fibres that do not dissolve. It only swells.
 :::
 
 ::: answer exr:scd-hundred-kilograms

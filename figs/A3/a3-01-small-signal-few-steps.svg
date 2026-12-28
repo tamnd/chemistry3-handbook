@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-01-small-signal-few-steps from figs/A3/a3-01-small-signal-few-steps.py, function few; fig:ins-few-steps -->
-<metadata id="m3-figure">{"name": "a3-01-small-signal-few-steps", "source": "figs/A3/a3-01-small-signal-few-steps.py", "function": "few", "labels": ["fig:ins-few-steps"], "sha256": "d9a435cbd46d0e118b0b1a785872cdc03622a2203dc299aa1d27ff2b7e94b9b6", "kind": "graph", "alt": "Three graphs. Left: on a range from 0 to 5 volts the band is a thin line at the bottom. Middle: the same band drawn larger, from 0 to 0.1 volts, is a staircase of about 20 steps. Right: behind an amplifier with the factor 50 the wave fills the range from 0 to 5 volts and looks smooth."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-small-signal-few-steps", "source": "figs/A3/a3-01-small-signal-few-steps.py", "function": "few", "labels": ["fig:ins-few-steps"], "sha256": "2ba9e09e0dfef51f0d0baaf1114d2c4136c60131d7bc56a0f6556e3107c2324e", "kind": "graph", "alt": "Three graphs. Left: on a range from 0 to 5 volts the band is a thin line at the bottom. Middle: the same band drawn larger, from 0 to 0.1 volts, is a staircase of about 20 steps. Right: behind an amplifier with the factor 50 the wave fills the range from 0 to 5 volts and looks smooth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

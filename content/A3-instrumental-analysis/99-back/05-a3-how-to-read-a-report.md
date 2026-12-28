@@ -16,7 +16,7 @@ A report on the caffeine of a tea, a model, and where the ten questions belong.
 4. **Did the blank go the whole way?** A blank that saw only the instrument knows nothing of the filter and the bottle. (@sec:pre-blank-goes-along)
 5. **To what does this instrument answer?** A column gives a time and an area, and not a name. Something else can come at the same time. (@sec:clm-when)
 6. **Do the standards stand on both sides of the reading?** Outside of them the line is a hope. If the sample was thinned, ask for the reading of the thin solution. (@sec:ins-straight-bent-flat)
-7. **What is behind the sign ±?** It can be the scatter of one afternoon, or the doubt of the whole way. The first is often ten times smaller than the second. (@sec:tru-ask-a-report)
+7. **What is behind the sign ±?** It can be the scatter of one afternoon, or the doubt of the whole way. The first can be several times smaller than the second. (@sec:tru-ask-a-report)
 8. **"Not found", but from which amount on?** Without a limit the two words say nothing. With it they say "less than this". (@sec:det-five-sentences)
 9. **Did a known sample go through, and was it like mine?** A perfect answer in pure water is no answer for tea. (@sec:vad-known-addition)
 10. **Is the difference larger than the doubt?** Two numbers that differ by less than their errors are the same number, as far as anybody knows. (@law:two-gap)

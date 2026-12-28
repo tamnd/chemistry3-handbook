@@ -9,7 +9,7 @@ H = 1.75
 
 @figure("m1-14-ceiling-map-again", size=(FULL, H), aspect="auto", kind="graph",
         alt="A line of temperature from 0 to 700 degrees Celsius with seven points: alpha-methylstyrene 66, isobutene 175, methyl "
-             "methacrylate 198, styrene 395, isoprene 466, butadiene 585, ethene 610. On the left stands: the zip opens gladly. On the "
+             "methacrylate 198, styrene 395, isoprene 466, butadiene 585, ethene 610. On the left stands: the zip opens easily. On the "
              "right: other bonds break first.")
 def ceilings(c):
     page(c, FULL, H)
@@ -33,5 +33,5 @@ def ceilings(c):
         dot(c, (at(t), 1.95))
         c.segment((at(t), 2.07), (x, y - 0.22), color="muted", width=0.7)
         words(c, x, y, f"{name} {t}")
-    words(c, x0, 4.1, "the zip opens gladly", RIGHT, "right")
+    words(c, x0, 4.1, "the zip opens easily", RIGHT, "right")
     words(c, x1, 4.1, "other bonds break first", WRONG, "left")

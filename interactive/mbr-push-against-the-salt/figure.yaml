@@ -1,0 +1,51 @@
+# T2, chapter 12. Water through a dense skin: J = A (p - P) with A = 1 L/(m2 h bar) and P = 26 bar for 35 g/L of salt, in proportion to the salt. The pile at the wall is left out.
+# The values stand in figs/T2/_t2_12.py. The still picture is figs/T2/t2-12-push-against-the-salt.py.
+inputs:
+  - key: pressure
+    label: {en: "Pressure on the salt water in bar", vi: "Áp suất lên nước mặn, tính bằng bar"}
+    min: 0
+    max: 100
+    step: 1
+    start: 60
+  - key: salt
+    label: {en: "Salt in grams per litre", vi: "Muối, tính bằng gam trên lít"}
+    min: 5
+    max: 50
+    step: 5
+    start: 35
+readout:
+  - key: pi
+    label: {en: "Osmotic pressure in bar", vi: "Áp suất thẩm thấu, tính bằng bar"}
+    digits: 3
+  - key: flow
+    label: {en: "Water in litres per square metre and hour", vi: "Nước, tính bằng lít trên mét vuông và giờ"}
+    digits: 3
+  - key: work
+    label: {en: "Least work for the first cubic metre in kWh", vi: "Công nhỏ nhất cho mét khối đầu tiên, tính bằng kWh"}
+    digits: 2
+say:
+  back:
+    en: "The push is weaker than the osmotic pressure. Fresh water runs into the salt water."
+    vi: "Lực đẩy yếu hơn áp suất thẩm thấu. Nước ngọt chảy vào nước mặn."
+  rest:
+    en: "Push and osmotic pressure are about equal. Hardly any water passes."
+    vi: "Áp suất đẩy và áp suất thẩm thấu gần bằng nhau. Hầu như không có nước đi qua."
+  slow:
+    en: "Fresh water comes out. Only what is above the osmotic pressure drives it."
+    vi: "Nước ngọt chảy ra. Chỉ phần áp suất vượt trên áp suất thẩm thấu mới đẩy được nước."
+  fast:
+    en: "The push is more than twice the osmotic pressure. More water comes, and each litre costs more work."
+    vi: "Áp suất đẩy lớn hơn hai lần áp suất thẩm thấu. Nước ra nhiều hơn, và mỗi lít tốn nhiều công hơn."
+checks:
+  - in: {pressure: 60, salt: 35}
+    out: {pi: 26, flow: 34, work: 0.722222222222, say: fast}
+  - in: {pressure: 10, salt: 35}
+    out: {pi: 26, flow: -16, work: 0.722222222222, say: back}
+  - in: {pressure: 26, salt: 35}
+    out: {pi: 26, flow: 0, work: 0.722222222222, say: rest}
+  - in: {pressure: 40, salt: 35}
+    out: {pi: 26, flow: 14, work: 0.722222222222, say: slow}
+  - in: {pressure: 100, salt: 50}
+    out: {pi: 37.1428571429, flow: 62.8571428571, work: 1.03174603175, say: fast}
+  - in: {pressure: 0, salt: 5}
+    out: {pi: 3.71428571429, flow: -3.71428571429, work: 0.103174603175, say: back}
