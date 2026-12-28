@@ -17,7 +17,7 @@ It has no unit.
 You may know this number from the lipids of Volume B1, where it sorted balls from sheets (@law:lip-packing). There the limit for the ball was derived, and the two others were only named. Here we want all three. We also ask what moves the number.
 
 For a tail with $n$ carbons in a straight chain the two lengths of the drawing are known well enough:
-$$ v = (0.0274 + 0.0269\,n)\ \text{nm}^3, \qquad l = (0.15 + 0.1265\,n)\ \text{nm} $$ {#eq:pck-tail}
+$$ v = (\qty{0.0274}{} + \qty{0.0269}{}\,n)\ \text{nm}^3, \qquad l = (\qty{0.15}{} + \qty{0.1265}{}\,n)\ \text{nm} $$ {#eq:pck-tail}
 [@nagy2022]. For twelve carbons that is 0.350 nm³ and 1.67 nm, the tail of *our guide*, sodium dodecyl sulfate. The third quantity is another matter. The area $a$ stands on no list. It is the place where a bargain ends: the oily parts want to touch as little water as possible, so they pull the heads together, and the heads push each other apart. *Salt, heat and a neighbour with another charge change this bargain, and so they change $a$.*
 
 ::: figure fig:pck-three-solids {fig=p8-09-three-solids width=1}
@@ -95,7 +95,7 @@ The smallest head area for a ball, a rod and a sheet against the length of the t
 :::
 
 This makes the packing number easy to use. For straight tails of any length
-$$ p \approx \frac{0.21\ \text{nm}^2 \times \text{number of tails}}{a} . $$ {#eq:pck-short}
+$$ p \approx \frac{\qty{0.21}{}\ \text{nm}^2 \times \text{number of tails}}{a} . $$ {#eq:pck-short}
 
 ## A second tail {#sec:pck-second-tail}
 

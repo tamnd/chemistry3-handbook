@@ -31,7 +31,7 @@ def rows_of(folder, name):
 
 WORD = {"CO": r"$\mathrm{CO}$", "mark": r"$\mathrm{^{13}CO}$", "CH3": r"$\mathrm{CH_3}$", "acetyl": r"$\mathrm{COCH_3}$", "heavy": r"$\mathrm{^{13}COCH_3}$",
         "Mn": r"$\mathrm{Mn}$", "empty": "empty", "L": r"$\mathrm{L}$", "S": "solvent", "H": r"$\mathrm{H}$", "?": "?"}
-HALF = {"CO": 0.33, "mark": 0.42, "CH3": 0.4, "acetyl": 0.62, "heavy": 0.72, "Mn": 0.34, "empty": 0.46, "L": 0.28, "S": 0.6, "H": 0.26, "?": 0.28}
+HALF = {"CO": 0.33, "mark": 0.42, "CH3": 0.4, "acetyl": 0.62, "heavy": 0.72, "Mn": 0.34, "empty": 0.46, "L": 0.28, "S": 0.76, "H": 0.26, "?": 0.28}
 
 
 def chip(c, p, what, high=0.25, wide=None):
