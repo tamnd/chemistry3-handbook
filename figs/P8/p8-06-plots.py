@@ -178,9 +178,8 @@ def four(c):
     words(c, 8.0, 0.3, "relative pressure $x$")
     f.room(np.log10(0.05), np.log10(0.30), GREY, 0.8)
     words(c, f.at(np.log10(0.122), 0)[0], 5.65, "the usual window", color=GREY)
-    from _p8_gas import nitrogen as gas
     for k, (solid, name, ink) in enumerate((("nay", "zeolite NaY", OTHER), ("carbon", "carbon", INK), ("silica", "silica", SEAT), ("mcm41", "MCM-41", PULL))):
-        x, n = gas(solid)
+        x, n = nitrogen(solid)
         j = x < 0.6
         y = (n * (1 - x))[j]
         top = float(x[j][np.argmax(y)])

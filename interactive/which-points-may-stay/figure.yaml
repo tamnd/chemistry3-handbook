@@ -1,0 +1,63 @@
+# P8, chapter 6. The window of the BET equation on the silica: x/[n(1 - x)] against x, a straight line through the points between two ends, and the four rules.
+# Points: data/P8/nitrogen-on-silica, adsorption, up to x = 0.72. Area = n_m times 97.55868 m² for a mmol (0.162 nm² for a molecule). Rule 4 allows 20 percent.
+# The still picture is figs/P8/p8-06-plots.py (choose). The checks are from _p8_gas.window and _p8_gas.allowed, which are a separate program.
+inputs:
+  - key: a
+    label: {en: "Window begins at <var>x</var> =", vi: "Cửa sổ bắt đầu ở <var>x</var> ="}
+    min: 0.01
+    max: 0.35
+    step: 0.01
+    start: 0.05
+  - key: w
+    label: {en: "Width of the window", vi: "Độ rộng của cửa sổ"}
+    min: 0.1
+    max: 0.35
+    step: 0.01
+    start: 0.25
+readout:
+  - key: b
+    label: {en: "Window ends at <var>x</var> =", vi: "Cửa sổ kết thúc ở <var>x</var> ="}
+    digits: 2
+  - key: q
+    label: {en: "Points in the window", vi: "Số điểm trong cửa sổ"}
+    digits: 0
+  - key: c
+    label: {en: "<var>C</var>", vi: "<var>C</var>"}
+    digits: 1
+  - key: r2
+    label: {en: "<var>R</var>²", vi: "<var>R</var>²"}
+    digits: 4
+  - key: area
+    label: {en: "Area", vi: "Diện tích"}
+    unit: "m²/g"
+    digits: 0
+say:
+  two:
+    en: "Two points are always on one line. R² is 1 and says nothing."
+    vi: "Hai điểm luôn nằm trên một đường thẳng. R² bằng 1 và không nói lên gì."
+  all:
+    en: "All four rules are kept. This window may stand in a report."
+    vi: "Cả bốn quy tắc được giữ. Cửa sổ này có thể ghi vào báo cáo."
+  some:
+    en: "The line looks straight, but a rule is broken. Do not report this area."
+    vi: "Đường trông thẳng, nhưng có quy tắc bị phạm. Đừng báo cáo diện tích này."
+  minus:
+    en: "The line gives a negative C, which means nothing. This area is waste."
+    vi: "Đường thẳng cho C âm, điều đó không có nghĩa. Diện tích này bỏ đi."
+checks:
+  - in: {a: 0.05, w: 0.25}
+    out: {q: 9, c: 20.7954, area: 216.5677, r2: 0.99976157, grows: 1, plus: 1, inside: 1, near: 1, say: all}
+  - in: {a: 0.02, w: 0.23}
+    out: {q: 10, c: 25.4145, area: 209.2353, r2: 0.99680082, grows: 1, plus: 1, inside: 1, near: 1, say: all}
+  - in: {a: 0.01, w: 0.1}
+    out: {q: 5, c: 62.7295, area: 164.1420, r2: 0.99066965, grows: 1, plus: 1, inside: 0, near: 1, say: some}
+  - in: {a: 0.05, w: 0.35}
+    out: {q: 11, c: 23.5030, area: 210.9361, r2: 0.99908808, grows: 0, plus: 1, inside: 1, near: 1, say: some}
+  - in: {a: 0.35, w: 0.35}
+    out: {q: 7, c: -5.7910, area: 148.7024, r2: 0.98734980, grows: 0, plus: 0, inside: 0, near: 0, say: minus}
+  - in: {a: 0.35, w: 0.1}
+    out: {q: 2, c: -23.0941, area: 180.8629, r2: 1.00000000, grows: 0, plus: 0, inside: 0, near: 0, say: two}
+  - in: {a: 0.01, w: 0.35}
+    out: {q: 13, c: 28.6795, area: 207.0644, r2: 0.99589423, grows: 1, plus: 1, inside: 1, near: 1, say: all}
+  - in: {a: 0.06, w: 0.1}
+    out: {q: 5, c: 22.7772, area: 210.9042, r2: 0.99943617, grows: 1, plus: 1, inside: 0, near: 1, say: some}

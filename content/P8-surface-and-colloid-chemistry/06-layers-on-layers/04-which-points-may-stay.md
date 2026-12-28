@@ -17,7 +17,7 @@ Take the silica again, and choose four windows.
 
 The points are the same, and so is the equation. Each line looks straight. Yet the last area is a quarter smaller than the first. *A line through points that do not belong to the equation is still a line.*
 
-::: figure fig:bet-choose {fig=p8-06-choose-the-window interactive=choose-the-window width=1}
+::: figure fig:bet-choose {fig=p8-06-choose-the-window interactive=which-points-may-stay width=1}
 The silica in its straight form, with two ends that you may move. In the reader the area, $C$ and the four rules follow your hand. In print you see two windows.
 :::
 
