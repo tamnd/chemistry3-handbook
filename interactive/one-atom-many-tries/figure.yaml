@@ -9,7 +9,7 @@ inputs:
     start: 1
 readout:
   - key: touches
-    label: {en: "Touches so far", vi: "Số lần chạm đến nay"}
+    label: {en: "Touches so far", vi: "Số lần chạm cho đến lúc này"}
     unit: ""
     digits: 0
   - key: share
@@ -22,7 +22,7 @@ say:
     vi: "Một lần chạm. Nguyên tử nằm lại một lúc mà không ai đoán trước được, rồi đi tiếp."
   jumps:
     en: "Some stays are long, some are short. The share still jumps."
-    vi: "Có lần nằm lâu, có lần nằm chốc lát. Phần thời gian vẫn còn nhảy."
+    vi: "Có lần nằm lâu, có lần nằm chốc lát. Phần thời gian vẫn còn nhảy lên xuống."
   calmer:
     en: "The jumps get smaller. One stay no longer changes much."
     vi: "Các bước nhảy nhỏ dần. Một lần nằm lại không còn làm thay đổi nhiều."

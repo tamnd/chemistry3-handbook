@@ -3,7 +3,7 @@
 # The still picture is figs/P10/p10-12-channel.py (where).
 inputs:
   - key: hold
-    label: {en: "Hold in kJ/mol", vi: "Độ bám tính bằng kJ/mol"}
+    label: {en: "Hold in kJ/mol", vi: "Sức bám tính bằng kJ/mol"}
     min: 20
     max: 70
     step: 1
@@ -24,7 +24,7 @@ readout:
 say:
   away:
     en: "The hold is so weak that even the ice does not stop them. Most atoms leave the channel."
-    vi: "Độ bám yếu đến mức băng cũng không giữ lại được. Phần lớn nguyên tử ra khỏi kênh."
+    vi: "Sức bám yếu đến mức băng cũng không giữ lại được. Phần lớn nguyên tử ra khỏi kênh."
   cold:
     en: "Warm gold hardly slows them. They stop in the cold part, like radon."
     vi: "Vàng ấm hầu như không làm chúng chậm lại. Chúng dừng ở phần lạnh, như radon."
@@ -36,7 +36,7 @@ say:
     vi: "Phần lớn phân rã trên vàng ấm, rải rác trong nửa đầu."
   door:
     en: "They stop at the first counters, like mercury and lead."
-    vi: "Chúng dừng ở những ô đếm đầu tiên, như thủy ngân và chì."
+    vi: "Chúng dừng ở những máy đếm đầu tiên, như thuỷ ngân và chì."
 # The same numbers as in figs/P10/_p10_12.py (stops).
 checks:
   - in: {hold: 20}

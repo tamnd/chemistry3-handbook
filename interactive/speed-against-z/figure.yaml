@@ -17,7 +17,7 @@ readout:
     unit: ""
     digits: 2
   - key: size
-    label: {en: "Size of the cloud, without the effect 100 %", vi: "Cỡ của đám mây, không kể ảnh hưởng là 100 %"}
+    label: {en: "Size of the cloud, without the effect 100 %", vi: "Cỡ của đám mây, khi không có hiệu ứng là 100 %"}
     unit: "%"
     digits: 0
 say:
