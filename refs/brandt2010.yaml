@@ -1,0 +1,12 @@
+key: brandt2010
+type: web
+title: "Quenching Processes"
+authors: [Mark Brandt]
+publisher: "Rose-Hulman Institute of Technology, notes of a course"
+year: 2010
+url: "https://www.rose-hulman.edu/~brandt/Fluorescence/Quenching_processes.pdf"
+accessed: 2026-12-28
+open: true
+note: "Four pages of lecture notes, 1999 to 2010."
+uses:
+  P9/06: "What oxygen, iodide and amines do to an excited molecule, collision and pair, the witness of the warmth, and the curve when both are at work."

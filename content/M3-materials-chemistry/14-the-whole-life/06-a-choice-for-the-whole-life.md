@@ -14,7 +14,7 @@ The job of the tent pole in five lines, with a sixth sentence below it that says
 
 A good fifth line has three parts, and each comes from a section of this chapter.
 
-- *The years.* For how long, and what will end it? The part with the shortest life decides (@sec:las-what-ends).
+- *The years.* For how long, and what will end it? The part with the shortest life decides (@sec:las-what-ends). If somebody could get hurt, ask too how the part warns before it ends (@sec:tir-three-rules).
 - *The joint.* Can one take it out, and change it or sort it? (@sec:las-screw-or-glue)
 - *The way back.* Which bin, which guests come with it, and what does one get? (@sec:las-what-you-get-back)
 
@@ -53,7 +53,7 @@ This volume began with a fall (@fig:phn-opening). The phone lies on the stone fl
 - **The glass** has a net of strong bonds in which nothing glides, so a flaw became a crack (@sec:tou-make-it-sharp). A shop can put on a new one. It is worth it, because nearly all of the bill of a phone was paid at the start (@ex:las-years).
 - **The frame** bent, because rows of atoms glide in a metal. The dent does no harm. At the end this metal comes back, if somebody can part it from its neighbours.
 - **The cover** did its work. It made the way of stopping longer. It costs little, and it may have saved the inside. Its chains get shorter with each round in the melt.
-- **The inside** still rings. There sit the gram of cobalt and the crumb of gold, and most of what is hard to get back.
+- **The inside** still rings. There sit the few grams of cobalt and the crumb of gold, and most of what is hard to get back.
 
 One fall, four materials, and for each of them a bond that explains what it did, what it cost and what will become of it. That was the plan of this volume. *A part has a job, and the job decides.* The job lasts longer than the day on which you buy the thing.
 

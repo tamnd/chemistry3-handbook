@@ -34,7 +34,7 @@ The hexagonal cell has two edges, $a$ in the layer and $c$ along the stack. Hard
 
 ::: derivation der:ccp-axis-ratio (The ratio that balls ask for)
 A layer has the height $h=\sqrt{2/3}\,d$ (@eq:ccp-layer-height). The neighbours in the layer touch, so $d=a$. The stack A B repeats after two layers, so $c = 2h$:
-$$ \frac{c}{a} = 2\sqrt{\tfrac23} = \sqrt{\tfrac83} = 1.633 . $$ {#eq:ccp-axis-ratio}
+$$ \frac{c}{a} = 2\sqrt{\tfrac23} = \sqrt{\tfrac83} = \qty{1.633}{} . $$ {#eq:ccp-axis-ratio}
 :::
 
 This is a number that you can carry to the metals. Nothing in it can be adjusted. What do they say?
@@ -55,7 +55,7 @@ The cell of magnesium at 25 °C has $a = 320.93$ and $c = 521.03$ pm [@cod901200
 *In the layer.* Six neighbours at $a = 320.9$ pm.
 
 *In the next layers.* The place above the middle of a triangle lies $a/\sqrt3 = 185.3$ pm to the side and $c/2 = 260.5$ pm higher. The distance is
-$$ \sqrt{185.3^2+260.5^2} = \qty{319.7}{pm} . $$
+$$ \sqrt{\qty{185.3}{}^2+\qty{260.5}{}^2} = \qty{319.7}{pm} . $$
 Three neighbours above and three below. They are 1.2 pm nearer than those in the layer, or 0.4 percent.
 
 *Density.* Two atoms in the volume $\frac{\sqrt3}{2}a^2c = 4.647\times10^7$ pm³ give $2\times24.31/(4.647\times10^7\times6.022\times10^{-7}) = 1.737$ g/cm³. The table has 1.740 [@hubbell2004].

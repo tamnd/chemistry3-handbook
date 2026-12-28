@@ -1,0 +1,15 @@
+key: hacker2025
+type: article
+authors: [Sebastian Häcker, Till J. B. Zähringer, Hans-Achim Wagenknecht, Christoph Kerzig]
+title: "Direct Observation of Triplet-Triplet Energy Transfer in DNA between Energy Donor and Acceptor C-Nucleotides"
+journal: "JACS Au"
+year: 2025
+volume: "5"
+number: "6"
+pages: "2770-2778"
+doi: "10.1021/jacsau.5c00364"
+url: "https://europepmc.org/articles/PMC12188399"
+open: true
+note: "CC BY 4.0. The main text was read in the archive Europe PMC, and the supplement was not opened."
+uses:
+  P9/07: "Exchange along DNA: three distances with their rates and lifetimes, the fall with 1.15 for each ångström, the triplet energies of thioxanthone and naphthalene."

@@ -1,5 +1,5 @@
 title: Reactors that Forget
-budget: 42
+budget: 46
 concepts: [catalyst-deactivation, catalyst-poison, chemostat, washout]
 figures:
   - t6-13-opening-first-week-and-day-hundred

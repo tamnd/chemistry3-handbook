@@ -69,7 +69,7 @@ Cover this part until your table is full.
 
 *The loose pile* bends like one strip. Each strip carries its own weight and slides a little on the next one. So eight sink as deep as one. For paper of 80 g/m², 0.1 mm thick, we chose a modulus of 3 GPa. The end then sinks by 107 mm. With 2 GPa it is 119 mm, and with 4 GPa 96 mm.
 
-*The joined pile* is a plate, eight times as thick. You know what thickness does: the stiffness of a strip that is bent grows with its third power (@eq:idx-plate). Eight times as thick is 512 times as stiff. Eight loose strips are together only eight times as stiff as one. The rest is a factor of $512/8 = 64$. In general, $n$ joined strips are
+*The joined pile* is a plate, eight times as thick. You know what thickness does: the stiffness of a strip that is bent grows with its third power @eq:idx-plate. Eight times as thick is 512 times as stiff. Eight loose strips are together only eight times as stiff as one. The rest is a factor of $512/8 = 64$. In general, $n$ joined strips are
 $$ \frac{(nt)^3}{n\,t^3} = n^2 $$ {#eq:ply-joined}
 times as stiff as $n$ loose ones, when nothing slides.
 

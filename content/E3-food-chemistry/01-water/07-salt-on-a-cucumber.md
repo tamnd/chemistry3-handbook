@@ -22,7 +22,7 @@ The lab takes 45 minutes. It shows how salt moves water, and it is no recipe.
 - **Hands:** wash them with soap before you begin, and again after the last cup is empty. Wipe the table, too.
 - **Small children and pets:** no child under six years and no pet is in the room while the lab runs. Older children work beside an adult.
 - **Allergy:** a person who reacts to cucumber or to melon does not touch the slices.
-- **Salt in an eye or in a cut** burns. Rinse the eye with running water, and take out contact lenses. If it still hurts after some minutes, call the poison centre or a doctor.
+- **Salt in an eye or in a cut** burns. For the eye: rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. Rinse a cut with water too.
 - **The scale:** a small scale often has a button battery. One that sticks in the throat of a child does severe damage within two hours [@poisoncontrolbattery2026]. The lid of the battery stays closed. If you think that a child has swallowed one, call the poison centre or the emergency number at once, and do not wait for a sign. After the lab the scale goes where no small child can reach it.
 - **A wet floor** is slippery. Wipe up each spill at once.
 - **Throw away:** at the end the slices go into the food waste, on the same day. The water goes into the sink, and the cups go into the bin. The cups are not used for food again.

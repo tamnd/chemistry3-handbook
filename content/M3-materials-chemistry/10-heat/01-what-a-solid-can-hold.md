@@ -47,7 +47,7 @@ This helps when you know only the formula of a solid.
 
 *Measured.* At 20 °C it is 0.755, at 500 °C 1.165, and at 1000 °C 1.255 J/(g K) [@munro1997].
 
-*Look back.* In a cold plate the guess is too high by 60 percent. In a red-hot one it is right within 5 percent. The bonds of alumina are strong and its atoms are light. So the rule tells you what the plate can hold at *most*, as long as it only shakes.
+*Look back.* In a cold plate the guess is too high by 60 percent. In a red-hot one it is right within 5 percent. The bonds of alumina are strong and its atoms are light. So the rule tells you about how much the plate can hold at *most*.
 :::
 
 ## By the gram or by the litre {#sec:xpn-gram-or-litre}

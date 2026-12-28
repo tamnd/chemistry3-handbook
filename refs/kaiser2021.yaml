@@ -1,0 +1,15 @@
+key: kaiser2021
+type: article
+title: "Proton-Transfer Dynamics of Photoacidic Merocyanines in Aqueous Solution"
+authors: [C. Kaiser, T. Halbritter, A. Heckel, J. Wachtveitl]
+journal: "Chemistry - A European Journal"
+year: 2021
+volume: "27"
+issue: "35"
+pages: "9160-9173"
+doi: 10.1002/chem.202100168
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY-NC 4.0. Read in parts at Europe PMC (PMC8361770): the merocyanine HMCH, its pKa of 3.2 and pKa* of -5.5, and the proton that leaves in 1.1 ps."
+uses:
+  P9/08: "One row of a problem: a photoacid that loses its proton in about a picosecond."

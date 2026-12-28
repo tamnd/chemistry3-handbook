@@ -13,3 +13,4 @@ open: true
 note: "The introduction was read. The value of 272 W/(m K) is quoted there from an older paper."
 uses:
   M3/10: "The conductivity of a pure, dense piece of aluminium nitride."
+  M3/99: "Solids and heat, Table G."

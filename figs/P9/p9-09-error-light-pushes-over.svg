@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-09-error-light-pushes-over from figs/P9/p9-09-curves.py, function error; fig:ret-push-over -->
-<metadata id="m3-figure">{"name": "p9-09-error-light-pushes-over", "source": "figs/P9/p9-09-curves.py", "function": "error", "labels": ["fig:ret-push-over"], "sha256": "e18d73869e35c5d6bb7d09c92249943159a1f1510eede57f811b67042c909ae3", "kind": "energy-profile", "alt": "Left, crossed out: a photon throws a ball from the left valley over the hill of the lower curve. Right, with a tick: the photon goes up to the upper curve, the ball rolls down to 90 degrees and comes down on one of two sides."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-error-light-pushes-over", "source": "figs/P9/p9-09-curves.py", "function": "error", "labels": ["fig:ret-push-over"], "sha256": "26ca3d70823bd9c2f2fe41af12cb3a094cef82555044f4ca51956212657cfab4", "kind": "energy-profile", "alt": "Left, crossed out: a photon throws a ball from the left valley over the hill of the lower curve. Right, with a tick: the photon goes up to the upper curve, the ball rolls down to 90 degrees and comes down on one of two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -115,6 +115,7 @@
 <path fill="none" stroke-width="1.177" stroke="#3c3cc8" stroke-miterlimit="10" d="M 5.24 0 L 1.95 1.2 L 3.06 0 L 1.95 -1.2 Z M 5.24 0 " transform="matrix(0.003, 0.997, 0.997, -0.003, 19.915, 113.759)"/>
 </g>
 <path fill="none" stroke-width="1.295" stroke="#b91c1c" stroke-miterlimit="10" d="M 26.48 -138.98 L 167.79 -31.04 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
+<path fill="none" stroke-width="1.295" stroke="#b91c1c" stroke-miterlimit="10" d="M 26.48 -31.04 L 167.79 -138.98 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 209.34 -144.37 L 209.34 -28.32 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 209.34 -144.37 L 364.48 -144.37 " transform="matrix(0.997, 0, 0, -0.997, -1.627, 2.549)"/>
 <g clip-path="url(#clip-5)">

@@ -72,7 +72,7 @@ We expect that the dry salt runs like sand and that the damp salt comes out as a
 
 Five drops are about 0.25 g of water. At 20 °C 100 g of water take up 36.0 g of table salt [@seidell1919]. So the five drops can take up at most 0.09 g, one half of a percent of the salt in the dish. The water creeps into the narrow corners where two grains touch. It takes up a little salt there. In the night the water goes off into the air, and the salt stays in the corner. It has become a neck.
 
-How thick can such a neck be? Take grains of 0.4 mm that are little cubes. In 18 g there are about 130 000. If each touches six others, there are 390 000 places where two touch. Share 0.09 g among them, and each gets a crumb about 0.05 mm wide. That is an eighth of the width of a grain. You will see it through the lens as a dull spot, if at all. And yet so many small necks hold the whole.
+How thick can such a neck be? Take grains of 0.4 mm that are little cubes. In 18 g there are about 130,000. If each touches six others, there are 390,000 places where two touch. Share 0.09 g among them, and each gets a crumb about 0.05 mm wide. That is an eighth of the width of a grain. You will see it through the lens as a dull spot, if at all. And yet so many small necks hold the whole.
 
 1. Is the cake as large as the salt was in the evening? Compare it with the dish. Did anything shrink?
 2. Which of the two ways of @sec:rte-two-ways is this more like, the one that only makes necks or the one that also brings the grains nearer?

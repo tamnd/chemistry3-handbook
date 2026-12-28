@@ -9,7 +9,7 @@ Henry Moseley measured the X-ray lines of the elements in 1913 and 1914 [@mosele
 
 The story of the electron microscope begins with something that its makers did not know. In his Nobel lecture Ernst Ruska tells how he and Max Knoll built lenses for electrons in Berlin [@ruska1986]. Electrons are tiny, they thought, so nothing stands in the way. In the summer of 1931 Ruska heard of the idea of de Broglie. He writes that this disappointed him a lot: again a wave would set the limit! Then he put numbers into the formula, and saw how short this wave is. In 1932 the two forecast a limit of 2.2 ångström. Most experts called it a dream. It was reached forty years later.
 
-At the end of November 1933 a second instrument made pictures at an enlargement of 12 000. The trouble was heat: in the first instrument even grids of platinum had burnt, at an enlargement of 17. In 1986 Ruska got one half of the Nobel Prize in Physics [@nobel1986]. He had waited 53 years for it.
+At the end of November 1933 a second instrument made pictures at an enlargement of 12,000. The trouble was heat: in the first instrument even grids of platinum had burnt, at an enlargement of 17. In 1986 Ruska got one half of the Nobel Prize in Physics [@nobel1986]. He had waited 53 years for it.
 :::
 
 ## Where it is used today

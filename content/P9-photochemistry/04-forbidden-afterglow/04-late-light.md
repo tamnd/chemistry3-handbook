@@ -41,14 +41,14 @@ Here $\Phi_\mathrm{isc}$ is the share that gets to T₁. $k_\mathrm{ph}$ is the 
 ::: example ex:aft-warm-and-cold (The same molecule, warm and frozen)
 *The question.* In a molecule that we invent, 0.80 of the excited molecules become triplets. The light from T₁ has $k_\mathrm{ph} = 0.50\ \mathrm{s^{-1}}$. In a warm liquid the ways without light have $k_\mathrm{nr} = 1.0 \times 10^{4}\ \mathrm{s^{-1}}$, in a frozen glass 0.30 s⁻¹. How much late light is there in both, and how long does it last?
 
-*Guess first.* In the liquid the loss is 20 000 times faster than the light. Hardly anything will be left.
+*Guess first.* In the liquid the loss is 20,000 times faster than the light. Hardly anything will be left.
 
 *Work.* Warm:
 $$ \Phi_\mathrm{ph} = 0.80 \times \frac{0.50}{1.0 \times 10^{4}} = 4.0 \times 10^{-5}, \qquad \tau_\mathrm{T} = 1.0 \times 10^{-4}\ \mathrm{s} . $$
 Frozen:
 $$ \Phi_\mathrm{ph} = 0.80 \times \frac{0.50}{0.80} = 0.50, \qquad \tau_\mathrm{T} = \frac{1}{0.80\ \mathrm{s^{-1}}} = 1.25\ \mathrm{s} . $$
 
-*Look back.* Nothing has changed for the light itself. Its rate constant is the same in both. The cold has only taken the rival away. In the liquid one photon of 25 000 comes back late, within a tenth of a millisecond, and no eye sees it.
+*Look back.* Nothing has changed for the light itself. Its rate constant is the same in both. The cold has only taken the rival away. In the liquid one photon of 25,000 comes back late, within a tenth of a millisecond, and no eye sees it.
 :::
 
 ## Why cold, stiff and without air? {#sec:aft-why-frozen}

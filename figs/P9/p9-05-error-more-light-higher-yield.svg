@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.66pt" viewBox="0 0 378.1 183.66">
 <!-- figure p9-05-error-more-light-higher-yield from figs/P9/p9-05-lost-light.py, function more; fig:qyd-more-light -->
-<metadata id="m3-figure">{"name": "p9-05-error-more-light-higher-yield", "source": "figs/P9/p9-05-lost-light.py", "function": "more", "labels": ["fig:qyd-more-light"], "sha256": "e021b1279bb94beebbe8301820021a201f8448ae1bca89810257a9dbb3fd33bf", "kind": "graph", "alt": "Two plots of product against photons in a second. On the left a straight line through zero with rings at 1, 4 and 9 photons. On the right a curve that bends down with rings at 10, 20 and 30; the lines from zero to the rings get flatter."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-error-more-light-higher-yield", "source": "figs/P9/p9-05-lost-light.py", "function": "more", "labels": ["fig:qyd-more-light"], "sha256": "b2e700fdd6f58520b3c92786a9dd8771d9a4a52d72b7584624a4d7fb3c97cb9f", "kind": "graph", "alt": "Two plots of product against photons in a second. On the left a straight line through zero with rings at 1, 4 and 9 photons. On the right a curve that bends down with rings at 10, 20 and 30; the lines from zero to the rings get flatter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

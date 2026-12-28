@@ -1,0 +1,34 @@
+# P9, chapter 10. Road one of a ketone (Norrish type I), drawn with butan-2-one. The record of the electrons is mechanisms/butan-2-one-road-one.yaml.
+# The still picture is figs/P9/p9-10-roads.py (road_one).
+inputs:
+  - key: n
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: pieces
+    label: {en: "Pieces", vi: "Số mảnh"}
+    digits: 0
+  - key: single
+    label: {en: "Single electrons after the cut", vi: "Số electron độc thân sau khi cắt"}
+    digits: 0
+say:
+  taken:
+    en: "The molecule has taken a photon. The bond between the C=O group and the ethyl group is about to open. One electron goes to each side."
+    vi: "Phân tử đã nhận một photon. Liên kết giữa nhóm C=O và nhóm ethyl sắp mở. Mỗi bên nhận một electron."
+  two:
+    en: "Two radicals: an acetyl radical and an ethyl radical. If they meet now, they can join again."
+    vi: "Hai gốc tự do: gốc acetyl và gốc ethyl. Nếu lúc này gặp nhau, chúng có thể nối lại."
+  three:
+    en: "The acetyl radical has let go of carbon monoxide. A methyl radical is left. The number of single electrons is still two."
+    vi: "Gốc acetyl đã nhả carbon monoxit. Còn lại một gốc methyl. Số electron độc thân vẫn là hai."
+# By hand: one bond with two electrons opens, so there are two single electrons. The loss of CO makes one more piece and no new single electron.
+checks:
+  - in: {n: 0}
+    out: {pieces: 1, single: 0, say: taken}
+  - in: {n: 1}
+    out: {pieces: 2, single: 2, say: two}
+  - in: {n: 2}
+    out: {pieces: 3, single: 2, say: three}

@@ -179,7 +179,7 @@ The borders are $c = 0.008$ for $p = 0.1$ and $c = 8.9\times10^{-6}$ for $p = 0.
 *(a)* The common cause comes with the chance $c$, and then all fail. It stays away with $1-c$, and then all $n$ fail with $p^n$. The sum is $P_n = c + (1-c)p^n$.
 
 *(b)* The condition $P_3 - P_4 < 0.1\,P_3$ becomes
-$$ (1-c)\,p^3(1-p) < 0.1\,c + 0.1\,(1-c)\,p^3 , $$
+$$ (1-c)\,p^3(1-p) < \qty{0.1}{}\,c + \qty{0.1}{}\,(1-c)\,p^3 , $$
 and so $(1-c)\,p^3(0.9-p) < 0.1\,c$. For small $c$ the factor $1-c$ is nearly one, and $c > 10\,p^3(0.9-p)$.
 
 *(c)* For $p = 0.1$ it is $10\times10^{-3}\times0.8 = 0.008$. For $p = 0.01$ it is $10\times10^{-6}\times0.89 = 8.9\times10^{-6}$. With the good barriers a flood that comes once in 100,000 years is already enough.

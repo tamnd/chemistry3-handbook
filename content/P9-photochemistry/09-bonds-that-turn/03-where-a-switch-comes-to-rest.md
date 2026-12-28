@@ -14,7 +14,7 @@ Azobenzene, straight and bent. Straight arrows are light and the wavy arrow is t
 
 Near ultraviolet light, 320 to 350 nm, turns most of the straight molecules into bent ones. Blue light, 400 to 450 nm, turns most of them back [@merino2012]. Ultraviolet light can harm eyes and skin, and lamps for it belong to trained people in a laboratory. The substance does not belong in your hands either: it is harmful and may cause cancer [@wikipediaazobenzene2026]. Here it is a drawing.
 
-What does the bent form gain and lose? The straight form is flat and has the lower energy, by about 50 kJ/mol. The bent form is shorter by a third and has a strong side of plus and one of minus. So with a small dose of light a long, flat molecule becomes a short, thick one. If you hang it into a plastic, into a film or into a lock of a protein, something will move.
+What does the bent form gain and lose? The straight form is flat and has the lower energy, by about 50 kJ/mol. The bent form is shorter by more than a third and has a strong side of plus and one of minus. So with a small dose of light a long, flat molecule becomes a short, thick one. If you hang it into a plastic, into a film or into a lock of a protein, something will move.
 
 Both ways are photoisomerizations. And each of the two forms takes light of *both* colours, only not equally well.
 

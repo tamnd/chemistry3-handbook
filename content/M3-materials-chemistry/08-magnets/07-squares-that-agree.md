@@ -49,7 +49,7 @@ Look at your cold net. The crosses stand together in broad bands, and the empty 
 
 The hot net looks like the net at the start. Neighbours still win more often than they lose, but chance undoes their work at once. This is a magnet above its Curie temperature. The neighbours still talk to each other, but the kicks are stronger.
 
-One game can be luck. So the program played 20 000 games, each with another start and another list. From about 29 pairs at the start the cold rule led to 46 on average, and nine games of ten ended between about 41 and 51. The hot rule led to 32, between about 26 and 39. In 9975 of 10 000 games the cold net had more pairs than the hot one with the same list.
+One game can be luck. So the program played 20,000 games, each with another start and another list. From about 29 pairs at the start the cold rule led to 46 on average, and nine games of ten ended between about 41 and 51. The hot rule led to 32, between about 26 and 39. In 9975 of 10,000 games the cold net had more pairs than the hot one with the same list.
 
 *What the game does not show.* In a real solid each moment has more neighbours, and there are not 36 of them but more than anybody can count. The chance to turn against the neighbours grows smoothly with the temperature and does not know two rules only. And the field outside, which cuts a real crystal into blocks, is missing here. The bands of the game are only young: with many more tries one colour would win the whole net.
 

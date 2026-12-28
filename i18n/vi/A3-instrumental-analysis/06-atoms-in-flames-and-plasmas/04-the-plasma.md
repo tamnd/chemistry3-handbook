@@ -1,5 +1,5 @@
 ---
-title: "title: Plasma"
+title: Plasma
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/04-the-plasma.md
 source_hash: 44a0bd0f
 translator: agent:vi-2026-12

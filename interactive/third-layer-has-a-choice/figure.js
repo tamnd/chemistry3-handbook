@@ -35,7 +35,7 @@ chbFigure("third-layer-has-a-choice", (function () {
           if (free) out += '<text x="' + t.f2(x) + '" y="' + t.f2(y + 5) + '" text-anchor="middle" font-size="14" fill="' + INK + '">' + l[0] + "</text>";
         });
       });
-      out += '<text class="lab" x="305" y="62">' + (vi ? "nhìn từ bên" : "from the side") + "</text>";
+      out += '<text class="lab" x="305" y="62">' + (vi ? "nhìn từ bên cạnh" : "from the side") + "</text>";
       for (k = 0; k < layers.length; k++) {
         out += '<text class="lab" x="292" y="' + (195 - 38 * k) + '">' + layers[k][0] + "</text>";
         for (i = 0; i < 4 - k; i++) out += '<circle cx="' + t.f2(322 + 30 * (i + "ABC".indexOf(layers[k][0]) / 3)) + '" cy="' + (190 - 38 * k) + '" r="9.5" fill="' + FILL[layers[k][0]] + '" stroke="' + INK + '"/>';

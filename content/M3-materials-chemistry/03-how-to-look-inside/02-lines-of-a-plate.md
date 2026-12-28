@@ -46,7 +46,7 @@ Table: The first four strong lines of alumina, computed from its cell.
 
 *The density.* The base of the cell is $a^2 \sin 120°$, so the cell has $475.8^2 \times 0.8660 \times 1299.1 = \qty{2.547e8}{pm^3}$. That is 2.547 × 10⁻²² cm³. In it are six times $\ce{Al2O3}$, with $6 \times 101.96/(6.022 \times 10^{23}) = \qty{1.0159e-21}{g}$. The quotient is 3.99 g/cm³.
 
-*Look back.* The lines agree with the letter to 0.01°. So the plate *can* be alumina. Is it? The density of a real piece is lower if it has holes in it, and no line tells you about the holes. Weigh the plate and measure its volume: if you find 3.7 where the crystal has 3.99, then some 7 percent of the plate is air (@eq:spo-porosity).
+*Look back.* The lines agree with the letter to 0.01°. So the plate *can* be alumina. Is it? The density of a real piece is lower if it has holes in it, and no line tells you about the holes. Weigh the plate and measure its volume: if you find 3.7 where the crystal has 3.99, then some 7 percent of the plate is air @eq:spo-porosity.
 :::
 
 How near must a line be? The edges are good to about a thousandth. One thousandth more in the distance moves the line at 43.36° by 0.05°. Then there is the powder itself: when it lies a little too high in the holder, all lines move together. So a rule for this chapter: *four lines, each within a tenth of a degree, and no strong line missing.* One line that fits is nothing. Somewhere in the file there is always a solid with a line at 35.2°.

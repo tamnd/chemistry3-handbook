@@ -5,7 +5,7 @@ description: >-
 slug: chemical-reaction-engineering
 level: undergraduate
 year: 4
-budget: 640                      # from the built Chapters 1, 4, 7 and 9; the parts stand in the plan, Section 2.3
+budget: 626                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 532, front 16, back 24, solutions 52, index 2
 prerequisites: [T2, P4]
 math3: [C1]
 phys3: []

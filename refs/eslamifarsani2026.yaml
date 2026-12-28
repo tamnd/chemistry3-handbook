@@ -13,3 +13,4 @@ open: true
 note: "CC BY-NC 3.0; we use single numbers: 229 MJ for one kilogram of new carbon fibre."
 uses:
   M3/14: "The energy of new carbon fibre."
+  M3/99: "The share of new and old carbon fibre in Table I."

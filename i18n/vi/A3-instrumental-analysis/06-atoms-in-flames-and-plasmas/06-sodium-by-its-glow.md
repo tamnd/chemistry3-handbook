@@ -1,5 +1,5 @@
 ---
-title: "title: Đo natri bằng ánh sáng của nó"
+title: Đo natri bằng ánh sáng của nó
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/06-sodium-by-its-glow.md
 source_hash: 93eddcdc
 translator: agent:vi-2026-12

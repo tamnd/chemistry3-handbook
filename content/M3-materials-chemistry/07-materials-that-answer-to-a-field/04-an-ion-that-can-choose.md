@@ -76,7 +76,7 @@ Permittivity near the temperature of the change. Model, computed from two valley
 
 Heat a crystal with a written direction above about 120 °C. The two valleys become one, and the ion sits in the middle on average. Let it cool, and it chooses anew. What was written is gone. The temperature at which this happens is called the *Curie temperature*, after Pierre Curie, as with magnets.
 
-Near this temperature something useful happens. The hill between the valleys is almost flat, so the ion lies loosely, and a small field moves it far. The permittivity goes up steeply on both sides of the change. For barium titanate the page gives about 7000, and more than 15 000 close to its changes [@wikipediabariumtitanate2026].
+Near this temperature something useful happens. The hill between the valleys is almost flat, so the ion lies loosely, and a small field moves it far. The permittivity goes up steeply on both sides of the change. For barium titanate the page gives about 7000, and more than 15,000 close to its changes [@wikipediabariumtitanate2026].
 
 A capacitor maker would like to have this peak at room temperature. That can be done. Put another ion in the place of some of the barium, and the change moves to another temperature. With strontium one gets a solid for work at room temperature [@wikipediadielectricmaterial2026]. In a mixture the grains do not all change at the same one, so the peak becomes lower and wide. This is what you want in a phone that is carried from the snow into a warm room. How much of the height one gives up for the width is the question of @sec:fie-choose.
 

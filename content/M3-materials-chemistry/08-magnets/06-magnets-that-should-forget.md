@@ -22,7 +22,7 @@ One walk round the loop turns its area into heat. Fifty walks in a second turn f
 *The soft core.* The steel has 7650 kg/m³ [@wikipediaelectricalsteel2026]. So the core has $10/7650 = \qty{1.31e-3}{m^3}$, and
 $$ P = 100 \times 1.31\times10^{-3} \times 50 = 6.5 \ \text{W}. $$
 
-*A hard core.* Take a loop like a rectangle with 1.2 T and 900 kA/m to both sides. Its area is $4 \times 1.2 \times 900000 = \qty{4.3e6}{J/m^3}$, or 43 000 times more.
+*A hard core.* Take a loop like a rectangle with 1.2 T and 900 kA/m to both sides. Its area is $4 \times 1.2 \times 900{,}000 = \qty{4.3e6}{J/m^3}$, or 43,000 times more.
 
 *Look back.* The soft core gets warm. In the hard one a single round would heat each cubic centimetre by 4.3 J, enough for one degree and a bit. At 50 rounds in a second the thought ends by itself. All numbers except the density are chosen by us.
 :::
