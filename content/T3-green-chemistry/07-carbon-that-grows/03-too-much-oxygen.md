@@ -45,7 +45,7 @@ A guess first. The plastic of a bag is so light. Perhaps a half?
 *Polylactide.* Some microbes make two molecules of lactic acid, C₃H₆O₃, from one glucose, and nothing leaves. When the acids join to a chain, each loses one molecule of water. The unit of the chain is C₃H₄O₂ with 72.06 g/mol: $2 \times 72.06/180.16 = 0.800$.
 
 *From table sugar.* Cane does not hold glucose but sucrose, C₁₂H₂₂O₁₁. It takes up one molecule of water and gives two sugars of six carbon atoms. So one sucrose gives four ethene:
-$$ w = \frac{4 \times 28.05}{342.3} = 0.328. $$
+$$ w = \frac{4 \times \qty{28.05}{}}{\qty{342.3}{}} = \qty{0.328}{}. $$
 One tonne of ethene needs at least $1/0.328 = 3.05$ t of sugar.
 
 *Look back.* Two tonnes of each three leave as carbon dioxide and water. The gas is nearly half of the glucose, 48.9 percent. No engineer can change this. They can only choose another product.
