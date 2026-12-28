@@ -1,0 +1,2 @@
+- Added: P10 has its front matter and back matter: preface, how to use the book with four ways through it, the kit with its rules and first aid, one page of P4 and A1, a test of twelve questions, a book of 34 nuclides, nine more tables, a page that takes the becquerel, the gray and the sievert apart, the symbols, the words with their Vietnamese names, twelve open questions and the credits.
+- Added: Six figures of P10 for these pages.

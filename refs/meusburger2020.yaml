@@ -11,4 +11,5 @@ accessed: 2026-12-28
 open: true
 note: "CC BY 4.0. The full text was read in the open archive Europe PMC. Single numbers are in the data folder caesium-europe."
 uses:
+  P10/99: "Numbers in the tables at the end."
   P10/14: "The balance of caesium-137 in the soil of western Europe, its two sources, and the lowest and highest fields."
