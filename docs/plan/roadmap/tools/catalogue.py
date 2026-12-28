@@ -224,7 +224,7 @@ E20|Smell, Taste and the Chemical Senses|research||380|E11,B7,F10|||62,17
 T1|Chemical Engineering Principles|undergraduate|2|634|P2,F1|||48
 T2|Transport Phenomena and Unit Operations|undergraduate|3|606|T1,P3|N4||48,47
 T3|Green Chemistry|undergraduate|3|556|O2,P3,E2|||60,21
-T4|Industrial Chemistry|undergraduate|3|440|T1,I1,O2|||45,49
+T4|Industrial Chemistry|undergraduate|3|706|T1,I1,O2|||45,49
 T5|Catalysis|undergraduate|4|420|I2,O3|||67
 T6|Chemical Reaction Engineering|undergraduate|4|420|T2,P4|C1||48,67
 T7|Heterogeneous Catalysis|graduate||460|T5,P8|||67,66
@@ -368,6 +368,7 @@ PAGES_FROM_DRAFTS = {
  "E1": "counted in the draft of the whole volume: 14 chapters 610, front matter 20, back matter with the index 21, solutions 60 (docs/plan/volumes/E1.md, section 2.3).",
  "P2": "counted in the draft of the whole volume: 13 chapters 742, front matter 16, back matter with the index 29, solutions 66 (docs/plan/volumes/P2.md, section 2.3).",
  "P5": "counted in the draft of the whole volume: 14 chapters 588, front matter 18, back matter 26, index 2, solutions 48 (docs/plan/volumes/P5.md, section 2.3).",
+ "T4": "counted in the draft of the whole volume: 14 chapters 594, front matter 16, back matter 30, index 2, solutions 64 (docs/plan/volumes/T4.md, section 2.3).",
  "P1": "counted in the draft of the whole volume: 14 chapters 694, front matter 18, back matter with the index 26, solutions 70 (docs/plan/volumes/P1.md, section 2.3).",
  "A1": "counted in the draft of the whole volume: 14 chapters 622, front matter 14, back matter with the index 26, solutions 72 (docs/plan/volumes/A1.md, section 2.3).",
  "A3": "counted in the draft of the whole volume: 14 chapters 570, front matter 16, back matter 24, index 2, solutions 64 (docs/plan/volumes/A3.md, section 2.4).",

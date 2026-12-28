@@ -33,6 +33,6 @@ A catalyst changes nothing in panel 3. It brings the reaction to the same end, o
 | two C and one O in a ring | oxide (epoxide) | ethylene oxide | 10 |
 | six C in a flat ring | arene | benzene, toluene, xylenes | 1, 11 |
 
-The trade has older names than the textbooks. A plant says ethylene, propylene and acetaldehyde, and we say ethene, propene and ethanal. For ethylene oxide, formaldehyde, acetic acid and the xylenes we keep the name of the trade, because nobody would find them under another one.
-
 *Table: The groups of this volume, with the chapters in which they matter most.*
+
+The trade has older names than the textbooks. A plant says ethylene, propylene and acetaldehyde, and we say ethene, propene and ethanal. For ethylene oxide, formaldehyde, acetic acid and the xylenes we keep the name of the trade, because nobody would find them under another one.

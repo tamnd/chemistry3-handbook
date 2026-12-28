@@ -61,7 +61,7 @@ Share of the sulfur dioxide that is trioxide at equilibrium, at 1 bar, from a ga
 
 | Product | Million tonnes | Year | Source |
 | :--- | --: | --: | :--- |
-| lime | 424 | 2024 | [@usgslime2025] |
+| lime | 424 | 2023 | [@usgslime2025] |
 | sulfuric acid | 260 | 2022 | [@wikipediasulfuricacid2026] |
 | ammonia | 240 | 2023 | [@wikipediaammoniaproduction2026] |
 | phosphate rock | 240 | 2024 | [@usgsphosphate2025] |

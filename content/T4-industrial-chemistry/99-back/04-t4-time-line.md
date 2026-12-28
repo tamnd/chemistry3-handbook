@@ -1,5 +1,5 @@
 ---
-title: The time line, 1856 to 2026
+title: The time line, 1746 to 2026
 ---
 
 The sources of each line stand in the section of the last column. @fig:tar-line-1856-to-2026 draws a part of it.

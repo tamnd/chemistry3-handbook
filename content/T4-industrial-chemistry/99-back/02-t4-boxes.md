@@ -24,11 +24,11 @@ This is the least that a plant can need. Nothing is lost here, each reaction goe
 | methanol | carbon dioxide 1.37, hydrogen 0.19 | water 0.56 | | @sec:mtl-energy-in |
 | acetic acid | methanol 0.53, carbon monoxide 0.47 | nothing | −2.3 | @ex:mtl-acetic-acid |
 
+*Table: The least that goes into one tonne and comes out with it, computed from the equations.*
+
 *Read a line aloud.* "One tonne of phosphoric acid takes 1.72 tonnes of rock, and 2.93 tonnes of gypsum come out with it." The number for chlorine is no heat but electricity. It is the least that nature asks for, 1660 kWh, and a real cell takes about 2800.
 
 Go down the third column. Three products have the word *nothing*. The others have a companion, and then the plant has three ways: sell it, use it or heap it up. Much of this book is about these three.
-
-*Table: The least that goes into one tonne and comes out with it, computed from the equations.*
 
 ## In a real plant {#sec:t4-boxes-real}
 
@@ -41,9 +41,9 @@ Go down the third column. Three products have the word *nothing*. The others hav
 | chlorine | 1660 kWh | about 2800 kWh | each volt above 2.19 V becomes heat (@sec:brn-volts) |
 | sulfuric acid | no sulfur dioxide left | 1.3 kg of it at a conversion of 99.8 percent | the last bed stops at the equilibrium (@sec:cnt-count-the-rest) |
 
-The 2.40 t of the first line are our own sum with a furnace that wastes nothing. The 80 percent and the 99.8 percent are round numbers of ours. @sec:t4-table-plants has the sources of the others.
-
 *Table: What a real plant needs, and the reason for the gap.*
+
+The 2.40 t of the first line are our own sum with a furnace that wastes nothing. The 80 percent and the 99.8 percent are round numbers of ours. @sec:t4-table-plants has the sources of the others.
 
 ## Whose carbon dioxide is it? {#sec:t4-boxes-carbon}
 
@@ -56,9 +56,9 @@ The 2.40 t of the first line are our own sum with a furnace that wastes nothing.
 | sulfuric acid | 0 | 0 |
 | chlorine | 0 | 0 |
 
-Another fuel, or a plug, can empty the right column. The left one stays until the raw material changes. That is the main sentence of Chapter 13, and @sec:twn-table says how the numbers were found. The current for chlorine and for the pumps has its own carbon dioxide, and it depends on the grid.
-
 *Table: Carbon dioxide of the equation and of the fire.*
+
+Another fuel, or a plug, can empty the right column. The left one stays until the raw material changes. That is the main sentence of Chapter 13, and @sec:twn-table says how the numbers were found. The current for chlorine and for the pumps has its own carbon dioxide, and it depends on the grid.
 
 ## The first box had question marks {#sec:t4-boxes-first}
 

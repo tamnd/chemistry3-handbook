@@ -4,7 +4,7 @@ title: Ten open questions
 
 A book has to stop on a day, and this one stopped in December 2026. These questions were open on that day. Each has what we know, and what somebody would have to measure to close it. If you read this ten years later, begin here, and see how many are left.
 
-1. **How fast will ammonia from water get cheap?** *We know* that one tonne takes at least 8.9 MWh, and that it helps the climate only where a kilowatt-hour brings less than 173 g of carbon dioxide (@eq:twn-even). *We do not know* what the current and the machines will cost. In our model a price of 50 euros for a megawatt-hour or one of 20 turns the whole answer (@sec:twn-price). *What would close it:* the books of a few real plants that ran for ten years.
+1. **How fast will ammonia from water get cheap?** *We know* that one tonne takes at least 8.9 MWh, and that it helps the climate only where a kilowatt-hour brings less than 173 g of carbon dioxide, as @eq:twn-even says. *We do not know* what the current and the machines will cost. In our model a price of 50 euros for a megawatt-hour or one of 20 turns the whole answer (@sec:twn-price). *What would close it:* the books of a few real plants that ran for ten years.
 
 2. **How many of us live from the bag?** Three ways of counting give between 30 and 50 percent (@sec:ost-people). *What would close it:* a better count of what fields without any bag would bring after many years, on each kind of soil and not on a few famous strips.
 
