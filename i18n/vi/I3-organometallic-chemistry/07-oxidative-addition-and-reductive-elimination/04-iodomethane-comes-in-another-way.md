@@ -96,7 +96,7 @@ Các tác giả của tấm áp phích nói điều này một cách thận tr�
 *Điều ta phải tin.* Hàng rào được đo giữa 10 và 35 °C. Con số cho 185 °C nằm xa ngoài khoảng ấy. Nếu $\Delta S^\ddagger$ sai 4 J/(mol K) thì hằng số sai 1,6 lần.
 :::
 
-Với một nhà máy, 7,4 giờ là một thời gian dài, còn 15 giây là một thời gian tốt. Bước duy nhất này là bước chậm nhất của cả chu trình làm ra acetic acid từ methanol, hơn năm triệu tấn mỗi năm vào lúc tấm áp phích được viết [@haynesectoc3]. Chương 11 theo chân chu trình ấy. Ở đây ta chỉ cần chiếc răng đầu tiên của bánh xe.
+Với một nhà máy, 7,4 giờ là một thời gian dài, còn 15 giây là một thời gian tốt. Riêng bước này là bước chậm nhất của cả chu trình làm ra acetic acid từ methanol, hơn năm triệu tấn mỗi năm vào lúc tấm áp phích được viết [@haynesectoc3]. Chương 11 theo chân chu trình ấy. Ở đây ta chỉ cần chiếc răng đầu tiên của bánh xe.
 
 Và bây giờ là một câu hỏi của nhà hoá học: có thể làm cho kim loại tấn công tốt hơn không? Nó cần nhiều electron hơn. Hãy cho nó một láng giềng biết cho.
 

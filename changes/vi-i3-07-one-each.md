@@ -1,0 +1,1 @@
+- Fixed: I3 Chapter 7 in Vietnamese: when X and Y go to two metals, each count goes up by one for each metal.
