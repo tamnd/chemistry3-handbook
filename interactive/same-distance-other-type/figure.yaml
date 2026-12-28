@@ -1,0 +1,42 @@
+# M2, chapter 6. Point charges only, constants 1.74756 and 1.76267. The still picture is figs/M2/m2-06-one-number.py.
+inputs:
+  - key: r
+    label: {en: "Distance in the NaCl type (pm)", vi: "Khoảng cách trong kiểu NaCl (pm)"}
+    min: 260
+    max: 340
+    step: 2
+    start: 282
+  - key: longer
+    label: {en: "Distance in the CsCl type, longer by (percent)", vi: "Khoảng cách trong kiểu CsCl dài hơn (phần trăm)"}
+    min: 0
+    max: 6
+    step: 0.1
+    start: 0
+readout:
+  - key: salt
+    label: {en: "Pull, NaCl type (kJ/mol)", vi: "Lực hút, kiểu NaCl (kJ/mol)"}
+    digits: 1
+  - key: caesium
+    label: {en: "Pull, CsCl type (kJ/mol)", vi: "Lực hút, kiểu CsCl (kJ/mol)"}
+    digits: 1
+  - key: gain
+    label: {en: "Gain of the CsCl type (kJ/mol)", vi: "Phần lợi của kiểu CsCl (kJ/mol)"}
+    digits: 1
+say:
+  eight:
+    en: "Eight neighbours win, but only because they are nearly as close as six."
+    vi: "Tám láng giềng thắng, nhưng chỉ vì chúng gần như sát bằng sáu láng giềng."
+  even:
+    en: "Now both types have about the same pull. Less than one percent of distance is enough for this."
+    vi: "Bây giờ hai kiểu có lực hút gần như nhau. Chỉ cần chưa tới một phần trăm khoảng cách."
+  six:
+    en: "Six neighbours win. The larger constant does not pay for the longer way."
+    vi: "Sáu láng giềng thắng. Hằng số lớn hơn không bù được đường dài hơn."
+# Divided by hand on a calculator program that is not this figure.
+checks:
+  - in: {r: 282, longer: 0}
+    out: {salt: -861.0, caesium: -868.4, gain: 7.4, say: eight}
+  - in: {r: 282, longer: 0.9}
+    out: {salt: -861.0, caesium: -860.7, gain: -0.3, say: even}
+  - in: {r: 282, longer: 4}
+    out: {salt: -861.0, caesium: -835.0, gain: -26.0, say: six}
