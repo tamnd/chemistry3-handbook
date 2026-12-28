@@ -1,0 +1,54 @@
+# T4, chapter 10. The ring of palladium one step at a time. Nothing is computed but the count. The still picture is figs/T4/t4-10-step-the-cycle.py.
+inputs:
+  - key: step
+    label: {en: "Steps so far", vi: "Số bước đã qua"}
+    min: 0
+    max: 16
+    step: 1
+    start: 1
+readout:
+  - key: charge
+    label: {en: "Charge counted for the palladium, +", vi: "Điện tích tính cho palladium, +"}
+    digits: 0
+  - key: ethanal
+    label: {en: "Molecules of ethanal made", vi: "Số phân tử ethanal đã tạo ra"}
+    digits: 0
+  - key: copper
+    label: {en: "Copper ions that took an electron", vi: "Số ion đồng đã nhận một electron"}
+    digits: 0
+say:
+  start:
+    en: "One palladium ion waits. The two electrons are still in the ethene."
+    vi: "Một ion palladium đang chờ. Hai electron vẫn còn ở ethene."
+  cloud:
+    en: "Step 1. The ethene has laid its cloud on the metal. The metal pulls at the electrons, but the ethene still holds them."
+    vi: "Bước 1. Ethene đặt đám mây electron lên kim loại. Kim loại kéo các electron về phía mình, nhưng ethene vẫn còn giữ chúng."
+  bond:
+    en: "Step 2. The oxygen of a water sits on one carbon atom. The two electrons are now the bond between the other carbon atom and the metal."
+    vi: "Bước 2. Oxygen của một phân tử nước đã gắn vào một nguyên tử carbon. Hai electron nay là liên kết giữa nguyên tử carbon kia và kim loại."
+  metal:
+    en: "Step 3. A hydrogen has moved, and ethanal has left. The metal keeps the two electrons, so its charge is 0."
+    vi: "Bước 3. Một nguyên tử hydrogen đã dời chỗ và ethanal đã rời đi. Kim loại giữ lại hai electron nên điện tích của nó là 0."
+  copper:
+    en: "Step 4. Two copper ions have taken one electron each. The same palladium ion is ready for the next ethene."
+    vi: "Bước 4. Hai ion đồng, mỗi ion nhận một electron. Chính ion palladium ấy lại sẵn sàng cho phân tử ethene tiếp theo."
+# Check values: counted step by step.
+checks:
+  - in: {step: 0}
+    out: {charge: 2, ethanal: 0, copper: 0, say: start}
+  - in: {step: 1}
+    out: {charge: 2, ethanal: 0, copper: 0, say: cloud}
+  - in: {step: 2}
+    out: {charge: 2, ethanal: 0, copper: 0, say: bond}
+  - in: {step: 3}
+    out: {charge: 0, ethanal: 1, copper: 0, say: metal}
+  - in: {step: 4}
+    out: {charge: 2, ethanal: 1, copper: 2, say: copper}
+  - in: {step: 7}
+    out: {charge: 0, ethanal: 2, copper: 2, say: metal}
+  - in: {step: 10}
+    out: {charge: 2, ethanal: 2, copper: 4, say: bond}
+  - in: {step: 15}
+    out: {charge: 0, ethanal: 4, copper: 6, say: metal}
+  - in: {step: 16}
+    out: {charge: 2, ethanal: 4, copper: 8, say: copper}
