@@ -14,7 +14,7 @@ The difference is tiny, so people write it as a *delta*, in parts per thousand a
 Isotope values of carbon. The two bars are the two groups of plants, after [@dua2025honey]. The points are 33 jars of honey from Lebanon, with the value of the honey, and of its protein where it could be measured [@elhawari2021]. All values of the protein lie close together. The honeys do not.
 :::
 
-Look at the points. Most of the honeys lie between −24 and −27 ‰, where the flowers are. Three of them are far to the right, on the way to the sugar cane. But what about a jar at −22.7 ‰? Honest honeys differ, too. In India 98 of them lay between −22.1 and −29.0 ‰ [@dua2025honey].
+Look at the points. Most of the honeys lie between −24 and −27 ‰, where the flowers are. Six of them are far to the right, between −19 and −11 ‰, on the way to the sugar cane. But what about a jar at −22.7 ‰? Honest honeys differ, too. In India 98 of them lay between −22.1 and −29.0 ‰ [@dua2025honey].
 
 ## A witness in the jar {#sec:enm-witness}
 

@@ -7,7 +7,7 @@ In 1960 turkeys died in great numbers on farms in England, and nobody knew the i
 ## Five rings in a row {#sec:enm-five-rings}
 
 ::: figure fig:enm-aflatoxin {fig=e3-13-aflatoxin-molecule width=1}
-Aflatoxin B1, $\ce{C17H12O6}$. Five rings hang together. The double bond on the left end is the place where the liver makes the molecule dangerous: afterwards it can bind to DNA.
+Aflatoxin B1, $\ce{C17H12O6}$. Five rings hang together. The double bond on the right end is the place where the liver makes the molecule dangerous: afterwards it can bind to DNA.
 :::
 
 *Aflatoxins* are a family of such molecules, made by a few kinds of mould. They are found on maize, peanuts, rice, tree nuts and spices [@wikipediaaflatoxin2026]. They damage the genes of a cell, and they can cause cancer of the liver [@efsaaflatoxins2026]. So there is no flat piece in the curve on which one could build an acceptable daily intake (@sec:enm-no-flat-piece).
