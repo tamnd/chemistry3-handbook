@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure o3-04-which-base-is-enough from figs/O3/o3-04-which-base-is-enough.py, function ruler_of_dmso; fig:sup-which-base -->
-<metadata id="m3-figure">{"name": "o3-04-which-base-is-enough", "source": "figs/O3/o3-04-which-base-is-enough.py", "function": "ruler_of_dmso", "labels": ["fig:sup-which-base"], "sha256": "5f400a59c744fd7f996a5a584f5c67a361dcb60918954964dbce5ddc92e0200b", "kind": "graph", "alt": "One upright ruler of pKa in DMSO from 8 to 44. On the left the bases: acetate 12.6, phenoxide 18.0, methoxide 29.0, hydroxide 31.4, tert-butoxide 32.2, amide ion 41. On the right the acids: benzenethiol 10.3, benzoic acid 11.1, fluorene 22.6, acetone 26.5, phenylacetylene 28.8, acetonitrile 31.3, toluene 43."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-which-base-is-enough", "source": "figs/O3/o3-04-which-base-is-enough.py", "function": "ruler_of_dmso", "labels": ["fig:sup-which-base"], "sha256": "a16c72022dab3572356220c1b5e3ec35f735b36ff93ceab65f8183ebe903eb74", "kind": "graph", "alt": "One upright ruler of pKa in DMSO from 8 to 44. On the left the bases: acetate 12.6, phenoxide 18.0, methoxide 29.0, hydroxide 31.4, tert-butoxide 32.2, amide ion 41. On the right the acids: benzenethiol 10.3, benzoic acid 11.1, fluorene 22.6, acetone 26.5, phenylacetylene 28.8, acetonitrile 31.3, toluene 43."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

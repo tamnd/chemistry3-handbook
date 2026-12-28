@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.57pt" height="233.93pt" viewBox="0 0 372.57 233.93">
 <!-- figure o3-04-gas-ladder from figs/O3/o3-04-gas-ladder.py, function rungs; fig:sup-gas-ladder -->
-<metadata id="m3-figure">{"name": "o3-04-gas-ladder", "source": "figs/O3/o3-04-gas-ladder.py", "function": "rungs", "labels": ["fig:sup-gas-ladder"], "sha256": "24ad2a24d2448851f45d1bbacb37512779d8bab1a384940c0d98387570ad54f2", "kind": "graph", "alt": "An upright ladder from 1400 to 1620 kJ/mol. From the bottom: benzoic acid 1423, acetic acid 1457, phenol 1462, tert-butanol 1568, ethanol 1587, methanol 1597, toluene 1600."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-gas-ladder", "source": "figs/O3/o3-04-gas-ladder.py", "function": "rungs", "labels": ["fig:sup-gas-ladder"], "sha256": "1062fe4ab0cdfcd832ad75891fee474486c7bb2b865788af43c83c78fe91234c", "kind": "graph", "alt": "An upright ladder from 1400 to 1620 kJ/mol. From the bottom: benzoic acid 1423, acetic acid 1457, phenol 1462, tert-butanol 1568, ethanol 1587, methanol 1597, toluene 1600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure o3-07-amino-against-the-line from figs/O3/o3-07-amino-against-the-line.py, function amino; fig:ham-amino -->
-<metadata id="m3-figure">{"name": "o3-07-amino-against-the-line", "source": "figs/O3/o3-07-amino-against-the-line.py", "function": "amino", "labels": ["fig:ham-amino"], "sha256": "c2e5cd8cf21e74b00599c3c64da722ccaabe969828ee9ba2323c09ea9311d021", "kind": "graph", "alt": "The line of the nine esters, drawn on to the left as a dashed line. The amino ester stands as an open ring at sigma minus 0.66 and minus 1.53, close to the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-amino-against-the-line", "source": "figs/O3/o3-07-amino-against-the-line.py", "function": "amino", "labels": ["fig:ham-amino"], "sha256": "4671390e4e360d1bfc3ea73cc3301cc75c567e6bb9b735c84976f4601b50f101", "kind": "graph", "alt": "The line of the nine esters, drawn on to the left as a dashed line. The amino ester stands as an open ring at sigma minus 0.66 and minus 1.53, close to the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

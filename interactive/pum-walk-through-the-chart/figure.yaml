@@ -1,0 +1,44 @@
+# T2, chapter 6. A polished pipe of 15 mm, 30 m long, with water of 20 °C (density 998.2 kg/m³, viscosity 1.0016 mPa s).
+# speed = flow / area, Re = density x speed x width / viscosity, the factor by the rule of Prandtl for polished pipes,
+# pressure = factor x length / width x density x speed^2 / 2. The slider "step" shows one step more each time.
+# The still picture is figs/T2/t2-06-walk-through-the-chart (in t2-06-chart.py).
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: flow
+    label: {en: "Flow in L/s", vi: "Lưu lượng, L/s"}
+    min: 0.1
+    max: 0.6
+    step: 0.05
+    start: 0.3
+readout:
+  - key: speed
+    label: {en: "Speed in m/s", vi: "Tốc độ, m/s"}
+    digits: 2
+  - key: bar
+    label: {en: "Pressure for 30 m in bar", vi: "Áp suất cho 30 m, bar"}
+    digits: 2
+say:
+  s1:
+    en: "Step 1. The flow over the area of the pipe is the speed."
+    vi: "Bước 1. Lưu lượng chia cho tiết diện ống là tốc độ."
+  s2:
+    en: "Step 2. Speed, width, density and viscosity give one number, Re."
+    vi: "Bước 2. Tốc độ, đường kính, khối lượng riêng và độ nhớt cho một con số, Re."
+  s3:
+    en: "Step 3. Go up from Re to the curve, then to the left to the factor."
+    vi: "Bước 3. Từ Re đi lên tới đường cong, rồi sang trái tới hệ số."
+  s4:
+    en: "Step 4. The factor gives the pressure. Now move the flow."
+    vi: "Bước 4. Hệ số cho áp suất. Bây giờ hãy đổi lưu lượng."
+checks:
+  - in: {step: 1, flow: 0.3}
+    out: {speed: 1.6976527263135504, bar: 0.7028904948478013, say: s1}
+  - in: {step: 3, flow: 0.1}
+    out: {speed: 0.5658842421045168, bar: 0.10323395556313328, say: s3}
+  - in: {step: 4, flow: 0.6}
+    out: {speed: 3.3953054526271007, bar: 2.3960151041207602, say: s4}

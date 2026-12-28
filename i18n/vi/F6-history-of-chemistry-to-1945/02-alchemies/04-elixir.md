@@ -1,7 +1,7 @@
 ---
 title: Thứ thuốc giết người
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/04-elixir.md
-source_hash: fabef3ea
+source_hash: 77816a94
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Chuỗi lí lẽ, từng mắt xích một. Dưới mỗi mắt xích là độ 
 Đừng cười mắt xích thứ ba vội. Ngày nay chúng ta vẫn nghe những câu như thế. "Cá mập sống lâu và khoẻ, nên bột xương cá mập làm bạn khoẻ." Một tính chất của thứ ta ăn sẽ thành tính chất của ta. Thỉnh thoảng điều đó còn đúng nữa. Phải thử mới biết.
 
 ::: remark rem:alc-today-gold (Điều chúng ta biết ngày nay)
-Vàng bền vì các nguyên tử của nó hầu như không phản ứng với không khí hay nước. Thân thể sống được là vì nó có phản ứng, suốt ngày đêm: nó nhận thức ăn và không khí, nó xây và sửa. "Bền như vàng" và "sống" gần như trái ngược nhau. Và nhiều thứ thuốc trong số này có thuỷ ngân. Tập E3 kể thuỷ ngân làm gì trong cơ thể. Ở đây một câu là đủ: nó gây hại, và những lượng nhỏ dồn lại.
+Vàng bền vì các nguyên tử của nó hầu như không phản ứng với không khí hay nước. Thân thể sống được là vì nó có phản ứng, suốt ngày đêm: nó nhận thức ăn và không khí, nó xây và sửa. "Bền như vàng" và "sống" gần như trái ngược nhau. Và nhiều thứ thuốc trong số này có thuỷ ngân. Tập E2, Chương 10, kể thuỷ ngân làm gì trong cơ thể. Ở đây một câu là đủ: nó gây hại, và những lượng nhỏ dồn lại.
 :::
 
 ## Sáu vị vua {#sec:alc-six-rulers}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.32pt" height="154.87pt" viewBox="0 0 376.32 154.87">
 <!-- figure o3-07-drug-line from figs/O3/o3-07-drug-line.py, function drug_line; fig:ham-drug-line -->
-<metadata id="m3-figure">{"name": "o3-07-drug-line", "source": "figs/O3/o3-07-drug-line.py", "function": "drug_line", "labels": ["fig:ham-drug-line"], "sha256": "69bb22cf87a863b4b52bd241d6e17ebf842c42b9d6b296b232c7b39a326d68e4", "kind": "map", "alt": "A table with two rows and three columns. In the 1930s the rate of a reaction was measured, with one ruler, sigma, and one slope. Around 1960 it was what a substance does in a living thing, with sigma and a second ruler for the way from water into oil, and with several slopes. Below both stands the question whether the new number earns its place."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-drug-line", "source": "figs/O3/o3-07-drug-line.py", "function": "drug_line", "labels": ["fig:ham-drug-line"], "sha256": "6a78e34262c79edc9bde832792753b82be5014b37eac87fa3ee515fbe148832d", "kind": "map", "alt": "A table with two rows and three columns. In the 1930s the rate of a reaction was measured, with one ruler, sigma, and one slope. Around 1960 it was what a substance does in a living thing, with sigma and a second ruler for the way from water into oil, and with several slopes. Below both stands the question whether the new number earns its place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

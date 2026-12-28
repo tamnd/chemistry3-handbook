@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.48pt" height="205.47pt" viewBox="0 0 369.48 205.47">
 <!-- figure o3-04-proton-in-a-vacuum from figs/O3/o3-04-proton-in-a-vacuum.py, function bars; fig:sup-vacuum -->
-<metadata id="m3-figure">{"name": "o3-04-proton-in-a-vacuum", "source": "figs/O3/o3-04-proton-in-a-vacuum.py", "function": "bars", "labels": ["fig:sup-vacuum"], "sha256": "60dc361752da8b18fa2a39b56851fa8ba1f3f7a3a72ddaafdf56d250d045081b", "kind": "graph", "alt": "Bars on one scale from -100 to 1700 kJ/mol for five acids. In water: hydrogen iodide -59, acetic acid 27, phenol 57, methanol 88, toluene 234. In the gas: 1315, 1457, 1462, 1597 and 1600."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-proton-in-a-vacuum", "source": "figs/O3/o3-04-proton-in-a-vacuum.py", "function": "bars", "labels": ["fig:sup-vacuum"], "sha256": "d142db3b2162130777414e306030cbf5753e80747f242dab69fcd2b8d1e528c3", "kind": "graph", "alt": "Bars on one scale from -100 to 1700 kJ/mol for five acids. In water: hydrogen iodide -59, acetic acid 27, phenol 57, methanol 88, toluene 234. In the gas: 1315, 1457, 1462, 1597 and 1600."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

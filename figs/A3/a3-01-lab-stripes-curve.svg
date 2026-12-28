@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure a3-01-lab-stripes-curve from figs/A3/a3-01-lab-stripes-curve.py, function empty; fig:ins-lab-curve -->
-<metadata id="m3-figure">{"name": "a3-01-lab-stripes-curve", "source": "figs/A3/a3-01-lab-stripes-curve.py", "function": "empty", "labels": ["fig:ins-lab-curve"], "sha256": "50226e436878fb836a0e23fcf66800810841f62a4a9944b8e0671a092d01beac", "kind": "graph", "alt": "A graph paper without points. Across: the share of light s from 0 to 1. Up: the value in the file from 0 to 255. A faint dashed line starts at 0, passes 173 at 0.525 and ends at 230 at 1."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-lab-stripes-curve", "source": "figs/A3/a3-01-lab-stripes-curve.py", "function": "empty", "labels": ["fig:ins-lab-curve"], "sha256": "ef5c28391e5c25e63a7df9f2708e000bd214e475d2f5de8c31a093d29d664039", "kind": "graph", "alt": "A graph paper without points. Across: the share of light s from 0 to 1. Up: the value in the file from 0 to 255. A faint dashed line starts at 0, passes 173 at 0.525 and ends at 230 at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

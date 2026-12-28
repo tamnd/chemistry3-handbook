@@ -1,0 +1,70 @@
+# T2, chapter 9. The steps of a whole column with a boiling feed that is half A: the upper line y = (R x + x_D) / (R + 1) down to x = 0.5, then the straight line
+# to x_B on the diagonal, and the curve y = alpha x / (1 + (alpha - 1) x). The heat is 32 kJ for each mole of vapour, times the share of the top product, times R + 1.
+# The last step counts with its part. The check values come from figs/T2/_t2_09.py, which finds each corner by halving an interval. The still picture is
+# figs/T2/t2-09-draw-the-steps.py.
+inputs:
+  - key: r
+    label: {en: "Reflux ratio", vi: "Tỉ số hồi lưu"}
+    min: 0.5
+    max: 6
+    step: 0.05
+    start: 1.65
+  - key: d
+    label: {en: "Share of A in the top product", vi: "Phần của A trong sản phẩm đỉnh"}
+    min: 0.8
+    max: 0.99
+    step: 0.01
+    start: 0.95
+  - key: b
+    label: {en: "Share of A in the bottom product", vi: "Phần của A trong sản phẩm đáy"}
+    min: 0.01
+    max: 0.2
+    step: 0.01
+    start: 0.05
+  - key: a
+    label: {en: "Relative volatility", vi: "Độ bay hơi tương đối"}
+    min: 1.5
+    max: 5
+    step: 0.1
+    start: 2.5
+readout:
+  - key: n
+    label: {en: "Stages, with the boiler", vi: "Số bậc, tính cả nồi đun"}
+    digits: 1
+  - key: feed
+    label: {en: "Stage of the feed", vi: "Bậc nhận nguyên liệu"}
+    digits: 0
+  - key: least
+    label: {en: "Least reflux ratio", vi: "Tỉ số hồi lưu tối thiểu"}
+    digits: 2
+  - key: heat
+    label: {en: "Heat for one mole of feed, in kJ", vi: "Nhiệt cho một mol nguyên liệu, tính bằng kJ"}
+    digits: 0
+say:
+  none:
+    en: "The steps never reach the bottom product. With this reflux ratio no tower gives these two products, however high it is."
+    vi: "Các bước không bao giờ xuống tới sản phẩm đáy. Với tỉ số hồi lưu này, tháp cao đến đâu cũng không cho được hai sản phẩm này."
+  near:
+    en: "You stand close to the least reflux ratio. The steps crowd at the feed, and the tower gets high."
+    vi: "Bạn đang ở sát tỉ số hồi lưu tối thiểu. Các bước chen nhau quanh chỗ nạp nguyên liệu, và tháp phải cao."
+  good:
+    en: "The lines leave room under the curve, and the steps are of a fair size."
+    vi: "Hai đường để lại khoảng trống dưới đường cong, và các bước đủ lớn."
+  much:
+    en: "The lines lie close to the diagonal. More reflux now saves hardly any stages, and the heat goes on growing."
+    vi: "Hai đường nằm sát đường chéo. Tăng hồi lưu nữa thì hầu như không bớt được bậc nào, mà nhiệt vẫn tăng."
+checks:
+  - in: {r: 1.65, d: 0.95, b: 0.05, a: 2.5}
+    out: {n: 11.67480002, feed: 6, least: 1.1, heat: 42.4, say: good}
+  - in: {r: 1.15, d: 0.95, b: 0.05, a: 2.5}
+    out: {n: 20.23333, feed: 11, least: 1.1, heat: 34.4, say: near}
+  - in: {r: 1, d: 0.95, b: 0.05, a: 2.5}
+    out: {n: null, feed: null, least: 1.1, heat: 32, say: none}
+  - in: {r: 6, d: 0.95, b: 0.05, a: 2.5}
+    out: {n: 7.579344875, feed: 4, least: 1.1, heat: 112, say: much}
+  - in: {r: 1.65, d: 0.99, b: 0.01, a: 2.5}
+    out: {n: 20.04025487, feed: 11, least: 1.2866666667, heat: 42.4, say: good}
+  - in: {r: 4, d: 0.9, b: 0.1, a: 1.5}
+    out: {n: 20.99364011, feed: 10, least: 3, heat: 80, say: good}
+  - in: {r: 2, d: 0.8, b: 0.2, a: 5}
+    out: {n: 1.929945946, feed: 1, least: 0, heat: 48, say: much}

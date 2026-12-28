@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.19pt" height="177.35pt" viewBox="0 0 356.19 177.35">
 <!-- figure e2-02-range-of-a-half-life from figs/E2/e2-02-ladders.py, function span; fig:mvl-range -->
-<metadata id="m3-figure">{"name": "e2-02-range-of-a-half-life", "source": "figs/E2/e2-02-ladders.py", "function": "span", "labels": ["fig:mvl-range"], "sha256": "51268e7a06da97b04c27cabbc1d5f7e2e39868c4e860368df44b7351376d4ffb", "kind": "graph", "alt": "A scale of time in powers of ten from one day to 100,000 days, with signs for a month, a year and ten years. Bars: warm soils from 22 to 365 days. An acid soil in Brazil, longer than 672 days. Soils of the temperate zone, 837 to 6087 days. OH in the air, 1.5 days. Light in water, longer than 150 years."}</metadata>
+<metadata id="m3-figure">{"name": "e2-02-range-of-a-half-life", "source": "figs/E2/e2-02-ladders.py", "function": "span", "labels": ["fig:mvl-range"], "sha256": "8fb60315145c8a75464907e38cf19f3645f05fdbcc9b8e93c6b7699cbdb7d9e9", "kind": "graph", "alt": "A scale of time in powers of ten from one day to 100,000 days, with signs for a month, a year and ten years. Bars: warm soils from 22 to 365 days. An acid soil in Brazil, longer than 672 days. Soils of the temperate zone, 837 to 6087 days. OH in the air, 1.5 days. Light in water, longer than 150 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

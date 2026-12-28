@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure a3-03-many-tests-many-alarms from figs/A3/a3-03-blanks.py, function many; fig:det-many-tests -->
-<metadata id="m3-figure">{"name": "a3-03-many-tests-many-alarms", "source": "figs/A3/a3-03-blanks.py", "function": "many", "labels": ["fig:det-many-tests"], "sha256": "2344ebe2e4ff71b71da9a5af010f792f30d6e03d10e360063cdd363cc1e5cc83", "kind": "graph", "alt": "The chance of at least one false alarm, in percent, against the number of clean samples from 0 to 60. The upper points start at 5 percent, are at 40 for ten samples, 64 for twenty and 90 for forty-five, and come near 100. The lower points stay below 8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-many-tests-many-alarms", "source": "figs/A3/a3-03-blanks.py", "function": "many", "labels": ["fig:det-many-tests"], "sha256": "ebd699a3242a5c9fc1d0bc27061acc9b3d6e0581fd40b8cbb1410d2a27392e08", "kind": "graph", "alt": "The chance of at least one false alarm, in percent, against the number of clean samples from 0 to 60. The upper points start at 5 percent, are at 40 for ten samples, 64 for twenty and 90 for forty-five, and come near 100. The lower points stay below 8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

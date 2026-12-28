@@ -7,6 +7,8 @@ volume: "95"
 year: 1998
 pages: "1460-1465"
 doi: 10.1073/pnas.95.4.1460
-note: "Only the title and the place were read, not the article."
+open: true
+note: "Read on PubMed Central on 27 December 2026, for the ten steps, the term for salt and the comparison with 108 measured helices. For B1 only the title and the place had been read."
 uses:
   B1/12: "The paper that the page with the table names."
+  B3/02: "The ten steps, the term for salt, and how well sums and measurements agree."

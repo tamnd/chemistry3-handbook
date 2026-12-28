@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure o3-04-data-lab-order-of-acids from figs/O3/o3-04-data-lab-order-of-acids.py, function orders; fig:sup-lab-order -->
-<metadata id="m3-figure">{"name": "o3-04-data-lab-order-of-acids", "source": "figs/O3/o3-04-data-lab-order-of-acids.py", "function": "orders", "labels": ["fig:sup-lab-order"], "sha256": "2b4bac52db10ebaed80f96e29f88180b7d0bc0c6d75730f161e43085c9beb604", "kind": "graph", "alt": "Three columns of ten acids with the best acid on top and lines between equal names. Benzenethiol goes from place 3 in water to 1 in DMSO. Water goes from place 6 in water to 10 in the gas. tert-Butanol goes from place 9 in both liquids to 7 in the gas. Toluene is last in the liquids and ninth in the gas."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-data-lab-order-of-acids", "source": "figs/O3/o3-04-data-lab-order-of-acids.py", "function": "orders", "labels": ["fig:sup-lab-order"], "sha256": "826ebe2bea7ef58f26837cbe7a7399da203829c8685467e990e4971629e4aa37", "kind": "graph", "alt": "Three columns of ten acids with the best acid on top and lines between equal names. Benzenethiol goes from place 3 in water to 1 in DMSO. Water goes from place 6 in water to 10 in the gas. tert-Butanol goes from place 9 in both liquids to 7 in the gas. Toluene is last in the liquids and ninth in the gas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

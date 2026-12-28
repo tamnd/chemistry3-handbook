@@ -14,3 +14,4 @@ open: true
 note: "The page was read. Licence CC BY 4.0. Table 1 has measured speeds and, computed from them, the constant of the end and the mean length. Table 4 has the measured change of the top of the mass curve with the temperature."
 uses:
   M1/07: "The three monomers at 60 °C, the energies of the steps, and the measured points against the temperature."
+  M1/99: "A number in the tables at the end of the volume."

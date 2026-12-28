@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure o3-04-spread-anion-loses-less from figs/O3/o3-04-spread-anion-loses-less.py, function spread; fig:sup-spread -->
-<metadata id="m3-figure">{"name": "o3-04-spread-anion-loses-less", "source": "figs/O3/o3-04-spread-anion-loses-less.py", "function": "spread", "labels": ["fig:sup-spread"], "sha256": "6c7f7ddf69185ab78ebea0ac94906e6fa30661ab3fad4dea821d5a4cd5c8b9c4", "kind": "structure", "alt": "Three anions with red fields behind the atoms that carry the minus. Methoxide: one strong field on the oxygen atom, loss 13.5 units. Phenoxide: a field on the oxygen atom and weaker ones on three atoms of the ring, loss 8.0. The anion of cyclopentadiene: five equal weak fields, loss 3.0."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-spread-anion-loses-less", "source": "figs/O3/o3-04-spread-anion-loses-less.py", "function": "spread", "labels": ["fig:sup-spread"], "sha256": "c6f4f5e219c4b8baa337e1fdc803664d491c6068295c0e9e3cec000e9a38c476", "kind": "structure", "alt": "Three anions with red fields behind the atoms that carry the minus. Methoxide: one strong field on the oxygen atom, loss 13.5 units. Phenoxide: a field on the oxygen atom and weaker ones on three atoms of the ring, loss 8.0. The anion of cyclopentadiene: five equal weak fields, loss 3.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

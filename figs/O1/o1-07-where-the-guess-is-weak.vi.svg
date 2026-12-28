@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure o1-07-where-the-guess-is-weak from figs/O1/o1-07-where-the-guess-is-weak.py, function weak; fig:hil-where-the-guess-is-weak -->
-<metadata id="m3-figure">{"name": "o1-07-where-the-guess-is-weak", "source": "figs/O1/o1-07-where-the-guess-is-weak.py", "function": "weak", "labels": ["fig:hil-where-the-guess-is-weak"], "sha256": "e68a84615614791ee2e9763b626ff35f1d58283416bf1807035328805a52f72a", "kind": "energy-profile", "sidecar": "69c1301cea99a18f20dcef5ff323d5cb9dbf5d872f0ac28d4fa147bfa72dc696", "alt": "Left: two profiles with the same valleys; the pass of the crowded bromide lies 34 kilojoule per mole higher. Right: three profiles of nitro compounds; the lower the end lies, the higher is the pass."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-where-the-guess-is-weak", "source": "figs/O1/o1-07-where-the-guess-is-weak.py", "function": "weak", "labels": ["fig:hil-where-the-guess-is-weak"], "sha256": "d0a911d3b2203d9819c9eb2a3827d7c48e85807c7f4d2884d97e02156c8ee818", "kind": "energy-profile", "sidecar": "69c1301cea99a18f20dcef5ff323d5cb9dbf5d872f0ac28d4fa147bfa72dc696", "alt": "Left: two profiles with the same valleys; the pass of the crowded bromide lies 34 kilojoule per mole higher. Right: three profiles of nitro compounds; the lower the end lies, the higher is the pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
