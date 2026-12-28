@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure b3-09-errors-against-price from figs/B3/b3-09-errors-against-price.py, function price; no label -->
-<metadata id="m3-figure">{"name": "b3-09-errors-against-price", "source": "figs/B3/b3-09-errors-against-price.py", "function": "price", "labels": [], "sha256": "8e2b523b3649c2de286d19bd4cf331e5cb190397e800437c4464c92d569fe494", "kind": "graph", "alt": "The share of errors on a scale of powers of ten against the number of GTP for one right amino acid. One test stays at one in a hundred. With two tests the curve falls from one in a hundred at one GTP to nearly one in ten thousand. With three tests it falls to nearly one in a million, for more GTP."}</metadata>
+<!-- figure b3-09-errors-against-price from figs/B3/b3-09-errors-against-price.py, function price; fig:rbs-errors-against-price -->
+<metadata id="m3-figure">{"name": "b3-09-errors-against-price", "source": "figs/B3/b3-09-errors-against-price.py", "function": "price", "labels": ["fig:rbs-errors-against-price"], "sha256": "8e2b523b3649c2de286d19bd4cf331e5cb190397e800437c4464c92d569fe494", "kind": "graph", "alt": "The share of errors on a scale of powers of ten against the number of GTP for one right amino acid. One test stays at one in a hundred. With two tests the curve falls from one in a hundred at one GTP to nearly one in ten thousand. With three tests it falls to nearly one in a million, for more GTP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

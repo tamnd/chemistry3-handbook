@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
-<!-- figure b3-09-right-wrong-nearly from figs/B3/b3-09-right-wrong-nearly.py, function nearly; no label -->
-<metadata id="m3-figure">{"name": "b3-09-right-wrong-nearly", "source": "figs/B3/b3-09-right-wrong-nearly.py", "function": "nearly", "labels": [], "sha256": "428f5c3ba8ae71ddcd6adb1dda079cccf342edfeee91a7b3ca4c762a99e91939", "kind": "structure", "alt": "The word U U C with three transfer RNAs. The right one makes three pairs. The nearly right one makes two pairs and has a G against the first U, and this pair has two hydrogen bonds and is a little shifted. The wrong one makes only one pair."}</metadata>
+<!-- figure b3-09-right-wrong-nearly from figs/B3/b3-09-right-wrong-nearly.py, function nearly; fig:rbs-nearly -->
+<metadata id="m3-figure">{"name": "b3-09-right-wrong-nearly", "source": "figs/B3/b3-09-right-wrong-nearly.py", "function": "nearly", "labels": ["fig:rbs-nearly"], "sha256": "428f5c3ba8ae71ddcd6adb1dda079cccf342edfeee91a7b3ca4c762a99e91939", "kind": "structure", "alt": "The word U U C with three transfer RNAs. The right one makes three pairs. The nearly right one makes two pairs and has a G against the first U, and this pair has two hydrogen bonds and is a little shifted. The wrong one makes only one pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
