@@ -1,0 +1,5 @@
+"Free monomer in moles per litre, on a scale in steps of ten, against temperature from 0 to 400 degrees Celsius. The line climbs from about one millionth at 25 degrees over 0.044 at 200 degrees to about 1 at 300 degrees and 8.7 at 400 degrees. It is steep at first and then flatter.": "Monomer tự do tính bằng mol mỗi lít, trên một thang theo từng bước gấp mười, theo nhiệt độ từ 0 đến 400 độ C. Đường đi lên từ khoảng một phần triệu ở 25 độ qua 0,044 ở 200 độ đến khoảng 1 ở 300 độ và 8,7 ở 400 độ. Lúc đầu nó dốc, rồi thoải hơn."
+"temperature, °C": "nhiệt độ, °C"
+"free monomer, mol/L": "monomer tự do, mol/L"
+"the pure liquid, 8.7": "chất lỏng nguyên chất, 8,7"
+"ceiling": "trần"

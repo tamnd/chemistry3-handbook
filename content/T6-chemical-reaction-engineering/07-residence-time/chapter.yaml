@@ -1,0 +1,40 @@
+title: Residence Time
+budget: 46
+concepts: [residence-time-distribution, tracer-experiment, dead-zone]
+figures:
+  - t6-07-opening-drop-under-the-tap
+  - t6-07-three-views-time
+  - t6-07-three-clocks
+  - t6-07-crowd-at-a-museum
+  - t6-07-check-which-clock
+  - t6-07-pulse-and-step
+  - t6-07-pulse-runs
+  - t6-07-colour-to-e
+  - t6-07-e-and-f
+  - t6-07-check-read-f
+  - t6-07-balance-point
+  - t6-07-width
+  - t6-07-columns
+  - t6-07-cut-tail
+  - t6-07-check-is-it-all-there
+  - t6-07-same-mean
+  - t6-07-slow-pipe
+  - t6-07-layered-curve
+  - t6-07-known-faces
+  - t6-07-check-name-the-face
+  - t6-07-short-cut
+  - t6-07-dead-corner
+  - t6-07-what-is-wrong
+  - t6-07-sheffield-one
+  - t6-07-tank-of-drinking-water
+  - t6-07-first-tenth
+  - t6-07-baffle-factors
+  - t6-07-error-mean-for-all
+  - t6-07-lab-one-cup
+  - t6-07-lab-three-cups
+  - t6-07-lab-model-lines
+  - t6-07-problem-two-ponds
+  - t6-07-summary-ask-the-vessel
+sims: []
+data: [T6/sheffield-tracer]
+sources: [bangert2026, bangertdata2026, davis2003, epadisinfection2020, poisoncontrol2026, poisoncontrolfirstaid2026]

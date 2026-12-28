@@ -9,7 +9,7 @@ D. L. Decker, W. A. Bassett, L. Merrill, H. T. Hall and J. D. Barnett, "High-Pre
 
 ## Two typings
 
-The numbers were typed twice from pictures of the page on 2026-12-28, some hours apart, and the two lists are the same. The same reader did both, and this reader is a program. No person has compared the table with the page yet.
+The numbers were typed twice from pictures of the page on 2026-12-28, some hours apart, and the two lists are the same. The same reader did both, and this reader is a program. A second reader, also a program, compared both rows with the page and found no difference. No person has compared the table with the page yet.
 
 ## Uncertainty
 

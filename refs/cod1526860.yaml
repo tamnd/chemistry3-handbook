@@ -9,4 +9,5 @@ open: true
 note: "P 31 2 1, a = 4.9019 Å, c = 5.3988 Å, two lines of atoms. The entry takes them from M. G. Tucker, M. T. Dove and D. A. Keen, Mineralogical Magazine 65, 2001, pages 489 to 507. The file names no temperature."
 uses:
   M2/02: "The cell of quartz, its symbol and its two lines of atoms."
+  M2/04: "The two distances from silicon to oxygen in quartz."
   M2/14: "The tetrahedra of quartz in the three views."

@@ -38,7 +38,7 @@ In this chapter "brown" means three things: a colour, a mixture of molecules, an
 
 ## Where it goes
 
-Chapter 6 has the other browning, the one with an enzyme in a cut apple. Chapter 8 has the colours that are in the plant from the start. Chapter 9 has the nose, and tells why a millionth of a gram is enough (@def:nos-odour-threshold). Chapter 13 comes back to the difference between "it can harm" and "it harms at this amount". In organic chemistry the imine has its own home (@def:imi-imine), and in P4 the equation of Arrhenius (@law:fas-arrhenius).
+Chapter 6 has the other browning, the one with an enzyme in a cut apple. Chapter 8 has the colours that are in the plant from the start. Chapter 9 has the nose, and tells why a millionth of a gram is enough (@def:nos-odour-threshold). Chapter 13 comes back to the difference between "it can harm" and "it harms at this amount". In organic chemistry the imine has its own home (@def:imi-imine), and in P2 the equation of Arrhenius (@law:fas-arrhenius).
 
 ## Talk about it
 

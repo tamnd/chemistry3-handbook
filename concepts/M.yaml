@@ -374,7 +374,7 @@
     vi: hốc bát diện
   forms:
     en: [octahedral holes]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/01-two-kinds-of-holes
   prerequisites: [close-packing, coordination-number]
 - id: tetrahedral-hole
   term:
@@ -382,7 +382,7 @@
     vi: hốc tứ diện
   forms:
     en: [tetrahedral holes]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/01-two-kinds-of-holes
   prerequisites: [close-packing, coordination-number]
 - id: structure-type
   term:
@@ -390,13 +390,13 @@
     vi: kiểu cấu trúc
   forms:
     en: [structure types]
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/02-ten-structures-from-one-table
   prerequisites: [octahedral-hole, tetrahedral-hole]
 - id: linked-polyhedra
   term:
     en: linked polyhedra
     vi: các đa diện nối nhau
-  home: M2/04-filling-the-holes
+  home: M2/04-filling-the-holes/04-polyhedra-that-share
   prerequisites: [coordination-number, structure-type]
 - id: powder-pattern
   term:
@@ -612,7 +612,7 @@
     vi: phản ứng pha rắn
   forms:
     en: [reactions between solids]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/01-two-powders-side-by-side
   prerequisites: [diffusion-coefficient, ion-hopping]
 - id: sol-gel-process
   term:
@@ -620,7 +620,7 @@
     vi: phương pháp sol-gel
   forms:
     en: [sol-gel processes]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/03-mix-before-it-is-solid
   prerequisites: [solid-state-reaction]
 - id: topochemical-reaction
   term:
@@ -628,7 +628,7 @@
     vi: phản ứng giữ khung
   forms:
     en: [topochemical reactions]
-  home: M2/12-making-solids
+  home: M2/12-making-solids/05-keep-the-frame
   prerequisites: [structure-type, solid-state-reaction]
 - id: perovskite-structure
   term:

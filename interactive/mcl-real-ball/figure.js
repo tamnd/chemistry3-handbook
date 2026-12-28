@@ -86,7 +86,7 @@ chbFigure("mcl-real-ball", (function () {
       return { left: left, near: near, say: left === BALL.length ? "whole" : "open" };
     },
     draw: function (v, m, t) {
-      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 142, scale: SCALE }, out = [], vi = t.lang === "vi", f2 = t.f2;
+      var o = { turn: v.turn, tilt: v.tilt, cx: W / 2, cy: 139, scale: SCALE }, out = [], vi = t.lang === "vi", f2 = t.f2;
       function piece(a, b) {
         var z = (a.z + b.z) / 2;
         out.push({ z: z, svg: '<line x1="' + f2(a.x) + '" y1="' + f2(a.y) + '" x2="' + f2(b.x) + '" y2="' + f2(b.y) + '" stroke="' + pale([180, 120, 24], z) +
@@ -101,7 +101,7 @@ chbFigure("mcl-real-ball", (function () {
         out.push({ z: h.z, svg: svg });
       });
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(out) +
-        '<text class="lab" x="8" y="292">' + (vi ? "mô hình, làm bằng số ngẫu nhiên" : "model, made with random numbers") + "</text>";
+        '<text class="lab" x="8" y="296">' + (vi ? "mô hình, làm bằng số ngẫu nhiên" : "model, made with random numbers") + "</text>";
     },
   };
 })());

@@ -1,0 +1,11 @@
+key: cod9009125
+type: web
+title: "Crystallography Open Database, entry 9009125: cadmium chloride, CdCl2"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9009125.html
+accessed: 2026-12-28
+open: true
+note: "From R. W. G. Wyckoff, Crystal Structures, volume 1, 1963, pages 239 to 444. Rhombohedral, 385 and 1746 pm in the hexagonal cell, three formula units."
+uses:
+  M2/04: "The type with chloride in the cubic stack and every second floor empty."

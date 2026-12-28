@@ -1,0 +1,56 @@
+# T6, chapter 2. A law of any order from 0 to 3 through the readings of the opening table (figs/T6/_t6_02.py: law, fit, miss and tank90).
+# The readings are invented, with an error of 0.01 mol/L. The still picture is figs/T6/t6-02-choose-the-order.py.
+inputs:
+  - key: order
+    label: {en: "Order of the law", vi: "Bậc của định luật"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 1.5
+  - key: count
+    label: {en: "Readings that count, from the first", vi: "Số lần đo được dùng, tính từ lần đầu"}
+    min: 5
+    max: 14
+    step: 1
+    start: 14
+readout:
+  - key: miss
+    label: {en: "Mean miss of a reading, in mol/L", vi: "Độ lệch trung bình của một lần đo, mol/L"}
+    digits: 3
+  - key: tank
+    label: {en: "Space time of the tank for 90 percent, in minutes", vi: "Thời gian không gian của bình khuấy cho 90 phần trăm, tính bằng phút"}
+    digits: 0
+say:
+  fits:
+    en: "The law misses the readings by about their own error. They have no quarrel with it."
+    vi: "Định luật lệch khỏi các số đo cỡ bằng sai số của chính chúng. Các số đo không phản đối nó."
+  near:
+    en: "The miss is a little larger than the error of a reading. Look for a pattern in what is left over."
+    vi: "Độ lệch lớn hơn sai số của một lần đo một chút. Hãy tìm quy luật trong phần còn dư."
+  "no":
+    en: "The readings say no. What is left over has a clear pattern."
+    vi: "Các số đo nói không. Phần còn dư có quy luật rõ ràng."
+# From Python (_t6_02.py: fit and tank90).
+checks:
+  - in: {order: 1.5, count: 14}
+    out: {k: 16.3723758055, miss: 0.031587665215, tank: 1738.32431405, say: "no"}
+  - in: {order: 1, count: 14}
+    out: {k: 12.7073314376, miss: 0.066035711018, tank: 708.25255831, say: "no"}
+  - in: {order: 2, count: 14}
+    out: {k: 20.2567207619, miss: 0.010186671852, tank: 4442.96986949, say: fits}
+  - in: {order: 1.9, count: 14}
+    out: {k: 19.4610016082, miss: 0.011777237153, tank: 3673.47696508, say: fits}
+  - in: {order: 2.1, count: 14}
+    out: {k: 21.0633903295, miss: 0.011261762882, tank: 5379.15716743, say: fits}
+  - in: {order: 3, count: 14}
+    out: {k: 28.9749928487, miss: 0.046147316347, tank: 31061.26737283, say: "no"}
+  - in: {order: 0, count: 14}
+    out: {k: 8.1839587195, miss: 0.133967814412, tank: 109.97122919, say: "no"}
+  - in: {order: 1, count: 9}
+    out: {k: 17.5128070770, miss: 0.008866859950, tank: 513.90961828, say: fits}
+  - in: {order: 2, count: 9}
+    out: {k: 20.4928250975, miss: 0.012212227714, tank: 4391.78100491, say: fits}
+  - in: {order: 0, count: 5}
+    out: {k: 16.3333333333, miss: 0.007527726527, tank: 55.10204082, say: fits}
+  - in: {order: 3, count: 5}
+    out: {k: 20.9668639067, miss: 0.016495030758, tank: 42924.87441152, say: near}

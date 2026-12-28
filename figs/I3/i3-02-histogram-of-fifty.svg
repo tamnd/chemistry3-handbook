@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-02-histogram-of-fifty from figs/I3/i3-02-labs.py, function fifty; fig:ctn-histogram -->
-<metadata id="m3-figure">{"name": "i3-02-histogram-of-fifty", "source": "figs/I3/i3-02-labs.py", "function": "fifty", "labels": ["fig:ctn-histogram"], "sha256": "48e302b3d557cf6b868374eb5a4c85e8c2ccae82078e489e9e43c44827c52db6", "kind": "graph", "alt": "Bars for the totals of fifty complexes. 12: 2, 14: 2, 15: 1, 16: 8, 17: 2, 18: 31, 19: 1, 20: 2, 21: 1. The filled part of each bar are the complexes with carbon monoxide. Most of them stand at 18."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-histogram-of-fifty", "source": "figs/I3/i3-02-labs.py", "function": "fifty", "labels": ["fig:ctn-histogram"], "sha256": "84d2d22383ecf1ab97c05ade7dfb620e3e044471621b6569cb23a80100027826", "kind": "graph", "alt": "Bars for the totals of fifty complexes. 12: 2, 14: 2, 15: 1, 16: 8, 17: 2, 18: 31, 19: 1, 20: 2, 21: 1. The filled part of each bar are the complexes with carbon monoxide. Most of them stand at 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

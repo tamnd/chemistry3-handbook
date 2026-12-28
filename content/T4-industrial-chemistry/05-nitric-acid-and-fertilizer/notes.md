@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-The heats at the net and the turning temperature of the brown gas were computed from enthalpies and entropies at 25 °C. The gases are taken as ideal, and we left out that their heat capacities change. The gas behind the net has one heat capacity, 33 J/(mol K). The curve in @fig:ost-time is a model with two speeds that we chose, and a real net has a different top. The time that NO needs to become brown comes from a constant that was measured near room temperature [@atkinson2004]. At 300 °C we use it far outside this range, so the 63 seconds are a guess of the right size.
+The heats at the net and the turning temperature of the brown gas were computed from enthalpies and entropies at 25 °C. The gases are taken as ideal, and we left out that their heat capacities change. The gas behind the net has one heat capacity, 33 J/(mol K). The curve in @fig:ost-time is a model with two speeds that we chose, and a real net has a different top. The time that NO needs to become brown comes from a constant that holds from 270 to 600 K [@atkinson2004, page 1573]. 300 °C lies near the upper end of this range, where it is less sure, and we let the oxygen stay as it is, so the 63 seconds are a guess of the right size.
 
 The way of a hundred atoms uses three kinds of numbers. The 45 in the harvest are a model for the world [@wangnitrogen2026], the shares that animals keep are from a table of feed and food [@owidfeedprotein2026], and the quarter for mill, shop and kitchen is our own round number. The use of nitrogen counts all that a field gets, and not only the bag. When we say "a hundred atoms from a works", we let them behave like all the others.
 
@@ -32,7 +32,7 @@ The two labs use paper and a pencil, and nobody has tested them with a class.
 
 ## Where it goes
 
-Chapter 8 fills the other two numbers of the bag. Chapter 14 comes back to stores beside a town and asks who must be told. What nitrate does in a lake is told in Volume E2, and what nitrous oxide does in the air in Volume E1. The other road to nitrogen, with bacteria and without a flame, was in Chapter 4 (@sec:hab-same-end).
+Chapter 8 fills the other two numbers of the bag. Chapter 14 comes back to stores beside a town and asks who must be told. What nitrate does in a lake is told in Volume E2, and what nitrous oxide does in the air in Volume E5. The other road to nitrogen, with bacteria and without a flame, was in Chapter 4 (@sec:hab-same-end).
 
 ## Talk about it
 

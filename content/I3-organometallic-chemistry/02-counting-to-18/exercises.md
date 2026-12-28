@@ -83,10 +83,6 @@ Start from $18n = e + 2b$ and find the bonds between the metals.
 5. How does the formula change if the molecule has the charge $q$ and $h$ hydrogen atoms besides carbon monoxide? Derive it.
 :::
 
-::: figure fig:ctn-answer-cluster {fig=i3-02-answer-cluster width=1}
-For @exr:ctn-three-clusters, question 4. Two ways to put five atoms together.
-:::
-
 ::: exercise exr:ctn-two-chlorides {level=2 kind=computation}
 In $\ce{Rh2Cl2(CO)4}$ two rhodium atoms share two chlorides as bridges, and each metal has two carbon monoxide.
 

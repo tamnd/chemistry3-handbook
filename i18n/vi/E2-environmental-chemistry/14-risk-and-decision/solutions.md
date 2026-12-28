@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: solution exr:jdg-ledger-of-a-limit
 *Đo được:* 1, 4 và 7. *Tính ra:* 2 và 5. *Còn tranh luận:* 3 và 6. Hệ số mười là một thoả thuận cho trường hợp ta không biết, và trẻ em có phản ứng mạnh hơn không thì tuỳ từng chất.
 
-Câu 8 không hợp với cột nào. Nó không nói điều gì *đang là*. Nó nói điều gì sẽ phải là. Đó là một quyết định, và nó đứng bên dưới cuốn sổ, kèm ngày tháng và tên người.
+Câu 8 không hợp với cột nào. Nó không nói mọi thứ *đang* thế nào. Nó nói mọi thứ phải thế nào. Đó là một quyết định, và nó đứng bên dưới cuốn sổ, kèm ngày tháng và tên người.
 :::
 
 ## Hai ý cùng một lúc
@@ -61,7 +61,7 @@ Câu 8 không hợp với cột nào. Nó không nói điều gì *đang là*. N
 ::: solution exr:jdg-below-detection
 1. Bạn biết là có ít hơn khoảng 0,5 µg/L. Bạn không biết đó là 0,4 hay không có gì, và cũng không biết mục tiêu 0,004 có đạt hay không.
 2. $0{,}5/0{,}004 = 125$ lần.
-3. Không ai chứng tỏ được rằng mình giữ đúng luật, và cũng không ai chứng tỏ được rằng có người phạm luật. Các nhà máy sẽ phải xây thêm mà không bao giờ thấy được việc ấy có ích không. Trong phần lớn nước ngầm có nhiều arsenic hơn mức đó, vậy gần như tất cả sẽ vượt giới hạn.
+3. Không ai chứng tỏ được rằng mình giữ đúng luật, và cũng không ai chứng tỏ được rằng có người phạm luật. Các nhà máy sẽ phải xây thêm mà không bao giờ thấy được việc ấy có ích không. Phần lớn nước ngầm có nhiều arsenic hơn mức đó, vậy gần như tất cả sẽ vượt giới hạn.
 4. Nó nói mọi thứ nên đi về hướng nào, và sức khoẻ sẽ đòi hỏi gì nếu không có chi phí và không có giới hạn của phép đo. Ai đặt ra một con số cao hơn thì phải nói vì sao.
 :::
 
@@ -164,7 +164,7 @@ Từ mang quá nhiều là *trọn vẹn* trong câu thứ nhất, *điều gì*
 
 **Câu thứ nhất.** Ở 28 km, công thức cho $8{,}1\times 10^{12}$ trong một xentimét khối, và ở 20 km là $8{,}2\times 10^{12}$. Với các giá trị đã làm tròn này, mười lát là 6; 19; 49; 95; 121; 131; 122; 77; 30 và 2 DU. Cộng lại là 652 DU, so với 257 đo được. Ngọn đồi ở gần đúng độ cao, còn lượng thì lớn hơn gấp đôi. Vậy oxygen và ánh sáng làm ra tầng ozone, và có thứ gì khác lấy đi một phần của nó (@sec:ozn-twice). *Cuốn sổ:* đo được là 257 DU và các hằng số của phản ứng; tính ra là 652 DU và các giá trị của $J$; còn tranh luận là độ cao của ngọn đồi từ đâu mà có. *Tốt hơn:* "Ánh sáng mặt trời và oxygen làm ra tầng ozone, còn những chất khác và gió quyết định nó dày bao nhiêu."
 
-**Câu thứ hai.** $5{,}35\times\ln(425{,}6/278) = 2{,}28$ W/m². Chỉ số ấy có 2,37, tức là nhiều hơn 4 phần trăm, vì nó dùng một công thức dài hơn. Đó là khoảng một phần trăm của 240 W/m². *Cuốn sổ:* đo được là các lượng trong không khí và trong băng; tính ra là sức đẩy; còn tranh luận là cuối cùng từ đó suy ra bao nhiêu độ. *Tốt hơn:* "Lượng carbon dioxide thêm vào từ năm 1750 cho Trái Đất nhiều hơn ánh sáng mặt trời khoảng một phần trăm."
+**Câu thứ hai.** $5{,}35\times\ln(425{,}6/278) = 2{,}28$ W/m². Chỉ số ấy có 2,37, tức là nhiều hơn 4 phần trăm, vì nó dùng một công thức dài hơn. Đó là khoảng một phần trăm của 240 W/m². *Cuốn sổ:* đo được là các lượng trong không khí và trong băng; tính ra là sức đẩy; còn tranh luận là cuối cùng từ đó suy ra bao nhiêu độ. *Tốt hơn:* "Lượng carbon dioxide thêm vào từ năm 1750 cho Trái Đất thêm một phần bằng khoảng một phần trăm của ánh sáng mặt trời."
 
 **Câu thứ ba.** Methane ở lại $5324/575 = 9{,}3$ năm. Sau mười ngày còn lại $\mathrm{e}^{-10/4} = 8$ phần trăm sulfate. Sau mười năm còn lại $\mathrm{e}^{-10/9{,}3} = 34$ phần trăm methane. *Cuốn sổ:* đo được là các lượng trong không khí; tính ra là hai khoảng thời gian; còn tranh luận là màn sương sulfate đã che đi bao nhiêu phần ấm lên. *Tốt hơn:* "Giảm lưu huỳnh làm sạch không khí trong vài tuần, còn giảm methane có tác dụng trong mười đến hai mươi năm."
 

@@ -68,6 +68,8 @@ The ranges of pages are a guess until the drafts of a volume are built; after th
 | [T1](T-technology.md#t1-chemical-engineering-principles) Chemical Engineering Principles | 634 | 56 | Counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3). |
 | [T2](T-technology.md#t2-transport-phenomena-and-unit-operations) Transport Phenomena and Unit Operations | 606 | 54 | Counted in the draft of the whole volume: 12 chapters 514, front matter 14, back matter 22, solutions 54, index 2 (docs/plan/volumes/T2.md, section 2.3). |
 | [T3](T-technology.md#t3-green-chemistry) Green Chemistry | 556 | 46 | Counted in the draft of the whole volume: 12 chapters 470, front matter 16, back matter 22, solutions 46, index 2 (docs/plan/volumes/T3.md, section 2.3). |
+| [T4](T-technology.md#t4-industrial-chemistry) Industrial Chemistry | 706 | 64 | Counted in the draft of the whole volume: 14 chapters 594, front matter 16, back matter 30, index 2, solutions 64 (docs/plan/volumes/T4.md, section 2.3). |
+| [T6](T-technology.md#t6-chemical-reaction-engineering) Chemical Reaction Engineering | 640 | 59 | From four built chapters: Chapters 1, 4, 7 and 9 have 164 pages where the plan had 168, so 13 chapters 540, front matter 16, back matter 22, solutions 59 from the words of these four, index 3; to be counted once more in the draft of the whole volume (docs/plan/volumes/T6.md, section 2.3). |
 <!-- /gen -->
 
 The year field of an undergraduate volume says when a student usually reads it. Inside the undergraduate level, a prerequisite never has a larger year than the volume.

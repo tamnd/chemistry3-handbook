@@ -65,10 +65,10 @@ What @eq:wtn-cap makes of a drop, against its true angle, for three volumes. The
 
 | true angle | 10 mm³: foot, height | from the formula | 50 mm³: foot, height | from the formula |
 | ------- | ----------------- | ------- | ----------------- | ------- |
-| 30° | 5.8 mm, 0.7 mm | 28° | 10.3 mm, 1.1 mm | 24° |
+| 30° | 5.8 mm, 0.7 mm | 28° | 10.2 mm, 1.1 mm | 24° |
 | 60° | 4.4 mm, 1.2 mm | 57° | 7.7 mm, 1.9 mm | 52° |
 | 90° | 3.5 mm, 1.6 mm | 85° | 6.2 mm, 2.5 mm | 78° |
-| 105° | 3.1 mm, 1.8 mm | 99° | 5.6 mm, 2.8 mm | 90° |
+| 105° | 3.1 mm, 1.8 mm | 99° | 5.5 mm, 2.8 mm | 90° |
 | 120° | 2.6 mm, 2.0 mm | 113° | 4.9 mm, 3.0 mm | 102° |
 | 160° | 1.5 mm, 2.3 mm | 144° | 3.4 mm, 3.5 mm | 128° |
 

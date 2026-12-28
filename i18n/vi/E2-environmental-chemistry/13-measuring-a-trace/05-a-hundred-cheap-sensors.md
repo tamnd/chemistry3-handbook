@@ -81,7 +81,7 @@ Trong phép thử, độ lệch chung là 4,8 µg/m³, và độ phân tán quan
 :::
 
 ::: figure fig:trc-many {fig=e2-13-many-wrong width=1}
-Sai số điển hình của trung bình của $n$ cái hộp. Các chấm trên là hộp như lúc mua về, và chúng dừng lại ở độ lệch chung. Các chấm dưới là hộp đã hiệu chỉnh, và chúng tiếp tục giảm. Mỗi chấm là một trò chơi gồm 4000 lần rút từ các cặp đã đo, và các đường là @eq:trc-mean. Cả hai thang đều đi theo số lần nhân.
+Sai số điển hình của trung bình của $n$ cái hộp. Các chấm trên là hộp như lúc mua về, và chúng dừng lại ở độ lệch chung. Các chấm dưới là hộp đã hiệu chỉnh, và chúng tiếp tục giảm. Mỗi chấm là một trò chơi gồm 4000 lần rút từ các cặp đã đo, và các đường là @eq:trc-mean. Trên cả hai thang, mỗi bước là một lần nhân.
 :::
 
 Hãy so sánh hai cách chữa. Thêm chín mươi chín cái hộp nữa đưa sai số từ 8,8 xuống 4,9. Một cái hộp bên cạnh trạm trong vài tháng, cùng công thức rút ra từ đó, đưa nó xuống 2,5. *Một người hàng xóm nói đúng đáng giá hơn một trăm người đồng ý với nhau.*

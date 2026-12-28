@@ -13,7 +13,7 @@ Chương nào cũng có danh sách kí hiệu của mình trong phần tóm tắ
 | Kí hiệu | Ý nghĩa và đơn vị | Gặp lần đầu |
 | :------------ | :------------------------------------------------------ | :------------------ |
 | $m$ | lượng chứa của một hộp, g hoặc Tg | @def:wdg-box |
-| $S$ | nguồn, khối lượng trong một thời gian | @def:wdg-residence-time |
+| $S$ | nguồn, khối lượng trong một đơn vị thời gian | @def:wdg-residence-time |
 | $\tau$ | thời gian lưu, ngày hoặc năm | @def:wdg-residence-time |
 | $t_{1/2}$ | chu kì bán huỷ ở một nơi được nêu rõ | @def:mvl-persistence |
 | $K_\mathrm{aw}$ | nồng độ trong không khí chia cho nồng độ trong nước, không có đơn vị | @eq:mvl-kaw |
@@ -22,7 +22,7 @@ Chương nào cũng có danh sách kí hiệu của mình trong phần tóm tắ
 | $K_\mathrm{H}$ | hằng số của định luật Henry. Lần nào cũng hãy nhìn đơn vị của nó | @law:mvl-henry |
 | $K_\mathrm{a}$, $K_\mathrm{sp}$ | hằng số của một acid, tích số tan | @def:pro-ka, @law:sto-ksp |
 | $[\ce{X}]$ | nồng độ của X, bằng mol/L trong nước và bằng số phân tử trong 1 cm³ trong không khí | @eq:atm-lifetime |
-| $J$ | phần mà ánh sáng tách ra trong một giây, 1/s | @eq:ozn-make |
+| $J$ | phần số phân tử bị ánh sáng tách ra trong một giây, 1/s | @eq:ozn-make |
 | M | một phân tử bất kì của không khí, mang năng lượng đi | @eq:ozn-build |
 | $\Delta F$ | cưỡng bức bức xạ, W/m² | @def:ghg-forcing |
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.62pt" height="218.88pt" viewBox="0 0 370.62 218.88">
 <!-- figure m2-06-strips-to-slide from figs/M2/m2-06-why-salt-splits-flat.py, function strips; fig:hld-strips -->
-<metadata id="m3-figure">{"name": "m2-06-strips-to-slide", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "strips", "labels": ["fig:hld-strips"], "sha256": "03ef713f96310f7d7edc9ee2221c4716ff3aa8c90c782789c915f6ff92efbfd3", "kind": "drawing", "alt": "Four strips to copy. Two strips for salt with plus and minus signs in turn, and two strips for a metal with equal round marks. All marks have the same distance, and a ruler in quarters of a step stands under the first pair."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-strips-to-slide", "source": "figs/M2/m2-06-why-salt-splits-flat.py", "function": "strips", "labels": ["fig:hld-strips"], "sha256": "b3e0651709bebbaf7d59a7b901ae2b1dcf2c9750b4778f154db3966048aaac11", "kind": "drawing", "alt": "Four strips to copy. Two strips for salt with plus and minus signs in turn, and two strips for a metal with equal round marks. All marks have the same distance, and a ruler in quarters of a step stands under the first pair."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

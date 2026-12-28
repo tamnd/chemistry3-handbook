@@ -27,7 +27,7 @@ reviewed_by: ""
 | 13 | dưới giới hạn của lần tìm đầu tiên đã có bao nhiêu PFOA, và vì sao các lượng đã giảm; tính thế nào với những danh sách có chỗ trống; các cảm biến rẻ tiền làm việc tốt đến đâu ở những nơi khác |
 | 14 | điều gì xảy ra dưới những liều thấp nhất đã nghiên cứu, với chì và với arsenic |
 
-Hãy đọc cột ấy từ trên xuống dưới. Có hai kiểu trở đi trở lại. Kiểu thứ nhất là *liều nhỏ*: ở các Chương 5, 9, 10 và 14, người ta biết tác hại ở lượng lớn, còn đoạn từ đó xuống các lượng nhỏ thì do kẻ ra chứ không đo được. Với những mảnh nhựa nhỏ của Chương 11 thì ngay cả nửa đầu cũng còn mở: chưa ai biết chúng có gây hại hay không. Kiểu thứ hai là *thời gian*: ở các Chương 1, 3, 6, 7 và 12, thí nghiệm kéo dài hơn tuổi thọ của một thiết bị, và nhiều khi dài hơn cả đời người đọc số của nó.
+Hãy đọc cột ấy từ trên xuống dưới. Có hai kiểu trở đi trở lại. Kiểu thứ nhất là *liều nhỏ*: ở các Chương 5, 9, 10 và 14, người ta biết tác hại ở lượng lớn, còn đoạn từ đó xuống các lượng nhỏ là do người ta kẻ ra chứ không phải đo được. Với những mảnh nhựa nhỏ của Chương 11 thì ngay cả nửa đầu cũng còn mở: chưa ai biết chúng có gây hại hay không. Kiểu thứ hai là *thời gian*: ở các Chương 1, 3, 6, 7 và 12, thí nghiệm kéo dài hơn tuổi thọ của một thiết bị, và nhiều khi dài hơn cả đời người đọc số của nó.
 
 ## Không ai đo được chúng {#sec:e2-nobody-measures}
 

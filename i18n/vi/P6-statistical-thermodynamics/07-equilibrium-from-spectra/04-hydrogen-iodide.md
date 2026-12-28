@@ -45,7 +45,7 @@ Bodenstein có 52,9.
 Các phần của $K$ cho hydrogen iodide ở 427 °C, vẽ thành các bước trên một trục của các thừa số. Hai phần lớn gần như triệt tiêu nhau.
 :::
 
-Thêm một lời về $\ce{I2}$. Nó có rất nhiều trạng thái quay mở cửa, vì nó nặng và dài. Đó là lí do vế đầu không nghèo, dù các khối lượng nói cho HI. Một phân tử nặng thì có nhiều trạng thái, dù ở đâu.
+Thêm một lời về $\ce{I2}$. Nó có rất nhiều trạng thái quay đang mở, vì nó nặng và dài. Đó là lí do vế đầu không nghèo, dù các khối lượng đứng về phía HI. Một phân tử nặng thì có nhiều trạng thái, dù ở đâu.
 
 ## Khoảng hở từ đâu ra? {#sec:keq-hand-or-full}
 
