@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-Take out your prediction. Iron holds five, because $8 + 10 = 18$. And cobalt? The sum gives four and a half. If you wrote "two cobalt atoms share the ninth", you have found by yourself what stands in this chapter as Section 1.
+Take out your prediction. Iron holds five, because $8 + 10 = 18$. And cobalt? The sum gives four and a half. If you wrote "two cobalt atoms share the ninth pair", you have found by yourself what stands in this chapter as Section 1.
 
 The heap of the first page has an order now. In five of the six the metal has 18 electrons round it, and the pairs are there because a metal of an odd group has one left over. Vanadium has 17, because its partner finds no place.
 
