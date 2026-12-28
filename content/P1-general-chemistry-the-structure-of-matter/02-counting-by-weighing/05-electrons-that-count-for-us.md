@@ -44,10 +44,10 @@ At the other pencil water gives electrons away, and oxygen forms. We do not need
 One loop. The number of electrons that go in on the left, in any time, is the number that comes out on the right and passes the meter. In the water ions move, and they carry the same charge.
 :::
 
-@fig:mol-battery-setup has the whole thing on a table. A tube stands over the negative pencil, with its open end under water. It is the barrel of a plastic syringe. The hydrogen rises in it and pushes the water down, and the scale shows the volume.
+@fig:mol-battery-setup has the whole thing on a table. There the meter does not stand in the loop itself. Five resistors stand there, side by side, with 20 ohm together, and the meter reads the voltage across them. Divide this voltage by 20 ohm, and you have the current. A tube stands over the negative pencil, with its open end under water. It is the barrel of a plastic syringe. The hydrogen rises in it and pushes the water down, and the scale shows the volume.
 
 ::: figure fig:mol-battery-setup {fig=p1-02-battery-setup width=1}
-A battery, a meter, a tube with a scale, and two pencils in water. Only the negative pencil is under the tube. The oxygen of the other one goes into the air.
+A battery, five resistors with a meter across them, a tube with a scale, and two pencils in water. Only the negative pencil is under the tube. The oxygen of the other one goes into the air.
 :::
 
 ::: remark rem:mol-battery-not-yet (Please do not build it from this page)

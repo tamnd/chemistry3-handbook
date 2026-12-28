@@ -14,7 +14,7 @@ Think of a rule as a sieve between the factory and the shop (@fig:gwr-two-sieves
 
 The first sieve has a list. What stands on it is stopped, and everything else falls through. Somebody has to show that a substance does harm before its name is written there. The burden lies on the public, or on those who are already ill.
 
-The second sieve asks for papers. Nothing falls through without data. The burden lies on the one who wants to sell. In the chemicals law of the European Union the heading of one article says it in five words: "No data, no market" [@eureach2014].
+The second sieve asks for papers. Nothing falls through without data. The burden lies on the one who wants to sell. In the chemicals law of the European Union, of 2006, the heading of one article says it in five words: "No data, no market" [@eureach2014]. We read the text as it stood in April 2014. The law has exceptions, for example for what is used in medicines.
 
 ::: figure fig:gwr-what-passes {fig=t3-12-what-passes width=1}
 Twenty invented substances and two rules. A cross does harm and a dot does none. A dashed ring means that nobody has tested it.
@@ -45,9 +45,9 @@ Below one tonne a year, a maker or importer does not have to register. Above one
 
 The step is a compromise, and one can see its soft place. Two hundred substances with 900 kg each are 180 tonnes, and no set of data is asked for. Nor does the sum say where the tonnes go. A tonne in a closed pipe and a tonne in a cream for children weigh the same.
 
-Other countries have drawn their lines in other places. In the United States a firm must give a notice before it makes a *new* substance. A list holds what is in use, with more than 83,000 entries [@epatsca2026]. A list of this kind only says that a substance is there. It is no list of what has been tested.
+Other countries have drawn their lines in other places. In the United States a law of 1976 asks a firm for a notice before it makes a *new* substance. It was renewed in 2016. A list holds what has been made or brought in for sale, with more than 83,000 entries [@epatsca2026]. A list of this kind only says that a substance is there. It is no list of what has been tested.
 
-A buyer has a right as well. In the European Union you may ask the seller of a thing whether it holds a substance from a list of high concern. An answer has to come within 45 days [@eureachregistration2026]. It costs nothing but a letter.
+A buyer has a right as well. In the European Union a buyer can ask the seller of a thing about substances of high concern. When one of them is more than 0.1 percent of the mass, the same law gives the seller 45 days to answer, without a fee (Article 33) [@eureach2014]. The page of the Commission names the 45 days too [@eureachregistration2026]. It costs nothing but a letter.
 
 ## Data come from tests {#sec:gwr-data-from-tests}
 

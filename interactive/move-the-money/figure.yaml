@@ -25,10 +25,10 @@ readout:
     label: {en: "0.1 million more for B would save", vi: "Thêm 0,1 triệu cho B sẽ cứu"}
     digits: 2
 say:
-  toA:
+  to-a:
     en: "The next bit of money does more in A. Move the share to the right."
     vi: "Đồng tiền tiếp theo có ích hơn ở A. Hãy dời phần tiền sang bên phải."
-  toB:
+  to-b:
     en: "The next bit of money does more in B. Move the share to the left."
     vi: "Đồng tiền tiếp theo có ích hơn ở B. Hãy dời phần tiền sang bên trái."
   top:
@@ -42,12 +42,12 @@ checks:
   - in: {money: 10, share: 57}
     out: {lives: 46.80781846444, nextA: 0.1961377033456, nextB: 0.2018042394097, say: top}
   - in: {money: 10, share: 30}
-    out: {lives: 42.49974175528, nextA: 0.482420905364, nextB: 0.1286760641642, say: toA}
+    out: {lives: 42.49974175528, nextA: 0.482420905364, nextB: 0.1286760641642, say: to-a}
   - in: {money: 10, share: 80}
-    out: {lives: 44.30737918674, nextA: 0.09111753932207, nextB: 0.2960805213769, say: toB}
+    out: {lives: 44.30737918674, nextA: 0.09111753932207, nextB: 0.2960805213769, say: to-b}
   - in: {money: 2, share: 100}
     out: {lives: 19.4633152387, nextA: 0.6732726096473, nextB: 0.4132136544596, say: all}
   - in: {money: 20, share: 0}
-    out: {lives: 24.10815016632, nextA: 1.31135598072, nextB: 0.01474098116018, say: toA}
+    out: {lives: 24.10815016632, nextA: 1.31135598072, nextB: 0.01474098116018, say: to-a}
   - in: {money: 5, share: 79}
     out: {lives: 33.29248493246, nextA: 0.3514791224752, nextB: 0.3468751033138, say: top}

@@ -1,0 +1,16 @@
+key: patterson1939
+type: article
+authors: [A. L. Patterson]
+title: The Scherrer Formula for X-Ray Particle Size Determination
+journal: Physical Review
+volume: 56
+number: 10
+pages: 978-982
+year: 1939
+doi: 10.1103/physrev.56.978
+url: https://doi.org/10.1103/physrev.56.978
+accessed: 2026-12-28
+open: false
+note: "Only the title and the record at Crossref were read."
+uses:
+  M2/05: "That the rule for the width carries the name of Scherrer."

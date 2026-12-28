@@ -13,7 +13,7 @@ Cách lập một cái bảng và cách thử lại nó. Bốn dụng cụ ở b
 :::
 
 1. *Mọi thứ chỉ xử sự theo vài cách.* Một mũi tên nằm trên trục, một bánh xe quay quanh trục và một cặp mũi tên nằm ngang cho ba hàng của ammonia (@sec:chr-three-things). Một hàng là một cách xử sự, một cột là một phép, và con số cho biết xảy ra chuyện gì (@def:chr-table).
-2. *Mỗi phép đều để yên trung bình trên mọi phép* (@der:chr-mean-is-fixed). Cái gì không đứng yên thì bị xoá sạch (@prop:chr-mean-is-zero). Điều này đã chứng minh cho mọi nhóm.
+2. *Mỗi phép đều để yên trung bình trên mọi phép* (@der:chr-mean-is-fixed). Cái gì không đứng yên thì bị xoá sạch (@prop:chr-mean-is-zero). Điều này đã được chứng minh cho mọi nhóm.
 3. *Vì thế mọi hàng, trừ hàng toàn số 1, cộng lại bằng không*, nếu bạn đếm các phép chứ không đếm các lớp (@pit:chr-classes-count).
 4. *Các hàng vuông góc với nhau, và mỗi hàng dài $\sqrt h$* (@prop:chr-right-angles). Với ammonia, bạn đã kiểm tra bằng tay. Với mọi nhóm, phần chứng minh ở trang không bắt buộc, chỉ còn một chỗ hổng đã được gọi tên ở đó.
 5. *Có bao nhiêu lớp thì có bấy nhiêu hàng, và bình phương của cột thứ nhất cộng lại bằng $h$* (@prop:chr-squares-add-to-h). Điều này ta nêu ra, và đã kiểm tra cho mười lăm bảng.

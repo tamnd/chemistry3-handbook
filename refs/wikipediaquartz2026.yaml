@@ -1,0 +1,11 @@
+key: wikipediaquartz2026
+type: web
+title: "Quartz"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Quartz
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the two space groups P3(1)21 and P3(2)21 of quartz below 573 °C, and that crystals of both hands grow, often twinned. The papers that the page cites were not opened."
+uses:
+  M2/02: "Quartz comes in two hands, with two space groups."

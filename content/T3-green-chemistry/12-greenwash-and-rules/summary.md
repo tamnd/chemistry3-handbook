@@ -14,7 +14,7 @@ The whole volume on one page. In the middle a thing with its line and its heap. 
 - Ask for the job, and climb the ladder: a cousin, another family, another way, no job at all (@sec:gwr-ladder).
 - Greenwashing needs no lie (@def:gwr-greenwashing).
 - Five questions take a claim apart: what, compared with what, where and when, who says so, and what is not said (@rem:gwr-five-questions).
-- In the European Union a new list of forbidden claims applies from 27 September 2026 (@sec:gwr-law). A forbidden claim does not prove a bad product (@rem:gwr-forbidden-is-not-proved).
+- In the European Union new lines on a list of unfair claims to consumers apply from 27 September 2026 (@sec:gwr-law). A forbidden claim does not prove a bad product (@rem:gwr-forbidden-is-not-proved).
 - Less for each piece can be more in all (@ex:gwr-less-of-what).
 
 ## The formulas and their limits
@@ -42,5 +42,5 @@ This chapter has no new symbol. "ODP tonnes" are tonnes of a gas times its harm 
 2. Which mistake does each of the two sieves make?
 3. Why does a good substitute for the machine deserve more tests, and not fewer?
 4. Say the five questions for a claim without looking.
-5. Which claim about the climate does the directive forbid for a product, and which one may a firm still make?
+5. Which claim about the climate stands on the list of the directive, and what do its reasons say about the payment?
 6. A bottle counts 40 percent less, and twice as many are sold. More or less in all?

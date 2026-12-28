@@ -1,0 +1,11 @@
+key: cod9009767
+type: web
+title: "Crystallography Open Database, entry 9009767: iron oxide Fe0.925O"
+publisher: Crystallography Open Database
+year: 1996
+url: https://www.crystallography.net/cod/9009767.html
+accessed: 2026-12-28
+open: true
+note: "F m -3 m, a = 4.3064 Å, 298 K. Iron fills 87 percent of one place and 2.75 percent of another. The entry takes them from H. Fjellvåg, F. Grønvold, S. Stølen and B. C. Hauback, Journal of Solid State Chemistry 124, 1996, pages 52 to 57. The file may be used if the paper is named."
+uses:
+  M2/02: "A record with places that are only partly filled."

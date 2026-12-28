@@ -824,7 +824,7 @@
     vi: dấu hiệu cảnh báo trong cấu trúc
   forms:
     en: [structural alerts]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/02-warnings-in-a-formula
   prerequisites: [functional-group, hazard]
 - id: predictive-value
   term:
@@ -832,7 +832,7 @@
     vi: giá trị dự báo của phép thử
   forms:
     en: [predictive value, predictive values]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/04-what-a-test-is-worth
   prerequisites: []
 - id: functional-unit
   term:
@@ -1028,7 +1028,7 @@
   term:
     en: Ostwald process
     vi: quá trình Ostwald
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/01-a-millisecond-on-platinum
   prerequisites: [haber-bosch-process, catalyst]
 - id: fertilizer-grade
   term:
@@ -1036,19 +1036,19 @@
     vi: chỉ số N-P-K của phân bón
   forms:
     en: [grades of a fertilizer]
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/03-three-numbers-on-a-bag
   prerequisites: [ostwald-process]
 - id: reactive-nitrogen
   term:
     en: reactive nitrogen
     vi: nitơ hoạt động
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/04-from-air-to-plate
   prerequisites: [haber-bosch-process]
 - id: nitrogen-use-efficiency
   term:
     en: nitrogen use efficiency
     vi: hiệu suất sử dụng đạm
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/05-what-gets-away
   prerequisites: [reactive-nitrogen]
 - id: contact-process
   term:
@@ -1150,13 +1150,13 @@
     vi: nhóm BTX (benzene, toluene, xylene)
   forms:
     en: [BTX]
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/01-three-rings
   prerequisites: [steam-cracking, coal-tar]
 - id: cumene-process
   term:
     en: cumene process
     vi: quá trình cumene
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/03-two-products-from-one
   prerequisites: [btx, co-product]
 - id: c1-chemistry
   term:

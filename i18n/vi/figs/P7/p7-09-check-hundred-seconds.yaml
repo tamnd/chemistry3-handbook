@@ -1,0 +1,6 @@
+"time": "thời gian"
+"current": "dòng điện"
+"1 s, 60 µA": "1 s, 60 µA"
+"9 s, ? µA": "9 s, ? µA"
+"? s, 12 µA": "? s, 12 µA"
+"The current in microamperes against the time from 0 to 40 seconds. The curve falls like one over the root of the time. Three dots: 1 second and 60 microamperes; 9 seconds and a question mark for the current; a question mark for the time and 12 microamperes. The upright axis has no numbers.": "Dòng điện tính bằng micrôampe theo thời gian từ 0 đến 40 giây. Đường cong giảm như một chia căn bậc hai của thời gian. Có ba chấm: 1 giây và 60 micrôampe; 9 giây và dấu hỏi thay cho dòng điện; dấu hỏi thay cho thời gian và 12 micrôampe. Trục đứng không ghi số."

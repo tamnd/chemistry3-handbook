@@ -48,7 +48,7 @@ The calibration of 1972: the line that Ross and Frolen give, drawn from their th
 
 Ross and Frolen used eleven substances. Two were pure hydrocarbons with 36 and with 94 carbon atoms, and here the molar mass is simply counted from the formula: 506 and 1320 g/mol. Nine were narrow fractions of polyethylene. Their masses came from the osmotic pressure and from the light, one method beside the other. Through all of this they laid the curve
 
-$$ \log M = 7.4 + 0.106\,v - 0.0051\,v^2 , $$ {#eq:avg-calibration}
+$$ \log M = \qty{7.4}{} + \qty{0.106}{}\,v - \qty{0.0051}{}\,v^2 , $$ {#eq:avg-calibration}
 
 with $v$ in counts and $M$ in g/mol [@ross1972].
 

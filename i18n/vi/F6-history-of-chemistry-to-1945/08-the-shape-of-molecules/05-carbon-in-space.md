@@ -53,7 +53,7 @@ Bốn nhóm khác nhau A, B, C, D trên hình vuông: hãy hỏi ai ngồi đố
 Với bốn nhóm khác nhau, hình tứ diện có hai dạng. Chúng khác nhau thế nào? Hãy nhìn @fig:smo-swap và đổi chỗ hai đỉnh cho nhau.
 
 :::: figure fig:smo-swap {fig=f6-08-swap-two-corners width=1 interactive=swap-two-corners}
-Một nguyên tử carbon với bốn láng giềng khác nhau. Sau một lần đổi chỗ, bạn có dạng gương. Sau lần đổi thứ hai, với bất kì hai đỉnh nào, bạn lại có dạng đầu. Trên web, bạn chọn hai đỉnh để đổi và xoay kết quả.
+Một nguyên tử carbon với bốn láng giềng khác nhau. Sau một lần đổi chỗ, bạn có dạng gương. Sau lần đổi thứ hai, với bất kì hai đỉnh nào, bạn lại có dạng đầu. R là đỏ, B là xanh lam, G là xanh lục, Y là vàng (chữ đầu của từ tiếng Anh). Trên web, bạn chọn hai đỉnh để đổi và xoay kết quả.
 ::::
 
 Một lần đổi dẫn sang dạng kia, và chọn hai đỉnh nào cũng thế. Lần đổi thứ hai dẫn trở về. Chỉ có hai dạng này, và chúng quan hệ với nhau như hai bàn tay của bạn. Bây giờ hãy xem điều gì xảy ra khi trong bốn nhóm có hai nhóm giống nhau. Đổi chỗ hai nhóm ấy. Chẳng có gì thay đổi! Nhưng một lần đổi luôn cho dạng gương. Vậy vật ấy *chính là* dạng gương của nó, và chỉ có một dạng.

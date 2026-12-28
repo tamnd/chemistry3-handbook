@@ -148,7 +148,7 @@ A rule forbids each substance for which a quick test says "yes". Of all new subs
 - *(b)* How much do these trees bind in the first year? Compare with the parcels of that year.
 - *(c)* List at least four things that were not counted.
 - *(d)* What does the directive of 2024 say about such a claim to consumers?
-- *(e)* Write a sentence that the firm may print and that is true.
+- *(e)* Write a true sentence for the box that says what was counted and hides nothing.
 :::
 
 ::: exercise exr:gwr-two-countries {level=3 kind=context}

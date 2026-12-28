@@ -12,9 +12,9 @@ from chb.figlib import FULL, figure, tint
 ROWS = [("clay", "modelling clay"), ("toothpicks", "toothpicks"), ("pipe-cleaner", "pipe cleaners"), ("dry-beans", "dry beans"),
         ("sugar", "sugar"), ("salt", "table salt"), ("butter", "butter"), ("vegetable-oil", "vegetable oil"), ("carrot", "carrot"),
         ("turmeric", "turmeric"), ("vinegar", "vinegar, 5\\%"), ("fruit", "a lemon"), ("soap", "plain hand soap"),
-        ("coffee-filter", "coffee filters"), ("rubber-band", "rubber bands"), ("paper-bag", "paper bag"),
+        ("coffee-filter", "coffee filters"), ("rubber-band", "rubber bands"), ("paper-bag", "paper bag, plastic jar"),
         ("polarising-film", "polarising film"), ("measuring-jug", "measuring jug"), ("safety-glasses", "safety glasses")]
-REST = {"water", "warm-water"}
+REST = {"water", "warm-water", "scissors", "plastic-jar"}
 USED_AGAIN = {"safety-glasses", "measuring-jug", "polarising-film"}
 STUFF = materials()
 assert set(STUFF) == REST | {key for key, _ in ROWS}, set(STUFF) ^ (REST | {key for key, _ in ROWS})
@@ -30,8 +30,9 @@ def total(key: str) -> str:
     return f"{math.ceil(round(amount / step, 6)) * step} {'' if unit.startswith('piece') else unit}".strip()
 
 
-MORE = [("kitchen scale", [6, 12]), ("phone or tablet on its battery", [6]), ("paper and scissors", [10])]
-TABLE = [(name, sorted(STUFF[key]), total(key)) for key, name in ROWS] + [(name, chs, "") for name, chs in MORE]
+MORE = [("kitchen scale", [6, 12]), ("phone or tablet on its battery", [6]), ("paper and scissors", sorted({10} | set(STUFF["scissors"])))]
+assert list(STUFF["paper-bag"]) == list(STUFF["plastic-jar"]) == [12] and total("paper-bag") == total("plastic-jar") == "1"
+TABLE = [(name, sorted(STUFF[key]), "1 each" if key == "paper-bag" else total(key)) for key, name in ROWS] + [(name, chs, "") for name, chs in MORE]
 assert {ch for _, chs, _ in TABLE for ch in chs} == set(CHAPTERS)
 DX, DY = 0.72, 0.41
 

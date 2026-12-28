@@ -1,0 +1,11 @@
+key: cod9007457
+type: web
+title: "Crystallography Open Database, entry 9007457: sodium fluoride"
+publisher: Crystallography Open Database
+year: 1961
+url: https://www.crystallography.net/cod/9007457.html
+accessed: 2026-12-28
+open: true
+note: "From V. T. Deshpande, Acta Crystallographica 14, 1961, page 794. A cube of 463.40 pm at 302.75 K."
+uses:
+  M2/01: "The edge of the cube and the number of formula units; the density was computed from them."

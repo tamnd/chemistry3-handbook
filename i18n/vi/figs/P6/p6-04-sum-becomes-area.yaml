@@ -1,0 +1,8 @@
+"number $j$": "số $j$"
+"sum of the bars 0.386": "tổng các cột 0,386"
+"area 0.886": "diện tích 0,886"
+"sum of the bars 2.302": "tổng các cột 2,302"
+"area 2.802": "diện tích 2,802"
+"sum of the bars 8.362": "tổng các cột 8,362"
+"area 8.862": "diện tích 8,862"
+"Three graphs with bars under half a bell. For a = 1 there are three bars, and much of the area is empty: sum 0.386, area 0.886. For a = 0.1 there are nine: 2.302 and 2.802. For a = 0.01 thirty narrow steps nearly fill the area: 8.362 and 8.862.": "Ba đồ thị có các cột dưới nửa quả chuông. Với a = 1 có ba cột, và phần lớn diện tích còn trống: tổng 0,386, diện tích 0,886. Với a = 0,1 có chín cột: 2,302 và 2,802. Với a = 0,01, ba mươi bậc hẹp gần như lấp đầy diện tích: 8,362 và 8,862."

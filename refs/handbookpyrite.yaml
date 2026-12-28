@@ -9,3 +9,4 @@ open: true
 note: "Hardness 6 to 6.5 and density 5.018 g/cm3."
 uses:
   F6/02: "The hardness and the density of pyrite."
+  M2/01: "The measured density of pyrite."

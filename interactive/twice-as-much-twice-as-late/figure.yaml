@@ -34,12 +34,13 @@ say:
     en: "Other starts change both: the lag, and the slope of the steep part."
     vi: "Tốc độ khơi mào khác làm thay đổi cả hai: thời gian trễ và độ dốc của phần dốc."
 # The lag is 2 A / R_i, and the slope is 62 * 2.15 * sqrt(R_i / 8.8e6), worked out by hand from the rate constants of the section.
+# Computed a second time by an own program with thirty digits.
 checks:
   - in: {guard: 0, starts: 2}
-    out: {lag: 0, slope: 7.2, say: none}
+    out: {lag: 0.0, slope: 7.234463201799, say: none}
   - in: {guard: 1, starts: 2}
-    out: {lag: 278, slope: 7.2, say: same}
+    out: {lag: 277.7777777778, slope: 7.234463201799, say: same}
   - in: {guard: 2, starts: 2}
-    out: {lag: 556, slope: 7.2, say: parallel}
+    out: {lag: 555.5555555556, slope: 7.234463201799, say: parallel}
   - in: {guard: 1, starts: 8}
-    out: {lag: 69, slope: 14.5, say: starts}
+    out: {lag: 69.44444444444, slope: 14.4689264036, say: starts}

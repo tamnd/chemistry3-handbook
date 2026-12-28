@@ -9,3 +9,4 @@ open: true
 note: "The cell has the edges 491.34 and 540.51 pm in the space group P 32 2 1, with the places of silicon and oxygen. The entry takes them from Antao and others, Canadian Mineralogist 46, 2008, pages 1501 to 1509."
 uses:
   F7/03: "The places of the atoms for the pictures of quartz."
+  M2/05: "The computed pattern of quartz beside silica glass."

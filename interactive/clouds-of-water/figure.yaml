@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 2
   - key: do
-    label: {en: "Move (0 none, 1 half turn, 2 mirror in the plane of the molecule, 3 mirror across it)", vi: "Phép (0 không, 1 nửa vòng, 2 gương trong mặt phẳng phân tử, 3 gương cắt ngang)"}
+    label: {en: "Move (0 none, 1 half turn, 2 mirror in the plane of the molecule, 3 mirror across it)", vi: "Phép (0 không, 1 nửa vòng, 2 gương trong mặt phẳng của phân tử, 3 gương vuông góc với nó)"}
     min: 0
     max: 3
     step: 1
@@ -39,10 +39,10 @@ say:
     vi: "Chưa làm gì cả. Hãy chọn một phép và theo dõi các dấu."
   same:
     en: "Each sign stands where the same sign stood. The orbital gets the number 1."
-    vi: "Mỗi dấu nằm ở chỗ của dấu giống nó. Orbital nhận con số 1."
+    vi: "Mỗi dấu đứng ở nơi trước đó có cùng dấu ấy. Orbital được số 1."
   opposite:
     en: "Plus and minus have changed places. The orbital gets the number −1."
-    vi: "Dấu cộng và dấu trừ đã đổi chỗ cho nhau. Orbital nhận con số −1."
+    vi: "Dấu cộng và dấu trừ đã đổi chỗ cho nhau. Orbital được số −1."
 checks:
   - in: {level: 1, do: 0, turn: 0, tilt: 0}
     out: {cost: 32.4, sign: 1, say: none}

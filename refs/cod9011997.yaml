@@ -1,0 +1,11 @@
+key: cod9011997
+type: web
+title: "Crystallography Open Database, entry 9011997: diamond"
+publisher: Crystallography Open Database
+year: 1975
+url: https://www.crystallography.net/cod/9011997.html
+accessed: 2026-12-28
+open: true
+note: "From T. Hom, W. Kiszenick and B. Post, Journal of Applied Crystallography 8, 1975, pages 457 and 458, at 25 degrees Celsius. A cube of 356.70 pm with eight atoms."
+uses:
+  M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
