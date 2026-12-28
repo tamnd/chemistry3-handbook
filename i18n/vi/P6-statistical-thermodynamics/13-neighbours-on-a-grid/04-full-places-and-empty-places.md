@@ -1,7 +1,7 @@
 ---
 title: Chỗ đầy và chỗ trống
 source: content/P6-statistical-thermodynamics/13-neighbours-on-a-grid/04-full-places-and-empty-places.md
-source_hash: 59c944e0
+source_hash: 3d997225
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Con số đầu tiên có ở cả ba dòng, nên nó không quan trọng. Phầ
 Bạn đã biết một thế cân bằng như vậy. Khi chất lỏng và hơi cùng đứng trong một ống, không bên nào thắng (@sec:fug-flat-line). Vậy một cái lưới có năng lượng như nhau khi đầy và khi trống là một bức tranh của đường sôi.
 
 ::: figure fig:nei-liquid-vapour {fig=p6-13-grid-as-liquid-and-vapour width=1}
-Một lưới lớn ở $kT = 2{,}0\,\varepsilon_\mathrm{n}$, đọc theo hai cách. Trái: sẫm là đầy. Phần lớn các chỗ đều đầy, và có những lỗ trống, như trong một chất lỏng. Phải: nhạt là đầy. Chỉ ít chỗ đầy, đứng riêng lẻ hoặc thành những giọt nhỏ, như trong hơi.
+Một lưới lớn ở $kT = 2{,}0\,\varepsilon_\mathrm{n}$, đọc theo hai cách. Trái: sẫm là đầy. Phần lớn các chỗ đều đầy, và có những lỗ trống, như trong một chất lỏng. Phải: bây giờ các ô nhạt của hình bên trái là chỗ đầy, vẽ màu nâu. Chỉ ít chỗ đầy, đứng riêng lẻ hoặc thành những giọt nhỏ, như trong hơi.
 :::
 
 Dưới bước chuyển, tấm có hai câu trả lời. Nó có thể gần đầy, hoặc gần trống. Tỉ lệ các chỗ đầy là

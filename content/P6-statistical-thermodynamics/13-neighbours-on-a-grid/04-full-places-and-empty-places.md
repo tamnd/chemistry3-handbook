@@ -33,7 +33,7 @@ The first number stands in all three rows, so it does not matter. What is left i
 You know such a balance. When liquid and vapour stand together in a tube, no side wins (@sec:fug-flat-line). So a grid with the same energy for full and empty is a picture of the boiling line.
 
 ::: figure fig:nei-liquid-vapour {fig=p6-13-grid-as-liquid-and-vapour width=1}
-A large grid at $kT = 2.0\,\varepsilon_\mathrm{n}$, read twice. Left: dark is full. Most places are full, and there are holes, as in a liquid. Right: light is full. Few places are full, one by one or in small drops, as in a vapour.
+A large grid at $kT = 2.0\,\varepsilon_\mathrm{n}$, read twice. Left: dark is full. Most places are full, and there are holes, as in a liquid. Right: the light squares of the left picture are now the full ones, drawn brown. Few places are full, one by one or in small drops, as in a vapour.
 :::
 
 Below the change the sheet has two answers. It can be nearly full, or nearly empty. The share of full places is

@@ -49,7 +49,7 @@ And a person breathes far more than 2.6 m³ in a day, because the air that we br
 ::: example ex:nut-if-nothing-left (What if nothing left?)
 Put the person into a perfect blanket that lets no heat through. The body has 70 kg, and one kilogram of it needs about 3.5 kJ for each kelvin. This is a little less than for water, and we are mostly water. How warm would the person be after a day?
 
-$$ \Delta T = \frac{10\,000\ \mathrm{kJ}}{70\ \mathrm{kg} \times 3.5\ \mathrm{kJ/(kg\,K)}} = 41\ \mathrm{K} . $$
+$$ \Delta T = \frac{10\,000\ \mathrm{kJ}}{70\ \mathrm{kg} \times \qty{3.5}{}\ \mathrm{kJ/(kg\,K)}} = 41\ \mathrm{K} . $$
 
 *Is it sensible?* The person would have 78 °C. This is no result about a person. It says that the blanket is impossible. A living body has to give away its heat, all the time and nearly all of it.
 :::

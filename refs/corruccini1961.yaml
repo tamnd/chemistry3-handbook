@@ -1,0 +1,14 @@
+key: corruccini1961
+type: report
+authors: ["Robert J. Corruccini", "John J. Gniewek"]
+title: "Thermal Expansion of Technical Solids at Low Temperatures: A Compilation from the Literature"
+publisher: "National Bureau of Standards"
+number: "Monograph 29"
+year: 1961
+doi: "10.6028/NBS.MONO.29"
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph29.pdf
+accessed: 2026-12-28
+open: true
+note: "The tables of the elements and the alloys were read, pages 3 to 11, and the first column of the plastics. The values are in data/M3/heat-in-solids."
+uses:
+  M3/10: "The expansion of eighteen metals and other solids at 293 K, in data/M3/heat-in-solids."
