@@ -2,7 +2,7 @@
 # The way of most atoms, after the IAEA Live Chart of Nuclides (refs/iaealivechart2026): alpha, beta, beta, then five times alpha, beta, beta, alpha, beta, beta, alpha.
 inputs:
   - key: step
-    label: {en: "Step on the row that begins with uranium-238", vi: "Bước trên dãy bắt đầu từ urani-238"}
+    label: {en: "Step on the row that begins with uranium-238", vi: "Bước trên dãy bắt đầu từ uranium-238"}
     min: 1
     max: 14
     step: 1
@@ -34,7 +34,7 @@ say:
     vi: "Beta: số khối không đổi. Electron được tính là trừ 1, nên số điện tích của {name} lớn hơn 1."
   back:
     en: "After one alpha and two betas it is uranium again, now {name}. The atom is four units lighter."
-    vi: "Sau một alpha và hai beta lại là urani, bây giờ là {name}. Nguyên tử nhẹ hơn bốn đơn vị."
+    vi: "Sau một alpha và hai beta lại là uranium, bây giờ là {name}. Nguyên tử nhẹ hơn bốn đơn vị."
   last:
     en: "Lead-206 is stable. The row ends here: 8 alphas and 6 betas from 238 down to 206."
     vi: "Chì-206 bền. Dãy kết thúc ở đây: 8 alpha và 6 beta, từ 238 xuống 206."

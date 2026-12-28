@@ -85,7 +85,7 @@ A crystal of radium chloride holds a radium ion between chloride ions. At the ne
 
 And the new atom does not sit still. When a gun fires, it kicks back. The alpha particle and the daughter fly apart with equal and opposite [momentum]{.idx} $p$. The energy of motion is $p^2/2m$, so the lighter one gets more, in the ratio of the masses. Of the 4.87 MeV of radium-226 the daughter gets
 
-$$4.87\ \text{MeV}\times\frac{4}{226} = 0.086\ \text{MeV} = 86{,}000\ \text{eV}.$$
+$$\qty{4.87}{}\ \text{MeV}\times\frac{4}{226} = \qty{0.086}{}\ \text{MeV} = \qty{86000}{}\ \text{eV}.$$
 
 A chemical bond holds with a few electronvolts. So the kick is some twenty thousand times as strong as a bond, and none survives it. This is the rule of the whole volume in one line: *chemistry does not steer the decay, but the decay breaks up the chemistry.* Chapter 8 makes use of it.
 
