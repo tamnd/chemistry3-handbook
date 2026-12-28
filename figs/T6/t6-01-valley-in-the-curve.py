@@ -1,6 +1,6 @@
 """T6, Chapter 1, section 5. The curve of a reaction that makes its own helper has a valley."""
 
-from _t6 import REAL, TANK, TUBE, block, curve, mark, page, plot, says, under, words
+from _t6 import REAL, TANK, TUBE, block, curve, mark, page, plot, root, says, under, words
 from _t6_01 import BEST, FULL, OWN, figure, same, tank_need, tube_need
 
 H = 3.1
@@ -12,8 +12,7 @@ def way(c):
     page(c, FULL, H)
     top = 14
     at = plot(c, (1.6, 1.4, 9.6, 6.7), (0, 1), (0, top), (0, 0.2, 0.4, 0.6, 0.8, 1), (0, 4, 8, 12), "conversion", r"$c_0/r$, in units of $1/(kC)$")
-    start = 0.0688
-    assert abs(OWN(start) - top) < 0.05
+    start = root(lambda x: OWN(x) - top, 0.001, 0.4)
     under(c, at, lambda x: min(OWN(x), top), 0, 0.5, TUBE, share=0.6, n=300)
     block(c, at, 0, 0.5, OWN(0.5), TANK, share=0.6, width=1.8)
     curve(c, at, OWN, start, 0.922, colour=REAL, width=2.2, n=300)

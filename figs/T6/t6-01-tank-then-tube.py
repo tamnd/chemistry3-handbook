@@ -1,6 +1,6 @@
 """T6, Chapter 1, section 5. A tank down to the bottom of the valley and a tube up the other side."""
 
-from _t6 import REAL, TANK, TUBE, block, curve, page, plot, says, under, words
+from _t6 import REAL, TANK, TUBE, block, curve, page, plot, root, says, under, words
 from _t6_01 import BEST, FULL, OWN, figure, same, tank_need, tube_need
 from _vessels import tank, tube
 
@@ -15,7 +15,7 @@ def way(c):
     at = plot(c, (1.6, 1.4, 8.4, 6.7), (0, 1), (0, top), (0, 0.2, 0.4, 0.6, 0.8, 1), (0, 4, 8, 12), "conversion", r"$c_0/r$, in units of $1/(kC)$")
     block(c, at, 0, BEST, OWN(BEST), TANK, share=0.6, width=1.8)
     under(c, at, OWN, BEST, 0.9, TUBE, share=0.55)
-    curve(c, at, OWN, 0.0688, 0.922, colour=REAL, width=2.2, n=300)
+    curve(c, at, OWN, root(lambda x: OWN(x) - top, 0.001, 0.4), 0.922, colour=REAL, width=2.2, n=300)
     a, b = tank_need(OWN, BEST), tube_need(OWN, 0.9, BEST)
     same(a, 1.96, 2)
     same(b, 2.21, 2)
