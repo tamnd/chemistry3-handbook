@@ -1,0 +1,54 @@
+# P10, chapter 1. Three rays and three gates. The reader chooses the ray and moves on gate by gate. The still picture is figs/P10/p10-01-rays.py (sort_the_ray).
+# What stops what: EPA, Radiation Basics (refs/eparadiation2026). Alpha ends in paper, beta in a thin sheet of aluminium, lead weakens gamma. The thicknesses are not to scale.
+inputs:
+  - key: ray
+    label: {en: "Ray: 1 alpha, 2 beta, 3 gamma", vi: "Tia: 1 alpha, 2 beta, 3 gamma"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+  - key: gate
+    label: {en: "Go on: 1 to the paper, 2 to the aluminium, 3 to the lead", vi: "Đi tiếp: 1 tới giấy, 2 tới nhôm, 3 tới chì"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: passed
+    label: {en: "Gates behind the ray", vi: "Số cổng tia đã đi qua"}
+    unit: ""
+    digits: 0
+say:
+  guess:
+    en: "The ray is on its way. Guess first: which gate will stop it?"
+    vi: "Tia đang trên đường đi. Hãy đoán trước: cổng nào sẽ chặn nó?"
+  through:
+    en: "This gate does not stop the ray. It goes on."
+    vi: "Cổng này không chặn được tia. Nó đi tiếp."
+  paper:
+    en: "The sheet of paper has stopped the alpha ray. The other gates have nothing to do."
+    vi: "Tờ giấy đã chặn tia alpha. Các cổng còn lại không phải làm gì."
+  metal:
+    en: "The beta ray went through the paper and has ended in the aluminium."
+    vi: "Tia beta đi qua giấy và đã dừng lại trong nhôm."
+  weaker:
+    en: "The lead takes a part of the gamma ray, and a part comes out. A thicker block takes more, but no block has a sharp end for gamma."
+    vi: "Chì lấy đi một phần tia gamma, và một phần đi ra. Khối dày hơn lấy đi nhiều hơn, nhưng không khối nào là điểm dừng rõ rệt của tia gamma."
+# By hand: alpha passes 0 gates, beta 1, gamma all 3.
+checks:
+  - in: {ray: 1, gate: 0}
+    out: {passed: 0, say: guess}
+  - in: {ray: 1, gate: 1}
+    out: {passed: 0, say: paper}
+  - in: {ray: 1, gate: 3}
+    out: {passed: 0, say: paper}
+  - in: {ray: 2, gate: 1}
+    out: {passed: 1, say: through}
+  - in: {ray: 2, gate: 2}
+    out: {passed: 1, say: metal}
+  - in: {ray: 2, gate: 3}
+    out: {passed: 1, say: metal}
+  - in: {ray: 3, gate: 2}
+    out: {passed: 2, say: through}
+  - in: {ray: 3, gate: 3}
+    out: {passed: 3, say: weaker}
