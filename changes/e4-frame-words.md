@@ -1,0 +1,1 @@
+- Changed: Five Vietnamese names of the E4 frame now use the words of the other volumes: chondrite, mineral buffer, banded iron formation, slope of an isochron and ratio of isotope ratios.
