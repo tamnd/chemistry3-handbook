@@ -39,4 +39,4 @@ In question 1 the mass number is 226, and the number of protons decides the name
 
 ## Predict
 
-One gram of radium gives off warmth, day and night. How much is it in a whole day, for its own step alone? Is it enough to warm a cup of tea by a few degrees? Is it far too little to notice? Or does it bring the tea to the boil? Write down your guess and a reason. The answer is in @sec:fog-warm-all-day.
+One gram of radium gives off warmth, day and night. How much is it in a whole day, for its own step and nothing else? Is it enough to warm a cup of tea by a few degrees? Is it far too little to notice? Or does it bring the tea to the boil? Write down your guess and a reason. The answer is in @sec:fog-warm-all-day.

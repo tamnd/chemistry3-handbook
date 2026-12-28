@@ -8,7 +8,7 @@ You cannot see a ray, hear it or hold it. How can you find out what it is? You l
 
 The Curies lent Becquerel two of their first samples, one with radium and one with polonium. He put each into a small cylinder of paper and laid both on a plate. The rays of the radium went through the paper wall with ease. The rays of the polonium did not get through it [@nobelbecquerel1903]. So there were at least two kinds.
 
-Ernest Rutherford had found the same with uranium by another way, and he gave the names. The part that matter takes up very easily he called alpha, and the part that gets further he called beta. Later Paul Villard found a third part that goes through nearly everything, and it became gamma [@nobelrutherford1908].
+Ernest Rutherford had found the same with uranium by another way, and he gave the names. The part that matter takes up with ease he called alpha, and the part that gets further he called beta. Later Paul Villard found a third part that goes through nearly everything, and it became gamma [@nobelrutherford1908].
 
 Now take a magnet. A moving charge is pushed sideways between its poles, and a positive one is pushed the other way than a negative one. What has no charge flies on straight.
 
@@ -36,9 +36,9 @@ Three gates. Alpha ends in the paper, beta in a few millimetres of aluminium, an
 - **Beta** goes through paper and ends in a thin sheet of aluminium.
 - **Gamma** goes through both. Several centimetres of lead weaken it a great deal [@eparadiation2026].
 
-There is a trap in the word *stop*. The first two rays really end. Behind the lead there is still some gamma, only less of it. Chapter 5 tells why, and how thick a wall must be.
+There is a trap in the word *stop*. The first two rays do end. Behind the lead there is still some gamma, only less of it. Chapter 5 tells why, and how thick a wall must be.
 
-*Is the ray that gets furthest the most dangerous one?* It is not that simple. Alpha ends in paper because it gives away all its energy on a very short way. That is harmless when the short way is in the dead outer skin. Inside the body the same short way lies in living cells [@eparadiation2026].
+*Is the ray that gets furthest the most dangerous one?* It is not that simple. Alpha ends in paper because it gives away all its energy on a short way. That is harmless when the short way is in the dead outer skin. Inside the body the same short way lies in living cells [@eparadiation2026].
 
 ## What is an alpha particle? {#sec:fog-what-is-alpha}
 
@@ -68,7 +68,7 @@ Two more will join us. The [positron]{.idx} has the mass of an electron and a po
 @fig:fog-check-ray gives three tests for four rays. Which ray is it?
 
 1. Name the four.
-2. For which of them would you have been sure after the first test alone?
+2. For which of them would you have been sure after the first test, with no other?
 3. A sample gives alpha *and* gamma rays. What does the test with paper show, and what can you wrongly conclude from it?
 
 ::: figure fig:fog-check-ray {fig=p10-01-check-name-the-ray width=1}

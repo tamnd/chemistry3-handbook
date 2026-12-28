@@ -8,7 +8,7 @@ Can a wrong idea lead to a good trial? Here is one that did.
 
 At the beginning of 1896 the news of Röntgen's rays came to Paris. They left a glass tube at the spot where its wall was glowing. Becquerel had a plain thought. If a glowing wall gives such rays, perhaps every thing that glows after it has been lit gives them too [@nobelbecquerel1903]. He knew a good candidate from his father's work, a crystalline salt of uranium that glows when light falls on it.
 
-So he wrapped a photographic plate in two sheets of very thick black paper. A whole day in the Sun did not darken it. Then he laid the salt on the paper and put everything into the Sun for some hours. The plate showed the shape of the salt in black. A coin between the salt and the paper left its picture, too [@becquerel1896].
+So he wrapped a photographic plate in two sheets of thick black paper. A whole day in the Sun did not darken it. Then he laid the salt on the paper and put everything into the Sun for some hours. The plate showed the shape of the salt in black. A coin between the salt and the paper left its picture, too [@becquerel1896].
 
 This looked like a proof. Light goes in, a ray comes out, and the ray goes through paper. On 24 February he told it to the Academy.
 
@@ -49,7 +49,7 @@ Four changes and what they did to the rays. Three of them did nothing to the sou
 Think about the third point as a chemist. When uranium forms a salt, its outer electrons go to other places. The colour changes, the solubility changes, everything that chemistry knows changes. The rays do not. So they cannot come from the part of the atom that takes part in chemistry. Marie Curie called this an *atomic property*. In 1898 nobody knew that an atom has a nucleus. The rays pointed at it 13 years before Rutherford found it.
 
 ::: remark rem:fog-heated-radium (One result that does not seem to fit)
-The thesis also has a trial in which heat did something. Radium salt that was kept very hot for a long time lost up to three quarters of its rays, and after about two months it had them back [@curie1904, page 69]. Did the heat slow the decay? A gas is the better answer. Radium makes one all the time, and this gas and what comes from it give most of the rays. Heat drives the gas out, and then the radium makes new gas. The clock was never touched. Only some of the clocks had left the room. You will meet such a gas in @sec:fog-gas-from-thorium.
+The thesis also has a trial in which heat did something. Radium salt that was kept red hot for a long time lost up to three quarters of its rays, and after about two months it had them back [@curie1904, page 69]. Did the heat slow the decay? A gas is the better answer. Radium makes one all the time, and this gas and what comes from it give most of the rays. Heat drives the gas out, and then the radium makes new gas. The clock was never touched. Only some of the clocks had left the room. You will meet such a gas in @sec:fog-gas-from-thorium.
 :::
 
 ## What a plate can say {#sec:fog-plate-can-say}
