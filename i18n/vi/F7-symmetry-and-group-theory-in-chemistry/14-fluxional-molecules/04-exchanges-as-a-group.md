@@ -71,7 +71,7 @@ Bước này trông thật dữ dội, nhưng mỗi nguyên tử chỉ chuyển 
 
 ::: example ex:flx-bullvalene (Bullvalene)
 *Các dạng.* Mười nguyên tử và mười chỗ cho $10! = 3\,628\,800$ thứ tự. Hình dạng này có nhóm $\mathrm{C_{3v}}$, và ba trong sáu phép của nó là phép quay. Vậy có
-$$ \frac{3{,}628{,}800}{3} = 1{,}209{,}600 \text{ dạng} . $$
+$$ \frac{3\,628\,800}{3} = 1\,209\,600 \text{ dạng} . $$
 
 *Nó có đến được tất cả không?* Phép đếm các dạng không trả lời câu này. Chúng tôi cho một chương trình đi từng bước, từ một dạng đến mọi dạng đến được. Nó đã đến từng dạng một trong số 1 209 600 dạng. Dạng xa nhất cách 29 bước, và chỉ có một dạng như vậy.
 

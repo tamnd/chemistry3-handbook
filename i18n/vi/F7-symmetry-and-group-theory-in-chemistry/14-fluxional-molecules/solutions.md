@@ -111,7 +111,7 @@ reviewed_by: ""
 ::: solution exr:flx-table-of-three
 (a) $E$ để yên ba thứ, một vòng ba không để yên thứ nào, và một vòng hai để yên một thứ. Lấy 1 ra khỏi mỗi số: 2, −1, 0.
 
-(b) Đổi chỗ 1 và 2, rồi lại đổi chỗ hai trong ba thứ. Bạn đã dời cả ba, vậy hai lần đổi chỗ làm thành một vòng ba. Nếu bạn làm hai phép hoán đổi liền nhau, số lần đổi chỗ cộng lại với nhau. Chẵn với chẵn là chẵn, lẻ với lẻ là chẵn, chẵn với lẻ là lẻ. Các dấu nhân với nhau cũng đúng như vậy. Vậy đó là một hàng: 1, 1, −1.
+(b) Đổi chỗ 1 và 2, rồi lại đổi chỗ hai trong ba thứ. Bạn đã dời cả ba thứ, vậy hai lần đổi chỗ làm thành một vòng ba. Nếu bạn làm hai phép hoán đổi liền nhau, số lần đổi chỗ cộng lại với nhau. Chẵn với chẵn là chẵn, lẻ với lẻ là chẵn, chẵn với lẻ là lẻ. Các dấu nhân với nhau cũng đúng như vậy. Vậy đó là một hàng: 1, 1, −1.
 
 (c)
 
@@ -262,7 +262,7 @@ Các phép quay của $\mathrm{D_{5h}}$ là những phép quay quanh trục và 
 
 (b) Chọn hai trong bảy: $7 \times 6/2 = 21$ cặp. Nhìn từ phía số nhỏ hơn, và bắt đầu từ số nhỏ nhất trong vành đai. Bốn số kia nối theo $4! = 24$ thứ tự. $21 \times 24 = 504$.
 
-(c) $2 \times 5040 = 10\,080$. Nhóm khi đứng yên có 20 thành viên. $10\,080/20 = 504$ hàng, và lần này nữa, mỗi hàng là một dạng.
+(c) $2 \times 5040 = 10\,080$. Nhóm khi đứng yên có 20 thành viên. $10\,080/20 = 504$ hàng, và ở đây cũng vậy, mỗi hàng là một dạng.
 
 (d) Nhìn từ trên xuống, bạn thấy một ngôi sao năm cánh và một nguyên tử ở chính giữa, che mất iodine và nguyên tử phía dưới. Nhìn từ bên cạnh, vành đai là một đoạn thẳng, và trục dựng đứng trên nó.
 
