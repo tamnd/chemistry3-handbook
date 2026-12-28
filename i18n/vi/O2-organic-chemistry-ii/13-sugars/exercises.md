@@ -114,7 +114,7 @@ Một thợ bánh cho một thìa mật ong vào bột bánh ngọt. Hôm sau ch
 
 1. Mật ong mang đến hai loại đường nào? Loại nào giữ nước?
 2. Vì sao một hỗn hợp nhiều loại đường khó kết tinh hơn một loại đường?
-3. Một thứ siro có 80% đường và 20% nước, và một nửa số đường là glucose. Nó có trong được nửa năm không? Hãy dùng các con số của @sec:sug-honey.
+3. Một thứ si-rô có 80% đường và 20% nước, và một nửa số đường là glucose. Nó có trong được nửa năm không? Hãy dùng các con số của @sec:sug-honey.
 4. Một người nuôi ong có một loại mật ong với 36,0% glucose và 16,5% nước, và một loại khác với 28,0% và 18,0%. Ông nên bán loại nào trong lọ miệng rộng, và vì sao?
 :::
 

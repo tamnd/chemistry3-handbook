@@ -21,8 +21,8 @@ Bạn cần năm phút trong ngày đầu và hai phút mỗi ngày trong bảy 
 - **Trẻ nhỏ, kiến và vật nuôi:** hai chiếc đĩa đặt trên một chiếc giá cao mà trẻ nhỏ, kiến và vật nuôi đều không với tới.
 - **Dị ứng:** người dị ứng với mật ong hoặc với phấn hoa không làm bài này.
 - **Kính lúp:** nó có thể gây cháy và làm bỏng mắt. Không ai nhìn Mặt Trời hay nhìn đèn qua nó. Hãy dùng nó ở chỗ xa cửa sổ, và mỗi lần xem xong, một người lớn cất nó vào ngăn kéo.
-- **Mắt:** đeo kính bảo hộ trong lúc khuấy siro và trong lúc rửa đĩa. Siro vào mắt thì xót. Nếu bị bắn vào mắt, hãy để mắt dưới vòi nước đang chảy.
-- **Nóng:** nước ấm từ vòi là đủ. Không đun đường trên bếp và không cho vào lò vi sóng, vì siro nóng dính vào da và gây bỏng sâu.
+- **Mắt:** đeo kính bảo hộ trong lúc khuấy si-rô và trong lúc rửa đĩa. Si-rô vào mắt thì xót. Nếu bị bắn vào mắt, hãy để mắt dưới vòi nước đang chảy.
+- **Nóng:** nước ấm từ vòi là đủ. Không đun đường trên bếp và không cho vào lò vi sóng, vì si-rô nóng dính vào da và gây bỏng sâu.
 - **Vứt đi:** khi xong, cả hai chiếc đĩa được rửa dưới vòi, trong bồn rửa, với thật nhiều nước. Lau giá bằng khăn ướt.
 - **Nếu có chuyện không ổn:** nếu một trẻ dưới một tuổi đã ăn mật ong, hoặc có thể đã ăn, hãy hỏi bác sĩ ngay trong ngày, cả khi trẻ trông vẫn khoẻ. Nếu có người khó thở hoặc bị sưng mặt, hãy gọi ngay số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Trước khi bắt đầu, hãy viết hai số vào đây, số cấp cứu và số của trung tâm chống độc: ______
 
@@ -32,7 +32,7 @@ Bạn cần năm phút trong ngày đầu và hai phút mỗi ngày trong bảy 
 
 1. Trước hết hãy nhìn vào lọ mật ong. Nó trong, hay đã có hạt? Hãy viết ra. Nếu nó đã cứng thì bỏ qua phần mật ong ở bước 3, xem các hạt của nó bằng kính lúp và vẽ lại.
 2. Khuấy một thìa cà phê đường với một thìa cà phê nước ấm từ vòi cho đến khi chất lỏng trong.
-3. Trải siro thành một lớp mỏng trên một chiếc đĩa, và một thìa cà phê mật ong còn trong trên chiếc kia.
+3. Trải si-rô thành một lớp mỏng trên một chiếc đĩa, và một thìa cà phê mật ong còn trong trên chiếc kia.
 4. Đậy lên mỗi đĩa một tờ giấy, để bụi không vào được mà nước vẫn ra được.
 5. Trong một tuần, mỗi ngày nhìn cả hai đĩa một lần bằng kính lúp. Vẽ điều bạn thấy: tinh thể lớn, hạt mịn, một lớp màng, hay không có gì.
 
@@ -40,9 +40,9 @@ Bạn cần năm phút trong ngày đầu và hai phút mỗi ngày trong bảy 
 Sơ đồ của bài thực hành. Hai lớp mỏng dưới giấy, một mẩu nhãn, và mỗi ngày một dòng. Các ô còn trống, vì chưa ai làm bài này cho cuốn sách.
 :::
 
-**Bạn sẽ thấy gì.** Siro của đường ăn mất nước và mọc tinh thể, trước hết ở mép. Một lớp mỏng cũng có thể khô thành một lớp màng trong và dính. Mật ong rất có thể trông vẫn như cũ sau một tuần.
+**Bạn sẽ thấy gì.** Si-rô của đường ăn mất nước và mọc tinh thể, trước hết ở mép. Một lớp mỏng cũng có thể khô thành một lớp màng trong và dính. Mật ong rất có thể trông vẫn như cũ sau một tuần.
 
-**Nó nói gì.** Hãy tách riêng ba trường hợp. *Đường ăn đứng một mình* là một chất, và nó kết tinh sớm khi nước của nó đi mất. *Mật ong* là một hỗn hợp, và glucose của nó cần nhiều tháng. *Siro của đường đã cắt* là một hỗn hợp có ít glucose hơn so với lượng nước của nó, và nó vẫn trong. Bạn đã thấy hai trường hợp đầu. Trường hợp thứ ba có ở tiệm, và bạn không làm nó ở nhà.
+**Nó nói gì.** Hãy tách riêng ba trường hợp. *Đường ăn đứng một mình* là một chất, và nó kết tinh sớm khi nước của nó đi mất. *Mật ong* là một hỗn hợp, và glucose của nó cần nhiều tháng. *Si-rô của đường đã cắt* là một hỗn hợp có ít glucose hơn so với lượng nước của nó, và nó vẫn trong. Bạn đã thấy hai trường hợp đầu. Trường hợp thứ ba có ở tiệm, và bạn không làm nó ở nhà.
 
 **Nó không nói gì.** Hai chiếc đĩa khác nhau ở nhiều hơn một điều. Mật ong đặc hơn, và nó không khô đi như nước đường. Vậy đây là một gợi ý chứ không phải một bằng chứng. Bằng chứng nằm trong bảng của 490 loại mật ong (@sec:sug-honey).
 
