@@ -12,7 +12,7 @@ The three clouds of carbon monoxide that matter here. Left the pair at the carbo
 
 The first half is the one that you expect. At the carbon end there is a pair. It points away from the molecule, along the line of the bond. A metal has an empty cloud there, one of the two that point at the neighbours. The pair leans over, and now two electrons are shared by carbon and the metal. We say that carbon monoxide *gives*. Ammonia and water do the same.
 
-Is it a good giver? No. Its pair lies low in energy, and carbon and oxygen hold on to it. Offer it a proton, and it hardly reacts. The proton is a good test because it is so poor: it has an empty place and nothing else. It can only take. So the proton measures the giving with nothing mixed in, and the result is "poor".
+Is it a good giver? No. Its pair lies low in energy, and carbon and oxygen hold on to it. Offer it the proton of an acid, and it hardly reacts. The proton is a good test because it is so poor: it has an empty place and nothing else. It can only take. So the proton measures the giving with nothing mixed in, and the result is "poor".
 
 A metal in the middle of the table is not poor. It has a place to take the pair, and it has *electrons of its own*.
 
@@ -33,7 +33,7 @@ In **back bonding** electrons of a full d cloud of the metal spread into an empt
 The word says that the electrons go back, against the direction of the pair that carbon has given. People write it with two arrows, one there and one back.
 
 ::: figure fig:cbo-gaps {fig=i3-03-poor-base-good-neighbour width=1}
-The same partner, seen by a proton and by a metal. A sketch without a scale. A proton has one arrow, across a wide gap. A metal has two, and the second is the more important one.
+The same partner, seen by the proton of an acid and by a metal. A sketch without a scale. The proton has one arrow, across a wide gap. A metal has two, and the second is the more important one.
 :::
 
 How well two clouds join depends on two things: on the overlap and on how far apart they are in energy (@sec:eig-unequal). The empty clouds of carbon monoxide lie low, for empty ones. The full d clouds of a metal with a low charge lie high, for full ones. So the gap between them is small. That is why you find carbon monoxide mostly on metals with many electrons and little charge, and seldom on a metal with 3+. And that is why the ladder of $\ce{Cr(CO)6}$ has its wide gap (@sec:mlo-same-gap).

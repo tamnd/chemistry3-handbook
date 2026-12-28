@@ -146,7 +146,7 @@ def pi_star(c, p, q, turned=False, hue=CLOUD, big=0.62, small=0.42, long=0.95, s
             sign(c, (x + 0.6 * h * math.cos(a), y + 0.6 * h * math.sin(a)), up, "ink", r=0.07, width=1.1)
 
 
-def d_between(c, p, hue=METALLIC, long=1.0, wide=0.62, turned=False, dark=None, pale=None, signs=True, ways=(45, 135, 225, 315)):
+def d_between(c, p, hue=METALLIC, long=1.0, wide=0.62, turned=False, dark=None, pale=None, signs=True, ways=(45, 135, 225, 315), at=0.62):
     """A d cloud that stands between the neighbours: four lobes with the signs in turn. The upper right one is plus."""
     dark, pale = dark or tint(hue, 0.45), pale or tint(hue, 0.88)
     for k, w in enumerate(ways):
@@ -154,7 +154,7 @@ def d_between(c, p, hue=METALLIC, long=1.0, wide=0.62, turned=False, dark=None, 
         lobe(c, p, w, long, wide, dark if up else pale, hue)
         if signs:
             a = math.radians(w)
-            sign(c, (p[0] + 0.62 * long * math.cos(a), p[1] + 0.62 * long * math.sin(a)), up, r=0.07, width=1.1)
+            sign(c, (p[0] + at * long * math.cos(a), p[1] + at * long * math.sin(a)), up, r=0.07, width=1.1)
 
 
 def tag(c, x, y, words, hue=SHORE, w=0.62, h=0.42, fill="white", size="small"):
