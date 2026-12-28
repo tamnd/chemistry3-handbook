@@ -47,7 +47,7 @@ The table has the energy of water on three rungs, in $E_\mathrm{h}$. It comes fr
 | cc-pVQZ | 4 | −76.06552 | −76.34764 | −0.28212 |
 
 *The end from the rungs 3 and 4.*
-$$ E_\infty = \frac{64 \times (-0.28212) + 27 \times 0.26089}{37} = -0.2976\ E_\mathrm{h}. $$
+$$ E_\infty = \frac{64 \times (\qty{-0.28212}{}) + 27 \times \qty{0.26089}{}}{37} = \qty{-0.2976}{}\ E_\mathrm{h}. $$
 This is 41 kJ/mol below the rung 4. The step from 3 to 4 was 56 kJ/mol. So even after the rung 4 a large part is missing.
 
 *A test with a second ladder.* The sets with aug in front have the same numbers $X$. Their rungs 3 and 4 give −0.26779 and −0.28524 $E_\mathrm{h}$, and the end is −0.2980. The two ends lie within 1 kJ/mol, and the two rungs 4 are 8 kJ/mol apart.
