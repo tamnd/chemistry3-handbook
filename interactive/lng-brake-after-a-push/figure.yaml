@@ -1,0 +1,70 @@
+# E4, Chapter 13. A model with one store: air and sea together, 39,120 billion tonnes of carbon. Volcanoes give 0.0738 a year all the time, and rock takes 0.0738 (C/C0)^n.
+# The strength n is a number of the model, not a measured one: with 5 the model has the time of 100,000 years of the full models. The still picture is figs/E4/e4-13-stays.py.
+inputs:
+  - key: strength
+    label: {en: "Strength of the brake", vi: "Độ mạnh của phanh"}
+    min: 0
+    max: 5
+    step: 1
+    start: 5
+  - key: push
+    label: {en: "Push, percent of the store", vi: "Cú đẩy, phần trăm của kho"}
+    min: -20
+    max: 20
+    step: 5
+    start: 5
+  - key: time
+    label: {en: "Thousand years after the push", vi: "Số nghìn năm sau cú đẩy"}
+    min: 0
+    max: 1000
+    step: 10
+    start: 100
+readout:
+  - key: store
+    label: {en: "Carbon in air and sea, billion tonnes", vi: "Carbon trong không khí và biển, tỉ tấn"}
+    digits: 0
+  - key: left
+    label: {en: "Part of the push that is left, percent", vi: "Phần còn lại của cú đẩy, phần trăm"}
+    digits: 1
+  - key: stone
+    label: {en: "Goes into stone, billion tonnes a year", vi: "Đi vào đá, tỉ tấn mỗi năm"}
+    digits: 4
+say:
+  start:
+    en: "The push has just come. Move the time."
+    vi: "Cú đẩy vừa đến. Hãy đổi thời gian."
+  no-push:
+    en: "No push: as much goes into stone as the volcanoes give, and nothing changes."
+    vi: "Không có cú đẩy: đá lấy đi đúng bằng lượng núi lửa cho ra, và không gì thay đổi."
+  no-brake:
+    en: "No brake: rock takes the same amount whatever happens, and the push stays for ever."
+    vi: "Không có phanh: đá luôn lấy đi như cũ, và cú đẩy còn mãi."
+  more-than-half:
+    en: "More than half of the push is still there."
+    vi: "Hơn một nửa cú đẩy vẫn còn."
+  less-than-half:
+    en: "Less than half of the push is left. Look how long it took."
+    vi: "Còn chưa đến một nửa cú đẩy. Hãy xem đã mất bao lâu."
+  nearly-gone:
+    en: "The push is nearly gone. That took hundreds of thousands of years."
+    vi: "Cú đẩy gần như đã hết. Việc đó mất hàng trăm nghìn năm."
+# The numbers come from a second program, which computes the time as an integral over the store and finds the store by halving.
+checks:
+  - in: {strength: 5, push: 5, time: 100}
+    out: {store: 39836.338452452597, left: 36.622620268538, stone: 0.080808900702, say: less-than-half}
+  - in: {strength: 5, push: 5, time: 0}
+    out: {store: 41076, left: 100, stone: 0.094189579312, say: start}
+  - in: {strength: 0, push: 5, time: 1000}
+    out: {store: 41076, left: 100, stone: 0.0738, say: no-brake}
+  - in: {strength: 1, push: 5, time: 1000}
+    out: {store: 39416.531598108937, left: 15.160102152808, stone: 0.074359407769, say: less-than-half}
+  - in: {strength: 2, push: 20, time: 200}
+    out: {store: 42613.731224028452, left: 44.654028936969, stone: 0.087570492917, say: less-than-half}
+  - in: {strength: 5, push: -20, time: 100}
+    out: {store: 35265.021081313818, left: 49.271202948443, stone: 0.043932191725, say: less-than-half}
+  - in: {strength: 3, push: 0, time: 500}
+    out: {store: 39120, left: 0, stone: 0.0738, say: no-push}
+  - in: {strength: 5, push: 20, time: 1000}
+    out: {store: 39120.435943082994, left: 0.00557186967, stone: 0.073804112131, say: nearly-gone}
+  - in: {strength: 4, push: -10, time: 30}
+    out: {store: 35908.722843152726, left: 82.087861882599, stone: 0.05239149764, say: more-than-half}

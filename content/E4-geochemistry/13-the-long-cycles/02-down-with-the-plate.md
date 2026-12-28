@@ -57,7 +57,7 @@ $$ p = \mathrm{e}^{\,\Delta G/RT} \ \text{bar} . $$ {#eq:lng-pressure}
 The pressure of carbon dioxide over limestone, silica and the silicate. Above the line the gas goes into the stone, below it the stone gives up the gas. Computed from [@robie1995] with @eq:lng-pressure for an ideal gas.
 :::
 
-Read three points. At 25 °C the line is at $\qty{6e-8}{bar}$. The air has 7000 times as much carbon dioxide, so at the surface silicates turn into limestone. It takes long, but it goes in this direction. At 285 °C the line passes 1 bar. At 527 °C it is at 270 bar.
+Read three points. At 25 °C the line is at $\qty{6e-8}{bar}$. The air has 7500 times as much carbon dioxide, so at the surface silicates turn into limestone. It takes long, but it goes in this direction. At 285 °C the line passes 1 bar. At 527 °C it is at 270 bar.
 
 Now go down. Ten kilometres of rock press with some 2700 bar. At 527 °C the gas can only reach a tenth of it. So dry limestone with sand would still be limestone, even there. Then why does any gas come out at all? Because of water. If water flows through the rock, the carbon dioxide does not need a bubble of its own. It dissolves, the water carries it away, and the reaction goes on, as each reaction does whose product is taken away. So the question "how much carbon comes back?" becomes "how much water comes through?".
 
