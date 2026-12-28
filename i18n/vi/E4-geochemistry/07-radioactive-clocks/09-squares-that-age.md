@@ -26,15 +26,15 @@ Trong bài thực hành này, một vòng tròn nhỏ trên giấy là một ngu
 
 :::
 
-1. *Bốn khoáng vật.* Kẻ một vạch ngang giữa mỗi tờ giấy, để có bốn khung A, B, C và D. Vẽ các vòng tròn nhỏ thành hàng mười: 10 vòng ở A, 20 ở B, 40 ở C và 80 ở D. Đó là các nguyên tử mẹ.
+1. *Bốn khoáng vật.* Kẻ một vạch ngang giữa mỗi tờ giấy, để có bốn khung A, B, C và D. Vẽ các vòng tròn nhỏ thành hàng mười: 10 ở A, 20 ở B, 40 ở C và 80 ở D. Đó là các nguyên tử mẹ.
 2. *Nguyên tử yên lặng và những nguyên tử con đầu tiên.* Viết vào mỗi khung "10 yên lặng, 10 con". Các nguyên tử yên lặng không bao giờ thay đổi. Các nguyên tử con đã có sẵn từ đầu.
 3. *Lúc ban đầu.* Với mỗi khung, tính $x$ = số nguyên tử mẹ chia cho 10, và $y$ = số nguyên tử con chia cho 10. Vẽ bốn điểm: $x$ từ 0 đến 8, $y$ từ 0 đến 7. Chúng nằm trên một hàng ngang ở $y = 1$.
-4. *Đoán trước.* Sau một vòng, điểm nào sẽ lên cao nhất? Vạch thẳng sẽ gặp trục đứng ở đâu?
+4. *Đoán trước.* Sau một lượt, điểm nào sẽ lên cao nhất? Vạch thẳng sẽ gặp trục đứng ở đâu?
 5. *Chữ số của bạn.* Chọn một hàng của bảng bên dưới, hàng nào cũng được. Người đọc khác chọn một hàng khác. Bắt đầu ở đầu trái của hàng rồi đọc sang phải, hết hàng này đến hàng khác. Sau hàng 20 thì đọc tiếp hàng 1.
-6. *Một vòng.* Đi qua mọi vòng tròn chưa bị gạch, theo thứ tự A, B, C, D, và mỗi vòng tròn đọc một chữ số. Nếu chữ số là 1 thì gạch vòng tròn ấy: nguyên tử mẹ này đã thành nguyên tử con. Nếu là 2, 3 hoặc 4 thì để nguyên vòng tròn.
+6. *Một lượt.* Đi qua mọi vòng tròn chưa bị gạch, theo thứ tự A, B, C, D, và mỗi vòng tròn đọc một chữ số. Nếu chữ số là 1 thì gạch vòng tròn ấy: nguyên tử mẹ này đã thành nguyên tử con. Nếu là 2, 3 hoặc 4 thì để nguyên vòng tròn.
 7. *Đếm.* Với mỗi khung, đếm số nguyên tử mẹ còn lại và tất cả các dấu gạch. Tính $x$ = số nguyên tử mẹ chia cho 10, và $y$ = (10 + số dấu gạch) chia cho 10. Vẽ bốn điểm mới rồi đặt thước lên.
-8. *Thêm hai vòng.* Làm lại bước 6 và bước 7 hai lần nữa. Đọc tiếp các chữ số từ chỗ bạn đã dừng. Mỗi vòng là một vạch thẳng mới trên cùng một đồ thị.
-9. *Đọc.* Với mỗi vòng, ghi độ dốc của vạch thẳng và độ cao nơi nó gặp trục đứng.
+8. *Thêm hai lượt.* Làm lại bước 6 và bước 7 hai lần nữa. Đọc tiếp các chữ số từ chỗ bạn đã dừng. Mỗi lượt là một vạch thẳng mới trên cùng một đồ thị.
+9. *Đọc.* Với mỗi lượt, ghi độ dốc của vạch thẳng và độ cao nơi nó gặp trục đứng.
 
 :::
 
@@ -51,9 +51,9 @@ Trong bài thực hành này, một vòng tròn nhỏ trên giấy là một ngu
 | 9 | 3343 4244 3421 1124 3331 | 19 | 3243 4133 1231 4311 1241 |
 | 10 | 1321 1421 1113 3444 2341 | 20 | 3414 3123 2344 4124 2324 |
 
-Table: Bốn trăm chữ số, mỗi chữ số 1, 2, 3 và 4 có một trăm lần, do một chương trình xáo trộn. Ba vòng cần chưa đến 360 chữ số.
+Table: Bốn trăm chữ số, mỗi chữ số 1, 2, 3 và 4 có một trăm lần, do một chương trình xáo trộn. Ba lượt cần chưa đến 360 chữ số.
 
-| Vòng | A: $x$, $y$ | B: $x$, $y$ | C: $x$, $y$ | D: $x$, $y$ | độ dốc | tỉ số ban đầu |
+| Lượt | A: $x$, $y$ | B: $x$, $y$ | C: $x$, $y$ | D: $x$, $y$ | độ dốc | tỉ số ban đầu |
 |:--|:--|:--|:--|:--|:--|:--|
 | 0 | 1,0; 1,0 | 2,0; 1,0 | 4,0; 1,0 | 8,0; 1,0 | 0 | 1,0 |
 | 1 | | | | | | |
@@ -66,19 +66,19 @@ Table: Dành cho các con số của bạn.
 
 Hãy làm phần của bạn trước.
 
-Trong mỗi vòng, trung bình cứ bốn nguyên tử mẹ thì một phân rã. Nếu sự ngẫu nhiên giữ đúng như thế thì các đường thẳng sẽ là:
+Trong mỗi lượt, trung bình cứ bốn nguyên tử mẹ thì một phân rã. Nếu sự ngẫu nhiên giữ đúng như thế thì các đường thẳng sẽ là:
 
-| Vòng | nguyên tử mẹ còn lại trong A, B, C, D | độ dốc | tỉ số ban đầu |
+| Lượt | nguyên tử mẹ còn lại trong A, B, C, D | độ dốc | tỉ số ban đầu |
 |:--|:--|--:|--:|
 | 1 | 7,5; 15; 30; 60 | 0,33 | 1,0 |
 | 2 | 5,6; 11,3; 22,5; 45 | 0,78 | 1,0 |
 | 3 | 4,2; 8,4; 16,9; 33,8 | 1,37 | 1,0 |
 
-Table: Các đường thẳng khi không có sự ngẫu nhiên. Độ dốc là $(1/0{,}75)^n - 1$ sau $n$ vòng.
+Table: Các đường thẳng khi không có sự ngẫu nhiên. Độ dốc là $(1/0{,}75)^n - 1$ sau $n$ lượt.
 
 *Đường thẳng của bạn nhảy lên nhảy xuống.* Đó không phải lỗi của bạn. Với ít nguyên tử như vậy, sự ngẫu nhiên rất ồn ào. Chúng tôi cho một máy tính bắt đầu ở từng hàng trong 20 hàng:
 
-| Vòng | độ dốc nhỏ nhất | độ dốc trung bình | độ dốc lớn nhất | tỉ số ban đầu trung bình |
+| Lượt | độ dốc nhỏ nhất | độ dốc trung bình | độ dốc lớn nhất | tỉ số ban đầu trung bình |
 |:--|--:|--:|--:|--:|
 | 1 | 0,15 | 0,33 | 0,54 | 1,0 |
 | 2 | 0,37 | 0,76 | 1,07 | 1,1 |
@@ -86,11 +86,11 @@ Table: Các đường thẳng khi không có sự ngẫu nhiên. Độ dốc là
 
 Table: Hai mươi người đọc trong một máy tính. Tỉ số ban đầu của từng người phần lớn cách trung bình không quá 0,5.
 
-Vậy trên đồ thị của bạn, hai điều nên hiện ra, và hai điều không nên làm bạn ngạc nhiên. Đường thẳng dốc hơn sau mỗi vòng, và đầu trái của nó vẫn ở gần 1. Nhưng bốn điểm không nằm đúng trên một đường thẳng, và độ dốc của bạn có thể sai một nửa trị số của nó, ở vòng đầu thậm chí còn hơn.
+Vậy trên đồ thị của bạn, hai điều nên hiện ra, và hai điều không nên làm bạn ngạc nhiên. Đường thẳng dốc hơn sau mỗi lượt, và đầu trái của nó vẫn ở gần 1. Nhưng bốn điểm không nằm đúng trên một đường thẳng, và độ dốc của bạn có thể sai một nửa trị số của nó, ở lượt đầu thậm chí còn hơn.
 
 *Vì sao đồng hồ thật làm tốt hơn?* Chúng có nhiều nguyên tử hơn. Một phần triệu gam strontium chứa gần $7 \times 10^{15}$ nguyên tử. Những cú nhảy do ngẫu nhiên chỉ lớn lên theo căn bậc hai của số lượng (@law:prp-squares). Vậy với số nguyên tử gấp một trăm lần, so với toàn thể thì các cú nhảy nhỏ đi mười lần.
 
-*Ở đây chu kì bán rã là bao nhiêu?* Mỗi vòng mất đi một phần tư. Một nửa mất đi sau 2,4 vòng.
+*Ở đây chu kì bán rã là bao nhiêu?* Mỗi lượt mất đi một phần tư. Một nửa mất đi sau 2,4 lượt.
 
 ## Thay đổi một điều {#sec:wcl-squares-change}
 
