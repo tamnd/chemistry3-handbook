@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: kind
-    label: {en: "Kind of move, in the order of the table", vi: "Loại phép, theo thứ tự của bảng"}
+    label: {en: "Kind of move, in the order of the table", vi: "Lớp phép, theo thứ tự trong bảng"}
     min: 1
     max: 10
     step: 1
@@ -22,15 +22,15 @@ inputs:
     start: 20
 readout:
   - key: stay
-    label: {en: "Balls that stay at their place", vi: "Số quả cầu ở lại chỗ của mình"}
+    label: {en: "Balls that stay at their place", vi: "Số quả cầu ở nguyên chỗ"}
     digits: 0
 say:
   start:
     en: "The first move does nothing, and all six balls stay."
-    vi: "Phép đầu tiên không làm gì, và cả sáu quả cầu ở lại."
+    vi: "Phép đầu tiên không làm gì, và cả sáu quả cầu ở nguyên chỗ."
   some:
     en: "The marked balls stay. The others change places."
-    vi: "Các quả cầu được đánh dấu ở lại. Các quả cầu khác đổi chỗ."
+    vi: "Các quả cầu có đánh dấu ở nguyên chỗ. Những quả còn lại đổi chỗ."
   none:
     en: "Each ball goes to another place, so the number is 0."
     vi: "Mỗi quả cầu đi đến một chỗ khác, nên con số là 0."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-13-data-errors-of-a-pore from figs/B3/b3-13-data-errors-of-a-pore.py, function errors_of_a_pore; fig:sqc-run-errors -->
-<metadata id="m3-figure">{"name": "b3-13-data-errors-of-a-pore", "source": "figs/B3/b3-13-data-errors-of-a-pore.py", "function": "errors_of_a_pore", "labels": ["fig:sqc-run-errors"], "sha256": "3a1b34bb7edbe79cac9f3ebf022fed42d6c99c95f731d38cc351bb867c034e35", "kind": "graph", "alt": "Two rows of eight points against the length of the run from 1 to 8. The share of missing letters rises from 2 percent to 12 percent at six and 17 percent at eight. The share of wrong letters stays between 1 and 2 percent all the way."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-data-errors-of-a-pore", "source": "figs/B3/b3-13-data-errors-of-a-pore.py", "function": "errors_of_a_pore", "labels": ["fig:sqc-run-errors"], "sha256": "995aac0e33b74c7b7eb6ec5c543f7c36d1b2e57e373553c5d00fd8c432634cb1", "kind": "graph", "alt": "Two rows of eight points against the length of the run from 1 to 8. The share of missing letters rises from 2 percent to 12 percent at six and 17 percent at eight. The share of wrong letters stays between 1 and 2 percent all the way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

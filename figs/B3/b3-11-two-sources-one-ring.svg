@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.01pt" height="165.67pt" viewBox="0 0 371.01 165.67">
 <!-- figure b3-11-two-sources-one-ring from figs/B3/b3-11-two-sources-one-ring.py, function two_sources; fig:gtl-two-sources -->
-<metadata id="m3-figure">{"name": "b3-11-two-sources-one-ring", "source": "figs/B3/b3-11-two-sources-one-ring.py", "function": "two_sources", "labels": ["fig:gtl-two-sources"], "sha256": "309efd48cd3c57a31f7d9540f59eac714afd36533080150e4e8c835c6e07361a", "kind": "story", "alt": "Three stages. First a blue ring of DNA with scissors at its top, and a brown thread with scissors at two places. Then the ring is open and the brown piece has free ends on both sides that fit those of the ring. Last one ring, blue with a brown part, with two marked seams."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-two-sources-one-ring", "source": "figs/B3/b3-11-two-sources-one-ring.py", "function": "two_sources", "labels": ["fig:gtl-two-sources"], "sha256": "c1f13bb574461bf5908d5514ac80647cd3cdd6d7f094a8efe8b4e7e384ddb0e8", "kind": "story", "alt": "Three stages. First a blue ring of DNA with scissors at its top, and a brown thread with scissors at two places. Then the ring is open and the brown piece has free ends on both sides that fit those of the ring. Last one ring, blue with a brown part, with two marked seams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

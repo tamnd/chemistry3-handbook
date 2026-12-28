@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="194.47pt" viewBox="0 0 376.97 194.47">
 <!-- figure b3-14-repeats-and-texts from figs/B3/b3-14-repeats-and-texts.py, function repeats; fig:cpr-repeats -->
-<metadata id="m3-figure">{"name": "b3-14-repeats-and-texts", "source": "figs/B3/b3-14-repeats-and-texts.py", "function": "repeats", "labels": ["fig:cpr-repeats"], "sha256": "b47c2962d238aed8bc95774fc8fa2d5c8eb5ca9acabf007d8d9aaeb13e095008", "kind": "drawing", "alt": "Above, a line with grey blocks that are all equal and coloured pieces between them that are all different. Below at the left, the repeat CGAGTATCTCG with its other strand; the four letters at each end are dark. Below at the right, one strand of it folded back: its first four letters pair with its last four, and three letters make a loop."}</metadata>
+<metadata id="m3-figure">{"name": "b3-14-repeats-and-texts", "source": "figs/B3/b3-14-repeats-and-texts.py", "function": "repeats", "labels": ["fig:cpr-repeats"], "sha256": "3b75f6804e55a3004ed62f093fc73c96a63517fb483c1ff64d5b53525be97349", "kind": "drawing", "alt": "Above, a line with grey blocks that are all equal and coloured pieces between them that are all different. Below at the left, the repeat CGAGTATCTCG with its other strand; the four letters at each end are dark. Below at the right, one strand of it folded back: its first four letters pair with its last four, and three letters make a loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

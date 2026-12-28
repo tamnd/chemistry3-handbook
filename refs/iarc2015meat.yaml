@@ -1,0 +1,11 @@
+key: iarc2015meat
+type: web
+title: "IARC Monographs evaluate consumption of red meat and processed meat, press release 240"
+publisher: "International Agency for Research on Cancer"
+year: 2015
+url: "https://www.iarc.who.int/wp-content/uploads/2018/07/pr240_E.pdf"
+accessed: 2026-12-28
+open: true
+note: "26 October 2015. Processed meat in Group 1; each portion of 50 g eaten daily raises the risk of colorectal cancer by 18 percent."
+uses:
+  E3/14: "The 18 percent, and what a group of the agency says."

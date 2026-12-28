@@ -13,7 +13,7 @@ inputs:
     min: -180
     max: 180
     step: 5
-    start: -30
+    start: -60
   - key: tilt
     label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
     min: -90

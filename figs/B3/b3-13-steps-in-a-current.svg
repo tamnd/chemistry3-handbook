@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-13-steps-in-a-current from figs/B3/b3-13-steps-in-a-current.py, function steps; fig:sqc-steps -->
-<metadata id="m3-figure">{"name": "b3-13-steps-in-a-current", "source": "figs/B3/b3-13-steps-in-a-current.py", "function": "steps", "labels": ["fig:sqc-steps"], "sha256": "5744b428d75da387e0118243089fc27ab16b4b09cc040cf33cf8a1a9f6d00b49", "kind": "graph", "alt": "A current in picoamperes against time, as a row of ten flat pieces with a little noise. At each border the current jumps up or down to a new value. Under each flat piece stand the five letters that are in the narrow place, one under the other; from piece to piece they move on by one letter."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-steps-in-a-current", "source": "figs/B3/b3-13-steps-in-a-current.py", "function": "steps", "labels": ["fig:sqc-steps"], "sha256": "7508f505523d3a956f1ac4779a8f6a3c36cada3a87fd52b9d77e50e841c5a181", "kind": "graph", "alt": "A current in picoamperes against time, as a row of ten flat pieces with a little noise. At each border the current jumps up or down to a new value. Under each flat piece stand the five letters that are in the narrow place, one under the other; from piece to piece they move on by one letter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

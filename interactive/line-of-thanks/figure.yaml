@@ -2,7 +2,7 @@
 # figs/F6/f6-14-line-of-thanks.py, and their sources stand in Section 3 of the chapter.
 inputs:
   - key: hands
-    label: {en: "Take in one more", vi: "Thêm một người nữa"}
+    label: {en: "Take in one more", vi: "Đưa thêm một người vào"}
     min: 0
     max: 8
     step: 1
@@ -20,10 +20,10 @@ readout:
 say:
   h0:
     en: "Nine tasks and no name. Tasks come before names."
-    vi: "Chín việc và chưa có tên nào. Việc đi trước, tên đi sau."
+    vi: "Chín việc và chưa có tên nào. Công việc trước, rồi mới đến tên."
   h1:
     en: "Alexander Fleming saw the mould in 1928 and kept it alive."
-    vi: "Alexander Fleming nhìn thấy nấm năm 1928 và giữ cho nó sống."
+    vi: "Alexander Fleming nhìn thấy nấm mốc năm 1928 và giữ cho nó sống."
   h2:
     en: "Howard Florey led the group in Oxford."
     vi: "Howard Florey dẫn dắt nhóm ở Oxford."
@@ -32,19 +32,19 @@ say:
     vi: "Có Ernst Chain là đủ ba người của giải thưởng. Sáu trong chín việc vẫn chưa có ai."
   h4:
     en: "Norman Heatley brings two new tasks, the vessels and the night with the mice. He helped to get the substance out as well."
-    vi: "Norman Heatley thêm hai việc mới là bình nuôi nấm và đêm canh chuột. Ông cũng góp phần tách chất ra."
+    vi: "Norman Heatley đem theo hai việc mới: những cái bình và đêm ngồi canh chuột. Ông cũng góp phần tách chất ấy ra."
   h5:
     en: "Margaret Jennings did experiments with animals."
-    vi: "Margaret Jennings làm thí nghiệm trên động vật."
+    vi: "Margaret Jennings làm các thí nghiệm với động vật."
   h6:
     en: "Mary Ethel Florey, a doctor, went from bed to bed with the medicine."
     vi: "Mary Ethel Florey, một bác sĩ, mang thuốc đến từng giường bệnh."
   h7:
     en: "Ruth Callow, Claire Inayat, Betty Cooke, Peggy Gardner, Megan Lancaster and Patricia McKegney grew the mould."
-    vi: "Ruth Callow, Claire Inayat, Betty Cooke, Peggy Gardner, Megan Lancaster và Patricia McKegney nuôi nấm."
+    vi: "Ruth Callow, Claire Inayat, Betty Cooke, Peggy Gardner, Megan Lancaster và Patricia McKegney đã nuôi nấm mốc."
   h8:
     en: "A pottery burnt the vessels. We found no name, so the task stays in the line without one."
-    vi: "Một xưởng gốm nung các bình. Chúng tôi không tìm thấy tên ai, nên việc này ở lại trong dòng mà không có tên."
+    vi: "Một xưởng gốm đã nung các bình. Chúng tôi không tìm ra cái tên nào, nên việc này ở lại trong dòng mà không có tên."
 # Counted by hand.
 checks:
   - in: {hands: 0}

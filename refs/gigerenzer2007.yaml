@@ -1,0 +1,15 @@
+key: gigerenzer2007
+type: article
+authors: [Gerd Gigerenzer, Wolfgang Gaissmaier, Elke Kurz-Milcke, Lisa M. Schwartz, Steven Woloshin]
+title: "Helping Doctors and Patients Make Sense of Health Statistics"
+journal: "Psychological Science in the Public Interest"
+volume: 8
+number: 2
+year: 2007
+pages: "53-96"
+doi: 10.1111/j.1539-6053.2008.00033.x
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read. A risk that falls by 25 percent means that one woman less of 1000 dies."
+uses:
+  E3/14: "Twenty-five percent less, and one person of a thousand."

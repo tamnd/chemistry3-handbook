@@ -7,7 +7,7 @@ year: 1998
 url: https://www.rcsb.org/structure/3KTQ
 accessed: 2026-12-27
 open: true
-note: "The paper is li1998polymerase. The header was read, and the distances in the book were measured in the file. Resolution 2.30 Å. CC0."
+note: "The paper of the authors is in the EMBO Journal, 1998. The header was read, and the distances in the book were measured in the file. Resolution 2.30 Å. CC0."
 uses:
   B3/00: "The tables of structures and data at the back."
   B3/12: "The enzyme from a hot spring with primer, template, the next letter and two metal ions."

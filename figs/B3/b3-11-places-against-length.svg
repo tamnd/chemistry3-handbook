@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-11-places-against-length from figs/B3/b3-11-places-against-length.py, function places; fig:gtl-places-against-length -->
-<metadata id="m3-figure">{"name": "b3-11-places-against-length", "source": "figs/B3/b3-11-places-against-length.py", "function": "places", "labels": ["fig:gtl-places-against-length"], "sha256": "dc5afc6ebfd699e3aac184cd6925898a744910772a532102e55cf001ce997984", "kind": "graph", "alt": "Three straight parallel lines that rise to the right, for words of four, six and eight letters. Four dots stand on the middle line: the insulin gene at 0.35 places, phi X 174 at 1.3, lambda at 12 and E. coli at 1133."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-places-against-length", "source": "figs/B3/b3-11-places-against-length.py", "function": "places", "labels": ["fig:gtl-places-against-length"], "sha256": "4db455a32bf1375e9f7f2331ee2ae8f582bb22cbb161fa66fac264c95acb05ef", "kind": "graph", "alt": "Three straight parallel lines that rise to the right, for words of four, six and eight letters. Four dots stand on the middle line: the insulin gene at 0.35 places, phi X 174 at 1.3, lambda at 12 and E. coli at 1133."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

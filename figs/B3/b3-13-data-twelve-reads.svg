@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.56pt" height="205.47pt" viewBox="0 0 371.56 205.47">
 <!-- figure b3-13-data-twelve-reads from figs/B3/b3-13-data-twelve-reads.py, function twelve_reads; fig:sqc-twelve-reads -->
-<metadata id="m3-figure">{"name": "b3-13-data-twelve-reads", "source": "figs/B3/b3-13-data-twelve-reads.py", "function": "twelve_reads", "labels": ["fig:sqc-twelve-reads"], "sha256": "640d426e52cf94e5444c011fab850dbd5b6e3c739d5025488c53ccac1d802764", "kind": "graph", "alt": "A table of letters. Above, the text of 40 letters in colour, with eight A side by side. Below it twelve rows of dots for the reads 8, 12, 14, 47, 64, 98, 104, 105, 108, 115, 142 and 156. Row 8 has many red letters. In most rows the errors gather around the eight A, mostly as dashes. Row 14 has only dots."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-data-twelve-reads", "source": "figs/B3/b3-13-data-twelve-reads.py", "function": "twelve_reads", "labels": ["fig:sqc-twelve-reads"], "sha256": "f2bce567292166d55ce26f3dd4b161fa1d8c88c2eda708ad2ad96cb18c33ad51", "kind": "graph", "alt": "A table of letters. Above, the text of 40 letters in colour, with eight A side by side. Below it twelve rows of dots for the reads 8, 12, 14, 47, 64, 98, 104, 105, 108, 115, 142 and 156. Row 8 has many red letters. In most rows the errors gather around the eight A, mostly as dashes. Row 14 has only dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure e2-09-three-views-floc from figs/E2/e2-09-grains.py, function three; fig:tap-three-views -->
-<metadata id="m3-figure">{"name": "e2-09-three-views-floc", "source": "figs/E2/e2-09-grains.py", "function": "three", "labels": ["fig:tap-three-views"], "sha256": "2acb1d11aa66890ccb779f79f4708a4a0acc7c56394c8fc840c2c813b772d6d7", "kind": "three-views", "sidecar": "1c0ad81ea700bd3f93ede036966a51c024cfaba2897d59f5557d1e8b99c293cb", "alt": "Three panels. What you see: a glass of brown water, and beside it a glass of clear water over a layer of mud. What the particles do: grains with positive ions on their skin hang together in a jelly and sink. What the symbols say: an aluminium ion and three hydrogencarbonate ions give solid aluminium hydroxide and carbon dioxide."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-three-views-floc", "source": "figs/E2/e2-09-grains.py", "function": "three", "labels": ["fig:tap-three-views"], "sha256": "2acb1d11aa66890ccb779f79f4708a4a0acc7c56394c8fc840c2c813b772d6d7", "kind": "three-views", "sidecar": "ec192abd52fed0a82705129e906bf59fc15691c5af5816770c69e52877fec6e8", "alt": "Three panels. What you see: a glass of brown water, and beside it a glass of clear water over a layer of mud. What the particles do: grains with positive ions on their skin hang together in a jelly and sink. What the symbols say: an aluminium ion and three hydrogencarbonate ions give solid aluminium hydroxide and carbon dioxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

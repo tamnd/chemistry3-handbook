@@ -53,7 +53,7 @@ The field after three rounds, when the digits are read from their first one. Of 
 
 *The straight line.* On the scale with powers of ten the first rounds lie near a line that falls by one half each time. When few squares are left, the points jump. Chance does not even out any more. The counts of a laboratory do the same at their lower end, and this is one reason why they scatter there.
 
-*The last round.* We let a program play 20 000 times. The mean was 9 rounds. In 78 of 100 games the last square went in round 7, 8, 9 or 10. In about 5 of 100 it took 13 rounds or more. So the first rounds can be foretold well, and the last one cannot. A factory has the same trouble. It can promise a share. It cannot promise the moment of the last cell.
+*The last round.* We let a program play 20,000 times. The mean was 9 rounds. In 78 of 100 games the last square went in round 7, 8, 9 or 10. In about 5 of 100 it took 13 rounds or more. So the first rounds can be foretold well, and the last one cannot. A factory has the same trouble. It can promise a share. It cannot promise the moment of the last cell.
 
 *What is not like a cell.* The squares are all equal. Real cells are not, and some sit in a drop of fat or in a corner that stays cooler. And the rule "one half in each round" is ours. With heat it depends on the temperature.
 

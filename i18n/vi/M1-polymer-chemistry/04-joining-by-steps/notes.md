@@ -16,7 +16,7 @@ Hai cách xếp loại không khớp nhau ở mọi chỗ. Polyurethane lớn l�
 
 ## Những đầu dây còn thừa
 
-- *Một cục giòn ở 95 phần trăm.* Hai mẻ ở đầu chương là bịa ra. Các con số ở phía sau chúng là các con số của @ex:stg-four-conversions và những con số tròn về các polyester đầu tiên của DuPont.
+- *Một cục giòn ở 95 phần trăm.* Hai mẻ ở đầu chương do chúng tôi đặt ra. Các con số ở phía sau chúng là các con số của @ex:stg-four-conversions và những con số tròn về các polyester đầu tiên của DuPont.
 - *Riêng độ dài mạch không quyết định được một sợi.* Cột mốc 12 000 g/mol là của một polyester. Mỗi polymer có cột mốc riêng, và nó không phải là một vạch sắc nét.
 - *Các đầu không biết gì.* Rằng một đầu phản ứng nhanh như nhau trên mạch ngắn và mạch dài, ở đây đó là một giả thiết. Người ta biết rằng nó sai ở vài bước đầu tiên, khi hai đầu của một phân tử nhỏ ở gần nhau. Nó cũng sai khi nhựa nóng chảy đặc sánh đến mức các đầu hầu như không gặp nhau.
 - *Bậc hai hoặc cao hơn.* Một nhóm acid có thể giúp nhóm bên cạnh phản ứng. Khi ấy tốc độ có bậc cao hơn, và độ dài không lớn lên theo một đường thẳng theo thời gian. Chúng tôi đã lấy trường hợp đơn giản nhất.

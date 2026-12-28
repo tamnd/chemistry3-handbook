@@ -45,10 +45,10 @@ say:
     vi: "Đây không phải là phép của hình lập phương. Hãy quay tiếp đến một bội của 90 độ."
   same:
     en: "Each lobe stands where a lobe with the same sign stood. The number is 1."
-    vi: "Mỗi thùy nằm ở chỗ của một thùy cùng dấu. Con số là 1."
+    vi: "Mỗi thuỳ nằm ở chỗ của một thuỳ cùng dấu. Con số là 1."
   opposite:
     en: "Each lobe stands where a lobe with the other sign stood. The number is −1."
-    vi: "Mỗi thùy nằm ở chỗ của một thùy trái dấu. Con số là −1."
+    vi: "Mỗi thuỳ nằm ở chỗ của một thuỳ trái dấu. Con số là −1."
   other:
     en: "The orbital has become another one of the five, with the same or the opposite sign. The number is 0."
     vi: "Orbital đã trở thành một orbital khác trong năm orbital, cùng dấu hoặc trái dấu. Con số là 0."

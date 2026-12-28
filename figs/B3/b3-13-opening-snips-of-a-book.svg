@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-13-opening-snips-of-a-book from figs/B3/b3-13-opening-snips-of-a-book.py, function opening; fig:sqc-opening -->
-<metadata id="m3-figure">{"name": "b3-13-opening-snips-of-a-book", "source": "figs/B3/b3-13-opening-snips-of-a-book.py", "function": "opening", "labels": ["fig:sqc-opening"], "sha256": "23f39c21d00910afe195c6f4264630bab94a551e3f81e2d2edae40b9ae5f1f34", "kind": "story", "alt": "On the left a page with 27 full rows of small coloured squares, one for each letter. An arrow goes to the right. There lies a heap of about ninety short snips with the same coloured squares, turned in all directions and one over the other. Some squares are grey smudges."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-opening-snips-of-a-book", "source": "figs/B3/b3-13-opening-snips-of-a-book.py", "function": "opening", "labels": ["fig:sqc-opening"], "sha256": "e0c6459fdd5918507ee9d515b04ae70e0712254d6fd1589c153afca7f16ae989", "kind": "story", "alt": "On the left a page with 27 full rows of small coloured squares, one for each letter. An arrow goes to the right. There lies a heap of about ninety short snips with the same coloured squares, turned in all directions and one over the other. Some squares are grey smudges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

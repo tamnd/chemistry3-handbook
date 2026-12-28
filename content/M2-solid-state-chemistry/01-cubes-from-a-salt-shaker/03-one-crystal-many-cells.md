@@ -58,7 +58,7 @@ On its one point sits one pair, NaCl.
 
 So a small, honest cell of salt holds one formula unit, and yet nobody uses it in a drawing. Turn @fig:cub-small-cell and you see why. The small box is squeezed and hides what the eye wants to see: that salt has three directions at right angles, that they are all alike, and that the grain is a cube. In the cube distances come from Pythagoras. In the small box they need the cosine of 60° each time.
 
-**We choose the smallest cell that still shows the symmetry.** This is a habit and no law of nature. When a computer looks for the energies of the electrons in salt, it takes the small cell, for it has four times fewer ions to count. In Chapter 7 you will meet such a cell with a single atom in it.
+**We choose the smallest cell that still shows the symmetry.** This is a habit and no law of nature. When a computer looks for the energies of the electrons in salt, it takes the small cell, for it has four times fewer ions to count. The chain of Chapter 7 goes one step further: its repeat holds a single atom.
 
 ::: pitfall pit:cub-smallest (Is the unit cell the smallest unit?)
 Many books say that the unit cell is the smallest part that shows the whole pattern. For salt this is false: the usual cell is four times as large as the smallest one. The words that are always right are these: a unit cell is a box that repeats, and a primitive cell is a smallest one.
