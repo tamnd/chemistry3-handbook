@@ -181,7 +181,7 @@ $$ r = \frac{3 \times 0.10}{1.2\times10^{26} \times 0.60\times10^{-18}} = \qty{4
 
 *(b)* $a = 0.21/0.60 = 0.35$ nm². Before the mixing it was $0.21/0.30 = 0.70$ and $0.21/0.32 = 0.66$. The room for a head has fallen to a half.
 
-*(c)* The small ions that kept the charges company, for instance sodium and bromide. Alone, each kind of film holds a cloud of them near itself. When plus and minus sit side by side, the film has hardly any charge left, and the cloud is free to go. This freedom is worth much, and it is paid for each pair.
+*(c)* The small ions that kept the charges company, for instance sodium and bromide. By itself each kind of film holds a cloud of them near itself. When plus and minus sit side by side, the film has hardly any charge left, and the cloud is free to go. This freedom is worth much, and it is paid for each pair.
 
 *(d)* What has the opposite charge stays (@law:hai-opposite-stays). Chapter 8 used it to say why a minus and a plus should not go into one bottle (@sec:mcl-head-decides).
 :::
@@ -249,7 +249,7 @@ $$ \tfrac12\,k_\mathrm{B}T\,P\,\frac{4\pi^2}{L^2}\,L = 2\pi^2 k_\mathrm{B}T\,\fr
 
 *(d)* The ring costs $1/L$: the longer, the cheaper. The bag costs $8\pi\kappa_\mathrm{b}$ at each size. A line is bent in one direction and a sheet in two, and for two directions the size falls out.
 
-*(e)* The disorder. A long worm can lie in very many ways, and only in a few of them its two ends meet. The longer it is, the fewer. And in a liquid with much soap the ends of *other* worms are much nearer than its own second end. Joined to them it loses its caps as well. So rings are a matter of thin solutions.
+*(e)* The disorder. A long worm can lie in countless ways, and only in a few of them its two ends meet. The longer it is, the fewer. And in a liquid with much soap the ends of *other* worms are much nearer than its own second end. Joined to them it loses its caps as well. So rings are a matter of thin solutions.
 :::
 
 ::: hint exr:pck-water-inside

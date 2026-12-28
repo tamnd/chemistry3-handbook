@@ -17,7 +17,7 @@ The bag has paid for this. Its sheet is bent everywhere, and a sheet does not li
 ::: definition def:pck-bending-energy (Bending energy) {lean="none: a definition, with nothing to prove"}
 A thin sheet is bent with the two curvatures $c_1$ and $c_2$, measured along two directions at a right angle. The **bending energy** of a piece with the area $A$ is
 $$ E = \tfrac12\,\kappa_\mathrm{b}\,(c_1 + c_2)^2 A , $$ {#eq:pck-bending}
-if the flat sheet is the one without any tension. The **bending stiffness** $\kappa_\mathrm{b}$ is an energy.
+if the flat sheet is the one without any tension. The *bending stiffness* $\kappa_\mathrm{b}$ is an energy.
 :::
 
 For a common lipid the measured stiffness lies between 2.1 and $11\times10^{-20}$ J, and it depends on the way of measuring [@zabalaferrera2023]. That is 5 to 27 $k_\mathrm{B}T$. We take 20 $k_\mathrm{B}T$ as a round number.

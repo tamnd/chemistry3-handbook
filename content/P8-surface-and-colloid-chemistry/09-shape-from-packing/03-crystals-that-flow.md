@@ -15,7 +15,7 @@ Three crowds: balls in a cubic pile, rods in a honeycomb, sheets in a stack. Blu
 These states have an order over thousands of neighbours, and X-rays see it as they see a crystal. But the tails in them are liquid, and each molecule wanders about in its rod or its sheet. A crystal has a place for each molecule. Here only the *crowds* have places.
 
 ::: definition def:pck-lyotropic (Lyotropic liquid crystal) {lean="none: a definition, with nothing to prove"}
-A **liquid crystal** has order in at least one direction over long distances, and its molecules still move about like those of a liquid. It is **lyotropic** if the order comes and goes with the amount of a solvent, here water. Soap and water make three common kinds: a cubic pile of balls, the **hexagonal** state of rods in a honeycomb, and the **lamellar** state of sheets in a stack.
+A *liquid crystal* has order in at least one direction over long distances, and its molecules still move about like those of a liquid. It is a **lyotropic liquid crystal** if the order comes and goes with the amount of a solvent, here water. Soap and water make three common kinds: a cubic pile of balls, the *hexagonal* state of rods in a honeycomb, and the *lamellar* state of sheets in a stack.
 :::
 
 Other liquid crystals need no water. They change with warmth, and they sit in displays. They belong to Volume M6.

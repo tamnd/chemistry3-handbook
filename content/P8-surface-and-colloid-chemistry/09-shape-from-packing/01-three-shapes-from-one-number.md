@@ -9,7 +9,7 @@ Roll a sheet of paper to a pointed cone. Lay a second one beside it, a third, a 
 How pointed is a molecule? Compare it with a straight tube. A tube with the floor $a$ and the length $l$ has the volume $a\,l$. The tails of the molecule have only the volume $v$. The quotient tells how full the tube is.
 
 ::: definition def:pck-packing-number (Packing number) {lean="none: a definition, with nothing to prove"}
-A surfactant has tails with the volume $v$ that reach the length $l$ at most, and at the edge between oil and water its head takes the area $a$. Its **packing number** is
+A surfactant has tails with the volume $v$ that reach the length $l$ at most, and at the edge between oil and water its head takes the area $a$. Its *packing number* is
 $$ p = \frac{v}{a\,l} . $$ {#eq:pck-number}
 It has no unit.
 :::

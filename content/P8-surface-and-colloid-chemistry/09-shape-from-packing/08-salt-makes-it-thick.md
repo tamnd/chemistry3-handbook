@@ -47,12 +47,12 @@ Left: six cups with the same water and the same liquid, and more salt from one t
 2. **The water.** Put 3 mL of tap water into each of the six with the syringe.
 3. **The salt.** Weigh the salt on a small piece of paper and put into each cup as many grams as its label says. Stir slowly until you see no grain any more. In the last cup this takes some minutes.
 4. **The liquid.** The adult pours washing-up liquid into the seventh cup up to the mark and closes the bottle. Draw it up with the same syringe and let 4 mL run into each of the six cups. A rest stays in the seventh, and nobody uses it for anything else. Stir each one slowly for two minutes, from cup 0 to cup 1.0, without foam. Rinse the teaspoon after each cup.
-5. **Wait** for 30 minutes. The cups stand open, and the bubbles go up.
+5. **The rest.** Wait for 30 minutes. The cups stand open, and the bubbles go up.
 6. **The slope.** Draw two lines across the bottom of the dish with the pen, a start near one side and a finish 5 cm from it. Empty the seventh cup and rinse it. Stand it upside down in the tray and lay the upper edge of the dish on it. The lower edge lies in the tray, against its edge. Press lightly: the dish must not slide.
 7. **A run.** Rinse the syringe with tap water. Draw up 1 mL from cup 0 and let it out in one place on the start line. Measure the seconds until the front is at the finish. If it takes less than one second, write "under 1". If it is not there after five minutes, write down how far it came.
-8. **Between two runs** rinse the dish with tap water, slowly, wipe it dry with a piece of paper and lay it back in the same place.
-9. **Go on** with the next cup, from 0 to 1.0, one run each. Then do all six a second time, and a third time.
-10. **At the end** the adult empties the cups. Rinse the dish, the tray, the cups and the syringe, and only then take off the glasses.
+8. **Between two runs.** Rinse the dish with tap water, slowly, wipe it dry with a piece of paper and lay it back in the same place.
+9. **The next cup.** Go on with the next one, from 0 to 1.0, one run each. Then do all six a second time, and a third time.
+10. **The end.** The adult empties the cups. Rinse the dish, the tray, the cups and the syringe, and only then take off the glasses.
 
 | Salt in the cup, g | Run 1, s | Run 2, s | Run 3, s | Your run 1 | Your run 2 | Your run 3 |
 | ---: | ---: | ---: | ---: | --- | --- | --- |

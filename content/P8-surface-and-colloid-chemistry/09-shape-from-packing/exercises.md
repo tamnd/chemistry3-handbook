@@ -159,7 +159,7 @@ For @exr:pck-water-inside. A drop of water with its coat, cut open.
 
 - *(a)* Compute the volume of the coat of tails and the area of the water ball, and from both show
 $$ p = 1 + \frac{l}{r} + \frac{l^2}{3r^2} . $$
-- *(b)* What is left for a very large ball?
+- *(b)* What is left for a ball that gets larger and larger?
 - *(c)* A surfactant has $p = 1.30$ and $l = 1.67$ nm. How large is its drop of water?
 - *(d)* Change one sign, and you have the outer layer of a bag, with $r$ up to the heads outside. Compute $p$ for both layers of a bag with the outer radius 50 nm and layers of 2 nm.
 - *(e)* What does this say about a mixture of two lipids in a small bag?

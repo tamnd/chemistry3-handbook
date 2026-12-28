@@ -6,7 +6,7 @@ title: Notes
 
 The volume and the length of a tail are the usual two lines, as a paper of 2022 prints them [@nagy2022]. They hold for a stretched chain. A real tail is bent, so a real ball is a little smaller than its limit. The head areas in the figures and problems are our own round numbers, if no source stands beside them.
 
-The maps come from an open file [@phdat2025] in which a program read printed diagrams. It gives a state for each percent and every two degrees. We counted the borders from it by a program of our own. The names of the narrow states between rods and sheets are kept in the file and not explained here. *No person has compared our tables with the printed diagrams.*
+The maps come from an open file [@phdat2025] in which a program read printed diagrams. It gives a state for each percent and every two degrees. We counted the borders from it by a program of our own. Two rows of one table, at 26 and 28 °C, leave the state open, and we drew them as mixed. The names of the narrow states between rods and sheets are kept in the file and not explained here. *No person has compared our tables with the printed diagrams.*
 
 The bending stiffness of 20 $k_\mathrm{B}T$ is a round number between measured ones that differ by a factor of five [@zabalaferrera2023]. The price of the edge is for one pure lipid [@leomil2021]. So $R_1 = 8.2$ nm is good to a factor of two or three, and the lesson from it holds all the same.
 
