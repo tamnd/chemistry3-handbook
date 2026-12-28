@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.89pt" height="154.87pt" viewBox="0 0 361.89 154.87">
 <!-- figure i3-02-cut-to-one-side from figs/I3/i3-02-ions.py, function one_side; fig:ctn-cut-one-side -->
-<metadata id="m3-figure">{"name": "i3-02-cut-to-one-side", "source": "figs/I3/i3-02-ions.py", "function": "one_side", "labels": ["fig:ctn-cut-one-side"], "sha256": "c53617a6829104b52102298facebe2160bea4ecc157b3ac5fe8f69d1666a0738", "kind": "structure", "alt": "The bond of a metal and a methyl group, cut in two ways. Above in the middle: one open dot at the metal, one filled dot at the methyl group. Below to one side: both dots at the methyl group with a minus, and a plus on the metal."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-cut-to-one-side", "source": "figs/I3/i3-02-ions.py", "function": "one_side", "labels": ["fig:ctn-cut-one-side"], "sha256": "2e8ef207667ef31fb99fa46d0e9b69a1097a839404888db218557c4894fac4ec", "kind": "structure", "alt": "The bond of a metal and a methyl group, cut in two ways. Above in the middle: one open dot at the metal, one filled dot at the methyl group. Below to one side: both dots at the methyl group with a minus, and a plus on the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

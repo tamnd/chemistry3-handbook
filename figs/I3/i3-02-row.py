@@ -66,7 +66,7 @@ def total(c):
         words = f"${g} + {n} \\times 2" + (" + 1" if other else "") + f" = {g + 2 * n + other}$"
         say(c, 8.75, y, words, pos="right")
         if m == "V":
-            say(c, 11.3, y, "one is missing", pos="right", color="mutedtext", size="footnotesize")
+            say(c, 11.3, y, "one missing", pos="right", color="mutedtext", size="footnotesize")
         if other:
             say(c, 11.3, y, "for one metal", pos="right", color="mutedtext", size="footnotesize")
 

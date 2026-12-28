@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i3-02-chloride-has-two-jobs from figs/I3/i3-02-neutral.py, function chloride; fig:ctn-chloride -->
-<metadata id="m3-figure">{"name": "i3-02-chloride-has-two-jobs", "source": "figs/I3/i3-02-neutral.py", "function": "chloride", "labels": ["fig:ctn-chloride"], "sha256": "f9b45971280d7ae5d3e278ec439f8af092359425f4536fecaed0b16939179715", "kind": "structure", "alt": "Two platinum atoms with two chlorine atoms between them. Each platinum has an ethene and a chlorine at the end. In the bridge each chlorine has a line to one metal, 233 pm, and an arrow to the other, 237 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-chloride-has-two-jobs", "source": "figs/I3/i3-02-neutral.py", "function": "chloride", "labels": ["fig:ctn-chloride"], "sha256": "1317ad6160fcaf708129914e2b1aacf09f88de84a9d67f94e3eb1fa1fe9a472e", "kind": "structure", "alt": "Two platinum atoms with two chlorine atoms between them. Each platinum has an ethene and a chlorine at the end. In the bridge each chlorine has a line to one metal, 233 pm, and an arrow to the other, 237 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -178,34 +178,34 @@
 <use xlink:href="#glyph-0-6" x="89.536" y="41.085"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="269.598" y="118.282"/>
-<use xlink:href="#glyph-0-7" x="273.757" y="118.282"/>
-<use xlink:href="#glyph-0-8" x="277.916" y="118.282"/>
+<use xlink:href="#glyph-0-7" x="250.314" y="122.721"/>
+<use xlink:href="#glyph-0-7" x="254.473" y="122.721"/>
+<use xlink:href="#glyph-0-8" x="258.632" y="122.721"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="215.675" y="58.76"/>
-<use xlink:href="#glyph-0-9" x="219.834" y="58.76"/>
-<use xlink:href="#glyph-0-9" x="223.993" y="58.76"/>
+<use xlink:href="#glyph-0-7" x="215.025" y="58.138"/>
+<use xlink:href="#glyph-0-9" x="219.184" y="58.138"/>
+<use xlink:href="#glyph-0-9" x="223.343" y="58.138"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="217.796" y="121.17"/>
-<use xlink:href="#glyph-0-9" x="221.955" y="121.17"/>
-<use xlink:href="#glyph-0-10" x="226.114" y="121.17"/>
+<use xlink:href="#glyph-0-7" x="217.145" y="121.821"/>
+<use xlink:href="#glyph-0-9" x="221.304" y="121.821"/>
+<use xlink:href="#glyph-0-10" x="225.463" y="121.821"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="95.077" y="61.559"/>
-<use xlink:href="#glyph-0-7" x="99.236" y="61.559"/>
-<use xlink:href="#glyph-0-8" x="103.395" y="61.559"/>
+<use xlink:href="#glyph-0-7" x="114.361" y="57.12"/>
+<use xlink:href="#glyph-0-7" x="118.52" y="57.12"/>
+<use xlink:href="#glyph-0-8" x="122.679" y="57.12"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="148.999" y="121.081"/>
-<use xlink:href="#glyph-0-9" x="153.158" y="121.081"/>
-<use xlink:href="#glyph-0-9" x="157.317" y="121.081"/>
+<use xlink:href="#glyph-0-7" x="149.65" y="121.703"/>
+<use xlink:href="#glyph-0-9" x="153.809" y="121.703"/>
+<use xlink:href="#glyph-0-9" x="157.968" y="121.703"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="146.879" y="58.68"/>
-<use xlink:href="#glyph-0-9" x="151.038" y="58.68"/>
-<use xlink:href="#glyph-0-10" x="155.197" y="58.68"/>
+<use xlink:href="#glyph-0-7" x="147.529" y="58.029"/>
+<use xlink:href="#glyph-0-9" x="151.688" y="58.029"/>
+<use xlink:href="#glyph-0-10" x="155.847" y="58.029"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="63.701" y="188.504"/>

@@ -58,8 +58,8 @@ def one_side(c):
         else:
             own(c, 7.62, y - 0.05, 1)
             gift(c, 8.55, y - 0.05, 1)
-        say(c, 10.25, y + 0.22, "the group: 2" if ionic else "the group: 1", pos="right")
-        say(c, 10.25, y - 0.32, "the metal: one less" if ionic else "the metal: all its own", pos="right")
+        say(c, 10.12, y + 0.22, "the group: 2" if ionic else "the group: 1", pos="right")
+        say(c, 10.12, y - 0.32, "the metal: one less" if ionic else "the metal: all its own", pos="right")
 
 
 @figure("i3-02-two-counts-one-total", size=(FULL, 1.95), aspect="auto", kind="drawing",
@@ -78,7 +78,7 @@ def two(c):
     c.segment((0.1, 3.82), (13.36, 3.82), color="ink", width=0.9)
     for k, name in enumerate(("Cr(CO)6", "HMn(CO)5", "Cp2Fe", "IrCl(CO)(PPh3)2", "Cp2ZrCl2", "[ReH9]^2-")):
         y = 3.5 - 0.6 * k
-        r = rows[name]
+        r = rows[name.replace("^", "")]
         g, n, q = int(r["group"]), int(r["given_as_neutral_pieces"]), int(r["charge"])
         d, i, t = int(r["d_electrons"]), int(r["given_as_ions"]), int(r["total_ionic"])
         assert g + n - q == t == d + i == int(r["total_covalent"])
