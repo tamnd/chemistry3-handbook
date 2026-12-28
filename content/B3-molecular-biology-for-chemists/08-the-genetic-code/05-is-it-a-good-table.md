@@ -16,7 +16,7 @@ Take the word CUG, leucine. What do its nine changes give?
 - Third letter: CUA, CUC and CUU are Leu.
 
 So four of the nine changes do nothing, and five give another amino acid. Now do the same for all 61 words that name an amino acid. There are $61 \times 9 = 549$ changes. We counted them with a program: 134 do nothing, 392 give another amino acid, and 23 give a stop word.
-$$ \frac{134}{549} = 0.24 , \qquad \frac{392}{549} = 0.71 , \qquad \frac{23}{549} = 0.04 . $$
+$$ \frac{134}{549} = \qty{0.24}{} , \qquad \frac{392}{549} = \qty{0.71}{} , \qquad \frac{23}{549} = \qty{0.04}{} . $$
 
 *Back.* The number 134 must be even. If a change from one word to a second one does nothing, the way back does nothing too, and we count both. And one text need not be like the table, for it uses some words more than others. In the text of insulin 254 of 990 changes do nothing. This is 26 %, nearly the same.
 :::

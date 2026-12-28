@@ -52,7 +52,7 @@ Do your own work first.
 
 *The rest.* A flour with 11 percent of protein has 5.5 g of it in 50 g. If 80 percent of this is gluten, there are 4.4 g of dry gluten (@ex:egg-flour). Wet gluten had about 3.1 times the mass of dry gluten in the wheats of @fig:egg-flours. So the forecast is
 
-$$ 4.4\ \text{g} \times 3.1 = 14\ \text{g} $$
+$$ \qty{4.4}{}\ \text{g} \times \qty{3.1}{} = 14\ \text{g} $$
 
 With the lowest share of @fig:egg-flours it is 8 g. Small pieces swim away with each bowl, and a rest that was not pressed well holds more water. So anything from 7 to 18 g is a good result. A rest of 30 g has much starch in it still: the last water was not clear.
 

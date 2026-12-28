@@ -1,0 +1,11 @@
+key: wikipediaelectroncapture2026
+type: web
+title: "Electron capture"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Electron_capture"
+accessed: 2026-12-28
+open: true
+note: "For the first report of 1937, in vanadium-48, and for the X-ray that follows."
+uses:
+  P10/02: "The first capture that was seen."

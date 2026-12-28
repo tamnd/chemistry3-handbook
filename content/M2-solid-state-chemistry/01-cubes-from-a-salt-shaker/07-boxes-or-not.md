@@ -15,11 +15,11 @@ Write down your forecast first. Of fifty grains of salt, ______ are whole boxes.
 ::: safety
 - *The lens and the Sun.* A lens can bring the light of the Sun to one point, and there it can burn an eye, the skin or paper. So the sheets lie on a table away from every window with Sun. Nobody looks at the Sun or at a lamp through the lens. The room light is enough.
 - *An adult* brings the lens and stays. After the lab the adult takes it away and keeps it where no light of the Sun falls on it.
-- *Eyes.* Nobody blows on the grains, and nobody puts the face close above them without the lens in between. Safety glasses are not needed, for nothing is heated, thrown or broken. If a grain gets into an eye, rinse the eye with running water, and do not rub it.
+- *Eyes.* Nobody blows on the grains, and nobody puts the face close above them without the lens in between. Safety glasses are not needed, for nothing is heated, thrown or broken. If a grain gets into an eye, do not rub it. Rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - *Not for food.* The salt and the sugar of this lab have been on a table and on paper. Nobody eats them or licks a finger.
 - *Children and animals.* No child under six years and no animal is at the table.
 - *Throw it away.* Tip the salt and the sugar into the sink, and rinse with water. The sheets go to the waste paper. Wash your hands.
-- *Help.* If an eye still hurts after rinsing, or if somebody has swallowed something that is not food, call the poison centre. In an emergency call the emergency number. Write both numbers here before you begin. Emergency: ______ Poison centre: ______
+- *Help.* If somebody has swallowed something that is not food, call the poison centre. In an emergency call the emergency number. Write both numbers here before you begin. Emergency: ______ Poison centre: ______
 :::
 
 **What you need.** Table salt and household sugar, a pinch of each, 1 g at most. Two sheets of dark paper without gloss, and one white sheet for the table. A large hand lens of plastic. A phone with a camera, and a pencil. It takes about 40 minutes.

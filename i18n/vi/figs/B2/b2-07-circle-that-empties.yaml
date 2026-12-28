@@ -1,0 +1,7 @@
+"turns": "lượt"
+"helpers in the circle": "số phụ tá trong vòng"
+"half after 34 turns": "còn một nửa sau 34 lượt"
+"2 of 100 go, 2 new ones come": "cứ 100 thì 2 đi, 2 đến"
+"2 of 100 go, none comes": "cứ 100 thì 2 đi, 0 đến"
+"computed for a model": "tính cho một mô hình"
+"Helpers against turns from 0 to 100. A falling curve starts at 100, passes 50 at turn 34 and is at 13 after 100 turns. A level line stays at 100: here 2 new helpers come in each turn.": "Số phụ tá theo số lượt từ 0 đến 100. Một đường cong đi xuống bắt đầu ở 100, qua 50 ở lượt 34 và ở 13 sau 100 lượt. Một đường nằm ngang giữ ở 100: ở đây mỗi lượt có 2 phụ tá mới đi vào."

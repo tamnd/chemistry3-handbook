@@ -24,6 +24,9 @@ chbFigure("potential-ladder", (function () {
   function line(x1, y1, x2, y2, colour, w) {
     return '<line x1="' + x1 + '" y1="' + y1.toFixed(1) + '" x2="' + x2 + '" y2="' + y2.toFixed(1) + '" stroke="' + colour + '" stroke-width="' + w + '"/>';
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -53,7 +56,7 @@ chbFigure("potential-ladder", (function () {
         });
       }
       out.push(text("lab", 6, 14, vi ? "trái" : "left", "start"), text("lab", W - 6, 14, vi ? "phải" : "right", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

@@ -996,6 +996,30 @@ symbols:
     concept: semenov-number
     volume: T6/06-runaway
     local: true
+  - latex: \Delta T_e
+    macro: ""
+    meaning: "one step, $RT_0^2/E_\\mathrm{a}$: the rise that makes the reaction $e$ times faster"
+    concept: semenov-number
+    volume: T6/06-runaway
+    local: true
+  - latex: q_0
+    macro: ""
+    meaning: "heat made in each litre at the temperature of the wall"
+    concept: thermal-runaway
+    volume: T6/06-runaway
+    local: true
+  - latex: a
+    macro: ""
+    meaning: "heat that the wall takes from each litre for each degree"
+    concept: overall-heat-transfer-coefficient
+    volume: T6/06-runaway
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: "the number of a heap that nobody stirs, $q_0b^2/(\\lambda\\,\\Delta T_e)$, with $b$ half of its thickness"
+    concept: semenov-number
+    volume: T6/06-runaway
+    local: true
   - latex: E
     macro: ""
     meaning: "residence time distribution, always with its bracket as $E(t)$: share of the molecules that leave at the age $t$, for each unit of time"
@@ -1025,6 +1049,72 @@ symbols:
     meaning: "number of equal tanks in a row, or the number that gives the same spread; it need not be a whole number"
     concept: tanks-in-series
     volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: R_\mathrm{b}
+    macro: ""
+    meaning: "share that goes back in a loop: litres that go back for each litre that leaves; not the gas constant"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: k_1
+    macro: ""
+    meaning: "rate constant of the first of two steps in a row, or of the road to B side by side"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: k_2
+    macro: ""
+    meaning: "rate constant of the second step, B to C, or of the road to C side by side"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: t_\mathrm{top}
+    macro: ""
+    meaning: "time at which B is highest in a tube or a batch"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: n_\mathrm{B}
+    macro: ""
+    meaning: "order of the reaction to B in A; it has no dot and is no flow"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: q
+    macro: ""
+    meaning: "price of parting one mole of the outlet, as a share of the price of one mole of A"
+    concept: ""
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: f
+    macro: ""
+    meaning: "share of the rise in temperature that an exchanger gives back to the feed"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: w
+    macro: ""
+    meaning: "heat that a cooled wall takes for each kelvin, divided by what the stream takes"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: T_\mathrm{w}
+    macro: ""
+    meaning: "temperature of the cooled wall"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "slope of the heat made at a steady state, in one problem; no selectivity"
+    concept: ""
+    volume: T6/05-two-steady-states
+    local: true
+  - latex: u
+    macro: ""
+    meaning: "degrees between the tank and its adiabatic line"
+    concept: ""
+    volume: T6/05-two-steady-states
     local: true
   - latex: D_\mathrm{ax}
     macro: ""
@@ -1100,7 +1190,7 @@ symbols:
     local: true
   - latex: a
     macro: ""
-    meaning: "surface between gas and liquid for each volume of the vessel"
+    meaning: "surface between gas and liquid for each volume of the bubbling mixture"
     concept: ""
     volume: T6/12-gas-and-liquid
     local: true
@@ -1110,6 +1200,48 @@ symbols:
     concept: hatta-number
     volume: T6/12-gas-and-liquid
     local: false
+  - latex: \varepsilon_\mathrm{g}
+    macro: ""
+    meaning: "share of the gas in a bubbling mixture"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: d
+    macro: ""
+    meaning: "diameter of a bubble; for bubbles of many sizes the mean that belongs to the surface"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: c_\mathrm{s}
+    macro: ""
+    meaning: "concentration of a gas in the liquid at the skin of a bubble, in balance with the gas"
+    concept: gas-absorption
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: c_\mathrm{b}
+    macro: ""
+    meaning: "concentration of a gas in the bulk of the liquid"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: "thickness of the film of liquid around a bubble"
+    concept: mass-transfer-coefficient
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: f_\mathrm{en}
+    macro: ""
+    meaning: "enhancement factor: flux with a reaction divided by the largest flux without one; books write $E$"
+    concept: enhancement-factor
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: c_\mathrm{R}
+    macro: ""
+    meaning: "concentration of the partner of the gas in the bulk"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
   - latex: a
     macro: ""
     meaning: "activity of a catalyst, always with its bracket as $a(t)$: rate now divided by the rate when it was fresh"
@@ -1120,6 +1252,90 @@ symbols:
     macro: ""
     meaning: "dilution rate, $1/\\tau$; books write $D$"
     concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: k_\mathrm{d}
+    macro: ""
+    meaning: "rate constant of the loss of activity, $\\ln 2$ divided by the half-life of the catalyst"
+    concept: catalyst-deactivation
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \mu
+    macro: ""
+    meaning: "growth rate of cells, in 1/h: new cells in an hour for each cell that is there"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \mu_\mathrm{max}
+    macro: ""
+    meaning: "largest growth rate, with plenty of food"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: K_\mathrm{S}
+    macro: ""
+    meaning: "food at which cells grow at half of their largest rate"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: c_\mathrm{X}
+    macro: ""
+    meaning: "grams of cells in a litre of the tank"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: c_\mathrm{S}
+    macro: ""
+    meaning: "grams of food in a litre of the tank"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: c_\mathrm{F}
+    macro: ""
+    meaning: "grams of food in a litre of the feed"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: Y_\mathrm{X}
+    macro: ""
+    meaning: "grams of cells made from one gram of food"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: D_\mathrm{last}
+    macro: ""
+    meaning: "dilution rate above which the tank is washed out"
+    concept: washout
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \nu
+    macro: ""
+    meaning: "number of units in a chain; books write $N$ or $X$"
+    concept: dispersity
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \tau_\mathrm{g}
+    macro: ""
+    meaning: "time in which a chain grows by one unit"
+    concept: ""
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \bar a
+    macro: ""
+    meaning: "mean of the activity over the run of a plant"
+    concept: catalyst-deactivation
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: I_0
+    macro: ""
+    meaning: "mol of light packets that enter one square metre of window in a second"
+    concept: ""
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \varPhi
+    macro: ""
+    meaning: "quantum yield: molecules changed for each packet of light that is absorbed"
+    concept: quantum-yield
     volume: T6/13-reactors-that-forget
     local: true
   - latex: 'A'

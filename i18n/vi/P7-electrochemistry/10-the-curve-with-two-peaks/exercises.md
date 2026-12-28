@@ -60,7 +60,7 @@ Hãy dùng @fig:duk-five-points-five-profiles. (a) Ở điểm nào trong năm �
 :::
 
 ::: exercise exr:duk-warm {level=2 kind=computation}
-(a) Tính $RT/F$ ở 5, 25 và 35 °C. (b) Ở các nhiệt độ này, hai đỉnh của một cặp nhanh có một electron cách nhau bao xa? (c) Từ 5 đến 35 °C, hệ số khuếch tán trong nước tăng khoảng 2,3 lần. Đỉnh thứ nhất tăng mấy lần? (d) Bạn đo được 59 mV chứ không phải 57. Nói rằng phòng ấm có phải là một cái cớ tốt không?
+(a) Tính $RT/F$ ở 5, 25 và 35 °C. (b) Ở các nhiệt độ này, hai đỉnh của một cặp nhanh có một electron cách nhau bao xa? (c) Từ 5 đến 35 °C, hệ số khuếch tán trong nước tăng khoảng 2,3 lần. Đỉnh thứ nhất tăng mấy lần? (d) Bạn đo được 59 mV chứ không phải 57. Lấy phòng ấm làm cái cớ thì có được không?
 :::
 
 ## Bài dài {#sec:duk-longer-ones}

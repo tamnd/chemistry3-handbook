@@ -9,3 +9,6 @@ open: true
 note: "MIT licence. A file of a program for crystals. Its field Shannon radii is a copy of the table of 1976."
 uses:
   M2/04: "The first copy of the table of radii."
+  M2/13: "The copy of the table of radii that we read."
+  M2/99: "The table of radii."
+  Q2/08: "The radii of five ions with six neighbours."

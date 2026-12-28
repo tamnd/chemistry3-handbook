@@ -1,0 +1,3 @@
+- Fixed: P9 Chapter 11 says that light often opens a ring of four against the rule, and it no longer calls the thread in a cell one piece.
+- Added: P9 Chapter 11 names a review as a further witness for the turn to previtamin.
+- Fixed: P9 Chapter 12 gives the wavelength of the O-H bond as in Chapter 1 and has five clearer sentences.

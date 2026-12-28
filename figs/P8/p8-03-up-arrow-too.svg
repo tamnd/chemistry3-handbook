@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.5pt" height="169.27pt" viewBox="0 0 349.5 169.27">
 <!-- figure p8-03-up-arrow-too from figs/P8/p8-03-up-arrow-too.py, function up_arrow; fig:wtn-up-arrow-too -->
-<metadata id="m3-figure">{"name": "p8-03-up-arrow-too", "source": "figs/P8/p8-03-up-arrow-too.py", "function": "up_arrow", "labels": ["fig:wtn-up-arrow-too"], "sha256": "0b8ee52601b6faaaa8aa832d35108dfce4bcc44bf64b8e07856d768ac899c9b9", "kind": "drawing", "alt": "A drop on a soft jelly from the side. At both rims the jelly is drawn up into a pointed ridge, and below the drop it is pushed down. An arrow at the rim points up, and four small arrows below the drop point down."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-up-arrow-too", "source": "figs/P8/p8-03-up-arrow-too.py", "function": "up_arrow", "labels": ["fig:wtn-up-arrow-too"], "sha256": "5a23d4918be953aea84bf89cac2eaacac67adec7b82724e3712a7660e6adb4b2", "kind": "drawing", "alt": "A drop on a soft jelly from the side. At both rims the jelly is drawn up into a pointed ridge, and below the drop it is pushed down. An arrow at the rim points up, and four small arrows below the drop point down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

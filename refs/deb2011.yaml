@@ -1,0 +1,14 @@
+key: deb2011
+type: article
+authors: [Sanghamitra Deb, Peter M. Weber]
+title: "The ultrafast pathway of photon-induced electrocyclic ring-opening reactions: the case of 1,3-cyclohexadiene"
+journal: "Annual Review of Physical Chemistry"
+volume: 62
+number: 1
+year: 2011
+pages: 19-39
+doi: 10.1146/annurev.physchem.012809.103350
+open: false
+note: "A review: light opens the ring of six, both ends turn the same way, and the molecule is back in its ground state after about 80 fs. We read the abstract only."
+uses:
+  P9/11: "A ring of six in light."

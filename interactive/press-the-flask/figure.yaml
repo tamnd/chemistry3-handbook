@@ -9,7 +9,7 @@ inputs:
     step: 5
     start: 100
   - key: dv
-    label: {en: "Volume of activation, Δ<var>V</var><sup>‡</sup>", vi: "Thể tích hoạt hóa, Δ<var>V</var><sup>‡</sup>"}
+    label: {en: "Volume of activation, Δ<var>V</var><sup>‡</sup>", vi: "Thể tích hoạt hoá, Δ<var>V</var><sup>‡</sup>"}
     unit: "cm³/mol"
     min: -30
     max: 30

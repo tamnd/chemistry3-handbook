@@ -1,0 +1,40 @@
+title: Runaway
+budget: 42
+concepts: [thermal-runaway, semenov-number]
+figures:
+  - t6-06-opening-cup-and-tank
+  - t6-06-three-views-race
+  - t6-06-cup-and-room
+  - t6-06-grow-the-cube
+  - t6-06-cooling-times
+  - t6-06-check-pancake
+  - t6-06-line-and-exponential
+  - t6-06-touch
+  - t6-06-no-crossing
+  - t6-06-warmer-wall
+  - t6-06-two-histories
+  - t6-06-no-warning
+  - t6-06-check-where-are-we
+  - t6-06-hump
+  - t6-06-distance-to-the-edge
+  - t6-06-boundary
+  - t6-06-check-read-psi
+  - t6-06-hay
+  - t6-06-heap-inside
+  - t6-06-three-shapes
+  - t6-06-steam-from-compost
+  - t6-06-report-one
+  - t6-06-report-two
+  - t6-06-report-three
+  - t6-06-same-hole
+  - t6-06-layers
+  - t6-06-questions-before-larger
+  - t6-06-check-one-layer
+  - t6-06-lab-two-cups
+  - t6-06-lab-curves
+  - t6-06-error-safe-at-one-litre
+  - t6-06-problem-compost
+  - t6-06-summary-volume-against-surface
+sims: []
+data: []
+sources: [ariaflixborough, ariaseveso, csbreactive2002, csbreactor2009, davis2003, poisoncontrolbattery2026, poisoncontrolfirstaid2026, semenov1956, wikipediacompost2026, wikipediaflixborough2026, wikipediafrankkamenetskiitheory2026, wikipediahaystack2026, wikipediasemyonov2026, wikipediaspontaneouscombustion2026]

@@ -1266,13 +1266,13 @@
   term:
     en: tanks in series
     vi: dãy bình khuấy nối tiếp
-  home: T6/03-many-tanks-many-reactions
+  home: T6/03-many-tanks-many-reactions/01-tanks-in-a-row
   prerequisites: [stirred-tank-reactor, plug-flow-reactor]
 - id: semi-batch-operation
   term:
     en: semi-batch operation
     vi: vận hành bán gián đoạn
-  home: T6/03-many-tanks-many-reactions
+  home: T6/03-many-tanks-many-reactions/05-feeding-slowly
   prerequisites: [batch-reactor, stirred-tank-reactor]
 - id: adiabatic-line
   term:
@@ -1286,19 +1286,19 @@
   term:
     en: steady-state multiplicity
     vi: đa trạng thái dừng
-  home: T6/05-two-steady-states
+  home: T6/05-two-steady-states/01-two-days
   prerequisites: [steady-state, stirred-tank-reactor, adiabatic-line]
 - id: ignition-and-extinction
   term:
     en: ignition and extinction
     vi: bắt cháy và tắt
-  home: T6/05-two-steady-states
+  home: T6/05-two-steady-states/04-lighting-and-going-out
   prerequisites: [steady-state-multiplicity]
 - id: thermal-runaway
   term:
     en: thermal runaway
     vi: mất kiểm soát nhiệt
-  home: T6/06-runaway
+  home: T6/06-runaway/02-the-race
   prerequisites: [steady-state-multiplicity, overall-heat-transfer-coefficient]
 - id: semenov-number
   term:
@@ -1306,7 +1306,7 @@
     vi: số Semenov
   forms:
     en: [Semenov numbers]
-  home: T6/06-runaway
+  home: T6/06-runaway/03-the-last-steady-point
   prerequisites: [thermal-runaway, activation-energy]
 - id: residence-time-distribution
   term:
@@ -1336,13 +1336,13 @@
   term:
     en: axial dispersion
     vi: phân tán dọc trục
-  home: T6/08-mixing-models
+  home: T6/08-mixing-models/03-a-tube-that-smears
   prerequisites: [residence-time-distribution, diffusion-coefficient]
 - id: segregated-flow
   term:
     en: segregated flow
     vi: dòng phân tách
-  home: T6/08-mixing-models
+  home: T6/08-mixing-models/01-small-bags
   prerequisites: [residence-time-distribution, batch-reactor]
 - id: effective-diffusivity
   term:
@@ -1382,7 +1382,7 @@
     vi: điểm nóng
   forms:
     en: [hot spots]
-  home: T6/11-packed-fluid-and-trickle-beds
+  home: T6/11-packed-fluid-and-trickle-beds/04-the-hill-in-the-tube
   prerequisites: [packed-bed, adiabatic-line]
 - id: trickle-bed
   term:
@@ -1390,7 +1390,7 @@
     vi: tầng chảy nhỏ giọt
   forms:
     en: [trickle beds]
-  home: T6/11-packed-fluid-and-trickle-beds
+  home: T6/11-packed-fluid-and-trickle-beds/05-liquid-that-trickles
   prerequisites: [packed-bed]
 - id: hatta-number
   term:
@@ -1398,7 +1398,7 @@
     vi: số Hatta
   forms:
     en: [Hatta numbers]
-  home: T6/12-gas-and-liquid
+  home: T6/12-gas-and-liquid/03-reacting-on-the-way
   prerequisites: [gas-absorption, mass-transfer-coefficient]
 - id: enhancement-factor
   term:
@@ -1406,13 +1406,13 @@
     vi: hệ số tăng cường
   forms:
     en: [enhancement factors]
-  home: T6/12-gas-and-liquid
+  home: T6/12-gas-and-liquid/03-reacting-on-the-way
   prerequisites: [hatta-number]
 - id: catalyst-deactivation
   term:
     en: catalyst deactivation
     vi: sự mất hoạt tính xúc tác
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/01-two-clocks
   prerequisites: [catalyst]
 - id: catalyst-poison
   term:
@@ -1420,7 +1420,7 @@
     vi: chất đầu độc xúc tác
   forms:
     en: [catalyst poisons]
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/02-coke-poison-sintering
   prerequisites: [catalyst-deactivation]
 - id: chemostat
   term:
@@ -1428,11 +1428,11 @@
     vi: bình nuôi cấy ổn định
   forms:
     en: [chemostats]
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/04-a-tank-with-cells
   prerequisites: [stirred-tank-reactor]
 - id: washout
   term:
     en: washout
     vi: hiện tượng rửa trôi
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/04-a-tank-with-cells
   prerequisites: [chemostat]

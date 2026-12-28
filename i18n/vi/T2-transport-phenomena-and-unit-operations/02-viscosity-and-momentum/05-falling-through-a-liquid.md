@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Khuấy một thìa cát vào cốc nước rồi đợi. Sau vài giây cát đã nằm ở đáy, còn nước thì đục cả một giờ. Mọi thứ trong cốc đều là đá cả. Sao những hạt mịn cứ lơ lửng ở đó?
+Khuấy một thìa cát vào cốc nước rồi đợi. Sau vài giây cát đã nằm ở đáy, còn nước thì đục cả một giờ. Hạt nào trong cốc cũng là vụn đá cả. Sao những hạt mịn cứ lơ lửng ở đó?
 
 ## Trọng lượng, lực đẩy lên và lực cản {#sec:vsc-three-forces}
 
@@ -26,7 +26,7 @@ $$ F = 3\pi\eta\,d\,u . $$ {#eq:vsc-stokes}
 Định luật đúng khi $\mathrm{Re} = \rho u d/\eta$ nhỏ hơn 1 nhiều. Ở $\mathrm{Re} = 1$, lực cản thật đã lớn hơn khoảng 15 %.
 :::
 
-Hãy nhìn xem trong đó có gì. Có *đường kính*, không có diện tích. Lực cản là do độ nhớt mà ra, còn khối lượng riêng của chất lỏng thì không dự phần.
+Hãy nhìn xem trong đó có gì. Có *đường kính*, không có diện tích. Lực cản là do độ nhớt mà ra, còn khối lượng riêng của chất lỏng thì không có vai trò gì.
 
 Lúc đầu hạt còn chậm và lực cản còn nhỏ. Hạt nhanh dần, lực cản tăng, và chẳng mấy chốc các lực cộng lại bằng không. Với hạt 0,1 mm, việc ấy mất vài phần nghìn giây. Từ đó trở đi tốc độ giữ nguyên. Đó là **vận tốc lắng**
 $$ u = \frac{(\rho_\mathrm{p} - \rho)\,g\,d^2}{18\,\eta} . $$ {#eq:vsc-settling}
@@ -38,7 +38,7 @@ Lực kéo đi theo $d^3$ và lực cản theo $d$, nên còn lại $d^2$. *Hạ
 $$ u = \frac{(2650-998)\times\qty{9.81}{}\times(50\times10^{-6})^2}{18\times\qty{0.0010}{}}\ \text{m/s} = \qty{2.3e-3}{m/s} . $$
 Nó cần 44 s cho 10 cm. Hạt 10 µm nhỏ bằng một phần năm, nên chậm hơn 25 lần: 0,09 mm/s, tức là 18 phút. Hạt 100 µm đạt 9,0 mm/s. Đó là chỗ định luật sắp hết đúng, vì $\mathrm{Re} = 0{,}9$.
 
-*Một giọt sương mù trong không khí.* Nó có 10 µm, còn không khí có 1,2 kg/m³ và 0,018 mPa s. Cũng công thức ấy cho 3,0 mm/s. Trong một phút nó rơi 18 cm.
+*Một giọt sương mù trong không khí.* Nó có 10 µm, còn không khí có 1,2 kg/m³ và 0,018 mPa s. Vẫn công thức ấy cho 3,0 mm/s. Trong một phút nó rơi 18 cm.
 
 *Một giọt béo trong sữa.* Hãy lấy 920 kg/m³ cho chất béo, 1030 kg/m³ và 1,5 mPa s cho chất lỏng quanh nó. Đó là các số tròn của chúng tôi. Giọt 3 µm có $-3{,}6\times10^{-7}$ m/s. Dấu trừ nói rằng nó đi lên, mỗi ngày 3,1 cm. Giọt 0,5 µm mỗi ngày lên được 0,9 mm.
 
@@ -72,7 +72,7 @@ Bây giờ đến sữa. Sữa bò có những giọt béo, trung bình từ 2 �
 Hai cốc sữa sau một ngày. Với các giọt 3 µm, chất béo đang đi lên. Với các giọt 0,4 µm, hầu như chưa có gì xảy ra. Các giọt vẽ to hơn thật rất nhiều.
 :::
 
-> **Mô hình đơn giản thì quá chậm.** Theo công thức của ta, mỗi ngày chất béo lên được 3 cm. Trong một thùng cao đựng sữa tươi, kem nổi nhanh hơn thế. Cũng trang ấy nói vì sao: các giọt tụ lại thành những chùm to, và cả chùm đi lên như một giọt to. Khi một con số không khớp, trước hết hãy hỏi xem $d$ có đúng là kích thước mà bạn nghĩ không.
+> **Mô hình đơn giản thì quá chậm.** Theo công thức của ta, mỗi ngày chất béo lên được 3 cm. Trong một thùng cao đựng sữa tươi, kem nổi nhanh hơn thế. Chính trang ấy nói vì sao: các giọt tụ lại thành những chùm to, và cả chùm đi lên như một giọt to. Khi một con số không khớp, trước hết hãy hỏi xem $d$ có đúng là kích thước mà bạn nghĩ không.
 
 ## Định luật hết đúng ở đâu {#sec:vsc-stokes-stops}
 

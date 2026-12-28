@@ -37,9 +37,9 @@ Compare the two in @fig:gly-stairs. The standard stairway has a wall in the midd
 *Add the ten steps for one glucose, standard and in the cell. Then compute the second sum again without the steps.*
 
 *Solution.* Steps 1 to 5 count once and steps 6 to 10 twice:
-$$ -16.7 + 1.67 - 14.2 + 23.9 + 7.56 + 2 \times (6.30 - 18.9 + 4.4 + 1.8 - 31.7) = \qty{-74.0}{kJ/mol}. $$
+$$ -\qty{16.7}{} + \qty{1.67}{} - \qty{14.2}{} + \qty{23.9}{} + \qty{7.56}{} + 2 \times (\qty{6.30}{} - \qty{18.9}{} + \qty{4.4}{} + \qty{1.8}{} - \qty{31.7}{}) = \qty{-74.0}{kJ/mol}. $$
 In the cell the same sum gives −98.0 kJ/mol. Now without the steps. In the quotient of @eq:gly-net stand only the ends:
-$$ Q = \frac{(5.1 \times 10^{-5})^2 \times (1.85 \times 10^{-3})^2}{(5.0 \times 10^{-3}) \times (1.4 \times 10^{-4})^2 \times (1.0 \times 10^{-3})^2} \times \frac{1}{1000^2} = 9.1 \times 10^{-5}. $$
+$$ Q = \frac{(\qty{5.1}{} \times 10^{-5})^2 \times (\qty{1.85}{} \times 10^{-3})^2}{(\qty{5.0}{} \times 10^{-3}) \times (\qty{1.4}{} \times 10^{-4})^2 \times (\qty{1.0}{} \times 10^{-3})^2} \times \frac{1}{1000^2} = \qty{9.1}{} \times 10^{-5}. $$
 So $\Delta G = -74.0 + 2.579 \ln(9.1 \times 10^{-5}) = -74.0 - 24.0 = \qty{-98.0}{kJ/mol}$.
 
 *Check.* The amounts of the nine substances in between do not appear, and they must not.

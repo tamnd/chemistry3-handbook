@@ -35,7 +35,7 @@ reviewed_by: ""
 ::: answer chk:mic-ring
 1. X, Z, W, Y. Giữa X và Z: H, E. Giữa Z và W: H, E. Giữa W và Y: H, L.
 2. $5 + 4 = 9$. Hai vòng dùng chung hai nguyên tử.
-3. Không ở vòng nào. Nguyên tử oxygen rời đi trong màn thứ ba, cùng với nước.
+3. Không ở màn nào. Nguyên tử oxygen rời đi trong màn thứ ba, cùng với nước.
 4. $\ce{CH2}$ của mạch đứng cạnh C=O của mạch. Từ nó đến carbon của C=O cũ cũng có bốn nguyên tử.
 5. Nhát cắt đầu tiên. Sản phẩm chỉ có một C=O, nên không ai thấy kiểu 1,5 trong đó. Nó lộ ra khi C=C đã bị cắt.
 :::

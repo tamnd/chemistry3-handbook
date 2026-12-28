@@ -21,6 +21,9 @@ chbFigure("push-back", (function () {
   function rect(x, y, w, h, fill) {
     return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + fill + '" stroke="currentColor" stroke-width="0.8"/>';
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -47,7 +50,7 @@ chbFigure("push-back", (function () {
       out.push(ion(150, 176, "Zn", "#C9CFD8", "#1B1F24"), ion(270, 176, "Cu", CU, "#fff"));
       out.push(arrow(150, 210, d, c), arrow(270, 210, d, c));
       out.push(text("lab", 86, 260, vi ? "kẽm" : "zinc"), text("lab", 334, 260, vi ? "đồng" : "copper"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

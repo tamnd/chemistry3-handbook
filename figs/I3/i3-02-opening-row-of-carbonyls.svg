@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.27pt" viewBox="0 0 378.1 252.27">
 <!-- figure i3-02-opening-row-of-carbonyls from figs/I3/i3-02-row.py, function opening; fig:ctn-opening -->
-<metadata id="m3-figure">{"name": "i3-02-opening-row-of-carbonyls", "source": "figs/I3/i3-02-row.py", "function": "opening", "labels": ["fig:ctn-opening"], "sha256": "7ba683a8e684bd024ef8e997a124eec06aaec84555c1b9718c58c24c1dea495c", "kind": "molecule-3d", "alt": "Six molecules of metals with carbon monoxide at one scale. Vanadium and chromium with six, two manganese atoms with ten, iron with five, two cobalt atoms with eight, nickel with four."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-opening-row-of-carbonyls", "source": "figs/I3/i3-02-row.py", "function": "opening", "labels": ["fig:ctn-opening"], "sha256": "a233d0d6907cc10ff12b119e7f8fc3278dd4db2d8914b7e64d1ade9f8e91f5a3", "kind": "molecule-3d", "alt": "Six molecules of metals with carbon monoxide at one scale. Vanadium and chromium with six, two manganese atoms with ten, iron with five, two cobalt atoms with eight, nickel with four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

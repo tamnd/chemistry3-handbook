@@ -121,5 +121,5 @@ Các vòng không căng mà cũng không chen chúc có thể cư xử như vậ
 :::
 
 ::: figure fig:cei-check-read {fig=m1-08-check-read-the-ceiling width=0.85}
-Cho câu 2 của phần tự kiểm tra. Một monomer bịa ra: nồng độ tự do của nó khi cân bằng với các mạch đang sống. Tính từ một nhiệt và một entropy bịa ra.
+Cho câu 2 của phần tự kiểm tra. Một monomer do chúng tôi đặt ra: nồng độ tự do của nó khi cân bằng với các mạch đang sống. Tính từ một nhiệt và một entropy cũng do chúng tôi đặt ra.
 :::

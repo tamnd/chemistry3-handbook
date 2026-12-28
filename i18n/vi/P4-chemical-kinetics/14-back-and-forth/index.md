@@ -45,4 +45,4 @@ Chương này không cho cách pha một hỗn hợp như thế, và đó là c�
 
 ## Dự đoán
 
-Có người theo dõi cả *nhiên liệu* của một hỗn hợp như thế, tức là chất bị dùng hết dần. Màu lên xuống 160 lần. Lượng nhiên liệu có lên xuống theo không? Hãy vẽ đường cong mà bạn chờ đợi, với ít nhất năm lượt của màu ở phía trên. Câu trả lời ở @sec:what-may-swing.
+Có người theo dõi cả *nhiên liệu* của một hỗn hợp như thế, tức là chất bị dùng hết dần. Màu lên xuống 160 lần. Lượng nhiên liệu có lên xuống theo không? Hãy vẽ đường cong mà bạn dự đoán, với ít nhất năm lượt của màu ở phía trên. Câu trả lời ở @sec:what-may-swing.

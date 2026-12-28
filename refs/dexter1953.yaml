@@ -1,0 +1,14 @@
+key: dexter1953
+type: article
+authors: [D. L. Dexter]
+title: "A Theory of Sensitized Luminescence in Solids"
+journal: "The Journal of Chemical Physics"
+year: 1953
+volume: "21"
+number: "5"
+pages: "836-850"
+doi: "10.1063/1.1699044"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/07: "The theory of the transfer in solids, with exchange as the weakest of its ways."

@@ -86,7 +86,7 @@ Take an isotactic chain with all its groups up. Lift it off the table and flip i
 
 ::: example ex:tac-coin-chain (The chain of the coin)
 Throw a coin for each unit. The first group of a piece may stand where it falls. Each of the next four has the chance 1/2 to stand on the same side:
-$$ mmmm = \left(\tfrac12\right)^4 = \tfrac{1}{16} = 0.0625 . $$
+$$ mmmm = \left(\tfrac12\right)^4 = \tfrac{1}{16} = \qty{0.0625}{} . $$
 
 *Pieces of three.* In the same way $mm = 1/4$ and $rr = 1/4$. The rest is $mr$, one half. These are the three shares under the sticky wax in @fig:tac-opening.
 

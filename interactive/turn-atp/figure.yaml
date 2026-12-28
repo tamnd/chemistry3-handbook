@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: part
-    label: {en: "Lit: 1 ring system and sugar, 2 phosphates, 3 magnesium", vi: "Phần được tô: 1 hệ vòng và đường, 2 các phosphate, 3 magnesi"}
+    label: {en: "Lit: 1 ring system and sugar, 2 phosphates, 3 magnesium", vi: "Phần được tô: 1 hệ vòng và đường, 2 chuỗi phosphate, 3 magnesium"}
     min: 1
     max: 3
     step: 1
@@ -23,7 +23,7 @@ inputs:
     start: 0
 readout:
   - key: atoms
-    label: {en: "Atoms in the lit part, without hydrogen", vi: "Số nguyên tử của phần được tô, không kể hydro"}
+    label: {en: "Atoms in the lit part, without hydrogen", vi: "Số nguyên tử của phần được tô, không kể hydrogen"}
     unit: ""
     digits: 0
   - key: span
@@ -39,7 +39,7 @@ say:
     vi: "Ba nguyên tử phosphorus cùng các oxygen của chúng. Bốn điện tích âm nằm ở đây."
   metal:
     en: "Two magnesium ions. The dashed lines lead to the nearest oxygen atoms of the chain."
-    vi: "Hai ion magnesi. Các đường đứt nét dẫn tới những oxygen gần nhất của chuỗi."
+    vi: "Hai ion magnesium. Các đường đứt nét dẫn tới những oxygen gần nhất của chuỗi."
 # By another way: with Python from the rounded places; data/B2/atp-in-a-crystal/extract/atoms.csv gives the same to a thousandth of an angstrom.
 checks:
   - in: {part: 1}

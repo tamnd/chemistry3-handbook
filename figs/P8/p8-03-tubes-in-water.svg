@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.04pt" height="172.87pt" viewBox="0 0 368.04 172.87">
 <!-- figure p8-03-tubes-in-water from figs/P8/p8-03-tubes-in-water.py, function tubes; fig:wtn-tubes-in-water -->
-<metadata id="m3-figure">{"name": "p8-03-tubes-in-water", "source": "figs/P8/p8-03-tubes-in-water.py", "function": "tubes", "labels": ["fig:wtn-tubes-in-water"], "sha256": "c9f32c941f99223fb384fede83336619cda77da79d7a6ac9bdfa1685753b2393", "kind": "drawing", "alt": "Three open glass tubes stand in a dish of water. In the widest the water stands a little higher than outside, in the middle one twice as high, in the narrowest four times as high, and each surface is a hollow bowl. On the right a tube in a grey liquid: the liquid stands lower inside, and its surface bulges up."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-tubes-in-water", "source": "figs/P8/p8-03-tubes-in-water.py", "function": "tubes", "labels": ["fig:wtn-tubes-in-water"], "sha256": "71022cf8e59dff56610108f2a950782ca9385ed4e3fb94d7213bef629b6ec75e", "kind": "drawing", "alt": "Three open glass tubes stand in a dish of water. In the widest the water stands a little higher than outside, in the middle one twice as high, in the narrowest four times as high, and each surface is a hollow bowl. On the right a tube in a grey liquid: the liquid stands lower inside, and its surface bulges up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

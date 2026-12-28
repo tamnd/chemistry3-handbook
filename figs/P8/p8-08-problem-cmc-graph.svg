@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.24pt" height="226.87pt" viewBox="0 0 335.24 226.87">
 <!-- figure p8-08-problem-cmc-graph from figs/P8/p8-08-problem-cmc-graph.py, function graph; fig:mcl-problem-graph -->
-<metadata id="m3-figure">{"name": "p8-08-problem-cmc-graph", "source": "figs/P8/p8-08-problem-cmc-graph.py", "function": "graph", "labels": ["fig:mcl-problem-graph"], "sha256": "0209b8a786fd82f2f9b8f2974e754a52edd572d6db78bd3d15bf32e9d54b5960", "kind": "graph", "alt": "The current in an invented unit against the soap from 0 to 13 millimoles per litre. Nine points: 61, 119, 181 and 239 for 1 to 4, then 283 at 5, 305 at 6, 355 at 8, 401 at 10 and 451 at 12. The points rise steeply at first and more gently later."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-problem-cmc-graph", "source": "figs/P8/p8-08-problem-cmc-graph.py", "function": "graph", "labels": ["fig:mcl-problem-graph"], "sha256": "203d8e1f0d546c04917b78ad45f226861d7355e4b4de9bd367dbe872c796fb7d", "kind": "graph", "alt": "The current in an invented unit against the soap from 0 to 13 millimoles per litre. Nine points: 61, 119, 181 and 239 for 1 to 4, then 283 at 5, 305 at 6, 355 at 8, 401 at 10 and 451 at 12. The points rise steeply at first and more gently later."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

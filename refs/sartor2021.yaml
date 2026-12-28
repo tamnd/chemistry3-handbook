@@ -1,0 +1,15 @@
+key: sartor2021
+type: article
+authors: [Oliver Sartor, Johann de Bono, Kim N. Chi, Karim Fizazi, Ken Herrmann, Kambiz Rahbar, Scott T. Tagawa, Luke T. Nordquist, Nitin Vaishampayan, Ghassan El-Haddad, others]
+title: "Lutetium-177-PSMA-617 for Metastatic Castration-Resistant Prostate Cancer"
+journal: "New England Journal of Medicine"
+year: 2021
+volume: 385
+number: 12
+pages: "1091-1103"
+doi: 10.1056/NEJMoa2107322
+accessed: 2026-12-28
+open: false
+note: "Abstract read. An open-label trial of phase 3 with 831 of 1,179 screened patients, two to one; medians of 8.7 against 3.4 months and of 15.3 against 11.3 months; hazard ratio for death 0.62 (95 percent interval 0.52 to 0.74); adverse events of grade 3 or above 52.7 against 38.0 percent. Paid for by the maker. The amount that was given is not printed in the book."
+uses:
+  P10/13: "The trial of Section 13.5: groups, medians, hazard ratio, side effects."

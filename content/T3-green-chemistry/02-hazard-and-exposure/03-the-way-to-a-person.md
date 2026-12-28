@@ -16,7 +16,7 @@ Right above a liquid the air is full. Its share of vapour is the [[vapour-pressu
 
 That is the most that this air can hold, and no room has it everywhere. But it is a fair number for comparing liquids. Divide it by the limit, and you have a quotient for the worst place in the room, directly over the open can:
 
-$$ \mathrm{HQ}_\mathrm{over} = \frac{p_\mathrm{vapour}/p_\mathrm{air}}{\text{limit as a share of the air}} . $$ {#eq:hzx-over}
+$$ \mathrm{HQ}_\text{over} = \frac{p_\text{vapour}/p_\text{air}}{\text{limit as a share of the air}} . $$ {#eq:hzx-over}
 
 ::: example ex:hzx-two-liquids (Which one is worse?)
 *The question.* Liquid A has a vapour pressure of 200 mbar and a limit of 500 ppm. Liquid B has 2 mbar and 10 ppm. A third one, C, has 0.02 mbar and 1 ppm. The air has 1000 mbar. Put them in order. The liquids have letters, because the numbers are our round numbers.

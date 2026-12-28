@@ -62,11 +62,11 @@ Nếu bạn lệch không quá 5 cm⁻¹ thì bạn đã đọc tốt. Bản in 
 
 Nếu bạn chỉ đổi *khoảng cách* thì sao? Hai hình tam giác của dải A cách nhau 0,339 µm, và $10\,000/0{,}339$ bằng 29 500. Con số này vô nghĩa, nhưng trông như một kết quả. Một khoảng cách giữa hai bước sóng không có năng lượng cố định. Một khoảng cách giữa hai tần số thì có, nên trong dải C đi đường tắt cũng được: $0{,}637$ THz là 21,2 cm⁻¹.
 
-**Trạng thái trên.** Ở 298 K, trạng thái này chứa 0,040 của trạng thái kia với dải A, và 0,029 với dải C. Với D là khoảng 0,01, với E là 0,002 và với B là 0,00003. Trong cả năm ống, hầu như mọi phân tử bắt đầu ở chân thang dao động. Trong A và C thì một số ít không như vậy. Chúng cho những vạch yếu của riêng mình, và đó là một lí do vì sao hai dải này không gọn như dải B.
+**Trạng thái trên.** Ở 298 K, số phân tử ở một trạng thái trên bằng 0,040 lần số phân tử ở trạng thái dưới với dải A, và 0,029 lần với dải C. Với D là khoảng 0,01, với E là 0,002 và với B là 0,00003. Trong cả năm ống, hầu như mọi phân tử bắt đầu ở chân thang dao động. Trong A và C thì một số ít không như vậy. Chúng cho những vạch yếu của riêng mình, và đó là một lí do vì sao hai dải này không gọn như dải B.
 
 **Việc.** Cả sáu vị trí nằm giữa 300 và 4000 cm⁻¹. Vậy trong mỗi ống, ánh sáng làm các phân tử dao động. Và mỗi dải không có một vạch mà có cả một đám vạch, vì chuyển động quay cũng thay đổi. Như thế, dải nào cũng có hai việc, một việc lớn và một việc nhỏ. Không electron nào được nâng lên: muốn thế, gói phải giàu gấp hơn mười lần.
 
-**Mạnh hay yếu?** Câu trả lời cho người bạn ấy là: từ những dải này không ai nói được. Ngòi bút không có thang. Chúng ta không biết có bao nhiêu khí trên đường đi, và thiếu điều đó thì mọi con số về độ sâu đều vô nghĩa. Các vị trí chính xác đến vài phần mười số sóng, còn độ sâu chỉ dùng để so các răng trên cùng một dải.
+**Mạnh hay yếu?** Câu trả lời cho người bạn ấy là: từ những dải này không ai nói được. Ngòi bút không có thang. Chúng ta không biết có bao nhiêu khí trên đường đi, và thiếu điều đó thì mọi con số về độ sâu đều vô nghĩa. Các vị trí chính xác đến vài phần mười cm⁻¹, còn độ sâu chỉ dùng để so các răng trên cùng một dải.
 
 ## Bạn có gì, và điều gì còn bỏ ngỏ {#sec:wlt-five-open}
 

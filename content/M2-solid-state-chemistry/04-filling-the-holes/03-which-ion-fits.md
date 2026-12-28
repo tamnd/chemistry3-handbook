@@ -12,10 +12,10 @@ How large is a room? That is a question about balls, and it has an exact answer.
 Let equal balls of the radius $r$ touch each other, and let the guest have the radius $x$.
 
 *Large hole.* Cut through the four balls of the middle plane (@fig:hol-size-that-fits). Their middles form a square with the side $2r$. The guest sits in the middle of the square and touches all four when $r+x$ is half the diagonal:
-$$ r+x = \sqrt2\,r, \qquad \frac{x}{r} = \sqrt2-1 = 0.414 . $$ {#eq:hol-large}
+$$ r+x = \sqrt2\,r, \qquad \frac{x}{r} = \sqrt2-1 = \qty{0.414}{} . $$ {#eq:hol-large}
 
 *Small hole.* Put the four balls on four corners of a cube, so that no two are joined by an edge (@fig:hol-size-that-fits-four). Two balls touch along the diagonal of a face. So the diagonal of a face is $2r$ and the edge of the cube is $\sqrt2\,r$. The diagonal of the space is $\sqrt3\cdot\sqrt2\,r$, and half of it is $r+x$:
-$$ r+x = \sqrt{\tfrac32}\,r, \qquad \frac{x}{r} = \sqrt{\tfrac32}-1 = 0.225 . $$ {#eq:hol-small}
+$$ r+x = \sqrt{\tfrac32}\,r, \qquad \frac{x}{r} = \sqrt{\tfrac32}-1 = \qty{0.225}{} . $$ {#eq:hol-small}
 :::
 
 ::: figure fig:hol-size-that-fits {fig=m2-04-size-that-fits width=1}
@@ -44,7 +44,7 @@ Which guest is so small? In the table of radii that we use, no positive ion of a
 
 But wait. Sodium has 102 pm. That is much more than 75. How can it sit in the large hole of chloride?
 
-It pushes. In salt the chloride ions do not touch each other. A gap of 37 pm is between two neighbours. And this is even good for the crystal. Chloride ions repel each other, and what they want is to touch *sodium*.
+It pushes. In salt the chloride ions do not touch each other. A gap of 37 pm is between two neighbours. And this is even good for the crystal. Chloride ions repel each other, and what holds the crystal together is their contact with *sodium*.
 
 So the numbers 0.414 and 0.225 have a second meaning. They are not the largest guests. They are the *smallest* ones that still touch all their neighbours. A guest below the limit would rattle in its room. It would do better in a smaller one.
 
@@ -83,7 +83,7 @@ In our words the five rules say:
 1. The ratio of the radii gives the number of neighbours.
 2. Each negative ion gets, from its neighbours together, just the charge that it needs. A neighbour with the charge $z$ and $n$ neighbours of its own gives $z/n$.
 3. Polyhedra that share an edge, and still more a face, make a crystal less stable.
-4. Positive ions with a high charge and few neighbours do not like to share anything with each other.
+4. Positive ions with a high charge and few neighbours tend to share nothing with each other.
 5. A crystal has few different kinds of surroundings.
 
 ::: figure fig:hol-five-thousand-oxides {fig=m2-04-five-thousand-oxides width=1}
@@ -106,7 +106,7 @@ Two iodides, drawn to scale. Potassium and iodide lie as far apart as their radi
 
 Silver and iodide are 282 pm apart [@cod1529745]. The radii add up to 320. A miss of 12 percent is far outside of what the table does for fluorides or oxides.
 
-You have met this in Volume I1. The silver ion pulls the outer electrons of iodide toward itself. A part of the charge moves over, and the two are held by a bond that is partly covalent. The clouds go into each other, so the distance is short. And a covalent bond wants few neighbours in fixed directions, not as many as possible. This is why silver sits in a small hole here though it is too large for it.
+You have met this in Volume I1. The silver ion pulls the outer electrons of iodide toward itself. A part of the charge moves over, and the two are held by a bond that is partly covalent. The clouds go into each other, so the distance is short. And covalent bonds go to few neighbours in fixed directions, not to as many as possible. This is why silver sits in a small hole here though it is too large for it.
 
 So there is a warning sign that you can compute. *If the measured distance is much shorter than the sum of the radii, stop thinking about balls.* In the data lab you look for this sign in fifteen crystals (@lab:hol-radii-or-not).
 

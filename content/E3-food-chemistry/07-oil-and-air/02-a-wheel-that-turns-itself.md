@@ -33,7 +33,7 @@ $$ [\ce{ROO^.}] = \sqrt{\frac{R_\mathrm{i}}{2k_\mathrm{t}}}, \qquad \text{rate o
 **A model oil without protection.** *Sunflower oil has about 2.15 mol of linoleic acid in a litre. Take the rate constants of methyl linoleate at 30 °C, $k_\mathrm{p} = 62$ and $2k_\mathrm{t} = 8.8 \times 10^6$ L/(mol s) [@baschieri2021], and $R_\mathrm{i} = \qty{2e-9}{mol/(L s)}$. How many turns does each radical give? How long does it take until one linoleic acid in a hundred is a hydroperoxide?*
 
 *Solution.* The radicals settle at
-$$ [\ce{ROO^.}] = \sqrt{\frac{2 \times 10^{-9}}{8.8 \times 10^{6}}} = \qty{1.5e-8}{mol/L}. $$
+$$ [\ce{ROO^.}] = \sqrt{\frac{2 \times 10^{-9}}{\qty{8.8}{} \times 10^{6}}} = \qty{1.5e-8}{mol/L}. $$
 The turns make $62 \times 2.15 \times 1.5 \times 10^{-8} = \qty{2.0e-6}{mol}$ of hydroperoxide in a litre in each second. That is $2.0 \times 10^{-6}/(2 \times 10^{-9}) = 1000$ times as many as there are starts. So each radical gives about 1000 turns.
 
 One percent of 2.15 mol/L is 0.0215 mol/L. This takes $0.0215/(2.0 \times 10^{-6}) = \qty{10700}{s}$, or 3 hours.

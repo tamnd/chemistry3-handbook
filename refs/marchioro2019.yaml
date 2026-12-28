@@ -1,0 +1,15 @@
+key: marchioro2019
+type: article
+authors: [Arianna Marchioro, Marie Bischoff, Cornelis Lütgebaucks, Denys Biriukov, Milan Předota, Sylvie Roke]
+title: "Surface Characterization of Colloidal Silica Nanoparticles by Second Harmonic Scattering: Quantifying the Surface Potential and Interfacial Water Order"
+journal: "The Journal of Physical Chemistry C"
+volume: 123
+year: 2019
+pages: 20393-20404
+doi: 10.1021/acs.jpcc.9b05482
+url: "https://europepmc.org/article/PMC/PMC9182216"
+accessed: 2026-12-28
+open: true
+note: "Read as open text at Europe PMC. It gives 4.9 OH groups on each square nanometre for a fully hydroxylated amorphous silica, a value of Zhuravlev, whose own paper we have not seen."
+uses:
+  P10/08: "The number of places for an ion on a square nanometre of silica."

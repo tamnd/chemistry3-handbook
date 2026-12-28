@@ -6,6 +6,9 @@ chbFigure("scd-seeds-and-size", (function () {
     var r = MM * mm / 2;
     return '<circle class="' + cls + '" cx="' + x + '" cy="' + (FOOT - r).toFixed(2) + '" r="' + r.toFixed(2) + '" stroke="currentColor" stroke-width="0.8"/>';
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -21,14 +24,14 @@ chbFigure("scd-seeds-and-size", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       out.push('<line class="axis" x1="20" y1="' + FOOT + '" x2="' + (W - 20) + '" y2="' + FOOT + '"/>');
       out.push(ball(80, v.seed, "fill-a"), ball(290, m.width, "fill-soft"), ball(290, v.seed, "fill-a"));
-      out.push('<text class="lab" x="80" y="' + (FOOT + 18) + '" text-anchor="middle">' + (vi ? "hạt mầm" : "a seed") + "</text>");
+      out.push('<text class="lab" x="80" y="' + (FOOT + 18) + '" text-anchor="middle">' + (vi ? "mầm" : "a seed") + "</text>");
       out.push('<text class="num" x="80" y="' + (FOOT + 34) + '" text-anchor="middle">' + t.f2(v.seed) + " mm</text>");
       out.push('<text class="lab" x="290" y="' + (FOOT + 18) + '" text-anchor="middle">' + (vi ? "tinh thể lúc cuối" : "the crystal at the end") + "</text>");
       out.push('<text class="num" x="290" y="' + (FOOT + 34) + '" text-anchor="middle">' + t.f2(m.width) + " mm</text>");
       out.push('<line class="axis" x1="24" y1="38" x2="' + (24 + MM) + '" y2="38"/><line class="axis" x1="24" y1="34" x2="24" y2="42"/>');
       out.push('<line class="axis" x1="' + (24 + MM) + '" y1="34" x2="' + (24 + MM) + '" y2="42"/>');
       out.push('<text class="num" x="' + (24 + MM / 2) + '" y="28" text-anchor="middle">1 mm</text>');
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

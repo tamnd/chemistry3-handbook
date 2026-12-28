@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure t2-07-history-pinch from figs/T2/t2-07-history-pinch.py, function views; fig:hxr-history-pinch -->
-<metadata id="m3-figure">{"name": "t2-07-history-pinch", "source": "figs/T2/t2-07-history-pinch.py", "function": "views", "labels": ["fig:hxr-history-pinch"], "sha256": "740752e9d181d01d9d0f2926ad0b1dc8cfb092e13da0d4922b8d6e321b13d9cd", "kind": "story", "sidecar": "9107dc082eb6f13f8892ceacfb4ae5a7dd77ae9566970666f6b36a4641c1be99", "alt": "A line of time from 1970 to 1985 with four marks. 1971: a thesis by Edward Hohmann. 1977: Bodo Linnhoff and John Flower in Leeds. After that a chemical company tries it. 1983: a paper with the name of the method."}</metadata>
+<metadata id="m3-figure">{"name": "t2-07-history-pinch", "source": "figs/T2/t2-07-history-pinch.py", "function": "views", "labels": ["fig:hxr-history-pinch"], "sha256": "740752e9d181d01d9d0f2926ad0b1dc8cfb092e13da0d4922b8d6e321b13d9cd", "kind": "story", "sidecar": "083cc1a38038dde65410858ae0098ea209b5ceeb99ce195dd45f11fa3d4eac57", "alt": "A line of time from 1970 to 1985 with four marks. 1971: a thesis by Edward Hohmann. 1977: Bodo Linnhoff and John Flower in Leeds. After that a chemical company tries it. 1983: a paper with the name of the method."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -460,34 +460,34 @@
 <use xlink:href="#glyph-0-55" x="328.696" y="61.796"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-15" x="188.524" y="80.748"/>
-<use xlink:href="#glyph-0-43" x="195.602" y="80.748"/>
-<use xlink:href="#glyph-0-21" x="200.118" y="80.748"/>
+<use xlink:href="#glyph-0-15" x="187.43" y="80.748"/>
+<use xlink:href="#glyph-0-43" x="194.509" y="80.748"/>
+<use xlink:href="#glyph-0-21" x="199.025" y="80.748"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-27" x="205.19" y="80.748"/>
-<use xlink:href="#glyph-0-48" x="209.025" y="80.748"/>
-<use xlink:href="#glyph-0-16" x="213.541" y="80.748"/>
-<use xlink:href="#glyph-0-31" x="218.397" y="80.748"/>
+<use xlink:href="#glyph-0-27" x="204.097" y="80.748"/>
+<use xlink:href="#glyph-0-48" x="207.932" y="80.748"/>
+<use xlink:href="#glyph-0-16" x="212.447" y="80.748"/>
+<use xlink:href="#glyph-0-31" x="217.304" y="80.748"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-21" x="225.117" y="80.748"/>
-<use xlink:href="#glyph-0-19" x="227.949" y="80.748"/>
+<use xlink:href="#glyph-0-21" x="224.024" y="80.748"/>
+<use xlink:href="#glyph-0-47" x="226.856" y="80.748"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-14" x="232.617" y="80.748"/>
-<use xlink:href="#glyph-0-13" x="237.438" y="80.748"/>
-<use xlink:href="#glyph-0-46" x="241.954" y="80.748"/>
+<use xlink:href="#glyph-0-14" x="233.71" y="80.748"/>
+<use xlink:href="#glyph-0-13" x="238.531" y="80.748"/>
+<use xlink:href="#glyph-0-46" x="243.047" y="80.748"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-27" x="248.289" y="80.748"/>
-<use xlink:href="#glyph-0-14" x="252.124" y="80.748"/>
-<use xlink:href="#glyph-0-24" x="256.944" y="80.748"/>
-<use xlink:href="#glyph-0-21" x="261.039" y="80.748"/>
+<use xlink:href="#glyph-0-27" x="249.382" y="80.748"/>
+<use xlink:href="#glyph-0-14" x="253.217" y="80.748"/>
+<use xlink:href="#glyph-0-24" x="258.037" y="80.748"/>
+<use xlink:href="#glyph-0-21" x="262.132" y="80.748"/>
 </g>
 <g fill="#8f5b00">
-<use xlink:href="#glyph-0-21" x="266.111" y="80.748"/>
-<use xlink:href="#glyph-0-14" x="268.942" y="80.748"/>
-<use xlink:href="#glyph-0-56" x="273.763" y="80.748"/>
+<use xlink:href="#glyph-0-21" x="267.204" y="80.748"/>
+<use xlink:href="#glyph-0-14" x="270.035" y="80.748"/>
+<use xlink:href="#glyph-0-56" x="274.856" y="80.748"/>
 </g>
 </svg>

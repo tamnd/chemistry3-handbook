@@ -55,7 +55,7 @@ Four ways to hold. From left to right: by charge, flat along the chain, dissolve
 Now fit the keys. @fig:btx-how-a-dye-holds shows four.
 
 1. An *acid dye* has negative groups, and the positive charges of wool hold it. It is used on wool, silk and nylon [@wikipediaaciddye2026].
-2. A *direct dye* is long, flat and straight. It lies down along the cellulose and holds on by many small forces. Each one is weak, and so a part of it comes off in each wash [@wikipediasubstantivedye2026]. Congo red was the first of these.
+2. A *direct dye* is long, flat and straight. It lies down along the cellulose and holds on by many small forces [@wikipediasubstantivedye2026]. Each one is weak, and so a part of it comes off in each wash. Congo red was the first of these.
 3. A *disperse dye* is small and has no charge. It hardly dissolves in water. It goes from the bath into the polyester, and there it stays, as oil goes into oil [@wikipediadispersedye2026].
 4. A *reactive dye* has a hook. It makes a true bond to an OH group of the cotton. This is the only one of the four that belongs to the fibre as an arm belongs to a body [@wikipediareactivedye2026].
 

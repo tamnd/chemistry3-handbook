@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure t3-05-cbr-turns-to-grams from figs/T3/t3-05-cbr-turns-to-grams.py, function grams_; fig:cbr-turns-to-grams -->
-<metadata id="m3-figure">{"name": "t3-05-cbr-turns-to-grams", "source": "figs/T3/t3-05-cbr-turns-to-grams.py", "function": "grams_", "labels": ["fig:cbr-turns-to-grams"], "sha256": "4bccfb17ff642f699b572d351568a475be8d7e85f2c43d417d712eb13179850b", "kind": "graph", "alt": "A straight line that falls on scales with steps of ten. At 10 turns 71 g of palladium for one kilogram, at 100 turns 7.1 g, at 1000 turns 0.71 g, at 10,000 turns 0.071 g. Two thin lines beside it for lighter and heavier molecules."}</metadata>
+<metadata id="m3-figure">{"name": "t3-05-cbr-turns-to-grams", "source": "figs/T3/t3-05-cbr-turns-to-grams.py", "function": "grams_", "labels": ["fig:cbr-turns-to-grams"], "sha256": "7ca374e6129f85cc01eac274aef90ea1118a46a0ee0ca0de6e6db3f3ee87715e", "kind": "graph", "alt": "A straight line that falls on scales with steps of ten. At 10 turns 71 g of palladium for one kilogram, at 100 turns 7.1 g, at 1000 turns 0.71 g, at 10,000 turns 0.071 g. Two thin lines beside it for lighter and heavier molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -17,7 +17,7 @@ inputs:
     start: 0
 readout:
   - key: far
-    label: {en: "From oxygen to oxygen", vi: "Từ oxy đến oxy"}
+    label: {en: "From oxygen to oxygen", vi: "Từ oxygen đến oxygen"}
     unit: "nm"
     digits: 2
   - key: seen
@@ -27,13 +27,13 @@ readout:
 say:
   side:
     en: "The hydrogen atom of one oxygen points to the other oxygen. O, H and O stand on one line."
-    vi: "Nguyên tử hydro của oxy này hướng về oxy kia. O, H và O nằm trên một đường thẳng."
+    vi: "Nguyên tử hydrogen của oxygen này hướng về oxygen kia. O, H và O nằm trên một đường thẳng."
   turned:
     en: "The bond has the same length as before. You only see it from another side."
     vi: "Liên kết vẫn dài như cũ. Bạn chỉ nhìn nó từ một phía khác."
   along:
     en: "Now you look along the hydrogen bond, and one molecule hides the other."
-    vi: "Bây giờ bạn nhìn dọc theo liên kết hydro, và phân tử này che phân tử kia."
+    vi: "Bây giờ bạn nhìn dọc theo liên kết hydrogen, và phân tử này che phân tử kia."
 checks:
   - in: {turn: 0, tilt: 0}
     out: {far: 0.28, seen: 0.28, say: side}

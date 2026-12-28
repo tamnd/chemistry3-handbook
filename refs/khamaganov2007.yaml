@@ -1,0 +1,14 @@
+key: khamaganov2007
+type: article
+authors: [V. Khamaganov, R. Karunanandan, A. Rodriguez, J. N. Crowley]
+title: "Photolysis of CH3C(O)CH3 (248 nm, 266 nm), CH3C(O)C2H5 (248 nm) and CH3C(O)Br (248 nm): pressure dependent quantum yields of CH3 formation"
+journal: "Physical Chemistry Chemical Physics"
+year: 2007
+volume: "9"
+number: "31"
+pages: "4098"
+doi: "10.1039/b701382e"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "The yield 1.42 of methyl radicals from acetone in light of 248 nm."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-02-zigzag-of-the-row from figs/I3/i3-02-row.py, function zigzag; fig:ctn-zigzag -->
-<metadata id="m3-figure">{"name": "i3-02-zigzag-of-the-row", "source": "figs/I3/i3-02-row.py", "function": "zigzag", "labels": ["fig:ctn-zigzag"], "sha256": "7ba683a8e684bd024ef8e997a124eec06aaec84555c1b9718c58c24c1dea495c", "kind": "graph", "alt": "A graph of carbon monoxide for each metal atom against the group from 5 to 10. The points are 6, 6, 5, 5, 4, 4. Chromium, iron and nickel lie on a falling straight line, vanadium, manganese and cobalt half a step below it."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-zigzag-of-the-row", "source": "figs/I3/i3-02-row.py", "function": "zigzag", "labels": ["fig:ctn-zigzag"], "sha256": "a233d0d6907cc10ff12b119e7f8fc3278dd4db2d8914b7e64d1ade9f8e91f5a3", "kind": "graph", "alt": "A graph of carbon monoxide for each metal atom against the group from 5 to 10. The points are 6, 6, 5, 5, 4, 4. Chromium, iron and nickel lie on a falling straight line, vanadium, manganese and cobalt half a step below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

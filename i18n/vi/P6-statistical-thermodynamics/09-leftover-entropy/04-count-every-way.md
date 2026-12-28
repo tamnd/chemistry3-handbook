@@ -91,7 +91,7 @@ Với một mol nước đá phẳng,
 $$ R\ln\qty{1.5396}{} = \qty{3.59}{J/(K mol)}, \qquad R\ln\qty{1.5}{} = \qty{3.37}{J/(K mol)}. $$
 Phép đếm ngắn thiếu 2,6 % số cách cho mỗi phân tử, và thiếu 0,22 J/(K mol) entropy.
 
-*Nhìn lại.* Đây chính là điều mà trước đó ta không biết được: độ lớn của sai số. Nó lớn bằng độ không chắc chắn của các phép đo. Với một tinh thể phẳng loại này, một phòng thí nghiệm giỏi cũng chỉ vừa đủ thấy phép đếm của Pauling không chính xác.
+*Nhìn lại.* Đây chính là điều mà trước đó ta không biết được: độ lớn của sai số. Nó lớn bằng độ không đảm bảo của các phép đo. Với một tinh thể phẳng loại này, một phòng thí nghiệm giỏi cũng chỉ vừa đủ thấy phép đếm của Pauling không chính xác.
 :::
 
 Nước đá thật thì không phẳng. Vòng của nó có sáu phân tử chứ không phải bốn, nên sai số phải nhỏ hơn. Đúng thế: một phép đếm kĩ hơn cho 3,41 với nước đá thật [@iapws2009], tức là chỉ hơn 3,37 có 0,04. Không phòng thí nghiệm nào thấy được chỗ chênh này. Ở đây, một lập luận đơn giản cùng một phép đếm trung thực trên các trường hợp nhỏ đã làm được nhiều hơn một nhiệt lượng kế tốt hơn.

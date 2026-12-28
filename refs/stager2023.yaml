@@ -1,0 +1,14 @@
+key: stager2023
+type: article
+authors: [F. Stäger, D. Zok, A.-K. Schiller, B. Feng, G. Steinhauser]
+title: "Disproportionately High Contributions of 60 Year Old Weapons-137Cs Explain the Persistence of Radioactive Contamination in Bavarian Wild Boars"
+journal: "Environmental Science & Technology"
+year: 2023
+volume: "57"
+pages: "13601-13611"
+doi: "10.1021/acs.est.3c03565"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The full text was read in the open archive Europe PMC."
+uses:
+  P10/14: "The two ratios of caesium-135 to caesium-137, and the share of the tests in the meat of 48 wild boars."

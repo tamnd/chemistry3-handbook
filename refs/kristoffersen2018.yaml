@@ -1,0 +1,15 @@
+key: kristoffersen2018
+type: article
+title: "Testing Fluorescence Lifetime Standards using Two-Photon Excitation and Time-Domain Instrumentation: Fluorescein, Quinine Sulfate and Green Fluorescent Protein"
+authors: [A. S. Kristoffersen, S. R. Erga, B. Hamre, Ø. Frette]
+journal: "Journal of Fluorescence"
+year: 2018
+volume: "28"
+issue: "5"
+pages: "1065-1073"
+doi: 10.1007/s10895-018-2270-z
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read for quinine sulfate in sulfuric acid of 1 mol/L, the lifetime of 2.3 ns, the laser with 80 million flashes in a second, and the remark on two lifetimes in older papers."
+uses:
+  P9/02: "The second lifetime of quinine and the time between two flashes."

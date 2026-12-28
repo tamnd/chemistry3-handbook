@@ -26,7 +26,7 @@ The ring that is left at equilibrium, for δ-valerolactone and γ-butyrolactone,
 **What is left in the flask.** *For δ-valerolactone $\Delta H = \qty{-12.2}{kJ/mol}$ and $\Delta S = \qty{-28.6}{}\ \text{J/(mol K)}$ at 1 mol/L [@olsen2016thermodynamic]. How much ring is left at 25 °C and at 120 °C, if one starts with 1 mol/L? And with 5 mol/L at 25 °C?*
 
 *Solution.* At 298 K
-$$ \ln [\mathrm{M}]_\mathrm{eq} = \frac{-12200}{8.314 \times 298.15} + \frac{28.6}{8.314} = -4.92 + 3.44 = -1.48, $$
+$$ \ln [\mathrm{M}]_\mathrm{eq} = \frac{-12200}{\qty{8.314}{} \times \qty{298.15}{}} + \frac{\qty{28.6}{}}{\qty{8.314}{}} = -\qty{4.92}{} + \qty{3.44}{} = -\qty{1.48}{}, $$
 so $[\mathrm{M}]_\mathrm{eq} = \qty{0.23}{mol/L}$. Of 1 mol/L, 77 percent are in chains. At 393 K the sum is $-3.73 + 3.44 = -0.29$ and 0.75 mol/L are left. Only 25 percent are in chains.
 
 With 5 mol/L at 25 °C again 0.23 mol/L are left, for the equation does not know the start. Now 95 percent are in chains.

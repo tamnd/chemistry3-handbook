@@ -103,7 +103,7 @@ Bạn cho vào thế nào cũng được, mạch đi ra vẫn là nửa nọ n�
 ## Các điểm có thật có nằm trên đó không? {#sec:cop-real-points}
 
 ::: figure fig:cop-points-of-one-paper {fig=m1-09-points-of-one-paper width=1}
-Mười lần chạy với styrene và methyl methacrylate ở 90 °C, từ một bài báo năm 2026. Các điểm do chúng tôi tự tính từ bảng khối lượng của bài ấy. Mỗi điểm là trung bình của các mạch được làm ra cho đến 10 đến 34 phần trăm. Đường cong có hai tỉ số mà các tác giả đưa ra, và nó nói về những mạch đầu tiên.
+Mười lần chạy với styrene và methyl methacrylate ở 90 °C, từ một bài báo năm 2026. Các điểm do chúng tôi tự tính từ bảng khối lượng của bài ấy. Mỗi điểm là trung bình của mọi mạch đã ra đời cho đến lúc 10 đến 34 phần trăm monomer phản ứng xong. Đường cong có hai tỉ số mà các tác giả đưa ra, và nó nói về những mạch đầu tiên.
 :::
 
 Một đường cong là một lời hứa. @fig:cop-points-of-one-paper là một cái nhìn vào sự thật [@wakiuchi2026]. Các tác giả cho hai chất lỏng chảy qua một ống ấm và thay đổi hỗn hợp trên đường đi, để các lần chạy ra nối tiếp nhau. Bảng của họ có khối lượng của những gì đi vào và những gì đi ra, và từ các khối lượng ấy chúng tôi tính ra các phần. Một lời cảnh báo: từ 10 đến 34 phần trăm lượng monomer đã phản ứng. Vậy một điểm là trung bình của mọi mạch cho đến lúc ấy, chứ không phải những mạch đầu tiên mà đường cong được vẽ cho.

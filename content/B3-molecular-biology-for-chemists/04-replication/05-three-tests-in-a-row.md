@@ -21,7 +21,7 @@ A hundred million letters pass three gates. Behind the first one about 1000 wron
 A review gives these shares for *E. coli* [@fijalkowska2012]: the pocket $10^{-5}$, the second look $10^{-2}$, and the third test, which comes in a moment, $10^{-3}$. The product is $10^{-10}$.
 
 One copy has $2 \times 4.64 = 9.28$ million new letters. So
-$$ 9.28 \times 10^6 \times 10^{-5} = 93 $$
+$$ \qty{9.28}{} \times 10^6 \times 10^{-5} = 93 $$
 wrong letters go in. After the second look 0.93 are left. After the third test it is 0.00093: one error in about 1100 copies.
 
 *Say it for people.* Eleven hundred bacteria divide, and in one of them one letter is wrong.
@@ -62,7 +62,7 @@ The four rates of the table, on an axis where each step is a factor of ten. The 
 
 ::: example ex:rpl-one-test-less (Is the law right?)
 Read the table with the law in your hand. Without mismatch repair the rate goes up 120 times, so this test lets one in 120 pass. Without the second look it goes up 4000 times, so that one lets one in 4000 pass. If the two do not depend on each other, cells without both should have
-$$ 120 \times 4000 = 480{,}000 $$
+$$ 120 \times 4000 = \qty{480000}{} $$
 times as many errors. They have 6000 times as many. *The law fails, by a factor of 80.*
 
 Why? Look at the third row. Without the second look so many wrong pairs come out of the fork that the repair cannot follow. It is flooded, and most errors go past it. So this row has lost not one test but nearly two.

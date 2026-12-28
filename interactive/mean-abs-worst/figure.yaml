@@ -1,0 +1,48 @@
+# Q2, chapter 12. A list of ten molecules grows, and three numbers for its error move. The errors are computed minus measured hydration free
+# energies of FreeSolv (data/Q2/hydration-kinds), in kJ/mol, rounded to four decimals. The still picture is figs/Q2/q2-12-mean-abs-worst.py.
+inputs:
+  - key: n
+    label: {en: "Molecules in the list", vi: "Số phân tử trong danh sách"}
+    min: 1
+    max: 10
+    step: 1
+    start: 3
+readout:
+  - key: mean
+    label: {en: "Mean error, kJ/mol", vi: "Sai số trung bình, kJ/mol"}
+    unit: ""
+    digits: 1
+  - key: size
+    label: {en: "Mean absolute error, kJ/mol", vi: "Sai số tuyệt đối trung bình, kJ/mol"}
+    unit: ""
+    digits: 1
+  - key: worst
+    label: {en: "Worst case, kJ/mol", vi: "Trường hợp tệ nhất, kJ/mol"}
+    unit: ""
+    digits: 1
+say:
+  one:
+    en: "With one molecule all three numbers have the same size. They say nothing about a second one."
+    vi: "Với một phân tử, cả ba số có cùng độ lớn. Chúng không nói gì về phân tử thứ hai."
+  record:
+    en: "The new molecule is the worst one so far."
+    vi: "Phân tử mới là phân tử tệ nhất cho đến lúc này."
+  down:
+    en: "The mean error has moved toward zero. The worst case has not changed."
+    vi: "Sai số trung bình đã tiến về phía số không. Trường hợp tệ nhất không đổi."
+# The numbers of the checks were computed from the table of data/Q2/hydration-kinds in Python.
+checks:
+  - in: {n: 1}
+    out: {mean: 2.6359, size: 2.6359, worst: 2.6359, say: one}
+  - in: {n: 2}
+    out: {mean: 2.092, size: 2.092, worst: 2.6359, say: down}
+  - in: {n: 3}
+    out: {mean: 2.8590666666666666, size: 2.8590666666666666, worst: 4.3932, say: record}
+  - in: {n: 5}
+    out: {mean: 1.8828, size: 1.8828, worst: 4.3932, say: down}
+  - in: {n: 6}
+    out: {mean: 2.6917000000000004, size: 2.6917000000000004, worst: 6.7362, say: record}
+  - in: {n: 8}
+    out: {mean: 3.0124750000000002, size: 3.0124750000000002, worst: 6.7362, say: down}
+  - in: {n: 10}
+    out: {mean: 1.7782, size: 3.04176, worst: 6.7362, say: down}

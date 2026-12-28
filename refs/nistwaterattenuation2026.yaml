@@ -1,0 +1,11 @@
+key: nistwaterattenuation2026
+type: web
+title: "X-Ray Mass Attenuation Coefficients: Water, Liquid"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html
+accessed: 2026-12-28
+open: true
+note: "Read as single values: 0.09687 cm2/g at 0.5 MeV and 0.08956 at 0.6 MeV. Between them on axes with equal factors, 0.511 MeV has 0.0960. The year is the year of reading."
+uses:
+  P10/13: "The share of photons of 511 keV that is lost in each centimetre of water."

@@ -30,7 +30,7 @@ There is one more reason, and no control finds it. It is chance.
 A sample has three molecules of the text. You stir well and pour it into four equal glasses. How often does one certain glass get none?
 
 Each molecule goes to another glass with the chance 3/4. All three do so with the chance
-$$ \left(\frac{3}{4}\right)^3 = 0.42 . $$
+$$ \left(\frac{3}{4}\right)^3 = \qty{0.42}{} . $$
 So in two of five cases your glass says "no", and it is right: it has nothing in it. The sample had something.
 :::
 

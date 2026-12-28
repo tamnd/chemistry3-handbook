@@ -1,0 +1,12 @@
+key: zhang2015agi
+type: article
+authors: ["Hemin Zhang", "Takashi Tsuchiya", "Changhao Liang", "Kazuya Terabe"]
+title: "Size-Controlled AgI/Ag Heteronanowires in Highly Ordered Alumina Membranes: Superionic Phase Stabilization and Conductivity"
+journal: "Nano Letters"
+volume: "15 (8)"
+year: 2015
+pages: "5161-5167"
+doi: "10.1021/acs.nanolett.5b01388"
+note: "The abstract was read."
+uses:
+  M2/11: "The hot form of silver iodide conducts better than 1 S/cm; the change is at 147 degrees Celsius."

@@ -38,14 +38,14 @@ chbFigure("shake-seven-things", (function () {
       list.forEach(function (r, j) {
         out += '<circle cx="' + t.f2(px(j + 1)) + '" cy="' + t.f2(py(r)) + '" r="5" stroke-width="2" ' + (sign(at, j) > 0 ? ink("fill", BLUE) : 'class="bg" style="stroke:' + BLUE + '"') + "/>";
       });
-      out += text("num", X0, 16, vi ? "kết quả, mg/L" : "result, mg/L", "start") + text("num", (X0 + X1) / 2, 266, (vi ? "lần chạy; điểm đầy: " : "run; full dot: ") + LETTERS.charAt(at) + (vi ? " như thường" : " as usual"));
+      out += text("num", X0, 16, vi ? "kết quả, mg/L" : "result, mg/L", "start") + text("num", (X0 + X1) / 2, 266, (vi ? "lượt; chấm đặc: " : "run; full dot: ") + LETTERS.charAt(at) + (vi ? " như thường" : " as usual"));
       out += '<rect fill="' + GREY + '" fill-opacity="0.22" x="' + t.f2(ZERO - K * m.border) + '" y="' + Y1 + '" width="' + t.f2(2 * K * m.border) + '" height="' + (Y0 - Y1) + '"/>';
       for (k = 0; k < 7; k += 1) {
         e = effect(k, list); y = Y1 + 15 + 29 * k;
         out += '<rect x="' + t.f2(ZERO + K * Math.min(0, e)) + '" y="' + (y - 7) + '" width="' + t.f2(K * Math.abs(e)) + '" height="14" ' + ink("fill", Math.abs(e) > m.border ? RED : GREY) + "/>";
         out += text("num", 262, y + 4, (k === at ? "\u25b6 " : "") + LETTERS.charAt(k), "end");
       }
-      out += line("axis", ZERO, Y1, ZERO, Y0) + text("num", ZERO, 16, vi ? "bảy ảnh hưởng, mg/L" : "the seven effects, mg/L");
+      out += line("axis", ZERO, Y1, ZERO, Y0) + text("num", ZERO, 16, vi ? "bảy tác động, mg/L" : "the seven effects, mg/L");
       for (k = -10; k <= 10; k += 5) out += line("tick", ZERO + K * k, Y0, ZERO + K * k, Y0 + 4) + text("num", ZERO + K * k, Y0 + 17, t.num(k, 0));
       return out + text("num", ZERO, 266, vi ? "vùng xám: chưa vượt ranh giới" : "grey: below the border");
     },

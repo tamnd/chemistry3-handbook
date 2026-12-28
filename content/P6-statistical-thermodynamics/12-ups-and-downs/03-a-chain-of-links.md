@@ -20,7 +20,7 @@ Ten links have $2^{10} = 1024$ ways. With $r$ links to the right the end lies at
 | Ways, both sides together | 252 | 420 | 240 | 90 | 20 | 2 |
 
 The straight chain has one way to the right and one to the left. Weigh the squares of the distances with their ways:
-$$ \frac{420\times4 + 240\times16 + 90\times36 + 20\times64 + 2\times100}{1024} = \frac{10{,}240}{1024} = 10. $$
+$$ \frac{420\times4 + 240\times16 + 90\times36 + 20\times64 + 2\times100}{1024} = \frac{\qty{10240}{}}{1024} = 10. $$
 
 *Look back.* The mean of the squares is 10, the number of links. That is no accident either.
 :::
@@ -45,7 +45,7 @@ $$ R^2 = \sum_i \vec b_i\cdot\vec b_i + \sum_{i\ne j}\vec b_i\cdot\vec b_j. $$
 
 ::: example ex:ups-long-chain (Forty nanometres of four micrometres)
 A long chain has $N = 10{,}000$ links of $b = 0.4$ nm. The numbers are round ones and belong to no special molecule. Pulled straight it is
-$$ Nb = 10{,}000\times\qty{0.4}{nm} = \qty{4000}{nm} = 4\ \text{µm} $$
+$$ Nb = \qty{10000}{}\times\qty{0.4}{nm} = \qty{4000}{nm} = 4\ \text{µm} $$
 long. Left to itself, its ends are
 $$ \sqrt N\,b = 100\times\qty{0.4}{nm} = \qty{40}{nm} $$
 apart. This is one hundredth.
@@ -81,7 +81,7 @@ $$ q = \int_{-1}^{1}\mathrm{e}^{yc}\,\mathrm{d}c = \frac{\mathrm{e}^{y} - \mathr
 3. The mean of $c$ is the derivative of $\ln q$ with respect to $y$. That is @eq:ups-chain-space.
 :::
 
-The table has both chains. For a small pull the first column is $y$ and the second $y/3$. In space the pull acts along one of three directions, and the mean of $\cos^2\theta$ is one third.
+The table has both chains. For a small pull the first row is $y$ and the second $y/3$. In space the pull acts along one of three directions, and the mean of $\cos^2\theta$ is one third.
 
 | $fb/(kT)$ | 0.1 | 0.5 | 1 | 2 | 3 | 5 | 10 |
 | ------------------------- | --: | --: | --: | --: | --: | --: | --: |
@@ -90,7 +90,7 @@ The table has both chains. For a small pull the first column is $y$ and the seco
 
 ::: example ex:ups-pull (Half of its length)
 Pull the chain with $b = 0.4$ nm at 300 K until its ends are half of its length apart. On a line you need $\tanh y = 0.5$, so $y = 0.549$:
-$$ f = 0.549\times\frac{\qty{4.142e-21}{J}}{\qty{0.4e-9}{m}} = \qty{5.7e-12}{N}. $$
+$$ f = \qty{0.549}{}\times\frac{\qty{4.142e-21}{J}}{\qty{0.4e-9}{m}} = \qty{5.7e-12}{N}. $$
 This is 5.7 pN, a millionth of a millionth of a newton, times 5.7. In space $y = 1.80$ and the force is 18.6 pN.
 
 *Look back.* The number of links did not matter. A chain with twice the links gives twice the way for the same force.

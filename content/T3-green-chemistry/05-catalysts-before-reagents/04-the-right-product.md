@@ -27,7 +27,7 @@ The share of the used-up starting material that becomes the *wanted* product is 
 The side product weighs as much for a mole as the product. How much of it comes with one kilogram of product at $S = 0.90$, and how much at 0.98?
 
 For $S$ kilograms of product there are $1 - S$ kilograms of side product. So one kilogram of product comes with
-$$ m_\mathrm{side} = 1\ \mathrm{kg} \times \frac{1 - S}{S} = 1\ \mathrm{kg} \times \left(\frac{1}{S} - 1\right). $$ {#eq:cbr-side}
+$$ m_\text{side} = 1\ \mathrm{kg} \times \frac{1 - S}{S} = 1\ \mathrm{kg} \times \left(\frac{1}{S} - 1\right). $$ {#eq:cbr-side}
 At 0.90 it is $1/0.90 - 1 = 0.111$ kg. At 0.98 it is $1/0.98 - 1 = 0.020$ kg.
 
 *Look back.* The selectivity went up by eight points, less than a tenth. The side product went down to less than a fifth. It is the lesson of the loop from @sec:svt-look-at-the-loss again: look at the ten that go wrong, and not at the ninety that go right.

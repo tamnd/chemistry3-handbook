@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Tập F1 đã lấy sự khuếch tán của nước, độ nhớt và nhiệt độ của nó để làm ra một độ dài (@lab:uni-hidden-length). Ở đây bạn dùng cũng những số đo ấy cho một câu hỏi khác. Từ một phép đo ở 25 °C, có nói trước được thời gian khuếch tán ở mọi nhiệt độ khác không?
+Tập F1 đã lấy sự khuếch tán của nước, độ nhớt và nhiệt độ của nó để làm ra một độ dài (@lab:uni-hidden-length). Ở đây bạn dùng chính những số đo ấy cho một câu hỏi khác. Từ một phép đo ở 25 °C, có nói trước được thời gian khuếch tán ở mọi nhiệt độ khác không?
 
 ::: lab lab:stw-water-from-self (Một phép đo và một quy tắc) {kind=data data=F1/water-diffusion}
 
@@ -23,7 +23,7 @@ Tập F1 đã lấy sự khuếch tán của nước, độ nhớt và nhiệt �
 **Việc của bạn.**
 
 1. Tính $D\eta/T$ cho bảy cột. Từ cột đầu đến cột cuối nó giảm bao nhiêu phần trăm? Cũng trong khoảng ấy, $D$ tăng mấy lần?
-2. Bây giờ hãy làm như thể mới có $D$ ở 25 °C là đã đo. Dùng quy tắc để nói trước sáu số còn lại: $D(T) = D(25\,\text{°C})\times\dfrac{0{,}890}{\eta}\times\dfrac{T}{298{,}15}$.
+2. Bây giờ hãy coi như người ta mới chỉ đo $D$ ở 25 °C. Dùng quy tắc để nói trước sáu số còn lại: $D(T) = D(25\,\text{°C})\times\dfrac{0{,}890}{\eta}\times\dfrac{T}{298{,}15}$.
 3. Tính sai số của từng số nói trước, theo phần trăm. Quy tắc tốt ở đâu, và kém nhất ở đâu? Sai số ấy có lớn hơn sai số của phép đo không?
 4. Hãy dùng quy tắc cho một thứ không được đo ở đây. Với đường, lấy $5{,}2\times10^{-10}$ m²/s ở 25 °C. Quy tắc nói trước số nào cho nước máy ở 10 °C và ở 50 °C?
 5. Đường cần bao lâu cho 1 cm ở 10, 25 và 50 °C?

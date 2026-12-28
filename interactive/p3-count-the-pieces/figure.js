@@ -35,6 +35,9 @@ chbFigure("p3-count-the-pieces", (function () {
     return '<circle cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="' + r + '" fill="' + hex + '" stroke="#1C1F26" stroke-width="1"/>' +
       '<text x="' + f1(p[0]) + '" y="' + f1(p[1] + 4) + '" text-anchor="middle" fill="#FFFFFF" style="font-size:11px;fill:#FFFFFF">' + sign + "</text>";
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 476 250",
     model: function (v) {
@@ -55,7 +58,7 @@ chbFigure("p3-count-the-pieces", (function () {
       for (j = 1; j <= 3; j++) out += path([g.at([0, 0]), g.at([1, 1.86 * j])], "#6B7280", j === v.s ? 1.8 : 0.9, 'stroke-dasharray="4 3"') + text(446, g.y(1.86 * j) + 4, "× " + j);
       for (b = 0; b <= 1.0001; b += 0.02) pts.push(g.at([b, low(ROWS[v.s - 1], b)]));
       out += path(pts, v.s === 1 ? SUGAR : BRINE, 2.6) + dot(g.at([v.b, m.ideal]), 3.5, "#6B7280") + dot(g.at([v.b, m.real]), 5, v.s === 1 ? SUGAR : BRINE);
-      return out + text(236, 13, vi ? "độ hạ điểm đông, K" : "lowering of the freezing point, K") + text(351, 246, vi ? "mol trong 1 kg nước" : "moles in 1 kg of water", 'text-anchor="middle"');
+      return decimals(out + text(236, 13, vi ? "độ hạ điểm đông, K" : "lowering of the freezing point, K") + text(351, 246, vi ? "mol trong 1 kg nước" : "moles in 1 kg of water", 'text-anchor="middle"'), t);
     }
   };
 })());

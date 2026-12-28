@@ -1,0 +1,14 @@
+key: khamaganov2009
+type: article
+authors: [V. G. Khamaganov, R. Karunanandan, A. Horowitz, T. J. Dillon, J. N. Crowley]
+title: "Photolysis of CH3C(O)CH3 at 248 and 266 nm: pressure and temperature dependent overall quantum yields"
+journal: "Physical Chemistry Chemical Physics"
+year: 2009
+volume: "11"
+number: "29"
+pages: "6173"
+doi: "10.1039/b904130c"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "The yield 0.98 of broken acetone molecules in light of 248 nm."

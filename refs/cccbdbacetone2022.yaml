@@ -9,3 +9,4 @@ open: true
 note: "The measured lengths, angles and dipole moment of acetone, each with its source."
 uses:
   O2/01: "The angle between the two methyl groups, 116 degrees, and the C=O bond, 1.214 angstrom."
+  Q2/12: "The heat of formation, -217.1 kJ/mol."

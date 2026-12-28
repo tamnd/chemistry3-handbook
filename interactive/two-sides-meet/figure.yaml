@@ -1,0 +1,60 @@
+# M3, chapter 6. A p-n junction with few particles: the pairs next to the border vanish, the ions stay, and the next pair has a smaller chance. The chance is the one of
+# lab:jnc-cards-across-a-border, exp(-k²/12N) for pair number k with N foreign atoms in a layer. A model. The still picture is figs/M3/m3-06-two-sides-meet.py.
+inputs:
+  - key: gone
+    label: {en: "Pairs that are gone", vi: "Số cặp đã biến mất"}
+    min: 0
+    max: 9
+    step: 1
+    start: 3
+  - key: atoms
+    label: {en: "Foreign atoms in each layer", vi: "Số nguyên tử lạ trong mỗi lớp"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: wide
+    label: {en: "Empty layers on each side", vi: "Số lớp trống ở mỗi bên"}
+    digits: 1
+  - key: chance
+    label: {en: "Chance of the next pair to meet", vi: "Khả năng cặp tiếp theo gặp nhau"}
+    unit: "%"
+    digits: 0
+  - key: left
+    label: {en: "Charge on the left side", vi: "Điện tích ở bên trái"}
+    unit: "e"
+    digits: 0
+  - key: all
+    label: {en: "Charge of the whole crystal", vi: "Điện tích của cả tinh thể"}
+    unit: "e"
+    digits: 0
+say:
+  start:
+    en: "Nothing has crossed yet. Both sides are neutral, and nothing holds the carriers back."
+    vi: "Chưa có gì đi qua. Cả hai bên đều trung hoà, và không có gì giữ các hạt tải lại."
+  easy:
+    en: "The ions next to the border have lost their partners. They push back, but most pairs still meet."
+    vi: "Các ion cạnh ranh giới đã mất bạn. Chúng đẩy lại, nhưng phần lớn các cặp vẫn gặp nhau."
+  hard:
+    en: "The push back is strong now. The next pair often fails."
+    vi: "Lực đẩy lại nay đã mạnh. Cặp tiếp theo thường không gặp được nhau."
+  still:
+    en: "Hardly any pair can meet any more. The crossing stops, and the empty zone stays as wide as it is."
+    vi: "Hầu như không cặp nào còn gặp được nhau. Việc đi qua dừng lại, và vùng trống giữ nguyên độ rộng."
+# The numbers come from a second program in Python.
+checks:
+  - in: {gone: 3, atoms: 1}
+    out: {wide: 3, chance: 26.3597138116, left: 3, all: 0, say: hard}
+  - in: {gone: 0, atoms: 1}
+    out: {wide: 0, chance: 92.0044414629, left: 0, all: 0, say: start}
+  - in: {gone: 2, atoms: 1}
+    out: {wide: 2, chance: 47.2366552741, left: 2, all: 0, say: hard}
+  - in: {gone: 6, atoms: 1}
+    out: {wide: 6, chance: 1.68512012599, left: 6, all: 0, say: still}
+  - in: {gone: 9, atoms: 3}
+    out: {wide: 3, chance: 6.21765240221, left: 9, all: 0, say: hard}
+  - in: {gone: 9, atoms: 1}
+    out: {wide: 9, chance: 0.024036947642, left: 9, all: 0, say: still}
+  - in: {gone: 6, atoms: 2}
+    out: {wide: 3, chance: 12.9812176855, left: 6, all: 0, say: hard}

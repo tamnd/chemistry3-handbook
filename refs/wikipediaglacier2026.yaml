@@ -1,0 +1,11 @@
+key: wikipediaglacier2026
+type: web
+title: "Glacier"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Glacier
+accessed: 2026-12-28
+open: true
+note: "Read in part. Ice deforms and flows under its own weight; it also slides on its bed."
+uses:
+  M3/13: "Ice that creeps near its melting point, and the speeds."

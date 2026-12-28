@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.5pt" height="169.27pt" viewBox="0 0 349.5 169.27">
 <!-- figure p8-03-problem-energy-way from figs/P8/p8-03-problem-energy-way.py, function energy; fig:wtn-problem-energy-way -->
-<metadata id="m3-figure">{"name": "p8-03-problem-energy-way", "source": "figs/P8/p8-03-problem-energy-way.py", "function": "energy", "labels": ["fig:wtn-problem-energy-way"], "sha256": "eaf99991421fc72b092c5230ad5bc8faf303abb958fe43067b94ea29ed5596c7", "kind": "drawing", "alt": "The rim of a drop from near. The surface of the water meets the floor at the contact angle. A dashed line shows the surface after the rim has moved out by a small step d x. A short upright line from the old rim to the new surface cuts off a small triangle at the floor."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-problem-energy-way", "source": "figs/P8/p8-03-problem-energy-way.py", "function": "energy", "labels": ["fig:wtn-problem-energy-way"], "sha256": "bb746b60c5245b3c693cf63cdbc0e2d02297b81d199be0f14f422633bd580dfb", "kind": "drawing", "alt": "The rim of a drop from near. The surface of the water meets the floor at the contact angle. A dashed line shows the surface after the rim has moved out by a small step d x. A short upright line from the old rim to the new surface cuts off a small triangle at the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

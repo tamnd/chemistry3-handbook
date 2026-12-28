@@ -16,7 +16,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:apt-errors
-1. B: các kết quả 2; 0 và 2 là số nguyên và không âm. A không có phần ba ở đâu cả và có phần hai ở $\mathrm{A_1}$ và $\mathrm{A_2}$, vậy con số cho các phép gương bị sai. C có phần ba ở cả ba hàng, vậy con số cho các phép quay bị sai.
+1. B: các kết quả 2; 0 và 2 là số nguyên và không âm. A không có phân số nào mang mẫu số 3, và có mẫu số 2 ở $\mathrm{A_1}$ và $\mathrm{A_2}$, vậy con số cho các phép gương bị sai. C có mẫu số 3 ở cả ba hàng, vậy con số cho các phép quay bị sai.
 2. Có. Cả bốn kết quả đều cách một số nguyên một phần tư, và mỗi lớp của nước chỉ có một phép. Vậy có một con số lệch đi 1. Các dấu +; +; −; − là dấu của cột $C_2$. Con số cho $C_2$ lớn hơn 1 so với số đúng, và các kết quả đúng là 1; 2; 1 và 2.
 3. Đặc biểu của $\mathrm{E}$ cho phép gương là 0, và chỗ lệch được nhân với nó.
 4. Chẳng hạn 9; 0; 3, cho 3; 0 và 3, hoặc 9; 3; 1, cho 3; 2 và 2.
@@ -72,7 +72,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:apt-seven-and-a-half
-(a) và (b) có chỗ nhầm. (c) đúng về số hướng. (d) là suy ra vội.
+(a) và (b) có chỗ nhầm. (c) đúng về số hướng. (d) không suy ra được từ đó.
 :::
 
 ::: solution exr:apt-seven-and-a-half
@@ -186,7 +186,7 @@ reviewed_by: ""
 
 (c) Hình lục giác và hình lăng trụ sẽ cho một dạng thứ ba. Người ta chưa bao giờ tìm thấy nó, dù đã tìm trong nhiều dãy hợp chất. Điều đó là lí lẽ mạnh chống lại cả hai hình dạng. Nó không phải là một chứng minh, vì có thể dạng thứ ba khó làm ra, hoặc nó biến thành một dạng khác.
 
-(d) Nếu bạn biết hai dạng, có thể vẫn còn dạng thứ ba đang chờ được tìm ra. Vậy một hợp chất không loại trừ được hình lục giác và hình lăng trụ. Ba dạng thì nhiều hơn một dạng so với số mà hình bát diện cho phép. Điều đó sẽ loại trừ nó.
+(d) Nếu bạn biết hai dạng, có thể vẫn còn dạng thứ ba đang chờ được tìm ra. Vậy một hợp chất không loại trừ được hình lục giác và hình lăng trụ. Ba dạng thì đã quá một dạng so với số mà hình bát diện cho phép. Điều đó sẽ loại trừ nó.
 :::
 
 ::: answer exr:apt-at-least
@@ -228,7 +228,7 @@ reviewed_by: ""
 
 (c) Một chỗ lệch $\delta$ ở $C_3$ làm các kết quả lệch đi $\delta\chi_i/3$: những phần ba. Một chỗ lệch ở $C_2$ làm $\mathrm{A_1}$ lệch đi $\delta/8$, nên muốn có phần hai thì phải có $\delta = 4$ hoặc $-4$. Với $S_4$ và $\sigma_\mathrm{d}$ thì lệch 2 đã đủ, và mất dấu trừ trước số 1 cho đúng 2. Hãy xem hai lớp này trước.
 
-(d) $\mathrm{A_2}$ đang là $-\tfrac12$, mà nó không thể âm. Vậy nó vốn là 0 và đã lệch xuống một nửa. Cả hai lớp có đặc biểu −1 ở đó, nên con số sai *lớn hơn* số đúng 2 đơn vị. Với 15; 0; −1; −1; 3 bạn tìm được 1; 0; 1; 1; 3. Với 15; 0; −1; 1; 1 bạn tìm được 1; 0; 1; 2; 2. Cả hai đều là số nguyên, và cả hai đều có 15 hướng. Các con số không quyết định được, và bạn phải quay về với phân tử. Phép $S_4$ dời chỗ cả bốn nguyên tử hydrogen. Carbon ở yên, và ba mũi tên của nó cho 0; 0 và −1. Vậy con số cho $S_4$ là −1.
+(d) $\mathrm{A_2}$ đang là $-\tfrac12$, mà nó không thể âm. Vậy nó vốn là 0 và đã lệch xuống nửa đơn vị. Cả hai lớp có đặc biểu −1 ở đó, nên con số sai *lớn hơn* số đúng 2 đơn vị. Với 15; 0; −1; −1; 3 bạn tìm được 1; 0; 1; 1; 3. Với 15; 0; −1; 1; 1 bạn tìm được 1; 0; 1; 2; 2. Cả hai đều là số nguyên, và cả hai đều có 15 hướng. Các con số không quyết định được, và bạn phải quay về với phân tử. Phép $S_4$ dời chỗ cả bốn nguyên tử hydrogen. Carbon ở yên, và ba mũi tên của nó cho 0; 0 và −1. Vậy con số cho $S_4$ là −1.
 :::
 
 ::: answer exr:apt-what-it-does-not-say

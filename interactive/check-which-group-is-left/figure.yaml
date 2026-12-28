@@ -22,15 +22,15 @@ inputs:
     start: 20
 readout:
   - key: high
-    label: {en: "Height of the other ligand after the move", vi: "Độ cao của phối tử khác sau phép"}
+    label: {en: "Height of the other ligand after the move", vi: "Độ cao của phối tử khác loại sau phép ấy"}
     digits: 0
 say:
   home:
     en: "The other ligand is at its place again. This move is left."
-    vi: "Phối tử khác lại nằm ở chỗ của nó. Phép này còn lại."
+    vi: "Phối tử khác loại lại đứng ở chỗ của nó. Phép này còn lại."
   away:
     en: "The other ligand has left its place. This move is lost."
-    vi: "Phối tử khác đã rời chỗ của nó. Phép này đã mất."
+    vi: "Phối tử khác loại đã rời chỗ của nó. Phép này đã mất."
 checks:
   - in: {move: 1, turn: 0, tilt: 0}
     out: {high: 1, say: home}

@@ -1,0 +1,15 @@
+key: marenich2009
+type: article
+authors: [Aleksandr V. Marenich, Christopher J. Cramer, Donald G. Truhlar]
+title: "Universal Solvation Model Based on Solute Electron Density and on a Continuum Model of the Solvent Defined by the Bulk Dielectric Constant and Atomic Surface Tensions"
+journal: The Journal of Physical Chemistry B
+volume: 113
+number: "18"
+year: 2009
+pages: "6378-6396"
+doi: 10.1021/jp810292n
+accessed: 2026-12-28
+open: false
+note: "We read only the abstract. The model SMD has two parts and was fitted to 2821 measured values. The mean error is given as 0.6 to 1.0 kcal/mol for neutral molecules and 4 kcal/mol for ions."
+uses:
+  Q2/08: "The two parts of the model SMD, the data of its fit, and its mean errors."

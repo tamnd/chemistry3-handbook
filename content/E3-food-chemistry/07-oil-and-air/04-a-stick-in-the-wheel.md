@@ -23,7 +23,7 @@ Why the new radical does not go on. The single electron of the ring part can sta
 **Where do the peroxyl radicals go?** *An oil has 2.15 mol/L of linoleic acid and 1.0 mmol/L of vitamin E. The rate constants with a peroxyl radical are 62 L/(mol s) for the chain and $3.5 \times 10^6$ L/(mol s) for the vitamin [@pratt2011]. Which part of the peroxyl radicals goes to the vitamin? At which amount do both get one half?*
 
 *Solution.* The two rates for one radical are
-$$ 62 \times 2.15 = \qty{133}{s^{-1}}, \qquad 3.5 \times 10^{6} \times 1.0 \times 10^{-3} = \qty{3500}{s^{-1}}. $$
+$$ 62 \times \qty{2.15}{} = \qty{133}{s^{-1}}, \qquad \qty{3.5}{} \times 10^{6} \times \qty{1.0}{} \times 10^{-3} = \qty{3500}{s^{-1}}. $$
 The vitamin gets $3500/(3500 + 133) = 0.96$ of them, though there are 2000 chains for each of its molecules. Both get one half when $3.5 \times 10^6\,[\ce{AH}] = 133$, that is at $[\ce{AH}] = \qty{3.8e-5}{mol/L}$, or 16 mg of vitamin E in a litre.
 
 *Check.* This is less than one twentieth of the start. So the guard holds nearly to its last molecule, and then it fails all at once. That is the knee in the curve.
@@ -45,7 +45,7 @@ It is the law of a tank with a leak. The amount divided by the flow gives the ti
 **How long does one millimole hold?** *An oil at 40 °C has 1.0 mmol/L of an antioxidant with $n = 2$. New radicals come at $\qty{2e-9}{mol/(L s)}$. How long is the lag?*
 
 *Solution.*
-$$ t_\mathrm{lag} = \frac{2 \times 1.0 \times 10^{-3}}{2 \times 10^{-9}} = \qty{1.0e6}{s} = \qty{278}{h}, $$
+$$ t_\mathrm{lag} = \frac{2 \times \qty{1.0}{} \times 10^{-3}}{2 \times 10^{-9}} = \qty{1.0e6}{s} = \qty{278}{h}, $$
 that is 11.6 days.
 
 *Check.* Compare it with the 3 hours for one percent in @ex:oil-turns. The starts are the same in both. One molecule of antioxidant for 2000 chains has turned 3 hours into 12 days. If the bottle in a kitchen holds for two years, then its starts must be much rarer, about $\qty{3e-11}{mol/(L s)}$ for the same amount.

@@ -46,7 +46,7 @@ reviewed_by: ""
 
 *(b)* $\mathrm{e}^{9{,}0/8{,}3145} = 2{,}95$. Gần bằng ba, vậy tinh thể gần như được tự do chọn.
 
-*(c)* Các phân tử đã tìm được trật tự, hoặc gần như thế. Có lẽ 0,3 chỉ là độ không chắc chắn của phép đo.
+*(c)* Các phân tử đã tìm được trật tự, hoặc gần như thế. Có lẽ 0,3 chỉ là độ không đảm bảo của phép đo.
 :::
 
 ::: solution exr:lef-name-the-setting
@@ -69,7 +69,7 @@ reviewed_by: ""
 *(e)* Có một phần, và ta không đếm được. Thuỷ tinh không có mạng, nên chỉ hỏi một phân tử nằm ở chỗ của nó ra sao thì chưa đủ.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:lef-four-ways
 *(a)* Cánh đặc biệt có bốn hướng: 4 cách, và $R\ln4 = 11{,}53$ J/(K mol).
@@ -130,7 +130,7 @@ reviewed_by: ""
 
 *(b)* Nó chứng tỏ rằng nhiệt, *cùng với phép đếm các mũi tên*, khớp với phổ. Nhiệt đến từ nhiệt lượng kế, phép đếm đến từ hai quy tắc của nước đá, và phổ đến từ ánh sáng. Đây là một phép thử. Giả thiết là nước đá trong nhiệt lượng kế đã giữ lại mọi cách của nó.
 
-*(c)* Không. Hai phép đếm chênh nhau 0,04, và như thế là một phần năm của độ không chắc chắn.
+*(c)* Không. Hai phép đếm chênh nhau 0,04, và như thế là một phần năm của độ không đảm bảo.
 
 *(d)* Chẳng hạn: nước đá đã nằm nghỉ cùng một vết chất xúc tác, rồi mất trật tự trở lại mà không nhận thêm chút nhiệt nào. Hoặc một thứ nước đá trong đó mỗi nguyên tử hydrogen nằm ở chính giữa đường nối. Khi ấy chỉ có một cách.
 :::

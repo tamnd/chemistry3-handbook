@@ -1,0 +1,11 @@
+key: cod1513252
+type: web
+title: "Crystallography Open Database, entry 1513252: barium titanate, BaTiO3, at 300 K"
+publisher: "Crystallography Open Database"
+year: 2009
+url: "https://www.crystallography.net/cod/1513252.html"
+accessed: 2026-12-28
+open: true
+note: "From N. Yasuda and others, Journal of Synchrotron Radiation 16, 2009, pages 352 to 357. The cell is 399.05, 399.05 and 404.12 pm."
+uses:
+  M2/13: "The titanium beside the middle of its octahedron: six distances computed from the record."

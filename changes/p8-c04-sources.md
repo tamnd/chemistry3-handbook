@@ -1,0 +1,1 @@
+- Changed: P8 Chapter 4 gives a source for the coat of a lens, the thickness of paper, the salt in a full solution, chains that lean, the ink that must dry evenly, and Langmuir's prize.

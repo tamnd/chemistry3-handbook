@@ -41,6 +41,7 @@ The rules in short, in eight pictures. The full list is below.
 - **Lips, mouth, throat or tongue swell, or breathing gets hard:** call the emergency number at once [@nhsanaphylaxis2026].
 - **A button battery is swallowed, or it is stuck in the nose or the ear:** call the emergency number at once. Do not wait for a sign, and do not make the person vomit [@poisoncontrolbattery2026].
 - **A child has swallowed salt water, a piece of plastic, a rubber band or a die:** call the poison centre at once, and do not make the child vomit.
+- **Salt water in an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **A band or a splinter has hit an eye:** do not rub it, and get medical help.
 - **A cut:** rinse it with clean water, press a clean cloth on it, and cover it. If it does not stop bleeding, get medical help.
 - **If you are not sure, call.**

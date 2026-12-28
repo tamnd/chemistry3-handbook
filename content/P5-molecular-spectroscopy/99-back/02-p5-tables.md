@@ -6,7 +6,7 @@ These are the numbers with which the volume calculates. Each table says where th
 
 ## One light, five numbers {#sec:p5-table-light}
 
-Computed from @eq:wlt-one-energy. The last column is the factor of Boltzmann at 298 K, @eq:wlt-factor. It says how many molecules stand on a level of this height for one molecule on the ground, if each level has one state.
+Computed from @eq:wlt-one-energy. The last column but one is the factor of Boltzmann at 298 K, @eq:wlt-factor. It says how many molecules stand on a level of this height for one molecule on the ground, if each level has one state.
 
 | cm⁻¹ | Wavelength | Frequency | eV | kJ/mol | Factor | What has it |
 | ---: | :------- | :------- | ----: | ----: | :------ | :-------------- |

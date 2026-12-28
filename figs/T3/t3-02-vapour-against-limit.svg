@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-02-vapour-against-limit from figs/T3/t3-02-vapour-against-limit.py, function views; fig:hzx-vapour-against-limit -->
-<metadata id="m3-figure">{"name": "t3-02-vapour-against-limit", "source": "figs/T3/t3-02-vapour-against-limit.py", "function": "views", "labels": ["fig:hzx-vapour-against-limit"], "sha256": "d592bc770722220f7b11152b2669cec12f645c0ca7740a34f66ca5c9a372e01a", "kind": "graph", "alt": "A map with the limit from 1 to 10,000 parts in a million to the right and the vapour pressure from 0.01 to 1000 millibars upwards, both with steps of ten. Four straight parallel lines rise from left to right. They are the quotients 1, 10, 100 and 1000 over the liquid. Two arrows on one of them show one step to the right and one step up. The upper left corner has the words much vapour, strict limit. The lower right corner has little vapour, mild limit."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-vapour-against-limit", "source": "figs/T3/t3-02-vapour-against-limit.py", "function": "views", "labels": ["fig:hzx-vapour-against-limit"], "sha256": "39ac37ea5a28ec4d285325b9490ed35d8cc5e5776b3348ffaeecd89dd6071095", "kind": "graph", "alt": "A map with the limit from 1 to 10,000 parts in a million to the right and the vapour pressure from 0.01 to 1000 millibars upwards, both with steps of ten. Four straight parallel lines rise from left to right. They are the quotients 1, 10, 100 and 1000 over the liquid. Two arrows on one of them show one step to the right and one step up. The upper left corner has the words much vapour, strict limit. The lower right corner has little vapour, mild limit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -146,14 +146,12 @@
 <use xlink:href="#glyph-0-1" x="229.972" y="208.948"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="275.503" y="208.948"/>
-<use xlink:href="#glyph-0-1" x="279.198" y="208.948"/>
-<use xlink:href="#glyph-0-2" x="282.892" y="208.948"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="285.96" y="208.948"/>
-<use xlink:href="#glyph-0-1" x="289.655" y="208.948"/>
-<use xlink:href="#glyph-0-1" x="293.349" y="208.948"/>
+<use xlink:href="#glyph-0-0" x="276.165" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="279.86" y="208.948"/>
+<use xlink:href="#glyph-0-2" x="283.555" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="285.303" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="288.998" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="292.693" y="208.948"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="29.245" y="202.196"/>

@@ -1,0 +1,60 @@
+# P9, chapter 13. The ion Ru(bpy)3 2+ with the potentials of bock1979 (2.10 V between the excited ion and the ion at rest) and two invented partners,
+# A at -0.60 V and D at +0.90 V. The heights are 0, 2.10, 1.89 and 1.50 V. The still pictures are in figs/P9/p9-13-cycle.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 9
+    step: 1
+    start: 1
+  - key: light
+    label: {en: "Light (1 on, 2 off)", vi: "Ánh sáng (1 bật, 2 tắt)"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+readout:
+  - key: photons
+    label: {en: "Photons taken", vi: "Số photon đã nhận"}
+    digits: 0
+  - key: moved
+    label: {en: "Electrons carried from D to A", vi: "Số electron đã chuyển từ D sang A"}
+    digits: 0
+  - key: height
+    label: {en: "Height in this round", vi: "Độ cao trong vòng này"}
+    unit: "V"
+    digits: 2
+say:
+  rest:
+    en: "Station 1. The ion is at rest between A and D, and nothing happens."
+    vi: "Trạm 1. Ion đang nghỉ giữa A và D, và không có gì xảy ra."
+  excited:
+    en: "Station 2. The ion has taken a photon and stands 2.10 V higher. The light pays here and nowhere else."
+    vi: "Trạm 2. Ion đã nhận một photon và đứng cao hơn 2,10 V. Ánh sáng chỉ trả ở đây, không ở chỗ nào khác."
+  gave:
+    en: "Station 3. The ion has given an electron to A, 0.21 V downhill. Now it is a strong taker."
+    vi: "Trạm 3. Ion đã nhường một electron cho A, xuống dốc 0,21 V. Bây giờ nó là chất nhận mạnh."
+  back:
+    en: "Station 1 again. The ion took an electron from D, 0.39 V downhill. It is as before, and 1.50 V stay in A⁻ and D⁺."
+    vi: "Lại trạm 1. Ion đã lấy một electron của D, xuống dốc 0,39 V. Nó như lúc đầu, và 1,50 V còn lại trong A⁻ và D⁺."
+  dark:
+    en: "No light. The step from D to A goes 1.50 V uphill, and the catalyst cannot pay for it."
+    vi: "Không có ánh sáng. Bước từ D sang A phải lên dốc 1,50 V, và chất xúc tác không trả nổi."
+# Counted by hand and in Python.
+checks:
+  - in: {step: 0, light: 1}
+    out: {photons: 0.0, moved: 0.0, height: 0.0, say: rest}
+  - in: {step: 1, light: 1}
+    out: {photons: 1.0, moved: 0.0, height: 2.1, say: excited}
+  - in: {step: 2, light: 1}
+    out: {photons: 1.0, moved: 0.0, height: 1.89, say: gave}
+  - in: {step: 3, light: 1}
+    out: {photons: 1.0, moved: 1.0, height: 1.5, say: back}
+  - in: {step: 4, light: 1}
+    out: {photons: 2.0, moved: 1.0, height: 2.1, say: excited}
+  - in: {step: 8, light: 1}
+    out: {photons: 3.0, moved: 2.0, height: 1.89, say: gave}
+  - in: {step: 9, light: 1}
+    out: {photons: 3.0, moved: 3.0, height: 1.5, say: back}
+  - in: {step: 5, light: 2}
+    out: {photons: 0.0, moved: 0.0, height: 0.0, say: dark}

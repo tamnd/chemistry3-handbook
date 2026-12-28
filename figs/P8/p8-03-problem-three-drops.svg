@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p8-03-problem-three-drops from figs/P8/p8-03-problem-three-drops.py, function three; fig:wtn-problem-three-drops -->
-<metadata id="m3-figure">{"name": "p8-03-problem-three-drops", "source": "figs/P8/p8-03-problem-three-drops.py", "function": "three", "labels": ["fig:wtn-problem-three-drops"], "sha256": "9ea17f84d37c0fae15c06cfb221df9b32df475ab82ee0b1e3f50dd0603fc00c6", "kind": "drawing", "alt": "Three drops on a grid of 1 millimetre. The foot of A is 6 squares wide and its top is 1 square high. B is 4 wide and 2 high. C is 3 wide and 3 high."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-problem-three-drops", "source": "figs/P8/p8-03-problem-three-drops.py", "function": "three", "labels": ["fig:wtn-problem-three-drops"], "sha256": "9c3143f7b3f7ed23ffac41235bea42f344bb59c8d945550f791da0b2d3ee5d28", "kind": "drawing", "alt": "Three drops on a grid of 1 millimetre. The foot of A is 6 squares wide and its top is 1 square high. B is 4 wide and 2 high. C is 3 wide and 3 high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

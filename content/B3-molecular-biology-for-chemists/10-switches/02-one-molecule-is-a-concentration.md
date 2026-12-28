@@ -27,7 +27,7 @@ Do you stop at the letter $c$? You should. When the only repressor of the cell s
 ::: example ex:swi-one-molecule (One repressor for the whole cell)
 The cell has 1 fL, one repressor and one place for it, with $K_\mathrm{R} = \qty{1}{nmol/L}$. For which share of the time is the place taken?
 
-$$ \text{taken} = \frac{1.66}{1.66 + 1} = 0.62 . $$
+$$ \text{taken} = \frac{\qty{1.66}{}}{\qty{1.66}{} + 1} = \qty{0.62}{} . $$
 
 *It is taken for 62 percent of the time and free for 38.* In your prediction this was the third answer. One molecule holds the gene shut for more than half of the day, though it has the whole cell to swim in.
 

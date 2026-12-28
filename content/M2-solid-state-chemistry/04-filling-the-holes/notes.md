@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-All distances were computed by programs of ours from records of the Crystallography Open Database. We did not open the papers behind the records. The fifteen crystals of the data lab are lithium oxide [@cod4121514], magnesium oxide [@cod9008671], calcium oxide [@cod9008605], rutile [@cod9004141], sodium fluoride [@cod9007457], potassium fluoride [@cod9008652], fluorite [@cod2300449], sodium chloride [@cod9003308], potassium chloride [@cod9003112], potassium iodide [@cod9008654], sphalerite [@cod9000107], cadmium sulfide [@cod9008862], silver bromide [@cod9008596], silver iodide [@cod1529745] and cadmium iodide [@cod9009138]. They stand in `data/M2/distances-and-radii` with the names of the papers. Seven of them go back to an old collection, where one author took the values of many others. For those a last digit means little.
+All distances were computed by programs of ours from records of the Crystallography Open Database. We did not open the papers behind the records. The fifteen crystals of the data lab are lithium oxide [@cod4121514], magnesium oxide [@cod9008671], calcium oxide [@cod9008605], rutile [@cod9004141], sodium fluoride [@cod9007457], potassium fluoride [@cod9008652], fluorite [@cod2300449], sodium chloride [@cod9003308], potassium chloride [@cod9003112], potassium iodide [@cod9008654], sphalerite [@cod9000107], cadmium sulfide [@cod9008862], silver bromide [@cod9008596], silver iodide [@cod1529745] and cadmium iodide [@cod9009138]. They stand in `data/M2/distances-and-radii` with the names of the papers. The record of cadmium iodide is a longer stack: its iodide layers repeat after four and not after two. The distances inside a sandwich and across the empty floor, the two things that we use, are of the same kind in both. Seven of the fifteen go back to an old collection, where one author took the values of many others. For those a last digit means little.
 
 The table of radii is from 1976. We could not read the paper. We used two copies of the table that other people made, and they agree. Shannon marked some radii as less sure, among them those of silver that we use.
 
@@ -37,7 +37,7 @@ Books say "interstitial site", "tetrahedral void" or "tetrahedral interstice" fo
 
 The most common mistake is the count. Let the pupils count holes for one *ball* first, with @fig:hol-two-and-one-for-each-ball, and only then in the cube. The one who starts with the cube counts 13.
 
-A second one is the word "octahedral". It has eight in it, and the hole has six neighbours. Build one of six balls of clay and let them count the faces. The safety box of @lab:hol-ball-in-the-hole holds for this, too: the small balls are counted, no child under six is in the room, and a person with an allergy to wheat does not touch clay that is made of flour.
+A second one is the word "octahedral". It has eight in it, and the hole has six neighbours. Build one of six balls of clay and let them count the faces. The safety box of @lab:hol-ball-in-the-hole holds for this, too: all balls are counted, the large ones too, no child under six is in the room, and a person with an allergy to wheat does not touch clay that is made of flour.
 
 @exr:hol-two-of-three is good for a discussion in class. The question is what it means to be right in 66 cases of 100.
 :::

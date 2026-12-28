@@ -1,0 +1,1 @@
+- Added: Volume I3 has its front and back pages: a preface with four questions for one complex, three ways through the book, the kit and the rules for the home labs, one page of counting, twelve questions, tables of bands, crystals, phosphines and bonds between metals, all wrong ideas in one list, the counts of fifty complexes, the signs, a glossary and the sources of the data.

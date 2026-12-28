@@ -12,7 +12,7 @@ chbFigure("swinging-charge", (function () {
       var vi = t.lang === "vi", co = v.pair === 2, half = 76 + 2 * v.move, at = MID + 65 * m.change, k, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       function X(d) { return t.f2(X0 + (X1 - X0) * (d + 12) / 24); }
       function Y(d) { return t.f2((Y0 + Y1) / 2 - (Y1 - Y0) / 2 * d / 0.4); }
-      out.push('<text class="lab" x="' + MID + '" y="18" text-anchor="middle">' + (co ? (vi ? "carbon monoxide" : "carbon monoxide") : (vi ? "nitrogen" : "nitrogen")) + "</text>");
+      out.push('<text class="lab" x="' + MID + '" y="18" text-anchor="middle">' + (co ? (vi ? "carbon monoxide" : "carbon monoxide") : (vi ? "nitơ" : "nitrogen")) + "</text>");
       out.push('<line x1="' + t.f2(MID - half) + '" x2="' + t.f2(MID + half) + '" y1="62" y2="62" stroke="#6B7280" stroke-width="5"/><line x1="' + MID + '" x2="' + MID + '" y1="30" y2="104" stroke="#6B7280" stroke-dasharray="4 4"/>');
       out.push(atom(t.f2(MID - half), 62, co ? "C" : "N", co ? "#A8A8A8" : "#8DB0E8") + atom(t.f2(MID + half), 62, co ? "O" : "N", co ? "#E58B8B" : "#8DB0E8"));
       out.push('<circle cx="' + t.f2(at) + '" cy="62" r="6" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/><circle cx="' + t.f2(at) + '" cy="62" r="2.5" fill="#111827"/>');

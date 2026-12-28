@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure p8-03-measure-the-cap from figs/P8/p8-03-measure-the-cap.py, function measure; fig:wtn-measure-the-cap -->
-<metadata id="m3-figure">{"name": "p8-03-measure-the-cap", "source": "figs/P8/p8-03-measure-the-cap.py", "function": "measure", "labels": ["fig:wtn-measure-the-cap"], "sha256": "f39ac192af729d3841540f724d396c469de7ab9748365326b4e5608fe506cdc3", "kind": "drawing", "alt": "Three drops from the side with the same foot of 4 millimetres. Their heights are 1, 2 and 3 millimetres, and their angles are 53, 90 and 113 degrees. A line from the rim to the top makes half of the angle with the floor."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-measure-the-cap", "source": "figs/P8/p8-03-measure-the-cap.py", "function": "measure", "labels": ["fig:wtn-measure-the-cap"], "sha256": "0e598f6081723e89431ded235f726a8a59b76672c7df5a41b995bc7e788f177d", "kind": "drawing", "alt": "Three drops from the side with the same foot of 4 millimetres. Their heights are 1, 2 and 3 millimetres, and their angles are 53, 90 and 113 degrees. A line from the rim to the top makes half of the angle with the floor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

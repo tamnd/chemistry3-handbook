@@ -33,7 +33,7 @@ $$ n = k_\mathrm{F}\,p^{b}, \qquad 0 < b < 1. $$ {#eq:sts-freundlich}
 Here $p$ is the number of bars. $k_\mathrm{F}$ is the uptake at 1 bar, and $b$ is the slope on log axes.
 :::
 
-For butane at 298 K it gives $n = 11.6\,p^{0.35}$ with $R^2 = 0.998$, and no point is more than 0.33 mmol/g away. That is six times better than Langmuir, with the same number of free constants (@fig:sts-power).
+For butane at 298 K it gives $n = 11.6\,p^{0.35}$ with $R^2 = 0.998$, and up to 2 bar no point is more than 0.33 mmol/g away. The last four points climb above it, by up to 0.9. The typical distance is 0.24 mmol/g, and for Langmuir it was 1.0. So the power law is four times better, with the same number of free constants (@fig:sts-power).
 
 ::: figure fig:sts-power {fig=p8-05-power-law width=1}
 Butane at 298 K on log axes, with the power law. The line is good over more than a factor of 40 in pressure. Below 0.03 bar the points fall away from it.

@@ -1,0 +1,11 @@
+key: wikipediamaterialselection2026
+type: web
+title: "Material selection"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Material_selection
+accessed: 2026-12-28
+open: true
+note: "Read for the plots that bear the name of Michael Ashby and for the way from a job to an index. Two of its formulas for a beam in bending disagree with each other, so no formula was taken from it."
+uses:
+  M3/05: "The name and the use of the plot of modulus against density."

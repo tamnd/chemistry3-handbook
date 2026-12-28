@@ -26,7 +26,7 @@ Trước khi bắt đầu, hãy viết ra điều bạn đoán. Dự báo sẽ t
 | 2-methylpropene | 52,7 | 175 |
 | butadiene | 75,3 | 585 |
 
-Trong bài báo, nhiệt của butadiene được ghi là giá trị ban đầu.
+Trong bài báo, nhiệt của butadiene được ghi là giá trị sơ bộ.
 
 **Việc của bạn.**
 
@@ -54,7 +54,7 @@ Hãy làm phần của bạn trước. Đây là các con số của chúng tôi
 - **Các entropy.** 105, 115, 109, 118 và 88 J/(mol K), số nào cũng có dấu trừ.
 - **Lời phân xử.** Thứ tự của năm chất ra đúng, và bốn trong năm dự báo nằm trong vòng 60 độ. Với câu hỏi "gần 100 hay gần 400?" thì thế là đủ. Với câu hỏi "ở 190 °C nó có chịu được không?" thì không.
 
-Dự báo tệ nhất là của butadiene. Đó cũng là monomer lớn lên theo cách khác, với hai liên kết đôi mở ra và một liên kết đôi mới ở giữa (@sec:cei-less-heat). Isoprene là chị em của nó, có thêm một nhóm methyl, và entropy đo được của isoprene là $-98{,}9$. Vậy một phần của sự khác nhau là có thật, và một phần có thể do nhiệt, vì đó là một giá trị ban đầu.
+Dự báo tệ nhất là của butadiene. Đó cũng là monomer lớn lên theo cách khác, với hai liên kết đôi mở ra và một liên kết đôi mới ở giữa (@sec:cei-less-heat). Isoprene là chị em của nó, có thêm một nhóm methyl, và entropy đo được của isoprene là $-98{,}9$. Vậy một phần của sự khác nhau là có thật, và một phần có thể do nhiệt, vì đó là một giá trị sơ bộ.
 
 Với methyl methacrylate, ta kiểm tra được bước 5. Các nhiệt lượng kế cho $-119{,}9$ J/(mol K) (@sec:cei-size-of-the-loss), còn cái trần đòi hỏi $-115$. Hai số khác nhau 4 phần trăm, và ở cái trần, thế là 17 độ.
 

@@ -89,7 +89,7 @@ Với chất lỏng nguyên chất, phần mất đi nhỏ hơn $8{,}314 \times 
 Chất lỏng nguyên chất nằm ngoài các điểm 35 độ. Thế là không xa, và đường thì thẳng. Nhưng @eq:cei-entropy-and-room được lập cho dung dịch loãng. Giữa 2,7 và 9 mol/L thì các monomer có để ý đến nhau, nên hãy trả lời là "khoảng 155" chứ đừng viết 155,4.
 
 ::: figure fig:cei-answer-line {fig=m1-08-answer-line-of-a-new-monomer width=0.9}
-Đường thẳng cho @exr:cei-line-of-five, vẽ kéo dài đến chất lỏng nguyên chất. Dữ liệu bịa ra, đường thẳng là kết quả tính.
+Đường thẳng cho @exr:cei-line-of-five, vẽ kéo dài đến chất lỏng nguyên chất. Dữ liệu do chúng tôi đặt ra, đường thẳng là kết quả tính.
 :::
 :::
 

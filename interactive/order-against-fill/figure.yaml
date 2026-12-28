@@ -14,19 +14,19 @@ readout:
 say:
   loose:
     en: "Much air. A pile with this share can have little order or much order."
-    vi: "Nhiều không khí. Với phần lấp này, chồng cầu có thể ít hay nhiều trật tự."
+    vi: "Nhiều không khí. Với phần được lấp này, một đống có thể ít hay nhiều trật tự."
   poured:
     en: "Poured balls stop in this range. A pile with much order can have the same share."
-    vi: "Cầu được đổ vào dừng lại ở khoảng này. Một chồng rất trật tự cũng có thể có cùng phần lấp."
+    vi: "Bóng đổ vào thì dừng ở khoảng này. Một đống nhiều trật tự cũng có thể có cùng phần được lấp."
   mess:
     en: "Here shaken balls stop. From here on, more filling asks for more order."
-    vi: "Cầu được lắc dừng lại ở đây. Từ chỗ này, muốn lấp đầy hơn thì phải có thêm trật tự."
+    vi: "Bóng đã lắc thì dừng ở đây. Từ chỗ này trở đi, muốn đầy hơn thì phải có thêm trật tự."
   trade:
     en: "Piles with little order are left behind. In the sketch, each step up asks for more order."
-    vi: "Không còn chồng nào ít trật tự. Trong hình phác họa, mỗi bước lên cao đòi thêm trật tự."
+    vi: "Những đống ít trật tự đã ở lại phía sau. Trong hình phác, mỗi bước lên cao đòi thêm trật tự."
   best:
     en: "Almost the best pile. Only packed layers with their full order come here."
-    vi: "Gần như chồng tốt nhất. Chỉ các lớp xếp khít với trật tự đầy đủ mới tới được đây."
+    vi: "Gần như đống tốt nhất. Chỉ những lớp khít với trật tự đầy đủ mới tới được đây."
 checks:
   - in: {fill: 0.50}
     out: {air: 50, say: loose}

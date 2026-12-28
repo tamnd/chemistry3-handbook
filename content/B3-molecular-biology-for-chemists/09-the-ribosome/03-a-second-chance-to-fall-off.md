@@ -76,10 +76,10 @@ For a patient machine $m$ is much smaller than $k$, and what is left is $1/D$.
 
 ::: example ex:rbs-one-test-two-tests (One test and two)
 A nearly right partner is held less well by 12 kJ/mol. What is the best share of errors at 37 °C, with one test and with two? Here $RT = 2.579\ \text{kJ/mol}$, so
-$$ f_1 = \mathrm{e}^{-12/2.579} = 0.0095 = 0.95\ \% . $$
+$$ f_1 = \mathrm{e}^{-12/\qty{2.579}{}} = \qty{0.0095}{} = \qty{0.95}{}\ \% . $$
 
 With two tests it is the square:
-$$ f_2 = 0.0095^2 = 9.1 \times 10^{-5} = 0.009\ \% . $$
+$$ f_2 = \qty{0.0095}{}^2 = \qty{9.1}{} \times 10^{-5} = \qty{0.009}{}\ \% . $$
 
 *Back.* One in 105 and one in 11,000. For the second number one test would need 24 kJ/mol. The machine gets it without a single new hydrogen bond.
 :::

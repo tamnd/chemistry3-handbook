@@ -1,0 +1,34 @@
+code: B2
+title: Chuyển hoá và năng lượng sinh học
+description: >-
+  Mỗi ngày bạn ăn vào khoảng mười megajun năng lượng hoá học, vậy mà nhiệt độ cơ thể hầu như không đổi. Năng lượng ấy đi đâu? Trong tập sách này, bạn đi theo các electron của một thìa đường từ phản ứng này sang phản ứng kia, cho tới oxygen. Ở mỗi bước, bạn ghi bốn cuốn sổ: nguyên tử carbon, electron, proton và năng lượng Gibbs. Sổ sách đến trước, tên gọi đến sau. Một tấm bản đồ lớn dần qua từng chương, và trên đó bạn tìm thấy đường, chất béo, protein, chiếc lá và hơi thở. Bạn biết vì sao nấm men làm bánh mì nở, vì sao năng lượng của ATP không nằm ở trong một liên kết, và một chiếc vòng có tám răng định giá một phân tử ATP như thế nào. Cuối cùng, bạn tự đếm số ATP mà một phân tử glucose cho. Bạn đếm được khoảng 30, và nói được vì sao sách cũ ghi 38.
+slug: metabolism-and-bioenergetics
+level: undergraduate
+year: 3
+budget: 640                      # đếm trong bản nháp của cả tập (kế hoạch, Section 2.3): các chương 538, phần đầu 18, phần cuối 30, lời giải 52, chỉ mục 2
+prerequisites: [B1, P3]
+math3: []
+phys3: []
+cas: [7, 13]
+units: SI
+lean_lib: B2
+status: draft                    # cả mười bốn chương, phần đầu và phần cuối đã viết xong; chưa có người nào đọc cả tập
+chapters:
+  - 01-a-calorie-on-the-table
+  - 02-free-energy-in-a-cell
+  - 03-atp
+  - 04-electron-carriers
+  - 05-glycolysis
+  - 06-fermentation
+  - 07-the-citric-acid-cycle
+  - 08-fats-and-ketones
+  - 09-nitrogen
+  - 10-the-respiratory-chain
+  - 11-mitchell-and-the-turning-enzyme
+  - 12-photosynthesis
+  - 13-traffic-lights
+  - 14-the-whole-body
+source: content/B2-metabolism-and-bioenergetics/volume.yaml
+source_hash: 818ba23d
+translator: agent:vi-2026-12
+reviewed_by: ""

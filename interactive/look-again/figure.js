@@ -51,7 +51,7 @@ chbFigure("look-again", (function () {
       text(X0 - 16, 40, vi ? "số lần đếm được" : "how often");
       text(X1, 250, vi ? "số hạt trong một lần nhìn" : "grains in one look", ' text-anchor="end"');
       out.push('<circle cx="24" cy="246" r="4.5" fill="none" stroke="' + MANY + '" stroke-width="2.2"/>');
-      text(36, 250, vi ? "ngẫu nhiên thuần túy" : "pure chance");
+      text(36, 250, vi ? "ngẫu nhiên thuần tuý" : "pure chance");
       return out.join("");
     }
   };

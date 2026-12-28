@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.31pt" height="190.87pt" viewBox="0 0 333.31 190.87">
 <!-- figure p8-03-problem-sponge from figs/P8/p8-03-problem-sponge.py, function sponge; fig:wtn-problem-sponge -->
-<metadata id="m3-figure">{"name": "p8-03-problem-sponge", "source": "figs/P8/p8-03-problem-sponge.py", "function": "sponge", "labels": ["fig:wtn-problem-sponge"], "sha256": "749d4a1a5730393054751ea5536d5c7c09d9d6d66f92ec9911eeb0f5d0e3f2b2", "kind": "drawing", "alt": "A dry sponge stands in a dish of water. A ruler beside it goes from 0 at the level of the water to 15 centimetres at the top of the sponge. Three groups of upright holes are drawn, 1 millimetre, 0.2 millimetre and 0.05 millimetre wide."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-problem-sponge", "source": "figs/P8/p8-03-problem-sponge.py", "function": "sponge", "labels": ["fig:wtn-problem-sponge"], "sha256": "2f4b632741fb306e1bc416d0430289d3e771bec7765a3576169cc881370f7a02", "kind": "drawing", "alt": "A dry sponge stands in a dish of water. A ruler beside it goes from 0 at the level of the water to 15 centimetres at the top of the sponge. Three groups of upright holes are drawn, 1 millimetre, 0.2 millimetre and 0.05 millimetre wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

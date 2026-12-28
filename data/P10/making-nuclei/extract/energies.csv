@@ -1,0 +1,10 @@
+before,after,Q_MeV
+nitrogen-14 + helium-4,oxygen-17 + hydrogen-1,-1.1919
+lithium-7 + hydrogen-1,helium-4 + helium-4,17.3462
+aluminium-27 + helium-4,phosphorus-30 + neutron,-2.6424
+aluminium-27 + helium-4,silicon-30 + hydrogen-1,2.3720
+boron-10 + helium-4,nitrogen-13 + neutron,1.0587
+nitrogen-14 + neutron,carbon-14 + hydrogen-1,0.6259
+nitrogen-14 + neutron,carbon-12 + hydrogen-3,-4.0151
+oxygen-16 + neutron,carbon-13 + helium-4,-2.2156
+aluminium-27 + neutron,magnesium-27 + hydrogen-1,-1.8279

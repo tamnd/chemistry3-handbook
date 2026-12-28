@@ -136,7 +136,7 @@ This is the surprise of the logarithm. If you said "fifty times as high", you th
 
 What if the two substances hardly differ? Then $\ln\alpha$ is small, and it stands in the denominator.
 
-::: example ex:dst-close-pair (Four pairs)
+::: example ex:dst-close-pair (Five pairs)
 The purities are 95 and 5 percent, and the feed is boiling liquid, half and half. In the last two columns $R$ is one and a half times the least one. The heat is that for one mole of feed, with 32 kJ/mol for the heat of boiling.
 
 | $\alpha$ | fewest stages | $R_\mathrm{min}$ | stages | heat in kJ |

@@ -1,0 +1,13 @@
+key: tanjaroon2021
+type: article
+authors: [Chakree Tanjaroon, David D. Mills, Carlos A. Jiménez Hoyos, Stephen G. Kukolich]
+title: "Calculations and analysis of 55Mn nuclear quadrupole coupling for asymmetric top acyl methyl manganese pentacarbonyl"
+journal: "Chemical Physics Letters"
+year: 2021
+volume: "762"
+pages: "138151"
+doi: 10.1016/j.cplett.2020.138151
+open: true
+note: "The manuscript of the authors was read at the public archive of the National Science Foundation of the United States."
+uses:
+  I3/08: "The complex with the acetyl group and four carbon monoxide, seen by microwaves, and the oxygen that leans to the metal."

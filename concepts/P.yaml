@@ -2141,13 +2141,13 @@
     vi: đơn lớp
   forms:
     en: [monolayers]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/01-spoon-and-pond
   prerequisites: [surface-tension]
 - id: film-pressure
   term:
     en: film pressure
     vi: áp suất màng
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/02-a-trough-in-a-kitchen
   prerequisites: [monolayer]
 - id: surface-excess
   term:
@@ -2155,13 +2155,13 @@
     vi: lượng dư bề mặt
   forms:
     en: [surface excesses]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/04-how-crowded-is-the-surface
   prerequisites: [surface-tension, chemical-potential]
 - id: marangoni-flow
   term:
     en: Marangoni flow
     vi: dòng Marangoni
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/06-pulled-by-a-difference
   prerequisites: [surface-tension, viscosity]
 - id: adsorption
   term:
@@ -2245,7 +2245,7 @@
     vi: vi mao quản
   forms:
     en: [micropores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: mesopore
   term:
@@ -2253,19 +2253,19 @@
     vi: mao quản trung bình
   forms:
     en: [mesopores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: capillary-condensation
   term:
     en: capillary condensation
     vi: ngưng tụ mao quản
-  home: P8/07-holes
+  home: P8/07-holes/03-liquid-before-its-time
   prerequisites: [kelvin-equation, mesopore]
 - id: adsorption-hysteresis
   term:
     en: adsorption hysteresis
     vi: trễ hấp phụ
-  home: P8/07-holes
+  home: P8/07-holes/04-late-to-leave
   prerequisites: [capillary-condensation]
 - id: pore-size-distribution
   term:
@@ -2273,13 +2273,13 @@
     vi: phân bố kích thước mao quản
   forms:
     en: [pore size distributions]
-  home: P8/07-holes
+  home: P8/07-holes/05-a-census-of-holes
   prerequisites: [capillary-condensation]
 - id: mercury-porosimetry
   term:
     en: mercury porosimetry
     vi: phép đo mao quản bằng thuỷ ngân
-  home: P8/07-holes
+  home: P8/07-holes/06-mercury-pushed-in
   prerequisites: [laplace-pressure, pore-size-distribution]
 - id: micelle
   term:
@@ -2315,7 +2315,7 @@
   term:
     en: self-assembly
     vi: sự tự sắp xếp
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/01-three-shapes-from-one-number
   prerequisites: [micelle, gibbs-energy]
 - id: wormlike-micelle
   term:
@@ -2323,7 +2323,7 @@
     vi: mixen dạng sợi
   forms:
     en: [wormlike micelles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/02-worms
   prerequisites: [micelle, self-assembly]
 - id: lyotropic-liquid-crystal
   term:
@@ -2331,7 +2331,7 @@
     vi: tinh thể lỏng lyotropic
   forms:
     en: [lyotropic liquid crystals]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/03-crystals-that-flow
   prerequisites: [self-assembly]
 - id: vesicle
   term:
@@ -2339,13 +2339,13 @@
     vi: túi lipid
   forms:
     en: [vesicles]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [self-assembly]
 - id: bending-energy
   term:
     en: bending energy
     vi: năng lượng uốn
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/04-sheets-close
   prerequisites: [vesicle]
 - id: microemulsion
   term:
@@ -2353,7 +2353,7 @@
     vi: vi nhũ tương
   forms:
     en: [microemulsions]
-  home: P8/09-shape-from-packing
+  home: P8/09-shape-from-packing/05-clear-and-for-ever
   prerequisites: [micelle, interfacial-tension]
 - id: colloid
   term:
@@ -2445,13 +2445,13 @@
   term:
     en: steric stabilization
     vi: sự làm bền không gian
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-guards-films-and-foams/01-a-coat-of-chains
   prerequisites: [colloid]
 - id: depletion-attraction
   term:
     en: depletion attraction
     vi: lực hút do thiếu hụt
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-guards-films-and-foams/02-too-many-guards
   prerequisites: [osmotic-pressure, colloid]
 - id: disjoining-pressure
   term:
@@ -2459,19 +2459,19 @@
     vi: áp suất tách
   forms:
     en: [disjoining pressures]
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-guards-films-and-foams/03-a-film-between-two-bubbles
   prerequisites: [dlvo-theory]
 - id: foam-drainage
   term:
     en: foam drainage
     vi: sự rút nước của bọt
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-guards-films-and-foams/04-how-a-foam-dies
   prerequisites: [laplace-pressure, viscosity]
 - id: foam-coarsening
   term:
     en: foam coarsening
     vi: sự thô hoá bọt
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-guards-films-and-foams/04-how-a-foam-dies
   prerequisites: [laplace-pressure, ostwald-ripening]
 - id: pickering-emulsion
   term:
@@ -2479,7 +2479,7 @@
     vi: nhũ tương Pickering
   forms:
     en: [Pickering emulsions]
-  home: P8/12-foams-gels-and-guards
+  home: P8/13-creams-and-gels/01-cream-and-dressing
   prerequisites: [young-equation, colloid]
 - id: colloidal-gel
   term:
@@ -2487,11 +2487,613 @@
     vi: gel keo
   forms:
     en: [colloidal gels]
-  home: P8/12-foams-gels-and-guards
+  home: P8/13-creams-and-gels/02-nets-that-hold-water
   prerequisites: [colloid]
 - id: thixotropy
   term:
     en: thixotropy
     vi: tính xúc biến
-  home: P8/12-foams-gels-and-guards
+  home: P8/13-creams-and-gels/03-solid-until-you-push
   prerequisites: [colloidal-gel]
+# P9 Photochemistry
+- id: photochemical-reaction
+  term:
+    en: photochemical reaction
+    vi: phản ứng quang hoá
+  forms:
+    en: [photochemical reactions]
+  home: P9/01-the-meal-of-light/01-two-newspapers
+  prerequisites: [photon, chemical-reaction]
+- id: laws-of-photochemistry
+  term:
+    en: laws of photochemistry
+    vi: các định luật quang hoá
+  home: P9/01-the-meal-of-light/04-two-laws-and-their-small-print
+  prerequisites: [photochemical-reaction, quantum-yield]
+- id: jablonski-diagram
+  term:
+    en: Jabłoński diagram
+    vi: giản đồ Jabłoński
+  forms:
+    en: [Jabłoński diagrams]
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
+  prerequisites: [photon, singlet-and-triplet, fluorescence]
+- id: internal-conversion
+  term:
+    en: internal conversion
+    vi: sự chuyển nội
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
+  prerequisites: [jablonski-diagram]
+- id: excited-state-lifetime
+  term:
+    en: lifetime of an excited state
+    vi: thời gian sống của trạng thái kích thích
+  forms:
+    en: [lifetimes of excited states]
+  home: P9/02-a-map-after-the-flash/03-a-race-with-shares
+  prerequisites: [rate-constant, jablonski-diagram]
+- id: vibrational-relaxation
+  term:
+    en: vibrational relaxation
+    vi: sự hồi phục dao động
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
+  prerequisites: [jablonski-diagram]
+- id: stokes-shift
+  term:
+    en: Stokes shift
+    vi: độ dịch chuyển Stokes
+  forms:
+    en: [Stokes shifts]
+  home: P9/03-the-glow/01-always-a-little-redder
+  prerequisites: [fluorescence, vibrational-relaxation]
+- id: mirror-image-rule
+  term:
+    en: mirror-image rule
+    vi: quy tắc đối xứng gương
+  forms:
+    en: [mirror image]
+  home: P9/03-the-glow/02-a-face-and-its-mirror
+  prerequisites: [fluorescence, franck-condon-principle]
+- id: kasha-rule
+  term:
+    en: Kasha's rule
+    vi: quy tắc Kasha
+  home: P9/03-the-glow/03-the-colour-that-does-not-matter
+  prerequisites: [fluorescence, internal-conversion]
+- id: intersystem-crossing
+  term:
+    en: intersystem crossing
+    vi: sự chuyển giữa các hệ
+  home: P9/04-forbidden-afterglow/02-a-door-that-is-nearly-shut
+  prerequisites: [singlet-and-triplet, jablonski-diagram]
+- id: heavy-atom-effect
+  term:
+    en: heavy-atom effect
+    vi: hiệu ứng nguyên tử nặng
+  home: P9/04-forbidden-afterglow/03-heavy-atoms-open-it
+  prerequisites: [intersystem-crossing]
+- id: phosphorescence
+  term:
+    en: phosphorescence
+    vi: sự lân quang
+  home: P9/04-forbidden-afterglow/04-late-light
+  prerequisites: [intersystem-crossing, excited-state-lifetime]
+- id: singlet-oxygen
+  term:
+    en: singlet oxygen
+    vi: oxy đơn bội
+  home: P9/04-forbidden-afterglow/05-the-gas-that-is-a-triplet
+  prerequisites: [singlet-and-triplet]
+- id: persistent-luminescence
+  term:
+    en: persistent luminescence
+    vi: sự phát quang kéo dài
+  forms:
+    en: [light from traps]
+  home: P9/04-forbidden-afterglow/06-the-star-on-the-ceiling
+  prerequisites: [phosphorescence, activation-energy]
+- id: actinometer
+  term:
+    en: actinometer
+    vi: quang lượng kế hoá học
+  forms:
+    en: [actinometers]
+  home: P9/05-counting-the-photons/03-the-ruler-that-moved
+  prerequisites: [quantum-yield]
+- id: stern-volmer-law
+  term:
+    en: Stern-Volmer law
+    vi: định luật Stern-Volmer
+  home: P9/06-putting-out-the-light/02-a-straight-line
+  prerequisites: [quenching, excited-state-lifetime]
+- id: static-quenching
+  term:
+    en: static quenching
+    vi: sự dập tắt tĩnh
+  home: P9/06-putting-out-the-light/04-a-collision-or-a-pair
+  prerequisites: [stern-volmer-law, equilibrium-constant]
+- id: excimer
+  term:
+    en: excimer
+    vi: excime
+  forms:
+    en: [excimers, exciplex, exciplexes]
+  home: P9/06-putting-out-the-light/05-partners-of-their-own-kind
+  prerequisites: [fluorescence, quenching]
+- id: forster-transfer
+  term:
+    en: Förster energy transfer
+    vi: sự truyền năng lượng Förster
+  home: P9/07-energy-that-jumps/02-the-sixth-power
+  prerequisites: [quenching, excited-state-lifetime]
+- id: forster-radius
+  term:
+    en: Förster distance
+    vi: khoảng cách Förster
+  forms:
+    en: [Förster distances]
+  home: P9/07-energy-that-jumps/02-the-sixth-power
+  prerequisites: [forster-transfer]
+- id: dexter-exchange
+  term:
+    en: Dexter exchange
+    vi: sự trao đổi Dexter
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
+  prerequisites: [forster-transfer, singlet-and-triplet]
+- id: photosensitizer
+  term:
+    en: photosensitizer
+    vi: chất nhạy quang
+  forms:
+    en: [photosensitizers]
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
+  prerequisites: [intersystem-crossing, dexter-exchange]
+- id: photoacid
+  term:
+    en: photoacid
+    vi: axit quang
+  forms:
+    en: [photoacids]
+  home: P9/08-excited-molecules-are-new-molecules/01-an-acid-for-nanoseconds
+  prerequisites: [acid, jablonski-diagram]
+- id: forster-cycle
+  term:
+    en: Förster cycle
+    vi: chu trình Förster
+  home: P9/08-excited-molecules-are-new-molecules/02-around-a-square
+  prerequisites: [photoacid]
+- id: excited-state-redox
+  term:
+    en: redox of an excited state
+    vi: tính oxi hoá khử của trạng thái kích thích
+  home: P9/08-excited-molecules-are-new-molecules/04-giver-and-taker-at-once
+  prerequisites: [electrode-potential, jablonski-diagram]
+- id: photoisomerization
+  term:
+    en: photoisomerization
+    vi: sự đồng phân hoá quang
+  forms:
+    en: [photoisomerizations]
+  home: P9/09-bonds-that-turn/01-one-blink
+  prerequisites: [cis-trans-isomers, photochemical-reaction]
+- id: photostationary-state
+  term:
+    en: photostationary state
+    vi: trạng thái quang dừng
+  forms:
+    en: [photostationary states]
+  home: P9/09-bonds-that-turn/03-where-a-switch-comes-to-rest
+  prerequisites: [photoisomerization, quantum-yield]
+- id: conical-intersection
+  term:
+    en: conical intersection
+    vi: giao điểm nón
+  forms:
+    en: [conical intersections]
+  home: P9/09-bonds-that-turn/04-two-surfaces-that-touch
+  prerequisites: [potential-energy-surface, born-oppenheimer-approximation]
+- id: landau-zener-formula
+  term:
+    en: Landau-Zener formula
+    vi: công thức Landau-Zener
+  home: P9/09-bonds-that-turn/05-stay-or-change
+  prerequisites: [conical-intersection]
+- id: norrish-reactions
+  term:
+    en: Norrish reactions
+    vi: phản ứng Norrish
+  forms:
+    en: [Norrish type I, Norrish type II]
+  home: P9/10-bonds-that-break/02-two-roads-of-a-ketone
+  prerequisites: [photochemical-reaction, radical]
+- id: photodegradation
+  term:
+    en: photodegradation
+    vi: sự lão hoá do ánh sáng
+  forms:
+    en: [ageing in light]
+  home: P9/10-bonds-that-break/05-a-chair-and-a-newspaper
+  prerequisites: [autoxidation, chain-scission]
+- id: electrocyclic-reaction
+  term:
+    en: electrocyclic reaction
+    vi: phản ứng điện vòng
+  forms:
+    en: [electrocyclic reactions]
+  home: P9/11-rings-from-light/01-two-ways-to-close
+  prerequisites: [conjugation, orbital]
+- id: photocycloaddition
+  term:
+    en: photocycloaddition
+    vi: phản ứng cộng vòng quang hoá
+  forms:
+    en: [photocycloadditions]
+  home: P9/11-rings-from-light/04-two-and-two
+  prerequisites: [orbital, photochemical-reaction]
+- id: excited-oxygen-atom
+  term:
+    en: excited oxygen atom
+    vi: nguyên tử oxy kích thích
+  forms:
+    en: [excited oxygen atoms]
+  home: P9/12-air-in-the-sun/04-an-atom-with-a-choice
+  prerequisites: [chapman-cycle, singlet-and-triplet]
+- id: latent-image
+  term:
+    en: latent image
+    vi: ảnh ẩn
+  forms:
+    en: [latent images]
+  home: P9/13-light-as-a-tool/01-four-atoms-of-silver
+  prerequisites: [photochemical-reaction, band-gap]
+- id: photoresist
+  term:
+    en: photoresist
+    vi: chất cản quang
+  forms:
+    en: [photoresists]
+  home: P9/13-light-as-a-tool/02-lines-thinner-than-a-virus
+  prerequisites: [photochemical-reaction, polymer]
+- id: photoredox-catalyst
+  term:
+    en: photoredox catalyst
+    vi: xúc tác quang oxi hoá khử
+  forms:
+    en: [photoredox catalysts]
+  home: P9/13-light-as-a-tool/04-a-catalyst-that-runs-on-light
+  prerequisites: [excited-state-redox, catalyst]
+- id: solar-fuel
+  term:
+    en: solar fuel
+    vi: nhiên liệu mặt trời
+  forms:
+    en: [solar fuels]
+  home: P9/13-light-as-a-tool/06-fuel-from-water
+  prerequisites: [photochemical-reaction, band-gap]
+- id: quantum-requirement
+  term:
+    en: quantum requirement
+    vi: số photon cần cho một biến cố
+  forms:
+    en: [quantum requirements]
+  home: P9/14-the-green-machine/02-eight-or-nine-and-a-half
+  prerequisites: [quantum-yield, photosystem]
+- id: non-photochemical-quenching
+  term:
+    en: non-photochemical quenching
+    vi: sự dập tắt phi quang hoá
+  home: P9/14-the-green-machine/04-too-much-of-a-good-thing
+  prerequisites: [quenching, photosystem]
+# P10 Nuclear and Radiochemistry
+- id: ionizing-radiation
+  term:
+    en: ionizing radiation
+    vi: bức xạ ion hoá
+  home: P10/01-the-fogged-plate/02-three-kinds-of-rays
+  prerequisites: [radioactive-decay, photon]
+- id: nuclide
+  term:
+    en: nuclide
+    vi: nuclit
+  forms:
+    en: [nuclides]
+  home: P10/02-which-nuclei-last/01-a-map-of-all-nuclei
+  prerequisites: [isotope, proton, neutron]
+- id: valley-of-stability
+  term:
+    en: valley of stability
+    vi: thung lũng bền
+  home: P10/02-which-nuclei-last/02-what-makes-the-valley
+  prerequisites: [nuclide]
+- id: nuclear-binding-energy
+  term:
+    en: nuclear binding energy
+    vi: năng lượng liên kết hạt nhân
+  forms:
+    en: [nuclear binding energies]
+  home: P10/02-which-nuclei-last/03-weighing-the-glue
+  prerequisites: [mass-defect]
+- id: mass-defect
+  term:
+    en: mass defect
+    vi: độ hụt khối
+  forms:
+    en: [mass defects]
+  home: P10/02-which-nuclei-last/03-weighing-the-glue
+  prerequisites: [nuclide]
+- id: beta-decay
+  term:
+    en: beta decay
+    vi: phân rã beta
+  forms:
+    en: [beta decays]
+  home: P10/02-which-nuclei-last/04-rolling-sideways
+  prerequisites: [radioactive-decay, nuclide]
+- id: electron-capture
+  term:
+    en: electron capture
+    vi: sự bắt electron
+  forms:
+    en: [electron captures]
+  home: P10/02-which-nuclei-last/04-rolling-sideways
+  prerequisites: [beta-decay]
+- id: alpha-decay
+  term:
+    en: alpha decay
+    vi: phân rã alpha
+  forms:
+    en: [alpha decays]
+  home: P10/02-which-nuclei-last/05-too-big-to-last
+  prerequisites: [radioactive-decay, alpha-particle]
+- id: magic-number
+  term:
+    en: magic number
+    vi: số magic
+  forms:
+    en: [magic numbers]
+  home: P10/02-which-nuclei-last/06-pairs-and-round-numbers
+  prerequisites: [nuclide]
+- id: decay-constant
+  term:
+    en: decay constant
+    vi: hằng số phân rã
+  forms:
+    en: [decay constants]
+  home: P10/03-a-clock-with-no-winding/02-a-law-for-many
+  prerequisites: [radioactive-decay, rate-constant, half-life]
+- id: radioactivity-activity
+  term:
+    en: activity of a sample
+    vi: độ phóng xạ
+  forms:
+    en: [activities of samples]
+  home: P10/03-a-clock-with-no-winding/03-grams-becquerels-atoms
+  prerequisites: [decay-constant]
+- id: branching-ratio
+  term:
+    en: branching ratio
+    vi: tỉ số phân nhánh
+  forms:
+    en: [branching ratios]
+  home: P10/03-a-clock-with-no-winding/04-two-ways-out
+  prerequisites: [decay-constant]
+- id: decay-chain
+  term:
+    en: decay chain
+    vi: chuỗi phân rã
+  forms:
+    en: [decay chains]
+  home: P10/03-a-clock-with-no-winding/06-daughters-that-keep-step
+  prerequisites: [decay-constant, consecutive-reactions]
+- id: secular-equilibrium
+  term:
+    en: secular equilibrium
+    vi: cân bằng phóng xạ lâu dài
+  forms:
+    en: [secular equilibria]
+  home: P10/03-a-clock-with-no-winding/06-daughters-that-keep-step
+  prerequisites: [decay-chain, radioactivity-activity]
+- id: counting-statistics
+  term:
+    en: counting statistics
+    vi: thống kê đếm
+  home: P10/04-how-sure-is-a-count/01-twelve-and-seven
+  prerequisites: [radioactive-decay, standard-uncertainty]
+- id: background-count
+  term:
+    en: background count
+    vi: số đếm nền
+  forms:
+    en: [background counts]
+  home: P10/04-how-sure-is-a-count/03-minus-the-background
+  prerequisites: [counting-statistics]
+- id: counting-efficiency
+  term:
+    en: counting efficiency
+    vi: hiệu suất đếm
+  forms:
+    en: [counting efficiencies]
+  home: P10/04-how-sure-is-a-count/05-what-the-counter-misses
+  prerequisites: [radioactivity-activity, counting-statistics]
+- id: dead-time
+  term:
+    en: dead time of a counter
+    vi: thời gian chết của máy đếm
+  forms:
+    en: [dead times of counters]
+  home: P10/04-how-sure-is-a-count/05-what-the-counter-misses
+  prerequisites: [counting-efficiency]
+- id: gamma-spectrum
+  term:
+    en: gamma spectrum
+    vi: phổ gamma
+  forms:
+    en: [gamma spectra]
+  home: P10/04-how-sure-is-a-count/06-names-for-peaks
+  prerequisites: [ionizing-radiation, background-count]
+- id: radiation-range
+  term:
+    en: range of a charged particle
+    vi: quãng chạy
+  forms:
+    en: [ranges of charged particles]
+  home: P10/05-rays-meet-matter/02-heavy-and-short
+  prerequisites: [ionizing-radiation]
+- id: half-value-layer
+  term:
+    en: half-value layer
+    vi: bề dày giảm một nửa
+  forms:
+    en: [half-value layers]
+  home: P10/05-rays-meet-matter/04-never-quite-finished
+  prerequisites: [ionizing-radiation]
+- id: photoelectric-effect
+  term:
+    en: photoelectric effect
+    vi: hiệu ứng quang điện
+  home: P10/05-rays-meet-matter/05-three-ways-a-photon-ends
+  prerequisites: [photon, ionizing-radiation]
+- id: compton-scattering
+  term:
+    en: Compton scattering
+    vi: tán xạ Compton
+  home: P10/05-rays-meet-matter/05-three-ways-a-photon-ends
+  prerequisites: [photon, ionizing-radiation]
+- id: absorbed-dose
+  term:
+    en: absorbed dose
+    vi: liều hấp thụ
+  forms:
+    en: [absorbed doses]
+  home: P10/06-what-a-dose-means/01-joules-in-a-kilogram
+  prerequisites: [ionizing-radiation]
+- id: effective-dose
+  term:
+    en: effective dose
+    vi: liều hiệu dụng
+  forms:
+    en: [effective doses]
+  home: P10/06-what-a-dose-means/02-weighing-rays-and-organs
+  prerequisites: [absorbed-dose]
+- id: linear-no-threshold
+  term:
+    en: linear no-threshold model
+    vi: mô hình tuyến tính không ngưỡng
+  forms:
+    en: [linear no-threshold models]
+  home: P10/06-what-a-dose-means/03-a-straight-line-to-zero
+  prerequisites: [effective-dose]
+- id: radiometric-dating
+  term:
+    en: radiometric dating
+    vi: định tuổi bằng phóng xạ
+  home: P10/07-reading-old-things/01-what-starts-the-clock
+  prerequisites: [decay-constant]
+- id: radiocarbon-age
+  term:
+    en: radiocarbon age
+    vi: tuổi carbon phóng xạ
+  forms:
+    en: [radiocarbon ages]
+  home: P10/07-reading-old-things/02-a-count-becomes-a-radiocarbon-age
+  prerequisites: [radiometric-dating]
+- id: radiocarbon-calibration
+  term:
+    en: radiocarbon calibration
+    vi: hiệu chỉnh carbon phóng xạ
+  forms:
+    en: [radiocarbon calibrations]
+  home: P10/07-reading-old-things/03-the-curve
+  prerequisites: [radiocarbon-age, counting-statistics]
+- id: carrier
+  term:
+    en: carrier of a trace
+    vi: chất mang
+  forms:
+    en: [carriers of traces]
+  home: P10/08-chemistry-with-invisible-amounts/03-a-carrier-takes-its-hand
+  prerequisites: [radioactivity-activity]
+- id: radiochemical-separation
+  term:
+    en: radiochemical separation
+    vi: sự tách hoá phóng xạ
+  forms:
+    en: [radiochemical separations]
+  home: P10/08-chemistry-with-invisible-amounts/04-how-clean-is-clean
+  prerequisites: [carrier]
+- id: radioactive-tracer
+  term:
+    en: radioactive tracer
+    vi: chất đánh dấu phóng xạ
+  forms:
+    en: [radioactive tracers]
+  home: P10/09-follow-the-atom/01-an-atom-with-a-bell
+  prerequisites: [tracer-experiment, radioactivity-activity]
+- id: nuclear-reaction
+  term:
+    en: nuclear reaction
+    vi: phản ứng hạt nhân
+  forms:
+    en: [nuclear reactions]
+  home: P10/10-making-nuclei/01-the-first-new-nuclei
+  prerequisites: [nuclide, nuclear-binding-energy]
+- id: nuclear-cross-section
+  term:
+    en: nuclear cross-section
+    vi: tiết diện hạt nhân
+  forms:
+    en: [nuclear cross-sections]
+  home: P10/10-making-nuclei/02-hits-are-rare
+  prerequisites: [nuclear-reaction]
+- id: nuclear-isomer
+  term:
+    en: nuclear isomer
+    vi: đồng phân hạt nhân
+  forms:
+    en: [nuclear isomers]
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
+  prerequisites: [nuclide]
+- id: radionuclide-generator
+  term:
+    en: radionuclide generator
+    vi: máy phát nuclit phóng xạ
+  forms:
+    en: [radionuclide generators]
+  home: P10/10-making-nuclei/04-a-cow-for-technetium
+  prerequisites: [decay-chain, nuclear-isomer]
+- id: nuclear-fission
+  term:
+    en: nuclear fission
+    vi: sự phân hạch
+  home: P10/11-splitting/02-a-drop-that-parts
+  prerequisites: [nuclear-reaction, nuclear-binding-energy]
+- id: fission-yield
+  term:
+    en: fission yield
+    vi: hiệu suất phân hạch
+  forms:
+    en: [fission yields]
+  home: P10/11-splitting/04-two-humps
+  prerequisites: [nuclear-fission]
+- id: superheavy-element
+  term:
+    en: superheavy element
+    vi: nguyên tố siêu nặng
+  forms:
+    en: [superheavy elements]
+  home: P10/12-the-edge-of-the-table/01-where-does-the-table-end
+  prerequisites: [element, nuclear-reaction]
+- id: radiopharmaceutical
+  term:
+    en: radiopharmaceutical
+    vi: dược chất phóng xạ
+  forms:
+    en: [radiopharmaceuticals]
+  home: P10/13-seeing-and-healing/01-a-sugar-that-stays
+  prerequisites: [radioactive-tracer]
+- id: positron-emission-tomography
+  term:
+    en: positron emission tomography
+    vi: chụp cắt lớp phát xạ positron
+  home: P10/13-seeing-and-healing/02-two-photons-one-line
+  prerequisites: [beta-decay, radiopharmaceutical]

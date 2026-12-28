@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: q
-    label: {en: "Shift q (long along z above 0, flat under 0)", vi: "Độ dịch q (dài theo z khi trên 0, dẹt khi dưới 0)"}
+    label: {en: "Shift q (long along z above 0, flat under 0)", vi: "Độ dịch q (trên 0: dài theo z, dưới 0: dẹt)"}
     min: -0.2
     max: 0.2
     step: 0.05
@@ -15,7 +15,7 @@ inputs:
     step: 1
     start: 2
   - key: go
-    label: {en: "Part of the turn that is done", vi: "Phần đã quay của phép quay"}
+    label: {en: "Part of the turn that is done", vi: "Đã quay được mấy phần"}
     min: 0
     max: 1
     step: 0.1
@@ -39,16 +39,16 @@ readout:
 say:
   start:
     en: "Nothing is done yet. Choose a turn and do it."
-    vi: "Chưa làm gì cả. Hãy chọn một phép quay và thực hiện nó."
+    vi: "Bạn chưa làm gì cả. Hãy chọn một phép quay rồi quay."
   way:
     en: "The turn is on its way."
-    vi: "Phép quay đang diễn ra."
+    vi: "Đang quay."
   stays:
     en: "Each ball stands at a place where a ball stood. This turn is a move of the shape."
-    vi: "Mỗi quả cầu nằm ở chỗ từng có một quả cầu. Phép quay này là một phép của hình."
+    vi: "Mỗi quả cầu đứng ở chỗ trước đó có một quả cầu. Phép quay này là một phép của hình dạng."
   lost:
     en: "Some balls stand beside the old places. This turn is lost."
-    vi: "Có quả cầu nằm lệch khỏi các chỗ cũ. Phép quay này đã mất."
+    vi: "Vài quả cầu đứng cạnh những chỗ cũ. Phép quay này đã mất."
 checks:
   - in: {q: -0.2, move: 1, go: 0, turn: 0, tilt: 0}
     out: {left: 16, say: start}

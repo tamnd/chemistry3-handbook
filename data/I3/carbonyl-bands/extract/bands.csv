@@ -1,0 +1,12 @@
+substance,shape,co,charge,electrons,band_per_cm,source,stiffness_n_per_m,share_of_free_co,band_with_carbon_13,band_of_the_line,off_the_line
+CO,free,1,0,,2143,nistcovib2026,1855,1.000,2095,,
+[Fe(CO)6]2+,octahedron,6,2,18,2204,berg2025,1962,1.058,2155,2212.2,-8.2
+[Mn(CO)6]+,octahedron,6,1,18,2098,eliasmetalcarbonyls,1778,0.958,2051,2097.0,1.0
+Cr(CO)6,octahedron,6,0,18,2000,eliasmetalcarbonyls,1616,0.871,1955,1981.8,18.2
+[V(CO)6]-,octahedron,6,-1,18,1860,eliasmetalcarbonyls,1398,0.753,1819,1866.6,-6.6
+[Ti(CO)6]2-,octahedron,6,-2,18,1747,eliasmetalcarbonyls,1233,0.665,1708,1751.4,-4.4
+[Cr(CO)6]+,octahedron,6,1,17,2094,bohnenberger2019,1771,0.955,2047,2097.0,-3.0
+V(CO)6,octahedron,6,0,17,1976,eliasmetalcarbonyls,1577,0.850,1932,1981.8,-5.8
+Ni(CO)4,tetrahedron,4,0,18,2057,schmitt2021,1709,0.921,2011,,
+[Co(CO)4]-,tetrahedron,4,-1,18,1890,eliasmetalcarbonyls,1443,0.778,1848,,
+[Fe(CO)4]2-,tetrahedron,4,-2,18,1815,eliasmetalcarbonyls,1331,0.717,1775,,

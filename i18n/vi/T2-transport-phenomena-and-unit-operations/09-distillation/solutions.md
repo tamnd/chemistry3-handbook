@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T2-transport-phenomena-and-unit-operations/09-distillation/solutions.md
-source_hash: 9aa5ccfb
+source_hash: 2986ac21
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Chất lỏng từ trên xuống, hơi đi lên, và sản phẩm đáy. Nguyên liệu không nằm trong cái hộp nào trong hai cái hộp.
 2. $q = 0{,}75$. Vậy $y = -3x + 1{,}6$. Kiểm tra: ở $x = 0{,}40$, nó cho $y = 0{,}40$.
 3. $\dot n_\mathrm{L}'/\dot n_\mathrm{V}' = 1{,}5$ và $\dot n_\mathrm{L}' - \dot n_\mathrm{V}' = \dot n_\mathrm{B}$. Vậy cho mỗi mol sản phẩm có 3 mol chất lỏng chảy xuống và 2 mol hơi đi lên.
-4. Hơi đi lên nhiều hơn chất lỏng chảy xuống. Khi ấy sản phẩm đáy phải là số âm: có ai đó phải đổ nó *vào*.
+4. Lượng hơi đi lên nhiều hơn lượng chất lỏng chảy xuống. Khi ấy sản phẩm đáy phải là số âm: có ai đó phải đổ nó *vào*.
 :::
 
 ::: answer chk:stepping-down
@@ -32,7 +32,7 @@ reviewed_by: ""
 ::: answer chk:two-edges
 1. $\ln(9\times9)/\ln3 = 4{,}0$.
 2. Thêm mâm thì tốn thép, một lần. Thêm hồi lưu thì tốn nhiệt từng giờ, và tháp còn phải đủ rộng cho nhiều hơi hơn. Một chỗ tốt hơn cho nguyên liệu thì chỉ tốn một cái ống, nên hãy xem chỗ ấy trước.
-3. Rằng điều này không thể có, dù bao nhiêu mâm. Dưới hồi lưu nhỏ nhất, đường thẳng cắt đường cong, và các bước dừng ở đó. Hãy xin xem bản vẽ.
+3. Rằng điều này không thể có, dù bao nhiêu mâm. Khi hồi lưu thấp hơn mức nhỏ nhất, đường thẳng cắt đường cong, và các bước dừng ở đó. Hãy xin xem bản vẽ.
 4. $\ln10/\ln2{,}5 = 2{,}5$ bậc. Chỉ một đầu có thêm một con số chín, nên đó là một nửa của năm bậc.
 :::
 
@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: answer chk:a-tray-is-not-a-stage
 1. $(24 - 1)/0{,}75 = 30{,}7$, vậy là 31 mâm.
 2. Nồi đun là một trong 25 bậc. Vậy $24/40 = 60$ phần trăm.
-3. Các mâm bị rò lỏng. Hơi quá yếu, không giữ nổi chất lỏng ở trên các lỗ, và chất lỏng rơi qua mà không gặp hơi.
+3. Các mâm bị rò lỏng. Dòng hơi yếu quá, không giữ nổi chất lỏng ở trên các lỗ, và chất lỏng rơi qua mà không gặp hơi.
 4. Bước cuối cùng là nồi đun. Ở đó chất lỏng và hơi ở bên nhau rất lâu, nên nó là một bậc trọn vẹn.
 :::
 
@@ -105,7 +105,7 @@ Trước hết hãy nhìn ba chỗ hay sai. Đường trên bắt đầu ở sai
 
 ::: solution exr:dst-fewest
 - *(a)* Ở đỉnh, tỉ số là $0{,}98/0{,}02 = 49$. Vậy $\ln(49\times49)/\ln2{,}5 = 7{,}784/0{,}916 = 8{,}49$.
-- *(b)* Bước thứ chín đi hơi quá một chút.
+- *(b)* Bước thứ chín đi quá đích một chút.
 - *(c)* Công thức Fenske chỉ biết hai đầu. Khi tất cả quay về thì chẳng có nguyên liệu nào.
 :::
 
@@ -149,7 +149,7 @@ Trước hết hãy nhìn ba chỗ hay sai. Đường trên bắt đầu ở sai
 
 ::: solution exr:dst-feed-on-nine
 - *(a)* Mười ba bậc trọn vẹn đưa đến 0,065. Bậc cuối đi đến 0,029, mà chỉ cần đi đến 0,050: $0{,}015/0{,}036 = 0{,}42$. Vậy là 13,4.
-- *(b)* Ở các bậc 7, 8 và 9, chất lỏng thay đổi 0,043; 0,027 và 0,018. Trong cái tháp tốt, cũng các bậc ấy làm nó thay đổi 0,067; 0,086 và 0,094. Trên giản đồ, các bước ở đó chen trong cái góc hẹp bên trái chỗ gặp nhau.
+- *(b)* Ở các bậc 7, 8 và 9, chất lỏng thay đổi 0,043; 0,027 và 0,018. Trong cái tháp tốt, chính các bậc ấy làm nó thay đổi 0,067; 0,086 và 0,094. Trên giản đồ, các bước ở đó chen trong cái góc hẹp bên trái chỗ gặp nhau.
 - *(c)* Các chất lỏng là 0,531; 0,470; 0,427 và 0,400. Theo bảng ở @exr:dst-thermometer, các điểm sôi là 91,2; 93,0; 94,3 và 95,1 °C. Trong cái tháp tốt, hai số cuối là 95,0 và 97,9 °C. Vậy ở đó nhiệt độ lên chậm hơn.
 - *(d)* Hồi lưu nhiều hơn thì đường thẳng rời xa đường cong, và độ tinh khiết trở lại với chính số tầng đang có. Mỗi giờ việc ấy tốn thêm nhiệt. Họ cũng có thể hỏi xem nguyên liệu có đến được với một phần hơi khác không, để tầng này hợp với nó hơn.
 :::
@@ -169,7 +169,7 @@ Trước hết hãy nhìn ba chỗ hay sai. Đường trên bắt đầu ở sai
 :::
 
 ::: solution exr:dst-winter
-- *(a)* Ở cùng nhiệt độ, khối lượng riêng đi theo áp suất.
+- *(a)* Ở cùng nhiệt độ, khối lượng riêng tỉ lệ với áp suất.
 - *(b)* Cùng số mol ấy chiếm thể tích gấp $1/0{,}8 = 1{,}25$ lần, mà tháp vẫn rộng như trước.
 - *(c)* Khối lượng riêng của hơi đứng dưới dấu căn, và nó nhỏ so với của chất lỏng. Vậy hệ số là $\sqrt{1/0{,}8} = 1{,}118$.
 - *(d)* $0{,}95\times1{,}25/1{,}118 = 1{,}06$. Tốc độ tăng nhiều hơn giới hạn của nó. Cách giúp được: giữ áp suất ở 1,0 bar bằng cách để nước làm mát lấy đi ít nhiệt hơn, hoặc chạy với ít nguyên liệu và ít nhiệt hơn.
@@ -192,8 +192,8 @@ Trước hết hãy nhìn ba chỗ hay sai. Đường trên bắt đầu ở sai
 
 ::: solution exr:dst-two-percents
 - *(a)* Trong 100 g có $95{,}57/46{,}07 = 2{,}074$ mol ethanol và $4{,}43/18{,}02 = 0{,}246$ mol nước. Phần mol là $2{,}074/2{,}320 = 0{,}894$.
-- *(b)* Độ lệch lớn hơn độ không chắc chắn của con số mới một chút. Con số cũ cũng có độ không chắc chắn, và ở trang này Young không cho biết nó. Vậy chưa ai chứng tỏ được rằng một trong hai số là sai.
-- *(c)* Ba hàng là 0,894 và 0,895; 0,899 và 0,899; 0,910 và 0,909. Các độ lệch là 0,001; 0 và −0,001, đều nhỏ hơn 0,003. Từ 0,88 đến cuối bảng, không hàng nào tự nó nói được mình nằm ở phía nào của đường chéo. Chỉ cả dãy hàng mới cho thấy một chỗ cắt, ở đâu đó gần 0,90.
+- *(b)* Độ lệch lớn hơn độ không đảm bảo của con số mới một chút. Con số cũ cũng có độ không đảm bảo, và ở trang này Young không cho biết nó. Vậy chưa ai chứng tỏ được rằng một trong hai số là sai.
+- *(c)* Ba hàng là 0,894 và 0,895; 0,899 và 0,899; 0,910 và 0,909. Các độ lệch là 0,001; 0 và −0,001, đều nhỏ hơn 0,003. Từ 0,88 đến cuối bảng, không hàng nào tự nó nói được mình nằm ở phía nào của đường chéo. Chỉ có cả dãy hàng mới cho thấy một chỗ cắt, ở đâu đó gần 0,90.
 :::
 
 ## Cho một buổi tối dài
@@ -234,7 +234,7 @@ Vẽ hai cái hộp quanh đỉnh. Một hộp cắt ở phía trên ống bên 
 :::
 
 ::: answer exr:dst-side-stream
-(a) 50 mol có 11 phần trăm. (b) 90 và 70 mol mỗi giây. (c) Đường ở dưới trong hai đường.
+(a) 50 mol có 11 phần trăm. (b) 90 và 70 mol mỗi giây. (c) Đường của đoạn ở phía dưới ống.
 :::
 
 ::: solution exr:dst-side-stream

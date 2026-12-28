@@ -1,0 +1,15 @@
+key: shukla2006
+type: article
+authors: [A. K. Shukla, Utham Kumar]
+title: "Positron emission tomography: An overview"
+journal: "Journal of Medical Physics"
+year: 2006
+volume: 31
+number: 1
+pages: "13-21"
+doi: 10.4103/0971-6203.25665
+accessed: 2026-12-28
+open: true
+note: "CC BY. True, scattered and random pairs."
+uses:
+  P10/13: "The three kinds of pairs."

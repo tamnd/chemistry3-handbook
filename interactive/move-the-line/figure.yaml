@@ -2,13 +2,13 @@
 # and 40 + 4 x for x micrograms in a litre. The checks were computed with the erfc of Python. The still picture is two-hills in figs/A3/a3-03-mistakes.py.
 inputs:
   - key: line
-    label: {en: "Line, counts", vi: "Vạch, số đếm"}
+    label: {en: "Line, counts", vi: "Vạch, đơn vị"}
     min: 36
     max: 54
     step: 0.1
     start: 43.3
   - key: amount
-    label: {en: "Manganese in the glass, µg/L", vi: "Mangan trong cốc, µg/L"}
+    label: {en: "Manganese in the glass, µg/L", vi: "Manganese trong cốc, µg/L"}
     min: 0.2
     max: 3
     step: 0.1
@@ -25,7 +25,7 @@ readout:
     unit: "%"
     digits: 1
   - key: miss
-    label: {en: "Glasses with manganese called nothing", vi: "Cốc có mangan bị gọi là không có gì"}
+    label: {en: "Glasses with manganese called nothing", vi: "Cốc có manganese bị gọi là không có gì"}
     unit: "%"
     digits: 1
 say:
@@ -37,7 +37,7 @@ say:
     vi: "Quá nhiều báo động giả. Hãy đưa vạch lên."
   misses:
     en: "Too many misses. Move the line down, take more manganese or more readings."
-    vi: "Bỏ sót quá nhiều. Hãy đưa vạch xuống, thêm mangan hoặc đọc nhiều lần hơn."
+    vi: "Quá nhiều lần bỏ sót. Hãy đưa vạch xuống, thêm manganese hoặc đọc nhiều lần hơn."
   both:
     en: "Both mistakes are too frequent. No line helps here. Take the mean of more readings."
     vi: "Cả hai sai lầm đều quá nhiều. Ở đây không vạch nào giúp được. Hãy lấy trung bình của nhiều lần đọc hơn."

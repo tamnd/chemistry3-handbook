@@ -1,0 +1,70 @@
+# I3, chapter 13. A metal that holds CH2 meets propene twice. In each round the guest lays its equal half beside the half of the metal, so that an exchange can give
+# something new. The still picture is figs/I3/i3-13-squares.py, i3-13-dance-of-the-square.
+inputs:
+  - key: step
+    label: {en: "Step, from 0 to 8 after two rounds", vi: "Bước, từ 0 đến 8 sau hai vòng"}
+    min: 0
+    max: 8
+    step: 1
+    start: 2
+  - key: first
+    label: {en: "First square opens, 0 back, 1 the other way", vi: "Hình vuông thứ nhất mở, 0 ngược lại, 1 sang phía kia"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: second
+    label: {en: "Second square opens, 0 back, 1 the other way", vi: "Hình vuông thứ hai mở, 0 ngược lại, 1 sang phía kia"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: count
+    label: {en: "Electron count with ruthenium", vi: "Tổng số electron nếu là ruthenium"}
+    unit: ""
+    digits: 0
+  - key: fresh
+    label: {en: "New alkenes that have left", vi: "Số alkene mới đã rời đi"}
+    unit: ""
+    digits: 0
+say:
+  alone:
+    en: "The metal holds one half, a CH2. Its colour will tell you where it goes."
+    vi: "Kim loại giữ một nửa, là một CH2. Màu của nó sẽ cho bạn biết nó đi đâu."
+  guest:
+    en: "A propene comes and lies beside the double bond of the metal. Two double bonds stand side by side."
+    vi: "Một phân tử propene đến và nằm cạnh liên kết đôi của kim loại. Hai liên kết đôi đứng cạnh nhau."
+  square:
+    en: "The square. Four single bonds, and nothing says which way it will open."
+    vi: "Hình vuông. Bốn liên kết đơn, và không có gì cho biết nó sẽ mở về phía nào."
+  over:
+    en: "It opens the other way. The half that was on the metal is in the alkene now, and the metal holds a half of the guest."
+    vi: "Nó mở sang phía kia. Nửa từng ở trên kim loại giờ nằm trong alkene, và kim loại giữ một nửa của vị khách."
+  back:
+    en: "It opens the way it came. The same propene stands there again."
+    vi: "Nó mở ngược lại. Phân tử propene cũ lại đứng ở đó."
+  fresh:
+    en: "A new alkene has left. Look at its colours: its two halves came from two different molecules."
+    vi: "Một alkene mới đã rời đi. Hãy nhìn màu của nó: hai nửa đến từ hai phân tử khác nhau."
+  same:
+    en: "The guest has left as it came. The round took place, and nobody can see it from outside."
+    vi: "Vị khách đã rời đi y như khi đến. Vòng này đã diễn ra, nhưng từ bên ngoài không ai thấy được."
+# By hand: 8 + 2 (two Cl) + 2 (one phosphine) + 2 (carbene) = 14, an alkene adds 2, the square has 8 + 2 + 2 + 1 + 1 = 14.
+checks:
+  - in: {step: 0, first: 1, second: 1}
+    out: {count: 14, fresh: 0, say: alone}
+  - in: {step: 1, first: 1, second: 1}
+    out: {count: 16, fresh: 0, say: guest}
+  - in: {step: 2, first: 1, second: 1}
+    out: {count: 14, fresh: 0, say: square}
+  - in: {step: 3, first: 0, second: 1}
+    out: {count: 16, fresh: 0, say: back}
+  - in: {step: 4, first: 1, second: 0}
+    out: {count: 14, fresh: 1, say: fresh}
+  - in: {step: 7, first: 0, second: 1}
+    out: {count: 16, fresh: 0, say: over}
+  - in: {step: 8, first: 1, second: 1}
+    out: {count: 14, fresh: 2, say: fresh}
+  - in: {step: 8, first: 1, second: 0}
+    out: {count: 14, fresh: 1, say: same}

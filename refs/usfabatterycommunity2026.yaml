@@ -7,3 +7,5 @@ url: "https://www.usfa.fema.gov/a-z/lithium-ion-batteries/community-education/"
 accessed: 2026-12-23
 open: true
 note: Use the charger that came with the device, look for cracks, bulges and leaks, unplug what gets hot while it charges.
+uses:
+  M3/14: "Everybody leaves when a battery burns or smokes."

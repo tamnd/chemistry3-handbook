@@ -34,7 +34,7 @@ $$ y = \frac{\dot n_\mathrm{L}'}{\dot n_\mathrm{V}'}\,x - \frac{\dot n_\mathrm{B
 
 Lại là một đường thẳng. Đặt $x = x_\mathrm{B}$ và dùng $\dot n_\mathrm{L}' - \dot n_\mathrm{B} = \dot n_\mathrm{V}'$. Bạn được $y = x_\mathrm{B}$. Vậy nó cũng bắt đầu trên đường chéo, ở sản phẩm kia.
 
-*Đường nào trong hai đường dốc hơn?* Ở phần trên, chất lỏng chảy xuống ít hơn hơi đi lên, vì một phần hơi ra đi làm sản phẩm. Vậy độ dốc nhỏ hơn 1. Ở phần dưới, chất lỏng chảy xuống nhiều hơn hơi đi lên, vì một phần chất lỏng ra đi ở đáy. Vậy độ dốc lớn hơn 1.
+*Đường nào trong hai đường dốc hơn?* Ở phần trên, lượng chất lỏng chảy xuống ít hơn lượng hơi đi lên, vì một phần hơi ra đi làm sản phẩm. Vậy độ dốc nhỏ hơn 1. Ở phần dưới, lượng chất lỏng chảy xuống nhiều hơn lượng hơi đi lên, vì một phần chất lỏng ra đi ở đáy. Vậy độ dốc lớn hơn 1.
 
 Bây giờ bạn có hai đường, đường nào cũng bắt đầu ở sản phẩm của nó. Chúng gặp nhau ở đâu? Điều đó tuỳ vào việc nguyên liệu làm gì khi nó đi vào.
 
@@ -69,7 +69,7 @@ $$ y = \frac{q}{q - 1}\,x - \frac{x_\mathrm{F}}{q - 1} . $$ {#eq:dst-feed-line}
 $$ (\dot n_\mathrm{V} - \dot n_\mathrm{V}')\,y = (\dot n_\mathrm{L} - \dot n_\mathrm{L}')\,x + \dot n_\mathrm{D}\,x_\mathrm{D} + \dot n_\mathrm{B}\,x_\mathrm{B} . $$
 3. Hai số hạng cuối cộng lại là $\dot n_\mathrm{F}\,x_\mathrm{F}$ (@eq:dst-whole). Hai dấu ngoặc là $(1 - q)\,\dot n_\mathrm{F}$ và $-q\,\dot n_\mathrm{F}$ (@eq:dst-feed-flows).
 4. Chia cho $\dot n_\mathrm{F}$: $(1 - q)\,y = -q\,x + x_\mathrm{F}$. Với $q = 1$, điều này nói $x = x_\mathrm{F}$. Nếu không thì chia cho $1 - q$, và bạn có đường thẳng.
-5. Đặt $y = x$. Khi ấy $x\,(1 - q + q) = x_\mathrm{F}$. Vậy nó cắt đường chéo ở nguyên liệu.
+5. Đặt $y = x$. Khi ấy $x\,(1 - q + q) = x_\mathrm{F}$. Vậy nó cắt đường chéo ở điểm của nguyên liệu.
 :::
 
 ::: figure fig:dst-feed-line-fan {fig=t2-09-feed-line-fan width=1}
@@ -91,7 +91,7 @@ Bạn không bao giờ cần đến độ dốc của đường dưới. Hãy v�
 5. Đường dưới, từ $x_\mathrm{B}$ đến chỗ gặp nhau ấy.
 
 ::: figure fig:dst-two-lines-meet {fig=t2-09-two-lines-meet width=1}
-Cái khung của tháp chúng ta: $R = 1{,}65$ và nguyên liệu là chất lỏng đang sôi. Hai đường làm việc gặp nhau ở phía trên nguyên liệu, tại $x = 0{,}500$ và $y = 0{,}670$.
+Cái khung của tháp chúng ta: $R = 1{,}65$ và nguyên liệu là chất lỏng đang sôi. Hai đường làm việc gặp nhau ở phía trên điểm của nguyên liệu, tại $x = 0{,}500$ và $y = 0{,}670$.
 :::
 
 ::: example ex:dst-frame (Hai cái khung cho một nguyên liệu)

@@ -19,7 +19,7 @@ chbFigure("build-a-count", (function () {
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], k, x, y;
       var rows = [[(vi ? "kim loại: " : "metal: ") + NAMES[v.group], v.group], [(vi ? "vòng: " : "rings: ") + v.ring + " \u00d7 5", 5 * v.ring], ["L: " + v.pairs + " \u00d7 2", 2 * v.pairs],
-        ["X: " + v.singles + " \u00d7 1", v.singles], [vi ? "điện tích" : "charge", v.charge > 0 ? "\u2212" + v.charge : v.charge < 0 ? "+" + (-v.charge) : "0"]];
+        ["X: " + v.singles + " \u00d7 1", v.singles], [(vi ? "điện tích: " : "charge: ") + (v.charge > 0 ? "+" : v.charge < 0 ? "\u2212" : "") + Math.abs(v.charge), v.charge > 0 ? "\u2212" + v.charge : v.charge < 0 ? "+" + (-v.charge) : "0"]];
       rows.forEach(function (r, i) { out.push(word(14, 34 + 30 * i, r[0]), word(196, 34 + 30 * i, String(r[1]), "end")); });
       out.push('<line class="axis" x1="12" y1="' + 166 + '" x2="200" y2="166"/>');
       out.push(word(14, 190, vi ? "tổng" : "total", "start", "font-weight:700"), word(196, 190, String(m.total), "end", "font-weight:700"));

@@ -77,7 +77,7 @@ Vậy 4000 s thành $7\times10^8$ s, tức là chừng hai mươi năm. Ở 50 K
 
 ## Một tinh thể có người giúp {#sec:lef-help}
 
-Nước đá trong tủ lạnh có bị kẹt không? Không. Ở 255 K, quy tắc của @ex:lef-how-long cho
+Nước đá trong ngăn đá có bị kẹt không? Không. Ở 255 K, quy tắc của @ex:lef-how-long cho
 $$ \qty{4000}{s}\times\exp\left[\qty{2970}{K}\left(\frac{1}{\qty{255}{K}} - \frac{1}{\qty{102}{K}}\right)\right] \approx \qty{0.0001}{s} $$
 cho một lần quay, với $\varepsilon/k = 2970$ K ứng với ngọn đồi 0,256 eV. Mỗi phân tử quay hàng nghìn lần trong một giây, và tinh thể đi qua hết cách này đến cách khác. Sự mất trật tự này không phải là một lỗi của nước đá. Ở trên 72 K, nó *chính là* trạng thái cân bằng.
 
@@ -105,10 +105,10 @@ Hai tinh thể trên đường xuống 0 K. Tinh thể trên theo kịp và kế
 
 Bạn có thể cãi lại. Một tinh thể nước đá ở 10 K nằm theo *một* cách của nó chứ không phải theo tất cả. Vậy sao entropy của nó lại không bằng không?
 
-Hãy bắt đầu từ tủ lạnh. Ở 255 K, tinh thể đi qua hết cách này đến cách khác, và không ai nghi ngờ rằng cách nào cũng phải tính. Bây giờ làm lạnh nó. Ở gần 100 K, việc quay dừng lại. Nhưng ở chỗ dừng ấy không có nhiệt nào đi ra, và một cuốn sổ ghi theo nhiệt thì không thấy mất đi cách nào. Vậy ở 0 K, chúng vẫn còn trong entropy.
+Hãy bắt đầu từ ngăn đá tủ lạnh. Ở 255 K, tinh thể đi qua hết cách này đến cách khác, và không ai nghi ngờ rằng cách nào cũng phải tính. Bây giờ làm lạnh nó. Ở gần 100 K, việc quay dừng lại. Nhưng ở chỗ dừng ấy không có nhiệt nào đi ra, và một cuốn sổ ghi theo nhiệt thì không thấy mất đi cách nào. Vậy ở 0 K, chúng vẫn còn trong entropy.
 
 Bạn cũng nói được điều ấy mà không cần đến nhiệt. Entropy đếm những gì bạn không biết. Công thức "hãy làm lạnh nước đá" không nói nó dừng lại ở cách nào. Mười nghìn viên đá làm lạnh như nhau đã dừng lại ở mười nghìn cách. Hơi nước mà bạn làm ra từ chúng thì không còn dấu vết nào của chuyện ấy. Vậy một cuốn sổ muốn kết thúc ở hơi nước phải tính hết các cách.
 
 ::: figure fig:lef-which-remember {fig=p6-09-which-crystals-remember width=1}
-Tám chất rắn và phần chúng giữ lại ở gần 0 K. Các giá trị đo được lấy từ [@kozliak2008; @feistel2006]. Khí cười có 6, mà hai cách thì không thể cho quá 5,76. Chỗ chênh là độ không chắc chắn của phép đo. Với ba chất có số không, bài học này hoặc P3 cho biết lí do.
+Tám chất rắn và phần chúng giữ lại ở gần 0 K. Các giá trị đo được lấy từ [@kozliak2008; @feistel2006]. Khí cười có 6, mà hai cách thì không thể cho quá 5,76. Chỗ chênh là độ không đảm bảo của phép đo. Với ba chất có số không, phần chữ của chương này hoặc P3 cho biết lí do.
 :::

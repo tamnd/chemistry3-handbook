@@ -29,4 +29,4 @@ def one(c):
     words(c, x + 1.9, y - 0.05, "27.6 J/g out", COLD)
     x, y = f(248.2, 0.5)
     lines(c, x - 2.1, y, ["crystals melt", "248 °C"], HOT)
-    words(c, x - 2.1, y - 0.95, "31.8 J/g in", HOT)
+    words(c, x - 2.35, y - 0.95, "31.8 J/g in", HOT)

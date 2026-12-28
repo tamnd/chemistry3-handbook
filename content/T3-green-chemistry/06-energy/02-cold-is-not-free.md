@@ -55,12 +55,12 @@ Is hot better than cold, then? Be careful. We changed two things at once.
 Let the cold way be as strong as the hot one, 20 percent. It has only 5 kg of mixture then, and the stirrer takes 0.86 MJ in the two days. The drying is the same 10.4 MJ. Together 11.2 MJ, and the hot way had 13.1. Now the *cold* way wins, by a little.
 
 So the sentence "hot beats cold" was wrong, and "cold beats hot" is no better. What won was *strong*. At which strength do the two tie? For the cold way each kilogram of mixture costs 0.173 MJ for the stirring, and it brings its water along:
-$$ \frac{0.173}{w} + 2.59\,\frac{1-w}{w} = 13.1 , \qquad w = 0.176 . $$
+$$ \frac{\qty{0.173}{}}{w} + \qty{2.59}{}\,\frac{1-w}{w} = \qty{13.1}{} , \qquad w = \qty{0.176}{} . $$
 
 At 17.6 percent the cold way needs as much as the hot way at 20. All the degrees and all the hours are worth two and a half points of strength.
 
 ::: figure fig:nrj-cold-or-hot {fig=t3-06-nrj-cold-or-hot width=1 interactive=nrj-cold-or-hot}
-Energy for one kilogram of dry product against the strength of the mixture. The steep line is the cold way with 48 hours of stirring, the broken one is the hot way with 130 degrees of warming. In the moving figure you choose strength, temperature, time and the heat that is brought back.
+Energy for one kilogram of dry product against the strength of the mixture. On paper the full line is the cold way with 48 hours of stirring, and the broken one is the hot way with 130 degrees of warming. On the screen the broken line is the cold way. The full line is yours: you choose strength, temperature, time and the heat that is brought back.
 :::
 
 Look how close the two curves of @fig:nrj-cold-or-hot run. A paper that reports the temperature and not the strength has told you which of the two curves it is on. It has not told you where.

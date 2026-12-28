@@ -100,10 +100,10 @@ The polymerase of the hot spring has no second look: it cannot take out a wrong 
 
 ::: example ex:pcr-true-copies (How many copies are without a fault?)
 Take copies of 300 letters. The enzyme errs once in 9000 letters, so $e = 1/9000$. One new strand is without a new fault with the chance
-$$ q = (1 - e)^{300} = 0.967 . $$
+$$ q = (1 - e)^{300} = \qty{0.967}{} . $$
 
 *Do not write $q^{30}$ for thirty cycles.* After each cycle one half of the strands is old and did not go through the enzyme. Only the new half can have a new fault. So the faultless share is multiplied in each cycle by $(1 + q)/2$, and after thirty perfect cycles it is
-$$ \left(\frac{1 + q}{2}\right)^{30} = 0.61 . $$
+$$ \left(\frac{1 + q}{2}\right)^{30} = \qty{0.61}{} . $$
 A careful enzyme with one error in 100,000 letters gives 0.956.
 :::
 

@@ -25,7 +25,7 @@ The wrong count and the right one.
 
 **What is wrong.** The holes are there in each stack, and copper with all holes empty is as dense as equal balls can be. What makes a crystal weak is a *floor* where few bonds cross (@sec:hol-where-it-splits). Diamond has much more empty space than copper and is much harder (@sec:hol-hard-and-empty).
 
-**Test yourself.** Is an empty hole the same as a missing atom? No. A hole is a place that the plan of the crystal leaves free. A missing atom is a place where the plan wants one (@def:vac-vacancy).
+**Test yourself.** Is an empty hole the same as a missing atom? No. A hole is a place that the plan of the crystal leaves free. A missing atom is a place where the plan has one (@def:vac-vacancy).
 :::
 
 ::: misconception mis:hol-one-radius (The radius of an ion is one number)

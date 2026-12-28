@@ -9,3 +9,4 @@ open: true
 note: "Read for the words donor and acceptor, for what counts as light and heavy, for the level of boron in silicon, 0.045 eV from the edge, and for the number of carriers in pure silicon, 1.08e10. The parts of the page on how it is done were not used."
 uses:
   M2/08: "How many foreign atoms are few and many, and how close the level of boron lies to the edge."
+  M3/06: "The level of boron in silicon, and from which share on doping is called heavy."

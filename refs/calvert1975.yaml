@@ -1,0 +1,12 @@
+key: calvert1975
+type: report
+authors: [Seymour Calvert, Shuichow Yung, James Leung]
+title: "Entrainment Separators for Scrubbers, Final Report, EPA-650/2-74-119-b"
+publisher: "U.S. Environmental Protection Agency"
+year: 1975
+url: https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100K3KV.TXT
+accessed: 2026-12-28
+open: true
+note: "Read: page 69, compared with the page image. It gives the Souders-Brown equation for a wire mesh with the factor 30.5 a3 in cm/s, a3 = 0.35 for most cases, and 3.1 m/s for air and water. It says nothing on a vessel without a mesh."
+uses:
+  T2/09: "The factor of the highest speed of the vapour for a mesh that catches drops."

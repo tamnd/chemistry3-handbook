@@ -1,0 +1,14 @@
+key: dunning1989
+type: article
+authors: [Thom H. Dunning]
+title: "Gaussian basis sets for use in correlated molecular calculations. I. The atoms boron through neon and hydrogen"
+journal: The Journal of Chemical Physics
+volume: 90
+number: "2"
+pages: "1007-1023"
+year: 1989
+doi: 10.1063/1.456153
+open: false
+note: "Only the title and the data of the paper were seen (Crossref)."
+uses:
+  Q2/03: "The ladder of sets for methods with correlation."

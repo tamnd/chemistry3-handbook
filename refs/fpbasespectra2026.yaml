@@ -1,0 +1,13 @@
+key: fpbasespectra2026
+type: web
+title: "FPbase Fluorescence Spectra Viewer"
+publisher: "FPbase"
+year: 2026
+url: https://www.fpbase.org/spectra/
+accessed: 2026-12-28
+open: true
+note: "The curves of EGFP, mTurquoise2 and mVenus, taken as a table through the address for spectra. The page does not name who measured them."
+uses:
+  P9/99: "A line in the list of the data, on the page of credits."
+  P9/03: "The excitation spectra and the spectra of the glow of three proteins, for the mirror, the shadow and the areas."
+  P9/07: "The glow of the giver and the band of the taker, for the overlap and the reach."

@@ -1,0 +1,51 @@
+# M3, chapter 2. The same sixteen patches as in figs/M3/m3-02-grain-or-phase.py. The slider changes some of them to a second solid.
+inputs:
+  - key: colour
+    label: {en: "The colour shows: 1 the direction, 2 the kind", vi: "Màu cho biết: 1 hướng, 2 loại chất"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: second
+    label: {en: "Patches of a second solid", vi: "Số mảnh là chất rắn thứ hai"}
+    min: 0
+    max: 16
+    step: 1
+    start: 5
+readout:
+  - key: grains
+    label: {en: "Grains", vi: "Số hạt"}
+    unit: ""
+    digits: 0
+  - key: phases
+    label: {en: "Phases", vi: "Số pha"}
+    unit: ""
+    digits: 0
+  - key: share
+    label: {en: "Share of the second solid", vi: "Phần của chất rắn thứ hai"}
+    unit: "%"
+    digits: 0
+say:
+  direction:
+    en: "You see pieces. Each shade is one direction, and the kind of the solid does not show."
+    vi: "Bạn thấy từng mảnh. Mỗi sắc xám là một hướng, còn loại chất rắn thì không lộ ra."
+  two:
+    en: "You see kinds. The number of the grains has not changed, for each patch is still one crystal."
+    vi: "Bạn thấy từng loại chất. Số hạt không đổi, vì mỗi mảnh vẫn là một tinh thể."
+  one:
+    en: "One kind and sixteen pieces: one phase with many grains, as in the spoon of plain iron."
+    vi: "Một loại chất và mười sáu mảnh: một pha với nhiều hạt, như cái thìa bằng sắt thường."
+# A second calculation: the areas from the Python program of figs/M3/_micro.py.
+checks:
+  - in: {colour: 1, second: 5}
+    out: {grains: 16, phases: 2, share: 23.94746112, say: direction}
+  - in: {colour: 2, second: 5}
+    out: {grains: 16, phases: 2, share: 23.94746112, say: two}
+  - in: {colour: 2, second: 0}
+    out: {grains: 16, phases: 1, share: 0, say: one}
+  - in: {colour: 2, second: 16}
+    out: {grains: 16, phases: 1, share: 100, say: one}
+  - in: {colour: 1, second: 1}
+    out: {grains: 16, phases: 2, share: 5.050680958, say: direction}
+  - in: {colour: 2, second: 9}
+    out: {grains: 16, phases: 2, share: 49.10776377, say: two}

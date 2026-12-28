@@ -2,43 +2,43 @@
 # its enzyme and to the drop across it. The still picture is figs/B2/b2-13-ten-times-the-enzyme.py.
 inputs:
   - key: one
-    label: {en: "Enzyme of gate 1, times the start", vi: "Enzyme của cửa 1, gấp mấy lần lúc đầu"}
+    label: {en: "Enzyme of gate 1, times the start", vi: "Enzyme của cổng 1, gấp mấy lần lúc đầu"}
     min: 0.25
     max: 10
     step: 0.25
     start: 1
   - key: two
-    label: {en: "Enzyme of gate 2, times the start", vi: "Enzyme của cửa 2, gấp mấy lần lúc đầu"}
+    label: {en: "Enzyme of gate 2, times the start", vi: "Enzyme của cổng 2, gấp mấy lần lúc đầu"}
     min: 0.25
     max: 10
     step: 0.25
     start: 1
   - key: three
-    label: {en: "Enzyme of gate 3, times the start", vi: "Enzyme của cửa 3, gấp mấy lần lúc đầu"}
+    label: {en: "Enzyme of gate 3, times the start", vi: "Enzyme của cổng 3, gấp mấy lần lúc đầu"}
     min: 0.25
     max: 10
     step: 0.25
     start: 1
 readout:
   - key: flux
-    label: {en: "Flux", vi: "Dòng chất"}
+    label: {en: "Flux", vi: "Thông lượng"}
     digits: 1
   - key: c1
-    label: {en: "Share of gate 1", vi: "Phần của cửa 1"}
+    label: {en: "Share of gate 1", vi: "Phần của cổng 1"}
     digits: 2
   - key: c2
-    label: {en: "Share of gate 2", vi: "Phần của cửa 2"}
+    label: {en: "Share of gate 2", vi: "Phần của cổng 2"}
     digits: 2
   - key: c3
-    label: {en: "Share of gate 3", vi: "Phần của cửa 3"}
+    label: {en: "Share of gate 3", vi: "Phần của cổng 3"}
     digits: 2
 say:
   one:
     en: "One gate has most of the control. More of this enzyme helps, and more of the others helps little."
-    vi: "Một cửa giữ phần lớn quyền điều khiển. Thêm enzyme này thì có ích, thêm các enzyme kia thì ít tác dụng."
+    vi: "Một cổng giữ phần lớn quyền kiểm soát. Thêm enzyme này thì có ích, thêm các enzyme kia thì ít tác dụng."
   shared:
     en: "The control is shared. No single enzyme can bring much more flux."
-    vi: "Quyền điều khiển được chia ra. Không một enzyme nào có thể làm dòng chất tăng nhiều."
+    vi: "Các cổng chia nhau quyền kiểm soát. Không một enzyme nào có thể làm thông lượng tăng nhiều."
 # The numbers come from a second program (Python with fractions).
 checks:
   - in: {one: 1, two: 1, three: 1}

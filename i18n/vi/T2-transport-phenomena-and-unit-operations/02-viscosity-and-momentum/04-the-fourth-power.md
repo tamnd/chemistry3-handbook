@@ -41,7 +41,7 @@ Tốc độ trung bình bằng một nửa tốc độ lớn nhất.
 Tốc độ ngang qua một ống bán kính 1 mm, khi mỗi giây có 1 mL nước chảy qua. Trung bình bằng một nửa tốc độ ở trục. Do tính ra.
 :::
 
-Vì sao lại là bậc *bốn*? Hãy đếm xem nó từ đâu ra. Ống rộng gấp đôi có diện tích gấp bốn, và thế là có hai bậc. Trong ống rộng, chỗ giữa còn ở xa cái thành giữ nó lại hơn, nên chất lỏng ở đó nhanh gấp bốn. Thế là có hai bậc nữa.
+Vì sao lại là bậc *bốn*? Hãy đếm xem nó từ đâu ra. Ống rộng gấp đôi có diện tích gấp bốn, và thế là có hai bậc. Trong ống rộng, chỗ giữa còn ở xa thành ống hơn, mà chính thành ống giữ chất lỏng lại, nên chất lỏng ở đó nhanh gấp bốn. Thế là có hai bậc nữa.
 
 ## Rộng bằng một nửa {#sec:vsc-half-the-width}
 
@@ -54,7 +54,7 @@ Chia đôi bán kính thì dòng chảy bị chia đôi bốn lần. Hai lần l
 ::: example ex:vsc-pipe (Ống hẹp thì tốn bao nhiêu?)
 *Câu hỏi.* Mỗi giây có 1 mL nước chảy qua một đoạn ống dài 10 cm, bán kính 1,0 mm. Cần áp suất bao nhiêu?
 $$ \Delta p = \frac{8\eta L\dot V}{\pi R^4} = \frac{8\times\qty{0.0010}{}\times\qty{0.10}{}\times\qty{1.0e-6}{}}{\pi\times(\qty{1.0e-3}{})^4}\ \text{Pa} = \qty{255}{Pa} . $$
-Đó là áp suất dưới 2,6 cm nước. Với bán kính 0,50 mm, cũng dòng ấy cần áp suất gấp mười sáu lần, 4,1 kPa. Còn với 0,90 mm, chỉ nhỏ đi một phần mười, nó cần gấp 1,52 lần.
+Đó là áp suất dưới 2,6 cm nước. Với bán kính 0,50 mm, vẫn dòng ấy cần áp suất gấp mười sáu lần, 4,1 kPa. Còn với 0,90 mm, chỉ nhỏ đi một phần mười, nó cần gấp 1,52 lần.
 
 *Nhìn lại.* Một lớp cặn vôi dày một phần mười milimét thì khó mà thấy được. Nhưng máy bơm thấy ngay: phải thêm một nửa áp suất nữa.
 :::
@@ -84,7 +84,7 @@ Thiên nhiên có cả hai cách. Cây không có một ống rộng mà có hà
 ## Hai người và nhiều ống thuỷ tinh {#sec:vsc-poiseuille-story}
 
 ::: figure fig:vsc-history-poiseuille {fig=t2-02-history-poiseuille width=1}
-Hai người tìm ra cùng một định luật vào cùng một thời. Hagen xây các công trình nước và dùng ống đồng thau. Poiseuille nghiên cứu máu và nghĩ đến những mạch máu mảnh.
+Hai người tìm ra cùng một định luật vào cùng một thời gian. Hagen xây các công trình nước và dùng ống đồng thau. Poiseuille nghiên cứu máu và nghĩ đến những mạch máu mảnh.
 :::
 
 Gotthilf Hagen xây cảng, đắp đê và dạy học ở Berlin. Năm 1839, ông cho nước chảy qua các ống đồng thau và so sánh áp suất ở những bề rộng khác nhau. Các số đo của ông cho số mũ 4,12. Ông viết rằng con số thật có lẽ là 4, vì các ống của ông chưa được đo đủ tốt để nói hơn thế [@wikipediahagen2026]. Viết được câu ấy là can đảm. Bề rộng sai 1 % thì dòng chảy sai 4 %.
@@ -105,7 +105,7 @@ Mọi công thức của mục này đều cần các lớp trượt lên nhau c
 
 Năm 1883, Osborne Reynolds cho thấy điều đó bằng một sợi nước nhuộm màu trong ống thuỷ tinh. Khi nước chậm, sợi màu đi thẳng suốt cả ống. Khi ông mở van rộng hơn, đến một chỗ nào đó sợi vỡ ra và nhuộm màu toàn bộ nước phía sau [@wikipediareynolds2026]. Khi ấy luỹ thừa bậc bốn không còn đúng nữa, vì động lượng do cả những khối chất lỏng mang đi chứ không phải do từng phân tử.
 
-> **Một con số cho biết là loại nào.** Hãy so xem dòng chảy mang động lượng đi dọc nhanh đến đâu, và các phân tử mang nó đi ngang nhanh đến đâu. *Số Reynolds* là $\mathrm{Re} = \rho\,\bar u\,d/\eta$, với $d$ là đường kính ống. Dưới khoảng 2300 thì dòng chảy trong ống dài là êm [@wikipediareynoldsnumber2026]. Chương 5 là nhà của con số này và họ hàng của nó. Ở đây nó chỉ trả lời câu hỏi "tôi có được dùng công thức này không?"
+> **Một con số cho biết là loại nào.** Hãy so xem dòng chảy mang động lượng đi dọc nhanh đến đâu, và các phân tử mang nó đi ngang nhanh đến đâu. *Số Reynolds* là $\mathrm{Re} = \rho\,\bar u\,d/\eta$, với $d$ là đường kính ống. Dưới khoảng 2300 thì dòng chảy trong ống dài là êm [@wikipediareynoldsnumber2026]. Chương 5 nói kĩ về con số này và họ hàng của nó. Ở đây nó chỉ trả lời câu hỏi "tôi có được dùng công thức này không?"
 
 Hãy thử với ví dụ ở trên. Tốc độ trung bình của 1 mL/s trong ống bán kính 1 mm là 0,32 m/s, nên $\mathrm{Re} = 998\times0{,}32\times0{,}0020/0{,}0010 = 640$. Công thức đúng. Với ống nước trong nhà, 0,8 m/s và 25 mm, con số là 20 000, và công thức sai. Với ống ấy, bạn cần Chương 6. Còn màng nước 1 mm ở @sec:vsc-film-profile sẽ có 3300, nếu đặt bề dày vào chỗ của đường kính. Nó không êm.
 

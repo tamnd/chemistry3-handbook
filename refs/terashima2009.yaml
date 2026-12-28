@@ -1,0 +1,16 @@
+key: terashima2009
+type: article
+authors: [Ichiro Terashima, Takashi Fujita, Takeshi Inoue, Wah Soon Chow, Riichi Oguchi]
+title: "Green Light Drives Leaf Photosynthesis More Efficiently than Red Light in Strong White Light: Revisiting the Enigmatic Question of Why Leaves are Green"
+journal: "Plant and Cell Physiology"
+volume: 50
+number: 4
+year: 2009
+pages: "684-697"
+doi: 10.1093/pcp/pcp034
+url: https://doi.org/10.1093/pcp/pcp034
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read."
+uses:
+  P9/14: "Green light goes deeper into a leaf and feeds its lower layers."

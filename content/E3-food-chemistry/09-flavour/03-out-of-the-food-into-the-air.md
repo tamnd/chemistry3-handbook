@@ -54,7 +54,7 @@ Look at limonene and vanillin. One of them is a chain and a ring of carbon and h
 
 First 25 °C. @eq:mvl-kaw gives
 
-$$ K_\mathrm{aw} = \frac{1}{K_\mathrm{H}RT} = \frac{1}{0.045 \times 8.314 \times 298.15} = 0.0090 , $$
+$$ K_\mathrm{aw} = \frac{1}{K_\mathrm{H}RT} = \frac{1}{\qty{0.045}{} \times \qty{8.314}{} \times \qty{298.15}{}} = \qty{0.0090}{} , $$
 
 so there are 9.0 µg in each litre of air. At another temperature $K_\mathrm{H}$ changes by the factor $\exp\left(6400\left(1/T - 1/298.15\right)\right)$. This is 4.7 at 5 °C and 0.105 at 60 °C. We put the new constant and the new temperature in.
 
@@ -84,7 +84,7 @@ $$ \frac{c_\mathrm{air}(\varphi)}{c_\mathrm{air}(0)} = \frac{1}{1 - \varphi + K_
 ::: example ex:nos-fat (Three percent of fat)
 *An odorant prefers fat to water by a factor $K_\mathrm{fw} = 100$. How much is left in the air above a drink with 3 % of fat by volume?*
 
-$$ \frac{1}{0.97 + 100 \times 0.03} = \frac{1}{3.97} = 0.25 . $$
+$$ \frac{1}{\qty{0.97}{} + 100 \times \qty{0.03}{}} = \frac{1}{\qty{3.97}{}} = \qty{0.25}{} . $$
 
 A quarter is left. The fat is only 3 % of the drink, and it holds three quarters of the odorant.
 

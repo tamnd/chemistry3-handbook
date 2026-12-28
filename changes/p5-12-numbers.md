@@ -1,0 +1,2 @@
+- Changed: 3 equations of Chapter 12 of P5 write their numbers so that each language can print them its own way.
+- Fixed: In Chapter 12 of P5 a note names the second step of the way back, not the first, and an exercise speaks of the wave at the negative wavenumber without calling it slow.

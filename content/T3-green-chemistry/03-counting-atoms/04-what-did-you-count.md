@@ -54,7 +54,7 @@ A group of medicine firms prefers to ask from the other side. It does not ask wh
 
 ::: definition def:cta-pmi (Process mass intensity) {lean="none: a definition, with nothing to prove"}
 The **process mass intensity** is the mass of everything that goes into a process, divided by the mass of the product:
-$$ \mathrm{PMI} = \frac{m_\mathrm{all\ in}}{m_\mathrm{P}}. $$ {#eq:cta-pmi}
+$$ \mathrm{PMI} = \frac{m_\text{all in}}{m_\mathrm{P}}. $$ {#eq:cta-pmi}
 Reagents, solvents, water and helpers all count. If something is left out, one says so.
 :::
 
@@ -65,7 +65,7 @@ If E and PMI count the same things, then
 $$ \mathrm{PMI} = E + 1. $$ {#eq:cta-pmi-e}
 :::
 
-*Why.* All that goes in is product or waste. Divide the mass balance $m_\mathrm{all\ in} = m_\mathrm{P} + m_\mathrm{waste}$ by $m_\mathrm{P}$. The first term gives 1, the second E.
+*Why.* All that goes in is product or waste. Divide the mass balance $m_\text{all in} = m_\mathrm{P} + m_\text{waste}$ by $m_\mathrm{P}$. The first term gives 1, the second E.
 
 The condition is the important half of the sentence. For the batch of the example, with all solvent and all water, PMI is $2.2 + 14 + 25 = 41.2$, and the E of Way 4 is 40.2. That fits. With all solvent but without water PMI is 16.2. If somebody takes this 16.2 and the E of Way 2, he finds $2.6 + 1 = 3.6$, and wonders. The two numbers have different words beside them, so nothing has to fit.
 

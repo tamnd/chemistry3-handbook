@@ -1,0 +1,54 @@
+# M3, chapter 8. The order of the small model of a magnet, m = tanh(m Tc / T): a net of 100 moments, and the point on the curve. The still picture is
+# figs/M3/m3-08-atoms.py, m3-08-heat-against-order.
+inputs:
+  - key: share
+    label: {en: "Temperature, as a share of the Curie temperature", vi: "Nhiệt độ, tính theo nhiệt độ Curie"}
+    unit: "%"
+    min: 0
+    max: 120
+    step: 1
+    start: 61
+readout:
+  - key: order
+    label: {en: "Share of order", vi: "Mức trật tự"}
+    unit: "%"
+    digits: 1
+  - key: up
+    label: {en: "Moments that point up", vi: "Mômen từ hướng lên"}
+    unit: "%"
+    digits: 1
+  - key: iron
+    label: {en: "For iron this is", vi: "Với sắt, đó là"}
+    unit: "°C"
+    digits: 0
+say:
+  nearly:
+    en: "Nearly all moments agree. Heat turns one here and there."
+    vi: "Gần như mọi mômen từ cùng hướng. Nhiệt chỉ lật vài cái."
+  falls:
+    en: "The order falls faster now. Each moment that turns makes the hold on the others weaker."
+    vi: "Trật tự giảm nhanh dần. Mỗi mômen từ bị lật làm lực giữ các mômen khác yếu đi."
+  last:
+    en: "Close to the Curie temperature a few more degrees take away the rest."
+    vi: "Gần nhiệt độ Curie, chỉ thêm ít độ nữa là mất hết phần trật tự còn lại."
+  none:
+    en: "No order is left. As many moments point up as down, and the piece is no magnet."
+    vi: "Không còn trật tự. Số mômen từ hướng lên bằng số hướng xuống, và mẫu không còn là nam châm."
+# The equation solved with the method of Newton in Python; the figure halves an interval.
+checks:
+  - in: {share: 0}
+    out: {order: 100.0, up: 100.0, iron: -273.15, say: nearly}
+  - in: {share: 28}
+    out: {order: 99.8402149498, up: 99.9201074749, iron: 18.89, say: nearly}
+  - in: {share: 61}
+    out: {order: 90.0875084394, up: 95.0437542197, iron: 363.08, say: nearly}
+  - in: {share: 80}
+    out: {order: 71.0411783488, up: 85.5205891744, iron: 561.25, say: falls}
+  - in: {share: 91}
+    out: {order: 50.0614544724, up: 75.0307272362, iron: 675.98, say: falls}
+  - in: {share: 99}
+    out: {order: 17.2511069975, up: 58.6255534988, iron: 759.42, say: last}
+  - in: {share: 100}
+    out: {order: 0.0, up: 50.0, iron: 769.85, say: none}
+  - in: {share: 120}
+    out: {order: 0.0, up: 50.0, iron: 978.45, say: none}

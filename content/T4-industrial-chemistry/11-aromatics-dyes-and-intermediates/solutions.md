@@ -153,7 +153,7 @@ For (b) add up: every molecule serves once, the share $1 - v$ serves a second ti
 :::
 
 ::: solution exr:btx-ten-times-round
-(a) $0.8^{10} = 0.11$. After ten rounds one ninth of the first material is still there. The points lie a little below those for 14 percent.
+(a) $0.8^{10} = 0.11$. After ten rounds one ninth of the first material is still there. The points lie below those for 14 percent, where 22 percent would be left.
 
 (b) $1/v$, so $1/0.20 = 5$ bottles and $1/0.60 = 1.7$ bottles.
 
@@ -167,11 +167,11 @@ Divide J by J/K. For (b) change one number at a time and leave the other one. In
 :::
 
 ::: solution exr:btx-why-para
-(a) $17{,}100/59.8 = 286$ K and $11{,}400/52.1 = 219$ K. The measured points are 286 and 220 K.
+(a) $17{,}100/59.8 = 286$ K and $11{,}600/51.4 = 226$ K. The measured points are 286 and 225 K.
 
-(b) With the heat of para, meta would melt at $17{,}100/52.1 = 328$ K. With the gain of para it would melt at $11{,}400/59.8 = 191$ K. So the heat lifts para, and the disorder pulls it down a little. The heat wins.
+(b) With the heat of para, meta would melt at $17{,}100/51.4 = 333$ K. With the gain of para it would melt at $11{,}600/59.8 = 194$ K. So the heat lifts para, and the disorder pulls it down a little. The heat wins.
 
-(c) $8.31 \times 0.693 = 5.8$ J/(mol K). If this were all, para would gain about 5.8 *less* than meta. It gains 7.7 *more*. So the counting is right, but a larger effect goes the other way: the crystal of para is the neater one, and its molecules are held more firmly before it melts.
+(c) $8.31 \times 0.693 = 5.8$ J/(mol K). If this were all, para would gain about 5.8 *less* than meta. It gains 8.4 *more*. So the counting is right, but a larger effect goes the other way: the crystal of para is the neater one, and its molecules are held more firmly before it melts.
 
 (d) For example: "Para-xylene melts highest because its straight molecules pack well, so that it takes much more heat to part them." Symmetry and good packing often come together. The numbers say that the packing does the work here.
 :::

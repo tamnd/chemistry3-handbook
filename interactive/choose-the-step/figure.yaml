@@ -1,0 +1,42 @@
+# Q2, chapter 4. A walk with a fixed factor on the test surface, from (-0.75, 0.80). A step is minus the factor times the slope. The walk ends when the
+# slope is smaller than 0.001, and it is stopped after 1000 steps. The still picture is figs/Q2/q2-04-choose-the-step.py.
+inputs:
+  - key: factor
+    label: {en: "Factor, in 0.0001", vi: "Hệ số, tính theo 0,0001"}
+    min: 1
+    max: 7
+    step: 0.5
+    start: 1
+readout:
+  - key: steps
+    label: {en: "Steps (at most 1000)", vi: "Số bước (nhiều nhất 1000)"}
+    unit: ""
+    digits: 0
+  - key: height
+    label: {en: "Height after 50 steps", vi: "Độ cao sau 50 bước"}
+    unit: ""
+    digits: 2
+say:
+  slow:
+    en: "The walk arrives, but it needs many short steps along the bottom of the valley."
+    vi: "Cuộc đi đến nơi, nhưng cần nhiều bước ngắn dọc theo đáy thung lũng."
+  good:
+    en: "The walk arrives. Near the largest factor that works, it needs the fewest steps."
+    vi: "Cuộc đi đến nơi. Gần hệ số lớn nhất còn dùng được, nó cần ít bước nhất."
+  swing:
+    en: "The walk never settles. It jumps from one side of the valley to the other."
+    vi: "Cuộc đi không bao giờ dừng. Nó nhảy từ bên này sang bên kia thung lũng."
+# The numbers of the checks were computed with data/Q2/muller-brown/fetch.py in Python. A larger factor than 2/4068 = 0.00049 cannot settle here.
+checks:
+  - in: {factor: 1}
+    out: {steps: 319, height: -141.23138926630457, say: slow}
+  - in: {factor: 2}
+    out: {steps: 157, height: -146.59875020128067, say: slow}
+  - in: {factor: 3}
+    out: {steps: 103, height: -146.69826168038475, say: good}
+  - in: {factor: 4}
+    out: {steps: 76, height: -146.69950482084414, say: good}
+  - in: {factor: 4.5}
+    out: {steps: 67, height: -146.69951608080518, say: good}
+  - in: {factor: 6}
+    out: {steps: 1000, height: -116.38658769837761, say: swing}

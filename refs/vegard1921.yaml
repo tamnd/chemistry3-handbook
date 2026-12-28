@@ -1,0 +1,13 @@
+key: vegard1921
+type: article
+authors: [L. Vegard]
+title: "Die Konstitution der Mischkristalle und die Raumfüllung der Atome"
+journal: "Zeitschrift für Physik"
+volume: 5
+year: 1921
+pages: "17-26"
+doi: 10.1007/BF01349680
+open: false
+note: "Only the title was read."
+uses:
+  M2/10: "The paper behind the straight line of the edges."

@@ -1,0 +1,16 @@
+key: gorczyca2026
+type: article
+authors: [Iza Gorczyca, Tadek Suski, Piotr Perlin, Grzegorz Staszczak]
+title: "Nitride-Based Quantum Structures in Optoelectronics: A Survey of Colors"
+journal: Materials
+volume: 19
+number: 14
+year: 2026
+pages: "3088"
+doi: 10.3390/ma19143088
+url: https://doi.org/10.3390/ma19143088
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. A review. Read as the text of Europe PMC (PMC13413760) for the wavelength and the external quantum efficiency of single lamps from 1994 to 2025, the refractive index of gallium nitride, the angle of escape and the misfit of indium nitride. The papers behind the lamps were not opened, and the parts on growth were not used."
+uses:
+  M3/06: "How many photons leave violet, blue, green and red lamps of indium gallium nitride, and why it gets harder with more indium."

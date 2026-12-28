@@ -1,0 +1,2 @@
+- Fixed: P9 Chapter 5 says that the points of acetone bend with helium for light above 300 nm, as their authors report, and how much the straight lines of the chapter miss.
+- Fixed: P9 Chapter 5, the yield of the iodide counter fell with a stronger laser, the work of Goldstein and Rabani has its year, and two rounded numbers in the solutions are right.

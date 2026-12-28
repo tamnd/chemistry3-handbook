@@ -1,0 +1,14 @@
+key: gruzman2009
+type: article
+authors: [David Gruzman, Amir Karton, Jan M. L. Martin]
+title: "Performance of Ab Initio and Density Functional Methods for Conformational Equilibria of CnH2n+2 Alkane Isomers (n = 4-8)"
+journal: The Journal of Physical Chemistry A
+volume: 113
+number: "43"
+pages: "11974-11983"
+year: 2009
+doi: "10.1021/jp903640h"
+open: false
+note: "Only the abstract was read."
+uses:
+  Q2/07: "Very good energies for the shapes of alkanes, and the errors of functionals with and without a far pull."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure p8-08-summary-micelle from figs/P8/p8-08-summary-micelle.py, function cards; fig:mcl-summary -->
-<metadata id="m3-figure">{"name": "p8-08-summary-micelle", "source": "figs/P8/p8-08-summary-micelle.py", "function": "cards", "labels": ["fig:mcl-summary"], "sha256": "8e9450a87fa66c49ea8dd0b46350a5d5ea9af8fa5736fc3d1ddb151f87d3a39e", "kind": "drawing", "alt": "Four cards. The surface: molecules stand on the water, heads down, tails in the air. The kink: a line that falls and then runs nearly level. The ball: a crowd of molecules with the heads outside. The load: a drop of oil with a coat of heads."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-summary-micelle", "source": "figs/P8/p8-08-summary-micelle.py", "function": "cards", "labels": ["fig:mcl-summary"], "sha256": "5114baecdb5bfecfc88561f1bf0b078aa10622bbf77360043d559f18255c9c6d", "kind": "drawing", "alt": "Four cards. The surface: molecules stand on the water, heads down, tails in the air. The kink: a line that falls and then runs nearly level. The ball: a crowd of molecules with the heads outside. The load: a drop of oil with a coat of heads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

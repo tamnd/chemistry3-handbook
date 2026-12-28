@@ -1,0 +1,38 @@
+# P9, chapter 5. One flask and three fractions (sec:qyd-three-fractions). 2.0 mmol of photons of 450 nm are sent, the yield is 0.29, a mole of product keeps 120 kJ.
+# The still picture is figs/P9/p9-05-fraction.py. All numbers are invented.
+inputs:
+  - key: a
+    label: {en: "Absorbance of the solution", vi: "Độ hấp thụ của dung dịch"}
+    min: 0.05
+    max: 2
+    step: 0.05
+    start: 0.5
+readout:
+  - key: product
+    label: {en: "Product in mmol", vi: "Sản phẩm, mmol"}
+    digits: 2
+  - key: taken
+    label: {en: "For each photon taken", vi: "Tính trên mỗi photon bị hấp thụ"}
+    digits: 2
+  - key: sent
+    label: {en: "For each photon sent", vi: "Tính trên mỗi photon chiếu tới"}
+    digits: 2
+say:
+  thin:
+    en: "Most of the light passes. For each photon sent there is little product, and the molecules are as good as ever."
+    vi: "Phần lớn ánh sáng đi xuyên qua. Tính trên mỗi photon chiếu tới, sản phẩm rất ít, còn các phân tử vẫn hoạt động tốt như trước."
+  middle:
+    en: "A part of the light passes. The two numbers differ by the share that is taken."
+    vi: "Một phần ánh sáng đi xuyên qua. Hai con số khác nhau đúng bằng tỉ lệ ánh sáng bị hấp thụ."
+  thick:
+    en: "Nearly all the light is taken. Now the two numbers are almost the same."
+    vi: "Gần như toàn bộ ánh sáng bị hấp thụ. Bây giờ hai con số gần bằng nhau."
+checks:
+  - in: {a: 0.5}
+    out: {product: 0.3965878957, taken: 0.29, sent: 0.1982939479, say: middle}
+  - in: {a: 0.05}
+    out: {product: 0.06307445588, taken: 0.29, sent: 0.03153722794, say: thin}
+  - in: {a: 1}
+    out: {product: 0.522, taken: 0.29, sent: 0.261, say: middle}
+  - in: {a: 2}
+    out: {product: 0.5742, taken: 0.29, sent: 0.2871, say: thick}

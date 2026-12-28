@@ -89,5 +89,5 @@ Một nhà máy nhận mảnh vụn của PP, PE mềm, PE cứng, PS, PET và P
 :::
 
 ::: exercise exr:btl-pet-or-pvc {level=3 kind=context}
-Hai mảnh vụn trong suốt đều chìm trong nước muối. Một mảnh là PET và một mảnh là PVC. Trên giấy bạn có ba loại thông tin: mã trên bao bì mà mỗi mảnh được cắt ra; khối lượng riêng của mỗi mảnh, 1,38 và 1,40, mỗi số có độ không chắc chắn 0,02 g/cm³; và phổ hồng ngoại của mỗi mảnh (Tập A2, Chương 5). Với từng loại trong ba loại ấy, hãy nói nó quyết định được gì và nó có thể đánh lừa bạn ra sao. Bạn tin loại nào, và vì sao? Hãy dùng các mắt xích trong câu trả lời.
+Hai mảnh vụn trong suốt đều chìm trong nước muối. Một mảnh là PET và một mảnh là PVC. Trên giấy bạn có ba loại thông tin: mã trên bao bì mà mỗi mảnh được cắt ra; khối lượng riêng của mỗi mảnh, 1,38 và 1,40, mỗi số có độ không đảm bảo 0,02 g/cm³; và phổ hồng ngoại của mỗi mảnh (Tập A2, Chương 5). Với từng loại trong ba loại ấy, hãy nói nó quyết định được gì và nó có thể đánh lừa bạn ra sao. Bạn tin loại nào, và vì sao? Hãy dùng các mắt xích trong câu trả lời.
 :::

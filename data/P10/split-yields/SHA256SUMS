@@ -1,0 +1,4 @@
+003731ad9a6a0fc950eb5b624edb693cd7407689bf3f246172d57e3fbb9e95f6  extract/elements.csv
+5ea59f2d5df843df319344fad40a3b9a6f137584817e830bf24c25dd86fd71fa  extract/mass-numbers.csv
+e9c7a8432b9f10dd2dbe9a47d5baf67f2a841e55d9f296dfefdacfb8653bec58  extract/yields.csv
+2603eca77efd8d392d1f8ad5bc7aec3e35d16549397c91bc65b646320e292f4a  fetch.py

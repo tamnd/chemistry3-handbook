@@ -1,0 +1,45 @@
+# Q2, chapter 12. Two errors of 20 kJ/mol (standard deviation) with a chosen correlation, as 200 pairs. The standard deviation of the difference is
+# 20 sqrt(2 - 2r), and that of the sum is 20 sqrt(2 + 2r). The pairs are invented. They are made with a small die and then turned and stretched so that
+# they have these numbers exactly. The still picture is figs/Q2/q2-12-cancel-or-add.py.
+inputs:
+  - key: r
+    label: {en: "Correlation of the two errors", vi: "Tương quan của hai sai số"}
+    min: -1
+    max: 1
+    step: 0.01
+    start: 0.9
+readout:
+  - key: less
+    label: {en: "Standard deviation of the difference, kJ/mol", vi: "Độ lệch chuẩn của hiệu, kJ/mol"}
+    unit: ""
+    digits: 1
+  - key: plus
+    label: {en: "Standard deviation of the sum, kJ/mol", vi: "Độ lệch chuẩn của tổng, kJ/mol"}
+    unit: ""
+    digits: 1
+say:
+  gain:
+    en: "The difference is better known than each energy. The errors cancel in it."
+    vi: "Hiệu được biết rõ hơn từng năng lượng. Trong hiệu, các sai số bù trừ nhau."
+  even:
+    en: "The difference is as badly known as each energy. Nothing is won."
+    vi: "Hiệu được biết kém đúng như từng năng lượng. Không được lợi gì."
+  loss:
+    en: "The difference is worse known than each energy. The errors add up in it."
+    vi: "Hiệu được biết kém hơn từng năng lượng. Trong hiệu, các sai số cộng dồn."
+# The numbers of the checks were computed from the two formulas in Python.
+checks:
+  - in: {r: -1}
+    out: {less: 40.0, plus: 0.0, say: loss}
+  - in: {r: -0.5}
+    out: {less: 34.64101615137754, plus: 20.0, say: loss}
+  - in: {r: 0}
+    out: {less: 28.284271247461902, plus: 28.284271247461902, say: loss}
+  - in: {r: 0.5}
+    out: {less: 20.0, plus: 34.64101615137754, say: even}
+  - in: {r: 0.9}
+    out: {less: 8.944271909999157, plus: 38.98717737923585, say: gain}
+  - in: {r: 0.99}
+    out: {less: 2.828427124746191, plus: 39.89987468652001, say: gain}
+  - in: {r: 1}
+    out: {less: 0.0, plus: 40.0, say: gain}

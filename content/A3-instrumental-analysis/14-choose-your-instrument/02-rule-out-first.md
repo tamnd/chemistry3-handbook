@@ -12,7 +12,7 @@ You have now opened many boxes: colour, glow, flame and plasma, infrared light a
 Fourteen instruments. The second column says what each one answers to, the third what it wants to have, and the fourth what happens to the sample.
 :::
 
-Read the second column first. It parts the table into three groups. Rows 4, 5 and 6 answer to *atoms*. They tell you how much copper is there and not in which substance it sits. Rows 2, 3 and 7 to 12 answer to *molecules*. Row 13 answers to *ions* in water. Rows 1 and 14 answer to the *whole* sample: how heavy it is, and how it melts.
+Read the second column first. It parts the table into four groups. Rows 4, 5 and 6 answer to *atoms*. They tell you how much copper is there and not in which substance it sits. Rows 2, 3 and 7 to 12 answer to *molecules*. Row 13 answers to *ions* in water. Rows 1 and 14 answer to the *whole* sample: how heavy it is, and how it melts.
 
 ## Five questions that throw rows away {#sec:pik-five-questions}
 

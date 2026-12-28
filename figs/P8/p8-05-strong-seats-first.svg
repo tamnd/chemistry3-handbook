@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p8-05-strong-seats-first from figs/P8/p8-05-pictures.py, function strong; fig:sts-strong-first -->
-<metadata id="m3-figure">{"name": "p8-05-strong-seats-first", "source": "figs/P8/p8-05-pictures.py", "function": "strong", "labels": ["fig:sts-strong-first"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "drawing", "alt": "The surface of a solid with a flat part, a step and a narrow hole. A molecule in the hole touches walls on three sides, one at the step on two sides, one on the flat part on one side."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-strong-seats-first", "source": "figs/P8/p8-05-pictures.py", "function": "strong", "labels": ["fig:sts-strong-first"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "drawing", "alt": "The surface of a solid with a flat part, a step and a narrow hole. A molecule in the hole touches walls on three sides, one at the step on two sides, one on the flat part on one side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

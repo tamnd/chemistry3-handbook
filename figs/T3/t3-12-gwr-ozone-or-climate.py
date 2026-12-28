@@ -16,7 +16,7 @@ def views(c):
     page(c, FULL, 3.2)
     f = Paper(c, (1.9, 12.4), (1.65, 7.0), (0, 1.1), (0, 12000))
     f.bottom([0, 0.2, 0.4, 0.6, 0.8, 1], "harm to ozone, with CFC-11 as 1")
-    f.left([0, 3000, 6000, 9000, 12000], "kg of CO$_2$ that warm as much as 1 kg of the gas", names=["0", "3000", "6000", "9000", "12,000"], grid=True)
+    f.left([0, 3000, 6000, 9000, 12000], "kg of CO$_2$ that warm as much as 1 kg of the gas", names=["0", "3000", "6000", "9000", "12{,}000"], grid=True)
     at = [f.at(o, w) for _, o, w, _ in G]
     c.arrow((at[0][0] - 0.2, at[0][1] - 0.12), (at[1][0] + 0.2, at[1][1] + 0.12), color=GREY, width=1.1)
     for (name, _, w, ink), p in zip(G, at):
