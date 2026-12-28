@@ -1,7 +1,7 @@
 ---
 title: Đáp số và lời giải
 source: content/P9-photochemistry/03-the-glow/solutions.md
-source_hash: 4dd49d33
+source_hash: a18aea78
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

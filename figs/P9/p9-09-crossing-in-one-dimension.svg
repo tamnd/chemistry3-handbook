@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-09-crossing-in-one-dimension from figs/P9/p9-09-surfaces.py, function cross; fig:ret-crossing -->
-<metadata id="m3-figure">{"name": "p9-09-crossing-in-one-dimension", "source": "figs/P9/p9-09-surfaces.py", "function": "cross", "labels": ["fig:ret-crossing"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "energy-profile", "alt": "Two broken lines cross at zero, one rising and one falling. Two solid curves follow them and bend away from each other in the middle with a gap of 4 kJ/mol. The way to the right is from minus 0.1 to 0.1 angstroms, the energy from minus 10 to 10 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-crossing-in-one-dimension", "source": "figs/P9/p9-09-surfaces.py", "function": "cross", "labels": ["fig:ret-crossing"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "energy-profile", "alt": "Two broken lines cross at zero, one rising and one falling. Two solid curves follow them and bend away from each other in the middle with a gap of 4 kJ/mol. The way to the right is from minus 0.1 to 0.1 angstroms, the energy from minus 10 to 10 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

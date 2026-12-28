@@ -1,7 +1,7 @@
 ---
 title: Hai màu trên một sợi
 source: content/P9-photochemistry/07-energy-that-jumps/01-two-colours-on-a-string.md
-source_hash: c451088f
+source_hash: 09b86de1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

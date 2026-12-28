@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-09-faster-is-straighter from figs/P9/p9-09-surfaces.py, function faster; fig:ret-faster -->
-<metadata id="m3-figure">{"name": "p9-09-faster-is-straighter", "source": "figs/P9/p9-09-surfaces.py", "function": "faster", "labels": ["fig:ret-faster"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "drawing", "alt": "Four pictures, one for each speed. A stream of 100 comes from the left and parts in two. The part that goes straight on up is 8, 29, 54 and 73 for 500, 1000, 2000 and 4000 metres per second. The other part bends down and is 92, 71, 46 and 27."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-faster-is-straighter", "source": "figs/P9/p9-09-surfaces.py", "function": "faster", "labels": ["fig:ret-faster"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "drawing", "alt": "Four pictures, one for each speed. A stream of 100 comes from the left and parts in two. The part that goes straight on up is 8, 29, 54 and 73 for 500, 1000, 2000 and 4000 metres per second. The other part bends down and is 92, 71, 46 and 27."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

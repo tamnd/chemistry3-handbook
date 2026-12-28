@@ -179,7 +179,7 @@ def more(c):
             p.curve(lambda q, s=s: s * SLOPE * np.asarray(q), color=GREY, width=1.2, dash="dashed")
         p.curve(apart(h, 1), color=STAR, width=1.9)
         p.curve(apart(h, -1), color=INK, width=1.9)
-        words(c, x + 2.6, 6.0, f"\\textbf{{{name}}}")
+        words(c, x + 3.9, 6.0, f"\\textbf{{{name}}}")
 
 
 @figure("p9-09-summary-hinge-and-funnel", size=(FULL, 2.4), aspect="auto", kind="drawing",

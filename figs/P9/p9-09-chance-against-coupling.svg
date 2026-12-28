@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-09-chance-against-coupling from figs/P9/p9-09-surfaces.py, function chance; fig:ret-chance -->
-<metadata id="m3-figure">{"name": "p9-09-chance-against-coupling", "source": "figs/P9/p9-09-surfaces.py", "function": "chance", "labels": ["fig:ret-chance"], "sha256": "478b21f39fc3014e93daae2f5d361b26d7c49b1e1e5e3396cc8cf6ef1c8940f1", "kind": "graph", "alt": "A curve that begins at 1 for a coupling of zero, falls slowly at first and then faster, reaches one half at 3.7 kJ/mol and is near zero at 10. Dots at 0.5, 1, 2, 5 and 10 kJ/mol with 0.99, 0.95, 0.82, 0.29 and 0.01."}</metadata>
+<metadata id="m3-figure">{"name": "p9-09-chance-against-coupling", "source": "figs/P9/p9-09-surfaces.py", "function": "chance", "labels": ["fig:ret-chance"], "sha256": "f3fd26ea00aaa914ef80b88ef159ddcf64a7b9ba472fe8d8dafe4e41089598e5", "kind": "graph", "alt": "A curve that begins at 1 for a coupling of zero, falls slowly at first and then faster, reaches one half at 3.7 kJ/mol and is near zero at 10. Dots at 0.5, 1, 2, 5 and 10 kJ/mol with 0.99, 0.95, 0.82, 0.29 and 0.01."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
