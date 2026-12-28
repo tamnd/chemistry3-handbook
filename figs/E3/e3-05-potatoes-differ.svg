@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure e3-05-potatoes-differ from figs/E3/e3-05-plots.py, function potatoes; fig:mad-potatoes -->
-<metadata id="m3-figure">{"name": "e3-05-potatoes-differ", "source": "figs/E3/e3-05-plots.py", "function": "potatoes", "labels": ["fig:mad-potatoes"], "sha256": "350e5beca7bb5bc44704a42bb2729cd0d7a1e31c443c0674a340ecbe098b9d1d", "kind": "graph", "alt": "Five bars for the acrylamide in heated flour in milligrams per kilogram: Harmony 21.8, Pentland Dell 9.0, Desiree 6.5, Maris Piper 4.8 and Lady Claire 2.5."}</metadata>
+<metadata id="m3-figure">{"name": "e3-05-potatoes-differ", "source": "figs/E3/e3-05-plots.py", "function": "potatoes", "labels": ["fig:mad-potatoes"], "sha256": "774b4b4b7b2fd59d831e1ef25ad7b9999ce54621835aad2a45ef4483f0d3efc9", "kind": "graph", "alt": "Five bars for the acrylamide in heated flour in milligrams per kilogram: Harmony 21.8, Pentland Dell 9.0, Desiree 6.5, Maris Piper 4.8 and Lady Claire 2.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

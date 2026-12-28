@@ -44,7 +44,7 @@ def colour_time(c):
         p.text(x, y, f"{t} °C", color, pos="left")
     p.level(3)
     for t in (160, 150, 140):
-        x = 3.9475 / float(rate(110, t, 1 / 3))
+        x = 3.9813 / float(rate(110, t, 1 / 3))
         p.upright(x, 0, 3, GREY, 0.8, "dotted")
         c.circle(p.at(x, 3), 0.08, fill=INK, color=INK, width=0.4, layer=MARK)
     p.text(0.4, 3.32, "equal brown", GREY, pos="right")
@@ -66,7 +66,7 @@ def factor(c):
     p.text(198, 2.28, "twice as fast", GREY, pos="left")
     for t in (20, 150):
         c.circle(p.at(t, q(100)(t)), 0.09, fill=HOT[1], color=HOT[1], width=0.4, layer=MARK)
-    p.text(23, 4.12, "shelf", pos="right")
+    p.text(18, 3.42, "shelf", pos="left")
     p.text(152, 1.62, "oven")
 
 
