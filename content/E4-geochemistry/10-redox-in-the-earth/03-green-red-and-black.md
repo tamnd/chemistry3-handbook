@@ -78,6 +78,6 @@ Jacques-Joseph Ebelmen, a French chemist, saw this in 1845 [@crockford2026]. So 
 3. Could the green one have been red before? What would have to happen to it?
 :::
 
-::: figure fig:rbd-check-two-stones {fig=e4-10-check-oxygen-in-two-stones width=0.9}
+::: figure fig:rbd-check-two-stones {fig=e4-10-check-oxygen-in-two-stones width=1}
 For the check above. Iron in two slates, in grams for each kilogram of stone, split into the two oxides. Invented numbers.
 :::

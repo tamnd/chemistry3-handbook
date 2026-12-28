@@ -71,6 +71,6 @@ And why did it come then? Many think that living things made oxygen long before 
 @fig:rbd-check-which-witness has four finds that somebody could make next year. For each, say whether it would shift the date of the first oxygen, and to which side. Name the doubt that you would have.
 :::
 
-::: figure fig:rbd-check-which-witness {fig=e4-10-check-which-witness width=0.9}
+::: figure fig:rbd-check-which-witness {fig=e4-10-check-which-witness width=1}
 For the check above. Four invented finds.
 :::

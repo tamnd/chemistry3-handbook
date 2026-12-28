@@ -103,6 +103,6 @@ How can anyone read that from a stone? The melt has cooled long ago. But some dr
 @fig:rbd-check-which-pair lists five sets of minerals. They are kept at 1000 °C for a long time. Which can stay together, and which will react? For each that reacts, say who takes the oxygen.
 :::
 
-::: figure fig:rbd-check-which-pair {fig=e4-10-check-which-pair width=0.9}
+::: figure fig:rbd-check-which-pair {fig=e4-10-check-which-pair width=1}
 For the check above. Five sets of minerals at 1000 °C.
 :::

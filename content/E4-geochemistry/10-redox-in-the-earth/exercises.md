@@ -16,7 +16,7 @@ Useful numbers: the border of $\ce{Fe2O3}$ is $E = 0.658 - 0.1775\,\mathrm{pH} -
 3. Air comes to the water with the lowest potential. Which way does its point move, and what falls out?
 :::
 
-::: figure fig:rbd-three-waters {fig=e4-10-problem-three-waters width=0.9}
+::: figure fig:rbd-three-waters {fig=e4-10-problem-three-waters width=1}
 For @exr:rbd-three-waters. The points are invented.
 :::
 
@@ -118,7 +118,7 @@ The air holds $3.7 \times 10^{19}$ mol of $\ce{O2}$. Suppose that all of it is l
 4. Suppose that all burial stopped today and that rocks went on taking 0.03 percent of the oxygen in a thousand years. That number is our guess. When would half of the oxygen be gone?
 :::
 
-::: figure fig:rbd-buried-leaves {fig=e4-10-problem-buried-leaves width=0.9}
+::: figure fig:rbd-buried-leaves {fig=e4-10-problem-buried-leaves width=1}
 For @exr:rbd-buried-leaves. One square metre, with the air above it and the black shale below. The thickness is for you to find.
 :::
 
@@ -131,7 +131,7 @@ For @exr:rbd-buried-leaves. One square metre, with the air above it and the blac
 4. For the red layer there are two stories: red sand was washed in, or grey mud turned red on the spot. Which observation would decide?
 :::
 
-::: figure fig:rbd-core-from-a-lake {fig=e4-10-problem-a-core-from-a-lake width=0.9}
+::: figure fig:rbd-core-from-a-lake {fig=e4-10-problem-a-core-from-a-lake width=1}
 For @exr:rbd-core-from-a-lake. Four layers with what was found in each. Invented.
 :::
 
@@ -162,6 +162,6 @@ Magnetite and wüstite can hold a price too. This buffer is not in @fig:rbd-ladd
 4. The deep sea holds about 0.8 nmol in each kilogram. What does this say about the map, about the iron, or about both?
 :::
 
-::: figure fig:rbd-two-seas {fig=e4-10-problem-two-seas width=0.9}
+::: figure fig:rbd-two-seas {fig=e4-10-problem-two-seas width=1}
 For @exr:rbd-two-seas. Open rings: computed places, and no measurements. The dashed line is the border of $\ce{Fe2O3}$, drawn on into the field of magnetite.
 :::

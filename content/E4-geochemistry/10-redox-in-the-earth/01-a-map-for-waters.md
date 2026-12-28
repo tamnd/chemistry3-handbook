@@ -78,7 +78,7 @@ It is right about the end, and it says nothing about the time. Good crystals of 
 
 Two more warnings come from Hem. A water can have two pairs of substances that do not agree on a potential, because their reactions are too slow. Then the meter shows a number, and it is not the potential of anything. And the potential says how strongly a water pulls electrons. It does not say how many it can take. A glass of water with a trace of oxygen stands high on the map, and one spoon of mud can bring it down.
 
-::: figure fig:rbd-check-clear-or-red {fig=e4-10-check-clear-or-red width=0.9}
+::: figure fig:rbd-check-clear-or-red {fig=e4-10-check-clear-or-red width=1}
 For the check below. Three points on the map of iron.
 :::
 

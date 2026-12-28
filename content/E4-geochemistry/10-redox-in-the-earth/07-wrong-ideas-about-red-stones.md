@@ -12,7 +12,7 @@ There was none to pump. The oxygen of a melt sits as oxide ions between silicon 
 *A test.* Compute how many molecules a cubic centimetre would hold at $10^{-11}$ bar and 1000 °C, and how many oxygen atoms one cubic centimetre of a stone holds. The first is about $6 \times 10^{7}$. The second is more than $10^{22}$.
 :::
 
-::: figure fig:rbd-error-gas {fig=e4-10-error-oxygen-in-the-stone-is-a-gas width=0.9}
+::: figure fig:rbd-error-gas {fig=e4-10-error-oxygen-in-the-stone-is-a-gas width=1}
 Crossed out: a stone with bubbles of oxygen. Right: oxide ions, each held by the metals round it.
 :::
 

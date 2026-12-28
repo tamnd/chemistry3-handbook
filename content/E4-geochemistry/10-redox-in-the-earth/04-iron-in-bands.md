@@ -80,6 +80,6 @@ The last large ones settled about 1850 million years ago. After that iron could 
 @fig:rbd-check-why-not-today has three seas. In which one can iron travel from a hot spring at the bottom to a shelf a thousand kilometres away? For the other two, say where the iron stays, and as what.
 :::
 
-::: figure fig:rbd-check-why-not-today {fig=e4-10-check-why-not-today width=0.9}
+::: figure fig:rbd-check-why-not-today {fig=e4-10-check-why-not-today width=1}
 For the check above. Three seas and what is dissolved in their deep water.
 :::
