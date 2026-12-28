@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure q2-08-three-views-salt-water from figs/Q2/q2-08-three-views-salt-water.py, function chart; fig:sur-three-views -->
-<metadata id="m3-figure">{"name": "q2-08-three-views-salt-water", "source": "figs/Q2/q2-08-three-views-salt-water.py", "function": "chart", "labels": ["fig:sur-three-views"], "sha256": "ad5fa876d06b620b3492510b7c79ba298b848ed46e55cfadc0e035f2118b90b9", "kind": "three-views", "alt": "Three panels. Left, a glass of water with some salt grains that sink and grow smaller. Middle, one ion with a minus sign and six water molecules around it, each with one hydrogen atom pointed at the ion. Right, a ball with a radius r and a charge q in an even blue field, and the words one charge, one radius, one number."}</metadata>
+<!-- figure q2-08-three-views-salt-water from figs/Q2/q2-08-three-views-salt-water.py, function chart; fig:sur-salt-in-a-glass -->
+<metadata id="m3-figure">{"name": "q2-08-three-views-salt-water", "source": "figs/Q2/q2-08-three-views-salt-water.py", "function": "chart", "labels": ["fig:sur-salt-in-a-glass"], "sha256": "f3ef8c7f1133ae7fd46b35a402f1688cea16db11c3dbe6050506338fbde886b5", "kind": "three-views", "alt": "Three panels. Left, a glass of water with some salt grains that sink and grow smaller. Middle, one ion with a minus sign and six water molecules around it, each with one hydrogen atom pointed at the ion. Right, a ball with a radius r and a charge q in an even blue field, and the words one charge, one radius, one number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

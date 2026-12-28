@@ -1,4 +1,4 @@
-"""Q2, Chapter 8, fig:sur-three-views. An ion in water: what you see, molecules, and a formula."""
+"""Q2, Chapter 8, fig:sur-salt-in-a-glass. An ion in water: what you see, molecules, and a formula."""
 from _q2_08 import BAD, FULL, MINUS, SEA, STRUT, card, figure, ion, lines, math, page, tint, water
 
 

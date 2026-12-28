@@ -1,4 +1,4 @@
-"""Q2, Chapter 8, fig:sur-summary. Three kinds of water with what each one knows, what it misses, and its error."""
+"""Q2, Chapter 8, fig:sur-three-waters-one-page. Three kinds of water with what each one knows, what it misses, and its error."""
 from _q2_08 import FULL, SEA, card, figure, ion, lines, math, page, sea, water
 
 

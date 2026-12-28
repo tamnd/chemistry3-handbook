@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure q2-08-summary-three-ways from figs/Q2/q2-08-summary-three-ways.py, function chart; fig:sur-summary -->
-<metadata id="m3-figure">{"name": "q2-08-summary-three-ways", "source": "figs/Q2/q2-08-summary-three-ways.py", "function": "chart", "labels": ["fig:sur-summary"], "sha256": "186c62ec3c1409f8aad77f4677c7bee12c0fe40acdd5ce50fde6053b5015fd70", "kind": "drawing", "alt": "Three columns. Smooth body: knows how water answers a field; misses hydrogen bonds; error 2.5 to 4 kJ/mol for a neutral molecule and 17 for an ion. Some molecules: knows the bonds that you place; misses their motion; the error shows as the line that wanders with the number of molecules. Full box: knows motion and mean; it costs a billion calculations; two boxes of water differed by 49 kJ/mol."}</metadata>
+<!-- figure q2-08-summary-three-ways from figs/Q2/q2-08-summary-three-ways.py, function chart; fig:sur-three-waters-one-page -->
+<metadata id="m3-figure">{"name": "q2-08-summary-three-ways", "source": "figs/Q2/q2-08-summary-three-ways.py", "function": "chart", "labels": ["fig:sur-three-waters-one-page"], "sha256": "977daf92a0543261feaf30796388fafd559d13418495c41fd5025e1b7e9c0b29", "kind": "drawing", "alt": "Three columns. Smooth body: knows how water answers a field; misses hydrogen bonds; error 2.5 to 4 kJ/mol for a neutral molecule and 17 for an ion. Some molecules: knows the bonds that you place; misses their motion; the error shows as the line that wanders with the number of molecules. Full box: knows motion and mean; it costs a billion calculations; two boxes of water differed by 49 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
