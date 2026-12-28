@@ -27,11 +27,11 @@ So why did we call this a change that breaks? Because of what happens to the nei
 
 *The room of one atom.*
 
-$$ V_\text{white} = \frac{108.18\times10^6}{4} = 27.05\times10^6\ \text{pm}^3, \qquad V_\text{grey} = \frac{273.51\times10^6}{8} = 34.19\times10^6\ \text{pm}^3 $$
+$$ V_\text{white} = \frac{\qty{108.18}{}\times10^6}{4} = \qty{27.05}{}\times10^6\ \text{pm}^3, \qquad V_\text{grey} = \frac{\qty{273.51}{}\times10^6}{8} = \qty{34.19}{}\times10^6\ \text{pm}^3 $$
 
 *One mole.* Times $6.022\times10^{23}$, with 1 pm³ = 10⁻³⁰ cm³:
 
-$$ 16.29\ \text{cm}^3 \quad\text{and}\quad 20.59\ \text{cm}^3 $$
+$$ \qty{16.29}{}\ \text{cm}^3 \quad\text{and}\quad \qty{20.59}{}\ \text{cm}^3 $$
 
 Grey tin needs 4.30 cm³ more for each mole, and this is 26.4 percent. The densities are $118.71/16.29 = 7.29$ g/cm³ and $118.71/20.59 = 5.77$ g/cm³.
 
@@ -49,7 +49,7 @@ And the temperature? @ex:sil-tin finds it from the heat and the entropy.
 
 *Do.*
 
-$$ T = \frac{2092}{7.406} = 282.5\ \text{K} = 9\ \text{°C} $$
+$$ T = \frac{2092}{\qty{7.406}{}} = \qty{282.5}{}\ \text{K} = 9\ \text{°C} $$
 
 At 13.2 °C, that is 286.35 K, the heat would be $286.35 \times 7.406 = 2121$ J/mol.
 
