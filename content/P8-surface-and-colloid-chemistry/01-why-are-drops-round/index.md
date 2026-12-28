@@ -10,7 +10,7 @@ About 1840 a professor in Belgium lost his sight. His name was Joseph Plateau, a
 
 Nobody gave the ball its form. There is no mould around it and no skin on it. It is oil inside and oil at the edge. If somebody pushes it out of shape with a wire, it comes back when the wire is gone.
 
-You know the small form of this. Rain draws no corners. Water that hangs from a tap has a round belly. The fat on a soup makes flat round eyes. A milk drop, a tear and a drop of liquid metal are all round when they are small. These liquids have very different molecules. So the reason cannot sit in one kind of molecule. **Who rounds the drop?**
+You know the small form of this. Rain draws no corners. Water that hangs from a tap has a round belly. The fat on a soup makes flat round eyes. A milk drop, a tear and a drop of liquid metal are all round when they are small. The molecules of these liquids have little in common. So the reason cannot sit in one kind of molecule. **Who rounds the drop?**
 
 The answer is a price. A square metre of water surface costs 72 thousandths of a joule, and every liquid pays such a price for its edge. This chapter finds the price from the molecules, turns it into a force, weighs it, and warms it up. The next eleven chapters all use it. Dust, soap, foam, milk and filters have one thing in common, and that is a great deal of edge.
 
