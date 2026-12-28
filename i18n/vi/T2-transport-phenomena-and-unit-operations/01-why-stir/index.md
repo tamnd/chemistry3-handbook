@@ -54,7 +54,7 @@ Học xong chương này, bạn có thể:
 Phần thứ nhất của tập này. Một lát mỏng, ba thứ đi qua nó, và năm chương. Chương này là chương màu xanh lục có đồng xu.
 :::
 
-Dòng si-rô, dòng nhiệt và dòng phân tử cùng theo một quy tắc (@fig:stw-map-of-part-one). Ta bắt đầu với các phân tử, vì ở đó bạn đếm được. Chương 2 lấy cũng lát mỏng ấy cho sức đẩy của một lớp chất lỏng đang chảy, còn Chương 3 lấy nó cho nhiệt.
+Dòng si-rô, dòng nhiệt và dòng phân tử cùng theo một quy tắc (@fig:stw-map-of-part-one). Ta bắt đầu với các phân tử, vì ở đó bạn đếm được. Chương 2 lấy chính lát mỏng ấy cho sức đẩy của một lớp chất lỏng đang chảy, còn Chương 3 lấy nó cho nhiệt.
 
 ## Dự đoán
 

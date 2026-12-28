@@ -63,7 +63,7 @@ Hãy gọi tên độ dài quyết định, cho nó một con số, và ước l
 ::: exercise exr:stw-who-needs-blood {level=2 kind=estimation}
 Oxygen trong nước có $D = 2{,}1\times10^{-9}$ m²/s [@wikipediadiffusivity2026]. Con vật không có máu có thể dùng oxygen đi vào qua da.
 
-- *(a)* Đường vào đến giữa mất bao lâu, trong một tế bào bán kính 5 µm, trong một con giun bán kính 0,05 mm, và trong một cơ thể to bằng quả táo, bán kính 4 cm?
+- *(a)* Đi vào đến giữa mất bao lâu, trong một tế bào bán kính 5 µm, trong một con giun bán kính 0,05 mm, và trong một cơ thể to bằng quả táo, bán kính 4 cm?
 - *(b)* Một tế bào dùng hết oxygen có sẵn của nó trong vài giây; hãy lấy 10 s, một số tròn của chúng tôi. Con vật không có máu có thể dày đến đâu? *Chiều dài* của con giun có quan trọng không?
 - *(c)* Hãy nghĩ đến một con vật to mà không có mạch máu. Những phần sống của nó phải có hình dạng nào, và vì sao?
 :::
