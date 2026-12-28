@@ -73,12 +73,12 @@ The small aldehydes fly easily, and a nose finds them in tiny amounts. In olive 
 Look back at the bottle of September. In May it already had hydroperoxides in it, and nobody noticed. The nose came last.
 
 ::: check chk:a-wheel-that-turns-itself
-1. @fig:oil-check-round shows five particles at the wheel. Which one is not used up when the wheel turns?
+1. @fig:oil-check-round shows five particles at the wheel. Which of them are not used up when the wheel turns?
 2. Write the sum of the two steps that repeat. Where have the radicals gone?
 3. The starts become four times as many. How much faster does an oil without protection take up oxygen?
 4. Why does one broken hydroperoxide give two new wheels, and not one?
 :::
 
 ::: figure fig:oil-check-round {fig=e3-07-check-what-goes-round width=1}
-For the check question 1. Five particles, P to T, at a wheel without names.
+For the check question 1. Five particles, A to E, at a wheel without names.
 :::

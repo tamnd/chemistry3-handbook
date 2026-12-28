@@ -42,7 +42,7 @@ An oil has a lag of 36 days. What is the lag with half as much antioxidant? With
 @fig:oil-problem-crisps shows a bag with 100 g of crisps. They hold 33 g of fat, and 900 mL of the bag is gas. The numbers are made up. First let the gas be air. Then let it be nitrogen with 1 percent of oxygen left in it. How high can the peroxide value of the fat get in each case, if all of the oxygen becomes hydroperoxide? Then change the view. Look from the side of the fatty acids. Which part of them can the oxygen of the air reach, with 3.4 mol of chains in a kilogram of fat?
 :::
 
-::: figure fig:oil-problem-crisps {fig=e3-07-problem-crisps-pack width=0.8}
+::: figure fig:oil-problem-crisps {fig=e3-07-problem-crisps-pack width=1}
 For @exr:oil-crisps. A bag of crisps with 900 mL of gas.
 :::
 

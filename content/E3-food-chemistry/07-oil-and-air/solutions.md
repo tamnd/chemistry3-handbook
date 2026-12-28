@@ -12,7 +12,7 @@ title: Solutions
 :::
 
 ::: answer chk:a-wheel-that-turns-itself
-1. S, the radical. P and Q go in, and R and T come out. S is changed twice in a turn, and at the end it is there again.
+1. D and E. They are the two forms of the radical, $\ce{R^.}$ and $\ce{ROO^.}$, and each turns into the other. A and B are used up, and C piles up. A is oxygen, B is $\ce{RH}$ and C is the hydroperoxide.
 2. $\ce{RH + O2 -> ROOH}$. The two radicals stand once on the left and once on the right, so they cancel. They are still in the oil.
 3. Two times as fast, for the rate goes with the square root of the starts (@eq:oil-free-wheel).
 4. The weak bond has two electrons, and each half takes one of them. So both halves are radicals, and both can take a hydrogen atom from an oil chain.
@@ -187,13 +187,13 @@ The number 0.07 is the difference of two nearly equal rates. If one of them is w
 :::
 
 ::: answer exr:oil-four-samples
-A, B, C, D. With only the peroxide values D would stand between A and B.
+C, D, A, B. With only the peroxide values B would stand between C and D.
 :::
 
 ::: solution exr:oil-four-samples
 *Hint.* Which of the two numbers can only go up?
 
-The anisidine value grows with the aldehydes: 1, 3, 14 and 41 for A, B, C and D. So this is the order of age. The peroxide values in this order are 4, 18, 38 and 9. They rise and fall, as in @fig:oil-first-later. From the peroxide values one would get A, D, B, C, and the oldest oil would seem to be the second best.
+The anisidine value grows with the aldehydes: 1, 3, 14 and 41 for C, D, A and B. So this is the order of age. The peroxide values in this order are 4, 18, 38 and 9. They rise and fall, as in @fig:oil-first-later. From the peroxide values one would get C, B, D, A, and the oldest oil would seem to be the second best.
 
 *The seller* sees "9" on one sheet and thinks that it is below 10, the mark of a fresh oil. *The laboratory* has two sheets, and the pair 9 and 41 says that the hydroperoxides have been there and have gone. *The molecules:* the guard is used up, the wheel has run, many hydroperoxides have broken, and small aldehydes have come off the chains.
 
