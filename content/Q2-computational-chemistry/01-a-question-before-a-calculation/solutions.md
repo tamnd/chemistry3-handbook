@@ -5,14 +5,14 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:pln-total
-1. The three nuclei and ten electrons far apart. The elements at 25 °C are the zero of the tables of heats, and three free atoms already lie 75.8 $E_\mathrm{h}$ below the zero of the total energy.
+1. The three nuclei and ten electrons far apart. The elements at 25 °C are the zero of the tables of heats, and three free atoms already lie about 76 $E_\mathrm{h}$ below the zero of the total energy.
 2. $-0.4999 \times 2625.5 = \qty{-1312.5}{kJ/mol}$. If you pay this much, you get the electron and the proton far apart. It is the ionization energy of hydrogen.
 3. "It is a good *calculation* of this model." Whether the model is good for water is another question, and the two equal numbers do not touch it.
 4. At most 0.005 $E_\mathrm{h}$, which is 13 kJ/mol.
 :::
 
 ::: answer chk:pln-differences
-1. (a) Ethene and one hydrogen molecule on one side, ethane on the other. (b) Butane in the straight shape and in a bent shape. (c) The pair of water molecules, and one water molecule taken twice.
+1. A: ethene and one hydrogen molecule on one side, ethane on the other. B: butane in the straight shape and in a bent shape. C: the pair of water molecules, and one water molecule taken twice.
 2. No. The grid is a setting. A finer grid moves an energy only a little, but a gap between two shapes is small, too. Use the same grid for both.
 3. 0.4 $E_\mathrm{h}$ are 1050 kJ/mol. If 4 of them are left, then 99.6 % has cancelled.
 4. For example: "Which of the two molecules takes more energy to be pulled apart into atoms?" And: "Which of the two gives off more heat when it reacts with hydrogen, for each mole?" Both have two sides with the same atoms.

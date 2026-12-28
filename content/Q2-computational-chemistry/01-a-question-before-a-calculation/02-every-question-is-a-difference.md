@@ -12,6 +12,8 @@ Think of questions that people bring to a chemist. Which shape does this molecul
 Four questions and their two sides. One shape and another, before and after, without and with, here and there.
 :::
 
+The last two need more than two runs. A molecule is hard to turn when the top of its hill lies far above the valley. So each side of the third question is a difference already, top minus valley, and in each of these the atoms balance. The fourth is of the same kind: "stronger" compares one step in water with the same step in the gas.
+
 ::: law law:pln-difference (A question is a difference) {lean="none: a rule of good practice and no statement of mathematics"}
 A question of chemistry asks for a difference between two numbers. The two numbers must be made in the same way: the same method, the same functions, the same settings, and the same atoms and electrons on both sides.
 :::

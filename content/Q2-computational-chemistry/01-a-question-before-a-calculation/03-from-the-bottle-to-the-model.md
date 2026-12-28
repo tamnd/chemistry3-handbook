@@ -18,7 +18,7 @@ From a bottle to an input file. At each step something falls away, and it stands
 
 *One shape.* The real molecule goes through many shapes. The model has one, and you choose it, whether you notice it or not.
 
-*Cold and still.* The nuclei stand on their places like pins in a board. No temperature, no motion, and not even the small trembling that stays at 0 K.
+*Cold and still.* The nuclei stand on their places like pins in a board, and these are the places that somebody typed, not the best ones. No temperature, no motion, and not even the small trembling that stays at 0 K.
 
 After the fourth step there is one point on an energy surface (@def:dyn-surface). A program can work out its height, and for this it takes two more steps of its own. It uses a method that treats the push between electrons only partly, and it builds the orbitals from a limited number of functions. So six things stand between the bottle and the number.
 
