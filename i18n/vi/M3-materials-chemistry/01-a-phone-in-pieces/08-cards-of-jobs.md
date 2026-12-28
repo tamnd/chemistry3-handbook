@@ -18,8 +18,8 @@ Bạn cần bốn tờ giấy, một cây bút chì và khoảng nửa giờ. G�
 | Chi tiết | Tính chất |
 | -------------------------- | -------------------------------------------- |
 | kính cửa sổ | trong suốt, cứng, dễ vỡ |
-| dây đồng | dẫn điện, uốn được, nặng |
-| tấm nhựa xốp | nhẹ, mềm, ngăn nhiệt |
+| dây bằng đồng | dẫn điện, uốn được, nặng |
+| miếng xốp nhựa | nhẹ, mềm, ngăn nhiệt |
 | chén sứ | cứng, trắng, chịu nóng |
 | tấm cao su | co lại như cũ, mềm, không dẫn điện |
 | lá nhôm | mỏng, hắt ánh sáng trở lại, dẫn điện |
@@ -34,7 +34,7 @@ Bạn cần bốn tờ giấy, một cây bút chì và khoảng nửa giờ. G�
 | đưa dòng điện đến một ngọn đèn | đi vòng qua góc tường được |
 | giữ cho cá lạnh | một người bê được cái hộp |
 | đựng trà nóng | không làm trà có vị lạ |
-| bịt kín vòi nước | lún xuống khi bị ép |
+| bịt kín cái vòi | lún xuống khi bị ép |
 | che ánh sáng cho một cuộn phim | bọc quanh cuộn phim được |
 | đỡ sách | đủ nhẹ để treo lên tường |
 | làm điện thoại rung | vừa một góc trong điện thoại |
