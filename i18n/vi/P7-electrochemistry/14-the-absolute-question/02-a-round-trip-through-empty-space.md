@@ -24,7 +24,7 @@ Hãy đọc lại định nghĩa ấy, thật chậm. Nó có *hai* đầu. Mộ
 
 Trong thí nghiệm, không ai kéo electron xuyên qua nước cả. Ở trong nước nó sẽ phản ứng ngay. Ta chỉ cần hiệu giữa hai trạng thái, và với việc ấy thì đi đường nào cũng được (@def:zer-state-function).
 
-## Ba bước và một phép cộng {#sec:abs-three-steps}
+## Ba bước và một tổng {#sec:abs-three-steps}
 
 Lúc nghỉ, điện cực hydrogen không quan tâm các thứ của nó nằm ở phía nào:
 $$ \ce{1/2 H2(g)} \;\rightleftharpoons\; \ce{H+}(\text{trong nước}) + \ce{e-}(\text{trong platinum}). $$ {#eq:abs-at-rest}
