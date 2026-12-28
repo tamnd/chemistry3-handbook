@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.26pt" height="240.65pt" viewBox="0 0 372.26 240.65">
 <!-- figure q2-10-summary-from-file-to-name from figs/Q2/q2-10-summary-from-file-to-name.py, function fig; fig:irn-summary -->
-<metadata id="m3-figure">{"name": "q2-10-summary-from-file-to-name", "source": "figs/Q2/q2-10-summary-from-file-to-name.py", "function": "fig", "labels": ["fig:irn-summary"], "sha256": "b62112ad7eacd4f51ba68f7ea004c2d1fd13e7139cbc43cbccc53c7ccdfdfb64", "kind": "drawing", "alt": "Two columns of four boxes with arrows downward. Infrared: waves and strengths, one factor, leave out OH in a crowd and overtones, compare where the candidates differ. Carbon lines: shieldings, a reference or a line, leave out OH and take means, the misfit of each candidate. Both end in one box: the best of a list, with the spread on known molecules."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-summary-from-file-to-name", "source": "figs/Q2/q2-10-summary-from-file-to-name.py", "function": "fig", "labels": ["fig:irn-summary"], "sha256": "a77a1feaae61cb7f98e6fa35f52254bf4d59eebfbf4f78cc51ffddaf3cfc7bfd", "kind": "drawing", "alt": "Two columns of four boxes with arrows downward. Infrared: waves and strengths, one factor, leave out OH in a crowd and overtones, compare where the candidates differ. Carbon lines: shieldings, a reference or a line, leave out OH and take means, the misfit of each candidate. Both end in one box: the best of a list, with the spread on known molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-10-cloud-turns-in-a-field from figs/Q2/q2-10-cloud-turns-in-a-field.py, function fig; fig:irn-cloud-turns -->
-<metadata id="m3-figure">{"name": "q2-10-cloud-turns-in-a-field", "source": "figs/Q2/q2-10-cloud-turns-in-a-field.py", "function": "fig", "labels": ["fig:irn-cloud-turns"], "sha256": "5fc9ca5b9af3b6f11ff829a98294d9545425fcc895b95526faa5af1d3ae7a527", "kind": "drawing", "alt": "Left: grey arrows for the field of the magnet, all pointing up. In the middle a round blue cloud with a nucleus and a ring with arrow heads for the round of the electrons. A red arrow at the nucleus points down. Right: the lengths beside each other, a long grey arrow up, a short red one down, and what is left for the nucleus."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-cloud-turns-in-a-field", "source": "figs/Q2/q2-10-cloud-turns-in-a-field.py", "function": "fig", "labels": ["fig:irn-cloud-turns"], "sha256": "53067139abd76cfb6a4276555780e75ad284204881ccb1c0481fb9aea259627e", "kind": "drawing", "alt": "Left: grey arrows for the field of the magnet, all pointing up. In the middle a round blue cloud with a nucleus and a ring with arrow heads for the round of the electrons. A red arrow at the nucleus points down. Right: the lengths beside each other, a long grey arrow up, a short red one down, and what is left for the nucleus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
