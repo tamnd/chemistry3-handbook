@@ -1,0 +1,13 @@
+key: hirschmann2000
+type: article
+authors: [Marc M. Hirschmann]
+title: "Mantle solidus: Experimental constraints and the effects of peridotite composition"
+journal: "Geochemistry, Geophysics, Geosystems"
+volume: 1
+number: 10
+year: 2000
+doi: 10.1029/2000GC000070
+open: true
+note: "Only the abstract was read, at Crossref on 2026-12-28. It gives the start of melting of a dry mantle rock as a formula in the pressure, and it says that the experiments scatter considerably."
+uses:
+  E4/04: "The temperature at which mantle rock begins to melt, from 0 to 10 GPa."

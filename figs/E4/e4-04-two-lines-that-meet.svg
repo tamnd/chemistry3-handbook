@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="254.23pt" viewBox="0 0 378.1 254.23">
-<!-- figure e4-04-two-lines-that-meet from figs/E4/e4-04-map.py, function lines; no label -->
-<metadata id="m3-figure">{"name": "e4-04-two-lines-that-meet", "source": "figs/E4/e4-04-map.py", "function": "lines", "labels": [], "sha256": "2f841bbc045f01d5c3d4644638486351fd3730c7eb3bf1dd98101f3b69ca45fe", "kind": "graph", "alt": "The melting map of diopside and anorthite. A line falls from 1395 degrees at pure diopside, another from 1557 degrees at pure anorthite. They meet at 1337 degrees and 36 percent. Above them all is melt, below the level line all is crystal, and between are crystals and melt. A cross at 1270 degrees and 42 percent is the lowest point that was measured."}</metadata>
+<!-- figure e4-04-two-lines-that-meet from figs/E4/e4-04-map.py, function lines; fig:fdr-lines -->
+<metadata id="m3-figure">{"name": "e4-04-two-lines-that-meet", "source": "figs/E4/e4-04-map.py", "function": "lines", "labels": ["fig:fdr-lines"], "sha256": "c74ea1e24cf576c0f50e2ee310ac81c3736e6199c17c196479b157eeb08136be", "kind": "graph", "alt": "The melting map of diopside and anorthite. A line falls from 1395 degrees at pure diopside, another from 1557 degrees at pure anorthite. They meet at 1337 degrees and 36 percent. Above them all is melt, below the level line all is crystal, and between are crystals and melt. A cross at 1270 degrees and 42 percent is the lowest point that was measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

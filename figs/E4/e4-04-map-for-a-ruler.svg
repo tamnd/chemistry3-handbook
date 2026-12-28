@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.98pt" height="252.07pt" viewBox="0 0 375.98 252.07">
-<!-- figure e4-04-map-for-a-ruler from figs/E4/e4-04-map.py, function ruler; no label -->
-<metadata id="m3-figure">{"name": "e4-04-map-for-a-ruler", "source": "figs/E4/e4-04-map.py", "function": "ruler", "labels": [], "sha256": "2f841bbc045f01d5c3d4644638486351fd3730c7eb3bf1dd98101f3b69ca45fe", "kind": "graph", "alt": "The melting map from 1300 to 1450 degrees with a fine grid: a line for each 5 percent and each 10 degrees. Only the axes have words. A note says that the right line goes on to 1557 degrees."}</metadata>
+<!-- figure e4-04-map-for-a-ruler from figs/E4/e4-04-map.py, function ruler; fig:fdr-ruler-map -->
+<metadata id="m3-figure">{"name": "e4-04-map-for-a-ruler", "source": "figs/E4/e4-04-map.py", "function": "ruler", "labels": ["fig:fdr-ruler-map"], "sha256": "c74ea1e24cf576c0f50e2ee310ac81c3736e6199c17c196479b157eeb08136be", "kind": "graph", "alt": "The melting map from 1300 to 1450 degrees with a fine grid: a line for each 5 percent and each 10 degrees. Only the axes have words. A note says that the right line goes on to 1557 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

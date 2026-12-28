@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure e4-04-first-melt-last-crystal from figs/E4/e4-04-drops.py, function first_last; no label -->
-<metadata id="m3-figure">{"name": "e4-04-first-melt-last-crystal", "source": "figs/E4/e4-04-drops.py", "function": "first_last", "labels": [], "sha256": "57255315ab6d08998044981cca69d6864c37251de8795954bd40d342527d73c9", "kind": "graph", "alt": "Three bars of 100 percent. The first melt at 1230 degrees has 8 percent anorthite and 92 percent albite. The rock has 40 and 60. The last crystal at 1420 degrees has 75 percent anorthite and 25 percent albite."}</metadata>
+<!-- figure e4-04-first-melt-last-crystal from figs/E4/e4-04-drops.py, function first_last; fig:fdr-first-last -->
+<metadata id="m3-figure">{"name": "e4-04-first-melt-last-crystal", "source": "figs/E4/e4-04-drops.py", "function": "first_last", "labels": ["fig:fdr-first-last"], "sha256": "6efc1f168a543c7344172e4d6de13a0fe0fd46c9bfb51fc664c45958546c7f7b", "kind": "graph", "alt": "Three bars of 100 percent. The first melt at 1230 degrees has 8 percent anorthite and 92 percent albite. The rock has 40 and 60. The last crystal at 1420 degrees has 75 percent anorthite and 25 percent albite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -9,3 +9,4 @@ open: true
 note: "The shells of the Earth with their depths and pressures."
 uses:
   E4/01: "The depth of the core, the thickness of the crust and the pressure at the bottom of the mantle."
+  E4/04: "The thickness of the crust, the outer core and how stiff the mantle is."

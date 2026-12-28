@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.22pt" height="183.67pt" viewBox="0 0 377.22 183.67">
-<!-- figure e4-04-solid-that-flows from figs/E4/e4-04-opening.py, function creep; no label -->
-<metadata id="m3-figure">{"name": "e4-04-solid-that-flows", "source": "figs/E4/e4-04-opening.py", "function": "creep", "labels": [], "sha256": "728314d33152b1bb73e3c7585d49361f54c4b83dc23f483331ab109e85595f9e", "kind": "drawing", "alt": "Nine grains in three rows. Before, they are about as wide as they are high. After two million years they are longer and thinner, with the same areas, and still all touch. In the inset a grain is pressed from above and below, and atoms move from the pressed sides to the free sides."}</metadata>
+<!-- figure e4-04-solid-that-flows from figs/E4/e4-04-opening.py, function creep; fig:fdr-creep -->
+<metadata id="m3-figure">{"name": "e4-04-solid-that-flows", "source": "figs/E4/e4-04-opening.py", "function": "creep", "labels": ["fig:fdr-creep"], "sha256": "1dbbfbcbbdeb39a24c1257a15f532f0d3a5ee1fce5e6ca96838af7f9df5cb15a", "kind": "drawing", "alt": "Nine grains in three rows. Before, they are about as wide as they are high. After two million years they are longer and thinner, with the same areas, and still all touch. In the inset a grain is pressed from above and below, and atoms move from the pressed sides to the free sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

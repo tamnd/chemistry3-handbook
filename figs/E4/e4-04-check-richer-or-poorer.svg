@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
-<!-- figure e4-04-check-richer-or-poorer from figs/E4/e4-04-drops.py, function direction; no label -->
-<metadata id="m3-figure">{"name": "e4-04-check-richer-or-poorer", "source": "figs/E4/e4-04-drops.py", "function": "direction", "labels": [], "sha256": "57255315ab6d08998044981cca69d6864c37251de8795954bd40d342527d73c9", "kind": "drawing", "alt": "A table of four solids and one substance each. A: olivine, a tenth of its metal is iron; iron. B: plagioclase with 60 percent anorthite; anorthite. C: diopside with 20 percent anorthite; anorthite. D: diopside and anorthite, just like the lowest point; anorthite."}</metadata>
+<!-- figure e4-04-check-richer-or-poorer from figs/E4/e4-04-drops.py, function direction; fig:fdr-check-direction -->
+<metadata id="m3-figure">{"name": "e4-04-check-richer-or-poorer", "source": "figs/E4/e4-04-drops.py", "function": "direction", "labels": ["fig:fdr-check-direction"], "sha256": "6efc1f168a543c7344172e4d6de13a0fe0fd46c9bfb51fc664c45958546c7f7b", "kind": "drawing", "alt": "A table of four solids and one substance each. A: olivine, a tenth of its metal is iron; iron. B: plagioclase with 60 percent anorthite; anorthite. C: diopside with 20 percent anorthite; anorthite. D: diopside and anorthite, just like the lowest point; anorthite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
-<!-- figure e4-04-a-straight-line-goes-wrong from figs/E4/e4-04-fire.py, function straight; no label -->
-<metadata id="m3-figure">{"name": "e4-04-a-straight-line-goes-wrong", "source": "figs/E4/e4-04-fire.py", "function": "straight", "labels": [], "sha256": "bd53b1734e7a91e58509591c70bdf795af1b14bbe719ffc83b95e5a83cbf8347", "kind": "phase-map", "alt": "Depth downwards from 0 to 100 km against the temperature up to 2600 °C. A straight line of 25 °C for each km runs from 10 °C to 2510 °C. It crosses the start of melting at 53 km. A grey curve, the real one, follows it at first and then bends downwards, and it stays colder than the start of melting."}</metadata>
+<!-- figure e4-04-a-straight-line-goes-wrong from figs/E4/e4-04-fire.py, function straight; fig:fdr-straight -->
+<metadata id="m3-figure">{"name": "e4-04-a-straight-line-goes-wrong", "source": "figs/E4/e4-04-fire.py", "function": "straight", "labels": ["fig:fdr-straight"], "sha256": "ab8e400df68c5a8afe4c70caf9af767984419bb7e4a01894082692f3fc4fe8d0", "kind": "phase-map", "alt": "Depth downwards from 0 to 100 km against the temperature up to 2600 °C. A straight line of 25 °C for each km runs from 10 °C to 2510 °C. It crosses the start of melting at 53 km. A grey curve, the real one, follows it at first and then bends downwards, and it stays colder than the start of melting."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure e4-04-check-solid-or-melt from figs/E4/e4-04-opening.py, function check; no label -->
-<metadata id="m3-figure">{"name": "e4-04-check-solid-or-melt", "source": "figs/E4/e4-04-opening.py", "function": "check", "labels": [], "sha256": "728314d33152b1bb73e3c7585d49361f54c4b83dc23f483331ab109e85595f9e", "kind": "drawing", "alt": "A table of three invented materials. A: P waves go through, S waves stop, nothing else is known. B: both go through, nothing flowed during one day. C: both go through, its shape changes within thousands of years."}</metadata>
+<!-- figure e4-04-check-solid-or-melt from figs/E4/e4-04-opening.py, function check; fig:fdr-check-solid -->
+<metadata id="m3-figure">{"name": "e4-04-check-solid-or-melt", "source": "figs/E4/e4-04-opening.py", "function": "check", "labels": ["fig:fdr-check-solid"], "sha256": "1dbbfbcbbdeb39a24c1257a15f532f0d3a5ee1fce5e6ca96838af7f9df5cb15a", "kind": "drawing", "alt": "A table of three invented materials. A: P waves go through, S waves stop, nothing else is known. B: both go through, nothing flowed during one day. C: both go through, its shape changes within thousands of years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

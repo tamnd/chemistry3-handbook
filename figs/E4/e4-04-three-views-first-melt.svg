@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.08pt" height="187.27pt" viewBox="0 0 356.08 187.27">
-<!-- figure e4-04-three-views-first-melt from figs/E4/e4-04-opening.py, function views; no label -->
-<metadata id="m3-figure">{"name": "e4-04-three-views-first-melt", "source": "figs/E4/e4-04-opening.py", "function": "views", "labels": [], "sha256": "728314d33152b1bb73e3c7585d49361f54c4b83dc23f483331ab109e85595f9e", "kind": "drawing", "alt": "Three views. Left, what you see: a dark stone with green grains. In the middle, under the microscope: green and brown crystals with orange melt in the corners between them. Right, what we write: a lever with the rock at its pivot, crystals and melt at its ends, and F is the arm to the crystals divided by the whole length."}</metadata>
+<!-- figure e4-04-three-views-first-melt from figs/E4/e4-04-opening.py, function views; fig:fdr-three-views -->
+<metadata id="m3-figure">{"name": "e4-04-three-views-first-melt", "source": "figs/E4/e4-04-opening.py", "function": "views", "labels": ["fig:fdr-three-views"], "sha256": "1dbbfbcbbdeb39a24c1257a15f532f0d3a5ee1fce5e6ca96838af7f9df5cb15a", "kind": "drawing", "alt": "Three views. Left, what you see: a dark stone with green grains. In the middle, under the microscope: green and brown crystals with orange melt in the corners between them. Right, what we write: a lever with the rock at its pivot, crystals and melt at its ends, and F is the arm to the crystals divided by the whole length."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

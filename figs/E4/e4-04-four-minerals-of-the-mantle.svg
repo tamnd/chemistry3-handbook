@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.23pt" height="169.27pt" viewBox="0 0 376.23 169.27">
-<!-- figure e4-04-four-minerals-of-the-mantle from figs/E4/e4-04-opening.py, function minerals; no label -->
-<metadata id="m3-figure">{"name": "e4-04-four-minerals-of-the-mantle", "source": "figs/E4/e4-04-opening.py", "function": "minerals", "labels": [], "sha256": "728314d33152b1bb73e3c7585d49361f54c4b83dc23f483331ab109e85595f9e", "kind": "graph", "alt": "Bars from 0 to 100 percent of the rock. Olivine 40 to 90, our example 57. Pyroxene without calcium 5 to 55, example 28. Pyroxene with calcium 5 to 55, example 15. The fourth is one mineral with aluminium, plagioclase, spinel or garnet, and it is small."}</metadata>
+<!-- figure e4-04-four-minerals-of-the-mantle from figs/E4/e4-04-opening.py, function minerals; fig:fdr-minerals -->
+<metadata id="m3-figure">{"name": "e4-04-four-minerals-of-the-mantle", "source": "figs/E4/e4-04-opening.py", "function": "minerals", "labels": ["fig:fdr-minerals"], "sha256": "1dbbfbcbbdeb39a24c1257a15f532f0d3a5ee1fce5e6ca96838af7f9df5cb15a", "kind": "graph", "alt": "Bars from 0 to 100 percent of the rock. Olivine 40 to 90, our example 57. Pyroxene without calcium 5 to 55, example 28. Pyroxene with calcium 5 to 55, example 15. The fourth is one mineral with aluminium, plagioclase, spinel or garnet, and it is small."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

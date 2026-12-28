@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
-<!-- figure e4-04-salt-leaves-first from figs/E4/e4-04-drops.py, function salt_ice; no label -->
-<metadata id="m3-figure">{"name": "e4-04-salt-leaves-first", "source": "figs/E4/e4-04-drops.py", "function": "salt_ice", "labels": [], "sha256": "57255315ab6d08998044981cca69d6864c37251de8795954bd40d342527d73c9", "kind": "drawing", "alt": "Three moments of a block of coloured frozen salt water in a paper filter above a cup. First, dark brine sits between the crystals, and dark drops fall. Then the drops are paler. At the end the ice that stays is nearly without colour, and so are the drops."}</metadata>
+<!-- figure e4-04-salt-leaves-first from figs/E4/e4-04-drops.py, function salt_ice; fig:fdr-salt-ice -->
+<metadata id="m3-figure">{"name": "e4-04-salt-leaves-first", "source": "figs/E4/e4-04-drops.py", "function": "salt_ice", "labels": ["fig:fdr-salt-ice"], "sha256": "6efc1f168a543c7344172e4d6de13a0fe0fd46c9bfb51fc664c45958546c7f7b", "kind": "drawing", "alt": "Three moments of a block of coloured frozen salt water in a paper filter above a cup. First, dark brine sits between the crystals, and dark drops fall. Then the drops are paler. At the end the ice that stays is nearly without colour, and so are the drops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

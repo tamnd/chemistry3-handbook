@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.79pt" height="180.07pt" viewBox="0 0 377.79 180.07">
-<!-- figure e4-04-error-a-lake-below from figs/E4/e4-04-closing.py, function lake; no label -->
-<metadata id="m3-figure">{"name": "e4-04-error-a-lake-below", "source": "figs/E4/e4-04-closing.py", "function": "lake", "labels": [], "sha256": "cf37b6b429efe2e7c4a53ae32f9411d954446618e152e98c5a984918f5c86a5f", "kind": "drawing", "alt": "Two pictures. Left, the picture in our heads: a thin crust above an orange lake, with a cross through it. Right, better: a wall of green crystals that touch each other, with thin orange films only in the corners between them, a few percent melt."}</metadata>
+<!-- figure e4-04-error-a-lake-below from figs/E4/e4-04-closing.py, function lake; fig:fdr-error-lake -->
+<metadata id="m3-figure">{"name": "e4-04-error-a-lake-below", "source": "figs/E4/e4-04-closing.py", "function": "lake", "labels": ["fig:fdr-error-lake"], "sha256": "138f34df32bdaf98cb6601c11a39596d1a39c725e325ac41e883ead11589ccaa", "kind": "drawing", "alt": "Two pictures. Left, the picture in our heads: a thin crust above an orange lake, with a cross through it. Right, better: a wall of green crystals that touch each other, with thin orange films only in the corners between them, a few percent melt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

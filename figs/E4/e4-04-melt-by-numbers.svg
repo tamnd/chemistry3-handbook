@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
-<!-- figure e4-04-melt-by-numbers from figs/E4/e4-04-map.py, function numbers; no label -->
-<metadata id="m3-figure">{"name": "e4-04-melt-by-numbers", "source": "figs/E4/e4-04-map.py", "function": "numbers", "labels": [], "sha256": "2f841bbc045f01d5c3d4644638486351fd3730c7eb3bf1dd98101f3b69ca45fe", "kind": "drawing", "alt": "A table for a rock with 20 percent of anorthite. At 1337 degrees the share of melt is 0.56, with 35.8 percent of anorthite. At 1345 degrees 0.64 and 31.5. At 1350 degrees 0.69 and 28.9. At 1360 degrees 0.86 and 23.3. At 1366 degrees 1.00 and 20.0, and no crystals are left."}</metadata>
+<!-- figure e4-04-melt-by-numbers from figs/E4/e4-04-map.py, function numbers; fig:fdr-numbers -->
+<metadata id="m3-figure">{"name": "e4-04-melt-by-numbers", "source": "figs/E4/e4-04-map.py", "function": "numbers", "labels": ["fig:fdr-numbers"], "sha256": "c74ea1e24cf576c0f50e2ee310ac81c3736e6199c17c196479b157eeb08136be", "kind": "drawing", "alt": "A table for a rock with 20 percent of anorthite. At 1337 degrees the share of melt is 0.56, with 35.8 percent of anorthite. At 1345 degrees 0.64 and 31.5. At 1350 degrees 0.69 and 28.9. At 1360 degrees 0.86 and 23.3. At 1366 degrees 1.00 and 20.0, and no crystals are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

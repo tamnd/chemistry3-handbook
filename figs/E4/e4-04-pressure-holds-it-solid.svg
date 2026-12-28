@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
-<!-- figure e4-04-pressure-holds-it-solid from figs/E4/e4-04-fire.py, function holds; no label -->
-<metadata id="m3-figure">{"name": "e4-04-pressure-holds-it-solid", "source": "figs/E4/e4-04-fire.py", "function": "holds", "labels": [], "sha256": "bd53b1734e7a91e58509591c70bdf795af1b14bbe719ffc83b95e5a83cbf8347", "kind": "phase-map", "alt": "Depth downwards from 0 to 120 km against the temperature. The start of melting goes from 1121 °C at the top to about 1560 °C at 120 km. The way of a rising rock is steeper: 1410 °C at 120 km. The two lines cross at about 67 km and 1383 °C, and there melting begins. Above it the way is dashed: if it did not melt."}</metadata>
+<!-- figure e4-04-pressure-holds-it-solid from figs/E4/e4-04-fire.py, function holds; fig:fdr-pressure -->
+<metadata id="m3-figure">{"name": "e4-04-pressure-holds-it-solid", "source": "figs/E4/e4-04-fire.py", "function": "holds", "labels": ["fig:fdr-pressure"], "sha256": "ab8e400df68c5a8afe4c70caf9af767984419bb7e4a01894082692f3fc4fe8d0", "kind": "phase-map", "alt": "Depth downwards from 0 to 120 km against the temperature. The start of melting goes from 1121 °C at the top to about 1560 °C at 120 km. The way of a rising rock is steeper: 1410 °C at 120 km. The two lines cross at about 67 km and 1383 °C, and there melting begins. Above it the way is dashed: if it did not melt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

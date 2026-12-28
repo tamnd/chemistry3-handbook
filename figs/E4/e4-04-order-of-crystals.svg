@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.67pt" viewBox="0 0 378.1 237.67">
-<!-- figure e4-04-order-of-crystals from figs/E4/e4-04-leave.py, function order; no label -->
-<metadata id="m3-figure">{"name": "e4-04-order-of-crystals", "source": "figs/E4/e4-04-leave.py", "function": "order", "labels": [], "sha256": "153025ea56980e35285aedfce378fc8ea2e88f1dff7decc8395022a54bf92dca", "kind": "drawing", "alt": "Bowen's row, from hot at the top to cooler at the bottom. On the left four boxes, one below the other: olivine, pyroxene, amphibole, dark mica. On the right one long bar that changes its shade: plagioclase, at first with much calcium, at the end with much sodium. Both lead to three boxes in one line: potassium feldspar, pale mica, quartz."}</metadata>
+<!-- figure e4-04-order-of-crystals from figs/E4/e4-04-leave.py, function order; fig:fdr-order -->
+<metadata id="m3-figure">{"name": "e4-04-order-of-crystals", "source": "figs/E4/e4-04-leave.py", "function": "order", "labels": ["fig:fdr-order"], "sha256": "f7ae411a07204d27311c3c5aaf92372115b137c7a47dc4ac9b4984374fc27041", "kind": "drawing", "alt": "Bowen's row, from hot at the top to cooler at the bottom. On the left four boxes, one below the other: olivine, pyroxene, amphibole, dark mica. On the right one long bar that changes its shade: plagioclase, at first with much calcium, at the end with much sodium. Both lead to three boxes in one line: potassium feldspar, pale mica, quartz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
