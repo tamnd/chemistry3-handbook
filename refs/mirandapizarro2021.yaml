@@ -1,0 +1,15 @@
+key: mirandapizarro2021
+type: article
+authors: ["Miranda-Pizarro, Juan", "Luo, Zhongwen", "Moreno, Juan J.", "Dickie, Diane A.", "Campos, Jesús", "Gunnoe, T. Brent"]
+title: "Reductive C-C Coupling from Molecular Au(I) Hydrocarbyl Complexes: A Mechanistic Study"
+journal: "Journal of the American Chemical Society"
+volume: "143"
+number: "6"
+pages: "2509-2522"
+year: 2021
+doi: 10.1021/jacs.0c11296
+accessed: 2026-12-28
+open: true
+note: "Read in part in Europe PMC (PMC8479859), under CC BY 4.0."
+uses:
+  I3/07: "Methyl groups that change places between two gold atoms before ethane leaves."

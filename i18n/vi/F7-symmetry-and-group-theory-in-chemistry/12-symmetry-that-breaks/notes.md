@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F7-symmetry-and-group-theory-in-chemistry/12-symmetry-that-breaks/notes.md
-source_hash: 00efe900
+source_hash: cf04f29e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -9,11 +9,11 @@ reviewed_by: ""
 ## Dành cho thầy cô
 
 ::: note {for=teachers}
-Hãy bắt đầu với cây bút chì. Hãy hỏi trước khi đổ, nó biết gì về hướng. Rồi hỏi sau khi nó đổ, các quy tắc có thay đổi không. Cả lớp sẽ cần câu trả lời này trong bài tập khó cuối cùng (@exr:brk-pencil-and-its-ring).
+Hãy bắt đầu với cây bút chì. Hãy hỏi cả lớp: trước khi đổ, nó biết gì về hướng? Rồi hỏi tiếp: sau khi nó đổ, các quy tắc có thay đổi không? Cả lớp sẽ cần câu trả lời này trong bài tập khó cuối cùng (@exr:brk-pencil-and-its-ring).
 
 Chương có hai nửa, và nửa đầu có thể đứng một mình. Nó chỉ dùng cái bảng và cây bút chì: gạch bỏ, chép lại, tách ra. Hãy để mỗi nhóm học sinh làm một hàng của @sec:brk-table cho một nhóm đối xứng, rồi so với cột in sẵn.
 
-Trong nửa sau, chỗ khó là chữ *độ dốc*. Hãy vẽ hai đường cắt nhau trước (@fig:brk-slope), rồi mới thêm lò xo. Phần được lợi đến từ góc nhọn. Một chỗ phẳng thì không cho gì ở bước đầu tiên.
+Trong nửa sau, chỗ khó là chữ *độ dốc*. Hãy vẽ hai đường cắt nhau trước (@fig:brk-slope), rồi mới thêm lò xo. Phần được lợi đến từ đỉnh nhọn. Một chỗ phẳng thì không cho gì ở bước đầu tiên.
 
 Chỗ khó thứ hai là lời khẳng định rằng định lí đoán trước một hình bát diện dài. Không phải vậy. Hãy để bảng các câu hỏi ở @sec:brk-not-say trên bảng lớp trong khi xem các tinh thể.
 
@@ -23,7 +23,7 @@ Nếu ít thời gian, hãy bỏ Mục 5. Bài thực hành @lab:brk-soft-octahe
 ## Các con số từ đâu ra
 
 - *Các hàng, cột và tích.* Một chương trình tính mọi cột của bảng, mọi tích và các dao động của những phân tử đã bị thay nguyên tử. Nó dùng các bảng trong `data/F7/character-tables`.
-- *Khoảng cách trong tinh thể.* Chúng tôi tính chúng từ bảy bản ghi của một cơ sở dữ liệu mở, với ô mạng và chỗ của các nguyên tử (`data/F7/six-distances`). Chúng tôi đọc các bản ghi chứ không đọc các bài báo đứng sau chúng. Hai bản ghi có từ những năm 1960 và không cho độ không chắc chắn. Các tinh thể được đo ở những nhiệt độ khác nhau.
+- *Khoảng cách trong tinh thể.* Chúng tôi tính chúng từ bảy bản ghi của một cơ sở dữ liệu mở, với ô mạng và chỗ của các nguyên tử (`data/F7/six-distances`). Chúng tôi đọc các bản ghi chứ không đọc các bài báo đứng sau chúng. Hai bản ghi có từ những năm 1960 và không ghi độ không đảm bảo. Các tinh thể được đo ở những nhiệt độ khác nhau.
 - *Các dao động của chloromethane* lấy từ một cơ sở dữ liệu [@cccbdbchloromethane2022], và của methane cũng từ cơ sở dữ liệu ấy [@cccbdbfundamentals2022].
 - *Định lí.* Lời phát biểu cũ, độ lớn của hiệu ứng trong $\mathrm{t_{2g}}$, các tinh thể difluoride và lời cảnh báo về loại thứ hai lấy từ mục đầu của một bài giảng [@ceulemans2023]. Việc có một chứng minh chung được kể trong một bài báo năm 1997 [@tscheuschner1997].
 - *Barium titanate và $\ce{C4H4}$.* Các cạnh của ô mạng, nhiệt độ và hình dạng của cái vòng lấy từ các trang bách khoa [@wikipediabariumtitanate2026; @wikipediacyclobutadiene2026].

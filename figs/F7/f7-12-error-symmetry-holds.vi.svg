@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure f7-12-error-symmetry-holds from figs/F7/f7-12-error-symmetry-holds.py, function holds; fig:brk-error-holds -->
-<metadata id="m3-figure">{"name": "f7-12-error-symmetry-holds", "source": "figs/F7/f7-12-error-symmetry-holds.py", "function": "holds", "labels": ["fig:brk-error-holds"], "sha256": "8c343a8964c0e93811f3f30e938a3dd23ada22c288bfef8fd89d2acfabe6ce0d", "kind": "graph", "sidecar": "5e636f7f031babf4f810abfd2b8c64619f1a9d8940bd05b63b7d857a6f113c6a", "alt": "Left, with a cross: an octahedron, and arrows from all sides that press on it, with the words: symmetry holds it. Right, with a hook: an energy over a shift q. One curve has a valley in the middle and the other a top. Both are the same on the left and on the right side."}</metadata>
+<metadata id="m3-figure">{"name": "f7-12-error-symmetry-holds", "source": "figs/F7/f7-12-error-symmetry-holds.py", "function": "holds", "labels": ["fig:brk-error-holds"], "sha256": "8c343a8964c0e93811f3f30e938a3dd23ada22c288bfef8fd89d2acfabe6ce0d", "kind": "graph", "sidecar": "d88f56498b25a0d0ac1d2f373ae7c110a35a689909ad66f03c5b608fbc552ff9", "alt": "Left, with a cross: an octahedron, and arrows from all sides that press on it, with the words: symmetry holds it. Right, with a hook: an energy over a shift q. One curve has a valley in the middle and the other a top. Both are the same on the left and on the right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,2 @@
+- Fixed: I3 Chapter 9, after the second reading. The story of the labelled magnesium now tells that a second sort of the metal did show exchange in 1957. Problem and solution follow it. The solution on better labels says correctly which label becomes wrong when more solvent is added. The table of constants and the moving figure say that they speak of bromides.
+- Fixed: O3 Chapter 9 said that the choice of the rhodium catalysts never turns round at a pressure that one can reach. The review that it cites reports that this has been seen.

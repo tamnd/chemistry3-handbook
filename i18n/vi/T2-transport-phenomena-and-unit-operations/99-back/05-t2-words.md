@@ -33,7 +33,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và chỗ giải thích từ
 
 | Từ | Nghĩa của nó | Đọc ở | Tiếng Anh |
 | :------------------ | :-------------------------------------- | :--------------- | :-------------- |
-| mật độ dòng nhiệt | số J đi qua một mét vuông trong một giây | @law:cdc-fourier | heat flux |
+| mật độ dòng nhiệt | số jun đi qua một mét vuông trong một giây | @law:cdc-fourier | heat flux |
 | độ dẫn nhiệt | một vật liệu cho nhiệt đi qua dễ đến đâu | @law:cdc-fourier | thermal conductivity |
 | nhiệt trở | bề dày chia cho độ dẫn nhiệt | @def:cdc-thermal-resistance | thermal resistance |
 | hệ số khuếch tán nhiệt | một thay đổi nhiệt độ đi vào trong một vật nhanh đến đâu | @def:cdc-thermal-diffusivity | thermal diffusivity |

@@ -99,7 +99,7 @@ Bekkedahl saw all of this in one substance. Rubber at 0 °C needed about ten day
 Rubber without crystals has a density of 0.9217 g/cm³ at 0 °C. In ten days at this temperature its volume gets smaller by 2.65 percent. What is the density then?
 
 The mass does not change, and the volume is $1 - 0.0265 = 0.9735$ of the old one. So
-$$ \rho = \frac{0.9217}{0.9735} = 0.947\ \mathrm{g/cm^3}. $$
+$$ \rho = \frac{\qty{0.9217}{}}{\qty{0.9735}{}} = \qty{0.947}{g/cm^3}. $$
 
 A change of 2.65 percent sounds small. For ten litres of rubber it is more than a quarter of a litre, and the soft lump has become stiff.
 :::

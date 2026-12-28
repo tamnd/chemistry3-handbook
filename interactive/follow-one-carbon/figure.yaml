@@ -28,7 +28,7 @@ readout:
     unit: ""
     digits: 0
   - key: round
-    label: {en: "Round of the ring", vi: "Vòng thứ"}
+    label: {en: "Round of the ring", vi: "Lượt quanh vòng"}
     unit: ""
     digits: 0
 say:

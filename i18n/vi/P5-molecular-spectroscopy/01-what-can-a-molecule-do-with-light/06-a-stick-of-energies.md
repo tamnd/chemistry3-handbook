@@ -23,7 +23,7 @@ Bạn cần khoảng 40 phút, một cái bàn và một máy tính bỏ túi.
 **Trên bàn.**
 
 - Hai tờ giấy khổ A4, một cây bút chì và một cây thước 30 cm.
-- Một máy tính bỏ túi có phím lôgarit.
+- Một máy tính bỏ túi có phím logarit.
 
 ::: safety {ghs=none}
 

@@ -1,0 +1,12 @@
+key: ilpihydride
+type: web
+authors: [Rob Toreki]
+title: "Transition metal hydrides, in the Organometallic HyperTextbook"
+publisher: Interactive Learning Paradigms
+year: 2026
+url: https://www.ilpi.com/organomet/hydride.html
+accessed: 2026-12-28
+open: true
+note: "The year is the year of reading."
+uses:
+  I3/05: "The range of the shifts of hydrogen on a metal, the bands, and that X-rays show the bond too short."

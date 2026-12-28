@@ -1,0 +1,12 @@
+key: halpern1986
+type: article
+authors: [Jack Halpern]
+title: "Free radical mechanisms in organometallic and bioorganometallic chemistry"
+journal: Pure and Applied Chemistry
+volume: 58
+pages: "575-584"
+year: 1986
+open: true
+note: "Read on the pages of the German National Library, https://d-nb.info/1377542483/34."
+uses:
+  I3/05: "Bonds between cobalt and carbon in relatives of coenzyme B12, 17 to 25 kcal/mol."

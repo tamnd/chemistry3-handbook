@@ -1,0 +1,12 @@
+key: haynesectoc3
+type: web
+authors: ["Haynes, Anthony", "Gonsalvi, Luca", "Evans, Douglas", "Sunley, Glenn J."]
+title: "Oxidative Addition of Methyl Iodide to [RhI(CO){Ph2PCH2P(S)Ph2}]"
+publisher: "electronic poster, article 037 of the conference ECTOC-3, University of Sheffield"
+year: 2026
+url: http://www.tony-haynes.staff.shef.ac.uk/research/ectoc3/kindata.html
+accessed: 2026-12-28
+open: true
+note: "The pages name no year; 2026 is the year of our reading. All pages were read. The page Kinetic Data prints the slope of its line as 1.1 x 10-4 per mol/L and second and the words ca. 40 times larger; its own barrier gives 8.7 x 10-4 and its graph about 1.1 x 10-3."
+uses:
+  I3/07: "Two barriers, a rate law, a graph with six points, the words about 40 times, and a slope that does not fit them."

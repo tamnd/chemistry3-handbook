@@ -2,13 +2,13 @@
 title: Tin that falls apart
 ---
 
-In 1851 a chemist looked at the pipes of an organ in the castle of Moritzburg in Saxony. The tin had small blisters, and flakes came off. Nobody had touched the pipes with an acid. They had only stood in the cold. His paper was the first in a chemical journal about what we call *tin pest* [@wikipediatinpest2026].
+In 1851 a chemist looked at the pipes of an organ in the castle of Moritzburg. The tin had small blisters, and flakes came off. Nobody had touched the pipes with an acid. They had only stood in the cold. His paper was the first in a chemical journal about what we call *tin pest* [@wikipediatinpest2026].
 
 Volume I1 tells how the powder comes and why a coat of tin on electric parts can do the same (@sec:sil-two-tins). Here you have three new tools: the cell, the two kinds of change, and the seed. So we ask three new questions. What does the net do? Why is there nothing to see for so long? And which of the stories about tin are true?
 
 ## A pipe that needs a quarter more room {#sec:flp-more-room}
 
-Put the two cells side by side. White tin has the shape of a flat box, 583.1 pm wide and 318.1 pm high, with four atoms [@cod9008568]. Grey tin is the cube of diamond with an edge of 649.1 pm and eight atoms [@cod9012005]. You can cut the same net into a slimmer cell with four atoms. Its side is $649.1/\sqrt{2} = 459.0$ pm.
+Put the two cells side by side. White tin has the shape of a flat box, 583.1 pm wide and 318.1 pm high, with four atoms [@cod9012005]. Grey tin is the cube of diamond with an edge of 649.1 pm and eight atoms [@cod9008568]. You can cut the same net into a slimmer cell with four atoms. Its side is $649.1/\sqrt{2} = 459.0$ pm.
 
 ::: figure fig:flp-two-tins {fig=m2-14-white-and-grey-tin width=1}
 Both cells at one scale. The green lines join each atom to its four nearest ones, at 302 pm in white tin and at 281 pm in grey. The two cubes show the room that one atom has.

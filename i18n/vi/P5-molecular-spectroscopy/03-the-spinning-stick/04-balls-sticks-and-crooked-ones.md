@@ -38,7 +38,7 @@ Một phân tử không thẳng mà có trục bậc ba hoặc bậc cao hơn th
 Năng lượng của một vật đang quay gồm ba phần, mỗi trục một phần: $L_a^2/2I_a + L_b^2/2I_b + L_c^2/2I_c$. Với một con quay, chỉ cần hai dòng là sắp xếp xong.
 
 ::: derivation der:rgd-top-levels (Các mức của một con quay đối xứng)
-Gọi trục đặc biệt là $c$, và cho hai trục kia moment $I_b$. Khi ấy
+Gọi trục đặc biệt là $c$, còn hai trục kia có moment $I_b$. Khi ấy
 $$ E = \frac{L_a^2 + L_b^2}{2I_b} + \frac{L_c^2}{2I_c} = \frac{L^2 - L_c^2}{2I_b} + \frac{L_c^2}{2I_c}. $$
 Độ dài của moment động lượng thì chúng ta đã biết từ Q1, $L^2 = \hbar^2J(J+1)$. Phần của nó dọc theo trục của *phân tử* cũng phải là một số nguyên gói, vì sóng phải khép kín sau một vòng quanh trục này. Chúng ta gọi số ấy là $K$, vậy $L_c = K\hbar$. Phần không thể dài hơn toàn thể, nên $K$ chạy từ $-J$ đến $J$. Chia cho $hc$:
 $$ \tilde F(J,K) = \tilde B\,J(J+1) + (\tilde C - \tilde B)\,K^2 . $$ {#eq:rgd-top}
@@ -49,7 +49,7 @@ Vậy $J$ nói phân tử quay nhiều đến đâu, còn $K$ nói bao nhiêu ph
 Với ammonia, $\tilde B$ = 9,947 và $\tilde C$ = 6,228 cm⁻¹ [@jplcatalog2026]. Ammonia là một con quay dẹt, có ba nguyên tử hydrogen nằm xa trục. Vì vậy xoay nó khó hơn lộn nhào nó, $\tilde C$ nhỏ hơn $\tilde B$, và một mức có $K$ lớn thì nằm thấp hơn (@fig:rgd-ammonia-levels). Với một con quay dài như $\ce{CH3Cl}$ thì ngược lại.
 
 ::: figure fig:rgd-ammonia-levels {fig=p5-03-top-with-two-numbers width=1}
-Các mức của ammonia đến $J$ = 3, mỗi $K$ một cột. Các mũi tên là các vạch: chúng đi lên trong một cột và không bao giờ sang cột khác. Mọi mũi tên có cùng $J$ thì dài bằng nhau. Tính bằng @eq:rgd-top cho một phân tử cứng. Sự tách nhỏ do cái ô thì bỏ ra ngoài.
+Các mức của ammonia đến $J$ = 3, mỗi $K$ một cột. Các mũi tên là các vạch: chúng đi lên trong một cột và không bao giờ sang cột khác. Mọi mũi tên có cùng $J$ thì dài bằng nhau. Tính bằng @eq:rgd-top cho một phân tử cứng. Ở đây bỏ qua sự tách nhỏ do phân tử lộn ngược như cái ô.
 :::
 
 Ánh sáng nhìn thấy gì? Lưỡng cực của ammonia nằm *trên* trục. Hãy xoay phân tử quanh trục này, và lưỡng cực không nhúc nhích. Ánh sáng không có chỗ bám, nên nó không đổi được $K$. Nó đổi được $J$ một đơn vị. Đưa điều này vào @eq:rgd-top, và phần có $K$ biến mất:
@@ -88,13 +88,13 @@ Bốn hình dạng trông ra sao dưới sóng vô tuyến. Carbon monoxide có 
 
 Oxygen có hai nguyên tử giống nhau và không có lưỡng cực. Theo quy tắc thì nó phải im lặng. Nhưng sóng vô tuyến 60 GHz không đi xa được trong không khí, và chính oxygen lấy mất chúng. Các vệ tinh lợi dụng điều này: ở gần 60 GHz, chúng lắng nghe oxygen ở cao trên đầu chúng ta và biết được nhiệt độ ở đó [@wikipediaehf2026].
 
-Quy tắc có sai không? Không. Quy tắc nói về mặt *điện* của ánh sáng. Một phân tử oxygen có hai electron với spin song song (P1, và lí do thì ở Q1), nên nó là một nam châm nhỏ. Ánh sáng cũng có mặt từ, và mặt ấy bám được vào nam châm này. Nam châm có thể chỉ theo vài hướng khác nhau so với chuyển động quay của phân tử, với năng lượng hơi khác nhau. Những bước nhảy giữa chúng làm thành một nhóm vạch từ khoảng 54 đến 66 GHz và một vạch đứng riêng ở 118,75 GHz (@fig:rgd-oxygen) [@jplcatalog2026].
+Quy tắc có sai không? Không. Quy tắc nói về mặt *điện* của ánh sáng. Một phân tử oxygen có hai electron với spin song song (P1, và lí do thì ở Q1), nên nó là một nam châm nhỏ. Ánh sáng cũng có mặt từ, và mặt ấy bám được vào nam châm này. Nam châm có thể nằm theo vài hướng khác nhau so với chuyển động quay của phân tử, với năng lượng hơi khác nhau. Những bước nhảy giữa chúng làm thành một nhóm vạch từ khoảng 54 đến 66 GHz và một vạch đứng riêng ở 118,75 GHz (@fig:rgd-oxygen) [@jplcatalog2026].
 
 ::: figure fig:rgd-oxygen {fig=p5-03-oxygen-is-the-exception width=1}
 Các vạch từ của oxygen giữa 50 và 125 GHz. Vạch mạnh nhất có độ cao 1. Vị trí và độ mạnh lấy từ danh mục [@jplcatalog2026]. Vạch của một lưỡng cực điện sẽ mạnh hơn hàng nghìn lần.
 :::
 
-Trong tập này, quy tắc nào cũng có mấy chữ "chừng nào mà" ở bên trong. Nếu có một vạch đứng ở chỗ không được có vạch, hãy hỏi chữ nào của quy tắc đã không còn đúng. Các spin làm việc ấy ra sao là chuyện của P15.
+Trong tập này, quy tắc nào cũng có mấy chữ "chừng nào mà" ở bên trong. Nếu có một vạch đứng ở chỗ đáng lẽ không có vạch, hãy hỏi chữ nào của quy tắc đã không còn đúng. Các spin làm việc ấy ra sao là chuyện của P15.
 
 ::: check chk:rgd-shape-from-comb
 @fig:rgd-check-shape cho thấy ba phổ, K, L và M. Có bốn phân tử: $\ce{HCN}$, $\ce{CH4}$, $\ce{H2O}$ và $\ce{NH3}$.

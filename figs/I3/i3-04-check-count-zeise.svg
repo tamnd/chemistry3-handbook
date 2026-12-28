@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-04-check-count-zeise from figs/I3/i3-04-salt.py, function count; fig:hap-check-count -->
-<metadata id="m3-figure">{"name": "i3-04-check-count-zeise", "source": "figs/I3/i3-04-salt.py", "function": "count", "labels": ["fig:hap-check-count"], "sha256": "12a910f225d7604aff0748e09265ef95c3e9afe0c135973de44ca3f55b8b4dda", "kind": "drawing", "alt": "Two empty sheets for a count, with lines for the metal, the neighbours, bonds to metals, the charge and the total. Left for one platinum of the molecule with two, right for the ion with carbon monoxide."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-check-count-zeise", "source": "figs/I3/i3-04-salt.py", "function": "count", "labels": ["fig:hap-check-count"], "sha256": "bb96ae6e83bc76870f30ae0354d9d0271896a28a4d5ce6648fe5ef604d339e96", "kind": "drawing", "alt": "Two empty sheets for a count, with lines for the metal, the neighbours, bonds to metals, the charge and the total. Left for one platinum of the molecule with two, right for the ion with carbon monoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

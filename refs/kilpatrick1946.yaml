@@ -1,0 +1,14 @@
+key: kilpatrick1946
+type: article
+authors: [John E. Kilpatrick, Edward J. Prosen, Kenneth S. Pitzer, Frederick D. Rossini]
+title: "Heats, equilibrium constants, and free energies of formation of the monoolefin hydrocarbons"
+journal: "Journal of Research of the National Bureau of Standards"
+year: 1946
+volume: "36"
+pages: "559-612"
+url: https://nvlpubs.nist.gov/nistpubs/jres/36/jresv36n6p559_A1b.pdf
+accessed: 2026-12-28
+open: true
+note: "Research Paper RP1722. Tables 18, 24, 28 and 37 were read. The values for the hexenes were partly estimated by the authors."
+uses:
+  I3/08: "The free energies of formation of five hexenes as gases at 25 degrees, for the mixture at the end of a walk, and the heat and the entropy of two ethene that join."

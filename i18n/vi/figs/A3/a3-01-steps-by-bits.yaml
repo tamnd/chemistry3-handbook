@@ -1,0 +1,7 @@
+"Three graphs of the same wave between 0 and 2 volts. With 3 bits the converter gives a rough staircase with steps of 0.25 volts. With 6 bits the steps of 0.031 volts are small teeth. With 10 bits the staircase cannot be told from the wave.": "Ba đồ thị của cùng một làn sóng giữa 0 và 2 vôn. Với 3 bit, bộ số hoá cho một cầu thang thô có bậc 0,25 vôn. Với 6 bit, các bậc 0,031 vôn là những răng nhỏ. Với 10 bit, không phân biệt được cầu thang với làn sóng."
+"voltage, V": "điện áp, V"
+"time": "thời gian"
+"3 bits": "3 bit"
+"6 bits": "6 bit"
+"10 bits": "10 bit"
+"model": "mô hình"

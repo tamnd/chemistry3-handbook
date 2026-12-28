@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="169.27pt" viewBox="0 0 373.25 169.27">
 <!-- figure i3-04-flat-or-upright from figs/I3/i3-04-salt.py, function flat; fig:hap-flat-or-upright -->
-<metadata id="m3-figure">{"name": "i3-04-flat-or-upright", "source": "figs/I3/i3-04-salt.py", "function": "flat", "labels": ["fig:hap-flat-or-upright"], "sha256": "12a910f225d7604aff0748e09265ef95c3e9afe0c135973de44ca3f55b8b4dda", "kind": "molecule-3d", "alt": "Two drawings of platinum with three chlorides in a tinted plane. Left the two carbon atoms of ethene lie in the plane. Right one carbon atom stands above the plane and the other one below it."}</metadata>
+<metadata id="m3-figure">{"name": "i3-04-flat-or-upright", "source": "figs/I3/i3-04-salt.py", "function": "flat", "labels": ["fig:hap-flat-or-upright"], "sha256": "bb96ae6e83bc76870f30ae0354d9d0271896a28a4d5ce6648fe5ef604d339e96", "kind": "molecule-3d", "alt": "Two drawings of platinum with three chlorides in a tinted plane. Left the two carbon atoms of ethene lie in the plane. Right one carbon atom stands above the plane and the other one below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

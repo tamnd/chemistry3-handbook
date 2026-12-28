@@ -1,0 +1,12 @@
+key: watsonhydrogenation2013
+type: web
+authors: [Donald Watson]
+title: "Hydrogenation, slides of the course Chemistry 652"
+publisher: University of Delaware
+year: 2013
+url: http://www1.udel.edu/theopold/Hydrogenation.pdf
+accessed: 2026-12-28
+open: true
+note: "All rights reserved, so no picture is copied and only single numbers are cited. The slides give rate constants after papers of Halpern, Landis and others; the papers were not opened. The rate constants of the wheel with a charge are printed with an energy and an entropy of activation, and for the last step the two do not give the same number: 23 per second is printed, and the energy and the entropy give 44."
+uses:
+  I3/10: "Which species were seen and which not, the loss of a phosphine with the constant 0.0001 mol/L, the rate constants of six kinds of alkenes, the ratio 1.15 for heavy hydrogen, the turns in an hour, and the steps of the wheel with a charge."

@@ -1,1 +1,0 @@
-- Fixed: The kit page of Volume M1 says that nobody does the lab with rubber bands who lives with a person who has an allergy to latex, and its lists name the bowls, the books and the die.

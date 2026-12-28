@@ -1,0 +1,16 @@
+key: cascella2025
+type: article
+authors: [Michele Cascella, Sigbjørn Løland Bore, Odile Eisenstein]
+title: "The fellowship of the Grignard: 21st century computational tools for hundred-year-old chemistry"
+journal: "Chemical Science"
+year: 2025
+volume: "16"
+number: "19"
+pages: "8196-8216"
+doi: 10.1039/d5sc01078k
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12039541/
+accessed: 2026-12-28
+open: true
+note: "A review under the licence CC BY 3.0, read in part: the history, Table 1 with constants of the Schlenk equilibrium in three solvents, Table 2, the crystals and the closing pages. Table 1 prints the constant for R2Mg + MgX2 to 2 RMgX, the inverse of the constant of our chapter."
+uses:
+  I3/09: "The measured constants in ether, THF and dimethoxyethane, the crystals of two Grignard reagents, the sentence of Seyferth, and the story of Barbier and Grignard."

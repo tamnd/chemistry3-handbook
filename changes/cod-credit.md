@@ -1,2 +1,0 @@
-- Changed: Moving figures, structures and data that use the places of atoms from records of the Crystallography Open Database name the article and quote the terms of the record.
-- Added: The credits of A1, E1, F4, F7 and I2 say that these places come under the terms of their records and not under the licence of the book.

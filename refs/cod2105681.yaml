@@ -9,3 +9,4 @@ open: true
 note: "F m -3 m, a = 5.15463 Å, density 5.855 g/cm³. After N. Ishizawa and others, Acta Crystallographica Section B, 1999."
 uses:
   M2/10: "The cell of a cubic zirconia with yttria."
+  M2/11: "The edge of a cubic zirconia, for the length of a hop."
