@@ -76,7 +76,7 @@ The table shows our calculation for ideal films. Coats that one can buy reach an
 
 The silver is soft, and it tarnishes. So the film sits on a face *inside* the gap, where no hand and no rain reach it. On which of the two inner faces it sits makes no difference for the loss in winter: @eq:lum-gap-of-a-window stays the same when you exchange $\epsilon_1$ and $\epsilon_2$.
 
-Which window is best, then? This is no question until you name the job. For a cold house in the north the sun in winter is welcome, and the film should let its infrared in. For an office in a hot town it should keep the infrared of the sun out as well. Half of the heat of the sun is invisible, so one can throw it back and keep the daylight. The same silver does both jobs, with other layers around it.
+Which window is best, then? This is no question until you name the job. For a cold house in the north the sun in winter is welcome, and the film should let its infrared in. For an office in a hot town it should keep the infrared of the sun out as well. More than half of the energy of the sun comes as light that we do not see, most of it infrared. So one can throw it back and keep the daylight. The same silver does both jobs, with other layers around it.
 
 ::: check chk:lum-window
 1. Why does the film of silver not help against the heat that goes through the air?
