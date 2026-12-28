@@ -18,7 +18,7 @@ One of these pipes in three views: what you see from the street, what the molecu
 
 Look at the pipe in @fig:twn-three-views-steam. What goes through it is water. The neighbour buys no water. He buys the heat that it gives when it becomes liquid again.
 
-> **A page to read, not to try.** This chapter is about sums and maps, and one lab uses warm water from the tap. Some of the streams on the maps are dangerous. *Ammonia* burns the eyes and the lungs [@njammonia2016]. *Carbon dioxide* has no colour and no smell. It is heavier than air, gathers in cellars, tanks and pits, and people have died of it there [@hsecarbondioxide2026]. That is why a person who feels unwell in a cellar with fermenting wine or with gas bottles goes out at once, stays out and calls for help. No sum of this chapter is a design, and all clusters without a name are invented.
+> **A page to read, not to try.** This chapter is about sums and maps, and one lab uses warm water from the tap. Some of the streams on the maps are dangerous. *Ammonia* burns the eyes and the lungs [@njammonia2016], and *chlorine* burns the lungs and can kill [@njchlorine2015]. *Sulfur dioxide* makes breathing hard [@epaso22026]. *Carbon dioxide* has no colour and no smell. It is heavier than air, gathers in cellars, tanks and pits, and people have died of it there [@hsecarbondioxide2026]. That is why a person who feels unwell in a cellar with fermenting wine or with gas bottles goes out at once, stays out and calls for help. No sum of this chapter is a design, and all clusters without a name are invented.
 
 ## Goals
 
