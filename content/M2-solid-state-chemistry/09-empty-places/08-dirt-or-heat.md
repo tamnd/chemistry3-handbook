@@ -11,7 +11,7 @@ title: Dirt or heat
 You need a print of @fig:vac-lab-sheet. Its upright axis goes in powers of ten. Halfway between $10^{-6}$ and $10^{-4}$ lies $10^{-5}$.
 
 1. Compute $1000/T$ for 800, 600, 500 and 298 K.
-2. Compute the share of empty places for these temperatures with $x_\mathrm{v} = 22.2 \times \mathrm{e}^{-12300/T}$, with $T$ in kelvin. This is @eq:vac-share with the numbers of salt. Look up the logarithm to the base ten, and draw the points.
+2. Compute the share of empty places for these temperatures with $x_\mathrm{v} = 22.2 \times \mathrm{e}^{-12300/T}$, with $T$ in kelvin. This is @eq:vac-share with the numbers of sodium chloride. Look up the logarithm to the base ten, and draw the points.
 3. Lay the ruler along the points. Is it one straight line?
 4. Draw a level line for 1 foreign ion in a million, one for 10 and one for 100.
 5. Where do they cross your line? Read $1000/T$ there, and compute the three temperatures.
