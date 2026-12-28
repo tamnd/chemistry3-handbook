@@ -5,7 +5,7 @@ description: >-
 slug: environmental-chemistry
 level: undergraduate
 year: 2
-budget: 440                      # bản kế hoạch đếm được 584; Chương 1 và Chương 4 được làm và đếm trước (docs/plan/volumes/E2.md, Section 2.3)
+budget: 763                      # đếm trong bản thảo của cả tập (bản kế hoạch, Section 2.3): các chương 654, phần đầu và phần cuối 38, bảng tra 1, lời giải 70
 prerequisites: [P2]
 math3: []
 phys3: []
@@ -29,6 +29,6 @@ chapters:
   - 13-measuring-a-trace
   - 14-risk-and-decision
 source: content/E2-environmental-chemistry/volume.yaml
-source_hash: de77ddb0
+source_hash: 2bdd6a5f
 translator: agent:vi-2026-12
 reviewed_by: ""
