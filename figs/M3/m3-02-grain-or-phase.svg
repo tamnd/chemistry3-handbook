@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m3-02-grain-or-phase from figs/M3/m3-02-grain-or-phase.py, function draw; fig:spo-grain-or-phase -->
-<metadata id="m3-figure">{"name": "m3-02-grain-or-phase", "source": "figs/M3/m3-02-grain-or-phase.py", "function": "draw", "labels": ["fig:spo-grain-or-phase"], "sha256": "0b6abf08f71f20c9f59b6ba73b2b372f2485a3fa939b2f8379f859f53374af3b", "kind": "drawing", "alt": "The same solid twice. On the left each of its sixteen patches has thin lines in its own direction and a shade of grey. On the right the same patches have only two colours, grey for eleven of them and orange for five."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-grain-or-phase", "source": "figs/M3/m3-02-grain-or-phase.py", "function": "draw", "labels": ["fig:spo-grain-or-phase"], "sha256": "5b1bf22f832fe3cd77b61347fc46333b4a0034a60ab5c226aa847efc85987cf9", "kind": "drawing", "alt": "The same solid twice. On the left each of its sixteen patches has thin lines in its own direction and a shade of grey. On the right the same patches have only two colours, grey for eleven of them and orange for five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

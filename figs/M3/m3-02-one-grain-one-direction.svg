@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure m3-02-one-grain-one-direction from figs/M3/m3-02-one-grain-one-direction.py, function draw; fig:spo-one-grain-one-direction -->
-<metadata id="m3-figure">{"name": "m3-02-one-grain-one-direction", "source": "figs/M3/m3-02-one-grain-one-direction.py", "function": "draw", "labels": ["fig:spo-one-grain-one-direction"], "sha256": "d88197c785e0e950e7403e7413e35ecdb2cc2e1d64f8d42396ff915482f21fb8", "kind": "drawing", "alt": "Three grains side by side with thin lines for the rows of atoms. In each grain stands the cube of iron with nine atoms. It is the same cube, turned in another way in each grain."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-one-grain-one-direction", "source": "figs/M3/m3-02-one-grain-one-direction.py", "function": "draw", "labels": ["fig:spo-one-grain-one-direction"], "sha256": "6771173d2c7882b5c26d5c8e1828f43b51ac30aeb49db9d455ed6c31c42f8ae7", "kind": "drawing", "alt": "Three grains side by side with thin lines for the rows of atoms. In each grain stands the cube of iron with nine atoms. It is the same cube, turned in another way in each grain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

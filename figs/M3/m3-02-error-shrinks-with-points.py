@@ -23,5 +23,8 @@ def draw(c):
     for n, name in ((100, "100 points: 4.5"), (400, "400 points: 2.2")):
         p = at(n, s(n))
         mark(c, *p, r=0.09)
-        words(c, p[0] + 0.1, p[1] + 0.4, name, pos="right")
+        if n == 100:
+            words(c, p[0] - 0.15, p[1] - 0.4, name, pos="left")
+        else:
+            words(c, p[0] + 0.1, p[1] + 0.4, name, pos="right")
     says(c, 13.35, 0.2, "computed for a share of 28 percent")

@@ -24,7 +24,7 @@ One solid, coloured in two ways. On the left each direction has its own shade, a
 So there are two sorts of borders. Between two grains of one phase only the direction changes. Between two phases the atoms, the cell and the properties change.
 
 | Piece | Phases | Grains |
-| ---------------------------- | --: | :-- |
+| ------------------------------ | --------: | :------------------------ |
 | a crystal of silicon for chips | 1 | 1 |
 | the spoon of plain iron | 1 | tens of millions |
 | window glass | 1 | 0 |

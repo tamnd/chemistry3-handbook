@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure m3-02-border-with-atoms from figs/M3/m3-02-border-with-atoms.py, function draw; fig:spo-border-with-atoms -->
-<metadata id="m3-figure">{"name": "m3-02-border-with-atoms", "source": "figs/M3/m3-02-border-with-atoms.py", "function": "draw", "labels": ["fig:spo-border-with-atoms"], "sha256": "9581bcc5bcc35acfd8b7904d5bbf312cabe23edbf6fb94c9d235da85d2655a7a", "kind": "drawing", "alt": "Balls in close rows fill a field. On the left the rows rise to the right, on the right they fall. Along a line in the middle the rows do not fit, and the balls there are orange, with small gaps between them."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-border-with-atoms", "source": "figs/M3/m3-02-border-with-atoms.py", "function": "draw", "labels": ["fig:spo-border-with-atoms"], "sha256": "c4da77ee7e9f8d76357133e50e1c1d04ac924fe91c7a972cfc1c45ead0239454", "kind": "drawing", "alt": "Balls in close rows fill a field. On the left the rows rise to the right, on the right they fall. Along a line in the middle the rows do not fit, and the balls there are orange, with small gaps between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

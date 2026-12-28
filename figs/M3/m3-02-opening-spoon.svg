@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure m3-02-opening-spoon from figs/M3/m3-02-opening-spoon.py, function draw; fig:spo-opening-spoon -->
-<metadata id="m3-figure">{"name": "m3-02-opening-spoon", "source": "figs/M3/m3-02-opening-spoon.py", "function": "draw", "labels": ["fig:spo-opening-spoon"], "sha256": "c9a8c9feeea8c10092625c05dc2ffa063971f449d56d365eb346dcada8a990b5", "kind": "drawing", "alt": "A steel spoon with ten small windows below it, from 10 cm to 0.1 nm wide. The first is open and shows the spoon, and nine have a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-opening-spoon", "source": "figs/M3/m3-02-opening-spoon.py", "function": "draw", "labels": ["fig:spo-opening-spoon"], "sha256": "235c74b6fdd5d42773128e16c3c672236877892352b83ae6b91064c795065e81", "kind": "drawing", "alt": "A steel spoon with ten small windows below it, from 10 cm to 0.1 nm wide. The first is open and shows the spoon, and nine have a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
