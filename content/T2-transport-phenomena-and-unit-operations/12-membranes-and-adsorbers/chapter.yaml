@@ -1,0 +1,7 @@
+title: Membranes and Adsorbers
+budget: 42
+concepts: [minimum-work-of-separation, reverse-osmosis, concentration-polarization, breakthrough-curve]
+figures: [t2-12-opening-two-bars, t2-12-three-views-membrane, t2-12-look-here-first, t2-12-unmixing-backwards, t2-12-least-work-curve, t2-12-thin-things-cost-more, t2-12-check-price, t2-12-osmosis-three-ways, t2-12-push-against-the-salt, t2-12-pores-of-four-sizes, t2-12-dissolve-walk-leave, t2-12-water-up-salt-same, t2-12-roll-of-sheets, t2-12-brine-gives-back, t2-12-price-against-recovery, t2-12-history-thin-skin, t2-12-salt-at-the-wall, t2-12-push-harder-gain-less, t2-12-sweep-the-wall, t2-12-check-pile, t2-12-zeolite-cage, t2-12-loading-curves, t2-12-swing-on-the-curve, t2-12-swing-pressure, t2-12-two-beds-clock, t2-12-front-in-a-bed, t2-12-front-stays-or-spreads, t2-12-unused-bed, t2-12-check-change-over, t2-12-map-of-ways, t2-12-four-questions, t2-12-price-beside-least, t2-12-three-seas, t2-12-error-sieve, t2-12-error-filter-holds-all, t2-12-problem-front, t2-12-summary-membranes]
+sims: []
+data: [T2/loading-curves, P2/sea-water-reference]
+sources: [aumesquet2022, buchner2026, elimelechphillip2011, gude2020, ioc2010, lizhang2024, loebsourirajan1963, noaaaggi2026, pitzer1984, shollively2016, wikipediabalticsea2026, wikipediacarbonfiltering2026, wikipediafaujasite2026, wikipediaredsea2026, wikipediareverseosmosis2026, wikipediasidneyloeb2026]
