@@ -1,0 +1,57 @@
+# B2, chapter 11, section 3. ATP synthase of cattle, to turn. The places are those of entry 5ARA of the Protein Data Bank (data/B2/wheel-in-space): every
+# third CA atom, rounded to 1 Å, on the axes of figs/B2/_b2_11_space.py. The dotted circles are a drawing: a wall of 36 Å around the middle of the ring.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    unit: "°"
+    min: -180
+    max: 180
+    step: 5
+    start: 0
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    unit: "°"
+    min: -90
+    max: 90
+    step: 5
+    start: 0
+  - key: all
+    label: {en: "Parts that stand still: 0 hidden, 1 shown", vi: "Phần đứng yên: 0 ẩn, 1 hiện"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: angle
+    label: {en: "Angle between the axis of the ring and you", vi: "Góc giữa trục của vòng và bạn"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "You see the machine from the side. The strong colour turns, the pale one stands. Hide the standing parts and look at the crooked shaft."
+    vi: "Bạn nhìn cỗ máy từ bên cạnh. Màu đậm thì quay, màu nhạt thì đứng yên. Hãy ẩn phần đứng yên và nhìn cái trục cong."
+  holder:
+    en: "The holder is in front. It runs from the wall down to the lower end of the head."
+    vi: "Giá giữ ở phía trước. Nó chạy từ vách xuống tận đầu dưới của phần đầu."
+  ring:
+    en: "The holder is on the far side. In front you see the bare ring and the head."
+    vi: "Giá giữ ở phía xa. Phía trước là vòng răng để trần và phần đầu."
+  outside:
+    en: "You look from outside onto the ring. Its eight teeth stand in a circle."
+    vi: "Bạn nhìn từ ngoài vào vòng răng. Tám răng của nó đứng thành vòng tròn."
+  inside:
+    en: "You look from inside, from below. Six proteins stand around the shaft."
+    vi: "Bạn nhìn từ phía trong, từ dưới lên. Sáu protein đứng quanh cái trục."
+# Computed a second time in Python with two turning matrices, and by hand: the angle is 90° minus the tilt.
+checks:
+  - in: {turn: 0, tilt: 0, all: 1}
+    out: {angle: 90, say: side}
+  - in: {turn: -90, tilt: 20, all: 1}
+    out: {angle: 70, say: holder}
+  - in: {turn: 90, tilt: -30, all: 0}
+    out: {angle: 120, say: ring}
+  - in: {turn: 40, tilt: 75, all: 1}
+    out: {angle: 15, say: outside}
+  - in: {turn: 180, tilt: -90, all: 1}
+    out: {angle: 180, say: inside}

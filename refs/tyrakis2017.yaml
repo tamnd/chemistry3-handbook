@@ -1,0 +1,14 @@
+key: tyrakis2017
+type: article
+authors: [Petros A. Tyrakis, Marie E. Yurkovich, Marco Sciacovelli, Evangelia K. Papachristou, Hannah R. Bridges, Edoardo Gaude, Alexander Schreiner, Clive D'Santos, Judy Hirst, Juan Hernandez-Fernaud, Roger Springett, John R. Griffiths, Christian Frezza]
+title: "Fumarate hydratase loss causes combined respiratory chain defects"
+journal: Cell Reports
+volume: 21
+year: 2017
+doi: "10.1016/j.celrep.2017.09.092"
+url: https://doi.org/10.1016/j.celrep.2017.09.092
+accessed: 2026-12-26
+open: true
+note: "The part on the force across the inner membrane was read. The numbers are only in a figure. The paper is open under CC BY."
+uses:
+  B2/11: "Two lines of mouse cells with different parts and the same sum."
