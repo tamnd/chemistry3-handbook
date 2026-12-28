@@ -21,7 +21,7 @@ Use one sentence for the whole chapter: "What stands between two that would like
 
 The word *stable* means "lasts" in this chapter and not "has the lowest energy". Ask for each glass: stable against what? The word *coarsening* is the *Ostwald ripening* of Chapter 2 with gas. Many books say *Plateau border* or *Plateau channel* for our border, *creaming* for rising, *flocculation* for sticking, *coalescence* for joining, *yield stress* for the start stress, and *polymer brush* for a dense coat.
 
-The home labs need two different days. In @lab:fom-life-of-a-foam let the group write its forecast down before the first minute: will the sugar slow the water, the gas, or the breaking? Safety glasses are worn, nobody tastes anything, and the liquids go down the drain. No class has tried this plan yet.
+The home labs need two different days. In @lab:fom-life-of-a-foam let the group write its forecast down before the first minute: will the sugar slow the water, the gas, or the breaking? Safety glasses are worn, and nobody tastes anything. The foam water goes down the drain, and the cups with jelly go into the bin. No class has tried this plan yet.
 :::
 
 ## Our numbers
