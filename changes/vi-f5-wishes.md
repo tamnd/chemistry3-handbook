@@ -1,0 +1,1 @@
+- Changed: F5 in Vietnamese: Chapters 4 and 11 have two different titles now, "Vẽ đồ thị" and "Phân tử là đồ thị", and one sentence of the tables and one line of the safety page are clearer.

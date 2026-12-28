@@ -30,7 +30,7 @@ chbFigure("phg-cork-slider", (function () {
         box(s[0] - size / 2, top + 24 + strip, size, 24, LEAD);
         if (s[2]) box(s[0] - size / 2 - 5, top + 24, size + 10, strip, WOOD);
       });
-      words(CX, 252, vi ? "miếng lót ở bên trái" : "the strip is on the left", 'text-anchor="middle"');
+      words(CX, 252, vi ? "dải ở bên trái" : "the strip is on the left", 'text-anchor="middle"');
       // the curve
       for (i = 0; i <= 60; i += 20) out.push('<line class="grid" x1="' + X0 + '" y1="' + t.f2(y(i)) + '" x2="' + X1 + '" y2="' + t.f2(y(i)) + '"/><text class="num" x="' + (X0 - 6) + '" y="' + t.f2(y(i) + 4) + '" text-anchor="end">' + i + "</text>");
       for (i = 0; i <= 2; i += 1) out.push('<line class="grid" x1="' + t.f2(x(i / 2)) + '" y1="' + Y0 + '" x2="' + t.f2(x(i / 2)) + '" y2="' + Y1 + '"/><text class="num" x="' + t.f2(x(i / 2)) + '" y="' + (Y0 + 16) + '" text-anchor="middle">' + t.num(i / 2, 1) + "</text>");
@@ -39,9 +39,9 @@ chbFigure("phg-cork-slider", (function () {
       for (i = 20; i <= 280; i += 2) path += (path ? "L" : "M") + t.f2(x(i / 200)) + " " + t.f2(y(added(i / 200)));
       out.push('<path class="ax" fill="none" stroke-width="2" d="' + path + '"/>');
       out.push('<circle cx="' + t.f2(x(6 / 34)) + '" cy="' + t.f2(y(28)) + '" r="7" fill="none" stroke-width="2" ' + ink("stroke", BLUE) + "/>");
-      words(x(6 / 34) + 13, y(28) + 1, vi ? "miếng bần của Guyton" : "the cork of Guyton", ink("fill", BLUE));
+      words(x(6 / 34) + 13, y(28) + 1, vi ? "dải bần của Guyton" : "the cork of Guyton", ink("fill", BLUE));
       out.push('<circle cx="' + t.f2(x(v.density)) + '" cy="' + t.f2(y(m.added)) + '" r="5" ' + ink("fill", "#0F6868") + "/>");
-      words(238, 22, vi ? "grain cần thêm ở phía có miếng lót" : "grains to add on that side");
+      words(238, 22, vi ? "grain cần thêm ở phía có dải" : "grains to add on that side");
       words((X0 + X1) / 2, 246, vi ? "khối lượng riêng so với nước" : "density compared with water", 'text-anchor="middle"');
       return out.join("");
     },
