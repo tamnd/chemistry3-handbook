@@ -64,7 +64,7 @@ First, by making it thin. A layer of 10 nm throws back 96 percent of the radiati
 
 Second, by giving it neighbours. Put a clear layer with a large index on both sides of the silver, about 40 nm thick. Now light is thrown back at several faces, one close behind the other. The waves that come back meet crest on trough, and they cancel. What does not come back must go through. In our calculation, with perfect smooth layers of an index of 2.0 on glass, 98 percent of green light passes. At 10 µm the stack still throws back 96 percent. So its emissivity is about 0.04.
 
-| Wavelength | Passes through silver alone, 10 nm | Passes through silver between two layers |
+| Wavelength | Passes through bare silver, 10 nm | Passes through silver between two layers |
 | --- | ---: | ---: |
 | 0.45 µm, blue | 76 % | 97 % |
 | 0.55 µm, green | 66 % | 98 % |
@@ -82,5 +82,5 @@ Which window is best, then? This is no question until you name the job. For a co
 1. Why does the film of silver not help against the heat that goes through the air?
 2. Both faces in the gap get a film of $\epsilon = 0.03$. The radiation falls from 0.153 to 0.078 W/(m² K). Is the second film worth its price?
 3. The gap is made empty, with no air at all. Which way is left, and what does the window with one film reach?
-4. Why can you not see from the glass alone that there is a film on it? Where would you look for it?
+4. Why can you not see by looking at the glass that there is a film on it? Where would you look for it?
 :::

@@ -6,7 +6,7 @@ Touch the screen of a phone, and it knows where your finger is. There are wires 
 
 ## Two wishes that fight {#sec:lum-two-wishes}
 
-Ask for each wish alone, and the answer is easy.
+Ask for one wish at a time, and the answer is easy.
 
 *Clear* means that no visible photon finds a step. The gap must be wider than 3.1 eV. Glass does it, and glass is an insulator. Warmth lifts no electron over such a gap.
 

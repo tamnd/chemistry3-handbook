@@ -42,7 +42,7 @@ title: Answers and Solutions
 ::: answer chk:lum-window
 1. The air carries heat by its molecules, which hit the glass. Whether the face shines or not makes no difference to them.
 2. No. The air carries 1.56 W/(m² K) beside it, so the whole window falls only from 1.33 to 1.28. The heat through 1.5 m² falls by less than 2 W.
-3. Radiation alone is left. With one film $1/0.153 + 0.17 = 6.7$ m² K/W, so $U_\mathrm{w} = 0.15$ W/(m² K). Real panes without air need small pillars, or the air outside would press them together, and the pillars carry heat.
+3. Only radiation is left. With one film $1/0.153 + 0.17 = 6.7$ m² K/W, so $U_\mathrm{w} = 0.15$ W/(m² K). Real panes without air need small pillars, or the air outside would press them together, and the pillars carry heat.
 4. For visible light the stack is nearly as clear as glass. In front of a dark evening you can look at the image of a small lamp in the window: there is one image for each face, and the one from the film has another colour.
 :::
 
@@ -187,7 +187,7 @@ Water takes the step out of the faces, so the light goes deeper, meets more of t
 :::
 
 ::: answer exr:lum-check-a-sentence
-Neither half is true. A bare pane throws back 8 percent of the light, and visible light alone brings 37 percent of the energy of the sun.
+Neither half is true. A bare pane throws back 8 percent of the light, and visible light by itself brings 37 percent of the energy of the sun.
 :::
 
 ::: solution exr:lum-check-a-sentence

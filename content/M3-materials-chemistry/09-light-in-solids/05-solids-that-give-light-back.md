@@ -36,7 +36,7 @@ The powder is white or yellow on a lamp for one more reason. Its grains scatter,
 
 Most phosphors answer in less than a thousandth of a second. A few answer in hours. The stars on the ceiling of a child's room shine long after the lamp is out. Where does the energy wait?
 
-In a *trap*. A crystal has faults, and some of them hold an electron a little below the upper band. Light lifts an electron from an ion into this band. On its way it falls into a trap. There it sits, and it cannot go on alone. Now and then the warmth of the crystal gives it a push. It climbs out, wanders, finds an ion with an empty seat, and falls back with a flash of light (@fig:lum-glow).
+In a *trap*. A crystal has faults, and some of them hold an electron a little below the upper band. Light lifts an electron from an ion into this band. On its way it falls into a trap. There it sits, and it cannot go on without help. Now and then the warmth of the crystal gives it a push. It climbs out, wanders, finds an ion with an empty seat, and falls back with a flash of light (@fig:lum-glow).
 
 ::: figure fig:lum-glow {fig=m3-09-glow-that-lasts width=1}
 A trap a little below the upper band. Light lifts the electron, the trap catches it, warmth lets it go, and an ion shines. The waiting is in the third step.

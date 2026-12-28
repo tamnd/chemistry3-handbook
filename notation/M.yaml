@@ -1022,6 +1022,36 @@ symbols:
     concept: emissivity
     volume: M3/09-light-in-solids
     local: false
+  - latex: 'R_\square'
+    macro: ""
+    meaning: "resistance of a square of film, in ohm; it does not depend on the size of the square"
+    concept: transparent-conductor
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: '\lambda_\mathrm{m}'
+    macro: ""
+    meaning: "wavelength at which a clear conductor turns into a mirror"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: 'h_\mathrm{r}'
+    macro: ""
+    meaning: "heat carried by radiation for each area and kelvin, in W/(m² K)"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: 'U_\mathrm{w}'
+    macro: ""
+    meaning: "loss of heat of a window for each area and kelvin, in W/(m² K)"
+    concept: ""
+    volume: M3/09-light-in-solids
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "loss of a fibre, in dB/km; only in Chapter 9, in Chapter 3 the width of a line"
+    concept: optical-fibre
+    volume: M3/09-light-in-solids
+    local: true
   - latex: '\lambda_\mathrm{th}'
     macro: ""
     meaning: "thermal conductivity, in W/(m K); T2 writes it without the index"

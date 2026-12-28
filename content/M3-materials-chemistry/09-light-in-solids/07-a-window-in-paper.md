@@ -6,7 +6,7 @@ title: A window in paper
 
 The bag from the bakery had one spot. You make two, one with water and one with oil, and look at each from both sides. What the light does in the paper you know from @sec:lum-spot. Now ask what an hour does.
 
-::: lab lab:lum-a-window-in-paper (A window in paper) {kind=activity materials="paper 1 piece, water 10 drops, vegetable-oil 10 drops" kit=kitchen adult=true}
+::: lab lab:lum-a-window-in-paper (A window in paper) {kind=activity materials="paper 1 piece, water 10 drops, vegetable-oil 1 mL" kit=kitchen adult=true}
 
 **The question.** White paper has air between its fibres. You put cold water into it at one place and cold cooking oil at another. Which spot is bright in front of the window, and which one is dark on a dark table? And what is left of the two after an hour? I expect ______.
 
@@ -21,13 +21,13 @@ The bag from the bakery had one spot. You make two, one with water and one with 
 - *Call the emergency number at once* when somebody chokes, cannot breathe, has a seizure or cannot be awakened [@poisoncontrolfirstaid2026]. Call the poison centre when somebody has swallowed something or has something in an eye. Write both numbers here before you start: ______ and ______
 :::
 
-You need one sheet of white office paper, about ten drops of cold water and about ten drops of cold cooking oil, a teaspoon for each, a pencil, a dark table or a dark cloth that may get a spot, a plate and a bag that closes. The first part takes ten minutes, and the second look comes an hour later.
+You need one sheet of white office paper, about ten drops of cold water and about ten drops of cold cooking oil, which is less than 1 mL, a teaspoon for each, a pencil, a dark table or a dark cloth that may get a spot, a plate and a bag that closes. The first part takes ten minutes, and the second look comes an hour later.
 
 ::: figure fig:lum-lab-spot {fig=m3-09-lab-spot-in-paper width=1}
 One sheet with two spots and a dry place between them. Left in front of a window by day, right on a dark table.
 :::
 
-1. Draw two circles on the sheet with the pencil, each as large as a big coin, a hand's width apart. Write W under one and O under the other.
+1. Draw two circles on the sheet with the pencil, each about 3 cm wide, a hand's width apart. Write W under one and O under the other.
 2. Lay the sheet on the plate. Let water fall into W, drop by drop, until the circle is wet. Do the same with oil in O.
 3. Wait two minutes. Wipe off with paper what stands on the surface. The paper from O goes into the bag, wet.
 4. Hold the sheet up in front of the window. Compare each spot with the dry paper beside it, and write *brighter* or *darker*.
