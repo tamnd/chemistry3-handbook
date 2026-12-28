@@ -3,28 +3,28 @@
 # The still picture is figs/M3/m3-11-two-grains-one-neck.py.
 inputs:
   - key: neck
-    label: {en: "Half width of the neck, in radii of a grain", vi: "Nửa bề rộng của cổ, so với bán kính hạt"}
+    label: {en: "Half width of the neck, in radii of a grain", vi: "Nửa bề rộng của cổ nối, so với bán kính hạt"}
     min: 0
     max: 0.6
     step: 0.05
     start: 0.5
   - key: way
-    label: {en: "Atoms come from: 0 the surface, 1 the border", vi: "Nguyên tử đến từ: 0 bề mặt, 1 biên hạt"}
+    label: {en: "Atoms come from: 0 the surface, 1 the border", vi: "Nguyên tử đến từ: 0 bề mặt, 1 biên giới"}
     min: 0
     max: 1
     step: 1
     start: 1
 readout:
   - key: half
-    label: {en: "Width of the neck against the grain", vi: "Bề rộng cổ so với bề rộng hạt"}
+    label: {en: "Width of the neck against the grain", vi: "Bề rộng cổ nối so với bề rộng hạt"}
     unit: "%"
     digits: 0
   - key: shorter
-    label: {en: "The body gets shorter by", vi: "Vật ngắn đi"}
+    label: {en: "The body gets shorter by", vi: "Khối ngắn đi"}
     unit: "%"
     digits: 1
   - key: density
-    label: {en: "Share of the full density", vi: "Khối lượng riêng so với vật không có lỗ"}
+    label: {en: "Share of the full density", vi: "Khối lượng riêng so với khối không lỗ rỗng"}
     unit: "%"
     digits: 1
 say:
@@ -33,10 +33,10 @@ say:
     vi: "Các hạt chỉ chạm nhau. Khối bột rời ra ngay trong tay."
   surface:
     en: "The neck holds the grains together, but their middles stay where they were. The body is stronger and has all its pores."
-    vi: "Cổ giữ các hạt với nhau, nhưng tâm của chúng vẫn ở chỗ cũ. Vật bền hơn mà vẫn còn đủ các lỗ rỗng."
+    vi: "Cổ nối giữ các hạt với nhau, nhưng tâm của chúng vẫn ở chỗ cũ. Khối bền hơn mà vẫn còn đủ các lỗ rỗng."
   border:
     en: "Atoms left the border, so the middles came nearer. The body is stronger and denser."
-    vi: "Nguyên tử đã rời khỏi biên hạt, nên hai tâm lại gần nhau. Vật bền hơn và đặc hơn."
+    vi: "Nguyên tử đã rời khỏi biên giới, nên hai tâm lại gần nhau. Khối bền hơn và đặc hơn."
 # A second calculation: by hand and in Python.
 checks:
   - in: {neck: 0, way: 0}

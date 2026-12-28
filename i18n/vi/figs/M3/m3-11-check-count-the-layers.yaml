@@ -1,0 +1,7 @@
+"invented": "tự nghĩ ra"
+"\\textbf{invented}": "\\textbf{tự nghĩ ra}"
+"rounds": "số lượt"
+"\\textbf{rounds}": "\\textbf{số lượt}"
+"thickness, nm": "bề dày (nm)"
+"\\textbf{thickness, nm}": "\\textbf{bề dày (nm)}"
+"A graph with the number of rounds from 0 to 200 and the thickness from 0 to 40 nm. Line P climbs from zero to 20 nm. Line Q stays at zero until 40 rounds and then climbs like P to 16 nm. Line R climbs twice as steeply to 40 nm.": "Một đồ thị với số lượt từ 0 đến 200 và bề dày từ 0 đến 40 nm. Đường P đi từ 0 lên 20 nm. Đường Q nằm ở 0 cho đến 40 lượt rồi đi lên như P đến 16 nm. Đường R dốc gấp đôi và lên đến 40 nm."

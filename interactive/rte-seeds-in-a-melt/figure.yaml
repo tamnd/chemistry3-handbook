@@ -9,7 +9,7 @@ inputs:
     start: 3
 readout:
   - key: share
-    label: {en: "Share that is solid", vi: "Phần đã đông đặc"}
+    label: {en: "Share that is solid", vi: "Phần đã rắn"}
     unit: "%"
     digits: 0
   - key: crust
@@ -22,7 +22,7 @@ say:
     vi: "Tất cả còn lỏng. Hai thành lạnh, và nhiệt thoát ra qua đó."
   skin:
     en: "A skin of small grains sits on the walls. Many crystals started at once, and none got far."
-    vi: "Một lớp vỏ gồm các hạt nhỏ bám trên hai thành. Nhiều tinh thể bắt đầu cùng lúc, và không tinh thể nào đi được xa."
+    vi: "Một lớp da gồm các hạt nhỏ bám trên hai thành. Nhiều tinh thể bắt đầu cùng lúc, và không tinh thể nào đi được xa."
   race:
     en: "Few crystals grow inwards and get long. They close the way for their neighbours."
     vi: "Một số ít tinh thể lớn vào phía trong và trở nên dài. Chúng chặn đường của các tinh thể bên cạnh."
