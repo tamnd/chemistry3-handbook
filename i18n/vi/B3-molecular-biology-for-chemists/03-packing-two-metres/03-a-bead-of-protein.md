@@ -84,7 +84,7 @@ $$ E = RT\,\frac{PL}{2r^2} , $$ {#eq:pkg-bend}
 
 và $RT$ là 2,48 kJ/mol ở 25 °C. Một bài tập ở cuối chương dẫn ra công thức này. Với 4,6 nm, cái giá là 142 kJ/mol, và với 4,2 nm là 170 kJ/mol. Đó là khoảng 1 kJ/mol cho mỗi cặp, và bằng khoảng ba ATP mang lại trong tế bào.
 
-Ai trả? Đường đi trong bản ghi cho thấy điều đó. Mỗi lần khung chuỗi của DNA quay mặt trong của nó về phía protein, vài chỗ tiếp xúc hình thành: một lysine hay arginine ở gần một phosphate, và những liên kết hydrogen từ NH của chuỗi protein. Điều đó xảy ra ở 14 chỗ, cách nhau khoảng mười cặp. Nếu cả cái hạt giữ chắc hơn giá của chỗ cong khoảng 150 kJ/mol, thì 14 chỗ ấy cộng lại phải mang đến 300, mỗi chỗ chừng 20. Đây là ước lượng của chúng tôi. Con số 150 dựa trên một giá trị tính được là 159 kJ/mol, với độ bất định 29 [@fenley2010]. Những con số như thế phụ thuộc nhiều vào lượng muối.
+Ai trả? Đường đi trong bản ghi cho thấy điều đó. Mỗi lần khung chuỗi của DNA quay mặt trong của nó về phía protein, vài chỗ tiếp xúc hình thành: một lysine hay arginine ở gần một phosphate, và những liên kết hydrogen từ NH của chuỗi protein. Điều đó xảy ra ở 14 chỗ, cách nhau khoảng mười cặp. Nếu cả cái hạt giữ chắc hơn giá của chỗ cong khoảng 150 kJ/mol, thì 14 chỗ ấy cộng lại phải mang đến 300, mỗi chỗ chừng 20. Đây là ước lượng của chúng tôi. Con số 150 dựa trên một giá trị tính được là 159 kJ/mol, với độ không đảm bảo 29 [@fenley2010]. Những con số như thế phụ thuộc nhiều vào lượng muối.
 
 *Hai mươi kilôjun là một liên kết yếu.* Vậy sợi có thể rời ra ở một đầu, hết chỗ này đến chỗ khác, rồi lại nằm xuống. Cả cái hạt thì chắc, còn từng chỗ thì lỏng. Đó là điều mà một sợi vừa phải xếp gọn vừa phải đọc được cần đến.
 

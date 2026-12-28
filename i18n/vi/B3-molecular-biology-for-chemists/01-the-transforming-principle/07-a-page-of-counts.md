@@ -14,7 +14,7 @@ Trên một trang sổ có sáu số đếm phóng xạ, ghi vào những ngày 
 
 ::: lab lab:tfp-two-labels (Một trang số đếm) {kind=data data=B3/two-labels}
 
-**Các số đếm này là tự đặt ra.** Chúng theo hai tỉ lệ mà phần tóm tắt năm 1952 đưa ra, cộng với sự phân rã của nhãn và độ phân tán của máy đếm. Chúng tôi chưa đọc các bảng của bài báo.
+**Các số đếm này do chúng tôi đặt ra.** Chúng theo hai tỉ lệ mà phần tóm tắt năm 1952 đưa ra, cộng với sự phân rã của nhãn và độ phân tán của máy đếm. Chúng tôi chưa đọc các bảng của bài báo.
 
 Những phage mang một trong hai nhãn đã đậu trên tế bào, và một cái máy xay đã kéo ra những gì kéo được. "Tất cả" là số đếm của mọi thứ vào ngày 0. Phần nước và phần tế bào được đếm sau, vì máy đếm đang bận.
 

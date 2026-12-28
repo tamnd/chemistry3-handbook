@@ -49,7 +49,7 @@ Dấu trừ thì giữ chuỗi xoắn. Hãy đọc cột cuối hai lần. Các 
 Hai kiểu tiếp xúc và hai công việc. Các mặt giữa các tấm thì giữ. Các mép trong tấm thì chọn base bạn.
 :::
 
-Vậy liên kết hydrogen để làm gì? Hãy nghĩ đến một base bạn sai. Mép của nó không vừa. Một nhóm trước kia có nước thì bây giờ nhìn vào một nhóm chẳng cho nó gì. Liên kết với nước đã mất mà không có liên kết nào thay vào. *Một cặp đúng tốn ít. Một cặp sai tốn nhiều.* Đó là cách một kiểu tiếp xúc có thể chọn mà không cần giữ. Cái giá của cặp sai là chuyện của @sec:dhm-wrong-pairs.
+Vậy liên kết hydrogen để làm gì? Hãy nghĩ đến một base ghép sai. Mép của nó không vừa. Một nhóm trước kia có nước thì bây giờ nhìn vào một nhóm chẳng cho nó gì. Liên kết với nước đã mất mà không có liên kết nào thay vào. *Một cặp đúng tốn ít. Một cặp sai tốn nhiều.* Đó là cách một kiểu tiếp xúc có thể chọn mà không cần giữ. Cái giá của cặp sai là chuyện của @sec:dhm-wrong-pairs.
 
 Còn vì sao các mặt phẳng lại giữ nhau? Câu hỏi này lâu đời hơn vẻ ngoài của nó, và nó chưa khép lại hẳn. Một phép tính năm 1995 giao phần chính cho những lực không cần điện tích: lực hút giữa các vòng phẳng lớn, và phần nước mất ít hơn khi hai mặt che cho nhau. Tính gộp lại, các điện tích làm việc chống lại chồng tấm [@friedman1995]. Đừng gọi đó là một lực có một cái tên. Đó là một tổng có kết cục tốt.
 

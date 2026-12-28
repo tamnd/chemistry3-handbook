@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Mọi mẫu không ghi nguồn đều là tự đặt ra cho trang này. Hãy lấy 16 phần trăm nitơ cho protein, và chu kì bán rã 14,27 ngày cho ³²P, 87,37 ngày cho ³⁵S.
+Mọi mẫu không ghi nguồn đều do chúng tôi đặt ra cho trang này. Hãy lấy 16 phần trăm nitơ cho protein, và chu kì bán rã 14,27 ngày cho ³²P, 87,37 ngày cho ³⁵S.
 
 ## Những bước đầu tiên
 
