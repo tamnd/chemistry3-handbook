@@ -156,9 +156,11 @@ The first part says where the odorants came from, and one can check it. The seco
 *(a)* $\dfrac{K_\mathrm{aw}V_\mathrm{a}}{K_\mathrm{aw}V_\mathrm{a} + V_\mathrm{w}}$. *(b)* Hexanal 0.89 % and 47 %, limonene 51 % and 99 %. *(c)* When $K_\mathrm{aw}V_\mathrm{a}/V_\mathrm{w}$ is below 0.01. *(d)* There is one more term $K_\mathrm{fw}V_\mathrm{f}$ below the line.
 :::
 
-::: solution exr:nos-closed-box
-*Hint.* Write the whole amount as a sum, one term for each phase, and give each term the same $c_\mathrm{water}$.
+::: hint exr:nos-closed-box
+Write the whole amount as a sum, one term for each phase, and give each term the same $c_\mathrm{water}$.
+:::
 
+::: solution exr:nos-closed-box
 *(a)* The amount in the water is $c_\mathrm{water}V_\mathrm{w}$, and the amount in the air is $K_\mathrm{aw}c_\mathrm{water}V_\mathrm{a}$. The share in the air is the second over the sum, and $c_\mathrm{water}$ cancels:
 
 $$ f_\mathrm{air} = \frac{K_\mathrm{aw}V_\mathrm{a}}{K_\mathrm{aw}V_\mathrm{a} + V_\mathrm{w}} . $$
@@ -174,9 +176,11 @@ $$ f_\mathrm{air} = \frac{K_\mathrm{aw}V_\mathrm{a}}{K_\mathrm{aw}V_\mathrm{a} +
 *(a)* 0.10 µg/L. *(b)* 80. *(c)* The broth, with a value of 5. The oil has 0.25. With the wrong threshold the oil would have had 20. *(d)* It is five times lower than in (a).
 :::
 
-::: solution exr:nos-water-oil-air
-*Hint.* For each medium ask first how much is in the air.
+::: hint exr:nos-water-oil-air
+For each medium ask first how much is in the air.
+:::
 
+::: solution exr:nos-water-oil-air
 *(a)* $0.010 \times 0.010\ \mathrm{mg/L} = \qty{1.0e-4}{mg/L}$, which is 0.10 µg in a litre of air.
 
 *(b)* Above the oil the same air stands over 0.80 mg/L. So at the same amount in the air the oil holds 80 times as much as the water, and $K_\mathrm{fw} = 80$.
@@ -190,9 +194,11 @@ $$ f_\mathrm{air} = \frac{K_\mathrm{aw}V_\mathrm{a}}{K_\mathrm{aw}V_\mathrm{a} +
 A threshold is a number for half of a panel and for one substance at a time. Neither of the two holds for this mixture.
 :::
 
-::: solution exr:nos-all-below
-*Hint.* What does half of a panel do *below* the threshold? And how many substances were in the sample when it was measured?
+::: hint exr:nos-all-below
+What does half of a panel do *below* the threshold? And how many substances were in the sample when it was measured?
+:::
 
+::: solution exr:nos-all-below
 First, the threshold is no wall. At 0.6 of the threshold some people already notice the substance. With four substances there are four chances for each person, so more people notice at least one of them.
 
 Second, the receptors are shared. In @fig:nos-pattern most receptors answer to more than one odorant. Four odorants that are each too weak for a signal can wake the same receptor together. If all four acted like one substance, their values would add to 2.4, and this is above 1.
@@ -204,9 +210,11 @@ The student may still conclude something: none of the four would lead the smell 
 *(a)* About $10^6$ s, or 12 days. *(b)* About 40 s. *(c)* 0.75 mg/m³, enough for 15 such rooms.
 :::
 
-::: solution exr:nos-drop-in-a-room
-*Hint.* Compare the two times before you believe either of them.
+::: hint exr:nos-drop-in-a-room
+Compare the two times before you believe either of them.
+:::
 
+::: solution exr:nos-drop-in-a-room
 *(a)* $t = 16/(2 \times 8 \times 10^{-6}) = 1.0 \times 10^6$ s, or 11.6 days. The value of $D$ is a round number that we chose for a molecule of this size in air.
 
 *(b)* $4/0.1 = 40$ s. So the moving air does all of the long work, and the diffusion does only the last bit, across the thin layer of air that sticks to a surface.
@@ -222,9 +230,11 @@ The drop also needs time to go into the air. We have left it out, so 40 s is the
 *(b)* In 73 % of the tests. It may write: "We found no difference, and our test could easily have missed one."
 :::
 
-::: solution exr:nos-how-many-tasters
-*Hint.* Split the people into those who know and those who guess.
+::: hint exr:nos-how-many-tasters
+Split the people into those who know and those who guess.
+:::
 
+::: solution exr:nos-how-many-tasters
 *(a)* 30 % know and are right. Of the other 70 % one third is right by luck, 23.3 %. The sum is 53.3 %.
 
 *(b)* The chance to find it is 0.27, so it is missed with the chance 0.73. "There is no difference" would be wrong here.

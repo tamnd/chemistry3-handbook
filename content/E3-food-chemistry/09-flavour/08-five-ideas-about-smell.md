@@ -19,7 +19,7 @@ The nose. The tongue said "sweet, a little sour". The brain puts the report of t
 ::: misconception mis:nos-more-is-stronger (Twice as much smells twice as strong)
 A smell gets ten times as much of its odorant. How much stronger is it?
 
-For heptane it is about four times as strong and not ten times, because the strength grows with the power 0.6 of the amount [@wikipediastevens2026]. So the curve is steep at first and gets flatter. The same holds for a factor of two: $2^{0.6} = 1.5$. This is one more reason why an odour activity value gives an order and no strength.
+For heptane it is about four times as strong and not ten times, because the strength grows with the power 0.6 of the amount [@wikipediastevens2026]. So the curve is steep at first and gets flatter. The same holds for a factor of two: $2^{0.6} = 1.5$. This is one more reason why an odour activity value gives an order and no strength (@sec:nos-key-odorants).
 :::
 
 ::: figure fig:nos-error-stronger {fig=e3-09-error-more-is-stronger width=1}

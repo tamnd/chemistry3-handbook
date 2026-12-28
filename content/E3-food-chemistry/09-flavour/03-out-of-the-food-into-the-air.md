@@ -22,7 +22,7 @@ This is the first rule for smells: *small enough, and not too many hands*. Many 
 
 A food is never a pure odorant. In a drink there are perhaps a few milligrams of it in a litre of water. Then the vapour pressure of the pure substance no longer tells enough. We need to know how the substance shares itself between water and air. You know the rule. It is Henry's law, and Volume E2 has written it as a ratio (@law:mvl-henry).
 
-::: law law:nos-air-over-food (The air over a food) {evidence="ex:nos-hexanal" lean="none: a law of nature for thin mixtures, recalled from E2"}
+::: law law:nos-air-over-food (The air over a food) {lean="none: a law of nature for thin mixtures, recalled from E2"}
 Above a drink in a closed cup, the concentration of an odorant in the air is its concentration in the *water* times a constant,
 
 $$ c_\mathrm{air} = K_\mathrm{aw}\,c_\mathrm{water} . $$ {#eq:nos-air-over-food}
@@ -33,7 +33,7 @@ It holds for thin mixtures at one temperature, after the substance had time to s
 $K_\mathrm{aw}$ has no unit, when both concentrations are given in the same one. @fig:nos-air-water-oil shows the idea with dots, and the table has the values of eight odorants at 25 °C, computed from the constants in the collection of Sander [@sander2023].
 
 ::: figure fig:nos-air-water-oil {fig=e3-09-air-water-oil width=1}
-One odorant shares itself between air, water and oil. The oil holds many, the water a few, the air very few. Drawn as an idea: for real hexanal there would be 111 dots in the water for one in an equal volume of air.
+One odorant shares itself between air, water and oil. The oil holds many, the water a few, the air one. Drawn as an idea: for real hexanal there would be 111 dots in the water for one in an equal volume of air.
 :::
 
 | Odorant | Smells of | $K_\mathrm{aw}$ at 25 °C | In the air above water with 1 mg/L |

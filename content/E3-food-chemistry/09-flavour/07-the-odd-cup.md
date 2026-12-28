@@ -53,7 +53,7 @@ Do your own work first. These are our numbers.
 - **The design.** The odd cup was A 14 times, B 13 times and C 13 times. The people said A 17 times, B 13 times and C 10 times. If the odd cup were always A, then a panel that likes the letter A would look like a panel of experts.
 - **Chance.** Forty people who guess get 20 or more in 2.1 % of such tests. Twelve who guess get 6 or more in 18 %, or in more than one test out of six.
 - **The decision.** With the limit 0.05 we say of the first pair: luck is a poor explanation, and we take it that the drinks can be told apart. Of the second pair we say: we do not know. We do *not* say that these two drinks are the same.
-- **The judgement.** Only the second sentence is allowed. Half of the answers were right, but this includes the lucky ones. If a share $s$ of the people really knows, and the rest guesses, the share of right answers is $s + (1-s)/3$. Set this equal to $1/2$, and $s = 1/4$. So about ten of the forty knew, and ten more were lucky. The third sentence was never asked.
+- **The judgement.** Only the second sentence is allowed. Half of the answers were right, but this includes the lucky ones. If a share $s$ of the people knows, and the rest guesses, the share of right answers is $s + (1-s)/3$. Set this equal to $1/2$, and $s = 1/4$. So about ten of the forty knew, and ten more were lucky. The third sentence was never asked.
 
 **What the data rule out.** With a small risk of error they rule out that all forty guessed.
 
