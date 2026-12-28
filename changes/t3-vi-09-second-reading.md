@@ -1,0 +1,1 @@
+- Fixed: The Vietnamese text of Green Chemistry, Chapter 9: five sentences about the answer "no" that read the wrong way round, a lost "as many as", and the words of the moving figure.

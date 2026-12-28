@@ -6,14 +6,14 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Có bốn ý nghĩ đứng giữa người đọc và một bản báo cáo thử nghiệm. Chúng tôi đã tìm một nghiên cứu đếm xem bao nhiêu người mang chúng, và nhất là một nghiên cứu đo cái sai với tỉ lệ nền; cho cuốn sách này, chúng tôi chưa đọc được nghiên cứu nào như vậy. Vì vậy cả bốn là phỏng đoán của riêng chúng tôi, từ những gì người ta nói khi một bản báo cáo đặt xuống bàn.
+Có bốn ý nghĩ đứng giữa người đọc và một bản báo cáo thử nghiệm. Chúng tôi đã tìm một nghiên cứu đếm xem bao nhiêu người mang chúng, và nhất là một nghiên cứu đo cái sai với tỉ lệ nền; cho cuốn sách này, chúng tôi chưa đọc được nghiên cứu nào như vậy. Vì vậy cả bốn là phỏng đoán của riêng chúng tôi, từ những gì người ta nói khi một bản báo cáo được đặt lên bàn.
 
 ::: misconception mis:dlt-tested-means-harmless (Đã thử nghĩa là vô hại)
 **Ý nghĩ.** Người ta đã thử nó và không tìm thấy gì. Vậy nó an toàn.
 
 **Vì sao nó có vẻ đúng.** Một phép thử là một công việc, và công việc thì phải giải quyết xong câu hỏi. Và phần lớn trường hợp thứ ấy thật sự không sao, nên bản báo cáo thường tỏ ra đúng.
 
-**Sai ở đâu.** "Không tìm thấy gì" là một cái cận, không phải số 0 (@sec:dlt-nothing). Hai mươi phép thử sạch vẫn để chỗ cho cái hại ở mười bốn trong một trăm chất (@rem:dlt-rule-of-three), và phép thử nào cũng chỉ nhìn qua một cửa sổ: phép thử trong bình tế bào không thấy được điều mà cả một cơ thể sẽ làm, và phép thử ngắn không thấy được một cái hại chậm. "Đã thử" là phần đầu của một câu mà nửa sau là *thử điều gì, kĩ đến đâu, và trong bao lâu*.
+**Sai ở đâu.** "Không tìm thấy gì" là một cái cận, không phải số 0 (@sec:dlt-nothing). Hai mươi phép thử sạch vẫn để chỗ cho cái hại ở tới mười bốn trong một trăm chất (@rem:dlt-rule-of-three), và phép thử nào cũng chỉ nhìn qua một cửa sổ: phép thử trong bình tế bào không thấy được điều mà cả một cơ thể sẽ làm, và phép thử ngắn không thấy được một cái hại chậm. "Đã thử" là phần đầu của một câu mà nửa sau là *thử điều gì, kĩ đến đâu, và trong bao lâu*.
 
 **Một phép thử.** Một nhãn hàng viết "đã thử, không có tác hại nào được biết đến". Nêu hai câu bạn sẽ hỏi trước khi đọc nó thành "an toàn", và nói xem @fig:dlt-error-tested-means-harmless trả lời câu nào.
 :::

@@ -43,7 +43,7 @@ Các cái cổng dựa vào những chương trước: tiếp cận chính là s
 ## Hãy trò chuyện
 
 1. Một nhà sản xuất nói một chất mới "đã qua mọi phép thử chúng tôi làm". Nửa sau trung thực của câu ấy là gì, và ai nên hỏi đến nó?
-2. Khi cái hại hiếm, một câu có đáng giá ít và một câu không đáng giá nhiều. Ở đâu nữa, ngoài hoá học, sự hiếm hoi làm đảo ngược giá trị của một câu trả lời?
+2. Khi cái hại hiếm, một câu "có" đáng giá ít và một câu "không" đáng giá nhiều. Ở đâu nữa, ngoài hoá học, sự hiếm hoi làm đảo ngược giá trị của một câu trả lời?
 3. Việc thử nghiệm không theo kịp số chất đang được mua bán. Nếu phải chia một khoản tiền giữa thử nghiệm nhiều hơn và thiết kế tốt hơn, bạn sẽ lập luận thế nào cho cách chia của mình?
 
 Và một việc để làm. Hãy làm @lab:dlt-thousand-substances với cả lớp, mỗi nhóm có ba con xúc xắc của mình, và ghim các số đếm của bốn ô lên tường. Hãy để các em thấy kết quả của các nhóm cách nhau xa đến đâu, và thấy rằng không ai phải mở một chất nào ra để nhìn một cái hại có thật.

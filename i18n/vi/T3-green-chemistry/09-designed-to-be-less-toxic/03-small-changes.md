@@ -32,7 +32,7 @@ Cái giá ở đây là hình soi gương của cái giá trước. Một phân 
 
 Bước thứ ba đóng chính cổng *tác động*. Phân tử tác động khi một phần của nó khớp với một bạn đồng hành trong cơ thể như chìa vào ổ khoá, hoặc phản ứng với nó (@sec:dlt-act). Thay đổi phần ấy để nó không còn khớp nữa, thì phân tử có thể đến được đích mà không bám vào đâu. Nó trôi qua rồi ra đi.
 
-Bước này có cái giá sắc nhất trong ba bước, vì phần khớp với một bạn đồng hành trong cơ thể thường cũng là phần làm công việc. Ở một chất màu, nhóm bắt ánh sáng để tạo ra màu cũng có thể là nhóm mà một tế bào phản ứng với; ở một chất tẩy rửa, phần túm lấy dầu mỡ cũng có thể là phần túm lấy một protein. Bỏ phần khớp đi, và có thể bạn bỏ luôn cái màu hay cái túm. Đôi khi tách được phần tác động khỏi phần làm việc và chỉ bỏ một phần. Đôi khi chúng là cùng một phần, và không thể đi bước này mà không làm mất toàn bộ lí do tồn tại của phân tử.
+Bước này có cái giá nặng nhất trong ba bước, vì phần khớp với một bạn đồng hành trong cơ thể thường cũng là phần làm công việc. Ở một chất màu, nhóm bắt ánh sáng để tạo ra màu cũng có thể là nhóm phản ứng với một tế bào; ở một chất tẩy rửa, phần túm lấy dầu mỡ cũng có thể là phần túm lấy một protein. Bỏ phần khớp đi, và có thể bạn bỏ luôn cái màu hay cái túm. Đôi khi tách được phần tác động khỏi phần làm việc và chỉ bỏ một phần. Đôi khi chúng là cùng một phần, và không thể đi bước này mà không làm mất toàn bộ lí do tồn tại của phân tử.
 
 ## Cái khéo nằm ở góc
 

@@ -20,7 +20,7 @@ Trong 1000 phân tử, 100 phân tử có hại và 900 phân tử thì không. 
 
 $$ \frac{80}{260} = \qty{0.308}{}, $$
 
-khoảng 31 phần trăm. Phân tử mà phép thử hét vào mặt lại dễ là vô hại hơn là có hại. Con số này có tên.
+khoảng 31 phần trăm. Phân tử mà phép thử kêu là có hại lại có khả năng vô hại nhiều hơn là có hại. Con số này có tên.
 
 ::: definition def:dlt-predictive-value (Giá trị dự báo của một câu có) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Giá trị dự báo của phép thử** cho câu *có* là phần thật sự có hại trong số các phân tử mà phép thử gọi là có hại. Viết $f$ cho mức phép thử *tìm ra* cái hại (phần các phân tử có hại mà nó gọi là có hại), $c$ cho mức nó *cho qua* chất vô hại (phần các phân tử vô hại mà nó gọi là vô hại), và $s$ cho mức phổ biến của cái hại (phần có hại trong tất cả các phân tử). Khi ấy giá trị dự báo của một câu có là số báo động đúng chia cho số tất cả các báo động.
@@ -41,7 +41,7 @@ Vẫn một nghìn phân tử ấy trong bốn ô của một phép thử có ha
 
 ## Vì sao cái hại hiếm làm cho câu có yếu đi
 
-Thủ phạm là chữ $s$ trong công thức, và đáng để cảm thấy nó cắn ra sao. Khi cái hại hiếm, số phân tử có hại mà phép thử có thể khoanh đúng thì ít, còn số phân tử vô hại mà nó có thể khoanh nhầm thì nhiều. Các báo động giả nhấn chìm các báo động đúng, dù phép thử tốt đến đâu. Cái hại càng hiếm thì câu có của chính phép thử ấy càng yếu.
+Thủ phạm là chữ $s$ trong công thức, và nên xem kĩ nó làm thế nào. Khi cái hại hiếm, số phân tử có hại mà phép thử có thể khoanh đúng thì ít, còn số phân tử vô hại mà nó có thể khoanh nhầm thì nhiều. Các báo động giả nhấn chìm các báo động đúng, dù phép thử tốt đến đâu. Cái hại càng hiếm thì câu có của chính phép thử ấy càng yếu.
 
 ::: figure fig:dlt-rare-makes-weak {fig=t3-09-rare-makes-weak width=1}
 Một phép thử cố định, tìm ra 80 và cho qua 80 trong 100, vẽ theo mức phổ biến của cái hại. Khi cứ mười phân tử có một phân tử có hại, một câu có đáng giá 31 phần trăm. Khi cứ năm mươi phân tử mới có một, câu có của chính phép thử ấy đáng giá khoảng 7,5 phần trăm. Cái hại càng hiếm, câu có càng yếu. Tính ra từ công thức.
@@ -49,19 +49,19 @@ Một phép thử cố định, tìm ra 80 và cho qua 80 trong 100, vẽ theo m
 
 Đây là cái bẫy của cả chương. Trong một thư viện lớn gồm các phân tử mới, những phân tử thật sự có tác động thường là một phần nhỏ, nên câu có của một lá cờ hay một chương trình hầu như yếu từ bản chất, dù công cụ ấy trông khôn đến đâu. Đó là lí do @def:dlt-structural-alert gọi dấu hiệu cảnh báo là một câu hỏi: con số đứng sau câu hỏi thường nhỏ.
 
-## Câu không đáng giá hơn, nhưng không phải là lời hứa
+## Câu "không" đáng giá hơn, nhưng nó không phải là lời hứa
 
-Hãy xoay một nghìn phân tử ấy theo chiều kia. Phép thử gọi $720 + 20 = 740$ phân tử là an toàn, và 720 trong số đó thật sự an toàn, vì 20 phân tử nó bỏ sót chìm trong 720 phân tử nó cho qua đúng. Câu "an toàn" đáng giá $720/740$, khoảng 97 phần trăm. Chính sự hiếm hoi làm câu có yếu lại làm câu không mạnh. Nhưng hãy nhìn xem phép thử đã thêm được gì. Khi chưa thử gì, 90 trong 100 đã an toàn. Câu không nâng con số này lên 97.
+Hãy xoay một nghìn phân tử ấy theo chiều kia. Phép thử gọi $720 + 20 = 740$ phân tử là an toàn, và 720 trong số đó thật sự an toàn, vì 20 phân tử nó bỏ sót chìm trong 720 phân tử nó cho qua đúng. Câu "an toàn" đáng giá $720/740$, khoảng 97 phần trăm. Chính sự hiếm hoi làm cho câu "có" yếu lại làm cho câu "không" mạnh. Nhưng hãy nhìn xem phép thử đã thêm được gì. Khi chưa thử gì, 90 trong 100 đã an toàn. Câu "không" nâng con số này lên 97.
 
 ::: figure fig:dlt-value-of-a-yes {fig=t3-09-value-of-a-yes width=1 interactive=dlt-value-of-a-yes}
-Đặt mức phép thử tìm ra cái hại, mức nó cho qua chất vô hại, và mức hiếm của cái hại, rồi đọc hai giá trị. Trong mỗi trăm phân tử nó gọi là có hại, bao nhiêu phân tử thật sự có hại; trong mỗi trăm phân tử nó gọi là an toàn, bao nhiêu phân tử thật sự an toàn. Trong sách, phép thử tìm ra 80, cho qua 80, và cứ mười phân tử có một phân tử có hại; khi ấy một câu có đáng giá 31 và một câu không đáng giá 97.
+Đặt mức phép thử tìm ra cái hại, mức nó cho qua chất vô hại, và mức hiếm của cái hại, rồi đọc hai giá trị. Trong mỗi trăm phân tử nó gọi là có hại, bao nhiêu phân tử thật sự có hại; trong mỗi trăm phân tử nó gọi là an toàn, bao nhiêu phân tử thật sự an toàn. Trong sách, phép thử tìm ra 80, cho qua 80, và cứ mười phân tử có một phân tử có hại; khi ấy một câu "có" đáng giá 31 và một câu "không" đáng giá 97.
 :::
 
-Vậy phép thử sắp xếp một đống, và nó không khép lại hồ sơ nào. Sau một câu *có*, khả năng có hại tăng từ 10 lên 31 trong 100, và sau một câu *không*, nó giảm từ 10 xuống khoảng 3 trong 100. Câu có nói nên nhìn vào đâu trước. Câu không nói nên nhìn vào đâu sau. Nó không nói "an toàn", vì 20 trong 100 phân tử có hại đang nằm trong đống ấy.
+Vậy phép thử sắp xếp một đống, và nó không khép lại hồ sơ nào. Sau một câu *có*, khả năng có hại tăng từ 10 lên 31 trong 100, và sau một câu *không*, nó giảm từ 10 xuống khoảng 3 trong 100. Câu "có" cho biết nên nhìn vào đâu trước. Câu "không" cho biết nên nhìn vào đâu sau. Nó không nói "an toàn", vì 20 trong 100 phân tử có hại đang nằm trong đống ấy.
 
 ## Một cái mốc không làm cho cả tìm ra lẫn cho qua cùng cao
 
-Sao không làm luôn một phép thử vừa tìm ra 99 vừa cho qua 99 trong 100? Hiếm khi được, và không bao giờ được chỉ bằng cách vặn một cái núm. Phần lớn các phép thử có một cái mốc, vượt qua đó thì chúng kêu "có hại". Trượt cái mốc để phép thử bắt được nhiều chất có hại hơn, thì nó cũng kêu có sói ở nhiều chất vô hại hơn. Tìm ra tăng lên và cho qua giảm xuống cùng một lúc. Bạn đặt mốc ở đâu là một lựa chọn xem bạn thà mắc cái sai nào, không phải là một cách thoát khỏi cả hai.
+Sao không làm luôn một phép thử vừa tìm ra 99 vừa cho qua 99 trong 100? Hiếm khi được, và không bao giờ được chỉ bằng cách vặn một cái núm. Phần lớn các phép thử có một cái mốc, vượt qua đó thì chúng kêu "có hại". Trượt cái mốc để phép thử bắt được nhiều chất có hại hơn, thì nó cũng báo động nhầm ở nhiều chất vô hại hơn. Tìm ra tăng lên và cho qua giảm xuống cùng một lúc. Bạn đặt mốc ở đâu là một lựa chọn xem bạn thà mắc cái sai nào, không phải là một cách thoát khỏi cả hai.
 
 ::: figure fig:dlt-where-to-set-the-mark {fig=t3-09-where-to-set-the-mark width=1}
 Một phép thử, một cái mốc. Khi cái mốc đi từ dè dặt sang hăng hái, mức tìm ra tăng, vì phép thử hăng hái bắt được nhiều cái hại hơn, và mức cho qua giảm, vì nó cũng cắm cờ nhiều phân tử vô hại hơn. Hai đường cắt nhau. Không có một cái mốc nào làm cho cả hai cùng cao. Các đường cong tự nghĩ ra, có hình dạng thường gặp.
@@ -80,5 +80,5 @@ Vậy $0{,}80 \times 0{,}80 = 0{,}64$: hai phép thử tốt nối tiếp nhau b
 ::: check chk:dlt-four-fields
 1. Một phép thử tìm ra 90 trong 100 và cho qua 90 trong 100. Cứ hai mươi phân tử thì có một phân tử có hại. Hãy dựng một nghìn phân tử, hoặc dùng @eq:dlt-value-of-a-yes, và tìm giá trị của một câu có. Nó trên hay dưới một nửa?
 2. Với chính phép thử ấy, câu "an toàn" đáng giá hơn hay kém câu "có hại"? Nói trong một câu vì sao hai câu khác nhau nhiều đến thế.
-3. Một phòng thí nghiệm chạy hai phép sàng lọc độc lập và chỉ giữ những phân tử qua được cả hai. Mỗi phép cho qua 70 trong 100 phân tử thật sự an toàn. Phần nào của các phân tử thật sự an toàn sống sót qua cả hai, và phòng thí nghiệm đã trả gì cho sự dè dặt của mình?
+3. Một phòng thí nghiệm chạy hai phép sàng lọc độc lập và chỉ giữ những phân tử qua được cả hai. Mỗi phép cho qua 70 trong 100 phân tử thật sự an toàn. Phần nào của các phân tử thật sự an toàn còn lại sau cả hai, và phòng thí nghiệm đã trả gì cho sự dè dặt của mình?
 :::
