@@ -55,7 +55,7 @@ A country with 10 million people uses plastic for each of them, bags and pipes a
 :::
 
 ::: exercise exr:cgr-dots-from-a-curve {level=2 kind=derivation views=true}
-**Seen, drawn, written.** Two samples lie in a laboratory. One is a piece of very old wood, and the other one is a plastic mixed from young and old carbon. For both of them the counter shows 0.25.
+**Seen, drawn, written.** Two samples lie in a laboratory. One is a piece of ancient wood, and the other one is a plastic mixed from young and old carbon. For both of them the counter shows 0.25.
 
 - *(a)* What does the clerk *see*, and what can the clerk not see? Use @fig:cgr-count-young to read the age of the wood.
 - *(b)* Draw 20 carbon *atoms* of the plastic as dots, full for young and empty for old. How many are full? Why is such a picture wrong for the wood?

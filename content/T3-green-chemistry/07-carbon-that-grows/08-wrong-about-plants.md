@@ -49,5 +49,5 @@ Two plants use 1000 hectares of cane each, so they do the same to the climate.
 
 One field was cleared from a forest, and the other one has been a field for a hundred years. This one fact can decide whether plastic from cane does better than plastic from oil [@liptow2012]. The hectares are the same, and the loans are not (@sec:cgr-loan).
 
-*A better sentence:* a number of hectares needs a second one beside it: the year in which the field became a field.
+*A better sentence:* hectares need a second number beside them: the year in which the field became a field.
 :::

@@ -65,7 +65,7 @@ A number without the words "of what" is only half right here. If you have anothe
 - *(a)* Four of six atoms, so 667 g. The other 333 g went back to the air as CO₂ when the sugar became ethanol.
 - *(b)* The curve climbs to 1 kg in the year of growth and falls to 0.67 kg soon after the harvest. It stays there for 50 years and then falls to zero.
 - *(c)* The climb, the first step down and the end at zero. Only the length of the flat part differs.
-- *(d)* The end is the same, and the middle is not. For 50 years 0.67 kg of carbon were not in the air. Whether this is worth much depends on what happens after the 50 years. For the sum at the very end it is worth nothing.
+- *(d)* The end is the same, and the middle is not. For 50 years 0.67 kg of carbon were not in the air. Whether this is worth much depends on what happens after the 50 years. For the sum at the end it is worth nothing.
 :::
 
 ## A little more
@@ -79,7 +79,7 @@ A number without the words "of what" is only half right here. If you have anothe
 ::: solution exr:cgr-dots-from-a-curve
 - *(a)* The clerk sees one number, 0.25. The clerk cannot see whether it is an age or a mixture. On the curve 0.25 stands at 11,400 years, two half-lives.
 - *(b)* Five of 20 are full. In the wood all atoms are equally old. There a quarter of the *carbon-14* is left, in each part of the wood, and no atom of the rest is "older".
-- *(c)* $0.25 = (1/2)^{t/5700}$, with the sentence: "All the carbon stopped its exchange with the air at one time." And $0.25 = f$, with the sentence: "The carbon is a mixture of fresh and very old."
+- *(c)* $0.25 = (1/2)^{t/5700}$, with the sentence: "All the carbon stopped its exchange with the air at one time." And $0.25 = f$, with the sentence: "The carbon is a mixture of fresh carbon and carbon from oil."
 - *(d)* $0.5 \times 0.5 = 0.25$. This is the same reading for a third time. So the rule for the counting of plastics must also say how old the plants may be.
 :::
 
