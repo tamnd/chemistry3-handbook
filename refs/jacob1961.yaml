@@ -1,0 +1,13 @@
+key: jacob1961
+type: article
+authors: ["François Jacob", "Jacques Monod"]
+title: "Genetic regulatory mechanisms in the synthesis of proteins"
+journal: "Journal of Molecular Biology"
+volume: "3"
+year: 1961
+pages: "318-356"
+doi: 10.1016/S0022-2836(61)80072-7
+open: false
+note: "Only the title was read. No sentence of the chapter rests on it."
+uses:
+  B3/10: "The paper of 1961, named in the notes."

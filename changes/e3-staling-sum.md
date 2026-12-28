@@ -1,0 +1,1 @@
+- Fixed: The data folder of the two breads in E3 Chapter 2 now gives the checksum of its source. No number has changed.

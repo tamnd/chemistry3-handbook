@@ -1,0 +1,11 @@
+key: wikipediarennet2026
+type: web
+title: "Rennet"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Rennet
+accessed: 2026-12-27
+open: true
+note: "Read for chymosin, which cuts kappa-casein, and for cheese that is set with acid only."
+uses:
+  E3/04: "What the enzyme cuts off."

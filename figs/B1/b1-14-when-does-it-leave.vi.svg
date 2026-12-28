@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b1-14-when-does-it-leave from figs/B1/b1-14-map.py, function leave; fig:nrg-follow-table -->
-<metadata id="m3-figure">{"name": "b1-14-when-does-it-leave", "source": "figs/B1/b1-14-map.py", "function": "leave", "labels": ["fig:nrg-follow-table"], "sha256": "493c964ccf9d862b5d61210db06eaa1f6108412163ff7bb35fa802c384b09923", "kind": "graph", "sidecar": "05b036c61acea206e3523156b67cf74efefa83d46ddbe7bfcda440e8c5ca3179", "alt": "Three small graphs of the part of the marked carbon that is still inside: at the start, after the first door, and after 1, 2, 3 and 4 rounds. Atoms 3 and 4: 100 percent, then 0. Atoms 2 and 5: 100, 100, 100, then 0 after the second round. Atoms 1 and 6: 100 percent until the second round, 50 after the third, 25 after the fourth."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-when-does-it-leave", "source": "figs/B1/b1-14-map.py", "function": "leave", "labels": ["fig:nrg-follow-table"], "sha256": "493c964ccf9d862b5d61210db06eaa1f6108412163ff7bb35fa802c384b09923", "kind": "graph", "sidecar": "2228011635ac41376741d06259461ea40321011646b47d2d0fd13110e7371b28", "alt": "Three small graphs of the part of the marked carbon that is still inside: at the start, after the first door, and after 1, 2, 3 and 4 rounds. Atoms 3 and 4: 100 percent, then 0. Atoms 2 and 5: 100, 100, 100, then 0 after the second round. Atoms 1 and 6: 100 percent until the second round, 50 after the third, 25 after the fourth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

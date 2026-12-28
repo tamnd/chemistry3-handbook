@@ -3,18 +3,18 @@
 # The still picture is figs/Q1/q1-14-turn-the-orbitals.py.
 inputs:
   - key: angle
-    label: {en: "Turn, degrees", vi: "Góc quay, độ"}
+    label: {en: "Turn, degrees", vi: "Góc xoay, độ"}
     min: 0
     max: 90
     step: 5
     start: 45
 readout:
   - key: s
-    label: {en: "Share of s in the first orbital", vi: "Phần s trong orbital thứ nhất"}
+    label: {en: "Share of s in the first orbital", vi: "Phần góp của s trong orbital thứ nhất"}
     unit: "%"
     digits: 1
   - key: one
-    label: {en: "First density at the mark, 0.001 per cubic bohr", vi: "Mật độ thứ nhất tại dấu, 0.001 trên bohr khối"}
+    label: {en: "First density at the mark, 0.001 per cubic bohr", vi: "Mật độ thứ nhất tại dấu, 0,001 trên bohr khối"}
     digits: 2
   - key: two
     label: {en: "Second density at the mark", vi: "Mật độ thứ hai tại dấu"}
@@ -25,7 +25,7 @@ readout:
 say:
   start:
     en: "The first orbital is the round s, and the second one is the p with two lobes."
-    vi: "Orbital thứ nhất là s tròn, orbital thứ hai là p có hai thùy."
+    vi: "Orbital thứ nhất là s tròn, orbital thứ hai là p có hai thuỳ."
   between:
     en: "Both orbitals have changed their form. The picture on the right has not."
     vi: "Cả hai orbital đã đổi dạng. Hình bên phải thì không đổi."

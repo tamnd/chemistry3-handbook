@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="203.12pt" viewBox="0 0 386.72 203.12">
 <!-- figure o1-10-heat-ladder from figs/O1/o1-10-heat-ladder.py, function ladder; fig:alk-heat-ladder -->
-<metadata id="m3-figure">{"name": "o1-10-heat-ladder", "source": "figs/O1/o1-10-heat-ladder.py", "function": "ladder", "labels": ["fig:alk-heat-ladder"], "sha256": "54eb6c6590fbbb9f68dd1896e768257bdecc05297d1d008c1528e2467cf1de96", "kind": "graph", "sidecar": "23490bae36cc989a635ea86391436eac324d6c527b477b996d5b25d962cd5748", "alt": "Six bars from zero, in kilojoules per mole: ethene 136.4, propene 125.1, but-1-ene 125.0, (Z)-but-2-ene 117.9, 2-methylpropene 116.3 and (E)-but-2-ene 114.8. Each bar has the formula of the alkene beside it."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-heat-ladder", "source": "figs/O1/o1-10-heat-ladder.py", "function": "ladder", "labels": ["fig:alk-heat-ladder"], "sha256": "c4c7626d883f858fdb07d7a1912216cfb2c3a9894568f4af302d0675b20d36e0", "kind": "graph", "sidecar": "23490bae36cc989a635ea86391436eac324d6c527b477b996d5b25d962cd5748", "alt": "Six bars from zero, in kilojoules per mole: ethene 136.4, propene 125.1, but-1-ene 125.0, (Z)-but-2-ene 117.9, 2-methylpropene 116.3 and (E)-but-2-ene 114.8. Each bar has the formula of the alkene beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

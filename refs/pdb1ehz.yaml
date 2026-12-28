@@ -1,0 +1,12 @@
+key: pdb1ehz
+type: dataset
+authors: ["Huijing Shi", "Peter B. Moore"]
+title: "1EHZ: The crystal structure of yeast phenylalanine tRNA at 1.93 A resolution"
+publisher: Protein Data Bank
+year: 2000
+url: https://www.rcsb.org/structure/1EHZ
+accessed: 2026-12-27
+open: true
+note: "The entry was read, and lengths were computed from the file. CC0."
+uses:
+  B3/08: "The path of a transfer RNA, and the way from its word to its load."

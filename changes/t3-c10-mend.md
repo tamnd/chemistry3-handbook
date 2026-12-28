@@ -1,0 +1,1 @@
+- Fixed: T3 Chapter 10 tells what the firm says about the solvent of the newer road to ibuprofen, says where the numbers for dryers come from, and draws the arrow of the shirt tree up to its box; six more small repairs after the second reading.

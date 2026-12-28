@@ -1,0 +1,14 @@
+key: vaskoska2020
+type: article
+authors: ["Rozita Vaskoska", "Minh Ha", "Zahra Batool Naqvi", "Jason David White", "Robyn Dorothy Warner"]
+title: "Muscle, Ageing and Temperature Influence the Changes in Texture, Cooking Loss and Shrinkage of Cooked Beef"
+journal: "Foods"
+volume: "9"
+year: 2020
+pages: "1289"
+doi: 10.3390/foods9091289
+accessed: 2026-12-27
+open: true
+note: "Open, CC BY. Read in part: the introduction, the methods, the results and the pictures of loss and shrinkage. The numbers are in data/E3/cooking-loss."
+uses:
+  E3/04: "What beef loses and how it shrinks between 50 and 80 °C, and the proteins that change there."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="170.72pt" viewBox="0 0 386.72 170.72">
 <!-- figure o1-11-builder-of-chains from figs/O1/o1-11-builder-of-chains.py, function builder; fig:cjg-builder -->
-<metadata id="m3-figure">{"name": "o1-11-builder-of-chains", "source": "figs/O1/o1-11-builder-of-chains.py", "function": "builder", "labels": ["fig:cjg-builder"], "sha256": "851e40ca7ba0768c41c8ab2fab67365e7bb228d4c030839b6d10f95154010fd8", "kind": "structure", "alt": "Ethyne, an arrow with bromoethane to but-1-yne, a second arrow with bromoethane to hex-3-yne. Below it, two arrows to (Z)-hex-3-ene and to (E)-hex-3-ene."}</metadata>
+<metadata id="m3-figure">{"name": "o1-11-builder-of-chains", "source": "figs/O1/o1-11-builder-of-chains.py", "function": "builder", "labels": ["fig:cjg-builder"], "sha256": "22df2f3fe1e9eda8ca8b47a044beffb039c6e4b5a37f7af7a00d546c4184e65e", "kind": "structure", "alt": "Ethyne, an arrow with bromoethane to but-1-yne, a second arrow with bromoethane to hex-3-yne. Below it, two arrows to (Z)-hex-3-ene and to (E)-hex-3-ene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

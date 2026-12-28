@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="223.27pt" viewBox="0 0 378.1 223.27">
 <!-- figure o2-14-centuries-to-a-moment from figs/O2/o2-14-centuries-to-a-moment.py, function two_roads; fig:ser-moment -->
-<metadata id="m3-figure">{"name": "o2-14-centuries-to-a-moment", "source": "figs/O2/o2-14-centuries-to-a-moment.py", "function": "two_roads", "labels": ["fig:ser-moment"], "sha256": "32368372c343a4cb117598afac2f6d8db42f43a16f8ff98f81db039807dda82f", "kind": "energy-profile", "sidecar": "9f92d33580edc2507ef41d0c056497720923eaf36789bb2b746ccb175c7883d5", "alt": "A diagram of energy. A high brown hill of 132 kJ per mol leads from the start to an end a little lower. Between the same start and the same end a violet road goes over four low hills whose tops lie in a pale band from 75 to 81 kJ per mol."}</metadata>
+<metadata id="m3-figure">{"name": "o2-14-centuries-to-a-moment", "source": "figs/O2/o2-14-centuries-to-a-moment.py", "function": "two_roads", "labels": ["fig:ser-moment"], "sha256": "21f29177e65cf458d29aee9e975bdf0105142c7b84d711fcb23a25c7d5bf3f23", "kind": "energy-profile", "sidecar": "9f92d33580edc2507ef41d0c056497720923eaf36789bb2b746ccb175c7883d5", "alt": "A diagram of energy. A high brown hill of 132 kJ per mol leads from the start to an end a little lower. Between the same start and the same end a violet road goes over four low hills whose tops lie in a pale band from 75 to 81 kJ per mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

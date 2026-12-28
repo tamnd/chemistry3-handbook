@@ -1,0 +1,54 @@
+# B3, chapter 10. A promoter has three states: empty (weight 1), polymerase (weight 0.05) and repressor (weight n/4.6e6 times exp(e)), where e is how much better the right place
+# is than any other place, in RT, and n is the number of repressors in the cell. A share is a weight divided by the sum of the three. The weights are chosen for the page.
+# The still picture is figs/B3/b3-10-move-the-energy.py.
+inputs:
+  - key: e
+    label: {en: "How much better the right place is", vi: "Chỗ đúng tốt hơn bao nhiêu"}
+    unit: "RT"
+    min: 5
+    max: 20
+    step: 0.5
+    start: 15
+  - key: n
+    label: {en: "Repressors in the cell", vi: "Số protein ức chế trong tế bào"}
+    min: 5
+    max: 200
+    step: 5
+    start: 10
+readout:
+  - key: weight
+    label: {en: "Weight of the repressor", vi: "Trọng số của protein ức chế"}
+    digits: 2
+  - key: taken
+    label: {en: "Time with the repressor", vi: "Thời gian có protein ức chế"}
+    unit: "%"
+    digits: 1
+  - key: fold
+    label: {en: "The gene is turned down by the factor", vi: "Gen bị giảm đi số lần là"}
+    digits: 1
+say:
+  open:
+    en: "The repressors are lost among the many other places. The gene hardly notices them."
+    vi: "Các protein ức chế bị lạc giữa rất nhiều chỗ khác. Gen gần như không nhận ra chúng."
+  half:
+    en: "The place is taken and free by turns. This gene is neither on nor off."
+    vi: "Chỗ này lúc bị chiếm, lúc trống. Gen này không bật cũng không tắt."
+  shut:
+    en: "The place is taken nearly always. A short free time is left, and in it a polymerase can still come."
+    vi: "Chỗ này gần như luôn bị chiếm. Vẫn còn một khoảng trống ngắn, và khi đó một polymerase vẫn có thể đến."
+# Computed again in Python.
+checks:
+  - in: {e: 15, n: 10}
+    out: {weight: 7.106559505374153, taken: 87.126925276421, poly: 0.6130035582656664, fold: 7.768151909880146, say: half}
+  - in: {e: 8, n: 10}
+    out: {weight: 0.006480343450090713, taken: 0.6133898742430177, poly: 4.732695720274142, fold: 1.0061717556667529, say: open}
+  - in: {e: 13, n: 10}
+    out: {weight: 0.9617682434976531, taken: 47.80710932316569, poly: 2.4853757465159196, fold: 1.9159697557120505, say: half}
+  - in: {e: 18, n: 10}
+    out: {weight: 142.73906334202283, taken: 99.26976365545798, poly: 0.034773159263905805, fold: 136.9419650876408, say: shut}
+  - in: {e: 20, n: 5}
+    out: {weight: 527.3534732715111, taken: 99.80128821003028, poly: 0.00946246618903437, fold: 503.2414031157248, say: shut}
+  - in: {e: 5, n: 5}
+    out: {weight: 0.0001613186511984528, taken: 0.015361321002152942, poly: 4.761173270428469, fold: 1.0001536368106652, say: open}
+  - in: {e: 20, n: 200}
+    out: {weight: 21094.13893086045, taken: 99.99502256176307, poly: 0.00023702086842585372, fold: 20090.656124628997, say: shut}

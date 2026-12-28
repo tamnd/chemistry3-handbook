@@ -67,7 +67,7 @@ Keep your drawing. It is the first part of the milestone of this volume, and in 
 Many people have these three ideas, as far as we can tell from what is said in kitchens. We looked for studies with learners about them and found none.
 
 ::: misconception mis:jam-dry-is-empty (A dry food has no water)
-"Rice is dry" means that no water runs out of it. In 100 g of raw rice there are 12 g of water, as many in dry beans, and 16 g in raisins [@usdafdc2025]. The hand feels whether water *leaves*, and it cannot feel whether water is there. @fig:jam-error-dry shows it.
+"Rice is dry" means that no water runs out of it. In 100 g of raw rice there are 12 g of water, as many in dry beans, and about 15.5 g in raisins [@usdafdc2025]. The hand feels whether water *leaves*, and it cannot feel whether water is there. @fig:jam-error-dry shows it.
 
 *A better sentence:* in a dry food the water does not leave easily (@sec:jam-ask-the-air).
 :::

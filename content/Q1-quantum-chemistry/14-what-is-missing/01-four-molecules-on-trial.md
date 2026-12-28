@@ -10,7 +10,7 @@ A method is on trial. It is the best single determinant, the method of Chapter 1
 *The question.* How much energy does it take to pull a molecule apart into its two atoms, by one determinant?
 
 *The way.* We compute the energy of the molecule at its measured length, and the energies of the two atoms, all with the set cc-pVTZ. In an atom the orbitals of the two spins may differ, because its lonely electrons need that. The energy of the atoms minus the energy of the molecule is the depth of the valley. For $\ce{N2}$ it is
-$$ 2 \times (-54.4007) - (-108.9835) = 0.1821\ E_\mathrm{h} = 5.0\ \text{eV} . $$
+$$ 2 \times (-\qty{54.4007}{}) - (-\qty{108.9835}{}) = \qty{0.1821}{}\ E_\mathrm{h} = \qty{5.0}{}\ \text{eV} . $$
 
 | Molecule | One determinant | Coupled clusters | Measured |
 | --- | --- | --- | --- |

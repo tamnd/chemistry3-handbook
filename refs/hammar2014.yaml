@@ -1,0 +1,13 @@
+key: hammar2014
+type: article
+authors: ["Petter Hammar", "Mats Walldén", "David Fange", "Fredrik Persson", "Özden Baltekin", "Gustaf Ullman", "Prune Leroy", "Johan Elf"]
+title: "Direct measurement of transcription factor dissociation excludes a simple operator occupancy model for gene regulation"
+journal: "Nature Genetics"
+volume: "46"
+year: 2014
+pages: "405-408"
+doi: 10.1038/ng.2905
+open: true
+note: "Only the abstract was read: a repressor stays about five minutes on its place, and the simple picture of a taken place does not hold for all places."
+uses:
+  B3/10: "How long a repressor stays, and where the model of this chapter ends."

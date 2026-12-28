@@ -566,7 +566,7 @@
     vi: gel protein
   forms:
     en: [protein gels]
-  home: E3/04-proteins
+  home: E3/04-proteins/01-unfold-and-tangle
   prerequisites: [protein, denaturation]
 - id: casein-micelle
   term:
@@ -574,13 +574,13 @@
     vi: micelle casein
   forms:
     en: [casein micelles]
-  home: E3/04-proteins
+  home: E3/04-proteins/05-milk-becomes-curd
   prerequisites: [protein]
 - id: gluten
   term:
     en: gluten
     vi: gluten
-  home: E3/04-proteins
+  home: E3/04-proteins/06-gluten
   prerequisites: [protein, polymer-network]
 - id: maillard-reaction
   term:
@@ -657,14 +657,14 @@
     vi: hương vị
   forms:
     en: [flavours]
-  home: E3/09-flavour
+  home: E3/09-flavour/02-two-doors-to-the-nose
 - id: odour-threshold
   term:
     en: odour threshold
     vi: ngưỡng mùi
   forms:
     en: [odour thresholds]
-  home: E3/09-flavour
+  home: E3/09-flavour/04-a-hundred-smells-and-the-few-that-count
   prerequisites: [flavour]
 - id: odour-activity-value
   term:
@@ -672,7 +672,7 @@
     vi: giá trị hoạt độ mùi
   forms:
     en: [odour activity values]
-  home: E3/09-flavour
+  home: E3/09-flavour/04-a-hundred-smells-and-the-few-that-count
   prerequisites: [odour-threshold]
 - id: drop-coalescence
   term:

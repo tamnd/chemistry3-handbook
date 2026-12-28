@@ -1,0 +1,11 @@
+key: uniprotlacy2026
+type: dataset
+title: "Lactose permease, Escherichia coli (P02920)"
+publisher: "UniProt"
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P02920.txt
+accessed: 2026-12-27
+open: true
+note: "417 amino acids. CC BY 4.0."
+uses:
+  B3/10: "The length of the gene of the door."

@@ -5573,6 +5573,26 @@ entries:
     home: I2
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: extractant
+    vi: chất chiết
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: contrast agent
+    vi: chất tương phản
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: intervalence band
+    vi: dải chuyển hoá trị
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: iron gall ink
+    vi: mực sắt mụn sồi
+    home: I2
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   # I3 Organometallic Chemistry
   - en: 18-electron rule
     vi: quy tắc 18 electron
@@ -7631,6 +7651,16 @@ entries:
     home: Q1
     source: choice of this project
     note: No school or university textbook was opened for this term yet
+  - en: coupled cluster
+    vi: chùm tương tác
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
+  - en: dynamic correlation
+    vi: tương quan động
+    home: Q1
+    source: choice of this project
+    note: No school or university textbook was opened for this term yet
   - en: least squares
     vi: bình phương tối thiểu
     home: F3
@@ -7841,6 +7871,11 @@ entries:
     home: F6
     source: choice of this project
     note: the rule of Dalton that one known compound of two elements has one atom of each. No school or university textbook was opened for this term yet
+  - en: vapour density method
+    vi: phương pháp tỉ khối hơi
+    home: F6
+    source: choice of this project
+    note: the weight of a molecule from the density of its vapour. No school or university textbook was opened for this term yet
   - en: phlogiston
     vi: phlogiston
     home: F6

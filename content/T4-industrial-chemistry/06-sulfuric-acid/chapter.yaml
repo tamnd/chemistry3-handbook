@@ -32,4 +32,4 @@ figures:
   - t4-06-summary-stairs-and-steam
 sims: []
 data: [T4/sulfur-sources]
-sources: [epaap421995, epaso22026, heatispower2026, njsulfuricacid2016, njsulfurtrioxide2008, ober2002, usgsds140, usgssulfur2025, wikipediacontactprocess2026, wikipedialeadchamber2026, wikipediasulfuricacid2026, wikipediavanadiumoxide2026]
+sources: [epaap421995, epaso22026, heatispower2026, nioshh2s, njsulfuricacid2016, njsulfurtrioxide2008, ober2002, usgsds140, usgssulfur2025, wikipediacontactprocess2026, wikipedialeadchamber2026, wikipediasulfuricacid2026, wikipediavanadiumoxide2026]

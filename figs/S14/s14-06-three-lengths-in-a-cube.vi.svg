@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure s14-06-three-lengths-in-a-cube from figs/S14/s14-06-three-lengths-in-a-cube.py, function lengths; fig:shp-three-lengths-in-a-cube -->
-<metadata id="m3-figure">{"name": "s14-06-three-lengths-in-a-cube", "source": "figs/S14/s14-06-three-lengths-in-a-cube.py", "function": "lengths", "labels": ["fig:shp-three-lengths-in-a-cube"], "sha256": "cca1a4d1ba9b0a1e5c37730c8afef5a9b05d30b2e22be04f96dd5e6213b6a17b", "kind": "molecule-3d", "sidecar": "d81baa0a6cb3be986fbc1924d60138c032355cbc1f12963052e2b143f6b99914", "alt": "Left, a cube with edge 1, with C in the middle and H at two corners that lie across the top face. Right, the triangle of C and the two H. Its sides are 0.866, 0.866 and 1.414, the angle at C is theta, and a dashed line cuts the triangle into two halves with right angles."}</metadata>
+<metadata id="m3-figure">{"name": "s14-06-three-lengths-in-a-cube", "source": "figs/S14/s14-06-three-lengths-in-a-cube.py", "function": "lengths", "labels": ["fig:shp-three-lengths-in-a-cube"], "sha256": "a04bfd3e9c387368c87cb6af4730b0995cccabf3968ccd305624b8482e4d300f", "kind": "molecule-3d", "sidecar": "d81baa0a6cb3be986fbc1924d60138c032355cbc1f12963052e2b143f6b99914", "alt": "Left, a cube with edge 1, with C in the middle and H at two corners that lie across the top face. Right, the triangle of C and the two H. Its sides are 0.866, 0.866 and 1.414, the angle at C is theta, and a dashed line cuts the triangle into two halves with right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
