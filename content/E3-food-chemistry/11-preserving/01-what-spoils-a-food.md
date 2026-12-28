@@ -18,7 +18,7 @@ An apple with a brown cut, bread with a green spot, a soft biscuit and a bottle 
 Four causes, with the sign that you see, the speed and what stops them. The times are rough.
 :::
 
-The last row of @fig:hur-four-causes is the plan for the rest of this chapter. Look at how different the rows are. Heat helps against microbes and enzymes and makes the work of air faster. A closed pack without oxygen helps against air and against moulds. It does not stop the microbes that live without oxygen, and one of these is the most dangerous of all.
+The last row of @fig:hur-four-causes is the plan for the rest of this chapter. Look at how different the four columns are. Heat helps against microbes and enzymes and makes the work of air faster. A closed pack without oxygen helps against air and against moulds. It does not stop the microbes that live without oxygen, and one of these is the most dangerous of all.
 
 ## From one to a million {#sec:hur-doubling}
 
