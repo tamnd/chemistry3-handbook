@@ -48,7 +48,7 @@ Not all the volumes behind these doors are written yet. The plan of the series i
 
 - *How does one plan a way to a large molecule?* Volume O4 is about synthesis, and a good plan is an argument about mechanisms.
 - *What happens when a ring of orbitals reacts all at once?* Volume O7, on reactive intermediates and pericyclic reactions.
-- *How does a metal make a bond that carbon alone does not make?* Volume O8. Its catalysts have cycles, and in each cycle something hides.
+- *How does a metal make a bond that carbon does not make by itself?* Volume O8. Its catalysts have cycles, and in each cycle something hides.
 - *How does a catalyst choose the left hand?* Volume O9. The principle of Chapter 9 is on nearly every page of that subject.
 - *And an enzyme?* Volume B6, on mechanisms and rates of enzymes, uses Chapters 5, 8 and 12 of this book.
 - *How does a computer find a pass?* Volume Q2, and Volume Q6 for the theory of rates and for the forks of Chapter 13.

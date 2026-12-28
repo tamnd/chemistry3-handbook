@@ -57,11 +57,11 @@ Fourteen chapters share one alphabet, and the people who made these scales did n
 
 ## One name, two things {#sec:o3-one-name-two-things}
 
-- **The name of Hammett** stands on a line and on a function. The line $\lg(k/k_0) = \rho\sigma$ is about groups on a ring, in Chapter 7. The function $H_0$ is about how strongly an acid liquid gives protons away, in Chapter 4. The same man made both.
-- **Curtin and Hammett** together stand on a principle about shapes, in Chapter 9. It has no σ in it.
-- **"Special"** has two meanings. The *special salt effect* catches a pair of ions, in Chapter 11. *Specific* acid catalysis means that the acid of the solvent alone counts, in Chapter 12.
-- **"Primary" and "secondary"** say in Chapter 8 if the bond to the heavy atom breaks. In the name of an alcohol or a chloride they count the carbon neighbours.
-- **"Strain"** is a difference to a reference that somebody chose. Two books with two references give two numbers for one ring (@law:str-strain-needs-a-reference).
+- The name of *Hammett* stands on a line and on a function. The line $\lg(k/k_0) = \rho\sigma$ is about groups on a ring, in Chapter 7. The function $H_0$ is about how strongly an acid liquid gives protons away, in Chapter 4. The same man made both.
+- *Curtin and Hammett* together stand on a principle about shapes, in Chapter 9. It has no σ in it.
+- "Special" and "specific" are two words. The *special salt effect* catches a pair of ions, in Chapter 11. *Specific* acid catalysis means that only the acid of the solvent counts, in Chapter 12.
+- "Primary" and "secondary" say in Chapter 8 if the bond to the heavy atom breaks. In the name of an alcohol or a chloride they count the carbon neighbours.
+- "Strain" is a difference to a reference that somebody chose. Two books with two references give two numbers for one ring (@law:str-strain-needs-a-reference).
 
 ## One thing, two names {#sec:o3-two-names}
 

@@ -12,7 +12,7 @@ The fourteen chapters stand in five parts. Part I, *How we know*, has the rules 
 The fourteen chapters. An arrow on the left goes to a chapter that uses the other one. All chapters come after Chapter 1, and we did not draw these arrows. The three columns are three ways through the book.
 :::
 
-- **The whole book:** Chapters 1 to 14, in this order. The core is 1, 5, 6, 7 and 8. Chapters 2, 3, 4 and 10 stand alone after Chapter 1, so you can move them. Chapter 9 uses 5 and 6, and Chapter 11 uses 5. Chapter 12 uses 5 and 7, and Chapter 13 uses 6. Leave Chapter 14 for the end. It uses 8, 9 and 11.
+- **The whole book:** Chapters 1 to 14, in this order. The core is 1, 5, 6, 7 and 8. Chapters 2, 3, 4 and 10 need only Chapter 1, so you can move them. Chapter 9 uses 5 and 6, and Chapter 11 uses 5. Chapter 12 uses 5 and 7, and Chapter 13 uses 6. Leave Chapter 14 for the end. It uses 8, 9 and 11.
 - **I read papers:** Chapters 1, 5, 7, 8, 9 and 14. This way is for people who meet a mechanism in print and have to decide what to believe. @sec:o3-how-to-read-a-paper has ten questions for you.
 - **Biochemistry soon:** Chapters 1, 4, 5, 8 and 12. This way has the protons, the hidden steps, the heavy atoms and the neighbours that you will meet again in every enzyme.
 

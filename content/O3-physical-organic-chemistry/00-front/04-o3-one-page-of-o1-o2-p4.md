@@ -8,7 +8,7 @@ Did you learn organic chemistry from another book? Then you know most of what th
 Five ideas from Volumes O1, O2 and P4. The hills and the curves are models. The one line of numbers in the last field is for 25 °C.
 :::
 
-**An arrow is a pair of electrons on its way.** It begins at a pair, in a bond or alone on an atom, and it ends where the pair will be afterwards. A half arrow with one barb is one electron. An arrow is no path of an atom, and nobody has seen one (@sec:psh-place).
+**An arrow is a pair of electrons on its way.** It begins at a pair, in a bond or on one atom, and it ends where the pair will be afterwards. A half arrow with one barb is one electron. An arrow is no path of an atom, and nobody has seen one (@sec:psh-place).
 
 **A step is a hill, and the top is no substance.** On the way from one bottle to the next the energy goes up and comes down. The highest place is the **transition state**. Nothing stays there. A dip between two hills is an **intermediate**, and it can live for a moment or for a day. When two states lie next to each other on the road and have nearly the same energy, they also look nearly alike (@mod:hil-hammond).
 
