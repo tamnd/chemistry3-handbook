@@ -19,7 +19,7 @@ def views(c):
         c.circle((at(y), 3.0), 0.12, color=WRONG, width=1.0, fill=tint(WRONG, 0.4), layer=MARK)
         c.segment((at(y), 3.12), (at(y), high - (0.2 if pos == "center" else 0.0)), color=WRONG, width=0.8)
         words(c, at(y), high, name, pos=pos, colour=WRONG)
-    for y, lines, x in ((1982, ["1982: directive", "of the European", "Community"], 2.5), (1986, ["1986: right-to-know", "act of the", "United States"], 6.2), (2015, ["2015: law", "of Texas on", "storage"], 11.6)):
+    for y, lines, x in ((1982, ["1982: directive", "of the European", "Community"], 3.55), (1986, ["1986: right-to-know", "act of the", "United States"], 6.5), (2015, ["2015: law", "of Texas on", "storage"], 11.6)):
         rect(c, at(y) - 0.12, 2.88, at(y) + 0.12, 3.12, colour=RIGHT, fill=RIGHT, k=0.4, layer=MARK)
         c.segment((at(y), 2.86), (x, 1.75), color=RIGHT, width=0.8, layer=BACK)
         words(c, x, 1.15, lines, colour=RIGHT)
