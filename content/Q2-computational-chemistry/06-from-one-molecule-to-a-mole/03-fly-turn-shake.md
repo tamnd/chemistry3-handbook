@@ -122,14 +122,14 @@ and so $S_\mathrm{turn} = \qty{8.3145}{J/(mol K)}\times(\ln 43.13 + 1.5) = \qty{
 :::
 
 ::: figure fig:ens-shares-of-entropy {fig=q2-06-shares-of-entropy width=1}
-@@caption shares-of-entropy@@
+The three parts for six gases, from measured constants and bands [@cccbdb2022; @huberherzberg2026]. The flight is the largest part in each, and it hardly changes from gas to gas. The shape makes most of the difference.
 :::
 
 ## A spin and other small print {#sec:ens-small-print}
 
 The three sums count motions of nuclei. Electrons can add ways, too. An oxygen molecule has two electrons with the same spin, and this gives three states at nearly the same energy, so $R\ln3 = 9.13$ J/(mol K) more (@sec:stp-oxygen-spin). A program adds this part when you gave it the right spin in the input.
 
-Three more things stand in the small print. The gas is thin, so the molecules do not feel each other. The molecule turns as a stiff body, and it does not stretch when it turns fast. And it has *one* shape. The third point is a promise that many molecules break. @sec:ens-the-row shows one, and Chapter 7 is about it.
+Three more things stand in the small print. The gas is thin, so the molecules do not feel each other. The molecule turns as a stiff body, and it does not stretch when it turns fast. And it has *one* shape. The third point is a promise that many molecules break. @sec:ens-the-row names one, and Chapter 7 is about it.
 
 ::: figure fig:ens-check-which-gas {fig=q2-06-check-which-gas width=1}
 Four bars and four gases, for the first question.

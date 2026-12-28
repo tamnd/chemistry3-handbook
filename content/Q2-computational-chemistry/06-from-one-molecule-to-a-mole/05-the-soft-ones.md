@@ -2,7 +2,7 @@
 title: The soft ones
 ---
 
-In the opening table one row was wrong. All the other rows came from the same program, the same method and the same day. So the fault sits in the molecule, or in what we assumed about it. This section finds it. On the way you learn the most useful habit of the chapter: *look at the lowest waves first.*
+In the opening table one row was off. All the other rows came from the same sums and the same kind of measured numbers. So the fault sits in the molecule, or in what we assumed about it. This section finds it. On the way you learn the most useful habit of the chapter: *look at the lowest waves first.*
 
 ## A spring that never ends {#sec:ens-soft}
 
@@ -30,11 +30,7 @@ As $\tilde\nu$ goes to zero, this entropy grows without limit. Each time the wav
 
 This would not hurt if we knew the soft waves well. We know them worst of all. A program computes a curvature, and the wavenumber is its *square root*. Suppose the curvature is off by a small amount that would turn 20 cm⁻¹ into 10. The squares are 400 and 100, so the amount is 300 cm⁻². Put the same amount on a stiff wave: $\sqrt{3000^2 - 300} = 2999.95$ cm⁻¹. You would never see it. *A noise that no one sees in a stretch changes a soft wave by half.*
 
-::: figure fig:ens-noise-of-a-loose-stop {fig=q2-06-noise-of-a-loose-stop width=1}
-@@caption noise@@
-:::
-
-@@text noise: what the table shows, three stop rules and two grids for acetone@@
+(The 300 cm⁻² are our invention for this sum. How large the noise is in a real run, we will show with acetone, whose two $\ce{CH3}$ groups turn easily. That run has not ended, see @rem:ens-to-come.)
 
 Where does such noise come from? The search for the minimum stops when the slope is small, not when it is zero (Chapter 4). And a functional is summed over points in space, a grid, and a coarse grid feels different when the molecule turns against it. Both errors are small beside a stiff bond. Both are large beside a soft twist.
 
@@ -54,7 +50,7 @@ So the entropy of a twist has a roof. When the hill sinks to nothing, the group 
 $TS$ of one soft wave at 298.15 K. Solid: the formula of the spring, which climbs without end. Dashed: a free turn whose moment belongs to the wave. The third line goes from one to the other, with equal weights at 100 cm⁻¹.
 :::
 
-For ethane itself the spring does no harm. The measured twist lies at 289 cm⁻¹, and the levels in the true curve give 6.92 J/(mol K), where a spring of 289 cm⁻¹ gives 6.19. The difference is 0.2 kJ/mol in $TS$. P6 has the same comparison with sums over states (@sec:keq-loose-parts). The trouble starts under about 100 cm⁻¹.
+For ethane the spring does little harm. The measured twist lies at 289 cm⁻¹, and the levels in the true curve give 6.92 J/(mol K), where a spring of 289 cm⁻¹ gives 6.19. The difference of 0.73 is only 0.2 kJ/mol in $TS$. *Keep the number 0.73. You will meet it again soon.* P6 has the same comparison with sums over states (@sec:keq-loose-parts). The great trouble starts under about 100 cm⁻¹.
 
 ## Three repairs {#sec:ens-repairs}
 
@@ -85,10 +81,6 @@ func Mixed(wave, T float64) float64 {
 }
 ```
 
-::: figure fig:ens-three-repairs {fig=q2-06-three-repairs width=1}
-@@caption three-repairs@@
-:::
-
 With the mixing rule the wave at 50 cm⁻¹ has $TS$ = 4.51 in place of 6.01 kJ/mol, and the one at 10 cm⁻¹ has 6.41 in place of 9.99. The step from 20 to 10 cm⁻¹ now costs 0.9 kJ/mol and no longer 1.7. *The repair makes the result calmer. It does not make it right.*
 
 Is the limit at least fixed? No. The program GoodVibes takes 100 cm⁻¹ if you say nothing [@goodvibes2026], and the page of `xtb` shows 50 cm⁻¹ [@xtbhessian2026]. That page prints one soft wave at 40.69 cm⁻¹ with $TS$ = 6.52 kJ/mol as a spring, 4.66 as a free turn and 5.23 mixed. With the limit of 100 cm⁻¹ our program makes 4.72 of it. Half a kilojoule per mole lies between two honest programs, for one wave. So a report names the rule *and* the limit.
@@ -99,18 +91,28 @@ A **quasi harmonic correction** is a rule that replaces the entropy of a soft wa
 
 ## The odd row explained {#sec:ens-the-row}
 
-@@text row: butane, from the finished table@@
+Go back to the first picture. The odd row is ethane: our sum gives 228.41, and the table has 229.16 J/(mol K). We are 0.75 too low. Which of the three parts is guilty?
+
+*The flight* asks only for the mass. It cannot be wrong.
+
+*The turning* asks for the lengths of the bonds. If all of them were 1 % too long, the three constants would be 2 % too small, and the entropy would grow by $R\times0.03 = 0.25$ J/(mol K). To gain 0.75 we would need an error of 3 %, and this is far too much for a measured bond.
+
+*The shaking* gives 8.93, and 6.19 of this come from one single wave. It is the lowest, at 289 cm⁻¹. It is the twist, and you know that a twist is no spring. Put 6.92 in the place of 6.19, and the sum is 229.14. The misfit has gone from 0.75 to 0.02.
 
 ::: figure fig:ens-the-row-explained {fig=q2-06-the-row-explained width=1}
-@@caption the-row-explained@@
+Our sum for ethane minus the table [@cccbdb2022], with three ways to treat one wave. The constants of turning and the bands are measured, and the levels come from the measured barrier [@cccbdbrotation2022].
 :::
 
-::: figure fig:ens-check-which-wave {fig=q2-06-check-which-wave-to-doubt width=1}
-@@caption check-which-wave@@
-:::
+Look at the bar in the middle. The mixing rule hardly helps. At 289 cm⁻¹ the spring has the weight 0.986, so the rule leaves the wave as it is. It was made against waves that are too soft to believe. It knows nothing of hills. *What repaired ethane was a better question about the molecule, and not a rule.*
+
+(We must add a warning about the 229.16. It is no reading of an instrument. Somebody made it from spectra with sums over levels, as we did, and probably with the same barrier. We did not open that work. So the last bar shows that the twist explains the row, and it does not prove the barrier.)
+
+So much trouble for 0.2 kJ/mol! Why care? Because ethane is the smallest case. Take butane, $\ce{C4H10}$. It has three twists, and its middle bond has a new trick: the molecule can rest in three shapes, one straight and two bent. A program that computes one shape does not know the others. Chapter 7 finds what they add, $\qty{7.87}{J/(mol K)}$ (@ex:cnf-entropy). That is ten times the misfit of ethane, and 2.3 kJ/mol in $TS$. No rule for soft waves can find it.
+
+What do we expect from our own run of butane? Its entropy from one shape should come out too low, and the missing shapes should be the largest part. The mixing rule lowers the entropy of each wave under about 200 cm⁻¹, so it may make the row *worse*. This is an expectation. The run has not ended, and it may tell us something else (@rem:ens-to-come).
 
 ::: check chk:the-soft-ones
-1. @fig:ens-check-which-wave lists the waves of one molecule. Which of them would you look at before you believe the entropy, and why not the others?
+1. The list of waves of a molecule, invented for this question, begins with 31, 74, 122, 263 and 790 cm⁻¹. Which of them would you look at before you believe the entropy, and why not the others?
 2. A program finds a wave at 12 cm⁻¹, and with a finer grid at 25 cm⁻¹. By how much does $TS$ differ between the two without a repair? Use @eq:ens-soft.
 3. Why does a wave of 1600 cm⁻¹ keep its entropy under the mixing rule?
 :::

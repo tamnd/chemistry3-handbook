@@ -5,7 +5,9 @@ title: Answers
 ## The questions of the sections
 
 ::: answer chk:the-staircase
-@@answer the-staircase@@
+1. C is the zero-point energy: methane has nine waves, and most of them are stiff. B is $-TS$, the only step that goes down. A is $pV = RT = 2.5$ kJ/mol, the same for each thin gas. E is the heat, $3RT$ and a little from the waves. D is no step. It is the end, $G$, because $113.4 + 7.5 + 2.5 - 55.6$ is 67.9 with the digits that are not printed.
+2. The zero-point energy, the heat and $pV$. The entropy is not in it. Look into the manual whether your program counts the zero-point energy there.
+3. A few kJ/mol. Two molecules stand on both sides, so the large flights nearly cancel. The numbers $s$ do not cancel: $\ce{H2}$ and $\ce{I2}$ have 2 and HI has 1, which gives $RT\ln4 = 3.4$ kJ/mol.
 :::
 
 ::: answer chk:the-table-of-waves
@@ -27,7 +29,7 @@ title: Answers
 :::
 
 ::: answer chk:the-soft-ones
-1. The lowest ones, under about 100 cm⁻¹. The others give an entropy near zero, or one that changes little when the wave is off by ten. @@numbers check-which-wave@@
+1. The lowest ones, under about 100 cm⁻¹. The others give an entropy near zero, or one that changes little when the wave is off by ten. At 31 cm⁻¹ an error of ten to each side moves $TS$ between 8.2 and 6.5 kJ/mol. At 790 cm⁻¹ the same error moves it by less than 0.02.
 2. With @eq:ens-soft the difference is $R\ln(25/12) = \qty{6.1}{J/(mol K)}$, and $TS$ differs by 1.8 kJ/mol.
 3. The weight is $w = 1/(1 + (100/1600)^4) = 0.99998$. Nearly everything comes from the spring.
 :::
@@ -99,19 +101,35 @@ title: Answers
 :::
 
 ::: answer exr:ens-ammonia-flat
-@@answer ammonia-flat@@
+*(a)* 3 and 6. *(b)* The entropy is lower by 5.76 J/(mol K), and $G$ is higher by 1.72 kJ/mol. *(c)* The umbrella. It is left out of all sums. *(d)* 86.3 kJ/mol. The hill is lower by 5.7 kJ/mol.
 :::
 
 ::: solution exr:ens-ammonia-flat
-@@solution ammonia-flat@@
+*(a)* The bent form shows the same picture after 0, 120 and 240 degrees about its axis, so $s = 3$. The flat form has two equal faces. You can also turn it over about each of the three bonds. That gives three more, so $s = 6$.
+
+*(b)* $-R\ln6 + R\ln3 = -R\ln2 = \qty{-5.76}{J/(mol K)}$, and $-T\Delta S = \qty{1.72}{kJ/mol}$. The constants of turning change a little, too, but this part is only the count.
+
+*(c)* It is the motion of the umbrella. The flat form stands on the top of the hill in this direction, so the curvature is negative there. The wave has no levels, and the program leaves it out.
+
+*(d)* The sum of the six bands is $3337 + 950 + 2\times3444 + 2\times1627 = \qty{14429}{cm^{-1}}$. Half of it times 0.0119627 is 86.3 kJ/mol. The flat form lacks the wave at 950, so it has $\tfrac12\times0.0119627\times950 = \qty{5.7}{kJ/mol}$ less. The hill is lower by this. To test the "suppose", compute the waves of both forms with one method and compare the other five one by one.
+
+*Look back.* This is the reason why a barrier in a paper should say whether the zero-point energy is in it.
 :::
 
 ::: answer exr:ens-three-temperatures
-@@answer three-temperatures@@
+*(a)* $-20.47$, $-13.07$ and $-3.02$ kJ/mol. *(b)* $\Delta H = -37.9$ kJ/mol and $\Delta S = -34.9$ J/(mol K). The middle point lies 0.4 kJ/mol above the line. *(c)* 2.5, 1.9 and 1.0 kJ/mol. *(d)* Both: the energy is too high by 4.0 kJ/mol, and the entropy is too high by 3.0 J/(mol K).
 :::
 
 ::: solution exr:ens-three-temperatures
-@@solution three-temperatures@@
+*(a)* $\Delta G = -RT\ln K_p$. At 500 K this is $-4.157\times4.925 = \qty{-20.47}{kJ/mol}$. At 700 K it is $-5.820\times2.245 = -13.07$, and at 1000 K it is $-8.3145\times0.3633 = -3.02$.
+
+*(b)* The line climbs by 17.45 kJ/mol in 500 K, so $\Delta S = -17450/500 = \qty{-34.9}{J/(mol K)}$. At 0 K it has $-20.47 - 17.45 = \qty{-37.9}{kJ/mol}$, and this is $\Delta H$. At 700 K the line has $-37.9 + 24.4 = -13.5$, and the table has $-13.07$. The true curve is bent, because $\Delta H$ and $\Delta S$ change with the temperature.
+
+*(c)* $\delta = -RT\ln(K_\text{computed}/K_\text{table})$. At 500 K: $-4.157\times\ln(75.5/137.7) = 2.50$. At 700 K: $-5.820\times\ln(6.81/9.443) = 1.90$. At 1000 K: $-8.3145\times\ln(1.275/1.438) = 1.00$.
+
+*(d)* The three points lie on the line $\delta = 4.0 - 0.0030\,T$. Its start is the error of the energy, $+4.0$ kJ/mol. Its slope is $-\delta S$, so the entropy is too high by 3.0 J/(mol K).
+
+*Look back.* At 1000 K the constant is wrong by only 11 %. A reader who sees this one temperature will praise the method.
 :::
 
 ::: answer exr:ens-sign-of-state
@@ -163,12 +181,18 @@ $$ \Delta G(\qty{1}{mol/L}) = [G_C + 7.96] - [G_A + 7.96] - [G_B + 7.96] = \Delt
 *Look back.* P6 finds the constant of this reaction from measured spectra. It is not far from 4, and the 4 is only counting: HD has $s = 1$ and the others have 2.
 :::
 
-::: answer exr:ens-with-its-error
-@@answer with-its-error@@
+::: answer exr:ens-guess-the-error
+*(b)* A $-1.72$, B $-2.48$, C $+0.18$, D $+0.03$ and E $-13.9$ kJ/mol. *(c)* A $-1.72$, B zero and D zero.
 :::
 
-::: solution exr:ens-with-its-error
-@@solution with-its-error@@
+::: solution exr:ens-guess-the-error
+*(b)* A: the entropy is too high by $R\ln2 = \qty{5.76}{J/(mol K)}$, so $G$ is too low by 1.72 kJ/mol. B: $RT = \qty{2.48}{kJ/mol}$ is missing. C: the zero-point energy is too high by $\tfrac12\times0.0119627\times30 = 0.18$, and the entropy does not notice. D: the gas has less room, so $G$ is higher by $RT\ln1.01325 = 0.03$. E: $\tfrac12\times0.0119627\times2330 = 13.9$ is missing. The order from large to small is E, B, A, C, D.
+
+*(c)* A: the factor of the products is $2\times2 = 4$ and that of the reactants is $1\times2 = 2$. So $\Delta S$ is too high by $R\ln(4/2)$, and $\Delta G$ is too low by 1.72 kJ/mol. B and D: two molecules stand on both sides, so these errors cancel.
+
+*(d)* D and C are too small to be seen. The pressure stands in the output, and you should read it there. For C compare the wave with the one in the file.
+
+*Look back.* The slip that looks worst in a list, a wrong wave, is nearly the smallest.
 :::
 
 ::: answer exr:ens-spring-limit
@@ -251,16 +275,4 @@ Go through the staircase step by step. For each step ask which method, which tem
 *(d)* One way: "Structures and harmonic waves were computed with B3LYP-D4/def2-SVP; all waves were real. Energies at these structures come from PBE0-D4/def2-TZVP. Gibbs energies are for 298.15 K and 1 mol/L in the gas. The entropy of waves was mixed with that of a free turn, with the limit 100 cm⁻¹. No scale factor was used." Then come the program, the version, the stop rule and the grid.
 
 *Look back.* Every missing word is a choice that somebody made, or that the program made without telling.
-:::
-
-::: answer exr:ens-water-pair
-@@answer water-pair@@
-:::
-
-::: hint exr:ens-water-pair
-@@hint water-pair@@
-:::
-
-::: solution exr:ens-water-pair
-@@solution water-pair@@
 :::

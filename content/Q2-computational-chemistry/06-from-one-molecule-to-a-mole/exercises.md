@@ -41,21 +41,27 @@ Many programs give $G$ at 1 bar, and you want it at 1 mol/L.
 
 ## Two ideas at once
 
-::: figure fig:ens-problem-ammonia-flat {fig=q2-06-problem-ammonia-flat width=1}
-@@caption problem-ammonia-flat@@
-:::
-
 ::: exercise exr:ens-ammonia-flat {level=2 kind=derivation}
-Ammonia can turn inside out like an umbrella. On the way it is flat. @fig:ens-problem-ammonia-flat has the waves of the molecule and of the flat form.
+Ammonia can turn inside out like an umbrella. On the way it is flat. The bands of the bent molecule lie at 3337, 950, 3444 (twice) and 1627 cm⁻¹ (twice) [@cccbdb2022]. The one at 950 is the motion of the umbrella.
 
 - *(a)* How many turns bring back the same picture for the bent form, and how many for the flat one? Count the turns that show the other face, too.
-- *(b)* By how much does this change the entropy of turning, and $G$?
-- *(c)* Which wave of the flat form is left out of the sums, and what is it?
-- *(d)* Compute the zero-point energies of both forms. Is the hill between the two valleys higher or lower with them than without?
+- *(b)* By how much does this change the entropy of turning, and $G$ at 298.15 K?
+- *(c)* A program computes the waves of the flat form. One of them is imaginary. Which motion is it, and what does the program do with it?
+- *(d)* Compute the zero-point energy of the bent form. Then suppose that the other five waves are the same in the flat form. Does the zero-point energy make the hill between the two valleys higher or lower, and by how much? How would you test the word "suppose"?
 :::
 
 ::: exercise exr:ens-three-temperatures {level=2 kind=computation}
-@@exercise three-temperatures@@
+The tables have these constants for the water-gas shift [@janaf1998]. The numbers in the last line are invented. They stand for a calculation.
+
+| | 500 K | 700 K | 1000 K |
+| --- | ---: | ---: | ---: |
+| $K_p$ of the tables | 137.7 | 9.443 | 1.438 |
+| $K_p$ of the calculation | 75.5 | 6.81 | 1.275 |
+
+- *(a)* Compute $\Delta G$ of the tables at the three temperatures.
+- *(b)* Draw a straight line through the first and the last point. What are $\Delta H$ and $\Delta S$ of this line? How far is the middle point from it, and why is it not on the line?
+- *(c)* Compute $\delta$ of @eq:ens-misfit at the three temperatures.
+- *(d)* What is wrong with the calculation, the energy, the entropy or both? Give the size of each error with its sign.
 :::
 
 ::: exercise exr:ens-sign-of-state {level=2 kind=derivation views=true}
@@ -93,8 +99,19 @@ The harmonic wave of $\ce{H2}$ is 4401.2 cm⁻¹. The atoms have the masses 1.00
 - *(d)* A program has the Hessian of $\ce{H2}$ in a file. What does it need for $\ce{D2}$, and what does it not need?
 :::
 
-::: exercise exr:ens-with-its-error {level=2 kind=data}
-@@exercise with-its-error@@
+::: exercise exr:ens-guess-the-error {level=2 kind=estimation}
+Five students compute $G$ of nitrogen at 298.15 K and 1 bar, and each makes one slip.
+
+- A forgets the number $s = 2$.
+- B forgets the step $pV$.
+- C types the wave 30 cm⁻¹ too high.
+- D takes 1 atm in place of 1 bar.
+- E forgets the zero-point energy.
+
+- *(a)* Guess first. Put the five slips in the order of their size, without a calculator.
+- *(b)* Compute each error of $G$ in kJ/mol, with its sign.
+- *(c)* Suppose that a student makes the same slip for all four gases of the shift. For A, B and D, how large is the error of $\Delta G$?
+- *(d)* Which slip would you not see in the last number, and how could you find it in the output?
 :::
 
 ## A long evening
@@ -140,8 +157,4 @@ This paragraph is invented. No paper has it.
 - *(b)* Find four numbers or words that are missing and that you need to repeat the work.
 - *(c)* For two molecules that become one, by how much can the last number change with the standard state?
 - *(d)* Write the paragraph again so that a stranger can repeat it. You may invent the missing facts.
-:::
-
-::: exercise exr:ens-water-pair {level=3 kind=estimation}
-@@exercise water-pair@@
 :::

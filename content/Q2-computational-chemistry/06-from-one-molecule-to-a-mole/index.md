@@ -3,14 +3,14 @@ title: From One Molecule to a Mole
 ---
 
 ::: figure fig:ens-opening {fig=q2-06-opening-one-row-is-wrong width=1}
-@@caption opening-one-row-is-wrong@@
+Six gases with the number of their waves. The third column has entropies from the sums of this chapter, made from masses, constants of turning and measured bands [@cccbdb2022; @huberherzberg2026]. The last column has the values of the tables [@cox1989; @cccbdb2022].
 :::
 
-@@text opening@@
+One recipe for all six gases, and nobody chose or bent a number to make it fit. Go down the two columns. In five rows they differ by 0.12 at most. In one row they do not agree so well. It is off by 0.75, six times as much. Find the row before you read on.
 
-What is different in this one molecule? The answer will not be "the program made a mistake". It did what it always does. The question is what *we* asked it to do.
+What is different in this one molecule? The answer will not be "somebody made a mistake". The sum did what it always does. The question is what *we* put into it. For ethane the harm is small. In a larger molecule the same thing can spoil a result, and a program does the same sums.
 
-This chapter climbs from one molecule to a mole. Up to now you have an energy, a structure and, with Chapter 4, the proof that the structure is a minimum. A chemist wants more: a heat, an entropy, a constant of equilibrium. All of them come from a short list of numbers at the end of an output, by sums that fit on a postcard. P6 has shown why the sums are right. Here you learn to use them on numbers that a program made, to see the one that spoils a result, and to say how far to trust the rest.
+This chapter climbs from one molecule to a mole. Up to now you have an energy, a structure and, with Chapter 4, the proof that the structure is a minimum. A chemist wants more: a heat, an entropy, a constant of equilibrium. All of them come from a short list of numbers at the end of an output, by sums that fit on a postcard. P6 has shown why the sums are right. Here you learn to use them on the numbers of an output, to see the one that spoils a result, and to say how far to trust the rest. (Our own runs for this chapter have not ended. @rem:ens-to-come says what will come from them and where.)
 
 ::: figure fig:ens-three-views {fig=q2-06-three-views-nitrogen width=1}
 Nitrogen in three views: the air in a flask, the molecules that fly, turn and shake, and the three numbers that carry the whole entropy. The molecules are drawn much too large and much too close.
@@ -23,7 +23,7 @@ After this chapter you can:
 - name the four steps from $E$ to $G$ and find them in the output of a program;
 - compute the entropy of a small gas from a mass, constants of turning and a list of waves, with a pocket calculator;
 - say why a computed harmonic wave lies above the measured band, and split the gap in two;
-- compute an equilibrium constant, compare it with the one of the tables, and say how many kJ/mol of the misfit come from $\Delta E$;
+- compute an equilibrium constant, compare it with the one of the tables, and see from the misfit whether the energy or the entropy is wrong;
 - find the wave that spoils a result, repair it, and name the repair in a report;
 - change $\Delta G$ from 1 bar to 1 mol/L with the right sign.
 
@@ -53,4 +53,4 @@ Write down your answer, and a guess of the share in percent. @sec:ens-three-sums
 
 ## The way through
 
-@sec:ens-one-number climbs the staircase from $E$ to $G$. @sec:ens-curvature looks at the waves, on which all of it rests. @sec:ens-three-sums does the sums by hand. @sec:ens-four-gases computes a constant without any measured number about the molecules, and then opens the book. @sec:ens-soft finds the odd row of the first picture. @sec:ens-two-rooms ends with one logarithm that many papers get wrong. Two labs follow, one with a calculator and one with six gases.
+@sec:ens-one-number climbs the staircase from $E$ to $G$. @sec:ens-curvature looks at the waves, on which all of it rests. @sec:ens-three-sums does the sums by hand. @sec:ens-four-gases computes a constant from four molecules and one heat, and then opens the book. @sec:ens-soft finds the odd row of the first picture. @sec:ens-two-rooms ends with one logarithm that many papers get wrong. Two labs follow, one with a calculator and one with six gases.

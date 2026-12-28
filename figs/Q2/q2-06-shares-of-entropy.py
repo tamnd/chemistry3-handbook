@@ -1,18 +1,20 @@
 """Q2, Chapter 6, fig:ens-shares. Flight, turning and shaking as parts of one bar for six gases."""
 
 from _q2_06 import FLY, FULL, GREY, SHAKE, SMALL, TURN, figure, key, lifted, page, part, words
-from _q2_06_runs import SIX, climb, gas
+from _q2_06_gases import SIX, climb
 
 H = 3.1
-NAMES = ("water", "ammonia", "nitrogen", "CO", r"CO$_2$", "butane")
-SUMS = [climb(gas(s)) for s in SIX]
+NAMES = ("water", "methane", "nitrogen", "CO", r"CO$_2$", "ethane")
+SUMS = [climb(s) for s in SIX]
+assert [f"{s['S']:.0f}" for s in SUMS] == ["189", "186", "192", "198", "214", "228"], SUMS
 
 
 @figure("q2-06-shares-of-entropy", size=(FULL, H), kind="graph",
-        alt="ALT")
+        alt="Six bars in three parts, flight, turning and shaking, in joules per kelvin and mole. Water 145, 44 and almost nothing. Methane 143, 42 and 0.4. Nitrogen 150, 41 and nothing. Carbon monoxide 150, 47 and nothing. "
+            "Carbon dioxide 156, 55 and 3. Ethane 151, 68 and 9.")
 def f(c):
     page(c, H)
-    k = 10.4 / 330
+    k = 10.4 / 250
     for i, (name, s) in enumerate(zip(NAMES, SUMS, strict=True)):
         y, x = 6.0 - 0.82 * i, 1.9
         words(c, 1.75, y, name, pos="left")
@@ -25,7 +27,7 @@ def f(c):
         words(c, x + 0.12, y, f"{s['S']:.0f}", pos="right", size=SMALL)
     key(c, 2.4, 7.0, (("flight", FLY), ("turning", TURN), ("shaking", SHAKE)), step=3.2)
     c.segment((1.9, 1.45), (12.6, 1.45), width=0.9)
-    for v in range(0, 301, 50):
+    for v in range(0, 251, 50):
         c.segment((1.9 + k * v, 1.45), (1.9 + k * v, 1.35), width=0.8)
         words(c, 1.9 + k * v, 1.1, str(v), size=SMALL)
-    words(c, 6.73, 0.45, "entropy in J/(mol K) at 298.15 K and 1 bar, B3LYP-D4 and def2-SVP", size=SMALL, color=GREY)
+    words(c, 6.73, 0.45, "entropy in J/(mol K) at 298.15 K and 1 bar, from measured constants and bands", size=SMALL, color=GREY)

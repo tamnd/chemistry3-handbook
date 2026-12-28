@@ -9,7 +9,15 @@ You have an energy with five decimals, from the end of a search. It belongs to *
 Chapter 4 ended with $E$ at a minimum. Chemists rarely ask for it. They ask how much heat comes out, and that is $\Delta H$. They ask which side of a reaction wins, and that is $\Delta G$. Between $E$ and $G$ there are four steps, and a program climbs all of them when you ask for "frequencies" or "thermochemistry". It prints each step on a line of its own. If you can name the lines, you can check them.
 
 ::: figure fig:ens-staircase-from-e-to-g {fig=q2-06-staircase-from-e-to-g width=1}
-@@caption staircase-from-e-to-g@@
+The steps from $E$ to $G$ for one mole of water vapour, to scale. The numbers come from measured bands and constants of turning [@cccbdb2022]. The zero of the axis is the bottom of the valley.
+:::
+
+::: remark rem:ens-to-come (Numbers that are still to come)
+We planned to climb this staircase with molecules that we computed. Our runs have not ended. They are the four gases of @sec:ens-four-gases with three methods and two sets of functions, and a second group, among them acetone, butane and a pair of water molecules. So you find no energy, no structure and no wave here that comes from a run of ours.
+
+These places are open. In @sec:ens-two-staircases a computed $\Delta E$ will stand beside each $\Delta H$, and a pair of water molecules as a third case. In @sec:ens-two-gaps the waves of the methods will stand beside the measured ones. @sec:ens-misfit will show how far the constant of each method lies from the table. In @sec:ens-soft acetone will show the noise of a loose stop, and in @sec:ens-the-row butane will get its row. We put nothing into these places until then.
+
+The numbers that you do find are of two kinds. Other people measured them, and the source stands beside them. Or they are sums of this chapter, made from such measured numbers.
 :::
 
 ## Four steps {#sec:ens-four-steps}
@@ -28,10 +36,6 @@ Here $E_\mathrm{zp}$ is the energy that the nuclei keep at 0 K, $H(T) - H(0)$ is
 
 *Step four: the entropy.* $-TS$ goes down, and it goes far down. This step needs all that the program has: the mass, the shape, the waves, the temperature and the pressure. It is the largest step for each small gas, and it is the step where the errors live.
 
-::: figure fig:ens-output-with-names {fig=q2-06-output-with-names width=1}
-@@caption output-with-names@@
-:::
-
 ::: example ex:ens-zero-point (Two waves at 0 K)
 One wavenumber is worth $\qty{0.011963}{kJ/mol}$, and the zero-point energy has half of it.
 
@@ -47,10 +51,12 @@ One wavenumber is worth $\qty{0.011963}{kJ/mol}$, and the zero-point energy has 
 For a reaction we subtract the staircase of the reactants from that of the products. A part that both sides have cancels. How much is left depends on one thing more than on any other: does the number of molecules change?
 
 ::: figure fig:ens-same-staircase-two {fig=q2-06-same-staircase-two-reactions width=1}
-@@caption same-staircase-two-reactions@@
+The heat, the entropy and the Gibbs energy of two reactions at 298.15 K and 1 bar, from measured heats and tables of entropies [@cox1989]. Left, the number of molecules stays the same. Right, four molecules become two. The place for a computed $\Delta E$ is open (@rem:ens-to-come).
 :::
 
-@@text two staircases: the shift and the water pair with numbers@@
+The first reaction is $\ce{CO + H2O -> CO2 + H2}$. Two molecules go in and two come out. Its heat is $-41.2$ kJ/mol, and the entropy takes back 12.5 of it. The second reaction makes ammonia, $\ce{N2 + 3 H2 -> 2 NH3}$. Its heat is more than twice as large, $-91.9$ kJ/mol. But four molecules become two, and the entropy takes back 59.1. In the end the two reactions have nearly the same $\Delta G$, $-28.6$ and $-32.8$ kJ/mol. If you look only at the heats, you will not guess this.
+
+Both reactions start with a $\Delta H$ here and not with a $\Delta E$. There is a reason. No molecule lies at rest at the bottom of its valley, so nobody can measure $\Delta E$. It exists only in a calculation. The zero-point energy and the heat stand between the two.
 
 Each molecule that flies free has about 150 J/(mol K) from its flight, and as much as 40 more from its turning. At room temperature this is some 50 kJ/mol in $TS$. When two molecules become one, half of that is lost. So $\Delta G$ lies tens of kJ/mol above $\Delta E$, whatever the method. *A pair can be bound in $E$ and fall apart in $G$.* Chemists who compare $\Delta E$ with a constant that somebody measured have forgotten the largest step.
 
@@ -59,13 +65,9 @@ Each molecule that flies free has about 150 J/(mol K) from its flight, and as mu
 
 **Why it feels right.** Water runs downhill, and the valley of the products is deeper. For a reaction with equal numbers of molecules on both sides the two signs often agree.
 
-**What is wrong.** $\Delta E$ compares two bottoms of valleys. A flask compares numbers of ways, too. When two molecules become one, the entropy takes some 30 to 50 kJ/mol, and a shallow valley does not pay for that. We found no study of learners about computed energies. P3 has what is known about the Gibbs energy itself. @sec:ens-two-staircases has the two cases side by side.
+**What is wrong.** $\Delta E$ compares two bottoms of valleys. A flask compares numbers of ways, too. When two molecules become one, the entropy takes tens of kJ/mol, and a shallow valley does not pay for that. We found no study of learners about computed energies. P3 has what is known about the Gibbs energy itself. @sec:ens-two-staircases has the two cases side by side.
 
-**A test.** Take the pair of two water molecules in @fig:ens-error-e-is-g. Say the sign of $\Delta E$ and of $\Delta G$ before you look at the numbers.
-:::
-
-::: figure fig:ens-error-e-is-g {fig=q2-06-error-e-is-g width=1}
-@@caption error-e-is-g@@
+**A test.** Take the reaction to ammonia. Hold $\Delta H = \qty{-91.9}{kJ/mol}$ and $\Delta S = \qty{-198}{J/(mol K)}$ fixed. Say the sign of $\Delta G$ at 298 K and at 1000 K. ($-91.9 + 59.1$ is negative, and $-91.9 + 198$ is not.)
 :::
 
 ## Where the formulas hold {#sec:ens-where-it-holds}
@@ -79,11 +81,11 @@ A pass has one imaginary wave, and it must be left out there; Chapter 5 uses thi
 The rule has a second half that is broken often: *the same method for the search and for the waves*. A structure from one method is no minimum for another. There the slope is not zero, and the "waves" are curvatures at the side of a valley. A better *energy* at the same place is fine, and many papers do it. Chapter 2 tells how they write it.
 
 ::: figure fig:ens-check-name-the-step {fig=q2-06-check-name-the-step width=1}
-@@caption check-name-the-step@@
+Five numbers for methane, from measured bands and constants of turning [@cccbdb2022], for the first question. Four are steps of the staircase, and one is where it ends.
 :::
 
 ::: check chk:the-staircase
-1. @fig:ens-check-name-the-step has five numbers of one output. Which step belongs to which number?
+1. @fig:ens-check-name-the-step has five numbers for one gas. Which of them is which step, and which one is the end?
 2. A program prints "thermal correction to $H$". Which of the four steps are in it?
 3. For $\ce{H2 + I2 <=> 2 HI}$ in the gas, is $\Delta G - \Delta E$ a few kJ/mol or some fifty? How do you know it without a computer?
 :::

@@ -2,7 +2,7 @@
 title: The table of waves
 ---
 
-All steps but one need the waves. So this table is the heart of the output, and it deserves a careful look. Where does it come from, and why does no line of it agree with the measured band?
+All steps but one need the waves. So this table is the heart of the output, and it deserves a careful look. Where does it come from, and why should no line of it agree with the measured band?
 
 ## From a curvature to a wave {#sec:ens-curvature}
 
@@ -30,23 +30,29 @@ Molecules and the number of their waves, for the first question.
 
 ## The dance of water {#sec:ens-modes-of-water}
 
-::: figure fig:ens-modes-of-water {fig=q2-06-modes-of-water width=1 interactive=modes-of-water}
-@@caption modes-of-water@@
-:::
+Water has $3\times3 - 6 = 3$ waves. Spectra give two numbers for each: the band, and the wave that belongs to the curvature at the bottom of the valley [@cccbdb2022; @cccbdbfundamentals2022].
 
-@@text modes of water: names, numbers@@
+| Wave | What the atoms do | Band, cm⁻¹ | Curvature, cm⁻¹ |
+| --- | --- | ---: | ---: |
+| bend | the angle opens and closes | 1595 | 1649 |
+| stretch in step | both bonds grow and shrink together | 3657 | 3832 |
+| stretch against | one bond grows while the other shrinks | 3756 | 3943 |
+
+An output has one block of numbers for each wave: the wavenumber, and for each atom how far it goes in $x$, $y$ and $z$. *Look at these arrows, or let a viewer move them.* The names in the table are not in the output. You find them when you see which atoms move. @fig:nmd-dances has the three dances of water.
+
+For a small molecule you can name every wave. For a large one you look at two kinds only: the ones at the soft end, and the one that you need.
 
 ## Two gaps, not one {#sec:ens-two-gaps}
 
-Now compare. The computed waves of water lie above the measured bands, all three of them. Is the method bad? Partly. But a part of the gap has nothing to do with the method.
+Suppose that a program gives three waves for water, and all three lie above the measured bands. Is the method bad? Perhaps. But a part of the gap has nothing to do with the method.
 
-::: figure fig:ens-too-high-and-why {fig=q2-06-too-high-and-why width=1}
-@@caption too-high-and-why@@
-:::
-
-*The first gap is the method.* Hartree-Fock makes bonds too stiff, and the waves come out much too high. A functional does better. To see this gap, you must compare like with like: the computed *harmonic* wave with the measured *harmonic* wave. The measured harmonic wave is the curvature at the bottom of the true curve, and people get it from many lines of a spectrum together.
+*The first gap is the method.* A method can make a bond too stiff or too soft, and then its curvature is wrong. We expect waves that are much too high from Hartree-Fock, and a smaller gap from a functional. Our numbers for this will stand here (@rem:ens-to-come). To see this gap, you must compare like with like: the computed *harmonic* wave with the measured *harmonic* wave. The measured harmonic wave is the curvature at the bottom of the true curve, and people get it from many lines of a spectrum together.
 
 *The second gap is the curve.* The formula puts a parabola into the valley. The true curve of a stretch is flatter on the far side, so its levels lie closer together. The band that you see in a spectrum is the step from the first to the second level, and it lies lower than the harmonic wave (@sec:shk-shorter-steps). For the stretches of water this gap is about 180 cm⁻¹, and for the bend it is 54 cm⁻¹ [@cccbdb2022; @cccbdbfundamentals2022]. *A perfect method would have it too.*
+
+::: figure fig:ens-too-high-and-why {fig=q2-06-the-gap-of-the-curve width=1}
+The second gap for the three waves of water. Filled circle: the band [@cccbdbfundamentals2022]. Ring: the wave of the curvature at the bottom of the valley, found from many lines of the spectrum [@cccbdb2022]. Both are measured, and no method is in this picture.
+:::
 
 So a computed harmonic wave that hits the band exactly is no triumph. Two errors have cancelled there. Chapter 10 multiplies the computed waves by one factor to close both gaps in the mean, and it tells how good that is.
 
