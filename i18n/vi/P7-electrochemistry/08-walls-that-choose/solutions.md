@@ -19,7 +19,7 @@ reviewed_by: ""
 1. $\Delta\varphi$ dương, và $\ce{Cl-}$ đông ở trong.
 2. Ở túi B, nơi muối loãng nhất so với điện tích cố định. Ở túi D không có điện áp, vì phân tử lớn của nó không mang điện tích.
 3. $z_\mathrm{X}c_\mathrm{X}/2c = -1/200$, nên điện áp là $-0{,}005\times25{,}7 = -0{,}13$ mV.
-4. Một cục pin đã cạn. Mọi ion qua được đều đang nghỉ, và bạn có chờ thì cũng không gì thay đổi. Điện áp có đó, nhưng nó không đẩy được gì chạy quanh một vòng.
+4. Một viên pin đã cạn. Mọi ion qua được đều đang nghỉ, và bạn có chờ thì cũng không gì thay đổi. Điện áp có đó, nhưng nó không đẩy được gì chạy quanh một vòng.
 :::
 
 ::: answer chk:several-ions-one-voltage
@@ -37,7 +37,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:glass-that-feels-one-ion
-1. Hàng thứ nhất: máy đo chỉ 11,96 cho pH 13, thấp hơn cả một đơn vị. Hàng thứ ba: 4,20 cho pH 4, cao hơn 0,2, vì máy chia cho độ dốc của 25 °C. Hàng thứ tư: máy chỉ nhận một phần mười một của điện áp và chỉ 6,7, gần điểm không của nó ở 7. Hàng thứ hai đúng.
+1. Hàng thứ nhất: máy đo chỉ 11,96 cho pH 13, thấp hơn cả một đơn vị. Hàng thứ ba: 4,20 cho pH 4, cao hơn 0,2, vì máy chia cho độ dốc của 25 °C. Hàng thứ tư: máy chỉ nhận một phần mười một của điện áp và chỉ 6,7, gần điểm 0 của nó ở 7. Hàng thứ hai đúng.
 2. $5\times59{,}16 = 296$ mV, và theo chiều âm: bên ngoài có ít $\ce{H+}$ hơn, nên $\Delta\varphi$, bên trong trừ mẫu, giảm.
 3. Lớp da. Nó là một lớp gel ngậm nước, và nó đã khô. Trong nước nó hình thành lại, nhưng chậm.
 4. Giống khối gel: nó có điện tích âm cố định, và một ion đến chỗ nghỉ giữa chúng và nước. Giống dây thần kinh: hai ion ganh nhau, một ion tốt mà ít và một ion tồi mà nhiều, và công thức có cùng một dạng.
@@ -62,7 +62,7 @@ Phần tính từ @eq:wal-part: $3\times0{,}01\times0{,}060/(96485\times140\time
 
 (b) $c_{\ce{K}}^\mathrm{in} = 2c$, nên $\mathrm{e}^{-u} = 2$ và $\Delta\varphi = -25{,}7\times\ln2 = \qty{-17.8}{mV}$. Chloride cũng nói như vậy: nó bằng một nửa ở ngoài.
 
-(c) Một đường nằm ngang ở số không trong nước, một chỗ rơi dốc ở mép gel, và một đường nằm ngang ở −17,8 mV bên trong.
+(c) Một đường nằm ngang ở số 0 trong nước, một chỗ rơi dốc ở mép gel, và một đường nằm ngang ở −17,8 mV bên trong.
 
 (d) Chẳng hạn: "Vài ion dương, quá ít để đếm được, đã đi ra và bỏ lại các sợi phía sau."
 :::
@@ -116,9 +116,9 @@ Ion potassium đáng kể nhất ở bức tường thứ nhất: 18,5 mV, tức
 ::: solution exr:wal-flux-and-voltage
 (a) Ion potassium ở −86 mV và ion sodium ở +67 mV: ở các điện áp này, ion ấy đang nghỉ. Tổng ở −78 mV: ở đây cả hai dòng vẫn chảy, và gộp lại chúng không chở điện tích.
 
-(b) Khoảng +4,4 và −4,4. Chúng bằng nhau và trái dấu, và không số nào bằng không.
+(b) Khoảng +4,4 và −4,4. Chúng bằng nhau và trái dấu, và không số nào bằng 0.
 
-(c) Mỗi điểm trên đường của ion sodium xa số không gấp đôi. Đường của ion potassium ở yên. Tổng nằm thấp hơn, nên nó cắt mức không ở xa hơn về bên phải, ở một điện áp bớt âm hơn.
+(c) Mỗi điểm trên đường của ion sodium xa số 0 gấp đôi. Đường của ion potassium ở yên. Tổng nằm thấp hơn, nên nó cắt mức 0 ở xa hơn về bên phải, ở một điện áp bớt âm hơn.
 
 (d) $26{,}73\times\ln\frac{4 + 2{,}9}{100 + 0{,}24} = \qty{-71.5}{mV}$. Độ thấm gấp đôi dời điện áp đi 6 mV.
 :::
@@ -126,7 +126,7 @@ Ion potassium đáng kể nhất ở bức tường thứ nhất: 18,5 mV, tức
 ::: solution exr:wal-where-are-the-volts
 (a) −12,4 mV, gel trừ nước (@ex:wal-donnan). Mỗi cây cầu mang theo một điện áp nhỏ của riêng nó, gần bằng nhau, nên chúng gần như triệt tiêu.
 
-(b) Số không. $\ce{Cl-}$ đang nghỉ giữa gel và nước, nên $\tilde\mu$ của nó bằng nhau ở cả hai. Mỗi sợi dây bạc cân bằng với chloride này. Vậy electron có cùng $\tilde\mu$ trong cả hai dây, và vôn kế không so sánh điều gì khác.
+(b) Số 0. $\ce{Cl-}$ đang nghỉ giữa gel và nước, nên $\tilde\mu$ của nó bằng nhau ở cả hai. Mỗi sợi dây bạc cân bằng với chloride này. Vậy electron có cùng $\tilde\mu$ trong cả hai dây, và vôn kế không so sánh điều gì khác.
 
 (c) Không đi đâu cả. Bậc 12,4 mV vẫn nằm ở mép gel. Nhưng trong gel có ít chloride hơn, và điều này dời điện cực ở đó +12,4 mV so với chất lỏng quanh nó. Hai bậc triệt tiêu nhau. Điều này cũng cho thấy một khối gel đang nghỉ không phải là pin.
 :::
@@ -153,7 +153,7 @@ $$ J = \frac{D\beta}{d}\,u\,\frac{c^\mathrm{in}\mathrm{e}^{u} - c^\mathrm{out}}{
 
 (c) $P = D\beta/d$. Một ion qua dễ nếu nó đi nhanh trong tường, nếu nó dễ vào tường, và nếu tường mỏng.
 
-(d) Khi $u \to 0$, thừa số $u/(1-\mathrm{e}^{-u})$ tiến đến 1, và $J = P(c^\mathrm{in} - c^\mathrm{out})$: chỉ có hiệu nồng độ tác động. Khi $u$ lớn, hàm mũ tiến đến không, và $J = Puc^\mathrm{in}$. Điện trường đẩy ra ngoài mạnh đến mức không gì từ ngoài vào được. Thông lượng đi theo điện trường và theo số ion ở trong, như trong nước của Chương 1.
+(d) Khi $u \to 0$, thừa số $u/(1-\mathrm{e}^{-u})$ tiến đến 1, và $J = P(c^\mathrm{in} - c^\mathrm{out})$: chỉ có hiệu nồng độ tác động. Khi $u$ lớn, hàm mũ tiến đến 0, và $J = Puc^\mathrm{in}$. Điện trường đẩy ra ngoài mạnh đến mức không gì từ ngoài vào được. Thông lượng đi theo điện trường và theo số ion ở trong, như trong nước của Chương 1.
 :::
 
 ::: hint exr:wal-donnan-with-calcium

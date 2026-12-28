@@ -85,7 +85,7 @@ $$ j = j_0\left[\mathrm{e}^{(1-\alpha)F\eta/RT} - \mathrm{e}^{-\alpha F\eta/RT}\
 :::
 
 ::: lean law:btv-butler-volmer
-**Máy tính đã kiểm tra điều này.** Lean nhận phương trình này và hỏi nó nói gì. Dòng điện tăng ở mỗi bước lên một $\eta$ cao hơn, và nó chỉ bằng không ở $\eta = 0$. Với $\alpha$ nằm giữa 0 và 1, mỗi dòng điện, theo cả hai chiều và lớn bao nhiêu cũng được, ứng với đúng một quá thế. Chính phương trình thì đưa vào làm giả thiết. Nó là một mô hình, và chỉ thí nghiệm mới kiểm tra được nó.
+**Máy tính đã kiểm tra điều này.** Lean nhận phương trình này và hỏi nó nói gì. Dòng điện tăng ở mỗi bước lên một $\eta$ cao hơn, và nó chỉ bằng 0 ở $\eta = 0$. Với $\alpha$ nằm giữa 0 và 1, mỗi dòng điện, theo cả hai chiều và lớn bao nhiêu cũng được, ứng với đúng một quá thế. Chính phương trình thì đưa vào làm giả thiết. Nó là một mô hình, và chỉ thí nghiệm mới kiểm tra được nó.
 :::
 
 **Phương trình Butler-Volmer** có hai con số thuộc về điện cực, $j_0$ và $\alpha$. Phần còn lại là các hằng số và nhiệt độ. Hệ số $F/RT$ bằng 38,9 cho mỗi vôn ở 25 °C, nên trong số mũ này một vôn là một thứ rất lớn. Bí mật của trang mở đầu chỉ có thế. *Nhiệt cho electron 2,5 kJ/mol để xoay xở, còn một phần mười vôn dời ngọn đồi đi khoảng gấp đôi số ấy.*
