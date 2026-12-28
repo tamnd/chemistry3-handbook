@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-09-check-take-gtp-away from figs/B3/b3-09-check-take-gtp-away.py, function gtp; fig:rbs-check-gtp -->
-<metadata id="m3-figure">{"name": "b3-09-check-take-gtp-away", "source": "figs/B3/b3-09-check-take-gtp-away.py", "function": "gtp", "labels": ["fig:rbs-check-gtp"], "sha256": "e8ea8efda4c5486e5fbd6c9f80fa02cdd24e9dcc66ed2e66ae0bd14b30e99b89", "kind": "drawing", "alt": "Three plans of two rooms in a row. In A the gate between them is shut. In B the way out of the second room is shut. In C the way from the second room into the chain is so fast that nobody has time to leave."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-check-take-gtp-away", "source": "figs/B3/b3-09-check-take-gtp-away.py", "function": "gtp", "labels": ["fig:rbs-check-gtp"], "sha256": "9c9b11819af70c6da7bd2467b70770fec2519a3e5dca648b4c0e6ff2e65d2643", "kind": "drawing", "alt": "Three plans of two rooms in a row. In A the gate between them is shut. In B the way out of the second room is shut. In C the way from the second room into the chain is so fast that nobody has time to leave."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

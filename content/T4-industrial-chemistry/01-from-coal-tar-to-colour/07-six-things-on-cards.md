@@ -18,9 +18,9 @@ You need two sheets of paper torn into twelve slips, a pen, and if you can one m
 - **E, 1880.** A professor has a patent on a way to indigo. The whole world buys indigo. His starting material is dear [@gardner1915, pages 269 and 270].
 - **F, 1897.** A firm has a new way to indigo, from naphthalene, of which tar has too much. It has put in £900,000 and works with 148 chemists [@gardner1915, pages 198 and 218].
 - **G, 1898.** A chemist finds a white, waxy solid at the bottom of his vessel. He did not look for it. Others find out what it is made of, and they have no use for it [@wikipediapolyethylene2026].
-- **H, 1908.** A student makes a new colourless substance for his degree. It becomes a piece from which dyes are built. Nobody asks what it does to bacteria [@wikipediabayer2026; @wikipediaaniline2026].
+- **H, 1908.** A student makes a new colourless substance for his degree. It becomes a piece from which dyes are built. Nobody asks what it does to bacteria [@wikipediabayerfirm2026; @wikipediaaniline2026].
 - **I, 1909.** A professor shows that nitrogen and hydrogen can become ammonia under high pressure. Fields need nitrogen. A dye firm has engineers, money and coal [@wikipediahaberprocess2026; @basfbosch2026].
-- **J, 1935.** A firm tries its dyes on infections, year after year. One red dye helps. Hospitals are full of people with infections [@wikipediaaniline2026; @wikipediabayer2026].
+- **J, 1935.** A firm tries its dyes on infections, year after year. One red dye helps. Hospitals are full of people with infections [@wikipediaaniline2026; @wikipediabayerfirm2026].
 - **K, 1976.** Researchers of a firm that lives from petrol show a light battery that can be charged again. Its material is dear and hard to make, and some cells take fire [@wikipedialiionhistory2026].
 - **L, 1991.** Two firms sell a battery with lithium in which no lithium metal is left. Many machines that people carry need a light battery, and chemists have worked on this one in several countries for fifteen years [@wikipedialiionhistory2026].
 
@@ -35,7 +35,7 @@ You need two sheets of paper torn into twelve slips, a pen, and if you can one m
 
 ## What you should find {#sec:tar-cards-find}
 
-*The left pile:* C, D, F, I, J and L. The violet was on the market in December 1857. Works made 9500 tons of the madder red in 1878, nine years after the finding. Indigo, ammonia, the red medicine and the battery followed within a few years.
+*The left pile:* C, D, F, I, J and L. The violet was on the market in December 1857. Works sold 9500 tons of the madder red in 1878, as a paste with much water, nine years after the finding. Indigo, ammonia, the red medicine and the battery followed within a few years.
 
 *The right pile* and our holes:
 

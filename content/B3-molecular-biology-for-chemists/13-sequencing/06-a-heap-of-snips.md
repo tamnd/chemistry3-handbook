@@ -30,7 +30,7 @@ The spaces are only for your eyes. Do not write them on the strips.
 **The writer.**
 
 1. Turn the paper so that its long side lies before you. Write text 1 on six strips, one letter in each square. Draw the line below, and cut the strips out. Leave them two squares high.
-2. On the strips 2, 4 and 6 throw the die and cut off as many letters as it shows.
+2. On the strips 2, 4 and 6 throw the die and cut off as many letters from the left end as it shows. These three pieces are not snips. Put them aside for the waste paper.
 3. Now cut each strip from left to right into snips. For each snip throw the die and add 5. So a snip has 6 to 11 letters. The last one of each strip is as long as it is.
 4. Count the snips. Turn them over, mix them, and take away one in ten without looking. Give the rest to the reader.
 
@@ -50,7 +50,7 @@ Two of the six strips, with their cuts, and a place where the snips share letter
 
 ## Compare {#sec:sqc-heap-compare}
 
-*Text 1.* Six strips give about 38 snips, and four of them go away. In the game of the program there was almost never a letter that no snip had. The coverage is about 5.4. And still the whole text came out in only 84 of 100 games. In the others there was a place where the snips on both sides shared less than three letters. *Each letter was seen, and yet there was a gap.* A row needs more than letters that were seen. It needs overlaps.
+*Text 1.* Six strips give about 35 snips, and three or four of them go away. In the game of the program there was almost never a letter that no snip had. The coverage is about 5.2. And still the whole text came out in only 83 of 100 games. In the others there was a place where the snips on both sides shared less than three letters. *Each letter was seen, and yet there was a gap.* A row needs more than letters that were seen. It needs overlaps.
 
 In text 1 each word of three letters stands only once. We made it that way. So three letters are enough to lay two snips together.
 

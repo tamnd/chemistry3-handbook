@@ -1,0 +1,56 @@
+# T4, chapter 4. The ammonia at equilibrium for one part of nitrogen and three of hydrogen: move the curve with the pressure until it lies
+# on the points of 1923. The still picture is figs/T4/t4-04-ammonia-against-temperature.py.
+inputs:
+  - key: celsius
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 300
+    max: 600
+    step: 5
+    start: 400
+  - key: atm
+    label: {en: "Pressure", vi: "Áp suất"}
+    unit: "atm"
+    min: 10
+    max: 300
+    step: 10
+    start: 100
+readout:
+  - key: share
+    label: {en: "Ammonia at equilibrium, percent", vi: "Ammonia khi cân bằng, phần trăm"}
+    digits: 1
+  - key: k
+    label: {en: "K for one mole of ammonia", vi: "K cho một mol ammonia"}
+    digits: 4
+say:
+  cold:
+    en: "Much ammonia is possible here. The first iron catalysts needed at least 400 °C, so nobody would wait for it."
+    vi: "Ở đây có thể có nhiều ammonia. Các chất xúc tác sắt đầu tiên cần ít nhất 400 °C, nên phải chờ quá lâu."
+  work:
+    en: "Between 400 and 500 °C iron is fast enough. The pressure decides how much is possible."
+    vi: "Từ 400 đến 500 °C, sắt đủ nhanh. Áp suất quyết định có thể được bao nhiêu."
+  hot:
+    en: "It is fast here, and little ammonia is possible. More pressure helps only a part of the way."
+    vi: "Ở đây phản ứng nhanh, nhưng chỉ có thể có ít ammonia. Tăng áp suất chỉ bù được một phần."
+# From the Python program of the still pictures (_t4_04.py). By hand for the first line: 0.3248 x 0.0121 x 101.3 = 0.398 = y/(1 - y)².
+checks:
+  - in: {celsius: 400, atm: 100}
+    out: {share: 23.34235351167, k: 0.01207133123349, say: work}
+  - in: {celsius: 300, atm: 300}
+    out: {share: 67.32067753956, k: 0.06385613435239, say: cold}
+  - in: {celsius: 450, atm: 200}
+    out: {share: 23.50756969508, k: 0.006104671597617, say: work}
+  - in: {celsius: 500, atm: 300}
+    out: {share: 20.68525797399, k: 0.00333083671351, say: work}
+  - in: {celsius: 600, atm: 10}
+    out: {share: 0.3870025670954, k: 0.001185231859239, say: hot}
+  - in: {celsius: 350, atm: 30}
+    out: {share: 17.57225960192, k: 0.02619877920582, say: cold}
+  - in: {celsius: 475, atm: 50}
+    out: {share: 6.438929842565, k: 0.004470692665554, say: work}
+  - in: {celsius: 550, atm: 150}
+    out: {share: 8.072397818083, k: 0.00193526713309, say: hot}
+  - in: {celsius: 395, atm: 10}
+    out: {share: 3.942634194968, k: 0.0129851397187, say: cold}
+  - in: {celsius: 505, atm: 100}
+    out: {share: 8.641711173646, k: 0.00314648251172, say: hot}

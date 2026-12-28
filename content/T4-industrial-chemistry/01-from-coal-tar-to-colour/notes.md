@@ -8,6 +8,8 @@ Most of the old numbers come from one book, a collection of lectures on the Brit
 
 The tables use the long ton of 1016 kg. Where we write tonnes for them, the error is under 2 percent, less than the spread between two gasworks. The five substances of Roscoe's table and the other lines add up to 115.7 lb, and the tar weighs 139.2 lb. The table does not say what the missing 23.5 lb are. Water, gas and loss are likely.
 
+One number of the book we did not take. It puts the accident of Charles Mansfield in 1856. It was in February 1855, and he died nine days later [@wikipediamansfield2026].
+
 The indigo numbers are in the data set `F6/indigo-trade`. It has the 32 seasons from 1894 to 1925, and the numbers for single provinces end in 1912. The crop is an estimate of offices and no weighing of each sack.
 
 The price of the lithium battery is in dollars that have been corrected for the change of money [@ritchie2026battery]. The learning ratio of 0.82 is our sum from the first and the last number. The source gives a fall of about 19 percent for each doubling after 1998.

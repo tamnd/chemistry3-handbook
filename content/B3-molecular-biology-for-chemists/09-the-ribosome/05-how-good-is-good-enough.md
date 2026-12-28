@@ -14,7 +14,7 @@ Is this good or bad? Compare it with the other steps on the way from the gene to
 Shares of errors on a scale of powers of ten. Copying and making the message are counted for one letter, loading and the ribosome for one word. The first one is for *E. coli* [@niccum2018], the third one for several bacteria [@traverse2016]. The others are round numbers from collections [@kramer2007; @bionumberserrors2026].
 :::
 
-The ladder of @fig:rbs-ladder has a plain order. The copy of the gene is by far the best, with one error in 4.5 billion letters. The message is worse by a factor of 100,000. The ribosome is the worst of all.
+The ladder of @fig:rbs-ladder has a plain order. The copy of the gene is by far the best, with one error in about 5 billion letters. The message is worse by a factor of more than 100,000. The ribosome is the worst of all.
 
 One mark needs a word of care. Loading stands at one in a million, but this is a round number for all kinds together. The hardest case, valine in the place of isoleucine, passes about once in 10,000 times (@sec:cdn-two-looks).
 

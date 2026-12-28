@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-09-stop-word from figs/B3/b3-09-stop-word.py, function stop; fig:rbs-stop -->
-<metadata id="m3-figure">{"name": "b3-09-stop-word", "source": "figs/B3/b3-09-stop-word.py", "function": "stop", "labels": ["fig:rbs-stop"], "sha256": "aefc121c396e0c2151aaa3f9c9eca19e021474ab28eb4c07f7b8ee7679bdb080", "kind": "drawing", "alt": "Two pictures of a ribosome with the stop word U A G in place A. Left, a protein in the shape of a transfer RNA stands in place A and its tip reaches the end of the chain. Right, water has cut the chain off, and the chain leaves."}</metadata>
+<metadata id="m3-figure">{"name": "b3-09-stop-word", "source": "figs/B3/b3-09-stop-word.py", "function": "stop", "labels": ["fig:rbs-stop"], "sha256": "2269276aa1ecbc07d93b78c7b67e1b819d1d6faf28968bc7d18782fabad921b0", "kind": "drawing", "alt": "Two pictures of a ribosome with the stop word U A G in place A. Left, a protein in the shape of a transfer RNA stands in place A and its tip reaches the end of the chain. Right, water has cut the chain off, and the chain leaves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

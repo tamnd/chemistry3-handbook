@@ -104,7 +104,7 @@ Three double strands. Only the upper strand has its letters.
 
 ## Why not itself? {#sec:gtl-why-not-itself}
 
-Now back to the bacterium. It has 4.64 million letters, and the rule foretells 1133 places for GAATTC. The text of one much studied *E. coli* is open to all, and there we counted 646 [@blattner1997; @enaecoli2026]. It is fewer than chance. But one cut is enough to break a ring, and 646 cuts leave nothing that could be copied.
+Now back to the bacterium. It has 4.64 million letters, and the rule foretells 1133 places for GAATTC. The text of one much studied *E. coli* is open to all, and there we counted 646 [@blattner1997; @enaecoli2026]. This one does not carry the scissors for GAATTC itself. Only some *E. coli* do, and we take its text in place of theirs. The count is lower than chance. But one cut is enough to break a ring, and 646 cuts leave nothing that could be copied.
 
 The answer is a second enzyme. It reads the *same* word and does not cut. It puts one methyl group on the second A of GAATTC, on each strand [@uniprotmtecori2026]. For the pairing this changes nothing, since the group stands in the wide groove and not between the strands. For the scissors it changes everything.
 

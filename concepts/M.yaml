@@ -269,5 +269,430 @@
 - id: close-packing
   term:
     en: close packing
+    vi: sự xếp chặt
   home: M2/03-stacking-oranges
   prerequisites: [unit-cell]
+- id: crystal-basis
+  term:
+    en: basis of a crystal
+    vi: gốc của tinh thể
+  forms:
+    en: [bases of a crystal]
+  home: M2/01-cubes-from-a-salt-shaker
+  prerequisites: [crystal, unit-cell]
+- id: primitive-cell
+  term:
+    en: primitive cell
+    vi: ô nguyên thuỷ
+  forms:
+    en: [primitive cells]
+  home: M2/01-cubes-from-a-salt-shaker
+  prerequisites: [unit-cell, plane-lattice]
+- id: fractional-coordinate
+  term:
+    en: fractional coordinate
+    vi: toạ độ phân số
+  forms:
+    en: [fractional coordinates]
+  home: M2/01-cubes-from-a-salt-shaker
+  prerequisites: [unit-cell]
+- id: miller-indices
+  term:
+    en: Miller indices
+    vi: chỉ số Miller
+  forms:
+    en: [Miller index]
+  home: M2/01-cubes-from-a-salt-shaker
+  prerequisites: [unit-cell, fractional-coordinate]
+- id: bravais-lattice
+  term:
+    en: Bravais lattice
+    vi: mạng Bravais
+  forms:
+    en: [Bravais lattices]
+  home: M2/02-which-patterns-can-repeat
+  prerequisites: [primitive-cell, plane-lattice]
+- id: screw-axis
+  term:
+    en: screw axis
+    vi: trục xoắn
+  forms:
+    en: [screw axes]
+  home: M2/02-which-patterns-can-repeat
+  prerequisites: [symmetry-operation, bravais-lattice]
+- id: glide-plane
+  term:
+    en: glide plane
+    vi: mặt trượt
+  forms:
+    en: [glide planes]
+  home: M2/02-which-patterns-can-repeat
+  prerequisites: [symmetry-operation, bravais-lattice]
+- id: space-group
+  term:
+    en: space group
+    vi: nhóm không gian
+  forms:
+    en: [space groups]
+  home: M2/02-which-patterns-can-repeat
+  prerequisites: [plane-group, screw-axis, glide-plane]
+- id: asymmetric-unit
+  term:
+    en: asymmetric unit
+    vi: đơn vị bất đối xứng
+  forms:
+    en: [asymmetric units]
+  home: M2/02-which-patterns-can-repeat
+  prerequisites: [space-group, fractional-coordinate]
+- id: packing-fraction
+  term:
+    en: packing fraction
+    vi: độ chặt khít
+  forms:
+    en: [packing fractions]
+  home: M2/03-stacking-oranges
+  prerequisites: [unit-cell]
+- id: stacking-sequence
+  term:
+    en: stacking sequence
+    vi: thứ tự xếp lớp
+  forms:
+    en: [stacking sequences]
+  home: M2/03-stacking-oranges
+  prerequisites: [close-packing]
+- id: polytype
+  term:
+    en: polytype
+    vi: dạng đa kiểu
+  forms:
+    en: [polytypes]
+  home: M2/03-stacking-oranges
+  prerequisites: [stacking-sequence]
+- id: octahedral-hole
+  term:
+    en: octahedral hole
+    vi: hốc bát diện
+  forms:
+    en: [octahedral holes]
+  home: M2/04-filling-the-holes
+  prerequisites: [close-packing, coordination-number]
+- id: tetrahedral-hole
+  term:
+    en: tetrahedral hole
+    vi: hốc tứ diện
+  forms:
+    en: [tetrahedral holes]
+  home: M2/04-filling-the-holes
+  prerequisites: [close-packing, coordination-number]
+- id: structure-type
+  term:
+    en: structure type
+    vi: kiểu cấu trúc
+  forms:
+    en: [structure types]
+  home: M2/04-filling-the-holes
+  prerequisites: [octahedral-hole, tetrahedral-hole]
+- id: linked-polyhedra
+  term:
+    en: linked polyhedra
+    vi: các đa diện nối nhau
+  home: M2/04-filling-the-holes
+  prerequisites: [coordination-number, structure-type]
+- id: powder-pattern
+  term:
+    en: powder pattern
+    vi: giản đồ nhiễu xạ bột
+  forms:
+    en: [powder patterns]
+  home: M2/05-reading-a-structure
+  prerequisites: [x-ray-diffraction, miller-indices]
+- id: structure-factor
+  term:
+    en: structure factor
+    vi: thừa số cấu trúc
+  forms:
+    en: [structure factors]
+  home: M2/05-reading-a-structure
+  prerequisites: [powder-pattern, fractional-coordinate]
+- id: systematic-absence
+  term:
+    en: systematic absence
+    vi: sự tắt hệ thống
+  forms:
+    en: [systematic absences]
+  home: M2/05-reading-a-structure
+  prerequisites: [structure-factor]
+- id: crystallographic-record
+  term:
+    en: record of a crystal structure
+    vi: tệp thông tin tinh thể học
+  forms:
+    en: [records of a crystal structure]
+  home: M2/05-reading-a-structure
+  prerequisites: [asymmetric-unit, fractional-coordinate]
+- id: lattice-sum
+  term:
+    en: lattice sum
+    vi: tổng mạng
+  forms:
+    en: [lattice sums]
+  home: M2/06-what-holds-salt-together
+  prerequisites: [madelung-constant]
+- id: bulk-modulus
+  term:
+    en: bulk modulus
+    vi: môđun nén khối
+  forms:
+    en: [bulk moduli]
+  home: M2/06-what-holds-salt-together
+  prerequisites: [lattice-enthalpy]
+- id: cleavage
+  term:
+    en: cleavage
+    vi: sự tách lớp
+  home: M2/06-what-holds-salt-together
+  prerequisites: [miller-indices, ionic-lattice]
+- id: energy-band
+  term:
+    en: energy band
+    vi: vùng năng lượng
+  forms:
+    en: [energy bands]
+  home: M2/07-from-molecule-to-band
+  prerequisites: [molecular-orbital, huckel-method, metallic-bond]
+- id: density-of-states
+  term:
+    en: density of states
+    vi: mật độ trạng thái
+  forms:
+    en: [densities of states]
+  home: M2/07-from-molecule-to-band
+  prerequisites: [energy-band]
+- id: band-gap
+  term:
+    en: band gap
+    vi: vùng cấm
+  forms:
+    en: [band gaps]
+  home: M2/07-from-molecule-to-band
+  prerequisites: [energy-band]
+- id: peierls-distortion
+  term:
+    en: Peierls distortion
+    vi: biến dạng Peierls
+  forms:
+    en: [Peierls distortions]
+  home: M2/07-from-molecule-to-band
+  prerequisites: [band-gap, jahn-teller-theorem]
+- id: valence-band
+  term:
+    en: valence band
+    vi: vùng hoá trị
+  forms:
+    en: [valence bands]
+  home: M2/08-metal-semiconductor-insulator
+  prerequisites: [energy-band, band-gap]
+- id: conduction-band
+  term:
+    en: conduction band
+    vi: vùng dẫn
+  forms:
+    en: [conduction bands]
+  home: M2/08-metal-semiconductor-insulator
+  prerequisites: [energy-band, band-gap]
+- id: semiconductor
+  term:
+    en: semiconductor
+    vi: chất bán dẫn
+  forms:
+    en: [semiconductors]
+  home: M2/08-metal-semiconductor-insulator
+  prerequisites: [valence-band, conduction-band]
+- id: electron-hole
+  term:
+    en: electron hole
+    vi: lỗ trống
+  forms:
+    en: [electron holes]
+  home: M2/08-metal-semiconductor-insulator
+  prerequisites: [valence-band, semiconductor]
+- id: absorption-edge
+  term:
+    en: absorption edge
+    vi: bờ hấp thụ
+  forms:
+    en: [absorption edges]
+  home: M2/08-metal-semiconductor-insulator
+  prerequisites: [band-gap, complementary-colour]
+- id: point-defect
+  term:
+    en: point defect
+    vi: khuyết tật điểm
+  forms:
+    en: [point defects]
+  home: M2/09-what-is-missing
+  prerequisites: [unit-cell]
+- id: vacancy
+  term:
+    en: vacancy
+    vi: nút khuyết
+  forms:
+    en: [vacancies]
+  home: M2/09-what-is-missing
+  prerequisites: [point-defect]
+- id: schottky-defect
+  term:
+    en: Schottky defect
+    vi: khuyết tật Schottky
+  forms:
+    en: [Schottky defects]
+  home: M2/09-what-is-missing
+  prerequisites: [vacancy, entropy]
+- id: frenkel-defect
+  term:
+    en: Frenkel defect
+    vi: khuyết tật Frenkel
+  forms:
+    en: [Frenkel defects]
+  home: M2/09-what-is-missing
+  prerequisites: [vacancy, tetrahedral-hole]
+- id: kroger-vink-notation
+  term:
+    en: Kröger-Vink notation
+    vi: kí hiệu Kröger-Vink
+  home: M2/09-what-is-missing
+  prerequisites: [vacancy, schottky-defect, frenkel-defect]
+- id: colour-centre
+  term:
+    en: colour centre
+    vi: tâm màu
+  forms:
+    en: [colour centres]
+  home: M2/09-what-is-missing
+  prerequisites: [vacancy, kroger-vink-notation]
+- id: nonstoichiometry
+  term:
+    en: nonstoichiometry
+    vi: tính không hợp thức
+  home: M2/10-formulas-that-are-not-whole
+  prerequisites: [vacancy, oxidation-number]
+- id: defect-equilibrium
+  term:
+    en: defect equilibrium
+    vi: cân bằng khuyết tật
+  forms:
+    en: [defect equilibria]
+  home: M2/10-formulas-that-are-not-whole
+  prerequisites: [kroger-vink-notation, equilibrium-constant]
+- id: solid-solution
+  term:
+    en: solid solution
+    vi: dung dịch rắn
+  forms:
+    en: [solid solutions]
+  home: M2/10-formulas-that-are-not-whole
+  prerequisites: [structure-type, entropy]
+- id: fast-ion-conductor
+  term:
+    en: fast ion conductor
+    vi: chất dẫn ion nhanh
+  forms:
+    en: [fast ion conductors]
+  home: M2/11-ions-that-walk
+  prerequisites: [ion-hopping]
+- id: ion-hopping
+  term:
+    en: hopping of ions
+    vi: sự nhảy của ion
+  home: M2/11-ions-that-walk
+  prerequisites: [vacancy, activation-energy, random-walk]
+- id: solid-state-reaction
+  term:
+    en: reaction between solids
+    vi: phản ứng pha rắn
+  forms:
+    en: [reactions between solids]
+  home: M2/12-making-solids
+  prerequisites: [diffusion-coefficient, ion-hopping]
+- id: sol-gel-process
+  term:
+    en: sol-gel process
+    vi: phương pháp sol-gel
+  forms:
+    en: [sol-gel processes]
+  home: M2/12-making-solids
+  prerequisites: [solid-state-reaction]
+- id: topochemical-reaction
+  term:
+    en: topochemical reaction
+    vi: phản ứng giữ khung
+  forms:
+    en: [topochemical reactions]
+  home: M2/12-making-solids
+  prerequisites: [structure-type, solid-state-reaction]
+- id: perovskite-structure
+  term:
+    en: perovskite structure
+    vi: cấu trúc perovskite
+  forms:
+    en: [perovskite structures]
+  home: M2/13-perovskite-and-spinel
+  prerequisites: [linked-polyhedra, structure-type]
+- id: tolerance-factor
+  term:
+    en: tolerance factor
+    vi: thừa số dung sai
+  forms:
+    en: [tolerance factors]
+  home: M2/13-perovskite-and-spinel
+  prerequisites: [perovskite-structure]
+- id: octahedral-tilt
+  term:
+    en: tilt of octahedra
+    vi: sự nghiêng bát diện
+  forms:
+    en: [tilts of octahedra]
+  home: M2/13-perovskite-and-spinel
+  prerequisites: [perovskite-structure, tolerance-factor]
+- id: ferroelectricity
+  term:
+    en: ferroelectricity
+    vi: tính sắt điện
+  home: M2/13-perovskite-and-spinel
+  prerequisites: [perovskite-structure, dipole-moment]
+- id: ferrimagnetism
+  term:
+    en: ferrimagnetism
+    vi: tính feri từ
+  home: M2/13-perovskite-and-spinel
+  prerequisites: [spinel, high-spin, paramagnetism]
+- id: polymorph
+  term:
+    en: polymorph
+    vi: dạng đa hình
+  forms:
+    en: [polymorphs]
+  home: M2/14-solids-that-change
+  prerequisites: [phase, structure-type]
+- id: displacive-transition
+  term:
+    en: displacive transition
+    vi: chuyển pha dịch chuyển
+  forms:
+    en: [displacive transitions]
+  home: M2/14-solids-that-change
+  prerequisites: [polymorph, linked-polyhedra]
+- id: reconstructive-transition
+  term:
+    en: reconstructive transition
+    vi: chuyển pha tái cấu trúc
+  forms:
+    en: [reconstructive transitions]
+  home: M2/14-solids-that-change
+  prerequisites: [polymorph, activation-energy]
+- id: twinning
+  term:
+    en: twinning
+    vi: song tinh
+  home: M2/14-solids-that-change
+  prerequisites: [polymorph, symmetry-operation]
