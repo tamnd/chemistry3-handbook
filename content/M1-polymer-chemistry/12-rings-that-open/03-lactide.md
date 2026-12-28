@@ -69,7 +69,7 @@ Four starters and forty rings of lactide. When all rings are used, each chain ha
 **The length of a chain.** *A flask has 100 molecules of lactide for each OH group of the starter. All rings are used. How many units has a chain on average, and what is its molar mass without the ends? What if only 95 of 100 rings are used?*
 
 *Solution.* A hundred rings are 200 units. One unit, C₃H₄O₂, has 72.06 g/mol, the half of the 144.13 g/mol of lactide. So
-$$ M_\mathrm{n} = 200 \times \qty{72.06}{g/mol} = \qty{14413}{g/mol}. $$
+$$ M_\mathrm{n} = 100 \times \qty{144.13}{g/mol} = \qty{14413}{g/mol}. $$
 With 95 rings it is 190 units, and 13,692 g/mol.
 
 *Check.* Compare this with Chapter 4. There a conversion of 0.95 gave only 20 units, and 0.99 gave 100. Here the length goes in a straight line with the conversion. At 95 percent the chain has 95 percent of its length.
