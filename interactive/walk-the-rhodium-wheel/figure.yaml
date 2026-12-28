@@ -2,36 +2,36 @@
 # i3-11-walk-the-rhodium-wheel, at step 2. By hand: count = 9 of rhodium + 2 for each CO + 1 for each iodine, methyl and acetyl + 1 for the charge of the ion.
 inputs:
   - key: step
-    label: {en: "Step, from 0 at the square to 4 after one turn", vi: "Bước, từ 0 ở hình vuông đến 4 sau một vòng"}
+    label: {en: "Step, from 0 at the square to 4 after one turn", vi: "Giai đoạn, từ 0 ở hình vuông đến 4 sau một vòng"}
     min: 0
     max: 4
     step: 1
     start: 2
 readout:
   - key: count
-    label: {en: "Electron count", vi: "Tổng số electron"}
+    label: {en: "Electron count", vi: "Số đếm electron"}
     unit: ""
     digits: 0
   - key: state
-    label: {en: "Oxidation number", vi: "Số oxi hóa"}
+    label: {en: "Oxidation number", vi: "Số oxi hoá"}
     unit: ""
     digits: 0
 say:
   square:
     en: "The square ion with 16 electrons. It is open above and below, and it waits for iodomethane."
-    vi: "Ion hình vuông với 16 electron. Phía trên và phía dưới đều trống, và nó chờ iodomethane."
+    vi: "Ion hình vuông với 16 electron. Phía trên và phía dưới đều trống, và ion chờ iodomethane."
   methyl:
     en: "Step 1: iodomethane has come and opened. Methyl and iodine sit opposite each other. 18 electrons, and rhodium is at three."
-    vi: "Bước 1: iodomethane đã đến và mở ra. Nhóm methyl và iodine nằm đối diện nhau. 18 electron, và rhodium ở số oxi hóa ba."
+    vi: "Giai đoạn 1: iodomethane đã đến và mở ra. Nhóm methyl và iodine nằm đối diện nhau. 18 electron, và rhodium ở số oxi hoá ba."
   acetyl:
     en: "Step 2: methyl has moved over to a carbon monoxide. The two carbon atoms have met, and one place is empty."
-    vi: "Bước 2: nhóm methyl đã chuyển sang một carbon monoxide. Hai nguyên tử carbon đã gặp nhau, và một chỗ trống."
+    vi: "Giai đoạn 2: nhóm methyl đã bước sang một carbon monoxide. Hai nguyên tử carbon đã gặp nhau, và một vị trí đang trống."
   full:
     en: "Step 3: a carbon monoxide has taken the empty place. The metal is full again with 18 electrons."
-    vi: "Bước 3: một carbon monoxide đã vào chỗ trống. Kim loại lại đầy với 18 electron."
+    vi: "Giai đoạn 3: một carbon monoxide đã vào vị trí trống. Kim loại lại đầy với 18 electron."
   again:
     en: "Step 4: acetyl and one iodine have left together as acetyl iodide. You are at the square again."
-    vi: "Bước 4: nhóm acetyl và một iodine đã cùng rời đi thành acetyl iodide. Bạn lại ở hình vuông."
+    vi: "Giai đoạn 4: nhóm acetyl và một iodine đã cùng rời đi thành acetyl iodide. Bạn lại ở hình vuông."
 checks:
   - in: {step: 0}
     out: {count: 16, state: 1, say: square}

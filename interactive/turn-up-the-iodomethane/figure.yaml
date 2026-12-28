@@ -33,7 +33,7 @@ readout:
 say:
   start:
     en: "All four are as at the start, and the speed is 1. Which slider will change it?"
-    vi: "Cả bốn thứ đều như lúc đầu, và tốc độ là 1. Thanh trượt nào sẽ làm nó thay đổi?"
+    vi: "Cả bốn thứ đều như lúc đầu, và tốc độ là 1. Con trượt nào sẽ làm nó thay đổi?"
   tools:
     en: "Rhodium and iodomethane set the speed, each with the order one. Neither of them is used up."
     vi: "Rhodium và iodomethane quyết định tốc độ, mỗi thứ có bậc một. Không thứ nào bị dùng hết."
@@ -48,7 +48,7 @@ say:
     vi: "Methanol hoặc carbon monoxide bây giờ trở nên khan hiếm. Bậc không kết thúc ở đây, và tốc độ bắt đầu giảm."
   still:
     en: "One of the four is missing, and the wheel stands still. Order zero does not mean that a partner is not needed."
-    vi: "Một trong bốn thứ bị thiếu, và vòng quay đứng yên. Bậc không không có nghĩa là không cần chất đó."
+    vi: "Một trong bốn thứ bị thiếu, và bánh xe đứng yên. Bậc không không có nghĩa là không cần bạn phản ứng ấy."
 # From a second form of the factor: 1/f = 1 - (1 - 1/x) s/(1 + s), worked out with whole fractions.
 checks:
   - in: {rhodium: 1, iodomethane: 1, methanol: 1, monoxide: 1}
