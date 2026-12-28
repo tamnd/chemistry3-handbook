@@ -41,7 +41,7 @@ Chép các hàng của bảng lên những mảnh giấy, mỗi mảnh một ch�
 3. *Đo.* Tính khoảng cách cho các tấm thẻ còn lại, ở việc nào khoảng cách có vai trò. Hãy chia nhau làm.
 4. *Chọn* một chất lỏng cho mỗi việc. Viết bên cạnh nó điều bạn đã phải bỏ: nhiệt, mối nguy hiểm, khoảng cách hay phần quay lại.
 5. *Đổi chỗ ngồi.* Bây giờ một người trong nhóm là người đứng cạnh máy cả ngày, một người là người trả tiền nhiệt, một người sống ở phía dưới con sông. Mỗi người được lật úp một tấm thẻ. Lựa chọn của các bạn còn đứng vững không?
-6. Ở việc nào không ai tiếc một dung môi không có trên thẻ? Ở việc nào các bạn sẽ hỏi xin một hỗn hợp, hoặc một con đường khác không có bước này?
+6. Ở việc nào không ai tiếc một dung môi không có trên thẻ? Ở việc nào các bạn sẽ hỏi xin một hỗn hợp, hoặc một cách làm khác không có bước này?
 
 :::
 
