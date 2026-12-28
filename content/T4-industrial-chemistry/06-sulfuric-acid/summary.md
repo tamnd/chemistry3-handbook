@@ -39,7 +39,7 @@ Five numbers that are good to remember:
 | $T_1 = \Delta H^\circ/\Delta S^\circ$ | temperature at which it turns, 779 °C | @eq:cnt-turning |
 | $s$ | share of sulfur dioxide in the gas from the fire | @prop:cnt-adiabatic-line |
 | $c_p$ | molar heat capacity of the gas, 33 J/(mol K) | @prop:cnt-adiabatic-line |
-| $T = T_\text{in} + \frac{s\,\left|\Delta H\right|}{c_p}(x-x_\text{in})$ | line of a bed that loses no heat | @eq:cnt-adiabatic-line |
+| $T = T_\text{in} + \frac{s\,\left\lvert\Delta H\right\rvert}{c_p}(x-x_\text{in})$ | line of a bed that loses no heat | @eq:cnt-adiabatic-line |
 
 ## Five questions for tomorrow
 

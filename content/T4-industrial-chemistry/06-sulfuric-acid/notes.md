@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-The curve of equilibrium was computed from the enthalpies and entropies of the three gases at 25 °C, with heat capacities that change with the temperature. With heat capacities the reaction turns at 779 °C, and with the values at 25 °C alone at 756 °C. We take the gases as ideal. The staircase uses one heat capacity, 33 J/(mol K), for all temperatures and all mixtures, and every bed goes up to the curve. A real bed stops before it.
+The curve of equilibrium was computed from the enthalpies and entropies of the three gases at 25 °C, with heat capacities that change with the temperature. With heat capacities the reaction turns at 779 °C, and with only the values at 25 °C it turns at 756 °C. We take the gases as ideal. The staircase uses one heat capacity, 33 J/(mol K), for all temperatures and all mixtures, and every bed goes up to the curve. A real bed stops before it.
 
 The gas from the fire has 10 percent of dioxide and 11 percent of oxygen. Real plants choose other numbers near these. The curve for the speed of the catalyst uses a barrier of 90 kJ/mol, and this number is invented. The heat of @sec:cnt-all-that-heat is for a gas that goes to the absorber at 200 °C and for an acid that is cooled from 100 to 70 °C. We say that a turbine turns a quarter of the heat into power, which is a round number. The streams for the town, the metal works with its changing gas and all prices are invented.
 
@@ -32,8 +32,8 @@ Chapter 8 follows most of this acid to the phosphate rock and asks what happens 
 
 ## Talk about it
 
-1. The law of 1971 asked new plants for 2 kg for each tonne and left the old ones alone for a while. Was this fair? To whom?
+1. The law of 1971 asked new plants for 2 kg for each tonne and let the old ones go on as before for a while. Was this fair? To whom?
 2. If the world burns much less oil, it gets much less sulfur. Should somebody open a mine again, and who should pay for it?
 3. "A plant is a power station that also makes acid." Which numbers would you ask for before you believe it?
 
-*Something to show:* put your paper staircase on a wall, next to one from somebody who started at another temperature. Let visitors find out from the two drawings alone which plant has the cleaner chimney.
+*Something to show:* put your paper staircase on a wall, next to one from somebody who started at another temperature. Let visitors find out from nothing but the two drawings which plant has the cleaner chimney.

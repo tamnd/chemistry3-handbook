@@ -47,7 +47,7 @@ In 2024 about 85 million tonnes of sulfur were produced [@usgssulfur2025]. One t
 
 *For 260 million tonnes of acid* this is $260\times0.327 = 85$ million tonnes, all the sulfur that there is.
 
-*Look back.* That cannot be right to the last digit, since the acid is counted in one source and the sulfur in another, for different years. And some acid comes round a second time from spent acid. But the two numbers agree in size, and they say one thing together: *people produce sulfur in order to make this acid.* In the United States 90 percent of the sulfur goes this way.
+*Look back.* That cannot be right to the last digit, since the acid is counted in one source and the sulfur in another, for different years. And some acid comes round a second time from spent acid. But the two numbers agree in size, and they say one thing together: *people produce sulfur to make this acid.* In the United States 90 percent of the sulfur goes this way.
 :::
 
 ::: check chk:the-quiet-giant

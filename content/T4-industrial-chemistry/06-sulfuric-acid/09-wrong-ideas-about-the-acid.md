@@ -33,7 +33,7 @@ The wrong idea on the map: one tall bed that "keeps its heat". It stops at 65 pe
 
 **Why it feels right.** We meet its name in the news when a tank leaks or somebody was hurt.
 
-**What is wrong.** Most of it helps to feed us (@fig:cnt-uses-in-percent). The danger is true, and so is the use. A substance is not good or bad, but a plant can be run well or badly, and a chimney can be clean or not.
+**What is wrong.** Most of it helps to feed us (@fig:cnt-uses-in-percent). The danger is true, and so is the use. A substance is not good or bad, but a plant can be run well or badly, and a chimney can be clean or not (@sec:cnt-count-the-rest).
 
 **A test.** Take away all the sulfuric acid of the world for one year. What would people miss first?
 :::

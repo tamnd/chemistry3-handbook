@@ -127,7 +127,7 @@ The first bed ends at 630 °C. The lines are parallel. The hotter trioxide falls
 ::: solution exr:cnt-thirty-hotter
 *Symbols.* $450 + 300\times0.601 = 630$ °C.
 
-*Curve.* The slope is the same, because it is a number of the gas. The second line lies 30 K to the right of the first. It meets the curve lower down, 15 K further to the right and 5 percent lower.
+*Curve.* The slope is the same, because it belongs to the gas. The second line lies 30 K to the right of the first. It meets the curve lower down, 15 K further to the right and 5 percent lower.
 
 *Particles.* For the one at 630 °C. It shakes harder, and the way back has the higher hill. So heat helps the way back more than the way there.
 

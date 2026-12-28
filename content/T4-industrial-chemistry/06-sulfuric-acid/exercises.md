@@ -82,7 +82,7 @@ A small factory has six streams. All numbers are invented. An exchanger needs a 
 - *(a)* Join the streams so that no heat must be bought. Look at @fig:cnt-match-the-streams.
 - *(b)* How much heat goes to the cooling water in the end?
 - *(c)* Somebody gives all of gas A to the town. What must be bought now?
-- *(d)* All six add up to 6.0 MW and 4.0 MW. Does this alone tell you that nothing must be bought?
+- *(d)* All six add up to 6.0 MW and 4.0 MW. Is this enough to tell you that nothing must be bought?
 :::
 
 ::: exercise exr:cnt-run-colder {level=2 kind=context}

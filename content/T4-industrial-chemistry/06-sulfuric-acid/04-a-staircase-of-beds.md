@@ -1,5 +1,5 @@
 ---
-title: The staircase
+title: A staircase of beds
 ---
 
 The gas comes in to the first bed at 420 °C. By the map it could go to 98.7 percent there. It leaves the bed with 65. Nobody has made a mistake. What went wrong?
@@ -19,7 +19,7 @@ Follow one mole of the gas that came from the fire. It holds $s$ moles of sulfur
 The number of moles falls a little in the reaction, and the heat capacity changes with the mixture and the temperature. We put all this into one round number, $c_p = 33$ J/(mol K). So the line is a model, and a good one.
 :::
 
-For our gas the factor is $0.10\times98{,}900/33 = 300$ K. *Each 10 percent of conversion cost 30 K.* It is a number of the gas alone. No catalyst and no builder can change it.
+For our gas the factor is $0.10\times98{,}900/33 = 300$ K. *Each 10 percent of conversion cost 30 K.* This price belongs to the gas. No catalyst and no builder can change it.
 
 ::: figure fig:cnt-one-bed {fig=t4-06-one-bed width=1}
 One bed on the map. The gas starts at 420 °C and walks up its line. The line leans to the right, the curve falls to the right, and where they meet it is over.
