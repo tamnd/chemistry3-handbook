@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure m1-07-three-views-polystyrene from figs/M1/m1-07-three-views-polystyrene.py, function views; fig:rdc-three-views -->
-<metadata id="m3-figure">{"name": "m1-07-three-views-polystyrene", "source": "figs/M1/m1-07-three-views-polystyrene.py", "function": "views", "labels": ["fig:rdc-three-views"], "sha256": "edead9cf3e60c3803f8afffef48ac007f8f0b0f339ca74d4531e9d744c71fa32", "kind": "three-views", "sidecar": "3a8c76e6d4f329e5525546ace87b7a61f391af5756896fa783acba2fdc810f3b", "alt": "Three pictures side by side. Left a clear cup. Middle a piece of a chain as a zigzag with five rings, one at every second carbon atom, and a wavy line at both ends. Right the unit CH2 and CH with a ring, between two brackets, with the letter n."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-three-views-polystyrene", "source": "figs/M1/m1-07-three-views-polystyrene.py", "function": "views", "labels": ["fig:rdc-three-views"], "sha256": "edead9cf3e60c3803f8afffef48ac007f8f0b0f339ca74d4531e9d744c71fa32", "kind": "three-views", "sidecar": "c7abb0fd4ff1d2426b04736954c72503000cdb57ac2e830ce422c9b21d2d98f3", "alt": "Three pictures side by side. Left a clear cup. Middle a piece of a chain as a zigzag with five rings, one at every second carbon atom, and a wavy line at both ends. Right the unit CH2 and CH with a ring, between two brackets, with the letter n."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
