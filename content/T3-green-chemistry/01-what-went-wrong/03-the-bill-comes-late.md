@@ -59,7 +59,7 @@ $$ S_{30} = \frac{a}{k}\left(1-(1-k)^{30}\right) = \frac{1000\ \mathrm{t}}{0.03}
 What is made each year and what escapes each year, for the factory of @ex:www-drawer-of-old-things. Computed.
 :::
 
-Look long at @fig:www-last-factory-closed, because it explains many sad headlines. "The substance was banned ten years ago, and still it is in the air!" Of course it is. The ban closed the tap. The tub runs out in its own time: with 3 percent a year it takes 23 years for each half.
+Look long at @fig:www-last-factory-closed, because it explains many sad headlines. "The substance was banned ten years ago, and still it is in the air!" It must be. The ban closed the tap. The tub runs out in its own time: with 3 percent a year it takes 23 years for each half.
 
 And see what follows for the one who designs. To act early is worth more than to act hard. A leak that is half as big keeps more in the store and only moves the bill. A factory that never starts leaves no store at all.
 
@@ -94,7 +94,7 @@ For question 2. The mass of a substance in use, and the harm that people measure
 :::
 
 ::: check chk:the-bill-comes-late
-1. A store loses 2 percent a year. It has been filled with 500 t a year for a very long time. How much does it hold?
+1. A store loses 2 percent a year. It has been filled with 500 t a year for many centuries. How much does it hold?
 2. In @fig:www-check-read-the-delay the harm can first be measured at the point P. How much of the substance is already in use then? Where was the last moment to turn round cheaply?
 3. "Since the ban ten years have passed, and the value has hardly fallen. So the ban does not work." Answer in two sentences.
 :::

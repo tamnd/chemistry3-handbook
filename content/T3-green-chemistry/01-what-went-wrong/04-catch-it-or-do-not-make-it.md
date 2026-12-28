@@ -10,7 +10,7 @@ Suppose that you know about the heap. What do you do with it? You can stand at f
 The same 100 kg of waste, caught at four places. Each step to the right is later, and it is larger. The masses are our round numbers.
 :::
 
-At the fence you guard what has already spread. In the ground around it there is not only the waste but also all the earth and water that it has touched. At the filter you catch it fresh, and then you own a full filter. At the pipe you can send some of it round again. And at the very left, in the reaction, you can ask why it is made at all.
+At the fence you guard what has already spread. In the ground around it there is not only the waste but also all the earth and water that it has touched. At the filter you catch it fresh, and then you own a full filter. At the pipe you can send some of it round again. And at the left end, in the reaction, you can ask why it is made at all.
 
 Notice what happens to the heap on the way to the right in @fig:www-pipe-filter-fence. It *grows*. A filter does not make waste disappear. It moves it, and it adds itself. To clean ten tonnes of soil because of one kilogram of a substance is the worst exchange in chemistry.
 

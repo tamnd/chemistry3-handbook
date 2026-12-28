@@ -69,7 +69,7 @@ Four sentences, for example those in the solution. The salt is in the wrong plac
 
 *(b)* The canal: $1980 - 1954 = 26$. Lead: $1973 - 1924 = 49$. The gas: 13. DDT: 10.
 
-*(c)* $1976 - 1942 = 34$ years in the ground and 4 in the mind. The same case looks quite different, and only the choice of the sign has changed.
+*(c)* $1976 - 1942 = 34$ years in the ground and 4 in the mind. The same case looks different, and only the choice of the sign has changed.
 
 *(d)* Lead, with 1 and 49 years. The sign came at once, and it was the workers who gave it.
 :::
@@ -98,7 +98,7 @@ Four; about 1 in 900; no number is enough.
 
 *(b)* $10^{-3} + 10^{-4} = 1.1\times10^{-3}$, about once in 900 years.
 
-*(c)* No number of barriers will do. The flood alone comes ten times too often. You must build where the flood does not come, or store nothing there.
+*(c)* No number of barriers will do. The flood by itself comes ten times too often. You must build where the flood does not come, or store nothing there.
 :::
 
 ::: answer exr:www-twenty-years-after
@@ -162,7 +162,7 @@ A chain of five or more boxes; the earliest useful mark is at the list of the vi
 
 *Symbols.* $20/0.05 = 400$ years, and $20/50 = 0.4$ years, about five months.
 
-*Curve.* For the sand the line jumps up in the first year, stands high and falls when the pit is empty. For the clay it lies at zero for some 400 years, and then it climbs, low and for a very long time. The sand is the worse neighbour and the better messenger. The clay leaves the larger surprise, because nobody will know any more why the cellar smells.
+*Curve.* For the sand the line jumps up in the first year, stands high and falls when the pit is empty. For the clay it lies at zero for some 400 years, and then it climbs, low and for some thousands of years. The sand is the worse neighbour and the better messenger. The clay leaves the larger surprise, because nobody will know any more why the cellar smells.
 
 *The trench.* The 400 years. The water now walks as fast as in gravel. The waste is the same, the clay is the same, and one line on a map has changed everything. That is the canal.
 :::
@@ -220,7 +220,7 @@ A net that is worn out must be replaced, and a net that is lost too. For *(b)* t
 
 *(c)* Principle 1, prevent waste, is for A. Principle 10, break down after use, is for B.
 
-*(d)* Both choices can be defended. For A: fewer nets are made, and a mark on each net could halve the losses. For B: a lost net goes on catching fish, and 600 of them do more harm than 300 more nets on land. The number to ask for is what B really turns into after its three years in cold water. "Broken down" can also mean "in pieces that you no longer see". Chapter 8 has this question.
+*(d)* Both choices can be defended. For A: fewer nets are made, and a mark on each net could halve the losses. For B: a lost net goes on catching fish, and 600 of them do more harm than 300 more nets on land. The number to ask for is what B turns into after its three years in cold water. "Broken down" can also mean "in pieces that you no longer see". Chapter 8 has this question.
 :::
 
 ::: hint exr:www-one-percent-of-the-rain
