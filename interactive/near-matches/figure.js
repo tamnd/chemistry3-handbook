@@ -36,8 +36,8 @@ chbFigure("near-matches", (function () {
       if (s === "10.0") { s = "1.0"; e += 1; }
       if (vi) s = s.replace(".", ",");
       s += " \u00d7 10" + '<tspan dy="-5" font-size="75%">' + (e < 0 ? "\u2212" : "") + Math.abs(e) + "</tspan>";
-      out += text(76, Y(-8.6) - 28, (vi ? "số chỗ trông đợi:" : "expected places:"), "start") + text(76, Y(-8.6) - 10, s, "start");
-      out += text(X(10) + 6, 16, vi ? "số chỗ khớp do tình cờ" : "places that fit by chance", "start");
+      out += text(76, Y(-8.6) - 28, (vi ? "số chỗ dự kiến:" : "expected places:"), "start") + text(76, Y(-8.6) - 10, s, "start");
+      out += text(X(10) + 6, 16, vi ? "số chỗ khớp do ngẫu nhiên" : "places that fit by chance", "start");
       return out + text(X(15), Y(-8.6) + 34, (vi ? "số chữ của RNA dẫn đường, " : "letters of the guide, ") + ["phage lambda", "E. coli", vi ? "bộ gen người" : "our genome"][v.g]);
     },
   };

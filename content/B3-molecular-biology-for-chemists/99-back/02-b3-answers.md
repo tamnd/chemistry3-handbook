@@ -26,7 +26,7 @@ These are the answers to the twelve questions of @sec:b3-are-you-ready.
 **1. The message.** $1431 - 179 - 787 = 465$ letters, or $42 + 204 + 219$. The borders are behind the letters 42, 221, 425 and 1212.
 
 **2. Copies in a tube.** The first primer stands in the text at the letters 307 to 326. The partner of the second one is GTACCAGCATCTGCTCCCT, and this stands at 1312 to 1330. From the gene the copies have $1330 - 307 + 1 = 1024$ pairs. From the message the second intron is missing, so it is $1024 - 787 = 237$. From 100 to $10^{10}$ you need a factor of $10^8$. Each cycle gives a factor of 1.9, so
-$$ n = \frac{\log 10^8}{\log 1.9} = 28.7, $$
+$$ n = \frac{\log 10^8}{\log \qty{1.9}{}} = \qty{28.7}{}, $$
 and 29 cycles are enough. With a perfect yield it would be 27.
 
 **3. The first word.** The first ATG is at letter 147, in the first intron. It is cut out before a ribosome comes. In the message the first ATG is the right one. It has the number 60 there, and in the gene 239. The stop word TAG has the letters 1356 to 1358. The text has 333 letters, which make 111 words, or 110 amino acids and "stop".
