@@ -89,7 +89,7 @@ Six invented counts behind water, on a scale in steps of ten, for @exr:rys-six-c
 :::
 
 ::: figure fig:rys-problem-crystal {fig=p10-05-problem-four-photons width=1}
-Four photons of 662 keV in one crystal, for @exr:rys-four-photons. The numbers are what the electrons got, in keV.
+Four photons of 662 keV in one crystal, for @exr:rys-four-photons. The numbers are what the electrons got, in keV. The angles are drawn flatter than they are.
 :::
 
 ::: exercise exr:rys-four-photons {level=2 kind=context views=true}
