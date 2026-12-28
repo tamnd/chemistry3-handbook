@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure b2-06-fuel-left-in-lactate from figs/B2/b2-06-price.py, function fuel; fig:fer-fuel-left -->
-<metadata id="m3-figure">{"name": "b2-06-fuel-left-in-lactate", "source": "figs/B2/b2-06-price.py", "function": "fuel", "labels": ["fig:fer-fuel-left"], "sha256": "59dca5bcc677dc28402e2176e59749ffba91a296bf72846284e0158948f77702", "kind": "graph", "alt": "Three bars of Gibbs energy with oxygen for one mole of glucose: glucose 2883 kilojoules, two lactate 2698, which is 94 percent, and two ethanol about 2650, which is 92 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-fuel-left-in-lactate", "source": "figs/B2/b2-06-price.py", "function": "fuel", "labels": ["fig:fer-fuel-left"], "sha256": "8210da55e9447c80bb00eab75e877ec795ad61bde8307303b58703c5662fee72", "kind": "graph", "alt": "Three bars of Gibbs energy with oxygen for one mole of glucose: glucose 2883 kilojoules, two lactate 2698, which is 94 percent, and two ethanol about 2650, which is 92 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

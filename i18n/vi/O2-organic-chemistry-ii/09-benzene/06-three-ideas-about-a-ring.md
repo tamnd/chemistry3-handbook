@@ -15,7 +15,7 @@ Ngay lúc này, liên kết ở trên cùng của vòng dài bao nhiêu, 134 hay
 
 Nghĩ như vậy thì bạn có người đồng hành đáng nể. Chính Kekulé đã nghĩ thế năm 1872 (@sec:bnz-dibromides). Nhưng ngay lúc này liên kết ấy dài 139,7 pm, và vào mọi lúc khác cũng vậy, chỉ trừ cái rung nhẹ mà phân tử nào cũng có. Nếu các nguyên tử nhảy giữa một chỗ ngắn và một chỗ dài, ảnh chụp bằng tia X hay vạch trong phổ sẽ cho thấy hai độ dài, hoặc trung bình của hai độ dài ấy. Trung bình của 134 và 154 là 144, mà liên kết thật ngắn hơn thế. Không lúc nào có hình nào trong hai hình vẽ ấy ở đó.
 
-Năng lượng cũng nói vậy. Một vật lúc ở thung lũng này, lúc ở thung lũng kia thì nằm thấp bằng hai thung lũng, không bao giờ thấp hơn. Benzene nằm *thấp hơn* cả hai hình vẽ 150 kJ/mol. Chỉ một thứ thứ ba mới làm được thế, và thứ thứ ba ấy chính là phân tử.
+Năng lượng cũng nói vậy. Một vật lúc ở thung lũng này, lúc ở thung lũng kia thì nằm thấp bằng hai thung lũng, không bao giờ thấp hơn. Benzene nằm *thấp hơn* cả hai hình vẽ 150 kJ/mol. Chỉ một vật thứ ba mới làm được thế, và vật thứ ba ấy chính là phân tử.
 
 *Một hình ảnh dùng được.* Con la là con của ngựa và lừa. Nó không phải là ngựa vào thứ Hai rồi là lừa vào thứ Ba. Ngày nào nó cũng là con la. (Hình ảnh này có giới hạn: ngựa và lừa có thật, còn hai hình vẽ của benzene thì không.)
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o3-04-window-of-each-solvent from figs/O3/o3-04-window-of-each-solvent.py, function windows; fig:sup-window-each -->
-<metadata id="m3-figure">{"name": "o3-04-window-of-each-solvent", "source": "figs/O3/o3-04-window-of-each-solvent.py", "function": "windows", "labels": ["fig:sup-window-each"], "sha256": "c0c0390540c3bde21ebb03fab7f2f728edda1e64251e0742d76dbf39fcbc8297", "kind": "graph", "alt": "Four bars on a ruler of pKa in water. Water from 0 to 14. Dimethyl sulfoxide from -1.8 to 33. Liquid ammonia from 9.2 to about 35. Acetic acid up to 4.76, with an open left end. Two dashed upright lines stand at HCl, -7.3, and at acetic acid, 4.76."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-window-of-each-solvent", "source": "figs/O3/o3-04-window-of-each-solvent.py", "function": "windows", "labels": ["fig:sup-window-each"], "sha256": "15f91fb7626bbf7b3393279cabb8cbeb44cb8ce0ad1eb900c0752024ef646db7", "kind": "graph", "alt": "Four bars on a ruler of pKa in water. Water from 0 to 14. Dimethyl sulfoxide from -1.8 to 33. Liquid ammonia from 9.2 to about 35. Acetic acid up to 4.76, with an open left end. Two dashed upright lines stand at HCl, -7.3, and at acetic acid, 4.76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

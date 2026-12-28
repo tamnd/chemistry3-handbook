@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure a3-01-find-the-roof from figs/A3/a3-01-find-the-roof.py, function gains; fig:ins-find-roof -->
-<metadata id="m3-figure">{"name": "a3-01-find-the-roof", "source": "figs/A3/a3-01-find-the-roof.py", "function": "gains", "labels": ["fig:ins-find-roof"], "sha256": "821a05dfec2fc654e17f00bf7e0e0cbd105e234922a0de4428ba21dfd7c84267", "kind": "graph", "alt": "Two graphs of a signal with a roof at 1 volt. Left, with the gain 1: the large peak is 0.5 volts high, and at the place of the small one there is hardly more than the noise. Right, with the gain 20: the small peak is clear, 0.4 volts high, and the large one is cut off flat at the roof. A model."}</metadata>
+<metadata id="m3-figure">{"name": "a3-01-find-the-roof", "source": "figs/A3/a3-01-find-the-roof.py", "function": "gains", "labels": ["fig:ins-find-roof"], "sha256": "486fdbf6466f987333700143481595f3a4095d85f99a2dd43a3a777753e5be50", "kind": "graph", "alt": "Two graphs of a signal with a roof at 1 volt. Left, with the gain 1: the large peak is 0.5 volts high, and at the place of the small one there is hardly more than the noise. Right, with the gain 20: the small peak is clear, 0.4 volts high, and the large one is cut off flat at the roof. A model."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

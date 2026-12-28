@@ -1,0 +1,52 @@
+# T3, chapter 3. Seven sums of formulas. The bar is all that goes in, for one round of the equation in grams. The blue part has its
+# place in the wanted product, the hatched part leaves. The still picture is figs/T3/t3-03-cta-count-the-atoms.py.
+inputs:
+  - key: which
+    label: {en: "Equation", vi: "Phương trình"}
+    min: 1
+    max: 7
+    step: 1
+    start: 3
+readout:
+  - key: into
+    label: {en: "Goes in", vi: "Đưa vào"}
+    unit: "g"
+    digits: 1
+  - key: keeps
+    label: {en: "In the product", vi: "Vào sản phẩm"}
+    unit: "g"
+    digits: 1
+  - key: leaves
+    label: {en: "Leaves", vi: "Rời đi"}
+    unit: "g"
+    digits: 1
+  - key: share
+    label: {en: "Atom economy", vi: "Mức tiết kiệm nguyên tử"}
+    unit: "%"
+    digits: 1
+say:
+  all:
+    en: "One formula stands on the right side. Nothing leaves."
+    vi: "Vế phải chỉ có một công thức. Không có gì rời đi."
+  some:
+    en: "Read the right side: what stands there beside the product has a mass."
+    vi: "Hãy đọc vế phải: chất đứng cạnh sản phẩm cũng có khối lượng."
+  light:
+    en: "The product is hydrogen, the lightest of all. So most of the grams leave."
+    vi: "Sản phẩm là hydrogen, chất nhẹ nhất. Vì vậy phần lớn số gam rời đi."
+# From Python, twice: with the sum of the molar masses, and with one minus the share of what leaves.
+checks:
+  - in: {which: 1}
+    out: {into: 88.106, keeps: 88.106, leaves: 0.0, share: 100.0, say: all}
+  - in: {which: 2}
+    out: {into: 92.138, keeps: 88.106, leaves: 4.032, share: 95.62395537129086, say: some}
+  - in: {which: 3}
+    out: {into: 106.121, keeps: 88.106, leaves: 18.015, share: 83.02409513668357, say: some}
+  - in: {which: 4}
+    out: {into: 444.141, keeps: 258.069, leaves: 186.072, share: 58.10519632278938, say: some}
+  - in: {which: 5}
+    out: {into: 216.966, keeps: 105.988, leaves: 110.978, share: 48.85005023828618, say: some}
+  - in: {which: 6}
+    out: {into: 52.073, keeps: 8.064, leaves: 44.009, share: 15.48595241295873, say: light}
+  - in: {which: 7}
+    out: {into: 36.03, keeps: 4.032, leaves: 31.998, share: 11.19067443796836, say: light}

@@ -1,0 +1,14 @@
+key: wang2025frozen
+type: article
+authors: [Qi Wang, Guido Sala, Elke Scholten]
+title: "Functionality of sugars and sugar replacers in model frozen dessert systems"
+journal: "Current Research in Food Science"
+volume: 11
+pages: "101128"
+year: 2025
+doi: 10.1016/j.crfs.2025.101128
+url: https://doi.org/10.1016/j.crfs.2025.101128
+open: true
+note: "Shows how sugars of different size set the freezing point and the ice of a frozen dessert, and that the simple law of dilute solutions needs a correction for the water that the sugar holds."
+uses:
+  E3/01: "That the simple law of the freezing point needs a correction for the water that the sugar holds."

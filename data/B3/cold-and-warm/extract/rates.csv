@@ -1,0 +1,5 @@
+what,temperature_C,rate_per_second
+free C in water,130,6.5e-6
+free C in water,90,2.2e-7
+free C in water,25,1.6e-10
+C in a single strand,90,9.7e-8

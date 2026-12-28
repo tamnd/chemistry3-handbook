@@ -1,0 +1,45 @@
+# E3, chapter 7. The hydroperoxide of a model oil against time, for a chosen amount of an antioxidant and a chosen rate of the starts.
+# The dashed curve is the oil with 1 mmol/L and 2 nmol/(L s). The still picture is figs/E3/e3-07-twice-as-much-twice-as-late.py.
+inputs:
+  - key: guard
+    label: {en: "Antioxidant at the start, mmol/L", vi: "Chất chống oxi hóa lúc đầu, mmol/L"}
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+  - key: starts
+    label: {en: "New radicals, nmol/(L s)", vi: "Gốc tự do mới, nmol/(L s)"}
+    min: 1
+    max: 8
+    step: 0.5
+    start: 2
+readout:
+  - key: lag
+    label: {en: "Lag, hours", vi: "Thời gian trễ, giờ"}
+    digits: 0
+  - key: slope
+    label: {en: "Steep part, mmol/L in an hour", vi: "Phần dốc, mmol/L trong một giờ"}
+    digits: 1
+say:
+  none:
+    en: "No antioxidant: the oil runs from the first hour on."
+    vi: "Không có chất chống oxi hóa: dầu bị oxi hóa ngay từ giờ đầu tiên."
+  same:
+    en: "This is the dashed curve. Change one thing at a time."
+    vi: "Đây chính là đường nét đứt. Hãy thay đổi từng yếu tố một."
+  parallel:
+    en: "More or less antioxidant moves the curve. The steep part keeps its slope."
+    vi: "Thêm hay bớt chất chống oxi hóa chỉ dời đường cong. Độ dốc của phần dốc giữ nguyên."
+  starts:
+    en: "Other starts change both: the lag, and the slope of the steep part."
+    vi: "Tốc độ khơi mào khác làm thay đổi cả hai: thời gian trễ và độ dốc của phần dốc."
+# The lag is 2 A / R_i, and the slope is 62 * 2.15 * sqrt(R_i / 8.8e6), worked out by hand from the rate constants of the section.
+checks:
+  - in: {guard: 0, starts: 2}
+    out: {lag: 0, slope: 7.2, say: none}
+  - in: {guard: 1, starts: 2}
+    out: {lag: 278, slope: 7.2, say: same}
+  - in: {guard: 2, starts: 2}
+    out: {lag: 556, slope: 7.2, say: parallel}
+  - in: {guard: 1, starts: 8}
+    out: {lag: 69, slope: 14.5, say: starts}

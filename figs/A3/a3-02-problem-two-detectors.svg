@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.2pt" height="190.87pt" viewBox="0 0 370.2 190.87">
 <!-- figure a3-02-problem-two-detectors from figs/A3/a3-02-rest.py, function two_detectors; fig:noi-two-detectors -->
-<metadata id="m3-figure">{"name": "a3-02-problem-two-detectors", "source": "figs/A3/a3-02-rest.py", "function": "two_detectors", "labels": ["fig:noi-two-detectors"], "sha256": "3c8e6926a0ff46fee6252ad19afdb70ab30d66f53d0ceeb4b4937e1b8edf924d", "kind": "graph", "alt": "The signal-to-noise ratio of two detectors against the photons in a second, from 100 to a million, both axes in powers of ten. Detector A, blue, starts lower than B, orange and broken, crosses it between 1,000 and 10,000 photons, and is higher from there on."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-problem-two-detectors", "source": "figs/A3/a3-02-rest.py", "function": "two_detectors", "labels": ["fig:noi-two-detectors"], "sha256": "609f0b7c306afe04dff301210ddd3e5a84d28fd40cd6e21b43bcc03f1fa93968", "kind": "graph", "alt": "The signal-to-noise ratio of two detectors against the photons in a second, from 100 to a million, both axes in powers of ten. Detector A, blue, starts lower than B, orange and broken, crosses it between 1,000 and 10,000 photons, and is higher from there on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

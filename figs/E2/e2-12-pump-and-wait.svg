@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-12-pump-and-wait from figs/E2/e2-12-graphs.py, function tail; fig:wst-pump -->
-<metadata id="m3-figure">{"name": "e2-12-pump-and-wait", "source": "figs/E2/e2-12-graphs.py", "function": "tail", "labels": ["fig:wst-pump"], "sha256": "fb82ce2629aee5d6ef046bbf6954a6e1b30f8312015aff5f33782484543c1213", "kind": "graph", "alt": "Concentration at a pumped well against years of pumping, on a scale of powers of ten from 0.1 to 1000 micrograms per litre. A dashed straight line falls below 0.1 after about three and a half years. The full line follows it for about a year, bends, and is still above 1 after ten years. A level line marks the limit of 5."}</metadata>
+<metadata id="m3-figure">{"name": "e2-12-pump-and-wait", "source": "figs/E2/e2-12-graphs.py", "function": "tail", "labels": ["fig:wst-pump"], "sha256": "0bff91a6fac39edb53b378792aec803e630f01f5ce83d55c832cccb437dca3dd", "kind": "graph", "alt": "Concentration at a pumped well against years of pumping, on a scale of powers of ten from 0.1 to 1000 micrograms per litre. A dashed straight line falls below 0.1 after about three and a half years. The full line follows it for about a year, bends, and is still above 1 after ten years. A level line marks the limit of 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

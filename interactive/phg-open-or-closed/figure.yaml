@@ -2,7 +2,7 @@
 # Ten grains are the gain that Lavoisier found in 1774. The still picture is figs/F6/f6-04-open-or-closed-vessel.py.
 inputs:
   - key: who
-    label: {en: "Who is right? 0 for fire through the glass, 1 for air from the glass", vi: "Ai đúng? 0 là lửa qua thủy tinh, 1 là không khí trong bình"}
+    label: {en: "Who is right? 0 for fire through the glass, 1 for air from the glass", vi: "Ai đúng? 0 là lửa qua thuỷ tinh, 1 là không khí trong bình"}
     min: 0
     max: 1
     step: 1
@@ -24,7 +24,7 @@ say:
     vi: "Bình đã kín, thiếc ở bên trong, và cân đứng yên. Đến đây hai ý kiến vẫn giống nhau."
   fire:
     en: "If fire has come in through the glass, the closed glass must be heavier now. This is the moment that decides."
-    vi: "Nếu lửa đã đi qua thủy tinh, bình kín bây giờ phải nặng hơn. Đây là thời điểm quyết định."
+    vi: "Nếu lửa đã đi qua thuỷ tinh, bình kín bây giờ phải nặng hơn. Đây là thời điểm quyết định."
   air:
     en: "If the tin has taken a part of the air, everything is still inside. The balance must stay at rest. Lavoisier saw this in 1774."
     vi: "Nếu thiếc đã lấy một phần không khí thì mọi thứ vẫn ở trong bình. Cân phải đứng yên. Lavoisier đã thấy điều này năm 1774."

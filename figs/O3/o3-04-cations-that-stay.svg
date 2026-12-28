@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="217.52pt" viewBox="0 0 386.72 217.52">
 <!-- figure o3-04-cations-that-stay from figs/O3/o3-04-cations-that-stay.py, function two; fig:sup-cations -->
-<metadata id="m3-figure">{"name": "o3-04-cations-that-stay", "source": "figs/O3/o3-04-cations-that-stay.py", "function": "two", "labels": ["fig:sup-cations"], "sha256": "741782714d8044468475c917b4c60cb67f723b489c4083a012bd86bdeccb7d97", "kind": "molecule-3d", "alt": "Twice the same cation: a flat carbon atom with three methyl groups and a plus. On the left three water molecules turn their oxygen atoms with their pairs to it, and one pair moves in. On the right large grey ions stand around it at a distance."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-cations-that-stay", "source": "figs/O3/o3-04-cations-that-stay.py", "function": "two", "labels": ["fig:sup-cations"], "sha256": "23263a845a1699f989fc04644d04a2b22cad0272d12fe824a6c14de618e71200", "kind": "molecule-3d", "alt": "Twice the same cation: a flat carbon atom with three methyl groups and a plus. On the left three water molecules turn their oxygen atoms with their pairs to it, and one pair moves in. On the right large grey ions stand around it at a distance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

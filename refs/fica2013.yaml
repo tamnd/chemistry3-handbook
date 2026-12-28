@@ -1,0 +1,13 @@
+key: fica2013
+type: article
+authors: ["Sebastian M. Fica", "Nicole Tuttle", "Thaddeus Novak", "Nan-Sheng Li", "Jun Lu", "Prakash Koodathingal", "Qing Dai", "Jonathan P. Staley", "Joseph A. Piccirilli"]
+title: "RNA catalyses nuclear pre-mRNA splicing"
+journal: "Nature"
+volume: "503"
+year: 2013
+pages: "229-234"
+doi: 10.1038/nature12734
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "The RNA U6 holds the two metal ions in both steps."

@@ -6,6 +6,7 @@ year: 2026
 url: "https://en.wikipedia.org/wiki/Human_genome"
 accessed: 2026-12-24
 open: true
-note: "Read for the number of pairs: 3.1 billion in one set, and about twice as many in a cell."
+note: "Read for the number of pairs: 3.1 billion in one set, and about twice as many in a cell. Also for introns: about ten for a gene, about 6000 letters each."
 uses:
   B1/12: "How long the DNA of a human cell is."
+  B3/07: "How much of the genome is text for proteins, and the largest intron."

@@ -54,7 +54,7 @@ It sounds good, and it can be tested with a scale. A team in Seoul did it with t
 Two groups of steaks, 400 g before cooking. What was left had the same weight, with a sear and without one. Data of @yoo2020.
 :::
 
-The steaks without a sear lost 23.7 percent, the ones with a sear 23.8 percent. The authors found no significant difference. So the answer to your first prediction is: *neither*. And if the sear comes first, as Liebig wanted? Tests of this began in the 1930s, and the seared roasts lost as much as the others or more [@wikipediasearing2026]. In a test of 1974, one minute of searing went with a loss of 31 percent in place of 28.
+The steaks without a sear lost 23.7 percent, the ones with a sear 23.8 percent. The authors found no significant difference. So the answer to your first prediction is: *neither*. And if the sear comes first, as Liebig wanted? Tests of this began in the 1930s, and the seared roasts lost as much as the others or more [@wikipediasearing2026]. In a test of 1974, one minute of searing went with a loss of 31 percent in place of 28 [@yoo2020].
 
 Not every study agrees. The team in Seoul also names two in which the seared meat lost less. Meat differs from animal to animal, and a few percent are hard to see. What no test has shown is a *seal*: seared meat always loses juice, and about as much as other meat.
 
