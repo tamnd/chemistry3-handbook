@@ -54,7 +54,7 @@ You know this kind of border from Chapter 10. Above the water table there is oxy
 
 ## Sorted by weight {#sec:vei-sorted}
 
-What does rain do with something that does not dissolve at all? It carries it off as grains. Gold and cassiterite, the oxide of tin, survive when the vein around them falls to sand. Both are heavy. Moving water sorts grains by weight: it carries the light quartz further than the heavy metal. For gold this means: *dissolved in the depth, fallen in a crack, washed free by rain, sorted by moving water*. Four carriers, one after the other, and each of them left it richer.
+What does rain do with something that does not dissolve at all? It carries it off as grains. Gold and cassiterite, the oxide of tin, survive when the vein around them falls to sand. Both are heavy. Moving water sorts grains by weight: it carries the light quartz further than the heavy metal. For gold this means: *dissolved in the depth, fallen in a crack, washed free by rain, sorted by moving water*. Four steps, one after the other, and at the end it lies closer together than ever before.
 
 We tell this as the end of a story and not as advice. Such sand belongs to somebody, often to people who live on it, and much harm has been done to rivers for it. This book does not say where to look.
 

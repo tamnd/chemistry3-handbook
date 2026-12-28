@@ -13,7 +13,7 @@ The chapter on one page: three carriers, and the reasons why each of them lets t
 - *Take, wander, drop.* An ore needs all three, and the third one is missing most often (@sec:vei-take-wander-drop).
 - *Nine types of ore* are 9 to 44,000 times richer than the crust (@ex:vei-nine-ores). Behind most of them stand some billion tonnes of rock (@sec:vei-rock-behind).
 - *Ore is also a word of economy.* The price can turn a rock into ore without touching an atom (@def:vei-ore-deposit).
-- *A melt* collects three times: heavy crystals first, drops of sulfide aside, and at the end a wet rest that holds what no crystal wanted (@sec:vei-first, @sec:vei-drops, @sec:vei-last-water).
+- *A melt* collects three times: heavy crystals first, drops of sulfide aside, and at the end a wet rest that holds what no crystal took (@sec:vei-first, @sec:vei-drops, @sec:vei-last-water).
 - *Hot salt water* carries copper between two chlorides. It drops it when it cools, meets another water, gets sulfur or loses its acid (@fig:vei-reasons).
 - *Gold* travels with sulfur, and it falls when the water boils and the sulfur leaves.
 - *A black smoker* is an ore that you can watch. The water is clear until it meets the cold sea (@sec:vei-kettle).

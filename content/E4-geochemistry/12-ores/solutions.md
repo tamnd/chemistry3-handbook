@@ -228,7 +228,7 @@ Ask who has the same charge and nearly the same size. In a crystal a guest can t
 ::: solution exr:vei-a-shy-element
 *(a)* In potassium feldspar and in mica. $\ce{Rb+}$ has the same charge as $\ce{K+}$ and is only a little larger. It takes the seat of a potassium ion here and there.
 
-*(b)* $(20900/39.1)/(90/85.5) = 508$. Wherever a crystal wants potassium, there are 500 potassium ions for each rubidium ion. So rubidium stays a guest.
+*(b)* $(20900/39.1)/(90/85.5) = 508$. Wherever a crystal takes up potassium, there are 500 potassium ions for each rubidium ion. So rubidium stays a guest.
 
 *(c)* Copper goes with sulfur. The common minerals of a rock are made of oxygen, and in them there is no good seat for copper. Hot water takes it up and brings it together with sulfur, and there it is a main part of the crystal.
 
