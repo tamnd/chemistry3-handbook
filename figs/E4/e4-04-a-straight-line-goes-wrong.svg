@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure e4-04-a-straight-line-goes-wrong from figs/E4/e4-04-fire.py, function straight; fig:fdr-straight -->
-<metadata id="m3-figure">{"name": "e4-04-a-straight-line-goes-wrong", "source": "figs/E4/e4-04-fire.py", "function": "straight", "labels": ["fig:fdr-straight"], "sha256": "ab8e400df68c5a8afe4c70caf9af767984419bb7e4a01894082692f3fc4fe8d0", "kind": "phase-map", "alt": "Depth downwards from 0 to 100 km against the temperature up to 2600 °C. A straight line of 25 °C for each km runs from 10 °C to 2510 °C. It crosses the start of melting at 53 km. A grey curve, the real one, follows it at first and then bends downwards, and it stays colder than the start of melting."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-a-straight-line-goes-wrong", "source": "figs/E4/e4-04-fire.py", "function": "straight", "labels": ["fig:fdr-straight"], "sha256": "f9815893224d2f2e78c19951c6a0f178dbb71e62e3391837767a78b19e44d4bf", "kind": "phase-map", "alt": "Depth downwards from 0 to 100 km against the temperature up to 2600 °C. A straight line of 25 °C for each km runs from 10 °C to 2510 °C. It crosses the start of melting at 53 km. A grey curve, the real one, follows it at first and then bends downwards, and it stays colder than the start of melting."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -277,40 +277,40 @@
 <use xlink:href="#glyph-0-9" x="326.701" y="160.03"/>
 </g>
 <g fill="#3e4a6b">
-<use xlink:href="#glyph-0-23" x="229.063" y="182.921"/>
-<use xlink:href="#glyph-0-7" x="232.55" y="182.921"/>
-<use xlink:href="#glyph-0-12" x="235.374" y="182.921"/>
-<use xlink:href="#glyph-0-11" x="239.46" y="182.921"/>
-<use xlink:href="#glyph-0-7" x="242.785" y="182.921"/>
+<use xlink:href="#glyph-0-23" x="233.218" y="187.838"/>
+<use xlink:href="#glyph-0-7" x="236.704" y="187.838"/>
+<use xlink:href="#glyph-0-12" x="239.529" y="187.838"/>
+<use xlink:href="#glyph-0-11" x="243.614" y="187.838"/>
+<use xlink:href="#glyph-0-7" x="246.94" y="187.838"/>
 </g>
 <g fill="#3e4a6b">
-<use xlink:href="#glyph-0-22" x="247.845" y="182.921"/>
-<use xlink:href="#glyph-0-26" x="252.35" y="182.921"/>
+<use xlink:href="#glyph-0-22" x="251.999" y="187.838"/>
+<use xlink:href="#glyph-0-26" x="256.505" y="187.838"/>
 </g>
 <g fill="#3e4a6b">
-<use xlink:href="#glyph-0-9" x="257.356" y="182.921"/>
-<use xlink:href="#glyph-0-8" x="264.418" y="182.921"/>
-<use xlink:href="#glyph-0-27" x="268.414" y="182.921"/>
-<use xlink:href="#glyph-0-7" x="270.774" y="182.921"/>
-<use xlink:href="#glyph-0-14" x="273.599" y="182.921"/>
-<use xlink:href="#glyph-0-15" x="276.022" y="182.921"/>
-<use xlink:href="#glyph-0-24" x="280.867" y="182.921"/>
-<use xlink:href="#glyph-0-28" x="285.336" y="182.921"/>
+<use xlink:href="#glyph-0-9" x="261.511" y="187.838"/>
+<use xlink:href="#glyph-0-8" x="268.573" y="187.838"/>
+<use xlink:href="#glyph-0-27" x="272.569" y="187.838"/>
+<use xlink:href="#glyph-0-7" x="274.929" y="187.838"/>
+<use xlink:href="#glyph-0-14" x="277.754" y="187.838"/>
+<use xlink:href="#glyph-0-15" x="280.176" y="187.838"/>
+<use xlink:href="#glyph-0-24" x="285.021" y="187.838"/>
+<use xlink:href="#glyph-0-28" x="289.491" y="187.838"/>
 </g>
 <g fill="#3e4a6b">
-<use xlink:href="#glyph-0-18" x="238.186" y="194.367"/>
-<use xlink:href="#glyph-0-11" x="242.709" y="194.367"/>
+<use xlink:href="#glyph-0-18" x="242.341" y="199.284"/>
+<use xlink:href="#glyph-0-11" x="246.864" y="199.284"/>
 </g>
 <g fill="#3e4a6b">
-<use xlink:href="#glyph-0-29" x="246.169" y="194.367"/>
+<use xlink:href="#glyph-0-29" x="250.323" y="199.284"/>
 </g>
 <g fill="#3e4a6b">
-<use xlink:href="#glyph-0-9" x="253.007" y="194.367"/>
-<use xlink:href="#glyph-0-12" x="260.069" y="194.367"/>
-<use xlink:href="#glyph-0-15" x="264.155" y="194.367"/>
-<use xlink:href="#glyph-0-7" x="269" y="194.367"/>
-<use xlink:href="#glyph-0-27" x="271.825" y="194.367"/>
-<use xlink:href="#glyph-0-8" x="274.185" y="194.367"/>
+<use xlink:href="#glyph-0-9" x="257.162" y="199.284"/>
+<use xlink:href="#glyph-0-12" x="264.224" y="199.284"/>
+<use xlink:href="#glyph-0-15" x="268.309" y="199.284"/>
+<use xlink:href="#glyph-0-7" x="273.154" y="199.284"/>
+<use xlink:href="#glyph-0-27" x="275.979" y="199.284"/>
+<use xlink:href="#glyph-0-8" x="278.339" y="199.284"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-7" x="81.939" y="158.39"/>

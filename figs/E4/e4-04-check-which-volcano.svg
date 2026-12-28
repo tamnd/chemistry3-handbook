@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure e4-04-check-which-volcano from figs/E4/e4-04-fire.py, function which; fig:fdr-check-volcano -->
-<metadata id="m3-figure">{"name": "e4-04-check-which-volcano", "source": "figs/E4/e4-04-fire.py", "function": "which", "labels": ["fig:fdr-check-volcano"], "sha256": "ab8e400df68c5a8afe4c70caf9af767984419bb7e4a01894082692f3fc4fe8d0", "kind": "drawing", "alt": "A table of three invented volcanoes. A: a crack in the sea floor, two plates part. B: a row of steep mountains beside a deep trench, much steam. C: one island in the middle of a plate."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-check-which-volcano", "source": "figs/E4/e4-04-fire.py", "function": "which", "labels": ["fig:fdr-check-volcano"], "sha256": "f9815893224d2f2e78c19951c6a0f178dbb71e62e3391837767a78b19e44d4bf", "kind": "drawing", "alt": "A table of three invented volcanoes. A: a crack in the sea floor, two plates part. B: a row of steep mountains beside a deep trench, much steam. C: one island in the middle of a plate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

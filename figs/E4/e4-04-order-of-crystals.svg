@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="237.67pt" viewBox="0 0 378.1 237.67">
 <!-- figure e4-04-order-of-crystals from figs/E4/e4-04-leave.py, function order; fig:fdr-order -->
-<metadata id="m3-figure">{"name": "e4-04-order-of-crystals", "source": "figs/E4/e4-04-leave.py", "function": "order", "labels": ["fig:fdr-order"], "sha256": "f7ae411a07204d27311c3c5aaf92372115b137c7a47dc4ac9b4984374fc27041", "kind": "drawing", "alt": "Bowen's row, from hot at the top to cooler at the bottom. On the left four boxes, one below the other: olivine, pyroxene, amphibole, dark mica. On the right one long bar that changes its shade: plagioclase, at first with much calcium, at the end with much sodium. Both lead to three boxes in one line: potassium feldspar, pale mica, quartz."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-order-of-crystals", "source": "figs/E4/e4-04-leave.py", "function": "order", "labels": ["fig:fdr-order"], "sha256": "98d3adab1f5aacd87cfeae2154bec523d15f119a350e1ed3761618edd9b6349c", "kind": "drawing", "alt": "Bowen's row, from hot at the top to cooler at the bottom. On the left four boxes, one below the other: olivine, pyroxene, amphibole, dark mica. On the right one long bar that changes its shade: plagioclase, at first with much calcium, at the end with much sodium. Both lead to three boxes in one line: potassium feldspar, pale mica, quartz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -364,29 +364,29 @@
 <use xlink:href="#glyph-0-29" x="292.321" y="189.152"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="174.384" y="85.253"/>
-<use xlink:href="#glyph-0-16" x="178.472" y="85.253"/>
+<use xlink:href="#glyph-0-0" x="167.484" y="85.253"/>
+<use xlink:href="#glyph-0-16" x="171.572" y="85.253"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-2" x="185.557" y="85.253"/>
-<use xlink:href="#glyph-0-13" x="190.065" y="85.253"/>
+<use xlink:href="#glyph-0-2" x="178.656" y="85.253"/>
+<use xlink:href="#glyph-0-13" x="183.165" y="85.253"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-22" x="193.33" y="85.253"/>
-<use xlink:href="#glyph-0-12" x="197.856" y="85.253"/>
-<use xlink:href="#glyph-0-13" x="201.855" y="85.253"/>
+<use xlink:href="#glyph-0-22" x="186.43" y="85.253"/>
+<use xlink:href="#glyph-0-12" x="190.956" y="85.253"/>
+<use xlink:href="#glyph-0-13" x="194.954" y="85.253"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-30" x="204.654" y="85.253"/>
+<use xlink:href="#glyph-0-30" x="197.754" y="85.253"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-16" x="178.137" y="96.706"/>
-<use xlink:href="#glyph-0-2" x="182.985" y="96.706"/>
+<use xlink:href="#glyph-0-16" x="171.236" y="96.706"/>
+<use xlink:href="#glyph-0-2" x="176.085" y="96.706"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="189.73" y="96.706"/>
-<use xlink:href="#glyph-0-0" x="192.091" y="96.706"/>
-<use xlink:href="#glyph-0-26" x="196.179" y="96.706"/>
+<use xlink:href="#glyph-0-11" x="182.829" y="96.706"/>
+<use xlink:href="#glyph-0-0" x="185.191" y="96.706"/>
+<use xlink:href="#glyph-0-26" x="189.279" y="96.706"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-22" x="266.278" y="224.586"/>

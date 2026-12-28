@@ -193,10 +193,10 @@ def creep(c):
         arrow(c, (11.35, 3.65 + sy * 1.65), (11.35, 3.65 + sy * 1.0), colour=WRONG, width=2.2)
     words(c, 11.35, 5.55, "pressed side", colour=WRONG)
     words(c, 11.35, 1.75, "pressed side", colour=WRONG)
-    words(c, 12.98, 4.75, "free", colour="ink")
-    lead(c, (12.98, 4.55), (12.86, 3.98))
-    words(c, 9.75, 4.75, "free", colour="ink")
-    lead(c, (9.75, 4.55), (9.85, 3.98))
+    words(c, 12.95, 5.15, "free", colour="ink")
+    lead(c, (12.95, 4.95), (12.86, 3.98))
+    words(c, 9.75, 5.15, "free", colour="ink")
+    lead(c, (9.75, 4.95), (9.85, 3.98))
     says(c, 13.35, 0.4, "drawn")
 
 

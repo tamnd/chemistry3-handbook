@@ -22,7 +22,7 @@ readout:
     unit: "°C"
     digits: 0
   - key: start
-    label: {en: "Start of melting", vi: "Bắt đầu nóng chảy"}
+    label: {en: "Start of melting", vi: "Điểm đầu của sự nóng chảy"}
     unit: "°C"
     digits: 0
 say:
@@ -34,7 +34,7 @@ say:
     vi: "Ở đây màng nóng chảy đầu tiên xuất hiện. Không ai đun nóng đá cả."
   melts:
     en: "The rock is above its start of melting. A small part of it is liquid, and this cools it."
-    vi: "Đá đã vượt nhiệt độ bắt đầu nóng chảy. Một phần nhỏ của nó hoá lỏng, và điều này làm nó nguội bớt."
+    vi: "Đá nóng hơn điểm đầu của sự nóng chảy. Một phần nhỏ của nó hoá lỏng, và điều này làm nó nguội bớt."
 # By hand: in 100 km the pressure is 3.24 GPa, and the start is 1120.7 + 430.1 - 53.5 = 1497 °C. The rock has 1350 + 50 = 1400 °C.
 checks:
   - in: {top: 1350, depth: 100}

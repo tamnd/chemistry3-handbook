@@ -3,7 +3,7 @@
 # mine is the reader's own first tenth from the lab, as a multiple of the whole cup. It is an open ring in the picture and changes no number. The still picture is figs/E4/e4-04-drops.py.
 inputs:
   - key: cling
-    label: {en: "Brine that clings to the ice", vi: "Nước muối bám lại trên băng"}
+    label: {en: "Brine that clings to the ice", vi: "Nước muối bám vào nước đá"}
     unit: "g"
     min: 0
     max: 50
@@ -16,7 +16,7 @@ inputs:
     step: 1
     start: 1
   - key: mine
-    label: {en: "Your first tenth, times the whole cup", vi: "Phần mười đầu của bạn, gấp mấy lần cả cốc"}
+    label: {en: "Your first tenth, times the whole cup", vi: "Phần mười đầu tiên của bạn, gấp mấy lần cả cốc"}
     min: 0
     max: 10
     step: 0.5
@@ -27,19 +27,19 @@ readout:
     unit: "%"
     digits: 2
   - key: left
-    label: {en: "Salt still in the ice", vi: "Muối còn lại trong băng"}
+    label: {en: "Salt still in the ice", vi: "Muối còn lại trong nước đá"}
     unit: "%"
     digits: 2
 say:
   clean:
     en: "Nothing clings. The first tenth takes all of the salt."
-    vi: "Không có gì bám lại. Phần mười đầu mang đi toàn bộ muối."
+    vi: "Không có gì bám lại. Phần mười đầu tiên mang đi toàn bộ muối."
   strong:
     en: "This tenth is saltier than the whole cup."
     vi: "Phần mười này mặn hơn cả cốc."
   weak:
     en: "This tenth is purer than the whole cup. The salt has gone before it."
-    vi: "Phần mười này tinh khiết hơn cả cốc. Muối đã đi trước nó."
+    vi: "Phần mười này nhạt hơn cả cốc. Muối đã đi trước nó."
 # By hand: with 25 g half of the salt stays each time. The first tenth has half of the 5 g in 25 g, that is 10 percent.
 checks:
   - in: {cling: 0, tenth: 1, mine: 0}

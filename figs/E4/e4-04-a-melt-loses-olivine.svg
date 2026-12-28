@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure e4-04-a-melt-loses-olivine from figs/E4/e4-04-leave.py, function loses; fig:fdr-loses-olivine -->
-<metadata id="m3-figure">{"name": "e4-04-a-melt-loses-olivine", "source": "figs/E4/e4-04-leave.py", "function": "loses", "labels": ["fig:fdr-loses-olivine"], "sha256": "f7ae411a07204d27311c3c5aaf92372115b137c7a47dc4ac9b4984374fc27041", "kind": "graph", "alt": "What the rest of the melt holds, in percent, against the olivine that has left, from 0 to 20 percent. The scale has two parts. Above, SiO2 rises slowly from 49 to 51. Below, Al2O3 rises from 16 to 20, and MgO falls steeply from 11 to 1.4."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-a-melt-loses-olivine", "source": "figs/E4/e4-04-leave.py", "function": "loses", "labels": ["fig:fdr-loses-olivine"], "sha256": "98d3adab1f5aacd87cfeae2154bec523d15f119a350e1ed3761618edd9b6349c", "kind": "graph", "alt": "What the rest of the melt holds, in percent, against the olivine that has left, from 0 to 20 percent. The scale has two parts. Above, SiO2 rises slowly from 49 to 51. Below, Al2O3 rises from 16 to 20, and MgO falls steeply from 11 to 1.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

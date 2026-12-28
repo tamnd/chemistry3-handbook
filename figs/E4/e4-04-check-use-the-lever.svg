@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure e4-04-check-use-the-lever from figs/E4/e4-04-map.py, function check; fig:fdr-check-lever -->
-<metadata id="m3-figure">{"name": "e4-04-check-use-the-lever", "source": "figs/E4/e4-04-map.py", "function": "check", "labels": ["fig:fdr-check-lever"], "sha256": "c74ea1e24cf576c0f50e2ee310ac81c3736e6199c17c196479b157eeb08136be", "kind": "graph", "alt": "The melting map with a grid of 10 percent and 50 degrees. An open ring marks a new rock at 60 percent of anorthite and 1400 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-check-use-the-lever", "source": "figs/E4/e4-04-map.py", "function": "check", "labels": ["fig:fdr-check-lever"], "sha256": "5421946b1458e3bc0a482694ce8b9abf8b17f20d0f28f8fffd8f6a513348e970", "kind": "graph", "alt": "The melting map with a grid of 10 percent and 50 degrees. An open ring marks a new rock at 60 percent of anorthite and 1400 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure e4-04-water-as-a-key from figs/E4/e4-04-fire.py, function key; fig:fdr-water -->
-<metadata id="m3-figure">{"name": "e4-04-water-as-a-key", "source": "figs/E4/e4-04-fire.py", "function": "key", "labels": ["fig:fdr-water"], "sha256": "ab8e400df68c5a8afe4c70caf9af767984419bb7e4a01894082692f3fc4fe8d0", "kind": "drawing", "alt": "Left, two tetrahedra of silicon and oxygen that share one oxygen, the bridge, and a molecule of water. An arrow. Right, two tetrahedra apart from each other, each with an OH at the corner where the bridge was."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-water-as-a-key", "source": "figs/E4/e4-04-fire.py", "function": "key", "labels": ["fig:fdr-water"], "sha256": "f9815893224d2f2e78c19951c6a0f178dbb71e62e3391837767a78b19e44d4bf", "kind": "drawing", "alt": "Left, two tetrahedra of silicon and oxygen that share one oxygen, the bridge, and a molecule of water. An arrow. Right, two tetrahedra apart from each other, each with an OH at the corner where the bridge was."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

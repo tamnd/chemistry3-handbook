@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure e4-04-lever-on-a-line from figs/E4/e4-04-map.py, function lever_moves; fig:fdr-lever-moves -->
-<metadata id="m3-figure">{"name": "e4-04-lever-on-a-line", "source": "figs/E4/e4-04-map.py", "function": "lever_moves", "labels": ["fig:fdr-lever-moves"], "sha256": "c74ea1e24cf576c0f50e2ee310ac81c3736e6199c17c196479b157eeb08136be", "kind": "graph", "alt": "The melting map with an upright line at 20 percent of anorthite and a level line at 1350 degrees. The level line is a lever: at the left end the crystals with 0 percent, at the right end the melt with 28.9 percent, and the pivot at the rock with 20 percent. The share of melt is 0.69."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-lever-on-a-line", "source": "figs/E4/e4-04-map.py", "function": "lever_moves", "labels": ["fig:fdr-lever-moves"], "sha256": "5421946b1458e3bc0a482694ce8b9abf8b17f20d0f28f8fffd8f6a513348e970", "kind": "graph", "alt": "The melting map with an upright line at 20 percent of anorthite and a level line at 1350 degrees. The level line is a lever: at the left end the crystals with 0 percent, at the right end the melt with 28.9 percent, and the pivot at the rock with 20 percent. The share of melt is 0.69."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

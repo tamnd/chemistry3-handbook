@@ -28,7 +28,7 @@ chbFigure("first-tenth-second-tenth", (function () {
         me = n === v.tenth;
         out += '<rect x="' + (px(n) - 14).toFixed(1) + '" y="' + py(p).toFixed(1) + '" width="28" height="' + Math.max(0.8, 9.4 * p).toFixed(1) + '" style="fill:' + ink(DYE) + ";fill-opacity:" + (0.12 + 0.78 * Math.min(1, p / 12)).toFixed(2) + ";stroke:" + (me ? "var(--ink, #1a1a1a)" : ink(DYE)) + ";stroke-width:" + (me ? 2.4 : 1) + '"/>';
         out += text("num", px(n), 241, "" + n);
-        if (me) out += text("num", px(n), py(p) - 7 - (p < 2.4 && p > 0.4 ? 14 : 0), p.toFixed(2)) + '<path d="M' + (px(n) - 6).toFixed(1) + " 254l6 -8l6 8z" + '" style="fill:var(--ink, #1a1a1a)"/>';
+        if (me) out += text("num", px(n), py(p) - 7 - (p < 2.4 && p > 0.4 ? 14 : 0), vi ? p.toFixed(2).replace(".", ",") : p.toFixed(2)) + '<path d="M' + (px(n) - 6).toFixed(1) + " 254l6 -8l6 8z" + '" style="fill:var(--ink, #1a1a1a)"/>';
       }
       out += line(38, py(2), 452, py(2), "var(--ink, #1a1a1a)", 1.6, true) + text("lab", 450, py(2) - 9, vi ? "cả cốc: 2 %" : "whole cup: 2 %", "end");
       if (v.mine > 0) out += '<circle cx="' + px(1).toFixed(1) + '" cy="' + py(2 * v.mine).toFixed(1) + '" r="6" style="fill:var(--paper, #fff);stroke:' + ink(OWN) + ';stroke-width:2.4"/>' + text("lab", px(1) + 20, py(2 * v.mine) + 4, vi ? "của bạn" : "yours", "start");

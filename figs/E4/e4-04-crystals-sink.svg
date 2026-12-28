@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e4-04-crystals-sink from figs/E4/e4-04-leave.py, function sink; fig:fdr-sink -->
-<metadata id="m3-figure">{"name": "e4-04-crystals-sink", "source": "figs/E4/e4-04-leave.py", "function": "sink", "labels": ["fig:fdr-sink"], "sha256": "f7ae411a07204d27311c3c5aaf92372115b137c7a47dc4ac9b4984374fc27041", "kind": "drawing", "alt": "A chamber in the crust with orange melt. Green crystals of olivine fall through it and lie in a layer on the floor. An arrow down says that magnesium goes with them. An arrow that turns in the melt says that aluminium stays."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-crystals-sink", "source": "figs/E4/e4-04-leave.py", "function": "sink", "labels": ["fig:fdr-sink"], "sha256": "98d3adab1f5aacd87cfeae2154bec523d15f119a350e1ed3761618edd9b6349c", "kind": "drawing", "alt": "A chamber in the crust with orange melt. Green crystals of olivine fall through it and lie in a layer on the floor. An arrow down says that magnesium goes with them. An arrow that turns in the melt says that aluminium stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
