@@ -110,7 +110,7 @@ $$ E = \sum_\text{bonds}k_r(r-r_0)^2 + \sum_\text{angles}k_\theta(\theta-\theta_
 The last sum goes over the pairs of atoms that are not near neighbours in the molecule. Section 3 says what $u_{ij}$ is and which pairs count. Each kind of bond, angle and twist has its own constants.
 :::
 
-This is the smallest form that is in use. MMFF94 has seven sums [@tosco2014]. The first four are ours. One more couples the stretch of a bond with the bend beside it, one keeps flat atoms flat, and the last one is for charges.
+This is the smallest form that is in use. MMFF94 has seven sums [@tosco2014]. The first four are of the same kinds as ours, some of them with more terms in the formula. One more couples the stretch of a bond with the bend beside it, one keeps flat atoms flat, and the last one is for charges.
 
 ## A term is not a thing {#sec:spr-left}
 
