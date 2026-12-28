@@ -10367,3 +10367,158 @@ entries:
     home: P8
     source: choice of this project
     note: "no textbook was opened for this term yet"
+  - en: level of theory
+    vi: mức lí thuyết
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: cost scaling
+    vi: độ tăng chi phí tính
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: density functional
+    vi: phiếm hàm mật độ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semiempirical method
+    vi: phương pháp bán thực nghiệm
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: polarization function
+    vi: hàm phân cực
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: diffuse function
+    vi: hàm khuếch tán
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: basis set limit
+    vi: giới hạn bộ hàm cơ sở
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: basis set superposition error
+    vi: sai số chồng chập bộ hàm cơ sở
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: geometry optimization
+    vi: tối ưu hoá cấu trúc
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hessian
+    vi: ma trận Hesse
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quasi-Newton method
+    vi: phương pháp tựa Newton
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: convergence criterion
+    vi: tiêu chuẩn hội tụ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: saddle point
+    vi: điểm yên ngựa
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: imaginary frequency
+    vi: tần số ảo
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: intrinsic reaction coordinate
+    vi: toạ độ phản ứng nội tại
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: quasi harmonic correction
+    vi: hiệu chỉnh giả điều hoà
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conformer search
+    vi: tìm kiếm cấu dạng
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: conformational entropy
+    vi: entropy cấu dạng
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: continuum solvation
+    vi: mô hình dung môi liên tục
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: explicit solvent
+    vi: dung môi tường minh
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: force field
+    vi: trường lực
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: molecular dynamics
+    vi: động lực học phân tử
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: time step
+    vi: bước thời gian
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: periodic boundary condition
+    vi: điều kiện biên tuần hoàn
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: scale factor
+    vi: hệ số hiệu chỉnh
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chemical shielding
+    vi: độ chắn từ
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: atomic charge
+    vi: điện tích nguyên tử riêng phần
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: electrostatic potential
+    vi: thế tĩnh điện
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: benchmark set
+    vi: bộ dữ liệu chuẩn
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: error cancellation
+    vi: sự triệt tiêu sai số
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: isodesmic reaction
+    vi: phản ứng isodesmic
+    home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
