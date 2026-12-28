@@ -25,7 +25,7 @@ chbFigure("hole-fills", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = [rect(0, 0, W, H, 'class="bg"')], h = S * v.d / 2, g = S * m.t;
-      [[8, vi ? "đường lên" : "way up", v.x >= m.up], [134, vi ? "đường xuống" : "way down", v.x >= m.down]].forEach(function (q) {
+      [[8, vi ? "lượt lên" : "way up", v.x >= m.up], [134, vi ? "lượt xuống" : "way down", v.x >= m.down]].forEach(function (q) {
         var x = q[0], w = 112;
         out.push(text("lab", x + w / 2, 30, q[1]));
         out.push(rect(x, Y1, w, Y0 - Y1, 'fill-opacity="0.4" ' + ink("fill", STONE)));
@@ -33,7 +33,7 @@ chbFigure("hole-fills", (function () {
         if (q[2]) out.push(rect(x, MID - h, w, 2 * h, 'fill-opacity="0.45" ' + ink("fill", WATER)));
         else [MID - h, MID + h - g].forEach(function (y) { out.push(rect(x, y, w, g, 'fill-opacity="0.45" ' + ink("fill", WATER))); });
         [MID - h, MID + h].forEach(function (y) { out.push('<line class="axis" x1="' + x + '" x2="' + (x + w) + '" y1="' + y.toFixed(1) + '" y2="' + y.toFixed(1) + '"/>'); });
-        out.push(text("lab", x + w / 2, 208, q[2] ? (vi ? "đầy" : "full") : (vi ? "một lớp phủ" : "a coat")));
+        out.push(text("lab", x + w / 2, 208, q[2] ? (vi ? "đầy" : "full") : (vi ? "một lớp áo" : "a coat")));
       });
       out.push('<line class="axis" stroke-width="2" x1="8" x2="' + (8 + 5 * S) + '" y1="234" y2="234"/>', text("num", 14 + 5 * S, 238, "5 nm", "start"));
       out.push(text("lab", W - 6, 30, vi ? "phần đầy, %" : "filled part, %", "end"));
