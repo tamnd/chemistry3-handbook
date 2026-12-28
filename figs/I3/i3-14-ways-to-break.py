@@ -16,13 +16,22 @@ def electrons(c, x, y, n=2, gap=0.1):
         c.circle((x + (k - (n - 1) / 2) * 2 * gap, y), 0.06, fill=HOT, color=HOT, width=0.5)
 
 
+def one(c, p, q, bulge, width):
+    """A bent arrow with half a head, for one electron. The barb stands on the outer side."""
+    curl(c, p, q, bulge, HOT, width, head=False)
+    d = math.dist(p, q)
+    top = ((p[0] + q[0]) / 2 - 2 * bulge * (q[1] - p[1]) / d, (p[1] + q[1]) / 2 + 2 * bulge * (q[0] - p[0]) / d)
+    way = math.atan2(q[1] - top[1], q[0] - top[0]) + math.copysign(math.radians(145), bulge)
+    c.segment(q, (q[0] + 0.2 * math.cos(way), q[1] + 0.2 * math.sin(way)), color=HOT, width=width + 0.2)
+
+
 def bare(c, x, y, metal, s=0.8):
     """Cobalt in its ring with the base below and nothing above."""
     cobalt(c, x, y, None, True, metal, s)
 
 
 @figure("i3-14-in-halves-or-to-one-side", size=(FULL, 2.95), aspect="auto", kind="mechanism",
-        alt="Three rows. On the left cobalt with a flat ring and a methyl group above, with two electrons between them. First row: one electron goes to each side, and cobalt +2 and a methyl "
+        alt="Three rows. On the left cobalt with a flat ring and a methyl group above, with two electrons between them. First row: one half arrow and one electron go to each side, and cobalt +2 and a methyl "
             "radical are left. Second row: both electrons go to cobalt, which becomes +1, and the methyl group joins a partner. Third row: both go with the methyl group, and cobalt stays +3.")
 def ways(c):
     page(c, FULL, 2.95)
@@ -35,9 +44,12 @@ def ways(c):
         mid = y + 0.5
         electrons(c, x, mid, 2, 0.12)
         low, up = (x + 0.55, y + 0.12), (x + 0.55, y + 0.85)
-        if k != 2:
+        if k == 0:
+            one(c, (x + 0.22, mid - 0.02), low, 0.16, 1.1)
+            one(c, (x + 0.22, mid + 0.02), up, -0.16, 1.1)
+        elif k == 1:
             curl(c, (x + 0.22, mid - 0.02), low, 0.16, HOT, 1.1)
-        if k != 1:
+        else:
             curl(c, (x + 0.22, mid + 0.02), up, -0.16, HOT, 1.1)
         c.arrow((3.0, y), (4.2, y), color="ink", width=1.4)
         bare(c, 5.75, y, after, 0.88)
@@ -197,10 +209,13 @@ def which(c):
         say(c, a, y, ce("M^III"), size="small")
         field(c, b, y, "CH3", w=0.42)
         m = (a + b) / 2
-        if k != 1:
-            curl(c, (m + 0.12, y + 0.16), (b - 0.2, y + 0.42), 0.18, HOT, 1.3)
-        if k != 2:
+        if k == 0:
+            one(c, (m + 0.12, y + 0.16), (b - 0.2, y + 0.42), 0.18, 1.3)
+            one(c, (m - 0.12, y - 0.16), (a + 0.25, y - 0.42), 0.18, 1.3)
+        elif k == 1:
             curl(c, (m - 0.12, y - 0.16), (a + 0.25, y - 0.42), 0.18, HOT, 1.3)
+        else:
+            curl(c, (m + 0.12, y + 0.16), (b - 0.2, y + 0.42), 0.18, HOT, 1.3)
         c.arrow((x0 + 2.16, 2.95), (x0 + 2.16, 2.25), color="ink", width=1.3)
         c.circle((a, 1.55), 0.38, fill=DISC, color=EDGE, width=1.2)
         say(c, a, 1.55, ce("M") + "$^{?}$", size="small")

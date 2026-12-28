@@ -1,0 +1,58 @@
+# P9, chapter 6. A line through thirteen measured points: acetone at 302 nm with helium, data/P9/acetone-helium.
+# The still picture is figs/P9/p9-06-lines.py, p9-06-line-of-acetone. K in L/mol = slope / height * 602.214076.
+inputs:
+  - key: height
+    label: {en: "Height at zero", vi: "Độ cao tại điểm không"}
+    min: 0.2
+    max: 0.5
+    step: 0.002
+    start: 0.3
+  - key: rise
+    label: {en: "Slope, for each billion billion helium atoms in 1 cm³", vi: "Độ dốc, cho mỗi tỉ tỉ nguyên tử heli trong 1 cm³"}
+    min: 0.04
+    max: 0.12
+    step: 0.0005
+    start: 0.1
+readout:
+  - key: chi
+    label: {en: "Misfit (chi squared for each freedom)", vi: "Độ lệch (khi bình phương trên mỗi bậc tự do)"}
+    unit: ""
+    digits: 1
+  - key: hits
+    label: {en: "Error bars that the line touches, of 13", vi: "Số thanh sai số mà đường thẳng chạm, trên 13"}
+    unit: ""
+    digits: 0
+  - key: slope
+    label: {en: "Stern-Volmer constant", vi: "Hằng số Stern-Volmer"}
+    unit: "L/mol"
+    digits: 0
+say:
+  best:
+    en: "This is about as good as a line can get. It still misses some bars, so the bars are a little too small."
+    vi: "Một đường thẳng chỉ có thể tốt đến mức này. Nó vẫn trượt vài thanh sai số, nên các thanh đó hơi quá ngắn."
+  near:
+    en: "Near, but not the best. If you raise the height you must lower the slope."
+    vi: "Gần đúng, nhưng chưa phải tốt nhất. Nếu tăng độ cao, bạn phải giảm độ dốc."
+  far:
+    en: "The line misses most of the points. Move it until the misfit is small."
+    vi: "Đường thẳng trượt phần lớn các điểm. Hãy dời nó cho đến khi độ lệch nhỏ."
+# From the data folder in Python.
+checks:
+  - in: {height: 0.3, rise: 0.1}
+    out: {chi: 8.466121422524, hits: 1, slope: 200.7380253333, say: near}
+  - in: {height: 0.346, rise: 0.0815}
+    out: {chi: 2.491471264274, hits: 7, slope: 141.8510034509, say: best}
+  - in: {height: 0.36, rise: 0.0775}
+    out: {chi: 2.918036983082, hits: 7, slope: 129.6433080278, say: best}
+  - in: {height: 0.33, rise: 0.0855}
+    out: {chi: 3.016463247038, hits: 8, slope: 156.0281924182, say: near}
+  - in: {height: 0.2, rise: 0.04}
+    out: {chi: 252.5024403164, hits: 0, slope: 120.4428152, say: far}
+  - in: {height: 0.5, rise: 0.12}
+    out: {chi: 254.4519393329, hits: 0, slope: 144.53137824, say: far}
+  - in: {height: 0.4, rise: 0.0625}
+    out: {chi: 9.511291892191, hits: 2, slope: 94.095949375, say: near}
+  - in: {height: 0.2, rise: 0.12}
+    out: {chi: 47.33125778814, hits: 1, slope: 361.3284456, say: far}
+  - in: {height: 0.352, rise: 0.0825}
+    out: {chi: 2.810764817695, hits: 8, slope: 141.1439240625, say: best}

@@ -1,0 +1,19 @@
+plant,quantity,value,error,unit
+Neon,light at which gain and loss are equal,20.69,2.29,umol photons/(m2 s)
+Neon,CO2 given off in the dark,0.58,0.13,umol/(m2 s)
+Neon,CO2 taken at 1200 umol photons/(m2 s),4.58,0.27,umol/(m2 s)
+Neon,CO2 for each photon in weak light,0.026,0.001,mol/mol
+Neon,share of the photons that work in photosystem II at 1200,0.082,0.003,1
+Neon,NPQ at 1200,1.35,0.03,1
+Golden,light at which gain and loss are equal,9.91,3.17,umol photons/(m2 s)
+Golden,CO2 given off in the dark,0.38,0.1,umol/(m2 s)
+Golden,CO2 taken at 1200 umol photons/(m2 s),5.01,0.28,umol/(m2 s)
+Golden,CO2 for each photon in weak light,0.043,0.003,mol/mol
+Golden,share of the photons that work in photosystem II at 1200,0.09,0.004,1
+Golden,NPQ at 1200,2.97,0.25,1
+Jade,light at which gain and loss are equal,8.81,2.35,umol photons/(m2 s)
+Jade,CO2 given off in the dark,0.45,0.11,umol/(m2 s)
+Jade,CO2 taken at 1200 umol photons/(m2 s),9.0,0.77,umol/(m2 s)
+Jade,CO2 for each photon in weak light,0.053,0.002,mol/mol
+Jade,share of the photons that work in photosystem II at 1200,0.125,0.01,1
+Jade,NPQ at 1200,2.85,0.17,1

@@ -87,7 +87,7 @@ Twelve solids on a line of powers of ten. Metals, ceramics and polymers do not l
 | acrylic glass | PMMA | 0.17 to 0.20 | 75 |
 | wood | mahogany, across the grain | 0.16 | |
 
-The last column belongs to the next section. If nothing else is said, the values hold near 20 to 27 °C. They come from [@ho1972] for the elements, [@munro1997] for alumina, [@duarte2021] for aluminium nitride, [@shelton1934] and [@hust1984] for the steels, [@corning2015] and [@schott2026] for two glasses, and [@wikipediathermalconductivities2026] for the last three rows. The expansion is from [@corruccini1961], and for the glasses from [@corning2015], [@schott2026] and [@wikipediasodalimeglass2026].
+This is Table G. Its last column belongs to the next section. If nothing else is said, the values hold near 20 to 27 °C. They come from [@ho1972] for the elements, [@munro1997] for alumina, [@duarte2021] for aluminium nitride, [@shelton1934] and [@hust1984] for the steels, [@corning2015] and [@schott2026] for two glasses, and [@wikipediathermalconductivities2026] for the last three rows. The expansion is from [@corruccini1961], and for the glasses from [@corning2015], [@schott2026] and [@wikipediasodalimeglass2026].
 
 A word on the first row. Diamonds are not all alike. A common one, with nitrogen in it, has 900 W/(m K) [@ho1972]. A small share of foreign atoms costs more than half of the conductivity.
 

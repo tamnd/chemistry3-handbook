@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.73pt" height="172.87pt" viewBox="0 0 367.73 172.87">
 <!-- figure p9-05-four-words-of-a-yield from figs/P9/p9-05-fraction.py, function four; fig:qyd-four-words -->
-<metadata id="m3-figure">{"name": "p9-05-four-words-of-a-yield", "source": "figs/P9/p9-05-fraction.py", "function": "four", "labels": ["fig:qyd-four-words"], "sha256": "890faf453faf93e02648fd0ec2e4d49221faa403ffa6746ef3b1abc7f1b3c9cc", "kind": "drawing", "alt": "A sentence in the middle says: for light of 490 nm the yield of the glow is 0.55 for each absorbed photon, against fluorescein with 0.90. Lines lead from four of its parts to four cards: the event, the wavelength, the photons, the reference."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-four-words-of-a-yield", "source": "figs/P9/p9-05-fraction.py", "function": "four", "labels": ["fig:qyd-four-words"], "sha256": "30206998c194b42ad03726b7b756d129eb0421e3dc9ad0d1f7efb0f7807fc1da", "kind": "drawing", "alt": "A sentence in the middle says: for light of 490 nm the yield of the glow is 0.55 for each absorbed photon, against fluorescein with 0.90. Lines lead from four of its parts to four cards: the event, the wavelength, the photons, the reference."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

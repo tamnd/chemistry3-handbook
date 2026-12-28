@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure m3-12-resin-that-does-not-wet from figs/M3/m3-12-resin-that-does-not-wet.py, function wet; fig:ply-bubble -->
-<metadata id="m3-figure">{"name": "m3-12-resin-that-does-not-wet", "source": "figs/M3/m3-12-resin-that-does-not-wet.py", "function": "wet", "labels": ["fig:ply-bubble"], "sha256": "946ccd579050a7769ae50182aa68b02855f82b975ddfb6ec9887e079f78a38eb", "kind": "drawing", "alt": "Two square windows with nine round threads each in the same places. On the left the resin fills all the room, also the narrow gaps. On the right three white bubbles sit in the narrow gaps where threads touch or nearly touch, and an arrow points at one of them."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-resin-that-does-not-wet", "source": "figs/M3/m3-12-resin-that-does-not-wet.py", "function": "wet", "labels": ["fig:ply-bubble"], "sha256": "1b2be6cfc26c389fb7a602c18f409d3b3dd5aa97350e9a473bedf7b104d5e218", "kind": "drawing", "alt": "Two square windows with nine round threads each in the same places. On the left the resin fills all the room, also the narrow gaps. On the right three white bubbles sit in the narrow gaps where threads touch or nearly touch, and an arrow points at one of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

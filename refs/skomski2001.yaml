@@ -13,3 +13,4 @@ open: true
 note: "Table 10.1 has moments, saturation, Curie temperature and anisotropy of seven magnets, and Table 10.2 the width and the energy of a wall and the radius below which a grain has one domain. Real coercivities lie far below the limit that the anisotropy sets."
 uses:
   M3/08: "Widths and energies of walls, the size of a grain with one domain, and the four rivals."
+  M3/99: "Magnets, Table F."

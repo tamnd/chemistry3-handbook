@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m3-08-answer-one-block-only from figs/M3/m3-08-energy.py, function ball; fig:dom-answer-one-block-only -->
-<metadata id="m3-figure">{"name": "m3-08-answer-one-block-only", "source": "figs/M3/m3-08-energy.py", "function": "ball", "labels": ["fig:dom-answer-one-block-only"], "sha256": "4da1d3162ac71b8f817d6bfb4df6a13739a7b43f10f93b0e6a3c20aafc71b4e0", "kind": "graph", "alt": "Two curves against the radius of a ball from 0 to 200 nanometres. The cost of a wall grows with the square of the radius, and the saving with the cube. They cross at 109 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-answer-one-block-only", "source": "figs/M3/m3-08-energy.py", "function": "ball", "labels": ["fig:dom-answer-one-block-only"], "sha256": "96f701b1f77078b089347a0d298c9e09ed0ade2776d8724b85685d5353599554", "kind": "graph", "alt": "Two curves against the radius of a ball from 0 to 200 nanometres. The cost of a wall grows with the square of the radius, and the saving with the cube. They cross at 109 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,98 @@
+# P10, chapter 3. The chain from uranium-238 to lead-206, with the half-lives of the table in section 3.6 (data/P10/nuclides, live chart of nuclides of the
+# IAEA). Side ways with less than one decay in a thousand are left out. The checks come from a second count: only an alpha particle takes mass away, 4 each time,
+# so the alphas are (238 - A)/4 and the betas are Z - 92 + 2 alphas.
+inputs:
+  - key: stair
+    label: {en: "Stair, from uranium-238 (1) to lead-206 (15)", vi: "Bậc thang, từ uranium-238 (1) tới lead-206 (15)"}
+    min: 1
+    max: 15
+    step: 1
+    start: 7
+readout:
+  - key: protons
+    label: {en: "Protons", vi: "Số proton"}
+  - key: neutrons
+    label: {en: "Neutrons", vi: "Số neutron"}
+  - key: mass
+    label: {en: "Mass number", vi: "Số khối"}
+  - key: alphas
+    label: {en: "Alpha steps so far", vi: "Số bước alpha đã qua"}
+  - key: betas
+    label: {en: "Beta steps so far", vi: "Số bước beta đã qua"}
+say:
+  stair-1:
+    en: "Uranium-238 sends out an alpha particle. Half-life 4.468 billion years."
+    vi: "Uranium-238 phát ra một hạt alpha. Chu kì bán rã 4,468 tỉ năm."
+  stair-2:
+    en: "Thorium-234 sends out a beta particle. Half-life 24.16 days."
+    vi: "Thorium-234 phát ra một hạt beta. Chu kì bán rã 24,16 ngày."
+  stair-3:
+    en: "Protactinium-234, here as an excited nucleus, sends out a beta particle. Half-life 1.159 minutes."
+    vi: "Protactinium-234, ở đây là một hạt nhân kích thích, phát ra một hạt beta. Chu kì bán rã 1,159 phút."
+  stair-4:
+    en: "Uranium-234 sends out an alpha particle. Half-life 245,500 years."
+    vi: "Uranium-234 phát ra một hạt alpha. Chu kì bán rã 245 500 năm."
+  stair-5:
+    en: "Thorium-230 sends out an alpha particle. Half-life 75,580 years."
+    vi: "Thorium-230 phát ra một hạt alpha. Chu kì bán rã 75 580 năm."
+  stair-6:
+    en: "Radium-226 sends out an alpha particle. Half-life 1600 years."
+    vi: "Radium-226 phát ra một hạt alpha. Chu kì bán rã 1600 năm."
+  stair-7:
+    en: "Radon-222 sends out an alpha particle. Half-life 3.822 days."
+    vi: "Radon-222 phát ra một hạt alpha. Chu kì bán rã 3,822 ngày."
+  stair-8:
+    en: "Polonium-218 sends out an alpha particle. Half-life 3.097 minutes."
+    vi: "Polonium-218 phát ra một hạt alpha. Chu kì bán rã 3,097 phút."
+  stair-9:
+    en: "Lead-214 sends out a beta particle. Half-life 27.06 minutes."
+    vi: "Lead-214 phát ra một hạt beta. Chu kì bán rã 27,06 phút."
+  stair-10:
+    en: "Bismuth-214 sends out a beta particle. Half-life 19.71 minutes."
+    vi: "Bismuth-214 phát ra một hạt beta. Chu kì bán rã 19,71 phút."
+  stair-11:
+    en: "Polonium-214 sends out an alpha particle. Half-life 163.5 microseconds."
+    vi: "Polonium-214 phát ra một hạt alpha. Chu kì bán rã 163,5 micrô giây."
+  stair-12:
+    en: "Lead-210 sends out a beta particle. Half-life 22.20 years."
+    vi: "Lead-210 phát ra một hạt beta. Chu kì bán rã 22,20 năm."
+  stair-13:
+    en: "Bismuth-210 sends out a beta particle. Half-life 5.012 days."
+    vi: "Bismuth-210 phát ra một hạt beta. Chu kì bán rã 5,012 ngày."
+  stair-14:
+    en: "Polonium-210 sends out an alpha particle. Half-life 138.4 days."
+    vi: "Polonium-210 phát ra một hạt alpha. Chu kì bán rã 138,4 ngày."
+  stair-15:
+    en: "Lead-206 is stable. After 8 alphas and 6 betas the staircase ends."
+    vi: "Lead-206 bền. Sau 8 hạt alpha và 6 hạt beta, cầu thang kết thúc."
+checks:
+  - in: {stair: 1}
+    out: {protons: 92, neutrons: 146, mass: 238, alphas: 0, betas: 0, say: stair-1}
+  - in: {stair: 2}
+    out: {protons: 90, neutrons: 144, mass: 234, alphas: 1, betas: 0, say: stair-2}
+  - in: {stair: 3}
+    out: {protons: 91, neutrons: 143, mass: 234, alphas: 1, betas: 1, say: stair-3}
+  - in: {stair: 4}
+    out: {protons: 92, neutrons: 142, mass: 234, alphas: 1, betas: 2, say: stair-4}
+  - in: {stair: 5}
+    out: {protons: 90, neutrons: 140, mass: 230, alphas: 2, betas: 2, say: stair-5}
+  - in: {stair: 6}
+    out: {protons: 88, neutrons: 138, mass: 226, alphas: 3, betas: 2, say: stair-6}
+  - in: {stair: 7}
+    out: {protons: 86, neutrons: 136, mass: 222, alphas: 4, betas: 2, say: stair-7}
+  - in: {stair: 8}
+    out: {protons: 84, neutrons: 134, mass: 218, alphas: 5, betas: 2, say: stair-8}
+  - in: {stair: 9}
+    out: {protons: 82, neutrons: 132, mass: 214, alphas: 6, betas: 2, say: stair-9}
+  - in: {stair: 10}
+    out: {protons: 83, neutrons: 131, mass: 214, alphas: 6, betas: 3, say: stair-10}
+  - in: {stair: 11}
+    out: {protons: 84, neutrons: 130, mass: 214, alphas: 6, betas: 4, say: stair-11}
+  - in: {stair: 12}
+    out: {protons: 82, neutrons: 128, mass: 210, alphas: 7, betas: 4, say: stair-12}
+  - in: {stair: 13}
+    out: {protons: 83, neutrons: 127, mass: 210, alphas: 7, betas: 5, say: stair-13}
+  - in: {stair: 14}
+    out: {protons: 84, neutrons: 126, mass: 210, alphas: 7, betas: 6, say: stair-14}
+  - in: {stair: 15}
+    out: {protons: 82, neutrons: 124, mass: 206, alphas: 8, betas: 6, say: stair-15}

@@ -12,3 +12,4 @@ open: true
 note: "CC BY-NC-SA. A plan for a class that measures current and voltage of four diodes with clear caps. Read for the four typical wavelengths and voltages, for the rule of the straight part drawn back to zero, and for the result, Planck's constant 0.7 percent too large. The numbers are cited, and no figure and no text was copied."
 uses:
   M3/06: "Wavelength and voltage of the first glow of four diodes, and the data lab."
+  M3/99: "The four diodes of Table D, and a line in the list of the data."

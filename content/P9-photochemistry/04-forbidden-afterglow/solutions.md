@@ -36,7 +36,7 @@ title: Answers and Solutions
 :::
 
 ::: answer chk:aft-lab-rule
-1. In both rules all rows except the measured fluorine: every other number hangs on the bromine. If one keeps to the first rule, all lifetimes become $5/6.3$ of what they were.
+1. All lifetimes by the rule and by the repaired rule, for each of them hangs on the bromine. The squares and the measured lifetime with fluorine stay. By the first rule all lifetimes become $5/6.3$ of what they were.
 2. The rule asks for $-2$, because the rate goes with the square.
 3. Two dots always lie on one line, so they cannot tell you whether the line is straight. But they give a slope, and $-2.3$ is not $-2$. Whether this is chance or a fact, a third and a fourth molecule must show.
 :::
@@ -54,8 +54,8 @@ title: Answers and Solutions
 :::
 
 ::: solution exr:aft-the-light-of-oxygen
-1. $119\,627/1269 = 94.3$ kJ/mol, and $1239.8/1269 = 0.977$ eV.
-2. $119\,627/157.0 = 762$ nm.
+1. $119{,}627/1269 = 94.3$ kJ/mol, and $1239.8/1269 = 0.977$ eV.
+2. $119{,}627/157.0 = 762$ nm.
 3. The first is far in the infrared. The second lies just beyond the red end, so the eye sees next to nothing of it.
 :::
 
@@ -109,7 +109,7 @@ A has 85.7 kJ/mol to spare. B lacks 14.3. At most 1269 nm. 0.3 percent. For each
 
 ::: solution exr:aft-what-oxygen-asks
 1. A: $180 - 94.3 = +85.7$ kJ/mol, which end as heat. B: $80 - 94.3 = -14.3$ kJ/mol. A can make singlet oxygen in each meeting that has the right spins, and B cannot do it out of its own pocket.
-2. The light from T₁ must have at least 94.3 kJ/mol, so $\lambda \leq 119\,627/94.3 = 1269$ nm.
+2. The light from T₁ must have at least 94.3 kJ/mol, so $\lambda \leq 119{,}627/94.3 = 1269$ nm.
 3. $e^{-14.3/2.479} = e^{-5.77} = 0.0031$. Three meetings of a thousand bring the missing energy along. So "cannot" is too strong a word for B, and the right one is "300 times more slowly".
 4. $180 > 157.0$. A can reach both singlets. B can reach neither.
 :::
@@ -174,7 +174,7 @@ $$ \tau = \frac{1 + r}{r\,k_\mathrm{f}} = \frac{1.0068}{0.0068 \times 2 \times 1
 The glow by itself would last 50 ns.
 3. That of S₁, for the light starts there. It is late glow and not phosphorescence.
 4. $r = \frac13 e^{-0.56/0.02569} = 1.1 \times 10^{-10}$, and $\tau$ = 440 s. NPB does not wait so long. It gives its light from T₁ within some hundred milliseconds or loses its energy.
-5. At 77 K the same formula gives $r = 9.5 \times 10^{-8}$ and 0.5 s, some 70 000 times longer than at room temperature. The light from T₁ does not need the climb, and its rate constant stays as it is. Many molecules of this kind show both: phosphorescence in the cold and late glow in the warmth.
+5. At 77 K the same formula gives $r = 9.5 \times 10^{-8}$ and 0.5 s, some 70,000 times longer than at room temperature. The light from T₁ does not need the climb, and its rate constant stays as it is. Many molecules of this kind show both: phosphorescence in the cold and late glow in the warmth.
 :::
 
 ::: hint exr:aft-two-depths
@@ -188,8 +188,8 @@ After ten minutes one of the two parts is gone. Find the slow part first, go bac
 ::: solution exr:aft-two-depths
 1. From 600 to 1200 s the light falls from 60.7 to 36.8. $\ln(60.7/36.8) = 0.500$, so $\tau_2 = 600/0.500 = 1200$ s. At $t = 0$ this part is $36.8 \times e^{1200/1200} = 100$. So the other part begins with 900. At 60 s it is $426 - 100\,e^{-0.05} = 331$, and $\ln(900/331) = 1.00$ gives $\tau_1$ = 60 s.
 2. $E = k_\mathrm{B}T \ln(st)$ gives $0.02569 \times \ln(6 \times 10^{13}) = 0.815$ eV and $0.02569 \times \ln(1.2 \times 10^{15}) = 0.892$ eV. A small difference in depth is a factor of 20 in time.
-3. In the first minute the shallow traps gave $900 \times 60 \times (1 - e^{-1}) = 34\,000$ units and the deep ones $100 \times 1200 \times (1 - e^{-0.05}) = 5900$. The number of electrons at the start goes with the whole area, the height times the waiting time: 54 000 for the shallow and 120 000 for the deep traps. *The dim part of the light holds the larger store.*
-4. The factor is $\exp\left[\frac{E}{k_\mathrm{B}}\left(\frac{1}{278.15\ \mathrm{K}} - \frac{1}{298.15\ \mathrm{K}}\right)\right]$. It is 9.8 for the shallow and 12 for the deep traps. So 60 s become about 590 s, and 1200 s become about 14 600 s, four hours. The deeper trap feels the cold more.
+3. In the first minute the shallow traps gave $900 \times 60 \times (1 - e^{-1}) = 34{,}000$ units and the deep ones $100 \times 1200 \times (1 - e^{-0.05}) = 5900$. The number of electrons at the start goes with the whole area, the height times the waiting time: 54,000 for the shallow and 120,000 for the deep traps. *The dim part of the light holds the larger store.*
+4. The factor is $\exp\left[\frac{E}{k_\mathrm{B}}\left(\frac{1}{278.15\ \mathrm{K}} - \frac{1}{298.15\ \mathrm{K}}\right)\right]$. It is 9.8 for the shallow and 12 for the deep traps. So 60 s become about 590 s, and 1200 s become about 14,600 s, four hours. The deeper trap feels the cold more.
 :::
 
 ::: hint exr:aft-screen
@@ -204,7 +204,7 @@ One quarter at best. Up to all of them. 8.3 ms for a picture, so 400 ms is far t
 1. Two spins that have not agreed come together in each of the four states equally often. Three of the four belong to the triplet and one to the singlet.
 2. One quarter, 25 percent. The triplets lose their energy as heat, for their own light is too slow to win.
 3. The heavy atom makes the change of spin from S₁ to T₁ quicker, so the singlets become triplets too. And it makes the light from T₁ quicker, so that it wins against the losses. Then all four of four can give light.
-4. A picture lasts $1/120$ s = 8.3 ms. With 400 ms the old picture would still be there after 48 new ones, and everything that moves would drag a tail. 650 ns are 13 000 times shorter than one picture.
+4. A picture lasts $1/120$ s = 8.3 ms. With 400 ms the old picture would still be there after 48 new ones, and everything that moves would drag a tail. 650 ns are 13,000 times shorter than one picture.
 5. The first needs four times the current of the second. A molecule with a small gap (@exr:aft-lifted-by-warmth) is another way out, without a heavy atom: there the triplets climb back to S₁.
 :::
 

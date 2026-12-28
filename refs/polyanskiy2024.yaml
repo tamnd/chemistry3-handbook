@@ -13,3 +13,4 @@ open: true
 note: "The data files were read, not the paper: the public copy of the database on GitHub at commit e6d15e364f70de1cad8a96a20f75689f2fba8b21. The database is in the public domain, CC0 1.0. Each file names the paper that measured it."
 uses:
   M3/09: "The indices of the table, the constants of fused silica, the film of indium oxide with tin that turns at 1.26 µm, and window glass and silver in the infrared."
+  M3/99: "The refractive index in Table E, and a line in the list of the data."

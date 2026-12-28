@@ -11,3 +11,4 @@ open: true
 note: "CC BY 4.0. A file with tables. The points that we use are in data/P8/soap-film-drains."
 uses:
   P8/12: "The thickness of a soap film against time, in the data lab and one problem."
+  P8/99: "The source of data/P8/soap-film-drains, on the page with the data."

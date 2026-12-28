@@ -42,12 +42,12 @@ Loop R. It has the same size on the paper as P and Q, but one square is not wort
 | Loop | $B_\mathrm{r}$ in T | $H_\mathrm{c}$ in kA/m | one square in J/m³ | squares | heat of a round in J/m³ | part |
 | :-- | --: | --: | --: | --: | --: | :-- |
 | P | 0.79 | 0.015 | 5 | 20 | 102 | core of a transformer |
-| Q | 1.25 | 900 | 100 000 | 45 | 4 500 000 | magnet of a speaker |
-| R | 0.42 | 240 | 20 000 | 20 | 403 000 | seal of a fridge |
+| Q | 1.25 | 900 | 100,000 | 45 | 4,500,000 | magnet of a speaker |
+| R | 0.42 | 240 | 20,000 | 20 | 403,000 | seal of a fridge |
 
 *The trap.* On the paper P and R have nearly the same area, 20 squares each. In truth one round of R costs four thousand times as much as one of P. A loop without its scale says nothing.
 
-*The count.* A count by hand is good to one or two squares, so to five or ten percent. For these loops there is also an exact way. Their formula makes the area exactly $4J_\mathrm{s}H_\mathrm{c}$, where $J_\mathrm{s}$ is the height that the curve comes near to. For Q this is $4 \times 1.25 \times 900\,000 = 4.5$ MJ/m³. Our program added up thin strips, too, and got the same to three digits.
+*The count.* A count by hand is good to one or two squares, so to five or ten percent. For these loops there is also an exact way. Their formula makes the area exactly $4J_\mathrm{s}H_\mathrm{c}$, where $J_\mathrm{s}$ is the height that the curve comes near to. For Q this is $4 \times 1.25 \times 900{,}000 = 4.5$ MJ/m³. Our program added up thin strips, too, and got the same to three digits.
 
 *The box.* Q allows 311 kJ/m³ and needs 497 kA/m for it, and it has 900. R allows 35 kJ/m³ and needs 167 kA/m, and it has 240. Both reach their box. P would need more than 300 kA/m and has 0.015.
 

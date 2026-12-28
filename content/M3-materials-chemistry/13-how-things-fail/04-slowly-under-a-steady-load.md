@@ -10,7 +10,7 @@ Not every part is shaken. Some loads only hang there, day and night, always the 
 **Creep** is the slow, lasting change of shape of a solid under a steady load that lies below its yield strength. Its speed grows steeply with the temperature and with the stress.
 :::
 
-How does one see such a thing? In 1951 two researchers hung a load on a single crystal of lead at 28 °C and read its length again and again [@neurath1951]. With 2.75 kg it stretched a little and stood nearly still. With 3.25 kg it crept on by 2.2 millionths of its length each minute. With 3.5 kg it was more than ten times as fast, and it got faster while they watched. At −190 °C the creeping stopped.
+How does one see such a thing? In 1951 two researchers hung a load on a single crystal of lead at 28 °C and read its length again and again [@neurath1951]. With 2.75 kg it stretched a little and stood nearly still. With 3.25 kg it crept on by 2.2 millionths of its length each minute. With 3.5 kg it was more than ten times as fast, and it got faster while they watched. At −190 °C a crystal stretched a little after each new load, and then the creep almost died out.
 
 ::: figure fig:tir-three-stages-of-creep {fig=m3-13-three-stages-of-creep width=1 interactive=tir-three-stages-of-creep}
 Strain against time under one steady load. Slide the temperature. The model has three stages: slower and slower, steady, faster and faster. The printed book shows three temperatures.
@@ -70,7 +70,7 @@ That is why the hottest blades of a jet engine are cast as *one single crystal*,
 
 ## One number for heat and time {#sec:tir-larson}
 
-A maker promises twenty thousand hours. Nobody can wait two years and four months for each new alloy. So one tests hotter and shorter, and computes back. How?
+A maker promises twenty thousand hours. Nobody can wait more than two years for each new alloy. So one tests hotter and shorter, and computes back. How?
 
 Creep needs jumps over a hill, and jumps over a hill follow @law:fas-arrhenius. If the time to break goes like $t = t_0\,\mathrm{e}^{E_\mathrm{a}/RT}$, then
 $$ T\,(\log_{10} t - \log_{10} t_0) = \text{constant for one stress.} $$

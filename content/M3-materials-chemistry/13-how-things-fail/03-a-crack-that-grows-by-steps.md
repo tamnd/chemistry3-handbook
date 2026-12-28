@@ -75,7 +75,7 @@ The investigators took an aircraft that had 1,230 flights behind it. They laid i
 
 *Why did the first test say 16,000?* The maker had been careful and had pressed that cabin to *twice* the working pressure before, to show how strong it was. At the corners the metal had flowed. When the pressure went down again, the skin around squeezed these places together, and a place that is squeezed does not tear so soon. The strongest test had made this one cabin better than all the cabins that flew.
 
-You can find the same in our data. Bars of 24S-T3 lived 160,500 loads on average at 276 MPa. Other bars first got 3,600 loads at 379 MPa and then the 276 MPa. They should have been damaged. Instead they held for more than 1.2 and more than 5.8 million loads, and nobody saw them break [@grover1951]. After 24,000 of the high loads the good luck was over: then only 35,000 to 56,000 of the small loads were left.
+You can find the same in our data. Bars of 24S-T3 that were pulled again and again, but never pushed, lived 160,500 loads on average at 276 MPa. Other bars first got 3,600 loads at 379 MPa and then the 276 MPa. They should have been damaged. Instead they held for more than 1.2 and more than 5.8 million loads, and nobody saw them break [@grover1951]. After 24,000 of the high loads the good luck was over: then only 35,000 to 56,000 of the small loads were left.
 
 So "tested with the double load" is a sentence about *once*. It says nothing about "again and again". A later model of the same aircraft got oval windows [@faafirstjet2026].
 

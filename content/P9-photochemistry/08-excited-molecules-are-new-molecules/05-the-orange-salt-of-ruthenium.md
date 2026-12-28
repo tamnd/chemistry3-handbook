@@ -47,7 +47,7 @@ The ion has another odd property. Two excited ions could react with each other. 
 
 ## Eight partners {#sec:nap-eight-partners}
 
-Now the test. Take a row of partners, each a little harder to give an electron to than the one before. Measure how quickly each takes the excited ion away. The authors of the table did this with flat molecules that carry nitro groups [@bock1979]. The rate constant $k_\mathrm{q}$ says how quickly the partner quenches.
+Now the test. The authors of the table took a row of partners, each a little harder to give an electron to than the one before. They measured how quickly each takes the excited ion away. The partners were flat molecules that carry nitro groups [@bock1979]. The rate constant $k_\mathrm{q}$ says how quickly the partner quenches.
 
 | $E^\circ(\ce{Q}/\ce{Q-})$, V | the jump, V | $k_\mathrm{q}$, L/(mol s) |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ The middle column is ours: the potential of the partner minus −0.81 V.
 The rate constant of eight partners against the jump in volts. On the right, downhill, the rate comes near to that of the meetings. On the left, uphill, the rate falls by powers of ten.
 :::
 
-Read it from the right. Where the jump goes downhill, the points lie on a roof. There $k_\mathrm{q}$ comes near the rate of the meetings, for which the authors give $2.1 \times 10^{10}$ L/(mol s), and more energy hardly helps any more. The partners cannot do better than react each time they meet (@def:cro-diffusion-limit). Where the jump goes uphill, the points fall, by seven thousand times within a quarter of a volt.
+Read the figure from the right. Where the jump goes downhill, the points lie on a roof. There $k_\mathrm{q}$ comes near the rate of the meetings, for which the authors give $2.1 \times 10^{10}$ L/(mol s), and more energy hardly helps any more. The partners cannot do better than react each time they meet (@def:cro-diffusion-limit). Where the jump goes uphill, the points fall, by seven thousand times within a quarter of a volt.
 
 And do you see the points between, with a jump of −0.09 V and still more than 10⁹? A little uphill is not forbidden. It is only slower. The border is not a wall but a slope, and the slope begins where the square says that it should. This is how the authors found the −0.81 V. They worked it out from the place where the roof bends, since no electrode could tell them.
 
@@ -95,7 +95,7 @@ Take a partner with 0.010 mol/L in water. Partners of usual size meet with about
 The share of excited molecules that meet a partner before their light is gone, against the amount of the partner. The two curves belong to lifetimes of 4 ns and of 650 ns, with the rate of the meetings in water. A model.
 :::
 
-With @eq:nap-in-time the shares are $0.30/1.30$ = 0.23 and $48/49$ = 0.98. The short-lived dye would need a hundred times more partner to do the same. That is the second question of this chapter again, and here the answer comes from the handle that was missing: more time.
+With @eq:nap-in-time the shares are $0.30/1.30$ = 0.23 and $48/49$ = 0.98. The short-lived dye would need some 160 times as much of the partner to do the same. That is the second question of this chapter again, and here the answer comes from the handle that was missing: more time.
 
 ::: check chk:nap-read-the-square
 @fig:nap-check-complex shows the square of an invented complex. One potential is missing.

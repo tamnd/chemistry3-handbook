@@ -27,7 +27,7 @@ chbFigure("fold-the-paper", (function () {
       out += path(function (x) { return height(c[1], 2 * v.fold - x); }, "stroke:" + color + ";stroke-width:2.6;stroke-dasharray:6 4");
       out += '<line x1="' + t.f2(X(v.fold)) + '" x2="' + t.f2(X(v.fold)) + '" y1="' + (TOP - 8) + '" y2="' + FOOT + '" style="stroke:' + ink("#B45309") + ';stroke-width:1.6"/>';
       out += text("lab", X(v.fold), TOP - 14, vi ? "nếp gấp" : "fold", "middle", "#B45309");
-      out += text("lab", X0, 88, vi ? "đường ra" : "way out", "start", COLOURS[p]) + text("lab", X0, FOOT + 66, vi ? "nét mảnh: đường vào" : "thin: way in", "start") + text("lab", X1, FOOT + 66, vi ? "nét đứt: đường ra, đã gấp" : "dashed: way out, folded", "end", COLOURS[p]);
+      out += text("lab", X0, FOOT + 42, vi ? "nét nhạt: đường ra" : "pale: way out", "start", COLOURS[p]) + text("lab", X0, FOOT + 66, vi ? "nét mảnh: đường vào" : "thin: way in", "start") + text("lab", X1, FOOT + 66, vi ? "nét đứt: đường ra, đã gấp" : "dashed: way out, folded", "end", COLOURS[p]);
       return out + text("lab", (X0 + X1) / 2, FOOT + 42, vi ? "số sóng, cm⁻¹" : "wavenumber, cm⁻¹");
     }
   };

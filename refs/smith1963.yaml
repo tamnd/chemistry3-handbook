@@ -12,3 +12,4 @@ open: true
 note: "The tables of the static properties were read: steel 4130 soft and hard from one heat, and steel 304 ELC annealed and cold drawn from one heat, each a mean of three tests."
 uses:
   M3/01: "One melt of steel 4130 with two histories and two strengths, and the same for steel 304."
+  M3/99: "A line in the list of the data, on the page of credits."

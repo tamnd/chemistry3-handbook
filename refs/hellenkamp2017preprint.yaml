@@ -1,0 +1,12 @@
+key: hellenkamp2017preprint
+type: web
+authors: [Björn Hellenkamp, Sonja Schmid, Olga Doroshenko, others]
+title: "Precision and accuracy of single-molecule FRET measurements: a worldwide benchmark study"
+publisher: "arXiv, 1710.03807"
+year: 2017
+url: "https://arxiv.org/abs/1710.03807"
+accessed: 2026-12-28
+open: true
+note: "The earlier form of hellenkamp2018. Its Tables 3 and 4 were read. No licence for reuse, so only single numbers are cited. In it the strings with 15 base pairs are called hi and not mid."
+uses:
+  P9/07: "The table of mean shares, spreads, reaches and distances, and the table of what goes into the two reaches."

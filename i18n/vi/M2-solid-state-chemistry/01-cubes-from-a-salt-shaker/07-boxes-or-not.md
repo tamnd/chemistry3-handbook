@@ -60,9 +60,9 @@ Tờ giấy của bài thực hành với bốn ô, ô nào cũng có vài hạt
 
 Hãy viết các con số của bạn trước.
 
-*Muối.* Chúng tôi chờ đợi rằng phần lớn các hạt nằm ở hai ô đầu. Tỉ lệ ấy bao nhiêu thì chúng tôi không biết. Nó tuỳ loại muối, vì có loại đã được cán, ép hoặc nghiền, và trong gói các hạt cọ vào nhau làm mòn góc. Giả sử bạn đếm được 40 trên 50, tức là tỉ lệ 0,80. Khi ấy, năm mươi hạt khác sẽ lệch đi chừng $\sqrt{0{,}8 \times 0{,}2/50} = 0{,}06$. Vậy "80 phần trăm, hơn kém 6" là một câu trung thực, và "phần lớn" đã đúng.
+*Muối.* Chúng tôi nghĩ phần lớn các hạt sẽ nằm ở hai ô đầu. Tỉ lệ ấy bao nhiêu thì chúng tôi không biết. Nó tuỳ loại muối, vì có loại đã được cán, ép hoặc nghiền, và trong gói các hạt cọ vào nhau làm mòn góc. Giả sử bạn đếm được 40 trên 50, tức là tỉ lệ 0,80. Khi ấy, năm mươi hạt khác sẽ lệch đi chừng $\sqrt{0{,}8 \times 0{,}2/50} = 0{,}06$. Vậy "80 phần trăm, hơn kém 6" là một câu trung thực, và "phần lớn" đã đúng.
 
-*Đường.* Chúng tôi chờ đợi những mặt phẳng và góc xiên. Vài hạt có thể trông như hộp. Trong ô mạng của đường, hai trong ba góc là 90°, và nhìn từ một phía thì hạt như thế có góc vuông (@def:cub-unit-cell).
+*Đường.* Chúng tôi nghĩ sẽ thấy những mặt phẳng và góc xiên. Vài hạt có thể trông như hộp. Trong ô mạng của đường, hai trong ba góc là 90°, và nhìn từ một phía thì hạt như thế có góc vuông (@def:cub-unit-cell).
 
 **Phép đếm loại trừ được điều gì.** "Hạt có hình dạng là nhờ máy." Muối và đường đã đi qua những cái sàng giống nhau, mà góc của chúng khác nhau.
 
@@ -71,4 +71,4 @@ Hãy viết các con số của bạn trước.
 ## Thay đổi một điều
 
 - *Một loại muối khác.* Lấy 1 g của một loại muối thứ hai trong bếp, chẳng hạn muối biển. Tỉ lệ hộp có khác đi nhiều hơn hai sai số của bạn không?
-- *Một người quan sát khác.* Hãy nhờ một người không biết bạn chờ đợi điều gì phân loại. Tỉ lệ có thay đổi không?
+- *Một người quan sát khác.* Hãy nhờ một người không biết bạn dự đoán gì phân loại giúp. Tỉ lệ có thay đổi không?
