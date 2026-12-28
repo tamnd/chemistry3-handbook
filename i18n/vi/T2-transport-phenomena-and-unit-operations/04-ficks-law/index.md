@@ -56,11 +56,11 @@ Chương 1 đếm những người đi và tìm ra định luật Fick cho một
 
 ## Dự đoán
 
-Hai cốc nước giống hệt nhau đứng cạnh nhau trong một phòng yên tĩnh. Ở cốc thứ nhất, mặt nước thấp hơn miệng cốc 1 cm, ở cốc thứ hai là 5 cm. Trong một ngày, cốc thứ nhất mất nhiều nước hơn bao nhiêu lần?
+Hai cốc nước giống hệt nhau đứng cạnh nhau trong một phòng yên tĩnh. Ở cốc thứ nhất, mặt nước thấp hơn miệng cốc 1 cm, ở cốc thứ hai là 5 cm. Trong một ngày, cốc thứ nhất mất gấp mấy lần cốc thứ hai?
 
 - như nhau
-- hai lần
-- năm lần
-- hai mươi lăm lần
+- gấp hai lần
+- gấp năm lần
+- gấp hai mươi lăm lần
 
 Hãy ghi một câu trả lời và một lí do. Lời giải ở @sec:mfx-two-levels.

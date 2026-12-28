@@ -1,0 +1,6 @@
+# One line for each run. flow in L/(m2 h), area in m2, water in kg from three weighings, volts = k * c ** beta with c in mol/L.
+run,flow,area,water,k,beta,switch_hours
+P21-slow,3.54368428,0.029,0.56,0.282943849,-0.711944076,107.2494444
+P21-fast,9.739950944,0.029,0.58,0.327356151,-0.668539969,24.97333333
+P22-slow,3.379051786,0.0281,0.89,0.295575246,-0.668653929,107.2494444
+P22-fast,9.837745706,0.0281,0.95,0.30837442,-0.647587843,24.97333333

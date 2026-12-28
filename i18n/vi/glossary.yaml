@@ -9070,6 +9070,31 @@ entries:
     home: T2
     source: choice of this project
     note: "moles of one substance for each mole of the carrier, not of the whole; phần mol is the mole fraction. No textbook was opened for this term yet"
+  - en: critical moisture
+    vi: độ ẩm tới hạn
+    home: T2
+    source: choice of this project
+    note: "the water content of a solid at which the drying speed begins to fall. No textbook was opened for this term yet"
+  - en: equilibrium moisture
+    vi: độ ẩm cân bằng
+    home: T2
+    source: choice of this project
+    note: "the water that stays in a solid when it has waited long enough in one air. No textbook was opened for this term yet"
+  - en: solution-diffusion model
+    vi: mô hình hoà tan và khuếch tán
+    home: T2
+    source: choice of this project
+    note: "water and salt dissolve in a dense skin and walk through it. No textbook was opened for this term yet"
+  - en: loading of a solid
+    vi: lượng giữ
+    home: T2
+    source: choice of this project
+    note: "mol of gas for each kilogram of an adsorbent. No textbook was opened for this term yet"
+  - en: pressure swing
+    vi: đổi áp suất
+    home: T2
+    source: choice of this project
+    note: "a bed is emptied by a lower pressure; đổi nhiệt độ is the temperature swing. No textbook was opened for this term yet"
   - en: tray of a column
     vi: mâm
     home: T2

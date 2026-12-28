@@ -2141,13 +2141,13 @@
     vi: đơn lớp
   forms:
     en: [monolayers]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/01-spoon-and-pond
   prerequisites: [surface-tension]
 - id: film-pressure
   term:
     en: film pressure
     vi: áp suất màng
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/02-a-trough-in-a-kitchen
   prerequisites: [monolayer]
 - id: surface-excess
   term:
@@ -2155,13 +2155,13 @@
     vi: lượng dư bề mặt
   forms:
     en: [surface excesses]
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/04-how-crowded-is-the-surface
   prerequisites: [surface-tension, chemical-potential]
 - id: marangoni-flow
   term:
     en: Marangoni flow
     vi: dòng Marangoni
-  home: P8/04-one-layer-deep
+  home: P8/04-one-layer-deep/06-pulled-by-a-difference
   prerequisites: [surface-tension, viscosity]
 - id: adsorption
   term:

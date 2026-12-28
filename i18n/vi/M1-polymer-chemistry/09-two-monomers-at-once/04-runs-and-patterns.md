@@ -35,7 +35,7 @@ Với methyl methacrylate và itaconate, các đoạn là 4,5 và 1,4; với sty
 Hãy trở lại với dự đoán của bạn. Hai loại đầu, và cả hai phần lớn nhận loại *kia*. Hoặc cả hai phần lớn nhận loại *của mình*. Hoặc không đầu nào để ý. Trong cả ba trường hợp, nếu hai tỉ số bằng nhau và các lượng bằng nhau thì mạch có A nhiều bằng B. Các lượng không phân biệt được ba trường hợp. Thứ tự thì được.
 
 ::: figure fig:cop-three-orders {fig=m1-09-three-chains-by-chance width=1}
-Ba mạch, mỗi mạch 60 đơn vị, bốc thăm từ lượng bằng nhau. Các đoạn trung bình là 1,02, 2 và 11 đơn vị.
+Ba mạch, mỗi mạch 60 đơn vị, bốc thăm từ lượng bằng nhau. Các đoạn trung bình là 1,02; 2 và 11 đơn vị.
 :::
 
 - **Cả hai thấp hơn 1 rất nhiều.** Sau A là B, và sau B là A. Đó là một copolymer *luân phiên*. Maleic anhydride với styrene gần như thế.
@@ -71,7 +71,7 @@ Vì sao một đầu lại nhận loại kia? Một monomer có liên kết đô
 
 Ta đã nói rằng chỉ đơn vị cuối cùng là đáng kể. Có đúng không? Với styrene và maleic anhydride thì không. Nếu đầu là một styrene, thì cái đứng *sau* nó là quan trọng. Có thêm một styrene ở sau, tỉ số của đầu này là 0,023. Có một maleic anhydride ở sau, tỉ số là 0,15 [@smith2025]. Gấp sáu lần. (Những con số này thuộc về 60 °C và một dung môi nhất định.)
 
-Như thế vẫn là nhỏ. Trong cả hai trường hợp, styrene phần lớn nhận loại kia, và mạch vẫn là A, B, A, B như trước. Vì vậy mà bức tranh đơn giản rất ít khi bị lộ: nó báo trước *thành phần* rất tốt, kể cả khi nó sai về các *bước*. Khớp tốt chưa chứng minh được rằng bức tranh đằng sau là đúng. Hãy nhớ điều này cho trang sau.
+Như thế vẫn là nhỏ. Trong cả hai trường hợp, styrene phần lớn nhận loại kia, và mạch vẫn là A, B, A, B như trước. Vì vậy mà bức tranh đơn giản rất ít khi bị lộ: nó báo trước *thành phần* rất tốt, kể cả khi nó sai về các *bước*. Khớp tốt chưa chứng minh được rằng bức tranh đằng sau là đúng. Hãy nhớ điều này cho mục sau.
 
 ## Vì sao một chiếc chai có hai monomer {#sec:cop-why-two}
 

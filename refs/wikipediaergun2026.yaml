@@ -9,3 +9,4 @@ open: true
 note: "We read the version 1392290566, not the papers that it names."
 uses:
   T2/06: "The equation of Ergun from 1952 with the numbers 150 and 1.75."
+  T6/11: "The same equation, used for three sizes of a grain."

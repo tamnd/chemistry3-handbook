@@ -47,7 +47,7 @@ Bên trái là quan niệm về những bước bằng nhau, và nó đâm thủ
 ::: misconception mis:eqs-vapour-like-liquid (Hơi chính là chất lỏng, chỉ loãng hơn)
 **Quan niệm.** Khi hỗn hợp sôi, hơi của nó có cùng thành phần.
 
-**Sai ở đâu.** Điều này đúng với chất lỏng tinh khiết và ở hỗn hợp đẳng phí, ngoài ra không đúng ở đâu cả. Trong mọi hỗn hợp khác, một trong hai chất rời đi thường hơn (@sec:eqs-two-pressures).
+**Sai ở đâu.** Điều này đúng với chất lỏng tinh khiết và ở hỗn hợp đẳng phí, ngoài ra không đúng ở đâu cả. Trong mọi hỗn hợp khác, một trong hai chất hay rời đi hơn (@sec:eqs-two-pressures).
 
 **Một phép thử.** Nếu quan niệm này đúng thì chất lỏng giữ nguyên thành phần và điểm sôi cho đến giọt cuối cùng. Nhưng nhiệt kế trong hỗn hợp đang sôi lại leo lên.
 :::

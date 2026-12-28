@@ -246,7 +246,7 @@ Viết $x = f_1/f_2$. Sau A, khả năng ấy là $r_1 x/(r_1 x + 1)$, và sau B
 :::
 
 ::: answer exr:cop-without-memory
-Một đơn vị 0,20, và $n$ đơn vị $0{,}20 \times 0{,}80^{n-1}$. Có thể chờ đợi chừng bốn mươi đoạn dài từ bảy đơn vị trở lên.
+Một đơn vị 0,20, và $n$ đơn vị $0{,}20 \times 0{,}80^{n-1}$. Có thể dự đoán chừng bốn mươi đoạn dài từ bảy đơn vị trở lên.
 :::
 
 ::: solution exr:cop-without-memory

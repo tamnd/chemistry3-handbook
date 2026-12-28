@@ -36,7 +36,7 @@ Where is the border between iron and $\ce{Fe^2+}$ with $10^{-6}$ mol/L?
 *The table.* The Gibbs energy of formation of $\ce{Fe^2+(aq)}$ is −78.90 kJ/mol [@wagman1968], so $E^\circ = \frac{-78{,}900}{2 \times 96{,}485} = \qty{-0.409}{V}$.
 
 *The amount.* Two electrons cross, so each factor of ten moves the line by $59.16/2 = \qty{29.6}{mV}$. Six factors of ten make $6 \times 0.02958 = \qty{0.177}{V}$, downward, because the oxidized form is thin.
-$$ E = -0.409 - 0.177 = \qty{-0.586}{V}. $$
+$$ E = -\qty{0.409}{} - \qty{0.177}{} = \qty{-0.586}{V}. $$
 
 *Read it.* Below −0.586 V the metal stays, and above it the metal goes into the water, at any pH.
 :::
@@ -83,7 +83,7 @@ Where is the border between $\ce{Fe2O3}$ and $\ce{Fe^2+}$?
 *The slope.* $m/z = 6/2 = 3$, so the line falls by $3 \times 59.16 = \qty{177.5}{mV}$ for each unit of pH. This is steep.
 
 *The start.* The Gibbs energy of the reaction is −127.0 kJ/mol [@wagman1968], so $E^\circ = 127{,}000/(2 \times 96{,}485) = \qty{0.658}{V}$. For two ions of $\ce{Fe^2+}$ with $10^{-6}$ mol/L we have $\lg Q = -12$, and this lifts the line by $12 \times 0.02958 = \qty{0.355}{V}$:
-$$ E = 1.013 - 0.1775\,\mathrm{pH}. $$
+$$ E = \qty{1.013}{} - \qty{0.1775}{}\,\mathrm{pH}. $$
 
 *A test.* At pH 7 this is −0.230 V. So neutral water with more than this keeps rust as rust. Below it rust can go into solution. Mud without air, deep in a lake, does this to the iron in it.
 :::

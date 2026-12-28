@@ -145,7 +145,7 @@ Hãy dẫn ra trung bình logarit cho dòng ngược chiều, với đủ mọi 
 Hãy cho thấy rằng dòng ngược chiều không bao giờ kém dòng cùng chiều, khi hai dòng bằng nhau và số đơn vị truyền $N$ như nhau.
 
 - *(a)* Viết ra cả hai phần $E$ cho $r = 1$.
-- *(b)* Cho thấy rằng điều cần chứng minh cũng là $e^{-2N} \ge \dfrac{1-N}{1+N}$.
+- *(b)* Cho thấy rằng điều cần chứng minh tương đương với $e^{-2N} \ge \dfrac{1-N}{1+N}$.
 - *(c)* Chứng minh nó cho $N \ge 1$.
 - *(d)* Chứng minh nó cho $N < 1$. Dùng $\ln\dfrac{1+N}{1-N} = 2\left(N + \dfrac{N^3}3 + \dfrac{N^5}5 + \dots\right)$.
 - *(e)* Với những thiết bị nào thì chiều chảy hầu như không quan trọng? Tính cả hai phần cho $N = 0{,}1$.

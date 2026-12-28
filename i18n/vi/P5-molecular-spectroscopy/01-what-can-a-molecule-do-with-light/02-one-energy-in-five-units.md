@@ -78,7 +78,7 @@ Mười hai jun một mol cho mỗi cm⁻¹: chỉ với con số này, bạn đ
 
 Số sóng là $10^7/550 = 18\,182$ cm⁻¹, vì một xentimét có $10^7$ nanômét. Mỗi cm⁻¹ là 11,96 J, vậy được 217,5 kJ/mol, và $217{,}5/96{,}49 = 2{,}25$ eV cho một photon.
 
-Như thế là nhiều. Để tách một mol phân tử iodine (iot) thành nguyên tử (@sec:hea-breaking-pays), bạn cần 151 kJ, một con số lấy từ các bảng nhiệt tạo thành [@wagman1968]. Một photon 550 nm mang nhiều hơn thế, đến cho *một* phân tử, trong một gói. Năng lượng ấy cũng đủ cho vài liên kết yếu trong những phân tử khác. Liên kết có đứt hay không lại là một câu hỏi khác, và Tập P9 trả lời nó. Đủ năng lượng mới chỉ là tấm vé vào cửa.
+Như thế là nhiều. Để tách một mol phân tử iodine (iot) thành nguyên tử (@sec:hea-breaking-pays), bạn cần 151 kJ, một con số lấy từ các bảng nhiệt tạo thành [@wagman1968]. Một photon 550 nm mang nhiều hơn thế, đến cho *một* phân tử, trong một gói. Năng lượng ấy cũng đủ cho vài liên kết yếu trong những phân tử khác. Liên kết có đứt hay không lại là một câu hỏi khác, và Tập P9 hỏi câu ấy. Đủ năng lượng mới chỉ là tấm vé vào cửa.
 :::
 
 ::: example ex:wlt-photons-of-a-milliwatt (Ánh sáng có nhiều photon không?)
@@ -86,7 +86,7 @@ Một ngọn đèn xanh lục nhỏ phát ra 1 mW ánh sáng 550 nm. Mỗi giây
 
 Một photon có $217\,500/6{,}022\times 10^{23} = 3{,}612\times 10^{-19}$ J. Một milioát là $10^{-3}$ J mỗi giây. Vậy mỗi giây có $10^{-3}/3{,}612\times 10^{-19} = 2{,}77\times 10^{15}$ photon rời đèn.
 
-Con số ấy lớn, nhưng không còn ngoài tầm với. Một mol phân tử có $6\times 10^{23}$. Nếu mỗi photon của ngọn đèn này nâng một phân tử thì đèn cần bảy năm cho một mol. Ánh sáng giàu tính theo từng gói và nghèo tính theo từng giây.
+Con số ấy lớn, nhưng không còn ngoài tầm với. Một mol phân tử có $6\times 10^{23}$. Nếu mỗi photon của ngọn đèn này nâng một phân tử thì đèn cần bảy năm cho một mol. Tính theo từng gói thì ánh sáng giàu, tính theo từng giây thì nó nghèo.
 :::
 
 ## Nhiệt của căn phòng làm cây thước {#sec:wlt-heat-as-a-stick}
@@ -118,7 +118,7 @@ Một căn phòng có 298 K. Như thế có đủ ấm để đưa phân tử l�
 
 *(b)* $667/207{,}1 = 3{,}22$, và $\mathrm{e}^{-3{,}22} = 0{,}040$. Cứ một trăm phân tử ở tầng dưới thì có bốn phân tử ở tầng trên. Một ít.
 
-*(c)* $2349/207{,}1 = 11{,}3$, và $\mathrm{e}^{-11{,}3} = 1{,}2\times 10^{-5}$. Một phần tám mươi nghìn. Không đủ.
+*(c)* $2349/207{,}1 = 11{,}3$, và $\mathrm{e}^{-11{,}3} = 1{,}2\times 10^{-5}$. Cứ tám mươi nghìn phân tử thì có một. Không đủ.
 
 Thừa số ấy so *một* trạng thái với *một* trạng thái. Mức trên của dao động uốn là hai trạng thái có cùng năng lượng, vì phân tử uốn được theo hai hướng, nên số phân tử ở đó gấp đôi. Mức quay thứ nhất của CO có ba trạng thái. Hãy đếm các trạng thái khi có người hỏi phần của cả một mức.
 :::
