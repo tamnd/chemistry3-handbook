@@ -1,5 +1,5 @@
 ---
-title: "title: Bài tập"
+title: "Bài tập"
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/exercises.md
 source_hash: 1529fb71
 translator: agent:vi-2026-12

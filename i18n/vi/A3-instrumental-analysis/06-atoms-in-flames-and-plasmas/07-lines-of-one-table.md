@@ -1,5 +1,5 @@
 ---
-title: "title: Các vạch của một bảng"
+title: "Các vạch của một bảng"
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/07-lines-of-one-table.md
 source_hash: ff651426
 translator: agent:vi-2026-12

@@ -1,5 +1,5 @@
 ---
-title: "title: Hai loại nước, một câu hỏi"
+title: "Hai loại nước, một câu hỏi"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/07-two-drinks-one-question.md
 source_hash: d557b18b
 translator: agent:vi-2026-12

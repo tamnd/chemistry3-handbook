@@ -1,5 +1,5 @@
 ---
-title: "title: Nhìn từ bên cạnh"
+title: "Nhìn từ bên cạnh"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/03-from-the-side.md
 source_hash: 928ec64e
 translator: agent:vi-2026-12

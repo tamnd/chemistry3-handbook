@@ -1,5 +1,5 @@
 ---
-title: "title: Những nguyên tử trong ngọn lửa và plasma"
+title: "Những nguyên tử trong ngọn lửa và plasma"
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/index.md
 source_hash: 86b25c1a
 translator: agent:vi-2026-12

@@ -1,5 +1,5 @@
 ---
-title: "title: Khi ánh huỳnh quang nói dối"
+title: "Khi ánh huỳnh quang nói dối"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/04-when-a-glow-lies.md
 source_hash: af3ca6d6
 translator: agent:vi-2026-12

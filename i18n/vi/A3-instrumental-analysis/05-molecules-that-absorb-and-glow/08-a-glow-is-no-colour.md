@@ -1,5 +1,5 @@
 ---
-title: "title: Những ý nghĩ sai về ánh huỳnh quang"
+title: "Những ý nghĩ sai về ánh huỳnh quang"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/08-a-glow-is-no-colour.md
 source_hash: 8689824a
 translator: agent:vi-2026-12

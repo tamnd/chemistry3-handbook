@@ -1,5 +1,5 @@
 ---
-title: "title: Một khoảng trống nhỏ trong ánh sáng lớn"
+title: "Một khoảng trống nhỏ trong ánh sáng lớn"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/01-a-small-gap-in-a-large-light.md
 source_hash: 96946891
 translator: agent:vi-2026-12

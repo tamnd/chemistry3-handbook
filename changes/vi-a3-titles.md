@@ -1,0 +1,1 @@
+- Fixed: the titles of the Vietnamese pages of A3 Chapters 5 and 6 no longer begin with the word "title:".

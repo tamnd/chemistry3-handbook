@@ -1,5 +1,5 @@
 ---
-title: "title: Những phân tử hấp thụ và phát sáng"
+title: "Những phân tử hấp thụ và phát sáng"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/index.md
 source_hash: 42bd4970
 translator: agent:vi-2026-12

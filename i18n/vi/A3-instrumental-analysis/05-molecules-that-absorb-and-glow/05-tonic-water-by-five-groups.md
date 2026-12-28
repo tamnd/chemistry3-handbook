@@ -1,5 +1,5 @@
 ---
-title: "title: Nước tonic trong tay năm nhóm"
+title: "Nước tonic trong tay năm nhóm"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/05-tonic-water-by-five-groups.md
 source_hash: abf1deab
 translator: agent:vi-2026-12

@@ -1,5 +1,5 @@
 ---
-title: "title: Từ giọt nước đến nguyên tử"
+title: "Từ giọt nước đến nguyên tử"
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/01-from-drop-to-atom.md
 source_hash: 3ec5ca6c
 translator: agent:vi-2026-12

@@ -1,5 +1,5 @@
 ---
-title: "title: Tóm tắt"
+title: "Tóm tắt"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/summary.md
 source_hash: 35881a43
 translator: agent:vi-2026-12

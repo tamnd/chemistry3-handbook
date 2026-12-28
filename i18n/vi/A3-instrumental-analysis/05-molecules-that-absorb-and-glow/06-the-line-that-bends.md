@@ -1,5 +1,5 @@
 ---
-title: "title: Đường thẳng bị cong"
+title: "Đường thẳng bị cong"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/06-the-line-that-bends.md
 source_hash: b3f9cfff
 translator: agent:vi-2026-12

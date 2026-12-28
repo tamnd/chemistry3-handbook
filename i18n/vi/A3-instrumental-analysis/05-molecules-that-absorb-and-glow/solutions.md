@@ -1,5 +1,5 @@
 ---
-title: "title: Lời giải"
+title: "Lời giải"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/solutions.md
 source_hash: fa151cc1
 translator: agent:vi-2026-12

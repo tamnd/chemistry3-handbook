@@ -1,5 +1,5 @@
 ---
-title: "title: Nhầm nguyên tử"
+title: "Nhầm nguyên tử"
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/05-the-wrong-atom.md
 source_hash: 8682f871
 translator: agent:vi-2026-12
