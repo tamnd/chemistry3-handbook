@@ -48,7 +48,7 @@ This volume borrows from many others, and it runs out of letters. The list helps
 | $q$ | the quality that is left after one turn | Chapter 4 |
 | | the energy of fuel behind one mole of electrons | Chapter 6 |
 | | the harvest of a hectare | Chapter 7 |
-| $Q$ | unfriendliness, which is a proposal and no measurement | Chapter 3 |
+| $Q$ | unfriendliness, a proposal | Chapter 3 |
 | | heat for one kilogram | Chapter 6 |
 | $S$ | what a store holds | Chapters 1 and 8 |
 | | a mark of a guide | Chapter 4 |
@@ -63,7 +63,7 @@ This volume borrows from many others, and it runs out of letters. The list helps
 | $x$ | how much of a thing is made for one product | Chapter 10 |
 | | with an index, the share of a product in a burden | Chapter 11 |
 
-The letter $S$ makes the most trouble, because you also know it as an entropy. No entropy has a letter in this volume.
+You also know $S$ as an entropy. No entropy has a letter in this volume.
 
 ## One thing, two names {#sec:t3-two-names}
 

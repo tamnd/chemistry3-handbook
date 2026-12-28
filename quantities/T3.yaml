@@ -222,11 +222,6 @@
   dim: M L^2 T^-3 I^-1
   unit: V
   home: T3/06-energy
-- symbol: U^*
-  name: voltage at which current and reagent burn the same fuel
-  dim: M L^2 T^-3 I^-1
-  unit: V
-  home: T3/06-energy
 - symbol: \eta
   name: share of a current that does the job
   dim: 1
@@ -331,4 +326,70 @@
   name: burden that several products share
   dim: M
   unit: kg
+  home: T3/11-a-fair-comparison
+- symbol: w
+  name: share of the days on which somebody forgets
+  dim: 1
+  unit: 1
+  home: T3/02-hazard-and-exposure
+- symbol: i
+  name: number of a step, of a gas or of a product
+  dim: 1
+  unit: 1
+  home: T3/03-counting-atoms
+  chapters: [T3/10-life-cycle-assessment, T3/11-a-fair-comparison]
+- symbol: E_i
+  name: waste of one step for each kilogram of its product
+  dim: 1
+  unit: 1
+  home: T3/03-counting-atoms
+- symbol: E_k
+  name: waste of the last step for each kilogram of its product
+  dim: 1
+  unit: 1
+  home: T3/03-counting-atoms
+- symbol: y
+  name: yield of one step
+  dim: 1
+  unit: 1
+  home: T3/03-counting-atoms
+- symbol: q
+  name: share of its work that a solvent keeps after one turn
+  dim: 1
+  unit: 1
+  home: T3/04-solvents
+- symbol: b
+  name: share of the heat that is used again
+  dim: 1
+  unit: 1
+  home: T3/06-energy
+- symbol: q
+  name: units of a second process that one unit of the first asks for
+  dim: 1
+  unit: 1
+  home: T3/10-life-cycle-assessment
+- symbol: w
+  name: share of the solvent that comes back on the newer road
+  dim: 1
+  unit: 1
+  home: T3/10-life-cycle-assessment
+- symbol: y
+  name: kilograms of steel that a table of flows asks for
+  dim: 1
+  unit: 1
+  home: T3/10-life-cycle-assessment
+- symbol: b
+  name: kilowatt-hours that one kilogram of steel asks for
+  dim: 1
+  unit: 1
+  home: T3/10-life-cycle-assessment
+- symbol: b
+  name: share of the harmless substances that a quick test clears
+  dim: 1
+  unit: 1
+  home: T3/12-greenwash-and-rules
+- symbol: w
+  name: weight of a product in a rule of sharing
+  dim: 1
+  unit: 1
   home: T3/11-a-fair-comparison
