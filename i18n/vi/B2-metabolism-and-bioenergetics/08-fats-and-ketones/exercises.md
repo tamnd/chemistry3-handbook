@@ -150,7 +150,7 @@ Cho @exr:ket-two-ratios. Hai acid ở hai thời điểm. Mọi con số đều 
 - *(a)* Những mảnh nào đi ra, và mỗi loại bao nhiêu mảnh?
 - *(b)* Hãy đi theo mảnh cuối đến oxaloacetate rồi đến glucose. (Trên đường này oxaloacetate thả ra một $\ce{CO2}$, và hai mảnh ba nguyên tử carbon làm thành một glucose.) Từ một acid có thể ra nhiều nhất bao nhiêu glucose?
 - *(c)* Đó là phần nào của 17 nguyên tử carbon?
-- *(d)* Một người bạn nói: "Vậy các mạch lẻ là nửa đường nửa mỡ." Hãy trả lời bằng một câu.
+- *(d)* Một người bạn nói: "Vậy các mạch lẻ là nửa đường." Hãy trả lời bằng một câu.
 :::
 
 ::: exercise exr:ket-one-gram-of-fat {level=3 kind=estimation}

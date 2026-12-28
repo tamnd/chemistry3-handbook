@@ -92,7 +92,7 @@ So it is the first guess: a few degrees. In a real cup you would notice nothing,
 :::
 
 ::: figure fig:fog-warm {fig=p10-01-warm-all-day width=1}
-Heat that one gram of radium has given off, for its own step only. The dashed line is all the heat in a tea light, 570 kJ by the estimate of P2. After 230 days radium has passed it, and it goes on.
+Heat that one gram of radium has given off, for its own step only. The dashed line is all the heat in a tea light, 570 kJ by the estimate of P2. After 231 days radium has given as much, and it goes on.
 :::
 
 A match gives about 1.9 kJ (@exr:hea-candle-match), so a gram of radium gives a match and a third in a day. A tea light is much stronger: 40 W against 0.03 W. But the tea light is empty after four hours. Radium needs 1,600 years for the first half. Add it all up, and one gram brings $2.1\times 10^{9}$ J by its first step, over 40,000 times as much as a gram of wax.

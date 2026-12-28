@@ -28,7 +28,7 @@ In this chapter we call such a number the *activity*, as people did in 1900. Tak
 
 She measured one substance after another, always with the same plates. The metal came first, and then what chemists make from it. In a compound a part of the mass is oxygen, sulfur or water, so there is less uranium in the layer and the current is smaller. It fitted. Only uranium and thorium did it at all, among all the elements she could get [@curie1904, pages 13 and 14].
 
-So there was a rule: nothing can be more active than the metal itself. Then she took minerals from the collections.
+So there was a rule: no compound should be much more active than the metal itself. One number in her table is not so tidy. A black oxide gave 2.6, a little more than the metal, and the thesis prints it without a comment [@curie1904, page 11]. Keep this in mind for what comes now: an excess of a tenth or so is not yet news. Then she took minerals from the collections.
 
 ::: figure fig:fog-more {fig=p10-01-more-than-the-uranium width=1}
 Four numbers from one instrument. The dashed line is the metal. A mineral made of uranium, copper and phosphate stands far above it. The same compound, made from pure substances, stands far below. The values are from the tables of the thesis, pages 11 and 15.
@@ -54,11 +54,11 @@ Two numbers matter for each part, and people mix them up.
 
 | Part | Mass in g | Activity | Activity of one gram |
 | :--- | ---: | ---: | ---: |
-| at the start | 100 | 400 | 4 |
-| part 1 | 60 | 20 | 0.33 |
-| part 2 | 40 | 380 | 9.5 |
-| part 2, first half of the next step | 32 | 30 | 0.94 |
-| part 2, second half of the next step | 8 | 350 | 44 |
+| the powder | 100 | 400 | 4 |
+| A | 60 | 20 | 0.33 |
+| B | 40 | 380 | 9.5 |
+| C, from B | 32 | 30 | 0.94 |
+| D, from B | 8 | 350 | 44 |
 
 : The numbers of @fig:fog-guide, in units of the instrument. They are invented.
 
@@ -71,7 +71,7 @@ This is worth a stop. What *is* an element for a chemist? It is what keeps toget
 
 ## A few decigrams {#sec:fog-a-few-decigrams}
 
-They had hoped for a guest of some percent. It was much less.
+They had thought that the guest might make up one percent of the ore at most [@curie1923]. It was much less.
 
 ::: example ex:fog-a-few-decigrams (How much radium keeps a tonne of uranium?)
 One gram of uranium has $1.24\times 10^{4}$ decays in each second, and one gram of radium has $3.66\times 10^{10}$. Both numbers are given here, and they stand in the small table of @sec:fog-four-nuclides. In an old rock that nobody has disturbed, just as many atoms of radium decay in each second as atoms of uranium. Why, you will read in the same section. How much radium belongs to one tonne of uranium?

@@ -6,7 +6,7 @@ This story is told as a triumph, and it was one. It also has a bill, and most of
 
 ## The first burns {#sec:fog-first-burns}
 
-Becquerel carried a small glass tube with radium salt in the pocket of his vest. Some time later he had a burn on the skin behind it. He came to the Curies, "at once delighted and annoyed", and said: "I love it, but I owe it a grudge!" [@curie1923]. Pierre Curie then did a trial on himself, on his arm, and the wound took months to heal. Both stories were printed, and the second one stands in the thesis of 1903 [@curie1904, page 67].
+Becquerel carried a small glass tube with radium salt in the pocket of his vest. Some time later he had a burn on the skin behind it. He came to the Curies, "at once delighted and annoyed", and said: "I love it, but I owe it a grudge!" [@curie1923]. Pierre Curie got his burn on purpose. Friedrich Giesel had reported such an effect, and to test this he laid a radium sample on his own arm for ten hours [@curie1923]. The wound took four months to heal. Both stories were printed, and the second one stands in the thesis of 1903 [@curie1904, page 67].
 
 So from the first years on, everybody in the field could know that radium harms the body. It is a common mistake to say that they had no idea. What they did not know was the harm that comes late, from small amounts, over years. They could not feel it, and they had no unit for it.
 
