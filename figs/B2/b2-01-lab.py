@@ -21,7 +21,7 @@ def door(c):
 def table(c):
     page(c, FULL, 2.3)
     xs = (0.15, 3.0, 4.35, 6.75, 8.3, 10.0, 11.95, 13.3)
-    heads = (("packet", ""), ("fat", "g"), ("carbohydrate", "g"), ("protein", "g"), ("printed", "kJ"), ("computed", "kJ"), ("miss", "percent"))
+    heads = (("packet", ""), (r"\mbox{fat}", "g"), ("carbohydrate", "g"), ("protein", "g"), ("printed", "kJ"), ("computed", "kJ"), ("miss", "percent"))
     top, low, first = 5.65, 0.2, 4.45
     for k, (a, b) in enumerate(heads):
         x = (xs[k] + xs[k + 1]) / 2

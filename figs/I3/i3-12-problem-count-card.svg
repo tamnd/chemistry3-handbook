@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i3-12-problem-count-card from figs/I3/i3-12-ends.py, function card; fig:zng-count-card -->
-<metadata id="m3-figure">{"name": "i3-12-problem-count-card", "source": "figs/I3/i3-12-ends.py", "function": "card", "labels": ["fig:zng-count-card"], "sha256": "843729c62259a5d1e80aba382d3cf7a7422abaf2c3ff087716deb2a42464850c", "kind": "structure", "alt": "Five stations, each a zirconium cation between two rings. 1 methyl and an empty place. 2 methyl and ethene. 3 propyl and an empty place. 4 hydrogen and propene. 5 hydrogen and an empty place. Under each are two empty fields, count and d electrons."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-problem-count-card", "source": "figs/I3/i3-12-ends.py", "function": "card", "labels": ["fig:zng-count-card"], "sha256": "c1fb1f6c046ae04930429ef0497ee69a365b6bb5fa79f0abb341495b47a0e735", "kind": "structure", "alt": "Five stations, each a zirconium cation between two rings. 1 methyl and an empty place. 2 methyl and ethene. 3 propyl and an empty place. 4 hydrogen and propene. 5 hydrogen and an empty place. Under each are two empty fields, count and d electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

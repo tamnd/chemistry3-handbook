@@ -33,7 +33,7 @@ chbFigure("drift-of-the-mix", (function () {
       for (k = 0; k <= 4; k++) out += line("grid", X0, py(k / 4), X1, py(k / 4)) + text(X0 - 6, py(k / 4) + 4, t.num(25 * k, 0), "end");
       out += line("axis", X0, Y0, X1, Y0) + line("axis", X0, Y0, X0, Y1);
       for (k = 0; k <= 5; k++) out += line("tick", px(k / 5), Y0, px(k / 5), Y0 + 4) + text(px(k / 5), Y0 + 17, t.num(20 * k, 0));
-      out += text((X0 + X1) / 2, Y0 + 33, vi ? "độ chuyển hóa, %" : "conversion, %") + text(X0 - 30, 13, vi ? "A, %" : "A, %", "start");
+      out += text((X0 + X1) / 2, Y0 + 33, vi ? "độ chuyển hoá, %" : "conversion, %") + text(X0 - 30, 13, vi ? "A, %" : "A, %", "start");
       for (j = 0; j < 3; j++) {
         d = "";
         for (k = 0; k <= 98; k += 2) { s = state(k / 100); d += (k ? "L" : "M") + t.f2(px(k / 100)) + " " + t.f2(py(s[j])); }

@@ -29,7 +29,7 @@ readout:
 say:
   start:
     en: "Nothing is asked yet. All four models give the same products and the same rate law."
-    vi: "Chưa hỏi gì. Cả bốn mô hình cho cùng sản phẩm và cùng định luật tốc độ."
+    vi: "Chưa hỏi gì. Cả bốn mô hình cho cùng sản phẩm và cùng phương trình tốc độ."
   several:
     en: "More than one model is left. You need another question."
     vi: "Còn hơn một mô hình. Bạn cần thêm một câu hỏi khác."

@@ -25,12 +25,12 @@ chbFigure("cut-the-wave", (function () {
         out.push(line(wx(k), Y0, wx(k), Y0 + 5, GREY, 1.2), words(wx(k), Y0 + 19, String(k), "middle"));
         out.push(line(sx(5 + 5 * k), Y0, sx(5 + 5 * k), Y0 + 5, GREY, 1.2), words(sx(5 + 5 * k), Y0 + 19, String(5 + 5 * k), "middle"));
       }
-      out.push(words(AX, 24, vi ? "sóng" : "the wave", "start", true), words(SX, 24, vi ? "các tần số có trong sóng" : "the tones in it", "start", true));
-      out.push(words(BX, 276, vi ? "thời gian" : "time", "end"), words(TX, 276, vi ? "tần số, số dao động trong một đơn vị" : "tone, swings in one unit", "end"));
+      out.push(words(AX, 24, vi ? "sóng" : "the wave", "start", true), words(SX, 24, vi ? "các nốt trong sóng" : "the tones in it", "start", true));
+      out.push(words(BX, 276, vi ? "thời gian" : "time", "end"), words(TX, 276, vi ? "nốt, số lượt trong một đơn vị" : "tone, swings in one unit", "end"));
       out.push(path(a, BLUE, 1.2), path(e, ORANGE, 1.6, true), path(b, BLUE, 2.2));
       out.push(line(wx(v.life), Y0, wx(v.life), wy(Math.exp(-1)), ORANGE, 1.4, true));
       out.push('<circle r="4.5" cx="' + wx(v.life).toFixed(1) + '" cy="' + wy(Math.exp(-1)).toFixed(1) + '" ' + ink("fill", ORANGE) + "/>");
-      out.push(words(BX, 40, (vi ? "còn 1/e lúc " : "down to 1/e after ") + say(v.life, 1, vi), "end"));
+      out.push(words(BX, 40, (vi ? "còn 1/e sau " : "down to 1/e after ") + say(v.life, 1, vi), "end"));
       out.push(line(Math.max(sx(TONE - m.width / 2), SX), sy(0.5), Math.min(sx(TONE + m.width / 2), TX), sy(0.5), ORANGE, 2.6));
       out.push(words(TX, 64, (vi ? "rộng " : "width ") + say(m.width, 2, vi), "end", true));
       return out.join("");

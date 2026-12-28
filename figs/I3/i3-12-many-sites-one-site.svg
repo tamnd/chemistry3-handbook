@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-12-many-sites-one-site from figs/I3/i3-12-rings.py, function sites; fig:zng-many-one -->
-<metadata id="m3-figure">{"name": "i3-12-many-sites-one-site", "source": "figs/I3/i3-12-rings.py", "function": "sites", "labels": ["fig:zng-many-one"], "sha256": "f238ce0fd31a9410cd6dc0305a4599461c22add212d90b2c9e42e48062f7ac98", "kind": "drawing", "alt": "Left the edge of a crystal with a step. Three titanium atoms are marked: at a corner with two neighbours, at an edge with three, in a step with four. Right three equal metallocene molecules in a solution."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-many-sites-one-site", "source": "figs/I3/i3-12-rings.py", "function": "sites", "labels": ["fig:zng-many-one"], "sha256": "f6b7927c16c4bae390bb347f2484b9ff519ea5b749c87545d302b96b15ad69fc", "kind": "drawing", "alt": "Left the edge of a crystal with a step. Three titanium atoms are marked: at a corner with two neighbours, at an edge with three, in a step with four. Right three equal metallocene molecules in a solution."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

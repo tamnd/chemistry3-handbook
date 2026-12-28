@@ -51,7 +51,7 @@ chbFigure("wrm-beds-and-coolers", (function () {
         a += (i ? "L" : "M") + t.f2(px(c)) + " " + t.f2(py(far(c)));
       }
       out.push('<path class="line" d="' + a + '"/>');
-      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hóa" : "conversion") + "</text>");
+      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hoá" : "conversion") + "</text>");
       out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "nhiệt độ, °C" : "temperature, °C") + "</text>");
       s.forEach(function (b, n) {
         up += "M" + t.f2(px(b[0])) + " " + t.f2(py(b[1])) + "L" + t.f2(px(b[2])) + " " + t.f2(py(b[3]));

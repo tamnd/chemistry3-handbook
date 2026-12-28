@@ -1,0 +1,48 @@
+# M3, chapter 6. The bands across a p-n junction in silicon at 300 K with 10¹⁷ foreign atoms in 1 cm³ on both sides, at a voltage that the reader turns. A model: eq:jnc-built-in,
+# eq:jnc-width with U_b - U, and the stream over the step of eq:jnc-ideal. The still picture is figs/M3/m3-06-bands-before-and-after.py.
+inputs:
+  - key: u
+    label: {en: "Voltage, V (plus on the p-type side counts as positive)", vi: "Điện áp, V (dương khi cực cộng nối với bên p)"}
+    min: -2
+    max: 0.7
+    step: 0.05
+    start: 0
+readout:
+  - key: up
+    label: {en: "Height of the step", vi: "Độ cao của bậc"}
+    unit: "eV"
+    digits: 2
+  - key: wide
+    label: {en: "Empty zone", vi: "Vùng trống"}
+    unit: "nm"
+    digits: 0
+  - key: tens
+    label: {en: "Stream over the step, in powers of ten, compared with no voltage", vi: "Dòng vượt bậc, tính theo luỹ thừa của mười, so với khi không có điện áp"}
+    digits: 1
+say:
+  back:
+    en: "Backward: the step is higher and the zone wider. Hardly any electron climbs, and only the small stream down the step is left."
+    vi: "Chiều ngược: bậc cao hơn và vùng trống rộng hơn. Hầu như không electron nào leo lên được, chỉ còn dòng nhỏ đi xuống bậc."
+  none:
+    en: "No voltage: as many go up the step as come down. No current flows."
+    vi: "Không có điện áp: số đi lên bậc bằng số đi xuống. Không có dòng điện."
+  forward:
+    en: "Forward: the step is lower and the zone thinner. Each 59.5 mV lets ten times as many over."
+    vi: "Chiều thuận: bậc thấp hơn và vùng trống mỏng hơn. Cứ mỗi 59,5 mV thì số vượt qua tăng mười lần."
+  low:
+    en: "The step is nearly gone, and the current is large. In a real crystal the wires and the rest of it take a share of the voltage now."
+    vi: "Bậc gần như không còn, và dòng điện lớn. Trong tinh thể thật, dây dẫn và phần còn lại nay chiếm một phần điện áp."
+# The numbers come from a second program in Python.
+checks:
+  - in: {u: 0}
+    out: {up: 0.833369985301, wide: 146.8118046, tens: 0, say: none}
+  - in: {u: -1}
+    out: {up: 1.8333699853, wide: 217.754484693, tens: -16.7992611288, say: back}
+  - in: {u: -2}
+    out: {up: 2.8333699853, wide: 270.70338978, tens: -33.5985222577, say: back}
+  - in: {u: 0.3}
+    out: {up: 0.533369985301, wide: 117.450896461, tens: 5.03977833865, say: forward}
+  - in: {u: 0.6}
+    out: {up: 0.233369985301, wide: 77.6898976006, tens: 10.0795566773, say: low}
+  - in: {u: 0.7}
+    out: {up: 0.133369985301, wide: 58.7315011367, tens: 11.7594827902, say: low}

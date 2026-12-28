@@ -2502,13 +2502,13 @@
     vi: phản ứng quang hoá
   forms:
     en: [photochemical reactions]
-  home: P9/01-the-meal-of-light
+  home: P9/01-the-meal-of-light/01-two-newspapers
   prerequisites: [photon, chemical-reaction]
 - id: laws-of-photochemistry
   term:
     en: laws of photochemistry
     vi: các định luật quang hoá
-  home: P9/01-the-meal-of-light
+  home: P9/01-the-meal-of-light/04-two-laws-and-their-small-print
   prerequisites: [photochemical-reaction, quantum-yield]
 - id: jablonski-diagram
   term:

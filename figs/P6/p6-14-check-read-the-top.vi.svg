@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-14-check-read-the-top from figs/P6/p6-14-check-read-the-top.py, function f; fig:top-read-the-top -->
-<metadata id="m3-figure">{"name": "p6-14-check-read-the-top", "source": "figs/P6/p6-14-check-read-the-top.py", "function": "f", "labels": ["fig:top-read-the-top"], "sha256": "7eae2f1fc1757a7e5f0eac147b02ded9835ec1ff0b6247ec75d4a2661e494352", "kind": "graph", "sidecar": "e9b17259a5d57aa0b52d09c3525aa376982ea191d5615683aee831f71926bfc2", "alt": "Four parallel falling lines, logarithm of the rate constant against 1/T. From top to bottom: X, the dashed line of balls, Y a little below it, Z far below."}</metadata>
+<metadata id="m3-figure">{"name": "p6-14-check-read-the-top", "source": "figs/P6/p6-14-check-read-the-top.py", "function": "f", "labels": ["fig:top-read-the-top"], "sha256": "7eae2f1fc1757a7e5f0eac147b02ded9835ec1ff0b6247ec75d4a2661e494352", "kind": "graph", "sidecar": "2a0ba48205336ada2e912653411d00c6c1de35773a25fe419da29c24e3fae10f", "alt": "Four parallel falling lines, logarithm of the rate constant against 1/T. From top to bottom: X, the dashed line of balls, Y a little below it, Z far below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

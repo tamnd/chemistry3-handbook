@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.47pt" height="190.87pt" viewBox="0 0 362.47 190.87">
 <!-- figure i3-12-quadrants-of-the-rings from figs/I3/i3-12-rings.py, function quadrants; fig:zng-quadrants -->
-<metadata id="m3-figure">{"name": "i3-12-quadrants-of-the-rings", "source": "figs/I3/i3-12-rings.py", "function": "quadrants", "labels": ["fig:zng-quadrants"], "sha256": "a10f6a7ed73cc8e69a20db254562cac0e7b10cda633b1709dad49642358607e2", "kind": "drawing", "alt": "Left a square cut into four quarters with the metal in the middle. The quarters top left and bottom right are full, the others have room, and left and right of the metal are two places. Right two shapes of rings from the front: with half a turn the full quarters change places, with a mirror they lie side by side."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-quadrants-of-the-rings", "source": "figs/I3/i3-12-rings.py", "function": "quadrants", "labels": ["fig:zng-quadrants"], "sha256": "f6b7927c16c4bae390bb347f2484b9ff519ea5b749c87545d302b96b15ad69fc", "kind": "drawing", "alt": "Left a square cut into four quarters with the metal in the middle. The quarters top left and bottom right are full, the others have room, and left and right of the metal are two places. Right two shapes of rings from the front: with half a turn the full quarters change places, with a mirror they lie side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

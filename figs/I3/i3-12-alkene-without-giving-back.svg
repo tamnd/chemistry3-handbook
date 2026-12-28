@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.39pt" height="190.87pt" viewBox="0 0 377.39 190.87">
 <!-- figure i3-12-alkene-without-giving-back from figs/I3/i3-12-clouds.py, function giving; fig:zng-no-giving-back -->
-<metadata id="m3-figure">{"name": "i3-12-alkene-without-giving-back", "source": "figs/I3/i3-12-clouds.py", "function": "giving", "labels": ["fig:zng-no-giving-back"], "sha256": "19874867883020d96f74b7a0db8b8a3447a057461c80a97069bdce8fab533eea", "kind": "energy-profile", "alt": "Two panels of levels. Left a metal with two d electrons: one arrow goes from the full level of ethene to an empty level of the metal, and one from the d pair of the metal to the empty level of ethene. Right a metal without d electrons: only the first arrow is there."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-alkene-without-giving-back", "source": "figs/I3/i3-12-clouds.py", "function": "giving", "labels": ["fig:zng-no-giving-back"], "sha256": "32dcdc2843a000f1af7d57f08db70bfdd7ffaf698822d7fb81c4754c1cd1e6e2", "kind": "energy-profile", "alt": "Two panels of levels. Left a metal with two d electrons: one arrow goes from the full level of ethene to an empty level of the metal, and one from the d pair of the metal to the empty level of ethene. Right a metal without d electrons: only the first arrow is there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

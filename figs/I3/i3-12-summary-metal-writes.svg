@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-12-summary-metal-writes from figs/I3/i3-12-ends.py, function summary; fig:zng-summary -->
-<metadata id="m3-figure">{"name": "i3-12-summary-metal-writes", "source": "figs/I3/i3-12-ends.py", "function": "summary", "labels": ["fig:zng-summary"], "sha256": "843729c62259a5d1e80aba382d3cf7a7422abaf2c3ff087716deb2a42464850c", "kind": "drawing", "alt": "A table with two columns, what the metal has and what the chain shows. Rings with half a turn: isotactic. Rings with a mirror: syndiotactic. Two loose rings: atactic. The rings decide: two r side by side. The last unit decides: one r. One kind of place: spread 2. More ends: shorter chains. A metal that walks: branches."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-summary-metal-writes", "source": "figs/I3/i3-12-ends.py", "function": "summary", "labels": ["fig:zng-summary"], "sha256": "c1fb1f6c046ae04930429ef0497ee69a365b6bb5fa79f0abb341495b47a0e735", "kind": "drawing", "alt": "A table with two columns, what the metal has and what the chain shows. Rings with half a turn: isotactic. Rings with a mirror: syndiotactic. Two loose rings: atactic. The rings decide: two r side by side. The last unit decides: one r. One kind of place: spread 2. More ends: shorter chains. A metal that walks: branches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

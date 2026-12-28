@@ -1460,6 +1460,19 @@ second moment of area: mômen quán tính của tiết diện
 free electrons for each volume: số electron tự do trong một đơn vị thể tích
 electron holes for each volume: số lỗ trống trong một đơn vị thể tích
 width of the empty zone at a junction: bề rộng vùng nghèo của lớp tiếp giáp
+donors for each volume: số nguyên tử cho trong một đơn vị thể tích
+acceptors for each volume: số nguyên tử nhận trong một đơn vị thể tích
+foreign atoms for each volume: số nguyên tử lạ trong một đơn vị thể tích
+carriers for each volume in a pure crystal: số hạt tải điện trong một đơn vị thể tích của tinh thể tinh khiết
+mobility of the electrons in a solid: độ linh động của electron trong chất rắn
+electric current through a junction: dòng điện qua lớp tiếp giáp
+factor in front of the current of a junction: thừa số đứng trước biểu thức dòng điện của lớp tiếp giáp
+share of one element among the seats of a mixed crystal: phần vị trí mà một nguyên tố chiếm trong tinh thể hỗn hợp
+bend of the gap of a mixed crystal: hệ số cong của vùng cấm trong tinh thể hỗn hợp
+band gap of the first crystal of a mixture: độ rộng vùng cấm của tinh thể thứ nhất trong hỗn hợp
+band gap of the second crystal of a mixture: độ rộng vùng cấm của tinh thể thứ hai trong hỗn hợp
+external quantum efficiency: hiệu suất lượng tử ngoài
+angle to the upright of a face: góc giữa tia sáng và pháp tuyến của mặt
 capacitance: điện dung
 electric field in a solid: cường độ điện trường trong chất rắn
 strain for each electric field: biến dạng tính cho mỗi đơn vị điện trường

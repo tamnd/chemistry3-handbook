@@ -30,7 +30,7 @@ readout:
 say:
   chloride:
     en: "Each point sits on a chloride ion."
-    vi: "Mỗi điểm nằm trên một ion clorua."
+    vi: "Mỗi điểm nằm trên một ion chloride."
   sodium:
     en: "Each point sits on a sodium ion. The net has the same steps and the same directions as before."
     vi: "Mỗi điểm nằm trên một ion natri. Lưới vẫn có các bước và các hướng như trước."

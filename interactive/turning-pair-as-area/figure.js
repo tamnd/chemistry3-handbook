@@ -28,8 +28,8 @@ chbFigure("turning-pair-as-area", (function () {
       if (q[2] < 0) out += atom + pair + '<circle cx="130" cy="130" r="11" fill="' + MANY + '" stroke="currentColor"/>' + front;
       else out += '<circle cx="130" cy="130" r="11" fill="' + MANY + '" stroke="currentColor"/>' + front + pair + atom;
       out += '<rect x="270" y="24" width="' + t.f2(s) + '" height="' + t.f2(s) + '" fill="' + FACTOR + '" fill-opacity="0.25" stroke="' + FACTOR + '" stroke-width="1.8"/>';
-      out += text(282 + s, 24 + s / 2 + 4, vi ? "một ô" : "one tile", FACTOR);
-      out += text(270, 116, (vi ? "cạnh ô: " : "side of a tile: ") + t.num(m.side, 3) + " nm");
+      out += text(282 + s, 24 + s / 2 + 4, vi ? "viên gạch" : "one tile", FACTOR);
+      out += text(270, 116, (vi ? "cạnh viên gạch: " : "side of a tile: ") + t.num(m.side, 3) + " nm");
       out += text(270, 142, (vi ? "mặt cầu: " : "surface: ") + t.num(4 * Math.PI * v.distance * v.distance, 3) + " nm²");
       out += text(270, 168, (vi ? "số chấm: " : "dots: ") + n, FACTOR);
       out += text(270, 200, vi ? "H và H₂ chạm nhau" : "H and H₂ that touch", GREY);

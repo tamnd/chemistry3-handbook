@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure p6-07-why-hot-things-fall-apart from figs/P6/p6-07-why-hot-things-fall-apart.py, function f; fig:keq-why-apart -->
-<metadata id="m3-figure">{"name": "p6-07-why-hot-things-fall-apart", "source": "figs/P6/p6-07-why-hot-things-fall-apart.py", "function": "f", "labels": ["fig:keq-why-apart"], "sha256": "c6a993dd24ef4a715210107f9f2f6bde4e6cd905cda7b505bbc00d30ad4e0fd3", "kind": "graph", "sidecar": "2dc27e23b8e37feb85d893ee58c0758db99be6e705008c618fae67c243a7bfdb", "alt": "Temperature from 600 to 2000 kelvin, a number from 0 to 30. The price of the bond in units of RT falls from 29.8 to 8.9. The logarithm of the number of states stays near 12. The lines cross at 1450 kelvin, where K is 1."}</metadata>
+<metadata id="m3-figure">{"name": "p6-07-why-hot-things-fall-apart", "source": "figs/P6/p6-07-why-hot-things-fall-apart.py", "function": "f", "labels": ["fig:keq-why-apart"], "sha256": "c6a993dd24ef4a715210107f9f2f6bde4e6cd905cda7b505bbc00d30ad4e0fd3", "kind": "graph", "sidecar": "f43ad635189cf14875defe6ca3cf42c3ad4ef72fa8388e196b2b0947a4d8a1d0", "alt": "Temperature from 600 to 2000 kelvin, a number from 0 to 30. The price of the bond in units of RT falls from 29.8 to 8.9. The logarithm of the number of states stays near 12. The lines cross at 1450 kelvin, where K is 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

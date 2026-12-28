@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.74pt" height="190.87pt" viewBox="0 0 311.74 190.87">
 <!-- figure i3-12-problem-two-curves from figs/I3/i3-12-chance.py, function two; fig:zng-two-curves -->
-<metadata id="m3-figure">{"name": "i3-12-problem-two-curves", "source": "figs/I3/i3-12-chance.py", "function": "two", "labels": ["fig:zng-two-curves"], "sha256": "d7c9c85effc8258673a5424087cf9ee2aac52d48c5d2a0184078e64322b80e7b", "kind": "graph", "alt": "The share of mmmm against the chance of an error from 0 to 0.5. Both curves begin at 1 and meet again at 0.5 with 0.06. In between curve 1 lies below curve 2."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-problem-two-curves", "source": "figs/I3/i3-12-chance.py", "function": "two", "labels": ["fig:zng-two-curves"], "sha256": "91560550d75c47e76399b0d7ca028e50606252a7353dd807ce12710418753a44", "kind": "graph", "alt": "The share of mmmm against the chance of an error from 0 to 0.5. Both curves begin at 1 and meet again at 0.5 with 0.06. In between curve 1 lies below curve 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

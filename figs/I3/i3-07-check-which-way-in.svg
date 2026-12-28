@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.79pt" height="136.87pt" viewBox="0 0 345.79 136.87">
 <!-- figure i3-07-check-which-way-in from figs/I3/i3-07-iodomethane.py, function which; fig:oxa-check-way -->
-<metadata id="m3-figure">{"name": "i3-07-check-which-way-in", "source": "figs/I3/i3-07-iodomethane.py", "function": "which", "labels": ["fig:oxa-check-way"], "sha256": "53eab44c32a2aefc5f7876566c97f0089974f73d8c8cfeba9f1bf51c6f7040b9", "kind": "drawing", "alt": "A table of three made-up cases. A: hand turned over, sixty times faster in a solvent with a dipole, ends opposite. B: hand kept, 1.2 times, side by side. C: half and half, 1.1 times, both places, and a trace of a radical catcher stops it. The way is to be filled in."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-check-which-way-in", "source": "figs/I3/i3-07-iodomethane.py", "function": "which", "labels": ["fig:oxa-check-way"], "sha256": "5d28bae891b8ae17cc5f883c9fa009bb2ee70c4b8dc360f0a4c5e939a195bace", "kind": "drawing", "alt": "A table of three made-up cases. A: hand turned over, sixty times faster in a solvent with a dipole, ends opposite. B: hand kept, 1.2 times, side by side. C: half and half, 1.1 times, both places, and a trace of a radical catcher stops it. The way is to be filled in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

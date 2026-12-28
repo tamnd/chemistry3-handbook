@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-07-check-side-by-side from figs/I3/i3-07-hydrogen.py, function check_side; fig:oxa-check-side -->
-<metadata id="m3-figure">{"name": "i3-07-check-side-by-side", "source": "figs/I3/i3-07-hydrogen.py", "function": "check_side", "labels": ["fig:oxa-check-side"], "sha256": "ffe2ed14a5d09bd70610a3493dac61db670bf397c8964048cb52e2ff5c911c80", "kind": "structure", "alt": "Three octahedra A, B and C. In A the two hydrogen atoms are opposite each other. In B one is opposite carbon monoxide and one opposite iodide. In C both are opposite phosphorus."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-check-side-by-side", "source": "figs/I3/i3-07-hydrogen.py", "function": "check_side", "labels": ["fig:oxa-check-side"], "sha256": "fb500bb19d758f139357342832037b8efcc58faa5c2d94d5f06dc03fae7712d2", "kind": "structure", "alt": "Three octahedra A, B and C. In A the two hydrogen atoms are opposite each other. In B one is opposite carbon monoxide and one opposite iodide. In C both are opposite phosphorus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -27,7 +27,7 @@ say:
     vi: "Phản ứng thu nhiệt và làm tăng độ hỗn loạn. Sản phẩm thắng khi đủ nóng."
   cold:
     en: "It gives heat and loses disorder. The products win when it is cool enough."
-    vi: "Phản ứng tỏa nhiệt và làm giảm độ hỗn loạn. Sản phẩm thắng khi đủ nguội."
+    vi: "Phản ứng toả nhiệt và làm giảm độ hỗn loạn. Sản phẩm thắng khi đủ nguội."
   always:
     en: "Heat and entropy vote for the same side. The products win at each temperature."
     vi: "Nhiệt và entropy cùng ủng hộ một phía. Sản phẩm thắng ở mọi nhiệt độ."

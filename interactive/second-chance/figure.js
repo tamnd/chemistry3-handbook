@@ -49,7 +49,7 @@ chbFigure("second-chance", (function () {
       out += '<g opacity="' + (v.step < 3 ? 0.35 : 1) + '"><rect x="270" y="112" width="40" height="36" rx="5" fill="' + GOLD + '" fill-opacity="0.16" stroke="' + GOLD + '" stroke-width="' + (v.step === 3 ? 2.6 : 1.3) + '"/>' + text(290, 134.5, "GTP", GOLD) + "</g>";
       if (v.step > 1) out += text(135, 312, (vi ? "rơi ra: " : "fell off: ") + says(1e4 - s.right[1], vi) + (vi ? " đúng" : " right"));
       if (v.step > 3) out += text(330, 312, (vi ? "rơi ra: " : "fell off: ") + says(s.right[1] - s.right[2], vi) + (vi ? " đúng" : " right"));
-      if (v.step > 4) out += text(W / 2, 334, (vi ? "Số GTP cho một axit amin đúng: " : "GTP for one right amino acid: ") + says((s.right[1] + s.near[1]) / s.right[2], vi));
+      if (v.step > 4) out += text(W / 2, 334, (vi ? "Số GTP cho một amino acid đúng: " : "GTP for one right amino acid: ") + says((s.right[1] + s.near[1]) / s.right[2], vi));
       return out;
     },
   };

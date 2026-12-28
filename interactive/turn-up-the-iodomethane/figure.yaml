@@ -1,0 +1,67 @@
+# I3, chapter 11. rate = k [Rh] [CH3I], as a multiple of the speed at the start. Methanol and carbon monoxide each have the factor (1 + s) x / (s + x) with s = 0.01, chosen for
+# the picture: 1 at the start, nearly 1 with more, 0 when nothing is left. The still picture is figs/I3/i3-11-curves.py, i3-11-turn-up-the-iodomethane.
+inputs:
+  - key: rhodium
+    label: {en: "Rhodium, times the start", vi: "Rhodium, số lần so với lúc đầu"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 1
+  - key: iodomethane
+    label: {en: "Iodomethane, times the start", vi: "Iodomethane, số lần so với lúc đầu"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 2
+  - key: methanol
+    label: {en: "Methanol, times the start", vi: "Methanol, số lần so với lúc đầu"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 1
+  - key: monoxide
+    label: {en: "Carbon monoxide, times the start", vi: "Carbon monoxide, số lần so với lúc đầu"}
+    min: 0
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: speed
+    label: {en: "Speed, times the start (computed)", vi: "Tốc độ, số lần so với lúc đầu (tính ra)"}
+    unit: ""
+    digits: 2
+say:
+  start:
+    en: "All four are as at the start, and the speed is 1. Which slider will change it?"
+    vi: "Cả bốn thứ đều như lúc đầu, và tốc độ là 1. Thanh trượt nào sẽ làm nó thay đổi?"
+  tools:
+    en: "Rhodium and iodomethane set the speed, each with the order one. Neither of them is used up."
+    vi: "Rhodium và iodomethane quyết định tốc độ, mỗi thứ có bậc một. Không thứ nào bị dùng hết."
+  food:
+    en: "You changed only what the acid is made of, and the speed stays nearly the same: order zero."
+    vi: "Bạn chỉ thay đổi những thứ tạo nên acid, và tốc độ gần như không đổi: bậc không."
+  both:
+    en: "The speed follows rhodium and iodomethane. The other two hardly change it."
+    vi: "Tốc độ đi theo rhodium và iodomethane. Hai thứ kia hầu như không làm nó thay đổi."
+  scarce:
+    en: "Methanol or carbon monoxide gets scarce now. The order zero ends here, and the speed starts to fall."
+    vi: "Methanol hoặc carbon monoxide bây giờ trở nên khan hiếm. Bậc không kết thúc ở đây, và tốc độ bắt đầu giảm."
+  still:
+    en: "One of the four is missing, and the wheel stands still. Order zero does not mean that a partner is not needed."
+    vi: "Một trong bốn thứ bị thiếu, và vòng quay đứng yên. Bậc không không có nghĩa là không cần chất đó."
+# From a second form of the factor: 1/f = 1 - (1 - 1/x) s/(1 + s), worked out with whole fractions.
+checks:
+  - in: {rhodium: 1, iodomethane: 1, methanol: 1, monoxide: 1}
+    out: {speed: 1, say: start}
+  - in: {rhodium: 1, iodomethane: 2, methanol: 1, monoxide: 1}
+    out: {speed: 2, say: tools}
+  - in: {rhodium: 1, iodomethane: 1, methanol: 2, monoxide: 1}
+    out: {speed: 1.00497512438, say: food}
+  - in: {rhodium: 2, iodomethane: 1.5, methanol: 0.5, monoxide: 2.5}
+    out: {speed: 2.98834075463, say: both}
+  - in: {rhodium: 1, iodomethane: 2, methanol: 1, monoxide: 0.1}
+    out: {speed: 1.83636363636, say: scarce}
+  - in: {rhodium: 3, iodomethane: 3, methanol: 3, monoxide: 3}
+    out: {speed: 9.11999867551, say: both}
+  - in: {rhodium: 3, iodomethane: 3, methanol: 1, monoxide: 0}
+    out: {speed: 0, say: still}

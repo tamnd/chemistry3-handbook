@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.89pt" height="140.47pt" viewBox="0 0 260.89 140.47">
 <!-- figure i3-12-hydrogen-leans-in from figs/I3/i3-12-clouds.py, function leans; fig:zng-hydrogen-leans -->
-<metadata id="m3-figure">{"name": "i3-12-hydrogen-leans-in", "source": "figs/I3/i3-12-clouds.py", "function": "leans", "labels": ["fig:zng-hydrogen-leans"], "sha256": "56011c2ab0e86539d053027ef4a7e6774193904678f652b2bf535722dc34875f", "kind": "structure", "alt": "Titanium with a chain of two carbon atoms. The chain bends back, and a hydrogen atom of the second carbon atom lies near the titanium. The angle at the first carbon atom is 85.9 degrees. Beside it in light lines the ethyl group as one would expect it, with 109 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-hydrogen-leans-in", "source": "figs/I3/i3-12-clouds.py", "function": "leans", "labels": ["fig:zng-hydrogen-leans"], "sha256": "32dcdc2843a000f1af7d57f08db70bfdd7ffaf698822d7fb81c4754c1cd1e6e2", "kind": "structure", "alt": "Titanium with a chain of two carbon atoms. The chain bends back, and a hydrogen atom of the second carbon atom lies near the titanium. The angle at the first carbon atom is 85.9 degrees. Beside it in light lines the ethyl group as one would expect it, with 109 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

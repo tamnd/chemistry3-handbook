@@ -66,7 +66,7 @@ reviewed_by: ""
 *(c)* Một lít chứa $2{,}4\times10^{22}$ phân tử. Tỉ số là $8\times10^{10}$ s, hơn 2000 năm. Dòng giảm dần khi cái bình vơi đi, nên thời gian này chỉ cho biết cỡ độ lớn.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:top-water-into-nothing
 *(a)* $\rho = 3170/(4{,}116\times10^{-21}) = 7{,}70\times10^{23}$ trong một mét khối. Tốc độ một chiều là $\sqrt{kT/(2\pi m)} = 148$ m/s. Vậy $\Phi = 1{,}14\times10^{26}$ trên một mét vuông trong một giây.
