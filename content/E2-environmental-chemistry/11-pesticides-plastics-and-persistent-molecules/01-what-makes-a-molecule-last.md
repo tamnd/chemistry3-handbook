@@ -22,7 +22,7 @@ The bond between carbon and fluorine is at the top (@fig:pop-bonds). It costs 48
 
 Now test the idea on the other end of the list. If strong bonds made a molecule last and weak ones made it go, then a molecule with weaker bonds should fall apart by its own warmth. At 15 °C the energy that the heat has to offer is about $RT = 2.4$ kJ for a mole. The weakest bond in the figure, carbon with chlorine, needs 339 kJ. The share of molecules that have so much by chance is
 
-$$ \mathrm{e}^{-339/2.40} \approx 10^{-61}. $$
+$$ \mathrm{e}^{-339/\qty{2.40}{}} \approx 10^{-61}. $$
 
 There are about $10^{50}$ atoms in the whole earth. So at the temperature of a garden *no* bond in the figure breaks by heat, neither the strong ones nor the weak ones. Sugar has the same bonds between carbon and carbon as a plastic bag. In a warm pond the sugar is gone in days, and the bag is not. Its bonds are not weaker. So the strength of the bonds is one half of the answer, and the other half is still missing.
 

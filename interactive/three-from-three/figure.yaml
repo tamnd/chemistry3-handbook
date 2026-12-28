@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: pattern
-    label: {en: "Pattern (1 is a₁, 2 and 3 are the pair e)", vi: "Mẫu (1 là a₁, 2 và 3 là cặp e)"}
+    label: {en: "Pattern (1 is a₁, 2 and 3 are the pair e)", vi: "Hình mẫu (1 là a₁, 2 và 3 là cặp e)"}
     min: 1
     max: 3
     step: 1
@@ -37,21 +37,21 @@ readout:
     label: {en: "Number on place 3", vi: "Con số ở chỗ 3"}
     digits: 0
   - key: keep
-    label: {en: "How much of the old pattern is in the new one", vi: "Mẫu mới chứa bao nhiêu phần của mẫu cũ"}
+    label: {en: "How much of the old pattern is in the new one", vi: "Hình mẫu mới chứa bao nhiêu phần của hình mẫu cũ"}
     digits: 2
 say:
   none:
     en: "Nothing is done yet. Choose a move and compare the three numbers."
-    vi: "Chưa làm gì cả. Hãy chọn một phép và so sánh ba con số."
+    vi: "Chưa làm gì cả. Hãy chọn một phép và so ba con số."
   same:
     en: "Each place has its old number. For this move the pattern is the same."
-    vi: "Mỗi chỗ có lại con số cũ. Với phép này mẫu giữ nguyên."
+    vi: "Mỗi chỗ có lại con số cũ. Với phép này, hình mẫu vẫn như cũ."
   opposite:
     en: "Each place has its old number with the other sign. For this move the pattern is the opposite."
-    vi: "Mỗi chỗ có con số cũ với dấu ngược lại. Với phép này mẫu trở thành mẫu ngược."
+    vi: "Mỗi chỗ có con số cũ với dấu ngược lại. Với phép này, hình mẫu thành hình mẫu ngược lại."
   mix:
     en: "The new pattern is neither the same nor the opposite. It is a mixture of the two members of the pair e."
-    vi: "Mẫu mới không giống mẫu cũ, cũng không ngược lại. Nó là hỗn hợp của hai thành viên của cặp e."
+    vi: "Hình mẫu mới không như cũ, cũng không ngược lại. Nó là hỗn hợp của hai thành viên của cặp e."
 checks:
   - in: {pattern: 1, do: 0, turn: 0, tilt: 0}
     out: {one: 1, two: 1, three: 1, keep: 1, say: none}

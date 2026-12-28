@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p7-08-change-the-ease from figs/P7/p7-08-change-the-ease.py, function ease; fig:wal-change-the-ease -->
-<metadata id="m3-figure">{"name": "p7-08-change-the-ease", "source": "figs/P7/p7-08-change-the-ease.py", "function": "ease", "labels": ["fig:wal-change-the-ease"], "sha256": "85a4347a4f4191930d53a52ef4db30e7f5f6644cb9144120d80a36970475fab3", "kind": "graph", "sidecar": "0f9ad144519a789b4ca67e647540923d703976627845397120faba1be226d0e2", "alt": "The voltage in millivolts against the ease of sodium divided by that of potassium, from 0.0001 to 10,000. An S-shaped curve goes from the balance of potassium at minus 86 up to the balance of sodium at plus 67. Three points: minus 77.8 at 0.01, plus 7.6 at 1 and plus 57.3 at 20."}</metadata>
+<metadata id="m3-figure">{"name": "p7-08-change-the-ease", "source": "figs/P7/p7-08-change-the-ease.py", "function": "ease", "labels": ["fig:wal-change-the-ease"], "sha256": "85a4347a4f4191930d53a52ef4db30e7f5f6644cb9144120d80a36970475fab3", "kind": "graph", "sidecar": "0946deb013da2de72360c5c2e4ae7edafa39cc1d52ad20cce67c76c7c7d91168", "alt": "The voltage in millivolts against the ease of sodium divided by that of potassium, from 0.0001 to 10,000. An S-shaped curve goes from the balance of potassium at minus 86 up to the balance of sodium at plus 67. Three points: minus 77.8 at 0.01, plus 7.6 at 1 and plus 57.3 at 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -177,14 +177,13 @@
 <use xlink:href="#glyph-0-0" x="275.373" y="183.214"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="339.431" y="183.214"/>
-<use xlink:href="#glyph-0-0" x="343.128" y="183.214"/>
-<use xlink:href="#glyph-0-1" x="346.825" y="183.214"/>
+<use xlink:href="#glyph-0-2" x="340.305" y="183.214"/>
+<use xlink:href="#glyph-0-0" x="344.002" y="183.214"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="349.893" y="183.214"/>
-<use xlink:href="#glyph-0-0" x="353.59" y="183.214"/>
-<use xlink:href="#glyph-0-0" x="357.287" y="183.214"/>
+<use xlink:href="#glyph-0-0" x="349.019" y="183.214"/>
+<use xlink:href="#glyph-0-0" x="352.716" y="183.214"/>
+<use xlink:href="#glyph-0-0" x="356.413" y="183.214"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-3" x="22.964" y="176.487"/>

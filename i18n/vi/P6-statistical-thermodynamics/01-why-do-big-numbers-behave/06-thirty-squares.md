@@ -69,7 +69,7 @@ Bạn không cắt hoặc không tung được, hay không có bàn? Vậy thì 
 
 ## So sánh {#sec:thr-lab-compare}
 
-Phép đếm cho biết nên chờ đợi điều gì. Độ phân tán của một lần tung là $\tfrac12\sqrt{30} = 2{,}74$. Trong 95,7 % số lần tung có từ 10 đến 20 chấm, và trong 14,4 % có đúng 15 chấm. Cột thứ ba là kết quả của các chữ số ngẫu nhiên.
+Phép đếm cho ta các con số dự đoán. Độ phân tán của một lần tung là $\tfrac12\sqrt{30} = 2{,}74$. Trong 95,7 % số lần tung có từ 10 đến 20 chấm, và trong 14,4 % có đúng 15 chấm. Cột thứ ba là kết quả của các chữ số ngẫu nhiên.
 
 | | Dự tính | Chữ số | Của bạn |
 | ------------------------------ | ---------- | ---------- | ---------- |

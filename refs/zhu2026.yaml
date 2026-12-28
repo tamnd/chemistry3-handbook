@@ -1,0 +1,12 @@
+key: zhu2026
+type: article
+authors: [Qiang Zhu]
+title: "EpNet-Si: Atomic Form Factors Learned from Band Structures"
+journal: arXiv
+year: 2026
+url: https://arxiv.org/abs/2610.14992
+accessed: 2026-12-28
+open: true
+note: "Gives the three numbers of Cohen and Bergstresser for the pull of the atoms in silicon, -0.21, 0.04 and 0.08 Ry, with which we computed the bands."
+uses:
+  M2/07: "The three numbers of the pull of the atoms, for the picture of the bands of silicon."

@@ -1,0 +1,15 @@
+key: perezbotella2022
+type: article
+authors: [Eduardo Pérez-Botella, Susana Valencia, Fernando Rey]
+title: "Zeolites in Adsorption Processes: State of the Art and Future Prospects"
+journal: "Chemical Reviews"
+volume: 122
+number: 24
+year: 2022
+pages: "17647-17695"
+doi: 10.1021/acs.chemrev.2c00140
+accessed: 2026-12-28
+open: true
+note: "An open paper, read in parts through Europe PMC: the pages on the xylenes."
+uses:
+  T4/11: "Why boiling does not sort the xylenes, and what the crystal and the pore do."

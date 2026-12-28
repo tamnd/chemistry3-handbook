@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: pattern
-    label: {en: "Pattern (1 the silent one, 2 the breath, 3 sulfur against fluorine)", vi: "Kiểu (1 kiểu câm, 2 kiểu thở, 3 lưu huỳnh ngược với fluorine)"}
+    label: {en: "Pattern (1 the silent one, 2 the breath, 3 sulfur against fluorine)", vi: "Kiểu (1 kiểu im lặng, 2 nhịp thở, 3 sulfur ngược với fluorine)"}
     min: 1
     max: 3
     step: 1
@@ -36,16 +36,16 @@ readout:
 say:
   rest:
     en: "The molecule at rest: six equal bonds, and no dipole arrow."
-    vi: "Phân tử đứng yên: sáu liên kết bằng nhau, và không có mũi tên lưỡng cực."
+    vi: "Phân tử lúc nghỉ: sáu liên kết bằng nhau, và không có mũi tên lưỡng cực."
   silent:
     en: "Two atoms go one way and two go the other way. There is no dipole arrow. The row is T2u, and with its letter u Raman light cannot take it either."
-    vi: "Hai nguyên tử đi một chiều và hai nguyên tử đi chiều kia. Không có mũi tên lưỡng cực. Hàng của nó là T2u, và vì có chữ u nên ánh sáng Raman cũng không dùng được nó."
+    vi: "Hai nguyên tử đi một chiều và hai nguyên tử đi chiều kia. Không có mũi tên lưỡng cực. Hàng của nó là T2u, và vì có chữ u nên ánh sáng Raman cũng không lấy được dao động này."
   breath:
     en: "All six bonds get longer together or shorter together. There is no dipole arrow. But the cloud of electrons gets larger and smaller, and Raman light can show this."
     vi: "Cả sáu liên kết cùng dài ra hay cùng ngắn lại. Không có mũi tên lưỡng cực. Nhưng đám mây electron to ra và nhỏ lại, và ánh sáng Raman có thể cho thấy điều đó."
   against:
     en: "The sulfur atom goes one way and all fluorine atoms go the other way. Plus and minus part, the arrow grows, and infrared light can drive it."
-    vi: "Nguyên tử lưu huỳnh đi một chiều và mọi nguyên tử fluorine đi chiều kia. Cộng và trừ tách nhau ra, mũi tên lớn lên, và ánh sáng hồng ngoại có thể đẩy nó."
+    vi: "Nguyên tử sulfur đi một chiều và mọi nguyên tử fluorine đi chiều kia. Cộng và trừ tách nhau ra, mũi tên lớn lên, và ánh sáng hồng ngoại có thể thúc dao động này."
 checks:
   - in: {pattern: 1, swing: 0, turn: 24, tilt: 16}
     out: {steps: 0, dip: 0, say: rest}

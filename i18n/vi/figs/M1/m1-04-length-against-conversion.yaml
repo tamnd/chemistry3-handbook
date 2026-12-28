@@ -1,0 +1,7 @@
+"The mean number of units in a chain, from 0 to 120, against the conversion from 0 to 100 percent. The curve stays near the bottom until about 80 percent and then turns up like a wall. Four marks: 10 units at 90 percent, 20 at 95, 50 at 98 and 100 at 99 percent.": "Số đơn vị trung bình của một mạch, từ 0 đến 120, theo độ chuyển hoá từ 0 đến 100 phần trăm. Đường cong ở gần đáy cho đến khoảng 80 phần trăm rồi dựng lên như một bức tường. Bốn dấu: 10 đơn vị ở 90 phần trăm, 20 ở 95, 50 ở 98 và 100 ở 99 phần trăm."
+"conversion, percent of the ends": "độ chuyển hoá, phần trăm của các đầu"
+"mean length, units": "độ dài trung bình, đơn vị"
+"10 units at 90 \\%": "10 đơn vị ở 90 \\%"
+"20 units at 95 \\%": "20 đơn vị ở 95 \\%"
+"50 units at 98 \\%": "50 đơn vị ở 98 \\%"
+"100 units at 99 \\%": "100 đơn vị ở 99 \\%"

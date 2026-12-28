@@ -12,7 +12,7 @@ Most people expect that both numbers grow in the same way. Write down what you e
 
 There is a third number that you should guess before you read it. Between two pairs, a zinc strip lies directly on a copper strip. Volta took this place for the source. What will a meter say if you touch both of them there? ______
 
-::: lab lab:sit-stack-by-stack (Pair by pair) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, copper-strip 4 pieces, zinc-strip 4 pieces, resistor 1 piece, coffee-filter 2 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:sit-stack-by-stack (Pair by pair) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, copper-strip 4 pieces, zinc-strip 4 pieces, resistor 1 piece, coffee-filter 2 pieces, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 You lay zinc, wet paper and copper on top of each other, up to four pairs. The whole lab takes about an hour. Read the safety box to its end before you touch the strips.
 

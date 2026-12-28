@@ -1,0 +1,6 @@
+"time, s": "thời gian, s"
+"current, mA": "dòng điện, mA"
+"H goes out": "H đi ra"
+"H goes in": "H đi vào"
+"slope −0.5": "độ dốc −0,5"
+"The current in milliamperes against the time from 0.2 to 500 seconds, both axes with powers of ten. The dots, hydrogen going out, start near 12, follow a dashed line of slope minus one half from 2 to 20 seconds and then fall steeply to 0.02. The squares, hydrogen going in, start at 2.6 and fall in a flat bow to 0.2; only at the end they have the slope of a second dashed line.": "Dòng điện tính bằng miliampe theo thời gian từ 0,2 đến 500 giây, hai trục chia theo luỹ thừa của mười. Các chấm, hydrogen đi ra, bắt đầu gần 12, đi theo một đường nét đứt có độ dốc trừ một phần hai từ 2 đến 20 giây, rồi giảm dốc xuống 0,02. Các ô vuông, hydrogen đi vào, bắt đầu ở 2,6 và giảm theo một đường cong thoải đến 0,2; chỉ đến cuối chúng mới có độ dốc của đường nét đứt thứ hai."

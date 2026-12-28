@@ -1,0 +1,7 @@
+"start": "đầu"
+"step 1": "bước 1"
+"step 2": "bước 2"
+"metal": "kim loại"
+"five boxes of liquid": "năm hộp chất lỏng"
+"Each box becomes the mean of its two neighbours.": "Mỗi hộp trở thành trung bình của hai hộp bên cạnh."
+"Three rows of seven boxes. The two outer columns are metals and always hold 0. In the first row the five boxes between them hold 1. The other two rows are empty, for the reader to fill in.": "Ba hàng, mỗi hàng có bảy hộp. Hai cột ngoài cùng là kim loại và luôn giữ số 0. Ở hàng đầu, năm hộp nằm giữa chúng giữ số 1. Hai hàng còn lại để trống cho bạn điền."

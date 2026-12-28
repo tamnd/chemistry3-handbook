@@ -1,0 +1,16 @@
+key: girovsky2017
+type: article
+authors: [J. Girovsky, J. L. Lado, F. E. Kalff, E. Fahrenfort, L. J. J. M. Peters, J. Fernandez-Rossier, A. F. Otte]
+title: "Emergence of quasiparticle Bloch states in artificial crystals crafted atom-by-atom"
+journal: SciPost Physics
+volume: 2
+pages: "020"
+year: 2017
+doi: 10.21468/SciPostPhys.2.3.020
+url: https://scipost.org/10.21468/SciPostPhys.2.3.020
+accessed: 2026-12-28
+open: true
+license: CC BY 4.0
+note: "Rows of missing chlorine atoms on copper, built one by one, and the energy of their lowest level for each length."
+uses:
+  M2/07: "The lowest level of a row as it grows, for three distances."

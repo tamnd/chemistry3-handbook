@@ -9,3 +9,4 @@ open: true
 note: "The point group is 4/m -3 2/m, the largest of the cube, and the edge of the cell is 5.6404 angstroms."
 uses:
   F7/03: "The crystal class of rock salt."
+  M2/01: "The measured density of rock salt, and natural crystals in the form of an octahedron."

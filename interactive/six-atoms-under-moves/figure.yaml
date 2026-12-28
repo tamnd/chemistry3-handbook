@@ -22,24 +22,24 @@ inputs:
     start: 32
 readout:
   - key: stay
-    label: {en: "Atoms that stay in their place", vi: "Số nguyên tử ở lại chỗ của mình"}
+    label: {en: "Atoms that stay in their place", vi: "Số nguyên tử ở nguyên chỗ"}
     digits: 0
   - key: sum
-    label: {en: "Number of the set for this move", vi: "Con số của tập hợp với phép này"}
+    label: {en: "Number of the set for this move", vi: "Con số của bộ với phép này"}
     digits: 0
 say:
   start:
     en: "The first move does nothing. All six atoms stay, and all clouds stay as they are."
-    vi: "Phép đầu tiên không làm gì. Cả sáu nguyên tử ở lại, và mọi đám mây giữ nguyên."
+    vi: "Phép đầu tiên không làm gì. Cả sáu nguyên tử ở nguyên chỗ, và mọi đám mây vẫn như cũ."
   none:
     en: "No atom stays in its place, so the set gets 0 for this move."
-    vi: "Không nguyên tử nào ở lại chỗ của mình, nên tập hợp nhận 0 với phép này."
+    vi: "Không nguyên tử nào ở nguyên chỗ, nên bộ được số 0 với phép này."
   plus:
     en: "The marked atoms stay, and their clouds stay upright. Each counts as 1."
-    vi: "Các nguyên tử được đánh dấu ở lại, và đám mây của chúng không bị lật. Mỗi nguyên tử tính là 1."
+    vi: "Các nguyên tử được đánh dấu ở nguyên chỗ, và đám mây của chúng không bị lật. Mỗi nguyên tử được tính là 1."
   minus:
     en: "The marked atoms stay, but their clouds are turned over. Each counts as −1."
-    vi: "Các nguyên tử được đánh dấu ở lại, nhưng đám mây của chúng bị lật ngược. Mỗi nguyên tử tính là −1."
+    vi: "Các nguyên tử được đánh dấu ở nguyên chỗ, nhưng đám mây của chúng bị lật ngược. Mỗi nguyên tử được tính là −1."
 checks:
   - in: {kind: 1, turn: 0, tilt: 0}
     out: {stay: 6, sum: 6, say: start}

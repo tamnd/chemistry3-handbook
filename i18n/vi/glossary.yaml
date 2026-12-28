@@ -8870,6 +8870,21 @@ entries:
     home: T2
     source: choice of this project
     note: "a fluid that runs more easily when it is pushed faster. No textbook was opened for this term yet"
+  - en: shear rate
+    vi: tốc độ cắt
+    home: T2
+    source: choice of this project
+    note: "the slope of the speed across a gap. No textbook was opened for this term yet"
+  - en: start stress
+    vi: ứng suất khởi đầu
+    home: T2
+    source: choice of this project
+    note: "the stress below which a liquid like ketchup does not run; other books: yield stress, giới hạn chảy. No textbook was opened for this term yet"
+  - en: drag
+    vi: lực cản
+    home: T2
+    source: choice of this project
+    note: "the force of a fluid against a thing that moves through it. No textbook was opened for this term yet"
   - en: heat flux
     vi: mật độ dòng nhiệt
     home: T2
@@ -10535,5 +10550,155 @@ entries:
   - en: isodesmic reaction
     vi: phản ứng isodesmic
     home: Q2
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: batch reactor
+    vi: thiết bị phản ứng gián đoạn
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: stirred tank reactor
+    vi: thiết bị phản ứng khuấy trộn liên tục
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: plug flow reactor
+    vi: thiết bị phản ứng dòng đẩy lý tưởng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: space time
+    vi: thời gian thể tích
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Damköhler number
+    vi: số Damköhler
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: differential reactor
+    vi: thiết bị phản ứng vi phân
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tanks in series
+    vi: dãy bình khuấy nối tiếp
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: semi-batch operation
+    vi: vận hành bán gián đoạn
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: adiabatic line
+    vi: đường đoạn nhiệt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: steady-state multiplicity
+    vi: đa trạng thái dừng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: ignition and extinction
+    vi: bắt cháy và tắt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: thermal runaway
+    vi: mất kiểm soát nhiệt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Semenov number
+    vi: số Semenov
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: residence time distribution
+    vi: phân bố thời gian lưu
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: tracer experiment
+    vi: thí nghiệm chất chỉ thị dòng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: dead zone
+    vi: vùng chết
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: axial dispersion
+    vi: phân tán dọc trục
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: segregated flow
+    vi: dòng phân tách
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: effective diffusivity
+    vi: hệ số khuếch tán hiệu dụng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Thiele modulus
+    vi: môđun Thiele
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: effectiveness factor
+    vi: hệ số hiệu dụng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: transport limitation
+    vi: giới hạn do truyền khối
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: hot spot
+    vi: điểm nóng
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: trickle bed
+    vi: tầng chảy nhỏ giọt
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: Hatta number
+    vi: số Hatta
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: enhancement factor
+    vi: hệ số tăng cường
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: catalyst deactivation
+    vi: sự mất hoạt tính xúc tác
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: catalyst poison
+    vi: chất đầu độc xúc tác
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: chemostat
+    vi: bình nuôi cấy ổn định
+    home: T6
+    source: choice of this project
+    note: "no textbook was opened for this term yet"
+  - en: washout
+    vi: hiện tượng rửa trôi
+    home: T6
     source: choice of this project
     note: "no textbook was opened for this term yet"

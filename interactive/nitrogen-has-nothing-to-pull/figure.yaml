@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: molecule
-    label: {en: "Molecule (1 nitrogen, 2 hydrogen chloride)", vi: "Phân tử (1 nitrogen, 2 hydro chloride)"}
+    label: {en: "Molecule (1 nitrogen, 2 hydrogen chloride)", vi: "Phân tử (1 nitơ, 2 hydrogen chloride)"}
     min: 1
     max: 2
     step: 1
@@ -16,24 +16,24 @@ inputs:
     start: 20
 readout:
   - key: bond
-    label: {en: "Bond, percent of its length at rest", vi: "Liên kết, phần trăm của độ dài khi đứng yên"}
+    label: {en: "Bond, percent of its length at rest", vi: "Liên kết, phần trăm của độ dài lúc nghỉ"}
     digits: 0
   - key: dip
-    label: {en: "Dipole arrow, percent of hydrogen chloride at rest", vi: "Mũi tên lưỡng cực, phần trăm của hydro chloride khi đứng yên"}
+    label: {en: "Dipole arrow, percent of hydrogen chloride at rest", vi: "Mũi tên lưỡng cực, phần trăm của hydrogen chloride lúc nghỉ"}
     digits: 0
   - key: change
-    label: {en: "Change of the arrow", vi: "Mức đổi của mũi tên"}
+    label: {en: "Change of the arrow", vi: "Mũi tên thay đổi bao nhiêu"}
     digits: 0
 say:
   equal:
     en: "Both ends are the same nitrogen atom. No end is more negative than the other, however long the bond is. There is no arrow and no band."
-    vi: "Hai đầu là hai nguyên tử nitrogen như nhau. Dù liên kết dài bao nhiêu, không đầu nào âm hơn đầu kia. Không có mũi tên và không có vạch."
+    vi: "Hai đầu là hai nguyên tử nitơ như nhau. Dù liên kết dài bao nhiêu, không đầu nào âm hơn đầu kia. Không có mũi tên và không có dải."
   still:
     en: "Hydrogen chloride at rest has a dipole arrow already. But light does not ask for the arrow. It asks whether the arrow changes. Move the second slider."
-    vi: "Hydro chloride khi đứng yên đã có một mũi tên lưỡng cực. Nhưng ánh sáng không hỏi có mũi tên hay không. Nó hỏi mũi tên có đổi hay không. Hãy kéo thanh trượt thứ hai."
+    vi: "Hydrogen chloride lúc nghỉ đã có một mũi tên lưỡng cực. Nhưng ánh sáng không hỏi có mũi tên hay không. Nó hỏi mũi tên có thay đổi hay không. Hãy kéo thanh trượt thứ hai."
   band:
     en: "The arrow has changed with the bond. In this model the charges stay as they are. In the real molecule they change a little too. Infrared light can drive this vibration."
-    vi: "Mũi tên đã đổi theo liên kết. Trong mô hình này các điện tích giữ nguyên. Trong phân tử thật chúng cũng đổi một chút. Ánh sáng hồng ngoại có thể đẩy dao động này."
+    vi: "Mũi tên đã thay đổi theo liên kết. Trong mô hình này các điện tích giữ nguyên. Trong phân tử thật chúng cũng thay đổi một chút. Ánh sáng hồng ngoại có thể thúc dao động này."
 checks:
   - in: {molecule: 1, stretch: 0}
     out: {bond: 100, dip: 0, change: 0, say: equal}

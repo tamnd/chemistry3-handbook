@@ -35,7 +35,7 @@ The heat capacity of two states against $kT$ divided by the gap. The curve is th
 
 ::: example ex:prt-top-of-the-hump (The top)
 Try some values of $x$ in @eq:prt-hump. For $x = 2$ the heat capacity is 0.420 $R$, for 2.4 it is 0.439, for 3 it is 0.407. So the top is near $x = 2.4$, where
-$$ \frac{kT}{\varepsilon} = \frac{1}{2.4} = \qty{0.417}{}. $$
+$$ \frac{kT}{\varepsilon} = \frac{1}{\qty{2.4}{}} = \qty{0.417}{}. $$
 For a gap of 1 kJ/mol the quotient $\varepsilon/k$ is 120.3 K, so the top is at $0.417\times\qty{120.3}{K} = \qty{50}{K}$. Its height is $0.439\times\qty{8.314}{J/(mol.K)} = \qty{3.65}{J/(mol.K)}$.
 
 Use it backwards. A sample has a hump with its top at 12 K. Then the gap is $\varepsilon/k = \qty{12}{K}/0.417 = \qty{28.8}{K}$.
@@ -67,9 +67,9 @@ In 1947 Wacker, Cheney and Scott let oxygen flow over a heater and measured the 
 
 ::: example ex:prt-oxygen (Two molecules in a thousand)
 At $T = \qty{363.15}{K}$ the factor of the first step is
-$$ \mathrm{e}^{-2239/363.15} = \qty{0.0021}{}. $$
+$$ \mathrm{e}^{-2239/\qty{363.15}{}} = \qty{0.0021}{}. $$
 Two molecules of a thousand are up. Now @eq:prt-hump with $x = 6.17$:
-$$ 6.17^2\times0.0021 = \qty{0.080}{}. $$
+$$ \qty{6.17}{}^2\times\qty{0.0021}{} = \qty{0.080}{}. $$
 So the shaking adds 0.080 $R$. (The part $(1+\mathrm{e}^{-x})^2$ below the line is 1.004 and moves only the last digit, to 0.0795.) They measured $3.5798\,R$. Take away $\tfrac72R$, and 0.0798 $R$ is left.
 
 | Temperature in K | 243.15 | 313.19 | 363.15 |

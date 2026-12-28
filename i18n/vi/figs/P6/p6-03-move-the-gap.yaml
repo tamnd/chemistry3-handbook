@@ -1,0 +1,7 @@
+"sum $q$": "tổng $q$"
+"energy / (J/mol)": "năng lượng / (J/mol)"
+"heat cap. / (J/(K mol))": "nhiệt dung / (J/(K mol))"
+"gap 0.5 kJ/mol": "cách 0,5 kJ/mol"
+"gap 1 kJ/mol": "cách 1 kJ/mol"
+"gap 2 kJ/mol": "cách 2 kJ/mol"
+"Three graphs against the temperature from 0 to 400 K, each with three curves for the gaps 0.5, 1 and 2 kJ/mol. The sum climbs from one towards two. The energy climbs towards half the gap. The heat capacity has a hump of the same height each time, at 25, 50 and 100 K.": "Ba đồ thị theo nhiệt độ từ 0 đến 400 K, mỗi đồ thị có ba đường cong cho các khoảng cách 0,5; 1 và 2 kJ/mol. Tổng tăng từ một về phía hai. Năng lượng tăng về phía một nửa khoảng cách. Nhiệt dung có một cái bướu, lần nào cũng cao như nhau, ở 25, 50 và 100 K."

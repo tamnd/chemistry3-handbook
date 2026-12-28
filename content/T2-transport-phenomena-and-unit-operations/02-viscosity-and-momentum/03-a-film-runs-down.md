@@ -31,7 +31,7 @@ $$ u_\mathrm{face} = \frac{\rho g\,\delta^2}{2\eta},\qquad \bar u = \frac{\rho g
 
 ::: example ex:vsc-film (Two films of syrup)
 A film of syrup is 1.0 mm thick. With 1286 kg/m³ and 58.5 mPa s the speed at its face is
-$$ u_\mathrm{face} = \frac{1286\times9.81\times(1.0\times10^{-3})^2}{2\times0.0585}\ \text{m/s} = \qty{0.108}{m/s} , $$
+$$ u_\mathrm{face} = \frac{1286\times\qty{9.81}{}\times(\qty{1.0e-3}{})^2}{2\times\qty{0.0585}{}}\ \text{m/s} = \qty{0.108}{m/s} , $$
 and the mean is 0.072 m/s. A film of half the thickness has a quarter of it: 0.027 and 0.018 m/s.
 
 *Look back.* A film of 0.1 mm has a hundredth of the speed, 1 mm in a second at its face. Thin films hold themselves. This is the first half of the answer to the question of the spoon.
@@ -60,7 +60,7 @@ Syrup on a sheet of 10 cm after 30 s, 2 minutes and 8 minutes. The thickness is 
 
 ::: example ex:vsc-drain (A sheet that drains)
 A sheet of 10 cm by 10 cm comes out of syrup, with syrup on both sides. How much hangs on it after one minute? At the lower edge the film has
-$$ \delta = \sqrt{\frac{0.0585\times0.10}{1286\times9.81\times60}}\ \text{m} = \qty{88}{\micro m} . $$
+$$ \delta = \sqrt{\frac{\qty{0.0585}{}\times\qty{0.10}{}}{1286\times\qty{9.81}{}\times60}}\ \text{m} = \qty{88}{\micro m} . $$
 The mean is two thirds of this, 59 µm. On 200 cm² this is 1.2 cm³, and 1.5 g.
 
 | time in s | 30 | 60 | 120 | 240 | 480 |

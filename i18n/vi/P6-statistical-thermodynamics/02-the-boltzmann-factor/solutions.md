@@ -68,7 +68,7 @@ Hai cột đầu là 0,55 và 0,25, nên $T = 200/\ln(0{,}55/0{,}25) = 254$ K. C
 *(c)* Khoảng cách gấp đôi thì phải trả tỉ lệ ấy hai lần: $0{,}670^2 = 0{,}449$, vậy là 45.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:bol-zero-two-three
 *(a)* Khi không có ai ở mức 3, có ba phân tử ở mức 2: (3, 3, 0) với 20 cách. Khi có hai phân tử ở mức 3 thì không có ai ở mức 2: (4, 0, 2) với 15 cách. Một phân tử ở mức 3 thì còn lại ba đơn vị, mà mức 2 không làm nên số ba được. Tất cả là 35 cách.
@@ -185,7 +185,7 @@ Hai độ cao đầu cho một thừa số. Hãy dùng nó thêm một lần n�
 
 *(c)* $9^2/40 = 2{,}0$ hạt. Xác suất không gặp hạt nào là $\mathrm{e}^{-2{,}0} = 0{,}13$. Vậy cứ bảy hoặc tám loạt như thế thì có một loạt ra số không, và điều ấy không chống lại thừa số.
 
-*(d)* Hãy nhìn nhiều lần hơn ở độ cao trên cùng, chẳng hạn 500 lần thay cho 50. Khi ấy có thể chờ đợi chừng 20 hạt. Hoặc hãy so sánh *số đếm* với *số đếm chờ đợi*, thay vì so logarit với một đường thẳng. Khi ấy số không cũng là một con số như mọi con số khác.
+*(d)* Hãy nhìn nhiều lần hơn ở độ cao trên cùng, chẳng hạn 500 lần thay cho 50. Khi ấy con số dự đoán là chừng 20 hạt. Hoặc hãy so sánh *số đếm* với *số đếm dự đoán*, thay vì so logarit với một đường thẳng. Khi ấy số không cũng là một con số như mọi con số khác.
 :::
 
 ::: hint exr:bol-upside-down

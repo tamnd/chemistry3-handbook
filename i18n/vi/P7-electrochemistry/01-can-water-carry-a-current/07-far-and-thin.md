@@ -1,7 +1,7 @@
 ---
 title: Xa hơn và loãng hơn
 source: content/P7-electrochemistry/01-can-water-carry-a-current/07-far-and-thin.md
-source_hash: fefa604c
+source_hash: 2251ce9e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Có một cái bẫy phải tránh. Khi dòng điện đi từ kim loại vào c
 
 Hãy viết lời dự đoán của bạn trước khi bắt đầu: có thêm chín phần nước, giấm dẫn điện bằng ______ lần lúc trước, vì ______. Có thêm muối, nó dẫn điện gấp ______ lần, vì ______.
 
-::: lab lab:mob-far-and-thin (Xa hơn và loãng hơn) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, vinegar 220 mL 5 %, copper-strip 3 pieces, zinc-strip 1 piece, resistor 1 piece, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:mob-far-and-thin (Xa hơn và loãng hơn) {kind=home kit=kitchen,measuring,electric,pharmacy adult=true materials="water, salt 1.5 g, vinegar 220 mL 5 %, copper-strip 3 pieces, zinc-strip 1 piece, resistor 1 piece, measuring-jug 1 piece, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 Bạn đo độ dẫn điện của ba chất lỏng trong cùng một hộp. Cả bài mất khoảng một giờ, còn các lá kim loại nằm trong chất lỏng ít hơn thế. Hãy đọc hết khung an toàn trước khi chạm vào các lá kim loại.
 

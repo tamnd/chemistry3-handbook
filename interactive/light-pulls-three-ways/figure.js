@@ -44,7 +44,7 @@ chbFigure("light-pulls-three-ways", (function () {
         pieces.push({ z: 90 + a.z, svg: arrow([start.x, start.y], [a.x, a.y], COLOUR[i], 2.6, t) + '<text class="lab" x="' + t.f2(b.x) + '" y="' + t.f2(b.y + 5) + '" text-anchor="middle">' + "xyz"[i] + "</text>" });
       });
       return '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(pieces) + (v.field ? arrow([405, 135 + (v.field > 0 ? half : -half)], [405, 135 - (v.field > 0 ? half : -half)], "#9A3412", 5, t) : "") +
-        '<text class="lab" x="405" y="222" text-anchor="middle">' + (t.lang === "vi" ? "trường" : "field") + "</text>";
+        '<text class="lab" x="405" y="222" text-anchor="middle">' + (t.lang === "vi" ? "điện trường" : "field") + "</text>";
     },
   };
 })());
