@@ -24,7 +24,7 @@ Các hỗn hợp ở 150 °C và ở 20 °C đều tính như nước, với 4,1
 
 ## Những gì chúng tôi chưa mở
 
-Cuộc khảo sát về năng lượng [@attari2010] và các phép đo với vi sóng [@razzaq2008] thì chúng tôi chỉ đọc phần tóm tắt. Bài báo về sáu loại thuốc [@ansar2025] thì đọc từng phần. Chúng tôi không tìm thấy bản tính nào đo được, theo từng dòng, về năng lượng cho một kilôgam một hoá chất tinh trong một nhà máy thật. Đây là lỗ hổng lớn nhất của chương. Nếu bạn biết một bản, xin hãy cho chúng tôi hay.
+Cuộc khảo sát về năng lượng [@attari2010] và các phép đo với vi sóng [@razzaq2008] thì chúng tôi chỉ đọc phần tóm tắt. Bài báo về sáu loại thuốc [@ansar2025] thì đọc từng phần. Chúng tôi không tìm thấy bảng cân đối nào đo được, theo từng dòng, về năng lượng cho một kilôgam một hoá chất tinh trong một nhà máy thật. Đây là lỗ hổng lớn nhất của chương. Nếu bạn biết một bản, xin hãy cho chúng tôi hay.
 
 Các nửa giờ của lưới điện đảo Anh là ước tính của đơn vị vận hành. Chúng tôi chưa so chúng với gì cả.
 

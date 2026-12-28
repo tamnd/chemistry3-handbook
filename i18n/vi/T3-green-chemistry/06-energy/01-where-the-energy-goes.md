@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Hãy hỏi một nhà hoá học xem một phản ứng cần bao nhiêu năng lượng, và bạn sẽ nghe một nhiệt độ. "Nó chạy ở 60." Đó là câu trả lời cho một câu hỏi khác. Một bồn 60 °C có thể là một cái cốc hay một bể bơi.
 
-## Bản tính cho một kilôgam {#sec:nrj-account}
+## Bảng cân đối cho một kilôgam {#sec:nrj-account}
 
 Vậy ta làm với năng lượng điều mà Chương 3 đã làm với khối lượng. Ta vẽ đường chấm quanh mọi thứ thuộc về công việc, rồi đếm những gì đi qua nó cho một kilôgam.
 
@@ -18,9 +18,9 @@ Vậy ta làm với năng lượng điều mà Chương 3 đã làm với khối
 
 Đường ranh giới đi quanh những gì? Bình phản ứng, máy bơm, cái lọc, nồi chưng cất và máy sấy. Cái gì ở bên ngoài? Lúc này là nhà máy điện và nhà lò hơi. Đến @sec:nrj-behind-the-plug sẽ tới lượt chúng.
 
-Đây là bản tính cho một nhà máy do chúng tôi đặt ra. Sản phẩm có trong nước ở mức 10 phần trăm. Hỗn hợp được giữ ở 50 °C trong tám giờ. Sau đó nước được đun cho bay đi đến khi một nửa khối lượng là sản phẩm, và phần còn lại đi qua một máy sấy.
+Đây là bảng cân đối cho một nhà máy do chúng tôi đặt ra. Sản phẩm có trong nước ở mức 10 phần trăm. Hỗn hợp được giữ ở 50 °C trong tám giờ. Sau đó nước được đun cho bay đi đến khi một nửa khối lượng là sản phẩm, và phần còn lại đi qua một máy sấy.
 
-::: example ex:nrj-one-kilogram (Một bản tính có năm dòng)
+::: example ex:nrj-one-kilogram (Một bảng cân đối có năm dòng)
 *Câu hỏi.* Một kilôgam sản phẩm này tốn bao nhiêu năng lượng, và máy nào lấy phần lớn?
 
 *Trước hết hãy đoán.* Phản ứng cần tám giờ, còn máy sấy chỉ chạy một giờ. Vậy là phản ứng chăng?
@@ -43,7 +43,7 @@ Vậy ta làm với năng lượng điều mà Chương 3 đã làm với khối
 :::
 
 ::: figure fig:nrj-where-the-heat-goes {fig=t3-06-where-the-heat-goes width=1}
-Bản tính của @ex:nrj-one-kilogram vẽ thành các dải. Bề rộng là năng lượng cho một kilôgam. Mọi thứ liên quan đến phản ứng nằm trong ba dải mảnh.
+Bảng cân đối của @ex:nrj-one-kilogram vẽ thành các dải. Bề rộng là năng lượng cho một kilôgam. Mọi thứ liên quan đến phản ứng nằm trong ba dải mảnh.
 :::
 
 Còn chính phản ứng thì sao? Nhiều phản ứng toả nhiệt. Nếu phản ứng này cho 50 kJ mỗi mol và sản phẩm có 150 g/mol, thì một kilôgam cho 0,33 MJ. Chừng ấy làm 10 kg hỗn hợp ấm lên 8 độ. Trong nhà máy phải có người *làm nguội* cái bình. Vậy kết luận của @fig:nrj-where-the-heat-goes thật lạ: bước duy nhất làm ra sản phẩm thì không cần gì cả. Cái tốn là đưa nó ra khỏi nước.
@@ -105,7 +105,7 @@ Hãy để ý những gì không có trong danh sách: một chất xúc tác t�
 
 Dòng thứ hai có một cái bẫy nhỏ. Sản phẩm rơi ra khỏi nước thường để lại một phần của mình trong nước. Khi ấy bạn tiết kiệm nhiệt và mất khối lượng, và phải hỏi cả [[e-factor>|hệ số E]] nữa (@def:cta-e-factor).
 
-## Bản tính còn bỏ sót gì {#sec:nrj-left-out}
+## Bảng cân đối còn bỏ sót gì {#sec:nrj-left-out}
 
 Năm dòng của chúng ta là các dòng của những máy chạm vào sản phẩm. Một nhà máy còn có nhiều thứ hơn.
 
@@ -114,7 +114,7 @@ Một nhóm ở Hà Lan đã tính năng lượng cho một kilôgam của mỗi
 Không ai thấy điều đó trong một cái bình. Nhưng nó thuộc về kilôgam ấy, vì không có sản phẩm thì chẳng ai thổi chỗ không khí đó.
 
 ::: figure fig:nrj-check-largest-band {fig=t3-06-check-largest-band width=1}
-Cho câu hỏi 2. Ba bản tính do chúng tôi đặt ra. Các dải là năng lượng cho một kilôgam sản phẩm, tất cả theo cùng một tỉ lệ.
+Cho câu hỏi 2. Ba bảng cân đối do chúng tôi đặt ra. Các dải là năng lượng cho một kilôgam sản phẩm, tất cả theo cùng một tỉ lệ.
 :::
 
 ::: check chk:where-the-energy-goes

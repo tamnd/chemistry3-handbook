@@ -12,7 +12,7 @@ Phản ứng chạy ở 20 °C, còn năng lượng đi vào chỗ nước ở p
 Làm ấm, khuấy, tách, sấy, và ổ cắm. Bên cạnh mỗi thứ là con số quyết định nó.
 :::
 
-- *Bản tính lập cho một kilôgam sản phẩm khô.* Nhiệt và điện đứng riêng (@def:nrj-process-energy).
+- *Bảng cân đối lập cho một kilôgam sản phẩm khô.* Nhiệt và điện đứng riêng (@def:nrj-process-energy).
 - *Làm ấm thì ít, đun sôi thì nhiều.* Một kilôgam nước tốn 0,33 MJ để đến 100 °C và thêm 2,26 MJ để thành hơi (@sec:nrj-warm-or-boil).
 - *Độ đặc của hỗn hợp quyết định phần lớn.* Từ 2 lên 20 phần trăm, việc sấy giảm từ 127 xuống 10 MJ (@thm:nrj-drying).
 - *Nước ra đi ở dạng lỏng thì gần như miễn phí.* Lọc, ép, rồi mới sấy (@sec:nrj-longest-band).

@@ -10,7 +10,7 @@ Một cái chai mà bạn có thể mang trả mười lần đáng giá bằng 
 
 ## Mười vòng cho một kilôgam {#sec:svt-ten-turns}
 
-Dung môi rời quy trình vẫn là chất đã đi vào, chỉ bẩn đi. Vậy có thể làm sạch nó rồi dùng lại. Các nhà hoá học đã làm việc này để kiếm lời từ cuối những năm 1930, rất lâu trước khi có ai nói đến hoá học xanh [@aboagye2021]. Phần lớn các lần, họ đun cho chất lỏng bay hơi khỏi chất bẩn rồi hứng lấy hơi. T1 có một từ cho đường quay về, dòng tuần hoàn (@def:rec-recycle).
+Dung môi rời quy trình vẫn là chất đã đi vào, chỉ bẩn đi. Vậy có thể làm sạch nó rồi dùng lại. Các nhà hoá học đã làm việc này để kiếm lời từ cuối những năm 1930, rất lâu trước khi có ai nói đến hoá học xanh [@aboagye2021]. Thường thì họ đun cho chất lỏng bay hơi khỏi chất bẩn rồi hứng lấy hơi. T1 có một từ cho đường quay về, dòng tuần hoàn (@def:rec-recycle).
 
 ::: definition def:svt-solvent-recovery (Thu hồi dung môi) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Thu hồi dung môi** là con đường trên đó dung môi đã dùng được làm sạch và đi vào mẻ sau. Phần quay lại là
@@ -68,7 +68,7 @@ Không ai cố ý để mất một phần mười. Nó đi từng phần nhỏ,
 Một vòng tuần hoàn đặt ra, mỗi vòng có 100 kg. Mười kilôgam ra đi qua bốn cánh cửa, và mỗi cánh cửa cần một cách sửa khác.
 :::
 
-- **Vào không khí:** mỗi lần mở một cái bình là hơi bay ra. Những gam ấy có người hít phải, nên chúng tính hai lần, một lần trong bản tính này và một lần ở Chương 2.
+- **Vào không khí:** mỗi lần mở một cái bình là hơi bay ra. Những gam ấy có người hít phải, nên chúng tính hai lần, một lần trong bảng cân đối này và một lần ở Chương 2.
 - **Theo sản phẩm:** lớp ướt mỏng cuối cùng trên các tinh thể rất khó lấy lại. Nó đi khi sản phẩm được làm khô.
 - **Theo nước thải:** ethanol và acetone trộn với nước theo tỉ lệ nào cũng được. Ai rửa một sản phẩm ướt bằng nước thì tạo ra một hỗn hợp, và muốn tách nó ra lại phải tốn nhiều nhiệt. Với một số cặp thì một nồi chưng cất đơn giản không làm được chút nào (@def:dst-azeotrope).
 - **Ở đáy nồi chưng cất:** chất bẩn phải ở lại trong một thứ gì đó, và thứ ấy là dung môi.
@@ -87,7 +87,7 @@ Nhiệt để biến một kilôgam của sáu chất lỏng thành hơi ở đi
 
 Sáu chất lỏng, và nước nhô lên như một ngọn tháp. Các phân tử của nó giữ nhau bằng liên kết hydrogen, và trong một kilôgam có rất nhiều phân tử. Đây lại là con số thứ ba của tấm bản đồ (@ex:svt-heat-and-place), lần này ở dạng một hoá đơn. Ethanol lấy 0,84 MJ, tức 37 phần trăm của 2,26 MJ của nước.
 
-Những con số này là phần nhỏ nhất của sự thật. Một nồi chưng cất thật còn phải làm nóng chất lỏng trước, cho một phần chảy trở lại xuống cột, và mất nhiệt qua thành. Nó lấy nhiều hơn, thường là gấp vài lần. Mặt khác, nó có thể dùng lại nhiệt của hơi. Chương 6 mở bản tính ấy.
+Những con số này là phần nhỏ nhất của sự thật. Một nồi chưng cất thật còn phải làm nóng chất lỏng trước, cho một phần chảy trở lại xuống cột, và mất nhiệt qua thành. Nó lấy nhiều hơn, thường là gấp vài lần. Mặt khác, nó có thể dùng lại nhiệt của hơi. Chương 6 mở bảng cân đối ấy.
 
 ## Đốt đi hay đưa trở lại? {#sec:svt-burn-or-back}
 
@@ -104,11 +104,11 @@ Dung môi A tốn 60 MJ để làm ra và cho 20 MJ khi cháy. Một nồi chưn
 
 *Dung môi B.* Đốt rồi mua mới: $15 - 10 = 5$ MJ. Đưa trở lại: $12 + 0{,}10 \times 15 = 13{,}5$ MJ. Ở đây ngọn lửa thắng.
 
-*Nhìn lại.* Câu trả lời tuỳ vào năng lượng giấu trong một kilôgam *mới*. Một bài tổng quan đi đến đúng quy tắc ấy từ các nhà máy thật: khi việc làm ra dung môi là gánh nặng nhỏ thì đốt nó và dùng nhiệt có thể là tốt nhất, còn khi gánh nặng ấy lớn thì thường đưa nó trở lại là tốt nhất [@welton2015]. Bản tính của chúng tôi chỉ tính năng lượng. Carbon dioxide của ngọn lửa nằm ở Chương 10, và ở đó đường ranh giới của bản tính phải vẽ lại từ đầu.
+*Nhìn lại.* Câu trả lời tuỳ vào năng lượng giấu trong một kilôgam *mới*. Một bài tổng quan đi đến đúng quy tắc ấy từ các nhà máy thật: khi việc làm ra dung môi là gánh nặng nhỏ thì đốt nó và dùng nhiệt có thể là tốt nhất, còn khi gánh nặng ấy lớn thì thường đưa nó trở lại là tốt nhất [@welton2015]. Bảng cân đối của chúng tôi chỉ tính năng lượng. Carbon dioxide của ngọn lửa nằm ở Chương 10, và ở đó đường ranh giới của bảng cân đối phải vẽ lại từ đầu.
 :::
 
 ::: figure fig:svt-check-loop {fig=t3-04-check-loop-account width=1}
-Bản tính một tháng của một nhà máy đặt ra. Thiếu một con số.
+Bảng cân đối một tháng của một nhà máy đặt ra. Thiếu một con số.
 :::
 
 ::: check chk:svt-loop (Tự kiểm tra)

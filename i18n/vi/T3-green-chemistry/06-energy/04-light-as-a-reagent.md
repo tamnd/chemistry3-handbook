@@ -35,7 +35,7 @@ Nhưng không phải photon nào cũng làm được việc. [[quantum-yield>|Hi
 
 *Các trường hợp khác.* Ở $\Phi = 0{,}1$ cần gấp mười lần số photon: 9,8 kWh. Ở 0,01 thì gấp một trăm lần: 98 kWh.
 
-*Nhìn lại.* Ở $\Phi = 1$, ánh sáng tốn chưa đến một phần sáu việc sấy ở 10 phần trăm. Ở 0,01 là 350 MJ, và đó là dải dài nhất trong mọi bản tính của chương này. Mà gần như toàn bộ chỗ ấy thành nhiệt trong bình, nên người ta phải trả lần thứ hai, để làm nguội.
+*Nhìn lại.* Ở $\Phi = 1$, ánh sáng tốn chưa đến một phần sáu việc sấy ở 10 phần trăm. Ở 0,01 là 350 MJ, và đó là dải dài nhất trong mọi bảng cân đối của chương này. Mà gần như toàn bộ chỗ ấy thành nhiệt trong bình, nên người ta phải trả lần thứ hai, để làm nguội.
 :::
 
 ::: figure fig:nrj-lamp-account {fig=t3-06-lamp-account width=1}

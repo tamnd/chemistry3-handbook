@@ -36,7 +36,7 @@ Hãy giữ @fig:nrj-look-here-first cho cả chương. Các mũi tên đi vào l
 
 Học xong chương này, bạn có thể:
 
-- lập bản tính năng lượng cho một kilôgam sản phẩm: làm ấm, khuấy, tách, sấy;
+- lập bảng cân đối năng lượng cho một kilôgam sản phẩm: làm ấm, khuấy, tách, sấy;
 - nói khi nào một hỗn hợp ấm và đặc thắng một hỗn hợp lạnh và loãng, và khi nào thì không;
 - đếm phần nhiên liệu đứng sau một megajun đến được trong bình;
 - tính một con đường dùng photon hay dùng dòng điện cần bao nhiêu kilôoát giờ;
@@ -47,7 +47,7 @@ Học xong chương này, bạn có thể:
 1. Làm ấm một kilôgam nước lên một độ tốn 4,18 kJ. Từ 20 lên 100 °C thì tốn bao nhiêu?
 2. Một dung dịch có 2 phần trăm sản phẩm theo khối lượng. Bao nhiêu nước đi cùng một kilôgam sản phẩm?
 3. Photon nào mang nhiều năng lượng hơn, photon xanh lam hay photon đỏ?
-4. Một phản ứng cần hai electron cho mỗi phân tử. Với một mol thì đó là bao nhiêu coulomb?
+4. Một phản ứng cần hai electron cho mỗi phân tử. Với một mol thì đó là bao nhiêu culông?
 
 Các câu trả lời: 334 kJ. 49 kg. Photon xanh lam. Hai lần 96 485, tức 193 000 C. Nếu có câu nào bạn chưa trả lời được, hãy đọc ô của nó.
 
@@ -66,4 +66,4 @@ Hai cách dẫn đến cùng một kilôgam.
 - *Cách lạnh:* 20 °C, hai ngày, 2 phần trăm sản phẩm trong nước.
 - *Cách nóng:* 150 °C, nửa giờ, 20 phần trăm sản phẩm trong nước.
 
-Cuối cùng sản phẩm phải khô. Cách nào tốn nhiều năng lượng hơn, và gấp bao nhiêu lần? Hãy viết ra một con số. Bản tính nằm ở @ex:nrj-cold-or-hot.
+Cuối cùng sản phẩm phải khô. Cách nào tốn nhiều năng lượng hơn, và gấp bao nhiêu lần? Hãy viết ra một con số. Bảng cân đối nằm ở @ex:nrj-cold-or-hot.

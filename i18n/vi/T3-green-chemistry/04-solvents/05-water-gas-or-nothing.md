@@ -30,7 +30,7 @@ Một sản phẩm tan trong nước, và cuối cùng nó phải là bột khô
 Nhiệt để làm khô một kilôgam sản phẩm, theo nồng độ của dung dịch. Đường cong dốc ở chỗ dung dịch loãng.
 :::
 
-Ethanol chỉ cần 0,98 MJ cho cùng con đường ấy, từ chất lỏng nguội đến hơi. Đó là 38 phần trăm lượng nhiệt của nước. Nhưng nó cháy được, và phần nào mất đi thì phải làm mới. Với 50 MJ cho một kilôgam ethanol mới (con số tròn của chúng tôi), ethanol tốn bằng nước khi 96,8 phần trăm của nó quay lại. Dưới mức ấy, nước là chất rẻ hơn trong bản tính này. Vậy lại là phần quay lại quyết định.
+Ethanol chỉ cần 0,98 MJ cho cùng con đường ấy, từ chất lỏng nguội đến hơi. Đó là 38 phần trăm lượng nhiệt của nước. Nhưng nó cháy được, và phần nào mất đi thì phải làm mới. Với 50 MJ cho một kilôgam ethanol mới (con số tròn của chúng tôi), ethanol tốn bằng nước khi 96,8 phần trăm của nó quay lại. Dưới mức ấy, nước là chất rẻ hơn trong bảng cân đối này. Vậy lại là phần quay lại quyết định.
 
 Các nhà máy có nhiều cách tránh hoá đơn này. Họ dùng nhiệt của hơi hai hoặc ba lần. Họ ép nước qua một lớp màng có lỗ rất nhỏ, và không phải đun sôi gì. Hoặc họ không làm khô chút nào, và bước sau bắt đầu ngay trong chỗ nước ấy. Tất cả chuyện này nằm ở Chương 6. Ở đây một con số là đủ: 2,59 MJ cho mỗi kilôgam nước phải ra đi.
 
@@ -50,7 +50,7 @@ Dùng carbon dioxide theo cách này có giúp gì cho khí hậu không? Không
 
 ## Câu chuyện của một tách cà phê {#sec:svt-coffee}
 
-Có người muốn uống cà phê không có caffeine. Vậy caffeine phải rời những hạt cà phê còn sống, và vị ngon phải ở lại. Cái gì lấy nó ra? Từ giữa thế kỉ trước, các nhà máy đã dùng bốn dung môi cho việc này, và câu chuyện không diễn ra như bạn nghĩ [@welton2015].
+Có người muốn uống cà phê không có caffeine. Vậy caffeine phải rời những hạt cà phê chưa rang, và vị ngon phải ở lại. Cái gì lấy nó ra? Từ giữa thế kỉ trước, các nhà máy đã dùng bốn dung môi cho việc này, và câu chuyện không diễn ra như bạn nghĩ [@welton2015].
 
 Chất đầu tiên là dichloromethane (có thể gây ung thư). Nó rời khỏi cà phê, nhưng mang theo cả vị ngon. *Vì thế* các nhà máy đi tìm một chất khác, không phải vì tổn hại cho thiên nhiên. Ethyl acetate đến sau đó. Rồi đến thứ nước đã no đủ mọi vị của cà phê, nên nó chỉ còn lấy được caffeine. Nó đi vòng quanh, lần này rồi lần khác. Thứ tư là carbon dioxide ở trên điểm tới hạn. Nó nhặt caffeine ra giỏi nhất. Một nhà máy cho nó lúc đầu tốn nhiều tiền hơn, nhưng thu được caffeine sạch, và bán được cả chất ấy.
 

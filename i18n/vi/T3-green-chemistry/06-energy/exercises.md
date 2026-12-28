@@ -54,7 +54,7 @@ Ba phản ứng chạy bằng dòng điện. Không electron nào bị mất.
 ::: exercise exr:nrj-turn-it-over {level=2 kind=computation}
 *Lật ngược lại.* Có người so sánh hai cách làm ra một sản phẩm. Lạnh: 5 phần trăm trong nước, 20 °C, 24 giờ. Nóng: 10 phần trăm, 100 °C, một giờ. Kết luận của ông ta: "Nóng tốt hơn, vì nó cần một nửa năng lượng."
 
-- *(a)* Tính cả hai bản tính và kiểm tra con số ấy. Một giờ khuấy thì có thể bỏ qua.
+- *(a)* Tính cả hai bảng cân đối và kiểm tra con số ấy. Một giờ khuấy thì có thể bỏ qua.
 - *(b)* Ở độ đặc nào thì cách lạnh hoà với cách nóng?
 - *(c)* Trong cách lạnh, sản phẩm tự rơi ra, ở 6 phần trăm. Cái lọc để lại trong bánh lọc lượng nước bằng lượng sản phẩm. Bây giờ cách lạnh tốn bao nhiêu?
 - *(d)* Hãy viết một kết luận có nêu rõ câu hỏi của nó.
@@ -106,7 +106,7 @@ Một phòng thí nghiệm ở đảo Anh có ba công việc trong ngày của 
 :::
 
 ::: figure fig:nrj-problem-three-plants {fig=t3-06-problem-three-plants width=1}
-Cho @exr:nrj-missing-band. Ba bản tính cho một kilôgam sản phẩm. Bên phải là số mà các đồng hồ ở cổng nhà máy đã đếm.
+Cho @exr:nrj-missing-band. Ba bảng cân đối cho một kilôgam sản phẩm. Bên phải là số mà các đồng hồ ở cổng nhà máy đã đếm.
 :::
 
 ## Một buổi tối
@@ -137,7 +137,7 @@ Một tác nhân mang đến một mol electron, và để làm ra nó người 
 :::
 
 ::: exercise exr:nrj-missing-band {level=3 kind=data}
-Trong bản tính của mỗi nhà máy ở @fig:nrj-problem-three-plants thiếu một dải. Các đồng hồ ở cổng đã đếm tất cả.
+Trong bảng cân đối của mỗi nhà máy ở @fig:nrj-problem-three-plants thiếu một dải. Các đồng hồ ở cổng đã đếm tất cả.
 
 | MJ cho 1 kg | Nhà máy A | Nhà máy B | Nhà máy C |
 | --- | ---: | ---: | ---: |

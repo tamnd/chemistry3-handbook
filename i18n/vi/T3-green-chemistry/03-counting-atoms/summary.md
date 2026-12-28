@@ -12,7 +12,7 @@ Hãy che nửa bên phải của @fig:cta-summary-tree. Con số nào trả lờ
 Năm câu hỏi, năm con số. Dòng cuối không có con số nào, và đó là lí do có phần còn lại của tập này.
 :::
 
-- *Một bản tính.* Phần đi vào là sản phẩm hoặc chất thải, với mỗi mẻ và mỗi nhà máy (@eq:cta-in-out).
+- *Một bảng cân đối.* Phần đi vào là sản phẩm hoặc chất thải, với mỗi mẻ và mỗi nhà máy (@eq:cta-in-out).
 - *Phần mất theo kế hoạch.* Mức tiết kiệm nguyên tử là phần của các chất phản ứng có chỗ trong sản phẩm. Nó được tính ra và không bao giờ được đo (@def:cta-atom-economy).
 - *Một công thức ở vế phải nghĩa là 100 phần trăm.* Phản ứng cộng và sự chuyển vị tiết kiệm từ lúc sinh ra (@sec:cta-four-kinds).
 - *Ba lần cắt.* Phần dư, mức tiết kiệm nguyên tử và hiệu suất nhân với nhau thành hiệu suất khối lượng phản ứng (@prop:cta-three-factors).

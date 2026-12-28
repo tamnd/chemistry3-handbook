@@ -13,7 +13,7 @@ Nhà nào cũng làm khô một thứ gì đó. Vậy nhà nào cũng có một 
 
 **Những thứ cần có.** Một cây bút, một tờ giấy, và trang web của hãng làm ra một cái ấm điện, một máy giặt và một máy sấy quần áo. Nhãn năng lượng hoặc bảng thông số của mỗi máy có trên trang ấy. Trang của một cơ quan công cũng dùng được. Ba cái máy này không cần phải là của nhà bạn.
 
-**An toàn.** Đây là công việc với một tờ giấy. Không bật, không mở, không di chuyển, không thử máy nào, và không đặt thứ gì giữa phích cắm và ổ cắm trên tường. Nếu bạn xem hoá đơn tiền điện của nhà mình, hãy hỏi người trả nó. Hoá đơn ở lại nhà: đừng chụp ảnh, và đừng cho cả lớp xem.
+**An toàn.** Đây là công việc với một tờ giấy. Không bật, không mở, không di chuyển, không thử máy nào, và không đặt thứ gì giữa phích cắm và ổ cắm. Nếu bạn xem hoá đơn tiền điện của nhà mình, hãy hỏi người trả nó. Hoá đơn ở lại nhà: đừng chụp ảnh, và đừng cho cả lớp xem.
 
 **Cách làm.**
 

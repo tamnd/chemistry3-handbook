@@ -103,7 +103,7 @@ Nhưng cái cân không phải là toàn bộ sự thật. Nước đã rời kh
 
 **Các hạt:** các ion của muối đi theo nước, nước đi đâu chúng đi đó. Các hạt cát thì quá lớn so với những lỗ của tờ giấy. Phần nước bám giữa các hạt cát giữ phần ion của mình. Trong đĩa, các phân tử nước ra đi từng phân tử một, còn các ion thì không theo vào không khí được.
 
-**Kí hiệu:** NaCl(s) → Na⁺(aq) + Cl⁻(aq) ở trong lọ, và cũng dòng ấy đọc ngược lại ở trong đĩa. Với bản tính chỉ một dòng đáng kể: phần đi vào = sản phẩm + chất thải.
+**Kí hiệu:** NaCl(s) → Na⁺(aq) + Cl⁻(aq) ở trong lọ, và cũng dòng ấy đọc ngược lại ở trong đĩa. Với bảng cân đối chỉ một dòng đáng kể: phần đi vào = sản phẩm + chất thải.
 
 ## Không thành công?
 

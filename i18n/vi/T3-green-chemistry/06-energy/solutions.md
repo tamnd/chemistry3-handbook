@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:where-the-energy-goes
 1. $(1-0{,}04)/0{,}04 = 24$ kg nước, và $24\times 2{,}59 = 62$ MJ.
-2. Ở nhà máy A là làm ấm, ở nhà máy B là khuấy, ở nhà máy C là tách. Hãy đến thăm nhà máy C trước: dải dài nhất của nó dài hơn cả bản tính của A hay của B.
+2. Ở nhà máy A là làm ấm, ở nhà máy B là khuấy, ở nhà máy C là tách. Hãy đến thăm nhà máy C trước: dải dài nhất của nó dài hơn cả bảng cân đối của A hay của B.
 3. Chẳng hạn: "Bao nhiêu kilôgam nước ra đi cho một kilôgam sản phẩm khô, và ra bằng cách nào?" Một câu hỏi về nhiệt độ thì không giải quyết được.
 :::
 
@@ -61,7 +61,7 @@ Làm ấm 3,3; sấy 1,1; khuấy 0,72; bơm 0,05; ép 0,009 MJ.
 
 *(c)* Sản phẩm tự rơi ra, và 98 phần trăm nước không bao giờ thành hơi. Bây giờ việc làm ấm là dải dài nhất, và đó là dải mà một máy trao đổi nhiệt rút ngắn được.
 
-*Nhìn lại.* Quy tắc không phải là "sấy lúc nào cũng dài nhất". Quy tắc là: hãy lập bản tính rồi nhìn.
+*Nhìn lại.* Quy tắc không phải là "sấy lúc nào cũng dài nhất". Quy tắc là: hãy lập bảng cân đối rồi nhìn.
 :::
 
 ::: answer exr:nrj-three-colours
@@ -221,7 +221,7 @@ $U^* = q\,\eta\,s/F$, ở đây là 2,1 V.
 :::
 
 ::: solution exr:nrj-voltage-of-a-tie
-*(a)* Một mol electron có ích lấy $FU/\eta$ từ ổ cắm và $FU/(\eta s)$ nhiên liệu. Đặt nó bằng $q$: $U^* = q\,\eta\,s/F$. Đơn vị là jun trên mol chia cho coulomb trên mol, tức là vôn.
+*(a)* Một mol electron có ích lấy $FU/\eta$ từ ổ cắm và $FU/(\eta s)$ nhiên liệu. Đặt nó bằng $q$: $U^* = q\,\eta\,s/F$. Đơn vị là jun trên mol chia cho culông trên mol, tức là vôn.
 
 *(b)* $500\,000\times 0{,}90\times 0{,}45/96\,485 = 2{,}1$ V.
 
@@ -245,7 +245,7 @@ Cái cổng đếm tất cả, nên mỗi chỗ thiếu là một phép trừ. R
 
 *(c)* Tách và sấy là 126,0 MJ, tức 48,6 kg nước. Vậy phần sản phẩm là $1/(1 + 48{,}6) = 2{,}0$ phần trăm.
 
-*(d)* 10 W cần 840 000 s cho 8,4 MJ, và đó là 9,7 ngày. Máy khuấy không phải là kẻ trộm. Nhiều khả năng hơn là sau cánh cổng còn một thứ khác mà không ai đưa vào bản tính: làm lạnh, một máy bơm chân không, không khí của toà nhà (@sec:nrj-left-out). Chỗ thiếu mang tên "khuấy" chỉ vì cái bảng còn trống một dòng.
+*(d)* 10 W cần 840 000 s cho 8,4 MJ, và đó là 9,7 ngày. Máy khuấy không phải là kẻ trộm. Nhiều khả năng hơn là sau cánh cổng còn một thứ khác mà không ai đưa vào bảng cân đối: làm lạnh, một máy bơm chân không, không khí của toà nhà (@sec:nrj-left-out). Chỗ thiếu mang tên "khuấy" chỉ vì cái bảng còn trống một dòng.
 :::
 
 ::: hint exr:nrj-million-tonnes
@@ -281,5 +281,5 @@ Phép tính đúng. Cái bồn sưởi ấm căn phòng, và không thứ gì ph
 
 *(c)* Dung môi bị loại bỏ không được tính, và việc sấy cũng không. Máy khuấy, máy bơm và nước làm nguội cũng thiếu.
 
-*(d)* Chẳng hạn: "Kính gửi tác giả, con số cho cái bồn thì rõ rồi. Tôi xin hỏi thêm ba con số. Trong bình có bao nhiêu gam dung môi? Nó được loại bỏ bằng cách nào, và bao nhiêu gam cho một gam sản phẩm? Máy khuấy và máy bơm chạy mấy giờ? Có các số ấy, người đọc tính được bản tính của một nhà máy, mà không cần đến cái bồn. Xin cảm ơn."
+*(d)* Chẳng hạn: "Kính gửi tác giả, con số cho cái bồn thì rõ rồi. Tôi xin hỏi thêm ba con số. Trong bình có bao nhiêu gam dung môi? Nó được loại bỏ bằng cách nào, và bao nhiêu gam cho một gam sản phẩm? Máy khuấy và máy bơm chạy mấy giờ? Có các số ấy, người đọc tính được bảng cân đối của một nhà máy, mà không cần đến cái bồn. Xin cảm ơn."
 :::

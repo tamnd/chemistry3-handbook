@@ -80,7 +80,7 @@ Một sản phẩm tan kém trong nước, 4 phần trăm, và tan tốt hơn tr
 - *(b)* Hãy tính năng lượng ấy cho ethanol với phần quay lại 95 phần trăm. Phần của chỗ ethanol bị mất lớn đến đâu?
 - *(c)* Ở phần quay lại nào thì cả hai tốn bằng nhau?
 - *(d)* Bây giờ dung dịch nước trước hết được ép qua một lớp màng có lỗ rất nhỏ, và nó đạt 20 phần trăm trước khi phải đun sôi bất cứ thứ gì. Bây giờ ai thắng? Hãy dùng @fig:svt-water-account.
-- *(e)* Hãy nêu hai điều mà bản tính này không thấy.
+- *(e)* Hãy nêu hai điều mà bảng cân đối này không thấy.
 :::
 
 ::: exercise exr:svt-read-two-guides {level=2 kind=context}
