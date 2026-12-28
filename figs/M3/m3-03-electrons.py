@@ -81,7 +81,7 @@ def wave(volts, whole=True):
 def electron(c):
     page(c, FULL, 2.75)
     f = ph.Frame(c, (2, 6), (-0.35, 2.4), box=(1.5, 1.15, 10.4, 6.6))
-    for k, name in zip(range(2, 7), ("100", "1000", "10 000", "100 000", "1 000 000")):
+    for k, name in zip(range(2, 7), ("100", "1000", "10,000", "100,000", "1,000,000")):
         c.segment(f(k, -0.35), f(k, 2.4), color="#CBD5E1", width=0.6)
         say(c, f(k, 0)[0], 0.85, name)
     for k, name in ((0, "1"), (1, "10"), (2, "100")):

@@ -43,7 +43,7 @@ There is one blind spot that no neighbour covers, and it is the largest of all.
 
 *Work it out.* The volume is $10^{-4} \times 10^{-4} \times 10^{-5} = \qty{1.0e-13}{cm^3}$. With 3.99 g/cm³ this has the mass $\qty{4.0e-13}{g}$.
 
-One gram holds $1/(4.0 \times 10^{-13}) = 2.5 \times 10^{12}$ such pieces. If you looked at one of them each second, day and night, one gram would take you 79 000 years.
+One gram holds $1/(4.0 \times 10^{-13}) = 2.5 \times 10^{12}$ such pieces. If you looked at one of them each second, day and night, one gram would take you 79,000 years.
 
 *And the plate?* It weighs several grams.
 

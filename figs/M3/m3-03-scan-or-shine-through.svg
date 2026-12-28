@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure m3-03-scan-or-shine-through from figs/M3/m3-03-electrons.py, function ways; fig:lok-two-ways -->
-<metadata id="m3-figure">{"name": "m3-03-scan-or-shine-through", "source": "figs/M3/m3-03-electrons.py", "function": "ways", "labels": ["fig:lok-two-ways"], "sha256": "289b449a0e9f8c6cfefc4818122149918afad82942a60bc772eb90b9ac17cadc", "kind": "drawing", "alt": "Two panels. On the left, scan: a fine beam from above meets a surface, electrons go to a counter at the side, and a picture of small squares is filled up to its sixth row. On the right, through a thin piece: a broad beam goes through a thin piece and a lens to a screen, and the whole picture is there at once."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-scan-or-shine-through", "source": "figs/M3/m3-03-electrons.py", "function": "ways", "labels": ["fig:lok-two-ways"], "sha256": "133f5945578ef5d95df7d5e863f6c12415e7425c43adb5b36b9b01bb33663bbc", "kind": "drawing", "alt": "Two panels. On the left, scan: a fine beam from above meets a surface, electrons go to a counter at the side, and a picture of small squares is filled up to its sixth row. On the right, through a thin piece: a broad beam goes through a thin piece and a lens to a screen, and the whole picture is there at once."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

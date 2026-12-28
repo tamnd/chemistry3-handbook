@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t3-02-three-views-vapour from figs/T3/t3-02-three-views-vapour.py, function views; fig:hzx-three-views-vapour -->
-<metadata id="m3-figure">{"name": "t3-02-three-views-vapour", "source": "figs/T3/t3-02-three-views-vapour.py", "function": "views", "labels": ["fig:hzx-three-views-vapour"], "sha256": "4453c542d6e68809a0fc627ac426c43c1f7199fbaf5dc0b47b82aeafb8ad9a00", "kind": "three-views", "alt": "Three pictures. Left, what you see: a flat dish with a clear liquid on a table. In the middle, the particles: many close together in the liquid, a few in the air, with three arrows up and two arrows down. Right, the symbols: 10 milligrams in a cubic metre are there, 25 may be there, and 10 divided by 25 is 0.4."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-three-views-vapour", "source": "figs/T3/t3-02-three-views-vapour.py", "function": "views", "labels": ["fig:hzx-three-views-vapour"], "sha256": "e4a772eb4fd8ed1a2d96785c99b34c6b3db230f31a2cc9d6c03b5122edb3b728", "kind": "three-views", "alt": "Three pictures. Left, what you see: a flat dish with a clear liquid on a table. In the middle, the particles: many close together in the liquid, a few in the air, with three arrows up and two arrows down. Right, the symbols: 10 milligrams in a cubic metre are there, 25 may be there, and 10 divided by 25 is 0.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

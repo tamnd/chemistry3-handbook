@@ -52,7 +52,7 @@ If all of the gel folded up at the same speed, no harm would come. But it dries 
 
 Now a strange fact: a thin film of the same gel on glass often stays whole. It also shrinks, and the glass holds it fast, so it is in tension, too. Why does it not crack?
 
-Remember who pays for a crack. A crack costs energy for each square metre of its faces, and the tension in the piece has to pay (@eq:tou-k-and-g). In a film of the thickness $h$ under the stress $\sigma$, each square metre of film holds the energy $h\,\sigma^2/(2E)$. A thinner film holds less. A crack can free only what is near it, about as far as the film is thick. Below a certain thickness the film cannot pay.
+Remember who pays for a crack. A crack costs energy for each square metre of its faces, and the tension in the piece has to pay @eq:tou-k-and-g. In a film of the thickness $h$ under the stress $\sigma$, each square metre of film holds the energy $h\,\sigma^2/(2E)$. A thinner film holds less. A crack can free only what is near it, about as far as the film is thick. Below a certain thickness the film cannot pay.
 
 ::: derivation der:rte-crack-thickness (How thin is thin enough?) {lean="none: an estimate with a chosen factor"}
 1. Take a crack that runs through a film on a stiff ground. It frees the stress on both sides of itself, over a width of about $h$ on each side.

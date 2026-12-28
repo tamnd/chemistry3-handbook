@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-The first acid that changed in light was seen nearly a hundred years ago by Weber. Theodor Förster explained the change with a cycle, and Weller studied how quickly the proton goes [@yucknovsky2025]. In 1990 Tolbert and Haubrich had the idea to hang groups on 2-naphthol that pull at its electrons, and since then there are photoacids with a negative p$K_\mathrm{a}^*$ [@sulzner2025]. We have read this history in the two reviews and have not opened the first papers.
+The first acid that changed in light was seen nearly a hundred years ago by Weber. Theodor Förster explained the change with a cycle, and Weller worked the cycle out further [@yucknovsky2025]. In 1990 Tolbert and Haubrich had the idea to hang groups on 2-naphthol that pull at its electrons, and since then there are photoacids with a negative p$K_\mathrm{a}^*$ [@sulzner2025]. We have read this history in the two reviews and have not opened the first papers.
 
 The potentials of the excited ion of ruthenium are from a paper of 1979 by Bock and six others [@bock1979]. They used the bend in a row of rate constants as a measuring tool, because no electrode can wait for 650 ns.
 :::

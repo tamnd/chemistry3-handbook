@@ -15,7 +15,7 @@ readout:
     label: {en: "H⁺ taken from inside", vi: "H⁺ lấy từ phía trong"}
     digits: 0
   - key: cyt
-    label: {en: "Loaded cytochromes <i>c</i>", vi: "Số cytochrome <i>c</i> đã nạp"}
+    label: {en: "Loaded cytochromes <i>c</i>", vi: "Số cytochrome <i>c</i> đầy"}
     digits: 0
   - key: used
     label: {en: "QH₂ used up, net", vi: "QH₂ đã dùng, tính ròng"}
@@ -32,7 +32,7 @@ say:
     vi: "Hai H⁺ đi ra ngoài. Một electron sang cytochrome c."
   crosses:
     en: "The other electron crosses the wall. The Q at the inner place takes it and waits, half loaded."
-    vi: "Electron kia đi xuyên qua màng. Q ở chỗ phía trong nhận nó và chờ, mới nạp một nửa."
+    vi: "Electron kia đi xuyên qua tường. Q ở chỗ phía trong nhận nó và chờ, đầy một nửa."
   second:
     en: "Second round. Another full QH₂ arrives at the outer place."
     vi: "Vòng thứ hai. Một QH₂ đầy khác đến chỗ phía ngoài."

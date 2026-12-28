@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.64pt" height="190.87pt" viewBox="0 0 375.64 190.87">
 <!-- figure p9-05-same-shape-other-height from figs/P9/p9-05-acetone.py, function shape; fig:qyd-same-shape -->
-<metadata id="m3-figure">{"name": "p9-05-same-shape-other-height", "source": "figs/P9/p9-05-acetone.py", "function": "shape", "labels": ["fig:qyd-same-shape"], "sha256": "a0ceaadcd81d435b3593f3868654528e2580bdee707c499cde6869ad954b9c65", "kind": "graph", "alt": "The same curve of eleven points three times, one above the other, on an axis with equal steps for equal factors. On the scale 0.37 the first point lies a little above the line at 1, on the scale 0.45 two points lie above it, and on the scale 0.535 two points lie above it and a third one close below."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-same-shape-other-height", "source": "figs/P9/p9-05-acetone.py", "function": "shape", "labels": ["fig:qyd-same-shape"], "sha256": "989ac09fb0d9c74ef66098113e438b77543f356cb1f42dd8538017b9cc75c590", "kind": "graph", "alt": "The same curve of eleven points three times, one above the other, on an axis with equal steps for equal factors. On the scale 0.37 the first point lies a little above the line at 1, on the scale 0.45 two points lie above it, and on the scale 0.535 two points lie above it and a third one close below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

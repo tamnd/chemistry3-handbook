@@ -31,7 +31,7 @@ Bạn sẽ làm gì? Bạn không đổi được quy tắc. Nhưng bạn đổi
 Cái thứ lớn hơn là *oxaloacetate*. Nó có bốn nguyên tử carbon, và một trong số đó là nhóm C=O đang đói một cặp electron. Acetyl coenzyme A là bên cho. Trong túi bạn đang có món quà thứ hai của lưu huỳnh: nhờ nó, một base lấy được một H⁺ của nhóm $\ce{CH3}$.
 
 ::: figure fig:cit-two-on-four {fig=b2-07-two-on-four width=1}
-Hai nguyên tử carbon nối vào bốn. Trước hết một base của enzyme lấy một H⁺ của $\ce{CH3}$. Rồi cặp electron tấn công nhóm C=O của oxaloacetate. Cuối cùng nước đến và coenzyme A rời đi. Liên kết mới là liên kết đậm. (Histidine được bỏ ra. Vì thế bạn thấy O⁻ ở hai chỗ mà nó cho H⁺, nơi văn bản nói là OH.)
+Hai nguyên tử carbon nối vào bốn. Trước hết một base của enzyme lấy một H⁺ của $\ce{CH3}$. Rồi cặp electron tấn công nhóm C=O của oxaloacetate. Cuối cùng nước đến và coenzyme A rời đi. Liên kết mới là liên kết đậm. (Histidine được lược đi. Vì thế bạn thấy O⁻ ở hai chỗ mà nó cho H⁺, nơi văn bản nói là OH.)
 :::
 
 Hãy lấy ngón tay đi theo các mũi tên trong @fig:cit-two-on-four.

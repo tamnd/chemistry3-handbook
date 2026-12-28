@@ -16,7 +16,7 @@ The chapter in four pictures: neighbours that agree, blocks that cancel, a loop 
 - *A loop has three numbers:* what stays, how hard it is to turn, and the heat of one round (@sec:dom-three-numbers).
 - *One easy axis and small grains* make a magnet hard (@sec:dom-where-hardness-comes-from).
 - *The energy product decides the size* of the magnet for a job (@def:dom-energy-product).
-- *It is limited by the square of the remanence* and needs a coercivity that is large enough (@eq:dom-limit).
+- *It is limited by the square of the remanence* and needs a coercivity that is large enough @eq:dom-limit.
 - *A core should forget.* Its heat is the area of the loop, and thin sheets stop the currents (@sec:dom-what-a-turn-costs).
 
 Six numbers that are good to remember:
