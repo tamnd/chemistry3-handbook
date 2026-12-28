@@ -61,7 +61,7 @@ That is the whole secret. Light does not push harder. It lifts one electron into
 :::
 
 ::: figure fig:rcl-ends-agree {fig=p9-11-ends-that-must-agree width=1 interactive=ends-that-must-agree}
-The two ends from the front, with their signs. Left, the dark: the same way brings blue to blue. Right, with a photon: against each other brings blue to blue. Set the turn of the right end yourself and look at the sum in the middle.
+The two ends from the front, with their signs. Left, the dark: the same way brings blue to blue. Right, with a photon: against each other brings blue to blue. You can set the turn of the right end yourself and read which signs meet.
 :::
 
 ## Count the changes {#sec:rcl-count-the-changes}

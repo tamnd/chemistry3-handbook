@@ -46,7 +46,7 @@ In a ring these are two different substances. *Trans* has the two methyl groups 
 In 1965 R. E. K. Winter published what two rings do when they are heated. They are the cis and the trans form of 3,4-dimethylcyclobutene. An encyclopedia tells the result [@wikipediaelectrocyclic2026]. Each ring opens to a chain of six carbon atoms, hexa-2,4-diene. The trans ring gives only the chain with both marks outwards, (2*E*,4*E*). The cis ring gives only the chain with one mark outwards and one inwards, (2*E*,4*Z*).
 :::
 
-Only one form comes from each ring. That is the riddle. A ring has a choice of two ways, and it takes the same way each time, with no exception that anybody saw. Try it with your hands. Run @fig:rcl-same-way backwards from the ring to the chain, and you find the turn: *in warmth both ends turn the same way*.
+Only one form comes from each ring. That is the riddle. A ring has a choice of two ways, and in this experiment it took the same way each time. Try it with your hands. Run @fig:rcl-same-way backwards from the ring to the chain, and you find the turn: *in warmth both ends turn the same way*.
 
 ::: check chk:rcl-name-the-turn
 ::: figure fig:rcl-check-name {fig=p9-11-check-name-the-turn width=1}

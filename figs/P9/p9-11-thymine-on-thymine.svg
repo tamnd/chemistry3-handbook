@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure p9-11-thymine-on-thymine from figs/P9/p9-11-roads.py, function thymines; fig:rcl-thymine -->
-<metadata id="m3-figure">{"name": "p9-11-thymine-on-thymine", "source": "figs/P9/p9-11-roads.py", "function": "thymines", "labels": ["fig:rcl-thymine"], "sha256": "491c8ba8a0f5cc49bc67402d7eda1dcc0b45063cdf73f90315603076bdb84300", "kind": "structure", "alt": "Left: two molecules of thymine drawn flat side by side, each with a double bond between C5 and C6, and two dashed lines from C5 to C5 and from C6 to C6. An arrow marked with a photon. Right: the same two, joined by two bonds, so that a ring of four carbon atoms stands between them."}</metadata>
+<metadata id="m3-figure">{"name": "p9-11-thymine-on-thymine", "source": "figs/P9/p9-11-roads.py", "function": "thymines", "labels": ["fig:rcl-thymine"], "sha256": "40ae886db31420ee37bb4663505018a3e8998415e48db294b23844f948a2d93c", "kind": "structure", "alt": "Left: two molecules of thymine drawn flat side by side, each with a double bond between C5 and C6, and two dashed lines from C5 to C5 and from C6 to C6. An arrow marked with a photon. Right: the same two, joined by two bonds, so that a ring of four carbon atoms stands between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

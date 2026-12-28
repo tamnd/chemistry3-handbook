@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-11-map-of-a-vitamin from figs/P9/p9-11-roads.py, function vitamin; fig:rcl-map -->
-<metadata id="m3-figure">{"name": "p9-11-map-of-a-vitamin", "source": "figs/P9/p9-11-roads.py", "function": "vitamin", "labels": ["fig:rcl-map"], "sha256": "491c8ba8a0f5cc49bc67402d7eda1dcc0b45063cdf73f90315603076bdb84300", "kind": "map", "alt": "Five names in boxes. Provitamin D3 on the left and previtamin D3 in the middle, with straight arrows in both directions. From the previtamin straight arrows in both directions to lumisterol above and to tachysterol below. A wavy arrow goes from the previtamin to vitamin D3 on the right, marked warmth."}</metadata>
+<metadata id="m3-figure">{"name": "p9-11-map-of-a-vitamin", "source": "figs/P9/p9-11-roads.py", "function": "vitamin", "labels": ["fig:rcl-map"], "sha256": "40ae886db31420ee37bb4663505018a3e8998415e48db294b23844f948a2d93c", "kind": "map", "alt": "Five names in boxes. Provitamin D3 on the left and previtamin D3 in the middle, with straight arrows in both directions. From the previtamin straight arrows in both directions to lumisterol above and to tachysterol below. A wavy arrow goes from the previtamin to vitamin D3 on the right, marked warmth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

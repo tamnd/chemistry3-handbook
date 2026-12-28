@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-11-error-in-the-text from figs/P9/p9-11-roads.py, function error; fig:rcl-error-in-text -->
-<metadata id="m3-figure">{"name": "p9-11-error-in-the-text", "source": "figs/P9/p9-11-roads.py", "function": "error", "labels": ["fig:rcl-error-in-text"], "sha256": "491c8ba8a0f5cc49bc67402d7eda1dcc0b45063cdf73f90315603076bdb84300", "kind": "drawing", "alt": "Two strands of letters, A C T T G A. Upper strand: the machine has passed four letters and written T G A A as partners, and it goes on. Lower strand: a red bar ties the two T, and the machine stands in front of them after the partners T and G."}</metadata>
+<metadata id="m3-figure">{"name": "p9-11-error-in-the-text", "source": "figs/P9/p9-11-roads.py", "function": "error", "labels": ["fig:rcl-error-in-text"], "sha256": "40ae886db31420ee37bb4663505018a3e8998415e48db294b23844f948a2d93c", "kind": "drawing", "alt": "Two strands of letters, A C T T G A. Upper strand: the machine has passed four letters and written T G A A as partners, and it goes on. Lower strand: a red bar ties the two T, and the machine stands in front of them after the partners T and G."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
