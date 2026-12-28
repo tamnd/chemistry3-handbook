@@ -45,7 +45,7 @@ The second valley is 13 times as deep (@fig:ole-oxide-or-ash). If depth decided,
 Two ways down from one start. The depths are to scale, from the heats of the tables. The hills are drawn by hand: they show only that the way to the ring has the lower one on silver.
 :::
 
-So the answer is the second one of the three: a catalyst that makes the way to the ring *faster*. This is kinetic control, as in the cold flask of Volume O1 (@def:cjg-kinetic-control). The first answer sounds good, and it fails. When there is little oxygen, some ethene burns to the end all the same, and the rest finds nothing. Thin oxygen does not make a polite one.
+So the answer is the second one of the three: a catalyst that makes the way to the ring *faster*. This is kinetic control, as in the cold flask of Volume O1 (@def:cjg-kinetic-control). The first answer sounds good, and it fails. When there is little oxygen, some ethene burns to the end all the same, and the rest finds nothing.
 
 There is a price for living on a slope. The ring must leave before it burns. So the plant lets only a small part of the ethene react in one pass, between 7 and 15 percent, because more would mean a worse selectivity [@keijzer2025]. The rest goes round (@def:rec-recycle). You know this from the cracker: jump off before the end of the line.
 
@@ -112,7 +112,7 @@ All chlorine is in the product, and water is the only thing that leaves. The eng
 
 The other way that runs today starts from ethyne, which the trade calls *acetylene*. Hydrogen chloride adds to its triple bond, and nothing is left over. On paper it is the better equation. But its catalyst contains mercury [@wu2026], a metal that harms the nerves [@atsdrmercury2024]. @sec:ole-graveyard comes back to it.
 
-> **How the limit came.** Before 1974 workers in PVC plants commonly breathed air with about 1000 parts in a million of vinyl chloride. In 1974 the first cases of the rare liver cancer in such workers were reported [@wikipediavinylchloride2026]. The law of today says 1 part, as a mean over eight hours, and never more than 5 as a mean over a quarter of an hour [@cfrvinylchloride2026]. Plants did not close because of it. They got tight.
+> **How the limit came.** Before 1974 workers in PVC plants commonly breathed air with about 1000 parts in a million of vinyl chloride. In 1974 the first cases of the rare liver cancer in such workers were reported [@wikipediavinylchloride2026]. The law of today says 1 part, as a mean over eight hours, and never more than 5 as a mean over a quarter of an hour [@cfrvinylchloride2026]. PVC is still made, in plants that are tight.
 
 ::: figure fig:ole-check-which-route {fig=t4-10-check-which-route width=0.92}
 Two invented routes to one product, for question 3.
