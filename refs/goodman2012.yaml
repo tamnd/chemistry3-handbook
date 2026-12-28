@@ -1,0 +1,16 @@
+key: goodman2012
+type: article
+title: "Cancer clusters in the USA: what do the last twenty years of state and federal investigations tell us?"
+authors: [Michael Goodman, Joshua S. Naiman, Dina Goodman, Judy S. LaKind]
+journal: "Critical Reviews in Toxicology"
+year: 2012
+volume: "42"
+number: "6"
+pages: "474-490"
+doi: 10.3109/10408444.2012.675315
+url: https://europepmc.org/article/PMC/PMC3408895
+accessed: 2026-12-28
+open: true
+note: "Read in the open copy of Europe PMC. 428 investigations with 567 cancers of concern: more cases than expected for 72, a link with a suspected exposure for three, a clear cause for one. It also names the fault of drawing the border after the cases are known."
+uses:
+  T4/14: "What becomes of a suspicion of a cluster, in 428 investigations."
