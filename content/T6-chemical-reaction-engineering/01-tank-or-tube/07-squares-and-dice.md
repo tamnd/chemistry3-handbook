@@ -8,12 +8,12 @@ Both labs need only paper, a pencil and one die. In the first one your pencil bu
 
 ::: lab lab:tnk-counted-squares (How large is an area?) {kind=activity materials=none}
 
-You need a sheet with squares, a ruler and a pencil. Copy the two curves from @fig:tnk-lab-squares, or draw them from the table. The numbers in the table are $c_0/r$.
+You need a sheet with squares, a ruler and a pencil. Copy the two curves from @fig:tnk-lab-squares, or draw them from the table. The head of the table is the conversion, and rows 1 and 2 are $c_0/r$ for the two curves.
 
-| Conversion | 0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 |
+| $X$ | 0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| curve 1 | 1.00 | 1.11 | 1.25 | 1.43 | 1.67 | 2.00 | 2.50 | 3.33 | 5.00 | 10.0 |
-| curve 2 | 10.0 | 5.85 | 4.46 | 3.86 | 3.62 | 3.64 | 3.91 | 4.57 | 6.10 | 11.0 |
+| 1 | 1.00 | 1.11 | 1.25 | 1.43 | 1.67 | 2.00 | 2.50 | 3.33 | 5.00 | 10.0 |
+| 2 | 10.0 | 5.85 | 4.46 | 3.86 | 3.62 | 3.64 | 3.91 | 4.57 | 6.10 | 11.0 |
 
 One square is 0.1 wide and 1 high. So it stands for 0.1 of the time unit.
 

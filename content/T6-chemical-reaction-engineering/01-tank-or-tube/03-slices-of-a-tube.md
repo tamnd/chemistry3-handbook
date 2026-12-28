@@ -63,10 +63,10 @@ The formula @eq:tnk-tube-first exists because the rate was simple. Most rates ar
 
 | slice | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| rate of the start | 1 | 0.800 | 0.640 | 0.512 | 0.410 | 0.328 | 0.262 | 0.210 | 0.168 | 0.134 | 0.107 |
-| rate of the end | 1 | 0.833 | 0.694 | 0.579 | 0.482 | 0.402 | 0.335 | 0.279 | 0.233 | 0.194 | 0.162 |
+| start | 1 | 0.800 | 0.640 | 0.512 | 0.410 | 0.328 | 0.262 | 0.210 | 0.168 | 0.134 | 0.107 |
+| end | 1 | 0.833 | 0.694 | 0.579 | 0.482 | 0.402 | 0.335 | 0.279 | 0.233 | 0.194 | 0.162 |
 
-*The first row* gives $X = 0.893$. This is too much, because within a slice the rate falls and we did not let it.
+*The first row* takes the rate of the start of each slice. It gives $X = 0.893$. This is too much, because within a slice the rate falls and we did not let it.
 
 *The second row* takes the rate of the end of each slice. Then what is left is $s/1.2$, and the last slice ends with $X = 0.838$. This is too little.
 
