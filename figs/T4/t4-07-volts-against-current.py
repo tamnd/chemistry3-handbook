@@ -1,6 +1,6 @@
 """T4, Chapter 7: the voltage against the current for three gaps, the still picture of volts-and-gap."""
 
-from _t4_07 import cell_volts, dot, graph, GREY, page, PER_VOLT, ROUND, SALT_INK, says, SODA_INK, words, WRONG
+from _t4_07 import cell_volts, dot, graph, GREY, page, ROUND, SALT_INK, says, words, WRONG
 
 from chb.figlib import FULL, figure
 

@@ -1,6 +1,6 @@
 """T4, Chapter 7: the cell after three pairs of electrons, the still picture of count-the-pairs."""
 
-from _t4_07 import cell, CHLORINE_INK, electron, ENERGY, GREY, HYDROGEN_INK, ion, page, panel, SODA_INK, two, words
+from _t4_07 import cell, CHLORINE_INK, electron, ENERGY, HYDROGEN_INK, ion, page, panel, SODA_INK, two, words
 
 from chb.figlib import FULL, figure
 

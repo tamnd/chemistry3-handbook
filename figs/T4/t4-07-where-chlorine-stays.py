@@ -1,6 +1,6 @@
 """T4, Chapter 7: where the chlorine goes and what is left of it in the thing you buy."""
 
-from _t4_07 import arrow, band, CHLORINE_INK, GREY, MASS, page, panel, ROUND, SALT_INK, says, tint, words
+from _t4_07 import arrow, band, CHLORINE_INK, GREY, page, panel, ROUND, SALT_INK, says, tint, words
 
 from chb.figlib import FULL, figure
 

@@ -1,6 +1,6 @@
 """T4, Chapter 7: the masses for one tonne of soda ash by the way of Leblanc."""
 
-from _t4_07 import band, ENERGY, GONE, GREY, MASS, molar, page, panel, SALT_INK, says, SODA_INK, tint, words, WRONG
+from _t4_07 import band, GONE, GREY, MASS, molar, page, panel, SALT_INK, says, SODA_INK, words
 
 from chb.figlib import FULL, figure
 

@@ -1,6 +1,6 @@
 """T4, Chapter 7: the idea of the tower."""
 
-from _t4_07 import arrow, GREY, IONS, MASS, page, SALT_INK, says, SODA_INK, tint, words
+from _t4_07 import arrow, GREY, MASS, page, SALT_INK, says, SODA_INK, tint, words
 
 from chb.figlib import FULL, figure
 

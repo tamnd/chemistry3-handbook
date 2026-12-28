@@ -1072,7 +1072,7 @@
   term:
     en: chlor-alkali process
     vi: quá trình điện phân xút-clo
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/01-three-products-in-a-fixed-ratio
   prerequisites: [electrolysis, co-product]
 - id: ion-exchange-membrane
   term:
@@ -1080,19 +1080,19 @@
     vi: màng trao đổi ion
   forms:
     en: [ion-exchange membranes]
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/02-a-wall-for-one-ion
   prerequisites: [electrolysis]
 - id: leblanc-process
   term:
     en: Leblanc process
     vi: quá trình Leblanc
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/04-the-soda-that-stank
   prerequisites: [co-product]
 - id: solvay-process
   term:
     en: Solvay process
     vi: quá trình Solvay
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/05-a-ring-for-ammonia
   prerequisites: [recycle, solubility-product]
 - id: superphosphate
   term:

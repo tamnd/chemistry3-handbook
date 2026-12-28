@@ -1,6 +1,6 @@
 """T4, Chapter 7: the voltage and the share of the current of a cell over six years."""
 
-from _t4_07 import dot, ENERGY, graph, page, SALT_INK, says, words
+from _t4_07 import dot, ENERGY, graph, page, SALT_INK, says
 
 from chb.figlib import FULL, figure
 

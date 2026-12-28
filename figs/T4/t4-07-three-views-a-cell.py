@@ -1,6 +1,6 @@
 """T4, Chapter 7: the hall, the ions at the wall, the equation."""
 
-from _t4_07 import arrow, BACK, chem, CHLORINE_INK, GREY, ion, page, panel, ROUND, SALT_INK, SODA_INK, tint, water, words
+from _t4_07 import arrow, chem, CHLORINE_INK, GREY, ion, page, panel, ROUND, SALT_INK, SODA_INK, tint, water, words
 
 from chb.figlib import FULL, figure
 

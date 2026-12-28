@@ -1,6 +1,6 @@
 """T4, Chapter 7: what the soda ash of the United States was used for in 2024."""
 
-from _t4_07 import bars, graph, MASS, page, SALT_INK, SODA_INK, words
+from _t4_07 import bars, graph, page, SALT_INK, SODA_INK, words
 
 from chb.figlib import FULL, figure
 

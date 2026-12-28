@@ -1,6 +1,6 @@
 """T4, Chapter 7: two waters and the mercury of two works."""
 
-from _t4_07 import arrow, BACK, GREY, house, MASS, page, panel, SALT_INK, says, tint, words, works, WRONG
+from _t4_07 import arrow, GREY, house, MASS, page, SALT_INK, says, tint, words, works, WRONG
 
 from chb.figlib import FULL, figure
 

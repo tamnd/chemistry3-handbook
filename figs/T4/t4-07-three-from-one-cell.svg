@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure t4-07-three-from-one-cell from figs/T4/t4-07-three-from-one-cell.py, function f; fig:brn-three -->
-<metadata id="m3-figure">{"name": "t4-07-three-from-one-cell", "source": "figs/T4/t4-07-three-from-one-cell.py", "function": "f", "labels": ["fig:brn-three"], "sha256": "6af0b3b74864e53f764a63fc019df4ea7d4a1b6550acdfad863bf57d8c3d869f", "kind": "particles", "alt": "A cell in two halves. On the left two chloride ions give two electrons to the wire and become one molecule of chlorine. Two sodium ions cross the wall. On the right two electrons arrive, one molecule of hydrogen forms and two hydroxide ions stand beside the two sodium ions."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-three-from-one-cell", "source": "figs/T4/t4-07-three-from-one-cell.py", "function": "f", "labels": ["fig:brn-three"], "sha256": "bbec444b1dfb4a523447a61758ae2e83a72fbc83922892d18f8dc536265c6a53", "kind": "particles", "alt": "A cell in two halves. On the left two chloride ions give two electrons to the wire and become one molecule of chlorine. Two sodium ions cross the wall. On the right two electrons arrive, one molecule of hydrogen forms and two hydroxide ions stand beside the two sodium ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

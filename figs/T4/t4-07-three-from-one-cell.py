@@ -11,7 +11,7 @@ H = 2.9
         alt="A cell in two halves. On the left two chloride ions give two electrons to the wire and become one molecule of chlorine. Two sodium ions cross the wall. On the right two electrons arrive, one molecule of hydrogen forms and two hydroxide ions stand beside the two sodium ions.")
 def f(c):
     page(c, FULL, H)
-    m = cell(c, 2.6, 0.9, 10.8, 5.2, wires=1.1)
+    cell(c, 2.6, 0.9, 10.8, 5.2, wires=1.1)
     c.path([(2.95, 6.3), (2.95, 6.6), (10.45, 6.6), (10.45, 6.3)], color="ink", width=1.4)
     for x in (6.2, 7.2):
         electron(c, x, 6.6)

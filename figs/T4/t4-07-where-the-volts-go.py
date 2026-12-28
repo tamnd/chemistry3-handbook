@@ -1,6 +1,6 @@
 """T4, Chapter 7: three parts of the voltage of two cells."""
 
-from _t4_07 import bars, ENERGY, graph, MARK, MASS, page, SALT_INK, says, words
+from _t4_07 import bars, ENERGY, graph, MASS, page, SALT_INK, says, words
 
 from chb.figlib import FULL, figure
 

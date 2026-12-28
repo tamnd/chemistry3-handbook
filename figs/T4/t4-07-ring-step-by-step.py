@@ -1,6 +1,6 @@
 """T4, Chapter 7: the ring with its purse after the tower, the still picture of ring-for-ammonia."""
 
-from _t4_07 import arrow, chem, GREY, MASS, page, panel, ROUND, says, SODA_INK, tint, unit, words
+from _t4_07 import arrow, chem, GREY, MASS, page, panel, says, SODA_INK, unit, words
 
 from chb.figlib import FULL, figure
 

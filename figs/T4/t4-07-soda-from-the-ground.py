@@ -1,6 +1,6 @@
 """T4, Chapter 7: the soda ash of 2024 as 73 squares."""
 
-from _t4_07 import GONE, GREY, MASS, page, SALT_INK, says, SODA_INK, tint, words
+from _t4_07 import GONE, GREY, page, SALT_INK, says, SODA_INK, tint, words
 
 from chb.figlib import FULL, figure
 

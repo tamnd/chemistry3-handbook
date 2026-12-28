@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.61pt" height="162.07pt" viewBox="0 0 353.61 162.07">
 <!-- figure t4-07-where-the-volts-go from figs/T4/t4-07-where-the-volts-go.py, function f; fig:brn-where-volts -->
-<metadata id="m3-figure">{"name": "t4-07-where-the-volts-go", "source": "figs/T4/t4-07-where-the-volts-go.py", "function": "f", "labels": ["fig:brn-where-volts"], "sha256": "859d6baed835a32fa46f927b2b559feb2dc3a672c6248db5950e19af32ca91de", "kind": "graph", "alt": "Two lying bars in volts. A cell with a membrane at 3.5 kiloamperes for each square metre: 2.19 the climb, 0.37 the metal, 0.52 everything else, together 3.08. A cell with a diaphragm at 2.32: 2.19, 0.25, 1.13, together 3.57."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-where-the-volts-go", "source": "figs/T4/t4-07-where-the-volts-go.py", "function": "f", "labels": ["fig:brn-where-volts"], "sha256": "104c0b4b872ca867b0285b8ffc118e97906c254c6390e632ff1791ec744f2fee", "kind": "graph", "alt": "Two lying bars in volts. A cell with a membrane at 3.5 kiloamperes for each square metre: 2.19 the climb, 0.37 the metal, 0.52 everything else, together 3.08. A cell with a diaphragm at 2.32: 2.19, 0.25, 1.13, together 3.57."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

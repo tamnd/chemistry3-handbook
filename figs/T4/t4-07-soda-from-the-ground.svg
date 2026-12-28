@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure t4-07-soda-from-the-ground from figs/T4/t4-07-soda-from-the-ground.py, function f; fig:brn-ground -->
-<metadata id="m3-figure">{"name": "t4-07-soda-from-the-ground", "source": "figs/T4/t4-07-soda-from-the-ground.py", "function": "f", "labels": ["fig:brn-ground"], "sha256": "0399020c593141a929664c8d4b4c5883a9f17476a5eb9075bebafa657dac88c4", "kind": "graph", "alt": "73 squares, each one million tonnes of soda ash in 2024. 12 for the United States, 11 for Turkey and 1 for all other places with soda in the ground, together 24 dug out. 49 were made in works."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-soda-from-the-ground", "source": "figs/T4/t4-07-soda-from-the-ground.py", "function": "f", "labels": ["fig:brn-ground"], "sha256": "cf2ca3e6dbe4f71d59c550b638d0861e6c244e9ef2b5b7c2034c5446ad3834ee", "kind": "graph", "alt": "73 squares, each one million tonnes of soda ash in 2024. 12 for the United States, 11 for Turkey and 1 for all other places with soda in the ground, together 24 dug out. 49 were made in works."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

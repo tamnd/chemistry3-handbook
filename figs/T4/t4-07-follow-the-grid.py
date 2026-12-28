@@ -1,6 +1,6 @@
 """T4, Chapter 7: a day with three prices and two ways to run a cell."""
 
-from _t4_07 import bars, cell_volts, ENERGY, graph, GREY, page, PER_VOLT, SALT_INK, says, SODA_INK, words
+from _t4_07 import bars, cell_volts, ENERGY, graph, GREY, page, PER_VOLT, SALT_INK, says, words
 
 from chb.figlib import FULL, figure
 

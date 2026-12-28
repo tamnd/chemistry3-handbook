@@ -1,6 +1,6 @@
 """T4, Chapter 7: three walls: fibres, mercury, a sheet of plastic."""
 
-from _t4_07 import arrow, CHLORINE_INK, GREY, ion, IONS, page, ROUND, SALT_INK, says, SODA_INK, tint, water, words, WRONG
+from _t4_07 import arrow, CHLORINE_INK, GREY, ion, page, ROUND, SALT_INK, says, SODA_INK, tint, water, words, WRONG
 
 from chb.figlib import FULL, figure
 

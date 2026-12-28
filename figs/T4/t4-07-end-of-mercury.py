@@ -1,6 +1,6 @@
 """T4, Chapter 7: the walls of the works of Europe in 2011, 2015 and 2025."""
 
-from _t4_07 import bars, CHLORINE_INK, graph, GREY, MASS, page, ROUND, words, WRONG
+from _t4_07 import bars, graph, GREY, MASS, page, ROUND, words, WRONG
 
 from chb.figlib import FULL, figure
 

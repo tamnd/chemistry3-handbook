@@ -1,6 +1,6 @@
 """T4, Chapter 7: a works, two customers and a new order."""
 
-from _t4_07 import arrow, CHLORINE_INK, cross, GREY, page, says, SODA_INK, unit, words, works, WRONG
+from _t4_07 import arrow, CHLORINE_INK, page, says, SODA_INK, unit, words, works, WRONG
 
 from chb.figlib import FULL, figure
 

@@ -1,6 +1,6 @@
 """T4, Chapter 7: one cell hall, one buyer for all chlorine, a tank for the soda."""
 
-from _t4_07 import arrow, CHLORINE_INK, GREY, page, says, SODA_INK, tint, unit, words, works
+from _t4_07 import arrow, CHLORINE_INK, page, says, SODA_INK, tint, unit, words, works
 
 from chb.figlib import FULL, figure
 
