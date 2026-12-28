@@ -1,0 +1,16 @@
+key: xu2023jamming
+type: article
+authors: [Yixuan Xu, Thomas G. Mason]
+title: "Jamming and depletion in extremely bidisperse mixtures of microscale emulsions and nanoemulsions"
+journal: Science Advances
+volume: 9
+number: 26
+pages: "eadh3715"
+year: 2023
+doi: 10.1126/sciadv.adh3715
+url: https://doi.org/10.1126/sciadv.adh3715
+accessed: 2026-12-28
+open: true
+note: "Read for its first pages: in emulsions of equal drops the stiffness comes abruptly near a share of 0.64, the place of random close packing."
+uses:
+  E3/10: "The share of drops at which an emulsion gets stiff."
