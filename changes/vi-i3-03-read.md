@@ -1,0 +1,1 @@
+- Fixed: Twenty sentences of I3 Chapter 3 in Vietnamese say what they mean at the first reading, among them how exactly a band and a distance are known.
