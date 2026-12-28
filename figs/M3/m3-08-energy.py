@@ -19,7 +19,7 @@ MGOE = 100 / (4 * math.pi)                               # kJ/m3
 
 
 @figure("m3-08-best-box-under-a-line", size=(FULL, 2.9), kind="graph",
-        alt="A straight line falls from 1.2 tesla at zero field to zero at 955 kiloampere for each metre. Three boxes stand under it. The tall narrow one has 190 kilojoule for each cubic metre, "
+        alt="A straight line falls from 1.2 tesla at zero field to zero at 955 kilôampere for each metre. Three boxes stand under it. The tall narrow one has 190 kilojoule for each cubic metre, "
             "the one in the middle 286 and the low wide one 156.")
 def box(c):
     page(c, FULL, 2.9)
@@ -40,7 +40,7 @@ def box(c):
 
 
 @figure("m3-08-rivals-in-numbers", size=(FULL, 3.2), kind="graph",
-        alt="A graph with the saturation from 0 to 2.4 tesla to the right and the coercivity in powers of ten from 0.1 to 10000 kiloampere for each metre upward. Samarium cobalt, neodymium iron "
+        alt="A graph with the saturation from 0 to 2.4 tesla to the right and the coercivity in powers of ten from 0.1 to 10000 kilôampere for each metre upward. Samarium cobalt, neodymium iron "
             "boron and the ferrite lie at or above the curve of the coercivity that the full box needs. Iron lies thousands of times below it.")
 def rivals(c):
     page(c, FULL, 3.2)

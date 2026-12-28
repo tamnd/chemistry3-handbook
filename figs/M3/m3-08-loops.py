@@ -13,7 +13,7 @@ RED = "#B91C1C"
 
 
 @figure("m3-08-walk-round-the-loop", size=(FULL, 3.4), kind="graph",
-        alt="The loop of a hard magnet with four stops. At a strong field to the right all blocks point up. At zero field they still do. At minus 900 kiloampere for each metre half of them have "
+        alt="The loop of a hard magnet with four stops. At a strong field to the right all blocks point up. At zero field they still do. At minus 900 kilôampere for each metre half of them have "
             "turned and the answer is zero. At a strong field to the left all point down.")
 def walk(c):
     page(c, FULL, 3.4)
@@ -70,7 +70,7 @@ def three(c):
 
 
 @figure("m3-08-check-hard-or-soft", size=(FULL, 2.7), kind="graph",
-        alt="Two loops with the same height and nearly the same width on the paper. The axis of loop a goes from minus 1500 to 1500 kiloampere for each metre, the axis of loop b from minus "
+        alt="Two loops with the same height and nearly the same width on the paper. The axis of loop a goes from minus 1500 to 1500 kilôampere for each metre, the axis of loop b from minus "
             "0.2 to 0.2.")
 def check(c):
     page(c, FULL, 2.7)
@@ -108,13 +108,13 @@ def lab_p(c):
 
 
 @figure("m3-08-lab-loop-q", size=(FULL, 3.2), kind="graph",
-        alt="Loop Q on a net of squares. It goes from minus 1600 to 1600 kiloampere for each metre and comes near to 1.25 tesla. A square is 200 kiloampere for each metre wide and half a tesla high.")
+        alt="Loop Q on a net of squares. It goes from minus 1600 to 1600 kilôampere for each metre and comes near to 1.25 tesla. A square is 200 kilôampere for each metre wide and half a tesla high.")
 def lab_q(c):
     lab_loop(c, "Q", 1e3, 1600, 1.5, 200, 0.5, (-1600, -800, 0, 800, 1600), (-1, 0, 1), "field in kA/m")
 
 
 @figure("m3-08-lab-loop-r", size=(FULL, 3.2), kind="graph",
-        alt="Loop R on a net of squares. It goes from minus 500 to 500 kiloampere for each metre and comes near to 0.42 tesla. A square is 100 kiloampere for each metre wide and 0.2 tesla high.")
+        alt="Loop R on a net of squares. It goes from minus 500 to 500 kilôampere for each metre and comes near to 0.42 tesla. A square is 100 kilôampere for each metre wide and 0.2 tesla high.")
 def lab_r(c):
     lab_loop(c, "R", 1e3, 500, 0.6, 100, 0.2, (-400, -200, 0, 200, 400), (-0.4, 0, 0.4), "field in kA/m")
 

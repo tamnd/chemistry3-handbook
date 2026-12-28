@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-08-lab-loop-r from figs/M3/m3-08-loops.py, function lab_r; fig:dom-lab-loop-r -->
-<metadata id="m3-figure">{"name": "m3-08-lab-loop-r", "source": "figs/M3/m3-08-loops.py", "function": "lab_r", "labels": ["fig:dom-lab-loop-r"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "alt": "Loop R on a net of squares. It goes from minus 500 to 500 kiloampere for each metre and comes near to 0.42 tesla. A square is 100 kiloampere for each metre wide and 0.2 tesla high."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-lab-loop-r", "source": "figs/M3/m3-08-loops.py", "function": "lab_r", "labels": ["fig:dom-lab-loop-r"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "alt": "Loop R on a net of squares. It goes from minus 500 to 500 kilôampere for each metre and comes near to 0.42 tesla. A square is 100 kilôampere for each metre wide and 0.2 tesla high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

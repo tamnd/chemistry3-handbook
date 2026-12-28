@@ -17,7 +17,7 @@ Vòng P. Thang chia tính bằng ampe trên mét. Các con số tự nghĩ ra.
 :::
 
 ::: figure fig:dom-lab-loop-q {fig=m3-08-lab-loop-q width=1}
-Vòng Q. Thang chia tính bằng kiloampe trên mét. Các con số tự nghĩ ra.
+Vòng Q. Thang chia tính bằng kilôampe trên mét. Các con số tự nghĩ ra.
 :::
 
 ::: figure fig:dom-lab-loop-r {fig=m3-08-lab-loop-r width=1}
