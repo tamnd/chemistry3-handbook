@@ -10,7 +10,7 @@ A dye takes one photon and lifts one electron. A small lamp of the kind that is 
 
 Write your prediction before you start: the red lamp needs about ______ volts, the blue one about ______ volts, because ______.
 
-::: lab lab:box-three-leds (The size of a photon) {kind=home kit=light,electric adult=true materials="led 3 piece, resistor 5 pieces, battery-1-5-v 2 pieces"}
+::: lab lab:box-three-leds (The size of a photon) {kind=home kit=light,electric adult=true materials="led 3 piece, resistor 5 pieces, battery-1-5-v 2 pieces, multimeter 1 piece"}
 
 You light three small lamps, one after the other, and you read a voltage. Take an hour for it. If you are under 14, an adult is beside you all the time.
 

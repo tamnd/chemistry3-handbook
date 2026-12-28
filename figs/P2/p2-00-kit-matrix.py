@@ -14,7 +14,7 @@ ROWS = [("baking-soda", "baking soda"), ("vinegar", "vinegar, 5\\%"), ("salt", "
         ("iodine-tincture", "iodine tincture, 2\\%"), ("vitamin-c", "vitamin C, 1000 mg"), ("food-colour", "food colour"),
         ("ph-paper", "pH paper"), ("syringe", "syringes, no needle")]
 REST = {"warm-water", "ice", "fruit", "egg", "vegetable-oil", "steel-wool", "coffee-filter", "toothpicks", "gloves", "safety-glasses",
-        "copper-strip", "zinc-strip", "led", "resistor", "pocket-scale"}
+        "copper-strip", "zinc-strip", "led", "resistor", "pocket-scale", "multimeter"}
 STUFF = materials()
 assert set(STUFF) == REST | {key for key, _ in ROWS}, set(STUFF) ^ (REST | {key for key, _ in ROWS})
 UNITS = {"piece": "", "pieces": "", "tablet": "tablets", "tablets": "tablets"}
@@ -33,6 +33,7 @@ SCALE = [1, 2, 3, 4, 7, 8, 9, 10, 13]            # the labs that weigh with it
 MORE = [("pocket scale", SCALE), ("thermometer", TOOLS["thermometer"]), ("phone with a camera", TOOLS["phone"]),
         ("copper and zinc strips", sorted(set(STUFF["copper-strip"]) | set(STUFF["zinc-strip"]))),
         ("multimeter, wires, LED, resistor", TOOLS["multimeter, wires with clips"])]
+assert sorted(STUFF["multimeter"]) == TOOLS["multimeter, wires with clips"]
 TABLE = [(name, sorted(STUFF[key]), total(key)) for key, name in ROWS] + [(name, chs, "") for name, chs in MORE]
 
 ALT = ("A table of dots with twenty-one things of the kit against the thirteen chapters, and the amount for the whole volume. "

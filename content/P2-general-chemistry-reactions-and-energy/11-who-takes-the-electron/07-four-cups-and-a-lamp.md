@@ -10,7 +10,7 @@ What sets the voltage of zinc and copper in kitchen vinegar? @est:ele-coins says
 
 Write your prediction before you start: in salt water without vinegar the meter shows ______ V less than in vinegar, because ______.
 
-::: lab lab:ele-four-cups (Four cups and a lamp) {kind=home kit=kitchen,measuring,electric,light,pharmacy adult=true materials="water, salt 15 g, vinegar 210 mL 5 %, copper-strip 4 pieces, zinc-strip 4 pieces, led 1 piece, resistor 1 piece, ph-paper 4 pieces, gloves 4 pieces, safety-glasses 2 pieces"}
+::: lab lab:ele-four-cups (Four cups and a lamp) {kind=home kit=kitchen,measuring,electric,light,pharmacy adult=true materials="water, salt 15 g, vinegar 210 mL 5 %, copper-strip 4 pieces, zinc-strip 4 pieces, led 1 piece, resistor 1 piece, ph-paper 4 pieces, gloves 4 pieces, safety-glasses 2 pieces, multimeter 1 piece"}
 
 You build open cells of metal strips in cups. The whole lab takes about an hour. Read the safety box to its end before you touch the strips.
 

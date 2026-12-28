@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và trang an toàn
 source: content/P1-general-chemistry-the-structure-of-matter/00-front/03-p1-kit.md
-source_hash: cba1ceb4
+source_hash: 1096d89c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Bộ đồ dùng cho các bài thực hành ở nhà. Một chấm to nghĩa là
 | Bếp | 20 đồng xu cùng loại, baking soda, muối ăn, đường, dầu ăn, một cây nến nhỏ trong cốc nhôm (nến tealight), túi giấy, sách, cốc trong suốt, một cái bát, một cái cân nhà bếp | có sẵn trong nhà |
 | Hiệu thuốc | soda giặt tinh khiết, citric acid (axit xitric), muối Epsom, cồn y tế 70 phần trăm, găng tay, kính bảo hộ cho từng người ngồi ở bàn | 15 đô la Mỹ |
 | Đo | cân bỏ túi đọc được đến 0,01 g, ống tiêm nhựa mới, không có kim, từ 10 mL trở xuống, một nhiệt kế không có thuỷ ngân, một cái điện thoại có máy ảnh và đồng hồ bấm giờ | 25 đô la Mỹ |
-| Điện, cho Chương 2 và Chương 9 | một đồng hồ vạn năng, ba sợi dây có kẹp, một viên pin 9 V, hai viên pin 1,5 V loại không sạc lại được, ba lá đồng, một đèn LED đỏ, một điện trở 100 ôm | 20 đô la Mỹ |
+| Điện, cho Chương 2 và Chương 9 | một đồng hồ vạn năng, ba sợi dây có kẹp, một viên pin 9 V, hai viên pin 1,5 V loại không sạc lại được, ba lá đồng, một đèn LED đỏ, năm điện trở 100 ôm có sai số 1 phần trăm | 20 đô la Mỹ |
 | Ánh sáng, cho Chương 5 | một tấm phim cách tử có 500 khe trong một milimét, bìa mỏng, băng dính tối màu | 10 đô la Mỹ |
 | Mô hình | đất nặn, tăm, bóng bay | vài đô la |
 

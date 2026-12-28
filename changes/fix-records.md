@@ -1,0 +1,1 @@
+- Fixed: four pictures at the front of P5 have the labels of the text in their records again, and one Vietnamese picture in Q1 Chapter 14 is narrower, so that its labels print at full size.
