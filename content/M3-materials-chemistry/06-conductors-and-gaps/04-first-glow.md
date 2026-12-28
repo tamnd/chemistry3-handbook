@@ -81,7 +81,7 @@ A model of one diode with a gap of 2.65 eV and a small resistance. The current b
 
 *From the voltage.* Read the number as electronvolts: 1.78 and 2.45 eV.
 
-*Which one do you believe?* The colour. The photon has taken the energy of the fall with it, and at most a few hundredths of an electronvolt are uncertain. The voltage lacks a piece that depends on warmth and on your rule.
+*Which one do you believe?* The colour. The photon has taken the energy of the fall with it, and in the red lamp only a few hundredths of an electronvolt are uncertain. In the blue lamp the gap can be 0.1 to 0.2 eV larger than the photon, and @sec:jnc-green says why. The voltage lacks a piece that depends on warmth and on your rule.
 
 *Back.* Between the two lamps the voltage is good again: $2.45 - 1.78 = 0.67$ eV, and the colours give 0.66 eV. A *difference* loses the shift.
 :::

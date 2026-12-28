@@ -15,7 +15,7 @@
 | `extract/corundum-atoms.csv` | record 1000017 | one place of aluminium and one of oxygen; the symmetry of the crystal gives the others |
 | `extract/x-ray-lines.csv` | Table 1-2, column of the line K alpha 1 | energy in electronvolts for sixteen elements |
 
-All lines were measured with copper rays of 1.5405 Å. The page of aragonite gives no numbers of planes for two lines, 2.700 and 2.409 Å; we wrote 012 and 031, which follow from the cell. For the line 2.188 the page prints 040; the cell gives 1.992 Å for these planes and 2.189 Å for 211, so we wrote 211. The cell of chromium oxide was typed without a picture of its page; the density that follows from it, 5.245 g/cm³, is the one that the page prints. The cell of chromium oxide was typed without a picture of its page; the density that follows from it, 5.245 g/cm³, is the one that the page prints. For magnesium hydroxide we took no cell from the page: `fetch.py` computes it from two of the lines.
+All lines were measured with copper rays of 1.5405 Å. The page of aragonite gives no numbers of planes for two lines, 2.700 and 2.409 Å; we wrote 012 and 031, which follow from the cell. For the line 2.188 the page prints 040; the cell gives 1.992 Å for these planes and 2.189 Å for 211, so we wrote 211. The cell of chromium oxide was typed without a picture of its page; the density that follows from it, 5.245 g/cm³, is the one that the page prints. For magnesium hydroxide we took no cell from the page: `fetch.py` computes it from two of the lines.
 
 ## Two typings
 

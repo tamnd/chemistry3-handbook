@@ -2516,13 +2516,13 @@
     vi: giản đồ Jabłoński
   forms:
     en: [Jabłoński diagrams]
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
   prerequisites: [photon, singlet-and-triplet, fluorescence]
 - id: internal-conversion
   term:
     en: internal conversion
     vi: sự chuyển nội
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
   prerequisites: [jablonski-diagram]
 - id: excited-state-lifetime
   term:
@@ -2530,13 +2530,13 @@
     vi: thời gian sống của trạng thái kích thích
   forms:
     en: [lifetimes of excited states]
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/03-a-race-with-shares
   prerequisites: [rate-constant, jablonski-diagram]
 - id: vibrational-relaxation
   term:
     en: vibrational relaxation
     vi: sự hồi phục dao động
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
   prerequisites: [jablonski-diagram]
 - id: stokes-shift
   term:
@@ -2598,7 +2598,7 @@
     vi: quang lượng kế hoá học
   forms:
     en: [actinometers]
-  home: P9/05-counting-photons
+  home: P9/05-counting-the-photons/03-the-ruler-that-moved
   prerequisites: [quantum-yield]
 - id: stern-volmer-law
   term:

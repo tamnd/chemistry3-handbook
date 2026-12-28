@@ -1,0 +1,61 @@
+title: Counting Photons
+budget: 42
+concepts: [actinometer]
+figures:
+  - p9-05-three-views-a-yield
+  - p9-05-four-words-of-a-yield
+  - p9-05-three-fractions
+  - p9-05-yield-is-no-efficiency
+  - p9-05-check-what-is-missing
+  - p9-05-two-flasks-one-lamp
+  - p9-05-absorbed-not-sent
+  - p9-05-area-against-absorbance
+  - p9-05-check-unknown-dye
+  - p9-05-physical-or-chemical
+  - p9-05-a-century-of-counters
+  - p9-05-ruler-moves
+  - p9-05-all-results-move-with-it
+  - p9-05-check-old-paper
+  - p9-05-acetone-against-colour
+  - p9-05-a-row-in-error
+  - p9-05-same-shape-other-height
+  - p9-05-above-one
+  - p9-05-check-shape-or-height
+  - p9-05-where-light-gets-lost
+  - p9-05-product-takes-the-light
+  - p9-05-check-correct-for-light
+  - p9-05-one-photon-long-chain
+  - p9-05-error-more-light-higher-yield
+  - p9-05-ten-powers-of-yield
+  - p9-05-summary-state-it-in-full
+  - p9-05-problem-two-slopes
+  - p9-05-problem-chain-of-references
+  - p9-05-problem-chain-or-not
+  - p9-05-opening-three-answers
+sources:
+  - khamaganov2009
+  - khamaganov2007
+  - somnitz2005
+  - somnitz2009
+  - wikipediaquantumyield2026
+  - gaigalas2008
+  - wikipediaactinometer2026
+  - parker1953
+  - hatchard1956
+  - lee1964
+  - straub2018
+  - bolton2011
+  - link2025
+  - blitz2006
+  - rajakumar2008
+  - khamaganov2013
+  - blitz2004
+  - fiedler2024
+  - goldstein2007
+  - wikipediachainreaction2026
+  - velapoldi1980
+  - zhang2026droplet
+  - rabani2021
+  - pubchem2026
+sims: []
+data: [acetone-helium, reference-that-moved, two-reports]

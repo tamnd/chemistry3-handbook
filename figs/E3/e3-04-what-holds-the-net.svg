@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-04-what-holds-the-net from figs/E3/e3-04-what-holds-the-net.py, function holds; fig:egg-what-holds -->
-<metadata id="m3-figure">{"name": "e3-04-what-holds-the-net", "source": "figs/E3/e3-04-what-holds-the-net.py", "function": "holds", "labels": ["fig:egg-what-holds"], "sha256": "582c4ed2df813f6db5877e52be0b70b059f7fcc5049f5caf8580d51c1eab684a", "kind": "structure", "alt": "Three panels, each with two red pieces of chain. Left, zigzag oily side chains of both chains lie together and drops of water stand outside. Middle, a side group of each chain ends in S and the two S are joined by a bond. Right, a calcium ion with two plus charges lies between two groups with a minus charge."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-what-holds-the-net", "source": "figs/E3/e3-04-what-holds-the-net.py", "function": "holds", "labels": ["fig:egg-what-holds"], "sha256": "fe2ec7ee5b19ae0bc2682f5cab53b4cef928f0dbe427c9003bcb33c1310935d5", "kind": "structure", "alt": "Three panels, each with two red pieces of chain. Left, zigzag oily side chains of both chains lie together and drops of water stand outside. Middle, a side group of each chain ends in S and the two S are joined by a bond. Right, a calcium ion with two plus charges lies between two groups with a minus charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1412,7 +1412,7 @@
   term:
     en: catalyst deactivation
     vi: sự mất hoạt tính xúc tác
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/01-two-clocks
   prerequisites: [catalyst]
 - id: catalyst-poison
   term:
@@ -1420,7 +1420,7 @@
     vi: chất đầu độc xúc tác
   forms:
     en: [catalyst poisons]
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/02-coke-poison-sintering
   prerequisites: [catalyst-deactivation]
 - id: chemostat
   term:
@@ -1428,11 +1428,11 @@
     vi: bình nuôi cấy ổn định
   forms:
     en: [chemostats]
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/04-a-tank-with-cells
   prerequisites: [stirred-tank-reactor]
 - id: washout
   term:
     en: washout
     vi: hiện tượng rửa trôi
-  home: T6/13-reactors-that-forget
+  home: T6/13-reactors-that-forget/04-a-tank-with-cells
   prerequisites: [chemostat]

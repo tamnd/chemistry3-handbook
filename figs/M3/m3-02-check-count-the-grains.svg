@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m3-02-check-count-the-grains from figs/M3/m3-02-check-count-the-grains.py, function draw; fig:spo-check-count-the-grains -->
-<metadata id="m3-figure">{"name": "m3-02-check-count-the-grains", "source": "figs/M3/m3-02-check-count-the-grains.py", "function": "draw", "labels": ["fig:spo-check-count-the-grains"], "sha256": "3af0e7890a406ac30af3bf494d2752b1d95525cb4f118c888f596dc4394027a6", "kind": "drawing", "alt": "A field with six patches in shades of grey and black borders. Short lines in each patch show the direction of its rows of atoms. Two patches with a common side have lines in the same direction, and all others differ."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-check-count-the-grains", "source": "figs/M3/m3-02-check-count-the-grains.py", "function": "draw", "labels": ["fig:spo-check-count-the-grains"], "sha256": "486c47ab1090c14ed718f0e51b23b2a930b4788902aee346ee52f87afb839d51", "kind": "drawing", "alt": "A field with six patches in shades of grey and black borders. Short lines in each patch show the direction of its rows of atoms. Two patches with a common side have lines in the same direction, and all others differ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

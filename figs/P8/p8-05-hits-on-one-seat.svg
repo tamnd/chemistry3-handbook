@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p8-05-hits-on-one-seat from figs/P8/p8-05-pictures.py, function hits; fig:sts-hits -->
-<metadata id="m3-figure">{"name": "p8-05-hits-on-one-seat", "source": "figs/P8/p8-05-pictures.py", "function": "hits", "labels": ["fig:sts-hits"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "particles", "alt": "Four rows, one for each pressure of nitrogen at 25 degrees Celsius. At 1 bar a seat is hit every 3.5 nanoseconds. At 1 pascal every 0.35 milliseconds. At a thousandth of a pascal every 0.35 seconds. At one ten-millionth of a pascal once in an hour. The picture of the gas gets emptier from row to row."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-hits-on-one-seat", "source": "figs/P8/p8-05-pictures.py", "function": "hits", "labels": ["fig:sts-hits"], "sha256": "974959056018cb95a2c508c016f8db9a62136ac9fed370af9c5385a5068ade92", "kind": "particles", "alt": "Four rows, one for each pressure of nitrogen at 25 degrees Celsius. At 1 bar a seat is hit every 3.5 nanoseconds. At 1 pascal every 0.35 milliseconds. At a thousandth of a pascal every 0.35 seconds. At one ten-millionth of a pascal once in an hour. The picture of the gas gets emptier from row to row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
