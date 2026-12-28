@@ -20,7 +20,7 @@ The third round has the most daughters. Before it more come than go, after it mo
 :::
 
 ::: figure fig:clk-two-steps-numbers {fig=p10-03-two-steps-in-numbers width=1}
-The game for ten rounds, in the mean of many games. The bars are the daughters, with their top in round 3. Mothers, daughters and stable atoms are 60 in each line.
+The game for ten rounds, in the mean of many games. Each strip is one round, and it is 60 atoms long. The middle part, the daughters, is longest in round 3.
 :::
 
 ## Two equations {#sec:clk-two-equations}
