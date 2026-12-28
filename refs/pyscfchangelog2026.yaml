@@ -1,0 +1,12 @@
+key: pyscfchangelog2026
+type: web
+authors: [PySCF Developers]
+title: "PySCF: list of changes and table of functionals"
+publisher: "GitHub, pyscf"
+year: 2026
+url: https://github.com/pyscf/pyscf/blob/master/CHANGELOG
+accessed: 2026-12-28
+open: true
+note: "The list of changes of each version, and the file pyscf/dft/__init__.py with the names of the functionals. Version 2.3.0 of 4 July 2023 has the line on B3LYP."
+uses:
+  Q2/13: "The energy of B3LYP changed with version 2.3.0, and the two forms of the functional."

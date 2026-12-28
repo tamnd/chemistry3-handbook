@@ -1,0 +1,49 @@
+# Q2, chapter 13. Two invented programs give for one crystal E1 = 10 (V - 16)^2 and E2 = k (V - 16 - shift)^2, V in cubic angstrom and E in meV
+# for each atom. Delta is the root of the mean of (E1 - E2)^2 between 15 and 17. The still picture is figs/Q2/q2-13-two-curves-one-number.py.
+inputs:
+  - key: shift
+    label: {en: "Lowest place of curve 2, distance from 16 Å³", vi: "Chỗ thấp nhất của đường 2, cách 16 Å³"}
+    min: -0.4
+    max: 0.4
+    step: 0.05
+    start: 0.2
+  - key: k
+    label: {en: "Bend of curve 2 (curve 1 has 10)", vi: "Độ cong của đường 2 (đường 1 là 10)"}
+    min: 6
+    max: 14
+    step: 1
+    start: 10
+readout:
+  - key: delta
+    label: {en: "Gap Δ, meV", vi: "Khoảng cách Δ, meV"}
+    unit: ""
+    digits: 1
+say:
+  same:
+    en: "The two curves are the same. The gap is zero."
+    vi: "Hai đường trùng nhau. Khoảng cách bằng không."
+  place:
+    en: "Both curves have their lowest place at 16.0, but one is narrower. The gap is not zero."
+    vi: "Cả hai đường có chỗ thấp nhất ở 16,0, nhưng một đường hẹp hơn. Khoảng cách không bằng không."
+  close:
+    en: "Closer than 1 meV. Among the fifteen programs 41 of the 105 pairs are as close as this."
+    vi: "Gần hơn 1 meV. Trong mười lăm chương trình, 41 trên 105 cặp gần nhau như thế."
+  apart:
+    en: "The red area shows where the two curves part."
+    vi: "Vùng đỏ cho thấy hai đường tách nhau ở đâu."
+# The numbers of the checks were computed in Python, as a mean over 20,000 strips and by the formula.
+checks:
+  - in: {shift: 0.2, k: 10}
+    out: {delta: 2.343786110832926, say: apart}
+  - in: {shift: 0, k: 10}
+    out: {delta: 0.0, say: same}
+  - in: {shift: 0, k: 14}
+    out: {delta: 1.7888543819998317, say: place}
+  - in: {shift: 0.05, k: 10}
+    out: {delta: 0.5778912815861936, say: close}
+  - in: {shift: -0.3, k: 8}
+    out: {delta: 2.835207223467096, say: apart}
+  - in: {shift: 0.4, k: 12}
+    out: {delta: 6.1454373318747635, say: apart}
+  - in: {shift: 0.2, k: 7}
+    out: {delta: 1.9828598874689392, say: apart}
