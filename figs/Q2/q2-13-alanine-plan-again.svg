@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.15pt" height="184.95pt" viewBox="0 0 358.15 184.95">
 <!-- figure q2-13-alanine-plan-again from figs/Q2/q2-13-alanine-plan-again.py, function chart; fig:aga-plan-again -->
-<metadata id="m3-figure">{"name": "q2-13-alanine-plan-again", "source": "figs/Q2/q2-13-alanine-plan-again.py", "function": "chart", "labels": ["fig:aga-plan-again"], "sha256": "aea680ebeaeed9c820fdd499737976982fe819fc2dabeb7b381e895bdc5f88ce", "kind": "drawing", "alt": "The plan of Chapter 1 with seven lines and a mark beside each. As planned: question and difference. Changed: the model, now at 298 K as well, and the test, which tests shapes and not energies. Open: the method, whose runs have not ended; the allowed error, not known yet; the end, not reached yet."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-alanine-plan-again", "source": "figs/Q2/q2-13-alanine-plan-again.py", "function": "chart", "labels": ["fig:aga-plan-again"], "sha256": "cba34ff3c4859e9a241d140a10bd8a710ed9bbb4535459657c16e0cde961c7b3", "kind": "drawing", "alt": "The plan of Chapter 1 with seven lines and a mark beside each. As planned: question and difference. Changed: the model, now at 298 K as well, and the test, which tests shapes and not energies. Open: the method, whose runs have not ended; the allowed error, not known yet; the end, not reached yet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

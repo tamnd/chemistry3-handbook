@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-13-summary-folder from figs/Q2/q2-13-summary-folder.py, function chart; fig:aga-summary -->
-<metadata id="m3-figure">{"name": "q2-13-summary-folder", "source": "figs/Q2/q2-13-summary-folder.py", "function": "chart", "labels": ["fig:aga-summary"], "sha256": "85f33059876bd956c3baf5654e860d5279b42179bbaf18a74e26aec887509fd0", "kind": "drawing", "alt": "A folder with six sheets, and beside each the question of a stranger that it answers. First page: what was the question, and what is the answer? Input: what was the program told, with which seed? Versions: which program was it, and which library? Raw output: what did it say, word for word? One command: how does the table come out of it? Sums: is it still the same as on the first day?"}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-summary-folder", "source": "figs/Q2/q2-13-summary-folder.py", "function": "chart", "labels": ["fig:aga-summary"], "sha256": "21f00b7162316c54f6aa1095512c1a8efdc392d905b45d0355f2fcf692e4677a", "kind": "drawing", "alt": "A folder with six sheets, and beside each the question of a stranger that it answers. First page: what was the question, and what is the answer? Input: what was the program told, with which seed? Versions: which program was it, and which library? Raw output: what did it say, word for word? One command: how does the table come out of it? Sums: is it still the same as on the first day?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure q2-13-which-way-to-the-number from figs/Q2/q2-13-which-way-to-the-number.py, function chart; fig:aga-way -->
-<metadata id="m3-figure">{"name": "q2-13-which-way-to-the-number", "source": "figs/Q2/q2-13-which-way-to-the-number.py", "function": "chart", "labels": ["fig:aga-way"], "sha256": "fd1e5f2cf91d952d3caea6abf1cef223f2f216de7bf6c57dc9f64f75c550764c", "kind": "drawing", "alt": "Five sheets in a row, joined by arrows: input, raw output, table, figure, sentence. The arrow from the input to the raw output is thick and marked: hours or days, happens once. The three other arrows are thin and marked: a second each, by a program. A hand with a pencil on the raw output is crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-which-way-to-the-number", "source": "figs/Q2/q2-13-which-way-to-the-number.py", "function": "chart", "labels": ["fig:aga-way"], "sha256": "335aee6434ec26b28fb02e95254ce0432e7658d029aceb583a6731c2fab94480", "kind": "drawing", "alt": "Five sheets in a row, joined by arrows: input, raw output, table, figure, sentence. The arrow from the input to the raw output is thick and marked: hours or days, happens once. The three other arrows are thin and marked: a second each, by a program. A hand with a pencil on the raw output is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

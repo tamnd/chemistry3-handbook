@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.95pt" height="219.67pt" viewBox="0 0 371.95 219.67">
 <!-- figure q2-13-folder-as-a-tree from figs/Q2/q2-13-folder-as-a-tree.py, function chart; fig:aga-tree -->
-<metadata id="m3-figure">{"name": "q2-13-folder-as-a-tree", "source": "figs/Q2/q2-13-folder-as-a-tree.py", "function": "chart", "labels": ["fig:aga-tree"], "sha256": "a9e5347c2342aadd490b8cf7b309ad70185158f8cdd73316fa03054d9f51a156", "kind": "drawing", "alt": "A tree of files. At the top the folder argon-207. Under it first-page.txt and input.txt on white, versions.txt on grey, the folder raw with the three grey files seed-1.txt, seed-2.txt and seed-3.txt, then table.txt and sums.txt on grey. Beside each file stands what it holds."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-folder-as-a-tree", "source": "figs/Q2/q2-13-folder-as-a-tree.py", "function": "chart", "labels": ["fig:aga-tree"], "sha256": "a9c2fc38a2530dff6d1e94a70e2124aa35d78d3f5275ec4d382139e3afaf146b", "kind": "drawing", "alt": "A tree of files. At the top the folder argon-207. Under it first-page.txt and input.txt on white, versions.txt on grey, the folder raw with the three grey files seed-1.txt, seed-2.txt and seed-3.txt, then table.txt and sums.txt on grey. Beside each file stands what it holds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

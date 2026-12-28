@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure q2-13-one-command from figs/Q2/q2-13-one-command.py, function chart; fig:aga-one-command -->
-<metadata id="m3-figure">{"name": "q2-13-one-command", "source": "figs/Q2/q2-13-one-command.py", "function": "chart", "labels": ["fig:aga-one-command"], "sha256": "aecda2b231fa6cb6d300b18e26257c408760896734bd10835cb16aa6036cc309", "kind": "drawing", "alt": "A dashed vertical line divides the page. Left of it an input goes by a thick arrow, marked hours or days, to three raw outputs. Right of it one command, a button with the words make all, leads from the raw outputs to a table, a figure and a line for the text, marked one second."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-one-command", "source": "figs/Q2/q2-13-one-command.py", "function": "chart", "labels": ["fig:aga-one-command"], "sha256": "56847abb8c6a6b8b47aef9b3363af4b2b3833af4e6b2de456b4791a5ddc9ca84", "kind": "drawing", "alt": "A dashed vertical line divides the page. Left of it an input goes by a thick arrow, marked hours or days, to three raw outputs. Right of it one command, a button with the words make all, leads from the raw outputs to a table, a figure and a line for the text, marked one second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

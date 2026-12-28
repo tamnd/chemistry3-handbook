@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-13-opening-fifteen-squares from figs/Q2/q2-13-opening-fifteen-squares.py, function chart; fig:aga-opening -->
-<metadata id="m3-figure">{"name": "q2-13-opening-fifteen-squares", "source": "figs/Q2/q2-13-opening-fifteen-squares.py", "function": "chart", "labels": ["fig:aga-opening"], "sha256": "3cdb12f95ee8bbf2810a659aa0a685a14eee78c965d0200e352d27e54354b7b0", "kind": "drawing", "alt": "A card with the question: how much room does one atom of silver take? Below it fifteen squares in three rows, each with the name of a program: ABINIT, BigDFT, CASTEP, DACAPO, Elk, exciting, FHI-aims, FLEUR, FPLO, GPAW, OpenMX, Quantum ESPRESSO, RSPt, VASP, WIEN2k."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-opening-fifteen-squares", "source": "figs/Q2/q2-13-opening-fifteen-squares.py", "function": "chart", "labels": ["fig:aga-opening"], "sha256": "7c6ea8451da5f0e1b871b80c18af4a5c658d73ee2029ec4484f8a7060b4b55a1", "kind": "drawing", "alt": "A card with the question: how much room does one atom of silver take? Below it fifteen squares in three rows, each with the name of a program: ABINIT, BigDFT, CASTEP, DACAPO, Elk, exciting, FHI-aims, FLEUR, FPLO, GPAW, OpenMX, Quantum ESPRESSO, RSPt, VASP, WIEN2k."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.7pt" height="237.47pt" viewBox="0 0 357.7 237.47">
 <!-- figure q2-13-table-of-pairs from figs/Q2/q2-13-table-of-pairs.py, function chart; fig:aga-pairs -->
-<metadata id="m3-figure">{"name": "q2-13-table-of-pairs", "source": "figs/Q2/q2-13-table-of-pairs.py", "function": "chart", "labels": ["fig:aga-pairs"], "sha256": "25e01d9c87c49eb1aaac2fcd11533bf010e604587d2441afcd63503d919bbfcc", "kind": "graph", "alt": "A triangle of 105 squares, one for each pair of the fifteen programs, with the gap in meV for each atom. Nearly all squares are light, with numbers between 0.2 and 2.4. The squares of the last line, of the program DACAPO, are dark, with numbers from 5.9 to 6.5."}</metadata>
+<metadata id="m3-figure">{"name": "q2-13-table-of-pairs", "source": "figs/Q2/q2-13-table-of-pairs.py", "function": "chart", "labels": ["fig:aga-pairs"], "sha256": "2ce07b18a8ed35e8a0cd4bc17ff565f4aaf16bc72a8bc70e3b95c8ef4d20436a", "kind": "graph", "alt": "A triangle of 105 squares, one for each pair of the fifteen programs, with the gap in meV for each atom. Nearly all squares are light, with numbers between 0.2 and 2.4. The squares of the last line, of the program DACAPO, are dark, with numbers from 5.9 to 6.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

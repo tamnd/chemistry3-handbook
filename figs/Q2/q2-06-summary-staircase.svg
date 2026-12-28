@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure q2-06-summary-staircase from figs/Q2/q2-06-summary-staircase.py, function f; fig:ens-summary -->
-<metadata id="m3-figure">{"name": "q2-06-summary-staircase", "source": "figs/Q2/q2-06-summary-staircase.py", "function": "f", "labels": ["fig:ens-summary"], "sha256": "d8688cbcb800cecff5ada8fabf505fec5128659416c13a662ca6cb60848996a8", "kind": "drawing", "alt": "Stairs from left to right. From E a step goes up by the zero-point energy to E0, a step up by the heat, a step up by RT to H, and a long step down by T times S to G. Under the stairs stands what each step needs: the waves, the waves and the temperature, the temperature, and mass, shape and waves."}</metadata>
+<metadata id="m3-figure">{"name": "q2-06-summary-staircase", "source": "figs/Q2/q2-06-summary-staircase.py", "function": "f", "labels": ["fig:ens-summary"], "sha256": "32d423234790acaf8ca4813cbc89bd145fa37bb6da152e664d206c995ab370a6", "kind": "drawing", "alt": "Stairs from left to right. From E a step goes up by the zero-point energy to E0, a step up by the heat, a step up by RT to H, and a long step down by T times S to G. Under the stairs stands what each step needs: the waves, the waves and the temperature, the temperature, and mass, shape and waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
