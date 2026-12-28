@@ -95,7 +95,7 @@ def relative(c):
         x0 = 0.1 + 6.78 * k
         card(c, x0, 0.08, x0 + 6.45, 7.55)
         words(c, x0 + 3.22, 7.15, bold(head))
-        lattice(c, x0 + 0.87, 3.3, 11, 7, {6, 17, 28} if k == 0 else {6, 17, 28}, step=0.47, guest=0.17 if k == 0 else 0.205)
+        lattice(c, x0 + 0.87, 3.3, 11, 7, {4, 18, 31}, step=0.47, guest=0.17 if k == 0 else 0.205)
         words(c, x0 + 0.3, 2.55, "share that is in the solid", pos="right", color=GREY)
         for j, (name, v, hue) in enumerate(rows):
             y = 1.9 - 0.62 * j
