@@ -9,3 +9,4 @@ open: true
 note: "The rotational constants of the isotopes of carbonyl sulfide with their uncertainties, and the dipole of the lowest state. The year is the year of reading."
 uses:
   P5/03: "The constants of five isotopes, for the two lengths of the bonds, and the dipole for the line in a field."
+  P5/99: "The list of the data at the end of the volume."
