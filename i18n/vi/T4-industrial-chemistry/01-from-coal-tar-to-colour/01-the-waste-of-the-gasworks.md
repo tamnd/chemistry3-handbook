@@ -1,7 +1,7 @@
 ---
 title: Chất thải của nhà máy khí đốt
 source: content/T4-industrial-chemistry/01-from-coal-tar-to-colour/01-the-waste-of-the-gasworks.md
-source_hash: 4846adb2
+source_hash: 1119133a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Năm chất của chương này. Benzene, toluene (toluen), naphthalene và phen
 
 *Không chất nào trong năm chất ấy là thứ để đem ra chơi.* Benzene gây ung thư, trước hết là bệnh bạch cầu, một loại ung thư máu [@ncibenzene2024]. Aniline là chất độc ngấm qua da, và nó làm cho máu không chở được oxygen (oxi) [@wikipediaaniline2026]. Phenol làm bỏng da và cũng ngấm qua da [@wikipediaphenol2026]. Điều đó đúng với chính phân tử, và phân tử ấy đến từ nhựa than hay từ dầu mỏ thì cũng vậy.
 
-Friedlieb Runge đã biết hai chất trong số đó từ lâu trước Perkin. Năm 1834, ông lấy từ nhựa than ra phenol, và một chất khác chuyển sang màu xanh trong một phép thử. Ta gọi nó là aniline [@wikipediaaniline2026]. Từ màu xanh ấy chẳng có gì nảy ra. Rồi năm 1845, August Wilhelm Hofmann tìm thấy benzene trong nhựa than, và năm 1847, học trò ông là Charles Mansfield được cấp bằng sáng chế cho một cách lấy nó ra. Tháng 2 năm 1855, một năm trước cái bình của Perkin, một nồi chưng của Mansfield trào ra và bắt lửa, và ông chết vì các vết bỏng [@gardner1915, page 108; @wikipediamansfield2026]. Chúng tôi nói ra ở đây vì phần lớn các câu chuyện bỏ qua điều ấy. Con đường này đã lấy đi một mạng người trước khi thuốc nhuộm đầu tiên được bán.
+Friedlieb Runge đã biết hai chất trong số đó từ lâu trước Perkin. Năm 1834, ông lấy từ nhựa than ra phenol, và một chất khác chuyển sang màu xanh trong một phép thử. Ta gọi nó là aniline [@wikipediaaniline2026]. Từ màu xanh ấy chẳng có gì nảy ra. Rồi năm 1845, August Wilhelm Hofmann tìm thấy benzene trong nhựa than, và năm 1847, học trò ông là Charles Mansfield được cấp bằng sáng chế cho một cách lấy nó ra. Tháng 2 năm 1855, một năm trước cái bình của Perkin, một nồi chưng của Mansfield trào ra và bắt lửa, và ông chết vì các vết bỏng [@wikipediamansfield2026; @gardner1915, page 108]. Chúng tôi nói ra ở đây vì phần lớn các câu chuyện bỏ qua điều ấy. Con đường này đã lấy đi một mạng người trước khi thuốc nhuộm đầu tiên được bán.
 
 ::: example ex:tar-coal-for-benzene (Cần bao nhiêu than cho một tấn benzene?)
 Năm 1886 ở London, Henry Roscoe đưa ra một cái bảng. Một tấn than, 2240 lb, cho 139,2 lb nhựa than, và từ đó được 1,10 lb benzene [@gardner1915, page 114].
