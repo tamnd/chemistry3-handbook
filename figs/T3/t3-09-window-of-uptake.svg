@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.68pt" height="231.12pt" viewBox="0 0 374.68 231.12">
 <!-- figure t3-09-window-of-uptake from figs/T3/t3-09-window-of-uptake.py, function window; fig:dlt-window-of-uptake -->
-<metadata id="m3-figure">{"name": "t3-09-window-of-uptake", "source": "figs/T3/t3-09-window-of-uptake.py", "function": "window", "labels": ["fig:dlt-window-of-uptake"], "sha256": "a4422c4e602b0c309cbb8b2b89d44e5eb7bb06cf725be7df689ca8e8b62de857", "kind": "graph", "alt": "A graph. The across axis is how fat-loving the molecule is, as log K ow from minus two to six. The up axis is the size of the molecule, from small to about 1200 daltons. A pale rounded window sits in the lower middle: inside it uptake is good. Three regions outside are named: too fond of water on the left, too fond of fat on the right, too large along the top. Three dots sit inside the window and three outside it."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-window-of-uptake", "source": "figs/T3/t3-09-window-of-uptake.py", "function": "window", "labels": ["fig:dlt-window-of-uptake"], "sha256": "0cdc91254247885a9e8121eb81b0797ad6380a025869ee1f010fe0c66dda0d10", "kind": "graph", "alt": "A graph. The across axis is how fat-loving the molecule is, as log K ow from minus two to six. The up axis is the size of the molecule, from small to about 1200 daltons. A pale rounded window sits in the lower middle: inside it uptake is good. Three regions outside are named: too fond of water on the left, too fond of fat on the right, too large along the top. Three dots sit inside the window and three outside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
