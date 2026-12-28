@@ -33,3 +33,4 @@ uses:
   Q1/11: "The ionization energies of hydrogen, lithium and fluorine."
   Q1/13: "The total energies of the atoms from hydrogen to neon as sums of all their ionization energies, and nine first ionization energies, in data/Q1/atoms-hf. Read on 2026-12-23."
   Q1/14: "The three ionization energies of lithium, for a problem."
+  Q2/01: "The total energies of the atoms of hydrogen and oxygen as sums of ionization energies, from data/Q1/atoms-hf."
