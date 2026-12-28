@@ -2720,7 +2720,7 @@
     vi: phản ứng điện vòng
   forms:
     en: [electrocyclic reactions]
-  home: P9/11-rings-from-light
+  home: P9/11-rings-from-light/01-two-strips-of-paper
   prerequisites: [conjugation, orbital]
 - id: photocycloaddition
   term:
@@ -2728,7 +2728,7 @@
     vi: phản ứng cộng vòng quang hoá
   forms:
     en: [photocycloadditions]
-  home: P9/11-rings-from-light
+  home: P9/11-rings-from-light/04-two-and-two
   prerequisites: [orbital, photochemical-reaction]
 - id: excited-oxygen-atom
   term:
