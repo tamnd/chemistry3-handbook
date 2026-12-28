@@ -23,7 +23,7 @@ In salt one Schottky defect is a pair: one empty sodium place and one empty chlo
 Nobody carries an ion through a crystal. An ion beside the surface steps out, the next one steps into the empty place, and the empty place walks inward. Chapter 11 follows this walk.
 
 What does a pair cost? From the conductivity of salt crystals two physicists found 2.12 electronvolts (eV), with an uncertainty of 0.06 [@dreyfus1962]. The electronvolt is a handy unit for a *single* particle. For a *mole* of particles, 1 eV is 96.485 kJ/mol. So the enthalpy of one mole of Schottky pairs in salt is
-$$ \Delta H_\mathrm{S} = 2.12 \times \qty{96.485}{kJ/mol} = \qty{205}{kJ/mol} . $$
+$$ \Delta H_\mathrm{S} = \qty{2.12}{} \times \qty{96.485}{kJ/mol} = \qty{205}{kJ/mol} . $$
 Keep this number. Section 9.3 needs it.
 
 ## One step aside {#sec:vac-frenkel-pair}

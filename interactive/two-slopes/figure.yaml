@@ -1,20 +1,20 @@
 # M2, chapter 9. A model of salt with foreign ions of charge two: pair 2.12 eV and 6.2 k, jump 0.80 eV. The still picture is figs/M2/m2-09-two-slopes.py.
 inputs:
   - key: dirt
-    label: {en: "Foreign ions in a million", vi: "Số ion lạ trong một triệu nút"}
+    label: {en: "Foreign ions in a million", vi: "Số ion lạ trong một triệu chỗ"}
     min: 0
     max: 100
     step: 1
     start: 10
   - key: t
-    label: {en: "Temperature in K", vi: "Nhiệt độ, K"}
+    label: {en: "Temperature in K", vi: "Nhiệt độ (K)"}
     min: 500
     max: 1070
     step: 10
     start: 700
 readout:
   - key: x
-    label: {en: "Empty sodium places in a million", vi: "Số nút natri trống trong một triệu nút"}
+    label: {en: "Empty sodium places in a million", vi: "Số chỗ trống của sodium trong một triệu chỗ"}
     digits: 2
   - key: own
     label: {en: "The same in a pure crystal", vi: "Số đó trong tinh thể tinh khiết"}
@@ -25,7 +25,7 @@ readout:
 say:
   pure:
     en: "A pure crystal has one slope. It pays for its empty places and for each jump."
-    vi: "Tinh thể tinh khiết chỉ có một độ dốc. Nó phải trả cho cả nút trống lẫn mỗi bước nhảy."
+    vi: "Tinh thể tinh khiết chỉ có một độ dốc. Nó phải trả cho các chỗ trống và cho mỗi cú nhảy."
   own:
     en: "Here the crystal's own faults win. The foreign ions change nearly nothing."
     vi: "Ở đây khuyết tật của chính tinh thể thắng. Ion lạ hầu như không làm thay đổi gì."
@@ -34,7 +34,7 @@ say:
     vi: "Bạn đang ở chỗ gãy. Số ion lạ và số khuyết tật của chính tinh thể xấp xỉ nhau."
   dirt:
     en: "Here the foreign ions win. Each of them brings one empty place, at any temperature, and only the jump still costs."
-    vi: "Ở đây ion lạ thắng. Mỗi ion đem theo một nút trống, ở nhiệt độ nào cũng vậy, và chỉ còn bước nhảy là tốn năng lượng."
+    vi: "Ở đây ion lạ thắng. Mỗi ion mang đến một chỗ trống, ở nhiệt độ nào cũng vậy, và chỉ còn cú nhảy là tốn năng lượng."
 # Computed with a second program, figs/M2/_m2_vac.py.
 checks:
   - in: {dirt: 0, t: 1000}

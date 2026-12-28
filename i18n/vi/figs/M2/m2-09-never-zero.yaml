@@ -1,0 +1,7 @@
+"gain : cost = 1.02": "lợi : giá = 1,02"
+"gain : cost = 1.4": "lợi : giá = 1,4"
+"gain : cost = 1.8": "lợi : giá = 1,8"
+"cost": "cái giá"
+"gain": "phần lợi"
+"share of empty places, model for 1000 K": "tỉ lệ chỗ trống, mô hình cho 1000 K"
+"Three small graphs of cost and gain at 1000 K. In the first one the share goes up to 10 in a million, and the two lines lie close together. In the second one it goes up to one in ten million, and at the end the gain is 1.4 times the cost. In the third one it goes up to one in a thousand million, and the gain is 1.8 times the cost.": "Ba đồ thị nhỏ của cái giá và phần lợi ở 1000 K. Ở đồ thị thứ nhất, tỉ lệ lên đến 10 phần triệu, và hai đường nằm sát nhau. Ở đồ thị thứ hai, nó lên đến một phần mười triệu, và ở cuối phần lợi gấp 1,4 lần cái giá. Ở đồ thị thứ ba, nó lên đến một phần tỉ, và phần lợi gấp 1,8 lần cái giá."

@@ -25,7 +25,7 @@ chbFigure("two-slopes", (function () {
       }
       for (k = -10; k <= 0; k += 2) out += seg(X, py(k), X + 330, py(k), k === -10 ? 1 : 0.4) + word(X - 8, py(k) + 4, k === 0 ? "1" : '10<tspan font-size="75%" dy="-5">\u2212' + -k + "</tspan>", "end");
       TS.forEach(function (a) { out += seg(px(a), Y, px(a), Y + 5, 1) + word(px(a), Y + 20, a, "middle"); });
-      out += word(X, 16, vi ? "độ dẫn × T, so với muối tinh khiết ở 1000 K" : "conductivity × T, against pure salt at 1000 K") + word(X + 330, Y + 44, vi ? "nhiệt độ, K" : "temperature in K", "end");
+      out += word(X, 16, vi ? "độ dẫn điện × T, so với muối tinh khiết ở 1000 K" : "conductivity × T, against pure salt at 1000 K") + word(X + 330, Y + 44, vi ? "nhiệt độ (K)" : "temperature in K", "end");
       out += line(0, 'stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4"') + line(d, mix("stroke", "#BE123C") + ' stroke-width="2.6"');
       out += word(px(500) + 10, py(-9.4) + 4, vi ? "tinh khiết" : "pure", "start");
       return out + '<circle cx="' + px(v.t).toFixed(1) + '" cy="' + py(flow(v.t, d)).toFixed(1) + '" r="6" ' + mix("fill", "#B45309") + "/>";
