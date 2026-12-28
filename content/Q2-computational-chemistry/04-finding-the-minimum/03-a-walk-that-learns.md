@@ -22,7 +22,7 @@ The energy of water while one $\ce{O-H}$ bond is pulled, and the parabola that h
 *The two slopes.* They are −0.0641 $E_\mathrm{h}$/bohr at 90 pm and +0.0527 $E_\mathrm{h}$/bohr at 100 pm. One goes down to the right and the other one up. So the bottom lies between them.
 
 *The curvature.* The way is $10/52.918 = 0.1890$ bohr. From @eq:min-two-slopes:
-$$ b = \frac{0.0527 - (-0.0641)}{0.1890} = \qty{0.618}{E_h/bohr^2}. $$
+$$ b = \frac{0.0527 - (-0.0641)}{0.1890} = 0.618\,E_\mathrm{h}/\mathrm{bohr}^2. $$
 
 *The bottom.* The slope at 100 pm has to fall by 0.0527 to become zero. This takes $0.0527/0.618 = 0.0853$ bohr, or 4.5 pm. So the bottom should be at 95.5 pm.
 

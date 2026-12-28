@@ -6,7 +6,7 @@ What does the lamp show? In this section you read the forces in the output of a 
 
 ## One height and nine slopes {#sec:min-lamp}
 
-Take a water molecule in a bad shape. Both bonds are 120 pm long, and the angle is 90°. The Hartree-Fock method with the set cc-pVDZ gives the energy $E = \qty{-75.94305}{E_h}$. That is one height, and by itself it says nothing about the way.
+Take a water molecule in a bad shape. Both bonds are 120 pm long, and the angle is 90°. The Hartree-Fock method with the set cc-pVDZ gives the energy $E = -75.94305\,E_\mathrm{h}$. That is one height, and by itself it says nothing about the way.
 
 Now move one atom a little. The energy changes. If it rises when the atom goes to the right, then left is the good direction. A molecule has three directions for each atom, so there are $3N$ of these slopes for $N$ atoms, and for water there are nine.
 
@@ -54,7 +54,7 @@ The energy of water while one $\ce{O-H}$ bond is pulled. Two points close togeth
 *The way.* One bohr is 52.918 pm. From 98 to 102 pm it is $4/52.918 = 0.07559$ bohr.
 
 *The slope.* The energies differ by 0.003951 $E_\mathrm{h}$, so
-$$ g = \frac{0.003951}{0.07559} = \qty{0.0523}{E_h/bohr}. $$
+$$ g = \frac{0.003951}{0.07559} = 0.0523\,E_\mathrm{h}/\mathrm{bohr}. $$
 
 *Compare.* The program gives 0.0527 for the slope at 100 pm. We are off by one percent, because the curve bends between the two points. With points 0.4 pm apart the error would be a hundred times smaller. But then the two energies differ only in the fourth decimal, and the program must compute them with great care.
 :::

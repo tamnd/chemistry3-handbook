@@ -115,7 +115,7 @@ Near a pass the land has the form $E = -\tfrac12 a x^2 + \tfrac12 b y^2$ with $a
 - *(a)* Compute the step of Newton. Where does it end, whatever the start?
 - *(b)* Repair 1: take the size of each curvature without its sign, so $|b_i|$ in place of $b_i$. What is the new step? Does it go downhill in both directions?
 - *(c)* Repair 2: add the same number $\lambda$ to all curvatures. How large must $\lambda$ be at least so that the step goes downhill?
-- *(d)* What happens to the step of repair 2 when $\lambda$ becomes very large? Which old friend is it then?
+- *(d)* What happens to the step of repair 2 when $\lambda$ becomes a thousand times larger than $a$ and $b$? Which old friend is it then?
 - *(e)* You stand at $x = 0$ exactly. Does any of the two repairs help you?
 :::
 
