@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="133.27pt" viewBox="0 0 302.5 133.27">
 <!-- figure m2-06-check-add-two-terms from figs/M2/m2-06-sums-that-arrive.py, function add; fig:hld-check-add -->
-<metadata id="m3-figure">{"name": "m2-06-check-add-two-terms", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "add", "labels": ["fig:hld-check-add"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "drawing", "alt": "A table with the columns i, j, the sum of squares, and the term. For 1 and 1 the squares give 2 and the term 1.7327. For 1 and 3 and for 3 and 1 they give 10 and 0.0073 each. For 3 and 3 they give 18 and 0.0002. The rows for 1 and 5 and for 5 and 1 have question marks."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-check-add-two-terms", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "add", "labels": ["fig:hld-check-add"], "sha256": "bd0a2157a1288ae19d6711819b11b5ddd7e258d4abe2a5f3acaadfc2ad390601", "kind": "drawing", "alt": "A table with the columns i, j, the sum of squares, and the term. For 1 and 1 the squares give 2 and the term 1.7327. For 1 and 3 and for 3 and 1 they give 10 and 0.0073 each. For 3 and 3 they give 18 and 0.0002. The rows for 1 and 5 and for 5 and 1 have question marks."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

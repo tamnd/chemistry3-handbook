@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="122.75pt" viewBox="0 0 363.25 122.75">
 <!-- figure m2-06-check-which-gains from figs/M2/m2-06-one-number.py, function gains; fig:hld-check-which-gains -->
-<metadata id="m3-figure">{"name": "m2-06-check-which-gains", "source": "figs/M2/m2-06-one-number.py", "function": "gains", "labels": ["fig:hld-check-which-gains"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "drawing", "alt": "Two cards. Type A has six neighbours at the distance r and the constant 1.748. Type B has eight neighbours at a distance that is two percent longer and the constant 1.763. Under the cards stands the question, whose pull is larger."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-check-which-gains", "source": "figs/M2/m2-06-one-number.py", "function": "gains", "labels": ["fig:hld-check-which-gains"], "sha256": "700242ac6a5dea71f10f5d35d3f122a52ad650ef85a240d050522dd5756daa81", "kind": "drawing", "alt": "Two cards. Type A has six neighbours at the distance r and the constant 1.748. Type B has eight neighbours at a distance that is two percent longer and the constant 1.763. Under the cards stands the question, whose pull is larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

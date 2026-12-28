@@ -31,5 +31,5 @@ Cú gõ không tách hạt muối ra thành các ion. Nó tạo ra hai mặt. V�
 ::: misconception mis:hld-four-times (Điện tích gấp bốn, cái gì cũng gấp bốn)
 Các điện tích trong $\ce{MgO}$ làm mỗi lực hút mạnh gấp bốn lần trong $\ce{NaCl}$. Vậy magnesium oxide có khó tan gấp bốn không?
 
-Không có quy tắc nào như thế. Lực hút gấp 5,4 lần của muối (@sec:hld-magnesia), vì khoảng cách cũng có tiếng nói. Giá của một lần tách thì gấp 4,6 lần. Nhưng khi hoà tan, bạn phải so với phần mà các ion được lợi ở trong nước, và ở đó điện tích gấp đôi cũng có vai trò. Kết quả là một hiệu nhỏ của hai số lớn (@sec:cyc-into-water), và không hệ số nào còn nguyên vẹn sau phép trừ ấy.
+Không có quy tắc nào như thế. Lực hút gấp 5,4 lần của muối (@sec:hld-magnesia), vì khoảng cách cũng góp phần. Giá của một lần tách thì gấp 4,6 lần. Nhưng khi hoà tan, bạn phải so với phần mà các ion được lợi ở trong nước, và ở đó điện tích gấp đôi cũng có vai trò. Kết quả là một hiệu nhỏ của hai số lớn (@sec:cyc-into-water), và không hệ số nào còn nguyên vẹn sau phép trừ ấy.
 :::

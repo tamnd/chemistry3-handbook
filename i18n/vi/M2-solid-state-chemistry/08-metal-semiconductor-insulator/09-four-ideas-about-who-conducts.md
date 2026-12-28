@@ -33,5 +33,5 @@ Than chì đen và dẫn điện. Vậy một chất rắn đen có phải là c
 ::: misconception mis:mse-hole-is-particle (Lỗ trống là một hạt dương)
 Nó có điện tích, nó dời đi, nó có tên. Vậy bạn có lấy được một lỗ trống ra khỏi tinh thể rồi bỏ vào cốc không?
 
-Không được, cũng như bạn không mang được chiếc ghế trống ra khỏi hàng ghế bằng cách bê khoảng trống trên ghế đi. Chỉ có các electron chuyển động, và chúng đi về phía ngược lại (@sec:mse-pairs). Lỗ trống là một cách *đếm*: theo dõi một chỗ trống dễ hơn theo dõi mọi electron quanh nó. Chừng nào bạn còn ở trong tinh thể thì đó là một cách đếm hoàn hảo. Và nó không phải là hạt nhân của một nguyên tử, cũng không phải là một nguyên tử bị thiếu. Một chỗ không có nguyên tử là chuyện của Chương 9.
+Không được, cũng như bạn không mang được một chỗ trống ra khỏi rạp chiếu phim. Chỉ có các electron chuyển động, và chúng đi về phía ngược lại (@sec:mse-pairs). Lỗ trống là một cách *đếm*: theo dõi một chỗ trống dễ hơn theo dõi mọi electron quanh nó. Chừng nào bạn còn ở trong tinh thể thì đó là một cách đếm hoàn hảo. Và nó không phải là hạt nhân của một nguyên tử, cũng không phải là một nguyên tử bị thiếu. Một chỗ không có nguyên tử là chuyện của Chương 9.
 :::

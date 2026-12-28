@@ -11,7 +11,7 @@ The chapter on one page: filling, warmth, colour, foreign atoms, and a place whe
 :::
 
 - *Full is silent.* A current needs free seats close above the highest electrons. A band that is partly full gives a metal, and so do two bands that overlap, as in magnesium.
-- *Three bands with names.* Below the gap the valence band, above it the conduction band (@def:mse-valence-band, @def:mse-conduction-band). With a gap that warmth can cross now and then, the solid is a semiconductor (@def:mse-semiconductor).
+- *Bands with names.* Below the gap the valence band, above it the conduction band (@def:mse-valence-band, @def:mse-conduction-band). With a gap that warmth can cross now and then, the solid is a semiconductor (@def:mse-semiconductor).
 - *Pairs.* Warmth makes an electron and an electron hole at once, so the number goes as $\mathrm{e}^{-E_\mathrm{g}/2k_\mathrm{B}T}$ (@eq:mse-carriers). Ten degrees double it in silicon.
 - *Metal and semiconductor go in opposite directions.* The metal has a fixed number of carriers with a shorter path. The semiconductor gets more carriers.
 - *Edge.* $\lambda_\mathrm{edge} = 1240/E_\mathrm{g}$ (@eq:mse-edge). From white over yellow, orange and red to black, and never blue.

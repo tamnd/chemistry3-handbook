@@ -23,7 +23,7 @@ assert round(1e3 * GRAIN, 2) == 1.06 and round(1e12 * NEAR, 1) == 255.6 and roun
 
 
 @figure("m2-07-opening-grain-of-copper", size=(FULL, 2.4), kind="drawing",
-        alt="Three pictures with lines of a lens between them. Left: a grain of copper with an edge of about one millimetre, on a finger. Middle: a row of five "
+        alt="Three pictures with lines of a lens between them. Left: a grain of copper with an edge of about one millimetre. Middle: a row of five "
             "atoms of copper, 256 pm from one to the next. Right: a ladder of levels between two dashed lines, and the rungs stand so close that they run together.")
 def opening(c):
     page(c, FULL, 2.4)

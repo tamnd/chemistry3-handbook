@@ -10,7 +10,7 @@ Nếu mua đường ăn mà cứ một triệu hạt có một hạt muối, b�
 
 ## Thừa một, thiếu một {#sec:mse-one-more}
 
-Silicon có bốn electron ngoài, và cả bốn ngồi trong các liên kết. Bây giờ hãy để một nguyên tử silicon được thay bằng phosphorus, hàng xóm của nó trong bảng tuần hoàn (@fig:mse-phosphorus). Phosphorus mang đến *năm* electron. Bốn trong số đó đi vào bốn liên kết, như trước. Electron thứ năm làm gì? Trong vùng đầy không có chỗ cho nó.
+Silicon có bốn electron ngoài, và cả bốn nằm trong các liên kết. Bây giờ hãy để một nguyên tử silicon được thay bằng phosphorus, hàng xóm của nó trong bảng tuần hoàn (@fig:mse-phosphorus). Phosphorus mang đến *năm* electron. Bốn trong số đó đi vào bốn liên kết, như trước. Electron thứ năm làm gì? Trong vùng đầy không có chỗ cho nó.
 
 ::: figure fig:mse-phosphorus {fig=m2-08-phosphorus-and-boron width=1}
 Các liên kết quanh một nguyên tử lạ trong silicon, vẽ trải phẳng. Phosphorus có thừa một electron so với số mà các liên kết nhận được. Boron (bo) thiếu một.

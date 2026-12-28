@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.03pt" height="202.07pt" viewBox="0 0 297.03 202.07">
 <!-- figure m2-06-three-terms from figs/M2/m2-06-sums-that-arrive.py, function fast; fig:hld-three-terms -->
-<metadata id="m3-figure">{"name": "m2-06-three-terms", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "fast", "labels": ["fig:hld-three-terms"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "graph", "alt": "The error of the sum against the number of different terms, on a log scale. Neutral cubes fall slowly, from 0.3 with 3 terms to about one in ten thousand with 160 terms. The fast sum falls to two in ten thousand with three terms and to one in a million with five."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-three-terms", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "fast", "labels": ["fig:hld-three-terms"], "sha256": "bd0a2157a1288ae19d6711819b11b5ddd7e258d4abe2a5f3acaadfc2ad390601", "kind": "graph", "alt": "The error of the sum against the number of different terms, on a log scale. Neutral cubes fall slowly, from 0.3 with 3 terms to about one in a hundred thousand with 160 terms. The fast sum falls to four in a hundred thousand with three terms and to one in ten million with five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

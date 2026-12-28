@@ -1,5 +1,5 @@
 ---
-title: Chỗ những ion kết thúc
+title: Khi hình ảnh những ion không còn đúng
 source: content/M2-solid-state-chemistry/06-what-holds-salt-together/06-where-ions-end.md
 source_hash: 60398823
 translator: agent:vi-2026-12
