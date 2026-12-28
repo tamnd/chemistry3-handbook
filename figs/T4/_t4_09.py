@@ -11,7 +11,8 @@ from _t4 import *
 from _t4 import __all__ as _all
 from _t4_numbers import GAS, R, constant, ethane, molar, standard, turning
 
-from chb.figlib import FULL, figure
+from chb.figlib import FULL, figure, molecules
+from chb.figlib import physics as ph
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 FEED, GOOD, SOOT, STEAM = "#465B73", "#0F6868", "#3F3F46", "#2F6FB0"        # ethane, ethene, soot, steam
@@ -70,5 +71,49 @@ CYCLOHEXANE = {"ethene": (23.2, 29.3), "propene": (4.0, 4.6), "methane": (1.7, 2
 BOIL = {"hydrogen": -253.0, "methane": -161.5, "ethene": -103.7, "ethane": -88.6, "propene": -47.6, "propane": -42.1, "butane": -0.5}
 BTU = 2.326e-3                                                          # GJ/t for one Btu/lb
 
-__all__ = [*_all, "A1", "BOIL", "BTU", "CYCLOHEXANE", "E1", "FEED", "FULL", "GAS", "GOOD", "HEPTANE", "R", "ROOT", "SOOT", "STEAM", "YIELDS", "constant", "ethane", "figure",
-           "half", "math", "molar", "rate", "run", "soot_rate", "standard", "turning"]
+
+# ---------------------------------------------------------------------------------------------- small tools
+def step(name):
+    """A mechanism of the project."""
+    return molecules.mechanism(f"mechanisms/{name}.yaml")
+
+
+def graph(c, where, xr, yr, xt, yt, xname="", yname="", over=0.18, low=0.78, high=0.42, **kw):
+    """A frame with its axes. The name of the upright axis stands over it, the other one under the middle of the graph."""
+    f = ph.Frame(c, xr, yr, box=where)
+    f.axes("", "", xticks=xt, yticks=yt, over=over, **kw)
+    if xname:
+        words(c, (where[0] + where[2]) / 2, where[1] - low, xname)
+    if yname:
+        words(c, where[0] - 0.35, where[3] + high, yname, pos="right")
+    return f
+
+
+def bead(c, x, y, r, colour, k=0.35):
+    c.circle((x, y), r, n=36, fill=tint(colour, k), color=colour, width=0.8, layer=MARK)
+
+
+def small(c, x, y, what, r=0.13, turn=0.0):
+    """A molecule as beads without a scale: ethane is a pair with one line, ethene a green pair with two lines, hydrogen a small white pair,
+    steam a blue bead, soot a dark heap."""
+    u, v = math.cos(math.radians(turn)), math.sin(math.radians(turn))
+    if what in ("ethane", "ethene"):
+        ink, d = (FEED, 1.35 * r) if what == "ethane" else (GOOD, 1.35 * r)
+        for s in ((0,) if what == "ethane" else (-0.35 * r, 0.35 * r)):
+            c.segment((x - d * u - s * v, y - d * v + s * u), (x + d * u - s * v, y + d * v + s * u), color=ink, width=1.4)
+        for s in (-1, 1):
+            bead(c, x + s * d * u, y + s * d * v, r, ink)
+    elif what == "hydrogen":
+        for s in (-1, 1):
+            c.circle((x + 0.5 * r * s * u, y + 0.5 * r * s * v), 0.52 * r, n=24, fill="#FFFFFF", color="ink", width=0.8, layer=MARK)
+    elif what == "steam":
+        bead(c, x, y, 0.8 * r, STEAM, 0.7)
+    elif what == "soot":
+        for a, b in ((-1, 0), (0, 0), (1, 0), (-0.5, 0.85), (0.5, 0.85), (0, 1.7)):
+            c.circle((x + a * r, y + b * r), 0.58 * r, n=24, fill=SOOT, color=SOOT, width=0.5, layer=MARK)
+    else:
+        raise ValueError(what)
+
+
+__all__ = [*_all, "A1", "BOIL", "BTU", "CYCLOHEXANE", "E1", "FEED", "FULL", "GAS", "GOOD", "HEPTANE", "R", "ROOT", "SOOT", "STEAM", "YIELDS", "constant", "ethane", "figure", "bead", "graph",
+           "half", "math", "molar", "molecules", "rate", "run", "small", "soot_rate", "standard", "step", "turning"]
