@@ -1,0 +1,48 @@
+# P9, chapter 3. The area under the way in of the green protein EGFP (data/P9/glowing-spectra, 55,900 L/(mol cm) at the top) from an edge that you
+# choose to the red end, and the rate constant from eq:glo-strong-is-quick with n = 1.33 and the mean 6.798e12 cm⁻³ of its glow.
+# The still picture is p9-03-area-under-a-band in figs/P9/p9-03-curves.py.
+inputs:
+  - key: edge
+    label: {en: "Blue edge of the area", vi: "Mép phía lam của diện tích"}
+    unit: "nm"
+    min: 320
+    max: 480
+    step: 2
+    start: 350
+readout:
+  - key: area
+    label: {en: "Area", vi: "Diện tích"}
+    unit: "L/(mol cm)"
+    digits: 0
+  - key: rate
+    label: {en: "Rate constant of the glow", vi: "Hằng số tốc độ phát quang"}
+    unit: "10⁸ s⁻¹"
+    digits: 2
+  - key: wait
+    label: {en: "Natural lifetime", vi: "Thời gian sống tự nhiên"}
+    unit: "ns"
+    digits: 2
+say:
+  far:
+    en: "The flat part on the right may belong partly to other states of the protein. The clock gave 2.31, and the area gives more."
+    vi: "Phần thoải bên phải có thể có một phần thuộc về các trạng thái khác của protein. Đồng hồ cho 2,31, còn diện tích cho nhiều hơn."
+  close:
+    en: "Here the area gives nearly the same as yield and lifetime, 2.31. But nothing on the curve tells you that this edge is the right one."
+    vi: "Ở đây diện tích cho kết quả gần bằng cách tính từ hiệu suất và thời gian sống, 2,31. Nhưng trên đường cong không có gì cho biết đây là mép đúng."
+  cut:
+    en: "Now the edge cuts into the band itself, and the rate constant is too small."
+    vi: "Giờ mép đã cắt vào chính dải hấp thụ, và hằng số tốc độ quá nhỏ."
+# The checks: a sum of trapezia in Python, from the same heights.
+checks:
+  - in: {edge: 320}
+    out: {area: 8064.71837786, rate: 2.79296913432, wait: 3.58041908774, say: far}
+  - in: {edge: 350}
+    out: {area: 7888.88823274, rate: 2.7320757286, wait: 3.66022065029, say: far}
+  - in: {edge: 380}
+    out: {area: 7509.77466772, rate: 2.60078131312, wait: 3.84499840474, say: close}
+  - in: {edge: 420}
+    out: {area: 6592.57571886, rate: 2.28313744334, wait: 4.37993780409, say: close}
+  - in: {edge: 440}
+    out: {area: 5948.39142673, rate: 2.06004386952, wait: 4.85426555616, say: close}
+  - in: {edge: 480}
+    out: {area: 2916.13679297, rate: 1.00991499921, wait: 9.90182342849, say: cut}
