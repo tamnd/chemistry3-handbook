@@ -2,7 +2,7 @@
 """Yields of whole acetyl radicals from acetone against helium at eleven wavelengths, from an open archive (Link and co-workers, 2025).
 
 usage:
-  python3 -I fetch.py                  fit the lines again from extract/points.csv and compare with extract/lines.csv
+  python3 -I fetch.py --check          fit the lines again from extract/points.csv and compare with extract/lines.csv; no network
   python3 -I fetch.py --check FILE     read the sheet from the archive (the zip file) and compare both files with it
   python3 -I fetch.py --write FILE     the same, and write the files of extract/
   python3 -I fetch.py --download FILE  get the archive (790 kB) from Zenodo, after a look at its robots.txt
@@ -90,11 +90,13 @@ def table(head, rows):
 
 def main():
     kind = next((a for a in ("--download", "--write", "--check") if a in sys.argv), "")
-    path = sys.argv[-1] if kind else ""
+    path = sys.argv[-1] if kind and sys.argv[-1] != kind else ""
+    if kind in ("--download", "--write") and not path:
+        sys.exit("name the zip file")
     if kind == "--download":
         return download(path)
     old = os.path.join(HERE, "extract", "points.csv")
-    if kind:
+    if path:
         rows = points(path)
     else:
         with open(old, encoding="utf-8") as f:
