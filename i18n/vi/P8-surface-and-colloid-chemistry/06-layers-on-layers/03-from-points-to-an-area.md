@@ -1,7 +1,7 @@
 ---
 title: Từ các điểm đến một diện tích
 source: content/P8-surface-and-colloid-chemistry/06-layers-on-layers/03-from-points-to-an-area.md
-source_hash: 07ed8633
+source_hash: bbdc51c9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ Làm sao một gam lại có nhiều nền đến thế? Hạt của nó phải 
 *Câu hỏi.* Những quả cầu silica có khối lượng riêng $\rho = 2{,}2\ \mathrm{g/cm^3}$ và không có lỗ. Chúng rộng bao nhiêu nếu một gam có 217 m²?
 
 *Tính.* Một quả cầu có bề rộng $d$ thì có diện tích $\pi d^2$ và khối lượng $\rho\,\pi d^3/6$. Vậy
-$$ A_\mathrm{s} = \frac{6}{\rho\,d}, \qquad d = \frac{6}{\rho A_\mathrm{s}} = \frac{6}{2.2\times10^{6}\ \mathrm{g/m^3}\times 217\ \mathrm{m^2/g}} = 1.3\times10^{-8}\ \mathrm{m}. $$
+$$ A_\mathrm{s} = \frac{6}{\rho\,d}, \qquad d = \frac{6}{\rho A_\mathrm{s}} = \frac{6}{\qty{2.2}{}\times10^{6}\ \mathrm{g/m^3}\times 217\ \mathrm{m^2/g}} = \qty{1.3}{}\times10^{-8}\ \mathrm{m}. $$
 
 *Ý nghĩa.* 13 nm. Những quả cầu cỡ này có thể cho diện tích ấy. Cũng có thể các hạt lớn hơn nhiều và đầy lỗ. Diện tích không nói được là trường hợp nào. Đoạn cuối của đường cong trong @fig:bet-silica-points biết nhiều hơn, và Chương 7 sẽ đọc nó.
 :::
