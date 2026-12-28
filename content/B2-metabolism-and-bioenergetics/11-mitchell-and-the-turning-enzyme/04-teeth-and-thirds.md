@@ -113,7 +113,7 @@ In a world in which X exists, this was right. A molecule hands over a phosphate,
 
 So what is the true number? *About 30, and it is not fixed.* It depends on the way of the outer trays, on what the cell uses the crowd for besides ATP, and on how much leaks. Be careful with everybody who tells you this number with a decimal and without a range. That includes us.
 
-How good is the machine, then? Glucose burns with a Gibbs energy of 2883 kJ/mol. Thirty-two ATP at 50 kJ/mol hold 1600 kJ/mol, and that is 56 percent. The rest is heat. Do not put too much into this number. The 2883 are a standard value, and the 50 belong to a cell.
+How good is the machine, then? Glucose burns with a Gibbs energy of 2883 kJ/mol. Thirty-two ATP at 50 kJ/mol hold 1600 kJ/mol, and that is 56 percent. The rest is lost for work. How much *heat* leaves is another question, and it comes back in @mis:mtc-makes-energy. Do not put too much into the 56. The 2883 are a standard value, and the 50 belong to a cell.
 
 ::: check chk:mtc-ledger
 @fig:mtc-check-ledger has the ledger of *one pyruvate* that burns to $\ce{CO2}$ inside a mitochondrion, with three empty places. Take eight teeth.

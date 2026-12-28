@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e3-02-three-views-starch from figs/E3/e3-02-scenes.py, function views; fig:sta-three-views -->
-<metadata id="m3-figure">{"name": "e3-02-three-views-starch", "source": "figs/E3/e3-02-scenes.py", "function": "views", "labels": ["fig:sta-three-views"], "sha256": "80175cc7a2a53db053145756b96e5144d53224fe15ee2b58e99af5321dc1b2da", "kind": "three-views", "alt": "Three fields. Left, what you see: a spoon in a pot of thick paste. Middle, what the particles do: a wide pale grain with loose chains round it and drops of water inside. Right, what you write: a curve of the swollen grains in percent against the temperature, with a steep rise near 62 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-three-views-starch", "source": "figs/E3/e3-02-scenes.py", "function": "views", "labels": ["fig:sta-three-views"], "sha256": "029378b395aa80c29737e4bc10855080fb89b89045d9d8a157770e3a5462f27c", "kind": "three-views", "alt": "Three fields. Left, what you see: a spoon in a pot of thick paste. Middle, what the particles do: a wide pale grain with loose chains round it and drops of water inside. Right, what you write: a curve of the swollen grains in percent against the temperature, with a steep rise near 62 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

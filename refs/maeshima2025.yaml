@@ -1,0 +1,14 @@
+key: maeshima2025
+type: article
+authors: ["Kazuhiro Maeshima"]
+title: "The shifting paradigm of chromatin structure: from the 30-nm chromatin fiber to liquid-like organization"
+journal: "Proceedings of the Japan Academy, Series B"
+volume: "101"
+issue: "6"
+year: 2025
+pages: "339-356"
+doi: 10.2183/pjab.101.020
+open: true
+note: "Read in parts: the introduction, the part on the 30 nm fibre, the part on domains and loops, and the closing part."
+uses:
+  B3/03: "200 pairs for a bead, a fibre of 30 nm that most cells do not have, and the way that beads move."

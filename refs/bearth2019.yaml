@@ -1,0 +1,13 @@
+key: bearth2019
+type: article
+authors: [Angela Bearth, Rita Saleh, Michael Siegrist]
+title: "Lay-people's knowledge about toxicology and its principles in eight European countries"
+journal: Food and Chemical Toxicology
+volume: 131
+year: 2019
+pages: "110560"
+doi: 10.1016/j.fct.2019.06.007
+open: false
+note: "A survey of 5631 people in eight European countries. Large gaps in the knowledge of the principles of toxicology, and a lack of knowledge goes together with more fear of chemicals. Only the abstract was read, at Europe PMC."
+uses:
+  T3/02: "Many people do not know the principles of toxicology, above all that the dose decides, and that natural and synthetic substances can be compared."

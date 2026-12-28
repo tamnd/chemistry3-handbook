@@ -1,0 +1,14 @@
+key: kriegel2018
+type: article
+authors: ["Franziska Kriegel", "Christian Matek", "Tomáš Dršata", "Klara Kulenkampff", "Sophie Tschirpke", "Martin Zacharias", "Filip Lankaš", "Jan Lipfert"]
+title: "The temperature dependence of the helical twist of DNA"
+journal: "Nucleic Acids Research"
+volume: "46"
+issue: "15"
+year: 2018
+pages: "7998-8009"
+doi: 10.1093/nar/gky599
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "DNA untwists by 11 degrees for each thousand pairs and each degree of warming."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure b1-14-down-and-up from figs/B1/b1-14-map.py, function both; fig:nrg-down-up -->
-<metadata id="m3-figure">{"name": "b1-14-down-and-up", "source": "figs/B1/b1-14-map.py", "function": "both", "labels": ["fig:nrg-down-up"], "sha256": "493c964ccf9d862b5d61210db06eaa1f6108412163ff7bb35fa802c384b09923", "kind": "map", "sidecar": "05b036c61acea206e3523156b67cf74efefa83d46ddbe7bfcda440e8c5ca3179", "alt": "Left: starch, fat and protein, with arrows that run together to a box in the middle. Right: arrows run apart from the box to amino acids, fats, sugar chains and bases. In the box stand five small molecules: glucose phosphate, pyruvate, acetyl-CoA, ketoglutarate and oxaloacetate."}</metadata>
+<metadata id="m3-figure">{"name": "b1-14-down-and-up", "source": "figs/B1/b1-14-map.py", "function": "both", "labels": ["fig:nrg-down-up"], "sha256": "493c964ccf9d862b5d61210db06eaa1f6108412163ff7bb35fa802c384b09923", "kind": "map", "sidecar": "2228011635ac41376741d06259461ea40321011646b47d2d0fd13110e7371b28", "alt": "Left: starch, fat and protein, with arrows that run together to a box in the middle. Right: arrows run apart from the box to amino acids, fats, sugar chains and bases. In the box stand five small molecules: glucose phosphate, pyruvate, acetyl-CoA, ketoglutarate and oxaloacetate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

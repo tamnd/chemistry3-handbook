@@ -3,14 +3,14 @@
 # The still picture is figs/E2/e2-04-layer.py (slide).
 inputs:
   - key: high
-    label: {en: "Height of the sun over the horizon", vi: "Độ cao của mặt trời so với chân trời"}
+    label: {en: "Height of the sun over the horizon", vi: "Độ cao của Mặt Trời trên chân trời"}
     unit: "°"
     min: 15
     max: 90
     step: 5
     start: 30
   - key: twice
-    label: {en: "Hard light: 0 as today, +1 twice as much, -1 half as much", vi: "Ánh sáng cứng: 0 như hôm nay, +1 gấp đôi, -1 một nửa"}
+    label: {en: "Hard light: 0 as today, +1 twice as much, -1 half as much", vi: "Ánh sáng gắt: 0 như hôm nay, +1 gấp đôi, -1 một nửa"}
     min: -2
     max: 2
     step: 1
@@ -31,16 +31,16 @@ readout:
 say:
   today:
     en: "The sun is overhead and shines as today. Now change one thing only."
-    vi: "Mặt trời ở trên đỉnh đầu và chiếu như hôm nay. Bây giờ hãy chỉ đổi một thứ."
+    vi: "Mặt Trời ở trên đỉnh đầu và chiếu như hôm nay. Bây giờ hãy chỉ đổi một thứ."
   low:
     en: "The light goes a longer way through the air. The hill is smaller and higher up."
     vi: "Ánh sáng đi qua không khí trên một đường dài hơn. Ngọn đồi nhỏ hơn và ở cao hơn."
   more:
     en: "More hard light makes more ozone, and the hill goes up. But four times the light gives only about one fifth more ozone."
-    vi: "Nhiều ánh sáng cứng hơn tạo ra nhiều ozone hơn, và ngọn đồi lên cao hơn. Nhưng ánh sáng gấp bốn chỉ cho thêm khoảng một phần năm ozone."
+    vi: "Nhiều ánh sáng gắt hơn tạo ra nhiều ozone hơn, và ngọn đồi lên cao hơn. Nhưng ánh sáng gấp bốn chỉ cho thêm khoảng một phần năm ozone."
   less:
     en: "Less hard light makes less ozone, and the hill comes down. The ozone falls much less than the light."
-    vi: "Ít ánh sáng cứng hơn tạo ra ít ozone hơn, và ngọn đồi xuống thấp hơn. Ozone giảm ít hơn nhiều so với ánh sáng."
+    vi: "Ít ánh sáng gắt hơn tạo ra ít ozone hơn, và ngọn đồi xuống thấp hơn. Ozone giảm ít hơn nhiều so với ánh sáng."
   both:
     en: "Two things are changed now. Which of them moved the hill more? Set one back and look."
     vi: "Bây giờ có hai thứ đã đổi. Thứ nào làm ngọn đồi dịch nhiều hơn? Hãy trả một thứ về như cũ và xem."

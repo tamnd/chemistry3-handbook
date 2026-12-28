@@ -1,0 +1,14 @@
+key: norton1989
+type: article
+authors: ["Vicki G. Norton", "Brian S. Imai", "Peter Yau", "E. Morton Bradbury"]
+title: "Histone acetylation reduces nucleosome core particle linking number change"
+journal: "Cell"
+volume: "57"
+issue: "3"
+year: 1989
+pages: "449-457"
+doi: 10.1016/0092-8674(89)90920-3
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "A bead takes up about one turn, and fewer when its tails carry acetyl groups."

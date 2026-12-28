@@ -35,13 +35,13 @@ $$ m_\text{liquid} = \frac{1.86 \times 0.0584}{12} = 0.0091\ \text{kg} = 9.1\ \t
 *What this means:* 53 g of the 62 g are ice, and one seventh is not. The 9 g of water hold 20 g of sugar. This is a syrup with 69 percent of sugar, thicker than the jam. The crystals of ice swim in it, and so the spoon goes in.
 :::
 
-@fig:jam-liquid-left shows the whole curve. Look where it falls fast: just below the first ice. Between −2 and −6 °C two thirds of the water freeze. From −12 to −18 °C only 3 g more do. So a freezer that is a little too warm makes much liquid, and one that is a little too cold makes hardly any more ice.
+@fig:jam-liquid-left shows the whole curve. Look where it falls fast: just below the first ice. Between −2 and −6 °C two thirds of the water that is still liquid freeze. From −12 to −18 °C only 3 g more do. So a freezer that is a little too warm makes much liquid, and one that is a little too cold makes hardly any more ice.
 
 ::: figure fig:jam-liquid-left {fig=e3-01-liquid-left width=1 interactive=liquid-that-is-left}
 Liquid water in a mixture of 20 g of sucrose and 62 g of water. Computed with @eq:jam-liquid.
 :::
 
-*How far may you trust the 9.1 g?* The law with 1.86 is for thin solutions, and a syrup with 69 percent is not thin. You have a second way to test it. At −12 °C ice has a lower vapour pressure than liquid water of the same temperature. The quotient is about 0.89. The syrup is in balance with this ice, so its water activity must be 0.89, too. Put 0.89 into the equation of Norrish and ask how much water goes with 20 g of sucrose. You get about 12 g. The two ways differ by a third, because sugar holds water and the simple law does not know it. People who make frozen desserts correct the simple law for just this reason [@wang2025frozen]. So say "about 10 g", and not "9.1 g".
+*How far may you trust the 9.1 g?* The law with 1.86 is for thin solutions, and a syrup with 69 percent is not thin. You have a second way to test it. At −12 °C ice has a lower vapour pressure than liquid water of the same temperature. The quotient is about 0.89. The syrup is in balance with this ice, so its water activity must be 0.89, too. Put 0.89 into the equation of Norrish and ask how much water goes with 20 g of sucrose. You get about 13 g. The two ways differ by nearly 4 g, because sugar holds water and the simple law does not know it. People who make frozen desserts correct the simple law for just this reason [@wang2025frozen]. So say "between 9 and 13 g", and not "9.1 g".
 
 ::: check chk:jam-freezer
 @fig:jam-check-freezer shows the grams of *ice* for the same mixture.

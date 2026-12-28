@@ -14,6 +14,8 @@ The two roads as rows of boxes. No name stands on a box, because the account doe
 
 What is real here, and what is ours? Real are the formulas of the product and of the reagents, the number of steps, and the year. The agency that gave a prize for the newer road tells them [@epaaward1997]. All the rest is *our round numbers*: the yield, the solvent, the heat and the factors. We know no open report with the weighed numbers of the two plants. So the table shows you a *method*. It does not judge two factories.
 
+In one row our table is unfair to the newer road, and you must know it. The same page of the agency, in the words of the firm, says that the catalyst of that road is its solvent too, that more than 99.9 percent of it comes back, and that no other solvent is needed. We give both roads the same share, 80 percent, so that you can see what this share does. With the number of the firm, the row of the solvent would nearly be empty on the newer road.
+
 The unit is one kilogram of the medicine. The line goes round the reagents, the solvent that is lost, and the heat. Outside stay the water, the packing, the way to the pharmacy, the machines and the metal of the catalysts.
 
 If you want to do the page first, stop here and do not turn it. The answers stand behind the lab.
@@ -133,7 +135,7 @@ Here is what the table allows:
 
 > With this line, this unit and these numbers, the road of 1992 needs less than the older road, and the number that could change this is the share of the solvent that comes back.
 
-And here is a sentence that it does *not* allow: "The road of 1992 is greener in the world." For this one would have to weigh the solvent, the heat and the yield in both plants, and we have none of these numbers. One would also have to look at the columns that are not in our table, such as water, poison and the metals.
+And here is a sentence that it does *not* allow: "The road of 1992 is greener in the world." For this one would have to weigh the solvent, the heat and the yield in both plants. We have none of these numbers, only the word of the firm that nearly all of its solvent comes back, and that speaks for the newer road. One would also have to look at the columns that are not in our table, such as water, poison and the metals.
 
 Is the first sentence weaker? It is longer, and no poster would print it. But it is true, and it tells the next person where to look. That is more than the second sentence does.
 

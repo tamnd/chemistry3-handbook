@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-03-opening-two-gases from figs/E2/e2-03-weight.py, function opening; fig:atm-opening -->
-<metadata id="m3-figure">{"name": "e2-03-opening-two-gases", "source": "figs/E2/e2-03-weight.py", "function": "opening", "labels": ["fig:atm-opening"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "story", "sidecar": "7585ef42abb4046ddd10b13cdf334502cc6bd39c8189575b56492421bf098406", "alt": "A kitchen. At the left a stove with a pot over a small blue flame. In the air of the room fly many molecules of oxygen and three of methane. A card asks: methane and two oxygen could become carbon dioxide and two water. Why are they still here?"}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-opening-two-gases", "source": "figs/E2/e2-03-weight.py", "function": "opening", "labels": ["fig:atm-opening"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "story", "sidecar": "56515a1f95613b4499dd1fff9b8987f84b1546b8bb62690a3a226d782a3e9b60", "alt": "A kitchen. At the left a stove with a pot over a small blue flame. In the air of the room fly many molecules of oxygen and three of methane. A card asks: methane and two oxygen could become carbon dioxide and two water. Why are they still here?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

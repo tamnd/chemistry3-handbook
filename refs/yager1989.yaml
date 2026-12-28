@@ -1,0 +1,14 @@
+key: yager1989
+type: article
+authors: ["Thomas D. Yager", "Cynthia T. McMurray", "K. E. Van Holde"]
+title: "Salt-induced release of DNA from nucleosome core particles"
+journal: "Biochemistry"
+volume: "28"
+issue: "5"
+year: 1989
+pages: "2271-2281"
+doi: 10.1021/bi00431a045
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "Salt takes the DNA off the histones, and it goes back."

@@ -1,0 +1,11 @@
+key: bionumbersnuclei2026
+type: web
+title: "Cell Biology by the Numbers: How big are nuclei?"
+publisher: "BioNumbers"
+year: 2026
+url: https://book.bionumbers.org/how-big-are-nuclei/
+accessed: 2026-12-27
+open: true
+note: "Read for the width of nuclei, 2 to 10 micrometres."
+uses:
+  B3/03: "The width of a nucleus."

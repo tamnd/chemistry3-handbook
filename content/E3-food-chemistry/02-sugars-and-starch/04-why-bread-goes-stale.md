@@ -51,10 +51,10 @@ It is a loan and no cure. When the bread cools, the chains go back to their part
 Now to the fridge. Most reactions slow down in the cold, and you have learned a law for it (@law:fas-arrhenius). If getting stale were such a reaction, the fridge would keep bread soft. But a crystal does not grow in one step. It needs two things.
 
 - *A seed.* Some chains must first come together by chance and stay together. In warm bread the motion tears such a small group apart again at once. The colder it is, the more easily a group stays.
-- *A walk.* A chain must move to the seed and turn until it fits. The warmer it is, the faster it gets there. In great cold it does not move at all. Below about −5 °C the soft part of a starch gel becomes a *glass*, stiff but without order [@alpers2021].
+- *A walk.* A chain must move to the seed and turn until it fits. The warmer it is, the faster it gets there. In great cold it does not move at all. Below about −5 °C the soft part of a starch gel becomes a *glass*, stiff but without order [@alpers2021], like the hard sweet in @sec:jam-window.
 
 ::: figure fig:sta-seed {fig=e3-02-seed-and-walk width=1 interactive=slide-the-cold}
-Two dashed curves and their product. A seed forms easily in the cold (blue). The chains move easily in the warmth (red). Order grows only where both are possible (thick line). A model of this book: its ends at −5 and 60 °C are from the literature, its top was placed at 4 °C, and only its shape counts.
+Two dashed curves and their product. A seed forms easily in the cold (blue). The chains move easily in the warmth (red). Order grows only where both are possible (thick line, drawn 2.8 times as high as the product, so that its top is 1). A model of this book: its ends at −5 and 60 °C are from the literature, its top was placed at 4 °C, and only its shape counts.
 :::
 
 Both must happen, so we *multiply*. A product is zero when one factor is zero. At −18 °C seeds would be welcome, but nobody walks. At 60 °C all chains walk, but no seed lasts. In between lies the worst place. For bread it is a little above freezing [@wikipediastaling2026], and a fridge is set to just this.
