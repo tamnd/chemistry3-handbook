@@ -17,7 +17,7 @@ inputs:
     start: 2000
 readout:
   - key: ways
-    label: {en: "Difference of the two ways", vi: "Hiệu hai quãng đường"}
+    label: {en: "Difference of the two ways", vi: "Hiệu đường đi"}
     unit: "µm"
     digits: 1
   - key: bright

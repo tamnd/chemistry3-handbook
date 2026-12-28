@@ -3,7 +3,7 @@
 # The still picture is figs/P5/p5-12-way-makes-the-lines.py.
 inputs:
   - key: way
-    label: {en: "Difference of the ways at the end", vi: "Hiệu hai quãng đường ở cuối"}
+    label: {en: "Difference of the ways at the end", vi: "Hiệu đường đi ở cuối"}
     unit: "cm"
     min: 0.4
     max: 4.1
@@ -15,7 +15,7 @@ readout:
     unit: "cm⁻¹"
     digits: 2
   - key: readings
-    label: {en: "Readings", vi: "Số lần đọc"}
+    label: {en: "Readings", vi: "Số lần đo"}
     digits: 0
 say:
   one:
@@ -29,7 +29,7 @@ say:
     vi: "Hai vạch, giữa chúng có thung lũng. Thêm mỗi milimét, vạch lại cao lên."
   thin:
     en: "Two thin lines. The gas has not changed. Only the way of the mirror has."
-    vi: "Hai vạch mảnh. Khí vẫn thế. Chỉ quãng đường của gương là khác."
+    vi: "Hai vạch mảnh. Chất khí vẫn thế. Chỉ quãng đường của gương là khác."
 # Computed in Python from the same rule.
 checks:
   - in: {way: 0.4}
