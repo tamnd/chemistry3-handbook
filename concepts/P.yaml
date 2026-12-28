@@ -2598,7 +2598,7 @@
     vi: quang lượng kế hoá học
   forms:
     en: [actinometers]
-  home: P9/05-counting-photons
+  home: P9/05-counting-the-photons/03-the-ruler-that-moved
   prerequisites: [quantum-yield]
 - id: stern-volmer-law
   term:
