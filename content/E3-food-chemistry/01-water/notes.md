@@ -30,7 +30,7 @@ The limit of life on the dry side has moved downward. In 1968 a mould germinated
 
 ## One open question
 
-What does sugar do to water? One group of people says that each molecule of sugar holds a few molecules of water, and the rest is as before. Another one looks at how sugar molecules crowd and how clusters of water break. Both can fit the measured curve. Zuorro counts several such pictures at the beginning of his paper, and he does not decide between them [@zuorro2021]. A curve that fits is no answer to the question, as you saw with the mango. What would help is an experiment that sees the single molecules, how long each stays and where. S2 and P7 tell how far people have come with this.
+What does sugar do to water? One group of people says that each molecule of sugar holds a few molecules of water, and the rest is as before. Another one looks at how sugar molecules crowd and how clusters of water break. Both can fit the measured curve. Zuorro counts several such pictures at the beginning of his paper, and he does not decide between them [@zuorro2021]. A curve that fits is no answer to the question, as you saw with the mango. What would help is an experiment that sees the single molecules, how long each stays and where. B1 has a first look at how water arranges itself around another molecule (@def:wat-hydrophobic-effect).
 
 ## Where it goes
 

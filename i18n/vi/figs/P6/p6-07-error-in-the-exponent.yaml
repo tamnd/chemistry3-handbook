@@ -1,0 +1,5 @@
+"$K$ is wrong by this factor": "$K$ sai bấy nhiêu lần"
+"error of 5 kJ/mol": "sai 5 kJ/mol"
+"2 kJ/mol": "2 kJ/mol"
+"1 kJ/mol": "1 kJ/mol"
+"Temperature from 250 to 1500 kelvin, factor on K from 1 to 10. For an error of 5 kilojoule per mole the factor is 7.5 at 298 kelvin and 1.8 at 1000. For 2 it is 2.2 and 1.3. For 1 it is 1.5 and 1.1.": "Nhiệt độ từ 250 đến 1500 K, số lần sai của K từ 1 đến 10. Với sai số 5 kJ/mol, K sai 7,5 lần ở 298 K và 1,8 lần ở 1000 K. Với 2 kJ/mol là 2,2 và 1,3. Với 1 kJ/mol là 1,5 và 1,1."

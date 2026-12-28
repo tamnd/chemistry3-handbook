@@ -48,7 +48,7 @@ Bốn giấy lọc đựng cát treo trong bốn cái cốc. Hai cái nhận nư
 3. Treo một giấy lọc vào mỗi cốc, và gập mép giấy qua miệng cốc. Người lớn cho vào mỗi giấy lọc một thìa rưỡi cát, gạt bằng. Như thế là khoảng 12 g.
 4. Đổ từ từ một nửa số nước muối lên cát ở mỗi cái trong hai giấy lọc mặn. Mỗi cái trong hai giấy lọc sạch nhận 25 mL nước máy. Chờ đến khi không còn giọt nào nhỏ xuống.
 5. Đổ hết nước trong cả bốn cốc vào bồn rửa.
-6. Bây giờ hãy rửa hai giấy lọc mà cốc của nó có ghi *rồi rửa*. Đổ 50 mL nước máy lên cát, để cho nhỏ hết, rồi đổ nước trong cốc đi. Làm như thế ba lần.
+6. Bây giờ hãy rửa hai giấy lọc mà cốc của chúng có ghi *rồi rửa*. Đổ 50 mL nước máy lên cát, để cho nhỏ hết, rồi đổ nước trong cốc đi. Làm như thế ba lần.
 7. Đặt mỗi giấy lọc nằm phẳng trên đĩa của nó. Dùng thìa dàn cát ra một chút, và đặt 20 hạt giống lên trên.
 
 **Trong tuần.**
@@ -80,7 +80,7 @@ Trong cái chậu ở @sec:wst-two-rinses, mỗi lượt là $1/(1+2)$.
 ## Phân tích
 
 1. **Ở đó có bao nhiêu muối?** Giả sử cát ướt và giấy giữ 4 mL. Nước muối có 30 g trong một lít. Sau lần nhỏ giọt đầu tiên, bao nhiêu muối ở lại? Kết quả của chúng tôi là 0,12 g.
-2. **Còn lại bao nhiêu?** Dùng @eq:wst-rinse với 4 mL và 50 mL. Kết quả của chúng tôi là một phần 2500, tức là 0,05 mg.
+2. **Còn lại bao nhiêu?** Dùng @eq:wst-rinse với 4 mL và 50 mL. Kết quả của chúng tôi là một phần trong 2500 phần, tức là 0,05 mg.
 3. **Sự ngẫu nhiên lớn đến đâu?** Hai giấy lọc sạch đáng lẽ phải bằng nhau. Hai số đếm của bạn cách nhau bao nhiêu? Nếu mặn và sạch chênh nhau không nhiều hơn mức này, thì chênh lệch ấy không nói lên điều gì.
 
 **Số liệu của bạn loại bỏ điều gì.** "Đã vào đất rồi thì ở đó mãi mãi." Ở đây chưa đến một ly nước, 150 mL chia làm ba phần, là đủ. Và nếu giấy lọc mặn đã rửa vẫn kém giấy lọc sạch, thì số liệu cũng loại bỏ một điều: rằng nước đã trộn đều với mọi thứ.
@@ -100,5 +100,5 @@ Trong cái chậu ở @sec:wst-two-rinses, mỗi lượt là $1/(1+2)$.
 
 ## Thay đổi một điều
 
-- *Một lần rửa thay cho ba.* Theo @eq:wst-rinse, còn lại một phần 13, tức là khoảng 9 mg. Cải xoong có phân biệt được chừng ấy với không có muối không?
+- *Một lần rửa thay cho ba.* Theo @eq:wst-rinse, còn lại một phần trong 13 phần, tức là khoảng 9 mg. Cải xoong có phân biệt được chừng ấy với không có muối không?
 - *Cùng lượng nước ấy, chia theo cách khác.* Rửa một lần với 150 mL, hoặc ba lần với 50 mL. Cách nào để lại ít hơn? Hãy tính trước.

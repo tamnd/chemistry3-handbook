@@ -39,7 +39,7 @@ Phép tính: theo @law:mvl-organic-carbon, $K_\mathrm{d} = 0{,}0004 \times 10^{2
 
 Ở thứ cát nghèo như thế, định luật về phần nâu đã tới giới hạn của nó, và hạt trần cũng giữ được một ít. Vậy 1,62 là một con số tính ra, không phải một con số đo được.
 
-::: experiment xp:wst-borden-held (Chúng ở lại xa đến đâu)
+::: experiment xp:wst-borden-held (Chúng tụt lại bao xa)
 Ở Borden, người ta đã đo các hệ số này. Với năm chất hữu cơ, chúng nằm giữa 1,5 và 9,0. Và chúng không đứng yên: trong hai năm, có hệ số tăng tới 150 phần trăm [@roberts1986]. Một phân tử có nhiều thời gian hơn thì tìm được những chỗ nấp sâu hơn trong hạt.
 :::
 
@@ -75,11 +75,11 @@ Năm 1982, trong chương trình của Hoa Kỳ dành cho những nơi tệ nh�
 Những gì ra khỏi một giếng bơm, trên thang luỹ thừa của mười. Nét đứt: điều ta sẽ nhận được nếu lòng đất là một cái chậu được khuấy đều. Nét liền: một mô hình có thêm một kho thứ hai, chậm, chứa 2 phần trăm. Tính từ những con số tự nghĩ ra. Các đường cong thật có hình dạng này.
 :::
 
-@fig:wst-pump cho thấy điều xảy ra trong thực tế. Lúc đầu con số giảm nhanh, và ai cũng vui. Rồi đường cong gập lại, và nó bò. Phần này có tên: *cái đuôi*. Ba thứ nuôi nó.
+@fig:wst-pump cho thấy điều xảy ra trong thực tế. Lúc đầu con số giảm nhanh, và ai cũng vui. Rồi đường cong gập lại và gần như nằm ngang. Phần này có tên: *cái đuôi*. Ba thứ nuôi nó.
 
 - *Các hạt.* Thứ bị giữ phải rời ra trước đã. Nước càng sạch thì phần còn lại càng ra chậm.
 - *Nguồn.* Những giọt dung môi nằm trong đất và tan một ít vào mỗi lít nước đi ngang. Chừng nào còn một giọt ở đó thì nước phía sau nó còn chưa sạch.
-- *Đất sét.* Bên cạnh cát có những lớp gần như không có dòng chảy. Trong những thập kỉ bẩn, dung môi đã bò vào đó. Khi cát đã sạch, nó lại bò ra, chậm như lúc nó bò vào.
+- *Đất sét.* Bên cạnh cát có những lớp gần như không có dòng chảy. Trong những thập kỉ cát còn bẩn, dung môi đã bò vào đó. Khi cát đã sạch, nó lại bò ra, chậm như lúc nó bò vào.
 
 Cả ba điều đều đã có người thấy. Ở Borden, một nhóm bơm suốt 550 ngày tại một khu thử nhỏ. Trong các giếng của vệt, dung môi giảm hơn bốn bậc luỹ thừa của mười, với một cái đuôi dài, còn trong giếng ở nguồn thì nó giữ nguyên một mức [@rivett2006]. Ở một nơi khác, năm 1994 người ta nhốt nguồn lại sau những bức tường. Trong các giếng cách đó 330 m về phía dưới, dung môi giảm từ khoảng giữa 5000 và 30 000 µg/L xuống khoảng giữa 200 và 2000 sau hai đến ba năm. Rồi đất sét lên thay làm nguồn. Các tác giả tính rằng nước ở đó sẽ còn vượt giới hạn hàng thế kỉ [@chapman2005].
 

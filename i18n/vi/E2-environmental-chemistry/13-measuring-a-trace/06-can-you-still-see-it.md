@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Câu hỏi
 
-Bạn là thiết bị đo, và lượng vết là một màu. Nó loãng đến đâu thì bạn vẫn còn thấy? Và bao nhiêu lần bạn thấy nó ở chỗ không có?
+Bạn là thiết bị đo, và lượng vết là một màu. Nó loãng đến đâu thì bạn vẫn còn thấy? Và bạn có hay thấy nó ở chỗ không có không?
 
 Hãy viết ra ba dự đoán. Cốc cuối cùng mà tôi còn thấy màu là cốc số ______. Có bốn cốc chỉ có nước thường, và tôi xét mỗi cốc hai lần. Trong tám câu trả lời ấy sẽ có ______ câu là "có màu". Lần thứ hai, tôi trả lời giống lần đầu ở ______ trong mười một cốc.
 
@@ -53,9 +53,9 @@ Hàng cốc trước khi bị xáo trộn. Mỗi cốc có một phần ba màu 
 
 **Phép thử.**
 
-8. Người giúp việc xáo trộn các cốc trong lúc bạn ở ngoài phòng, rồi xếp chúng thành một hàng trên giấy trắng.
-9. Nhìn từ trên xuống vào từng cốc. Nói "có màu" hoặc "không màu". Không được nói "có lẽ". Người giúp việc ghi lại và không nói gì.
-10. Bạn ra ngoài. Người giúp việc xáo trộn lần nữa. Xét lại cả mười một cốc.
+8. Người giúp xáo trộn các cốc trong lúc bạn ở ngoài phòng, rồi xếp chúng thành một hàng trên giấy trắng.
+9. Nhìn từ trên xuống vào từng cốc. Nói "có màu" hoặc "không màu". Không được nói "có lẽ". Người giúp ghi lại và không nói gì.
+10. Bạn ra ngoài. Người giúp xáo trộn lần nữa. Xét lại cả mười một cốc.
 11. Bây giờ mới lật các cốc và đọc số.
 
 Nếu bạn làm một mình, hãy ngồi xuống ghế, nhắm mắt và đếm đến sáu mươi giữa lúc xáo và lúc nhìn. Khi xáo, hãy mở mắt và đẩy các cốc quanh khay một lúc, nhưng đừng nhìn vào màu. Bạn sẽ gian lận một chút mà không biết. Hãy ghi cả điều đó lại.
@@ -91,7 +91,7 @@ Nếu bạn làm một mình, hãy ngồi xuống ghế, nhắm mắt và đếm
 
 **Số liệu của bạn loại bỏ điều gì.** "Tôi không thấy màu, vậy là không có chất màu." Bạn biết ai đã rót nó vào. "Người cẩn thận thì không báo động nhầm." Nếu bạn nhầm một trong tám lần, bạn không hề cẩu thả. Bạn là một thiết bị, và thiết bị nào cũng có một ngọn đồi cho mẫu trắng của nó.
 
-**Những sai số mà làm lại cũng không thấy.** Một cái ca đong chưa tráng mang chất màu vào các cốc loãng, và bạn thấy quá nhiều. Những cái cốc hơi vàng, hay tờ giấy không trắng, làm lệch mọi câu trả lời của bạn. Và nếu người giúp việc mỉm cười đúng lúc, thì bạn đang đo người giúp việc.
+**Những sai số mà làm lại cũng không thấy.** Một cái ca đong chưa tráng mang chất màu vào các cốc loãng, và bạn thấy quá nhiều. Những cái cốc hơi vàng, hay tờ giấy không trắng, làm lệch mọi câu trả lời của bạn. Và nếu người giúp mỉm cười đúng lúc, thì bạn đang đo người giúp.
 
 **Mô hình hỏng ở đâu.** Con mắt không cho một con số, chỉ cho có hoặc không. Thiết bị cho một con số ngay cả dưới giới hạn của nó, và ta lấy được trung bình của nhiều số. Và tám câu trả lời về mẫu trắng là ít. Nếu bạn không báo động nhầm lần nào trong tám lần, thì tỉ lệ thật vẫn có thể là một phần mười, và nếu hơi xui thì cả một phần tư.
 

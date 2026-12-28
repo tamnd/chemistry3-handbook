@@ -56,7 +56,7 @@ A drop of fat in milk is 2 to 4 µm wide, so it is several waves long. Its parts
 Three liquids with pieces in them. Thin milk without fat is bluish, whole milk is white, and glass balls in a liquid that bends light like glass are not to be seen.
 :::
 
-Take the fat away and put much water in, and only the small balls of casein are left, with a tenth of a micrometre. Now the light goes aside only once, and what you see from the side has a blue tone. And when you look through the glass at a lamp, the lamp looks a little yellow.
+Take the fat away and put much water in, and only the small balls of casein are left, with a tenth of a micrometre. Now the light goes aside only once, and what you see from the side has a blue tone. And a dim lamp that stands behind the glass looks a little yellow.
 
 There is a third case. A grain is seen only because light goes through it at another speed than through the liquid. If both have the same index of refraction, then nothing turns aside, and the grains are gone for the eye. A ball of glass vanishes in a liquid of the right index.
 

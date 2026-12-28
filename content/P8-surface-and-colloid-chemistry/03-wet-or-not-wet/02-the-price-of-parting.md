@@ -60,18 +60,18 @@ Lift a wet glass from a smooth table, and the table holds it for a moment. It wo
 
 And even this is not the force that you feel. A few square centimetres times 0.144 J/m² are about a ten thousandth of a joule. That is little work. But it is spread over a short way. *A small work on a short way is a large force.* The way is the thickness of the film of water.
 
-Look at the edge of the film in @fig:wtn-wet-sticks-dry-does-not. Between two plates that are wetted, the surface of the water is hollow. It is a half tunnel with the width $d$ of the gap. Behind a hollow surface the pressure is lower, and here it is lower by $2\gamma/d$. So the air outside presses the plates together.
+Look at the edge of the film in @fig:wtn-wet-sticks-dry-does-not. Between two plates that are wetted, the surface of the water is hollow. It is a half tunnel with the width $d$ of the gap. Behind a hollow surface the pressure is lower, and here it is lower by $2\gamma/d$ (@eq:crv-young-laplace, with $d/2$ as the one radius that counts). So the air outside presses the plates together.
 
 ::: example ex:wtn-two-plates (Two plates and a thin film)
 Two glass plates of 5 cm by 5 cm have a film of water between them that is 10 µm thick. The water wets the glass completely. How strongly does the air press them together?
 
-*Pressure.* $\Delta p = 2\gamma/d = 2\times0.072/(1.0\times10^{-5}) = \qty{1.4e4}{Pa}$, a seventh of the pressure of the air.
+*Pressure.* The pressure in the water is lower than outside by $2\gamma/d = 2\times0.072/(1.0\times10^{-5}) = \qty{1.4e4}{Pa}$, a seventh of the pressure of the air.
 
 *Force.* $1.44\times10^{4}\times 2.5\times10^{-3} = \qty{36}{N}$. That is the weight of 3.7 kg.
 
 *Work.* Pull them apart by another 10 µm. The force falls on the way, so the work is less than $36\times10^{-5}$ J. That is less than a thousandth of a joule.
 
-*Look back.* You cannot pull them apart straight, but you can slide one off the other. Nothing in $\Delta p$ holds against sliding. Put both plates under water, and the hollow surface is gone, and with it the force.
+*Look back.* You cannot pull them apart straight, but you can slide one off the other. This pressure does not hold against sliding. Put both plates under water, and the hollow surface is gone, and with it the force.
 :::
 
 So water holds two plates in two steps. The solid must hold the water, and this is the adhesion. And the film must be thin with a hollow edge. If the plates are greasy, so that the angle is above 90°, the edge bulges out instead. Then the pressure in the film is higher than outside, and the plates are pushed apart.

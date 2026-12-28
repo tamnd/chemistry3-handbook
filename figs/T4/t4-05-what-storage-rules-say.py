@@ -6,10 +6,10 @@ H = 2.15
 
 
 @figure("t4-05-what-storage-rules-say", size=(FULL, H), kind="drawing",
-        alt="Four panels. Apart: a building of its own with one storey. Clean: walls, floors and equipment. Cool: fresh air, and far from heat and fire. Known: the fire service knows that it is there.")
+        alt="Four panels. Apart: a building of its own with one storey and fresh air. Clean: walls, floors and equipment. Cool: far from heat and from fire. Known: the fire service knows that it is there.")
 def f(c):
     page(c, FULL, H)
-    for k, (head, ink, lines) in enumerate((("apart", MASS, ["its own building,", "one storey high"]), ("clean", RIGHT, ["walls, floors", "and equipment"]), ("cool", NITROGEN, ["fresh air, and far", "from heat and fire"]), ("known", PHOSPHORUS, ["the fire service", "has been told"]))):
+    for k, (head, ink, lines) in enumerate((("apart", MASS, ["its own building,", "with fresh air"]), ("clean", RIGHT, ["walls, floors", "and equipment"]), ("cool", NITROGEN, ["far from heat", "and from fire"]), ("known", PHOSPHORUS, ["the fire service", "has been told"]))):
         x = 0.3 + 3.35 * k
         panel(c, x, 0.9, x + 3.05, 5.2, ink)
         words(c, x + 1.52, 4.8, head, colour=ink)

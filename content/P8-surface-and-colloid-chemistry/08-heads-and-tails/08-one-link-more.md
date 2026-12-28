@@ -30,7 +30,7 @@ Write down a guess first: ______ mmol/L, and I would be surprised if it were bel
 
 4. The five tails are evenly spaced, so the best slope is short to compute. With $y_8$ to $y_{16}$ for your five logarithms it is
 $$ -B = \frac{-4y_8 - 2y_{10} + 2y_{14} + 4y_{16}}{40} . $$
-5. The best line goes through the mean of all points, at 12 carbons. Find $A$ in @eq:mcl-chain.
+5. The best line goes through the mean of all points, at 12 carbons. Find $L_0$ in @eq:mcl-chain.
 
 **Part 3. The guess and its band.**
 
@@ -54,9 +54,11 @@ Do your own sums first.
 | on the line | −0.868 | −1.469 | −2.070 | −2.671 | −3.273 |
 | distance | +0.002 | −0.010 | +0.005 | +0.016 | −0.011 |
 
-**The line.** The slope is −0.3006, and $A = -2.070 + 12 \times 0.3006 = 1.537$. One carbon more divides the cmc by $10^{0.3006} = 2.00$.
+**The line.** The slope is −0.3006, and $L_0 = -2.070 + 12 \times 0.3006 = 1.537$. One carbon more divides the cmc by $10^{0.3006} = 2.00$.
 
 **The scatter** is $s = 0.013$. As a factor that is $10^{0.013} = 1.03$, so three percent. This is about as good as such a measurement can be.
+
+**One point was chosen.** For 16 carbons the same page has a second value, 0.58 mmol/L, from another laboratory. With it the slope is −0.296, one carbon divides the cmc by 1.98, and the guess below goes from 4.26 to 4.40 mmol/L. That is inside the band. *Say which points you used, and why.*
 
 **The guess.** For 13 carbons the logarithm is $1.537 - 3.908 = -2.371$, and the cmc is 4.26 mmol/L. With 0.045 to each side the band goes from 3.8 to 4.7 mmol/L.
 
@@ -66,4 +68,4 @@ Do your own sums first.
 
 **What this line may not do.** Do not use it for a tail of 4 or of 30. With 4 carbons it says 2 mol/L, and there the molecules hardly make balls at all. With 30 it says 0.03 µmol/L, and long before that the soap stays a solid in water (@sec:mcl-cold). *A line knows only the piece on which it was made.*
 
-**If your numbers are far away.** Your $A$ is 4.54: you took the logarithm of the numbers in mmol/L, and three is the difference. Both ways are right if you stay with one. Your scatter is 0.010: you divided by 5.
+**If your numbers are far away.** Your $L_0$ is 4.54: you took the logarithm of the numbers in mmol/L, and three is the difference. Both ways are right if you stay with one. Your scatter is 0.010: you divided by 5.

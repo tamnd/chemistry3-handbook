@@ -180,7 +180,7 @@ Set $D/u = k_\mathrm{B}T/F$ with $u = F/3\pi\eta d$. For (c): the dance goes on 
 :::
 
 ::: hint exr:stl-paint-for-a-year
-One grain by itself needs 6.6 days, and $l_\mathrm{g}$ is 9 µm. In (b) divide the 1.0 kg by the density first: 19 percent of the volume. For (d): tilt the pot by a little and look whether the surface levels, or put a small heavy ball on the paint. A liquid, however thick, lets the ball sink. A net holds it.
+One grain by itself needs 6.6 days, and $l_\mathrm{g}$ is 9 µm. In (b) divide the 1.0 kg by the density first: 19 percent of the volume. For (d): one could tilt the pot by a little and look whether the surface levels, or put a small heavy ball on the paint. A liquid, however thick, lets the ball sink. A net holds it.
 :::
 
 ::: hint exr:stl-claim-five-nanometres
