@@ -8,6 +8,6 @@ volume: "409"
 pages: "107423"
 doi: "10.1016/j.precamres.2024.107423"
 open: true
-note: "Only the title was read. CC BY-NC."
+note: "Only the title and the abstract were read. CC BY-NC."
 uses:
-  E4/10: "The age of the oldest red beds on land, from the title."
+  E4/10: "The age of the oldest red beds on land, and the quartz that grew over their red skin, from the abstract."
