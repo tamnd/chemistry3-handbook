@@ -40,7 +40,7 @@ chbFigure("one-step-aside", (function () {
         '<path d="' + line + '" fill="none" stroke-width="2.4" style="stroke:color-mix(in srgb, ' + GREEN + ' 78%, var(--ink, #1a1a1a))"/>' +
         '<circle cx="' + gx(v.shift).toFixed(1) + '" cy="' + gy(m.all).toFixed(1) + '" r="5" fill="' + GREEN + '"/>' +
         word(364, 24, vi ? "năng lượng (kJ/mol)" : "energy (kJ/mol)") + word(296, 244, "0") + word(436, 244, "1") + word(366, 266, vi ? "độ dời (bước)" : "shift (steps)") +
-        word(128, 266, vi ? "hai nửa của một miếng muối" : "two halves of a piece of salt");
+        word(128, 266, vi ? "hai nửa của một mẩu muối" : "two halves of a piece of salt");
     },
   };
 })());

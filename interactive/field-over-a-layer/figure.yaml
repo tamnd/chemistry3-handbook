@@ -1,7 +1,7 @@
 # M2, chapter 6. Ideal layer of point charges at the distance of salt, 282 pm. The still picture is figs/M2/m2-06-sums-that-arrive.py.
 inputs:
   - key: h
-    label: {en: "Height over the layer, in steps", vi: "Độ cao trên lớp, tính bằng bước"}
+    label: {en: "Height over the layer, in steps", vi: "Độ cao so với lớp, tính bằng bước"}
     min: 0.4
     max: 3
     step: 0.1
@@ -16,13 +16,13 @@ readout:
 say:
   near:
     en: "Close to the layer the ion feels the one minus ion below it."
-    vi: "Ở sát lớp, ion cảm nhận được ion âm nằm ngay dưới nó."
+    vi: "Ở sát lớp, ion cảm thấy ion âm nằm ngay dưới nó."
   step:
     en: "One step away, plus and minus of the layer nearly cancel. This is where the next layer of a crystal sits."
     vi: "Cách một bước, dương và âm trong lớp gần như triệt tiêu nhau. Lớp kế tiếp của tinh thể nằm ở đây."
   far:
     en: "From here the layer is almost not there. Each more step takes away about 99 parts of 100."
-    vi: "Từ đây trở ra lớp ion gần như không còn tác dụng. Mỗi bước nữa lấy đi khoảng 99 phần trong 100."
+    vi: "Từ đây trở ra, gần như không còn cảm thấy lớp nữa. Mỗi bước nữa lấy đi khoảng 99 phần trong 100."
 # From the Python helper figs/M2/_m2_06.py. A second program, with the sum over the distances in blocks without charge, gave the same numbers to three digits.
 checks:
   - in: {h: 0.5}
