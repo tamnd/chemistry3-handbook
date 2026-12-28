@@ -83,7 +83,7 @@ It wears a skin. Tantalum covers itself with its oxide, $\ce{Ta2O5}$, as alumini
 
 *How thin?* The page tells of a part with 220 µF for 6 V whose inner face has about 346 cm². That is more than half a sheet of office paper. The equation gives
 
-$$ d = \frac{8.854 \times 10^{-12} \times 27 \times 0.0346}{220 \times 10^{-6}} = \qty{3.8e-8}{m} , $$
+$$ d = \frac{\qty{8.854e-12}{} \times 27 \times \qty{0.0346}{}}{220 \times 10^{-6}} = \qty{3.8e-8}{m} , $$
 
 or 38 nm. At 6 V the field in this skin is 160 MV/m, a quarter of the largest one. Even so, it is 160 times the 1 MV/m with which we compared solids in this chapter.
 

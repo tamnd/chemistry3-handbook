@@ -9,10 +9,10 @@ inputs:
     start: 0
 readout:
   - key: air
-    label: {en: "Charge on the plates in air, µC/m²", vi: "Điện tích trên bản khi có không khí, µC/m²"}
+    label: {en: "Charge on the plates in air, µC/m²", vi: "Điện tích trên tấm khi ở giữa là không khí, µC/m²"}
     digits: 1
   - key: lean
-    label: {en: "Added by polyethylene that leans, µC/m²", vi: "Phần thêm khi polyethylene nghiêng, µC/m²"}
+    label: {en: "Added by polyethylene that leans, µC/m²", vi: "Phần thêm khi polyethylene ngả đi, µC/m²"}
     digits: 1
   - key: all
     label: {en: "Charge with polyethylene, µC/m²", vi: "Điện tích khi có polyethylene, µC/m²"}
@@ -20,13 +20,13 @@ readout:
 say:
   none:
     en: "No field. The middle of the plus charge and the middle of the minus charge of the atom are at one place, and the water molecule can point anywhere."
-    vi: "Không có điện trường. Tâm điện tích dương và tâm điện tích âm của nguyên tử trùng nhau, và phân tử nước có thể chỉ theo hướng bất kỳ."
+    vi: "Không có điện trường. Trong nguyên tử, chính giữa của điện tích dương và của điện tích âm trùng nhau, còn phân tử nước chỉ hướng nào cũng được."
   right:
     en: "The field goes to the right. The plus charges lean to the right and the minus charges to the left. Nothing leaves its place for good."
-    vi: "Điện trường hướng sang phải. Điện tích dương nghiêng sang phải, điện tích âm nghiêng sang trái. Không gì rời hẳn chỗ của mình."
+    vi: "Điện trường hướng sang phải. Điện tích dương ngả sang phải, điện tích âm ngả sang trái. Không điện tích nào rời hẳn chỗ của mình."
   left:
     en: "The field goes to the left, and everything leans the other way."
-    vi: "Điện trường hướng sang trái, và mọi thứ nghiêng theo chiều ngược lại."
+    vi: "Điện trường hướng sang trái, và mọi thứ ngả theo chiều ngược lại."
 checks:
   - in: {field: 0}
     out: {air: 0.000000000, lean: 0.000000000, all: 0.000000000, say: none}
