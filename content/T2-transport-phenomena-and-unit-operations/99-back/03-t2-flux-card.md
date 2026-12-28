@@ -5,7 +5,7 @@ title: The card with the three fluxes
 Copy this page by hand, and it is yours. The first five chapters fit on the upper half of it, and the other seven on the lower half.
 
 ::: figure fig:t2-flux-card {fig=t2-99-flux-card width=1}
-The three fluxes and the five questions of a machine. Each flux is a number of the material times a slope. Below, each question has the formula that answers it and the chapter where it stands.
+The three fluxes and seven questions about machines. In a layer at rest, a flux is a number of the material times a slope. Below, each question has the number of its chapter and the formula that answers it.
 :::
 
 ## Before you compute {#sec:t2-card-before}

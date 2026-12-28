@@ -14,7 +14,7 @@ Each set of numbers stands in `data/T2` with a script that gets it or makes it, 
 
 | Folder | What it holds | Source |
 | ------------------------ | ---------------------------------------- | ---------------------------- |
-| `drops` | how drops of water get small in still air, read from the graphs of a paper | [@niimura2019] |
+| `drops` | how hanging drops of three liquids get small, measured, and read from the graphs of a paper | [@niimura2019] |
 | `ethanol-water-2026` | what boils out of ethanol and water, 43 measured mixtures | [@susialbadajoz2026] |
 | `heat-exchangers` | 15 measured states of one plain exchanger | [@siegele2019] |
 | `loading-curves` | how much gas two solids hold, computed with the fitted curves of a paper | [@buchner2026] |
