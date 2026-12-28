@@ -5,11 +5,11 @@ chbFigure("wheel-with-side-chains", (function () {
   var BASE = { U: "#F3C9C0", C: "#C3D3F7", A: "#BFD3C6", G: "#F8E6B8" };
   var KIND = { oily: ["#F0DDCB", "#8A3D05"], polar: ["#DCE6CF", "#3F6212"], plus: ["#D2DCF7", "#1E40AF"], minus: ["#F5CFD8", "#9F1239"], none: ["#E1E3E6", "#374151"], stop: ["#D2D3D5", "#1F2937"] };
   var ONE = {
-    F: ["Phe", "oily", "CH₂–C₆H₅"], L: ["Leu", "oily", "CH₂–CH(CH₃)₂"], I: ["Ile", "oily", "CH(CH₃)–CH₂–CH₃"], M: ["Met", "oily", "CH₂–CH₂–S–CH₃"],
-    V: ["Val", "oily", "CH(CH₃)₂"], A: ["Ala", "oily", "CH₃"], P: ["Pro", "oily", "CH₂–CH₂–CH₂–(N)"], W: ["Trp", "oily", "CH₂–C₈H₆N"],
-    S: ["Ser", "polar", "CH₂–OH"], T: ["Thr", "polar", "CH(OH)–CH₃"], Y: ["Tyr", "polar", "CH₂–C₆H₄–OH"], C: ["Cys", "polar", "CH₂–SH"],
-    N: ["Asn", "polar", "CH₂–CO–NH₂"], Q: ["Gln", "polar", "CH₂–CH₂–CO–NH₂"], H: ["His", "polar", "CH₂–C₃H₃N₂"],
-    K: ["Lys", "plus", "(CH₂)₄–NH₃⁺"], R: ["Arg", "plus", "(CH₂)₃–NH–C(NH₂)₂⁺"], D: ["Asp", "minus", "CH₂–COO⁻"], E: ["Glu", "minus", "CH₂–CH₂–COO⁻"],
+    F: ["Phe", "oily", "CH₂\u2013C₆H₅"], L: ["Leu", "oily", "CH₂\u2013CH(CH₃)₂"], I: ["Ile", "oily", "CH(CH₃)\u2013CH₂\u2013CH₃"], M: ["Met", "oily", "CH₂\u2013CH₂\u2013S\u2013CH₃"],
+    V: ["Val", "oily", "CH(CH₃)₂"], A: ["Ala", "oily", "CH₃"], P: ["Pro", "oily", "CH₂\u2013CH₂\u2013CH₂\u2013(N)"], W: ["Trp", "oily", "CH₂\u2013C₈H₆N"],
+    S: ["Ser", "polar", "CH₂\u2013OH"], T: ["Thr", "polar", "CH(OH)\u2013CH₃"], Y: ["Tyr", "polar", "CH₂\u2013C₆H₄\u2013OH"], C: ["Cys", "polar", "CH₂\u2013SH"],
+    N: ["Asn", "polar", "CH₂\u2013CO\u2013NH₂"], Q: ["Gln", "polar", "CH₂\u2013CH₂\u2013CO\u2013NH₂"], H: ["His", "polar", "CH₂\u2013C₃H₃N₂"],
+    K: ["Lys", "plus", "(CH₂)₄\u2013NH₃⁺"], R: ["Arg", "plus", "(CH₂)₃\u2013NH\u2013C(NH₂)₂⁺"], D: ["Asp", "minus", "CH₂\u2013COO⁻"], E: ["Glu", "minus", "CH₂\u2013CH₂\u2013COO⁻"],
     G: ["Gly", "none", "H"], "*": ["stop", "stop", ""] };
   function fits(k, v) {
     return (!v.first || (k >> 4) === v.first - 1) && (!v.second || ((k >> 2) & 3) === v.second - 1) && (!v.third || (k & 3) === v.third - 1);
@@ -63,7 +63,7 @@ chbFigure("wheel-with-side-chains", (function () {
       names.forEach(function (a, n) {
         var o = ONE[a], kind = KIND[o[1]], px = few ? x : x + 58 * (n % 3), y = few ? 40 + 26 * n : 40 + 26 * Math.floor(n / 3);
         out += '<rect x="' + px + '" y="' + y + '" width="36" height="20" rx="4" fill="' + kind[0] + '"/><text x="' + (px + 18) + '" y="' + (y + 14.5) + '" text-anchor="middle" font-size="12" fill="' + kind[1] + '">' + o[0] + "</text>";
-        if (few) out += '<text class="lab" x="' + (px + 43) + '" y="' + (y + 14.5) + '" font-size="12" style="font-size:12px">' + (a === "*" ? (vi ? "hết chuỗi" : "end of the chain") : "–" + o[2]) + "</text>";
+        if (few) out += '<text class="lab" x="' + (px + 43) + '" y="' + (y + 14.5) + '" font-size="12" style="font-size:12px">' + (a === "*" ? (vi ? "hết chuỗi" : "end of the chain") : "\u2013" + o[2]) + "</text>";
       });
       return out;
     },
