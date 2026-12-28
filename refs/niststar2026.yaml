@@ -1,0 +1,12 @@
+key: niststar2026
+type: web
+authors: [M. J. Berger, J. S. Coursey, M. A. Zucker, J. Chang]
+title: "ESTAR, PSTAR, and ASTAR: Computer Programs for Calculating Stopping-Power and Range Tables for Electrons, Protons, and Helium Ions"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: "https://physics.nist.gov/PhysRefData/Star/Text/intro.html"
+accessed: 2026-12-28
+open: true
+note: "Asked for alpha particles and electrons of single energies in air, water, aluminium and lead. The site is a database of the institute with rights reserved, so we print single values and results of our own sums. The year is the year of reading."
+uses:
+  P10/05: "Ranges of alpha particles, lengths of the ways of electrons, and the share that leaves as photons."

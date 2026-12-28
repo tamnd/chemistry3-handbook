@@ -2937,7 +2937,7 @@
     vi: quãng chạy
   forms:
     en: [ranges of charged particles]
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/02-heavy-and-short
   prerequisites: [ionizing-radiation]
 - id: half-value-layer
   term:
@@ -2945,19 +2945,19 @@
     vi: bề dày giảm một nửa
   forms:
     en: [half-value layers]
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/04-never-quite-finished
   prerequisites: [ionizing-radiation]
 - id: photoelectric-effect
   term:
     en: photoelectric effect
     vi: hiệu ứng quang điện
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/05-three-ways-a-photon-ends
   prerequisites: [photon, ionizing-radiation]
 - id: compton-scattering
   term:
     en: Compton scattering
     vi: tán xạ Compton
-  home: P10/05-rays-meet-matter
+  home: P10/05-rays-meet-matter/05-three-ways-a-photon-ends
   prerequisites: [photon, ionizing-radiation]
 - id: absorbed-dose
   term:
