@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.21pt" height="216.07pt" viewBox="0 0 372.21 216.07">
 <!-- figure m3-03-two-stripes-too-close from figs/M3/m3-03-electrons.py, function two; fig:lok-two-stripes -->
-<metadata id="m3-figure">{"name": "m3-03-two-stripes-too-close", "source": "figs/M3/m3-03-electrons.py", "function": "two", "labels": ["fig:lok-two-stripes"], "sha256": "82bad236a743ffdeda48cbe152d86bc5b707147c7d8a768ed75f59a66523833f", "kind": "graph", "alt": "Three rows. On the left a grey strip, on the right the curve of the brightness, both for two bright points. At twice the limit there are two spots with a dark gap. At the limit two tops with a shallow valley between them. At half the limit one broad spot."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-two-stripes-too-close", "source": "figs/M3/m3-03-electrons.py", "function": "two", "labels": ["fig:lok-two-stripes"], "sha256": "de6105665dc49229b204f8f97932b32ef4cec22fc0bdbfd5095f7ff59575de70", "kind": "graph", "alt": "Three rows. On the left a grey strip, on the right the curve of the brightness, both for two bright points. At twice the limit there are two spots with a dark gap. At the limit two tops with a shallow valley between them. At half the limit one broad spot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

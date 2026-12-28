@@ -15,7 +15,6 @@ from _m3_03 import (
     GREY,
     RED,
     SHORE,
-    SOFT,
     VIOLET,
     bar,
     bold,

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.67pt" viewBox="0 0 378.1 194.67">
 <!-- figure m3-03-wave-of-an-electron from figs/M3/m3-03-electrons.py, function electron; fig:lok-wave -->
-<metadata id="m3-figure">{"name": "m3-03-wave-of-an-electron", "source": "figs/M3/m3-03-electrons.py", "function": "electron", "labels": ["fig:lok-wave"], "sha256": "9a2c67a205794bd306d3f594151206e5a96d00050cbd4b5c2804247ddb3f313c", "kind": "graph", "alt": "A graph with steps of ten on both axes. The wavelength falls from 123 picometres at 100 volts to 0.87 at a million volts. A broken line leaves out the bracket and lies a little higher at the right end. Marked: 9.94 pm at 15 kV and 2.51 pm at 200 kV."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-wave-of-an-electron", "source": "figs/M3/m3-03-electrons.py", "function": "electron", "labels": ["fig:lok-wave"], "sha256": "de6105665dc49229b204f8f97932b32ef4cec22fc0bdbfd5095f7ff59575de70", "kind": "graph", "alt": "A graph with steps of ten on both axes. The wavelength falls from 123 picometres at 100 volts to 0.87 at a million volts. A broken line leaves out the bracket and lies a little higher at the right end. Marked: 9.94 pm at 15 kV and 2.51 pm at 200 kV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

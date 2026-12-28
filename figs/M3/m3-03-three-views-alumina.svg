@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m3-03-three-views-alumina from figs/M3/m3-03-questions.py, function three; fig:lok-three-views -->
-<metadata id="m3-figure">{"name": "m3-03-three-views-alumina", "source": "figs/M3/m3-03-questions.py", "function": "three", "labels": ["fig:lok-three-views"], "sha256": "8e6197e5d84e5bf6afe19a630fd708a379437f5d6ced100d29141993666fe938", "kind": "drawing", "alt": "Three panels. In the first the white plate on a table, 2 cm wide. In the second grey grains with bright rims, with a bar of 5 micrometres. In the third a tall cell with layers of oxygen and aluminium between them, and the formula Al2O3."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-three-views-alumina", "source": "figs/M3/m3-03-questions.py", "function": "three", "labels": ["fig:lok-three-views"], "sha256": "b9ef25a2be991b246f4d34c426cfdef224cde2525265aeff1a42b14a579afdbd", "kind": "drawing", "alt": "Three panels. In the first the white plate on a table, 2 cm wide. In the second grey grains with bright rims, with a bar of 5 micrometres. In the third a tall cell with layers of oxygen and aluminium between them, and the formula Al2O3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

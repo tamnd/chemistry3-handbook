@@ -31,7 +31,7 @@ $$\ce{2 AlO(OH) -> Al2O3 + H2O}$$ {#eq:lok-oxide-hydroxide}
 The balance does not know this. It gives one number, the share $x$ of the mass that is lost. You bring the idea, and the number tests it.
 
 ::: figure fig:lok-step-formula {fig=m3-03-step-to-formula width=1}
-From the step to the formula. The bar on the left is one gram of the powder. The balance divides it into what left and what stayed, and the molar masses turn both parts into a count.
+From the step to the formula. The bar on the left is 100 g of the powder. The balance divides it into what left and what stayed, and the molar masses turn both parts into a count.
 :::
 
 ::: example ex:lok-lost-water (What was in the bag?)

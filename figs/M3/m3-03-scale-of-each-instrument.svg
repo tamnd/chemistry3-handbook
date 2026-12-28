@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m3-03-scale-of-each-instrument from figs/M3/m3-03-questions.py, function scale; fig:lok-scale -->
-<metadata id="m3-figure">{"name": "m3-03-scale-of-each-instrument", "source": "figs/M3/m3-03-questions.py", "function": "scale", "labels": ["fig:lok-scale"], "sha256": "b638048d4648e446dac6429dece489389fa3effaff458a20308c3d349edbf306", "kind": "graph", "alt": "A line of lengths from 10 picometres to 1 centimetre, each step a factor of ten. The eye tells things apart from a tenth of a millimetre on, the light microscope from a quarter of a micrometre, a scan with electrons from about 2 nanometres, a picture through a thin piece from about 0.1 nanometres. The bar of diffraction is striped, from 0.05 to 5 nanometres, and says distances, no picture."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-scale-of-each-instrument", "source": "figs/M3/m3-03-questions.py", "function": "scale", "labels": ["fig:lok-scale"], "sha256": "b9ef25a2be991b246f4d34c426cfdef224cde2525265aeff1a42b14a579afdbd", "kind": "graph", "alt": "A line of lengths from 10 picometres to 1 centimetre, each step a factor of ten. The eye tells things apart from a tenth of a millimetre on, the light microscope from a quarter of a micrometre, a scan with electrons from about 2 nanometres, a picture through a thin piece from about 0.1 nanometres. The bar of diffraction is striped, from 0.05 to 5 nanometres, and says distances, no picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,13 +12,11 @@ from _m3_03 import (
     CLAY,
     EDGE,
     GREY,
-    HUE,
     SEA,
     VIOLET,
     angle,
     bell,
     bold,
-    ce,
     cell,
     computed,
     foot,
@@ -26,11 +24,9 @@ from _m3_03 import (
     lines,
     page,
     pattern,
-    rows,
     say,
 )
 from chb.figlib import FULL, figure, tint
-from chb.figlib import physics as ph
 
 FOUR = (25.58, 35.15, 37.78, 43.36)
 
