@@ -161,7 +161,7 @@ Bạn chỉ có năm mạch đầu tiên: −84,0; −104,7; −125,6; −146,8 
 :::
 
 ::: exercise exr:str-impossible {level=3 kind=context views=true}
-**Thí nghiệm tiếp theo.** Một bản báo cáo bịa ra viết như sau. Giá trị nhiệt trong đó là thật [@linstrom2026].
+**Thí nghiệm tiếp theo.** Một bản báo cáo do chúng tôi đặt ra viết như sau. Giá trị nhiệt trong đó là thật [@linstrom2026].
 
 > "Bicyclo[1.1.0]butane gồm hai vòng ba có chung một cạnh. Từ nhiệt tạo thành của nó, 217,0 kJ/mol, chúng tôi tính ra sức căng 274 kJ/mol. Con số này ngang với giá của những liên kết C−C yếu nhất. Vậy phân tử này không thể tồn tại lâu hơn một khoảnh khắc."
 

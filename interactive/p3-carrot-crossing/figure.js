@@ -21,6 +21,9 @@ chbFigure("p3-carrot-crossing", (function () {
     var d = Math.hypot(b[0] - a[0], b[1] - a[1]), u = [(b[0] - a[0]) / d, (b[1] - a[1]) / d];
     return path([a, [b[0] - 6 * u[0], b[1] - 6 * u[1]]], WATER, 3) + area([b, [b[0] - 10 * u[0] - 5 * u[1], b[1] - 10 * u[1] + 5 * u[0]], [b[0] - 10 * u[0] + 5 * u[1], b[1] - 10 * u[1] - 5 * u[0]]], WATER, 1);
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 476 250",
     model: function (v) { var d = v.i - v.c; return { w: 34 * d, p: RT * d, say: Math.abs(d) < 0.0099 ? "still" : d > 0 ? "into" : "leaves" }; },
@@ -34,7 +37,7 @@ chbFigure("p3-carrot-crossing", (function () {
       for (k = 0; k <= 12; k++) { x = 330 + 104 * k / 12; top.push([x, 146 - fat + bow * Math.pow((k - 6) / 6, 2)]); low.unshift([x, 146 + fat + bow * Math.pow((k - 6) / 6, 2)]); }
       out += '<polygon points="' + way(top.concat(low)) + '" fill="#F08A24" stroke-width="1.6" style="' + ink("stroke", CARROT) + '"/>';
       if (m.say !== "still") [348, 382, 416].forEach(function (x) { var u = 146 - fat + bow * Math.pow((x - 382) / 52, 2), a = [x, u - 8 - far], b = [x, u - 4]; out += m.say === "into" ? arrow(a, b) : arrow(b, a); });
-      return out + text(382, 232, m.say === "into" ? (vi ? "cứng" : "stiff") : m.say === "leaves" ? (vi ? "mềm" : "soft") : (vi ? "như cũ" : "as before"), 'text-anchor="middle"', CARROT);
+      return decimals(out + text(382, 232, m.say === "into" ? (vi ? "cứng" : "stiff") : m.say === "leaves" ? (vi ? "mềm" : "soft") : (vi ? "như cũ" : "as before"), 'text-anchor="middle"', CARROT), t);
     }
   };
 })());

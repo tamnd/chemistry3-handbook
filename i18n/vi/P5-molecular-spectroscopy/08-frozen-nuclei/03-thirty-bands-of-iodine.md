@@ -11,7 +11,7 @@ Bây giờ chúng ta mở phổ thật ra. Nó có nhiều dải hơn số ngón
 ## Một ngăn mẫu, một cái đèn và một cái bảng {#sec:fcp-the-spectrum}
 
 ::: experiment xp:fcp-iodine-in-a-cell (Iodine trong một ngăn mẫu kín)
-Năm 2004, một nhóm ở Anh công bố hơi iodine hấp thụ ánh sáng mạnh đến đâu, ở từng bước sóng từ tử ngoại đến đỏ. Hơi ở trong một ngăn mẫu kín, ở 295 K, trộn với không khí, và máy tách được hai vạch cách nhau 4 cm⁻¹ [@saizlopez2004]. Các con số mở cho mọi người, trong một tập bản đồ phổ ở Mainz [@kellerrudek2013]. Chỗ mạnh nhất ở 533,0 nm. Ở đó, đối với ánh sáng, một phân tử là một cái đích rộng 4,24 × 10⁻¹⁸ cm², với độ không chắc chắn 0,50 × 10⁻¹⁸ cm².
+Năm 2004, một nhóm ở Anh công bố hơi iodine hấp thụ ánh sáng mạnh đến đâu, ở từng bước sóng từ tử ngoại đến đỏ. Hơi ở trong một ngăn mẫu kín, ở 295 K, trộn với không khí, và máy tách được hai vạch cách nhau 4 cm⁻¹ [@saizlopez2004]. Các con số mở cho mọi người, trong một tập bản đồ phổ ở Mainz [@kellerrudek2013]. Chỗ mạnh nhất ở 533,0 nm. Ở đó, đối với ánh sáng, một phân tử là một cái đích rộng 4,24 × 10⁻¹⁸ cm², với độ không đảm bảo 0,50 × 10⁻¹⁸ cm².
 :::
 
 @fig:fcp-iodine được vẽ từ bảng này. Năng lượng lớn dần về bên phải, như trong mọi hình của quyển này dùng để giải thích một định luật. Bên trái, ánh sáng có màu vàng và cam, và các dải đứng cách xa nhau. Về bên phải, chúng lại gần nhau. Dải cuối cùng mà chúng ta còn tách được khỏi các dải láng giềng ở 507,9 nm.

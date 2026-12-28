@@ -28,7 +28,7 @@ takes_nm,347.5,488,434,515,452
 gives_nm,450,507,474,527,620
 epsilon_l_per_mol_cm,,55900,30000,104000,14600
 yield_thousandths,546,600,930,640,28
-lifetime_tenths_ns,193,26,40,27,6500
+lifetime_tenths_ns,192,26,40,27,6500
 """
 
 faults = []

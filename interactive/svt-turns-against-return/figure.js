@@ -5,6 +5,9 @@ chbFigure("svt-turns-against-return", (function () {
   function text(x, y, s, anchor, hex) { return '<text class="lab" x="' + x + '" y="' + y + '" text-anchor="' + anchor + '"' + (hex ? ' style="fill:' + ink(hex) + '"' : "") + ">" + s + "</text>"; }
   function px(r) { return X0 + (r - 50) / 50 * (X1 - X0); }
   function py(n) { return Y0 - n / 100 * (Y0 - Y1); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -23,7 +26,7 @@ chbFigure("svt-turns-against-return", (function () {
       out += text(Math.max(x - 12, X0 + 8), Math.round(v.back < 60 ? y - 14 : y - 5), m.turns.toFixed(1), v.back < 60 ? "start" : "end", ROUND);
       out += text(X0, 272, vi ? "mua thêm cho mỗi mẻ 100 kg" : "bought for each batch of 100 kg", "start", GONE);
       out += '<rect x="' + X0 + '" y="280" width="' + t.f2(6.4 * m.bought) + '" height="22" style="fill:' + GONE + ";fill-opacity:.3;stroke:" + ink(GONE) + '"/>';
-      return out + text(Math.round(X0 + 6.4 * m.bought + 8), 296, m.bought.toFixed(0) + " kg", "start", GONE);
+      return decimals(out + text(Math.round(X0 + 6.4 * m.bought + 8), 296, m.bought.toFixed(0) + " kg", "start", GONE), t);
     }
   };
 })());

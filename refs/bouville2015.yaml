@@ -1,0 +1,12 @@
+key: bouville2015
+type: preprint
+authors: [Florian Bouville, Eric Maire, Sylvain Meille, "Bertrand Van de Moortèle", Adam J. Stevenson, Sylvain Deville]
+title: "Strong, tough, and stiff bioinspired ceramics from brittle constituents"
+publisher: "arXiv"
+year: 2015
+url: https://arxiv.org/abs/1506.08979
+accessed: 2026-12-28
+open: true
+note: "The open manuscript. Read for an alumina built from plates like a shell: toughness 6.2 MPa m^(1/2) at the start of the crack and about 22 at the peak, strength 470 MPa, modulus 290 GPa, beside 3.5 MPa m^(1/2) for common alumina."
+uses:
+  M3/12: "A ceramic that turns its cracks."

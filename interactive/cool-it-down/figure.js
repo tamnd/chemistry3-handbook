@@ -20,7 +20,7 @@ chbFigure("cool-it-down", (function () {
     if (e < 6) {
       n = k < 10 ? k.toFixed(2) : String(Number(k.toPrecision(2)));
       if (vi) n = n.replace(".", ",");
-      return n.replace(/\B(?=(\d{3})+$)/g, vi ? "." : ",") + (vi ? " lần mỗi giây" : " per second");
+      return (vi ? n.replace(/(\d\d)(\d{3})$/, "$1\u202f$2") : n.replace(/\B(?=(\d{3})+$)/g, ",")) + (vi ? " lần mỗi giây" : " per second");
     }
     n = (k / Math.pow(10, e)).toFixed(1);
     if (n === "10.0") { n = "1.0"; e += 1; }
@@ -45,7 +45,7 @@ chbFigure("cool-it-down", (function () {
         '<polyline class="path" points="' + pts.join(" ") + '"/>' +
         text(20, 16, (vi ? "trao đổi: " : "exchange: ") + many(k, vi), "start") +
         text(t.f2(px(-1250)), FLOOR + 18, vi ? "vị trí 1" : "place 1", "middle") + text(t.f2(px(1250)), FLOOR + 18, vi ? "vị trí 2" : "place 2", "middle") +
-        text(210, FLOOR + 18, vi ? "2.500 Hz" : "2,500 Hz", "middle") +
+        text(210, FLOOR + 18, vi ? "2500 Hz" : "2,500 Hz", "middle") +
         text(210, 242, vi ? "mô hình; mỗi đường được vẽ hết chiều cao" : "model; each curve is drawn to its full height", "middle");
     },
   };

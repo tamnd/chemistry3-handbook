@@ -16,6 +16,9 @@ chbFigure("warm-the-pair", (function () {
   }
   function text(c, x, y, s, anchor) { return '<text class="' + c + '" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" text-anchor="' + (anchor || "middle") + '">' + s + "</text>"; }
   function ink(hex) { return "color-mix(in srgb, " + hex + " 78%, var(--ink, #1a1a1a))"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -44,7 +47,7 @@ chbFigure("warm-the-pair", (function () {
       });
       out += '<line class="axis" x1="' + (BARS - 48) + '" x2="' + (BARS + 56) + '" y1="' + FOOT + '" y2="' + FOOT + '"/>';
       out += text("lab", 8, 18, "f(r) r\u00B2, nm\u00B2", "start") + text("lab", (X0 + X1) / 2, FOOT + 40, vi ? "khoảng cách r, nm" : "distance r, nm") + text("lab", BARS + 4, FOOT + 40, vi ? "diện tích, cm\u00B3/mol" : "areas, cm\u00B3/mol");
-      return out;
+      return decimals(out, t);
     }
   };
 })());

@@ -45,7 +45,7 @@ In the cytosol there are about 1000 NAD⁺ for each NADH, and in the mitochondri
 For NADPH a table gives a real potential of −0.370 V [@wikipediahalfreactions2026]. How many full trays are there for each empty one?
 
 *Solution.* The potential has moved by $-0.370 - (-0.320) = -0.050$ V. Turn @eq:nad-real-potential around:
-$$ \frac{[\text{NADPH}]}{[\text{NADP}^+]} = e^{\,2F \times 0.050/RT} = e^{\,2 \times 96.485 \times 0.050/2.579} = 42 . $$
+$$ \frac{[\text{NADPH}]}{[\text{NADP}^+]} = e^{\,2F \times \qty{0.050}{}/RT} = e^{\,2 \times \qty{96.485}{} \times \qty{0.050}{}/\qty{2.579}{}} = 42 . $$
 
 *Check.* With 30.8 mV for a factor of ten, 50 mV is $10^{1.63} = 42$. The table itself says "around 50", and that would be 52 mV. The two agree as well as two rounded numbers can.
 :::
@@ -66,7 +66,7 @@ For @chk:nad-real-potential. The potential of a carrier against the number of em
 
 Now put the two crowds side by side. In the cytosol NADPH stands at −0.370 V, and NAD⁺ with its few NADH at −0.228 V. The gap is 0.142 V. If a hydride went from NADPH to NAD⁺, it would release
 
-$$ 2 \times 96.485 \times 0.142 = 27\ \mathrm{kJ/mol}. $$
+$$ 2 \times \qty{96.485}{} \times \qty{0.142}{} = 27\ \mathrm{kJ/mol}. $$
 
 And in the table both carriers have the *same* number. All of these 27 kJ/mol come from the crowds, and nothing from the ring.
 
@@ -85,7 +85,7 @@ A cell with only one kind of tray would have to choose. If it kept the crowd ful
 Malate should give its electrons to NAD⁺ (Chapter 7 needs this). Malate stands at −0.17 V and NAD⁺ at −0.32 V. Can it work?
 
 *Solution.* In the table it cannot: the step of −0.15 V costs +28.9 kJ/mol. Now take the cytosol, with 1000 NAD⁺ for each NADH. The balance is reached when both pairs have the same real potential. For malate this means −0.2277 V, which is 0.0577 V more negative than in the table. By @eq:nad-real-potential,
-$$ \frac{[\text{oxaloacetate}]}{[\text{malate}]} = e^{-2 \times 96.485 \times 0.0577/2.579} = 0.013 . $$
+$$ \frac{[\text{oxaloacetate}]}{[\text{malate}]} = e^{-2 \times \qty{96.485}{} \times \qty{0.0577}{}/\qty{2.579}{}} = \qty{0.013}{} . $$
 
 *Check.* So one molecule in 75 is oxaloacetate, and that is enough if the next enzyme takes it away at once. With as many NADH as NAD⁺ it would be one in 75,000. The empty crowd makes the difference between a trickle and nothing.
 :::

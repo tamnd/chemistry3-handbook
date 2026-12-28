@@ -1,0 +1,11 @@
+key: wikipediaferam2026
+type: web
+title: "Ferroelectric RAM"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Ferroelectric_RAM"
+accessed: 2026-12-28
+open: true
+note: "The page was read for how a cell is read and written, for the number of writings and for how long it keeps them. The works that it cites were not opened."
+uses:
+  M3/07: "A memory from a ferroelectric: how often it can be written, how long it keeps, and that reading clears it."

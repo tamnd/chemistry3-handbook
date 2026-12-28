@@ -1,0 +1,45 @@
+# P9, chapter 12. A flat layer: the way is 1/cos(angle) times as long, and exp(-sigma N/cos(angle)) is left. sigma N is 9.34 * 10^18 for each cm2 times the cross section.
+# The still picture is figs/P9/p9-12-pictures.py (slant). The checks come from a second calculation with 40 digits. By hand at 60 degrees: 1/cos = 2, and 0.163^2 = 0.027 at 305 nm.
+inputs:
+  - key: angle
+    label: {en: "Angle of the Sun from straight above, degrees", vi: "Góc của Mặt Trời so với đỉnh đầu, độ"}
+    min: 0
+    max: 80
+    step: 5
+    start: 60
+readout:
+  - key: way
+    label: {en: "Way through the ozone, straight above = 1", vi: "Quãng đường qua ozone, khi ở đỉnh đầu = 1"}
+    digits: 2
+  - key: a
+    label: {en: "Left of 305 nm, percent", vi: "Còn lại của 305 nm, phần trăm"}
+    digits: 1
+  - key: b
+    label: {en: "Left of 315 nm, percent", vi: "Còn lại của 315 nm, phần trăm"}
+    digits: 1
+  - key: c
+    label: {en: "Left of 330 nm, percent", vi: "Còn lại của 330 nm, phần trăm"}
+    digits: 1
+say:
+  above:
+    en: "The Sun is high. The way through the ozone is short, and it hardly changes with the angle."
+    vi: "Mặt Trời ở cao. Quãng đường qua ozone ngắn và hầu như không đổi theo góc."
+  middle:
+    en: "The way gets longer, and 305 nm feels it first."
+    vi: "Quãng đường dài ra, và 305 nm chịu ảnh hưởng trước."
+  low:
+    en: "The Sun is low. Next to nothing is left of 305 nm, while 330 nm still comes through."
+    vi: "Mặt Trời ở thấp. 305 nm hầu như không còn gì, trong khi 330 nm vẫn đi qua được."
+checks:
+  - in: {angle: 0}
+    out: {way: 1.000000000000, a: 16.300082774469, b: 62.631615214129, c: 94.399916251816, say: above}
+  - in: {angle: 30}
+    out: {way: 1.154700538379, a: 12.311618491893, b: 58.258255287639, c: 93.562044518410, say: above}
+  - in: {angle: 45}
+    out: {way: 1.414213562373, a: 7.688969611542, b: 51.596800262789, c: 92.173167050907, say: middle}
+  - in: {angle: 60}
+    out: {way: 2.000000000000, a: 2.656926984545, b: 39.227192243308, c: 89.113441883498, say: middle}
+  - in: {angle: 75}
+    out: {way: 3.863703305156, a: 0.090393075808, b: 16.401018056273, c: 80.038275540481, say: low}
+  - in: {angle: 80}
+    out: {way: 5.758770483144, a: 0.002905239435, b: 6.757422138890, c: 71.757490258985, say: low}

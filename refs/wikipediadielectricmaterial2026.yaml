@@ -1,0 +1,11 @@
+key: wikipediadielectricmaterial2026
+type: web
+title: "Dielectric"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Dielectric"
+accessed: 2026-12-28
+open: true
+note: "The page was read for the three ways to lean and the frequencies at which each of them stops, and for barium strontium titanate. The works that it cites were not opened. The page on dielectric strength is another record."
+uses:
+  M3/07: "Up to which frequencies molecules, ions and electrons follow a field, and strontium in barium titanate."

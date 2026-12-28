@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-02-same-speed-other-loss from figs/P9/p9-02-graphs.py, function same; fig:jab-same-speed -->
-<metadata id="m3-figure">{"name": "p9-02-same-speed-other-loss", "source": "figs/P9/p9-02-graphs.py", "function": "same", "labels": ["fig:jab-same-speed"], "sha256": "ca29d38b0468b6ac3c500afd8740d0e547e66420952ea35100004ac9d6e080b6", "kind": "graph", "alt": "Bars for two proteins, in units of ten to the eighth per second. EGFP: light 2.3, loss 1.5. mTurquoise2: light 2.3, loss 0.18. The two bars for light are equally high."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-same-speed-other-loss", "source": "figs/P9/p9-02-graphs.py", "function": "same", "labels": ["fig:jab-same-speed"], "sha256": "e1949543b93a4ad9572f6a7f6eaa615d02a430a6aaadb096db2aa4762ba0001b", "kind": "graph", "alt": "Bars for two proteins, in units of ten to the eighth per second. EGFP: light 2.3, loss 1.5. mTurquoise2: light 2.3, loss 0.18. The two bars for light are equally high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

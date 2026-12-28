@@ -19,6 +19,9 @@ chbFigure("find-the-odd-one", (function () {
     return { a: a, p: p, low: Math.min.apply(null, p), high: Math.max.apply(null, p) };
   }
   function has(s) { return s.a <= ODD && ODD < s.a + s.p.length; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -52,7 +55,7 @@ chbFigure("find-the-odd-one", (function () {
       out.push('<rect x="' + X0 + '" y="243" width="' + (X1 - X0) + '" height="9" fill="none" stroke="currentColor"/>');
       out.push('<rect x="' + (X0 + (X1 - X0) * s.a / 133).toFixed(1) + '" y="243" width="' + ((X1 - X0) * n / 133).toFixed(1) + '" height="9" fill="' + BLUE + '" fill-opacity="0.45"/>');
       out.push(text(X0 - 8, 252, vi ? "cả cột" : "all", "end", 12));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());
