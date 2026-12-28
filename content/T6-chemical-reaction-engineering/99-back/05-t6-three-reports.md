@@ -22,11 +22,11 @@ Three things belong beside the table, or it says something false.
 
 *Flixborough was no runaway.* A change to the pipes broke, and what leaked out caught fire. It stands here because the first layer had the same hole (@sec:rwy-flixborough).
 
-*The signs are ours.* Another reader may give "too small" where we give "missing". Try it: cover the table, read @sec:rwy-t2-laboratories, @sec:rwy-seveso and @sec:rwy-flixborough again, and set your own signs. Where you differ, look for the sentence that decides.
+*The signs are ours.* Another reader may give "too small" where we give "missing". Try it: cover the table, read the three stories in @sec:rwy-t2-laboratories again, and set your own signs. Where you differ, look for the sentence that decides.
 
 ## What one may take from three {#sec:t6-what-from-three}
 
-One row has a hole three times, the first. That is a hint and no proof, because we chose three reports that are well known. A larger count is in the problems of Chapter 6, with 167 cases of one country [@csbreactive2002] (@exr:rwy-causes-as-shares). Volume T4 reads two more reports in the same way (@sec:rtk-cloud, @sec:rtk-patch), and the idea of the layers comes from the first chapter of Volume F2 (@def:rsk-layers).
+One row has a hole three times, the first. That is a hint and no proof, because we chose three reports that are well known. A larger count is in the problems of Chapter 6, with 167 cases of one country [@csbreactive2002] (@exr:rwy-causes-as-shares). Volume T4 reads two more reports in the same way (@sec:rtk-cloud), and the idea of the layers comes from the first chapter of Volume F2 (@def:rsk-layers).
 
 ::: note {for=teachers}
 Give each group one report and the empty table, twenty minutes, and then compare. The best talk begins at the cells where two groups differ. Do not ask for the substance or the temperature. If somebody looks it up, ask back: would your sign change?
