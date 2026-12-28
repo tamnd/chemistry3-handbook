@@ -32,10 +32,10 @@ def look(c, x, y, scale, along):
             c.circle(a[:2], 1.3 * scale, fill=ink, color="#7C2D12", width=0.5)
 
 
-@figure("b3-11-turn-the-reader", size=(FULL, 2.7), aspect="auto", kind="molecule-3d",
+@figure("b3-11-turn-the-reader", size=(FULL, 2.35), aspect="auto", kind="molecule-3d",
         alt="A protein of two equal chains, dark and light green, on a short piece of DNA, on the left from the side and on the right along the DNA. The chains stand side by side above the DNA, and from the end one sees that they reach down on both sides of the helix.")
 def turn_reader(c):
-    page(c, FULL, 2.7)
+    page(c, FULL, 2.35)
     look(c, 3.6, 2.1, 0.082, False)
     look(c, 10.1, 2.1, 0.082, True)
     words(c, 3.6, 0.35, "from the side")

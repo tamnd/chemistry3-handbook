@@ -7,7 +7,7 @@ from _b3_01 import plot, words
 from _b3_11 import GUEST, HOST, KNIFE
 from chb.figlib import FULL, figure
 
-TEXTS = ((1431, "insulin gene", (-0.1, 0.42)), (5386, "ΦX174", (0.15, -0.3)), (48502, "lambda", (0.15, -0.3)), (4641652, "E. coli", (0.05, -0.36)))
+TEXTS = ((1431, "insulin", (-0.25, 0.42)), (5386, "ΦX174", (0.15, -0.3)), (48502, "lambda", (0.15, -0.3)), (4641652, "E. coli", (0.05, -0.36)))
 
 
 @figure("b3-11-places-against-length", size=(FULL, 3.0), aspect="auto", kind="graph",
