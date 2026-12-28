@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p8-09-check-guess-the-shape from figs/P8/p8-09-check-guess-the-shape.py, function guess; fig:pck-check-shapes -->
-<metadata id="m3-figure">{"name": "p8-09-check-guess-the-shape", "source": "figs/P8/p8-09-check-guess-the-shape.py", "function": "guess", "labels": ["fig:pck-check-shapes"], "sha256": "afc6f248add605bd907a71ccff864d63b8b157fde6f6bc89aacaed5351e16487", "kind": "drawing", "alt": "Four molecules, all with twelve carbons in a tail. A has one tail and a head with 0.75 square nanometres. B has one tail and 0.48. C has two tails and 0.60. D has two tails and 1.00."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-check-guess-the-shape", "source": "figs/P8/p8-09-check-guess-the-shape.py", "function": "guess", "labels": ["fig:pck-check-shapes"], "sha256": "e1fdf01a3485e0f082de2d1ac2490ce7340e12d54831eec55a94b44bcc47968f", "kind": "drawing", "alt": "Four molecules, all with twelve carbons in a tail. A has one tail and a head with 0.75 square nanometres. B has one tail and 0.48. C has two tails and 0.60. D has two tails and 1.00."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

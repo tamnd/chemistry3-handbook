@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure p8-03-pinned-rim from figs/P8/p8-03-pinned-rim.py, function pinned; fig:wtn-pinned-rim -->
-<metadata id="m3-figure">{"name": "p8-03-pinned-rim", "source": "figs/P8/p8-03-pinned-rim.py", "function": "pinned", "labels": ["fig:wtn-pinned-rim"], "sha256": "47f1a51428f3df4763491583f543ba1060471aa96bf4fa0e91163cd4781e5bd7", "kind": "drawing", "alt": "Left, a drop reaches the place where the floor bends down. A dashed outline is flat, and the full outline is steep, and both have the same rim. Right, a drop on a level floor stops in front of a spot of grease, again with a flat dashed outline and a steep full one."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-pinned-rim", "source": "figs/P8/p8-03-pinned-rim.py", "function": "pinned", "labels": ["fig:wtn-pinned-rim"], "sha256": "8bdf6a376383ff46c11f05733202b71943a33dbd1ad415457bf2e2c28dc9cc75", "kind": "drawing", "alt": "Left, a drop reaches the place where the floor bends down. A dashed outline is flat, and the full outline is steep, and both have the same rim. Right, a drop on a level floor stops in front of a spot of grease, again with a flat dashed outline and a steep full one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

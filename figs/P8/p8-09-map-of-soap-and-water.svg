@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
 <!-- figure p8-09-map-of-soap-and-water from figs/P8/p8-09-map-of-soap-and-water.py, function the_map; fig:pck-map -->
-<metadata id="m3-figure">{"name": "p8-09-map-of-soap-and-water", "source": "figs/P8/p8-09-map-of-soap-and-water.py", "function": "the_map", "labels": ["fig:pck-map"], "sha256": "30cfc0899a97d1f6069f9ad3d76b6fc98edcaeb7034eb4c253d577c3f3ff25dd", "kind": "graph", "alt": "A map with the share of soap from 0 to 100 percent to the right and the temperature from 0 to 100 °C upwards. On the left is a clear liquid, in the middle rods, on the right sheets in the warm part. Solid crystals fill the lower part and the far right. A dashed line at 70 °C goes through clear liquid, rods, a narrow land, sheets, and crystals."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-map-of-soap-and-water", "source": "figs/P8/p8-09-map-of-soap-and-water.py", "function": "the_map", "labels": ["fig:pck-map"], "sha256": "ec1f5270b1c50840fa9c6e09b06a672437349196f3c03edefe419ffd1bd58b26", "kind": "graph", "alt": "A map with the share of soap from 0 to 100 percent to the right and the temperature from 0 to 100 °C upwards. On the left is a clear liquid, in the middle rods, on the right sheets in the warm part. Solid crystals fill the lower part and the far right. A dashed line at 70 °C goes through clear liquid, rods, a narrow land, sheets, and crystals."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
