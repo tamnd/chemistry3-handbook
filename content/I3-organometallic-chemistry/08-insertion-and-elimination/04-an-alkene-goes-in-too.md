@@ -36,7 +36,7 @@ A flat alkene has two faces. The metal and the hydrogen atom hold together until
 
 Four atoms in one plane have a consequence that one can see in the product. An alkene is flat and has a face above and a face below. The metal lies on one of them. The hydrogen atom sits on the metal, so it is on the same side. It cannot reach the other face without letting go, and we have seen in Section 3 that a group does not let go.
 
-::: rule rule:mig-same-side (Same side)
+::: law law:mig-same-side (Same side) {lean="none: a rule from the shape of the step, with its limits in the text"}
 In a migratory insertion of an alkene the metal and the group come to the same face. This is called a *syn* addition.
 
 *Where it stops.* It holds for a group that was on the metal. A partner that comes from outside, without touching the metal, goes to the other face.

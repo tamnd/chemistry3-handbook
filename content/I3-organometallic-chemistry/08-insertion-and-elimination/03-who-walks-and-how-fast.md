@@ -14,7 +14,7 @@ Look at what kind of argument this is. We have not seen the way. We have shut on
 
 ## Fast and slow walkers {#sec:mig-order}
 
-::: figure fig:mig-order {fig=i3-08-order-of-the-walkers width=0.9}
+::: figure fig:mig-order {fig=i3-08-order-of-the-walkers width=1}
 Six groups on manganese with five carbon monoxide, in the order of their speed [@weberkirchner2022]. Only the order is reported there. The lengths of the bars are ours and mean nothing more than "faster" and "slower".
 :::
 
@@ -26,7 +26,7 @@ But the row has a turn in it. From propyl to heptyl the speed goes *down* again,
 
 ## Who holds the empty place? {#sec:mig-solvent}
 
-After the walk there is an acetyl group, and beside it an empty place, 16 electrons. This complex waits for a partner. Most of the time it does not wait alone.
+After the walk there is an acetyl group, and beside it an empty place, 16 electrons. This complex waits for a partner. Most of the time it has company while it waits.
 
 ::: figure fig:mig-solvent {fig=i3-08-solvent-holds-the-place width=1}
 In a liquid whose molecules have a pair to give, a molecule of the solvent can stand in the empty place and keep it. It goes when a partner comes that holds better.
@@ -81,7 +81,7 @@ Think of a door with a bell. Visitors come through the garden gate, wait a minut
 
 Now you can say which step is slow from a curve. If the rate goes up in a straight line with L, most molecules turn back, and L decides. If it lies flat, nearly all go on, and the walk decides. And the ceiling is the speed of the walk, measured without seeing it. If L is a phosphine on one day and carbon monoxide on another, the ceiling should be the same, because L has no part in the walk. That is a test which could fail.
 
-::: figure fig:mig-double-line {fig=i3-08-double-line-with-numbers width=0.85}
+::: figure fig:mig-double-line {fig=i3-08-double-line-with-numbers width=1}
 The same law turned upside down. The points are the six runs of the data lab on a later page. They are computed, with errors added.
 :::
 

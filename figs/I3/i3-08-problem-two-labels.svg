@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure i3-08-problem-two-labels from figs/I3/i3-08-problems.py, function two; no label -->
-<metadata id="m3-figure">{"name": "i3-08-problem-two-labels", "source": "figs/I3/i3-08-problems.py", "function": "two", "labels": [], "sha256": "e8ee1186e84fd1a16b7ebbf6b7ac4d9554fa998debb8ab9fff644e0a40ffd9d2", "kind": "mechanism", "alt": "Two acetyl complexes seen from above. In A two marked carbon monoxide stand opposite each other, in B they are neighbours."}</metadata>
+<!-- figure i3-08-problem-two-labels from figs/I3/i3-08-problems.py, function two; fig:mig-two-labels -->
+<metadata id="m3-figure">{"name": "i3-08-problem-two-labels", "source": "figs/I3/i3-08-problems.py", "function": "two", "labels": ["fig:mig-two-labels"], "sha256": "08434076f3beff769d8fe25eef717ee49e9d227e57deed78a7a5ddb609e5e144", "kind": "mechanism", "alt": "Two acetyl complexes seen from above. In A two marked carbon monoxide stand opposite each other, in B they are neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

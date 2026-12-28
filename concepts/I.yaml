@@ -604,7 +604,7 @@
     vi: chèn di chuyển
   forms:
     en: [migratory insertions]
-  home: I3/08-insertion-and-elimination
+  home: I3/08-insertion-and-elimination/01-two-neighbours-become-one
   prerequisites: [metal-carbonyl, vacant-site]
 - id: beta-hydride-elimination
   term:
@@ -612,7 +612,7 @@
     vi: tách β-hydride
   forms:
     en: [beta eliminations]
-  home: I3/08-insertion-and-elimination
+  home: I3/08-insertion-and-elimination/05-the-way-back-and-the-walk
   prerequisites: [metal-hydride-complex, vacant-site]
 - id: schlenk-equilibrium
   term:

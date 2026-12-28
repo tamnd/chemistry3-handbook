@@ -6,7 +6,7 @@ First we look at the molecule from which everything starts, and then we tell the
 
 ## Four at the side and one opposite {#sec:mig-start}
 
-::: figure fig:mig-methyl-manganese {fig=i3-08-methyl-manganese width=0.8}
+::: figure fig:mig-methyl-manganese {fig=i3-08-methyl-manganese width=1}
 $\ce{CH3Mn(CO)5}$, drawn with typical lengths and not from a crystal. The four neighbours at the side stand at a right angle to the methyl group. The fifth one stands on the other side of the metal.
 :::
 

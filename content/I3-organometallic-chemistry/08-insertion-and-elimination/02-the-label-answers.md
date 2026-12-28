@@ -60,7 +60,7 @@ None, *cis* and *trans* come as 1 : 2 : 1, or 25, 50 and 25 percent.
 *Story 2, the carbon monoxide of the acetyl group moves into the empty place.* The methyl group stays in the middle of the drawing. All four places at the side are *cis* to it, before and after. In one of four cases the mark has left. In the other three it is *cis*. That is 1 : 3 : 0, or 25, 75 and 0 percent.
 :::
 
-::: figure fig:mig-one-two-one {fig=i3-08-one-two-one width=0.9}
+::: figure fig:mig-one-two-one {fig=i3-08-one-two-one width=1}
 What the two stories foretell for the way back. The third bar is the one to look at. In story 2 no mark can ever stand *trans* to the methyl group.
 :::
 
