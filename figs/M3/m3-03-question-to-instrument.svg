@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure m3-03-question-to-instrument from figs/M3/m3-03-questions.py, function tree; fig:lok-tree -->
-<metadata id="m3-figure">{"name": "m3-03-question-to-instrument", "source": "figs/M3/m3-03-questions.py", "function": "tree", "labels": ["fig:lok-tree"], "sha256": "b9ef25a2be991b246f4d34c426cfdef224cde2525265aeff1a42b14a579afdbd", "kind": "drawing", "alt": "A tree from left to right. The question what is this splits into five. Which crystal goes to the lines of a powder and gives a cell or a hill. Which elements goes to X-ray lines and gives names. What shape goes to the electron microscope and gives grains and holes. What does heat do goes to the balance in an oven and gives how much leaves. Does it do its job goes to a test of the job, and none of the four instruments answers it."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-question-to-instrument", "source": "figs/M3/m3-03-questions.py", "function": "tree", "labels": ["fig:lok-tree"], "sha256": "b6d04d50703dec061199da9f9562c71236f3dd721ce53409949d6e0141de494d", "kind": "drawing", "alt": "A tree from left to right. The question what is this splits into five. Which crystal goes to the lines of a powder and gives a cell or a hill. Which elements goes to X-ray lines and gives names. What shape goes to the electron microscope and gives grains and holes. What does heat do goes to the balance in an oven and gives how much leaves. Does it do its job goes to a test of the job, and none of the four instruments answers it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

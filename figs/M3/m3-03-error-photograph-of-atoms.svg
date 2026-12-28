@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure m3-03-error-photograph-of-atoms from figs/M3/m3-03-sample.py, function photo; fig:lok-error -->
-<metadata id="m3-figure">{"name": "m3-03-error-photograph-of-atoms", "source": "figs/M3/m3-03-sample.py", "function": "photo", "labels": ["fig:lok-error"], "sha256": "799ed46c21284b7f658d7864ddaf4a02cc584e1bfe620f2e7fc458683b66c8ed", "kind": "drawing", "alt": "Three panels. In the first single balls in a box, crossed out in red. In the second a thin piece from the side, with columns of balls one below the other and electrons that come from above. In the third a dark field with one bright spot for each column."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-error-photograph-of-atoms", "source": "figs/M3/m3-03-sample.py", "function": "photo", "labels": ["fig:lok-error"], "sha256": "26c1ea317ee616543a3a8d13c931cd583b4a5c06946e8ff781cc258f47df7d30", "kind": "drawing", "alt": "Three panels. In the first single balls in a box, crossed out in red. In the second a thin piece from the side, with columns of balls one below the other and electrons that come from above. In the third a dark field with one bright spot for each column."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

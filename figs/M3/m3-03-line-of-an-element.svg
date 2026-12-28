@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m3-03-line-of-an-element from figs/M3/m3-03-elements.py, function line; fig:lok-line -->
-<metadata id="m3-figure">{"name": "m3-03-line-of-an-element", "source": "figs/M3/m3-03-elements.py", "function": "line", "labels": ["fig:lok-line"], "sha256": "ab2b1bf4df33358e79b23b867c6cf096b09dd454f48b2d2a5e7236ea8c1c4aef", "kind": "drawing", "alt": "Three drawings of an aluminium atom with 2, 8 and 3 electrons. First a fast electron comes in and one of the two inner electrons is thrown out. Then a hole is left in the inner shell. Last an electron from the second shell falls into the hole, and a wavy arrow leaves the atom: an X-ray."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-line-of-an-element", "source": "figs/M3/m3-03-elements.py", "function": "line", "labels": ["fig:lok-line"], "sha256": "75fd9b7e1bdfece15b1dfe3368f0b5a462b1e1c40f15da0bd59658d63c963431", "kind": "drawing", "alt": "Three drawings of an aluminium atom with 2, 8 and 3 electrons. First a fast electron comes in and one of the two inner electrons is thrown out. Then a hole is left in the inner shell. Last an electron from the second shell falls into the hole, and a wavy arrow leaves the atom: an X-ray."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

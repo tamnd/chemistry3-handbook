@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure m3-03-what-each-one-is-blind-to from figs/M3/m3-03-sample.py, function blind; fig:lok-blind -->
-<metadata id="m3-figure">{"name": "m3-03-what-each-one-is-blind-to", "source": "figs/M3/m3-03-sample.py", "function": "blind", "labels": ["fig:lok-blind"], "sha256": "799ed46c21284b7f658d7864ddaf4a02cc584e1bfe620f2e7fc458683b66c8ed", "kind": "drawing", "alt": "A table with four rows. Lines of a powder see the crystal, not a glass or a trace; the picture and the elements help. X-ray lines see the elements, not hydrogen and not the crystal; the balance and the lines help. The picture sees grains and holes, no names; the elements help. The balance sees what leaves, not what stays; the lines help."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-what-each-one-is-blind-to", "source": "figs/M3/m3-03-sample.py", "function": "blind", "labels": ["fig:lok-blind"], "sha256": "26c1ea317ee616543a3a8d13c931cd583b4a5c06946e8ff781cc258f47df7d30", "kind": "drawing", "alt": "A table with four rows. Lines of a powder see the crystal, not a glass or a trace; the picture and the elements help. X-ray lines see the elements, not hydrogen and not the crystal; the balance and the lines help. The picture sees grains and holes, no names; the elements help. The balance sees what leaves, not what stays; the lines help."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

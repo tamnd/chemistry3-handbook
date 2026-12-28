@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.73pt" viewBox="0 0 378.1 194.73">
 <!-- figure m3-03-moseley-again from figs/M3/m3-03-elements.py, function moseley; fig:lok-moseley -->
-<metadata id="m3-figure">{"name": "m3-03-moseley-again", "source": "figs/M3/m3-03-elements.py", "function": "moseley", "labels": ["fig:lok-moseley"], "sha256": "ab2b1bf4df33358e79b23b867c6cf096b09dd454f48b2d2a5e7236ea8c1c4aef", "kind": "graph", "alt": "The root of the energy of the X-ray line against the number of the element, from boron to zinc and beyond. Sixteen dots lie close to a straight line that meets the axis at 1. Oxygen at 8 and aluminium at 13 carry their names."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-moseley-again", "source": "figs/M3/m3-03-elements.py", "function": "moseley", "labels": ["fig:lok-moseley"], "sha256": "75fd9b7e1bdfece15b1dfe3368f0b5a462b1e1c40f15da0bd59658d63c963431", "kind": "graph", "alt": "The root of the energy of the X-ray line against the number of the element, from boron to zinc and beyond. Sixteen dots lie close to a straight line that meets the axis at 1. Oxygen at 8 and aluminium at 13 carry their names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

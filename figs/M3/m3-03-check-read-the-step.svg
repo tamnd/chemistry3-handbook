@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-03-check-read-the-step from figs/M3/m3-03-oven.py, function check; fig:lok-check-step -->
-<metadata id="m3-figure">{"name": "m3-03-check-read-the-step", "source": "figs/M3/m3-03-oven.py", "function": "check", "labels": ["fig:lok-check-step"], "sha256": "e12a05e42d5eb7f658a4cf12b844cb19fd7889b0e1b9583d9cebc1e5a0eeefbd", "kind": "graph", "alt": "Mass in percent against the temperature for two powders, with a net to read them. The upper curve falls in one step between 400 and 600 degrees and stays near 85 percent. The lower one falls between 230 and 400 degrees and stays near 65 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-check-read-the-step", "source": "figs/M3/m3-03-oven.py", "function": "check", "labels": ["fig:lok-check-step"], "sha256": "1b3d47e6cca6f3a85ea0ba8cb84c1379ee30673cb7508279b62e17a17f0d7dcd", "kind": "graph", "alt": "Mass in percent against the temperature for two powders, with a net to read them. The upper curve falls in one step between 400 and 600 degrees and stays near 85 percent. The lower one falls between 230 and 400 degrees and stays near 65 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure m3-03-problem-width from figs/M3/m3-03-problems.py, function wide; fig:lok-problem-width -->
-<metadata id="m3-figure">{"name": "m3-03-problem-width", "source": "figs/M3/m3-03-problems.py", "function": "wide", "labels": ["fig:lok-problem-width"], "sha256": "f6ee83e73710c10aeeb3eb8b47b00c8e93f7f1f0e43abd9b7fefd85af96af8e3", "kind": "graph", "alt": "Three panels with one line at 35.15 degrees, all of the same height, with a net and a broken line at half the height. The first is broad and meets the broken line about 0.84 degrees apart, the second about 0.43, the third about 0.14; the third panel is drawn five times as wide."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-problem-width", "source": "figs/M3/m3-03-problems.py", "function": "wide", "labels": ["fig:lok-problem-width"], "sha256": "efd0ad90ac7ec2ccbfa8816d0b60f54bb0e933877901cfac5d79e59bff65f162", "kind": "graph", "alt": "Three panels with one line at 35.15 degrees, all of the same height, with a net and a broken line at half the height. The first is broad and meets the broken line about 0.84 degrees apart, the second about 0.43, the third about 0.14; the third panel is drawn five times as wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

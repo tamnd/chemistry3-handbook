@@ -54,7 +54,7 @@ One hint is worth more than a formula here. *Divide by the right mass.* $\ce{AlO
 
 ## The second curve {#sec:lok-second-curve}
 
-A balance sees only what leaves. Quartz changes its crystal at 573 °C, and not one gram leaves (@sec:flp-turn). To see that, the oven needs a second ear. It compares how much heat the sample takes and how much an empty pan beside it takes. In A3 this is called @def:pik-calorimetry.
+A balance sees only what leaves. Quartz changes its crystal at 573 °C, and not one gram leaves (@sec:flp-turn). To see that, the oven needs a second ear. It compares how much heat the sample takes and how much an empty pan beside it takes. You can read more about this method in A3 (@def:pik-calorimetry).
 
 ::: figure fig:lok-two-curves {fig=m3-03-two-curves-one-oven width=1}
 Mass above, heat below, for one heating. On the left aluminium hydroxide: the mass falls and heat goes in, at the same place. On the right quartz: heat goes in at 573 °C [@wikipediaquartzinversion2026], and the mass does not know it. A model; the sizes of the hills are chosen.

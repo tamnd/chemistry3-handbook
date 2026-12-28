@@ -31,7 +31,7 @@ chbFigure("cell-of-alumina", (function () {
     return out;
   }
   var al = orbit([0, 0, 0.35217]), ox = orbit([0.69365, 0, 0.25]);
-  var ALL = [fill(al, 1, [0, 1]), fill(ox, 1, [0, 1])], FLOOR = [fill(al, 2, [0.27, 0.4]), fill(ox, 2, [0.25, 0.25])], EMPTY = fill([[1 / 3, 2 / 3, 1 / 3]], 2, [0.3, 0.4]);
+  var ALL = [fill(al, 1, [0, 1]), fill(ox, 1, [0, 1])], FLOOR = [fill(al, 2, [0.27, 0.4]), fill(ox, 2, [0.25, 0.25])], EMPTY = fill([[2 / 3, 1 / 3, 1 / 3]], 2, [0.3, 0.4]);
 
   return {
     view: "0 0 " + W + " " + H,
@@ -40,7 +40,7 @@ chbFigure("cell-of-alumina", (function () {
       return { ions: [30, 18, 12, 5][v.show], share: 100 * [1, O / (O + M), M / (O + M), 1 / 6][v.show], say: SAY[v.show] };
     },
     draw: function (v, m, t) {
-      var one = v.show === 3, o = { turn: v.turn, tilt: v.tilt, cx: 150, cy: H / 2, scale: one ? 19 : 17.5 }, all = [], vi = t.lang === "vi", out;
+      var one = v.show === 3, o = { turn: v.turn, tilt: v.tilt, cx: 150, cy: H / 2, scale: one ? 14.5 : 17.5 }, all = [], vi = t.lang === "vi", out;
       var wide = one ? 2 : 1, mid = place([wide / 2, wide / 2, one ? 0.3 : 0.5]);
       function at(p) { return S.place([p[0] - mid[0], p[1] - mid[1], p[2] - mid[2]], o, true); }
       function ball(p, r, colour, dash) {

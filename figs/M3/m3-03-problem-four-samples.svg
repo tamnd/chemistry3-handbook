@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure m3-03-problem-four-samples from figs/M3/m3-03-problems.py, function four; fig:lok-problem-samples -->
-<metadata id="m3-figure">{"name": "m3-03-problem-four-samples", "source": "figs/M3/m3-03-problems.py", "function": "four", "labels": ["fig:lok-problem-samples"], "sha256": "f6ee83e73710c10aeeb3eb8b47b00c8e93f7f1f0e43abd9b7fefd85af96af8e3", "kind": "drawing", "alt": "Four panels. A, a heap of white powder: glass or crystal? B, a cut through a grey body with a thin yellow layer on it: which metal is in the yellow layer? C, a grey block with one face that shines and one that is dull: why does this face shine less? D, a brown brick: does it still hold water?"}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-problem-four-samples", "source": "figs/M3/m3-03-problems.py", "function": "four", "labels": ["fig:lok-problem-samples"], "sha256": "efd0ad90ac7ec2ccbfa8816d0b60f54bb0e933877901cfac5d79e59bff65f162", "kind": "drawing", "alt": "Four panels. A, a heap of white powder: glass or crystal? B, a cut through a grey body with a thin yellow layer on it: which metal is in the yellow layer? C, a grey block with one face that shines and one that is dull: why does this face shine less? D, a brown brick: does it still hold water?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

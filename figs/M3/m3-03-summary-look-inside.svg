@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m3-03-summary-look-inside from figs/M3/m3-03-sample.py, function summary; fig:lok-summary -->
-<metadata id="m3-figure">{"name": "m3-03-summary-look-inside", "source": "figs/M3/m3-03-sample.py", "function": "summary", "labels": ["fig:lok-summary"], "sha256": "799ed46c21284b7f658d7864ddaf4a02cc584e1bfe620f2e7fc458683b66c8ed", "kind": "drawing", "alt": "From left to right: the question what is this; four boxes with the lines of a powder, the X-ray lines, the picture and the balance in the oven; then three boxes: settled, it is alumina; fits, grains that have grown together; open, whether it does its job."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-summary-look-inside", "source": "figs/M3/m3-03-sample.py", "function": "summary", "labels": ["fig:lok-summary"], "sha256": "26c1ea317ee616543a3a8d13c931cd583b4a5c06946e8ff781cc258f47df7d30", "kind": "drawing", "alt": "From left to right: the question what is this; four boxes with the lines of a powder, the X-ray lines, the picture and the balance in the oven; then three boxes: settled, it is alumina; fits, grains that have grown together; open, whether it does its job."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

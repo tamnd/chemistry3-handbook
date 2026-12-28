@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m3-03-narrow-and-broad from figs/M3/m3-03-lines.py, function width; fig:lok-narrow -->
-<metadata id="m3-figure">{"name": "m3-03-narrow-and-broad", "source": "figs/M3/m3-03-lines.py", "function": "width", "labels": ["fig:lok-narrow"], "sha256": "bf86c11d197b719d222b17d328efd70fc93acbed6d8117a0cf5c699a15f87a81", "kind": "graph", "alt": "One line at 35.15 degrees drawn three times with equal area. For crystals of 200 nm it is a high needle, for 40 nm a peak 0.21 degrees wide at half its height, and for 10 nm a low hill 0.83 degrees wide."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-narrow-and-broad", "source": "figs/M3/m3-03-lines.py", "function": "width", "labels": ["fig:lok-narrow"], "sha256": "f44c920f4424cd27e277c8d0166f9fb9e43ed95df946e83093e47c9f8e80fc13", "kind": "graph", "alt": "One line at 35.15 degrees drawn three times with equal area. For crystals of 200 nm it is a high needle, for 40 nm a peak 0.21 degrees wide at half its height, and for 10 nm a low hill 0.83 degrees wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

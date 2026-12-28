@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure m3-03-check-which-picture from figs/M3/m3-03-electrons.py, function which; fig:lok-check-picture -->
-<metadata id="m3-figure">{"name": "m3-03-check-which-picture", "source": "figs/M3/m3-03-electrons.py", "function": "which", "labels": ["fig:lok-check-picture"], "sha256": "de6105665dc49229b204f8f97932b32ef4cec22fc0bdbfd5095f7ff59575de70", "kind": "drawing", "alt": "Two grey pictures. The left one shows grains with rims and a few dark holes, a bar of 5 micrometres, and one grain that is much brighter than the others all over. The right one shows bright spots in rows, in two fields that lean differently, with a border between them, and a bar of 1 nanometre."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-check-which-picture", "source": "figs/M3/m3-03-electrons.py", "function": "which", "labels": ["fig:lok-check-picture"], "sha256": "289b449a0e9f8c6cfefc4818122149918afad82942a60bc772eb90b9ac17cadc", "kind": "drawing", "alt": "Two grey pictures. The left one shows grains with rims and a few dark holes, a bar of 5 micrometres, and one grain that is much brighter than the others all over. The right one shows bright spots in rows, in two fields that lean differently, with a border between them, and a bar of 1 nanometre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

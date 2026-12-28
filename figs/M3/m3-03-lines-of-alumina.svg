@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure m3-03-lines-of-alumina from figs/M3/m3-03-lines.py, function row; fig:lok-lines -->
-<metadata id="m3-figure">{"name": "m3-03-lines-of-alumina", "source": "figs/M3/m3-03-lines.py", "function": "row", "labels": ["fig:lok-lines"], "sha256": "bf86c11d197b719d222b17d328efd70fc93acbed6d8117a0cf5c699a15f87a81", "kind": "graph", "alt": "The pattern of alumina between 20 and 70 degrees, a row of thin peaks. Four carry their angle: 25.58, 35.15, 37.78 and 43.36 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-lines-of-alumina", "source": "figs/M3/m3-03-lines.py", "function": "row", "labels": ["fig:lok-lines"], "sha256": "f44c920f4424cd27e277c8d0166f9fb9e43ed95df946e83093e47c9f8e80fc13", "kind": "graph", "alt": "The pattern of alumina between 20 and 70 degrees, a row of thin peaks. Four carry their angle: 25.58, 35.15, 37.78 and 43.36 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

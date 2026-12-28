@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-03-glass-has-a-hill from figs/M3/m3-03-lines.py, function glass; fig:lok-glass-hill -->
-<metadata id="m3-figure">{"name": "m3-03-glass-has-a-hill", "source": "figs/M3/m3-03-lines.py", "function": "glass", "labels": ["fig:lok-glass-hill"], "sha256": "bf86c11d197b719d222b17d328efd70fc93acbed6d8117a0cf5c699a15f87a81", "kind": "graph", "alt": "Two patterns between 10 and 65 degrees. Quartz above has thin lines, the strongest at 26.6 degrees. Silica glass below has one soft hill with its top at 21.6 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-glass-has-a-hill", "source": "figs/M3/m3-03-lines.py", "function": "glass", "labels": ["fig:lok-glass-hill"], "sha256": "f44c920f4424cd27e277c8d0166f9fb9e43ed95df946e83093e47c9f8e80fc13", "kind": "graph", "alt": "Two patterns between 10 and 65 degrees. Quartz above has thin lines, the strongest at 26.6 degrees. Silica glass below has one soft hill with its top at 21.6 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure m3-03-problem-which-hydroxide from figs/M3/m3-03-oven.py, function hydroxide; fig:lok-problem-hydroxide -->
-<metadata id="m3-figure">{"name": "m3-03-problem-which-hydroxide", "source": "figs/M3/m3-03-oven.py", "function": "hydroxide", "labels": ["fig:lok-problem-hydroxide"], "sha256": "e12a05e42d5eb7f658a4cf12b844cb19fd7889b0e1b9583d9cebc1e5a0eeefbd", "kind": "graph", "alt": "The mass in milligrams against the temperature. It begins at 40.0, falls from about 230 degrees on, has a bend near 31 and stays at 26 above 400 degrees. The net has a line for each milligram."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-problem-which-hydroxide", "source": "figs/M3/m3-03-oven.py", "function": "hydroxide", "labels": ["fig:lok-problem-hydroxide"], "sha256": "1b3d47e6cca6f3a85ea0ba8cb84c1379ee30673cb7508279b62e17a17f0d7dcd", "kind": "graph", "alt": "The mass in milligrams against the temperature. It begins at 40.0, falls from about 230 degrees on, has a bend near 31 and stays at 26 above 400 degrees. The net has a line for each milligram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -36,6 +36,7 @@ chbFigure("scan-or-shine-through", (function () {
         var a = deg * Math.PI / 180, p = 16 * (i + (j & 1 ? 0.5 : 0)), q = 13.9 * j + 2, dx = p * Math.cos(a) - q * Math.sin(a), dy = p * Math.sin(a) + q * Math.cos(a), off = dx - 0.5 * dy;
         if (Math.abs(dx) < 67 && Math.abs(dy) < 67 && (side ? off > 3 : off < -3)) out.push('<circle cx="' + t.f2(360 + dx) + '" cy="' + t.f2(y0 + 71.5 - dy) + '" r="4" style="fill:' + grey(0.25 + 0.65 * Math.min(1, v.step / 11)) + '"/>');
       });
+      if (on) out.push('<line x1="324.25" y1="311" x2="395.75" y2="168" style="stroke:' + grey(0.7) + ';stroke-width:1;stroke-dasharray:4 3"/>');
       return out.join("");
     },
   };

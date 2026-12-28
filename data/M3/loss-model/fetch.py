@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A model of the mass of five solids in a slow oven. The sizes of the steps are computed, their places are chosen.
+"""A model of the mass of four solids in a slow oven. The sizes of the steps are computed, their places are chosen.
 
 usage:
   python3 -I fetch.py DIR       nothing to download: the numbers are ours; checks them

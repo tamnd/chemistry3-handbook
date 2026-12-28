@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure m3-03-step-to-formula from figs/M3/m3-03-oven.py, function formula; fig:lok-step-formula -->
-<metadata id="m3-figure">{"name": "m3-03-step-to-formula", "source": "figs/M3/m3-03-oven.py", "function": "formula", "labels": ["fig:lok-step-formula"], "sha256": "e12a05e42d5eb7f658a4cf12b844cb19fd7889b0e1b9583d9cebc1e5a0eeefbd", "kind": "drawing", "alt": "On the left a bar for 100 grams of powder, divided into 34.6 grams that left and 65.4 grams that stayed. Arrows lead to the right: 34.6 divided by 18.015 is 1.921 of water, and 65.4 divided by 101.96 is 0.6414 of Al2O3. Last: three water for one Al2O3, so two Al(OH)3."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-step-to-formula", "source": "figs/M3/m3-03-oven.py", "function": "formula", "labels": ["fig:lok-step-formula"], "sha256": "1b3d47e6cca6f3a85ea0ba8cb84c1379ee30673cb7508279b62e17a17f0d7dcd", "kind": "drawing", "alt": "On the left a bar for 100 grams of powder, divided into 34.6 grams that left and 65.4 grams that stayed. Arrows lead to the right: 34.6 divided by 18.015 is 1.921 of water, and 65.4 divided by 101.96 is 0.6414 of Al2O3. Last: three water for one Al2O3, so two Al(OH)3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

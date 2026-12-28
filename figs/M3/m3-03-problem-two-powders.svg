@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.59pt" height="237.67pt" viewBox="0 0 370.59 237.67">
 <!-- figure m3-03-problem-two-powders from figs/M3/m3-03-problems.py, function powders; fig:lok-problem-two-powders -->
-<metadata id="m3-figure">{"name": "m3-03-problem-two-powders", "source": "figs/M3/m3-03-problems.py", "function": "powders", "labels": ["fig:lok-problem-two-powders"], "sha256": "f6ee83e73710c10aeeb3eb8b47b00c8e93f7f1f0e43abd9b7fefd85af96af8e3", "kind": "drawing", "alt": "Two rows. In each: grains under a lens, a pattern between 20 and 50 degrees, and a drawing of the ions. In the upper row the grains are blocks and the strongest line stands at 29.4 degrees. In the lower row the grains are needles, the strongest lines stand at 26.2, 27.2 and 45.9 degrees, and the ions stand closer."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-problem-two-powders", "source": "figs/M3/m3-03-problems.py", "function": "powders", "labels": ["fig:lok-problem-two-powders"], "sha256": "efd0ad90ac7ec2ccbfa8816d0b60f54bb0e933877901cfac5d79e59bff65f162", "kind": "drawing", "alt": "Two rows. In each: grains under a lens, a pattern between 20 and 50 degrees, and a drawing of the ions. In the upper row the grains are blocks and the strongest line stands at 29.4 degrees. In the lower row the grains are needles, the strongest lines stand at 26.2, 27.2 and 45.9 degrees, and the ions stand closer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

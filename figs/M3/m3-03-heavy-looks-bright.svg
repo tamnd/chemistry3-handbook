@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m3-03-heavy-looks-bright from figs/M3/m3-03-electrons.py, function heavy; fig:lok-heavy -->
-<metadata id="m3-figure">{"name": "m3-03-heavy-looks-bright", "source": "figs/M3/m3-03-electrons.py", "function": "heavy", "labels": ["fig:lok-heavy"], "sha256": "de6105665dc49229b204f8f97932b32ef4cec22fc0bdbfd5095f7ff59575de70", "kind": "drawing", "alt": "The same field of grains twice. On the left all grains have about one grey, with bright rims and dark holes. On the right there are no bright rims, and three grains are much brighter than the others."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-heavy-looks-bright", "source": "figs/M3/m3-03-electrons.py", "function": "heavy", "labels": ["fig:lok-heavy"], "sha256": "289b449a0e9f8c6cfefc4818122149918afad82942a60bc772eb90b9ac17cadc", "kind": "drawing", "alt": "The same field of grains twice. On the left all grains have about one grey, with bright rims and dark holes. On the right there are no bright rims, and three grains are much brighter than the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

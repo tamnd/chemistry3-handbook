@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m3-03-problem-holder-peak from figs/M3/m3-03-elements.py, function holder; fig:lok-problem-holder -->
-<metadata id="m3-figure">{"name": "m3-03-problem-holder-peak", "source": "figs/M3/m3-03-elements.py", "function": "holder", "labels": ["fig:lok-problem-holder"], "sha256": "ab2b1bf4df33358e79b23b867c6cf096b09dd454f48b2d2a5e7236ea8c1c4aef", "kind": "graph", "alt": "Counts against energy from 0 to 9500 electronvolts. Five peaks carry their energies: 277, 525, a small one at 1487, the highest at 1740, and one at 8048. At 8639 there is only noise."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-problem-holder-peak", "source": "figs/M3/m3-03-elements.py", "function": "holder", "labels": ["fig:lok-problem-holder"], "sha256": "75fd9b7e1bdfece15b1dfe3368f0b5a462b1e1c40f15da0bd59658d63c963431", "kind": "graph", "alt": "Counts against energy from 0 to 9500 electronvolts. Five peaks carry their energies: 277, 525, a small one at 1487, the highest at 1740, and one at 8048. At 8639 there is only noise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

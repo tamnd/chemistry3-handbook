@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure m3-03-problem-unknown-white from figs/M3/m3-03-problems.py, function unknown; fig:lok-problem-unknown -->
-<metadata id="m3-figure">{"name": "m3-03-problem-unknown-white", "source": "figs/M3/m3-03-problems.py", "function": "unknown", "labels": ["fig:lok-problem-unknown"], "sha256": "f6ee83e73710c10aeeb3eb8b47b00c8e93f7f1f0e43abd9b7fefd85af96af8e3", "kind": "drawing", "alt": "Four panels. Peaks at 525 and 1254 electronvolts. A mass curve that falls near 400 degrees Celsius from 100 to about 69 percent. A pattern whose first line stands at 18.6 degrees and whose strongest stands at 38.0. A grey picture of thin flat plates with six sides."}</metadata>
+<metadata id="m3-figure">{"name": "m3-03-problem-unknown-white", "source": "figs/M3/m3-03-problems.py", "function": "unknown", "labels": ["fig:lok-problem-unknown"], "sha256": "efd0ad90ac7ec2ccbfa8816d0b60f54bb0e933877901cfac5d79e59bff65f162", "kind": "drawing", "alt": "Four panels. Peaks at 525 and 1254 electronvolts. A mass curve that falls near 400 degrees Celsius from 100 to about 69 percent. A pattern whose first line stands at 18.6 degrees and whose strongest stands at 38.0. A grey picture of thin flat plates with six sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
