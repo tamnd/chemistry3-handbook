@@ -23,12 +23,12 @@ The way through the chapter. From a pattern to a flat face in six steps.
 
 | Formula | Number | It holds when |
 | ------------------------ | ------------ | ------------------------------ |
-| $E_\mathrm{pull} = -M_\mathrm{A}C\lvert z_+z_-\rvert/r_0$ | @eq:hld-pull | the ions act like points with full charges |
+| $E_\text{pull} = -M_\mathrm{A}C\lvert z_+z_-\rvert/r_0$ | @eq:hld-pull | the ions act like points with full charges |
 | pull of a layer $\approx 4\sqrt2\,\mathrm{e}^{-\pi\sqrt2\,h/r_0}$ | @eq:hld-layer-rule | flat layer of salt, $h$ at least one step, over an ion |
 | $M_\mathrm{A} = 12\pi\sum\operatorname{sech}^2(\frac{\pi}{2}\sqrt{i^2+j^2})$ | @eq:hld-benson | the NaCl type; $i$ and $j$ odd |
-| $E = E_\mathrm{pull}(1-\ell/r_0)$ | @eq:hld-born-mayer-bottom | exponential push, at the bottom of the curve |
-| $n = 1 + 9VB/\lvert E_\mathrm{pull}\rvert$ | @eq:hld-exponent | push as a power, motion left out |
-| $r_0/\ell = 2 + 9VB/\lvert E_\mathrm{pull}\rvert$ | @eq:hld-length | exponential push, motion left out |
+| $E = E_\text{pull}(1-\ell/r_0)$ | @eq:hld-born-mayer-bottom | exponential push, at the bottom of the curve |
+| $n = 1 + 9VB/\lvert E_\text{pull}\rvert$ | @eq:hld-exponent | push as a power, motion left out |
+| $r_0/\ell = 2 + 9VB/\lvert E_\text{pull}\rvert$ | @eq:hld-length | exponential push, motion left out |
 
 ## Symbols
 

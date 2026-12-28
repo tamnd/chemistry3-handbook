@@ -35,7 +35,7 @@ Treat X as a salt of ions. Y shows two signs, a large miss and few neighbours. F
 
 *(b)* $-771.6 \times (1 - \frac19) = \qty{-686}{kJ/mol}$.
 
-*(c)* $V = 2N_\mathrm{A}r_0^3 = \qty{37.52}{cm^3}$. From @eq:hld-exponent, $B = (n-1)\,\lvert E_\mathrm{pull}\rvert/9V = 8 \times 771.6/337.7 = \qty{18.3}{GPa}$. The measured value near the absolute zero is 19.7 GPa [@doll1997].
+*(c)* $V = 2N_\mathrm{A}r_0^3 = \qty{37.52}{cm^3}$. From @eq:hld-exponent, $B = (n-1)\,\lvert E_\text{pull}\rvert/9V = 8 \times 771.6/337.7 = \qty{18.3}{GPa}$. The measured value near the absolute zero is 19.7 GPa [@doll1997].
 
 *(d)* It loses $0.1/18.3 = 0.55$ % of its volume. The edge loses a third of that, 0.18 %, or about 0.02 mm of 1 cm. You could measure that with a good instrument.
 :::
@@ -141,7 +141,7 @@ Near the bottom the curve is a parabola: the energy rises by $\frac12E''(r_0)\,(
 :::
 
 ::: solution exr:hld-one-percent
-*(a)* $\frac12(n-1)\,\lvert E_\mathrm{pull}\rvert\,(\Delta r/r_0)^2 = \frac12 \times 7 \times 861 \times 0.0001 = \qty{0.30}{kJ/mol}$. In the figure it goes from −753.4 to −753.1.
+*(a)* $\frac12(n-1)\,\lvert E_\text{pull}\rvert\,(\Delta r/r_0)^2 = \frac12 \times 7 \times 861 \times 0.0001 = \qty{0.30}{kJ/mol}$. In the figure it goes from −753.4 to −753.1.
 
 *(b)* The pull falls by 1 %, that is 8.5 kJ/mol. The push falls by nearly the same, from 107.6 to 99.4. At the bottom the two changes cancel. That is what "bottom" means.
 
