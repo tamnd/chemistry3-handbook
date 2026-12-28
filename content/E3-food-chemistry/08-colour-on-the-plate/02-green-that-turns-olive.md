@@ -28,7 +28,7 @@ Two hydrogen ions come, and the magnesium leaves. The ring is drawn as a square 
 **One atom out, two in.** *Chlorophyll a has a molar mass of 893.5 g/mol. What is the molar mass of its pheophytin? How many milligrams of magnesium leave 1 kg of beans, if all of the 100 mg of chlorophyll in them loses it? The 100 mg are made up.*
 
 *Solution.* Magnesium has 24.3 g/mol and hydrogen 1.008 g/mol. So
-$$ 893.5 - 24.3 + 2 \times 1.008 = \qty{871.2}{g/mol}. $$
+$$ \qty{893.5}{} - \qty{24.3}{} + 2 \times \qty{1.008}{} = \qty{871.2}{g/mol}. $$
 The magnesium is $24.3/893.5 = 2.7$ percent of the pigment. From 100 mg this is 2.7 mg.
 
 *Check.* The pigment has lost only $22.3/893.5 = 2.5$ percent of its mass, and yet the whole colour is different. A colour does not ask how much of a molecule has changed. It asks which part. The magnesium of the pigment is also a small part of all magnesium in beans, so the beans do not become poor in magnesium by this.
