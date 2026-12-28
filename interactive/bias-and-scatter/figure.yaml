@@ -28,30 +28,30 @@ inputs:
     start: 27
 readout:
   - key: in
-    label: {en: "Inside a group, from the cloud", vi: "Trong nhóm, tính từ đám điểm"}
+    label: {en: "Inside a group, from the cloud", vi: "Trong nhóm, tính từ đám mây"}
     unit: "mg/L"
     digits: 1
   - key: between
-    label: {en: "Between groups, from the cloud", vi: "Giữa các nhóm, tính từ đám điểm"}
+    label: {en: "Between groups, from the cloud", vi: "Giữa các nhóm, tính từ đám mây"}
     unit: "mg/L"
     digits: 1
   - key: ratio
-    label: {en: "Length over width", vi: "Chiều dài chia chiều rộng"}
+    label: {en: "Length over width", vi: "Chiều dài chia cho bề rộng"}
     unit: ""
     digits: 1
 say:
   long:
     en: "The cloud is long, and the groups do differ."
-    vi: "Đám điểm dài, và các nhóm đúng là khác nhau."
+    vi: "Đám mây dài, và các nhóm đúng là khác nhau."
   hidden:
     en: "The groups differ, but the cloud does not show it well."
-    vi: "Các nhóm khác nhau, nhưng đám điểm chưa cho thấy rõ."
+    vi: "Các nhóm khác nhau, nhưng đám mây chưa cho thấy rõ."
   round:
     en: "The groups do not differ, and the cloud is not long."
-    vi: "Các nhóm không khác nhau, và đám điểm không dài."
+    vi: "Các nhóm không khác nhau, và đám mây không dài."
   fooled:
     en: "The cloud looks long, but the groups do not differ at all. Luck did this."
-    vi: "Đám điểm trông dài, nhưng các nhóm không hề khác nhau. Đó là do ngẫu nhiên."
+    vi: "Đám mây trông dài, nhưng các nhóm không hề khác nhau. Đó là do ngẫu nhiên."
 checks:
   - in: {inside: 2, between: 2, groups: 20, draw: 27}
     out: {in: 2.105216594099, between: 1.989711628626, ratio: 1.669298140918, say: long}
