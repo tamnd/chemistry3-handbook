@@ -142,22 +142,42 @@ In case 1 you can name A: its misfit is as large as on known molecules, and that
 *(e)* For example: "Of the three structures that we compared, only this one has all misfits within the spread that the method shows for known molecules."
 :::
 
-## Harder ones
+## An evening each
+
+::: answer exr:irn-heavy-water
+@a_hw
+:::
 
 ::: hint exr:irn-heavy-water
 A wave goes with the square root of $k/\mu$, and $k$ is the same for both. So you need only the root of a ratio.
+:::
+
+::: answer exr:irn-how-large-a-spread
+*(a)* 1.6, 7.4 and 90. *(b)* $d = 3.03\,s$. *(c)* Ten lines. *(d)* Too much. *(e)* @a_three
 :::
 
 ::: hint exr:irn-how-large-a-spread
 Take the logarithm of 100 first. For (d) think of a method that sets all carbon atoms beside oxygen 5 ppm too high.
 :::
 
+::: answer exr:irn-high-and-low
+@a_hl
+:::
+
 ::: hint exr:irn-high-and-low
 Use @eq:irn-best-factor twice, with two and with four rows. For (d) count the numbers that you fit, and the numbers that are left to test you.
 :::
 
+::: answer exr:irn-error-of-the-reference
+*(a)* Each shift gets 4 ppm larger, and the difference of two shifts stays as it was. *(b)* Nothing. *(c)* All points move by the same step. The slope $b$ stays, and the constant $a$ takes up the error. *(d)* The first one.
+:::
+
 ::: hint exr:irn-error-of-the-reference
 Write $\sigma_\mathrm{ref} + 4$ in place of $\sigma_\mathrm{ref}$, and see where it ends up.
+:::
+
+::: answer exr:irn-spectrum-of-a-mixture
+*(a)* $\varepsilon = (1-x)\,\varepsilon_\mathrm{ether} + x\,\varepsilon_\mathrm{ethanol}$. *(b)* The ratio $x/(1-x)$ gets the same factor. *(c)* The measured curves of the two pure gases. You no longer need any computed strength. *(d)* For the question whether ethanol is there at all, and for the choice of the bands to measure.
 :::
 
 ::: hint exr:irn-spectrum-of-a-mixture

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.07pt" height="169.27pt" viewBox="0 0 374.07 169.27">
 <!-- figure q2-10-gas-against-liquid from figs/Q2/q2-10-gas-against-liquid.py, function fig; fig:irn-gas-liquid -->
-<metadata id="m3-figure">{"name": "q2-10-gas-against-liquid", "source": "figs/Q2/q2-10-gas-against-liquid.py", "function": "fig", "labels": ["fig:irn-gas-liquid"], "sha256": "070fbb4a0dfd519f2128257bff93d679715df44002bf622be38600b8a0f8c66f", "kind": "spectrum", "alt": "Four rows, each with one band of the gas and the same band of the liquid on a scale from 3800 to 900 wavenumbers. For acetone 1364 and 1356, and 1731 and 1710.5. For the CO bond of methanol 1033 and 1030. The OH band of methanol goes from 3681 to 3328, far to the right."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-gas-against-liquid", "source": "figs/Q2/q2-10-gas-against-liquid.py", "function": "fig", "labels": ["fig:irn-gas-liquid"], "sha256": "62e3525cf4667e86548a4fd5af3290e81a8e6bd46ac0d3a7955bb1dc4cd5235a", "kind": "spectrum", "alt": "Four rows, each with one band of the gas and the same band of the liquid on a scale from 3800 to 900 wavenumbers. For acetone 1364 and 1356, and 1731 and 1710.5. For the CO bond of methanol 1033 and 1030. The OH band of methanol goes from 3681 to 3328, far to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

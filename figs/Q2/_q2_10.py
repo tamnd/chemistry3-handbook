@@ -44,6 +44,17 @@ def atoms(structure, method=MAIN):
     return [(r["symbol"], tuple(float(r[k]) / 100 for k in ("x_pm", "y_pm", "z_pm"))) for r in _of("places", structure, method)]
 
 
+def frame(structure, i, j, k, method=MAIN):
+    """The turn that puts the way from atom i to atom j along x and atom k above it, in the plane of the page. The atoms count from 0."""
+    p = [np.array(q) for _, q in atoms(structure, method)]
+    x = p[j] - p[i]
+    x = x / np.linalg.norm(x)
+    y = p[k] - p[i]
+    y = y - (y @ x) * x
+    y = y / np.linalg.norm(y)
+    return np.array([x, y, np.cross(x, y)])
+
+
 def motion(structure, number, method=MAIN):
     """The arrows of a motion, one for each atom; the first motion has the number 1."""
     return np.array([[float(r[k]) for k in ("dx", "dy", "dz")] for r in _of("motions", structure, method) if int(r["number"]) == number])
@@ -175,5 +186,5 @@ def arrows(c, structure, number, at, scale, turn, tilt, long=1.0, size=0.8, colo
 
 __all__ = ["BACK", "CARBON", "EXACT", "FACTOR", "FIELD", "FILL", "FORMALDEHYDE", "FORMALDEHYDE_STRENGTH", "FULL", "GRADIENT", "GREY", "HF", "HUE",
            "HYBRID", "MAIN", "MARK", "MEASURED", "SMALL", "Strip", "WARN", "arrow", "arrows", "atoms", "best_factor", "bonds_of", "carbon", "card",
-           "computed", "curve", "films", "graph", "grid_table", "line_fit", "lines", "log", "measured", "models", "molecule", "motion", "np", "page",
+           "computed", "curve", "films", "frame", "graph", "grid_table", "line_fit", "lines", "log", "measured", "models", "molecule", "motion", "np", "page",
            "pi", "pl", "place_names", "record", "rect", "rows", "sigma", "sqrt", "table", "through", "tint", "tms", "words"]

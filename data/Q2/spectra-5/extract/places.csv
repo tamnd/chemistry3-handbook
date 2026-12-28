@@ -1,0 +1,5 @@
+method,set,structure,atom,symbol,x_pm,y_pm,z_pm
+B3LYP,6-31g*,formaldehyde,1,C,-0.518224,-0.029087,-0.006621
+B3LYP,6-31g*,formaldehyde,2,O,117.574579,-24.713780,0.346331
+B3LYP,6-31g*,formaldehyde,3,H,-77.891934,-79.682198,-0.566645
+B3LYP,6-31g*,formaldehyde,4,H,-39.535069,103.940387,0.192379

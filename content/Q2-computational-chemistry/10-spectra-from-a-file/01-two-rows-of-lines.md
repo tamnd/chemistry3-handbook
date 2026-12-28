@@ -10,12 +10,12 @@ For each motion in which the atoms swing against each other the file has two num
 
 | motion | computed wave in cm⁻¹ | computed strength in km/mol | measured strength |
 | --- | ---: | ---: | ---: |
-| CH bonds, one long and one short | @f6w | @f6s | 87.6 |
-| CH bonds, both together | @f5w | @f5s | 75.5 |
-| C=O stretch | @f4w | @f4s | 74.0 |
-| scissors of the two H | @f3w | @f3s | 11.2 |
-| H atoms rock in the plane | @f2w | @f2s | 9.9 |
-| H atoms leave the plane | @f1w | @f1s | 6.5 |
+| CH bonds, one long and one short | 2968.2 | 165.3 | 87.6 |
+| CH bonds, both together | 2917.0 | 56.3 | 75.5 |
+| C=O stretch | 1851.6 | 99.3 | 74.0 |
+| scissors of the two H | 1561.7 | 6.4 | 11.2 |
+| H atoms rock in the plane | 1277.7 | 12.8 | 9.9 |
+| H atoms leave the plane | 1197.7 | 1.4 | 6.5 |
 
 Table: Formaldehyde with B3LYP/6-31G*, our own run, and the measured strengths of the gas (Nakanaga and others, 1982, taken from [@cccbdbmethanal2022]).
 
@@ -24,10 +24,10 @@ There are $3\times4-6 = 6$ motions, so there are six rows. The table has no peak
 What makes a line strong? Light pulls on charges. A motion takes up light when the dipole moment of the molecule changes as the atoms swing (@sec:ifr-silent). The program moves the atoms a little along the motion and works out how much the dipole moment changes. The strength is the square of this change, in units that suit a chemist. @fig:irn-strength has two of the six motions.
 
 ::: figure fig:irn-strength {fig=q2-10-strength-from-a-dipole width=1}
-Two motions of formaldehyde, computed with B3LYP/6-31G*. The arrows show where the atoms go, 25 times enlarged. Left: the C=O bond gets longer and shorter, and the charge on oxygen goes along. Right: the hydrogen atoms rise out of the plane while the carbon atom sinks.
+Two motions of formaldehyde, computed with B3LYP/6-31G*. The arrows show where the atoms go, much enlarged. Left: the C=O bond gets shorter, half a swing later it gets longer, and the charge on oxygen goes along. Right: the hydrogen atoms rise out of the plane while the carbon atom sinks a little.
 :::
 
-Compare the last two columns of the table. @strengthtext Strengths are harder to compute than waves, and they are also harder to measure: the paper gives an uncertainty of 5 to 8 km/mol for the three strong bands. So use strengths for the question "strong, middle or weak?", and do not argue about ten per cent.
+Compare the last two columns of the table. The order is right in the large: the three strong bands are strong, and the three others are not. The single numbers are poor. The strongest line has 165 km/mol instead of 88, and the weakest 1.4 instead of 6.5. Strengths are harder to compute than waves, and they are also harder to measure: the paper gives an uncertainty of 5 to 8 km/mol for the three strong bands. So use strengths for the question "strong, middle or weak?", and do not argue about ten per cent.
 
 ## From lines to a curve {#sec:irn-curve}
 
@@ -51,12 +51,27 @@ $$ \varepsilon_\mathrm{top} = 43.43\times\frac{2\times74.0}{\pi\times20} = 102 \
 :::
 
 ```go file=examples/Q2/spectrum/spectrum.go region=curve
-@curve
+// Line is one computed motion: its wavenumber in 1/cm and its strength in km/mol.
+type Line struct{ Wave, Strength float64 }
+
+// Curve gives the molar absorption in L/(mol cm) at the places at. Each line gets the
+// same shape, with the full width at half height in 1/cm. You choose the width.
+func Curve(lines []Line, factor, width float64, at []float64) []float64 {
+    y := make([]float64, len(at))
+    for i, v := range at {
+        for _, l := range lines {
+            d := (v - factor*l.Wave) / (width / 2)
+            top := 100 / math.Ln10 * l.Strength / (math.Pi * width / 2)
+            y[i] += top / (1 + d*d)
+        }
+    }
+    return y
+}
 ```
 
 The listing has one line of code for each step: how far away is the line, how high is its top, how much is left at this distance. The number `factor` moves all lines together. Leave it at 1 for now. Section 2 needs it.
 
-@fig:irn-lines-to-curve shows what the width does. With 10 cm⁻¹ each line has its own band. With 100 cm⁻¹ two neighbours melt into one, and a careless eye counts five bands where six lines stand.
+@fig:irn-lines-to-curve shows what the width does. With 10 cm⁻¹ each line has its own band. With 100 cm⁻¹ two neighbours melt into one, and a careless eye counts four bands where six lines stand.
 
 ::: figure fig:irn-lines-to-curve {fig=q2-10-lines-to-curve width=1 interactive=lines-to-curve}
 The six computed lines of formaldehyde (B3LYP/6-31G*) and the curve that comes from them with a width of 10 and of 100 cm⁻¹. On the web page you choose the width.

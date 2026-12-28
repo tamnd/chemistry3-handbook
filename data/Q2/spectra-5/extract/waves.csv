@@ -1,0 +1,7 @@
+method,set,structure,number,wave_per_cm,strength_km_per_mol
+B3LYP,6-31g*,formaldehyde,1,1197.7,1.4
+B3LYP,6-31g*,formaldehyde,2,1277.7,12.8
+B3LYP,6-31g*,formaldehyde,3,1561.7,6.4
+B3LYP,6-31g*,formaldehyde,4,1851.6,99.3
+B3LYP,6-31g*,formaldehyde,5,2917.0,56.3
+B3LYP,6-31g*,formaldehyde,6,2968.2,165.3

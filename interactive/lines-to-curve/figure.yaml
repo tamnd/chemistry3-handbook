@@ -1,0 +1,44 @@
+# Q2, chapter 10. The six computed lines of formaldehyde (B3LYP/6-31G*, data/Q2/spectra-5) and the curve that a width makes of them.
+# The still picture is figs/Q2/q2-10-lines-to-curve.py, with the widths 10 and 100. The curve is always drawn to the full height.
+inputs:
+  - key: width
+    label: {en: "Width of each band (cm⁻¹)", vi: "Độ rộng của mỗi dải (cm⁻¹)"}
+    min: 5
+    max: 150
+    step: 5
+    start: 10
+readout:
+  - key: tops
+    label: {en: "Tops that you can count", vi: "Số đỉnh đếm được"}
+    unit: ""
+    digits: 0
+  - key: high
+    label: {en: "Height of the C=O band", vi: "Độ cao của dải C=O"}
+    unit: "L/(mol cm)"
+    digits: 1
+say:
+  sharp:
+    en: "Six lines, six bands. Now make the bands wider, and watch the pair near 2950."
+    vi: "Sáu vạch, sáu dải. Hãy tăng độ rộng và quan sát cặp vạch gần 2950."
+  touching:
+    en: "The feet of the bands overlap, but each line still has its own top."
+    vi: "Chân các dải đã chồng lên nhau, nhưng mỗi vạch vẫn còn đỉnh riêng."
+  melted:
+    en: "Two lines have lost their own tops. They are still in the file, and only the curve hides them."
+    vi: "Hai vạch đã mất đỉnh riêng. Chúng vẫn có trong tệp, chỉ là đường cong che khuất."
+# The checks: the sum of the six bells of eq:irn-curve, and its tops on the whole wavenumbers from 1001 to 3299, computed in Python.
+checks:
+  - in: {width: 10}
+    out: {tops: 6, high: 274.56585749, say: sharp}
+  - in: {width: 20}
+    out: {tops: 6, high: 137.314066197, say: sharp}
+  - in: {width: 25}
+    out: {tops: 6, high: 109.869925805, say: touching}
+  - in: {width: 45}
+    out: {tops: 6, high: 61.1032932877, say: touching}
+  - in: {width: 50}
+    out: {tops: 4, high: 55.0126069551, say: melted}
+  - in: {width: 100}
+    out: {tops: 4, high: 27.6601993272, say: melted}
+  - in: {width: 150}
+    out: {tops: 4, high: 18.6079889531, say: melted}
