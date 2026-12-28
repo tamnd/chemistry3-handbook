@@ -24,7 +24,7 @@ Bạn cần bút chì, giấy kẻ ô và máy tính bỏ túi. Bài này mất 
 | 14 | giấu đi | 1,4 |
 | 16 | 9977,2 | 1,6 |
 | 18 | giấu đi | 1,9 |
-| 20 | 12574,2 | 1,5 |
+| 20 | 12 574,2 | 1,5 |
 
 Mọi acid đều tính ở thể lỏng, và mọi con số đều của cùng một nhóm nghiên cứu [@nistfattyacids2026].
 
@@ -38,7 +38,7 @@ Mọi acid đều tính ở thể lỏng, và mọi con số đều của cùng 
 
 ## Chúng tôi được gì
 
-*Độ dốc.* Tính từ hai đầu, nó là $(12574{,}2 - 4799{,}9)/12 = 647{,}9$ kJ/mol. Một đường thẳng qua cả bốn điểm có độ dốc 648,1.
+*Độ dốc.* Tính từ hai đầu, nó là $(12\,574{,}2 - 4799{,}9)/12 = 647{,}9$ kJ/mol. Một đường thẳng qua cả bốn điểm có độ dốc 648,1.
 
 ::: figure fig:ket-two-counts {fig=b2-08-two-ways-to-count width=1}
 Bên trái là nhiệt đo được của bảy acid béo theo chiều dài của chúng, với đường thẳng qua bốn acid. Bên phải là ba acid bị giấu nằm cách đường ấy bao xa. Giá trị đo: N. Adriaanse, H. Dekker và J. Coops 1965, lấy từ NIST Chemistry WebBook [@nistfattyacids2026]. Chúng tôi bỏ dấu trừ và thêm đường thẳng.
@@ -50,7 +50,7 @@ Bên trái là nhiệt đo được của bảy acid béo theo chiều dài củ
 | ---: | ---: | ---: | ---: |
 | 10 | 6089,8 | 6079,3 | −10,5 |
 | 14 | 8682,1 | 8676,7 | −5,4 |
-| 18 | 11274,4 | 11280,1 | +5,7 |
+| 18 | 11 274,4 | 11 280,1 | +5,7 |
 
 Các độ lệch đều dưới 0,2 phần trăm. Nhưng chúng lớn gấp vài lần độ không đảm bảo ghi trên trang. Lỗi ở đường thẳng hay ở các con số? Khi mạch dài ra, ba độ lệch đi từ âm sang dương. Có lẽ đường thật hơi cong. Có lẽ các acid không tinh khiết như nhau. Bảy con số không nói được điều đó.
 
@@ -60,6 +60,6 @@ Các độ lệch đều dưới 0,2 phần trăm. Nhưng chúng lớn gấp và
 
 **Số liệu không nói gì.** Chúng không nói gì về ATP. Con số 7 đến từ sổ sách của @sec:ket-seven-cuts. Còn 30,5 kJ/mol thuộc về trạng thái chuẩn. Trong một tế bào thật, ATP đáng giá hơn, trong hồng cầu là khoảng 55 kJ/mol. Với con số này, phần bắt lại là 0,59. Một phần trăm không kèm điều kiện của nó thì chỉ là một nửa con số. (Ngoài ra, chúng tôi chia một năng lượng Gibbs cho một nhiệt. Với những nhiên liệu như thế này, hai đại lượng gần bằng nhau.)
 
-**Cái bẫy của bảng trộn.** Với hexadecanoic acid, cùng trang ấy có một con số thứ hai cho thể lỏng, của một nhóm khác: 10028,6 kJ/mol. Nó lớn hơn 51 kJ/mol, khoảng ba mươi lần độ không đảm bảo mà mỗi nhóm đưa ra. Nếu bạn lấy số này cho 16 và số của chúng tôi cho 14 thì hai $\ce{CH2}$ ở giữa sẽ có vẻ như cho mỗi nhóm 676. *Một hiệu nhỏ giữa hai số lớn chỉ đáng tin khi cả hai số từ cùng một nơi mà ra.*
+**Cái bẫy của bảng trộn.** Với hexadecanoic acid, cùng trang ấy có một con số thứ hai cho thể lỏng, của một nhóm khác: 10 028,6 kJ/mol. Nó lớn hơn 51 kJ/mol, khoảng ba mươi lần độ không đảm bảo mà mỗi nhóm đưa ra. Nếu bạn lấy số này cho 16 và số của chúng tôi cho 14 thì hai $\ce{CH2}$ ở giữa sẽ có vẻ như cho mỗi nhóm 676. *Một hiệu nhỏ giữa hai số lớn chỉ đáng tin khi cả hai số từ cùng một nơi mà ra.*
 
 **Đổi một thứ.** Hãy tính độ dốc chỉ từ 8 và 12, rồi chỉ từ 16 và 20. Hai độ dốc khác nhau bao nhiêu? Điều này nói gì với bạn về chữ số cuối của 648,1?
