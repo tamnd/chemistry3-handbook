@@ -1,7 +1,7 @@
 ---
 title: "title: Khi ánh huỳnh quang nói dối"
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/04-when-a-glow-lies.md
-source_hash: 9a32d6cc
+source_hash: af3ca6d6
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Trước hết là tin vui. Vì sao ánh huỳnh quang lại tăng theo nồng �
 ::: law law:glw-little (Ánh huỳnh quang của một lượng nhỏ) {evidence=xp:glw-five-lines lean="none: một quy tắc có giới hạn; phần toán của nó là der:glw-from-share"}
 Khi độ hấp thụ nhỏ, chừng 0,02 trở xuống, ánh huỳnh quang tỉ lệ với nồng độ:
 
-$$ F = 2.303\,k\,\Phi\,P_0\,\varepsilon c l . $$ {#eq:glw-little}
+$$ F = \qty{2.303}{}\,k\,\Phi\,P_0\,\varepsilon c l . $$ {#eq:glw-little}
 
 Ở đây $k$ là phần của ánh huỳnh quang đến được đầu dò.
 :::
@@ -33,7 +33,7 @@ Hãy nhìn $P_0$ trong công thức. *Đèn mạnh gấp đôi thì ánh huỳnh
 
 "Ít" kéo dài đến đâu? Đường thẳng hứa $2{,}303\,A$, còn cái cốc cho $1 - 10^{-A}$. Số hạng tiếp theo của chuỗi cho biết chỗ chênh. Ánh huỳnh quang hụt so với đường thẳng một phần gần bằng
 
-$$ \frac{\text{đường thẳng} - \text{ánh huỳnh quang}}{\text{đường thẳng}} \approx \frac{2.303\,A}{2} = 1.15\,A . $$ {#eq:glw-short}
+$$ \frac{\text{đường thẳng} - \text{ánh huỳnh quang}}{\text{đường thẳng}} \approx \frac{\qty{2.303}{}\,A}{2} = \qty{1.15}{}\,A . $$ {#eq:glw-short}
 
 ::: example ex:glw-falls-short (Đường thẳng hứa quá bao nhiêu?)
 Ở độ hấp thụ 0,02; 0,05 và 0,1, ánh huỳnh quang hụt bao nhiêu so với đường thẳng?
