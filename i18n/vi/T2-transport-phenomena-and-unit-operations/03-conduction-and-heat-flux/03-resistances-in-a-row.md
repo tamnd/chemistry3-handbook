@@ -87,7 +87,7 @@ Có một cái lợi mà bạn cảm thấy trước khi hoá đơn đến. Mặ
 Bông nằm ở phía nào thì có quan trọng không? Với mật độ dòng thì không, vì tổng không để ý đến thứ tự. Với bức tường thì rất quan trọng. Hãy nhìn chỗ gạch và bông chạm nhau (@fig:cdc-wet-wall).
 
 ::: figure fig:cdc-wet-wall {fig=t2-03-wet-wall width=1}
-Cũng hai lớp ấy, theo hai thứ tự. Khi bông ở phía trong, ranh giới có 3 °C, thấp hơn điểm sương của không khí trong phòng. Khi bông ở phía ngoài, cả lớp gạch đều ấm. Do tính ra cho trạng thái dừng.
+Vẫn hai lớp ấy, theo hai thứ tự. Khi bông ở phía trong, ranh giới có 3 °C, thấp hơn điểm sương của không khí trong phòng. Khi bông ở phía ngoài, cả lớp gạch đều ấm. Do tính ra cho trạng thái dừng.
 :::
 
 Khi bông ở phía ngoài, ranh giới có 17 °C. Khi bông ở phía trong, nó có 2,6 °C. Không khí trong phòng có 20 °C và chứa 60 % lượng hơi nước mà nó chứa được. Đến 12 °C thì nó bắt đầu nhả nước ra (@def:vap-dew-point). Nếu không khí này lọt qua lớp bông, nước đọng lại trên gạch lạnh, ở chỗ không ai thấy, và nấm mốc có thể mọc ở đó. Vì thế người ta làm chiếc áo ở phía ngoài, hoặc đặt một tấm kín ở phía ấm.
@@ -115,7 +115,7 @@ và mặt ngoài có $20 + 164\times0{,}10 = 36$ °C.
 Mặt cắt qua thành lò, với 2, 5 và 10 cm bông. Gần như toàn bộ độ giảm nằm trong bông. Vạch đứt chỉ 45 °C. Do tính ra.
 :::
 
-Thép dẫn nhiệt tốt hơn bông nóng 300 lần. Vậy hai tấm thép không cần có dòng nào trong tổng. Nhưng một *con vít* thép xuyên qua bông từ tấm này sang tấm kia lại là chuyện khác. Nó nằm bên cạnh lớp bông, không nằm sau lớp bông. Nhiệt chọn đường dễ, và đầu ngoài của con vít này nóng. Thợ xây gọi chỗ như thế là cầu nhiệt. Bài tập @exr:cdc-side-by-side có một cái.
+Thép dẫn nhiệt tốt hơn bông nóng 300 lần. Vậy hai tấm thép không cần có số hạng nào trong tổng. Nhưng một *con vít* thép xuyên qua bông từ tấm này sang tấm kia lại là chuyện khác. Nó nằm bên cạnh lớp bông, không nằm sau lớp bông. Nhiệt chọn đường dễ, và đầu ngoài của con vít này nóng. Thợ xây gọi chỗ như thế là cầu nhiệt. Bài tập @exr:cdc-side-by-side có một cái.
 
 ::: figure fig:cdc-check-largest-resistance {fig=t2-03-check-largest-resistance width=1}
 Ba bức tường. Chiều dài của mỗi hộp là nhiệt trở của nó, tính bằng m² K/W. Các con số là bịa ra.
