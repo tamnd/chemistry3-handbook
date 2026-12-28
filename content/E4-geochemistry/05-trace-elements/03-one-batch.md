@@ -47,7 +47,7 @@ How rich is a batch? Each line belongs to one $D$. On the left end the line stan
 @fig:ppm-enrichment-against-share has a second message. Look where a line turns down. While $F$ is far smaller than $D$, the line is flat, and the crystals decide. When $F$ is far larger than $D$, the line follows $1/F$, and the melted share decides. So an element tells you $F$ only when its $D$ is smaller than $F$. Cerium with 0.021 begins to tell at a few percent. Ytterbium with 0.127 keeps silent until the melt is above ten percent.
 
 ::: misconception mis:ppm-melt-is-the-rock (The melt has the recipe of its rock)
-*"Lava is melted rock, so it has the composition of the rock."* This is right for ice and for a pure metal, and nearly never for a rock. A rock melts in part, and the part is not a fair sample. In @sec:ppm-one-balance the first drop has a hundred times as much of a trace as its rock. The main elements shift less, but they shift too, and that is Chapter 4. The melt has the recipe of the rock only when everything is liquid.
+*"Lava is melted rock, so it has the composition of the rock."* This is right for ice and for a pure metal, and nearly never for a rock. A rock melts in part, and the part is not a fair sample. In @sec:ppm-one-balance the first drop has a hundred times as much of a trace as its rock. The main elements shift less, but they shift too (@sec:fdr-which-way). The melt has the recipe of the rock only when everything is liquid.
 :::
 
 ## The mantle rock and its melt {#sec:ppm-seven-percent}

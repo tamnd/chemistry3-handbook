@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m2-10-edge-against-x from figs/M2/m2-10-weigh-it.py, function edges; fig:fex-edge -->
-<metadata id="m3-figure">{"name": "m2-10-edge-against-x", "source": "figs/M2/m2-10-weigh-it.py", "function": "edges", "labels": ["fig:fex-edge"], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "graph", "sidecar": "a9843f8d8f8858769be881d7030ebed231c64d0993f0a5e3f39a856e80216fa8", "alt": "Edge of the cell against x. Six filled points of 1933 lie near a straight line that falls from 433.2 picometres at x equal to 0 to 427.5 at x equal to 0.1. A square of 1996 at x equal to 0.075 lies 1.8 picometres above the line."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-edge-against-x", "source": "figs/M2/m2-10-weigh-it.py", "function": "edges", "labels": ["fig:fex-edge"], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "graph", "sidecar": "18f6e30b8540699867954a41d20329822dcaa9bd866f3a2beb4aa347b5d994c3", "alt": "Edge of the cell against x. Six filled points of 1933 lie near a straight line that falls from 433.2 picometres at x equal to 0 to 427.5 at x equal to 0.1. A square of 1996 at x equal to 0.075 lies 1.8 picometres above the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -10,6 +10,7 @@ accessed: 2026-12-23
 open: true
 note: "A table with several estimates for each element. We used the column of Taylor. Page D15 was read on the image of the scan."
 uses:
+  E4/02: "The crust after Taylor, for the enrichment factors."
   I1/14: "How much of 34 elements is in the crust."
   E4/01: "The crust after Taylor, Table 20 on page D15, the values of five authors for tin, tungsten and iron, and the powder that went to many laboratories."
   E4/05: "Fourteen rare earths and other traces of the crust, in data/E4/rare-earths."

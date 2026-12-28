@@ -30,7 +30,7 @@ Wilhelm Ostwald had his patent in 1902. But the process needs cheap ammonia, and
 The catalyst is a net. Wires of platinum with a tenth of rhodium are woven like a fine cloth, and some such nets lie on top of each other. The gas goes through at about 900 °C [@wikipediaostwaldprocess2026]. Nothing else in this book is a reactor so thin.
 
 How long is the gas on it? Let us take round numbers of our own. If the pack of nets is 1 mm thick and the hot gas moves at 1 m a second, it is through after
-$$ \frac{0.001\ \text{m}}{1\ \text{m/s}} = 0.001\ \text{s} , $$
+$$ \frac{\qty{0.001}{}\ \text{m}}{1\ \text{m/s}} = \qty{0.001}{}\ \text{s} , $$
 a thousandth of a second. A published design has thicker nets and faster gas, 2.3 mm and 10 m a second, and comes to 0.2 thousandths [@alhasan2024]. Whichever you take, a blink of your eye lasts more than a hundred times as long.
 
 Why such a hurry? On the wires NO is made fast. But NO is not the end of the road. If it stays on the hot platinum, or if it meets ammonia that has not burned yet, nitrogen forms:

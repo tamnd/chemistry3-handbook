@@ -9,5 +9,6 @@ url: "http://deepseadrilling.org/82/volume/dsdp82_22.pdf"
 open: true
 note: "Read in parts on 2026-12-28. We saw no licence note, so single measured numbers are cited and no table is copied."
 uses:
+  E4/04: "How much olivine basalts of the floor of the Atlantic have lost, and their magnesium."
   E4/09: "Six rare earths in three basalts of the floor of the Atlantic, in data/E4/basalts-leg-82, for the milestone page."
   E4/05: "Nine rare earths in basalts of the floor of the Atlantic, in data/E4/basalts-leg-82."

@@ -74,7 +74,7 @@ One flask and three fractions. The width of a stream shows how many photons it h
 *The question.* A lamp sends 2.0 mmol of photons of 450 nm into a solution with the absorbance 0.50. Afterwards there is 0.40 mmol of product, and each mole of product holds 120 kJ more than the substance from which it was made. How good was that? (The numbers are invented.)
 
 *The yield.* The share $1 - 10^{-0.50} = 0.684$ of the light is taken. That is 1.37 mmol of photons. So
-$$ \Phi = \frac{0.40}{1.37} = 0.29 . $$
+$$ \Phi = \frac{\qty{0.40}{}}{\qty{1.37}{}} = \qty{0.29}{} . $$
 
 *For each photon that was sent.* $0.40/2.0 = 0.20$. This number is right too, but it belongs to this flask. With twice as much substance in it, the number would be larger and the molecules would be the same.
 

@@ -1,0 +1,11 @@
+title: P8 Chapter 3 in Vietnamese
+budget: 48
+concepts: [young-equation, wetting, work-of-adhesion, superhydrophobic-surface, contact-angle-hysteresis, capillary-rise]
+figures: [p8-03-opening-lotus, p8-03-predict, p8-03-look-here-first, p8-03-row-of-angles, p8-03-three-views-rim, p8-03-three-arrows, p8-03-up-arrow-too, p8-03-history-young, p8-03-check-oil-under-water, p8-03-parting-makes-two, p8-03-adhesion-curve, p8-03-wet-sticks-dry-does-not, p8-03-two-ways-to-sit, p8-03-leaf-from-afar-and-near, p8-03-rough-both-ways, p8-03-dust-goes-along, p8-03-check-which-case, p8-03-drop-on-a-window, p8-03-pinned-rim, p8-03-stays-or-runs, p8-03-tubes-in-water, p8-03-why-it-stops, p8-03-rise-against-radius, p8-03-tree-is-no-straw, p8-03-paper-from-near, p8-03-front-in-paper, p8-03-check-second-hour, p8-03-grease-rolls-up, p8-03-ink-on-two-papers, p8-03-ore-on-bubbles, p8-03-coat-of-cloth, p8-03-measure-the-cap, p8-03-lab-photo, p8-03-weight-flattens, p8-03-six-drops, p8-03-work-of-twelve, p8-03-error-rough-is-wetter, p8-03-error-more-soap-higher, p8-03-problem-three-drops, p8-03-problem-sponge, p8-03-problem-two-marks, p8-03-problem-oil-under-water, p8-03-problem-four-panes, p8-03-problem-mercury, p8-03-problem-energy-way, p8-03-problem-two-widths, p8-03-summary-wetting]
+sims: []
+data: [P8/four-solids, P8/water-in-paper]
+sources: [barthlott1997, barthlott2017, beitollahpoor2022, bentrup2017, cassiebaxter1944, domec2008, dropletlabtensions2026, dziza2020, echeverria2019, ensikat2011, epamercuryhealth2026, iapws2011, iapws2014, jasper1972, norgaard2010, patari2020, saini2026, stern2025, tsompou2025, washburn1921, wenzel1936, wikipediafrothflotation2026, young1805]
+source: content/P8-surface-and-colloid-chemistry/03-wet-or-not-wet/chapter.yaml
+source_hash: e1c6f609
+translator: agent:vi-2026-12
+reviewed_by: ""

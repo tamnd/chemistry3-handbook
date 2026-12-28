@@ -42,7 +42,7 @@ Now to the money. A process gives 1 t of A and always 0.62 t of B. One run costs
 
 You cannot say, and this is not for lack of numbers. The run has *one* cost and *two* products. The two together must bring 131:
 
-$$ p_{\text{A}} + 0.62\,p_{\text{B}} = 131. $$ {#eq:fed-two-prices}
+$$ p_{\text{A}} + \qty{0.62}{}\,p_{\text{B}} = 131. $$ {#eq:fed-two-prices}
 
 One equation, two unknowns. Each pair of prices on the line of @fig:fed-two-products-one-price pays for the run.
 

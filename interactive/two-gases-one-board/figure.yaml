@@ -3,7 +3,7 @@
 # By hand for 20 percent of B at 1 bar: K_A p_A = 0.8 and K_B p_B = 1, so 0.8/2.8 = 28.6 and 1/2.8 = 35.7 percent, and B has 55.6 percent of the taken seats.
 inputs:
   - key: y
-    label: {en: "Strongly held gas in the gas space, %", vi: "Khí được giữ mạnh, trong pha khí, %"}
+    label: {en: "Strongly held gas in the gas space, %", vi: "Phần của khí bị giữ mạnh ở trong khí, %"}
     min: 5
     max: 95
     step: 5
@@ -20,20 +20,20 @@ readout:
     unit: "bar"
     digits: 2
   - key: weak
-    label: {en: "Seats with the weakly held gas", vi: "Chỗ của khí được giữ yếu"}
+    label: {en: "Seats with the weakly held gas", vi: "Chỗ của khí bị giữ yếu"}
     unit: "%"
     digits: 0
   - key: strong
-    label: {en: "Seats with the strongly held gas", vi: "Chỗ của khí được giữ mạnh"}
+    label: {en: "Seats with the strongly held gas", vi: "Chỗ của khí bị giữ mạnh"}
     unit: "%"
     digits: 0
 say:
   wins:
     en: "The strongly held gas has more seats than the other one. More pressure fills more seats and does not change who has the larger share."
-    vi: "Khí được giữ mạnh chiếm nhiều chỗ hơn. Tăng áp suất thì nhiều chỗ được lấp hơn, nhưng tỉ lệ giữa hai khí không đổi."
+    vi: "Khí bị giữ mạnh chiếm nhiều chỗ hơn. Tăng áp suất thì nhiều chỗ được lấp hơn, nhưng tỉ lệ giữa hai khí không đổi."
   loses:
     en: "The other gas has at least as many seats, because it is so much more common in the gas space."
-    vi: "Khí kia chiếm ít nhất cũng bằng số chỗ đó, vì trong pha khí nó nhiều hơn hẳn."
+    vi: "Khí kia chiếm ít nhất cũng bằng số chỗ đó, vì trong khí nó nhiều hơn hẳn."
 checks:
   - in: {y: 20, lp: 0}
     out: {p: 1.000000000, weak: 28.571428571, strong: 35.714285714, part: 55.555555556, say: wins}

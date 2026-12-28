@@ -32,13 +32,13 @@ chbFigure("seats-with-sliders", (function () {
         } else out.push('<circle class="grid" r="8" fill="none" cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '"/>');
       }
       out.push(text("lab", 12, 18, vi ? "bề mặt nhìn từ trên xuống" : "the surface, seen from above", "start"));
-      out.push(text("num", 248, 60, (vi ? "chỗ có phân tử: " : "seats taken: ") + t.num(n, 0), "start"));
+      out.push(text("num", 248, 60, (vi ? "chỗ có khách: " : "seats taken: ") + t.num(n, 0), "start"));
       out.push(text("num", 248, 80, (vi ? "chỗ trống: " : "seats empty: ") + t.num(100 - n, 0), "start"));
       if (v.m > 1) {
         out.push('<circle r="8.6" ' + ink("fill", SEAT) + ' cx="258" cy="124"/>', '<circle r="3" fill="#ffffff" cx="258" cy="124"/>');
-        out.push(text("lab", 274, 128, vi ? "đã có phân tử" : "was taken before", "start"), text("lab", 274, 144, (vi ? "từ lúc trước: " : "too: ") + t.num(stayed, 0), "start"));
+        out.push(text("lab", 274, 128, vi ? "đã có khách" : "was taken before", "start"), text("lab", 274, 144, (vi ? "từ lúc trước: " : "too: ") + t.num(stayed, 0), "start"));
       }
-      out.push(text("lab", 248, 200, vi ? "một nửa đầy ở" : "half full at", "start"), text("num", 248, 218, "p = 1/K = " + t.num(1 / m.k, 2) + " bar", "start"));
+      out.push(text("lab", 248, 200, vi ? "đầy một nửa ở" : "half full at", "start"), text("num", 248, 218, "p = 1/K = " + t.num(1 / m.k, 2) + " bar", "start"));
       return out.join("");
     },
   };

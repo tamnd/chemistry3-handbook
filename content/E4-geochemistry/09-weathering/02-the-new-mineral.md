@@ -20,7 +20,7 @@ A material with one weak direction is soft. On the scale of hardness that runs f
 A **clay mineral** is a mineral built of thin layers. Each layer has one or two sheets of silicon with four oxygen neighbours, joined to a sheet of aluminium, magnesium or iron with six. The crystals are small, as a rule below four thousandths of a millimetre. Kaolinite, with one sheet of each kind, is the simplest of them.
 :::
 
-Kaolinite is one of many. Where little water runs through, not all of the silica is carried off, and clays form that have *two* silicon sheets on both sides of an aluminium sheet. Such a layer may have a charge, and then ions such as $\ce{K+}$, $\ce{Na+}$ or $\ce{Ca^2+}$ lie between the layers [@wikipediaclaymineral2026]. Kaolinite is common in hot, moist climates, other clays in cooler or drier ones [@wikipediakaolinite2026]. And where still more water runs through, even the silica of the kaolinite goes, and aluminium hydroxide is left. Beside one of the springs of @sec:wea-snow-and-springs the clay was, as far as X-rays could tell, nothing but this last mineral [@feth1964].
+Kaolinite is one of many. Where little water runs through, not all of the silica is carried off, and clays form that have *two* silicon sheets, one on each side of an aluminium sheet. Such a layer may have a charge, and then ions such as $\ce{K+}$, $\ce{Na+}$ or $\ce{Ca^2+}$ lie between the layers [@wikipediaclaymineral2026]. Kaolinite is common in hot, moist climates, other clays in cooler or drier ones [@wikipediakaolinite2026]. And where still more water runs through, even the silica of the kaolinite goes, and aluminium hydroxide is left. Beside one of the springs of @sec:wea-snow-and-springs the clay was, as far as X-rays could tell, nothing but this last mineral [@feth1964].
 
 ## What does not move {#sec:wea-aluminium-stays}
 
@@ -38,7 +38,7 @@ We built @eq:wea-albite on the sentence "aluminium stays". Where do we know that
 
 Table: Share in the water over share in the rock, from [@feth1964]. Section 9.4 explains the two groups of springs.
 
-Between calcium and aluminium lies a factor of several hundred. A granite loses its calcium and its sodium and keeps its aluminium and its iron.
+Between calcium and aluminium lies a factor of about 400 in the short-lived springs, and of more than 2000 in the long-lived ones. A granite loses its calcium and its sodium and keeps its aluminium and its iron.
 
 ::: figure fig:wea-aluminium {fig=e4-09-aluminium-does-not-move width=1}
 Left: which share of each oxide of an albite is still there when all of it is kaolinite, computed from @eq:wea-albite. Right: how the elements of a real granite go into short-lived springs, measured. The two agree in their order.
@@ -50,9 +50,9 @@ Why does aluminium behave in this way? In water that is neither sour nor basic, 
 *Question.* A piece of albite becomes kaolinite, and no aluminium is lost. Which share of the mass stays, and which share of the volume?
 
 *Work.* By @eq:wea-albite two moles of albite give one mole of kaolinite. The masses are $2\times\qty{262.2}{g} = \qty{524.4}{g}$ and $\qty{258.2}{g}$, so
-$$ \frac{258.2}{524.4} = 0.49 . $$
+$$ \frac{\qty{258.2}{}}{\qty{524.4}{}} = \qty{0.49}{} . $$
 The molar volumes are 100.07 cm³/mol for albite and 99.34 cm³/mol for kaolinite [@robie1995], so
-$$ \frac{99.34}{2\times100.07} = 0.50 . $$
+$$ \frac{\qty{99.34}{}}{2\times\qty{100.07}{}} = \qty{0.50}{} . $$
 
 *Check.* Count the oxides: two albites have $\ce{Na2O}$, $\ce{Al2O3}$ and six $\ce{SiO2}$. The clay keeps $\ce{Al2O3}$ and two $\ce{SiO2}$, and it takes in two $\ce{H2O}$. In grams that is 102.0 + 120.2 + 36.0 = 258.2.
 

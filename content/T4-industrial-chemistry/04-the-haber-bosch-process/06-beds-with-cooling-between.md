@@ -13,7 +13,7 @@ $$ \ce{1/2 N2(g) + 3/2 H2(g) <=> NH3(g)} $$
 *The heat.* At 400 °C the reaction gives 52.5 kJ/mol, more than the 46.1 at 25 °C, because $\Delta C_p^\circ$ is negative. The number follows the heat capacities up to this temperature [@nistheats2026].
 
 *What it must warm.* One mole of the gas takes up about 30 J for each degree. Say that a small amount $\mathrm dy$ of ammonia is made in 1 mol of gas. Then $52{,}500\,\mathrm dy$ joule come out, and the gas gets warmer by
-$$ \frac{52{,}500 \times 0.01}{30} \approx \qty{17}{K} $$
+$$ \frac{\qty{52500}{} \times \qty{0.01}{}}{30} \approx \qty{17}{K} $$
 for each percent of ammonia. A program that counts how the heat, the heat capacity and the number of moles change gives 16.8 K at the start and 15 K near 10 percent.
 
 *The sum.* Seven steps of about 16 K are 112 K. The gas leaves with 512 °C.
@@ -66,7 +66,7 @@ Both logarithm and difference are positive, so $T_\mathrm{best}$ is always *belo
 :::
 
 How far below? Take 100 kJ/mol for the way there and 150 for the way back, our round numbers. At 15 percent of ammonia and 200 bar the wall is at 504 °C, or 777 K. Then
-$$ T_\mathrm{best} = \frac{777}{1 + \dfrac{8.314 \times 777}{50{,}000}\ln 1.5} = \frac{777}{1.052} = \qty{738}{K} = \qty{465}{\degree C} . $$
+$$ T_\mathrm{best} = \frac{777}{1 + \dfrac{\qty{8.314}{} \times 777}{\qty{50000}{}}\ln \qty{1.5}{}} = \frac{777}{\qty{1.052}{}} = \qty{738}{K} = \qty{465}{\degree C} . $$
 That is about 40 degrees before the wall. An engineer of the firm gives 30 to 50 degrees for real iron [@appl1997]. The dashed line in @fig:hab-stairs is drawn with @eq:hab-best, and the staircase goes to and fro around it. A staircase with many tiny steps would follow the line itself. But each step costs a cooler, so three or four must do.
 
 You will meet the same staircase again with sulfur trioxide in Chapter 6 (@sec:cnt-beds-and-coolers). There it comes even closer to the end.

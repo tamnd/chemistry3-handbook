@@ -34,7 +34,7 @@ Cuốn *Basic Principles of Organic Chemistry* của John Roberts và Marjorie C
 
 ## Các con số của chúng tôi
 
-Các acid, chín ester và các độ dốc của @fig:ham-rho-ladder lấy từ cuốn sách của Roberts và Caserio. Sách không cho sai số. Sai số của các độ dốc của chúng tôi là sai số chuẩn tính từ sự tản mát của các điểm, và chúng không cho biết gì về những lỗi mà mọi điểm cùng mắc.
+Các acid, chín ester và các độ dốc của @fig:ham-rho-ladder lấy từ cuốn sách của Roberts và Caserio. Sách không cho sai số. Sai số của các độ dốc của chúng tôi là sai số chuẩn tính từ độ phân tán của các điểm, và chúng không cho biết gì về những lỗi mà mọi điểm cùng mắc.
 
 Các ester trong những dung môi khác và các benzyl chloride lấy từ một tập hợp số liệu năm 1951 [@nbs1951]. Các trang của nó là ảnh, có những chữ số khó đọc, và một tác nhân AI đã gõ chúng hai lần. Hãy so một con số với trang gốc trước khi bạn dựng điều gì trên nó.
 

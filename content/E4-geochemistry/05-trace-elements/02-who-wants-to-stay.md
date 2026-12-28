@@ -46,7 +46,7 @@ $$ D = x_1D_1 + x_2D_2 + x_3D_3 . $$ {#eq:ppm-bulk}
 This is the *bulk* coefficient. It is a mean of the minerals, and each counts with its share.
 
 ::: example ex:ppm-bulk-d (Our mantle rock)
-*Question.* The upper mantle is mostly olivine and pyroxene. Our model rock has 57 percent olivine, 28 percent orthopyroxene and 15 percent diopside. What is $D$ for cerium and for ytterbium?
+*Question.* The upper mantle is mostly olivine and pyroxene. Our model rock, the one of @sec:fdr-peridotite, has 57 percent olivine, 28 percent orthopyroxene and 15 percent diopside. What is $D$ for cerium and for ytterbium?
 
 *Work.*
 $$ D_\mathrm{Ce} = 0.57\times0.0069 + 0.28\times0.024 + 0.15\times0.070 = 0.021 , $$

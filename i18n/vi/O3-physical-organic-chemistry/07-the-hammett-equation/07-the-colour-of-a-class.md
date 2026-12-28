@@ -23,9 +23,9 @@ Không làm ở nhà. Base mạnh dùng để cắt các ester gây bỏng da v�
 
 :::
 
-**Cái mẹo.** Các ester của họ này có một phenol làm nửa thứ hai, và lần nào cũng là chính phenol ấy. Người ta chọn nó sao cho ion của nó có màu. Ester thì không có màu. Vậy lúc đầu chất lỏng trong suốt, và màu đậm lên nhanh đúng bằng tốc độ ester bị cắt. Khách ngồi trên vòng của nửa *acid*, và mỗi nhóm có một vị khách khác.
+**Cái mẹo.** Các ester của họ này có một phenol làm nửa thứ hai, và lần nào cũng là chính phenol ấy. Người ta chọn nó sao cho ion của nó có màu. Ester thì không có màu. Vậy lúc đầu chất lỏng không màu, và màu đậm lên nhanh đúng bằng tốc độ ester bị cắt. Khách ngồi trên vòng của nửa *acid*, và mỗi nhóm có một vị khách khác.
 
-**Người ta nhận ra gì.** Mười hai chất lỏng trong suốt đứng thành một hàng. Sau khi bắt đầu, có những chất lên màu ngay lúc người ta còn đang ghi tên, còn những chất khác cần nhiều thời gian hơn. Cuối cùng, cả mười hai chất có cùng một màu. Vậy khách đã làm đổi thời gian, chứ không làm đổi lượng.
+**Người ta nhận ra gì.** Mười hai chất lỏng không màu đứng thành một hàng. Sau khi bắt đầu, có những chất lên màu ngay lúc người ta còn đang ghi tên, còn những chất khác cần nhiều thời gian hơn. Cuối cùng, cả mười hai chất có cùng một màu. Vậy khách đã làm đổi thời gian, chứ không làm đổi lượng.
 
 **Vì sao con mắt chưa đủ.** Con mắt thấy một chất lỏng đi trước. Nó không nói được là trước bao nhiêu. Một máy đo gửi ánh sáng qua chất lỏng, và cứ một lúc lại cho một con số về màu. Từ đường cong ấy có một hằng số tốc độ kèm sai số, và mỗi nhóm chỉ góp cho lớp chừng ấy.
 

@@ -18,7 +18,7 @@ Nobody has done the two labs yet.
 
 For the ocean of melt on the Moon, the depth of garnet, the names of the rare earths and the rule of Oddo and Harkins we read an encyclopedia [@wikipedialunarmagmaocean2026; @wikipediaperidotite2026; @wikipediarareearth2026; @wikipediaoddoharkins2026; @wikipediaeuropiumanomaly2026]. We did not open the first papers of 1970 about the ocean of melt, and we did not read the papers of those who argue for many smaller melts.
 
-We do not say how the melt gets out of the rock and up to the sea floor. Chapter 4 says what is known.
+We do not say how the melt gets out of the rock and up to the sea floor. Chapter 4 looks at the films of melt between the grains (@sec:fdr-films).
 
 ## A word about words
 

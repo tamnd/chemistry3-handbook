@@ -257,7 +257,7 @@ One formula of An38 has 1.38 aluminium. For each mineral compute the volume of k
 *(a)* Kaolinite has two aluminium, so $1.38/2 = 0.69$. (That this is also the result of (b) is chance.)
 
 *(b)* One volume of An38 gives $0.69\times99.3/100.4 = 0.68$ volumes of clay. Potassium feldspar gives $0.5\times99.3/108.7 = 0.46$, biotite $0.5\times99.3/152 = 0.33$. The sum, in metres:
-$$ 0.30+0.35\times0.68+0.25\times0.46+0.10\times0.33 = 0.69 . $$
+$$ \qty{0.30}{}+\qty{0.35}{}\times\qty{0.68}{}+\qty{0.25}{}\times\qty{0.46}{}+\qty{0.10}{}\times\qty{0.33}{} = \qty{0.69}{} . $$
 
 *(c)* $0.69/0.60 = \qty{1.1}{m}$.
 

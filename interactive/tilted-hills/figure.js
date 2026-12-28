@@ -23,7 +23,7 @@ chbFigure("tilted-hills", (function () {
       out += '<circle cx="' + (X0 + 190) + '" cy="' + f1(curve(X0 + 190) - 9) + '" r="9" style="' + mix("fill", ALONG) + '"/>';
       out += hook(X0 + 200, X0 + 300, 72, Math.min(7, 2 + 1.2 * Math.log(m.along / 1000)), ALONG) + hook(X0 + 180, X0 + 80, 72, 2, BACK);
       out += word(X0 + 260, 34, (vi ? "xuôi: " : "along: ") + t.num(m.along, 0)) + word(X0 + 116, 34, vi ? "ngược: 1000" : "against: 1000");
-      out += word(W / 2, H - 14, vi ? "độ nghiêng được vẽ quá lớn" : "the tilt is drawn too large");
+      out += word(W / 2, H - 14, vi ? "độ nghiêng vẽ quá lớn" : "the tilt is drawn too large");
       return out;
     }
   };

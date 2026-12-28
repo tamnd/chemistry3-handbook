@@ -32,7 +32,7 @@ A model. All the light is taken by the flask, the true yield is 0.50, and the pr
 *The question.* In the model of @fig:qyd-product-in-the-way three tenths of the substance have reacted. Which share of the photons still goes to the substance?
 
 *Compute.* Two kinds of molecules compete for the light, and each counts with its amount times its strength. The substance has 0.7 with the strength 1. The product has 0.3 with the strength 2. So the substance gets
-$$ \frac{0.7}{0.7 + 0.6} = 0.54 $$
+$$ \frac{\qty{0.7}{}}{\qty{0.7}{} + \qty{0.6}{}} = \qty{0.54}{} $$
 of the photons, and the product takes the others.
 
 *What the reader of your paper sees.* If you had stopped at a tenth, you would have reported 0.45. At three tenths you report 0.36, and at five tenths 0.28. The molecule still has 0.50.

@@ -48,7 +48,7 @@ Can every triplet do this? It must have at least the 94.3 kJ/mol that oxygen ask
 *Work.* One cm⁻¹ is 0.0119627 kJ/mol. So oxygen asks for $7882.4 \times 0.0119627 = 94.3$ kJ/mol. The triplet has 180. The rest, $180 - 94.3 = 85.7$ kJ/mol, becomes shaking of the two molecules, and then heat.
 
 A mole of photons with 94.3 kJ has the wavelength
-$$ \lambda = \frac{119{,}627\ \mathrm{kJ\,nm/mol}}{94.3\ \mathrm{kJ/mol}} = 1269\ \mathrm{nm} . $$
+$$ \lambda = \frac{\qty{119627}{}\ \mathrm{kJ\,nm/mol}}{\qty{94.3}{}\ \mathrm{kJ/mol}} = 1269\ \mathrm{nm} . $$
 
 *Look back.* This is in the infrared, and no eye sees it. Most of the singlet oxygen in a liquid gives no light at all. But the few photons at 1270 nm are its signature, and chemists use them to prove that it was there.
 :::

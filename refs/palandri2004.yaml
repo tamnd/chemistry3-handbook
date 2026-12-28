@@ -7,6 +7,7 @@ number: "Open-File Report 2004-1068"
 year: 2004
 url: "https://pubs.usgs.gov/of/2004/1068/"
 open: true
-note: "Tables of the rates at which minerals dissolve far from a full solution. We read the rows of halite, gypsum, calcite, anorthite and albite for neutral water at 25 degrees Celsius."
+note: "Tables of the rates at which minerals dissolve far from a full solution. We read the rows of halite, gypsum, calcite, anorthite and albite for neutral water at 25 degrees Celsius. For E4, Chapter 9, the rows of twelve minerals and Table 33 with the three ways of calcite."
 uses:
   E2/07: "How fast salt, gypsum, limestone and two feldspars dissolve."
+  E4/09: "The rates and the energies of dissolving of twelve minerals from calcite to quartz, in data/E4/rates-of-dissolving, and the third way of calcite with carbon dioxide."

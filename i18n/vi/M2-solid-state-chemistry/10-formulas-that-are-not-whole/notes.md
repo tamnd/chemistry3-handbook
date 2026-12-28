@@ -56,4 +56,4 @@ Bài tổng quan của Gavarri và Carel đọc được miễn phí trong một
 
 1. Viện bảo tàng có nên thay cái nhãn không? Bạn sẽ viết gì lên đó?
 2. Một định luật đúng cho phân tử, và người ta đã dùng nó cho mọi chất rắn. Bạn có biết một quy tắc nào khác mà người ta kéo đi quá xa không?
-3. $\ce{Ti9O17}$ là một hợp chất với các số nguyên, hay là một titanium dioxide có các khuyết tật xếp rất thứ tự?
+3. $\ce{Ti9O17}$ là một hợp chất với các số nguyên, hay là một titanium dioxide có các khuyết tật xếp rất có trật tự?

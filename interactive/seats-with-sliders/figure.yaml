@@ -29,7 +29,7 @@ readout:
     unit: "1/bar"
     digits: 2
   - key: share
-    label: {en: "Share of the seats that are taken", vi: "Tỉ lệ chỗ có phân tử"}
+    label: {en: "Share of the seats that are taken", vi: "Phần chỗ có khách"}
     unit: "%"
     digits: 0
 say:

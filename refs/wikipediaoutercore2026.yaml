@@ -9,3 +9,4 @@ open: true
 note: "The liquid shell of the core, its size, its density and its light elements."
 uses:
   E4/01: "The radius of the core, the gap in the density, and the values for five light elements."
+  E4/02: "Hydrogen as a candidate for the light part of the core."

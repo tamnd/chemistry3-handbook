@@ -98,7 +98,7 @@ The start and the pass for two esters. At the pass the minus is near the ring, a
 Five slopes, drawn as a model. Each one asks the same question about the place near the ring. The number is the slope ρ.
 :::
 
-The word "or" stands in the second point three times, and it stands there for a reason. The slope is one number, and it cannot separate three causes. This is the most common mistake with a Hammett plot: somebody reads the slope as an amount of charge (@mis:ham-rho-is-charge).
+The word "or" stands in the second point twice, and it stands there for a reason. The slope is one number, and it cannot separate three causes. This is the most common mistake with a Hammett plot: somebody reads the slope as an amount of charge (@mis:ham-rho-is-charge).
 
 @fig:ham-rho-ladder has ten slopes from the same book. Look at the pairs.
 

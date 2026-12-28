@@ -10117,6 +10117,86 @@ entries:
     home: T4
     source: choice of this project
     note: "the part of the cost that is left after each doubling. No textbook was opened for this term yet"
+  - en: raw material
+    vi: nguyên liệu thô
+    home: T4
+    source: choice of this project
+    note: "what comes out of the ground, the air, the sea or a field; the feedstock of a plant is nguyên liệu đầu vào. No textbook was opened for this term yet"
+  - en: by-product
+    vi: sản phẩm phụ
+    home: T4
+    source: choice of this project
+    note: "from a side reaction, with a buyer; the co-product of the same equation is sản phẩm đồng hành. No textbook was opened for this term yet"
+  - en: naphtha
+    vi: naphtha
+    home: T4
+    source: choice of this project
+    note: "the light liquid part of oil; the word stays as it is. No textbook was opened for this term yet"
+  - en: cracker
+    vi: lò cracking
+    home: T4
+    source: choice of this project
+    note: "the furnace and the plant around it. No textbook was opened for this term yet"
+  - en: reformer
+    vi: lò reforming
+    home: T4
+    source: choice of this project
+    note: "the furnace with the tubes; the process is reforming hơi nước. No textbook was opened for this term yet"
+  - en: steam to carbon ratio
+    vi: tỉ lệ hơi nước trên carbon
+    home: T4
+    source: choice of this project
+    note: "moles of steam for one mole of carbon in the feed, S/C. No textbook was opened for this term yet"
+  - en: fixed nitrogen
+    vi: nitơ cố định
+    home: T4
+    source: choice of this project
+    note: "nitrogen bound to another element, in a form that a plant can take up. No textbook was opened for this term yet"
+  - en: converter
+    vi: tháp tổng hợp
+    home: T4
+    source: choice of this project
+    note: "the steel tower with the catalyst in an ammonia or methanol plant, and not the catalytic converter of a car. No textbook was opened for this term yet"
+  - en: saltpetre
+    vi: diêm tiêu
+    home: T4
+    source: choice of this project
+    note: "nitrate dug from the ground; in Chile mostly sodium nitrate. No textbook was opened for this term yet"
+  - en: compressor
+    vi: máy nén
+    home: T4
+    source: choice of this project
+    note: "No textbook was opened for this term yet"
+  - en: gauze
+    vi: tấm lưới
+    home: T4
+    source: choice of this project
+    note: "the woven net of platinum wire that burns ammonia; also lưới alone. No textbook was opened for this term yet"
+  - en: tail gas
+    vi: khí đuôi
+    home: T4
+    source: choice of this project
+    note: "the gas that leaves at the end of a plant, after the product is taken out. No textbook was opened for this term yet"
+  - en: nitrogen surplus
+    vi: phần dư nitơ
+    home: T4
+    source: choice of this project
+    note: "nitrogen put on a field and not carried away in the harvest; phần dư alone after the first use. No textbook was opened for this term yet"
+  - en: lead chamber
+    vi: phòng chì
+    home: T4
+    source: choice of this project
+    note: "the room of lead sheets in which sulfuric acid was made before the contact process. No textbook was opened for this term yet"
+  - en: spent acid
+    vi: acid đã dùng
+    home: T4
+    source: choice of this project
+    note: "acid that comes back dirty from a refinery or a battery. No textbook was opened for this term yet"
+  - en: absorber
+    vi: tháp hấp thụ
+    home: T4
+    source: choice of this project
+    note: "the tower in which strong acid takes up sulfur trioxide. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2

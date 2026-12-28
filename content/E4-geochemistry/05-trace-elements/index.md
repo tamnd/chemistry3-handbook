@@ -41,7 +41,7 @@ Compare your answers. In question 1 it is 5 ppm. In question 2 it is 0.07 and 0.
 
 > **Partition coefficient.** The ratio of two concentrations of one substance in two phases that touch, when nothing changes any more (@def:mvl-partition-coefficient). Here it is always the crystal over the melt.
 
-> **Melted share.** A rock does not melt at one temperature as ice does. Between the first drop and the last crystal, crystals and melt lie side by side, often over some hundred degrees. $F$ is the part of the mass that is melt. Chapter 4 is about this.
+> **Melted share.** A rock does not melt at one temperature as ice does. Between the first drop and the last crystal, crystals and melt lie side by side, often over some hundred degrees. $F$ is the part of the mass that is melt (@def:fdr-partial-melting).
 
 > **Guests in a crystal.** An ion can take the seat of another one when size and charge are close (@def:fex-solid-solution). If it is too large, or if its charge differs, it needs help or stays outside. Chapter 3 tells how.
 

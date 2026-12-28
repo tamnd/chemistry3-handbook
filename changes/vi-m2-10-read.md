@@ -1,0 +1,1 @@
+- Fixed: Fifteen places of M2 Chapter 10 in Vietnamese say what the English says, among them mixed crystals that lie above the straight line and not on it.

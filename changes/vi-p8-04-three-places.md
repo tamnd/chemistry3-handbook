@@ -1,0 +1,1 @@
+- Fixed: P8 Chapter 4 in Vietnamese: three sentences that said something else than the English ones.

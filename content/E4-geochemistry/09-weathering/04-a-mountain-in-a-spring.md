@@ -20,7 +20,7 @@ Six dissolved substances in snow, in the short-lived springs and in the long-liv
 
 Table: Mean waters of the Sierra Nevada, computed from the milligrams in [@feth1964]. Silica is written as $\ce{SiO2}$, as in the source. In water it is $\ce{H4SiO4}$, mole for mole the same.
 
-Read the columns before you compute. Snow has nearly no silica, and the first spring has a hundred times as much. So silica comes from the rock. Chloride is the opposite case: the first spring has as much as the snow. The granite gave none, and the water did not lose much by drying up either, because that would have raised the chloride. For such a guest that only travels along, geochemists say *tracer*.
+Read the columns before you compute. Snow has nearly no silica, and the first spring has a hundred times as much. So silica comes from the rock. Chloride is the opposite case: the first spring has as much as the snow. The granite gave hardly any. If chloride only travels along, it also tells how much water has dried up, because drying up raises it. Such a guest is called a *tracer*. But here the authors warn us. Clay in slightly sour water can hold chloride back. In 35 of the 56 long-lived springs the water had no more chloride than the mean snow, though the air of these mountains can dry up much water. So they could not say how much had gone [@feth1964].
 
 ::: figure fig:wea-snow-goes {fig=e4-09-where-the-snow-goes width=1}
 Two ways of the same melted snow. The short one goes through the soil and the rotten rock, the long one goes through cracks in the granite. Drawn, not to scale.
@@ -46,7 +46,7 @@ Sodium and calcium come from the plagioclase. That makes $111.8+67.6 = \qty{179.
 Magnesium comes from the biotite, three for each formula: $21.8/3 = \qty{7.3}{\micro mol}$. This brings 7.3 of potassium along. The rest of the potassium, 12.4, comes from potassium feldspar.
 
 Now the silica. In the sodium part of a plagioclase, two silica go into the water for each sodium (@eq:wea-albite), and in the calcium part none (@eq:wea-anorthite). Biotite and potassium feldspar give two for each formula:
-$$ 2\times111.8 + 2\times7.3 + 2\times12.4 = 263 . $$
+$$ 2\times\qty{111.8}{} + 2\times\qty{7.3}{} + 2\times\qty{12.4}{} = 263 . $$
 
 *Check.* We did not use the silica to find the three amounts. So it is free to disagree. The litre gained 270.3 µmol of silica, and we expect 263. That is a difference of 3 percent.
 
@@ -73,7 +73,7 @@ Now look at the acid. For each positive charge one hydrogencarbonate should have
 *Question.* How much carbon dioxide has the first spring taken up in its rock, for each litre?
 
 *Work.* The gain of positive charge is
-$$ 111.8 + 19.7 + 2\times67.6 + 2\times21.8 = \qty{310}{\micro mol} , $$
+$$ \qty{111.8}{} + \qty{19.7}{} + 2\times\qty{67.6}{} + 2\times\qty{21.8}{} = \qty{310}{\micro mol} , $$
 and that is 310 µmol of carbon dioxide. With 44.0 g/mol it is 13.7 mg.
 
 *Check.* The measured gain of hydrogencarbonate is 281 µmol, ten percent less. The analysis of the snow has 20 µmol more negative charge than positive, and its authors say that the hydrogencarbonate of snow is hard to measure. This is a gap of the right size and sign.
@@ -85,7 +85,9 @@ and that is 310 µmol of carbon dioxide. With 44.0 g/mol it is 13.7 mg.
 
 The long-lived springs have three times as much hydrogencarbonate as the short-lived ones, but only one and a half times as much silica. If the same minerals went on to make the same clay, both would grow by about the same factor. So something has changed on the long way.
 
-The source names two things. The water in the deep cracks gets no new carbon dioxide, so its acid runs out. And silica stops rising at about 25 mg in a litre. Some of the clays near these springs are not kaolinite but kinds that keep more silica. In a problem of this chapter you ask the second spring yourself, with the same three steps, and you find two places where the simple balance no longer fits.
+The mean chloride doubles as well. This looks like drying up, but the high values of some springs make this mean. Put the springs in a row by their chloride: the one in the middle has 0.45 mg in a litre, and the snow in the middle of its own row has 0.4. The source found nearly all the high values where the rock has a fault. There, it says, water from the deep with more chloride seems to mix in [@feth1964].
+
+For the acid and the silica the source names two things. The water in the deep cracks gets no new carbon dioxide, so its acid runs out. And silica stops rising at about 25 mg in a litre. Some of the clays near these springs are not kaolinite but kinds that keep more silica. In a problem of this chapter you ask the second spring yourself, with the same three steps, and you find two places where the simple balance no longer fits.
 
 A balance says less than it seems to. It says "these three minerals *can* give this water". Hornblende, another dark mineral of these rocks, has calcium and magnesium as well. A trace of calcite in a crack gives much calcium in a short time. The balance is a question to the rock, and the microscope and the X-rays have to answer it.
 
@@ -95,7 +97,7 @@ Two springs, invented. Which of them comes from a limestone, and which from a gr
 
 ::: check chk:wea-a-mountain-in-a-spring
 1. Which of the two springs in @fig:wea-check-rock comes from a granite? Name two signs.
-2. In a spring you find twice as much chloride as in the snow, and no rock with chloride is near. What may have happened to the water on its way?
+2. In a spring you find twice as much chloride as in the snow, and no rock with chloride is near. Name two things that may have happened to the water on its way.
 3. A plagioclase with only calcium becomes kaolinite. How much silica goes into the water? What would the first spring look like if all its plagioclase were of this kind?
 4. Quartz makes up a third of a granite and gives nearly no silica to the spring. Say in one sentence why this is no contradiction.
 :::

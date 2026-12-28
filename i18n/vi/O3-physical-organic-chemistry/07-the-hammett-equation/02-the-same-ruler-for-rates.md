@@ -1,7 +1,7 @@
 ---
 title: Vẫn cái thước ấy, dùng cho tốc độ
 source: content/O3-physical-organic-chemistry/07-the-hammett-equation/02-the-same-ruler-for-rates.md
-source_hash: e7503571
+source_hash: 12bf60ed
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Một vị khách là 0,77 trên cái thước, và phản ứng nhân số ấy
 
 *Lời giải.* $RT\ln 104 = 2{,}52 \times 4{,}64 = 11{,}7$ kJ/mol ở 30 °C.
 
-*Kiểm tra.* Ở nhiệt độ này, mười lần là 5,8 kJ/mol, và 104 là hơn hai lần mười lần một chút. Vẫn vị khách ấy đã hạ dấu trừ của acid xuống 4,4 kJ/mol. Ngọn đèo của ester cảm nhận khách nhiều gấp hơn hai lần acid.
+*Kiểm tra.* Ở nhiệt độ này, mười lần là 5,8 kJ/mol, và 104 lần là hai bậc mười lần rồi thêm một chút. Vẫn vị khách ấy đã hạ dấu trừ của acid đi 4,4 kJ/mol. Ngọn đèo của ester cảm nhận khách nhiều gấp hơn hai lần acid.
 :::
 
 ## Một đường thẳng giữa hai năng lượng {#sec:ham-free-energy}
@@ -92,7 +92,7 @@ Ba cách nhìn. Điều ta thấy: có những bình xong sớm hơn. Điều c�
 Hãy nghĩ đến cuộc tấn công vào ester. Hydroxide mang đến một dấu trừ, và trên đèo, một phần của dấu ấy nằm trên nguyên tử oxygen của nhóm C=O, cách vòng một nguyên tử carbon (@fig:ham-charge-builds). Một vị khách kéo electron làm việc này dễ hơn. Vậy khách kéo thì nhanh, khách đẩy thì chậm, và độ dốc dương.
 
 ::: figure fig:ham-charge-builds {fig=o3-07-charge-builds-near-the-ring width=1}
-Điểm đầu và ngọn đèo của hai ester. Trên đèo, dấu trừ ở gần vòng, và nhóm nitro hạ ngọn đèo xuống 11,7 kJ/mol. Hai điểm đầu được vẽ ở cùng một độ cao, nên hình này chỉ có phần chênh lệch.
+Điểm đầu và ngọn đèo của hai ester. Trên đèo, dấu trừ ở gần vòng, và nhóm nitro hạ ngọn đèo đi 11,7 kJ/mol. Hai điểm đầu được vẽ ở cùng một độ cao, nên hình này chỉ có phần chênh lệch.
 :::
 
 - **Dấu.** ρ dương nói rằng từ điểm đầu đến ngọn đèo, chỗ gần vòng *giàu thêm* electron: một dấu trừ lớn lên, hoặc một dấu cộng mất đi. ρ âm nói rằng chỗ ấy *nghèo đi*. ρ gần bằng 0 nói rằng ở đó không có gì thay đổi, hoặc có hai thay đổi triệt tiêu nhau.

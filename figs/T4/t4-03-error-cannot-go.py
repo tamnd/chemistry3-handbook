@@ -14,6 +14,6 @@ def way(c):
     curve(c, at, lambda t: 100 * reformer(t, 1, 3)[0] if t > 150 else 0, 25, 1000, REFORM, width=2.0, n=100)
     curve(c, at, lambda t: 1.2, 25, 1000, WRONG, width=1.4, dash="dashed", n=2)
     mark(c, *at(25, 0), REFORM)
-    words(c, 9.75, at(0, 100)[1], "what the table says", pos="right", colour=REFORM)
+    words(c, 9.75, at(0, 100)[1], "what the model says", pos="right", colour=REFORM)
     words(c, 9.75, at(0, 14)[1], ["\\textquotedblleft not at 25 °C,", "so never\\textquotedblright"], pos="right", colour=WRONG)
     says(c, 13.3, 6.35, "model: equilibrium at 1 bar, three of steam")

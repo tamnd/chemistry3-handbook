@@ -1,0 +1,7 @@
+"size, small plant = 1": "cỡ, nhà máy nhỏ = 1"
+"cost of the plant, small = 1": "chi phí nhà máy, nhỏ = 1"
+"in step": "tăng đều"
+"with the size": "theo cỡ"
+"power 0.6": "số mũ 0,6"
+"cost for each tonne, in \\%": "chi phí cho mỗi tấn, \\%"
+"Two graphs for sizes from 1 to 10. On the left the cost of the plant: a dashed straight line up to 10, and a curve that reaches 1.52 at size 2 and 4 at size 10. On the right the cost for each tonne: 100 percent at size 1, 76 at size 2 and 40 at size 10.": "Hai đồ thị cho các cỡ từ 1 đến 10. Bên trái là chi phí của nhà máy: một đường thẳng đứt đoạn lên đến 10, và một đường cong đạt 1,52 ở cỡ 2 và 4 ở cỡ 10. Bên phải là chi phí cho mỗi tấn: 100 phần trăm ở cỡ 1, 76 ở cỡ 2 và 40 ở cỡ 10."

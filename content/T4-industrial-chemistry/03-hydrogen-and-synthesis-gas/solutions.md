@@ -117,7 +117,7 @@ One tonne of hydrogen is $10^6/2.016 = 496{,}000$ mol. Each mole of carbon gives
 
 *(d)* Each pressure is the share of the moles times 10 bar: methane 0.234, steam 3.125, carbon monoxide 0.912, carbon dioxide 0.598 and hydrogen 5.131 bar. Then
 
-$$ \frac{0.912 \times 5.131^3}{0.234 \times 3.125} = 168 . $$
+$$ \frac{\qty{0.912}{} \times \qty{5.131}{}^3}{\qty{0.234}{} \times \qty{3.125}{}} = 168 . $$
 
 *(e)* $0.598 \times 5.131/(0.912 \times 3.125) = 1.08$. In *(d)* the last digit is lost in our rounding.
 :::
@@ -165,7 +165,7 @@ The hot bed is quick and the cool bed goes far. The heat is not thrown away, it 
 
 *(d)* Two moles of oxygen burn one mole of methane, so 0.15 mol burns and gives $0.15 \times 802.3 = 120$ kJ. The other 0.85 mol takes $0.85 \times 206.1 = 175$ kJ. So 55 kJ are missing.
 
-*(e)* The gas first goes through tubes in a furnace, as in Section 2, and only then into the vessel with the air. An ammonia plant has both machines, one behind the other. The air cannot be made more to save the furnace, because then there would be too much nitrogen.
+*(e)* The gas first goes through tubes in a furnace, as in Section 3.2, and only then into the vessel with the air. An ammonia plant has both machines, one behind the other. The air cannot be made more to save the furnace, because then there would be too much nitrogen.
 :::
 
 ::: answer exr:rfm-world-ammonia
@@ -324,5 +324,5 @@ Everything that reacts takes one CO and one H₂O and gives one CO₂ and one H�
 
 *(d)* $A$, $C$ and $D$ are the same before the first bed and behind the last one. So the last $c$ depends on the last $K$ and on nothing else, and $K$ depends on the temperature with which the gas *leaves* the last bed. The beds in front do two other things. They take most of the heat, so that the last bed stays cool. And they save the good catalyst some work.
 
-*(e)* $\dfrac{0.782 \times 3.188}{0.0196 \times 1.416} = 90$. The dry gas is the carbon monoxide and dioxide with 0.802, the hydrogen with 3.188 and the methane with 0.198, together 4.188 mol. $0.0196/4.188 = 0.5$ percent. This is the number that you have read in the question behind Section 3.
+*(e)* $\dfrac{0.782 \times 3.188}{0.0196 \times 1.416} = 90$. The dry gas is the carbon monoxide and dioxide with 0.802, the hydrogen with 3.188 and the methane with 0.198, together 4.188 mol. $0.0196/4.188 = 0.5$ percent. This is the number that you have read in the question behind Section 3.3.
 :::

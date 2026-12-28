@@ -22,8 +22,8 @@ Take the enthalpies and the Gibbs energies of formation, in kJ/mol [@robie1995].
 | $\ce{Al2O3}$, corundum | −1675.7 | −1582.3 |
 | $\ce{MgAl2O4}$, spinel | −2299.1 | −2176.6 |
 
-$$ \Delta H = -2299.1 - (-601.6 - 1675.7) = \qty{-21.8}{kJ/mol} $$
-$$ \Delta G = -2176.6 - (-569.3 - 1582.3) = \qty{-25.0}{kJ/mol} $$
+$$ \Delta H = -\qty{2299.1}{} - (\qty{-601.6}{} - \qty{1675.7}{}) = \qty{-21.8}{kJ/mol} $$
+$$ \Delta G = -\qty{2176.6}{} - (\qty{-569.3}{} - \qty{1582.3}{}) = \qty{-25.0}{kJ/mol} $$
 
 *Look back.* The uncertainty of $\Delta G$ is about 3 kJ/mol, so the sign is safe. The reaction is allowed at room temperature. One gram of spinel would even give off 153 J, enough to warm a gram of water by 37 °C.
 
@@ -48,7 +48,7 @@ Look at the two powders through a microscope that we only think of. Each grain i
 
 ::: example ex:mks-cells-in-a-grain (How wide is a fine grain?)
 A mole of MgO takes 11.25 cm³ [@robie1995], and its cell has four units of the formula. So the cell has the volume
-$$ \frac{4 \times \qty{11.25e-6}{m^3}}{6.022 \times 10^{23}} = \qty{7.47e-29}{m^3} , $$
+$$ \frac{4 \times \qty{11.25e-6}{m^3}}{\qty{6.022e23}{}} = \qty{7.47e-29}{m^3} , $$
 and the edge is the third root of it, 421 pm. A grain of 10 µm is
 $$ \frac{\qty{10e-6}{m}}{\qty{421e-12}{m}} = 24{,}000 $$
 cells wide.

@@ -32,7 +32,7 @@ All the work here is with numbers. Do not prepare any of these mixtures.
 2. **The ruler.** Compute σ for each guest from the acids (@eq:ham-sigma). Give two decimals.
 3. **The rates.** Compute $\lg(k/k_0)$ for each ester.
 4. **The points before the line.** Draw the nine points, with σ to the right. Do not draw a line yet. Which two points will lie worst? Put a ring round them.
-5. **The line.** Fit the line. A spreadsheet has `LINEST` for the slope and its standard error (@sec:fit-linest). With paper, lay a clear ruler through the points and give the two steepest lines that you could still defend. Write the slope with its error and the number of points.
+5. **The line.** Fit the line. A spreadsheet has `LINEST` for the slope and its standard error (@sec:fit-linest). With paper, lay a clear ruler through the points and give the steepest and the flattest line that you could still defend. Write the slope with its error and the number of points.
 6. **One guest.** By which factor is the *para* nitro ester faster than the plain one? What does your line foretell for it? Take the two numbers apart: one is measured, the other one is not.
 7. **Take one away.** Fit again without *para* nitro, and then without *para* methoxy. How much does the slope move? How much does its error grow? Now put *para* nitro back, take *para* fluoro out, and look at $R^2$.
 8. **A guest from outside.** Another table has the *para* amino ester, $\sigma = -0.66$. In acetone with water at 25 °C it has $k = 8.40 \times 10^{-5}$, and the plain ester has $2.87 \times 10^{-3}$ L/(mol s) [@nbs1951]. Put this point into your picture with another sign, and explain in one line why it must not go into the fit.

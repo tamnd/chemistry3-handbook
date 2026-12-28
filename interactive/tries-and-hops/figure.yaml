@@ -1,23 +1,23 @@
 # M2, chapter 11. Hops over a hill with 1e13 tries in a second, a round model: hops = 1e13 exp(-e/kT). The still picture is m2-11-tries-and-hops in figs/M2/m2-11-hills.py.
 inputs:
   - key: e
-    label: {en: "Height of the hill in eV", vi: "Độ cao của đồi, eV"}
+    label: {en: "Height of the hill in eV", vi: "Độ cao của ngọn đồi (eV)"}
     min: 0.1
     max: 1.2
     step: 0.05
     start: 0.8
   - key: t
-    label: {en: "Temperature in K", vi: "Nhiệt độ, K"}
+    label: {en: "Temperature in K", vi: "Nhiệt độ (K)"}
     min: 300
     max: 1200
     step: 50
     start: 600
 readout:
   - key: tries
-    label: {en: "Tries for one hop, as a power of ten", vi: "Số lần thử cho một bước nhảy, dưới dạng luỹ thừa của mười"}
+    label: {en: "Tries for one hop, as a power of ten", vi: "Số lần thử cho một cú nhảy, viết theo luỹ thừa của mười"}
     digits: 1
   - key: hops
-    label: {en: "Hops in one second, as a power of ten", vi: "Số bước nhảy trong một giây, dưới dạng luỹ thừa của mười"}
+    label: {en: "Hops in one second, as a power of ten", vi: "Số cú nhảy trong một giây, viết theo luỹ thừa của mười"}
     digits: 1
   - key: kt
     label: {en: "The energy kT", vi: "Năng lượng kT"}
@@ -26,13 +26,13 @@ readout:
 say:
   rare:
     en: "Less than one hop in a second. For an ion that tries ten million million times in a second, this is a long wait."
-    vi: "Chưa đến một bước nhảy trong một giây. Với một ion thử mười triệu triệu lần mỗi giây thì đó là chờ rất lâu."
+    vi: "Chưa đến một cú nhảy trong một giây. Với một ion thử mười triệu triệu lần mỗi giây, như thế là đợi rất lâu."
   busy:
     en: "Many hops in a second, but nearly all tries still fail. A little more heat or a slightly lower hill changes the number a lot."
-    vi: "Có nhiều bước nhảy trong một giây, nhưng hầu hết các lần thử vẫn thất bại. Nóng hơn một chút hay đồi thấp hơn một chút cũng làm con số đổi rất nhiều."
+    vi: "Có nhiều cú nhảy trong một giây, nhưng hầu hết các lần thử vẫn thất bại. Nóng hơn một chút hay ngọn đồi thấp hơn một chút cũng làm con số đổi rất nhiều."
   fast:
     en: "At least one try in a thousand is a hop. This is how ions move in the solids of Section 11.4."
-    vi: "Cứ nhiều nhất một nghìn lần thử là có một bước nhảy. Ion trong các chất rắn của mục 11.4 chuyển động như vậy."
+    vi: "Cứ một nghìn lần thử thì có ít nhất một cú nhảy. Trong các chất rắn của Mục 11.4, ion chuyển động như vậy."
 # Computed with a second program. By hand for 0.8 eV and 600 K: 0.8/0.0517040 = 15.4727, divided by 2.302585 is 6.7197.
 checks:
   - in: {e: 0.8, t: 600}

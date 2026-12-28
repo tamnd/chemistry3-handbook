@@ -17,7 +17,7 @@ Potassium chiếm chỗ của sodium. Trong hình động, bạn chọn bao nhi�
 :::
 
 ::: definition def:fex-solid-solution (Dung dịch rắn) {lean="none: một định nghĩa, không có gì để chứng minh"}
-**Dung dịch rắn** là một tinh thể duy nhất, trong đó hai hay nhiều loại nguyên tử hoặc ion chia nhau các chỗ cùng một loại, không theo thứ tự nào. Thành phần của nó chọn được trong một khoảng. Nó còn gọi là tinh thể hỗn hợp.
+**Dung dịch rắn** là một tinh thể duy nhất, trong đó hai hay nhiều loại nguyên tử hoặc ion chia nhau các chỗ cùng một loại, không theo trật tự nào. Thành phần của nó chọn được trong một khoảng. Nó còn gọi là tinh thể hỗn hợp.
 :::
 
 Từ "dung dịch" được chọn khéo. Trong nước muối, các ion rải ra giữa các phân tử, và bạn không nói được muối hết ở đâu và nước bắt đầu ở đâu. Trong dung dịch rắn cũng thế, từng ion một. Một đống hạt muối trộn với hạt potassium chloride (kali clorua) thì không phải dung dịch. Nó là một hỗn hợp, và mỗi hạt có ô mạng của riêng nó. Trong thiên nhiên có cả hai. Đá sylvinite chứa những mảnh lớn, tách riêng, của hai muối ấy, còn một loại muối bán cho người cần ăn ít sodium có thể là một tinh thể hỗn hợp thật sự của chúng [@wikipediasolidsolution2026].
