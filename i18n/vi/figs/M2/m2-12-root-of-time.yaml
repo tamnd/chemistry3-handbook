@@ -1,0 +1,5 @@
+"time in h": "thời gian (h)"
+"thickness in µm": "bề dày (µm)"
+"root of the time in $\\sqrt{\\mathrm{h}}$": "căn bậc hai của thời gian ($\\sqrt{\\mathrm{h}}$)"
+"model with $D_\\mathrm{eff} = 10^{-15}$ m²/s": "mô hình: $D_\\mathrm{eff} = 10^{-15}$ m²/s"
+"Two graphs of the same six points, up to 27 micrometres at 100 hours. On the left the thickness stands against the time: the curve is steep at the start and gets flatter. On the right it stands against the root of the time: all points lie on a straight line through zero.": "Hai đồ thị của cùng sáu điểm, lên đến 27 micrômét lúc 100 giờ. Bên trái, bề dày vẽ theo thời gian: đường cong dốc lúc đầu rồi thoải dần. Bên phải, nó vẽ theo căn bậc hai của thời gian: mọi điểm nằm trên một đường thẳng đi qua số 0."
