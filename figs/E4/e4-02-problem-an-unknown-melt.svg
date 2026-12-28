@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure e4-02-problem-an-unknown-melt from figs/E4/e4-02-closing.py, function unknown_melt; fig:gds-problem-melt -->
-<metadata id="m3-figure">{"name": "e4-02-problem-an-unknown-melt", "source": "figs/E4/e4-02-closing.py", "function": "unknown_melt", "labels": ["fig:gds-problem-melt"], "sha256": "55a408a16b9eae7ab6c6269ac624c89b794c4a12219cc70e283cbf508d336f41", "kind": "drawing", "alt": "A pot with four layers and six elements. Gas: Ar. Melted stone: Al. Melted sulfide: Cu and Zn. Melted iron: Ni and Ti."}</metadata>
+<metadata id="m3-figure">{"name": "e4-02-problem-an-unknown-melt", "source": "figs/E4/e4-02-closing.py", "function": "unknown_melt", "labels": ["fig:gds-problem-melt"], "sha256": "2eec84ee3029cf8f8e1228d5e9f280f551caf4206e27c0181974053adfbff74e", "kind": "drawing", "alt": "A pot with four layers and six elements. Gas: Ar. Melted stone: Al. Melted sulfide: Cu and Zn. Melted iron: Ni and Ti."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,11 @@
+title: Những quy tắc của Goldschmidt
+budget: 43
+concepts: [enrichment-factor, goldschmidt-classification, siderophile-element, lithophile-element, chalcophile-element, atmophile-element]
+figures: []
+sources: [blanchard2026, handbookchalcopyrite, handbookgalena, handbooksphalerite, lodders2025, nasaearth2024, parker1967, robie1995, sossi2025, suer2021, wikipediagoldschmidt2026, wikipediaironmeteorite2026, wikipediaoutercore2026]
+sims: []
+data: [crust-and-chondrite, oxides-and-sulfides]
+source: content/E4-geochemistry/02-goldschmidts-rules/chapter.yaml
+source_hash: e2c7279c
+translator: agent:vi-2026-12
+reviewed_by: ""

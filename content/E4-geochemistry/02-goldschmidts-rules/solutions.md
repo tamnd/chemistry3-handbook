@@ -103,7 +103,7 @@ title: Solutions
 ::: solution exr:gds-another-friend
 *(a)* Let $r_i$ be the share in the crust divided by the share in the chondrite. The old factor is $r_i/r_\mathrm{Al}$ and the new one $r_i/r_\mathrm{Ti}$. So
 
-$$ \frac{r_i}{r_\mathrm{Ti}} = \frac{r_i}{r_\mathrm{Al}} \cdot \frac{r_\mathrm{Al}}{r_\mathrm{Ti}} = \frac{\mathcal{F}_i}{\mathcal{F}_\mathrm{Ti}} , \qquad \mathcal{F}_\mathrm{Ti} = \frac{5700/442}{9.72} = \qty{1.33}{} . $$
+$$ \frac{r_i}{r_\mathrm{Ti}} = \frac{r_i}{r_\mathrm{Al}} \cdot \frac{r_\mathrm{Al}}{r_\mathrm{Ti}} = \frac{\mathcal{F}_i}{\mathcal{F}_\mathrm{Ti}} , \qquad \mathcal{F}_\mathrm{Ti} = \frac{5700/442}{\qty{9.72}{}} = \qty{1.33}{} . $$
 
 *(b)* Nickel $0.00069/1.33 = 0.00052$, gold $0.00274/1.33 = 0.0021$, aluminium $1/1.33 = 0.75$.
 

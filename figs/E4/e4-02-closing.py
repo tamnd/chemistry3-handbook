@@ -84,13 +84,13 @@ def summary(c):
 def map_of(c):
     """E4, Chapter 2, fig:gds-map."""
     page(c, FULL, 3.4)
-    starts, heads = (1.55, 7.6, 10.55), (("above 0.1:", "kept"), ("0.1 to 0.01:", "partly lost"), ("below 0.01:", "nearly lost"))
+    starts, heads = (1.75, 7.7, 10.6), (("above 0.1:", "kept"), ("0.1 to 0.01:", "partly lost"), ("below 0.01:", "nearly lost"))
     for x, head, wide in zip(starts, heads, (5.8, 2.7, 2.7), strict=True):
         words(c, x + wide / 2, 8.05, head)
     y, placed = 7.0, 0
     for k, high in (("R", 1.95), ("I", 1.1), ("S", 1.1), ("A", 1.1)):
         rect(c, 0.1, y - high + 0.45, 13.35, y + 0.42, colour=None, width=0, fill=tint(HUE[k], 0.92), layer=BACK)
-        left(c, 0.25, y - (high - 0.95) / 2 - 0.02, WORD[k], colour=HUE[k])
+        left(c, 0.2, y - (high - 0.95) / 2 - 0.02, WORD[k], colour=HUE[k])
         mine = [e for e in (*FOUR_AND_TWENTY, "N", "C") if CLASS_OF[e][0] == k]
         for i, x in enumerate(starts):
             some = [e for e in mine if (factor(e) > 0.1, 0.01 < factor(e) <= 0.1, factor(e) <= 0.01)[i]]

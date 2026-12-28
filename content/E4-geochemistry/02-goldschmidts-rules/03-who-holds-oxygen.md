@@ -83,7 +83,7 @@ $$ \Delta G = \qty{-181.1}{} - (\qty{-126.3}{}) = \qty{-54.8}{kJ/mol} . $$
 
 All four are pure here, so this is the standard value that sets $K$. With 1273 K it gives $\Delta G/(RT) = -5.18$ and
 
-$$ K = e^{5.18} = \qty{177}{} . $$
+$$ K = e^{\qty{5.18}{}} = \qty{177}{} . $$
 
 *What does 177 mean?* The ratio of nickel to iron is 177 times larger in the metal than in the stone. The core has 5.8 g of nickel for 87.5 g of iron, or 0.063 atoms of nickel for each atom of iron. So the stone should have $0.063/177 = 0.00036$. With 6.3 percent iron in the rock of the Earth this makes 24 ppm of nickel.
 
