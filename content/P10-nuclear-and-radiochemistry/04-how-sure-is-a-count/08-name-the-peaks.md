@@ -25,7 +25,7 @@ These other places were measured as well:
 | Place, keV | 239 | 295 | 338 | 861 | 969 | 1120 | 1764 | 2614 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: |
 | Area | 2870 | 847 | 623 | 95 | 299 | 201 | 152 | 265 |
-| Doubt | 80 | 63 | 59 | 30 | 30 | 26 | 16 | 17 |
+| Doubt | 80 | 63 | 59 | 30 | 30 | 26 | 15 | 17 |
 
 1. *First idea.* Find a nuclide in the list for each of the seven letters. For one of them there is none. Which?
 2. *Ask for a proof.* For each name, look for a second line of the same nuclide. Is it there, with an area above three times its doubt?
