@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure p8-05-from-seats-to-rates from figs/P8/p8-05-pictures.py, function rates; fig:sts-to-rates -->
-<metadata id="m3-figure">{"name": "p8-05-from-seats-to-rates", "source": "figs/P8/p8-05-pictures.py", "function": "rates", "labels": ["fig:sts-to-rates"], "sha256": "dfa23ff15f398c6595ba8a7dbd42e3fa65d18b50af87a396d5a3168a15432007", "kind": "mechanism", "alt": "Three pictures in a row. A molecule sits. It changes on its seat. The product leaves. Below: the rate is k times theta, when the change is the slow step."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-from-seats-to-rates", "source": "figs/P8/p8-05-pictures.py", "function": "rates", "labels": ["fig:sts-to-rates"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "mechanism", "alt": "Three pictures in a row. A molecule sits. It changes on its seat. The product leaves. Below: the rate is k times theta, when the change is the slow step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

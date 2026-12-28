@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure p8-05-look-here-first from figs/P8/p8-05-pictures.py, function first; fig:sts-look -->
-<metadata id="m3-figure">{"name": "p8-05-look-here-first", "source": "figs/P8/p8-05-pictures.py", "function": "first", "labels": ["fig:sts-look"], "sha256": "dfa23ff15f398c6595ba8a7dbd42e3fa65d18b50af87a396d5a3168a15432007", "kind": "particles", "alt": "A solid with twelve seats. Six molecules sit. One molecule flies down to an empty seat, and another one leaves its seat. Both arrows are drawn with the same strength."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-look-here-first", "source": "figs/P8/p8-05-pictures.py", "function": "first", "labels": ["fig:sts-look"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "particles", "alt": "A solid with twelve seats. Six molecules sit. One molecule flies down to an empty seat, and another one leaves its seat. Both arrows are drawn with the same strength."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

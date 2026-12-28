@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p8-05-count-the-ways from figs/P8/p8-05-pictures.py, function ways; fig:sts-ways -->
-<metadata id="m3-figure">{"name": "p8-05-count-the-ways", "source": "figs/P8/p8-05-pictures.py", "function": "ways", "labels": ["fig:sts-ways"], "sha256": "dfa23ff15f398c6595ba8a7dbd42e3fa65d18b50af87a396d5a3168a15432007", "kind": "drawing", "alt": "All twenty ways to put three molecules on six seats, drawn as twenty short rows of six circles with three of them full."}</metadata>
+<metadata id="m3-figure">{"name": "p8-05-count-the-ways", "source": "figs/P8/p8-05-pictures.py", "function": "ways", "labels": ["fig:sts-ways"], "sha256": "9dd88ede4c8096b91a7f178c3512065584d86f4e7934dc19fc831839b4bf7f60", "kind": "drawing", "alt": "All twenty ways to put three molecules on six seats, drawn as twenty short rows of six circles with three of them full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
