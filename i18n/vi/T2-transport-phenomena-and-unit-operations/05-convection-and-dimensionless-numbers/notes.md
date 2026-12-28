@@ -52,4 +52,4 @@ Phần lớn sách về các quá trình truyền đặt những con số thuầ
 2. Tính cho mỗi gam, con vật nhỏ mất nhiều nhiệt hơn con vật lớn. Đường nào trong @fig:cnv-seven-lines-of-growth nói điều đó?
 3. Một người bạn nói: "Những con số thuần tuý chỉ là mẹo để tiết kiệm giấy." Bạn sẽ đưa hình nào của chương này ra, và nói gì về nó?
 
-Và một việc để cho người khác xem. Hãy lấy cái cốc của @lab:cnv-three-jars cùng khung an toàn của nó, và để mỗi người ghi trước xem trong nước đứng yên nó nguội nhanh hơn bao nhiêu lần, rồi trong nước được khuấy lại nhanh hơn bao nhiêu lần nữa. Phần lớn mọi người chờ đợi ở cái thìa nhiều hơn những gì nó cho.
+Và một việc để cho người khác xem. Hãy lấy cái cốc của @lab:cnv-three-jars cùng khung an toàn của nó, và để mỗi người ghi trước xem trong nước đứng yên nó nguội nhanh hơn bao nhiêu lần, rồi trong nước được khuấy lại nhanh hơn bao nhiêu lần nữa. Phần lớn mọi người nghĩ cái thìa sẽ giúp được nhiều hơn thực tế.
