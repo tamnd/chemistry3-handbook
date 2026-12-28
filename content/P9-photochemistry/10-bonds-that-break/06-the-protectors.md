@@ -40,7 +40,7 @@ Behind the door it is dark, and no filter helps there. Here stand the catchers.
 
 *Hindered amines* do more. Oxygen turns them into aminoxyl radicals, with the single electron on a group N-O•. Such a radical takes a carbon radical of a chain, and in later steps the N-O• comes back. So one molecule works many times. They take no ultraviolet light, and they are at home in polyethylene and polypropylene. In PVC they fail, for this plastic gives off a little acid, and the acid spoils them [@wikipediapolymerstabilizer2026; @wikipediahals2026].
 
-All these helpers together are 0.05 to 2 percent of a plastic [@wikipediaphotooxidation2026]. So a chair that lasts for ten years and one that lasts for two can look the same in the shop, and their chains can be the same. The difference is a pinch of something that nobody sees.
+Of an absorber for ultraviolet light, a plastic holds 0.05 to 2 percent in most cases, and sometimes up to 5 [@wikipediaphotooxidation2026]. So a chair that lasts for ten years and one that lasts for two can look the same in the shop, and their chains can be the same. The difference is a pinch of something that nobody sees.
 
 | Gate | Who stands there | What it stops | What it cannot do |
 | --- | --- | --- | --- |
