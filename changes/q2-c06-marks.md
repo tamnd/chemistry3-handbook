@@ -1,0 +1,1 @@
+- Fixed: Q2 Chapter 6 says how far the entropy of the twist of ethane can be trusted, and one rest of large numbers has the decimals that it needs.
