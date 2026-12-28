@@ -6,7 +6,7 @@ title: Two cups
 
 ## How much time does a skin buy? {#sec:yol-lab-cups}
 
-Oil in water parts again, and @ex:yol-count says that one can see it happen. If a skin holds the drops back, they should last longer. Mustard from a jar has some lecithin in it and helps to hold a mayonnaise together [@wikipediamayonnaise2026]. So here are two cups with the same oil and the same water. One of them gets a small spoon of mustard. Nothing else is different.
+Oil that is stirred into water parts again while you watch. If a skin holds the drops back, they should last longer. Mustard from a jar has some lecithin in it and helps to hold a mayonnaise together [@wikipediamayonnaise2026]. So here are two cups with the same oil and the same water. One of them gets a small spoon of mustard. Nothing else is different.
 
 ::: lab lab:yol-two-cups (Two cups of oil and water) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="vegetable-oil 40 mL, vinegar 10 mL 5 %, water 30 mL, mustard 5 g, plastic-cup 2 pieces, safety-glasses 2 pieces"}
 
@@ -63,4 +63,4 @@ It shows that a small spoon of something can change *how long* a mixture lasts, 
 
 It does *not* show that the lecithin did it. Mustard is also full of fine grains and thick with the water that they hold, and a thicker water slows the drops down (@law:yol-creaming). How could you tell the two apart? Think of a third cup with something in it that makes the water thick and gives no skin.
 
-And it does not show how small the drops are. You see that the cup is white. That tells you that the drops are larger than the waves of light are long, or about as large, and no more.
+And it does not show how small the drops are. You see that the cup is cloudy. That tells you that there are many borders in the way of the light, and no more.

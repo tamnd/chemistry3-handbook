@@ -55,7 +55,7 @@ A bubble in whipped cream. Drops of fat sit on the border, partly in the air. Cr
 
 In the cold a drop of milk fat is partly solid. It has crystals in it, and some of them stick out like straws from a ball of clay. The whisk pushes two drops together. A crystal goes through both skins, the liquid fat of the two meets, and it glues them. But the solid part does not flow. So the two do not become one round drop. They stay two that are joined at one place (@fig:yol-foam-fat).
 
-This is called *partial coalescence*. It is joining that stops half-way. Many such pairs make chains, the chains make a net around the bubbles, and that net holds up the cream. In the study with vegetable fat 67 to 76 percent of the fat had joined in this way when the cream was at its best [@zeng2022].
+This is called *partial coalescence*. It is joining that stops half-way. Many such pairs make chains, the chains make a net around the bubbles, and that net holds up the cream. In a cream from vegetable fat with 30 percent of sugar, 67 or 76 percent of the fat had joined in this way after whipping, and it depended on the kind of sugar [@zeng2022].
 
 You see now why it has to be cold. If the fat is liquid, two drops that meet join *completely*. They make a larger drop, and no net. If all of it were solid, nothing would glue, and the drops would bounce off [@wu2025icecream]. One needs both at once, and in the fridge milk fat has both.
 

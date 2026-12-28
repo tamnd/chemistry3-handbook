@@ -7,7 +7,7 @@ We looked for studies that test these ideas with learners, and we found none. Th
 ::: misconception mis:yol-dissolves (The yolk dissolves the oil)
 Oil does not go into water. With a yolk it does. So has the yolk made the oil dissolve in the water?
 
-No. Dissolved means single molecules between the molecules of the water, as in salt water or sugar water, and that is clear. Mayonnaise is white. Each drop of oil in it has about $10^{10}$ molecules of fat and is still oil inside, the same oil as in the bottle. The yolk works only at the border (@sec:yol-skin). You can take the test in thought: if the skins are destroyed, by freezing for example, the oil comes out again as a layer.
+No. Dissolved means single molecules between the molecules of the water, as in salt water or sugar water, and that is clear. Mayonnaise is white. Each drop of oil in it has about $10^{10}$ molecules of fat and is still oil inside, the same oil as in the bottle. The yolk works only at the border (@sec:yol-skin). When a sauce breaks, the skins tear, and the oil comes out again as a layer.
 :::
 
 ::: figure fig:yol-error-dissolves {fig=e3-10-error-oil-dissolves width=1}
