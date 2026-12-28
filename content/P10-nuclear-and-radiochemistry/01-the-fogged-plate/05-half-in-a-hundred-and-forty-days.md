@@ -21,7 +21,7 @@ $N_0$ is the number of atoms at the start and $N$ the number after the time $t$.
 ::: example ex:fog-polonium (Was 140 days right?)
 Take the measured half-life of our time, 138.376 days. How much polonium is left after the 140 days of the lecture?
 
-$$\frac{t}{t_{1/2}} = \frac{140}{138.376} = 1.0117, \qquad \frac{N}{N_0} = \left(\frac{1}{2}\right)^{1.0117} = 0.496.$$
+$$\frac{t}{t_{1/2}} = \frac{140}{\qty{138.376}{}} = \qty{1.0117}{}, \qquad \frac{N}{N_0} = \left(\frac{1}{2}\right)^{\qty{1.0117}{}} = \qty{0.496}{}.$$
 
 So 49.6 percent is left, where she said 50. The number of 1911 is good to about one percent.
 
@@ -80,11 +80,11 @@ Now the answer to your guess from the beginning.
 ::: example ex:fog-heat-of-radium (A cup of tea)
 One gram of radium has $3.66\times 10^{10}$ decays in each second, and each one brings 4.87 MeV. An MeV is $1.602\times 10^{-13}$ J. How warm does it make 200 g of tea in a day, if no heat is lost?
 
-$$P = 3.66\times 10^{10}\ \text{s}^{-1}\times 4.87\times 1.602\times 10^{-13}\ \text{J} = 0.0285\ \text{W}$$
+$$P = \qty{3.66e10}{}\ \text{s}^{-1}\times \qty{4.87}{}\times \qty{1.602e-13}{}\ \text{J} = \qty{0.0285}{}\ \text{W}$$
 
 A day has 86,400 s, so we get 2,470 J. Water takes 4.18 J for each gram and degree:
 
-$$\Delta T = \frac{2{,}470}{200\times 4.18} = 3.0\ \text{degrees}.$$
+$$\Delta T = \frac{\qty{2470}{}}{200\times \qty{4.18}{}} = \qty{3.0}{}\ \text{degrees}.$$
 
 So it is the first guess: a few degrees. In a real cup you would notice nothing, because hot tea loses this much in some minutes.
 

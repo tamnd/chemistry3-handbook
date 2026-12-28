@@ -18,7 +18,7 @@ Nhưng một cái que *dài* bao nhiêu? Số xếp không cho biết. Nó chỉ
 Hai cái que ngắn và một cái que dài có cùng số phân tử. Que dài đã tiết kiệm được hai cái chỏm. Ở chỏm, các đầu phân tử đứng quá xa nhau, và dầu lộ ra.
 :::
 
-Hãy nối hai cái que lại, đầu này vào đầu kia, thế là mất đi hai cái chỏm. Việc ấy tiết kiệm được năng lượng $E$, cái giá của hai chỏm gộp lại. Nhưng bây giờ trong nước chỉ còn một vật tự do thay cho hai, và hỗn hợp đã mất một phần sự mất trật tự của nó. Vậy các que cứ dài ra cho đến khi hai bên cân bằng. Sự tác dụng khối lượng cho kết quả, và bạn có thể tự suy ra ở @exr:pck-worm-length:
+Hãy nối hai cái que lại, đầu này vào đầu kia, thế là mất đi hai cái chỏm. Việc ấy tiết kiệm được năng lượng $E$, cái giá của hai chỏm gộp lại. Nhưng bây giờ trong nước chỉ còn một vật tự do thay cho hai, và hỗn hợp đã mất một phần sự mất trật tự của nó. Vậy các que cứ dài ra cho đến khi hai bên cân bằng. Định luật tác dụng khối lượng cho kết quả, và bạn có thể tự suy ra ở @exr:pck-worm-length:
 $$ \bar N \approx \sqrt{X}\;\mathrm{e}^{E/2k_\mathrm{B}T} . $$ {#eq:pck-worm}
 Ở đây $\bar N$ là số phân tử trung bình trong một que, còn $X$ là phần của xà phòng trong tất cả các phân tử của dung dịch.
 

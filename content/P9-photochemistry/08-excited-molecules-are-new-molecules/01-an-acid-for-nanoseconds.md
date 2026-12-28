@@ -67,7 +67,7 @@ So the strength of an acid is not written in its formula. It is written in its c
 
 There is a way to think about light that sounds right and leads astray. *Light is energy. Heat is energy. So an excited molecule is a molecule that is hot.* Let us test it with numbers.
 
-Suppose the photon had only made the molecule hot. The dark molecule wants to keep its proton: at 25 °C the step costs $9.5 \times 5.708$ = 54 kJ/mol. A hot molecule would shake its OH bond more. It would throw the proton off a little more often, and take it back a little more often too. It would remain a weak acid in a hurry. And within some ten picoseconds the neighbours in the liquid would have taken the heat away (@sec:jab-stairs), long before the light comes out.
+Suppose the photon had only made the molecule hot. The dark molecule holds its proton firmly: at 25 °C the step costs $9.5 \times 5.708$ = 54 kJ/mol. A hot molecule would shake its OH bond more. It would throw the proton off a little more often, and take it back a little more often too. It would remain a weak acid in a hurry. And within some ten picoseconds the neighbours in the liquid would have taken the heat away (@sec:jab-stairs), long before the light comes out.
 
 This is not what people see. The excited molecule sits on the lowest rung of S₁, as cold as the water around it, and it is a *strong* acid.
 
@@ -75,7 +75,7 @@ This is not what people see. The excited molecule sits on the lowest rung of S�
 A hot molecule on the left and an excited one on the right. The hot one has the old cloud and shakes. The excited one is calm and has a new cloud.
 :::
 
-*Heat changes how often. Light changes what.* Heat gives the same molecule more pushes, and it reaches the same places sooner. Light puts another molecule in its place, for a while, with other wishes. In greater and greater heat 2-naphthol would fall to pieces before it became a strong acid.
+*Heat changes how often. Light changes what.* Heat gives the same molecule more pushes, and it reaches the same places sooner. Light puts another molecule in its place, for a while, with other partners. In greater and greater heat 2-naphthol would fall to pieces before it became a strong acid.
 
 ::: misconception mis:nap-hot (An excited molecule is a hot molecule)
 *Why people think so.* Both have more energy than the molecule before, and at the end the energy of most photons does become heat.

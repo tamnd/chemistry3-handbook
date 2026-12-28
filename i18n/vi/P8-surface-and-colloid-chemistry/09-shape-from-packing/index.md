@@ -30,8 +30,8 @@ Sau chương này, bạn có thể:
 
 - tính số xếp từ hình vẽ của một phân tử, và suy ra ba giới hạn của nó;
 - nói vì sao một nhúm muối làm một chất lỏng đặc lại, và vì sao thêm muối nữa thì nó lại loãng ra;
-- đi trên bản đồ của xà phòng và nước, và gọi tên trạng thái ở mỗi điểm;
-- nói khi nào một tấm phẳng khép lại thành cái túi, và việc ấy tốn bao nhiêu;
+- đi theo một đường trên bản đồ của xà phòng và nước, và nói bạn sẽ gặp gì;
+- nói vì sao một tấm phẳng khép lại thành cái túi, và ước tính tấm nhỏ nhất mà việc ấy có lợi;
 - phân biệt vi nhũ tương với một nhũ tương mịn bằng ba phép thử;
 - nói cái khuôn bằng xà phòng quyết định điều gì trong một chất rắn, và không quyết định điều gì.
 

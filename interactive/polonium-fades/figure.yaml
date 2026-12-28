@@ -10,7 +10,7 @@ inputs:
     start: 138
 readout:
   - key: share
-    label: {en: "Polonium-210 that is left, percent", vi: "Phần poloni-210 còn lại, phần trăm"}
+    label: {en: "Polonium-210 that is left, percent", vi: "Phần polonium-210 còn lại, phần trăm"}
     digits: 1
   - key: halvings
     label: {en: "Half-lives that have passed", vi: "Số chu kì bán rã đã trôi qua"}
@@ -18,13 +18,13 @@ readout:
 say:
   first:
     en: "Less than one half-life. More than half of the atoms are still polonium."
-    vi: "Chưa tới một chu kì bán rã. Hơn một nửa số nguyên tử vẫn là poloni."
+    vi: "Chưa tới một chu kì bán rã. Hơn một nửa số nguyên tử vẫn là polonium."
   second:
     en: "Between one and two half-lives. The second half does not go at once: again only the half of it goes."
     vi: "Giữa một và hai chu kì bán rã. Nửa thứ hai không mất đi một lần: lại chỉ một nửa của nó mất đi."
   later:
     en: "More than two half-lives. The steps get smaller, and the curve does not reach zero."
-    vi: "Hơn hai chu kì bán rã. Các bước nhỏ dần, và đường cong không chạm tới số không."
+    vi: "Hơn hai chu kì bán rã. Các bước nhỏ dần, và đường cong không bao giờ chạm số không."
 checks:
   - in: {day: 0}
     out: {share: 100.000000000000, halvings: 0.000000000000, say: first}

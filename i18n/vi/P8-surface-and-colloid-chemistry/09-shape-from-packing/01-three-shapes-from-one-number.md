@@ -1,7 +1,7 @@
 ---
 title: Ba hình dạng từ một con số
 source: content/P8-surface-and-colloid-chemistry/09-shape-from-packing/01-three-shapes-from-one-number.md
-source_hash: 6257a1ce
+source_hash: 693a7927
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
