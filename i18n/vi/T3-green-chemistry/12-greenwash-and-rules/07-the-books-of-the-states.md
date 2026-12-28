@@ -48,7 +48,7 @@ Hiệp ước có sổ sách, và ai cũng đọc được. Sổ sách nói gì 
 
 *Hai phần còn lại.* Với các CFC là 0,2 phần trăm, với mọi nhóm là 3,8 phần trăm. Cả hai đều đúng, và số này lớn gần gấp mười chín lần số kia. Nếu bạn đọc thấy "99,8 phần trăm đã biến mất", hãy hỏi "của cái gì?".
 
-*Một lần tăng không có thật.* Cột "Khác" ghi 0,1 vào năm 1986 và 415,4 vào năm 1989. Không ai bắt đầu dùng nhiều đến thế trong ba năm. Có lẽ con số đầu là một chỗ trống: năm 1986 hiệp ước chưa có, và ba trong số các chất này mãi về sau mới được đưa vào. Vậy năm 1986 là một chỗ bắt đầu tốt cho CFC và halon, và là một chỗ bắt đầu tồi cho "Tất cả". So với năm 1989, "Tất cả" của năm 2009 là 3,0 phần trăm.
+*Một lần tăng không có thật.* Cột "Khác" ghi 0,1 vào năm 1986 và 415,4 vào năm 1989. Không ai bắt đầu dùng nhiều đến thế trong ba năm. Có lẽ con số đầu là một chỗ trống: năm 1986 hiệp ước chưa có, và ba trong số các chất này mãi về sau mới được đưa vào. Vậy năm 1986 là một mốc tốt cho CFC và halon, và là một mốc tồi cho "Tất cả". So với năm 1989, "Tất cả" của năm 2009 là 3,0 phần trăm.
 
 *Nhóm sau cùng.* Các HCFC có đỉnh vào năm 2007, và năm 2021 vẫn còn ở 16,2. Chúng đến để thay thế. Năm 2009, chúng là năm phần sáu của tất cả những gì còn lại. Nếu tính là HCFC-22 thì đó là $41\,060/0{,}055 = 747\,000$ tấn thật. Vậy con số đã nhân trong bảng thì nhỏ, còn khối lượng trên các con tàu thì không.
 

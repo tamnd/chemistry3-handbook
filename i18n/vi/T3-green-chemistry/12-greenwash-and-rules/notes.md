@@ -21,7 +21,7 @@ Cụm từ "sự thay thế đáng tiếc" đứng trong bài tổng quan năm 2
 :::
 
 ::: note {for=history}
-Hiệp ước rốt cuộc cũng thành một hiệp ước cho khí hậu. Năm 2007, một nhóm quanh Guus Velders tính xem nó đã tránh được bao nhiêu sự ấm lên, và thấy nhiều hơn hẳn những gì hiệp ước khí hậu đầu tiên phải mang lại trong những năm đầu của mình [@velders2007].
+Hiệp ước rốt cuộc cũng thành một hiệp ước cho khí hậu. Năm 2007, nhóm của Guus Velders tính xem nó đã tránh được bao nhiêu sự ấm lên, và thấy nhiều hơn hẳn những gì hiệp ước khí hậu đầu tiên phải mang lại trong những năm đầu của mình [@velders2007].
 :::
 
 ## Các con số của chúng tôi
