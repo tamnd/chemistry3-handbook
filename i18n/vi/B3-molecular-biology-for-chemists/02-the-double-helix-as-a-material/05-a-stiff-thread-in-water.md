@@ -45,7 +45,7 @@ $R$ là khoảng cách giữa hai đầu. Bản thân sợi lấp đầy một b
 :::
 
 ::: figure fig:dhm-ball-and-cell {fig=b3-02-ball-and-cell width=1}
-Búi lỏng của DNA *E. coli* và tế bào mà nó từ đó ra, theo cùng một tỉ lệ. Đường đi được tính một cách ngẫu nhiên với 2000 bước và không phải đường đi của một phân tử thật.
+Búi lỏng của DNA *E. coli* và tế bào chứa nó, theo cùng một tỉ lệ. Đường đi được tính một cách ngẫu nhiên với 2000 bước và không phải đường đi của một phân tử thật.
 :::
 
 @fig:dhm-ball-and-cell cho thấy một câu đố mà chương này không giải được. DNA nằm trong tế bào, nên phải có thứ gì giữ nó gọn lại và trả giá cho việc ấy. Búi không tự co lại: số cách nằm lỏng nhiều hơn hẳn số cách nằm chặt, và phosphate nào cũng đẩy. Trên những trang này, bạn đã gặp hai thứ giúp được: các ion mang nhiều điện tích, và việc quấn. Chương 3 bắt đầu từ đây.
