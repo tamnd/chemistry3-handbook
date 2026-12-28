@@ -102,11 +102,11 @@ assert [(a, b) for a, b, s in MAPS["SDS"][70] if s in ("L1", "H1", "La")] == [(0
 assert [kind(state_at("SDS", t, w)) for w, t in ((50, 60), (78, 64), (60, 14), (20, 40))] == ["rods", "sheets", "mixed", "liquid"]
 
 
-def runs(name, t):
-    """The kinds of one row of a map, joined: (from, to, kind) with borders half way between two percents."""
+def runs(name, t, join=None):
+    """The kinds of one row of a map, joined: (from, to, kind) with borders half way between two percents. join puts kinds together."""
     out = []
     for a, b, s in sorted(MAPS[name][t]):
-        k = kind(s)
+        k = (join or {}).get(kind(s), kind(s))
         a, b = max(0.0, a - 0.5), min(100.0, b + 0.5)
         if out and out[-1][2] == k:
             out[-1] = (out[-1][0], b, k)
@@ -115,13 +115,13 @@ def runs(name, t):
     return out
 
 
-def lands(c, at, name, t0, t1, lines=True, colour=True):
+def lands(c, at, name, t0, t1, lines=True, colour=True, join=None):
     """The map of one soap from t0 to t1 °C as steps of 2 degrees, each land in its colour, with a dark line on each border."""
     rows = [t for t in MAPS[name] if t0 <= t <= t1]
     last = None
     for t in rows:
         lo, hi = max(t0, t - 1), min(t1, t + 1)
-        here = runs(name, t)
+        here = runs(name, t, join)
         for a, b, k in here:
             if colour:
                 c.path([at(a, lo), at(b, lo), at(b, hi), at(a, hi)], closed=True, color=None, fill=LAND[k], layer=BACK)

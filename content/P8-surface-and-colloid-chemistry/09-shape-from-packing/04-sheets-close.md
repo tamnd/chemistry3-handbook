@@ -9,7 +9,7 @@ A sheet of paper lies flat and is content with its edge. A sheet of lipids is no
 Think of a round disc of a bilayer in water (@fig:pck-disc-becomes-bag). It bends to a dish, the dish to a cup, the cup to a bag with a small mouth, and then the mouth closes. At the end there is no edge at all, and some water is caught inside. Such a closed bag is a **vesicle**.
 
 ::: figure fig:pck-disc-becomes-bag {fig=p8-09-disc-becomes-bag width=1}
-Four moments: disc, dish, cup and bag, cut in the middle. The number of molecules is the same. The edge, in red, gets shorter, and the bend gets stronger.
+Four moments: disc, dish, cup and bag, cut in the middle. The whole sheet keeps its number of molecules, although a cut shows more of them in one than in another. The edge, in orange, gets shorter, and the bend gets stronger.
 :::
 
 The bag has paid for this. Its sheet is bent everywhere, and a sheet does not like to be bent: outside, the heads are too far apart, and inside they are too close.
