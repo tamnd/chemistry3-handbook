@@ -1,0 +1,14 @@
+key: kelemen2015
+type: article
+authors: ["Peter B. Kelemen", "Craig E. Manning"]
+title: "Reevaluating carbon fluxes in subduction zones, what goes down, mostly comes up"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "112"
+pages: "E3997-E4006"
+year: 2015
+doi: "10.1073/pnas.1507889112"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522802/"
+open: true
+note: "Ranges for the carbon that goes down at trenches and for each way out of a sinking plate. The authors call most of their numbers highly uncertain. Read in parts on 2026-12-28. Free to read, and only single values are used."
+uses:
+  E4/13: "The carbon that goes down with the plates, 40 to 66 million tonnes in a year, and the ranges for what comes up."

@@ -1,0 +1,15 @@
+key: feulner2012
+type: article
+authors: ["Georg Feulner"]
+title: "The faint young Sun problem"
+journal: "Reviews of Geophysics"
+volume: "50"
+pages: "RG2006"
+year: 2012
+doi: "10.1029/2011RG000375"
+arxiv: "1204.4449"
+url: "https://arxiv.org/abs/1204.4449"
+open: true
+note: "The formula for the light of the Sun since its birth, the signs of liquid water in old rocks, and the answers that people have proposed. Read in parts on 2026-12-28."
+uses:
+  E4/13: "How bright the Sun was in the past, and since when there are signs of liquid water."

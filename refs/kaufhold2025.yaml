@@ -12,3 +12,4 @@ open: true
 note: "Runs of a model of the Earth over 100,000 years. Read in parts on 2026-12-28. Licence CC BY 4.0."
 uses:
   E4/09: "How long the weathering of silicate rock needs to take carbon dioxide out of the air, and the flows of carbon from rock before industry."
+  E4/13: "The flows of carbon from rock and volcanoes before industry, and the fits that say how long our carbon dioxide stays. In data/E4/carbon-flows."

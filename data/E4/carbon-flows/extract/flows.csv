@@ -1,0 +1,15 @@
+# value with plus_minus (one standard deviation), or low and high of a range; a dash means that the paper gives none
+flow,value,plus_minus,low,high,unit,source,quoted
+strongest-91,38.7,2.9,-,-,Mt CO2/yr,aiuppa2019,no
+older-sums,-,-,66,540,Mt CO2/yr,aiuppa2019,yes
+plumes-33,59.7,-,-,-,Mt CO2/yr,aiuppa2019,yes
+arc-volcanoes,8,0.6,-,-,Mt C/yr,aiuppa2019,no
+trenches,-,-,40,114,Mt C/yr,aiuppa2019,yes
+quiet,51.3,5.7,-,-,Mt CO2/yr,fischer2019volcanoes,no
+eruptions,1.8,0.9,-,-,Mt CO2/yr,fischer2019volcanoes,no
+quiet-werner,88,21,-,-,Mt CO2/yr,fischer2019volcanoes,yes
+soils-and-lakes,93,-,-,-,Mt CO2/yr,fischer2019volcanoes,no
+ridges,1.32,-,-,-,1e12 mol C/yr,fischer2019volcanoes,yes
+weathering-carbonate,0.2376,-,-,-,Gt C/yr,kaufhold2025,no
+weathering-silicate,0.1476,-,-,-,Gt C/yr,kaufhold2025,no
+volcanoes-in-the-model,0.0738,-,-,-,Gt C/yr,kaufhold2025,no

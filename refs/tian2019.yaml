@@ -1,0 +1,12 @@
+key: tian2019
+type: article
+authors: ["Meng Tian", "Richard F. Katz", "David W. Rees Jones", "Dave A. May"]
+title: "Devolatilization of Subducting Slabs, Part II: Volatile Fluxes and Storage"
+journal: "Geochemistry, Geophysics, Geosystems"
+year: 2019
+arxiv: "1906.03473"
+url: "https://arxiv.org/abs/1906.03473"
+open: true
+note: "A model of a sinking plate that gives off water and carbon dioxide. Most of the carbon dioxide stays in it down to about 200 km. The authors say that their numbers are likely too high. Read in parts on 2026-12-28."
+uses:
+  E4/13: "How much of the water and of the carbon dioxide a model leaves in a cold and in a warm plate."

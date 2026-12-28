@@ -1,0 +1,11 @@
+key: wikipediacarboncycle2026
+type: web
+title: "Carbon cycle"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Carbon_cycle
+accessed: 2026-12-28
+open: true
+note: "A table with the carbon in air, sea, rocks and living things in gigatonnes, and the size of the slow cycle, 10 to 100 million tonnes of carbon in a year."
+uses:
+  E4/13: "The stores of carbon near the surface of the Earth, in data/E4/carbon-stores, and the flow of the slow cycle."

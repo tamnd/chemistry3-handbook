@@ -1,0 +1,14 @@
+key: fischer2019volcanoes
+type: article
+authors: ["Tobias P. Fischer", "Santiago Arellano", "Simon Carn", "Alessandro Aiuppa", "Bo Galle", "Patrick Allard", "Taryn Lopez", "Hiroshi Shinohara", "Peter Kelly", "Cynthia Werner", "Carlo Cardellini", "Giovanni Chiodini"]
+title: "The emissions of CO2 and other volatiles from the world's subaerial volcanoes"
+journal: "Scientific Reports"
+volume: "9"
+pages: "18716"
+year: 2019
+doi: "10.1038/s41598-019-54682-1"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6904619/"
+open: true
+note: "The carbon dioxide of all volcanoes on land for 2005 to 2015, quiet and in eruption, with a first estimate for soils and lakes. Read in parts on 2026-12-28. Licence CC BY 4.0."
+uses:
+  E4/13: "The carbon dioxide of volcanoes on land, of their eruptions, of the soil around them and of the ridges in the sea. In data/E4/carbon-flows."

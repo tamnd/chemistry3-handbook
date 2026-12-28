@@ -1,0 +1,14 @@
+key: aiuppa2019
+type: article
+authors: ["Alessandro Aiuppa", "Tobias P. Fischer", "Terry Plank", "Philipson Bani"]
+title: "CO2 flux emissions from the Earth's most actively degassing volcanoes, 2005-2015"
+journal: "Scientific Reports"
+volume: "9"
+pages: "5442"
+year: 2019
+doi: "10.1038/s41598-019-41901-y"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6443792/"
+open: true
+note: "The carbon dioxide of the 91 strongest volcanoes, 57 of them measured, from the sulfur dioxide seen by a satellite. Read in parts on 2026-12-28. Licence CC BY 4.0."
+uses:
+  E4/13: "Three sums for the carbon dioxide of volcanoes, how it is measured, and the carbon that goes down at the trenches. In data/E4/carbon-flows."

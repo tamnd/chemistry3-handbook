@@ -1,0 +1,14 @@
+# the same twelve lines, typed a second time from the page
+store,part_of,low,high,more_than
+air,-,720,720,no
+sea,-,38400,38400,no
+sea-inorganic,sea,37400,37400,no
+sea-organic,sea,1000,1000,no
+sea-surface,sea,670,670,no
+sea-deep,sea,36730,36730,no
+carbonate-rock,-,60000000,60000000,yes
+kerogen,-,15000000,15000000,no
+land-life,-,2000,2000,no
+land-living,land-life,600,1000,no
+water-life,-,1,2,no
+fossil-fuels,-,4130,4130,no
