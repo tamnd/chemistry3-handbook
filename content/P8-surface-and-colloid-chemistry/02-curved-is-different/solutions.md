@@ -129,7 +129,7 @@ A ball has the area $3/r$ for each unit of volume. Warming one litre by one kelv
 :::
 
 ::: solution exr:crv-cluster-water
-(a) $A = \qty{1.0e-3}{m^3}\times3/(0.5\times10^{-9}) = \qty{6.0e6}{m^2}$. At 72 mJ/m² it costs 430 kJ. Warming the litre from 0 to 100 °C takes 418 kJ. Water that was stored in this way would give the energy back when the balls join, and it would nearly boil. (b) $x = e^{1.05/0.5} = 8$. It would dry eight times as fast as other water. At this size both numbers are only rough. (c) Nothing separates one packet from the next. In liquid water each molecule holds on to its neighbours, and it changes them within about a trillionth of a second. There are no borders that could stay for weeks, and so there is no edge to pay.
+(a) $A = \qty{1.0e-3}{m^3}\times3/(0.5\times10^{-9}) = \qty{6.0e6}{m^2}$. At 72 mJ/m² it costs 430 kJ. Warming the litre from 0 to 100 °C takes 418 kJ. When the balls join, the water gets this energy back, enough to warm it by about 100 K. (b) $x = e^{1.05/0.5} = 8$. It would dry eight times as fast as other water. At this size both numbers are only rough. (c) Nothing separates one packet from the next. In liquid water each molecule holds on to its neighbours, and it changes them within about a trillionth of a second. There are no borders that could stay for weeks, and so there is no edge to pay.
 :::
 
 ::: hint exr:crv-melting-data
@@ -137,7 +137,7 @@ Turn $\Delta T = C/(R-t)$ upside down.
 :::
 
 ::: solution exr:crv-melting-data
-(a) $\dfrac1{\Delta T} = \dfrac{R}{C}-\dfrac{t}{C}$. The slope is $1/C$, and the line meets zero at $R = t$. A hole that is only as wide as the layer has no ice that could melt. (b) $1/\Delta T$ is 0.0172, 0.0207, 0.0251 and 0.0299 per kelvin. The best line has the slope $\qty{0.01816}{K^{-1}.nm^{-1}}$, so $C = \qty{55}{K.nm}$ and $t = \qty{0.57}{nm}$. (c) $\gamma_\mathrm{sl} = \dfrac{C\,\Delta H}{2V_\mathrm{m}T_\mathrm{m}} = \dfrac{55.1\times10^{-9}\times6010}{2\times1.802\times10^{-5}\times273.15} = \qty{34}{mJ/m^2}$. (d) $C$ is 5 percent larger and $t$ is 0.03 nm smaller. All four points lie far from the zero of the line. If the slope is a little too small, the line meets zero a little too early, and both faults cancel at the points. So the data fix the pair well, and each number less well. The authors give an error of ±2.7 mJ/m² for their 31.7.
+(a) $\dfrac1{\Delta T} = \dfrac{R}{C}-\dfrac{t}{C}$. The slope is $1/C$, and the line meets zero at $R = t$. A hole that is only as wide as the layer has no ice that could melt. (b) $1/\Delta T$ is 0.0172, 0.0207, 0.0251 and 0.0299 per kelvin. The best line has the slope 0.01816 per kelvin and nanometre, so $C = \qty{55}{K.nm}$ and $t = \qty{0.57}{nm}$. (c) $\gamma_\mathrm{sl} = \dfrac{C\,\Delta H}{2V_\mathrm{m}T_\mathrm{m}} = \dfrac{55.1\times10^{-9}\times6010}{2\times1.802\times10^{-5}\times273.15} = \qty{34}{mJ/m^2}$. (d) $C$ is 5 percent larger and $t$ is 0.03 nm smaller. All four points lie far from the zero of the line. If the slope is a little too small, the line meets zero a little too early, and both faults cancel at the points. So the data fix the pair well, and each number less well. The authors give an error of ±2.7 mJ/m² for their 31.7.
 :::
 
 ::: hint exr:crv-nuclei-in-a-cubic-metre

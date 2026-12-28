@@ -71,7 +71,7 @@ How far down may we believe it? A drop of 1 nm has 140 molecules, and more than 
 
 ## The other sign {#sec:crv-other-sign}
 
-A face can also be hollow. Think of water in a very narrow crack that it wets, or of a bubble of vapour in water. Now the liquid is on the outer side of the curve, and its pressure is *lower* than that of the gas by $2\gamma/r$. Every step stays the same, only the sign turns:
+A face can also be hollow. Think of water in a narrow crack that it wets, or of a bubble of vapour in water. Now the liquid is on the outer side of the curve, and its pressure is *lower* than that of the gas by $2\gamma/r$. Every step stays the same, only the sign turns:
 
 $$ \ln\frac{p}{p_0} = -\frac{l_\mathrm{K}}{r}. $$ {#eq:crv-kelvin-hollow}
 
@@ -107,7 +107,7 @@ How much more vapour a drop needs than a pond, in percent, on a ladder of sizes.
 
 Read @fig:crv-where-kelvin-matters from the left. A raindrop needs a ten thousandth of a percent more than a pond. Nobody will ever measure that. A drop of fog needs about a hundredth of a percent. At the size of a virus it is two percent, and there it begins to count. A drop smaller than that cannot live in any air that you have ever breathed.
 
-And here is a riddle. Every drop of rain was once small. It was a drop of 1 nm at some moment, and then it needed nearly three times the vapour that air can hold. Such air does not exist over a field. How did the first drop come through? We keep this question for @sec:crv-hundred-percent.
+And here is a riddle. Each drop of rain was once small. It was a drop of 1 nm at some moment, and then it needed nearly three times the vapour that air can hold. Such air does not exist over a field. How did the first drop come through? We keep this question for @sec:crv-hundred-percent.
 
 ::: check chk:crv-kelvin
 1. Two drops of 5 nm and of 50 nm are in a closed box, and there is no pond. The air is somewhere between what the two need. What happens to each?

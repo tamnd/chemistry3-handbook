@@ -19,7 +19,7 @@ The guess is not silly. In most of nature a difference makes a flow that takes t
 ## A big bubble is under high pressure {#sec:crv-wrong-big}
 
 ::: misconception mis:crv-big-pressure (A bubble gets tighter when it grows)
-*"The more air I put in, the higher the pressure."* This is true for a bottle, and for the end of blowing up a balloon, because their walls are solid or are stretched rubber. The film of a bubble does not get tighter. It takes more surface from its inside. So the pressure falls when the bubble grows (@eq:crv-soap-bubble).
+*"The more air I put in, the higher the pressure."* This is true for a bottle, and for the end of blowing up a balloon, because their walls are solid or are stretched rubber. The film of a bubble does not get tighter. It takes more surface from its inside. So the pressure falls when the bubble grows (@eq:crv-soap-bubble in @sec:crv-count-the-faces).
 :::
 
 Chapter 1 had the same trap with a flat film. A film is not a rubber skin (@mis:dro-skin).

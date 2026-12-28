@@ -38,7 +38,7 @@ Thomas Young gave the reasons in 1804, without mathematical symbols, and Pierre-
 
 *A second way.* Cut the ball in two halves in your thoughts, and ask what holds the upper half on the lower one. The extra pressure pushes the halves apart. It acts on the cut, a circle with the area $\pi r^2$, so the push is $\Delta p\,\pi r^2$. The edge holds them together. It is cut along a line with the length $2\pi r$, so its pull is $2\pi r\gamma$. In balance $\Delta p\,\pi r^2 = 2\pi r\gamma$, and again $\Delta p = 2\gamma/r$. The first way used the energy and the second way used the force. They must agree, because $\gamma$ is both.
 
-Look at the second way once more. The push goes with $r^2$ and the pull with $r$. A small ball has much edge around little cut. So it needs a high pressure to keep its halves apart. There is no magic in the curve.
+Look at the second way once more. The push goes with $r^2$ and the pull with $r$. A small ball has much edge around little cut. So it needs a high pressure to keep its halves apart. The curve has no power of its own. It only sets the ratio of edge to cut.
 
 ## Count the faces {#sec:crv-count-the-faces}
 

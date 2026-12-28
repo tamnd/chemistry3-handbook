@@ -72,7 +72,7 @@ Whoever makes a cream, an ice cream or a paint works against this. @fig:crv-slow
 
 *One size.* If all drops have the same radius, all need the same vapour, and there is no difference. But this balance stands on a needle. The first drop that is a little smaller falls behind and never comes back. So one size gives time and no more.
 
-A fourth way is the cold. In ice cream the grains are crystals of ice with means of 35 to 67 µm [@wu2025icecream], and between them is a very sweet liquid. At this size the curve matters little: $l_\mathrm{K}/r$ is only some hundred thousandths. What makes ice cream rough is mostly another thing. Each time the freezer gets warmer for an hour, some ice melts, and the smallest crystals are gone. When it gets cold again, the water does not make new crystals. It freezes onto those that are left. So the way goes in the same direction as ripening, and each warm hour pushes it on. Keep the ice cream at the back of the freezer, where the temperature changes least.
+A fourth way is the cold. In ice cream the grains are crystals of ice with means of 35 to 67 µm [@wu2025icecream], and between them is a liquid with much sugar. At this size the curve matters little: $l_\mathrm{K}/r$ is only some hundred thousandths. What makes ice cream rough is mostly another thing. Each time the freezer gets warmer for an hour, some ice melts, and the smallest crystals are gone. When it gets cold again, the water does not make new crystals. It freezes onto those that are left. So the way goes in the same direction as ripening, and each warm hour pushes it on. Keep the ice cream at the back of the freezer, where the temperature changes least.
 
 ::: check chk:crv-ripening
 1. Two drops of the same size are in a box. Is this a balance? Would it last?

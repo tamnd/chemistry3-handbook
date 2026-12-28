@@ -12,7 +12,7 @@ The hill of @fig:crv-hill-of-a-drop was drawn by a program. Now you draw it your
 
 You need a pencil, a ruler and squared paper. The lab takes about 40 minutes, and nothing in it can hurt you.
 
-The table is for water at 20 °C. The second column is the price of the edge, $4\pi r^2\gamma$, in units of $kT$. The third column is the number $N$ of molecules in the drop.
+The table is for the vapour of @ex:crv-cloud, at 20 °C. The second column is the price of the edge, $4\pi r^2\gamma$, in units of $kT$. The third column is the number $N$ of molecules in the drop.
 
 | $r$, nm | edge, $kT$ | $N$ | $\Delta G$ at $x = 2$ | $\Delta G$ at $x = 4$ |
 | -------- | -------- | -------- | -------- | -------- |
