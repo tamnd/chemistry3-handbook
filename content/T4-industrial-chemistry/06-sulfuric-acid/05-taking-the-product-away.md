@@ -34,7 +34,7 @@ The conversion of the plant is 99.94 percent.
 *Look back.* The same bed that brought us from 96.8 to 98.2 percent now takes us to 99.94. What is left fell from 1.80 to 0.06 percent, to a thirtieth. This is on paper, with a bed that goes to the curve. Real plants with double absorption reach 99.5 to 99.8 percent [@ober2002].
 :::
 
-In the picture of the last section, @eq:cnt-equilibrium has $x/(1-x)$ in it, the trioxide over the dioxide. Pressure and oxygen push at its edge. Taking the product away sets the top of the fraction to zero. *It is the strongest push there is*, and it works for each reaction that can turn back. Ammonia plants do it by freezing the product out of the loop.
+@eq:cnt-equilibrium has $x/(1-x)$ in it, the trioxide over the dioxide. Pressure and oxygen push at its edge. Taking the product away sets the top of the fraction to zero. *It is the strongest push there is*, and it works for each reaction that can turn back. Ammonia plants do it by freezing the product out of the loop.
 
 ::: check chk:taking-the-product-away-one
 1. Why does the gas have to be warmed again before the last bed?
@@ -44,13 +44,13 @@ In the picture of the last section, @eq:cnt-equilibrium has $x/(1-x)$ in it, the
 
 ## Why not in water? {#sec:cnt-why-not-water}
 
-The equation says $\ce{SO3 + H2O -> H2SO4}$. Would it not be simplest to blow the gas into water? It was tried early, and it makes a mess.
+The equation says $\ce{SO3 + H2O -> H2SO4}$. Would it not be simplest to blow the gas into water? It would make a cloud.
 
 ::: figure fig:cnt-why-not-water {fig=t4-06-why-not-water width=1}
 On the left the gas meets water. The acid forms in the vapour above it as a fog, and the fog leaves with the gas. On the right the gas meets strong acid, which has hardly any vapour. There the trioxide goes into the liquid.
 :::
 
-Above water there is water vapour. The trioxide meets it in the gas, before it reaches the liquid, and droplets of acid form that are so fine that they float. This fog is so stable that a washing tower catches only a little of it [@epaap421995]. A cloud of acid leaves by the chimney. Strong acid of 98 percent has nearly no water vapour above it. The trioxide reaches the liquid and reacts there with the few percent of water. Then the acid is stronger than before, and water is added to keep it at 98 percent. *The water comes in through the acid and not through the gas.* A stronger form of the acid exists and is called oleum, and this is the reason why it exists: acid can hold more trioxide than its water needs.
+Above water there is water vapour. The trioxide meets it in the gas, before it reaches the liquid, and droplets of acid form that are so fine that they float. This fog is so stable that a washing tower catches only a little of it [@epaap421995]. A cloud of acid leaves by the chimney. Strong acid of 98 percent has nearly no water vapour above it. The trioxide reaches the liquid and reacts there with the few percent of water. Then the acid is stronger than before, and water is added to keep it at 98 percent. *The water comes in through the acid and not through the gas.* Such acid can even hold more trioxide than its water needs. It is then called oleum, and this is all that we say about it.
 
 ## Count the rest, not the yield {#sec:cnt-count-the-rest}
 
