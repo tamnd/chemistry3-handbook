@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p8-09-three-crowds from figs/P8/p8-09-three-crowds.py, function crowds; fig:pck-three-crowds -->
-<metadata id="m3-figure">{"name": "p8-09-three-crowds", "source": "figs/P8/p8-09-three-crowds.py", "function": "crowds", "labels": ["fig:pck-three-crowds"], "sha256": "68d1715661e0ffdb00b10dae87e56ac0bab740e4906dc0eda0de4d32a0c22fe8", "kind": "three-views", "alt": "Three panels. A pile of balls in rows above one another. Rods side by side, whose cut ends form a honeycomb. Four flat sheets, one above the other. Between all of them is blue water."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-three-crowds", "source": "figs/P8/p8-09-three-crowds.py", "function": "crowds", "labels": ["fig:pck-three-crowds"], "sha256": "ce92d8f536ac09f28286a0d1cdec7bb7b65cc5ac5ff846b6c115ad3408d104a4", "kind": "three-views", "alt": "Three panels. A pile of balls in rows above one another. Rods side by side, whose cut ends form a honeycomb. Four flat sheets, one above the other. Between all of them is blue water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

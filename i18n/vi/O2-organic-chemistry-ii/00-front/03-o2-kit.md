@@ -29,7 +29,7 @@ Sáu quy tắc cho bàn bếp. Các số là số của danh sách bên dưới,
 
 Hãy gọi số cấp cứu ngay lập tức nếu có người khó thở, hoặc bị sưng mặt, sưng môi hay sưng lưỡi [@nhsanaphylaxis2026].
 
-**Vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
+**Nếu có gì vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 
 Chưa có người nào làm các bài thực hành này, và chưa có người nào được đào tạo về an toàn đọc các trang của chúng. Trang nào cũng nói rõ như vậy.
 

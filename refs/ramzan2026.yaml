@@ -1,0 +1,16 @@
+key: ramzan2026
+type: article
+authors: [Iqra Ramzan, Ivan P. Parkin, Claire J. Carmalt]
+title: "Optimized Antimony-Doped Tin Oxide Thin Films With Enhanced Electrical Properties for Low-Emissivity Architectural Coatings"
+journal: Advanced Science
+volume: 13
+number: 54
+year: 2026
+pages: e76476
+doi: 10.1002/advs.76476
+url: https://doi.org/10.1002/advs.76476
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Films of tin oxide without and with antimony, a conductor without indium: electrons, resistance, and what passes in the visible and in the infrared."
+uses:
+  M3/09: "How fast a film stops infrared light when its electrons grow in number, and a film without indium."

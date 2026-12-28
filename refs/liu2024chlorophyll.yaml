@@ -1,0 +1,15 @@
+key: liu2024chlorophyll
+type: article
+title: "Unraveling the excited-state vibrational cooling dynamics of chlorophyll-a using femtosecond broadband fluorescence spectroscopy"
+authors: [H. Liu, M. Ruan, P. Mao, Z. Wang, H. Chen, Y. Weng]
+journal: "Journal of Chemical Physics"
+year: 2024
+volume: "160"
+issue: "20"
+pages: "205101"
+doi: 10.1063/5.0203819
+accessed: 2026-12-28
+open: false
+note: "Only the abstract read. The time in which hot chlorophyll cools in an alcohol."
+uses:
+  P9/02: "The cooling of chlorophyll in alcohol, about 6 ps."

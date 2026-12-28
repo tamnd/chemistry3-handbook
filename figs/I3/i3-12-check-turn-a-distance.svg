@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.1pt" height="75.67pt" viewBox="0 0 306.1 75.67">
 <!-- figure i3-12-check-turn-a-distance from figs/I3/i3-12-screw.py, function check; fig:zng-check-turn -->
-<metadata id="m3-figure">{"name": "i3-12-check-turn-a-distance", "source": "figs/I3/i3-12-screw.py", "function": "check", "labels": ["fig:zng-check-turn"], "sha256": "f9c6605de7fdca62534e43e0d6d22caa127c474646ebd049eab01c942252fd2e", "kind": "drawing", "alt": "A table with three chains. A repeats after 660 pm, with three units and one turn. B repeats after 510 pm, with two units. C repeats after 1400 pm, with seven units and two turns."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-check-turn-a-distance", "source": "figs/I3/i3-12-screw.py", "function": "check", "labels": ["fig:zng-check-turn"], "sha256": "7757286f54f4f3f6d45d1aed54f9f1055b63b0c313ac55c0ae0a2f918c65c33e", "kind": "drawing", "alt": "A table with three chains. A repeats after 660 pm, with three units and one turn. B repeats after 510 pm, with two units. C repeats after 1400 pm, with seven units and two turns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

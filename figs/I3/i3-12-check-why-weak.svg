@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.71pt" height="126.07pt" viewBox="0 0 365.71 126.07">
 <!-- figure i3-12-check-why-weak from figs/I3/i3-12-clouds.py, function check; fig:zng-check-weak -->
-<metadata id="m3-figure">{"name": "i3-12-check-why-weak", "source": "figs/I3/i3-12-clouds.py", "function": "check", "labels": ["fig:zng-check-weak"], "sha256": "77ba492d2fa90f1abe88f1429faa7cc4c49c9f004357e88b323780df5a8941b6", "kind": "structure", "alt": "Three metals with ethene. A: one arrow from ethene to the metal, and an alkyl group beside it. B: two strong arrows, one each way, and an alkyl group. C: one arrow, and a chloride in the place of the alkyl group."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-check-why-weak", "source": "figs/I3/i3-12-clouds.py", "function": "check", "labels": ["fig:zng-check-weak"], "sha256": "32dcdc2843a000f1af7d57f08db70bfdd7ffaf698822d7fb81c4754c1cd1e6e2", "kind": "structure", "alt": "Three metals with ethene. A: one arrow from ethene to the metal, and an alkyl group beside it. B: two strong arrows, one each way, and an alkyl group. C: one arrow, and a chloride in the place of the alkyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

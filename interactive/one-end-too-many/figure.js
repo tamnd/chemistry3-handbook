@@ -30,7 +30,7 @@ chbFigure("one-end-too-many", (function () {
       out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + (X0 + UX * 4 + 8) + '" y2="' + Y0 + '"/>');
       out.push('<line class="axis" x1="' + X0 + '" y1="' + Y0 + '" x2="' + X0 + '" y2="32"/>');
       [[100, 0], [10, 0], [1, 0], [0.1, 1], [0.01, 2]].forEach(function (x, k) { out.push(text("num", X0 + UX * k, Y0 + 15, t.num(x[0], x[1]))); });
-      [1, 10, 100, 1000, 10000].forEach(function (x, k) { out.push(text("num", X0 - 6, Y0 - UY * k + 4, k < 4 ? t.num(x, 0) : vi ? "10.000" : "10,000", "end")); });
+      [1, 10, 100, 1000, 10000].forEach(function (x, k) { out.push(text("num", X0 - 6, Y0 - UY * k + 4, k < 4 ? t.num(x, 0) : vi ? "10\u202f000" : "10,000", "end")); });
       out.push(text("lab", 6, 18, vi ? "độ dài trung bình, mắt" : "mean length, units", "start"));
       out.push(text("lab", X0 + UX * 2, Y0 + 33, vi ? "đầu thiếu còn tự do, %" : "free ends of the scarce sort, percent"));
       out.push(curve(1, GREY, v.s < 0.9995 ? 1.5 : 3.5));

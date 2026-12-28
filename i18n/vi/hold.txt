@@ -1,0 +1,2 @@
+# Volumes that are translated and stay out of the Vietnamese books of the next release (scripts/hold-translations.sh, docs/releasing.md).
+# One code on a line, with the reason after #.

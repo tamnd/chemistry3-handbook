@@ -33,10 +33,10 @@ readout:
 say:
   hump:
     en: "The front hydrogens cover those behind. This is the top of a hump."
-    vi: "Các nguyên tử hydro phía trước che các nguyên tử phía sau. Đây là đỉnh của một gò."
+    vi: "Các nguyên tử hydrogen phía trước che các nguyên tử phía sau. Đây là đỉnh của một gò."
   well:
     en: "The front hydrogens stand in the gaps. This is the bottom of a well."
-    vi: "Các nguyên tử hydro phía trước đứng ở khe hở. Đây là đáy của một giếng."
+    vi: "Các nguyên tử hydrogen phía trước đứng ở khe hở. Đây là đáy của một giếng."
   slope:
     en: "This place is on the way from a well to a hump."
     vi: "Chỗ này nằm trên đường từ giếng lên gò."

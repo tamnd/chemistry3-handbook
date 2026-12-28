@@ -16,7 +16,7 @@ inputs:
     start: 5
 readout:
   - key: one
-    label: {en: "P at the time 1, one step", vi: "P ở thời điểm 1, một bước"}
+    label: {en: "P at the time 1, one step", vi: "P ở thời điểm 1, một giai đoạn"}
     digits: 2
   - key: two
     label: {en: "P at the time 1, a balance first", vi: "P ở thời điểm 1, cân bằng trước"}
@@ -33,7 +33,7 @@ say:
     vi: "Cân bằng đã chậm hơn. Ở khung giữa, P bắt đầu tụt lại."
   late:
     en: "The first step no longer keeps up. In the middle panel P starts late, because it has to wait for I. With the dead end it starts at once."
-    vi: "Bước đầu không còn kịp nữa. Ở khung giữa, P xuất hiện muộn vì phải chờ I. Với ngõ cụt thì P có ngay từ đầu."
+    vi: "Giai đoạn đầu không còn kịp nữa. Ở khung giữa, P xuất hiện muộn vì phải chờ I. Với ngõ cụt thì P có ngay từ đầu."
 # From an own calculation with ten times smaller steps. The first value is exact: 1 - 1 / (1 + 1) = 0.5.
 checks:
   - in: {back: 400, share: 5}

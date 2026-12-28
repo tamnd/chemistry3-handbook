@@ -1,0 +1,14 @@
+key: goldstein2007
+type: article
+authors: [Sara Goldstein, Dorit Aschengrau, Yishay Diamant, Joseph Rabani]
+title: "Photolysis of Aqueous H2O2: Quantum Yield and Applications for Polychromatic UV Actinometry in Photoreactors"
+journal: "Environmental Science & Technology"
+year: 2007
+volume: "41"
+number: "21"
+pages: "7486-7490"
+doi: "10.1021/es071379t"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "The yield 1.11 of hydroxyl radicals from hydrogen peroxide in water between 205 and 280 nm."

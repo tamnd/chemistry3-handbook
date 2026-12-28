@@ -47,7 +47,7 @@ Bên trái: cái bàn nhìn từ bên cạnh. Điện thoại đứng trước h
 
 ::::
 
-*Vì sao làm ban ngày?* Máy quang phổ của Chương 4 chỉ hoạt động sau khi mặt trời lặn, vì trong đó có một tấm màng, và không bao giờ được để ánh nắng rọi qua tấm màng ấy. Ở đây không có tấm màng nào. Máy ảnh nhìn các cốc, và ánh sáng từ một cửa sổ không có nắng thì đều và dịu.
+*Vì sao làm ban ngày?* Máy đo phổ của Chương 4 chỉ hoạt động sau khi mặt trời lặn, vì trong đó có một tấm phim, và không bao giờ được để ánh nắng rọi qua tấm phim ấy. Ở đây không có tấm phim nào. Máy ảnh nhìn các cốc, và ánh sáng từ một cửa sổ không có nắng thì đều và dịu.
 
 ## Tính ra {#sec:det-lab-work}
 

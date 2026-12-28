@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure p8-09-ruler-of-p from figs/P8/p8-09-ruler-of-p.py, function ruler; fig:pck-ruler -->
-<metadata id="m3-figure">{"name": "p8-09-ruler-of-p", "source": "figs/P8/p8-09-ruler-of-p.py", "function": "ruler", "labels": ["fig:pck-ruler"], "sha256": "b21cc61790d31f0d7326810e5b58e61a991c0bfb7f647c965cec3ef060afa287", "kind": "graph", "alt": "A line for the packing number p from 0.2 to 1.2. Up to a third stands a ball, from a third to a half a rod, from a half to one a sheet, and beyond one the words water inside. Below the line stand the head areas of a tail with twelve carbons: 0.63 square nanometres at a third, 0.42 at a half and 0.21 at one. Marks show 0.60 at 0.35 and 0.50 at 0.42."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-ruler-of-p", "source": "figs/P8/p8-09-ruler-of-p.py", "function": "ruler", "labels": ["fig:pck-ruler"], "sha256": "fbbe2473a2c16e8443d46eb369e9dffe7f74369285ad867dcc1b7b498621a4ce", "kind": "graph", "alt": "A line for the packing number p from 0.2 to 1.2. Up to a third stands a ball, from a third to a half a rod, from a half to one a sheet, and beyond one the words water inside. Below the line stand the head areas of a tail with twelve carbons: 0.63 square nanometres at a third, 0.42 at a half and 0.21 at one. Marks show 0.60 at 0.35 and 0.50 at 0.42."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

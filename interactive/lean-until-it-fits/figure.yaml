@@ -15,10 +15,10 @@ readout:
     label: {en: "Angle B-X-B, degrees", vi: "Góc B-X-B, độ"}
     digits: 1
   - key: near
-    label: {en: "Four near oxide ions, pm", vi: "Bốn ion oxit gần, pm"}
+    label: {en: "Four near oxide ions, pm", vi: "Bốn ion oxide gần, pm"}
     digits: 1
   - key: far
-    label: {en: "Four far oxide ions, pm", vi: "Bốn ion oxit xa, pm"}
+    label: {en: "Four far oxide ions, pm", vi: "Bốn ion oxide xa, pm"}
     digits: 1
 say:
   large:
@@ -26,10 +26,10 @@ say:
     vi: "Ion vừa khít hoặc quá lớn so với khoang của nó. Khung đứng thẳng."
   little:
     en: "The ion is a little too small. The octahedra lean until four oxide ions touch it."
-    vi: "Ion hơi nhỏ. Các khối tám mặt nghiêng đến khi bốn ion oxit chạm vào nó."
+    vi: "Ion hơi nhỏ. Các khối tám mặt nghiêng đến khi bốn ion oxide chạm vào nó."
   much:
     en: "The ion is much too small. Four oxide ions are near, four others have gone away, and the floor is smaller."
-    vi: "Ion quá nhỏ. Bốn ion oxit ở gần, bốn ion khác đã ra xa, và cả tầng thu nhỏ lại."
+    vi: "Ion quá nhỏ. Bốn ion oxide ở gần, bốn ion khác đã ra xa, và cả tầng thu nhỏ lại."
 checks:
   - in: {radius: 137}
     out: {lean: 0.000000000, link: 180.000000000, near: 276.478751444, far: 276.478751444, say: large}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-07-h2-comes-in from figs/I3/i3-07-hydrogen.py, function comesin; fig:oxa-comes-in -->
-<metadata id="m3-figure">{"name": "i3-07-h2-comes-in", "source": "figs/I3/i3-07-hydrogen.py", "function": "comesin", "labels": ["fig:oxa-comes-in"], "sha256": "ffe2ed14a5d09bd70610a3493dac61db670bf397c8964048cb52e2ff5c911c80", "kind": "mechanism", "alt": "Three stages. Hydrogen high above a square. Hydrogen near the metal, a little longer, while carbon monoxide and iodide bend down. At the end two hydrogen atoms side by side, each opposite one of the two neighbours that bent, and the phosphines still opposite each other."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-h2-comes-in", "source": "figs/I3/i3-07-hydrogen.py", "function": "comesin", "labels": ["fig:oxa-comes-in"], "sha256": "fb500bb19d758f139357342832037b8efcc58faa5c2d94d5f06dc03fae7712d2", "kind": "mechanism", "alt": "Three stages. Hydrogen high above a square. Hydrogen near the metal, a little longer, while carbon monoxide and iodide bend down. At the end two hydrogen atoms side by side, each opposite one of the two neighbours that bent, and the phosphines still opposite each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

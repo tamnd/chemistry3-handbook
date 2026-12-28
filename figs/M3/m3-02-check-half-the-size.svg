@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m3-02-check-half-the-size from figs/M3/m3-02-check-half-the-size.py, function draw; fig:spo-check-half-the-size -->
-<metadata id="m3-figure">{"name": "m3-02-check-half-the-size", "source": "figs/M3/m3-02-check-half-the-size.py", "function": "draw", "labels": ["fig:spo-check-half-the-size"], "sha256": "f06e9edadea7a5a287c5c5f5bcc4e77916c123529169e5b42929c3e727fd253b", "kind": "drawing", "alt": "Two squares of the same size. The left one has twelve grains, the right one has forty-eight grains, each half as wide."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-check-half-the-size", "source": "figs/M3/m3-02-check-half-the-size.py", "function": "draw", "labels": ["fig:spo-check-half-the-size"], "sha256": "0e9a14174b6737da8ea98bceda8f7891afa4ad8bce8907020f941e954c9ebeb5", "kind": "drawing", "alt": "Two squares of the same size. The left one has twelve grains, the right one has forty-eight grains, each half as wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

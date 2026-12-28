@@ -28,7 +28,7 @@ chbFigure("rtd-what-is-wrong", (function () {
       o.push('<path class="path" d="' + g + '"/><path class="axis" d="M' + L + " " + (TOP - 10) + "V" + FOOT + "H" + (R + 8) + '"/><path class="ref" d="' + a + '"/><path class="line" d="' + b + '"/>');
       o.push('<circle class="dot" r="5" cx="' + L + '" cy="' + t.f2(py(s)) + '"/>');
       o.push('<text class="lab" x="6" y="15" text-anchor="start">F(t)</text>');
-      o.push('<text class="lab" x="' + (R - 4) + '" y="' + (FOOT - 12) + '" text-anchor="end">' + (vi ? "đường đứt: bình khỏe" : "dashed line: a healthy tank") + "</text>");
+      o.push('<text class="lab" x="' + (R - 4) + '" y="' + (FOOT - 12) + '" text-anchor="end">' + (vi ? "đường đứt: bình khoẻ" : "dashed line: a healthy tank") + "</text>");
       o.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "thời gian, đơn vị τ" : "time, in units of τ") + "</text>");
       return o.join("");
     },

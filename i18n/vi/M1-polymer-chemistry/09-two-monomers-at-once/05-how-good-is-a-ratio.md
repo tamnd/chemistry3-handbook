@@ -65,7 +65,7 @@ Các điểm không có lỗi. *Hình vẽ* mới có lỗi. Nó lấy những �
 
 ## Chúng có khác nhau không? {#sec:cop-are-they-different}
 
-Hai phòng thí nghiệm, hai cặp số. Khi nào thì chúng mâu thuẫn? Bạn biết câu trả lời từ Tập F3: chỉ khi khoảng cách lớn hơn độ không chắc chắn (@law:two-gap).
+Hai phòng thí nghiệm, hai cặp số. Khi nào thì chúng mâu thuẫn? Bạn biết câu trả lời từ Tập F3: chỉ khi khoảng cách lớn hơn độ không đảm bảo (@law:two-gap).
 
 ::: check chk:cop-is-it-different
 ::: figure fig:cop-check-is-it-different {fig=m1-09-check-is-it-different width=1}

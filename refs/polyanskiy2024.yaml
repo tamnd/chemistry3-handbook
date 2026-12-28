@@ -1,0 +1,15 @@
+key: polyanskiy2024
+type: article
+authors: [Mikhail N. Polyanskiy]
+title: "Refractiveindex.info database of optical constants"
+journal: Scientific Data
+volume: 11
+year: 2024
+pages: 94
+doi: 10.1038/s41597-023-02898-2
+url: https://doi.org/10.1038/s41597-023-02898-2
+accessed: 2026-12-28
+open: true
+note: "The data files were read, not the paper: the public copy of the database on GitHub at commit e6d15e364f70de1cad8a96a20f75689f2fba8b21. The database is in the public domain, CC0 1.0. Each file names the paper that measured it."
+uses:
+  M3/09: "The indices of the table, the constants of fused silica, the film of indium oxide with tin that turns at 1.26 µm, and window glass and silver in the infrared."

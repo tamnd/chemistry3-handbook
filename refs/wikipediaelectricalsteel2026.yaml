@@ -1,0 +1,11 @@
+key: wikipediaelectricalsteel2026
+type: web
+title: "Electrical steel"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Electrical_steel"
+accessed: 2026-12-28
+open: true
+note: "Iron with up to 6.5 percent of silicon, as a rule about 3 percent. The silicon makes the resistivity about five times as large as that of pure iron. Sheets are thinner than 2 mm and have a coat that insulates."
+uses:
+  M3/08: "The steel of transformers."

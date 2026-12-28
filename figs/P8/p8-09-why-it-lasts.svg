@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure p8-09-why-it-lasts from figs/P8/p8-09-why-it-lasts.py, function lasts; fig:pck-why-it-lasts -->
-<metadata id="m3-figure">{"name": "p8-09-why-it-lasts", "source": "figs/P8/p8-09-why-it-lasts.py", "function": "lasts", "labels": ["fig:pck-why-it-lasts"], "sha256": "b767e9595335653094ec579ca16fdb4b1195298e9e23b4387d7f552c6f864d3f", "kind": "graph", "alt": "Price of the surface of a drop with a radius of 10 nanometres against the tension, both on scales of tens. A straight line goes from 3 kT at 0.01 millinewton per metre over 1500 at 5 to 15000 at 50. A green band covers prices up to 10 kT."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-why-it-lasts", "source": "figs/P8/p8-09-why-it-lasts.py", "function": "lasts", "labels": ["fig:pck-why-it-lasts"], "sha256": "5b02ea73ebf3b11711aba58db30ec65c12d97eb17345abe874452eace848abfb", "kind": "graph", "alt": "Price of the surface of a drop with a radius of 10 nanometres against the tension, both on scales of tens. A straight line goes from 3 kT at 0.01 millinewton per metre over 1500 at 5 to 15000 at 50. A green band covers prices up to 10 kT."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

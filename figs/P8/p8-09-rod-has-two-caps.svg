@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure p8-09-rod-has-two-caps from figs/P8/p8-09-rod-has-two-caps.py, function caps; fig:pck-rod-caps -->
-<metadata id="m3-figure">{"name": "p8-09-rod-has-two-caps", "source": "figs/P8/p8-09-rod-has-two-caps.py", "function": "caps", "labels": ["fig:pck-rod-caps"], "sha256": "b68dc5f1528eea7587a4cbc3ea3966989888b9c11cfbbf51dc1fdace27399a1d", "kind": "drawing", "alt": "Above: two short rods, each cut along its axis, with four round ends together. The heads of the ends are orange and stand farther apart than the red ones of the middle. Below: one long rod with the same number of molecules and only two ends."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-rod-has-two-caps", "source": "figs/P8/p8-09-rod-has-two-caps.py", "function": "caps", "labels": ["fig:pck-rod-caps"], "sha256": "751e15ac11b46c1695172722dbebb84b11bb6f836bdf265c74c9b9bf5c850991", "kind": "drawing", "alt": "Above: two short rods, each cut along its axis, with four round ends together. The heads of the ends are orange and stand farther apart than the red ones of the middle. Below: one long rod with the same number of molecules and only two ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

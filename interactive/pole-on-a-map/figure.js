@@ -41,7 +41,7 @@ chbFigure("pole-on-a-map", (function () {
         (b < X1 ? "" : "L" + R + " " + TOP) + "L" + L + " " + TOP + (a > X0 ? "L" + L + " " + FOOT : "") + 'Z" style="' + ink("fill", RED, 9) + '"/>');
       out.push('<line x1="' + t.f2(px(a)) + '" y1="' + t.f2(py(v.height + v.slope * a)) + '" x2="' + t.f2(px(b)) + '" y2="' + t.f2(py(v.height + v.slope * b)) + '" style="' + ink("stroke", RED) + ';stroke-width:2.4"/>');
       out.push('<path class="axis" fill="none" d="M' + L + " " + TOP + "V" + FOOT + "H" + R + '"/>');
-      out.push('<text class="lab" x="8" y="18" text-anchor="start">' + (vi ? "mô đun, GPa" : "modulus, GPa") + "</text>");
+      out.push('<text class="lab" x="8" y="18" text-anchor="start">' + (vi ? "môđun, GPa" : "modulus, GPa") + "</text>");
       out.push('<text class="lab" x="' + (L + R) / 2 + '" y="' + (FOOT + 40) + '" text-anchor="middle">' + (vi ? "khối lượng riêng, g/cm³" : "density, g/cm³") + "</text>");
       for (k = 0; k < SOLIDS.length; k++) {
         s = SOLIDS[k];
