@@ -75,7 +75,7 @@ And the eye? Turn the question round. The two groups of the opening found half-l
 That is a lucky number for you. A rod cell of your eye has about a hundred million of these molecules. With 420 years for one half, one molecule somewhere in the cell turns by itself about every three minutes, and the cell reports a light that is not there. In toads one has measured such false alarms, one in about 50 seconds for one cell at 20 °C [@baylor1980].
 
 ::: note {for=teachers}
-The activation energy of the false alarms in toads was measured as well, 22 kcal/mol or 92 kJ/mol [@baylor1980]. That is much less than 130. A pass with such a long wait and such a small dependence on warmth does not fit the simple formula with $k_\mathrm{B}T/h$ in front. People have argued about it for decades. Another team showed that the false alarms come from the same turn as the one in light [@luo2011]. We use the law of Eyring here for the size of the number and not as an explanation.
+The activation energy of the false alarms in toads was measured as well, 22 kcal/mol or 92 kJ/mol [@baylor1980]. That is much less than 130. A pass with such a long wait and such a small dependence on warmth does not fit the simple formula with $k_\mathrm{B}T/h$ in front. People have argued about it for decades. Another team measured many pigments and found strong signs that the false alarms come from the same turn as the one in light [@luo2011]. We use the law of Eyring here for the size of the number and not as an explanation.
 :::
 
 ::: check chk:ret-place (Place the photon)
