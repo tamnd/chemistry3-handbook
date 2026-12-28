@@ -49,7 +49,7 @@ Halve the radius and halve the flow four times. Two halvings come from the area,
 
 ::: example ex:vsc-pipe (What does a narrow pipe cost?)
 1 mL/s of water goes through 10 cm of a pipe with a radius of 1.0 mm. Which pressure does it need?
-$$ \Delta p = \frac{8\eta L\dot V}{\pi R^4} = \frac{8\times0.0010\times0.10\times1.0\times10^{-6}}{\pi\times(1.0\times10^{-3})^4}\ \text{Pa} = \qty{255}{Pa} . $$
+$$ \Delta p = \frac{8\eta L\dot V}{\pi R^4} = \frac{8\times\qty{0.0010}{}\times\qty{0.10}{}\times\qty{1.0e-6}{}}{\pi\times(\qty{1.0e-3}{})^4}\ \text{Pa} = \qty{255}{Pa} . $$
 This is the pressure below 2.6 cm of water. With a radius of 0.50 mm the same flow needs sixteen times as much, 4.1 kPa. And with 0.90 mm, only a tenth less, it needs 1.52 times as much.
 
 *Look back.* A layer of lime of a tenth of a millimetre would be hard to see. The pump feels it as half as much pressure again.

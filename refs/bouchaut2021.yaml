@@ -1,0 +1,14 @@
+key: bouchaut2021
+type: article
+authors: [Britte Bouchaut, Lotte Asveld, Ulf Hanefeld, Alexander Vlierboom]
+title: "Value Conflicts in Designing for Safety: Distinguishing Applications of Safe-by-Design and the Inherent Safety Principles"
+journal: International Journal of Environmental Research and Public Health
+volume: 18
+number: 4
+year: 2021
+pages: "1963"
+doi: 10.3390/ijerph18041963
+open: true
+note: "The introduction was read at PubMed Central, PMC7922497: hazards are made small at the source, with the four principles minimization, substitution, moderation and simplification, which cannot always be applied at the same time."
+uses:
+  T3/02: "The four principles of inherent safety, and that they can get into each other's way."

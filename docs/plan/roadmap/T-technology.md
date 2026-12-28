@@ -15,11 +15,11 @@ From Math 3.0 the shelf takes differential equations (`math3:N4`), numerical ana
 | Code | Title | Level | Year or grades | Prerequisites | Pages | Milestone |
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | Chemical Engineering Principles | undergraduate | 2 | P2, F1 | 634 | A recycle loop with a purge that closes in mass and energy |
-| T2 | Transport Phenomena and Unit Operations | undergraduate | 3 | T1, P3 | 577 | A distillation column designed by hand and by program |
-| T3 | Green Chemistry | undergraduate | 3 | O2, P3, E2 | 380 | Two routes to ibuprofen compared by metrics and life cycle |
-| T4 | Industrial Chemistry | undergraduate | 3 | T1, I1, O2 | 440 | The ammonia process from equilibrium data to energy use |
+| T2 | Transport Phenomena and Unit Operations | undergraduate | 3 | T1, P3 | 606 | A distillation column designed by hand and by program |
+| T3 | Green Chemistry | undergraduate | 3 | O2, P3, E2 | 556 | Two routes to ibuprofen compared by metrics and life cycle |
+| T4 | Industrial Chemistry | undergraduate | 3 | T1, I1, O2 | 706 | The ammonia process from equilibrium data to energy use |
 | T5 | Catalysis | undergraduate | 4 | I2, O3 | 420 | A turnover frequency calculated from an energy profile |
-| T6 | Chemical Reaction Engineering | undergraduate | 4 | T2, P4 | 420 | A real reactor predicted from its residence time distribution |
+| T6 | Chemical Reaction Engineering | undergraduate | 4 | T2, P4 | 640 | A real reactor predicted from its residence time distribution |
 | T7 | Heterogeneous Catalysis | graduate |  | T5, P8 | 460 | A microkinetic model of ammonia synthesis against rate data |
 | T8 | Process Design, Control and Safety | graduate |  | T4, T6 | 460 | A small process designed, controlled and tested by its failures |
 | T9 | Fuels, Refining and Combustion | graduate |  | T4, T6 | 440 | The burning speed of methane from a mechanism |
@@ -98,7 +98,7 @@ prereqs: [T1, P3]
 math3: [math3:N4]
 phys3: []
 cas: [47, 48]
-pages: 577
+pages: 606
 status: planned
 ```
 
@@ -135,7 +135,7 @@ prereqs: [O2, P3, E2]
 math3: []
 phys3: []
 cas: [21, 60]
-pages: 380
+pages: 556
 status: planned
 ```
 
@@ -172,7 +172,7 @@ prereqs: [T1, I1, O2]
 math3: []
 phys3: []
 cas: [45, 49]
-pages: 440
+pages: 706
 status: planned
 ```
 
@@ -246,21 +246,21 @@ prereqs: [T2, P4]
 math3: [math3:C1]
 phys3: []
 cas: [48, 67]
-pages: 420
+pages: 640
 status: planned
 ```
 
 **Why read it.** The same reaction, the same catalyst, the same temperature, and one tank gives 67 percent conversion while a pipe of the same volume gives 86. Shape matters. In this volume you learn to choose and size a reactor, to see when molecules cannot reach the catalyst, and to know when a vessel will run away with its own heat. It is where kinetics meets steel.
 
-**Milestone.** You predict the conversion of a real, badly mixed vessel from one tracer experiment. For a first-order reaction with kτ = 2 the ideal limits are 66.7 percent in a stirred tank, 75.0 percent in two equal tanks and 86.5 percent in plug flow, and your measured residence time distribution puts the vessel between them with an error that you state.
+**Milestone.** You predict the conversion of a real, badly mixed vessel from one tracer experiment. For a first-order reaction with kτ = 2 the ideal limits are 66.7 percent in a stirred tank, 75.0 percent in two equal tanks and 86.5 percent in plug flow, and the published tracer test of a glass vessel at a university gives a range, 60 to 72 percent, that holds the ideal tank and not the tube. You state why the range is so wide: by the printed flow the probe found only 68 percent of the salt, and either the flow, the zero of the probe or the vessel is not what it seems.
 
 **Chapters.** Part I Ideal reactors. 1 Tank or Tube: which shape wins, and when? The design equations of batch, stirred tank and plug flow. 2 Rate from Data: what does the reactor tell you about the reaction? Integral and differential analysis, and good experiments. 3 Many Tanks, Many Reactions: how do you stop at the product you want? Selectivity, series and parallel paths, feeding slowly. Part II Heat. 4 Reactors with Heat: what happens when the reaction warms itself? The energy balance, adiabatic lines, equilibrium limits. 5 Two Steady States: why can a reactor be cold or hot for the same feed? Multiplicity, ignition and extinction. 6 Runaway: when does cooling lose the race? The Semenov and Frank-Kamenetskii criteria, taught as limits that must not be crossed. Part III Real vessels. 7 Residence Time: how long does a molecule stay? Danckwerts' distributions, tracers, dead zones. 8 Mixing Models: how do you turn a tracer curve into a prediction? Tanks in series, dispersion, segregation. Part IV Solids and phases. 9 Inside a Pellet: is the inside of the catalyst working? The Thiele modulus and the effectiveness factor. 10 Outside a Pellet: films, transfer limits and how to test for them. 11 Packed, Fluid and Trickle Beds: which vessel for which solid? 12 Gas and Liquid: bubbles, stirring and fast reactions in a film. 13 Reactors that Forget: catalysts that die, and biology, polymers and light as special guests.
 
 **Figures.** (1) A "three views" figure of a catalyst pellet: the bead in your hand, molecules in its pores, and the concentration profile; (2) inverse rate against conversion, with tank and tube as two areas; (3) an interactive tracer pulse through vessels with short circuits and dead corners; (4) the heat made and heat removed curves with their three crossings; (5) a phase portrait of a stirred reactor near ignition; (6) the boundary of runaway in the plane of heat release and cooling; (7) concentration in a pellet for four values of the Thiele modulus; (8) effectiveness factor against Thiele modulus on logarithmic axes; (9) a temperature profile with its hot spot along a cooled tube; (10) a family of reactors drawn at one scale, from a chip to a fluid catalytic cracker; (11) the selectivity map of a series reaction; (12) an Arrhenius plot that bends where diffusion takes over.
 
-**Experiments.** The home laboratory is a row of plastic cups. You send a drop of food colouring through one cup, then three cups in a row, take phone photographs, turn colour into concentration and fit the number of tanks. You dissolve vitamin C tablets, whole, broken and crushed, and see particle size take over from chemistry. You follow the reaction of vitamin C with iodine tincture in a stirred cup with steady flow and compare it with the batch rate from P4. In a supervised laboratory you hydrolyse an ester in a tank and in a coil. Real data: tracer curves from the open literature; Danckwerts, "Continuous flow systems: Distribution of residence times" (*Chemical Engineering Science* 2, 1, 1953); Thiele, "Relation between Catalytic Activity and Size of Particle" (*Industrial and Engineering Chemistry* 31, 916, 1939).
+**Experiments.** The home laboratory is a row of open plastic cups with cold tap water. You send a few drops of food colouring through one cup, then through three cups in a row, take phone photographs, turn colour into concentration and fit the number of tanks. A pulse of colour runs through a filter with wet sand, a lump of sugar races against its grains, and two cups of warm water, a small and a large one, show who keeps heat longer. All other labs are on paper or with open data, and no reaction is carried out. Nothing is tasted. Real data: tracer tests of a teaching vessel (University of Sheffield, CC BY 4.0) and of packed columns (University of Cape Town, CC BY 4.0). In the history: Danckwerts, "Continuous flow systems: Distribution of residence times" (*Chemical Engineering Science* 2, 1, 1953); Thiele, "Relation between Catalytic Activity and Size of Particle" (*Industrial and Engineering Chemistry* 31, 916, 1939). The labs are in [the plan of T6](../volumes/T6.md).
 
-**Simulations.** `ideal`: batch, tank, tube and tanks in series for any rate law; check: 66.7, 75.0 and 86.5 percent for kτ = 2, first order. `rtd`: conversion from a tracer curve; check: a perfect tank gives the exponential with variance τ². `ignite`: steady states of a heated stirred tank; check: one or three states, and the middle one is unstable. `pellet`: diffusion and reaction in a slab; check: effectiveness tanh(φ)/φ, which is 0.762 at φ = 1. `semenov`: temperature of a cooled batch; check: the critical temperature rise RT₀²/E for zero-order kinetics.
+**Simulations.** `ideal`: batch, tank, tube and tanks in series for any rate law; check: 66.7, 75.0 and 86.5 percent for kτ = 2, first order. `rtd`: conversion from a tracer curve; check: a perfect tank gives the exponential with variance τ². `ignite`: steady states of a heated stirred tank; check: one or three states, and the middle one is unstable. `pellet`: diffusion and reaction in a slab; check: effectiveness tanh(φ)/φ, which is 0.762 at φ = 1. `semenov`: temperature of a cooled batch; check: the critical temperature rise RT₀²/E for zero-order kinetics, in numbers without units and with no substance. `bed`: a packed bed with its pressure and temperature; check: without heat it gives the tube.
 
 **Misconceptions.** "Plug flow is always better": a reaction of negative order, or a wish for the first product of a mixed feed, settles it. "Average residence time is enough": two vessels with one mean and two conversions settle it. "A larger pellet has more catalyst, so it reacts more": figure 8 settles it. "If it was safe at one litre it is safe at one cubic metre": volume grows faster than the cooling surface. "Low apparent activation energy means a good catalyst": it can mean that diffusion is in charge.
 
@@ -268,7 +268,7 @@ status: planned
 
 **Lean.** Lean checks that for a positive-order rate law plug flow needs no more volume than one stirred tank, that n equal tanks tend to plug flow as n grows (the limit of (1 + x/n)ⁿ), that tanh(φ)/φ solves the pellet equation and falls with φ, and that a first-order conversion depends on the tracer curve alone. The stability of the middle steady state is a statement about eigenvalues that Mathlib can support. Correlations for transfer in packed beds are fits and stay outside.
 
-**Links.** Uses T2 and P4; math3:C1 for stiff equations and math3:N4 for stability. Opens T7, T8, T9, T13 and T18. Homes: residence time and Thiele modulus. The body as a reactor with compartments is in B11, and the atmosphere as one in E5.
+**Links.** Uses T2 and P4; math3:C1 for stiff equations and math3:N4 for stability. Opens T7, T8, T9, T13 and T18. Homes: the residence time distribution and the Thiele modulus. Residence time itself has its home in E2. The body as a reactor with compartments is in B11, and the atmosphere as one in E5.
 
 ## Graduate
 

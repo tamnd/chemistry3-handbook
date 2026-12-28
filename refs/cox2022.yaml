@@ -1,0 +1,15 @@
+key: cox2022
+type: article
+authors: [Rylan Cox, Konstantinos Salonitis, Evgeny Rebrov, Susan A. Impey]
+title: "Revisiting the Effect of U-Bends, Flow Parameters, and Feasibility for Scale-Up on Residence Time Distribution Curves for a Continuous Bioprocessing Oscillatory Baffled Flow Reactor"
+journal: Industrial & Engineering Chemistry Research
+volume: 61
+pages: "11181-11196"
+year: 2022
+doi: 10.1021/acs.iecr.2c00822
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9354093/
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read in parts as the text of Europe PMC: the vessel of five columns, the tracer, and the numbers of tanks for one column and for the whole reactor."
+uses:
+  T6/08: "How many tanks a folded tube with bends is worth, with and without a liquid that is pushed to and fro."

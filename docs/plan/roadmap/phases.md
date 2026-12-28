@@ -80,20 +80,20 @@ Total: 11 volumes, 7,484 pages.
 | 1 | F7 Symmetry and Group Theory in Chemistry | 655 | 96 | F1, P1 |
 | 2 | Q1 Quantum Chemistry | 738 | 79 | P2, F1 |
 | 3 | I2 Coordination Chemistry | 440 | 58 | I1, F7 |
-| 4 | O3 Physical Organic Chemistry | 440 | 51 | O2, P4 |
+| 4 | O3 Physical Organic Chemistry | 686 | 51 | O2, P4 |
 | 5 | P7 Electrochemistry | 653 | 42 | P3, P4 |
 | 6 | P6 Statistical Thermodynamics | 671 | 37 | P3, Q1 |
 | 7 | M1 Polymer Chemistry | 624 | 35 | O2, P3, P4 |
-| 8 | P5 Molecular Spectroscopy | 440 | 33 | Q1, F7 |
-| 9 | B2 Metabolism and Bioenergetics | 440 | 23 | B1, P3 |
+| 8 | P5 Molecular Spectroscopy | 682 | 33 | Q1, F7 |
+| 9 | B2 Metabolism and Bioenergetics | 640 | 23 | B1, P3 |
 | 10 | A3 Instrumental Analysis | 676 | 22 | A1, A2 |
-| 11 | B3 Molecular Biology for Chemists | 420 | 22 | B1 |
-| 12 | T2 Transport Phenomena and Unit Operations | 577 | 15 | T1, P3 |
-| 13 | T4 Industrial Chemistry | 440 | 15 | T1, I1, O2 |
+| 11 | B3 Molecular Biology for Chemists | 646 | 22 | B1 |
+| 12 | T2 Transport Phenomena and Unit Operations | 606 | 15 | T1, P3 |
+| 13 | T4 Industrial Chemistry | 706 | 15 | T1, I1, O2 |
 | 14 | E3 Food Chemistry | 420 | 3 | B1 |
-| 15 | T3 Green Chemistry | 380 | 0 | O2, P3, E2 |
+| 15 | T3 Green Chemistry | 556 | 0 | O2, P3, E2 |
 
-Total: 15 volumes, 8,014 pages.
+Total: 15 volumes, 9,399 pages.
 
 ### Phase 6: year 4
 
@@ -105,7 +105,7 @@ Total: 15 volumes, 8,014 pages.
 | 4 | Q2 Computational Chemistry | 440 | 23 | P6, F5 |
 | 5 | M3 Materials Chemistry | 460 | 23 | M1, M2 |
 | 6 | I3 Organometallic Chemistry | 440 | 14 | I2, O2 |
-| 7 | T6 Chemical Reaction Engineering | 420 | 11 | T2, P4 |
+| 7 | T6 Chemical Reaction Engineering | 640 | 11 | T2, P4 |
 | 8 | P10 Nuclear and Radiochemistry | 400 | 10 | P4, A1 |
 | 9 | B4 Chemical Biology | 440 | 10 | B3, O2 |
 | 10 | E4 Geochemistry | 420 | 10 | I1, P3 |
@@ -114,7 +114,7 @@ Total: 15 volumes, 8,014 pages.
 | 13 | T5 Catalysis | 420 | 8 | I2, O3 |
 | 14 | O5 Heterocyclic Chemistry | 420 | 6 | O3 |
 
-Total: 14 volumes, 6,040 pages.
+Total: 14 volumes, 6,260 pages.
 
 ### Phase 7: graduate
 

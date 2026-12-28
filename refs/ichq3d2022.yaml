@@ -1,0 +1,13 @@
+key: ichq3d2022
+type: report
+authors: [International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use]
+last_names: [International Council for Harmonisation]
+title: "Guideline for Elemental Impurities, Q3D(R2)"
+publisher: ICH
+year: 2022
+url: https://database.ich.org/sites/default/files/Q3D-R2_Guideline_Step4_2022_0308.pdf
+accessed: 2026-12-28
+open: true
+note: "The pages on palladium and on Option 1 were read. A person who swallows a medicine may take 100 micrograms of palladium in a day, and a medicine of which one takes up to 10 g a day may hold 10 micrograms in a gram."
+uses:
+  T3/05: "The limit for palladium in a medicine that one swallows."

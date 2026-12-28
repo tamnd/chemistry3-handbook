@@ -1,0 +1,14 @@
+key: courey1983
+type: article
+authors: ["Albert J. Courey", "James C. Wang"]
+title: "Cruciform formation in a negatively supercoiled DNA may be kinetically forbidden under physiological conditions"
+journal: "Cell"
+volume: "33"
+issue: "3"
+year: 1983
+pages: "817-829"
+doi: 10.1016/0092-8674(83)90024-7
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "About 6 percent of the turns are missing in rings from cells."

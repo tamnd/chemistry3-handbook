@@ -1,0 +1,7 @@
+title: "The Whole Body"
+budget: 38
+concepts: [insulin-action]
+figures: [b2-14-opening-spoon-of-sugar, b2-14-three-views-morning, b2-14-five-organs-one-map, b2-14-what-travels, b2-14-muscle-keeps-its-sugar, b2-14-check-organs, b2-14-day-of-the-blood, b2-14-insulin-and-its-lock, b2-14-doors-come-up, b2-14-branch-by-branch, b2-14-after-a-meal-map, b2-14-check-after-a-meal, b2-14-who-pays-on-a-run, b2-14-cori-circle, b2-14-on-a-run-map, b2-14-check-run, b2-14-stores-in-megajoules, b2-14-first-days, b2-14-brain-changes-fuel, b2-14-morning-map, b2-14-check-night, b2-14-signal-missing-map, b2-14-acid-in-the-buffer, b2-14-four-hours-one-map, b2-14-lab-tokens, b2-14-data-one-day, b2-14-error-brain-eats-fat, b2-14-problem-unknown-hour, b2-14-summary-body]
+sims: []
+data: [glucose-days, insulin-on-its-receptor]
+sources: [hall2018, bougneres2026, jensen2020, wikipediaglycogen2026, wikipediaglucosephosphatase2026, iwayama2021, wikipediainsulin2026, wikipediaglut42026, pdb4oga, liuglycogen2021, dunst2026, braunsperger2026, wikipediacoricycle2026, kolnes2025, nhsketoacidosis2026]

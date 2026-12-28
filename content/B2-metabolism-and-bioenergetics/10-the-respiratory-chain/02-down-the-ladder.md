@@ -67,7 +67,7 @@ Turn it in @fig:rsp-cytochrome-turn. The haem is wrapped in protein, but one of 
 
 ## Where your breath ends {#sec:rsp-breath}
 
-Here is a question that many people answer wrongly, after years of school. You breathe in $\ce{O2}$, and you breathe out $\ce{CO2}$. *Does the oxygen that you breathe in become the oxygen in $\ce{CO2}$?*
+Here is a question with an easy slip in it. You breathe in $\ce{O2}$, and you breathe out $\ce{CO2}$. *Does the oxygen that you breathe in become the oxygen in $\ce{CO2}$?*
 
 ::: figure fig:rsp-atom-of-breath {fig=b2-10-atom-of-breath width=1}
 Two marked oxygen atoms come in as $\ce{O2}$ and end in two molecules of water. The oxygen atoms of $\ce{CO2}$ come from food and from water.

@@ -4,42 +4,42 @@
 # 2469 + 468/2 = 2703, which is 37 less, and nickel is then 2984.1 - 2843.4 = 141 above.
 inputs:
   - key: left
-    label: {en: "Line at calcium, kJ/mol", vi: "Đường tại canxi, kJ/mol"}
+    label: {en: "Line at calcium, kJ/mol", vi: "Đường kẻ tại calcium, kJ/mol"}
     min: 2430
     max: 2530
     step: 1
     start: 2500
   - key: middle
-    label: {en: "Line at manganese, kJ/mol", vi: "Đường tại mangan, kJ/mol"}
+    label: {en: "Line at manganese, kJ/mol", vi: "Đường kẻ tại manganese, kJ/mol"}
     min: 2690
     max: 2790
     step: 1
     start: 2703
   - key: right
-    label: {en: "Line at zinc, kJ/mol", vi: "Đường tại kẽm, kJ/mol"}
+    label: {en: "Line at zinc, kJ/mol", vi: "Đường kẻ tại kẽm, kJ/mol"}
     min: 2890
     max: 2990
     step: 1
     start: 2937
 readout:
   - key: nickel
-    label: {en: "Nickel above the line, kJ/mol", vi: "Niken ở trên đường, kJ/mol"}
+    label: {en: "Nickel above the line, kJ/mol", vi: "Nickel cao hơn đường kẻ, kJ/mol"}
     unit: ""
     digits: 0
   - key: iron
-    label: {en: "Iron above the line, kJ/mol", vi: "Sắt ở trên đường, kJ/mol"}
+    label: {en: "Iron above the line, kJ/mol", vi: "Sắt cao hơn đường kẻ, kJ/mol"}
     unit: ""
     digits: 0
 say:
   three:
     en: "The line goes through calcium, manganese and zinc. What is left has two humps."
-    vi: "Đường đi qua canxi, mangan và kẽm. Phần còn lại có hai bướu."
+    vi: "Đường kẻ đi qua calcium, manganese và kẽm. Phần còn lại có hai bướu."
   straight:
     en: "One straight line from calcium to zinc. Now manganese is 37 above it, and all humps are higher."
-    vi: "Một đường thẳng từ canxi đến kẽm. Bây giờ mangan ở trên đường 37, và mọi bướu đều cao hơn."
+    vi: "Một đường thẳng từ calcium đến kẽm. Giờ thì manganese cao hơn đường 37, và bướu nào cũng cao thêm."
   other:
     en: "Bring the line to the points of calcium, manganese and zinc, and look at the bars below."
-    vi: "Hãy đưa đường đến các điểm của canxi, mangan và kẽm, rồi nhìn các cột bên dưới."
+    vi: "Hãy đưa đường kẻ đến các điểm của calcium, manganese và kẽm, rồi nhìn các cột bên dưới."
 checks:
   - in: {left: 2469, middle: 2740, right: 2937}
     out: {nickel: 126, iron: 62, say: three}

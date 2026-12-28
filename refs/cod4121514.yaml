@@ -1,0 +1,11 @@
+key: cod4121514
+type: web
+title: "Crystallography Open Database, entry 4121514: lithium oxide, Li2O"
+publisher: Crystallography Open Database
+year: 2007
+url: https://www.crystallography.net/cod/4121514.html
+accessed: 2026-12-28
+open: true
+note: "From W. I. F. David and co-workers, Journal of the American Chemical Society 129, 2007, pages 1594 to 1601. A cube of 461.4 pm with four formula units."
+uses:
+  M2/04: "The edge of the cube, from which 199.8 pm between lithium and oxide was computed."

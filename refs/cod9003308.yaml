@@ -1,0 +1,16 @@
+key: cod9003308
+type: web
+title: "Crystallography Open Database, entry 9003308: salt, NaCl"
+publisher: Crystallography Open Database
+year: 2004
+url: https://www.crystallography.net/cod/9003308.html
+accessed: 2026-12-28
+open: true
+note: "F m -3 m, a = 5.6401 Å, 298 K, two lines of atoms. The entry takes them from D. Walker, P. K. Verma, L. M. D. Cranswick, R. L. Jones, S. M. Clark and S. Buhre, American Mineralogist 89, 2004, pages 204 to 210. The file may be used if the paper is named. F m -3 m, a = 564.01 pm at 25 degrees Celsius. From D. Walker and others, Halite-sylvite thermoelasticity, American Mineralogist 89, 2004, pages 204 to 210. The record asks for a citation of the article."
+uses:
+  M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
+  M2/02: "The cell of salt, its symbol and the count of its atoms."
+  M2/04: "The edge of salt, for the distance and for the share of the space."
+  M2/05: "The edge of the cell of salt, and the example of a record."
+  M2/06: "The edge of the cell of salt."
+  M2/10: "The edge of salt at the end of a row of mixed crystals."

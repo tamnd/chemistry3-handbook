@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i2-12-answer-two-bottles from figs/I2/i2-12-lab.py, function answer_bottles; fig:exg-answer-bottles -->
-<metadata id="m3-figure">{"name": "i2-12-answer-two-bottles", "source": "figs/I2/i2-12-lab.py", "function": "answer_bottles", "labels": ["fig:exg-answer-bottles"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "graph", "sidecar": "700f3a9e09ebb9350b68b39aa84c7261ad4ca498caa87e6a228496adca9cb9ff", "alt": "The first 12 minutes of the two curves with a dashed line at 2 minutes, where M has 0.30 and N 0.12. The curves cross at 8.5 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-answer-two-bottles", "source": "figs/I2/i2-12-lab.py", "function": "answer_bottles", "labels": ["fig:exg-answer-bottles"], "sha256": "469d733b1e7c7728dece36f05f46ea06318a350aff65626822ffe8f566573a8d", "kind": "graph", "sidecar": "84f804290faca814564826e3dd5688fee628e5706991fd23a79bb7cc5dcc2764", "alt": "The first 12 minutes of the two curves with a dashed line at 2 minutes, where M has 0.30 and N 0.12. The curves cross at 8.5 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

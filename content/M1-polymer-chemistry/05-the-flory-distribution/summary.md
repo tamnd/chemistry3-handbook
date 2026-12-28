@@ -15,7 +15,7 @@ From one chance to a crowd: the question at each unit, the two curves and the tw
 5. The share of the mass is the share of the chains times the length, divided by the mean (@der:flr-mass-share).
 6. The most mass is in chains near the number average (@law:flr-top-of-the-mass).
 7. One third of the chains is longer than the mean, and it owns three quarters of the mass.
-8. The mass average is the length of the chain in which a marked unit sits (@der:flr-dispersity).
+8. The mass average is the mean length of the chain in which a marked unit sits (@der:flr-dispersity).
 9. The dispersity is $1 + p$, and for each long sample this is nearly 2.
 10. A Đ above 2 says that there was not one chance for all chains. It does not say why.
 11. A Đ below 2 says that something took a part of the chance away.

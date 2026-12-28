@@ -1,0 +1,55 @@
+# E3, chapter 6. An enzyme in a test of a chosen time. The rate rises with 50 kJ/mol (a chosen number). The loss has 155 kJ/mol and a half-life of
+# 85.6 minutes at 60 °C, as measured in a paper on banana. The activity is drawn as a share of its own top. The still picture is figs/E3/e3-06-plots.py (hill).
+inputs:
+  - key: time
+    label: {en: "Time of the test, min", vi: "Thời gian thử, phút"}
+    min: 1
+    max: 120
+    step: 1
+    start: 10
+  - key: temp
+    label: {en: "Temperature of the test, °C", vi: "Nhiệt độ thử, °C"}
+    min: 20
+    max: 90
+    step: 1
+    start: 50
+readout:
+  - key: top
+    label: {en: "The top of the hill is at", vi: "Đỉnh đồi ở"}
+    unit: "°C"
+    digits: 1
+  - key: left
+    label: {en: "Enzyme that is left at the end", vi: "Enzyme còn lại khi kết thúc"}
+    unit: "%"
+    digits: 0
+  - key: act
+    label: {en: "Activity, as a share of the top", vi: "Hoạt tính, so với đỉnh"}
+    unit: "%"
+    digits: 0
+say:
+  below:
+    en: "Below the top. A warmer test gives more activity."
+    vi: "Chưa tới đỉnh. Thử ở nhiệt độ cao hơn thì hoạt tính lớn hơn."
+  top:
+    en: "At the top. The gain of the rate and the loss of the enzyme are equal here."
+    vi: "Ở đỉnh. Tại đây phần tốc độ tăng thêm bằng phần enzyme mất đi."
+  above:
+    en: "Above the top. A warmer test gives less activity, because less enzyme is left."
+    vi: "Đã qua đỉnh. Thử ở nhiệt độ cao hơn thì hoạt tính nhỏ hơn, vì enzyme còn lại ít hơn."
+checks:
+  - in: {time: 10, temp: 50}
+    out: {top: 68.437114918, left: 98.577124186, act: 49.845387655, say: below}
+  - in: {time: 1, temp: 20}
+    out: {top: 83.482973862, left: 99.999608993, act: 3.582125817, say: below}
+  - in: {time: 1, temp: 90}
+    out: {top: 83.482973862, left: 43.855998793, act: 81.950477931, say: above}
+  - in: {time: 120, temp: 20}
+    out: {top: 53.562175684, left: 99.953090042, act: 16.774222001, say: below}
+  - in: {time: 120, temp: 90}
+    out: {top: 53.562175684, left: 0.000000000, act: 0.000000000, say: above}
+  - in: {time: 60, temp: 58}
+    out: {top: 57.579548165, left: 70.714856272, act: 99.915408265, say: top}
+  - in: {time: 5, temp: 73}
+    out: {top: 72.831090370, left: 71.807939988, act: 99.988750908, say: top}
+  - in: {time: 100, temp: 65}
+    out: {top: 54.609392986, left: 15.687732249, act: 38.064204592, say: above}

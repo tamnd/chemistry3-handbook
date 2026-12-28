@@ -1,0 +1,17 @@
+key: fiore2025
+type: article
+authors: [Cecilia Fiore, Tom Rutherford, Francesca Giuffrida, Cynthia Marmet, Elena Simone]
+title: "Crystallization Behavior of Plant-Based Fat Blends Formulated as an Alternative for Anhydrous Milk Fat in Milk Chocolate"
+journal: "Crystal Growth & Design"
+volume: 25
+number: 8
+pages: "2700-2716"
+year: 2025
+doi: 10.1021/acs.cgd.5c00227
+url: https://doi.org/10.1021/acs.cgd.5c00227
+accessed: 2026-12-28
+open: true
+note: "Read in the open text, CC BY 4.0. Table 2 has the solid fat contents of four fats from plants at 20, 25, 30 and 35 °C, from the data sheets of the suppliers."
+uses:
+  E3/03: "The solid share of three fats at four temperatures, from the table in data/E3/solid-share-of-four-fats."
+  E3/00: "The credit page: the data of a figure."

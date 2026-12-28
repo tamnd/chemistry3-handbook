@@ -40,6 +40,9 @@ conventions:
   - "In P5 a line of a band has the number of its lower state: R(2) goes from J = 2 to 3, and P(2) from J = 2 to 1."
   - "In P5 the tilde says \"divided by hc\" and is never left out. A number in 1/cm is a wavenumber, and the word energy stands beside it only with the word wavenumber."
   - "In P5 a place of a line is measured, with its source, or calculated from constants with their source. A calculated band has the words \"calculated from\" in its caption and is never called a measured spectrum."
+  - "In P8 a tension is in mN/m, an uptake in mmol/g, an area in m²/g and the energy of one grain or one pair in units of kT, which is 4.1 × 10⁻²¹ J at 25 °C. The film pressure is \\Pi_\\mathrm{f} and the disjoining pressure \\Pi_\\mathrm{d}; \\Pi with no index stays the osmotic pressure."
+  - "In P8 a grain is a small solid piece, a drop is liquid and a bubble is gas. A place on a surface that takes one molecule is a seat, with the word site beside it at its first use."
+  - "In P8 water is blue, oil and tails are yellow, heads are red, grains are grey, and molecules on seats are green. An attraction is drawn below the line in blue and a repulsion above it in orange. A colour never carries a fact alone."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -1542,9 +1545,9 @@ symbols:
     concept: spectral-resolution
     volume: P5/12-inside-the-instrument
     local: false
-  - latex: \tau_{\tilde\nu}
+  - latex: \tau(z)
     macro: ""
-    meaning: "optical depth at one wavenumber, always with the index"
+    meaning: "optical depth at one wavenumber, from the height z up to space"
     concept: optical-depth
     volume: P5/13-air-and-stars
     local: false
@@ -1970,4 +1973,462 @@ symbols:
     meaning: work function of a metal
     concept: ""
     volume: P7/14-the-absolute-question
+    local: true
+
+  # P8 Surface and Colloid Chemistry
+  - latex: \gamma
+    macro: ""
+    meaning: surface tension, the energy of one square metre of surface; two indices name the two sides
+    concept: surface-tension
+    volume: P8
+    local: false
+  - latex: A
+    macro: ""
+    meaning: area
+    concept: ""
+    volume: P8
+    local: false
+  - latex: l_\mathrm{c}
+    macro: ""
+    meaning: capillary length
+    concept: capillary-length
+    volume: P8/01-why-are-drops-round
+    local: false
+  - latex: \Delta p
+    macro: ""
+    meaning: pressure inside minus pressure outside
+    concept: laplace-pressure
+    volume: P8/02-curved-is-different
+    local: false
+  - latex: r
+    macro: ""
+    meaning: radius of a drop, a hole or a grain; never a rate in P8
+    concept: ""
+    volume: P8
+    local: false
+  - latex: p_0
+    macro: ""
+    meaning: vapour pressure of the flat liquid at the same temperature
+    concept: vapour-pressure
+    volume: P8
+    local: false
+  - latex: x
+    macro: ""
+    meaning: relative pressure, p divided by p_0; no mole fraction has this letter in P8
+    concept: ""
+    volume: P8
+    local: false
+  - latex: \theta_\mathrm{c}
+    macro: ""
+    meaning: contact angle, measured in the liquid
+    concept: contact-angle
+    volume: P8/03-wet-or-not-wet
+    local: false
+  - latex: W_\mathrm{a}
+    macro: ""
+    meaning: work of adhesion for one square metre
+    concept: work-of-adhesion
+    volume: P8/03-wet-or-not-wet
+    local: false
+  - latex: h
+    macro: ""
+    meaning: height of a drop, or of a liquid in a tube
+    concept: ""
+    volume: P8/03-wet-or-not-wet
+    local: true
+  - latex: \Pi_\mathrm{f}
+    macro: ""
+    meaning: film pressure, the tension that a layer takes away
+    concept: film-pressure
+    volume: P8/04-one-layer-deep
+    local: false
+  - latex: a
+    macro: ""
+    meaning: area for one molecule or one head
+    concept: ""
+    volume: P8
+    local: false
+  - latex: \Gamma
+    macro: ""
+    meaning: surface excess
+    concept: surface-excess
+    volume: P8/04-one-layer-deep
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: share of the seats of a surface that are taken; the contact angle always has the index c
+    concept: surface-coverage
+    volume: P8/05-seats-for-molecules
+    local: false
+  - latex: n
+    macro: ""
+    meaning: amount that one gram of a solid holds
+    concept: adsorption
+    volume: P8/05-seats-for-molecules
+    local: false
+  - latex: n_\mathrm{m}
+    macro: ""
+    meaning: uptake of one full layer
+    concept: monolayer-capacity
+    volume: P8/06-layers-on-layers
+    local: false
+  - latex: K
+    macro: ""
+    meaning: constant of Langmuir; at the pressure 1/K half of the seats are taken
+    concept: langmuir-isotherm
+    volume: P8/05-seats-for-molecules
+    local: true
+  - latex: q_\mathrm{st}
+    macro: ""
+    meaning: heat that is set free at a fixed uptake, printed as a positive number
+    concept: isosteric-heat
+    volume: P8/05-seats-for-molecules
+    local: false
+  - latex: C
+    macro: ""
+    meaning: constant of the BET equation
+    concept: bet-isotherm
+    volume: P8/06-layers-on-layers
+    local: false
+  - latex: A_\mathrm{s}
+    macro: ""
+    meaning: area of one gram of a solid
+    concept: bet-area
+    volume: P8/06-layers-on-layers
+    local: false
+  - latex: v_\mathrm{p}
+    macro: ""
+    meaning: volume of the holes in one gram
+    concept: pore-size-distribution
+    volume: P8/07-holes
+    local: false
+  - latex: c_\mathrm{cmc}
+    macro: ""
+    meaning: critical micelle concentration
+    concept: critical-micelle-concentration
+    volume: P8/08-heads-and-tails
+    local: false
+  - latex: N_\mathrm{agg}
+    macro: ""
+    meaning: number of molecules in one micelle
+    concept: aggregation-number
+    volume: P8/08-heads-and-tails
+    local: false
+  - latex: v
+    macro: ""
+    meaning: volume of one tail
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: l
+    macro: ""
+    meaning: length of one tail
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: p
+    macro: ""
+    meaning: packing number v/(a l); no pressure occurs in that section
+    concept: self-assembly
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: \kappa_\mathrm{b}
+    macro: ""
+    meaning: bending stiffness of a sheet
+    concept: bending-energy
+    volume: P8/09-shape-from-packing
+    local: false
+  - latex: \Lambda
+    macro: ""
+    meaning: energy of one length of the edge of a sheet
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: R_1
+    macro: ""
+    meaning: radius of a flat disc above which the closed bag has less energy
+    concept: bending-energy
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: \tau
+    macro: ""
+    meaning: time after which a tangle of worms has forgotten its shape
+    concept: wormlike-micelle
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: \eta
+    macro: ""
+    meaning: viscosity; the overpotential of P7 does not occur in P8
+    concept: viscosity
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: D
+    macro: ""
+    meaning: diffusion coefficient
+    concept: diffusion-coefficient
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: l_\mathrm{g}
+    macro: ""
+    meaning: height over which the number of grains falls by the factor e
+    concept: gravitational-length
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: \phi
+    macro: ""
+    meaning: share of the volume; \varphi is the electric potential
+    concept: ""
+    volume: P8/10-small-things-fall-slowly
+    local: false
+  - latex: h
+    macro: ""
+    meaning: gap between two surfaces
+    concept: ""
+    volume: P8/11-friends-at-a-distance
+    local: false
+  - latex: V
+    macro: ""
+    meaning: energy of two grains at the gap h; the word is energy and never potential
+    concept: dlvo-theory
+    volume: P8/11-friends-at-a-distance
+    local: true
+  - latex: A_\mathrm{H}
+    macro: ""
+    meaning: Hamaker constant
+    concept: hamaker-constant
+    volume: P8/11-friends-at-a-distance
+    local: false
+  - latex: \zeta
+    macro: ""
+    meaning: zeta potential
+    concept: zeta-potential
+    volume: P8/11-friends-at-a-distance
+    local: false
+  - latex: W
+    macro: ""
+    meaning: stability ratio, how many times slower grains join than they would when each meeting counts
+    concept: stability-ratio
+    volume: P8/11-friends-at-a-distance
+    local: true
+  - latex: \Pi_\mathrm{d}
+    macro: ""
+    meaning: disjoining pressure of a thin film
+    concept: disjoining-pressure
+    volume: P8/12-foams-gels-and-guards
+    local: false
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of a swing"
+    concept: ""
+    volume: P4/14-back-and-forth
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of the light"
+    concept: ""
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of a disc that turns"
+    concept: ""
+    volume: P7/09-the-way-to-the-electrode
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "constant of Newton's law of cooling for a calorimeter"
+    concept: ""
+    volume: P3/03-the-heat-tables
+    local: true
+  - latex: 'g'
+    macro: ""
+    meaning: "steepness of the wall of the upper valley"
+    concept: ""
+    volume: P5/08-frozen-nuclei
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "height of a grain"
+    concept: ""
+    volume: P6/02-the-boltzmann-factor
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "steepness of the fall in a column of grains, one divided by a length"
+    concept: ""
+    volume: P6/02-the-boltzmann-factor
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "one divided by kT, in other books"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "ratio of the two heat capacities"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "reduced mass"
+    concept: ""
+    volume: P6/07-equilibrium-from-spectra
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "function of Mayer"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "share of the tray that the beads cover"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "outer edge of a ring in units of the bead"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "radius of a ball in a liquid"
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "electric potential"
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "speed constant of the crossing at an electrode, in cm/s"
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: true
+  - latex: 'r_0'
+    macro: ""
+    meaning: "radius of a small ball"
+    concept: ""
+    volume: P7/09-the-way-to-the-electrode
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "current of a simulation, without a unit"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: '\mathrm{i}'
+    macro: ""
+    meaning: "imaginary unit"
+    concept: ""
+    volume: P5/10-how-wide-is-a-line
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "any quantity that depends on the temperature"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "factor of a full place"
+    concept: ""
+    volume: P6/13-neighbours-on-a-grid
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "reduced mass"
+    concept: ""
+    volume: P6/14-rates-from-counting
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "electric potential at a place"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "resistance inside one pair of the pile"
+    concept: ""
+    volume: P7/02-where-the-voltage-sits
+    local: true
+  - latex: 'r_0'
+    macro: ""
+    meaning: "radius of a tiny ball"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "surface step, a part of the inner potential"
+    concept: ""
+    volume: P7/14-the-absolute-question
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "short name for J(J+1)"
+    concept: ""
+    volume: P6/05-spinning-and-shaking
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance from the middle of an ion or a ball"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "force times the length of a link, divided by kT"
+    concept: ""
+    volume: P6/12-ups-and-downs
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "short name for an energy divided by kT"
+    concept: ""
+    volume: P6/13-neighbours-on-a-grid
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "activity coefficient"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "activity"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "selectivity constant of an electrode, a plain number"
+    concept: ""
+    volume: P7/08-walls-that-choose
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant"
+    concept: ""
+    volume: P3
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "speed of the crossing at an electrode, in metres in a second"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant of a first-order step"
+    concept: ""
+    volume: P7
     local: true

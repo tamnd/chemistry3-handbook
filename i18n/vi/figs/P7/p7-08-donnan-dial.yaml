@@ -1,0 +1,6 @@
+"salt outside, mol/L": "muối bên ngoài, mol/L"
+"voltage of the gel, mV": "điện áp của gel, mV"
+"dashed: a wall for potassium only": "nét đứt: tường chỉ cho potassium qua"
+"much salt hides": "nhiều muối che lấp"
+"the fixed charges": "điện tích cố định"
+"The voltage of the gel in millivolts against the salt outside, from 0.0001 to 10 moles per litre, each step a factor of ten. The curve begins at minus 177 on the left, rises as a straight line, bends near 0.1 and is close to zero from 1 on. Two points: minus 59 at 0.01 and minus 12 at 0.1.": "Điện áp của gel tính bằng milivôn theo muối bên ngoài, từ 0,0001 đến 10 mol trên lít, mỗi bậc gấp mười lần. Đường cong bắt đầu ở trừ 177 bên trái, đi lên theo một đường thẳng, uốn cong gần 0,1 và gần bằng 0 từ 1 trở đi. Hai điểm: trừ 59 ở 0,01 và trừ 12 ở 0,1."

@@ -1,0 +1,19 @@
+key: hes2014
+type: report
+title: "Further Analysis of the Household Electricity Survey: Energy use at home: models, labels and unusual appliances"
+authors:
+  - "Jason Palmer"
+  - "Nicola Terry"
+  - "Steven Firth"
+  - "Tom Kane"
+  - "Daniel Godoy-Shimizu"
+  - "Peter Pope"
+publisher: "Department of Energy and Climate Change, United Kingdom"
+year: 2014
+url: https://assets.publishing.service.gov.uk/media/5a7ee7ffed915d74e6227361/Electricity_Survey_2_-_Models__labels___unusuals_180214.pdf
+accessed: 2026-12-27
+open: true
+note: "Read in parts. Measured for one cycle: 0.54 kWh for the washing machines and 1.41 kWh for the dryers; the labels said 1.07 and 3.60."
+uses:
+  T3/06: "What a washing machine and a dryer drew for one cycle, and what their labels said, for the paper lab."
+  T3/10: "What a washing machine and a dryer drew from the socket in measured homes."

@@ -1,0 +1,59 @@
+# T4, chapter 9. The share of ethane that is ethene at equilibrium: K = x^2 P / ((1 - x)(1 + n + x)), P in bar, n molecules of steam for each ethane.
+# K from the heats of formation and entropies of thermo/nbs270.yaml and the heat capacities of the NIST WebBook, which follow the temperature. The check values come from figs/T4/_t4_09.py, which
+# finds the root by halving. The still picture is figs/T4/t4-09-how-far-ethane-goes.py.
+inputs:
+  - key: t
+    label: {en: "Temperature in °C", vi: "Nhiệt độ, °C"}
+    min: 500
+    max: 1000
+    step: 10
+    start: 850
+  - key: p
+    label: {en: "Pressure in bar", vi: "Áp suất, bar"}
+    min: 0.5
+    max: 5
+    step: 0.1
+    start: 2
+  - key: n
+    label: {en: "Molecules of steam for each ethane", vi: "Số phân tử hơi nước cho mỗi phân tử ethane"}
+    min: 0
+    max: 4
+    step: 0.1
+    start: 0
+readout:
+  - key: share
+    label: {en: "Can become ethene, %", vi: "Có thể thành ethene, %"}
+    digits: 1
+  - key: dry
+    label: {en: "The same without steam, %", vi: "Khi không có hơi nước, %"}
+    digits: 1
+  - key: gain
+    label: {en: "Gain from the steam, points", vi: "Phần tăng nhờ hơi nước, điểm %"}
+    digits: 1
+say:
+  cold:
+    en: "At this heat most of the ethane stays ethane, however long you wait."
+    vi: "Ở nhiệt độ này, phần lớn ethane vẫn là ethane, dù chờ bao lâu."
+  middle:
+    en: "Ethane and ethene stand side by side. More heat, less pressure or more steam moves the balance to ethene."
+    vi: "Ethane và ethene cùng có mặt. Nóng hơn, áp suất thấp hơn hoặc nhiều hơi nước hơn thì cân bằng dời về phía ethene."
+  hot:
+    en: "Most of the ethane can become ethene. The figure does not say how fast, or what else forms."
+    vi: "Phần lớn ethane có thể thành ethene. Hình không cho biết nhanh hay chậm, cũng không cho biết còn chất nào khác."
+checks:
+  - in: {t: 850, p: 2, n: 1}
+    out: {share: 79.7215317, dry: 72.69117514, gain: 7.030356559, say: hot}
+  - in: {t: 850, p: 2, n: 0}
+    out: {share: 72.69117514, dry: 72.69117514, gain: 0, say: hot}
+  - in: {t: 500, p: 2, n: 0}
+    out: {share: 3.258645069, dry: 3.258645069, gain: 0, say: cold}
+  - in: {t: 700, p: 2, n: 1}
+    out: {share: 38.98833584, dry: 30.7260002, gain: 8.262335644, say: middle}
+  - in: {t: 850, p: 1, n: 0}
+    out: {share: 83.15302913, dry: 83.15302913, gain: 0, say: hot}
+  - in: {t: 1000, p: 1, n: 4}
+    out: {share: 98.81469324, dry: 96.55231654, gain: 2.262376703, say: hot}
+  - in: {t: 600, p: 5, n: 0.5}
+    out: {share: 8.889067047, dry: 7.367869444, gain: 1.521197603, say: cold}
+  - in: {t: 780, p: 2, n: 2}
+    out: {share: 68.41878638, dry: 53.56304864, gain: 14.85573774, say: middle}

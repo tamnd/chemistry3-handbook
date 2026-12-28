@@ -1,0 +1,36 @@
+# M2, chapter 12. A model: the thickness is the root of 2 D t with D = 1e-15 m2/s. The still picture is figs/M2/m2-12-product-is-the-wall.py.
+inputs:
+  - key: h
+    label: {en: "Time in hours", vi: "Thời gian, giờ"}
+    min: 1
+    max: 100
+    step: 1
+    start: 14
+readout:
+  - key: thick
+    label: {en: "Thickness in µm", vi: "Bề dày, µm"}
+    digits: 1
+  - key: speed
+    label: {en: "It grows by so many µm in an hour", vi: "Mỗi giờ dày thêm, µm"}
+    digits: 2
+  - key: more
+    label: {en: "Hours more until it is twice as thick", vi: "Số giờ nữa để dày gấp đôi"}
+    digits: 0
+say:
+  thin:
+    en: "The layer is thin, and the ions are through in a short time. It grows fast."
+    vi: "Lớp còn mỏng, các ion đi qua trong thời gian ngắn. Nó dày lên nhanh."
+  mid:
+    en: "The layer is in its own way. Each new micrometre takes longer than the last one."
+    vi: "Lớp này tự cản đường mình. Mỗi micromet mới mất nhiều thời gian hơn micromet trước."
+  thick:
+    en: "The wall is thick now. To make it twice as thick you would wait three times as long as you have waited so far."
+    vi: "Bức tường nay đã dày. Muốn nó dày gấp đôi, bạn phải chờ thêm gấp ba lần thời gian đã chờ."
+# Computed with a second program, by the root of 2 D t.
+checks:
+  - in: {h: 1}
+    out: {thick: 2.683281573, speed: 1.3416407865, more: 3, say: thin}
+  - in: {h: 14}
+    out: {thick: 10.03992031841, speed: 0.3585685828003, more: 42, say: mid}
+  - in: {h: 56}
+    out: {thick: 20.07984063682, speed: 0.1792842914002, more: 168, say: thick}

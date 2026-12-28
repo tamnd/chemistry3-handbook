@@ -137,7 +137,7 @@ A solid catalyst has two kinds of sites. Both are made up.
 2. Another catalyst: nine tenths of the units come from sites with $\sigma = 0.99$ and one tenth from sites that throw a coin. Find $mm$, $mr$ and $rr$ of the mixture.
 3. Make the test of the site. Does it see the mixture?
 4. Take $\sigma$ from $mm$ and foretell $mmmm$. What does the mixture have in truth?
-5. Use the last part of the problem before this one to show: a mixture always has *more* $mmmm$ than foretold.
+5. Use the formula for $mmmm$ of the problem before this one to show: a mixture always has *more* $mmmm$ than foretold.
 :::
 
 ::: exercise exr:tac-which-copolymer {level=3 kind=context}

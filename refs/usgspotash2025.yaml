@@ -10,3 +10,5 @@ open: true
 note: "Production and reserves by country, in thousand tonnes of K2O."
 uses:
   I1/14: "48 million t of potash in 2024, counted as K2O, and its producers."
+  T4/08: "Who digs potash, the reserves and the price."
+  T4/99: "The potash of the world, in the table of tonnes."

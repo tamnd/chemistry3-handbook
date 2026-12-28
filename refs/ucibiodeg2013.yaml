@@ -1,0 +1,14 @@
+key: ucibiodeg2013
+type: dataset
+authors: [Kamel Mansouri, Tine Ringsted, Davide Ballabio, Roberto Todeschini, Viviana Consonni]
+title: "QSAR biodegradation, UCI Machine Learning Repository"
+publisher: "Milano Chemometrics and QSAR Research Group, University of Milano-Bicocca"
+year: 2013
+doi: 10.24432/C5H60M
+url: https://archive.ics.uci.edu/dataset/254/qsar+biodegradation
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. 1055 substances, 41 molecular descriptors and one class: 356 ready to be broken down in 28 days (RB), 699 not (NRB). The experimental values were collected from the National Institute of Technology and Evaluation of Japan. The names of the substances are not in the file. Read and counted on 28 December 2026: the file has 837 rows first (284 ready) and 218 after (72 ready)."
+uses:
+  T3/08: "Five signs in a formula and a rule, on 1055 substances."
+  T3/09: "The data lab: finds, clears and the worth of a yes for rules on 1055 substances."

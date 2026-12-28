@@ -29,8 +29,8 @@ reviewed_by: ""
 
 1. Trong @fig:spn-two-lines, vạch nào của ống trong? Nếu không tin lời chú thích thì bạn làm thế nào để biết chắc?
 2. Hãy đọc khoảng cách theo ppm. Ở 400 MHz đó là bao nhiêu héc, và ở 600 MHz là bao nhiêu? Máy nào trong hai máy cho một số electron độc thân khác?
-3. Có người quên ghi nhiệt độ của máy. Nếu nhiệt độ là 298 K chứ không phải 287 K thì momen sai bao nhiêu?
-4. Bột trên cân và dung dịch trong ống có thể cho hai momen khác nhau dù lấy từ cùng một lọ. Hãy nêu một lí do không dính dáng gì đến việc đo kém.
+3. Có người quên ghi nhiệt độ của máy. Nếu nhiệt độ là 298 K chứ không phải 287 K thì moment sai bao nhiêu?
+4. Bột trên cân và dung dịch trong ống có thể cho hai moment khác nhau dù lấy từ cùng một lọ. Hãy nêu một lí do không dính dáng gì đến việc đo kém.
 
 :::
 
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 - *Vạch nào?* Vạch vẫn ở nguyên chỗ của nó như trong phổ không có phức. Cách khác là nhìn chiều cao: ống trong hẹp và chứa ít chất đánh dấu hơn, nên vạch của nó nhỏ hơn.
 - *Héc và ppm.* 0,37 ppm là 148 Hz ở 400 MHz và 222 Hz ở 600 MHz. Cả hai cho cùng một số electron, vì trong định luật có tỉ số $\Delta f/f$. Nam châm mạnh hơn chỉ kéo hai vạch ra xa nhau hơn.
-- *Nhiệt độ.* Momen tỉ lệ với căn bậc hai. $\sqrt{298/287} = 1{,}019$, vậy sai 2 %, tức là 0,06 trong một momen 3,18.
+- *Nhiệt độ.* Moment tỉ lệ với căn bậc hai. $\sqrt{298/287} = 1{,}019$, vậy sai 2 %, tức là 0,06 trong một moment 3,18.
 - *Bột và dung dịch.* Trong dung dịch, một phối tử có thể rời đi, và dung môi vào thế chỗ. Khi đó ta đo một phức khác. Ngoài ra, chất rắn có sự chuyển spin thì đổi ở một nhiệt độ rõ rệt, còn trong dung dịch thì ion nào tự quyết cho ion ấy.
 
 **Bạn kết luận được gì?** Số electron độc thân không phụ thuộc vào cách bạn hỏi. Cân và máy phổ được làm ra cho những mục đích khác nhau, vậy mà cả hai cho cùng một câu trả lời.

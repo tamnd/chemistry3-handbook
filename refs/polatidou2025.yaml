@@ -13,3 +13,4 @@ open: true
 note: "Measures the water, the water activity and the glass transition of six Greek honeys. The water activities are from 0.53 to 0.60 at 20 °C."
 uses:
   E3/01: "The water and the water activity of six honeys."
+  E3/00: "The table of the water activity of foods: two honeys."

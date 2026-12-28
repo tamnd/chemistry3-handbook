@@ -55,7 +55,7 @@ The strengths of the twelve lines after the light is taken out, against $(J+1)^2
 Table: The strengths without the light.
 
 **The line.** The points lie on a straight line so well that you see no bend. The slope is $(-5.5956 + 5.0105)/143 = -0.004092$, and
-$$ T = \frac{0.4343\times\qty{2.766}{K}}{0.004092} = \qty{293.6}{K}. $$
+$$ T = \frac{\qty{0.4343}{}\times\qty{2.766}{K}}{\qty{0.004092}{}} = \qty{293.6}{K}. $$
 
 **The surprise.** It should be 300 K, and it is six degrees less. The line is straight, the arithmetic is right, and the answer is wrong by 2 %. *A straight line is no proof that you took out the right factors.*
 

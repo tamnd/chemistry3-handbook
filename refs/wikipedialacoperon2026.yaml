@@ -1,0 +1,11 @@
+key: wikipedialacoperon2026
+type: web
+title: "Lac operon"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Lac_operon
+accessed: 2026-12-27
+open: true
+note: "Read in parts: the three genes, the two controls, the extra places, the tests with a second copy, and Monod's growth with a pause."
+uses:
+  B3/10: "The parts of the switch and the history of the idea."

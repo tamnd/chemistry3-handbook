@@ -1,0 +1,16 @@
+key: simon2026
+type: article
+title: "Industrial Pollution and Health in Louisiana: A Systematic Review of Quantitative and Qualitative Studies"
+authors: [Miriam R. Simon, Juliet M. Nussbaum, Kenya Goodson, Barbara L. Allen, Michelle Smith, Isabella U. Yalif, Alison K. Cohen]
+journal: "Current Environmental Health Reports"
+year: 2026
+volume: "13"
+number: "1"
+pages: "23"
+doi: 10.1007/s40572-026-00540-y
+url: https://europepmc.org/article/PMC/PMC13197355
+accessed: 2026-12-28
+open: true
+note: "Read in the open copy of Europe PMC. 53 studies out of 2485 papers. Many found an association, 21 of them took other causes into account and 29 did not. Two case-control studies found no significant direct association."
+uses:
+  T4/14: "What 53 studies of one state found, and how many of them looked at other causes."

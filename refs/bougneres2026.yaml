@@ -1,0 +1,14 @@
+key: bougneres2026
+type: article
+authors: ["Pierre Bougnères"]
+title: "Brain Ketone Bodies in Health, Evolution and Disease"
+journal: "Cells"
+volume: "15"
+number: "4"
+year: 2026
+pages: "382"
+doi: 10.3390/cells15040382
+open: true
+note: "CC BY. A review, read in parts. The grams for the brain come from other papers that nobody opened for this book. Its 25 percent does not fit its own grams, and the notes of the chapter say so."
+uses:
+  B2/14: "What the brain takes from the blood in 12 hours, at the start, after three days and after six weeks."

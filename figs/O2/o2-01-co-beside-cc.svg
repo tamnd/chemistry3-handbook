@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure o2-01-co-beside-cc from figs/O2/o2-01-co-beside-cc.py, function pair; fig:mov-co-cc -->
-<metadata id="m3-figure">{"name": "o2-01-co-beside-cc", "source": "figs/O2/o2-01-co-beside-cc.py", "function": "pair", "labels": ["fig:mov-co-cc"], "sha256": "881d811575485b5d609cdb43b1612812b0b9dc991f755d90f4efaaffb080610a", "kind": "mechanism", "alt": "Three pairs of bars for C=O and C=C. Length: 1.205 and 1.339 angstroms. Heat with hydrogen: 55.5 and 125.1 kilojoules for each mole. Dipole moment: 2.33 debye and zero."}</metadata>
+<metadata id="m3-figure">{"name": "o2-01-co-beside-cc", "source": "figs/O2/o2-01-co-beside-cc.py", "function": "pair", "labels": ["fig:mov-co-cc"], "sha256": "7beb34ee1065873254e45b7e45561b818f3837561d3b89d401dfc249aa127219", "kind": "mechanism", "alt": "Three pairs of bars for C=O and C=C. Length: 1.205 and 1.339 angstroms. Heat with hydrogen: 55.5 and 125.1 kilojoules for each mole. Dipole moment: 2.33 debye and zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

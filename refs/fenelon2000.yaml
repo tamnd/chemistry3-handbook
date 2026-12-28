@@ -1,0 +1,16 @@
+key: fenelon2000
+type: article
+authors: [M A Fenelon, T P Guinee]
+title: "Primary proteolysis and textural changes during ripening in Cheddar cheeses manufactured to different fat contents"
+journal: "International Dairy Journal"
+volume: "10"
+number: "3"
+year: 2000
+pages: "151-158"
+doi: "10.1016/s0958-6946(00)00040-6"
+url: "https://doi.org/10.1016/s0958-6946(00)00040-6"
+accessed: 2026-12-28
+open: false
+note: "The summary was read, the paper was not: in Cheddar the whole casein gets less over 225 days."
+uses:
+  E3/06: "The casein of a cheese gets less and less for 225 days."

@@ -18,21 +18,21 @@ readout:
     unit: "cm⁻¹"
     digits: 2
   - key: high
-    label: {en: "Height at 298 K, the tallest line is 1", vi: "Chiều cao ở 298 K, vạch cao nhất là 1"}
+    label: {en: "Height at 298 K, the tallest line is 1", vi: "Độ cao ở 298 K, vạch cao nhất là 1"}
     digits: 2
 say:
   first:
     en: "One arrow, one line. The molecule shakes more and turns one step faster."
-    vi: "Một mũi tên, một vạch. Phân tử rung mạnh hơn và quay nhanh hơn một bậc."
+    vi: "Một mũi tên, một vạch. Phân tử dao động mạnh hơn và quay nhanh hơn một bậc."
   hole:
     en: "Solid arrows go one turn up, dashed ones go one turn down. Between them stays a hole, twice as wide as the other gaps."
-    vi: "Mũi tên liền tăng một bậc quay, mũi tên đứt giảm một bậc quay. Giữa chúng còn một khoảng trống, rộng gấp đôi các khoảng khác."
+    vi: "Mũi tên nét liền thêm một bậc quay, mũi tên nét đứt bớt một bậc quay. Giữa chúng còn lại một cái hố, rộng gấp đôi các khoảng khác."
   comb:
     en: "Two combs grow away from the hole. Each new line stands about 20 waves in a centimetre beyond the last one of its side."
-    vi: "Hai chiếc lược mọc ra xa khoảng trống. Mỗi vạch mới cách vạch trước ở cùng phía khoảng 20 cm⁻¹."
+    vi: "Hai chiếc lược mọc ra xa cái hố. Mỗi vạch mới cách vạch trước ở cùng phía khoảng 20 cm⁻¹."
   full:
     en: "The far lines are short, because few molecules turn so fast at 298 K. Look at the teeth: closer on the right, wider apart on the left."
-    vi: "Các vạch xa thì ngắn, vì ở 298 K ít phân tử quay nhanh như vậy. Hãy nhìn các vạch: bên phải sít hơn, bên trái thưa hơn."
+    vi: "Các vạch xa thì ngắn, vì ở 298 K ít phân tử quay nhanh như vậy. Hãy nhìn các răng: bên phải sít hơn, bên trái thưa hơn."
 # From a second program in Python with the same four constants.
 checks:
   - in: {n: 1}

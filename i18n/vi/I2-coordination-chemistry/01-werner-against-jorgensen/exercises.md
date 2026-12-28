@@ -75,7 +75,7 @@ Ba chất rắn có cùng công thức $\ce{CrCl3.6H2O}$, và cái cân không t
 :::
 
 ::: exercise exr:wer-which-experiment {level=2 kind=context}
-**Thí nghiệm nào phân xử?** Có người muốn biết mạch đúng hay dấu ngoặc đúng, và đề nghị năm thí nghiệm.
+**Thí nghiệm nào phân xử được?** Có người muốn biết mạch đúng hay dấu ngoặc đúng, và đề nghị năm thí nghiệm.
 
 - (a) Cân lại ammonia trong muối vàng, cẩn thận hơn.
 - (b) Đếm chloride tự do của muối tía bằng silver nitrate.
@@ -95,7 +95,7 @@ Với mỗi thí nghiệm: mạch dự đoán gì, và dấu ngoặc dự đoán
 :::
 
 ::: exercise exr:wer-three-drawings {level=2 kind=context views=true}
-**Xét ba hình vẽ.** @fig:wer-three-drawings cho thấy chloride tía trong nước, do ba người J, K và L vẽ.
+**Chấm ba hình vẽ.** @fig:wer-three-drawings cho thấy chloride tía trong nước, do ba người J, K và L vẽ.
 
 1. *Nhìn.* Trong mỗi hình vẽ có bao nhiêu mảnh mang điện tích?
 2. *Tưởng tượng.* Thêm ion bạc vào mỗi hình. Chúng tìm thấy bao nhiêu chloride?

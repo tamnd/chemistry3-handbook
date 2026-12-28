@@ -23,7 +23,7 @@ There was no day on which typhoid ended. Look at the weeks instead. In 1906 only
 ## The strong form and the weak form {#sec:tap-hocl}
 
 Sand holds most germs, and not all. For the rest the works adds chlorine. It does not stay chlorine there. In clean water almost all of it turns into chloride and *hypochlorous acid*, HOCl. How this happens stands in I1 (@sec:hal-in-the-water). For us one fact counts. HOCl is a weak acid, and in the pH of tap water it shares the work with its ion:
-$$ \ce{HOCl + H2O <=> H3O+ + OCl-}, \qquad \mathrm{p}K_\mathrm{a} = 7.55. $$ {#eq:tap-hocl}
+$$ \ce{HOCl + H2O <=> H3O+ + OCl-}, \qquad \mathrm{p}K_\mathrm{a} = \qty{7.55}{}. $$ {#eq:tap-hocl}
 The value is for 25 °C, from the table of Wagman and colleagues [@wagman1982].
 
 ::: figure fig:tap-hocl-model {fig=e2-09-hocl-model width=1}

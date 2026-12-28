@@ -1,0 +1,1 @@
+- Safety: T3 Chapter 5 names the hazard of manganese dioxide beside its first picture, and those of ethene, ethanol and pure acetic acid beside the cards.

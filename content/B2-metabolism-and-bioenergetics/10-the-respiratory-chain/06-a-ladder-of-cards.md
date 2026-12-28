@@ -69,4 +69,4 @@ Did you see it? In front of the gap everything fills, and behind it everything r
 
 **What this lab shows and what it does not.** You have put the numbers of a table onto paper. You have proved nothing about a mitochondrion. The price of 17.4 kJ/mol was given to you. It changes from cell to cell, and with it the width of the tag. But one thing you can see better here than in any text: *why the counts are 4, 2 and 4 charges and not larger ones.*
 
-**Change one thing.** Make the tags 2.0 cm wide, for a wall with a higher voltage. Which machine is the first that cannot pay any more?
+**Change one thing.** Make the tags 1.9 cm wide, for a wall with a higher voltage. Which machine cannot pay any more? And which one is the next to fail, when the tags are 2.0 cm wide?

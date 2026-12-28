@@ -1,0 +1,51 @@
+# T4, chapter 12. The share of the carbon that is methanol at equilibrium, from CO + 2 H2 or from CO2 + 3 H2, for ideal gases. K comes
+# from the enthalpies, entropies and heat capacities at 25 °C, as in figs/T4/_t4_numbers.py. The equation for the share is solved by
+# halving. The grey curve is carbon monoxide at 50 bar. The still picture is figs/T4/t4-12-slide-the-methanol.
+inputs:
+  - key: p
+    label: {en: "Pressure in bar", vi: "Áp suất, bar"}
+    min: 10
+    max: 300
+    step: 10
+    start: 50
+  - key: t
+    label: {en: "Temperature in °C", vi: "Nhiệt độ, °C"}
+    min: 150
+    max: 350
+    step: 10
+    start: 250
+  - key: g
+    label: {en: "Feed: 0 carbon monoxide, 1 carbon dioxide", vi: "Khí vào: 0 carbon monoxide, 1 carbon dioxide"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: share
+    label: {en: "Share in methanol, percent", vi: "Phần carbon thành methanol, %"}
+    digits: 1
+  - key: left
+    label: {en: "Of 100 carbon atoms, not yet methanol", vi: "Trong 100 nguyên tử carbon, số chưa thành methanol"}
+    digits: 0
+say:
+  far:
+    en: "More than two thirds of the carbon can become methanol. Now ask whether a catalyst works at this temperature."
+    vi: "Hơn hai phần ba lượng carbon có thể thành methanol. Giờ hãy hỏi: ở nhiệt độ này có xúc tác nào hoạt động không?"
+  middle:
+    en: "A good part can react, and the rest goes round again."
+    vi: "Một phần đáng kể có thể phản ứng, phần còn lại quay vòng trở lại."
+  little:
+    en: "Too hot for this pressure. Less than a quarter of the carbon can become methanol."
+    vi: "Quá nóng so với áp suất này. Chưa đến một phần tư lượng carbon có thể thành methanol."
+  water:
+    en: "From carbon dioxide a molecule of water comes with each methanol. Compare it with carbon monoxide at the same pressure."
+    vi: "Đi từ carbon dioxide, mỗi phân tử methanol kèm theo một phân tử nước. Hãy so với carbon monoxide ở cùng áp suất."
+checks:
+  - in: {p: 50, t: 250, g: 0}
+    out: {share: 51.869874513544765, left: 48.130125486455235, say: middle}
+  - in: {p: 100, t: 200, g: 0}
+    out: {share: 88.02773437886364, left: 11.972265621136359, say: far}
+  - in: {p: 50, t: 300, g: 0}
+    out: {share: 18.546255070585055, left: 81.45374492941494, say: little}
+  - in: {p: 50, t: 250, g: 1}
+    out: {share: 20.753164472420643, left: 79.24683552757935, say: water}

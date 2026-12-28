@@ -1,0 +1,11 @@
+key: oecdterephthalate2004
+type: report
+title: "Di(2-ethylhexyl) terephthalate (CAS 6422-86-2)"
+publisher: "OECD, Screening Information Dataset"
+year: 2004
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=62533f49-988b-48d3-865f-2af5abb24b33"
+accessed: 2026-12-28
+open: true
+note: "Profile of the meeting of October 2004. Read in parts: the lines on degradation."
+uses:
+  T3/08: "40.2 percent in 28 days, and so not ready."

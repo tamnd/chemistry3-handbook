@@ -1,0 +1,7 @@
+"before": "trước"
+"after the wall is gone": "sau khi bỏ vách"
+"$2\\text{ ways}$": "$2\\text{ cách}$"
+"$2\\times2 = 4\\text{ ways}$": "$2\\times2 = 4\\text{ cách}$"
+"$2\\times2\\times2 = 8\\text{ ways}$": "$2\\times2\\times2 = 8\\text{ cách}$"
+"a, b, c: the names of the atoms": "a, b, c: tên các nguyên tử"
+"Three rows. On the left a box with a wall in the middle and one, two or three atoms with names in the left half. On the right all the ways after the wall is gone: 2 for one atom, 4 for two atoms, 8 for three atoms.": "Ba hàng. Bên trái là một chiếc hộp có vách ở giữa, với một, hai hoặc ba nguyên tử có tên ở nửa trái. Bên phải là mọi cách sau khi bỏ vách: 2 cách với một nguyên tử, 4 với hai, 8 với ba."

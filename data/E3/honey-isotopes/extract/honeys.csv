@@ -1,0 +1,34 @@
+jar,flowers_as_printed,from,honey_permil,honey_spread,protein_permil,protein_spread,difference_as_printed,share_as_printed_percent,call_of_the_authors
+1,oak and thyme,market,-19.1,0.06,-24.7,0.03,-5.6,37.4,false
+2,wild flowers,market,-23.4,0.07,-25.1,0.07,-1.7,11.2,false
+3,thyme and thistles,market,-16.0,0.03,-23.7,0.06,-7.7,54.8,false
+4,orange blossom,market,-13.5,0.05,,,,,false
+5,oak and thyme,market,-18.6,0.04,-25.6,0.06,-7.0,44.0,false
+6,thyme and thistles,market,-19.2,0.04,-26.0,0.03,-6.8,41.5,false
+7,aspen trees,beekeeper,-25.0,0.05,-25.0,0.01,0.0,-0.1,pass
+8,oak,beekeeper,-26.4,0.02,-26.3,0.03,0.1,-0.9,pass
+9,thyme,beekeeper,-24.7,0.02,-25.1,0.04,-0.4,2.9,pass
+10,apiaceae,beekeeper,-25.3,0.01,-26.0,0.02,-0.7,4.5,pass
+11,oak,beekeeper,-25.8,0.01,-25.6,0.03,0.2,-1.1,pass
+12,summer,beekeeper,-24.5,0.02,-24.9,0.03,-0.3,2.2,pass
+13,citrus,beekeeper,-25.2,0.03,-26.2,0.03,-1.0,7.0,pass
+14,oak,beekeeper,-26.5,0.05,-26.4,0.04,0.1,-0.6,pass
+15,oak,beekeeper,-25.1,0.03,-26.6,0.02,-1.5,8.6,pass
+16,summer,beekeeper,-25.4,0.12,-25.1,0.01,0.3,-1.6,pass
+17,pine,beekeeper,-24.7,0.04,-25.5,0.02,-0.8,5.1,pass
+18,oak,beekeeper,-24.9,0.01,-25.6,0.05,-0.7,4.5,pass
+19,oak,beekeeper,-24.1,0.05,-25.9,0.04,-1.8,11.1,false
+20,oak,beekeeper,-23.7,0.01,-25.8,0.03,-2.1,13.2,false
+21,summer,beekeeper,-24.5,0.07,-25.3,0.02,-0.8,4.9,pass
+22,summer,beekeeper,-25.4,0.05,-25.7,0.02,-0.3,1.7,pass
+23,oak,beekeeper,-25.2,0.02,-25.8,0.03,-0.6,3.7,pass
+24,citrus,beekeeper,-25.0,0.01,-25.8,0.06,-0.7,4.7,pass
+25,summer,beekeeper,-25.2,0.01,-25.7,0.03,-0.4,2.6,pass
+26,citrus,beekeeper,-25.0,0.01,-25.5,0.02,-0.5,3.0,pass
+27,chandab and loquat,beekeeper,-24.8,0.02,-25.1,0.02,0.3,-1.6,pass
+28,summer,beekeeper,-22.4,0.05,-24.4,0.06,-2.0,13.4,false
+29,wild flowers,market,-24.9,0.06,-24.7,0.02,0.2,-1.3,pass
+30,orange blossom,market,-22.7,0.05,-25.0,0.02,-2.3,14.9,false
+31,multifloral,market,-11.2,0.07,,,,,false
+32,wild flowers,market,-23.6,0.03,-24.7,0.04,-1.0,7.0,pass
+33,black forest,market,-23.8,0.06,-25.5,0.06,-1.7,11.0,false

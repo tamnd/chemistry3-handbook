@@ -1,0 +1,12 @@
+key: njphenol2015
+type: web
+title: "Hazardous Substance Fact Sheet: Phenol"
+publisher: "New Jersey Department of Health"
+year: 2015
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/1487.pdf
+accessed: 2026-12-28
+open: true
+note: "Revision of August 2015. A white solid. Contact can burn the skin and the eyes, and it goes through the skin into the body. Only the first page was read."
+uses:
+  T4/02: "Phenol burns the skin and goes through it."
+  T4/11: "Phenol burns the skin and goes through it."

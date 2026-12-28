@@ -1,0 +1,12 @@
+key: sanger1982
+type: article
+authors: ["Frederick Sanger", "Alan R. Coulson", "G. F. Hong", "D. F. Hill", "G. B. Petersen"]
+title: "Nucleotide sequence of bacteriophage λ DNA"
+journal: "Journal of Molecular Biology"
+volume: "162"
+year: 1982
+pages: "729-773"
+doi: "10.1016/0022-2836(82)90546-0"
+note: "Only the title was read. The length is from the entry European Nucleotide Archive 2026."
+uses:
+  B3/13: "The text of the phage lambda in 1982."

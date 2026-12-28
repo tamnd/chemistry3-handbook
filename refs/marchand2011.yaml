@@ -1,0 +1,16 @@
+key: marchand2011
+type: article
+authors: [Antonin Marchand, Joost H. Weijs, Jacco H. Snoeijer, Bruno Andreotti]
+title: "Why is surface tension a force parallel to the interface?"
+journal: American Journal of Physics
+volume: 79
+number: 10
+pages: "999-1008"
+year: 2011
+doi: 10.1119/1.3619866
+url: https://arxiv.org/abs/1211.3854
+accessed: 2026-12-28
+open: true
+note: "Read in the version of arXiv. Repulsion between molecules acts in all directions alike, attraction does not. Near the edge the two no longer balance along the surface, and this gives a pull in a layer of a few molecules."
+uses:
+  P8/01: "Why the tension pulls along the surface although the missing neighbours are above it."

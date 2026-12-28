@@ -1,0 +1,14 @@
+key: allfrey1964
+type: article
+authors: ["V. G. Allfrey", "R. Faulkner", "A. E. Mirsky"]
+title: "Acetylation and Methylation of Histones and Their Possible Role in the Regulation of RNA Synthesis"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "51"
+issue: "5"
+year: 1964
+pages: "786-794"
+doi: 10.1073/pnas.51.5.786
+open: true
+note: "Only the title and the place were read, not the article."
+uses:
+  B3/03: "The first proposal that marks on histones have to do with reading."

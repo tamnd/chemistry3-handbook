@@ -1,0 +1,1 @@
+- Added: Q1 in Vietnamese: the front pages and the back pages, with six figures. The volume is now whole in Vietnamese.

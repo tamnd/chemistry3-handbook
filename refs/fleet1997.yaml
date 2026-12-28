@@ -1,0 +1,12 @@
+key: fleet1997
+type: article
+authors: [Michael E. Fleet, Yuanming Pan]
+title: "Site preference of rare earth elements in fluorapatite: Binary (LREE+HREE)-substituted crystals"
+publisher: "American Mineralogist"
+year: 1997
+url: https://www.crystallography.net/cod/9001879.html
+accessed: 2026-12-28
+open: true
+note: "Read from the entry 9001879 of the Crystallography Open Database: cell, space group and positions. The crystal held a little cerium and dysprosium."
+uses:
+  T4/08: "Cell and positions of the atoms in fluorapatite."

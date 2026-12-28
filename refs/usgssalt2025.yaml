@@ -1,6 +1,7 @@
 key: usgssalt2025
 type: report
 authors: [U.S. Geological Survey]
+last_names: [U.S. Geological Survey]
 title: "Salt, in Mineral Commodity Summaries 2025"
 publisher: U.S. Geological Survey
 year: 2025
@@ -13,3 +14,4 @@ uses:
   P3/11: "How much of the salt goes onto roads."
   I1/14: "280 million t of salt in 2024."
   T1/12: "Two marks on the ruler of prices, rock salt and vacuum salt, estimates for 2024."
+  T4/07: "How much of the salt goes to the makers of chlorine and soda."

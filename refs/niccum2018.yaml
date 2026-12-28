@@ -11,5 +11,7 @@ doi: 10.1534/genetics.117.300515
 open: true
 note: "The abstract and Table 1 were read."
 uses:
+  B3/00: "The answers at the back."
   B3/02: "How rarely a cell of E. coli makes an error: one in about 1000 generations."
   B3/04: "The rates of change with one test or two taken away."
+  B3/09: "The rate of errors of the copy, for the ladder."

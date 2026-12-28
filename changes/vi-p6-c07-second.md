@@ -1,0 +1,1 @@
+- Fixed: The Vietnamese Chapter 7 of P6 has clearer sentences on the old measurements and on hydrogen iodide after the second reading.

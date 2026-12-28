@@ -1,0 +1,18 @@
+key: efsa2021milk
+type: article
+authors: [European Food Safety Authority, Ingrid Clawin-Rädecker, Jan De Block, Lotti Egger, Caroline Willis, Maria Teresa Da Silva Felicio, Winy Messens]
+last_names: [European Food Safety Authority]
+title: "The use of alkaline phosphatase and possible alternative testing to verify pasteurisation of raw milk, colostrum, dairy and colostrum-based products"
+journal: EFSA Journal
+volume: 19
+number: 4
+pages: "6576"
+year: 2021
+doi: 10.2903/j.efsa.2021.6576
+url: https://europepmc.org/article/PMC/PMC8085980
+accessed: 2026-12-28
+open: true
+note: "The two times and temperatures of the European rule, and the enzyme test that must follow."
+uses:
+  E3/11: "The two rules for milk, and what the office asks for besides."
+  E3/00: "The table of the milestones: heat for milk."

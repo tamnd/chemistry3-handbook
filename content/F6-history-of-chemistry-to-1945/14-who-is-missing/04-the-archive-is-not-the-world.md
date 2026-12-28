@@ -105,7 +105,7 @@ Let the share of women in the field be $p = 0.10$. How often does a blind lot gi
 
 Together
 
-$$0.011 + 0.052 + 0.120 = 0.18 .$$
+$$\qty{0.011}{} + \qty{0.052}{} + \qty{0.120}{} = \qty{0.18}{} .$$
 
 *Check:* with 10 percent we expect 4.3 women. Two or fewer come out in about one list of five, by chance and without any bad will. That is not rare enough to accuse anybody.
 :::

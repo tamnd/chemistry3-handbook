@@ -30,16 +30,16 @@ say:
     vi: "Cả sáu cùng dấu với orbital s. Đây là tổ hợp a₁g."
   part:
     en: "Some of the six work against the others."
-    vi: "Một số trong sáu đám mây chống lại các đám mây khác."
+    vi: "Trong sáu đám mây, có đám mây chống lại những đám mây còn lại."
   zero:
     en: "Three with plus and three with minus: the sum is zero."
-    vi: "Ba dấu cộng và ba dấu trừ: tổng bằng không."
+    vi: "Ba dấu cộng và ba dấu trừ: tổng bằng 0."
   less:
     en: "More of them have a minus than a plus, so the sum is negative."
     vi: "Số dấu trừ nhiều hơn số dấu cộng, nên tổng là số âm."
   all:
     en: "All six signs are reversed. This is again the combination a₁g, with the opposite sign. It meets the s orbital as well as before."
-    vi: "Cả sáu dấu đều đảo ngược. Đây vẫn là tổ hợp a₁g, với dấu ngược lại. Nó gặp orbital s tốt như trước."
+    vi: "Cả sáu dấu đều đổi. Đây vẫn là tổ hợp a₁g, với dấu ngược lại. Nó gặp orbital s tốt như trước."
 checks:
   - in: {minus: 0, turn: 0, tilt: 0}
     out: {overlap: 100, say: full}

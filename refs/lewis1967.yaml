@@ -1,0 +1,14 @@
+key: lewis1967
+type: article
+authors: [J. T. Lewis, A. Lehoczky, C. V. Briscoe]
+title: "Elastic Constants of the Alkali Halides at 4.2 K"
+journal: "Physical Review"
+volume: 161
+number: "3"
+year: 1967
+pages: "877-887"
+doi: 10.1103/PhysRev.161.877
+open: false
+note: "Only the abstract was read. The Debye temperature of NaCl at 0 K is 321.2 K, with 1.6 K of doubt."
+uses:
+  M2/06: "The Debye temperature from which the motion at 0 K is taken."

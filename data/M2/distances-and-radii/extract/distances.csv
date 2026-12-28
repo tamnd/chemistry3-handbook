@@ -1,0 +1,16 @@
+record,solid,metal,other,charge,neighbours,back,shortest_pm,longest_pm,mean_pm
+4121514,lithium oxide,Li,O,1,4,8,199.8,199.8,199.8
+9008671,magnesium oxide,Mg,O,2,6,6,210.6,210.6,210.6
+9008605,calcium oxide,Ca,O,2,6,6,240.5,240.5,240.5
+9004141,rutile,Ti,O,4,6,3,194.7,198.2,195.9
+9007457,sodium fluoride,Na,F,1,6,6,231.7,231.7,231.7
+9008652,potassium fluoride,K,F,1,6,6,267.4,267.4,267.4
+2300449,fluorite,Ca,F,2,8,4,236.6,236.6,236.6
+9003308,sodium chloride,Na,Cl,1,6,6,282.0,282.0,282.0
+9003112,potassium chloride,K,Cl,1,6,6,314.4,314.4,314.4
+9008654,potassium iodide,K,I,1,6,6,353.3,353.3,353.3
+9000107,sphalerite,Zn,S,2,4,4,234.2,234.2,234.2
+9008862,cadmium sulfide,Cd,S,2,4,4,251.0,259.8,253.2
+9008596,silver bromide,Ag,Br,1,6,6,288.7,288.7,288.7
+1529745,silver iodide,Ag,I,1,4,4,278.0,282.9,281.7
+9009138,cadmium iodide,Cd,I,2,6,3,298.5,298.5,298.5

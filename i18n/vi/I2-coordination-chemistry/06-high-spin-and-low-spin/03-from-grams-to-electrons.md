@@ -66,15 +66,15 @@ Số 0,125 tính ra từ các hằng số của tự nhiên viết theo đơn v�
 
 Các nhà hoá học hay viết kết quả thành độ mạnh của một nam châm, tính bằng magneton Bohr. Đó là một cách viết khác của $\chi_\mathrm{m}T$, không có gì mới trong đó.
 
-::: law law:spn-spin-only (Momen chỉ do spin) {lean="none: ở đây dùng làm quy tắc để so với số đo"}
-*Momen hiệu dụng* của một ion được tính từ độ cảm từ đo được bằng công thức
+::: law law:spn-spin-only (Moment chỉ do spin) {lean="none: ở đây dùng làm quy tắc để so với số đo"}
+*Moment hiệu dụng* của một ion được tính từ độ cảm từ đo được bằng công thức
 $$\mu_\mathrm{eff} = \qty{2.828}{}\,\sqrt{\chi_\mathrm{m}T},$$
-với $\chi_\mathrm{m}$ tính bằng $\unit{cm^3/mol}$ và $T$ tính bằng kelvin. Kết quả tính bằng magneton Bohr. Nếu chỉ có spin của $n$ electron độc thân góp vào, đó là **momen chỉ do spin**
+với $\chi_\mathrm{m}$ tính bằng $\unit{cm^3/mol}$ và $T$ tính bằng kelvin. Kết quả tính bằng magneton Bohr. Nếu chỉ có spin của $n$ electron độc thân góp vào, đó là **moment chỉ do spin**
 $$\mu_\mathrm{eff} = \sqrt{n(n+2)}.$$
 :::
 
 ::: figure fig:spn-staircase {fig=i2-06-staircase-of-moments width=1}
-Các bậc là momen chỉ do spin ứng với 0 đến 7 electron độc thân. Các chấm là chín muối ở gần nhiệt độ phòng, tính ra từ bảng năm 1929 [@ict1929].
+Các bậc là moment chỉ do spin ứng với 0 đến 7 electron độc thân. Các chấm là chín muối ở gần nhiệt độ phòng, tính ra từ bảng năm 1929 [@ict1929].
 :::
 
 ::: example ex:spn-manganese-moment (Năm electron trong manganese)
@@ -84,7 +84,7 @@ Các bậc là momen chỉ do spin ứng với 0 đến 7 electron độc thân.
 
 *Nhân với nhiệt độ.* $0{,}014982 \times 289{,}8 = 4{,}342$.
 
-*Sang momen.* $2{,}828 \times \sqrt{4{,}342} = 5{,}89$.
+*Sang moment.* $2{,}828 \times \sqrt{4{,}342} = 5{,}89$.
 
 *Sang số electron.* Bậc gần nhất trong @fig:spn-staircase là 5,92, ứng với $n = 5$. Bốn electron sẽ cho 4,90 và sáu sẽ cho 6,93.
 
@@ -94,7 +94,7 @@ Các bậc là momen chỉ do spin ứng với 0 đến 7 electron độc thân.
 ::: example ex:spn-ferricyanide (Sắt(III) với sáu cyanide)
 *Câu hỏi.* Muối $\ce{K3[Fe(CN)6]}$ có $7{,}08\times10^{-6}\ \unit{cm^3/g}$ ở 294 K, khối lượng mol 329,3 g/mol, và các lớp đầy có $-119\times10^{-6}\ \unit{cm^3/mol}$. Spin cao hay spin thấp?
 
-*Tính.* $7{,}08 \times 329{,}3 + 119 = 2450$ phần triệu, nhân với 294 K được 0,720, và momen là $2{,}828 \times \sqrt{0{,}720} = 2{,}40$.
+*Tính.* $7{,}08 \times 329{,}3 + 119 = 2450$ phần triệu, nhân với 294 K được 0,720, và moment là $2{,}828 \times \sqrt{0{,}720} = 2{,}40$.
 
 *So sánh.* Spin cao với năm electron độc thân sẽ cho 5,92, spin thấp với một electron cho 1,73. Số tính ra gần 1,73 hơn và ở xa 5,92. Vậy là spin thấp.
 
@@ -102,13 +102,13 @@ Các bậc là momen chỉ do spin ứng với 0 đến 7 electron độc thân.
 :::
 
 ::: figure fig:spn-cyanide {fig=i2-06-cyanide-takes-four-away width=1}
-Sắt(III) với sáu phân tử nước và với sáu cyanide. Bốn electron độc thân đã biến mất, thế mà momen đo được vẫn cao hơn momen của riêng một spin.
+Sắt(III) với sáu phân tử nước và với sáu cyanide. Bốn electron độc thân đã biến mất, thế mà moment đo được vẫn cao hơn moment của riêng một spin.
 :::
 
 ## Cái phần thêm ấy là gì {#sec:spn-orbit}
 
 ::: figure fig:spn-orbit {fig=i2-06-orbit-adds-something width=1}
-Momen đo được trừ đi momen chỉ do spin, của sáu ion ở gần nhiệt độ phòng, tính ra từ bảng năm 1929 [@ict1929].
+Moment đo được trừ đi moment chỉ do spin, của sáu ion ở gần nhiệt độ phòng, tính ra từ bảng năm 1929 [@ict1929].
 :::
 
 Trong @fig:spn-orbit, chromium(III) và manganese(II) nằm sát số 0. Nickel(II) và đồng(II) cao hơn một chút. Sắt(II) và nhất là cobalt(II) thì cao hơn hẳn.
@@ -118,7 +118,7 @@ Electron là một nam châm nhỏ nhờ spin của nó. Nếu nó còn đi vòn
 ::: example ex:spn-nickel-too-high (Ba phẩy hai ở nickel)
 *Câu hỏi.* $\ce{(NH4)2Ni(SO4)2.6H2O}$ có $10{,}68\times10^{-6}\ \unit{cm^3/g}$ ở 286,6 K, khối lượng mol 395,0 g/mol, và các lớp đầy có $-195\times10^{-6}\ \unit{cm^3/mol}$. Hai electron độc thân, hay ba?
 
-*Tính.* $10{,}68 \times 395{,}0 + 195 = 4414$ phần triệu, nhân với 286,6 K được 1,265, và momen là 3,18.
+*Tính.* $10{,}68 \times 395{,}0 + 195 = 4414$ phần triệu, nhân với 286,6 K được 1,265, và moment là 3,18.
 
 *So sánh.* Hai electron độc thân cho 2,83, ba cho 3,87. Số tính ra cao hơn số thứ nhất 0,35 và thấp hơn số thứ hai 0,69.
 
@@ -134,7 +134,7 @@ Tám muối ở gần nhiệt độ phòng, tính ra từ bảng năm 1929 [@ict
 ::: example ex:spn-gadolinium (Bảy electron trong gadolinium)
 *Câu hỏi.* Với $\ce{Gd2(SO4)3.8H2O}$, giá trị ở 290 K là $72{,}9\times10^{-6}\ \unit{cm^3/g}$. Lượng muối chứa *một* mol gadolinium nặng 373,4 g, và các lớp đầy trong lượng ấy có $-137\times10^{-6}\ \unit{cm^3/mol}$. Có mấy electron độc thân?
 
-*Tính.* $72{,}9 \times 373{,}4 + 137 = 27\,358$ phần triệu, nhân với 290 K được 7,93, và momen là 7,97.
+*Tính.* $72{,}9 \times 373{,}4 + 137 = 27\,358$ phần triệu, nhân với 290 K được 7,93, và moment là 7,97.
 
 *So sánh.* Bảy electron độc thân cho $\sqrt{7 \times 9} = 7{,}94$.
 

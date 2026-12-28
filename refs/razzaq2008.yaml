@@ -1,0 +1,14 @@
+key: razzaq2008
+type: article
+authors: [Tahseen Razzaq, C. Oliver Kappe]
+title: "On the Energy Efficiency of Microwave-Assisted Organic Reactions"
+journal: ChemSusChem
+volume: 1
+issue: 1-2
+year: 2008
+pages: "123-132"
+doi: 10.1002/cssc.200700036
+open: false
+note: "Four reactions, each heated in two ways and measured with a wattmeter. Only the abstract was read, at Europe PMC."
+uses:
+  T3/06: "An open vessel took more electricity with microwaves than with an oil bath, and the savings in closed vessels came mostly from the shorter time."

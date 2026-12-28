@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.02pt" height="248.47pt" viewBox="0 0 377.02 248.47">
 <!-- figure b3-07-first-step from figs/B3/b3-07-first-step.py, function first_step; fig:rnp-first-step -->
-<metadata id="m3-figure">{"name": "b3-07-first-step", "source": "figs/B3/b3-07-first-step.py", "function": "first_step", "labels": ["fig:rnp-first-step"], "sha256": "aca84e529da425b75e5e96ca5284b7fbab055e19029e29e52e084c99ce09cbd1", "kind": "mechanism", "alt": "Two panels. On the left the phosphorus atom at the first border holds the last letter of exon 1 and the first letter of the intron. An arrow goes from the oxygen at 2 prime of the A to phosphorus, and a second one from the bond to the oxygen of exon 1. On the right the A holds the phosphate and exon 1 has a free OH group."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-first-step", "source": "figs/B3/b3-07-first-step.py", "function": "first_step", "labels": ["fig:rnp-first-step"], "sha256": "b751d2c9418ec319b3c9f1c16a1a747ddca1579e0ee0f2659863580c3b6ff546", "kind": "mechanism", "alt": "Two panels. On the left the phosphorus atom at the first border holds the last letter of exon 1 and the first letter of the intron. An arrow goes from the oxygen at 2 prime of the A to phosphorus, and a second one from the bond to the oxygen of exon 1. On the right the A holds the phosphate and exon 1 has a free OH group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,13 +2,13 @@
 # 310 Hz: 5.0 mV, 22.0 ohm cm², 36 degrees. The still picture is figs/P7/p7-11-turn-the-pointer.py.
 inputs:
   - key: turn
-    label: {en: "Part of the swing that has passed", vi: "Phần đã qua của một lần dao động"}
+    label: {en: "Part of the swing that has passed", vi: "Đã qua bao nhiêu phần của một dao động"}
     min: 0
     max: 1
     step: 0.01
     start: 0
   - key: ahead
-    label: {en: "The current is ahead by, degrees", vi: "Dòng đi trước, tính bằng độ"}
+    label: {en: "The current is ahead by, degrees", vi: "Dòng điện đi trước, tính bằng độ"}
     min: -90
     max: 90
     step: 1
@@ -25,19 +25,19 @@ readout:
 say:
   ahead:
     en: "The current reaches its top first. Turn both arrows: the angle between them stays the same."
-    vi: "Dòng lên tới đỉnh trước. Hãy quay cả hai mũi tên: góc giữa chúng không đổi."
+    vi: "Dòng điện lên đến đỉnh trước. Hãy quay cả hai mũi tên: góc giữa chúng không đổi."
   resistor:
     en: "The two arrows lie on each other, and both waves cross zero together. This is a resistor."
-    vi: "Hai mũi tên nằm chồng lên nhau, và hai sóng cùng đi qua số không. Đây là một điện trở."
+    vi: "Hai mũi tên nằm chồng lên nhau, và hai sóng cùng đi qua 0. Đây là một điện trở."
   layer:
     en: "When the voltage is at its top, no current flows. This is a layer that fills and empties."
-    vi: "Khi điện áp ở đỉnh thì không có dòng nào chạy. Đây là một lớp tích điện rồi xả điện."
+    vi: "Khi điện áp ở đỉnh thì không có dòng nào chạy. Đây là một lớp đầy lên rồi vơi đi."
   behind:
     en: "Now the current comes after the voltage. A layer cannot do this, but a coil of wire can."
-    vi: "Bây giờ dòng đi sau điện áp. Một lớp điện không làm được như vậy, nhưng một cuộn dây thì được."
+    vi: "Bây giờ dòng điện đi sau điện áp. Một lớp không làm được như vậy, nhưng một cuộn dây thì được."
   coil:
     en: "The current is a quarter of a swing late. This is a coil of wire."
-    vi: "Dòng chậm một phần tư lần dao động. Đây là một cuộn dây."
+    vi: "Dòng điện chậm một phần tư dao động. Đây là một cuộn dây."
 # By hand for the start: 5.0 mV and 0.2274 mA/cm² times the cosine of 36 degrees, 0.8090, which is 0.1840.
 checks:
   - in: {turn: 0, ahead: 36}

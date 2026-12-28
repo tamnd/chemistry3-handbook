@@ -11,6 +11,7 @@ doi: 10.1021/acsomega.6c04827
 url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13491997/
 accessed: 2026-12-26
 open: true
-note: "Read in the copy of PubMed Central, with the licence CC BY 4.0: the table of 43 points of ethanol and water at 101 kPa, its uncertainties, and the azeotrope at 0.899 and 351.3 K. The table is in data/T2/ethanol-water-2026."
+note: "Read in the copy of PubMed Central, with the licence CC BY 4.0: the table of 43 points of ethanol and water at 101 kPa, its uncertainties, and the azeotrope at 0.899 and 351.3 K. Also the azeotrope from their formula: 0.8932 at 101 kPa, 0.876 at 300, 0.872 at 500 and 0.868 at 700 kPa. The table is in data/T2/ethanol-water-2026."
 uses:
-  T2/09: "The curve of ethanol and water at 101 kPa, and the place of the azeotrope."
+  T2/09: "The curve of ethanol and water at 101 kPa, and the place of the azeotrope. Also how little it moves with the pressure."
+  T2/99: "The source of data/T2/ethanol-water-2026, on the page with the data."

@@ -1,0 +1,14 @@
+key: shimoore2000
+type: article
+authors: ["Huijing Shi", "Peter B. Moore"]
+title: "The crystal structure of yeast phenylalanine tRNA at 1.93 Å resolution: A classic structure revisited"
+journal: "RNA"
+volume: "6"
+year: 2000
+pages: "1091-1105"
+doi: 10.1017/S1355838200000364
+open: false
+note: "The abstract was read."
+uses:
+  B3/00: "The tables of structures and data at the back."
+  B3/08: "The paper that belongs to the entry 1EHZ."

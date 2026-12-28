@@ -38,7 +38,7 @@ title: Answers and Solutions
 1. $7 \times 5000 = 35{,}000$.
 2. $6.2 \times 10^9/35{,}000 = 177{,}000$. Each pair has one purine, so this is also one purine in 177,000.
 3. $1431/177{,}000 = 0.0081$. In a hundred cells it is about one.
-4. 80 years have 29,220 days. So $kt = 5000 \times 29{,}220/(6.2 \times 10^9) = 0.0236$, and $1 - \mathrm{e}^{-0.0236} = 0.0233$. For a text of letters this would be a disaster: one word in ten would have a hole.
+4. 80 years have 29,220 days. So $kt = 5000 \times 29{,}220/(6.2 \times 10^9) = 0.0236$, and $1 - \mathrm{e}^{-0.0236} = 0.0233$. For a text of letters this would be a disaster: one word of three letters in fifteen would have a hole.
 :::
 
 ::: answer exr:dmg-photon
@@ -81,7 +81,7 @@ One change in the second cell of the row of four, one in cell 14 of the last row
 ::: solution exr:dmg-a-family-tree
 1. The cells 5 to 8 are all daughters of the second cell in the row of four. So the change most likely came in this cell. The sister of cell 14, cell 13, is sound. So its change came in the last row.
 2. Two changes, and five changed cells.
-3. One change has the chance 1/36, and four of them together $(1/36)^4$. The first is $36^3 = 46{,}656$ times more likely.
+3. One change has the chance 1/36, and four of them together $(1/36)^4$. The first is $36^3 = 46{,}656$ times more likely. Here we leave out the chance that the other cells stay sound.
 4. No. Eight changed cells may come from *one* early change in the row of two. One culture tells you the crowd and not the chance.
 :::
 
@@ -118,7 +118,7 @@ T is a letter of the text. What is left is the pair G·T. CG will be rare, and T
 1. Three of ten letters are T, and nearly all of them are right. Nothing in the wrong T says that it was a C.
 2. The pair G·T. Its shape is a little different from a right pair. The enzyme must guess *which* of the two letters is wrong.
 3. When the T was right and the G was set wrongly at a copying. Then the repair makes the mistake final. Before a G the guess "T is wrong" is a good one, for there the marked C stood.
-4. CG becomes TG. On the other strand the same place also reads CG, and when its C changes, the first strand gets CA after a copying. So CG becomes rare, and TG and CA become more frequent. Texts of our own cells look like this, and Chapter 10 comes back to it.
+4. CG becomes TG. On the other strand the same place also reads CG, and when its C changes, the first strand gets CA after a copying. So CG becomes rare, and TG and CA become more frequent. Texts of our own cells look like this. In the gene of insulin you can count it (@sec:pkg-methyl).
 :::
 
 ::: answer exr:dmg-read-the-slope

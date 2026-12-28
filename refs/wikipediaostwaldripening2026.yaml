@@ -1,0 +1,12 @@
+key: wikipediaostwaldripening2026
+type: web
+title: "Ostwald ripening"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ostwald_ripening
+accessed: 2026-12-28
+open: true
+note: "Small particles dissolve and the substance settles on larger ones; described by Wilhelm Ostwald in 1896."
+uses:
+  E3/10: "Who described how large particles grow at the cost of small ones, and when."
+  P8/02: "Who described the growth of large grains at the cost of small ones, and when."

@@ -1,0 +1,13 @@
+key: hansard1970
+type: web
+authors: [House of Lords]
+last_names: [House of Lords]
+title: "Pollution and Purification of Rivers, 4 February 1970"
+publisher: "Hansard, volume 307"
+year: 1970
+url: "https://api.parliament.uk/historic-hansard/lords/1970/feb/04/pollution-and-purification-of-rivers"
+accessed: 2026-12-28
+open: true
+note: "Columns 630 to 649."
+uses:
+  T3/08: "Looking back: foam in the early fifties, soft and hard detergents, and a promise of the makers for the time after 1964."

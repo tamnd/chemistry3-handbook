@@ -1,0 +1,18 @@
+key: sin2026
+type: article
+title: "Applying Extreme Value Theory to a Century of Ammonium Nitrate Disasters: Persistent Safety Risks in Chemical Supply Chains"
+authors: [Gürkan Sin]
+journal: "Risk Analysis"
+year: 2026
+volume: "46"
+number: "3"
+pages: "e70194"
+doi: 10.1111/risa.70194
+url: https://europepmc.org/article/PMC/PMC12936453
+accessed: 2026-12-28
+open: true
+note: "Read in the open copy of Europe PMC. 39 major accidents from 1916 to 2022, 25 of them with deaths, a rate of about 0.23 a year with a range from 0.15 to 0.39, and no sign of a change over the century."
+uses:
+  T4/14: "The rate of the deadly accidents, its range, and the sentence that calm periods can be chance."
+  T4/05: "39 large accidents from 1916 to 2022."
+  T4/99: "A second list of accidents, in the list of the data."

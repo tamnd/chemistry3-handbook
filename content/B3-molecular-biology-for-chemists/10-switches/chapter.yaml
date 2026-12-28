@@ -1,0 +1,7 @@
+title: "Switches"
+budget: 38
+concepts: [gene-regulation, repressor, operon]
+figures: [b3-10-opening-nobody-at-home, b3-10-three-views-switch, b3-10-two-sugars-one-curve, b3-10-three-genes-in-a-row, b3-10-what-if-a-part-is-broken, b3-10-check-which-part, b3-10-one-in-a-cell, b3-10-free-against-copies, b3-10-share-of-the-time, b3-10-check-copies, b3-10-many-wrong-places, b3-10-three-states, b3-10-fold-change-line, b3-10-move-the-energy, b3-10-check-weights, b3-10-turn-repressor-on-dna, b3-10-two-shapes, b3-10-sugar-that-is-not-the-sugar, b3-10-one-lock-two-locks, b3-10-check-too-much-sugar, b3-10-helper-and-brake, b3-10-loop-of-dna, b3-10-two-that-hold-each-other, b3-10-check-four-cases, b3-10-bag-of-slips, b3-10-data-fold-change, b3-10-error-light-switch, b3-10-problem-a-curve-with-no-end, b3-10-summary-switch]
+sources: [bell2000, bintu2005, bionumbersrates2026, bionumberstf2026, choi2008, elf2007, garcia2010, garcia2011, gardner2000, hammar2014, hammondweinberger2024, jacob1961, nobel1965, oehler1990, pdb1efa, razomejia2018, stefanski2016, uniprotlaca2026, uniprotlaci2026, uniprotlacy2026, uniprotlacz2026, wheatley2013, wikipediaallolactose2026, wikipediadiauxie2026, wikipedialacoperon2026, wikipedialacrepressor2026]
+sims: []
+data: [repressor-on-dna, repressors-and-genes]

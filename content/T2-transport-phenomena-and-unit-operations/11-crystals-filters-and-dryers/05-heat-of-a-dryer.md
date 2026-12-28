@@ -35,7 +35,7 @@ A dryer heats air and lets it stream over the wet solid. The air brings the heat
 *Basis.* 1 kg of dry air, with all energies counted as in T1. For the water that this air carries we write $Y$. T1 calls it the humidity ratio $\omega$ (@def:vap-humidity-ratio), but in this chapter that letter belongs to the spinning drum.
 
 *In.* The air comes with $Y = 0.0073$ kg of water. To warm it by 60 K takes
-$$ (1.006 + 0.0073\times 1.86)\,\frac{\mathrm{kJ}}{\mathrm{K}}\times\qty{60}{K} = \qty{61.2}{kJ} . $$
+$$ (\qty{1.006}{} + \qty{0.0073}{}\times \qty{1.86}{})\,\frac{\mathrm{kJ}}{\mathrm{K}}\times\qty{60}{K} = \qty{61.2}{kJ} . $$
 
 *In the dryer* the air cools by 35 K and pays for the vapour with it. The energy balance gives $Y = 0.0215$ at the outlet. So 1 kg of air takes 0.0143 kg of water with it, and 1 kg of water needs 70 kg of air.
 

@@ -38,7 +38,7 @@ The ladder of a perfect spring. All rungs have the same distance, so each arrow 
 
 ::: law law:shk-fundamental (The strong line of a bond) {evidence=lab:shk-four-lines-one-valley lean="none: from the ladder of the spring and the rule of one step"}
 A bond of two atoms has one strong shaking band. It belongs to the step from $v = 0$ to $v = 1$. For a perfect spring with the stiffness $k_\mathrm f$ and the reduced mass $m_\mathrm r$ it stands at
-$$ \tilde\nu = \frac1{2\pi c}\sqrt{\frac{k_\mathrm f}{m_\mathrm r}} = 130.28\;\mathrm{cm^{-1}} \times \sqrt{\frac{k_\mathrm f/(\mathrm{N/m})}{m_\mathrm r/\mathrm u}}. $$ {#eq:shk-fundamental}
+$$ \tilde\nu = \frac1{2\pi c}\sqrt{\frac{k_\mathrm f}{m_\mathrm r}} = \qty{130.28}{}\;\mathrm{cm^{-1}} \times \sqrt{\frac{k_\mathrm f/(\mathrm{N/m})}{m_\mathrm r/\mathrm u}}. $$ {#eq:shk-fundamental}
 :::
 
 This step from 0 to 1 is called the *fundamental*. (Seen from close by, the band is a crowd of fine lines, because the molecule also turns. Chapter 5 takes the crowd apart. Here we use its middle.)
@@ -50,7 +50,7 @@ $$ k_\mathrm f = m_\mathrm r\,(2\pi c\tilde\nu)^2. $$ {#eq:shk-stiffness}
 
 ::: example ex:shk-stiffness-of-hcl (The spring in $\ce{HCl}$)
 With the line at 2885.98 cm⁻¹ and $m_\mathrm r$ = 0.9796 u,
-$$ k_\mathrm f = 0.9796 \cdot \left(\frac{2885.98}{130.28}\right)^2 = \qty{481}{N/m}. $$
+$$ k_\mathrm f = \qty{0.9796}{} \cdot \left(\frac{\qty{2885.98}{}}{\qty{130.28}{}}\right)^2 = \qty{481}{N/m}. $$
 *Look back.* Hang a bag of 5 kg on such a spring, and it gets 10 cm longer. The bond is a spring as you can buy it in a shop. What makes it fast is the small mass.
 :::
 

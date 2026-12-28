@@ -670,7 +670,7 @@
     vi: đánh giá vòng đời
   forms:
     en: [life cycle assessments]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/02-where-does-the-line-go
   prerequisites: []
 - id: green-chemistry
   term:
@@ -692,13 +692,13 @@
     vi: thương số nguy hại
   forms:
     en: [hazard quotients]
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/02-a-number-for-too-much
   prerequisites: [hazard, exposure]
 - id: inherent-safety
   term:
     en: inherent safety
     vi: an toàn từ bản chất
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/04-take-it-out-of-the-room
   prerequisites: [hazard, risk]
 - id: functional-substitution
   term:
@@ -706,7 +706,7 @@
     vi: thay thế theo chức năng
   forms:
     en: [functional substitutions]
-  home: T3/02-hazard-and-exposure
+  home: T3/02-hazard-and-exposure/05-what-is-it-for
   prerequisites: [hazard]
 - id: reaction-mass-efficiency
   term:
@@ -736,13 +736,13 @@
     vi: tham số Hansen
   forms:
     en: [Hansen parameter]
-  home: T3/04-solvents
+  home: T3/04-solvents/02-a-map-of-liquids
   prerequisites: []
 - id: solvent-recovery
   term:
     en: solvent recovery
     vi: thu hồi dung môi
-  home: T3/04-solvents
+  home: T3/04-solvents/03-again-and-again
   prerequisites: [recycle, e-factor]
 - id: solvent-guide
   term:
@@ -750,7 +750,7 @@
     vi: hướng dẫn chọn dung môi
   forms:
     en: [solvent selection guides, solvent guide, solvent guides]
-  home: T3/04-solvents
+  home: T3/04-solvents/04-the-traffic-light
   prerequisites: [hazard]
 - id: stoichiometric-reagent
   term:
@@ -758,7 +758,7 @@
     vi: tác nhân dùng theo tỉ lệ mol
   forms:
     en: [stoichiometric reagents]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/01-used-up-by-design
   prerequisites: [chemical-equation]
 - id: catalyst-loading
   term:
@@ -766,13 +766,13 @@
     vi: lượng xúc tác
   forms:
     en: [catalyst loadings]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/03-a-crumb-with-a-heap-behind-it
   prerequisites: [catalyst, turnover-number]
 - id: process-energy
   term:
     en: energy for one kilogram of product
     vi: năng lượng cho một kilôgam sản phẩm
-  home: T3/06-energy
+  home: T3/06-energy/01-where-the-energy-goes
   prerequisites: [e-factor]
 - id: biomass-feedstock
   term:
@@ -780,13 +780,13 @@
     vi: nguyên liệu sinh khối
   forms:
     en: [biomass feedstocks]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/01-old-carbon-young-carbon
   prerequisites: []
 - id: biogenic-carbon
   term:
     en: biogenic carbon
     vi: carbon có nguồn gốc sinh học
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/02-borrowed-from-the-air
   prerequisites: [biomass-feedstock, isotope]
 - id: platform-molecule
   term:
@@ -794,7 +794,7 @@
     vi: phân tử nền
   forms:
     en: [platform molecules]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/03-too-much-oxygen
   prerequisites: [biomass-feedstock]
 - id: land-use-change
   term:
@@ -802,13 +802,13 @@
     vi: thay đổi sử dụng đất
   forms:
     en: [land use changes]
-  home: T3/07-carbon-that-grows
+  home: T3/07-carbon-that-grows/04-a-field-for-a-tonne
   prerequisites: [biomass-feedstock]
 - id: design-for-degradation
   term:
     en: design for degradation
     vi: thiết kế để phân huỷ
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/01-foam-on-a-river
   prerequisites: [persistence, half-life]
 - id: ready-biodegradability
   term:
@@ -816,7 +816,7 @@
     vi: khả năng phân huỷ sinh học nhanh
   forms:
     en: [readily biodegradable]
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/02-twenty-eight-days
   prerequisites: [design-for-degradation]
 - id: structural-alert
   term:
@@ -824,7 +824,7 @@
     vi: dấu hiệu cảnh báo trong cấu trúc
   forms:
     en: [structural alerts]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/02-warnings-in-a-formula
   prerequisites: [functional-group, hazard]
 - id: predictive-value
   term:
@@ -832,7 +832,7 @@
     vi: giá trị dự báo của phép thử
   forms:
     en: [predictive value, predictive values]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/04-what-a-test-is-worth
   prerequisites: []
 - id: functional-unit
   term:
@@ -840,7 +840,7 @@
     vi: đơn vị chức năng
   forms:
     en: [functional units]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/01-for-what-service
   prerequisites: [life-cycle-assessment]
 - id: system-boundary
   term:
@@ -848,7 +848,7 @@
     vi: ranh giới hệ thống
   forms:
     en: [system boundaries]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/02-where-does-the-line-go
   prerequisites: [life-cycle-assessment, control-volume]
 - id: life-cycle-inventory
   term:
@@ -856,7 +856,7 @@
     vi: kiểm kê vòng đời
   forms:
     en: [life cycle inventories]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/03-a-table-of-flows
   prerequisites: [functional-unit, system-boundary]
 - id: characterisation-factor
   term:
@@ -864,7 +864,7 @@
     vi: hệ số đặc trưng
   forms:
     en: [characterisation factors]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/04-many-gases-one-number
   prerequisites: [life-cycle-inventory]
 - id: carbon-footprint
   term:
@@ -872,7 +872,7 @@
     vi: dấu chân carbon
   forms:
     en: [carbon footprints]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/04-many-gases-one-number
   prerequisites: [characterisation-factor]
 - id: sensitivity-analysis
   term:
@@ -880,7 +880,7 @@
     vi: phân tích độ nhạy
   forms:
     en: [sensitivity analyses]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/05-which-number-matters
   prerequisites: [life-cycle-inventory]
 - id: break-even-use
   term:
@@ -888,7 +888,7 @@
     vi: số lần dùng hoà vốn
   forms:
     en: [break-even numbers of uses]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/02-how-often
   prerequisites: [functional-unit]
 - id: allocation
   term:
@@ -896,7 +896,7 @@
     vi: phân bổ
   forms:
     en: [allocations]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/03-one-plant-three-products
   prerequisites: [life-cycle-inventory]
 - id: regrettable-substitution
   term:
@@ -904,19 +904,19 @@
     vi: sự thay thế đáng tiếc
   forms:
     en: [regrettable substitutions]
-  home: T3/12-greenwash-and-rules
+  home: T3/12-greenwash-and-rules/03-out-of-one-fire
   prerequisites: [functional-substitution]
 - id: greenwashing
   term:
     en: greenwashing
     vi: tẩy xanh
-  home: T3/12-greenwash-and-rules
+  home: T3/12-greenwash-and-rules/04-words-on-a-package
   prerequisites: [carbon-footprint]
 - id: coal-tar
   term:
     en: coal tar
     vi: nhựa than đá
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/01-the-waste-of-the-gasworks
   prerequisites: [distillation]
 - id: patent
   term:
@@ -924,7 +924,7 @@
     vi: bằng sáng chế
   forms:
     en: [patents]
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/05-what-a-patent-buys
   prerequisites: [research-laboratory]
 - id: feedstock
   term:
@@ -932,7 +932,7 @@
     vi: nguyên liệu đầu vào
   forms:
     en: [feedstocks]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/01-ten-things-from-the-earth
   prerequisites: [mass-balance]
 - id: platform-chemical
   term:
@@ -940,7 +940,7 @@
     vi: hoá chất nền
   forms:
     en: [platform chemicals]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/03-seven-substances-carry-the-rest
   prerequisites: [feedstock]
 - id: product-tree
   term:
@@ -948,7 +948,7 @@
     vi: cây sản phẩm
   forms:
     en: [product trees]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/04-the-tree
   prerequisites: [feedstock, platform-chemical]
 - id: co-product
   term:
@@ -956,7 +956,7 @@
     vi: sản phẩm đồng hành
   forms:
     en: [co-products]
-  home: T4/02-feedstocks-and-the-product-tree
+  home: T4/02-feedstocks-and-the-product-tree/05-nobody-makes-one-thing
   prerequisites: [mass-balance, atom-economy]
 - id: synthesis-gas
   term:
@@ -964,7 +964,7 @@
     vi: khí tổng hợp
   forms:
     en: [syngas]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/01-two-gases-in-one-pipe
   prerequisites: [feedstock]
 - id: steam-reforming
   term:
@@ -972,25 +972,25 @@
     vi: reforming hơi nước
   forms:
     en: [steam reformer]
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/02-steam-against-methane
   prerequisites: [synthesis-gas, chemical-equilibrium]
 - id: water-gas-shift
   term:
     en: water-gas shift
     vi: phản ứng chuyển hoá CO bằng hơi nước
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/03-the-shift
   prerequisites: [synthesis-gas, equilibrium-constant]
 - id: autothermal-operation
   term:
     en: operation that feeds its own heat
     vi: vận hành tự cấp nhiệt
-  home: T4/03-hydrogen-and-synthesis-gas
+  home: T4/03-hydrogen-and-synthesis-gas/04-a-fire-inside
   prerequisites: [steam-reforming, energy-balance]
 - id: haber-bosch-process
   term:
     en: Haber-Bosch process
     vi: quá trình Haber-Bosch
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/01-bread-from-air
   prerequisites: [chemical-equilibrium, synthesis-gas]
 - id: operating-window
   term:
@@ -998,7 +998,7 @@
     vi: cửa sổ vận hành
   forms:
     en: [operating windows]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/03-the-window
   prerequisites: [haber-bosch-process, activation-energy]
 - id: catalyst-promoter
   term:
@@ -1006,7 +1006,7 @@
     vi: chất trợ xúc tác
   forms:
     en: [promoters of a catalyst]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/04-iron-with-helpers
   prerequisites: [catalyst]
 - id: synthesis-loop
   term:
@@ -1014,7 +1014,7 @@
     vi: vòng tổng hợp
   forms:
     en: [synthesis loops]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/05-around-and-around
   prerequisites: [recycle, purge, single-pass-conversion]
 - id: optimum-temperature-line
   term:
@@ -1022,13 +1022,13 @@
     vi: đường nhiệt độ tối ưu
   forms:
     en: [best temperature line]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/06-beds-with-cooling-between
   prerequisites: [operating-window, conversion]
 - id: ostwald-process
   term:
     en: Ostwald process
     vi: quá trình Ostwald
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/01-a-millisecond-on-platinum
   prerequisites: [haber-bosch-process, catalyst]
 - id: fertilizer-grade
   term:
@@ -1036,43 +1036,43 @@
     vi: chỉ số N-P-K của phân bón
   forms:
     en: [grades of a fertilizer]
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/03-three-numbers-on-a-bag
   prerequisites: [ostwald-process]
 - id: reactive-nitrogen
   term:
     en: reactive nitrogen
     vi: nitơ hoạt động
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/04-from-air-to-plate
   prerequisites: [haber-bosch-process]
 - id: nitrogen-use-efficiency
   term:
     en: nitrogen use efficiency
     vi: hiệu suất sử dụng đạm
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/05-what-gets-away
   prerequisites: [reactive-nitrogen]
 - id: contact-process
   term:
     en: contact process
     vi: quá trình tiếp xúc
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/02-three-steps-three-heats
   prerequisites: [chemical-equilibrium, catalyst]
 - id: interstage-absorption
   term:
     en: absorption between two beds
     vi: hấp thụ trung gian
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/05-taking-the-product-away
   prerequisites: [contact-process, gas-absorption]
 - id: heat-integration
   term:
     en: heat integration
     vi: tích hợp nhiệt
-  home: T4/06-sulfuric-acid
+  home: T4/06-sulfuric-acid/06-a-power-station-that-makes-acid
   prerequisites: [energy-balance, counter-current-flow]
 - id: chlor-alkali-process
   term:
     en: chlor-alkali process
     vi: quá trình điện phân xút-clo
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/01-three-products-in-a-fixed-ratio
   prerequisites: [electrolysis, co-product]
 - id: ion-exchange-membrane
   term:
@@ -1080,49 +1080,49 @@
     vi: màng trao đổi ion
   forms:
     en: [ion-exchange membranes]
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/02-a-wall-for-one-ion
   prerequisites: [electrolysis]
 - id: leblanc-process
   term:
     en: Leblanc process
     vi: quá trình Leblanc
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/04-the-soda-that-stank
   prerequisites: [co-product]
 - id: solvay-process
   term:
     en: Solvay process
     vi: quá trình Solvay
-  home: T4/07-salt-chlorine-and-soda
+  home: T4/07-salt-chlorine-and-soda/05-a-ring-for-ammonia
   prerequisites: [recycle, solubility-product]
 - id: superphosphate
   term:
     en: superphosphate
     vi: superphosphate
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/01-a-rock-that-will-not-dissolve
   prerequisites: [contact-process]
 - id: phosphogypsum
   term:
     en: phosphogypsum
     vi: thạch cao phospho
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/02-the-white-heap
   prerequisites: [superphosphate, co-product]
 - id: chloride-process
   term:
     en: chloride process for titanium dioxide
     vi: quá trình chloride
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/05-white
   prerequisites: [recycle]
 - id: steam-cracking
   term:
     en: steam cracking
     vi: cracking hơi nước
-  home: T4/09-cracking
+  home: T4/09-cracking/01-a-chain-in-a-tube
   prerequisites: [radical, chain-reaction, feedstock]
 - id: quench
   term:
     en: quench
     vi: làm lạnh đột ngột
-  home: T4/09-cracking
+  home: T4/09-cracking/03-a-quarter-of-a-second
   prerequisites: [steam-cracking]
 - id: cracking-severity
   term:
@@ -1130,19 +1130,19 @@
     vi: độ khắc nghiệt của cracking
   forms:
     en: [cracking severity]
-  home: T4/09-cracking
+  home: T4/09-cracking/04-what-naphtha-gives
   prerequisites: [steam-cracking, selectivity]
 - id: wacker-process
   term:
     en: Wacker process
     vi: quá trình Wacker
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/03-palladium-and-air
   prerequisites: [steam-cracking, catalyst]
 - id: hydroformylation
   term:
     en: hydroformylation
     vi: hydroformyl hoá
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/04-one-carbon-more
   prerequisites: [synthesis-gas, eighteen-electron-rule]
 - id: btx
   term:
@@ -1150,31 +1150,31 @@
     vi: nhóm BTX (benzene, toluene, xylene)
   forms:
     en: [BTX]
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/01-three-rings
   prerequisites: [steam-cracking, coal-tar]
 - id: cumene-process
   term:
     en: cumene process
     vi: quá trình cumene
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/03-two-products-from-one
   prerequisites: [btx, co-product]
 - id: c1-chemistry
   term:
     en: C1 chemistry
     vi: hoá học C1
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/01-one-carbon-at-a-time
   prerequisites: [synthesis-gas]
 - id: methanol-synthesis
   term:
     en: methanol synthesis
     vi: tổng hợp methanol
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/02-methanol
   prerequisites: [synthesis-gas, synthesis-loop]
 - id: carbonylation
   term:
     en: carbonylation
     vi: carbonyl hoá
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/04-two-carbons-meet
   prerequisites: [methanol-synthesis, eighteen-electron-rule]
 - id: industrial-cluster
   term:
@@ -1182,7 +1182,7 @@
     vi: cụm công nghiệp hoá chất
   forms:
     en: [industrial clusters]
-  home: T4/13-industry-as-an-ecosystem
+  home: T4/13-industry-as-an-ecosystem/01-a-town-of-plants
   prerequisites: [co-product, heat-integration]
 - id: process-emission
   term:
@@ -1190,19 +1190,19 @@
     vi: phát thải từ quá trình
   forms:
     en: [process emissions]
-  home: T4/13-industry-as-an-ecosystem
+  home: T4/13-industry-as-an-ecosystem/03-equation-or-fire
   prerequisites: [steam-reforming, mass-balance]
 - id: land-use-planning
   term:
     en: land-use planning around a plant
     vi: quy hoạch sử dụng đất quanh nhà máy
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/03-how-far-is-far-enough
   prerequisites: [hazard, risk]
 - id: right-to-know
   term:
     en: right to know
     vi: quyền được biết
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/04-the-right-to-know
   prerequisites: [risk, exposure]
 - id: fence-line-community
   term:
@@ -1210,5 +1210,229 @@
     vi: cộng đồng sát hàng rào nhà máy
   forms:
     en: [fence-line communities]
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/05-who-lives-at-the-fence
   prerequisites: [right-to-know, exposure]
+
+# T6 Chemical Reaction Engineering (docs/plan/volumes/T6.md, section 4.3). The home is the folder of the chapter until its text comes; the writer then moves it to the section.
+- id: batch-reactor
+  term:
+    en: batch reactor
+    vi: thiết bị phản ứng gián đoạn
+  forms:
+    en: [batch reactors]
+  home: T6/01-tank-or-tube/01-three-vessels
+  prerequisites: [rate-law, conversion]
+- id: stirred-tank-reactor
+  term:
+    en: stirred tank reactor
+    vi: thiết bị phản ứng khuấy trộn liên tục
+  forms:
+    en: [stirred tank reactors]
+  home: T6/01-tank-or-tube/01-three-vessels
+  prerequisites: [mean-time-in-a-tank, rate-law]
+- id: plug-flow-reactor
+  term:
+    en: plug flow reactor
+    vi: thiết bị phản ứng dòng đẩy lý tưởng
+  forms:
+    en: [plug flow reactors]
+  home: T6/01-tank-or-tube/01-three-vessels
+  prerequisites: [batch-reactor]
+- id: space-time
+  term:
+    en: space time
+    vi: thời gian thể tích
+  forms:
+    en: [space times]
+  home: T6/01-tank-or-tube/02-the-balance-of-a
+  prerequisites: [mean-time-in-a-tank]
+- id: damkohler-number
+  term:
+    en: Damköhler number
+    vi: số Damköhler
+  forms:
+    en: [Damköhler numbers]
+  home: T6/01-tank-or-tube/02-the-balance-of-a
+  prerequisites: [space-time, rate-constant]
+- id: differential-reactor
+  term:
+    en: differential reactor
+    vi: thiết bị phản ứng vi phân
+  forms:
+    en: [differential reactors]
+  home: T6/02-rate-from-data/03-the-short-step
+  prerequisites: [plug-flow-reactor, initial-rate]
+- id: tanks-in-series
+  term:
+    en: tanks in series
+    vi: dãy bình khuấy nối tiếp
+  home: T6/03-many-tanks-many-reactions/01-tanks-in-a-row
+  prerequisites: [stirred-tank-reactor, plug-flow-reactor]
+- id: semi-batch-operation
+  term:
+    en: semi-batch operation
+    vi: vận hành bán gián đoạn
+  home: T6/03-many-tanks-many-reactions/05-feeding-slowly
+  prerequisites: [batch-reactor, stirred-tank-reactor]
+- id: adiabatic-line
+  term:
+    en: adiabatic line
+    vi: đường đoạn nhiệt
+  forms:
+    en: [adiabatic lines]
+  home: T6/04-reactors-with-heat/02-the-adiabatic-line
+  prerequisites: [energy-balance, conversion]
+- id: steady-state-multiplicity
+  term:
+    en: steady-state multiplicity
+    vi: đa trạng thái dừng
+  home: T6/05-two-steady-states/01-two-days
+  prerequisites: [steady-state, stirred-tank-reactor, adiabatic-line]
+- id: ignition-and-extinction
+  term:
+    en: ignition and extinction
+    vi: bắt cháy và tắt
+  home: T6/05-two-steady-states/04-lighting-and-going-out
+  prerequisites: [steady-state-multiplicity]
+- id: thermal-runaway
+  term:
+    en: thermal runaway
+    vi: mất kiểm soát nhiệt
+  home: T6/06-runaway
+  prerequisites: [steady-state-multiplicity, overall-heat-transfer-coefficient]
+- id: semenov-number
+  term:
+    en: Semenov number
+    vi: số Semenov
+  forms:
+    en: [Semenov numbers]
+  home: T6/06-runaway
+  prerequisites: [thermal-runaway, activation-energy]
+- id: residence-time-distribution
+  term:
+    en: residence time distribution
+    vi: phân bố thời gian lưu
+  forms:
+    en: [residence time distributions]
+  home: T6/07-residence-time/02-ask-with-colour
+  prerequisites: [residence-time, space-time]
+- id: tracer-experiment
+  term:
+    en: tracer experiment
+    vi: thí nghiệm chất chỉ thị dòng
+  forms:
+    en: [tracer experiments]
+  home: T6/07-residence-time/02-ask-with-colour
+  prerequisites: [residence-time-distribution]
+- id: dead-zone
+  term:
+    en: dead zone
+    vi: vùng chết
+  forms:
+    en: [dead zones]
+  home: T6/07-residence-time/05-short-cuts-and-dead-corners
+  prerequisites: [residence-time-distribution]
+- id: axial-dispersion
+  term:
+    en: axial dispersion
+    vi: phân tán dọc trục
+  home: T6/08-mixing-models/03-a-tube-that-smears
+  prerequisites: [residence-time-distribution, diffusion-coefficient]
+- id: segregated-flow
+  term:
+    en: segregated flow
+    vi: dòng phân tách
+  home: T6/08-mixing-models/01-small-bags
+  prerequisites: [residence-time-distribution, batch-reactor]
+- id: effective-diffusivity
+  term:
+    en: effective diffusivity
+    vi: hệ số khuếch tán hiệu dụng
+  forms:
+    en: [effective diffusivities]
+  home: T6/09-inside-a-pellet/02-walking-in-a-pore
+  prerequisites: [diffusion-coefficient]
+- id: thiele-modulus
+  term:
+    en: Thiele modulus
+    vi: môđun Thiele
+  forms:
+    en: [Thiele moduli]
+  home: T6/09-inside-a-pellet/03-wander-or-react
+  prerequisites: [effective-diffusivity, rate-constant]
+- id: effectiveness-factor
+  term:
+    en: effectiveness factor
+    vi: hệ số hiệu dụng
+  forms:
+    en: [effectiveness factors]
+  home: T6/09-inside-a-pellet/03-wander-or-react
+  prerequisites: [thiele-modulus]
+- id: transport-limitation
+  term:
+    en: transport limitation
+    vi: giới hạn do truyền khối
+  forms:
+    en: [transport limitations]
+  home: T6/10-outside-a-pellet/03-film-pore-and-reaction
+  prerequisites: [effectiveness-factor, mass-transfer-coefficient]
+- id: hot-spot
+  term:
+    en: hot spot
+    vi: điểm nóng
+  forms:
+    en: [hot spots]
+  home: T6/11-packed-fluid-and-trickle-beds/04-the-hill-in-the-tube
+  prerequisites: [packed-bed, adiabatic-line]
+- id: trickle-bed
+  term:
+    en: trickle bed
+    vi: tầng chảy nhỏ giọt
+  forms:
+    en: [trickle beds]
+  home: T6/11-packed-fluid-and-trickle-beds/05-liquid-that-trickles
+  prerequisites: [packed-bed]
+- id: hatta-number
+  term:
+    en: Hatta number
+    vi: số Hatta
+  forms:
+    en: [Hatta numbers]
+  home: T6/12-gas-and-liquid/03-reacting-on-the-way
+  prerequisites: [gas-absorption, mass-transfer-coefficient]
+- id: enhancement-factor
+  term:
+    en: enhancement factor
+    vi: hệ số tăng cường
+  forms:
+    en: [enhancement factors]
+  home: T6/12-gas-and-liquid/03-reacting-on-the-way
+  prerequisites: [hatta-number]
+- id: catalyst-deactivation
+  term:
+    en: catalyst deactivation
+    vi: sự mất hoạt tính xúc tác
+  home: T6/13-reactors-that-forget
+  prerequisites: [catalyst]
+- id: catalyst-poison
+  term:
+    en: catalyst poison
+    vi: chất đầu độc xúc tác
+  forms:
+    en: [catalyst poisons]
+  home: T6/13-reactors-that-forget
+  prerequisites: [catalyst-deactivation]
+- id: chemostat
+  term:
+    en: chemostat
+    vi: bình nuôi cấy ổn định
+  forms:
+    en: [chemostats]
+  home: T6/13-reactors-that-forget
+  prerequisites: [stirred-tank-reactor]
+- id: washout
+  term:
+    en: washout
+    vi: hiện tượng rửa trôi
+  home: T6/13-reactors-that-forget
+  prerequisites: [chemostat]

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="110.44pt" viewBox="0 0 310.41 110.44">
 <!-- figure o2-07-problem-smell-of-cinnamon from figs/O2/o2-07-problem-smell-of-cinnamon.py, function draw; fig:ald-problem-cinnamon -->
-<metadata id="m3-figure">{"name": "o2-07-problem-smell-of-cinnamon", "source": "figs/O2/o2-07-problem-smell-of-cinnamon.py", "function": "draw", "labels": ["fig:ald-problem-cinnamon"], "sha256": "93d41cebe190e69f4005d1a2ef51f6ea90003cec83300e94fce4a95dfeac2d86", "kind": "structure", "sidecar": "17eb14588b40127bf60b1dd6460434ccf8d27b599342d83b098e79bba8cdafd4", "alt": "Cinnamaldehyde: a benzene ring at the left, then a C=C, then a CHO group at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "o2-07-problem-smell-of-cinnamon", "source": "figs/O2/o2-07-problem-smell-of-cinnamon.py", "function": "draw", "labels": ["fig:ald-problem-cinnamon"], "sha256": "e2e5097619ec146a937a9c9472bb345fea89540cfab996ad5b50e977af45897e", "kind": "structure", "sidecar": "17eb14588b40127bf60b1dd6460434ccf8d27b599342d83b098e79bba8cdafd4", "alt": "Cinnamaldehyde: a benzene ring at the left, then a C=C, then a CHO group at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

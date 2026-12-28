@@ -1,0 +1,15 @@
+key: muttucumaru2017
+type: article
+authors: [Nira Muttucumaru, Stephen J. Powers, J. Stephen Elmore, Andrew Dodson, Adrian Briddon, Donald S. Mottram, Nigel G. Halford]
+title: "Acrylamide-forming potential of potatoes grown at different locations, and the ratio of free asparagine to reducing sugars at which free asparagine becomes a limiting factor for acrylamide formation"
+journal: "Food Chemistry"
+volume: 220
+pages: "76-86"
+year: 2017
+doi: 10.1016/j.foodchem.2016.09.199
+url: https://doi.org/10.1016/j.foodchem.2016.09.199
+open: true
+note: "Twenty varieties of potato from two fields in England, stored for two and six months at 8 °C. The flour of the tubers was heated to 160 °C for 20 minutes. CC BY 4.0. Read as the open full text of Europe PMC on 2026-12-28."
+uses:
+  E3/05: "The table of the data lab, and the bend at 2.257 for asparagine over reducing sugars."
+  E3/00: "The table of acrylamide from potato flour."

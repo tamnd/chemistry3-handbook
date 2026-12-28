@@ -103,7 +103,7 @@ What leaves is always the same share of what is still there. This is the same eq
 $$ \frac{\qty{9.0}{kg}}{\qty{1.5}{kg/h}} = \qty{6.0}{h} . $$
 
 *Second part,* from 0.15 to 0.05: 2.0 kg have to go. At full speed this would take 1.3 h. With the falling speed it is
-$$ \frac{\qty{20}{kg}\times 0.13}{\qty{1.5}{kg/h}}\,\ln\frac{0.13}{0.03} = \qty{2.5}{h} . $$
+$$ \frac{\qty{20}{kg}\times \qty{0.13}{}}{\qty{1.5}{kg/h}}\,\ln\frac{\qty{0.13}{}}{\qty{0.03}{}} = \qty{2.5}{h} . $$
 
 *Which resistance?* At $X = 0.05$ the speed is 0.35 kg/h, a quarter of the first one. Three quarters of the resistance now sit in the solid.
 

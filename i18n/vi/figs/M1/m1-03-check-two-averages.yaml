@@ -1,0 +1,6 @@
+"A table with four rows for chains of 10, 10, 10 and 50 kilograms per mole, each drawn with one bead for each 10. The column of the masses is filled, and the column of the squares and both sums are empty.": "Một bảng có bốn hàng cho các mạch 10, 10, 10 và 50 kilôgam trên mol, mỗi mạch vẽ một hạt cườm cho mỗi 10. Cột khối lượng đã điền, còn cột bình phương và cả hai tổng thì trống."
+"\\textbf{chain}": "\\textbf{mạch}"
+"\\textbf{drawn}": "\\textbf{hình vẽ}"
+"\\textbf{its molar mass, kg/mol}": "\\textbf{khối lượng mol, kg/mol}"
+"\\textbf{its square}": "\\textbf{bình phương}"
+"sum": "tổng"

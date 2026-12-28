@@ -10,22 +10,22 @@ title: The kit and the rules
 
 | Chapter | The question | What you need |
 | --- | --- | --- |
-| 1 | Does the order of the evidence change the answer? | small cards, scissors, a pencil |
-| 2 | What does a twist do to a ladder? | strong paper, scissors, a ruler, tape |
-| 3 | What is left of a turn when a ring is cut along its middle? | four paper strips, tape, scissors, a pencil |
-| 4 | How many wrong cards pass two gates? | a hundred small cards, one die |
-| 5 | Did the change come before the test or in it? | paper, a pencil, two dice |
-| 6 | Can you find the two true places in 600 letters? | a card with two windows, scissors, a pencil |
-| 7 | What does a cut do that is one millimetre wrong? | a paper strip, a ruler, scissors, tape |
-| 8 | How few questions open a table? | paper, a pencil |
-| 9 | What does a second chance to fall off cost? | sixty cards, two dice, counters |
-| 10 | For how long is a place taken? | thirty-nine slips of paper, a bag of cloth or an envelope |
-| 11 | Do the ends say in which order the pieces go? | twelve pieces of paper, scissors |
-| 12 | When do the short copies come? | paper strips, coloured pencils, a coin |
-| 13 | Can you put a torn text together again? | a printed text, scissors, dice |
-| 14 | When are two texts "the same"? | paper strips, scissors, a pencil |
+| 1 | Does the order of the evidence change the answer? | two sheets of paper, scissors, a pencil, a second person |
+| 2 | What does a twist do to a ladder? | a sheet of strong paper, scissors, a ruler, a pencil, a second person |
+| 3 | What is left of a turn when a ring is cut along its middle? | one sheet of paper, tape, scissors, a ruler, a pencil, two coloured pencils |
+| 4 | How many wrong cards pass two gates? | four sheets of paper, scissors, a pencil, one die |
+| 5 | Did the change come before the test or in it? | four sheets of paper, a pencil, two dice |
+| 6 | Can you find the two true places in 600 letters? | the printed page, two sheets of paper, a pencil |
+| 7 | What does a cut do that is one millimetre wrong? | six sheets of paper, scissors, a ruler, a pencil, tape |
+| 8 | How few questions open a table? | two sheets of paper, two pencils, a second person |
+| 9 | What does a second chance to fall off cost? | four sheets of paper, scissors, a pencil, one die |
+| 10 | For how long is a place taken? | two sheets of paper, scissors, a pencil, a bag of cloth or a large envelope, a second person |
+| 11 | Do the ends say in which order the pieces go? | one sheet of paper, scissors, a ruler, a pencil |
+| 12 | When do the short copies come? | three sheets of paper, scissors, a ruler, a pencil, two coloured pencils, a coin |
+| 13 | Can you put a torn text together again? | three sheets of squared paper, scissors, a pencil, one die, a second person |
+| 14 | When are two texts "the same"? | two sheets of paper, scissors, a ruler, a pencil, a coloured pencil, a second person |
 
-Each lab has its own list with the exact numbers, and that list counts. The cards are of thick card. A lab with data needs a computer or only a printed table, and it says which.
+Each lab has its own list with the exact numbers, and that list counts. You cut all cards and strips from paper, and two dice and one coin are enough for the whole volume. A lab with data needs a computer or only a printed table, and it says which.
 
 ## Rules for the paper labs {#sec:b3-rules}
 

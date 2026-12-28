@@ -20,16 +20,17 @@ The limit of life on the dry side has moved downward. In 1968 a mould germinated
 - **The constant of Norrish** is 6.777 for sucrose in the source, and we print 6.78. The jam with 65 percent lies above the range of the fit, which ends near 60 percent.
 - **The limits of growth** are published values, measured with table salt in the food or broth. With another substance the limit can be another one. They are no rule for a kitchen.
 - **Honey, 0.53 to 0.60,** was measured at 20 °C, and the numbers around it are for 25 °C. The difference is small beside that between two honeys.
-- **Table salt, 0.753 or 0.758.** The first is from [@kashiwakura2024] and the second from [@fdawater1984], both at 25 °C.
+- **The constants of the two powders and of malt sugar** stand in Table 1 of [@kashiwakura2024]. We read them in the open full text at Europe PMC. The rows for maltodextrin, mango and malt sugar come from earlier papers of the same group, which we did not open.
+- **Table salt, 0.753 or 0.758.** The first is from the methods of [@kashiwakura2024], where the authors use it and do not measure it, and the second from [@fdawater1984], both at 25 °C.
 - **The biscuit is a model.** Its three constants are chosen. The line at 0.65 is a value for breakfast flakes, and nobody measured a biscuit for this page.
-- **The ice cream.** With @eq:jam-liquid 9.1 g are liquid at −12 °C. With the pressure over ice and the equation of Norrish it is about 12 g. We print the first, because you can compute it with a pencil, and we say how wrong it is. Real ice cream has milk sugar and salts besides, and so more liquid.
+- **The ice cream.** With @eq:jam-liquid 9.1 g are liquid at −12 °C. With the pressure over ice and the equation of Norrish it is about 13 g. We print the first, because you can compute it with a pencil, and we say how wrong it is. Real ice cream has milk sugar and salts besides, and so more liquid.
 - **The glass of malt sugar.** The curve is computed with the constants of [@kashiwakura2024] for malt sugar. A boiled sweet from the shop is a mixture, and its curve is another one.
 - **The curve of browning** in @fig:jam-map has no source. We looked for an open measurement with several activities and found none. So only the idea counts: little browning when a food is dry, little when it is wet, and most in between.
 - **The home lab** was not done by a person. We say so on its page, and we give no value for the result.
 
 ## One open question
 
-What does sugar do to water? One group of people says that each molecule of sugar holds a few molecules of water, and the rest is as before. Another one looks at how sugar molecules crowd and how clusters of water break. Both can fit the measured curve. Zuorro counts several such pictures at the beginning of his paper, and he does not decide between them [@zuorro2021]. A curve that fits is no answer to the question, as you saw with the mango. What would help is an experiment that sees the single molecules, how long each stays and where. S2 and P7 tell how far people have come with this.
+What does sugar do to water? One group of people says that each molecule of sugar holds a few molecules of water, and the rest is as before. Another one looks at how sugar molecules crowd and how clusters of water break. Both can fit the measured curve. Zuorro counts several such pictures at the beginning of his paper, and he does not decide between them [@zuorro2021]. A curve that fits is no answer to the question, as you saw with the mango. What would help is an experiment that sees the single molecules, how long each stays and where. B1 has a first look at how water arranges itself around another molecule (@def:wat-hydrophobic-effect).
 
 ## Where it goes
 

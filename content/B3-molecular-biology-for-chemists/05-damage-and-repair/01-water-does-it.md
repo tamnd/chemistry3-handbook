@@ -19,8 +19,10 @@ Two things follow from this picture. *Acid makes it faster*, since the first ste
 And the empty sugar is not at rest. Its ring can open to a chain with a CHO group at C1′. Beside such a group a proton leaves easily, and then the phosphate at C3′ can leave too. So a lost letter often ends as a cut in the strand, later.
 
 ::: definition def:dmg-dna-damage (DNA damage) {lean="none: a definition of a word, with nothing to prove"}
-**DNA damage** is a chemical change after which a place in DNA is no longer one of the four letters A, C, G and T on an unbroken strand.
+**DNA damage** is a chemical change after which a place in DNA is no longer one of the four letters A, C, G and T on an unbroken strand. A mark that the cell puts on a letter itself is not damage.
 :::
+
+There is one case between the two. Two sound letters can stand opposite each other and not fit, as T and G. Neither of them is damaged, but the pair is wrong, and the cell repairs it too.
 
 ::: figure fig:dmg-five-kinds {fig=b3-05-five-kinds-of-damage width=1}
 Five kinds of damage, each beside the bond or the atom that changed. The sugar is drawn as a small pentagon.
@@ -104,7 +106,7 @@ On the left DNA as it is. A U is a stranger, and it can be found. On the right a
 
 Look at the right side of @fig:dmg-why-t. If DNA wrote U for T, an enzyme that looks for U would find it at about three places in ten. It could not tell a right U from a broken C. With the methyl group of T each right letter bears a stamp, and *each U in DNA is a mistake*. One enzyme can take them all out without reading a word of the text.
 
-There is one weak place in this plan. Cells put a methyl group on some of their C, mostly where a G follows. It is a mark for reading, and Chapter 10 is about it. What does water make of such a letter?
+There is one weak place in this plan. Cells put a methyl group on some of their C, mostly where a G follows. It is a mark for reading, and you met it in @sec:pkg-methyl. What does water make of such a letter?
 
 ::: check chk:dmg-methyl-c
 ::: figure fig:dmg-check-methyl-c {fig=b3-05-check-methyl-c width=1}

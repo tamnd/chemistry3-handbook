@@ -1,0 +1,36 @@
+# M2, Chapter 14. Two changes of a solid side by side, as flat models. The still picture is figs/M2/m2-14-turn-or-break.py, which counts the bonds in the same way.
+# The checks: 82 bonds in a piece of 8 times 6 atoms; after four steps none of them is left and 59 new ones are made. No link of the upper net is ever cut.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: links
+    label: {en: "Turn: links cut", vi: "Xoay: số khớp bị cắt"}
+    digits: 0
+  - key: cut
+    label: {en: "Break: bonds cut", vi: "Phá: số liên kết bị cắt"}
+    digits: 0
+  - key: made
+    label: {en: "Break: bonds made", vi: "Phá: số liên kết mới"}
+    digits: 0
+say:
+  cold:
+    en: "Two solids in their cold form. Above, squares that lean and hang together at their corners. Below, atoms with four neighbours each."
+    vi: "Hai chất rắn ở dạng lạnh. Ở trên, các hình vuông nằm nghiêng và nối với nhau ở góc. Ở dưới, mỗi nguyên tử có bốn nguyên tử bên cạnh."
+  way:
+    en: "All squares above move at the same time. Below, atoms leave the old net at its border and are built into the new one, two columns in each step."
+    vi: "Ở trên, mọi hình vuông chuyển động cùng lúc. Ở dưới, các nguyên tử rời lưới cũ ở mép và được gắn vào lưới mới, mỗi bước hai cột."
+  hot:
+    en: "Both are done. Above, every corner is still linked to the same neighbour. Below, not one of the old bonds is left."
+    vi: "Cả hai đã xong. Ở trên, mỗi góc vẫn nối với đúng góc bên cạnh như trước. Ở dưới, không còn một liên kết cũ nào."
+checks:
+  - in: {step: 0}
+    out: {links: 0, cut: 0, made: 0, say: cold}
+  - in: {step: 2}
+    out: {links: 0, cut: 44, made: 27, say: way}
+  - in: {step: 4}
+    out: {links: 0, cut: 82, made: 59, say: hot}

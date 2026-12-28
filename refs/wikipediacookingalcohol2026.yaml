@@ -1,0 +1,12 @@
+key: wikipediacookingalcohol2026
+type: web
+title: "Cooking with alcohol"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cooking_with_alcohol
+accessed: 2026-12-28
+open: true
+note: "The table of alcohol left after ten ways of cooking. The page gives its origin, a study of 1992 and a table of the US Department of Agriculture of 2007. Neither was opened."
+uses:
+  E3/12: "The share of alcohol left in a dish."
+  E3/00: "The credit page: the data of a figure."

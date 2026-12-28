@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure i2-12-table-of-inert from figs/I2/i2-12-electrons.py, function table; fig:exg-table-inert -->
-<metadata id="m3-figure">{"name": "i2-12-table-of-inert", "source": "figs/I2/i2-12-electrons.py", "function": "table", "labels": ["fig:exg-table-inert"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "structure", "sidecar": "464cac4c33a610aeb5125f5af59cecc67068b82868e92b2f95ab05f783270088", "alt": "Two rows of small shelves. The upper row has high spin for d0 to d10, the lower row low spin for d4 to d7. Four are marked slow: d3, and with low spin d4, d5 and d6. The others are fast."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-table-of-inert", "source": "figs/I2/i2-12-electrons.py", "function": "table", "labels": ["fig:exg-table-inert"], "sha256": "55c6f3ef75aa8e419fa2f5af5003f2820f076fd3d83fa8430c9a0c2921a46403", "kind": "structure", "sidecar": "b52e4b42b67f8a22d6d32f14659b66ac3dd4a0267adace3ef1d9d4b21754e277", "alt": "Two rows of small shelves. The upper row has high spin for d0 to d10, the lower row low spin for d4 to d7. Four are marked slow: d3, and with low spin d4, d5 and d6. The others are fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

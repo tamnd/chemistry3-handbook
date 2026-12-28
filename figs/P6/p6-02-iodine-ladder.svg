@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p6-02-iodine-ladder from figs/P6/p6-02-iodine-ladder.py, function f; fig:bol-iodine-ladder -->
-<metadata id="m3-figure">{"name": "p6-02-iodine-ladder", "source": "figs/P6/p6-02-iodine-ladder.py", "function": "f", "labels": ["fig:bol-iodine-ladder"], "sha256": "ce2137d7da17013c5b1da74fc9b1bd2148847bb5c14d0358ef57ff07640d5336", "kind": "drawing", "alt": "A ladder with six levels. From the lowest one up they have 64, 23, 8, 3, 1 and 1 dots, for 643, 230, 82, 29, 10 and 4 molecules of a thousand. An arrow marks one step as 213.3 per centimetre or 307 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "p6-02-iodine-ladder", "source": "figs/P6/p6-02-iodine-ladder.py", "function": "f", "labels": ["fig:bol-iodine-ladder"], "sha256": "07ca00bedfa2c912324e64175ac66937bc829da12bd708382804285104009f86", "kind": "drawing", "alt": "A ladder with six levels. From the lowest one up they have 64, 23, 8, 3, 1 and no dots, for 643, 230, 82, 29, 10 and 4 molecules of a thousand. An arrow marks one step as 213.3 per centimetre or 307 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

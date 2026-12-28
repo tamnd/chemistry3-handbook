@@ -1,0 +1,30 @@
+code: Q2
+title: Computational Chemistry
+description: >-
+  A program gives a number for almost any question that you type. It does not say whether you asked the right one. This volume is about the work around the number. You write a plan before you start a program, and you choose a method from a map that shows its price and its error. You learn to see when a structure has settled, when it is a valley and when it is a pass, and why one soft vibration can spoil a Gibbs energy. You hunt for all the shapes of a small molecule, put it into water in three ways, and let 108 balls move with forces that fit on one page. Then you ask what the pictures of a program are worth: which of them can be measured, and which are a choice. Small programs in Go do the parts that fit on a page, and the output of the large ones lies in a folder beside the text. At the end you hand in a study of alanine, with an error bar, and a stranger can make it again from your files.
+slug: computational-chemistry
+level: undergraduate
+year: 4
+budget: 440                      # the number of the catalogue; the plan needs more and gets a new number from a built and counted draft (plan, Section 2.3)
+prerequisites: [P6, F5]
+math3: []
+phys3: []
+cas: [65]
+units: SI
+lean_lib: Q2
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-a-question-before-a-calculation
+  - 02-the-map-of-methods
+  - 03-how-many-functions
+  - 04-finding-the-minimum
+  - 05-mountains-and-passes
+  - 06-from-one-molecule-to-a-mole
+  - 07-too-many-shapes
+  - 08-water-around-it
+  - 09-balls-and-springs
+  - 10-spectra-from-a-file
+  - 11-charges-orbitals-and-stories
+  - 12-how-wrong-is-it
+  - 13-work-that-others-can-repeat

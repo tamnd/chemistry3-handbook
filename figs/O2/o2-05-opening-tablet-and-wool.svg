@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="260.72pt" viewBox="0 0 386.72 260.72">
 <!-- figure o2-05-opening-tablet-and-wool from figs/O2/o2-05-opening-tablet-and-wool.py, function opening; fig:acy-opening -->
-<metadata id="m3-figure">{"name": "o2-05-opening-tablet-and-wool", "source": "figs/O2/o2-05-opening-tablet-and-wool.py", "function": "opening", "labels": ["fig:acy-opening"], "sha256": "6b8ee941377f1eb0ae2e4ed8297a23b8bd030dd8481d1c65268b41802e253d79", "kind": "drawing", "alt": "Above, an open bottle of tablets and the skeletal formula of aspirin: a circle marks the C=O whose neighbour is an oxygen atom, with a benzene ring behind it. Below, a woollen jumper and a piece of a protein chain with dots at both ends: a circle marks a C=O whose neighbour is a nitrogen atom. The two bonds are written out as C=O next to O and C=O next to N."}</metadata>
+<metadata id="m3-figure">{"name": "o2-05-opening-tablet-and-wool", "source": "figs/O2/o2-05-opening-tablet-and-wool.py", "function": "opening", "labels": ["fig:acy-opening"], "sha256": "218460c07b9775f3a1c7463f04fbe65d1bb7b91b61148d8024f39b7912c768f7", "kind": "drawing", "alt": "Above, an open bottle of tablets and the skeletal formula of aspirin: a circle marks the C=O whose neighbour is an oxygen atom, with a benzene ring behind it. Below, a woollen jumper and a piece of a protein chain with dots at both ends: a circle marks a C=O whose neighbour is a nitrogen atom. The two bonds are written out as C=O next to O and C=O next to N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

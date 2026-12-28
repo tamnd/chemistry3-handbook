@@ -26,7 +26,7 @@ readout:
     label: {en: "Best place of the wall", vi: "Vị trí tốt nhất của vách"}
     digits: 2
   - key: spread
-    label: {en: "Spread of the wall", vi: "Độ lệch của vách"}
+    label: {en: "Spread of the wall", vi: "Độ phân tán của vách"}
     digits: 3
 say:
   few:

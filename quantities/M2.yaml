@@ -1,0 +1,270 @@
+# M2 Solid State Chemistry (quantities/README.md)
+#
+# M2 takes the lattice enthalpy and the Madelung constant from I1, the entropy and the chemical potential from P3 and the coupling of orbitals from Q1. The entries here are the signs that are new in M2 or that have another meaning than in those volumes (docs/plan/volumes/M2.md, Section 1). The pages give a cell edge in pm, a density in g/cm³, a bulk modulus in GPa and an energy for one particle in eV. The writer of a chapter adds its own.
+
+- symbol: a
+  name: edge of the cell
+  dim: L
+  unit: m
+  home: M2
+- symbol: b
+  name: second edge of the cell
+  dim: L
+  unit: m
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/05-reading-a-structure, M2/13-perovskite-and-spinel, M2/14-solids-that-change]
+- symbol: c
+  name: third edge of the cell
+  dim: L
+  unit: m
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/03-stacking-oranges, M2/05-reading-a-structure, M2/13-perovskite-and-spinel, M2/14-solids-that-change]
+- symbol: \alpha
+  name: angle of the cell between b and c
+  dim: 1
+  unit: rad
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/14-solids-that-change]
+- symbol: \beta
+  name: angle of the cell between a and c
+  dim: 1
+  unit: rad
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/05-reading-a-structure, M2/14-solids-that-change]
+- symbol: \gamma
+  name: angle of the cell between a and b
+  dim: 1
+  unit: rad
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/14-solids-that-change]
+- symbol: x
+  name: place along the first edge as a share of it
+  dim: 1
+  unit: 1
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/04-filling-the-holes, M2/05-reading-a-structure]
+- symbol: y
+  name: place along the second edge as a share of it
+  dim: 1
+  unit: 1
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/04-filling-the-holes, M2/05-reading-a-structure]
+- symbol: z
+  name: place along the third edge as a share of it
+  dim: 1
+  unit: 1
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/04-filling-the-holes, M2/05-reading-a-structure]
+- symbol: Z_\mathrm{f}
+  name: number of formula units in one cell
+  dim: 1
+  unit: 1
+  home: M2
+- symbol: V
+  name: volume of the cell
+  dim: L^3
+  unit: m^3
+  home: M2
+- symbol: \rho
+  name: density of a crystal
+  dim: M L^-3
+  unit: kg/m^3
+  home: M2
+- symbol: h
+  name: first Miller index
+  dim: 1
+  unit: 1
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/05-reading-a-structure]
+- symbol: k
+  name: second Miller index
+  dim: 1
+  unit: 1
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/05-reading-a-structure]
+- symbol: l
+  name: third Miller index
+  dim: 1
+  unit: 1
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/05-reading-a-structure]
+- symbol: d_{hkl}
+  name: distance between neighbouring planes of a set
+  dim: L
+  unit: m
+  home: M2/01-cubes-from-a-salt-shaker
+  chapters: [M2/02-which-patterns-can-repeat, M2/05-reading-a-structure, M2/06-what-holds-salt-together]
+- symbol: \varphi
+  name: packing fraction
+  dim: 1
+  unit: 1
+  home: M2/03-stacking-oranges
+  chapters: [M2/04-filling-the-holes]
+- symbol: r_+
+  name: radius of a positive ion
+  dim: L
+  unit: m
+  home: M2/04-filling-the-holes
+  chapters: [M2/06-what-holds-salt-together, M2/11-ions-that-walk, M2/13-perovskite-and-spinel]
+- symbol: r_-
+  name: radius of a negative ion
+  dim: L
+  unit: m
+  home: M2/04-filling-the-holes
+  chapters: [M2/06-what-holds-salt-together, M2/11-ions-that-walk, M2/13-perovskite-and-spinel]
+- symbol: F_{hkl}
+  name: structure factor, counted in electrons
+  dim: 1
+  unit: 1
+  home: M2/05-reading-a-structure
+- symbol: f
+  name: strength with which an atom scatters, counted in electrons
+  dim: 1
+  unit: 1
+  home: M2/05-reading-a-structure
+- symbol: r_0
+  name: nearest distance of two ions in a crystal
+  dim: L
+  unit: m
+  home: M2/06-what-holds-salt-together
+  chapters: [M2/09-empty-places, M2/12-making-solids]
+- symbol: M_\mathrm{A}
+  name: Madelung constant
+  dim: 1
+  unit: 1
+  home: M2/06-what-holds-salt-together
+  chapters: [M2/09-empty-places, M2/12-making-solids]
+- symbol: n
+  name: Born exponent
+  dim: 1
+  unit: 1
+  home: M2/06-what-holds-salt-together
+- symbol: C
+  name: electrostatic energy of one mole of pairs of charges times their distance
+  dim: M L^3 T^-2 N^-1
+  unit: J m/mol
+  home: M2/06-what-holds-salt-together
+  chapters: [M2/09-empty-places, M2/12-making-solids]
+- symbol: \ell
+  name: length over which the push of two ions falls by the factor e
+  dim: L
+  unit: m
+  home: M2/06-what-holds-salt-together
+- symbol: B
+  name: bulk modulus
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: M2/06-what-holds-salt-together
+- symbol: \alpha
+  name: energy of one orbital in a chain
+  dim: M L^2 T^-2
+  unit: J
+  home: M2/07-from-molecule-to-band
+  chapters: [M2/08-metal-semiconductor-insulator]
+- symbol: \beta
+  name: link between two neighbours in a chain
+  dim: M L^2 T^-2
+  unit: J
+  home: M2/07-from-molecule-to-band
+  chapters: [M2/08-metal-semiconductor-insulator]
+- symbol: k
+  name: counter of the waves in a chain
+  dim: L^-1
+  unit: 1/m
+  home: M2/07-from-molecule-to-band
+  chapters: [M2/08-metal-semiconductor-insulator]
+- symbol: W
+  name: width of a band
+  dim: M L^2 T^-2
+  unit: J
+  home: M2/07-from-molecule-to-band
+  chapters: [M2/08-metal-semiconductor-insulator]
+- symbol: E_\mathrm{g}
+  name: band gap
+  dim: M L^2 T^-2
+  unit: J
+  home: M2/07-from-molecule-to-band
+  chapters: [M2/08-metal-semiconductor-insulator, M2/09-empty-places, M2/13-perovskite-and-spinel]
+- symbol: g
+  name: density of states
+  dim: M^-1 L^-2 T^2
+  unit: 1/J
+  home: M2/07-from-molecule-to-band
+  chapters: [M2/08-metal-semiconductor-insulator]
+- symbol: \kappa
+  name: electric conductivity of a solid
+  dim: M^-1 L^-3 T^3 I^2
+  unit: S/m
+  home: M2/08-metal-semiconductor-insulator
+  chapters: [M2/09-empty-places, M2/10-formulas-that-are-not-whole, M2/11-ions-that-walk]
+- symbol: x_\mathrm{v}
+  name: share of the sites that are empty
+  dim: 1
+  unit: 1
+  home: M2/09-empty-places
+  chapters: [M2/10-formulas-that-are-not-whole, M2/11-ions-that-walk]
+- symbol: H_\mathrm{S}
+  name: enthalpy of one mole of Schottky pairs
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: M2/09-empty-places
+  chapters: [M2/11-ions-that-walk]
+- symbol: H_\mathrm{F}
+  name: enthalpy of one mole of Frenkel pairs
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: M2/09-empty-places
+  chapters: [M2/11-ions-that-walk]
+- symbol: \delta
+  name: what is missing or too much in a formula
+  dim: 1
+  unit: 1
+  home: M2/10-formulas-that-are-not-whole
+  chapters: [M2/11-ions-that-walk, M2/13-perovskite-and-spinel]
+- symbol: x
+  name: share in a formula that is not whole
+  dim: 1
+  unit: 1
+  home: M2/10-formulas-that-are-not-whole
+  chapters: [M2/11-ions-that-walk, M2/13-perovskite-and-spinel]
+- symbol: D
+  name: diffusion coefficient in a solid
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: M2/11-ions-that-walk
+  chapters: [M2/12-making-solids]
+- symbol: \nu_0
+  name: tries of an ion to hop in one second
+  dim: T^-1
+  unit: 1/s
+  home: M2/11-ions-that-walk
+  chapters: [M2/12-making-solids]
+- symbol: \Gamma
+  name: hops of an ion in one second
+  dim: T^-1
+  unit: 1/s
+  home: M2/11-ions-that-walk
+  chapters: [M2/12-making-solids]
+- symbol: E_\mathrm{m}
+  name: height of the hill between two sites
+  dim: M L^2 T^-2
+  unit: J
+  home: M2/11-ions-that-walk
+  chapters: [M2/12-making-solids]
+- symbol: t_\mathrm{G}
+  name: tolerance factor of Goldschmidt
+  dim: 1
+  unit: 1
+  home: M2/13-perovskite-and-spinel
+  chapters: [M2/14-solids-that-change]
+- symbol: u
+  name: place of the oxygen in a spinel
+  dim: 1
+  unit: 1
+  home: M2/13-perovskite-and-spinel
+- symbol: T_\mathrm{c}
+  name: temperature at which a solid changes into another
+  dim: Θ
+  unit: K
+  home: M2/14-solids-that-change
+  chapters: [M2/11-ions-that-walk, M2/13-perovskite-and-spinel]

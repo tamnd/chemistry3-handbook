@@ -22,6 +22,10 @@ conventions:
   - "The integral (ab|cd) has electron 1 on the left and electron 2 on the right, in the order of the chemists."
   - "Chapters 1 to 4 use eV, pm and nm. From Chapter 5 on, the text computes in hartree and bohr and gives each result in eV and pm too."
   - "\"One determinant\" stands before each number that comes from one, and the set of functions stands with it."
+  - "In Q2 each computed number has its method and its basis set beside it, as in B3LYP-D4/def2-TZVP. An error is computed minus reference, and the reference is named."
+  - "In Q2 an energy is for one mole of molecules. A total energy is written in E_\\mathrm{h} with five decimals, a difference in kJ/mol with one decimal, a length in pm and a wavenumber in cm⁻¹."
+  - "In Q2 a filled circle is measured, an open circle is computed here, a triangle is computed by others. Measured is black, one determinant grey, a gradient functional green, a hybrid blue, a wave function with correlation red, a force field orange, and the shape of the mark repeats it."
+  - "In Q2 K is the number of functions and N the number of atoms. The equilibrium constant is K_p, and a number of molecules is said in words."
 
 symbols:
   # Q1 Quantum Chemistry
@@ -361,3 +365,263 @@ symbols:
     concept: koopmans-theorem
     volume: Q1/13-the-hartree-fock-method
     local: false
+
+  # Q2 Computational Chemistry
+  - latex: E
+    macro: ""
+    meaning: energy of a molecule with its nuclei at rest, for one mole
+    concept: potential-energy-surface
+    volume: Q2
+    local: false
+  - latex: E_\mathrm{h}
+    macro: ""
+    meaning: hartree, for one mole of molecules 2625.5 kJ/mol
+    concept: atomic-units
+    volume: Q2
+    local: false
+  - latex: E_0
+    macro: ""
+    meaning: energy with the zero-point energy
+    concept: zero-point-energy
+    volume: Q2
+    local: false
+  - latex: \Delta^\ddagger E
+    macro: ""
+    meaning: height of a pass above the start
+    concept: saddle-point
+    volume: Q2/05-mountains-and-passes
+    local: false
+  - latex: \mathbf x
+    macro: ""
+    meaning: list of the coordinates of all nuclei
+    concept: potential-energy-surface
+    volume: Q2/04-finding-the-minimum
+    local: false
+  - latex: N
+    macro: ""
+    meaning: number of atoms of a molecule
+    concept: ""
+    volume: Q2/02-the-map-of-methods
+    local: false
+  - latex: K
+    macro: ""
+    meaning: number of functions of a basis set; an equilibrium constant is K_p
+    concept: basis-set
+    volume: Q2/02-the-map-of-methods
+    local: false
+  - latex: K_p
+    macro: ""
+    meaning: equilibrium constant with pressures in bar
+    concept: chemical-equilibrium
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: \mathbf g
+    macro: ""
+    meaning: gradient, the list of the slopes of the energy
+    concept: geometry-optimization
+    volume: Q2/04-finding-the-minimum
+    local: false
+  - latex: g
+    macro: ""
+    meaning: slope of the energy along one coordinate
+    concept: geometry-optimization
+    volume: Q2/04-finding-the-minimum
+    local: false
+  - latex: \mathsf{B}
+    macro: ""
+    meaning: Hessian, the matrix of the second derivatives of the energy
+    concept: hessian
+    volume: Q2/04-finding-the-minimum
+    local: false
+  - latex: \mathbf s
+    macro: ""
+    meaning: step from one structure to the next
+    concept: geometry-optimization
+    volume: Q2/04-finding-the-minimum
+    local: false
+  - latex: s
+    macro: ""
+    meaning: length of a step along one coordinate
+    concept: geometry-optimization
+    volume: Q2/04-finding-the-minimum
+    local: false
+  - latex: \tilde\nu
+    macro: ""
+    meaning: wavenumber of a vibration
+    concept: normal-mode
+    volume: Q2/04-finding-the-minimum
+    local: false
+  - latex: \tilde\nu_\mathrm{i}
+    macro: ""
+    meaning: imaginary wavenumber at a pass, printed as 750i
+    concept: imaginary-frequency
+    volume: Q2/05-mountains-and-passes
+    local: false
+  - latex: w
+    macro: ""
+    meaning: share of one shape of a molecule
+    concept: boltzmann-distribution
+    volume: Q2/07-too-many-shapes
+    local: false
+  - latex: \varepsilon_\mathrm{r}
+    macro: ""
+    meaning: relative permittivity of a solvent
+    concept: continuum-solvation
+    volume: Q2/08-water-around-it
+    local: false
+  - latex: \Delta G_\mathrm{hyd}
+    macro: ""
+    meaning: Gibbs energy of a molecule from the gas into water, 1 mol/L in both
+    concept: continuum-solvation
+    volume: Q2/08-water-around-it
+    local: false
+  - latex: k_r
+    macro: ""
+    meaning: constant of a stretch in a force field
+    concept: force-field
+    volume: Q2/09-balls-and-springs
+    local: true
+  - latex: k_\theta
+    macro: ""
+    meaning: constant of a bend in a force field
+    concept: force-field
+    volume: Q2/09-balls-and-springs
+    local: true
+  - latex: V_n
+    macro: ""
+    meaning: constant of a twist with n hills in a force field
+    concept: force-field
+    volume: Q2/09-balls-and-springs
+    local: false
+  - latex: V
+    macro: ""
+    meaning: height of one part of a twist
+    concept: force-field
+    volume: Q2/07-too-many-shapes
+    local: false
+  - latex: \varepsilon_\mathrm{LJ}
+    macro: ""
+    meaning: depth of the pair potential
+    concept: pair-potential
+    volume: Q2/09-balls-and-springs
+    local: false
+  - latex: \sigma_\mathrm{LJ}
+    macro: ""
+    meaning: size of a ball in the pair potential
+    concept: pair-potential
+    volume: Q2/09-balls-and-springs
+    local: false
+  - latex: \Delta t
+    macro: ""
+    meaning: time step of a simulation
+    concept: time-step
+    volume: Q2/09-balls-and-springs
+    local: false
+  - latex: q_\mathrm{A}
+    macro: ""
+    meaning: charge that a rule gives to atom A, in electron charges
+    concept: atomic-charge
+    volume: Q2/11-charges-orbitals-and-stories
+    local: false
+  - latex: \sigma
+    macro: ""
+    meaning: shielding of a nucleus
+    concept: chemical-shielding
+    volume: Q2/10-spectra-from-a-file
+    local: true
+  - latex: f
+    macro: ""
+    meaning: scale factor of a wavenumber
+    concept: scale-factor
+    volume: Q2/10-spectra-from-a-file
+    local: false
+  - latex: d
+    macro: ""
+    meaning: computed value minus reference
+    concept: benchmark-set
+    volume: Q2/12-how-wrong-is-it
+    local: true
+  - latex: \mathrm{ME}
+    macro: ""
+    meaning: mean error, computed minus reference
+    concept: bias
+    volume: Q2/12-how-wrong-is-it
+    local: false
+  - latex: \mathrm{MAE}
+    macro: ""
+    meaning: mean absolute error
+    concept: benchmark-set
+    volume: Q2/12-how-wrong-is-it
+    local: false
+  - latex: \mathrm{RMSE}
+    macro: ""
+    meaning: root of the mean square of the errors
+    concept: benchmark-set
+    volume: Q2/12-how-wrong-is-it
+    local: false
+  - latex: 'k'
+    macro: ""
+    meaning: "stiffness of a spring"
+    concept: ""
+    volume: Q1/01-why-atoms-do-not-collapse
+    local: true
+  - latex: 'U'
+    macro: ""
+    meaning: "voltage"
+    concept: ""
+    volume: Q1/02-waves-in-boxes
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "number of double bonds in a chain"
+    concept: ""
+    volume: Q1/02-waves-in-boxes
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "volume in the integral over all places"
+    concept: ""
+    volume: Q1/06-spin-and-pauli
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "function that a mixture takes in"
+    concept: ""
+    volume: Q1/07-the-variational-principle
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "force constant of a bond, seen as a spring"
+    concept: ""
+    volume: Q1/04-molecules-that-vibrate-and-turn
+    local: true
+  - latex: '\tau'
+    macro: ""
+    meaning: "volume, in the sign for an integral over all space"
+    concept: ""
+    volume: Q1
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "share of the charge of a cloud inside a ball"
+    concept: ""
+    volume: Q1/08-helium
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "change of the wave function"
+    concept: ""
+    volume: Q1/09-small-disturbances
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "short name for an exponent in the integrals"
+    concept: ""
+    volume: Q1/13-the-hartree-fock-method
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant"
+    concept: ""
+    volume: Q1
+    local: true

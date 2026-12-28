@@ -1,0 +1,16 @@
+key: osterrieth2022
+type: article
+authors: [Johannes W. M. Osterrieth, James Rampersad, David Madden, and others]
+title: "How Reproducible are Surface Areas Calculated from the BET Equation?"
+journal: "Advanced Materials"
+volume: "34"
+number: "27"
+year: 2022
+pages: "2201502"
+doi: "10.1002/adma.202201502"
+url: "https://eprints.whiterose.ac.uk/id/eprint/187341/"
+accessed: 2026-12-28
+open: true
+note: "The paper has 118 authors. The main text was read in the copy of White Rose Research Online (CC BY 4.0), with Table 1 and the outlook; the supporting information was not read. The words of the report of IUPAC and of Rouquerol are cited from its second page."
+uses:
+  P8/06: "The same isotherms in 61 laboratories, and what a BET area is."

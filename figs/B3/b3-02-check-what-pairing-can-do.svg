@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-02-check-what-pairing-can-do from figs/B3/b3-02-check-what-pairing-can-do.py, function what_pairing_can_do; fig:dhm-check-pairing -->
-<metadata id="m3-figure">{"name": "b3-02-check-what-pairing-can-do", "source": "figs/B3/b3-02-check-what-pairing-can-do.py", "function": "what_pairing_can_do", "labels": ["fig:dhm-check-pairing"], "sha256": "347b21f9c2302ca7b9546d4a1d27eae02c54393b444b9974a02424d85e56106f", "kind": "graph", "alt": "The falling line of the share of errors from 0 to 30 kilojoules per mole with fine marks between the powers of ten. The points a, b and c stand at 8, 14 and 24."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-check-what-pairing-can-do", "source": "figs/B3/b3-02-check-what-pairing-can-do.py", "function": "what_pairing_can_do", "labels": ["fig:dhm-check-pairing"], "sha256": "2d8995a2fcce4ca39c5f9ceeed8a3b85ef2f407499b46fd61fc88fd9c04a21f5", "kind": "graph", "alt": "The falling line of the share of errors from 0 to 30 kilojoules per mole with fine marks between the powers of ten. The points a, b and c stand at 8, 14 and 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

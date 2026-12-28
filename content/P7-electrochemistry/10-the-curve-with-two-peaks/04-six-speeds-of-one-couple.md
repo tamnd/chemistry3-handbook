@@ -55,7 +55,7 @@ The first peak at 0.20 V/s is 17.8 µA high. The disc is 3.0 mm wide, and $c^* =
 *Current density.* $17.8/0.0707 = 252$ µA/cm², which is $\qty{2.52}{A/m^2}$.
 
 *Turn @eq:duk-peak round.*
-$$ D = \Bigl(\frac{j_\mathrm{p}}{0.4463\,zFc^*}\Bigr)^2\frac{RT}{zFv} = \Bigl(\frac{2.52}{0.4463\times96{,}485\times1}\Bigr)^2\times\frac{0.02569}{0.20} = \qty{4.4e-10}{m^2/s}. $$
+$$ D = \Bigl(\frac{j_\mathrm{p}}{\qty{0.4463}{}\,zFc^*}\Bigr)^2\frac{RT}{zFv} = \Bigl(\frac{\qty{2.52}{}}{\qty{0.4463}{}\times\qty{96485}{}\times1}\Bigr)^2\times\frac{\qty{0.02569}{}}{\qty{0.20}{}} = \qty{4.4e-10}{m^2/s}. $$
 
 *Is this possible?* A small ion in water has about 10 to 20 times $10^{-10}$ (@rem:cro-diffusion). A large flat molecule in another liquid is slower. The size is right.
 

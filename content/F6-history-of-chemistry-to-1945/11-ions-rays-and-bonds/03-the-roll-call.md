@@ -22,7 +22,7 @@ An **X-ray line** is radiation of one wavelength that the atoms of an element se
 
 A picture is not yet a law. Moseley took the wavelength λ of the strongest line and computed a number from it, which he called Q. For the K line, with λ in ångström as he printed it, his rule comes to
 
-$$Q = \sqrt{\frac{1215.2}{\lambda}}.$$
+$$Q = \sqrt{\frac{\qty{1215.2}{}}{\lambda}}.$$
 
 (One ångström, written Å, is 0.1 nanometre. The number 1215.2 is made of a constant that everybody knew from the light of hydrogen.) Now see what comes out. Calcium gives 19.00, titanium 20.99, vanadium 21.96, chromium 22.98, manganese 23.99, iron 24.99. These are whole numbers, as near as he could measure. Nobody had put whole numbers in.
 
@@ -39,7 +39,7 @@ From yttrium on the K rule begins to stray, and for silver Q is already too larg
 ::: example ex:irb-q-of-copper (Copper answers)
 Moseley's line of copper has 1.549 Å. Which place does copper have? And what does the value of today, 1.541 Å, give?
 
-$$Q = \sqrt{\frac{1215.2}{1.549}} = \sqrt{784.5} = 28.01, \qquad N = 28.01 + 1 = 29.01.$$
+$$Q = \sqrt{\frac{\qty{1215.2}{}}{\qty{1.549}{}}} = \sqrt{\qty{784.5}{}} = \qty{28.01}{}, \qquad N = \qty{28.01}{} + 1 = \qty{29.01}{}.$$
 
 Copper has the place 29. With 1.541 Å you get $Q = 28.08$ and $N = 29.08$. That is still 29.
 

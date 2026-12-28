@@ -1,0 +1,15 @@
+key: davey2002
+type: article
+authors: ["Curt A. Davey", "David F. Sargent", "Karolin Luger", "Armin W. Maeder", "Timothy J. Richmond"]
+title: "Solvent Mediated Interactions in the Structure of the Nucleosome Core Particle at 1.9Å Resolution"
+journal: "Journal of Molecular Biology"
+volume: "319"
+issue: "5"
+year: 2002
+pages: "1097-1113"
+doi: 10.1016/s0022-2836(02)00386-8
+open: false
+note: "Read: the summary, and the file of the crystal in the Protein Data Bank, entry 1KX5, with the places of all atoms and the list of the units."
+uses:
+  B3/00: "The tables of structures and data at the back."
+  B3/03: "The path of the DNA in data/B3/path-round-the-bead, and the count of the charges."

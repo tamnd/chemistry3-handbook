@@ -1,0 +1,16 @@
+key: grazulis2015
+type: article
+authors: [Saulius Gražulis, Amy Alexis Sarjeant, Peter Moeck, Jennifer Stone-Sundberg, Trevor J. Snyder, Werner Kaminsky, Allen G. Oliver, Charlotte L. Stern, Louise N. Dawe, Denis A. Rychkov, Evgeniy A. Losev, Elena V. Boldyreva, Joseph M. Tanski, Joel Bernstein, Wael M. Rabeh, Katherine A. Kantardjieff]
+title: Crystallographic education in the 21st century
+journal: Journal of Applied Crystallography
+volume: 48
+number: 6
+pages: 1964-1975
+year: 2015
+doi: 10.1107/s1600576715016830
+url: https://europepmc.org/article/PMC/PMC4665665
+accessed: 2026-12-28
+open: true
+note: "CC BY 2.0 UK. Read in parts through Europe PMC: the abstract, the introduction, the course on the critical reading of structures and the section on open databases."
+uses:
+  M2/05: "Teaching crystallography with open records and without an instrument."

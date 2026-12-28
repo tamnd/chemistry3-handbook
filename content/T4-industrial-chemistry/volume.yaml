@@ -5,7 +5,7 @@ description: >-
 slug: industrial-chemistry
 level: undergraduate
 year: 3
-budget: 440                      # the number of the catalogue; the plan needs more and gets a new number from the built Chapters 3 and 4 (plan, Section 2.3)
+budget: 706
 prerequisites: [T1, I1, O2]
 math3: []
 phys3: []
@@ -13,7 +13,7 @@ cas: [45, 49]
 units: SI
 lean_lib: T4
 thermo: nbs270
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all chapters, the front matter and the back matter are here
 chapters:
   - 01-from-coal-tar-to-colour
   - 02-feedstocks-and-the-product-tree

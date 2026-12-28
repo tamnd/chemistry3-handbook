@@ -1,0 +1,13 @@
+key: doeethylene2000
+type: report
+title: "Energy and Environmental Profile of the U.S. Chemical Industry, Chapter 2: The Ethylene Chain"
+publisher: U.S. Department of Energy, Office of Industrial Technologies
+year: 2000
+url: https://www1.eere.energy.gov/manufacturing/resources/chemicals/pdfs/profile_chap2.pdf
+accessed: 2026-12-27
+open: true
+note: "Prepared by Energetics, Incorporated. We read the chapter and not the title page of the whole report, so the year comes from a list of titles. The chapter gives the products of four feeds by mass, the steam, and the energy account of the plants of 1997."
+uses:
+  T4/02: "The branches of the tree of ethene in 1997, and what comes out of a cracker."
+  T4/09: "The products of ethane, propane, naphtha and gas oil by mass, the steam for each feed, what steam does to the soot, and the energy for a pound of ethene in 1997."
+  T4/10: "How much ethene the United States made in 1997 and what became of it, the end of the old way to ethylene oxide, the years of the four kinds of polyethylene, and how much energy they take."

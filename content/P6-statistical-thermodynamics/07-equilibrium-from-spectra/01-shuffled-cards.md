@@ -18,9 +18,9 @@ The right side of @fig:keq-why-four says the same for a large heap. Draw a left 
 
 ::: example ex:keq-cards (Two hundred cards)
 There are 200 halves with H and 200 with D. Pick one half with H. It has 399 possible partners, and 200 of them say D. So the chance of a D is $200/399 = 0.5013$. This is true for each of the 200 halves with H, and each hit is one card HD. In the mean there are
-$$ 200\times\frac{200}{399} = 100.25 \text{ cards HD}, \qquad \frac{200 - 100.25}{2} = 49.87 \text{ cards HH}, $$
+$$ 200\times\frac{200}{399} = \qty{100.25}{} \text{ cards HD}, \qquad \frac{200 - \qty{100.25}{}}{2} = \qty{49.87}{} \text{ cards HH}, $$
 and just as many cards DD. Now build the number that a chemist would build for $\ce{H2 + D2 <=> 2 HD}$:
-$$ \frac{100.25^2}{49.87\times49.87} = 4.04. $$
+$$ \frac{\qty{100.25}{}^2}{\qty{49.87}{}\times\qty{49.87}{}} = \qty{4.04}{}. $$
 
 *Look back.* For more cards the 4.04 goes to 4, because 200 of 399 goes to one half. One throw of the cards does not give 100. The spread is seven cards up or down, as for all counts of this size (@law:thr-width).
 :::

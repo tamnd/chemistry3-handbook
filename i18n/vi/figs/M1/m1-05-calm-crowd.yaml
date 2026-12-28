@@ -1,0 +1,4 @@
+"The mean length after each new chain against the number of chains, from 1 to 10,000 in factors of ten. Three lines begin at different heights and jump between 1 and about 13 units. After a hundred chains they are near 10, and after ten thousand chains they lie on the line at 10.": "Độ dài trung bình sau mỗi mạch mới theo số mạch, từ 1 đến 10 000 theo các bậc mười lần. Ba đường bắt đầu ở những độ cao khác nhau và nhảy giữa 1 và khoảng 13 đơn vị. Sau một trăm mạch chúng ở gần 10, và sau mười nghìn mạch chúng nằm trên vạch 10."
+"number of chains": "số mạch"
+"mean length, units": "độ dài trung bình, đơn vị"
+"10 units": "10 đơn vị"

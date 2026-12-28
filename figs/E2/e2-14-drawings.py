@@ -70,7 +70,7 @@ def two_towns(c):
 
 
 @figure("e2-14-look-here-first", size=(FULL, 2.5), kind="drawing",
-        alt="A row of four boxes between a drop of water with a number and an open hand of a decision. The boxes ask: how much is in it, how much gets into a person, what does this do, and what do we want to do.")
+        alt="A row of four boxes, and above them an arrow from a number to a decision. The boxes ask: how much is in it, how much gets into a person, what does this do, and what do we want to do.")
 def look_here(c):
     page(c, FULL, 2.5)
     boxes = (("1", ("How much", "is in it?"), WATER), ("2", ("How much gets", "into a person?"), COMPUTED), ("3", ("What does", "that do?"), STUFF), ("4", ("What do we want,", "and who pays?"), MONEY))

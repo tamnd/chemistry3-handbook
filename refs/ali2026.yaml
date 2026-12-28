@@ -1,0 +1,13 @@
+key: ali2026
+type: article
+authors: [Ahmad Ali, Ravinder Kumar, Sumit Singh Sheoran, Fangfang Li, Ruojie Zhang, Mengshi Lin, Sherry Flint-Garcia, Caixia Wan, Pavel Somavat]
+title: "Thermal and storage degradation kinetics of corn anthocyanin-based natural red colorants in a model beverage system, and their gastrointestinal behavior"
+journal: "npj Science of Food"
+volume: 10
+year: 2026
+pages: "226"
+doi: 10.1038/s41538-026-00881-w
+open: true
+note: "CC BY-NC-ND 4.0. The colour of purple corn in a model drink at four temperatures and three pH values. We read the text in Europe PMC and take single values, no table and no figure. At 121 degrees Celsius the test lasted one hour. The rate constants of the table have the unit per minute, but three of them fit the half-lives of the text only per hour."
+uses:
+  E3/08: "The half-lives of a purple colour at four temperatures and three pH values."

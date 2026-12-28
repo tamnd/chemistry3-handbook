@@ -1,0 +1,13 @@
+key: hansard1958
+type: web
+authors: [House of Commons]
+last_names: [House of Commons]
+title: "Rivers (Prevention of Pollution), 19 May 1958"
+publisher: "Hansard, volume 588"
+year: 1958
+url: "https://api.parliament.uk/historic-hansard/commons/1958/may/19/rivers-prevention-of-pollution"
+accessed: 2026-12-28
+open: true
+note: "Columns 1040 to 1063."
+uses:
+  T3/08: "A picture of foam on the River Trent in the paper of the day, and a committee that was set up in the year before."

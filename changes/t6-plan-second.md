@@ -1,0 +1,1 @@
+- Fixed: the plan of T6 after its second reading: the zero of the probe and the flow in the milestone, the constants of the shift, the sign of the dilution rate and eleven smaller points.

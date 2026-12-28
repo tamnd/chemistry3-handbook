@@ -22,13 +22,13 @@ inputs:
     start: 20
 readout:
   - key: z
-    label: {en: "Share of the two ligands on z", vi: "Phần của hai phối tử trên z"}
+    label: {en: "Share of the two ligands on z", vi: "Phần đóng góp của hai phối tử trên z"}
     digits: 2
   - key: x
-    label: {en: "Share of the two ligands on x", vi: "Phần của hai phối tử trên x"}
+    label: {en: "Share of the two ligands on x", vi: "Phần đóng góp của hai phối tử trên x"}
     digits: 2
   - key: y
-    label: {en: "Share of the two ligands on y", vi: "Phần của hai phối tử trên y"}
+    label: {en: "Share of the two ligands on y", vi: "Phần đóng góp của hai phối tử trên y"}
     digits: 2
   - key: sum
     label: {en: "Strength, the sum of all six", vi: "Độ mạnh, tổng của cả sáu"}
@@ -36,10 +36,10 @@ readout:
 say:
   three:
     en: "The shares are not equal, but they add up to 3."
-    vi: "Các phần không bằng nhau, nhưng cộng lại bằng 3."
+    vi: "Các phần đóng góp không bằng nhau, nhưng cộng lại bằng 3."
   zero:
     en: "All six ligands stand where the orbital is zero. The strength is 0."
-    vi: "Cả sáu phối tử nằm ở chỗ orbital bằng không. Độ mạnh là 0."
+    vi: "Cả sáu phối tử nằm ở chỗ orbital bằng 0. Độ mạnh là 0."
 checks:
   - in: {shape: 1, turn: 0, tilt: 0}
     out: {z: 0, x: 0, y: 0, sum: 0, say: zero}

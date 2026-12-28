@@ -1,0 +1,12 @@
+key: wikipediasulfuricacid2026
+type: web
+title: "Sulfuric acid"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Sulfuric_acid
+accessed: 2026-12-28
+open: true
+note: "Read in parts: production, uses and history. The world made about 260 million tonnes in 2022, an estimate."
+uses:
+  T4/06: "The tonnage of the world and the shares of the uses."
+  T4/99: "The sulfuric acid of the world, in the table of tonnes."

@@ -1,0 +1,15 @@
+key: wajs2023
+type: article
+authors: [Joanna Wajs, Aneta Brodziak, Jolanta Król]
+title: "Shaping the Physicochemical, Functional, Microbiological and Sensory Properties of Yoghurts Using Plant Additives"
+journal: "Foods"
+volume: 12
+number: 6
+year: 2023
+pages: "1275"
+doi: 10.3390/foods12061275
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0, read in parts at Europe PMC. Only the lactic acid of two controls."
+uses:
+  E3/12: "How much lactic acid a yoghurt holds."

@@ -1,5 +1,5 @@
 ---
-title: Đáp án và lời giải
+title: Lời giải
 source: content/I2-coordination-chemistry/10-stability-constants/solutions.md
 source_hash: b3d49247
 translator: agent:vi-2026-12
@@ -17,13 +17,13 @@ reviewed_by: ""
 ::: answer chk:stb-four-seats
 1. Cách vào: 4, 3, 2, 1. Cách ra: 1, 2, 3, 4.
 2. Các số đếm được là 4, $\tfrac32$, $\tfrac23$ và $\tfrac14$. Các chỗ giảm là $\log(8/3) = 0{,}43$, $\log(9/4) = 0{,}35$ và $\log(8/3) = 0{,}43$.
-3. Không. Các chỗ giảm tìm được là 0,64, 0,63 và 0,74. Việc đếm cho được hơn một nửa. Phần còn lại lần nào cũng cỡ như nhau, từ 0,2 đến 0,3.
+3. Không. Các chỗ giảm tìm được là 0,64; 0,63 và 0,74. Việc đếm cho được hơn một nửa. Phần còn lại lần nào cũng cỡ như nhau, từ 0,2 đến 0,3.
 4. Rằng mọi chỗ đều như nhau. Đếm bốn cái ghế thì không có ghế thứ năm. Phân tử ammonia thứ năm vào một chỗ kém hơn bốn chỗ kia, nên hằng số của nó giảm 2,76 chứ không phải vài phần mười.
 :::
 
 ::: answer chk:stb-read-curves
 1. Ở nơi quả đồi của 1 và quả đồi của 2 cắt nhau, khoảng 0,023 mol/L.
-2. Từ một đến năm ammonia, và một chút ion không có phân tử nào. Tính theo các hằng số: 0,6, 7,5, 32,0, 36,0, 20,7, 3,1 và 0,1 phần trăm cho 0 đến 6. Đoán lệch ba hay bốn phần trăm là đoán tốt. Tổng của bạn có đủ 100 không?
+2. Từ một đến năm ammonia, và một chút ion không có phân tử nào. Tính theo các hằng số: 0,6; 7,5; 32,0; 36,0; 20,7; 3,1 và 0,1 phần trăm cho 0 đến 6. Đoán lệch ba hay bốn phần trăm là đoán tốt. Tổng của bạn có đủ 100 không?
 3. $0{,}075 + 0{,}640 + 1{,}080 + 0{,}828 + 0{,}155 + 0{,}006 = 2{,}78$.
 4. Cobalt(II). Với nickel, quả đồi của 1 và của 2 cắt nhau ở 0,0058 mol/L. Với kẽm chỉ có bốn bước, và ion mang bốn sớm thắng.
 :::
@@ -51,7 +51,7 @@ reviewed_by: ""
 
 ::: solution exr:stb-one-glass
 1. $1$; $10^{2{,}37} \times 0{,}0040 = 0{,}938$; $10^{4{,}81} \times 0{,}0040^2 = 1{,}033$; $1{,}307$; $0{,}738$. Tổng là 5,016.
-2. 19,9, 18,7, 20,6, 26,1 và 14,7 phần trăm, cho 0 đến 4 ammonia.
+2. 19,9; 18,7; 20,6; 26,1 và 14,7 phần trăm, cho 0 đến 4 ammonia.
 3. $0{,}187 + 0{,}412 + 0{,}783 + 0{,}588 = 1{,}97$.
 4. Một phần năm, 20,6 phần trăm. Ion mang ba phổ biến hơn, và ngay cả ion trần cũng phổ biến gần bằng thế. Cả năm loại đứng cạnh nhau trong cốc này. Với các hằng số của kẽm thì phải như vậy: khi các bước đi lên, không ion nào ở giữa thắng được.
 :::
@@ -71,7 +71,7 @@ reviewed_by: ""
 ::: solution exr:stb-three-drawings
 1. Ở P. Tại chỗ hai quả đồi cắt nhau, cả hai đều ở 80 phần trăm, thành ra 160.
 2. Q. Nó đổi ngay từ một ion thuần sang ion kế tiếp, như một bậc thang. Bức hình sẽ như thế nếu mọi ion cùng làm một việc vào cùng một lúc. Với nickel và ammonia, không ion nào ở giữa vượt quá 52 phần trăm.
-3. R. Các quả đồi chồm lên nhau, và tổng ở đâu cũng là 100. Vẫn còn phải hỏi: trục ngang ghi phối tử *tự do* hay toàn bộ phối tử, và theo thang nào? Và ở muối nào, nhiệt độ nào?
+3. R. Các quả đồi chồng lên nhau, và tổng ở đâu cũng là 100. Vẫn còn phải hỏi: trục ngang ghi phối tử *tự do* hay toàn bộ phối tử, và theo thang nào? Và ở muối nào, nhiệt độ nào?
 :::
 
 ::: solution exr:stb-where-stands-zinc
@@ -115,7 +115,7 @@ reviewed_by: ""
 ::: solution exr:stb-two-ligands
 1. Tỉ lệ là $\dfrac{10^{7{,}32} \times 0{,}010}{10^{4{,}89} \times 0{,}010^2} = 10^{4{,}43}$, khoảng 27 000 trên một.
 2. Nó lớn gấp mười, 270 000 trên một. Ion mang en cần một phân tử, còn ion kia cần hai. Vì vậy giảm nồng độ còn một phần mười thì ion trước mất 10 lần, ion sau mất 100 lần.
-3. Kim loại, nguyên tử cho và số nguyên tử cho đều như nhau. Vì sao giữ hai nguyên tử nitrogen gắn liền với nhau lại tốt hơn nhiều đến thế? Và tốt hơn là nhờ nhiệt, hay nhờ tự do?
+3. Kim loại, nguyên tử cho và số nguyên tử cho đều như nhau. Vì sao giữ hai nguyên tử nitơ gắn liền với nhau lại tốt hơn nhiều đến thế? Và tốt hơn là nhờ nhiệt, hay nhờ tự do?
 :::
 
 ::: solution exr:stb-ions-you-can-count
@@ -149,7 +149,7 @@ Viết $\alpha_n = \beta_n x^n/S$. Nhân $x$ với đạo hàm của $\beta_n x^
 ::: answer exr:stb-one-answer
 1. $xS' = \sum_n n\beta_n x^n$. Chia cho $S$ thì được $\sum_n n\alpha_n = \bar n$.
 2. $x\,\dfrac{d}{dx}\!\left(\dfrac{xS'}{S}\right) = \dfrac{x(xS')'}{S} - \dfrac{(xS')^2}{S^2}$. Phần đầu là $\sum_n n^2\alpha_n$, phần sau là $\bar n^2$.
-3. $\sum_n n^2\alpha_n - \bar n^2 = \sum_n (n - \bar n)^2\alpha_n$. (Hãy nhân ra, và dùng việc các phần cộng lại bằng 1.) Một tổng các bình phương với trọng số dương không bao giờ âm. Nó chỉ bằng không nếu mọi ion mang cùng một số phối tử. Khi $x > 0$ thì mọi phần đều dương, nên chuyện đó không bao giờ xảy ra, và $\bar n$ luôn tăng. Khi ấy $x + c_\mathrm{M}\bar n$ cũng tăng, và nó đạt mỗi độ cao đúng một lần.
+3. $\sum_n n^2\alpha_n - \bar n^2 = \sum_n (n - \bar n)^2\alpha_n$. (Hãy nhân ra, và dùng việc các phần cộng lại bằng 1.) Một tổng các bình phương với trọng số dương không bao giờ âm. Nó chỉ bằng 0 nếu mọi ion mang cùng một số phối tử. Khi $x > 0$ thì mọi phần đều dương, nên chuyện đó không bao giờ xảy ra, và $\bar n$ luôn tăng. Khi ấy $x + c_\mathrm{M}\bar n$ cũng tăng, và nó đạt mỗi độ cao đúng một lần.
 4. Đó là phương sai: số phối tử của các ion trải rộng đến đâu. Đường cong dốc nghĩa là trong cốc có nhiều loại ion. Đường cong phẳng nghĩa là gần như mọi ion cùng một loại. Vậy nhìn một đường cong đo được là đọc ra trong cốc lẫn lộn đến đâu, mà không cần biết một hằng số nào. (Đó là điều bất ngờ.)
 5. Trung bình của các bình phương là $0{,}009 + 4 \times 0{,}107 + 9 \times 0{,}370 + 16 \times 0{,}370 + 25 \times 0{,}134 + 36 \times 0{,}009 = 13{,}36$. Bớt đi $3{,}54^2 = 12{,}53$ thì còn 0,83. Lấy các phần với nhiều chữ số hơn thì được 0,85.
 :::

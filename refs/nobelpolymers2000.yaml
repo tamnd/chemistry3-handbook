@@ -1,0 +1,12 @@
+key: nobelpolymers2000
+type: web
+title: "Conductive polymers: Advanced information on the Nobel Prize in Chemistry 2000"
+publisher: "The Royal Swedish Academy of Sciences, on nobelprize.org"
+year: 2000
+url: https://www.nobelprize.org/uploads/2018/06/advanced-chemistryprize2000.pdf
+accessed: 2026-12-28
+open: true
+note: "Has the gap of polyacetylene, about 1.7 eV, and what Peierls showed for a row of sodium atoms."
+uses:
+  M2/07: "The gap and the unequal bonds of polyacetylene, the row of sodium atoms of Peierls, and the three winners."
+  M2/08: "That polyacetylene conducts after some of its electrons are taken away."

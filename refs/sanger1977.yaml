@@ -1,0 +1,12 @@
+key: sanger1977
+type: article
+authors: ["Frederick Sanger", "S. Nicklen", "Alan R. Coulson"]
+title: "DNA sequencing with chain-terminating inhibitors"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "74"
+year: 1977
+pages: "5463-5467"
+doi: "10.1073/pnas.74.12.5463"
+note: "The abstract was read."
+uses:
+  B3/13: "Reading by chains that stop."

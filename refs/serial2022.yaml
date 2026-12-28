@@ -1,0 +1,17 @@
+key: serial2022
+type: article
+authors: [Maria R. Serial, Luben N. Arnaudov, Simeon Stoyanov, Joshua A. Dijksman, Camilla Terenzi, John P. M. van Duynhoven]
+title: "Non-Invasive Rheo-MRI Study of Egg Yolk-Stabilized Emulsions: Yield Stress Decay and Protein Release"
+journal: Molecules
+volume: 27
+number: 10
+pages: "3070"
+year: 2022
+doi: 10.3390/molecules27103070
+url: https://doi.org/10.3390/molecules27103070
+accessed: 2026-12-28
+open: true
+note: "Read in the open text, CC BY 4.0. Emulsion with 78 % by mass of rapeseed oil, 5 % of a blend of egg yolk, 14.8 % water, 1.5 % vinegar and 0.7 % salt. Mean drop size D3,3 of 3.39 µm fresh, 4.30 µm after 300 min of slow stirring at 5 per second, 7.88 µm at 25 per second. The stress at which it begins to flow falls as the drops get larger. Figure A2 has the drops under a confocal microscope, with one dye for oil and protein."
+uses:
+  E3/10: "Drops in an emulsion with egg yolk: their size, their picture, and what slow stirring does to both."
+  E3/00: "The credit page: a picture under the microscope."

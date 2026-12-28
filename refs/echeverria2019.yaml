@@ -1,0 +1,14 @@
+key: echeverria2019
+type: article
+authors: [Alberto Echeverría, Tommaso Anfodillo, Diana Soriano, Julieta A. Rosell, Mark E. Olson]
+title: "Constant theoretical conductance via changes in vessel diameter and number with height growth in Moringa oleifera"
+journal: "Journal of Experimental Botany"
+volume: 70
+number: "20"
+year: 2019
+pages: "5765-5772"
+doi: 10.1093/jxb/erz329
+open: true
+note: "CC BY-NC 4.0. Read in PubMed Central, PMC6812708."
+uses:
+  P8/03: "The width of the water pipes at the foot and at the tip of 139 trees."

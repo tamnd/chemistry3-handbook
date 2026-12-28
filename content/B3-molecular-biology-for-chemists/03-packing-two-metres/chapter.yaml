@@ -1,0 +1,7 @@
+title: "Packing Two Metres"
+budget: 38
+concepts: [dna-supercoiling, linking-number, topoisomerase, histone, nucleosome, chromatin, dna-methylation]
+figures: [b3-03-opening-thread-in-a-ball, b3-03-three-views-nucleosome, b3-03-ring-that-crosses-itself, b3-03-ring-open-and-coiled, b3-03-check-which-has-fewer, b3-03-a-number-that-stays, b3-03-twist-becomes-writhe, b3-03-cut-pass-close, b3-03-oh-of-tyrosine, b3-03-check-count-lk, b3-03-turn-the-bead, b3-03-bead-from-above, b3-03-plus-and-minus-of-a-bead, b3-03-price-of-a-bend, b3-03-check-tail-without-plus, b3-03-ten-steps-of-scale, b3-03-beads-on-a-string, b3-03-loops-and-neighbours, b3-03-how-full-is-a-nucleus, b3-03-check-find-the-page, b3-03-methyl-on-c, b3-03-acetyl-on-lysine, b3-03-mark-is-copied, b3-03-check-half-a-mark, b3-03-strip-with-a-turn, b3-03-data-distance-round-the-bead, b3-03-error-loose-spaghetti, b3-03-summary-packing, b3-03-problem-a-ring-in-a-gel]
+sources: [allfrey1964, bionumberscellcycle2026, bionumbersdiffusion2026, bionumbersgenomes2026, bionumbersnuclei2026, courey1983, crick1976, davey2002, depew1975, fenley2010, finch1976, fuller1971, geggier2011, kornberg1974, kriegel2018, luger1997, maeshima2025, norton1989, olins1974, rao2014, smithknight2012, vilkaitis2005, wang1971, wikipediacpgsite2026, wikipediaecoli2026, wikipediagyrase2026, wikipediahistone2026, wikipediahistoneacetylation2026, wikipediamethylcytosine2026, wikipedianucleosome2026, wikipediasupercoil2026, wikipediaterritories2026, wikipediatopoisomerase2026, yager1989]
+sims: []
+data: [path-round-the-bead]

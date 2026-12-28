@@ -1,0 +1,1 @@
+- Fixed: The data on stale bread in E3 now have the checksum of the paper.

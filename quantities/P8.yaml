@@ -1,0 +1,246 @@
+# P8 Surface and Colloid Chemistry (quantities/README.md)
+#
+# P8 takes the thickness of the ion cloud from P7, the osmotic pressure and the molar volume from P1 and P3, and the density from P1. The entries here are the signs that are new in P8 or that have another meaning than in P3, P4 and P7: \gamma is the surface tension and no activity coefficient, \eta is the viscosity and not the overpotential, r is a radius and never a rate, and V(h) is an energy in Chapter 11 only. The pages give a tension in mN/m, an uptake in mmol/g, an area in m²/g and the energy of one pair in units of kT. The writer of a chapter adds its own.
+
+- symbol: \gamma
+  name: surface tension
+  dim: M T^-2
+  unit: N/m
+  home: P8
+- symbol: A
+  name: area of a surface
+  dim: L^2
+  unit: m^2
+  home: P8
+- symbol: l_\mathrm{c}
+  name: capillary length
+  dim: L
+  unit: m
+  home: P8/01-why-are-drops-round
+- symbol: S_A
+  name: entropy for each unit of surface
+  dim: M T^-2 K^-1
+  unit: J/(m^2 K)
+  home: P8/01-why-are-drops-round
+- symbol: U_A
+  name: energy for each unit of surface
+  dim: M T^-2
+  unit: J/m^2
+  home: P8/01-why-are-drops-round
+- symbol: S
+  name: spreading coefficient
+  dim: M T^-2
+  unit: N/m
+  home: P8/01-why-are-drops-round
+- symbol: f
+  name: share of the ideal weight of a drop that falls
+  dim: 1
+  unit: "1"
+  home: P8/01-why-are-drops-round
+- symbol: \Delta p
+  name: pressure inside minus pressure outside
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P8/02-curved-is-different
+- symbol: r
+  name: radius of a drop, a hole or a grain
+  dim: L
+  unit: m
+  home: P8
+- symbol: d
+  name: diameter of a drop, a hole or a grain
+  dim: L
+  unit: m
+  home: P8
+- symbol: p_0
+  name: vapour pressure of the flat liquid
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P8
+- symbol: x
+  name: relative pressure
+  dim: 1
+  unit: 1
+  home: P8
+- symbol: \theta_\mathrm{c}
+  name: contact angle
+  dim: 1
+  unit: rad
+  home: P8/03-wet-or-not-wet
+- symbol: W_\mathrm{a}
+  name: work of adhesion
+  dim: M T^-2
+  unit: J/m^2
+  home: P8/03-wet-or-not-wet
+- symbol: h
+  name: height of a drop or of a liquid in a tube
+  dim: L
+  unit: m
+  home: P8/03-wet-or-not-wet
+- symbol: \Pi_\mathrm{f}
+  name: film pressure
+  dim: M T^-2
+  unit: N/m
+  home: P8/04-one-layer-deep
+- symbol: a
+  name: area for one molecule
+  dim: L^2
+  unit: m^2
+  home: P8
+- symbol: \Gamma
+  name: surface excess
+  dim: L^-2 N
+  unit: mol/m^2
+  home: P8/04-one-layer-deep
+- symbol: \theta
+  name: share of the places of a surface that are taken
+  dim: 1
+  unit: 1
+  home: P8/05-seats-for-molecules
+  chapters: [P8/06-layers-on-layers, P8/07-holes]
+- symbol: n
+  name: uptake for one gram of solid
+  dim: M^-1 N
+  unit: mol/kg
+  home: P8/05-seats-for-molecules
+  chapters: [P8/06-layers-on-layers, P8/07-holes, P8/12-foams-gels-and-guards]
+- symbol: n_\mathrm{m}
+  name: uptake of one full layer
+  dim: M^-1 N
+  unit: mol/kg
+  home: P8/06-layers-on-layers
+- symbol: K
+  name: constant of Langmuir
+  dim: M^-1 L T^2
+  unit: 1/Pa
+  home: P8/05-seats-for-molecules
+- symbol: q_\mathrm{st}
+  name: heat of adsorption at a fixed uptake
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P8/05-seats-for-molecules
+- symbol: C
+  name: constant of the BET equation
+  dim: 1
+  unit: 1
+  home: P8/06-layers-on-layers
+  chapters: [P8/07-holes, P8/12-foams-gels-and-guards]
+- symbol: A_\mathrm{s}
+  name: area of one gram
+  dim: M^-1 L^2
+  unit: m^2/kg
+  home: P8/06-layers-on-layers
+- symbol: v_\mathrm{p}
+  name: volume of the holes in one gram
+  dim: M^-1 L^3
+  unit: m^3/kg
+  home: P8/07-holes
+- symbol: c_\mathrm{cmc}
+  name: critical micelle concentration
+  dim: L^-3 N
+  unit: mol/m^3
+  home: P8/08-heads-and-tails
+- symbol: N_\mathrm{agg}
+  name: number of molecules in a micelle
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: \beta
+  name: share of the counter-ions that go with a micelle
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: n_\mathrm C
+  name: number of carbons in a tail
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: X_\mathrm{cmc}
+  name: critical micelle concentration as a share of all molecules
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: c_\mathrm b
+  name: surfactant in micelles, counted as single molecules
+  dim: L^-3 N
+  unit: mol/m^3
+  home: P8/08-heads-and-tails
+- symbol: c_\mathrm s
+  name: added salt
+  dim: L^-3 N
+  unit: mol/m^3
+  home: P8/08-heads-and-tails
+- symbol: v
+  name: volume of one tail
+  dim: L^3
+  unit: m^3
+  home: P8/09-shape-from-packing
+- symbol: l
+  name: length of one tail
+  dim: L
+  unit: m
+  home: P8/09-shape-from-packing
+- symbol: p
+  name: packing number
+  dim: 1
+  unit: 1
+  home: P8/09-shape-from-packing
+- symbol: \kappa_\mathrm{b}
+  name: bending stiffness of a sheet
+  dim: M L^2 T^-2
+  unit: J
+  home: P8/09-shape-from-packing
+- symbol: \eta
+  name: viscosity
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: P8/10-small-things-fall-slowly
+  chapters: [P8/11-friends-at-a-distance, P8/12-foams-gels-and-guards]
+- symbol: D
+  name: diffusion coefficient
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: P8/10-small-things-fall-slowly
+  chapters: [P8/11-friends-at-a-distance, P8/12-foams-gels-and-guards]
+- symbol: l_\mathrm{g}
+  name: gravitational length
+  dim: L
+  unit: m
+  home: P8/10-small-things-fall-slowly
+- symbol: \phi
+  name: share of the volume
+  dim: 1
+  unit: 1
+  home: P8/10-small-things-fall-slowly
+  chapters: [P8/11-friends-at-a-distance, P8/12-foams-gels-and-guards]
+- symbol: h
+  name: gap between two surfaces
+  dim: L
+  unit: m
+  home: P8/11-friends-at-a-distance
+  chapters: [P8/12-foams-gels-and-guards]
+- symbol: V
+  name: energy of two grains at a gap
+  dim: M L^2 T^-2
+  unit: J
+  home: P8/11-friends-at-a-distance
+- symbol: A_\mathrm{H}
+  name: Hamaker constant
+  dim: M L^2 T^-2
+  unit: J
+  home: P8/11-friends-at-a-distance
+- symbol: \zeta
+  name: zeta potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: P8/11-friends-at-a-distance
+- symbol: W
+  name: stability ratio
+  dim: 1
+  unit: 1
+  home: P8/11-friends-at-a-distance
+- symbol: \Pi_\mathrm{d}
+  name: disjoining pressure of a thin film
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: P8/12-foams-gels-and-guards

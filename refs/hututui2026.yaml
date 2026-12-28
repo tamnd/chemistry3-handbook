@@ -1,0 +1,15 @@
+key: hututui2026
+type: article
+authors: [Loredana-Mariana Huțuțui, Sonia Amariei, Anca-Mihaela Gâtlan]
+title: "Evaluation of the Biochemical, Colorimetric, and Microbiological Stability of Red Cabbage Anthocyanin Extracts for Application as Natural Indicators"
+journal: "Molecules"
+volume: 31
+number: 18
+year: 2026
+pages: "3339"
+doi: 10.3390/molecules31183339
+open: true
+note: "CC BY 4.0. Extracts of red cabbage at pH 3 for ten days in light and dark, with and without air, at 4 and 25 degrees Celsius. We read the text in Europe PMC. The text gives the amounts of days 1, 5 and 10; the days between are only in a figure."
+uses:
+  E3/08: "The amounts of anthocyanin on three days, for the data lab."
+  E3/00: "The front pages: the colour of red cabbage at room temperature."

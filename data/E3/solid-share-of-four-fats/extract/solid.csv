@@ -1,0 +1,17 @@
+fat,made_of,temperature_C,solid_low_percent,solid_high_percent
+MF1,fractions of palm and shea,20,65,65
+MF1,fractions of palm and shea,25,39,39
+MF1,fractions of palm and shea,30,5,5
+MF1,fractions of palm and shea,35,0,0
+MF2,a refined fraction of a vegetable fat,20,42,51
+MF2,a refined fraction of a vegetable fat,25,35,45
+MF2,a refined fraction of a vegetable fat,30,23,30
+MF2,a refined fraction of a vegetable fat,35,0,6
+MF3,exotic oils,20,37,37
+MF3,exotic oils,25,36,36
+MF3,exotic oils,30,28,28
+MF3,exotic oils,35,6,6
+MF4,a blend of vegetable oils,20,25,25
+MF4,a blend of vegetable oils,25,17,17
+MF4,a blend of vegetable oils,30,7,7
+MF4,a blend of vegetable oils,35,3,3

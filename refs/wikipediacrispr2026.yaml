@@ -1,0 +1,12 @@
+key: wikipediacrispr2026
+type: web
+title: "CRISPR"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/CRISPR
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the history, the name, the length of the repeats, the end at which new pieces go in, and the place of the cut."
+uses:
+  B3/05: "The one case in which the change comes from what the cell has met."
+  B3/14: "The name, the length of the repeats, and the place of the cut three letters from the fixed ones."

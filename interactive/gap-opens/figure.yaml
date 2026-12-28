@@ -1,0 +1,43 @@
+# M2, chapter 7. A chain with one electron from each atom and two links in turn, 2.0 + d and 2.0 - d in eV. The gap is two times the difference
+# of the links. The still picture is figs/M2/m2-07-gap-opens.py with d = 0, 0.2 and 0.6.
+inputs:
+  - key: d
+    label: {en: "Shift of the links, in eV", vi: "Độ lệch của hai liên kết, tính bằng eV"}
+    min: 0
+    max: 2
+    step: 0.1
+    start: 0.2
+readout:
+  - key: strong
+    label: {en: "Strong link, in eV", vi: "Liên kết mạnh, tính bằng eV"}
+    digits: 1
+  - key: weak
+    label: {en: "Weak link, in eV", vi: "Liên kết yếu, tính bằng eV"}
+    digits: 1
+  - key: gap
+    label: {en: "Gap, in eV", vi: "Vùng cấm, tính bằng eV"}
+    digits: 1
+say:
+  none:
+    en: "All links are equal. The two curves touch, and there is no gap."
+    vi: "Mọi liên kết đều bằng nhau. Hai đường chạm nhau, và không có vùng cấm."
+  small:
+    en: "The links differ, and the two curves have parted at the fold."
+    vi: "Hai liên kết khác nhau, và hai đường đã tách nhau ở chỗ gấp."
+  large:
+    en: "The pairs hardly touch each other. The bands get narrow, on the way to the two levels of a molecule."
+    vi: "Các cặp gần như tách rời nhau. Hai vùng hẹp lại, tiến dần đến hai mức của một phân tử."
+# From 2 |b1 - b2| in Python.
+checks:
+  - in: {d: 0}
+    out: {strong: 2, weak: 2, gap: 0, say: none}
+  - in: {d: 0.1}
+    out: {strong: 2.1, weak: 1.9, gap: 0.4, say: small}
+  - in: {d: 0.2}
+    out: {strong: 2.2, weak: 1.8, gap: 0.8, say: small}
+  - in: {d: 0.6}
+    out: {strong: 2.6, weak: 1.4, gap: 2.4, say: small}
+  - in: {d: 1.0}
+    out: {strong: 3, weak: 1, gap: 4, say: large}
+  - in: {d: 2.0}
+    out: {strong: 4, weak: 0, gap: 8, say: large}

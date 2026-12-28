@@ -1,0 +1,15 @@
+key: procacci2016
+type: article
+authors: ["Procacci, Barbara", "Aguiar, Pedro M.", "Halse, Meghan E.", "Perutz, Robin N.", "Duckett, Simon B."]
+title: "Photochemical pump and NMR probe to monitor the formation and kinetics of hyperpolarized metal dihydrides"
+journal: "Chemical Science"
+volume: "7"
+number: "12"
+pages: "7087-7093"
+year: 2016
+doi: 10.1039/c6sc01956k
+accessed: 2026-12-28
+open: true
+note: "Read in Europe PMC (PMC5363785), under CC BY-NC."
+uses:
+  I3/07: "Rates of hydrogen on IrI(CO)(PPh3)2, the places of the two hydrogens, the enthalpy and the entropy of activation, and light that drives hydrogen off."

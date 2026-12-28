@@ -1,0 +1,14 @@
+key: mckemy2002
+type: article
+authors: [David D. McKemy, Werner M. Neuhausser, David Julius]
+title: "Identification of a cold receptor reveals a general role for TRP channels in thermosensation"
+journal: "Nature"
+volume: 416
+number: 6876
+year: 2002
+pages: "52-58"
+doi: 10.1038/nature719
+open: false
+note: "Only the abstract was read."
+uses:
+  E3/09: "That one channel opens for menthol and for cold."

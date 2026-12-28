@@ -2,7 +2,7 @@
 title: Damage and Repair
 ---
 
-Sit still and read this line. In the last three minutes about ten letters have fallen off the DNA in each of your cells. No poison did it, no ray and no illness. It was water. Ten more will fall in the next three minutes. *Why are you still the same person tonight?*
+Sit still and read this line. In the last three minutes about ten letters have fallen off the DNA in each of your cells that has a nucleus. No poison did it, no ray and no illness. It was water. Ten more will fall in the next three minutes. *Why are you still the same person tonight?*
 
 ::: figure fig:dmg-opening {fig=b3-05-opening-ten-letters width=1}
 Three minutes in one cell. About ten letters fall off its DNA, and each leaves a gap at a sugar.

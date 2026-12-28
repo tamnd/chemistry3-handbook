@@ -1,0 +1,16 @@
+key: marquezgonzalez2022
+type: article
+authors: [Mayra Márquez-González, Luis F. Osorio, Carmen G. Velásquez-Moreno, Alvaro G. García-Lira]
+title: "Thermal Inactivation of Salmonella enterica and Listeria monocytogenes in Quesillo Manufactured from Raw Milk"
+journal: International Journal of Food Science
+volume: 2022
+pages: "1-6"
+year: 2022
+doi: 10.1155/2022/2507867
+url: https://europepmc.org/article/PMC/PMC9262580
+accessed: 2026-12-28
+open: true
+note: "CC BY. The rates of dying at five temperatures between 48 and 70 degrees Celsius, with errors, for both bacteria in fresh curd."
+uses:
+  E3/11: "The falling lines, the ten values of D and the data lab."
+  E3/00: "The front pages and the table of the D values: one fresh cheese."

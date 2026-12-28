@@ -1,0 +1,15 @@
+key: nishimasu2014
+type: article
+authors: ["Hiroshi Nishimasu", "F. Ann Ran", "Patrick D. Hsu", "Silvana Konermann", "Soraya I. Shehata", "Naoshi Dohmae", "Ryuichiro Ishitani", "Feng Zhang", "Osamu Nureki"]
+title: "Crystal Structure of Cas9 in Complex with Guide RNA and Target DNA"
+journal: "Cell"
+volume: "156"
+issue: "5"
+year: 2014
+pages: "935-949"
+doi: 10.1016/j.cell.2014.02.001
+open: true
+note: "Read in parts: the two lobes, the groove with its plus charges, and which parts move. The places of the atoms are in the entry 4OO8 of the Protein Data Bank."
+uses:
+  B3/00: "The tables of structures and data at the back."
+  B3/14: "The shape of the protein with its guide and its target."

@@ -1,0 +1,12 @@
+key: wikipediaaspartame2026
+type: web
+title: "Aspartame"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Aspartame
+accessed: 2026-12-27
+open: true
+note: "Read in parts: the molar mass and how sweet it is. On 2026-12-28 the history was read, too."
+uses:
+  E3/09: "The molar mass and how sweet it is."
+  E3/13: "How sweet it is, how much a can of a drink holds, and its history."

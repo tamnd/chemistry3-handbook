@@ -56,7 +56,7 @@ But this is only half of the count. A long edge can take many forms, and each fo
 
 ::: law law:nei-critical (The change of the flat sheet) {lean="none: cited, the proof is far beyond this book; our counts of finite sheets agree with it"}
 In a flat square sheet without end the agreement ends at
-$$ kT_\mathrm{c} = \frac{2\,\varepsilon_\mathrm{n}}{\ln(1+\sqrt2)} = 2.269\,\varepsilon_\mathrm{n}. $$ {#eq:nei-critical}
+$$ kT_\mathrm{c} = \frac{2\,\varepsilon_\mathrm{n}}{\ln(1+\sqrt2)} = \qty{2.269}{}\,\varepsilon_\mathrm{n}. $$ {#eq:nei-critical}
 Below this temperature the mean mark is
 $$ m = \left[1 - \frac{1}{(\sinh 2K)^4}\right]^{1/8}, $$ {#eq:nei-onsager}
 and above it $m = 0$. Both are exact [@duminilcopin2022; @baxter2011].

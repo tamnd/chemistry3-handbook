@@ -1,0 +1,51 @@
+# T4, chapter 9. The chain of ethane one step at a time, for the two radicals of one start. Nothing is computed but the count. The still picture is
+# figs/T4/t4-09-chain-of-ethane.py.
+inputs:
+  - key: step
+    label: {en: "Steps so far", vi: "Số bước đã qua"}
+    min: 0
+    max: 20
+    step: 1
+    start: 3
+readout:
+  - key: ethane
+    label: {en: "Ethane used", vi: "Ethane đã dùng"}
+    digits: 0
+  - key: ethene
+    label: {en: "Ethene made", vi: "Ethene đã tạo ra"}
+    digits: 0
+  - key: methane
+    label: {en: "Methane made", vi: "Methane đã tạo ra"}
+    digits: 0
+  - key: radicals
+    label: {en: "Radicals now", vi: "Số gốc tự do lúc này"}
+    digits: 0
+say:
+  quiet:
+    en: "Nothing has broken yet. One ethane is about to break in the middle."
+    vi: "Chưa có gì đứt gãy. Một phân tử ethane sắp đứt ở giữa."
+  methyl:
+    en: "The bond between the two carbon atoms has broken. Two methyl radicals look for a hydrogen atom."
+    vi: "Liên kết giữa hai nguyên tử carbon đã đứt. Hai gốc methyl đi tìm một nguyên tử hydrogen."
+  ethyl:
+    en: "There are two ethyl radicals. Next each of them cuts the bond beside its single electron, and ethene is ready."
+    vi: "Có hai gốc ethyl. Tiếp theo, mỗi gốc cắt liên kết nằm cạnh electron độc thân, và ethene hình thành."
+  atom:
+    en: "Ethene has just been made. The two hydrogen atoms look for a fresh ethane."
+    vi: "Ethene vừa được tạo ra. Hai nguyên tử hydrogen đi tìm phân tử ethane mới."
+# Counted by hand: step 1 uses one ethane, step 2 two more and gives two methane. Then each odd step gives two ethene, and each even step uses two ethane.
+checks:
+  - in: {step: 0}
+    out: {ethane: 0, ethene: 0, methane: 0, radicals: 0, say: quiet}
+  - in: {step: 1}
+    out: {ethane: 1, ethene: 0, methane: 0, radicals: 2, say: methyl}
+  - in: {step: 2}
+    out: {ethane: 3, ethene: 0, methane: 2, radicals: 2, say: ethyl}
+  - in: {step: 3}
+    out: {ethane: 3, ethene: 2, methane: 2, radicals: 2, say: atom}
+  - in: {step: 4}
+    out: {ethane: 5, ethene: 2, methane: 2, radicals: 2, say: ethyl}
+  - in: {step: 19}
+    out: {ethane: 19, ethene: 18, methane: 2, radicals: 2, say: atom}
+  - in: {step: 20}
+    out: {ethane: 21, ethene: 18, methane: 2, radicals: 2, say: ethyl}

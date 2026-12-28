@@ -1,0 +1,14 @@
+key: ansar2025
+type: article
+authors: [Muhammed Ayaj Ansar, Rosalie van Zelm, Ad M. J. Ragas]
+title: "Closing Data Gaps for LCA of Pharmaceutical Production: Estimating Energy Usage by Upscaling Laboratory Data"
+journal: ACS Sustainable Chemistry & Engineering
+volume: 13
+issue: 47
+year: 2025
+pages: "20363-20376"
+doi: 10.1021/acssuschemeng.5c04708
+open: true
+note: "A model of the energy for one kilogram of six medicines in a plant. Read in parts at PMC (PMC12673579), licence CC BY."
+uses:
+  T3/06: "Four of six medicines took less than 310 MJ of heat for a kilogram and two took more than 1400, all modelled, and the air of the building is a large part of the footprint."

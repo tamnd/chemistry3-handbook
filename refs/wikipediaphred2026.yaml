@@ -1,0 +1,11 @@
+key: wikipediaphred2026
+type: web
+title: "Phred quality score"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Phred_quality_score"
+accessed: 2026-12-28
+open: true
+note: "Read in parts."
+uses:
+  B3/13: "The rule for Q."

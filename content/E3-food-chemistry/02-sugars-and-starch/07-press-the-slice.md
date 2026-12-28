@@ -76,7 +76,7 @@ The test from the side. The ruler stands outside of the bag. *Left:* the height 
 2. **Read the two numbers.** The difference is 0.3 mm, and a ruler shows no less than half a millimetre. So box against fridge can come out in either order, and this is no error of yours. The freezer against the fridge is another matter. If the freezer slice is as soft as a fresh one, it is 4 mm against 2.4 mm. That you can see.
 3. **Compare with your order.** Which of your two comparisons, box with fridge and freezer with fridge, do your data decide?
 
-**What your data rule out.** If the fridge slice is firmer than the freezer slice by more than one millimetre, two sentences are wrong at once: "the colder, the softer it stays" and "the colder, the harder it gets". If all three differ, "stale means dry" is wrong too, for all bags were closed.
+**What your data rule out.** If the box presses the freezer slice deeper than the fridge slice by more than one millimetre, one sentence is wrong: "the colder, the harder it gets". The opposite sentence, "the colder, the softer it stays", is still standing. Only the slice from the bread box can throw it over, and for that your ruler is too weak. The numbers in @lab:sta-staling-numbers can do it. If all three differ, "stale means dry" is wrong too, for all bags were closed.
 
 **What they do not show.** They say nothing about starch. A ruler cannot see a crystal. The melting and the X-rays of the laboratories can. They also do not show which bread keeps longest without mould.
 

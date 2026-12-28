@@ -1,0 +1,51 @@
+# E3, chapter 3, section 4. A model on paper: a melt at 50 degrees Celsius is cooled to a lowest temperature and then warmed.
+# Each form I to V whose melting point lies above the lowest temperature makes seeds. Form VI does not come out of the melt (wikipediacocoabutter2026).
+# A form stays when its melting point lies above the second temperature. Melting points of Wille and Lutton: 17.3, 23.3, 25.5, 27.5, 33.8, 36.3.
+# The model has no time in it. In a real melt the low forms come sooner, and there are more of them. The still picture is e3-03-tempering-curve.
+inputs:
+  - key: low
+    label: {en: "First: cool to, °C", vi: "Trước hết: làm nguội đến, °C"}
+    min: 16
+    max: 33
+    step: 0.5
+    start: 27
+  - key: warm
+    label: {en: "Then: warm to, °C", vi: "Sau đó: làm ấm đến, °C"}
+    min: 16
+    max: 40
+    step: 0.5
+    start: 27
+readout:
+  - key: came
+    label: {en: "Forms that make seeds", vi: "Số dạng tạo mầm"}
+    digits: 0
+  - key: stay
+    label: {en: "Forms that stay as seeds", vi: "Số dạng còn lại làm mầm"}
+    digits: 0
+say:
+  mixed:
+    en: "Seeds of several forms are left. The solid will be a mixture."
+    vi: "Mầm của nhiều dạng còn lại. Khối rắn sẽ là một hỗn hợp."
+  five:
+    en: "Only seeds of form V are left. The melt can now cool slowly and grow on them."
+    vi: "Chỉ còn mầm của dạng V. Bây giờ khối chảy có thể nguội chậm và lớn lên trên các mầm này."
+  patient:
+    en: "Of the forms that come out of a melt, only V can live here, so no second step is needed. But without help its first seeds take long to come."
+    vi: "Trong các dạng sinh ra từ khối chảy, ở đây chỉ dạng V tồn tại được, nên không cần bước thứ hai. Nhưng nếu không có gì giúp thì rất lâu mới có những mầm đầu tiên."
+  none:
+    en: "Too warm. All seeds have melted, and the melt cools as if it were new."
+    vi: "Quá ấm. Mọi mầm đã chảy, và khối chảy nguội đi như lúc ban đầu."
+# From a second program (Python).
+checks:
+  - in: {low: 27, warm: 27}
+    out: {came: 2, stay: 2, say: mixed}
+  - in: {low: 27, warm: 31.5}
+    out: {came: 2, stay: 1, say: five}
+  - in: {low: 20, warm: 24}
+    out: {came: 4, stay: 3, say: mixed}
+  - in: {low: 27, warm: 35}
+    out: {came: 2, stay: 0, say: none}
+  - in: {low: 30, warm: 30}
+    out: {came: 1, stay: 1, say: patient}
+  - in: {low: 16, warm: 28}
+    out: {came: 5, stay: 1, say: five}

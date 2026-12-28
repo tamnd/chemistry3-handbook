@@ -1,0 +1,76 @@
+# I3, chapter 2. The covalent count with neutral pieces. The still picture is figs/I3/i3-02-neutral.py, i3-02-build-a-count. By hand: total = number of the
+# group + 5 for each ring + 2 for each L + 1 for each X - charge. HMn(CO)5: 7 + 5 x 2 + 1 = 18. Ferrocene: 8 + 10 = 18. V(CO)6: 5 + 12 = 17. Vaska's
+# complex: 9 + 3 x 2 + 1 = 16. Nickelocene: 10 + 10 = 20. [Mn(CO)6]+: 7 + 12 - 1 = 18. [Cp2ZrCH3]+: 4 + 10 + 1 - 1 = 14.
+inputs:
+  - key: group
+    label: {en: "Group of the metal", vi: "Nhóm của kim loại"}
+    min: 4
+    max: 10
+    step: 1
+    start: 7
+  - key: ring
+    label: {en: "Flat rings of five carbon atoms, 5 each", vi: "Vòng phẳng năm nguyên tử carbon, mỗi vòng 5"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: pairs
+    label: {en: "Neighbours of the kind L, 2 each", vi: "Hàng xóm loại L, mỗi cái 2"}
+    min: 0
+    max: 6
+    step: 1
+    start: 5
+  - key: singles
+    label: {en: "Neighbours of the kind X, 1 each", vi: "Hàng xóm loại X, mỗi cái 1"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: charge
+    label: {en: "Charge", vi: "Điện tích"}
+    min: -2
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: total
+    label: {en: "Electron count", vi: "Tổng số electron"}
+    unit: ""
+    digits: 0
+  - key: missing
+    label: {en: "Missing up to 18", vi: "Còn thiếu để đủ 18"}
+    unit: ""
+    digits: 0
+say:
+  full:
+    en: "All nine clouds are full. For a new neighbour, another one has to leave first."
+    vi: "Cả chín đám mây đều đầy. Muốn có hàng xóm mới thì một hàng xóm cũ phải rời đi trước."
+  place:
+    en: "Two electrons are missing. One neighbour of the kind L would bring them. Many catalysts wait like this."
+    vi: "Còn thiếu hai electron. Một hàng xóm loại L sẽ mang đủ. Nhiều chất xúc tác chờ ở trạng thái này."
+  odd:
+    en: "One electron is missing. A neighbour of the kind X, a second metal of the same kind, or one more negative charge would bring it."
+    vi: "Còn thiếu một electron. Một hàng xóm loại X, một kim loại thứ hai cùng loại, hoặc thêm một điện tích âm sẽ mang nó đến."
+  short:
+    en: "Three electrons or more are missing. Ask for the reason: too few to begin with, or a crowd?"
+    vi: "Còn thiếu ba electron trở lên. Hãy hỏi lý do: ngay từ đầu đã quá ít, hay là quá chật chỗ?"
+  above:
+    en: "More than 18. The electrons on the bench would have to go to clouds that stand against the bonds."
+    vi: "Nhiều hơn 18. Các electron trên băng ghế sẽ phải vào những đám mây chống lại liên kết."
+checks:
+  - in: {group: 7, ring: 0, pairs: 5, singles: 1, charge: 0}
+    out: {total: 18, missing: 0, say: full}
+  - in: {group: 8, ring: 2, pairs: 0, singles: 0, charge: 0}
+    out: {total: 18, missing: 0, say: full}
+  - in: {group: 5, ring: 0, pairs: 6, singles: 0, charge: 0}
+    out: {total: 17, missing: 1, say: odd}
+  - in: {group: 9, ring: 0, pairs: 3, singles: 1, charge: 0}
+    out: {total: 16, missing: 2, say: place}
+  - in: {group: 10, ring: 2, pairs: 0, singles: 0, charge: 0}
+    out: {total: 20, missing: -2, say: above}
+  - in: {group: 7, ring: 0, pairs: 6, singles: 0, charge: 1}
+    out: {total: 18, missing: 0, say: full}
+  - in: {group: 4, ring: 2, pairs: 0, singles: 1, charge: 1}
+    out: {total: 14, missing: 4, say: short}
+  - in: {group: 8, ring: 0, pairs: 4, singles: 0, charge: -2}
+    out: {total: 18, missing: 0, say: full}

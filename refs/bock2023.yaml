@@ -1,0 +1,15 @@
+key: bock2023
+type: article
+authors: [Marisa Bock, Stephan G. H. Meyerding]
+title: "Consumer Perception of Food Product Packaging Materials Sustainability versus Life Cycle Assessment Results: The Case of Processed Tomatoes: A Quantitative Study in Germany"
+journal: "Sustainability"
+volume: 15
+number: 23
+year: 2023
+pages: "16370"
+doi: 10.3390/su152316370
+open: true
+note: "The abstract was read. An online choice experiment with 250 consumers in Germany. Licence CC BY 4.0."
+uses:
+  T3/07: "How hard it is for buyers to judge a packaging."
+  T3/12: "Buyers judge packs otherwise than a life cycle account does."

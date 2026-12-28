@@ -15,7 +15,7 @@ def table(c):
     for x, colour, t in ((2.0, WATER, "tap water"), (5.75, BRINE, "salt water")):
         bowl(c, x, y + 0.03, 3.4, 2.1, colour, full=0.72)
         words(c, x, 0.7, t, colour)
-    c.rounded_rect(4.75, y + 0.45, 6.75, y + 1.35, 0.06, fill="white", color="ink", width=1.0, layer=MARK)
+    c.rounded_rect(4.4, y + 0.42, 7.1, y + 1.4, 0.06, fill="white", color="ink", width=1.0, layer=MARK)
     words(c, 5.75, y + 1.12, "LAB")
     words(c, 5.75, y + 0.7, "do not drink")
     c.path([(7.85, y + 0.3), (8.0, y + 0.08), (11.0, y + 0.08), (11.15, y + 0.3)], color="ink", width=1.4)

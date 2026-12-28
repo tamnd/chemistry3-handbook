@@ -1,0 +1,60 @@
+# B3, chapter 3. The bead of entry 1KX5 (Davey and others 2002, Protein Data Bank, CC0 1.0), from data/B3/path-round-the-bead/extract. The path is followed through the middles of the
+# 147 pairs, numbered from -73 to 73; the angle round the axis is added up from pair to pair. The still picture is figs/B3/b3-03-turn-the-bead.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 90
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: 16
+  - key: p
+    label: {en: "Follow the thread to pair", vi: "Đi theo sợi đến cặp số"}
+    min: -73
+    max: 73
+    step: 1
+    start: 0
+  - key: show
+    label: {en: "Show: 0 all, 1 only the DNA, 2 only the protein", vi: "Hiện: 0 tất cả, 1 chỉ DNA, 2 chỉ protein"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: gone
+    label: {en: "Turns to the left since pair −73", vi: "Số vòng về bên trái kể từ cặp −73"}
+    digits: 2
+  - key: away
+    label: {en: "Distance of this pair from the axis", vi: "Khoảng cách từ cặp này đến trục"}
+    unit: "nm"
+    digits: 1
+  - key: along
+    label: {en: "Angle between your view and the axis", vi: "Góc giữa hướng nhìn và trục"}
+    unit: "°"
+    digits: 0
+say:
+  side:
+    en: "From the side you see two turns of thread, one above the other. Move the pair and see which way the thread goes. Then tilt."
+    vi: "Nhìn từ bên, bạn thấy hai vòng sợi, vòng này trên vòng kia. Hãy dời cặp để xem sợi đi hướng nào. Rồi hãy nghiêng."
+  between:
+    en: "Tilt on until you look along the axis."
+    vi: "Nghiêng tiếp cho đến khi bạn nhìn dọc theo trục."
+  above:
+    en: "Along the axis the two turns lie one behind the other. The DNA is a ring about 4 nm from the axis, and the protein fills its middle."
+    vi: "Nhìn dọc theo trục, hai vòng nằm vòng này sau vòng kia. DNA là một vòng tròn cách trục khoảng 4 nm, còn protein lấp phần giữa."
+# Computed a second time in Python from the same places.
+checks:
+  - in: {turn: 90, tilt: 16, p: -73, show: 0}
+    out: {gone: 0.0, away: 5.035871324805669, along: 74.0, say: side}
+  - in: {turn: 90, tilt: 0, p: 0, show: 0}
+    out: {gone: 0.916591321574408, away: 4.13, along: 90.0, say: side}
+  - in: {turn: 0, tilt: -40, p: 6, show: 1}
+    out: {gone: 0.994387278454071, away: 4.088826237442721, along: 50.0, say: between}
+  - in: {turn: -35, tilt: 88, p: 73, show: 2}
+    out: {gone: 1.8314405945017924, away: 5.079862202855506, along: 2.0, say: above}

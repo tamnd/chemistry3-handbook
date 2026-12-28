@@ -1,0 +1,15 @@
+key: chen2025coffee
+type: article
+authors: [Xiaomei Chen, Panpan Wu, Shuwei Wang, Jie Sun, Haitao Chen]
+title: "Identification of Key Aroma-Active Compounds in Commercial Coffee Using GC-O/AEDA and OAV Analysis"
+journal: "Foods"
+volume: 14
+number: 18
+year: 2025
+pages: "3192"
+doi: 10.3390/foods14183192
+open: true
+note: "CC BY 4.0. Read: the abstract, the methods in parts, Table 4 (amounts, thresholds in water, odour activity values) and Table 5 (triangle tests with one substance left out). Some printed odour activity values do not follow from the printed amounts, as 12 for guaiacol in the coffee MJ. We computed our own."
+uses:
+  E3/09: "The amounts and thresholds of the substances in ground coffee, the panel of 18 people, and what people noticed when one substance was left out."
+  E3/00: "The credit page: the data of a figure."

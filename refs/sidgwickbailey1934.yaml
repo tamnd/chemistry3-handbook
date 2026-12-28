@@ -1,0 +1,13 @@
+key: sidgwickbailey1934
+type: article
+authors: [N. V. Sidgwick, R. W. Bailey]
+title: "Structures of the metallic carbonyl and nitrosyl compounds"
+journal: Proceedings of the Royal Society A
+year: 1934
+volume: "144"
+pages: "521-537"
+doi: 10.1098/rspa.1934.0066
+open: false
+note: "Only the entry of the paper at CrossRef was read."
+uses:
+  I3/02: "An early paper on the structures of the carbonyls."

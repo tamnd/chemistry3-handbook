@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i2-06-two-odd-rows from figs/I2/i2-06-two-odd-rows.py, function two_odd_rows; fig:spn-odd-rows -->
-<metadata id="m3-figure">{"name": "i2-06-two-odd-rows", "source": "figs/I2/i2-06-two-odd-rows.py", "function": "two_odd_rows", "labels": ["fig:spn-odd-rows"], "sha256": "97f577e6a20d75fb8568f08d8375e66cffb12d1dcd4bd174f59cb885e6c8f736", "kind": "graph", "sidecar": "ff5f92e68390e8439d8cdb24f010cccace5749832bb8b5c2daf8e9531a9639ec", "alt": "A graph of the moment against temperature for two salts. Gadolinium ethyl sulfate: 7.55 at 15 kelvin, 4.16 at 20, 7.48 at 169 and 7.50 at 291. Nickel sulfate: 3.11, 3.19, then 3.68 at 77 and 3.67 at 170, and 3.29 at 292. The points that do not fit have a ring."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-two-odd-rows", "source": "figs/I2/i2-06-two-odd-rows.py", "function": "two_odd_rows", "labels": ["fig:spn-odd-rows"], "sha256": "97f577e6a20d75fb8568f08d8375e66cffb12d1dcd4bd174f59cb885e6c8f736", "kind": "graph", "sidecar": "c1edbdf1e8ea13367693deb472e56fe35e67627735fa80301157dcb14d0b4d3c", "alt": "A graph of the moment against temperature for two salts. Gadolinium ethyl sulfate: 7.55 at 15 kelvin, 4.16 at 20, 7.48 at 169 and 7.50 at 291. Nickel sulfate: 3.11, 3.19, then 3.68 at 77 and 3.67 at 170, and 3.29 at 292. The points that do not fit have a ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -245,6 +245,7 @@
 <use xlink:href="#glyph-1-9" x="46.493" y="11.332"/>
 <use xlink:href="#glyph-1-11" x="53.546" y="11.332"/>
 <use xlink:href="#glyph-1-0" x="57.537" y="11.332"/>
+<use xlink:href="#glyph-1-4" x="62.376" y="11.332"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-12" x="60.682" y="81.443"/>

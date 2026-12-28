@@ -1,0 +1,11 @@
+key: uniprotlaci2026
+type: dataset
+title: "Lactose operon repressor, Escherichia coli (P03023)"
+publisher: "UniProt"
+year: 2026
+url: https://rest.uniprot.org/uniprotkb/P03023.txt
+accessed: 2026-12-27
+open: true
+note: "360 amino acids. CC BY 4.0."
+uses:
+  B3/10: "The length of the gene of the repressor."

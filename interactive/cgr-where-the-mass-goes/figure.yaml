@@ -1,0 +1,71 @@
+# T3, chapter 7. One kilogram of glucose on its way to four products: polylactide, HMF, ethanol and ethene (figs/T3/_t3_07.py: WAYS and best).
+# Step 1 lets the carbon dioxide leave, step 2 the water. This is a balance of masses and no order of work in a plant.
+# The still picture with the end of each way is figs/T3/t3-07-cgr-where-the-mass-goes.py.
+inputs:
+  - key: which
+    label: {en: "Product: 1 polylactide, 2 HMF, 3 ethanol, 4 ethene", vi: "Sản phẩm: 1 polylactide, 2 HMF, 3 ethanol, 4 ethene"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: step
+    label: {en: "Step: 0 sugar, 1 carbon dioxide leaves, 2 water leaves", vi: "Bước: 0 đường, 1 carbon dioxide rời đi, 2 nước rời đi"}
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Still on the way to the product", vi: "Còn lại trên đường đến sản phẩm"}
+    unit: "g"
+    digits: 0
+  - key: gas
+    label: {en: "Left as carbon dioxide", vi: "Rời đi thành carbon dioxide"}
+    unit: "g"
+    digits: 0
+  - key: water
+    label: {en: "Left as water", vi: "Rời đi thành nước"}
+    unit: "g"
+    digits: 0
+say:
+  start:
+    en: "All of the sugar is still there."
+    vi: "Toàn bộ đường vẫn còn đó."
+  gas:
+    en: "Two of the six carbon atoms have left. They took four of the six oxygen atoms with them."
+    vi: "Hai trong sáu nguyên tử carbon đã rời đi. Chúng mang theo bốn trong sáu nguyên tử oxygen."
+  nogas:
+    en: "No carbon dioxide leaves on this way. All six carbon atoms stay."
+    vi: "Trên đường này không có carbon dioxide rời đi. Cả sáu nguyên tử carbon đều ở lại."
+  end:
+    en: "The water has left too. This is the most that one kilogram of glucose can give."
+    vi: "Nước cũng đã rời đi. Đây là nhiều nhất mà một kilôgam glucose có thể cho."
+  nowater:
+    en: "No water leaves on this way. This is the most that one kilogram of glucose can give."
+    vi: "Trên đường này không có nước rời đi. Đây là nhiều nhất mà một kilôgam glucose có thể cho."
+# From Python (_t3_numbers.py: molar).
+checks:
+  - in: {which: 1, step: 0}
+    out: {left: 1000, gas: 0, water: 0, say: start}
+  - in: {which: 1, step: 1}
+    out: {left: 1000, gas: 0, water: 0, say: nogas}
+  - in: {which: 1, step: 2}
+    out: {left: 800.006660894, gas: 0, water: 199.993339106, say: end}
+  - in: {which: 2, step: 0}
+    out: {left: 1000, gas: 0, water: 0, say: start}
+  - in: {which: 2, step: 1}
+    out: {left: 1000, gas: 0, water: 0, say: nogas}
+  - in: {which: 2, step: 2}
+    out: {left: 700.009991341, gas: 0, water: 299.990008659, say: end}
+  - in: {which: 3, step: 0}
+    out: {left: 1000, gas: 0, water: 0, say: start}
+  - in: {which: 3, step: 1}
+    out: {left: 511.434534515, gas: 488.565465485, water: 0, say: gas}
+  - in: {which: 3, step: 2}
+    out: {left: 511.434534515, gas: 488.565465485, water: 0, say: nowater}
+  - in: {which: 4, step: 0}
+    out: {left: 1000, gas: 0, water: 0, say: start}
+  - in: {which: 4, step: 1}
+    out: {left: 511.434534515, gas: 488.565465485, water: 0, say: gas}
+  - in: {which: 4, step: 2}
+    out: {left: 311.441195408, gas: 488.565465485, water: 199.993339106, say: end}

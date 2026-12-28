@@ -1,0 +1,13 @@
+key: mascarenhas2020
+type: article
+authors: [Yvonne Primerano Mascarenhas]
+title: "Crystallography before the discovery of X-ray diffraction"
+journal: Revista Brasileira de Ensino de Física
+volume: 42
+year: 2020
+pages: "e20190336"
+doi: 10.1590/1806-9126-RBEF-2019-0336
+open: true
+note: "CC BY. Read for Steno, Haüy and the law of whole numbers."
+uses:
+  M2/01: "Steno and the equal angles, Haüy and the smallest brick."

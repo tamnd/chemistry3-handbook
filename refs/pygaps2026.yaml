@@ -1,0 +1,14 @@
+key: pygaps2026
+type: web
+title: "pyGAPS: a framework for adsorption data analysis and processing"
+authors: [Paul Iacomi]
+publisher: "GitHub, repository pauliacomi/pyGAPS"
+year: 2026
+url: https://github.com/pauliacomi/pyGAPS/tree/34279c1bd373adfbde054ca75e33b695d1151a2b
+accessed: 2026-12-28
+open: true
+note: "MIT licence. The example isotherms are in data/P8. Of the program, the notes on the areas of Langmuir and of BET and two example notebooks were read."
+uses:
+  P8/05: "Butane on a carbon, methane and ethane on MOF-5."
+  P8/06: "Nitrogen on a silica, a zeolite, a carbon and MCM-41; the rules for the window as the program uses them."
+  P8/07: "Nitrogen on a zeolite, a carbon, MCM-41 and a silica, up and down; the formula for the layer on a wall."

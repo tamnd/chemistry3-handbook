@@ -1,0 +1,8 @@
+sample,solvent,light,oxygen,temperature_C,day_1,day_5,day_10,k_per_day,half_life_d
+P1,ethanol 50 %,light,with,4,111.370,90.818,87.632,0.027,26.0
+P2,ethanol 50 %,dark,with,4,115.470,107.321,104.161,0.0112,60.5
+P4,ethanol 50 %,dark,without,4,116.859,110.353,107.653,0.009,76.0
+P8,ethanol 50 %,dark,without,25,116.462,97.179,91.940,0.026,26.4
+P9,water,light,with,4,72.678,59.587,49.249,0.043,16.0
+P13,water,light,with,25,74.273,44.663,38.482,0.073,9.5
+P14,water,dark,with,25,74.798,58.212,49.402,0.046,15.0

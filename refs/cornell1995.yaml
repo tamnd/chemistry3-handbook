@@ -1,0 +1,15 @@
+key: cornell1995
+type: article
+authors: [Wendy D. Cornell, Piotr Cieplak, Christopher I. Bayly, Ian R. Gould, Kenneth M. Merz, David M. Ferguson, David C. Spellmeyer, Thomas Fox, James W. Caldwell, Peter A. Kollman]
+title: A Second Generation Force Field for the Simulation of Proteins, Nucleic Acids, and Organic Molecules
+journal: Journal of the American Chemical Society
+volume: 117
+issue: 19
+year: 1995
+pages: "5179-5197"
+doi: 10.1021/ja00124a002
+accessed: 2026-12-28
+open: false
+note: We read only the abstract, in OpenAlex. It says that the charges are fitted to HF/6-31G*, that the constants of the far pairs come from simulations of liquids, and that the constants of the springs were set by measured waves and structures.
+uses:
+  Q2/09: "Where the constants of a real force field come from: charges from HF/6-31G*, far pairs from liquids, springs from measured waves and structures."

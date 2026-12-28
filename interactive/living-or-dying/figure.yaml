@@ -25,13 +25,13 @@ readout:
 say:
   first:
     en: "On the left forty units were given out by lot among forty chains. On the right four chains are born and finished."
-    vi: "Bên trái, bốn mươi mắt xích được rút thăm chia cho bốn mươi mạch. Bên phải, bốn mạch đã ra đời và đã xong."
+    vi: "Bên trái, bốn mươi đơn vị được rút thăm chia cho bốn mươi mạch. Bên phải, bốn mạch đã ra đời và đã xong."
   way:
     en: "On the left all chains get longer. On the right the old chains stay as they are, and new ones stand beside them."
     vi: "Bên trái mọi mạch đều dài ra. Bên phải các mạch cũ giữ nguyên, và các mạch mới đứng thêm bên cạnh."
   last:
     en: "Both sides have used four hundred units for forty chains. The mean is the same, and the crowds are not."
-    vi: "Mỗi bên đã dùng bốn trăm mắt xích cho bốn mươi mạch. Trung bình thì như nhau, nhưng hai đám mạch thì khác hẳn."
+    vi: "Mỗi bên đã dùng bốn trăm đơn vị cho bốn mươi mạch. Trung bình thì như nhau, nhưng hai đám mạch thì khác hẳn."
 # From the lists of the program two_flasks().
 checks:
   - in: {n: 1}

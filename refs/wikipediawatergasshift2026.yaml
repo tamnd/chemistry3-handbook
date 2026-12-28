@@ -1,0 +1,12 @@
+key: wikipediawatergasshift2026
+type: web
+title: "Water-gas shift reaction"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Water%E2%80%93gas_shift_reaction
+accessed: 2026-12-28
+open: true
+note: "Read for Fontana in 1780, the hot bed with iron oxide and chromium oxide, the cool bed with copper, and the carbon monoxide that is left."
+uses:
+  T4/03: "The history of the shift and its two beds."
+  T6/04: "The temperatures of the hot bed and of the cool bed."

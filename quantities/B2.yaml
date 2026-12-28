@@ -77,3 +77,8 @@
   dim: 1
   unit: 1
   home: B2/13-traffic-lights
+- symbol: i
+  name: number of a step in a pathway
+  dim: 1
+  unit: 1
+  home: B2/13-traffic-lights

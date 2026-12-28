@@ -56,11 +56,11 @@ Có quy tắc là tốt. Có con số thì tốt hơn. Trường xếp các orbi
 ::: example ex:exg-loss-of-field (Phần thiệt trên đường xuống còn năm)
 *Câu hỏi.* Hãy lấy phối tử ở đỉnh một hình bát diện đi, và để năm phối tử kia ở nguyên chỗ cũ, thành một hình chóp đáy vuông. Trong một mô hình chỉ có điện tích, các electron thiệt bao nhiêu?
 
-*Các mức.* Lấy $\Delta/10$ làm đơn vị, các bảng thông thường cho sáu phối tử ghi −4 với ba orbital dưới và +6 với hai orbital trên. Cho năm phối tử thì có −4,57 hai lần, −0,86, +0,86 và +9,14. Máy tính của chương này cộng từng phối tử một và ra đúng các giá trị ấy.
+*Các mức.* Lấy $\Delta/10$ làm đơn vị, các bảng thông thường cho sáu phối tử ghi −4 với ba orbital dưới và +6 với hai orbital trên. Cho năm phối tử thì có −4,57 hai lần, rồi −0,86; +0,86 và +9,14. Máy tính của chương này cộng từng phối tử một và ra đúng các giá trị ấy.
 
 *Chromium, d³.* Với sáu: $3 \times (-4) = -12$. Với năm: $-4{,}57 - 4{,}57 - 0{,}86 = -10$. Thiệt 2 đơn vị, tức là $0{,}2\,\Delta$. Với $\Delta = 17\,400\ \mathrm{cm^{-1}}$ [@libretextscrystalfield2022] thì đó là $3480\ \mathrm{cm^{-1}}$, hay 42 kJ/mol.
 
-*Sắt(III), d⁵ spin cao.* Mỗi orbital một electron. Tổng bằng không cả trước lẫn sau. Không thiệt gì.
+*Sắt(III), d⁵ spin cao.* Mỗi orbital một electron. Tổng bằng 0 cả trước lẫn sau. Không thiệt gì.
 
 *Thử lại.* Vậy hàng rào của chromium phải cao hơn hàng rào của sắt(III) khoảng 42 kJ/mol, vì hai ion có cùng điện tích và gần như cùng kích thước. Bảng ở @sec:exg-clock cho $105 - 60 = 45$.
 :::
@@ -71,7 +71,7 @@ Có quy tắc là tốt. Có con số thì tốt hơn. Trường xếp các orbi
 Trong mô hình, khi một trong sáu phối tử rời đi thì các electron d thiệt (lên) hay được lợi (xuống) bao nhiêu. Đây là một mô hình chỉ có điện tích, trong đó có một lựa chọn, không phải phép đo.
 :::
 
-Thế là trúng, mà trúng thì người ta hay lơ là. Vì vậy hãy xem *mọi* ion trước khi tin. Ta lấy hàng rào của ion có năm electron độc thân làm số không, tức là Mn²⁺ cho các ion hai điện tích và Fe³⁺ cho các ion ba điện tích.
+Thế là trúng, mà trúng thì người ta hay lơ là. Vì vậy hãy xem *mọi* ion trước khi tin. Ta lấy hàng rào của ion có năm electron độc thân làm số 0, tức là Mn²⁺ cho các ion hai điện tích và Fe³⁺ cho các ion ba điện tích.
 
 | Ion | d | Phần thiệt trong mô hình, kJ/mol | Hàng rào so với Mn²⁺ hoặc Fe³⁺, kJ/mol | Đánh giá |
 | --- | --- | --- | --- | --- |

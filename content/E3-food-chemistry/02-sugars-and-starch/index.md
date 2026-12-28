@@ -37,7 +37,7 @@ After this chapter you can:
 3. Between which atoms does a hydrogen bond form in water, and is it stronger or weaker than the bond between two carbon atoms?
 4. A clear solution of sugar holds more than it can hold for good. It stays clear for days. Then a grain of sugar falls in, and crystals grow. What was missing before?
 
-In question 1 it is the one that points down (@def:sug-anomers). In question 2 a molecule of water leaves, and a molecule of water must come in (@def:sug-glycosidic-bond). In question 3 it forms between a hydrogen atom on an oxygen atom and the oxygen atom of the next molecule. It is much weaker, and many of them together can hold a solid. In question 4 the *seed* was missing. The molecules were there, and they could move, but no crystal was there yet to which they could go (@def:rnd-seed). Keep question 4 in mind, because the bread in the fridge needs it.
+In question 1 it is the one that points down (@def:sug-anomers). In question 2 a molecule of water leaves, and a molecule of water must come in (@def:sug-glycosidic-bond). In question 3 it forms between a hydrogen atom on an oxygen atom and the oxygen atom of the next molecule. It is much weaker, and many of them together can hold a solid. In question 4 the *seed* was missing. The molecules were there, and they could move, but no crystal was there yet to which they could go (@def:cry-supersaturated). Keep question 4 in mind, because the bread in the fridge needs it.
 
 ## Predict
 

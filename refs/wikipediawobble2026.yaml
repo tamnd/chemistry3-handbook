@@ -1,0 +1,11 @@
+key: wikipediawobble2026
+type: web
+title: "Wobble base pair"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Wobble_base_pair"
+accessed: 2026-12-27
+open: true
+note: "Read for the partners of the third letter. The article of Crick of 1966 was not read."
+uses:
+  B3/08: "Which letters the first letter of an anticodon accepts."

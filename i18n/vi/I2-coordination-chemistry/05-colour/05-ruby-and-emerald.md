@@ -98,7 +98,7 @@ Cho @chk:hue-stone. Quang phổ đo được của một tinh thể khác có ch
 @fig:hue-check-stone cho thấy quang phổ của một viên đá thứ tư. Bạn chưa từng thấy nó.
 
 1. Các cửa sổ nằm ở đâu?
-2. Bạn chờ đợi màu gì dưới ánh sáng ban ngày?
+2. Bạn dự đoán màu gì dưới ánh sáng ban ngày?
 3. Ngọn đồi thứ nhất của nó nằm ở đâu, so với ruby và với ngọc lục bảo? Hãy cho các số sóng.
 4. Ánh sáng của một ngọn nến có nhiều đỏ và ít xanh lam, ít lục. Ở đó viên đá có thể trông ra sao?
 :::

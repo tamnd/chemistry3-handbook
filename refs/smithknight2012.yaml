@@ -8,8 +8,12 @@ year: 2012
 pages: "21-32"
 doi: 10.1534/genetics.111.137810
 open: true
-note: "Read in parts: the question on the gene for the colour of the eyes, and its table of answers. Also the question on a stop word in a message."
+note: "Read in parts: the question on the gene for the colour of the eyes, and its table of answers. Also the question on a stop word in a message. Also the questions on a letter put in and on two proteins with one task."
 uses:
+  B3/00: "Which cells hold a gene, and the message that ends at a stop word, on the page for those who had it once."
   B3/01: "Which cells hold a gene, as 751 students answered."
+  B3/03: "Which cells hold a gene, as students answered."
   B3/05: "One student in four says that a change in DNA is a mutation only if it changes a protein."
+  B3/06: "Students who say that a stop word ends transcription."
   B3/07: "Students who end a message at the stop word."
+  B3/08: "Which change makes a protein shorter, and whether two proteins with one task have one sequence."

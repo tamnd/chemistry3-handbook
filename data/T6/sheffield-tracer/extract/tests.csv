@@ -1,0 +1,10 @@
+test,water_mL,flow_L_per_min,salt_g,stirrer,turns_per_min
+1.1,973,0.22,6.5,26 mm Rushton,100
+1.3,486,0.6,6.5,26 mm Rushton,100
+1.4,973,0.6,6.5,26 mm Rushton,100
+2.1,973,0.6,6.5,50 mm Smith,100
+3.1,973,0.2,6.5,50 mm Smith,229
+3.4,584,0.6,6.5,50 mm Smith,259
+row-1,973,0.175,6.5,26 mm Rushton,100
+row-2,973,0.175,6.5,26 mm Rushton,100
+row-3,973,0.175,6.5,26 mm Rushton,100
