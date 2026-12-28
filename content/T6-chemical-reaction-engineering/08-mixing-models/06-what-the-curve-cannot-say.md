@@ -37,11 +37,11 @@ What do you do with so many doubts? Do not list them and then print one number a
 ::: example ex:mdl-a-range-for-one-test (What would react in the vessel of test 2.1?)
 *What we know.* 973 mL, 0.60 L/min by the meter, so $\tau = \qty{97.3}{s}$. A first-order reaction with $k\tau = 2$. We used all the readings of the record.
 
-*As it stands,* with clear water as the zero: 63 percent of the salt is found, $\bar t = \qty{83}{s}$, and the sum over the ages gives $X = 0.685$.
+*As it stands,* with clear water as the zero: 63 percent of the salt is found, $\bar t = \qty{82.6}{s}$, and the sum over the ages gives $X = 0.685$.
 
 *The zero.* With the line of the authors as the zero, 60 percent is found, $\bar t = \qty{77}{s}$ and $X = 0.675$.
 
-*The flow.* If the meter shows too little, the true flow was larger. How much larger? In a steady closed vessel the mean must be the true space time, so $973/83 = \qty{11.7}{mL/s}$, or 0.71 L/min. At the flow of 0.60 L/min that the plant asks for, all times are then longer by the factor 1.18, and $X = 0.727$. This repairs the clock. It does not repair the salt: the share that was found rises to 74 percent only.
+*The flow.* If the meter shows too little, the true flow was larger. How much larger? In a steady closed vessel the mean must be the true space time, so $973/82.6 = \qty{11.8}{mL/s}$, or 0.71 L/min. At the flow of 0.60 L/min that the plant asks for, all times are then longer by the factor 1.18, and $X = 0.727$. This repairs the clock. It does not repair the salt: the share that was found rises to 74 percent only.
 
 *The rest of the salt.* A quarter to a third stays missing, and no choice of the zero or of the flow brings it back. If it went the same way as the rest, nothing changes. We do not know that it did.
 

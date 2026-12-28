@@ -10,7 +10,7 @@ A child has a box with six kinds of wooden blocks and builds a castle with them.
 Six ideal pieces. Under each stands what it does to a sharp pulse.
 :::
 
-Each piece leaves its own trace in the curve. With the pieces you build a vessel in your head that has the measured curve. Reports call this a *compartment model*. A review of the subject uses seven such pieces and shows how people combine them [@rodrigues2021].
+Each piece leaves its own trace in the curve. With the pieces you build a vessel in your head that has the measured curve. Reports call this a *compartment model*. A review of the subject uses seven such pieces and shows how people combine them [@rodriguesrtd2021].
 
 | You see in the curve | Piece | What it could be in steel |
 | :-- | :-- | :-- |
@@ -47,7 +47,7 @@ $$ 1-X = \beta + \frac{1-\beta}{1+k\tau\,\dfrac{1-\delta}{1-\beta}} . $$ {#eq:md
 A dead fifth and a short path for one ninth of the stream. The conversion is the same for $k\tau = 2$, and the curves are not.
 :::
 
-What happens if the owner does not care and only makes the reaction faster? Put $k\tau = 10$ into @eq:mdl-two-faults. The tank with the dead fifth now gives 0.889, and the one with the short path 0.816. What runs past does not react, however fast the reaction is. So a short path sets a ceiling, and a dead corner does not. An industrial reactor for a polymer was found in this way to send about 6 percent of its feed past [@rodrigues2021]. Such a vessel can never turn more than 94 percent of the feed, whatever anybody does with the catalyst.
+What happens if the owner does not care and only makes the reaction faster? Put $k\tau = 10$ into @eq:mdl-two-faults. The tank with the dead fifth now gives 0.889, and the one with the short path 0.816. What runs past does not react, however fast the reaction is. So a short path sets a ceiling, and a dead corner does not. An industrial reactor for a polymer was found in this way to send about 6 percent of its feed past [@rodriguesrtd2021]. Such a vessel can never turn more than 94 percent of the feed, whatever anybody does with the catalyst.
 
 ::: figure fig:mdl-pieces-to-curve {fig=t6-08-pieces-to-curve width=1 interactive=mdl-pieces-to-curve}
 A tank with a dead part and a short path, and what reacts in it. Look for other pairs that give 0.615.
