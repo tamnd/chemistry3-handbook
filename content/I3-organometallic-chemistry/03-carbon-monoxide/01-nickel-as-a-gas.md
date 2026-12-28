@@ -47,7 +47,7 @@ The metal goes into the gas in one place and comes out in another. The carbon mo
 What is that good for? Nickel ores come with cobalt and with other metals, and it is hard work to get them apart. Mond found that in his hands nearly all other metals, and cobalt among them, did not go into the gas as nickel did [@baskerville1910]. So the gas carries nickel out of the heap and leaves the rest. He founded a company, with mines in Canada and works near Swansea in Wales [@dnbmond1912]. For the way from this idea to a plant this book gives no numbers, and that is on purpose.
 
 ::: figure fig:cbo-three-views {fig=i3-03-nickel-three-views width=1}
-Nickel three times. What a visitor of a museum may see through the wall of a sealed tube, a thin mirror of metal. What is there when it travels. And how chemists write it.
+Nickel three times: as a thin mirror of metal that you could look at, as the molecule in which it travels, and as chemists write it.
 :::
 
 Count the particles in @eq:cbo-mond. The nickel on the left is a solid. In the gas there are four particles on the left and one on the right.

@@ -10,7 +10,7 @@ Here is the question of the last section in one line. Carbon monoxide is a poor 
 The three clouds of carbon monoxide that matter here. Left the pair at the carbon end, which is full. Then the two empty clouds with a star, one standing up and one lying flat. The two tones are the two signs. Each empty cloud changes its sign between carbon and oxygen, and it is larger at carbon.
 :::
 
-The first half is the one that you expect. At the carbon end there is a pair. It points away from the molecule, along the line of the bond. A metal has an empty cloud there, one of the two that point at the neighbours. The pair leans over, and now two electrons are shared by carbon and the metal. We say that carbon monoxide *gives*. Ammonia and water do the same (@sec:lew-coordinate).
+The first half is the one that you expect. At the carbon end there is a pair. It points away from the molecule, along the line of the bond. A metal has an empty cloud there, one of the two that point at the neighbours. The pair leans over, and now two electrons are shared by carbon and the metal. We say that carbon monoxide *gives*. Ammonia and water do the same.
 
 Is it a good giver? No. Its pair lies low in energy, and carbon and oxygen hold on to it. Offer it a proton, and it hardly reacts. The proton is a good test because it is so poor: it has an empty place and nothing else. It can only take. So the proton measures the giving with nothing mixed in, and the result is "poor".
 
