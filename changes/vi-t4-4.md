@@ -1,0 +1,1 @@
+- Added: Chapter 4 of T4, "The Haber-Bosch Process", in Vietnamese ("Quá trình Haber-Bosch"), with its figures. Small repairs in English as well: Sections 4.1, 4.2, 4.3 and 4.6. The moving figure on pressure writes "khí lí tưởng" as the text does. A LaTeX draft of the chapter (47 pages) was built and every page was looked at.
