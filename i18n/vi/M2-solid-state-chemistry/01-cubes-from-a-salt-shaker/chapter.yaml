@@ -1,0 +1,40 @@
+title: Những khối lập phương từ lọ muối
+budget: 38
+concepts: [unit-cell, crystal-basis, primitive-cell, fractional-coordinate, miller-indices]
+figures:
+  - m2-01-opening-salt-on-dark-paper
+  - m2-01-same-angle-other-size
+  - m2-01-a-break-along-a-plane
+  - m2-01-five-steps-down
+  - m2-01-three-views-salt
+  - m2-01-check-equal-angles
+  - m2-01-one-lattice-three-places
+  - m2-01-points-and-motif
+  - m2-01-not-a-lattice
+  - m2-01-check-mark-the-points
+  - m2-01-many-cells-one-layer
+  - m2-01-three-cubic-lattices
+  - m2-01-cube-and-small-cell
+  - m2-01-shares-of-an-edge
+  - m2-01-coordinates-of-salt
+  - m2-01-caesium-chloride-cell
+  - m2-01-check-which-cell
+  - m2-01-cell-to-scale
+  - m2-01-the-solid-that-fails
+  - m2-01-three-cuts-of-an-edge
+  - m2-01-planes-100-110-111
+  - m2-01-ions-on-a-face
+  - m2-01-check-name-the-plane
+  - m2-01-lab-sorted-grains
+  - m2-01-density-of-ten-solids
+  - m2-01-error-a-molecule-of-salt
+  - m2-01-summary-cubes
+  - m2-01-problem-flat-net
+  - m2-01-problem-tetragonal-cell
+sims: []
+data: [M2/cells-of-m2]
+sources: [bragg1922, brock1980, casas2026, cod1011282, cod2300449, cod3500015, cod5000115, cod5000216, cod9000107, cod9000926, cod9003112, cod9003308, cod9004141, cod9007457, cod9007497, cod9008459, cod9008463, cod9008597, cod9008694, cod9008789, cod9011997, cod9011998, handbookchlorargyrite, handbookcopper, handbookcuprite, handbookgalena, handbookgold, handbookhalite, handbookmagnetite, handbookpyrite, handbookrutile, handbooksilver, handbooksylvite, handbookvilliaumite, mascarenhas2020, taber2012]
+source: content/M2-solid-state-chemistry/01-cubes-from-a-salt-shaker/chapter.yaml
+source_hash: 1c7f6783
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -44,7 +44,7 @@ Butane from the end of its middle bond: anti, with the methyl groups at 180°, a
 *Gauche butane lies 3.8 kJ/mol above anti, by the price list of @sec:trn-butane. How large is the share of anti at 298 K, and how large at 200 K? What does the curve of the gas say?*
 
 *Solution.* There are two gauche forms, a left one and a right one. So the share of anti is
-$$ \frac{1}{1 + 2\,\mathrm{e}^{-3.8/RT}}. $$
+$$ \frac{1}{1 + 2\,\mathrm{e}^{-\qty{3.8}{}/RT}}. $$
 At 298 K $\mathrm{e}^{-3.8/2.479} = 0.216$, and the share is $1/1.432 = 0.70$. At 200 K $RT$ is 1.663, the factor is 0.102, and the share is 0.83.
 
 *Check.* In the curve of the gas gauche lies only 2.8 kJ/mol above anti. With this gap the share at 298 K is 0.61. If you add up the whole curve instead of three points, you find 0.59, because the two valleys at the sides are wider. Between the answers "70 percent" and "59 percent" there is no mystery. There is a difference of one kilojoule.

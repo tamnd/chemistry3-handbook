@@ -16,7 +16,7 @@ readout:
     label: {en: "Loaded trays, NADH", vi: "Khay đã đầy, NADH"}
     digits: 0
   - key: chain
-    label: {en: "Phosphate groups on the chains", vi: "Nhóm phosphate trên các mạch"}
+    label: {en: "Phosphate groups on the chains", vi: "Nhóm phosphate trên các chuỗi"}
     digits: 0
   - key: g
     label: {en: "Gibbs energy so far", vi: "Năng lượng Gibbs đến đây"}
@@ -25,7 +25,7 @@ readout:
 say:
   after-0:
     en: "Glucose with six carbon atoms, on the inside of the cell. All four books are still empty."
-    vi: "Glucose với sáu nguyên tử carbon, ở bên trong tế bào. Cả bốn quyển sổ còn trống."
+    vi: "Glucose với sáu nguyên tử carbon, ở bên trong tế bào. Cả bốn cuốn sổ còn trống."
   after-1:
     en: "ATP put a phosphate on carbon 6. The sugar cannot leave the cell any more."
     vi: "ATP gắn một phosphate vào carbon 6. Đường không ra khỏi tế bào được nữa."
@@ -46,10 +46,10 @@ say:
     vi: "Hai NAD⁺ nhận các electron, và hai phosphate tự do từ nước gắn vào. Việc này không dùng ATP."
   after-7:
     en: "Two phosphates went to ADP. The loan of the first act is paid back."
-    vi: "Hai phosphate chuyển sang ADP. Khoản vay của hồi một đã trả xong."
+    vi: "Hai phosphate chuyển sang ADP. Khoản vay của chặng một đã trả xong."
   after-8:
     en: "The last phosphate of each half moved one place up the chain. No book changed but the Gibbs energy."
-    vi: "Phosphate cuối cùng của mỗi nửa chuyển lên một vị trí trên mạch. Chỉ có sổ năng lượng Gibbs thay đổi."
+    vi: "Phosphate cuối cùng của mỗi nửa chuyển lên một vị trí trên chuỗi. Chỉ có sổ năng lượng Gibbs thay đổi."
   after-9:
     en: "Water left. The phosphate now sits on a molecule that is locked in a form with a double bond."
     vi: "Nước đã rời đi. Phosphate bây giờ ở trên một phân tử bị khoá trong dạng có liên kết đôi."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
 <!-- figure b2-06-lab-four-cups from figs/B2/b2-06-labs.py, function four_cups; fig:fer-lab-cups -->
-<metadata id="m3-figure">{"name": "b2-06-lab-four-cups", "source": "figs/B2/b2-06-labs.py", "function": "four_cups", "labels": ["fig:fer-lab-cups"], "sha256": "455561e401f7e71db351651c84a2f42a40e8277a08328140f5a05dc8b8292c47", "kind": "drawing", "alt": "Four open clear cups on one tray, without lids. Each has a paper label: lab, do not drink. Under them stands what is in them: water; sugar; starch; sugar and salt. All have yeast. A ruler stands beside the first cup."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-lab-four-cups", "source": "figs/B2/b2-06-labs.py", "function": "four_cups", "labels": ["fig:fer-lab-cups"], "sha256": "04b5bc2de93ee6bdeddb512f6bc3d5e9ad9d95c0f7cd4d4fdfac326bd37deb1b", "kind": "drawing", "alt": "Four open clear cups on one tray, without lids. Each has a paper label: lab, do not drink. Under them stands what is in them: water; sugar; starch; sugar and salt. All have yeast. A ruler stands beside the first cup."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -119,16 +119,16 @@
 </g>
 <path fill="#fde68a" d="M 42.33 137.47 L 89.89 137.47 L 91.72 99.89 L 40.46 99.89 Z M 42.33 137.47 "/>
 <path fill="none" stroke-width="1.494" stroke="#6b7280" stroke-miterlimit="10" d="M 42.97 -39.86 L 47.74 -136.94 L 97.57 -136.94 L 102.3 -39.86 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 53.24 -84.61 L 92.07 -84.61 L 92.07 -57.66 L 53.24 -57.66 Z M 53.24 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
+<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 45.7 -84.61 L 99.61 -84.61 L 99.61 -57.66 L 45.7 -57.66 Z M 45.7 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
 <path fill="#fde68a" d="M 124.16 137.47 L 171.75 137.47 L 173.59 99.89 L 122.33 99.89 Z M 124.16 137.47 "/>
 <path fill="none" stroke-width="1.494" stroke="#6b7280" stroke-miterlimit="10" d="M 125.24 -39.86 L 130 -136.94 L 179.83 -136.94 L 184.56 -39.86 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 135.5 -84.61 L 174.33 -84.61 L 174.33 -57.66 L 135.5 -57.66 Z M 135.5 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
+<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 127.93 -84.61 L 181.87 -84.61 L 181.87 -57.66 L 127.93 -57.66 Z M 127.93 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
 <path fill="#fde68a" d="M 206.03 137.47 L 253.62 137.47 L 255.45 99.89 L 204.19 99.89 Z M 206.03 137.47 "/>
 <path fill="none" stroke-width="1.494" stroke="#6b7280" stroke-miterlimit="10" d="M 207.5 -39.86 L 212.23 -136.94 L 262.1 -136.94 L 266.83 -39.86 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 217.73 -84.61 L 256.57 -84.61 L 256.57 -57.66 L 217.73 -57.66 Z M 217.73 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
+<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 210.19 -84.61 L 264.14 -84.61 L 264.14 -57.66 L 210.19 -57.66 Z M 210.19 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
 <path fill="#fde68a" d="M 287.89 137.47 L 335.48 137.47 L 337.31 99.89 L 286.05 99.89 Z M 287.89 137.47 "/>
 <path fill="none" stroke-width="1.494" stroke="#6b7280" stroke-miterlimit="10" d="M 289.76 -39.86 L 294.5 -136.94 L 344.33 -136.94 L 349.09 -39.86 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
-<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 299.99 -84.61 L 338.83 -84.61 L 338.83 -57.66 L 299.99 -57.66 Z M 299.99 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
+<path fill="#ffffff" stroke-width="0.797" stroke="#6b7280" stroke-miterlimit="10" d="M 292.45 -84.61 L 346.4 -84.61 L 346.4 -57.66 L 292.45 -57.66 Z M 292.45 -84.61 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
 <path fill="#fef3c7" stroke-width="0.797" stroke="#b45309" stroke-miterlimit="10" d="M 26 -136.94 L 35.69 -136.94 L 35.69 -33.93 L 26 -33.93 Z M 26 -136.94 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
 <path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 26 -134.25 L 31.92 -134.25 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>
 <path fill="none" stroke-width="0.598" stroke="#b45309" stroke-miterlimit="10" d="M 26 -128.86 L 29.23 -128.86 " transform="matrix(0.995, 0, 0, -0.995, -6.194, 2.545)"/>

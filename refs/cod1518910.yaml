@@ -1,0 +1,11 @@
+key: cod1518910
+type: web
+title: "Crystallography Open Database, entry 1518910: a pair of tungsten(V) atoms with two oxide bridges"
+publisher: Crystallography Open Database
+year: 2015
+url: "https://www.crystallography.net/cod/1518910.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From B. Modec and P. Bukovec, Inorganica Chimica Acta 424, 2015, pages 226 to 234. 150 K. In the public domain."
+uses:
+  I3/14: "W to W 256.1 pm, computed from the record."

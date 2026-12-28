@@ -37,6 +37,8 @@ uses:
   P7/06: "Heats, Gibbs energies, entropies and heat capacities of the partners in four cells."
   P7/12: "The Gibbs energies behind the maps of iron, zinc and aluminium."
   P7/14: "The Gibbs energy of the hydrogen atom, and the potentials of the couples on the two scales."
+  P9/01: "The mean energies of five bonds."
+  P9/10: "Mean energies of a C-C and a C-H bond, from the heats of formation of carbon atoms, hydrogen atoms, methane and ethane."
   S14/01: The heat of formation of methane, for the price of the bond C-H.
   S14/11: "The heat of formation of carbon atoms, 716.68 kJ/mol, and of diamond, 1.895 kJ/mol."
   T4/03: "The heats, entropies and heat capacities of five gases, graphite and methanol at 25 °C."
@@ -44,4 +46,4 @@ uses:
   T4/07: "The Gibbs energies and heats of water, chloride and hydroxide, for the least voltage of the cell, and those behind the wish of Solvay."
   T4/99: "Heats and entropies of formation, behind the tables of turning temperatures."
   T6/04: "The heats and entropies behind the equilibrium of the shift."
-  P9/01: "The mean energies of five bonds."
+  T6/99: "Heats and entropies behind the table of the shift."

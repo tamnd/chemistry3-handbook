@@ -1,5 +1,5 @@
 ---
-title: "title: Ngọn đèn làm bằng chính nguyên tố ấy"
+title: Ngọn đèn làm bằng chính nguyên tố ấy
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/03-a-lamp-made-of-the-same-element.md
 source_hash: 22cab0eb
 translator: agent:vi-2026-12
@@ -29,7 +29,7 @@ Một cái khe thông thường cho qua một dải chừng 1 nm. Hãy so sánh:
 ::: example ex:flm-wide-lamp (Ánh sáng chưa từng gặp nguyên tử nào)
 Hãy gửi ánh sáng đều qua một dải 1 nm. Giả sử có nhiều natri đến mức các nguyên tử lấy đi *tất cả* ánh sáng trong 4,4 pm của chúng. Máy đọc được độ hấp thụ bao nhiêu?
 
-*Phần nào bị mất?* $4{,}4/1000 = 0{,}0044$. Đầu dò vẫn nhận được 0,9956 ánh sáng.
+*Bao nhiêu phần bị mất?* $4{,}4/1000 = 0{,}0044$. Đầu dò vẫn nhận được 0,9956 ánh sáng.
 
 *Độ hấp thụ:* $A = -\log_{10} 0{,}9956 = 0{,}0019$.
 

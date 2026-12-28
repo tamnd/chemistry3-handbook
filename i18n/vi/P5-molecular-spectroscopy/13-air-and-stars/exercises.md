@@ -58,7 +58,7 @@ Một đám mây có 15 K.
 Hai đám mây tự nghĩ ra. Ở đám mây A, ánh sáng của vạch thứ hai gấp 20 lần ánh sáng của vạch thứ nhất, ở đám mây B gấp 24 lần. (Hãy giả định rằng cả hai đám mây đều loãng đối với ánh sáng của chính chúng.)
 
 - *(a)* Hãy tính cả hai nhiệt độ.
-- *(b)* Mỗi tỉ số không chắc chắn 5 phần trăm. Mỗi nhiệt độ không chắc chắn bao nhiêu?
+- *(b)* Mỗi tỉ số không chắc chắn 5 phần trăm. Mỗi nhiệt độ không đảm bảo bao nhiêu?
 - *(c)* Vì sao cặp vạch này là một nhiệt kế tồi cho một chất khí 100 K? Bạn sẽ lấy những vạch nào?
 :::
 

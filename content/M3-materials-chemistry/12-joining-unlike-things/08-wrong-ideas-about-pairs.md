@@ -18,7 +18,7 @@ We know of no study with learners that we could read in full on these ideas. The
 The mean beside the two limits, for carbon threads in resin. The dots are measured parts of @lab:ply-between-two-lines.
 :::
 
-In the picture the mean *is* the upper line. Two measured parts lie on it or near it, and the others do not. Somebody who computes with the mean for a pull across the threads gets a number that is 13 times too large.
+In the picture the mean *is* the upper line. One dot lies on it, because we computed the modulus of the thread from this part. The two others do not. Somebody who computes with the mean for a pull across the threads gets a number that is 13 times too large.
 
 ::: misconception mis:ply-stronger-glue (The stronger the glue, the tougher the part)
 **The idea.** "The threads must never slip. The better they hold, the more the part can take."

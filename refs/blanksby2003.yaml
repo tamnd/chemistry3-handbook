@@ -14,5 +14,6 @@ uses:
   E3/07: "The O-H bond of a new peroxide."
   I3/05: "The energy that splits a hydrogen molecule, 104.2 kcal/mol."
   I3/07: "The first C-H bond of methane and the C-C bond of ethane, for two estimates in a problem."
+  I3/14: "The C-C bond of ethane, 377 kJ/mol, beside the bond from cobalt to carbon."
   O3/02: "The first C-H bond of six molecules, as a second way."
   T4/09: "The C-C and C-H bonds of ethane and propane, and the H-H bond, for the energy of each step of the chain."

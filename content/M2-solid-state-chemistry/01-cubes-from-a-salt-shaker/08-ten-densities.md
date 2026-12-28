@@ -49,7 +49,7 @@ The density from the cell divided by the measured one, for the ten solids of the
 - **Compare.** Nine ratios lie between 0.995 and 1.005. Silver chloride has 1.047.
 - **Test the count.** With 3 or 5 formula units in place of 4 the ratio would change by a quarter. So the count is not guilty.
 - **Turn it round.** From 5.556 g/cm³ follows
-$$ a = \left(\frac{4 \times 143.32}{6.022 \times 10^{23} \times 5.556}\right)^{1/3} \text{cm} = 555.4\ \text{pm}. $$
+$$ a = \left(\frac{4 \times \qty{143.32}{}}{\qty{6.022e23}{} \times \qty{5.556}{}}\right)^{1/3} \text{cm} = \qty{555.4}{pm}. $$
 The record has 547 pm. That is 1.5 percent less, and with the third power it makes the 4.7 percent.
 - **Judge.** We know that this record and this measured density cannot both describe the same silver chloride. We looked further. The page of the handbook has a cell of its own, with 5.554 Å, and this is just the edge that the measured density asks for [@handbookchlorargyrite]. So the balance and one X-ray measurement are on one side, and the record is by itself on the other. The record goes back to a large collection of 1963. Why its edge is shorter we do not know, and the record does not say it.
 

@@ -78,7 +78,7 @@ reviewed_by: ""
 
 ::: solution exr:sky-from-ratio-to-temperature
 - *(a)* $T = 11{,}06/\ln(32/r)$. Đám mây A: 23,5 K. Đám mây B: 38,5 K.
-- *(b)* A: từ 21 đến 26 K. B: từ 33 đến 46 K. Cùng một độ không chắc chắn của tỉ số gây ra độ không chắc chắn lớn hơn nhiều ở đám mây ấm hơn.
+- *(b)* A: từ 21 đến 26 K. B: từ 33 đến 46 K. Cùng một độ không đảm bảo của tỉ số gây ra độ không đảm bảo lớn hơn nhiều ở đám mây ấm hơn.
 - *(c)* Ở 100 K tỉ số là 28,7, và nó không bao giờ vượt quá 32. Mọi chất khí ấm đều có tỉ số gần như nhau. Hãy lấy những vạch từ các mức có độ cao khác nhau khoảng 100 K, chẳng hạn từ $J$ = 2 và $J$ = 6, ở 17 và 116 K.
 :::
 
