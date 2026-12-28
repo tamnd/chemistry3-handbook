@@ -56,7 +56,7 @@ title: Solutions
 ## Problems
 
 ::: answer exr:por-five-holes
-*(a)* Micro, meso, meso, macro, macro. *(b)* 2 to 3, 11, about 90, 1500, 74 000. *(c)* Those of 0.7 and 3 nm. *(d)* The one of 0.7 nm.
+*(a)* Micro, meso, meso, macro, macro. *(b)* 2 to 3, 11, about 90, 1500, 74,000. *(c)* Those of 0.7 and 3 nm. *(d)* The one of 0.7 nm.
 :::
 
 ::: solution exr:por-five-holes

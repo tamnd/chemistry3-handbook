@@ -25,7 +25,7 @@ Nước của một cái giếng mặn có 5 g/L muối và áp suất thẩm th
 - *(a)* Ở 3, 8 và 14 bar, bao nhiêu nước đi qua mỗi mét vuông? Câu trả lời đầu tiên có nghĩa là gì?
 - *(b)* Ở 8 và 14 bar, trong nước ngọt có bao nhiêu muối? Hãy bỏ qua muối ở phía nước ngọt, như trong @ex:mbr-flux.
 - *(c)* Ở 14 bar, cần bao nhiêu mét vuông để có 600 L trong một giờ?
-- *(d)* Hãy vẽ đường của dòng nước. Nó đi qua số không ở đâu, và khác đường của biển ở @fig:mbr-push-against-the-salt thế nào?
+- *(d)* Hãy vẽ đường của dòng nước. Nó cắt mức 0 ở đâu, và khác đường của biển ở @fig:mbr-push-against-the-salt thế nào?
 :::
 
 ::: exercise exr:mbr-read-exit {level=1 kind=data views=true}
@@ -74,9 +74,9 @@ Với hai chất, công tối thiểu là $W = RT\left(x\ln\frac1x + (1-x)\ln\fr
 *Trở lực nào?* Một nhà máy muốn 40 L/(m² h) từ biển. Màng có $A$ = 1,0 L/(m² h bar), và màng đứng yên có $k$ = 86,4 L/(m² h).
 
 - *(a)* Hệ số dồn $\mathrm e^{J/k}$ lớn bao nhiêu, và áp suất thẩm thấu ở sát mặt màng là bao nhiêu?
-- *(b)* Nhà máy cần áp suất nào?
-- *(c)* Một tấm lưới tốt hơn làm cho màng đứng yên mỏng đi một nửa. Bây giờ cần áp suất nào?
-- *(d)* Thay vì tấm lưới, bạn mua một cái màng có $A$ = 2,0. Bây giờ cần áp suất nào?
+- *(b)* Nhà máy cần áp suất bao nhiêu?
+- *(c)* Một tấm lưới tốt hơn làm cho màng đứng yên mỏng đi một nửa. Bây giờ cần áp suất bao nhiêu?
+- *(d)* Thay vì tấm lưới, bạn mua một cái màng có $A$ = 2,0. Bây giờ cần áp suất bao nhiêu?
 - *(e)* Với dòng nước này, mua thứ nào thì lợi hơn, và với loại dòng nước nào thì câu trả lời đảo ngược?
 :::
 
@@ -117,7 +117,7 @@ Bạn có chất rắn đủ cho 2 m tầng hạt. Ranh giới dài 0,4 m và đ
 Hãy lấy @eq:mbr-two-fluxes, và gọi nồng độ muối ở sát mặt màng là $c_\mathrm w$.
 
 - *(a)* Nước ngọt chỉ gồm những gì đi qua, nên $c_\mathrm p = J_\mathrm s/J_\mathrm w$. Chỉ ra rằng $c_\mathrm p = Bc_\mathrm w/(J_\mathrm w + B)$.
-- *(b)* Công thức cho gì khi $J_\mathrm w$ tăng vô hạn, và cho gì khi nó tiến về không? Kết quả thứ hai có hợp lí không?
+- *(b)* Công thức cho gì khi $J_\mathrm w$ tăng vô hạn, và cho gì khi nó tiến về 0? Kết quả thứ hai có hợp lí không?
 - *(c)* Bây giờ thêm chỗ dồn vào: với một cái màng tốt, $c_\mathrm w\approx c_\mathrm b\,\mathrm e^{J/k}$. Khi ấy $c_\mathrm p\approx Bc_\mathrm b\,\mathrm e^{J/k}/J$. Với dòng nước nào thì nước sạch nhất?
 - *(d)* Điều này nói gì về câu "ép mạnh hơn, nước sạch hơn"?
 :::
@@ -139,7 +139,7 @@ Trước một cái màng có hệ số $A$ là một màng đứng yên có h�
 - *(a)* Chỉ ra rằng muốn có dòng nước $J$ thì cần áp suất $\Delta p = J/A + \Pi\,\mathrm e^{J/k}$.
 - *(b)* Lấy đạo hàm rồi nghịch đảo nó. Chỉ ra rằng mỗi bar thêm vào cho thêm dòng nước $1/(1/A + (\Pi/k)\,\mathrm e^{J/k})$.
 - *(c)* Hãy đọc (b) như hai trở lực mắc nối tiếp. Cái nào là của màng, cái nào là của màng đứng yên?
-- *(d)* Tính cả hai với $A$ = 1,0 L/(m² h bar), $k$ = 86,4 L/(m² h) và 26 bar, khi dòng nước gần bằng không và khi là 65 L/(m² h).
+- *(d)* Tính cả hai với $A$ = 1,0 L/(m² h bar), $k$ = 86,4 L/(m² h) và 26 bar, khi dòng nước gần bằng 0 và khi là 65 L/(m² h).
 - *(e)* Với dòng nước nào thì hai trở lực bằng nhau?
 :::
 
@@ -179,7 +179,7 @@ Từ không khí, bạn có thể bắt một nửa lượng carbon dioxide, ho�
 | $\varphi$ | 0,922 | 0,935 | 0,984 | 1,045 | 1,114 | 1,272 |
 
 - *(a)* Tính áp suất thẩm thấu lí tưởng và áp suất thật cho mỗi cột.
-- *(b)* Biển gần với cột thứ nhất. Nước muối đặc sau khi đã lấy đi một nửa nước gần với cột thứ hai. Ở đó quy tắc lí tưởng cho kết quả cao quá hay thấp quá?
+- *(b)* Nước biển gần với cột thứ nhất. Nước muối đặc sau khi đã lấy đi một nửa nước gần với cột thứ hai. Ở đó quy tắc lí tưởng cho kết quả cao quá hay thấp quá?
 - *(c)* Quy tắc lí tưởng tình cờ đúng ở giữa hai cột nào? Hai hiệu ứng nào triệt tiêu nhau ở đó?
 - *(d)* Một nhà máy muốn lấy nhiều nước đến mức nước muối đặc đạt 6 mol/kg, gần chỗ muối bắt đầu rơi ra. Quy tắc lí tưởng làm nhà máy tính sai bao nhiêu? Với một cái màng, điều đó có nghĩa là gì?
 :::

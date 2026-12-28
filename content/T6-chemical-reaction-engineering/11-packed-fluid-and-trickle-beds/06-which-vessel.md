@@ -10,7 +10,7 @@ You know four ways to bring grains and a stream together. Now somebody comes wit
 Beds of this chapter at one scale, beside a person. The three towers in the middle all do the task of the first section.
 :::
 
-Look for the person in @fig:bds-family-at-one-scale. The column of rock beside her comes up to her knee. The three towers are the beds for grains of 1, 3 and 6 mm, and their height is the only thing that our computation fixed. The heap of ore on the right is a trickle bed as well, and it is as high as a house with ten floors [@cherkaev2019].
+Look for the person in @fig:bds-family-at-one-scale. The column of rock beside her does not even reach her knee. The three towers are the beds for grains of 1, 3 and 6 mm, and their height is the only thing that our computation fixed. The heap of ore on the right is a trickle bed as well, and it is as high as a house with ten floors [@cherkaev2019].
 
 What goes on inside them is not a matter of size. It is a matter of the grain: does it lie, does it fly, is it wet, or is it a coat on a wall (@fig:bds-four-beds-one-table)?
 

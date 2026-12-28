@@ -1,0 +1,11 @@
+formula,name,u,order
+MgAl2O4,spinel,0.2624,normal
+ZnGa2O4,zinc gallate,0.2617,normal
+ZnFe2O4,zinc ferrite,0.2615,normal
+MgCr2O4,magnesium chromite,0.2612,normal
+NiCr2O4,nickel chromite,0.260,normal
+MgV2O4,magnesium vanadite,0.2598,normal
+NiFe2O4,nickel ferrite,0.2573,inverse
+NiAl2O4,nickel aluminate,0.256,inverse
+Fe3O4,magnetite,0.2548,inverse
+MgGa2O4,magnesium gallate,0.254,inverse

@@ -12,7 +12,7 @@ Từ nước mía đến một bao đường khô. Dưới mỗi hình là phầ
 
 Cây mía phần lớn là nước. Nước ép của nó có khoảng 85 phần trăm là nước, thế mà bao đường ngoài cửa hàng kêu sột soạt. Ở đâu đó giữa hai nơi ấy, nước đã đi mất.
 
-Nó đi qua bốn bước (@fig:scd-opening-sugar-line). Những cái nồi nóng cô nước mía loãng thành đặc. Một cái nồi nữa nấu tiếp cho đến khi có tinh thể lơ lửng trong si-rô. Một thùng quay văng si-rô ra khỏi tinh thể. Cuối cùng, một máy sấy thổi khí ấm lấy nốt phần còn lại, chừng hai thìa cà phê nước từ mỗi kilôgam đường.
+Nó đi qua bốn bước (@fig:scd-opening-sugar-line). Những cái nồi nóng cô nước mía loãng thành đặc. Một cái nồi nữa nấu tiếp cho đến khi có tinh thể lơ lửng trong si-rô. Một thùng quay làm si-rô văng ra khỏi tinh thể. Cuối cùng, một máy sấy thổi khí ấm lấy nốt phần còn lại, chừng hai thìa cà phê nước từ mỗi kilôgam đường.
 
 Trong bốn bước ấy, bước nào lấy đi nhiều nước nhất? Và bước nào tốn nhiều nhiệt nhất? Hãy ghi cả hai câu trả lời ngay bây giờ. Một câu thì dễ. Với câu kia, bạn cần cả chương này.
 
@@ -40,7 +40,7 @@ Học xong chương này, bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-1. Dung dịch của một chất rắn đứng yên, trong suốt, trong một cái cốc đậy kín, dù nó giữ nhiều chất rắn hơn mức phải có. Bạn thả thứ gì vào để nó thôi chờ?
+1. Dung dịch của một chất rắn đứng yên, trong suốt, trong một cái cốc đậy kín, dù nó giữ nhiều chất rắn hơn mức có thể giữ lâu dài. Bạn thả thứ gì vào để nó thôi chờ?
 2. Nước chảy qua một tầng cát. Tầng cát dày lên gấp đôi, còn áp suất vẫn thế. Lưu lượng thay đổi ra sao?
 3. Cái khăn ra khỏi máy giặt với 0,6 kg nước cho mỗi kilôgam vải khô. Một cái khăn ướt nặng 800 g giữ bao nhiêu nước?
 

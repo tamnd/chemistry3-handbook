@@ -1,0 +1,8 @@
+shape,co,rows,infrared,raman,infrared_by_the_model,raman_by_the_model
+M(CO)6,6,A1g + Eg + T1u,1,2,1,2
+M(CO)5L,5,2 A1 + B1 + E,3,4,3,4
+trans-M(CO)4L2,4,A1g + B1g + Eu,1,2,1,2
+cis-M(CO)4L2,4,2 A1 + B1 + B2,4,4,4,4
+fac-M(CO)3L3,3,A1 + E,2,2,2,2
+mer-M(CO)3L3,3,2 A1 + B2,3,3,3,3
+M(CO)4,4,A1 + T2,1,2,1,2

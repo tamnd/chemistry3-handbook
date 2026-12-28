@@ -14,7 +14,7 @@ Các nhiệt độ đến từ áp suất hơi trong một bộ dữ liệu côn
 
 Những con số sau là của chúng tôi, và không nguồn nào có chúng: 60 phần trăm cho một mâm, 5 cm chất lỏng trên mâm, 800 kg/m³ cho chất lỏng, hệ số $k$ của tốc độ cao nhất, và mọi giá tiền. Một thiết kế thật lấy chúng từ phép đo và từ người làm ra các mâm.
 
-Các điểm của ethanol và nước là mới, từ năm 2026 [@susialbadajoz2026]. Nhóm tác giả cho độ không chắc chắn 0,003 cho mỗi phần mol. Vậy các điểm cuối ở gần chỗ cắt đã sát giới hạn mà họ phân biệt được (@exr:dst-two-percents). Các bảng của Zawidzki được đọc từ bài báo của ông và gõ hai lần cho dự án này [@zawidzki1900].
+Các điểm của ethanol và nước là mới, từ năm 2026 [@susialbadajoz2026]. Nhóm tác giả cho độ không đảm bảo 0,003 cho mỗi phần mol. Vậy các điểm cuối ở gần chỗ cắt đã sát giới hạn mà họ phân biệt được (@exr:dst-two-percents). Các bảng của Zawidzki được đọc từ bài báo của ông và gõ hai lần cho dự án này [@zawidzki1900].
 
 ## Những gì chúng tôi chưa mở
 
@@ -38,12 +38,12 @@ Bài làm lớn ở @sec:dst-points có 20 điểm. Chúng tôi chọn cách chi
 
 ## Chương này dẫn đến đâu
 
-Chương 10 có những cái tháp không có tầng, ở đó một chất khí và một chất lỏng đi qua nhau trên lớp đệm. Chương 12 có những lớp màng phân loại theo kích thước, và nó hỏi hoá đơn thấp nhất mà một phép tách có thể có. Tập P3 có các hỗn hợp với một hỗn hợp đẳng phí (@sec:mix-azeotrope), và Tập F2 có đồ thuỷ tinh của phòng thí nghiệm (@sec:dis-never-closed).
+Chương 10 có những cái tháp không có tầng, ở đó một chất khí và một chất lỏng đi qua nhau trên lớp đệm. Chương 12 có những lớp màng phân loại theo kích thước, và nó hỏi hoá đơn thấp nhất mà một phép tách có thể có. Tập P3 có những cặp chất tạo thành hỗn hợp đẳng phí (@sec:mix-azeotrope), và Tập F2 có đồ thuỷ tinh của phòng thí nghiệm (@sec:dis-never-closed).
 
 ## Hãy trò chuyện
 
-1. Một nhà máy đứng bên một con sông không được phép ấm lên. Bây giờ dòng nào của tháp là một vấn đề, và làm gì được với nó?
+1. Một nhà máy đứng bên một con sông không được phép ấm lên. Bây giờ dòng nào của tháp gây ra vấn đề, và làm gì được với nó?
 2. Một khách hàng đòi 99,99 phần trăm và dùng chất ấy làm nhiên liệu. Trước khi xây, bạn sẽ hỏi gì?
 3. Hai cái tháp dùng chung một dòng nhiệt. Bạn được gì, và chuyện gì xảy ra vào ngày một trong hai tháp dừng lại?
 
-Và một việc để cho người khác xem. Hãy treo hình vẽ một cái tháp lên tường và để một người học làm một phân tử toluene đi vào cùng nguyên liệu. Ở mỗi tầng, cả lớp dùng một đồng xu không công bằng để quyết định nó đi lên hay đi xuống. Nó rời tháp ở đâu, và mất bao lâu?
+Và một trò để cả lớp cùng làm. Hãy treo hình vẽ một cái tháp lên tường và để một người học làm một phân tử toluene đi vào cùng nguyên liệu. Ở mỗi tầng, cả lớp dùng một đồng xu không công bằng để quyết định nó đi lên hay đi xuống. Nó rời tháp ở đâu, và mất bao lâu?

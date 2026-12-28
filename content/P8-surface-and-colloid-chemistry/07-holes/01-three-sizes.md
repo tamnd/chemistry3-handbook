@@ -32,7 +32,7 @@ Holes on a line on which each step is a factor of ten. The bars above it say who
 | room of a zeolite Y | 1.2 nm | micropore | 3 |
 | drying beads, silica gel | 2.4 nm | mesopore | 6 |
 | gap between balls of 13 nm | about 10 to 40 nm | mesopore | 30 to 100 |
-| gap between fibres of paper | about 10 µm | macropore | 30 000 |
+| gap between fibres of paper | about 10 µm | macropore | 30,000 |
 | hole in a bath sponge | about 1 mm | macropore | millions |
 
 Table: Holes and what fits in. The first three widths are from [@wang2020sieve; @wikipediafaujasite2026; @wikipediasilicagel2026]. The last three are our estimates.

@@ -25,7 +25,7 @@ A plastic column, 30 cm high and nearly 20 cm wide inside, is full of crushed ro
 ## Uncertainty
 
 - **The zero.** We call the last reading of each run zero. The level before the salt came differs from it. With that level as zero the slow run of P22 has a mean of 10.0 h in place of 8.6 h, and a spread of 1.0 in place of 0.7. This remark is ours.
-- **The end.** The late readings are small and stand far to the right, so they pull at the spread. If you cut the slow run of P22 after three space times, the spread falls to about 0.6.
+- **The end.** The late readings are small and stand far to the right, so they pull at the spread. If you cut the slow run of P22 after three space times, the spread falls to 0.56.
 - **The water** comes from weighings that are written in steps of 10 g, and 890 g is the water in P22.
-- **The number of Peclet** is good only within a factor of two, for the two reasons above.
+- **The number of Peclet** of the slow run of P22 lies somewhere between 0 and 3, for the two reasons above. With the level before the salt as zero no number of Peclet fits. The runs of the other column, P21, have spreads of 1.11 (slow) and 0.85 (fast) with the last reading as zero.
 - Each run was done once with each column.

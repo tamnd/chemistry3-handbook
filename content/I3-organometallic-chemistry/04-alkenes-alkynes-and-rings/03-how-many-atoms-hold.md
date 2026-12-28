@@ -46,6 +46,8 @@ Atoms and electrons side by side. In the last column stands the number for the c
 With neutral pieces a neighbour that holds through a flat carbon cloud brings as many electrons as atoms: $\eta^3$ brings 3, and $\eta^5$ brings 5. With ions the odd ones get one more, because we first made them into anions: 4 and 6. A plain $\eta^1$ group brings 1 with neutral pieces and 2 with ions. And ammonia holds with one atom and brings 2 in both ways. The $\eta$ gives the atoms. Then you must count again, in one of the two ways and never in both.
 :::
 
+The flat ring of eight is even and still an exception. In the count with ions we take it with two electrons more, as $\ce{C8H8^2-}$, and it brings 10 [@wikipediahapticity2026].
+
 For the electrons of a ring ask two questions. How many atoms hold? Is this number odd or even? With neutral pieces you are done after the first.
 
 *Try it.* $\ce{(\eta^3-C3H5)Mn(CO)4}$: $7 + 3 + 8 = 18$. With ions: the oxidation number is 1, manganese(I) has 6 d electrons, and the allyl anion brings 4. So $6 + 4 + 8 = 18$.

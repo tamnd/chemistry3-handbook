@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t2-11-cake-that-packs from figs/T2/t2-11-cake-that-packs.py, function views; fig:scd-cake-that-packs -->
-<metadata id="m3-figure">{"name": "t2-11-cake-that-packs", "source": "figs/T2/t2-11-cake-that-packs.py", "function": "views", "labels": ["fig:scd-cake-that-packs"], "sha256": "1927acbae62871ed6b2fa6c6685659b0a7682a7e48ad5d5e6e5f78dcaed0d4cc", "kind": "graph", "sidecar": "ea1d60fc2d9559d1cdc366db35cebfe38372f90681507906f7f2d4e14e5fd0ec", "alt": "Three lines that start at the same point. The dashed one climbs straight. The one for calcium carbonate stays a little under it. The one for talc stays far under it."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-cake-that-packs", "source": "figs/T2/t2-11-cake-that-packs.py", "function": "views", "labels": ["fig:scd-cake-that-packs"], "sha256": "1927acbae62871ed6b2fa6c6685659b0a7682a7e48ad5d5e6e5f78dcaed0d4cc", "kind": "graph", "sidecar": "ab1560a215f2637d7252b988e743e122aa40dfe795361da649660dbc700d871f", "alt": "Three lines that start at the same point. The dashed one climbs straight. The one for calcium carbonate stays a little under it. The one for talc stays far under it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
