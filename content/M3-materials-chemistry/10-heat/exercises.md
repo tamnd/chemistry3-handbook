@@ -93,7 +93,7 @@ A slice of a rod in air, for problem 11.
 ::: exercise exr:xpn-best-carriers {level=3 kind=derivation views=true}
 In a simple model the voltage falls with the number of carriers $n$ as $\alpha_\mathrm{S} = (k_\mathrm{B}/e)\,(C - \ln n)$ with a constant $C$. The conductivity is $\kappa = n e \mu$, and $\mu$ does not change.
 
-*(a)* At which $\alpha_\mathrm{S}$ is $\alpha_\mathrm{S}^2\kappa$ largest? Give it in µV/K. *(b)* Compare with the 160 to 170 µV/K at which bismuth telluride works best. *(c)* Find your point in the lower curve of @fig:xpn-three-numbers. Why does the best $zT$ lie at a somewhat *higher* voltage and with fewer carriers? *(d)* Explain in two sentences without a formula why neither a metal nor an insulator is a good leg.
+*(a)* At which $\alpha_\mathrm{S}$ is $\alpha_\mathrm{S}^2\kappa$ largest? Give it in µV/K. *(b)* Compare with two samples of bismuth telluride, which have 160 and −170 µV/K. *(c)* Find your point in the lower curve of @fig:xpn-three-numbers. Why does the best $zT$ lie at a somewhat *higher* voltage and with fewer carriers? *(d)* Explain in two sentences without a formula why neither a metal nor an insulator is a good leg.
 :::
 
 ::: exercise exr:xpn-coat {level=3 kind=computation}
