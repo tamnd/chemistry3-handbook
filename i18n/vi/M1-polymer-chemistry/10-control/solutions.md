@@ -63,7 +63,7 @@ Sống: ở lần nào cũng mười cột, với chừng 2, 10 và 20 đơn v�
 Hai mạch đang lớn đã gặp nhau và nối lại, nên khối lượng gấp đôi. Hai đỉnh có khối lượng 10 và 1, theo cùng một đơn vị. *Số mạch* là $10/10\,000$ và $1/20\,000$, tức là 20 trên 1. Vậy trong 21 mạch có chừng 1 mạch nằm ở đỉnh nhỏ, tức 4,8 trong một trăm. Nhưng trong mỗi mạch ấy có hai mạch đang lớn. Trong $20 + 2 = 22$ mạch đang lớn, 2 mạch đã mất, và đó là 9 phần trăm. Nếu một nguyên tử hydrogen (hiđro) di chuyển thì một mạch chết có đúng khối lượng của nó lúc chết. Khi ấy không có cái bướu thứ hai, chỉ có một cái đuôi thấp ở phía các khối lượng nhỏ. Vậy một đường cong không có bướu không chứng minh rằng không ai chết (@fig:ctl-answer-hump).
 
 ::: figure fig:ctl-answer-hump {fig=m1-10-answer-second-hump width=1}
-Những mạch chết đã nối với nhau có khối lượng gấp đôi. Những mạch chết đã trao đi một nguyên tử hydrogen thì ẩn trong cái đuôi. Các đường cong là bịa ra.
+Những mạch chết đã nối với nhau có khối lượng gấp đôi. Những mạch chết đã trao đi một nguyên tử hydrogen thì ẩn trong cái đuôi. Các đường cong do chúng tôi đặt ra.
 :::
 :::
 
