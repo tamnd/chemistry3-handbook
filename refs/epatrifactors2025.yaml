@@ -1,0 +1,11 @@
+key: epatrifactors2025
+type: web
+title: "Factors to Consider When Using Toxics Release Inventory Data"
+publisher: "U.S. Environmental Protection Agency"
+year: 2025
+url: https://www.epa.gov/system/files/documents/2025-09/factors-to-consider_fall-2025.pdf
+accessed: 2026-12-28
+open: true
+note: "Read: the amounts are often estimates, they say nothing on how long or how often something was released, not all plants and sources are in the record, and an amount alone does not say who was exposed."
+uses:
+  T4/14: "What a reported kilogram does not tell."

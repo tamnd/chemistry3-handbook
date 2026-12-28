@@ -24,7 +24,7 @@ So the answer to the question at the beginning of the chapter is *the hydrogen*.
 The energy for one litre of methanol, from the electricity to the fuel. Only the hydrogen is counted. The electricity for catching the carbon dioxide and for the compressors comes on top.
 :::
 
-@fig:mtl-energy-of-one-litre has the same account for one litre. Of 7.5 kWh of electricity 2.5 are lost as heat when the water is split. Another 0.6 leave as heat in the reactor. In the litre there are 4.4 kWh. *The carbon dioxide has brought none of it.* It stands on the top rung of the ladder and has nothing to give. It is the vessel, and the electricity is what is in it.
+@fig:mtl-energy-of-one-litre has the same account for one litre. Of 7.5 kWh of electricity 2.5 are lost as heat when the water is split. Another 0.6 leave as heat, a good half in the reactor and the rest where the methanol becomes a liquid. In the litre there are 4.4 kWh. *The carbon dioxide has brought none of it.* It stands on the top rung of the ladder and has nothing to give. It is the vessel, and the electricity is what is in it.
 
 ::: figure fig:mtl-one-tonne-of-methanol {fig=t4-12-one-tonne-of-methanol width=1}
 One tonne of methanol by two ways, at best. Left from natural gas, right from carbon dioxide. Only what the equations ask for is counted, and a real plant needs more of everything.
@@ -33,7 +33,7 @@ One tonne of methanol by two ways, at best. Left from natural gas, right from ca
 ::: example ex:mtl-world (All methanol of the world)
 In 2024 the world used 97 million tonnes [@methanex2024]. How much electricity would the hydrogen for all of it take?
 
-$97\times10^6\times9.44$ MWh $= 916\times10^6$ MWh $= 916$ TWh. The world makes about 25,000 TWh in a year [@schueth2026]. So it is 3.7 percent of all electricity, for one single substance. And this electricity would have to be new and clean. If it came from coal, more carbon dioxide would go up than goes in.
+$97\times10^6\times9.44$ MWh $= 916\times10^6$ MWh $= 916$ TWh. The world made about 31,000 TWh in 2024 [@wikipediaworldenergy2026]. So it is 3 percent of all electricity, for one single substance. And this electricity would have to be new and clean. If it came from coal, more carbon dioxide would go up than goes in.
 
 *Look back.* It is not impossible, and it is not small.
 :::

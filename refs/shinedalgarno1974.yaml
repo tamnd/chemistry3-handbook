@@ -1,0 +1,13 @@
+key: shinedalgarno1974
+type: article
+authors: ["J. Shine", "L. Dalgarno"]
+title: "The 3'-terminal sequence of Escherichia coli 16S ribosomal RNA: complementarity to nonsense triplets and ribosome binding sites"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "71"
+year: 1974
+pages: "1342-1346"
+doi: 10.1073/pnas.71.4.1342
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "The letters of the small half that can pair with the message before its first word."

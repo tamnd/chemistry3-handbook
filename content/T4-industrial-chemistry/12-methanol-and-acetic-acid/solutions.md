@@ -37,7 +37,7 @@ title: Answers
 :::
 
 ::: answer chk:without-a-gas-field
-1. At the electrolyser. It loses 2.5 of the 3.1 kWh. The 0.6 in the reactor belong to the reaction, and no catalyst can change them. It can only make better use of the heat.
+1. At the electrolyser. It loses 2.5 of the 3.1 kWh. The 0.6 behind it belong to the reaction and to the methanol that becomes a liquid, and no catalyst can change them. It can only make better use of the heat.
 2. No. The dioxide is the cheap part. The place needs cheap and clean electricity.
 3. Neither, if it was taken from the air and all the electricity was clean. If it came from coal, there is more of it now.
 :::

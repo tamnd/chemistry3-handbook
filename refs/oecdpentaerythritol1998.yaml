@@ -1,0 +1,11 @@
+key: oecdpentaerythritol1998
+type: report
+title: "Pentaerythritol (CAS 115-77-5)"
+publisher: "OECD, Screening Information Dataset"
+year: 1998
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=612aeade-0c0d-4fb7-ab3d-c1b117780e7e"
+accessed: 2026-12-28
+open: true
+note: "Report for a meeting in October 1998. Read in parts: the lines on degradation."
+uses:
+  T3/08: "13.2 percent in one test and 97 percent after 12 days in another one."

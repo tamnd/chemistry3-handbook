@@ -61,7 +61,7 @@ A group that made guides for paints saw this and wrote *two* lists. The list for
 An invented liquid with four invented marks, and three people who want to use it.
 :::
 
-The same group also warns of its own colours. To press everything into one overall red, yellow or green can do harm, because it hides what one must know [@kemp2026]. And a review of the field says something that may surprise you in a book on green chemistry. The idea that a liquid *is* green, by itself, is "somewhat naive, even irrelevant" [@welton2015]. A liquid stands in a bottle and does nothing. Only a process has a heap, a heat and a danger.
+The same group also warns of its own colours. To press everything into one overall red, yellow or green can work against its own aim, because the best liquid depends on the case [@kemp2026]. And a review of the field says something that may surprise you in a book on green chemistry. The idea that a liquid *is* green, by itself, is "somewhat naive, even irrelevant" [@welton2015]. A liquid stands in a bottle and does nothing. Only a process has a heap, a heat and a danger.
 
 ::: check chk:svt-guide (Check yourself)
 1. In @fig:svt-who-wrote-it, which mark matters most for each of the three people, and which one hardly at all? Who may use this liquid with a quiet mind?

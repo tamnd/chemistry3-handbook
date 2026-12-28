@@ -1,0 +1,14 @@
+key: iwayama2021
+type: article
+authors: ["Kaito Iwayama", "Yoko Tanabe", "Fumiya Tanji", "Takahiro Ohnishi", "Hideyuki Takahashi"]
+title: "Diurnal variations in muscle and liver glycogen differ depending on the timing of exercise"
+journal: "The Journal of Physiological Sciences"
+volume: "71"
+number: "1"
+year: 2021
+pages: "35"
+doi: 10.1186/s12576-021-00821-1
+open: true
+note: "CC BY. Read: the tables of glycogen and of the gas of nine runners."
+uses:
+  B2/14: "Glycogen of liver and calf over a night and a run, and the gas of an hour of running."

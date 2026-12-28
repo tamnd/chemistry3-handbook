@@ -1,0 +1,37 @@
+# B2, chapter 14. One small map of nine stations and thirteen streets in four hours. The still picture is figs/B2/b2-14-four-hours-one-map.py.
+# The widths are drawn by eye: wide, middle and thin. They are no measurement.
+inputs:
+  - key: hour
+    label: {en: "1 meal, 2 run, 3 morning, 4 no insulin", vi: "1 sau bữa ăn, 2 chạy, 3 buổi sáng, 4 thiếu insulin"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: open
+    label: {en: "Open streets, of thirteen", vi: "Số đường đang mở, trong mười ba"}
+    unit: ""
+    digits: 0
+say:
+  meal:
+    en: "After a meal glucose burns, and what is left over goes into the two stores."
+    vi: "Sau bữa ăn, glucose bị đốt, phần còn dư đi vào hai kho dự trữ."
+  run:
+    en: "On a run both stores feed the fire, and a part of the glucose ends as lactate."
+    vi: "Khi chạy, cả hai kho nuôi ngọn lửa, và một phần glucose kết thúc thành lactate."
+  morning:
+    en: "In the morning the liver gives glucose for the brain, and most other cells burn fat."
+    vi: "Buổi sáng, gan cấp glucose cho não, còn phần lớn các tế bào khác đốt chất béo."
+  missing:
+    en: "Without insulin the gates stand as in a long night, also after a meal, and three molecules pile up in the blood. This needs a doctor."
+    vi: "Khi thiếu insulin, các cổng đứng như trong một đêm dài, kể cả sau bữa ăn, và ba loại phân tử dồn lại trong máu. Trường hợp này cần bác sĩ."
+# Counted by hand in the still picture: the dark arrows.
+checks:
+  - in: {hour: 1}
+    out: {open: 5, say: meal}
+  - in: {hour: 2}
+    out: {open: 7, say: run}
+  - in: {hour: 3}
+    out: {open: 9, say: morning}
+  - in: {hour: 4}
+    out: {open: 9, say: missing}

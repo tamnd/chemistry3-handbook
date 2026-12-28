@@ -55,7 +55,7 @@ Bốn spinel: $\ce{MgV2O4}$, $\ce{NiAl2O4}$, $\ce{ZnFe2O4}$ và $\ce{MgFe2O4}$. 
 :::
 
 ::: exercise exr:hmp-judge {level=1 kind=context}
-**Phân xử ba hình vẽ.** @fig:hmp-three-drawings có ba hình vẽ cùng một tiêu đề: "Bảy electron d, so với những chỗ ngang nhau". Đường đứt nét là độ cao của những chỗ ngang nhau.
+**Chấm ba hình vẽ.** @fig:hmp-three-drawings có ba hình vẽ cùng một tiêu đề: "Bảy electron d, so với những chỗ ngang nhau". Đường đứt nét là độ cao của những chỗ ngang nhau.
 
 1. Ở hình nào đường đứt nét nằm đúng độ cao? Làm sao bạn biết?
 2. Với mỗi đường trong ba đường ấy thì năng lượng bền hoá sẽ là bao nhiêu khe? Hãy đếm phần lợi của các electron so với đường đó.

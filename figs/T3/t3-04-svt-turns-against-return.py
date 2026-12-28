@@ -18,5 +18,5 @@ def curve(c):
         q = p.at(r, turns(r / 100))
         dot(c, q, "dot", ROUND, 0.1)
         n = round(turns(r / 100))
-        beside(c, (q[0] + (0.25 if r == 50 else 0), q[1] + (0.12 if side == "left" and r < 99 else 0)), f"{n} at {r}\\%", side, 0.22)
+        beside(c, (q[0] + (0.85 if r == 50 else 0), q[1] + (0.12 if side == "left" and r < 99 else 0)), f"{n} at {r}\\%", side, 0.22)
     says(c, 13.2, 7.6, "computed as 1/(1 − r)")

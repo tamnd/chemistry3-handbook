@@ -10,7 +10,7 @@ title: Paper strips
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult, at the table and away from the hand. Nobody walks with open scissors.
-- *No child under six years and no pet* is in the room, for a coin and small pieces of paper can be swallowed. Count the coins before and after.
+- *No child under six years and no animal* is in the room, for a coin and small pieces of paper can be swallowed. Count the coins before and after.
 - *Strips* stay on the table. They never go round a neck, a wrist or a finger. A long strip on the floor is slippery, so pick it up at once.
 - *Afterwards* all strips go into the waste paper on the same day.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______

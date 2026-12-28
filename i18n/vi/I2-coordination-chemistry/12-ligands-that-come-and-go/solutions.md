@@ -1,5 +1,5 @@
 ---
-title: Đáp án và lời giải
+title: Lời giải
 source: content/I2-coordination-chemistry/12-ligands-that-come-and-go/solutions.md
 source_hash: 37c13bb2
 translator: agent:vi-2026-12

@@ -1,0 +1,11 @@
+key: wikipediastartcodon2026
+type: web
+title: "Start codon"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Start_codon"
+accessed: 2026-12-28
+open: true
+note: "Shares of the first words in E. coli: AUG 83, GUG 14 and UUG 3 percent."
+uses:
+  B3/09: "The first word in E. coli."

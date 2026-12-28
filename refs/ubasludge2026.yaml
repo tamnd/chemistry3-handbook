@@ -1,0 +1,11 @@
+key: ubasludge2026
+type: web
+title: "Compost and sewage sludge"
+publisher: "Umweltbundesamt"
+year: 2026
+url: https://www.umweltbundesamt.de/en/topics/agriculture/ecological-impact-of-farming/compost-sewage-sludge
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the ordinance of 2017, the 20 g of phosphorus in a kilogram of dry matter, and the year 2029."
+uses:
+  T4/08: "A law that makes sewage works give phosphorus back."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure i2-06-a-hundred-years-of-moments from figs/I2/i2-06-a-hundred-years-of-moments.py, function a_hundred_years_of_moments; fig:spn-hundred -->
-<metadata id="m3-figure">{"name": "i2-06-a-hundred-years-of-moments", "source": "figs/I2/i2-06-a-hundred-years-of-moments.py", "function": "a_hundred_years_of_moments", "labels": ["fig:spn-hundred"], "sha256": "4a48a7aac16ed9b625542a2d4141e323bf06cf5a845b01a4451de695de90d904", "kind": "drawing", "sidecar": "a148fdcac6c8e45631c5380e0ef102f7ded322a429c68612ecfca22cc366d636", "alt": "A table to fill. Ten salts with their temperature in kelvin, the susceptibility of one gram in millionths of a cubic centimetre, the mass of one mole and the correction for closed shells. The last two columns, moment and single electrons, are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-a-hundred-years-of-moments", "source": "figs/I2/i2-06-a-hundred-years-of-moments.py", "function": "a_hundred_years_of_moments", "labels": ["fig:spn-hundred"], "sha256": "4a48a7aac16ed9b625542a2d4141e323bf06cf5a845b01a4451de695de90d904", "kind": "drawing", "sidecar": "593f40256b4b888471903321d3351b8506f4a8714e01d07608f321a93f456387", "alt": "A table to fill. Ten salts with their temperature in kelvin, the susceptibility of one gram in millionths of a cubic centimetre, the mass of one mole and the correction for closed shells. The last two columns, moment and single electrons, are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -271,11 +271,12 @@
 <use xlink:href="#glyph-0-23" x="293.2" y="16.112"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-0" x="305.133" y="16.112"/>
-<use xlink:href="#glyph-0-10" x="312.191" y="16.112"/>
-<use xlink:href="#glyph-0-0" x="316.693" y="16.112"/>
-<use xlink:href="#glyph-0-24" x="323.751" y="16.112"/>
-<use xlink:href="#glyph-0-11" x="327.744" y="16.112"/>
+<use xlink:href="#glyph-0-0" x="303.722" y="16.112"/>
+<use xlink:href="#glyph-0-10" x="310.779" y="16.112"/>
+<use xlink:href="#glyph-0-0" x="315.282" y="16.112"/>
+<use xlink:href="#glyph-0-24" x="322.339" y="16.112"/>
+<use xlink:href="#glyph-0-11" x="326.332" y="16.112"/>
+<use xlink:href="#glyph-0-9" x="331.174" y="16.112"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-21" x="338.939" y="16.112"/>

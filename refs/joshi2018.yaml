@@ -1,0 +1,13 @@
+key: joshi2018
+type: article
+authors: ["K. Joshi", "M. J. Bhatt", "P. J. Farabaugh"]
+title: "Codon-specific effects of tRNA anticodon loop modifications on translational misreading errors in the yeast Saccharomyces cerevisiae"
+journal: "Nucleic Acids Research"
+volume: "46"
+year: 2018
+pages: "10331-10339"
+doi: 10.1093/nar/gky664
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "The errors of one transfer RNA of yeast, from 10⁻⁶ to 10⁻⁴."

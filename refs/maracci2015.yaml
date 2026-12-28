@@ -1,0 +1,13 @@
+key: maracci2015
+type: article
+authors: ["C. Maracci", "I. Wohlgemuth", "M. V. Rodnina"]
+title: "Activities of the peptidyl transferase center of ribosomes lacking protein L27"
+journal: "RNA"
+volume: "21"
+year: 2015
+pages: "2047-2052"
+doi: 10.1261/rna.053330.115
+open: true
+note: "Only the abstract was read."
+uses:
+  B3/09: "The nearest protein in bacteria is not needed for the speed of the bond."

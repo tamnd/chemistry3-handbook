@@ -1,0 +1,11 @@
+key: oecdterephthalate2001
+type: report
+title: "Dimethyl terephthalate (CAS 120-61-6)"
+publisher: "OECD, Screening Information Dataset"
+year: 2001
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=c5868f71-8727-4b9a-9e0a-17596521e090"
+accessed: 2026-12-28
+open: true
+note: "Report for a meeting in January 2001. Read in parts: the lines on degradation."
+uses:
+  T3/08: "84 percent in the Japanese test."

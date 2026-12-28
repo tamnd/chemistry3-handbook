@@ -126,7 +126,7 @@ Hãy nhìn công thức và tìm trong đó ba loại phối tử. Khi $e_\pi$ l
 ::: example ex:mlo-fluoride-has-a-pi-part (Fluoride đẩy cả hai)
 *Câu hỏi.* Chromium(III) với sáu fluoride có khe $\qty{16050}{cm^-1}$. Với fluoride, cũng bảng ấy ghi $e_\sigma = \qty{8200}{cm^-1}$ [@schaller2022]. $e_\pi$ lớn bao nhiêu?
 
-*Kết quả.* $e_\pi = (3 \times 8200 - 16050)/4 = 8550/4 = \qty{2140}{cm^-1}$. Đó là một số dương, đúng như ta chờ đợi ở một phối tử cho. Bảng ghi 2000, vì bảng xuất phát từ một khe khác, 16 600.
+*Kết quả.* $e_\pi = (3 \times 8200 - 16050)/4 = 8550/4 = \qty{2140}{cm^-1}$. Đó là một số dương, đúng như ta dự đoán ở một phối tử cho. Bảng ghi 2000, vì bảng xuất phát từ một khe khác, 16 600.
 
 *Con số ấy nói gì.* Không có phần π thì fluoride sẽ có khe 24 600 và đứng trước ammonia. Vậy các điện tích không sai hoàn toàn về nó: dọc theo liên kết, nó mạnh. Nó mất hơn 8000 ở bên cạnh liên kết.
 :::
