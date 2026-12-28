@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.89pt" height="255.87pt" viewBox="0 0 372.89 255.87">
 <!-- figure p5-01-axis-that-runs-backwards from figs/P5/p5-01-axis-that-runs-backwards.py, function draw; fig:wlt-axis-that-runs-backwards -->
-<metadata id="m3-figure">{"name": "p5-01-axis-that-runs-backwards", "source": "figs/P5/p5-01-axis-that-runs-backwards.py", "function": "draw", "labels": ["fig:wlt-axis-that-runs-backwards"], "sha256": "28c9cbc39f9c969476a1b8f7eacceae2fca6a91d7179ee9a03c908045b7b7542", "kind": "graph", "sidecar": "e4147c77ca2e2dac0aef992e6350cb3be9fbd10d5e35836e1a65220cfff2dc82", "alt": "The same comb of 48 lines three times. Above, over the wavelength from 4.45 to 4.98 micrometres, more energy is on the left. In the middle, over the wavenumber from 2250 on the left to 2010 on the right, more energy is on the left. Below, from 2010 on the left to 2250 on the right, more energy is on the right."}</metadata>
+<metadata id="m3-figure">{"name": "p5-01-axis-that-runs-backwards", "source": "figs/P5/p5-01-axis-that-runs-backwards.py", "function": "draw", "labels": ["fig:wlt-axis-that-runs-backwards"], "sha256": "28c9cbc39f9c969476a1b8f7eacceae2fca6a91d7179ee9a03c908045b7b7542", "kind": "graph", "sidecar": "43e37c6a061c0b8bd1e8e97cfa4b5f0a32022e7729aafb338f2494cc9f4cc544", "alt": "The same comb of 48 lines three times. Above, over the wavelength from 4.45 to 4.98 micrometres, more energy is on the left. In the middle, over the wavenumber from 2250 on the left to 2010 on the right, more energy is on the left. Below, from 2010 on the left to 2250 on the right, more energy is on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

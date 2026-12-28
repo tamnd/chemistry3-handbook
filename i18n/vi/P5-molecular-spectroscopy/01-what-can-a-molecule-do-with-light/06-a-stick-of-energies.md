@@ -33,7 +33,7 @@ Bạn cần khoảng 40 phút, một cái bàn và một máy tính bỏ túi.
 - **Đếm:** trước khi bắt đầu có mười bốn tấm thẻ, và cuối cùng cũng có mười bốn.
 - **Nếu có người bị hóc hoặc không thở được:** hãy gọi ngay số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 - **Mắt và tay:** không cần kính bảo hộ và găng tay.
-- **Dọn dẹp:** làm xong, hãy đếm các tấm thẻ. Bỏ chúng và dải giấy vào chỗ giấy vụn, hoặc giữ chúng ở nơi trẻ nhỏ không với tới.
+- **Dọn dẹp:** làm xong, hãy đếm các tấm thẻ. Bỏ chúng và dải giấy vào thùng rác, hoặc giữ chúng ở nơi trẻ nhỏ không với tới.
 - @sec:p5-rules có các quy tắc cho mọi bài thực hành của tập sách này.
 
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p5-01-check-read-the-axes from figs/P5/p5-01-check-read-the-axes.py, function draw; fig:wlt-check-read-the-axes -->
-<metadata id="m3-figure">{"name": "p5-01-check-read-the-axes", "source": "figs/P5/p5-01-check-read-the-axes.py", "function": "draw", "labels": ["fig:wlt-check-read-the-axes"], "sha256": "f4fb4a4cc9753de22efeff051a1130f061fa1e9d68d75c92936e3ac92e2bd8fc", "kind": "graph", "sidecar": "3e6275502f4f5728cab5c70761caa875ec70bfe494e72f71fde29ddab566f756", "alt": "A spectrum over the wavelength from 4.45 to 4.95 micrometres. The upright axis is the share that passes, from 0 to 1. About fifty narrow lines hang down in two groups, with a small free place between them near 4.67 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "p5-01-check-read-the-axes", "source": "figs/P5/p5-01-check-read-the-axes.py", "function": "draw", "labels": ["fig:wlt-check-read-the-axes"], "sha256": "f4fb4a4cc9753de22efeff051a1130f061fa1e9d68d75c92936e3ac92e2bd8fc", "kind": "graph", "sidecar": "4af6515debb049e8eb6ece7334d2f810b937349da73d6c89bcf58eee49ff1b1a", "alt": "A spectrum over the wavelength from 4.45 to 4.95 micrometres. The upright axis is the share that passes, from 0 to 1. About fifty narrow lines hang down in two groups, with a small free place between them near 4.67 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy hỏi bốn người về cùng một vạch. Nhà thiên văn nói 4,61 micrômét. Người kĩ sư có chiếc chảo vô tuyến nói 65,0 têrahéc. Nhà vật lí nói 0,269 electronvolt. Nhà hoá học có chiếc máy hồng ngoại nói 2169, và bỏ luôn đơn vị. Cả bốn đều nói về cùng một chỗ khuyết trong cùng một dải.
+Hãy hỏi bốn người về cùng một vạch. Nhà thiên văn nói 4,61 micrômét. Người kĩ sư có chiếc chảo vô tuyến nói 65,0 terahéc. Nhà vật lí nói 0,269 electronvolt. Nhà hoá học có chiếc máy hồng ngoại nói 2169, và bỏ luôn đơn vị. Cả bốn đều nói về cùng một chỗ khuyết trong cùng một dải.
 
 Nghe như một trò đùa dở. Nhưng mỗi con số trả lời một câu hỏi có ích trong nghề của mình, và trong tập sách này bạn cần cả bốn. Vậy hãy giải quyết chúng ngay bây giờ, một lần cho xong.
 
@@ -84,7 +84,7 @@ Như thế là nhiều. Để tách một mol phân tử iodine (iot) thành ngu
 ::: example ex:wlt-photons-of-a-milliwatt (Ánh sáng có nhiều photon không?)
 Một ngọn đèn xanh lục nhỏ phát ra 1 mW ánh sáng 550 nm. Mỗi giây có bao nhiêu photon rời ngọn đèn?
 
-Một photon có $217\,500/6{,}022\times 10^{23} = 3{,}612\times 10^{-19}$ J. Một miliwatt là $10^{-3}$ J mỗi giây. Vậy mỗi giây có $10^{-3}/3{,}612\times 10^{-19} = 2{,}77\times 10^{15}$ photon rời đèn.
+Một photon có $217\,500/6{,}022\times 10^{23} = 3{,}612\times 10^{-19}$ J. Một milioát là $10^{-3}$ J mỗi giây. Vậy mỗi giây có $10^{-3}/3{,}612\times 10^{-19} = 2{,}77\times 10^{15}$ photon rời đèn.
 
 Con số ấy lớn, nhưng không còn ngoài tầm với. Một mol phân tử có $6\times 10^{23}$. Nếu mỗi photon của ngọn đèn này nâng một phân tử thì đèn cần bảy năm cho một mol. Ánh sáng giàu tính theo từng gói và nghèo tính theo từng giây.
 :::

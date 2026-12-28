@@ -16,6 +16,19 @@ thermo: codata
 status: draft                    # các chương đến lần lượt
 chapters:
   - 01-what-can-a-molecule-do-with-light
+  - 02-who-may-jump
+  - 03-the-spinning-stick
+  - 04-the-shaking-spring
+  - 05-shake-and-spin-together
+  - 06-many-atoms-many-dances
+  - 07-the-light-that-comes-back-changed
+  - 08-frozen-nuclei
+  - 09-why-are-things-coloured
+  - 10-how-wide-is-a-line
+  - 11-knocking-electrons-out
+  - 12-inside-the-instrument
+  - 13-air-and-stars
+  - 14-the-unknown-gas
 source: content/P5-molecular-spectroscopy/volume.yaml
 source_hash: 68504fd6
 translator: agent:vi-2026-12

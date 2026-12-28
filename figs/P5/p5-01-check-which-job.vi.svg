@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure p5-01-check-which-job from figs/P5/p5-01-check-which-job.py, function draw; fig:wlt-check-which-job -->
-<metadata id="m3-figure">{"name": "p5-01-check-which-job", "source": "figs/P5/p5-01-check-which-job.py", "function": "draw", "labels": ["fig:wlt-check-which-job"], "sha256": "73e0b09b592587c3fa496cc8255269fa6d8da8ef0729bffa5ec0333a57146955", "kind": "drawing", "sidecar": "02a598a62415134c42dd5ac073d476e70892bafadecbac2a63a53d0575b4c35e", "alt": "Six cards with a photon and its wavelength: 2.6 millimetres, 15 micrometres, 4.6 micrometres, 550 nanometres, 154 nanometres and 58.4 nanometres. Below them four boxes with the jobs: turns, shakes, electron lifted, electron gone."}</metadata>
+<metadata id="m3-figure">{"name": "p5-01-check-which-job", "source": "figs/P5/p5-01-check-which-job.py", "function": "draw", "labels": ["fig:wlt-check-which-job"], "sha256": "73e0b09b592587c3fa496cc8255269fa6d8da8ef0729bffa5ec0333a57146955", "kind": "drawing", "sidecar": "8a1798990401740a5177eaaf62fb3a8db3b87450e667b1f32e5327a1e3ee440a", "alt": "Six cards with a photon and its wavelength: 2.6 millimetres, 15 micrometres, 4.6 micrometres, 550 nanometres, 154 nanometres and 58.4 nanometres. Below them four boxes with the jobs: turns, shakes, electron lifted, electron gone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
