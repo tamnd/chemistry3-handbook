@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-amine-loop. Flow sheet of a wash with a loop of solvent."""
 
 from _t2 import HEAT, MOLECULES, MOMENTUM, flux, page, words
-from _t2_10 import PURPLE, heap, left, random, shell, under, wet
+from _t2_10 import PURPLE, heap, random, shell
 
 from chb.figlib import FULL, figure
 

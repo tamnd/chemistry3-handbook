@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t2-10-heat-back-in-the-loop from figs/T2/t2-10-heat-back-in-the-loop.py, function views; fig:abx-heat-back-in-the-loop -->
-<metadata id="m3-figure">{"name": "t2-10-heat-back-in-the-loop", "source": "figs/T2/t2-10-heat-back-in-the-loop.py", "function": "views", "labels": ["fig:abx-heat-back-in-the-loop"], "sha256": "15cab4e8fe23eed3dd07ed1cb1681c9b94a9d4da147b14599bb4a4303fbebf59", "kind": "graph", "alt": "A graph of the temperature along a heat exchanger. The empty solvent runs from 120 to 50 degrees Celsius, the full one the other way from 40 to 110 degrees. The two lines are parallel, 10 degrees apart."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-heat-back-in-the-loop", "source": "figs/T2/t2-10-heat-back-in-the-loop.py", "function": "views", "labels": ["fig:abx-heat-back-in-the-loop"], "sha256": "a1bbe2d681750cb4b8304201851af6c250fc97401403458529a33a9cb3d9b6dc", "kind": "graph", "alt": "A graph of the temperature along a heat exchanger. The empty solvent runs from 120 to 50 degrees Celsius, the full one the other way from 40 to 110 degrees. The two lines are parallel, 10 degrees apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

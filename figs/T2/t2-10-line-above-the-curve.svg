@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.1pt" height="191.07pt" viewBox="0 0 367.1 191.07">
 <!-- figure t2-10-line-above-the-curve from figs/T2/t2-10-line-above-the-curve.py, function views; fig:abx-line-above-the-curve -->
-<metadata id="m3-figure">{"name": "t2-10-line-above-the-curve", "source": "figs/T2/t2-10-line-above-the-curve.py", "function": "views", "labels": ["fig:abx-line-above-the-curve"], "sha256": "534a3ccc9d9a2b1283e2e11b5992bbb7a901fcdd4e778dd95a54643cbd640857", "kind": "graph", "alt": "Three small graphs of the share in the gas against the share in the liquid. In a distillation the operating line lies below the curve, in an absorption above it, and in a stripping below it. An arrow shows which way the gas changes."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-line-above-the-curve", "source": "figs/T2/t2-10-line-above-the-curve.py", "function": "views", "labels": ["fig:abx-line-above-the-curve"], "sha256": "0fa556f990b3f4555d8ba2f67e9e01a9a7c1315ea809994e387f7cc8d199b25a", "kind": "graph", "alt": "Three small graphs of the share in the gas against the share in the liquid. In a distillation the operating line lies below the curve, in an absorption above it, and in a stripping below it. An arrow shows which way the gas changes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

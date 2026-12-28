@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-kremser-chart. The rest after 1 to 10 stages for five wash factors."""
 
 from _t2 import HEAT, MARK, MOLECULES, STILL, WATER, WRONG, page, words
-from _t2_10 import graph, left, math, stages
+from _t2_10 import graph, left, math
 
 from chb.figlib import FULL, figure
 

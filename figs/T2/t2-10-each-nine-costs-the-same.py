@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-each-nine-costs-the-same. What is left in the gas against the height, for a firmly held gas and for the wash of the chapter."""
 
 from _t2 import MARK, STILL, WATER, page, words
-from _t2_10 import PHI, UNIT, fall, graph, left, math, units
+from _t2_10 import PHI, UNIT, fall, graph, math, units
 
 from chb.figlib import FULL, figure
 

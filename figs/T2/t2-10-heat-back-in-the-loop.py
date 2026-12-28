@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-heat-back-in-the-loop. The two temperatures along the exchanger in the loop of a wash."""
 
 from _t2 import HEAT, WATER, page, words
-from _t2_10 import graph, left
+from _t2_10 import graph
 
 from chb.figlib import FULL, figure
 

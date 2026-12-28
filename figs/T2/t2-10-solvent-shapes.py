@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-solvent-shapes. The structures of 2-aminoethanol and N-methyldiethanolamine."""
 
 from _t2 import page, words
-from _t2_10 import left, math
+from _t2_10 import math
 
 from chb.figlib import FULL, figure
 

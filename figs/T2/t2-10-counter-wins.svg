@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t2-10-counter-wins from figs/T2/t2-10-counter-wins.py, function views; fig:abx-counter-wins -->
-<metadata id="m3-figure">{"name": "t2-10-counter-wins", "source": "figs/T2/t2-10-counter-wins.py", "function": "views", "labels": ["fig:abx-counter-wins"], "sha256": "1a8159e469f2d122c01df898706b91a0842f972b0f1d64ba588e421725d1f913", "kind": "graph", "alt": "A graph of the share of the acid that stays in the water. Both ways begin at 33 percent with one stage. The crossed way comes to rest at 13.5 percent. The counter-flow falls to 1.6 percent with five stages and goes on falling."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-counter-wins", "source": "figs/T2/t2-10-counter-wins.py", "function": "views", "labels": ["fig:abx-counter-wins"], "sha256": "2383fedbaf50608d054ca8594068d891b86f24b98e5e9f05c7f1a0c6ec3fee27", "kind": "graph", "alt": "A graph of the share of the acid that stays in the water. Both ways begin at 33 percent with one stage. The crossed way comes to rest at 13.5 percent. The counter-flow falls to 1.6 percent with five stages and goes on falling."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

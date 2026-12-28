@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-summary-wash. The chapter in five pictures."""
 
 from _t2 import BACK, GREY, MARK, MOLECULES, STILL, STRUT, WATER, WRONG, page, tint
-from _t2_10 import flood, graph, heap, random, rect, shell
+from _t2_10 import graph, heap, random, rect, shell
 
 from chb.figlib import FULL, figure
 

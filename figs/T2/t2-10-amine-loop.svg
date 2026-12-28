@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.25pt" height="241.27pt" viewBox="0 0 373.25 241.27">
 <!-- figure t2-10-amine-loop from figs/T2/t2-10-amine-loop.py, function views; fig:abx-amine-loop -->
-<metadata id="m3-figure">{"name": "t2-10-amine-loop", "source": "figs/T2/t2-10-amine-loop.py", "function": "views", "labels": ["fig:abx-amine-loop"], "sha256": "f4f448e8ea88c9685f3e0821a2b148adcb708d6c1d3455aa4cad43774673f36f", "kind": "apparatus", "alt": "Two towers. In the left one a rich gas goes in below and clean gas leaves above. The full solvent goes from its bottom to the top of the right tower, where heat comes in, and carbon dioxide leaves above. The empty solvent goes back to the top of the left tower."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-amine-loop", "source": "figs/T2/t2-10-amine-loop.py", "function": "views", "labels": ["fig:abx-amine-loop"], "sha256": "b9800437a0c43ccb645cda9073efa8bfd3e0203b931f6eb0b36e465303ad9de5", "kind": "apparatus", "alt": "Two towers. In the left one a rich gas goes in below and clean gas leaves above. The full solvent goes from its bottom to the top of the right tower, where heat comes in, and carbon dioxide leaves above. The empty solvent goes back to the top of the left tower."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

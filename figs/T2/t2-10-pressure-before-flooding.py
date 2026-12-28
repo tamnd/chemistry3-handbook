@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-pressure-before-flooding. The pressure loss of a dry and of a wet packing, from our own model."""
 
 from _t2 import GREY, MARK, WATER, WRONG, page, words
-from _t2_10 import dry, flood, graph, left, math, wet
+from _t2_10 import dry, graph, math, wet
 
 from chb.figlib import FULL, figure
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure t2-10-packings from figs/T2/t2-10-packings.py, function views; fig:abx-packings -->
-<metadata id="m3-figure">{"name": "t2-10-packings", "source": "figs/T2/t2-10-packings.py", "function": "views", "labels": ["fig:abx-packings"], "sha256": "2b1635573d12c234c5fbc59f597073ff8776eff049368a023dfbb2f672cbf068", "kind": "drawing", "alt": "Four drawings in a row. A plain ring, a ring with windows in its wall, a saddle, and a pile of folded sheets."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-packings", "source": "figs/T2/t2-10-packings.py", "function": "views", "labels": ["fig:abx-packings"], "sha256": "01dfe1c7b589b983719e268be29e3b189a049698ebed66312ebefe8c158f8d20", "kind": "drawing", "alt": "Four drawings in a row. A plain ring, a ring with windows in its wall, a saddle, and a pile of folded sheets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

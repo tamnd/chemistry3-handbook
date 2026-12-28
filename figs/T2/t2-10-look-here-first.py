@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-look-here-first. A tower as a box with four streams."""
 
 from _t2 import GREY, WATER, page, words
-from _t2_10 import left, rect
+from _t2_10 import rect
 
 from chb.figlib import FULL, figure
 

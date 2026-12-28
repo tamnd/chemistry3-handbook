@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure t2-10-error-no-air-no-gas from figs/T2/t2-10-error-no-air-no-gas.py, function views; fig:abx-error-no-air-no-gas -->
-<metadata id="m3-figure">{"name": "t2-10-error-no-air-no-gas", "source": "figs/T2/t2-10-error-no-air-no-gas.py", "function": "views", "labels": ["fig:abx-error-no-air-no-gas"], "sha256": "97b5974a5e1f0a0369be1fe0130a513faf96eebcc24989d35f81307d49042255", "kind": "drawing", "alt": "Two bottles. In the bottle with carbon dioxide the water has 44 small squares, and in the bottle with air it has one."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-error-no-air-no-gas", "source": "figs/T2/t2-10-error-no-air-no-gas.py", "function": "views", "labels": ["fig:abx-error-no-air-no-gas"], "sha256": "554f82af1284e0aeb077deebead0f923ee3a0f80ca58542d700837daa68ff418", "kind": "drawing", "alt": "Two bottles. In the bottle with carbon dioxide the water has 44 small squares, and in the bottle with air it has one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

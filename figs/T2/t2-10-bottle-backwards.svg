@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t2-10-bottle-backwards from figs/T2/t2-10-bottle-backwards.py, function views; fig:abx-bottle-backwards -->
-<metadata id="m3-figure">{"name": "t2-10-bottle-backwards", "source": "figs/T2/t2-10-bottle-backwards.py", "function": "views", "labels": ["fig:abx-bottle-backwards"], "sha256": "07853dbd93c01e319cb928e2dfc73cd898406e905d01bdd98019cd90aa6d5ceb", "kind": "particles", "alt": "Two glasses. On the left the water has many molecules of carbon dioxide and the air above hardly any, and arrows point up. On the right the water is clean, the gas above is rich, and arrows point down."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-bottle-backwards", "source": "figs/T2/t2-10-bottle-backwards.py", "function": "views", "labels": ["fig:abx-bottle-backwards"], "sha256": "07f9bb5d311d2b7f27b4fd3eecc29e1946887b9d092f69495856e1ba810c6ff0", "kind": "particles", "alt": "Two glasses. On the left the water has many molecules of carbon dioxide and the air above hardly any, and arrows point up. On the right the water is clean, the gas above is rich, and arrows point down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

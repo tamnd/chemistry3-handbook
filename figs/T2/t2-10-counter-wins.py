@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-counter-wins. What stays in the water against the number of stages, crossed and in counter-flow."""
 
 from _t2 import MARK, MOLECULES, WRONG, page, words
-from _t2_10 import graph, left, math, stages
+from _t2_10 import graph, left, math
 
 from chb.figlib import FULL, figure
 

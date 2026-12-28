@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-packings. Four things to fill a tower with."""
 
 from _t2 import BACK, FILL, page, tint, words
-from _t2_10 import CLAY, math, ring, wet
+from _t2_10 import CLAY, math, ring
 
 from chb.figlib import FULL, figure
 

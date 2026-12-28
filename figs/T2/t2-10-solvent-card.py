@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-solvent-card. Four questions to a solvent."""
 
 from _t2 import BACK, FILL, GREY, MAIN, MOLECULES, MOMENTUM, WRONG, page, tint, words
-from _t2_10 import K, rect
+from _t2_10 import rect
 
 from chb.figlib import FULL, figure
 

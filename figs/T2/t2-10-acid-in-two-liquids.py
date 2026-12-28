@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-acid-in-two-liquids. Thirty molecules of an acid between two liquids of equal volume."""
 
 from _t2 import BACK, GREY, STILL, SUGAR, WATER, page, words
-from _t2_10 import dots, left, random, rect
+from _t2_10 import dots, random, rect
 
 from chb.figlib import FULL, figure
 

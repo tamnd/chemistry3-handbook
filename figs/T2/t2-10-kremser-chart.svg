@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t2-10-kremser-chart from figs/T2/t2-10-kremser-chart.py, function views; fig:abx-kremser-chart -->
-<metadata id="m3-figure">{"name": "t2-10-kremser-chart", "source": "figs/T2/t2-10-kremser-chart.py", "function": "views", "labels": ["fig:abx-kremser-chart"], "sha256": "4f5587bd160345e46f5977b328cc731d9f02901654fd68b1dc5682ed6415ac26", "kind": "graph", "alt": "A graph with a scale in steps of ten. The share that stays in the gas falls with the number of stages. For a wash factor of 2 it falls below a tenth of a percent, for 1 it falls slowly, and for 0.5 it stays at one half."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-kremser-chart", "source": "figs/T2/t2-10-kremser-chart.py", "function": "views", "labels": ["fig:abx-kremser-chart"], "sha256": "cb0cb3f93985971e0d386af3f6e173119aa45f3034238c0884fc022a44258989", "kind": "graph", "alt": "A graph with a scale in steps of ten. The share that stays in the gas falls with the number of stages. For a wash factor of 2 it falls below a tenth of a percent, for 1 it falls slowly, and for 0.5 it stays at one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

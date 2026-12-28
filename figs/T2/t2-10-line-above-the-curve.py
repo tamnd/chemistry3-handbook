@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-line-above-the-curve. Distillation, absorption and stripping in one kind of picture."""
 
 from _t2 import MOLECULES, STILL, page, words
-from _t2_10 import graph, left
+from _t2_10 import graph
 
 from chb.figlib import FULL, figure
 

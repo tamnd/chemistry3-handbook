@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t2-10-problem-two-towers from figs/T2/t2-10-problem-two-towers.py, function views; fig:abx-problem-two-towers -->
-<metadata id="m3-figure">{"name": "t2-10-problem-two-towers", "source": "figs/T2/t2-10-problem-two-towers.py", "function": "views", "labels": ["fig:abx-problem-two-towers"], "sha256": "3aaac2db9b574dcfc1f42ba61eaf968e4128d71645413c38c685fbb8f84f7776", "kind": "graph", "alt": "Two graphs of the share in the gas against the height. In tower A it falls nearly along a straight line from 2 percent to 0.47 percent at the top. In tower B it falls fast in the lowest two metres and is near zero at the top."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-problem-two-towers", "source": "figs/T2/t2-10-problem-two-towers.py", "function": "views", "labels": ["fig:abx-problem-two-towers"], "sha256": "44b9423ef29de8cf57f4e3809ee23235ad320cd7fedeb7599ca574a9af6b88e9", "kind": "graph", "alt": "Two graphs of the share in the gas against the height. In tower A it falls nearly along a straight line from 2 percent to 0.47 percent at the top. In tower B it falls fast in the lowest two metres and is near zero at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

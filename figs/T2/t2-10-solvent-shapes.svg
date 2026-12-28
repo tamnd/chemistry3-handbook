@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure t2-10-solvent-shapes from figs/T2/t2-10-solvent-shapes.py, function views; fig:abx-solvent-shapes -->
-<metadata id="m3-figure">{"name": "t2-10-solvent-shapes", "source": "figs/T2/t2-10-solvent-shapes.py", "function": "views", "labels": ["fig:abx-solvent-shapes"], "sha256": "e88cde6bb058d6e78e75a420e7dd5b928d8f5364aab1da403d18982c25c1c143", "kind": "structure", "alt": "Two structural formulas. On the left H2N, CH2, CH2, OH in a chain. On the right a nitrogen atom with a methyl group and with two chains of CH2, CH2, OH."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-solvent-shapes", "source": "figs/T2/t2-10-solvent-shapes.py", "function": "views", "labels": ["fig:abx-solvent-shapes"], "sha256": "1282419b6d56365002534ff920e26801ac88724ddef59cba4d224c795331142b", "kind": "structure", "alt": "Two structural formulas. On the left H2N, CH2, CH2, OH in a chain. On the right a nitrogen atom with a methyl group and with two chains of CH2, CH2, OH."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t2-10-each-nine-costs-the-same from figs/T2/t2-10-each-nine-costs-the-same.py, function views; fig:abx-each-nine-costs-the-same -->
-<metadata id="m3-figure">{"name": "t2-10-each-nine-costs-the-same", "source": "figs/T2/t2-10-each-nine-costs-the-same.py", "function": "views", "labels": ["fig:abx-each-nine-costs-the-same"], "sha256": "b49fff7e311b97aeb751a579eb8ffef91addd7110d4eebeec31daa837e98be49", "kind": "graph", "alt": "A graph with a scale in steps of ten. For a gas that water holds firmly the rest falls along a straight line, by a factor of ten in 1.4 metres. In the wash with a factor of 1.425 the line gets flatter and needs 16 metres for four steps."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-each-nine-costs-the-same", "source": "figs/T2/t2-10-each-nine-costs-the-same.py", "function": "views", "labels": ["fig:abx-each-nine-costs-the-same"], "sha256": "734f41813248470b3ffac219ba0e6ca7bcb45f988a0d845e7c5149f6ddd38ef6", "kind": "graph", "alt": "A graph with a scale in steps of ten. For a gas that water holds firmly the rest falls along a straight line, by a factor of ten in 1.4 metres. In the wash with a factor of 1.425 the line gets flatter and needs 16 metres for four steps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

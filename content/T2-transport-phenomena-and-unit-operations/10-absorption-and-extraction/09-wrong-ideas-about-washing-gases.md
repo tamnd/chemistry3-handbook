@@ -9,7 +9,7 @@ Five ideas get in the way of this chapter. We looked for a study with learners a
 
 **Why it feels right.** For one tower it is true. More water never makes the gas dirtier, as long as the tower does not flood.
 
-**What is wrong.** The water has to be lifted and emptied again. From twice to three times the least amount the tower of @ex:abx-tower-height loses half a metre. The pump and the heat of the second tower pay for half as much again. The sum of both has a lowest point (@fig:abx-error-more-solvent).
+**What is wrong.** The water has to be lifted and emptied again. From twice to three times the least amount the tower of @ex:abx-tower-height loses half a metre. The pump and the heat of the second tower pay for half as much again. The sum of both has a lowest point (@sec:abx-six, @fig:abx-error-more-solvent).
 
 **A test.** Compute $x_\mathrm{out}$ in @ex:abx-wash. With more water it falls. You carry the same gas out in more water.
 :::
@@ -33,7 +33,7 @@ What a wash costs in a year, against the water, with prices that we invented. Th
 
 **Why it feels right.** The full solvent takes nothing more. It looks spent.
 
-**What is wrong.** It is full and not spent. The second tower empties it, and it comes back (@fig:abx-amine-loop). A plant buys new solvent only for what leaks, what flies away and what slowly breaks down.
+**What is wrong.** It is full and not spent. The second tower empties it, and it comes back (@sec:abx-give-back, @fig:abx-amine-loop). A plant buys new solvent only for what leaks, what flies away and what slowly breaks down.
 
 **A test.** What would the bill be, if each kilogram went round once? Do @exr:abx-leaky-loop.
 :::
@@ -43,7 +43,7 @@ What a wash costs in a year, against the water, with prices that we invented. Th
 
 **Why it feels right.** A small number looks like a no.
 
-**What is wrong.** A large $K$ asks for much water, not for a miracle. Ten times the pressure makes $K$ ten times smaller (@ex:abx-biogas), and a solvent that reacts changes it altogether. What you cannot do is to use *less* than the least amount.
+**What is wrong.** A large $K$ asks for much water, not for a miracle. Ten times the pressure makes $K$ ten times smaller (@ex:abx-biogas), and a solvent that reacts changes it altogether. What you cannot do is to use *less* than the least amount (@sec:abx-touch).
 
 **A test.** Compute $\Phi$. If it is above 1, enough stages will do it.
 :::

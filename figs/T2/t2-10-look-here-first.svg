@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-10-look-here-first from figs/T2/t2-10-look-here-first.py, function views; fig:abx-look-here-first -->
-<metadata id="m3-figure">{"name": "t2-10-look-here-first", "source": "figs/T2/t2-10-look-here-first.py", "function": "views", "labels": ["fig:abx-look-here-first"], "sha256": "747fbcfa8c853178d426bd8dde9f62ebb23f42aa6e803673c88428dae7ef58d5", "kind": "drawing", "alt": "A tall box with four arrows. The gas goes in below, rich, and out above, clean. The liquid goes in above, clean, and out below, rich."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-look-here-first", "source": "figs/T2/t2-10-look-here-first.py", "function": "views", "labels": ["fig:abx-look-here-first"], "sha256": "bbd571842c920c07b4dde250a5052446384e24db49b2631eee53a171718beb89", "kind": "drawing", "alt": "A tall box with four arrows. The gas goes in below, rich, and out above, clean. The liquid goes in above, clean, and out below, rich."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

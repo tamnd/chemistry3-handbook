@@ -13,7 +13,7 @@ BRICK, IRON = "#A65A3A", "#4B5563"
             "water running down, a round gas holder, and a street lamp that burns.")
 def views(c):
     page(c, FULL, 3.0)
-    rng = random.Random(2)
+    random.Random(2)
     c.segment((0.3, 1.5), (13.2, 1.5), color="ink", width=1.4)
     rect(c, 0.5, 1.5, 2.9, 3.6, colour=BRICK, fill=BRICK, k=0.7)
     c.polygon([(0.35, 3.6), (3.05, 3.6), (1.7, 4.6)], fill=tint(BRICK, 0.5), color=BRICK, width=1.0, layer=FILL)

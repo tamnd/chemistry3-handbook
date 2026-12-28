@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-problem-two-towers. The share in the gas against the height for two towers of 4 m with less and with more water."""
 
 from _t2 import MOLECULES, page, words
-from _t2_10 import graph, left, profile
+from _t2_10 import graph, profile
 
 from chb.figlib import FULL, figure
 

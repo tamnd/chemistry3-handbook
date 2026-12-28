@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-bottle-backwards. Gas out of a drink, and gas into water."""
 
 from _t2 import BACK, GREY, MOLECULES, WATER, page, words
-from _t2_10 import dots, random, rect, under
+from _t2_10 import dots, random, rect
 
 from chb.figlib import FULL, figure
 

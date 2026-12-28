@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-10-summary-wash from figs/T2/t2-10-summary-wash.py, function views; fig:abx-summary-wash -->
-<metadata id="m3-figure">{"name": "t2-10-summary-wash", "source": "figs/T2/t2-10-summary-wash.py", "function": "views", "labels": ["fig:abx-summary-wash"], "sha256": "7608f5b5f0cd88ebc7ff2068ec9b0ed9031be91b50d24351df08399c8eadb3a1", "kind": "drawing", "alt": "Five small pictures in a row. A line above a curve, a line that touches the curve, a tower with a measure beside it, two films with one of them thick, and a tower full of water with bubbles."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-summary-wash", "source": "figs/T2/t2-10-summary-wash.py", "function": "views", "labels": ["fig:abx-summary-wash"], "sha256": "fb6c243b33bdd3ae9d07f8aa26e9bea96618675f7e166e98e23b2e35db8018d0", "kind": "drawing", "alt": "Five small pictures in a row. A line above a curve, a line that touches the curve, a tower with a measure beside it, two films with one of them thick, and a tower full of water with bubbles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

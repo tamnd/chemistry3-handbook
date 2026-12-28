@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-mixer-and-settler. Three stages of an extraction, each with a mixer and a settler."""
 
 from _t2 import BACK, GREY, MAIN, STILL, WATER, page, words
-from _t2_10 import left, random, rect
+from _t2_10 import random, rect
 
 from chb.figlib import FULL, figure
 

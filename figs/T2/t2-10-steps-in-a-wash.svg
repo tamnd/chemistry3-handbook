@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.9pt" height="242.07pt" viewBox="0 0 363.9 242.07">
 <!-- figure t2-10-steps-in-a-wash from figs/T2/t2-10-steps-in-a-wash.py, function views; fig:abx-steps-in-a-wash -->
-<metadata id="m3-figure">{"name": "t2-10-steps-in-a-wash", "source": "figs/T2/t2-10-steps-in-a-wash.py", "function": "views", "labels": ["fig:abx-steps-in-a-wash"], "sha256": "a3f9badfb53c264e498b26c4999e8bc380901e5ee6105bb3cda515020416a31b", "kind": "graph", "alt": "A graph with a straight line of agreement and an operating line above it. Six steps lead from the lower left, where the gas leaves with 0.1 percent, up to the gas that comes in with 2 percent. The sixth step goes past the end."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-steps-in-a-wash", "source": "figs/T2/t2-10-steps-in-a-wash.py", "function": "views", "labels": ["fig:abx-steps-in-a-wash"], "sha256": "56a815ba8a4e0561311f3cffa861fc9d260e801ec71312930c5de05e22411090", "kind": "graph", "alt": "A graph with a straight line of agreement and an operating line above it. Six steps lead from the lower left, where the gas leaves with 0.1 percent, up to the gas that comes in with 2 percent. The sixth step goes past the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

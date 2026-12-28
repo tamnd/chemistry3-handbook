@@ -22,7 +22,7 @@ def bottle(c, x, y):
         alt="Two bottles. In the bottle with carbon dioxide the water has 44 small squares, and in the bottle with air it has one.")
 def views(c):
     page(c, FULL, 2.9)
-    rng = random.Random(3)
+    random.Random(3)
     bottle(c, 1.7, 0.9)
     bottle(c, 8.6, 0.9)
     for k in range(N):

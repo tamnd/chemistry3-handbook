@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t2-10-acid-in-two-liquids from figs/T2/t2-10-acid-in-two-liquids.py, function views; fig:abx-acid-in-two-liquids -->
-<metadata id="m3-figure">{"name": "t2-10-acid-in-two-liquids", "source": "figs/T2/t2-10-acid-in-two-liquids.py", "function": "views", "labels": ["fig:abx-acid-in-two-liquids"], "sha256": "1fad5bb6df32eb69cd5db5a9abffe005fe883dbc658257bcd88e5f87fabf4f75", "kind": "particles", "alt": "A vessel with two layers of equal height. The upper layer, a solvent, has 20 dots, and the lower layer, water, has 10."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-acid-in-two-liquids", "source": "figs/T2/t2-10-acid-in-two-liquids.py", "function": "views", "labels": ["fig:abx-acid-in-two-liquids"], "sha256": "0a35cec2142e8269895732179a6e99cfed54e6611350de88bd83706dcfbf445b", "kind": "particles", "alt": "A vessel with two layers of equal height. The upper layer, a solvent, has 20 dots, and the lower layer, water, has 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

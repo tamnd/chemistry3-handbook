@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-steps-in-a-wash. The wash with 1.5 times the least water as steps between the line and the curve."""
 
-from _t2 import GREY, MARK, MOLECULES, STILL, page, stage, words
-from _t2_10 import K, LEAST, graph, left
+from _t2 import GREY, MARK, MOLECULES, STILL, page, words
+from _t2_10 import K, LEAST, graph
 
 from chb.figlib import FULL, figure
 

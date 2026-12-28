@@ -1,6 +1,6 @@
 """T2, Chapter 10, fig:abx-line-that-touches. Four washes with less and less water."""
 
-from _t2 import GREY, MARK, MOLECULES, STILL, WRONG, cross, page, words
+from _t2 import GREY, MARK, MOLECULES, STILL, WRONG, page, words
 from _t2_10 import K, LEAST, graph
 
 from chb.figlib import FULL, figure

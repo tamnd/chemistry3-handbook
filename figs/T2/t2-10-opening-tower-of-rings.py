@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-opening-tower-of-rings. A washing tower, cut open."""
 
 from _t2 import BACK, FILL, GREY, MOLECULES, WATER, page, tint, words
-from _t2_10 import heap, left, random, shell, shower, wet
+from _t2_10 import heap, random, shell, shower
 
 from chb.figlib import FULL, figure
 

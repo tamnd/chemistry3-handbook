@@ -1,7 +1,7 @@
 """T2, Chapter 10, fig:abx-three-views-packing. The rings, the film of water with gas beside it, and the two profiles."""
 
 from _t2 import BACK, GREY, MOLECULES, WATER, hatch, page, words
-from _t2_10 import CLAY, PHI, UNIT, dots, graph, heap, left, profile, random, rect, ring, units
+from _t2_10 import CLAY, PHI, UNIT, dots, graph, heap, profile, random, rect, units
 
 from chb.figlib import FULL, figure
 
@@ -23,7 +23,7 @@ def views(c):
     rect(c, 5.2, 1.6, 6.3, 6.9, colour=None, fill=WATER, k=0.75, width=0, layer=BACK)
     rect(c, 6.3, 1.6, 8.3, 6.9, colour=None, fill=GREY, k=0.94, width=0, layer=BACK)
     c.segment((6.3, 1.6), (6.3, 6.9), color=WATER, width=1.4)
-    gas = dots(c, rng, (6.75, 1.7, 8.2, 4.2), 9, apart=0.3) + dots(c, rng, (6.75, 4.3, 8.2, 6.8), 4, apart=0.3)
+    dots(c, rng, (6.75, 1.7, 8.2, 4.2), 9, apart=0.3) + dots(c, rng, (6.75, 4.3, 8.2, 6.8), 4, apart=0.3)
     dots(c, rng, (5.25, 1.7, 6.0, 4.0), 5, apart=0.25)
     dots(c, rng, (5.25, 4.5, 6.0, 6.8), 1, apart=0.25)
     c.arrow((5.62, 5.7), (5.62, 4.9), color=WATER, width=1.4)

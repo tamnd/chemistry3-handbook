@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t2-10-pressure-before-flooding from figs/T2/t2-10-pressure-before-flooding.py, function views; fig:abx-pressure-before-flooding -->
-<metadata id="m3-figure">{"name": "t2-10-pressure-before-flooding", "source": "figs/T2/t2-10-pressure-before-flooding.py", "function": "views", "labels": ["fig:abx-pressure-before-flooding"], "sha256": "aeae39c11441bf29e8af8c4058ecd17e9838fcc27253a8646e8f83d0bf68fd11", "kind": "graph", "alt": "A graph with both scales in steps of ten. The pressure loss for each metre of the dry tower is a straight line. The curve of the wet tower runs a little above it and then bends upward and ends at 3.0 metres in a second."}</metadata>
+<metadata id="m3-figure">{"name": "t2-10-pressure-before-flooding", "source": "figs/T2/t2-10-pressure-before-flooding.py", "function": "views", "labels": ["fig:abx-pressure-before-flooding"], "sha256": "6e364133fb0a6d10e88de09eb28f83079d620e329c00d3ac04d21278053128fe", "kind": "graph", "alt": "A graph with both scales in steps of ten. The pressure loss for each metre of the dry tower is a straight line. The curve of the wet tower runs a little above it and then bends upward and ends at 3.0 metres in a second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
