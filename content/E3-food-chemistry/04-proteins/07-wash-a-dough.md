@@ -8,7 +8,7 @@ title: Wash a dough
 
 A dough is starch, water and a little protein. Starch grains do not dissolve in cold water, but they float away in it. The net of gluten does not float away. So one can take a dough apart with water and nothing else.
 
-::: lab lab:egg-wash-a-dough (Wash a dough) {kind=home kit=kitchen,measuring adult=true materials="flour 50 g, water, pocket-scale 1 piece, starch 35 g"}
+::: lab lab:egg-wash-a-dough (Wash a dough) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="flour 50 g, water, pocket-scale 1 piece, starch 35 g, safety-glasses 2 pieces"}
 
 **The question.** What stays in your hand when the starch has gone, and how much of it? First a guess. How many grams will the rest weigh, if the ball has 80 g at the start? ______
 

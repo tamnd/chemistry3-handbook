@@ -1,0 +1,11 @@
+key: ntparsenic2021
+type: report
+title: "Report on Carcinogens, Fifteenth Edition: Arsenic and Inorganic Arsenic Compounds"
+publisher: National Toxicology Program, U.S. Department of Health and Human Services
+year: 2021
+url: https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/arsenic.pdf
+accessed: 2026-12-28
+open: true
+note: "The profile was read. Arsenic and inorganic arsenic compounds are listed as known to be human carcinogens."
+uses:
+  M2/08: "The sentence on the harm of gallium arsenide."

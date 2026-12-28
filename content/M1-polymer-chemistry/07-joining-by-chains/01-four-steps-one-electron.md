@@ -66,7 +66,7 @@ In the first way the two electrons make a bond, and two chains become *one*. In 
 
 Which way is taken? Both, in a share that depends on the monomer. Keep the letter $\lambda$ for the share of the deaths in which a hydrogen atom is handed over. For styrene it is 0.1, for methyl methacrylate 0.63 [@alghamdi2024]. (The paper took these two values from other laboratories.) The second monomer is the one of acrylic glass. (Methyl methacrylate catches fire easily, irritates the airways, and can make the skin allergic [@pubchem2026].)
 
-In both ways something important happens. The death needs *two* living chains. A birth, a start and a step of growth need one radical each. This little number, two against one, gives the square roots on all the next pages.
+In both ways something important happens. The death needs *two* living chains. A birth needs one molecule of the initiator, and a start or a step of growth needs one radical. This little number, two against one, gives the square roots on all the next pages.
 
 ## Four hills {#sec:rdc-hills}
 

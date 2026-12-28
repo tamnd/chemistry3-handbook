@@ -25,7 +25,7 @@ Còn một cái bẫy nữa: dòng thứ ba là cái giá của một điều g�
 
 Lời đoán của bạn sai ở đâu? Có lẽ ở cùng một chỗ với mọi người.
 
-::: experiment xp:jdg-guess (Chuyện ấy xảy ra bao nhiêu lần?)
+::: experiment xp:jdg-guess (Chuyện ấy xảy ra có thường không?)
 Trong thập niên 1970, Sarah Lichtenstein và bốn đồng nghiệp hỏi người dân ở Oregon xem mỗi năm có bao nhiêu người Mỹ chết vì một nguyên nhân nào đó. Họ có 41 nguyên nhân. Một con số được cho sẵn để giúp, đó là số người chết vì xe cơ giới, 50 000 một năm. Phần còn lại thì phải đoán. Sau đó các nhà khoa học đặt những lời đoán ấy cạnh số liệu thống kê [@lichtenstein1978].
 
 Người ta không phải là không biết gì. Thứ giết nhiều người nhận con số lớn hơn thứ giết ít người. Nhưng cái thang bị nén lại. Lốc xoáy giết khoảng 90 người một năm, và lời đoán ở giữa là 690. Bệnh đái tháo đường giết 39 000, và lời đoán ở giữa là 2100. Khi phải so sánh hai nguyên nhân, câu trả lời ở giữa cho rằng tai nạn xảy ra nhiều gấp 25 lần đột quỵ. Thật ra đột quỵ giết gần gấp đôi tất cả các tai nạn cộng lại.
@@ -47,7 +47,7 @@ Khi được hỏi về *số người chết trong một năm*, người ta đ�
 Hai câu hỏi đẩy cảm giác về rủi ro lên cao: nó đáng sợ đến đâu, và nó xa lạ đến đâu? Bốn góc theo Paul Slovic [@slovic1987]. Các ví dụ trong đó do chúng tôi tự chọn, và vị trí của chúng không phải là đo được. Hình vẽ.
 :::
 
-Năm câu hỏi ấy có ngớ ngẩn không? Bạn có coi nặng như nhau một rủi ro mà tự bạn nhận lấy, trên một chiếc xe đạp, và một rủi ro mà người khác nhận thay cho bạn, bằng một cái ống đổ vào con sông của bạn không? Số người chết có thể bằng nhau. Slovic viết rằng trong điều người dân nghĩ về rủi ro có "sự khôn ngoan cũng như sai lầm".
+Năm câu hỏi ấy có ngớ ngẩn không? Bạn có coi nặng như nhau một rủi ro mà tự bạn nhận lấy, trên một chiếc xe đạp, và một rủi ro mà người khác quyết định thay bạn, bằng một cái ống đổ vào con sông của bạn không? Số người chết có thể bằng nhau. Slovic viết rằng trong điều người dân nghĩ về rủi ro có "sự khôn ngoan cũng như sai lầm".
 
 ::: misconception mis:jdg-afraid (Những người sợ thì không biết các con số)
 Thế thì một cái bảng tốt sẽ chấm dứt mọi cuộc cãi nhau. Nhưng khi được hỏi về các con số, người ta biết chúng ở mức đại khái, và họ vẫn sợ, vì câu hỏi của họ là một câu khác (@sec:jdg-dread).

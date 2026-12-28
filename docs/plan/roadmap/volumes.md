@@ -9,10 +9,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 27,917 |
+| undergraduate | 48 | 28,319 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 107,676 |
+| total | 248 | 108,078 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
@@ -23,10 +23,10 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 8,070 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,481 |
 | [O Organic chemistry](O-organic.md) | 21 | 9,624 |
-| [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 11,894 |
+| [B Biochemistry, chemical biology and medicinal chemistry](B-biochemistry.md) | 27 | 12,120 |
 | [M Polymers and materials](M-materials.md) | 24 | 10,284 |
 | [E Environment, Earth, food and everyday life](E-environment-food.md) | 20 | 8,834 |
-| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,340 |
+| [T Technology, catalysis, energy and industry](T-technology.md) | 31 | 13,516 |
 | [X Frontiers](X-frontiers.md) | 9 | 3,660 |
 
 ## Shelves by level
@@ -117,7 +117,7 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [E2](E-environment-food.md#e2-environmental-chemistry) | Environmental Chemistry | P2 |  |  | 763 |
 | [T1](T-technology.md#t1-chemical-engineering-principles) | Chemical Engineering Principles | P2, F1 |  |  | 634 |
 
-### Year 3 (15 volumes, 8,731 pages)
+### Year 3 (15 volumes, 9,133 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
@@ -130,11 +130,11 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [I2](I-inorganic.md#i2-coordination-chemistry) | Coordination Chemistry | I1, F7 |  |  | 440 |
 | [O3](O-organic.md#o3-physical-organic-chemistry) | Physical Organic Chemistry | O2, P4 |  |  | 686 |
 | [B2](B-biochemistry.md#b2-metabolism-and-bioenergetics) | Metabolism and Bioenergetics | B1, P3 |  |  | 640 |
-| [B3](B-biochemistry.md#b3-molecular-biology-for-chemists) | Molecular Biology for Chemists | B1 |  |  | 420 |
+| [B3](B-biochemistry.md#b3-molecular-biology-for-chemists) | Molecular Biology for Chemists | B1 |  |  | 646 |
 | [M1](M-materials.md#m1-polymer-chemistry) | Polymer Chemistry | O2, P3, P4 |  |  | 624 |
 | [E3](E-environment-food.md#e3-food-chemistry) | Food Chemistry | B1 |  |  | 420 |
 | [T2](T-technology.md#t2-transport-phenomena-and-unit-operations) | Transport Phenomena and Unit Operations | T1, P3 | N4 |  | 606 |
-| [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 380 |
+| [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 556 |
 | [T4](T-technology.md#t4-industrial-chemistry) | Industrial Chemistry | T1, I1, O2 |  |  | 440 |
 
 ### Year 4 (14 volumes, 6,040 pages)

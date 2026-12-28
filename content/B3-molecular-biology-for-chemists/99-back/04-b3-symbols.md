@@ -30,6 +30,8 @@ The table lists the quantities of the book with their symbols and their SI units
 | 5′-GAATTC-3′ | a strand, read from left to right |
 | "pair" and "letter" | a pair belongs to a double strand, a letter to one strand. In a gene of 1431 pairs each strand has 1431 letters |
 | $4^n$ | the number of texts with $n$ letters |
+| $\Delta\Delta G$ | the Gibbs energy with the wrong partner minus that with the right one |
+| $\Delta\mathrm{Lk}/\mathrm{Lk}_0$ | the share of turns that a ring has too many or too few |
 
 ## Signs of other books
 

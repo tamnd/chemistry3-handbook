@@ -12,7 +12,7 @@ title: A body of paper
 - *Scissors* cut. A child cuts only beside an adult, and nobody walks with open scissors.
 - *No child under six years and no pet* is in the room until the tokens are put away, for small pieces can be swallowed. Count the 41 tokens before and after.
 - *Afterwards* the tokens go into an envelope or into the paper bin.
-- *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______ Write the number of the poison centre beside it: ______
+- *Call the emergency number at once* when somebody chokes or cannot breathe (@sec:b2-first-aid). Write it here before you start: ______ Write the number of the poison centre beside it: ______
 - *This is a body of paper.* Its numbers say nothing about you or about anybody, and nothing about eating.
 :::
 

@@ -9,3 +9,4 @@ open: true
 note: "Section 6.4 of the open book Inorganic Chemistry by Taro Saito. We read the part on the rule of 18 electrons, through a program that fetches web pages. The page has the licence CC BY-NC-SA 3.0 and was changed on 29 April 2024. The book cites single facts and copies no table, sentence or drawing."
 uses:
   F7/11: "The rule of 18 with chromium, iron and nickel and carbon monoxide, and three compounds that do not keep it."
+  I3/02: "The rule of 18 with carbonyls and compounds that do not keep it."

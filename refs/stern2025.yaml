@@ -1,0 +1,14 @@
+key: stern2025
+type: article
+authors: [Yotam Stern, Rafael Tadmor, Assaf Miron, Appu Vinod]
+title: "Furmidge Equation Revisited"
+journal: "Langmuir"
+volume: 41
+number: "18"
+year: 2025
+pages: "11785-11793"
+doi: 10.1021/acs.langmuir.5c01302
+open: true
+note: "Read in parts in PubMed Central, PMC12080332."
+uses:
+  P8/03: "The force that holds a drop on a slope, and how well the factor 1 holds."

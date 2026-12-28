@@ -6,6 +6,7 @@ year: 1977
 url: https://www.crystallography.net/cod/1529745.html
 accessed: 2026-12-28
 open: true
-note: "From R. J. Cava, F. Reidinger and B. J. Wuensch, Solid State Communications 24, 1977, pages 411 to 416, with neutrons on one crystal. The type of wurtzite."
+note: "From R. J. Cava, F. Reidinger and B. J. Wuensch, Solid State Communications 24, 1977, pages 411 to 416, with neutrons on one crystal. The type of wurtzite, P 63 m c, a = 459.8 and c = 751.4 pm. For M2/06 only the row of the search table was read."
 uses:
   M2/04: "The distances of 278.0 and 282.9 pm between silver and iodide."
+  M2/06: "The type and the cell of silver iodide."

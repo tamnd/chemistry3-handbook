@@ -42,7 +42,7 @@ Ba lần thử tính nhiệt dung của chuyển động quay, theo đơn vị $
 
 **Mọi mức.** Đó là đường cong của @fig:oph-points. Nó lên quá sớm.
 
-**Chỉ các mức chẵn.** Chương 5 nói rằng hai đầu giống nhau thì loại đi cứ hai mức một mức (@sec:stp-even-odd). Giả sử chỉ còn $J$ = 0, 2, 4 và cứ thế. Bây giờ bậc đầu tiên cao gấp ba, nên chuyển động quay tỉnh dậy muộn hơn. Thế là tốt. Nhưng rồi nó lên đến 1,47 $R$, mà các điểm thì không bao giờ lên đến đó.
+**Chỉ các mức chẵn.** Chương 5 nói rằng khi hai đầu giống nhau, cứ hai mức thì mất một mức (@sec:stp-even-odd). Giả sử chỉ còn $J$ = 0, 2, 4 và cứ thế. Bây giờ bậc đầu tiên cao gấp ba, nên chuyển động quay tỉnh dậy muộn hơn. Thế là tốt. Nhưng rồi nó lên đến 1,47 $R$, mà các điểm thì không bao giờ lên đến đó.
 
 **Chỉ các mức lẻ.** Bây giờ $J = 1$ là mức thấp nhất. Mức kế tiếp là $J = 3$, và nó ở rất xa. Ở 100 K, chuyển động quay nhận 0,03 $R$. Thế thì quá ít.
 

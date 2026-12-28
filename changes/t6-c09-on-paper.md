@@ -1,0 +1,1 @@
+- Fixed: T6 Chapter 9 leaves the grinding of pellets to a laboratory, and the bead of the lesson is one on paper.

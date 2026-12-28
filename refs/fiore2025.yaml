@@ -14,3 +14,4 @@ open: true
 note: "Read in the open text, CC BY 4.0. Table 2 has the solid fat contents of four fats from plants at 20, 25, 30 and 35 °C, from the data sheets of the suppliers."
 uses:
   E3/03: "The solid share of three fats at four temperatures, from the table in data/E3/solid-share-of-four-fats."
+  E3/00: "The credit page: the data of a figure."

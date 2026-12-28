@@ -42,7 +42,7 @@ Two lists of lines lie before you. Can you find the two cells from them, without
 
 | Line of salt | 111 | 200 | 220 | 311 | 222 |
 | --- | --: | --: | --: | --: | --: |
-| copies × factor | 263 | 144 | 130 | 178 | 53 |
+| copies × factor | 263 | 144 | 130 | 177 | 53 |
 
 Count electrons, take $F = 4 \times 28$ for an even line and $4 \times 8$ for an odd one, and compute the five strengths. Put the strongest at 100.
 

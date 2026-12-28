@@ -33,7 +33,7 @@ Khi ấm, ba phần tư số phân tử phải là ortho. Vậy para đi *lên* 
 
 *(c)* $5\,\mathrm{e}^{-17{,}07} = 2\times10^{-7}$. Đúng. Nó chỉ làm thay đổi chữ số thứ bảy.
 
-*(d)* $9\,\mathrm{e}^{-2\theta_\mathrm{r}/T} = 1$ cho $T = 170{,}7/\ln 9 = 77{,}7$ K. Tình cờ, đó là gần nhiệt độ sôi của nitơ.
+*(d)* $9\,\mathrm{e}^{-2\theta_\mathrm{r}/T} = 1$ cho $T = 170{,}7/\ln 9 = 77{,}7$ K. Tình cờ, con số ấy gần với nhiệt độ sôi của nitơ.
 :::
 
 ::: solution exr:oph-nine-states
@@ -64,7 +64,7 @@ Khi ấm, ba phần tư số phân tử phải là ortho. Vậy para đi *lên* 
 *(d)* $496\times0{,}0021\times\qty{1419}{J} = 1{,}5$ kJ. Lượng nhiệt này làm sôi đi 0,3 % chất lỏng.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:oph-ortho-by-hand
 *(a)* Từ $2\,\theta_\mathrm{r}$ lên $12\,\theta_\mathrm{r}$: 853,5 K, tức 8,535 $kT$.
@@ -129,7 +129,7 @@ Khi ấm, ba phần tư số phân tử phải là ortho. Vậy para đi *lên* 
 ## Cho một buổi tối dài
 
 ::: hint exr:oph-hot-weights
-Cho câu (a), hãy vẽ các số hạng theo $J$. Các số hạng chẵn là cứ hai cột một cột, dưới một đường cong mà bạn đã biết diện tích. Cho câu (d), hãy hỏi phân tử có bao nhiêu vị trí thật sự khác nhau.
+Cho câu (a), hãy vẽ các số hạng theo $J$. Trong các cột dưới một đường cong, cứ hai cột thì một cột là số hạng chẵn. Đó là đường cong mà bạn đã biết diện tích. Cho câu (d), hãy hỏi phân tử có bao nhiêu vị trí thật sự khác nhau.
 :::
 
 ::: answer exr:oph-hot-weights

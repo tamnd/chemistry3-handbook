@@ -12,7 +12,7 @@ title: Strips in a row
 - *Scissors* cut. A child cuts only beside an adult, and nobody walks with open scissors.
 - *No child under six years and no pet* is in the room, for small pieces of paper fall down. Count the pieces before and after, and put the scissors away.
 - *Afterwards* the paper goes into the paper bin.
-- *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______
+- *Call the emergency number at once* when somebody chokes or cannot breathe (@sec:b2-first-aid). Write it here before you start: ______ Write the number of the poison centre beside it: ______
 :::
 
 You need a sheet of paper, a ruler, a pencil and scissors. The lab takes about 20 minutes.

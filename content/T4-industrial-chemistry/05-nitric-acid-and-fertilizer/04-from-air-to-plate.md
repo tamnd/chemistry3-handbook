@@ -60,7 +60,7 @@ Two curves that climb together prove nothing. Many other curves have climbed in 
 How many people could be fed without nitrogen from a works (grey) and how many are fed with it (blue). An estimate, carried on after 2008 with the same share. Data: [@owidpeoplefed2026].
 :::
 
-@fig:ost-with-without shows the result. In 1950 the blue part was 0.20 thousand million people, in 2000 it was 2.7, and in 2020 it was 3.8. The grey part has grown, too, from 1.6 to 4.1. More land, better seed and more beans have done this.
+@fig:ost-with-without shows the result. In 1950 the blue part was 0.20 thousand million people, in 2000 it was 2.7, and in 2020 it was 3.8. The grey part has grown, too, from 1.6 in 1900 to 4.1. More land, better seed and more beans have done this.
 
 ## Half of your nitrogen {#sec:ost-half}
 

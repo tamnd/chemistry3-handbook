@@ -1,0 +1,14 @@
+key: badin2021
+type: article
+authors: [Matej Badin, Roman Martoňák]
+title: "Nucleating a Different Coordination in a Crystal under Pressure: A Study of the B1-B2 Transition in NaCl by Metadynamics"
+journal: "Physical Review Letters"
+volume: 127
+year: 2021
+pages: "105701"
+doi: 10.1103/PhysRevLett.127.105701
+url: https://arxiv.org/abs/2105.02036
+open: true
+note: "Read in the copy 2105.02036 of arXiv, the introduction: the change at room temperature belongs to 26.6 GPa, and the volume falls by 5 percent. The numbers are cited there from Li and Jeanloz, 1987."
+uses:
+  M2/06: "The fall of the volume when salt takes the CsCl type."

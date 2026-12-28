@@ -28,7 +28,7 @@ The treaty ended as a treaty for the climate as well. A group around Guus Velder
 
 *From abstracts.* The trends in Boston [@jiang2023] and the sum for the climate [@velders2007]. An earlier work with 616 samples from the United States also saw bisphenol A go down and S go up [@ye2015].
 
-*From laws.* We read the directive of 2024, the rule on bisphenols, the chemicals law of 2006 in its text of 2014, and two sections of the American guides, all in parts. Laws change. Look at the date before you use a line of this chapter.
+*From laws.* We read the directive of 2024, the rule on bisphenols, the chemicals law of 2006 in its text of 2014, and two sections of the American guides, all in parts. Nobody trained in law has read Section 12.4 or this chapter. Laws change. Look at the date before you use a line of this chapter.
 
 *Our round numbers.* The store, the leak and the air in @fig:gwr-stores-still-leak, the twenty substances, the 64 bottles, all labels and all firms. No measurement stands behind them.
 

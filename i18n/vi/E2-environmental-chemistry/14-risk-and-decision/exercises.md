@@ -43,13 +43,13 @@ Hãy xếp tám câu sau về một giới hạn tự nghĩ ra vào cuốn sổ:
 5. Với nước này, một người nhận 0,04 mg một ngày.
 6. Trẻ em phản ứng mạnh hơn cha mẹ mình.
 7. Phòng thí nghiệm tìm thấy chắc chắn 0,001 mg/L.
-8. Giới hạn sẽ là 0,1 mg/L.
+8. Giới hạn phải là 0,1 mg/L.
 :::
 
 ## Hai ý cùng một lúc
 
 ::: exercise exr:jdg-headline {level=2 kind=computation}
-Hai dòng tít, cả hai là tự nghĩ ra. *Một:* "Thêm 18 phần trăm bệnh vì một món ăn thường gặp." Trong 1000 người, 50 người mắc bệnh này trong một đời 70 năm. *Hai:* "Mối nguy tăng gấp ba gần nhà máy cũ." Mỗi năm bệnh này đến với 2 người trong một triệu.
+Hai dòng tít, cả hai đều tự nghĩ ra. *Một:* "Thêm 18 phần trăm bệnh vì một món ăn thường gặp." Trong 1000 người, 50 người mắc bệnh này trong một đời 70 năm. *Hai:* "Mối nguy tăng gấp ba gần nhà máy cũ." Mỗi năm bệnh này đến với 2 người trong một triệu.
 
 1. Trong 1000 người ăn món ấy, bao nhiêu người mắc bệnh thứ nhất?
 2. Trong một năm, một thị trấn 20 000 dân có thêm bao nhiêu ca theo dòng tít thứ nhất, và bao nhiêu theo dòng thứ hai?
@@ -85,7 +85,7 @@ Một rủi ro là 1 phần 10 000 trong mỗi năm, và các năm không phụ 
 1. Hãy tìm công thức cho xác suất điều đó xảy ra ít nhất một lần trong $n$ năm. Hãy bắt đầu bằng xác suất nó *không* xảy ra.
 2. Hãy tính cho 40 năm. So với cách dễ, 40 lần 1 phần 10 000.
 3. Hãy làm như thế cho 1 phần 100 một năm và 70 năm. Vì sao bây giờ cách dễ thất bại?
-4. $n \times r$ được lớn đến đâu, nếu cách dễ phải sai ít hơn 5 phần trăm?
+4. $n \times r$ được lớn đến đâu, nếu muốn cách dễ sai ít hơn 5 phần trăm?
 :::
 
 ::: exercise exr:jdg-no-proof {level=2 kind=context}
@@ -108,7 +108,7 @@ Hãy lấy @fig:jdg-in-a-limit. Hình ấy cho thấy ngoài sức khoẻ thì c
 ## Mỗi bài một buổi tối
 
 ::: figure fig:jdg-problem-budget {fig=e2-14-problem-budget width=1}
-Cho @exr:jdg-best-share. Số người được cứu nhờ hai biện pháp, theo số tiền mà mỗi biện pháp nhận. A lúc đầu dốc và chóng mệt. B bắt đầu chậm và đi được lâu hơn. Tự nghĩ ra.
+Cho @exr:jdg-best-share. Số người được cứu nhờ hai biện pháp, theo số tiền mà mỗi biện pháp nhận. A lúc đầu dốc nhưng chóng hết đà. B bắt đầu chậm nhưng còn tăng lâu hơn. Tự nghĩ ra.
 :::
 
 ::: exercise exr:jdg-best-share {level=3 kind=derivation}
