@@ -1,0 +1,13 @@
+key: polarmetallocenes2019
+type: article
+authors: [Haiwu Zhang, B. Yu. Yavorsky, R. E. Cohen]
+title: "Polar Metallocenes"
+journal: Molecules
+year: 2019
+volume: "24"
+pages: "486"
+doi: 10.3390/molecules24030486
+open: true
+note: "CC BY 4.0. Read at Europe PMC (PMC6384802): Table 1 with measured moments, and the barrier in the crystal."
+uses:
+  I3/01: "The moments 0.00, 1.73, 2.89 and 3.78 of ferrocene, cobaltocene, nickelocene and vanadocene, and the barrier of 4.4 kJ/mol in the crystal."

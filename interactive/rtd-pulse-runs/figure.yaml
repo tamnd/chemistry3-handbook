@@ -1,0 +1,56 @@
+# T6, chapter 7. A pulse at the outlet of n equal stirred tanks in a row, with one space time for the whole row. Time x in units of tau.
+# tau E = n (n x)^(n-1) exp(-n x)/(n-1)!, and the part that has left is 1 - exp(-n x) sum (n x)^i/i!. The still picture is figs/T6/t6-07-pulse-runs.
+inputs:
+  - key: n
+    label: {en: "Tanks in a row", vi: "Số bình nối tiếp"}
+    min: 1
+    max: 20
+    step: 1
+    start: 3
+  - key: x
+    label: {en: "Time in space times", vi: "Thời gian, đơn vị τ"}
+    min: 0
+    max: 3
+    step: 0.05
+    start: 0.5
+readout:
+  - key: gone
+    label: {en: "Out of 100 have left", vi: "Đã ra, trên 100"}
+    digits: 1
+  - key: stay
+    label: {en: "Still inside", vi: "Còn ở trong"}
+    digits: 1
+  - key: high
+    label: {en: "Height of the curve", vi: "Độ cao của đường"}
+    digits: 2
+say:
+  start:
+    en: "The pulse has just gone in. All hundred parts are inside."
+    vi: "Xung vừa đi vào. Cả một trăm phần đều ở trong."
+  none:
+    en: "The outlet is still clear, or almost. The first parts are on their way."
+    vi: "Lối ra vẫn trong, hoặc gần như trong. Những phần đầu tiên đang trên đường."
+  early:
+    en: "The quick ones are out. More than half are still inside."
+    vi: "Những phần nhanh đã ra. Hơn một nửa vẫn ở trong."
+  late:
+    en: "More than half are out. The rest makes the tail."
+    vi: "Hơn một nửa đã ra. Phần còn lại làm thành cái đuôi."
+  end:
+    en: "Less than one part in a hundred is left. The record may end here."
+    vi: "Còn lại chưa tới một phần trăm. Có thể dừng đo ở đây."
+checks:
+  - in: {n: 1, x: 0}
+    out: {gone: 0.0, stay: 100.0, high: 1.0, say: start}
+  - in: {n: 3, x: 0.5}
+    out: {gone: 19.115316946194195, stay: 80.8846830538058, high: 0.753064290500951, say: early}
+  - in: {n: 1, x: 0.5}
+    out: {gone: 39.346934028736655, stay: 60.653065971263345, high: 0.6065306597126334, say: early}
+  - in: {n: 1, x: 1}
+    out: {gone: 63.212055882855765, stay: 36.787944117144235, high: 0.36787944117144233, say: late}
+  - in: {n: 20, x: 0.5}
+    out: {gone: 0.34543419758567007, stay: 99.65456580241433, high: 0.07464325255995, say: none}
+  - in: {n: 20, x: 1}
+    out: {gone: 52.974273316076, stay: 47.025726683924, high: 1.7767063478416951, say: late}
+  - in: {n: 3, x: 3}
+    out: {gone: 99.37678048936228, stay: 0.6232195106377247, high: 0.014994291196531574, say: end}

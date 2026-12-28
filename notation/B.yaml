@@ -384,3 +384,75 @@ symbols:
     concept: sequencing-coverage
     volume: B3/13-sequencing
     local: false
+  - latex: 'R'
+    macro: ""
+    meaning: "gas constant"
+    concept: ""
+    volume: B3/02-the-double-helix-as-a-material
+    local: true
+  - latex: 'I'
+    macro: ""
+    meaning: "ionic strength"
+    concept: ""
+    volume: B3/02-the-double-helix-as-a-material
+    local: true
+  - latex: 'S'
+    macro: ""
+    meaning: "molar entropy"
+    concept: ""
+    volume: B3/02-the-double-helix-as-a-material
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "Boltzmann constant"
+    concept: ""
+    volume: B3/02-the-double-helix-as-a-material
+    local: true
+  - latex: 'K_w'
+    macro: ""
+    meaning: "binding constant of the wrong partner"
+    concept: ""
+    volume: B3/02-the-double-helix-as-a-material
+    local: true
+  - latex: 'p'
+    macro: ""
+    meaning: "chance of a single event, such as a change, a stop or a cut"
+    concept: ""
+    volume: B3
+    local: true
+  - latex: 'D'
+    macro: ""
+    meaning: "factor between the rates of a wrong and a right partner"
+    concept: ""
+    volume: B3/09-the-ribosome
+    local: true
+  - latex: 'k_2'
+    macro: ""
+    meaning: "value of k at the second temperature"
+    concept: ""
+    volume: B3/05-damage-and-repair
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "rate constant for one more right letter, in 1/s"
+    concept: ""
+    volume: B3/04-replication
+    local: true
+  - latex: '\theta'
+    macro: ""
+    meaning: "angle between two directions of the thread"
+    concept: ""
+    volume: B3/02-the-double-helix-as-a-material
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance between two charges"
+    concept: ""
+    volume: B3/02-the-double-helix-as-a-material
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "good chains for each unit of time"
+    concept: ""
+    volume: B3/09-the-ribosome
+    local: true

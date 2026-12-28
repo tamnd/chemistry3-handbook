@@ -94,5 +94,5 @@ A piece of a chain with 24 units. The mixture had as many A as B.
 
 1. How many runs do you count, and how long is the mean run?
 2. What can you say about the two ratios?
-3. Somebody shows you only the numbers "12 A and 12 B" of @fig:cop-check-pattern. What can he not know?
+3. Somebody shows you only the numbers "12 A and 12 B" of @fig:cop-check-pattern. What do they not tell you?
 :::

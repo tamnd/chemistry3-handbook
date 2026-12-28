@@ -1,0 +1,49 @@
+# T6, chapter 3. The volume of a row of N equal tanks next to the volume of a tube, for one conversion of a first-order reaction (figs/T6/_t6_03.py: rowneeds).
+# The still picture is figs/T6/t6-03-stairs-to-the-tube.py.
+inputs:
+  - key: n
+    label: {en: "Number of equal tanks", vi: "Số bình khuấy bằng nhau"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+  - key: part
+    label: {en: "Conversion you need, in percent", vi: "Độ chuyển hóa cần có, tính bằng phần trăm"}
+    min: 50
+    max: 90
+    step: 10
+    start: 90
+readout:
+  - key: row
+    label: {en: "Chances that the row needs", vi: "Số cơ hội mà dãy bình cần"}
+    digits: 2
+  - key: tube
+    label: {en: "Chances that a tube needs", vi: "Số cơ hội mà một ống cần"}
+    digits: 2
+  - key: more
+    label: {en: "Volume of the row above the tube, in percent", vi: "Thể tích của dãy nhiều hơn ống, tính bằng phần trăm"}
+    digits: 0
+say:
+  one:
+    en: "One tank runs all of the reaction at the low rate of its outlet."
+    vi: "Một bình cho cả phản ứng chạy với tốc độ thấp ở lối ra."
+  few:
+    en: "Each new wall takes a corner off the rectangles. The first walls take the most."
+    vi: "Mỗi vách ngăn mới cắt bớt một góc của các hình chữ nhật. Những vách đầu tiên cắt được nhiều nhất."
+  many:
+    en: "The stairs come close to the curve. One more tank changes little."
+    vi: "Bậc thang đã sát đường cong. Thêm một bình nữa chỉ thay đổi ít."
+# From Python (_t6_03.py: rowneeds). The number of chances is k times the space time of the whole row.
+checks:
+  - in: {n: 1, part: 90}
+    out: {row: 9.0, tube: 2.302585093, more: 290.8650337129, say: one}
+  - in: {n: 3, part: 90}
+    out: {row: 3.4633040701, tube: 2.302585093, more: 50.4093846796, say: few}
+  - in: {n: 10, part: 90}
+    out: {row: 2.5892541179, tube: 2.302585093, more: 12.4498775667, say: many}
+  - in: {n: 2, part: 50}
+    out: {row: 0.8284271247, tube: 0.6931471806, more: 19.5167704609, say: many}
+  - in: {n: 5, part: 70}
+    out: {row: 1.3612981827, tube: 1.2039728043, more: 13.0671870499, say: many}
+  - in: {n: 4, part: 90}
+    out: {row: 3.1131176402, tube: 2.302585093, more: 35.2009812635, say: few}

@@ -46,7 +46,7 @@ Một phép thử cho Phần A: cái cây thứ nhất đọc các chữ số 3,
 
 Hãy tự làm trước đã. Đây là kết quả của chúng tôi, do một chương trình đếm. **Chưa có người nào làm thử.**
 
-| | Phần A, $p = 0{,}3$ | Chờ đợi | Phần B, $p = 0{,}7$ | Chờ đợi |
+| | Phần A, $p = 0{,}3$ | Dự đoán | Phần B, $p = 0{,}7$ | Dự đoán |
 | ---------------------------- | ------ | ------ | ------ | ------ |
 | cây đã dừng | 16 | 15,3 | 1 | 1,2 |
 | chấm trong thế hệ 1 | 20 | 20 | 20 | 20 |

@@ -156,7 +156,7 @@ Trước hết hãy đi từ phân tử đến mol: 420 trong một triệu phâ
 :::
 
 ::: hint exr:scp-this-is-one
-Hãy nhìn hai nửa của câu: "không làm từ bất cứ vật nào khác" và "luôn luôn gặp thấy trong tất cả".
+Hãy nhìn hai nửa của câu: "không làm từ vật nào khác" và "luôn được gặp trong tất cả".
 :::
 
 ::: solution exr:scp-this-is-one

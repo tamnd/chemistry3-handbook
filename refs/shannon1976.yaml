@@ -1,0 +1,15 @@
+key: shannon1976
+type: article
+authors: [R. D. Shannon]
+title: "Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides"
+journal: Acta Crystallographica Section A
+volume: 32
+number: 5
+year: 1976
+pages: "751-767"
+doi: 10.1107/S0567739476001551
+open: false
+note: "The paper was not read. The values were read in two copies of its table (shannonpymatgen2023 and shannoncompiled2026), which agree in 484 of 484 common values."
+uses:
+  M2/04: "The radii of ions with their number of neighbours."
+  M2/13: "The radii from which the factors are computed."

@@ -1,0 +1,11 @@
+key: cod1100044
+type: web
+title: "Crystallography Open Database, entry 1100044: wurtzite, ZnS"
+publisher: Crystallography Open Database
+year: 1989
+url: https://www.crystallography.net/cod/1100044.html
+accessed: 2026-12-28
+open: true
+note: "From E. H. Kisi and M. M. Elcombe, Acta Crystallographica C45, 1989, pages 1867 to 1870, with neutrons on a powder. Hexagonal, 382.27 and 626.07 pm."
+uses:
+  M2/04: "The second form of zinc sulfide and its distances of 234.2 and 234.7 pm."

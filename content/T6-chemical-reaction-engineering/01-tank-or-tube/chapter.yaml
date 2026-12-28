@@ -1,5 +1,5 @@
 title: Tank or Tube
-budget: 40
+budget: 38
 concepts: [batch-reactor, stirred-tank-reactor, plug-flow-reactor, space-time, damkohler-number]
 figures:
   - t6-01-opening-pot-and-pipe

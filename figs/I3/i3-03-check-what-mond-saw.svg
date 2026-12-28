@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="90.07pt" viewBox="0 0 378.1 90.07">
 <!-- figure i3-03-check-what-mond-saw from figs/I3/i3-03-nickel.py, function notes; fig:cbo-check-mond -->
-<metadata id="m3-figure">{"name": "i3-03-check-what-mond-saw", "source": "figs/I3/i3-03-nickel.py", "function": "notes", "labels": ["fig:cbo-check-mond"], "sha256": "5b3dff233c9ba2aff2c4baae213fa2b415bca8dbadae1a75cd45f07017029913", "kind": "story", "alt": "Four notes. A: the grease in the valve has charred. B: on the valve sits a black crust, and it has carbon in it. C: the carbon comes from the carbon monoxide in the gas. D: the gas has carried soot out of the kiln."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-check-what-mond-saw", "source": "figs/I3/i3-03-nickel.py", "function": "notes", "labels": ["fig:cbo-check-mond"], "sha256": "722be7c6317007563d969ae5864901f6bc6965d58f36c3ff13882032ff9832df", "kind": "story", "alt": "Four notes. A: the grease in the valve has charred. B: on the valve sits a black crust, and it has carbon in it. C: the carbon comes from the carbon monoxide in the gas. D: the gas has carried soot out of the kiln."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

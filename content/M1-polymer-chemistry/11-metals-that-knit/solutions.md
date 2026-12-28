@@ -109,7 +109,7 @@ X the site, Y the end of the chain. The tests cannot say it for chains as short 
 :::
 
 ::: solution exr:tac-errors-in-a-chain
-1. In X single units stand on the wrong side, and the next one is right again: the site. In Y three units in a row stand below, and then the chain changes back: the end.
+1. In X single units stand on the wrong side, and the next one is right again: the site. In Y four units in a row stand below, and then the chain changes back: the end.
 2. X: $m\,r\,r\,m\,m\,m\,r\,r\,m$, so $mm$ 2, $mr$ 4, $rr$ 2. The site test gives $4/4 = 1$ and the end test gives $4 \times 2 \times 2/16 = 1$. Y: $m\,m\,r\,m\,m\,m\,r\,m\,m$, so $mm$ 4, $mr$ 4, $rr$ 0. Both tests give 0.
 3. For X both tests are passed, and for Y both have failed. Eight pieces of three are far too few for a test that divides by their numbers. The picture says more here, because it keeps the *order*, and the counts throw it away. But the picture is not a proof either: a coin can throw both chains.
 

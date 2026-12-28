@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-03-slide-the-charge from figs/I3/i3-03-line.py, function slide; fig:cbo-slide -->
-<metadata id="m3-figure">{"name": "i3-03-slide-the-charge", "source": "figs/I3/i3-03-line.py", "function": "slide", "labels": ["fig:cbo-slide"], "sha256": "c0d57895557f19280ea1fa75c5dfd176eb29915966b476a10b089c7c81f5276d", "kind": "orbital", "alt": "Three charges side by side: 2- with titanium, 0 with chromium, 2+ with iron. From left to right the empty cloud of carbon monoxide holds less, the bond from metal to carbon gets thinner, the bond from carbon to oxygen thicker, and the band goes from 1747 to 2000 to 2204."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-slide-the-charge", "source": "figs/I3/i3-03-line.py", "function": "slide", "labels": ["fig:cbo-slide"], "sha256": "de679f8acbafbd00a07918eb8023ce3a688123021cd0b06193fe30f738b4fa14", "kind": "orbital", "alt": "Three charges side by side: 2- with titanium, 0 with chromium, 2+ with iron. From left to right the empty cloud of carbon monoxide holds less, the bond from metal to carbon gets thinner, the bond from carbon to oxygen thicker, and the band goes from 1747 to 2000 to 2204."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

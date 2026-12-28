@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.27pt" viewBox="0 0 373.79 252.27">
 <!-- figure i3-03-fac-in-the-real-world from figs/I3/i3-03-spectra.py, function seven; fig:cbo-seven -->
-<metadata id="m3-figure">{"name": "i3-03-fac-in-the-real-world", "source": "figs/I3/i3-03-spectra.py", "function": "seven", "labels": ["fig:cbo-seven"], "sha256": "ca44ef76ab3b17ce7bca1db83af059091a31cc97047c4db661fbc983576d1c11", "kind": "spectrum", "alt": "Seven spectra one below the other, each with two bands, the lower one twice as strong. From the top: PF3 2090 and 2055, PCl3 2040 and 1991, P(OCH3)3 1977 and 1888, PPh3 1934 and 1835, CH3CN 1915 and 1783, dien 1898 and 1758, pyridine 1888 and 1746. Both bands move to lower numbers and apart."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-fac-in-the-real-world", "source": "figs/I3/i3-03-spectra.py", "function": "seven", "labels": ["fig:cbo-seven"], "sha256": "f7a0d95dad2977b499a0f6481e953b7e551eec42c59b11d7a4f8a34ce87ab2c0", "kind": "spectrum", "alt": "Seven spectra one below the other, each with two bands, the lower one twice as strong. From the top: PF3 2090 and 2055, PCl3 2040 and 1991, P(OCH3)3 1977 and 1888, PPh3 1934 and 1835, CH3CN 1915 and 1783, dien 1898 and 1758, pyridine 1888 and 1746. Both bands move to lower numbers and apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

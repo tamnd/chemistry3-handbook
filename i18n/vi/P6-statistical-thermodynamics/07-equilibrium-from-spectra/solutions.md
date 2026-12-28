@@ -70,7 +70,7 @@ $K$ của người bạn lớn gấp 1,5 lần. Trước hết là cái sàn: n�
 *(c)* 0,06 %. Vì thế mà khó tính được các hằng số ở nhiệt độ phòng khi có liên kết mạnh đứt ra.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:keq-hd-fifty
 *(a)* HD: 1; 0,2295; 0,0022; tổng 1,2317. $\ce{H2}$: 0,2500; 0,0740; tổng 0,3240. $\ce{D2}$: 0,6667; 0,1789; 0,0191; tổng 0,8647. Ba số hạng là đủ.

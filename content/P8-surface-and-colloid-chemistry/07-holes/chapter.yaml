@@ -1,0 +1,7 @@
+title: "Holes"
+budget: 42
+concepts: [micropore, mesopore, capillary-condensation, adsorption-hysteresis, pore-size-distribution, mercury-porosimetry]
+figures: [p8-07-opening-door, p8-07-three-views-hole, p8-07-scale-of-holes, p8-07-inside-and-between, p8-07-volume-or-area, p8-07-six-shapes, p8-07-real-three, p8-07-micropore-fills-at-once, p8-07-check-name-the-solid, p8-07-hollow-face, p8-07-pressure-to-width, p8-07-fills-in-steps, p8-07-mcm41-step, p8-07-check-damp-room, p8-07-loop, p8-07-two-faces-up-and-down, p8-07-neck-and-cave, p8-07-false-step-at-042, p8-07-from-step-to-list, p8-07-which-model, p8-07-room-in-a-gram, p8-07-does-not-wet, p8-07-porogram, p8-07-ink-bottle, p8-07-mercury-stays, p8-07-drying-beads, p8-07-brick-in-rain, p8-07-stone-and-ice, p8-07-sieve-for-molecules, p8-07-lab-towel, p8-07-lab-towel-expected, p8-07-error-hole-is-a-bucket, p8-07-summary-holes, p8-07-problem-powder, p8-07-problem-two-loops, p8-07-problem-filter-plate, p8-07-problem-three-balls, p8-07-problem-coat, p8-07-problem-slit, p8-07-problem-thread]
+sims: []
+data: [P8/nitrogen-on-mcm41, P8/nitrogen-on-nay, P8/nitrogen-on-carbon, P8/nitrogen-on-silica, P8/mercury-porogram]
+sources: [bazaikin2026, epathermometer2026, gommes2026, jahnert2008, klobes2006, magnoux2000, poisoncontrolbattery2026, poisoncontrolsilicagel2026, pygaps2026, rigby2026, wang2020sieve, wikipediacellulose2026, wikipediafaujasite2026, wikipediakineticdiameter2026, wikipediasilicagel2026]

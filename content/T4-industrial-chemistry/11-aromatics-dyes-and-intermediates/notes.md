@@ -40,7 +40,7 @@ The chapter gives a good lesson with one sheet of paper. Let the class draw the 
 
 ## Where it goes
 
-Chapter 13 asks where the rings can come from when the oil stays in the ground. Chapter 14 asks who lives beside such a plant. Volume O2 has the arrows on the ring, Volume M1 has the chains of the bottle, and Volume F6 has the first dyes.
+Where the rings can come from when the oil stays in the ground is an open question, and @sec:t4-open-questions has it. Chapter 14 asks who lives beside such a plant. Volume O2 has the arrows on the ring, Volume M1 has the chains of the bottle, and Volume F6 has the first dyes.
 
 ## Other books
 

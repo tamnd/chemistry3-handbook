@@ -1,0 +1,14 @@
+key: levin2000
+type: article
+authors: [Yan Levin]
+title: "Interfacial tension of electrolyte solutions"
+journal: The Journal of Chemical Physics
+volume: 113
+year: 2000
+pages: 9722-9726
+doi: 10.1063/1.1321043
+url: https://arxiv.org/abs/cond-mat/0009092
+open: true
+note: "Read in the version at arXiv. The tension of a solution of table salt at 25 degrees rises by 1.6 mN/m for each mole in a litre. The salt keeps away from the surface, because a charge in water is pushed back by its own mirror image."
+uses:
+  P8/04: "The slope of salt water, and why ions avoid the surface."

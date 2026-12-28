@@ -43,7 +43,7 @@ Hãy vẽ một cái hộp quanh đỉnh tháp, xuống đến một nhát cắt
 Một cái hộp quanh đỉnh tháp. Một dòng vào và hai dòng ra. Bạn có thể đặt nhát cắt giữa hai tầng nào cũng được, và lần nào phép cân bằng cũng có cùng một dạng.
 :::
 
-::: theorem thm:eqs-operating-line (Đường làm việc) {lean="none: cân bằng trên mô hình của một cái tháp, không phải một mệnh đề chỉ của toán học"}
+::: theorem thm:eqs-operating-line (Đường làm việc) {lean="none: cân bằng trên mô hình của một cái tháp, không phải một mệnh đề thuần tuý toán học"}
 Trong phần trên của tháp, giả sử dòng hơi và dòng chất lỏng ở mọi tầng đều như nhau. Khi ấy, tại mỗi nhát cắt giữa hai tầng,
 $$ y = \frac{R}{R + 1}\,x + \frac{x_\mathrm{D}}{R + 1} . $$ {#eq:eqs-line}
 Đường thẳng này là **đường làm việc**. Nó đi qua điểm $(x_\mathrm{D}, x_\mathrm{D})$ trên đường chéo.

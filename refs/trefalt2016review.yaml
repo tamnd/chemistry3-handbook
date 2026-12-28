@@ -1,0 +1,12 @@
+key: trefalt2016review
+type: web
+authors: [Gregor Trefalt, Thomas Palberg, Michal Borkovec]
+title: "Forces between Colloidal Particles in Aqueous Solutions Containing Monovalent and Multivalent Ions"
+publisher: arXiv
+year: 2016
+url: "https://arxiv.org/abs/1606.00266"
+accessed: 2026-12-28
+open: true
+note: "A review, read in the version of the authors on arXiv. How a grain on a spring and optical tweezers measure a force, what the constant of the pull is for rough and smooth grains, a short force of 0.3 nm that the theory does not have, and what ions with several charges do."
+uses:
+  P8/11: "How forces between two grains are measured, and what the theory leaves out."

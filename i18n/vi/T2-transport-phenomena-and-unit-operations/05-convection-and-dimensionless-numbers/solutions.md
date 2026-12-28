@@ -110,7 +110,7 @@ K có 30 phần trăm, L có 50, M có 50 và N có 10. Ở 100 phần trăm, ha
 - *(a)* Trong $h = 0{,}023\,\mathrm{Re}^{0{,}8}\,\mathrm{Pr}^{1/3}\lambda/d$, phần có $\mathrm{Re}$ và $d$ giống nhau cho cả hai chất, nên nó biến mất trong tỉ số.
 - *(b)* $(0{,}60/0{,}0257)\times(7{,}0/0{,}71)^{1/3} = 23{,}3\times2{,}14$ = 50.
 - *(c)* $\mathrm{Re}$ như nhau, nên tốc độ tỉ lệ với $\eta/\rho$: $1{,}52\times10^{-5}/1{,}00\times10^{-6}$ = 15 lần.
-- *(d)* $f$ như nhau, nên ma sát tỉ lệ với $\rho\bar u^2$. Nước đặc gấp 832 lần, còn bình phương tốc độ của không khí gấp 15,1² = 229 lần. Nước kéo mạnh gấp 3,6 lần.
+- *(d)* $f$ như nhau, nên ma sát tỉ lệ với $\rho\bar u^2$. Khối lượng riêng của nước gấp 832 lần, còn bình phương tốc độ của không khí gấp 15,1² = 229 lần. Nước kéo mạnh gấp 3,6 lần.
 :::
 
 ::: answer exr:cnv-two-tanks-cool
@@ -198,7 +198,7 @@ Hãy bắt đầu từ câu "số vòng quay cần có giữ nguyên".
 - *(a)* $p$ = 0,96 kPa, nên $\omega = 0{,}622\times0{,}96/100{,}3$ = 0,0060.
 - *(b)* Vế nhiệt là $1006\times0{,}90\times(45 - T_\mathrm w)$ và vế nước là $2{,}45\times10^6\,(\omega_\mathrm w - 0{,}0060)$, đều tính cho mỗi kilôgam không khí. Ở 20 °C, chúng là 22,6 và 21,5 kJ, ở 21 °C là 21,7 và 23,8 kJ, ở 22 °C là 20,8 và 26,4 kJ. Vậy miếng vải dừng ở giữa 20 °C và 21 °C, gần 20,4 °C.
 - *(c)* Cao hơn, 21,1 °C. Hệ số lớn hơn nghĩa là nhiều nhiệt hơn cho cùng lượng hơi nước, và cân bằng đến khi miếng vải ấm hơn.
-- *(d)* Giỏi lắm thì miếng vải làm bình nước mát xuống 37 °C, còn trong tuần đầu là 20 °C. Không khí gần đầy hơi thì nhận được ít nước. Khác nhau giữa hai tuần không phải là cái nóng, mà là chỗ trống cho hơi nước trong không khí.
+- *(d)* Giỏi lắm thì miếng vải làm bình nước mát xuống 37 °C, còn trong tuần đầu là 20 °C. Không khí gần đầy hơi thì nhận được ít nước. Hai tuần khác nhau không phải ở cái nóng, mà ở chỗ trống cho hơi nước trong không khí.
 :::
 
 ::: hint exr:cnv-what-to-keep
@@ -230,7 +230,7 @@ Bề mặt của một mét ống là $\pi d\times1$ m, còn gió chỉ thấy $
 ::: answer exr:cnv-behind-a-pipe
 - *(a)* $F = \tfrac12\times1{,}20\times10{,}1^2\times0{,}030$ = 1,8 N. Bề mặt là 0,094 m², nên đó sẽ là một ma sát 19 Pa.
 - *(b)* Phần $f/8$ sẽ là $19{,}5/(1{,}20\times10{,}1^2)$ = 0,16, và $h = 0{,}16\times1{,}20\times1006\times10{,}1\times0{,}71^{-2/3}$ = 2400 W/(m² K).
-- *(c)* $h = 79\times0{,}0257/0{,}030$ = 68 W/(m² K). Con số đoán trước lớn quá 36 lần. Không có không khí nào ở áp suất 1 bar làm nguội được một cái ống như thế.
+- *(c)* $h = 79\times0{,}0257/0{,}030$ = 68 W/(m² K). Con số đoán trước lớn gấp 36 lần. Ở áp suất 1 bar, không luồng không khí nào làm nguội được một cái ống nhanh đến thế.
 - *(d)* Khoảng một phần trong 36, hay 3 phần trăm. Phần còn lại là sức kéo của áp suất thấp trong vùng xoáy phía sau.
 - *(e)* Được. Nhiệt và hơi nước đi cùng những phần không khí như nhau, cả trong vùng xoáy phía sau: $k = h/(\rho c_p)\times(\mathrm{Pr}/\mathrm{Sc})^{2/3} = 68/(1207\times0{,}90)$ = 0,063 m/s. Nửa này của sự tương tự vẫn đúng ở sau một cái ống, và nhờ thế mà một nhiệt kế tròn bọc vải ướt dùng được.
 :::

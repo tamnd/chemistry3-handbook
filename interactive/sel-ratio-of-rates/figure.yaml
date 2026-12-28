@@ -1,0 +1,51 @@
+# T6, chapter 3. A becomes B, and B becomes C, in a tube or a batch: B at the place where you stop, and the best B (figs/T6/_t6_03.py: hillt).
+# The still picture is figs/T6/t6-03-hill-of-b.py.
+inputs:
+  - key: ratio
+    label: {en: "Speed of the second step, in percent of the first", vi: "Tốc độ của bước thứ hai, tính theo phần trăm của bước thứ nhất"}
+    min: 2
+    max: 200
+    step: 2
+    start: 10
+  - key: stop
+    label: {en: "Where you stop: chances of the first step", vi: "Dừng ở đâu: số cơ hội của bước thứ nhất"}
+    min: 0.2
+    max: 8
+    step: 0.2
+    start: 1
+readout:
+  - key: b
+    label: {en: "B where you stop", vi: "B ở chỗ dừng"}
+    digits: 3
+  - key: best
+    label: {en: "Best B for this ratio", vi: "B cao nhất với tỉ số này"}
+    digits: 3
+  - key: used
+    label: {en: "A used up, in percent", vi: "A đã dùng, tính bằng phần trăm"}
+    digits: 0
+say:
+  early:
+    en: "Too early for the most B. Much A is still left. If it can go back, this may be the better stop."
+    vi: "Còn quá sớm để có nhiều B nhất. Vẫn còn nhiều A. Nếu A được đưa trở lại thì dừng ở đây có thể lại tốt hơn."
+  top:
+    en: "You are at the top. B is made as fast as it is used."
+    vi: "Bạn đang ở đỉnh. B sinh ra nhanh bằng lúc nó mất đi."
+  late:
+    en: "Too late. More A reacts, and there is less B."
+    vi: "Quá muộn. A phản ứng thêm, mà B lại ít đi."
+# From Python (_t6_03.py: hillt). `time` is the time of the top. The word is "top" when B is above 99 percent of the best B.
+checks:
+  - in: {ratio: 10, stop: 1}
+    out: {b: 0.5966199743, best: 0.7742636827, time: 2.5584278811, used: 63.2120558829, say: early}
+  - in: {ratio: 10, stop: 2.6}
+    out: {b: 0.7741977862, best: 0.7742636827, time: 2.5584278811, used: 92.5726421786, say: top}
+  - in: {ratio: 10, stop: 6}
+    out: {b: 0.6070365377, best: 0.7742636827, time: 2.5584278811, used: 99.7521247823, say: late}
+  - in: {ratio: 100, stop: 1}
+    out: {b: 0.3678794412, best: 0.3678794412, time: 1.0, used: 63.2120558829, say: top}
+  - in: {ratio: 200, stop: 3}
+    out: {b: 0.0473083162, best: 0.25, time: 0.6931471806, used: 95.0212931632, say: late}
+  - in: {ratio: 2, stop: 4}
+    out: {b: 0.9232660281, best: 0.9232666381, time: 3.9918602096, used: 98.1684361111, say: top}
+  - in: {ratio: 50, stop: 1.4}
+    out: {b: 0.4999766797, best: 0.5, time: 1.3862943611, used: 75.3403036058, say: top}

@@ -1,0 +1,11 @@
+key: islam2008
+type: article
+authors: ["Md. N. Islam", D. Bhattacharjee, "Syed Arshad Hussain"]
+title: "Monolayer Characteristics of Pyrene Mixed with Stearic Acid at the Air-Water Interface"
+journal: "arXiv:0807.2661"
+year: 2008
+url: https://arxiv.org/abs/0807.2661
+open: true
+note: "Read for pure stearic acid only: the push begins at 0.255 nm2, the area is 0.225 nm2 at 15 mN/m and 0.213 nm2 at 25 mN/m, and the layer breaks at 53 mN/m."
+uses:
+  P8/04: "A modern layer of stearic acid to compare with the one of 1917."

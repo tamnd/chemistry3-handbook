@@ -7,7 +7,7 @@ H = 1.55
 
 
 @figure("p5-03-from-gap-to-length", size=(FULL, H), kind="map",
-        alt="Four boxes in a row with arrows between them. The distance of two teeth, 3.845 waves in a centimetre; halved, it is the rotational constant, 1.9225; 168,576 divided by it is the moment of inertia, 87,684; "
+        alt="Four boxes in a row with arrows between them. The distance of two teeth, 3.845 waves in a centimetre; halved, it is the rotational constant, 1.9225; 168,576 divided by it is the moment of inertia, 87,685; "
             "divided by the reduced mass, 6.8562, and with the root taken, it is the length, 113.09 picometres.")
 def draw(c):
     page(c, FULL, H)

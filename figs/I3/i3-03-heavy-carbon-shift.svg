@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i3-03-heavy-carbon-shift from figs/I3/i3-03-line.py, function heavy; fig:cbo-heavy -->
-<metadata id="m3-figure">{"name": "i3-03-heavy-carbon-shift", "source": "figs/I3/i3-03-line.py", "function": "heavy", "labels": ["fig:cbo-heavy"], "sha256": "6457f79ad1e0a83fa2e67098e3289ec912e492ebd8a82bd59b969fa5787bc05e", "kind": "spectrum", "alt": "Two spectra. Left the free molecule: a band at 2143 with carbon-12 and at 2095 with carbon-13. Right chromium hexacarbonyl: 2000 and 1955. The bands with carbon-13 are dashed and computed."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-heavy-carbon-shift", "source": "figs/I3/i3-03-line.py", "function": "heavy", "labels": ["fig:cbo-heavy"], "sha256": "de679f8acbafbd00a07918eb8023ce3a688123021cd0b06193fe30f738b4fa14", "kind": "spectrum", "alt": "Two spectra. Left the free molecule: a band at 2143 with carbon-12 and at 2095 with carbon-13. Right chromium hexacarbonyl: 2000 and 1955. The bands with carbon-13 are dashed and computed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

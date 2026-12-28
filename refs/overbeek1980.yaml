@@ -1,0 +1,15 @@
+key: overbeek1980
+type: article
+authors: [J. Th. G. Overbeek]
+title: "The Rule of Schulze and Hardy"
+journal: Pure and Applied Chemistry
+volume: 52
+year: 1980
+pages: "1151-1161"
+doi: 10.1351/pac198052051151
+url: "https://overbeek.sites.uu.nl/wp-content/uploads/sites/863/2022/08/157.pdf"
+accessed: 2026-12-28
+open: true
+note: "Read from page 1151 to about page 1159, in the copy on the site for Overbeek at the university in Utrecht: who found the rule, the corner of the theory for plates, usual critical concentrations, and why the sixth power is not the full story."
+uses:
+  P8/11: "The history of the rule, the usual critical concentrations, and what is wrong with the sixth power."

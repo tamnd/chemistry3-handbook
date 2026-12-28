@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m2-01-check-which-cell from figs/M2/m2-01-check-which-cell.py, function f; fig:cub-check-cell -->
-<metadata id="m3-figure">{"name": "m2-01-check-which-cell", "source": "figs/M2/m2-01-check-which-cell.py", "function": "f", "labels": ["fig:cub-check-cell"], "sha256": "80ea05ac13b3ab34efe9b8349b63647e268e8488113b3f82a51659f84dda2f3e", "kind": "crystal", "alt": "Three cubes A, B and C with balls of one kind on all corners. A has one more ball in the centre. B has one more ball in the middle of each of the six faces. C has one more ball in the middle of the bottom and of the top."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-check-which-cell", "source": "figs/M2/m2-01-check-which-cell.py", "function": "f", "labels": ["fig:cub-check-cell"], "sha256": "1a9ed8fd73b00a0b9b1bd939453f366bc0579fdf7355200f454165f031a0d603", "kind": "crystal", "alt": "Three cubes A, B and C with balls of one kind on all corners. A has one more ball in the centre. B has one more ball in the middle of each of the six faces. C has one more ball in the middle of the bottom and of the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

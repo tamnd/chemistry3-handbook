@@ -72,7 +72,7 @@ Một cái đinh bị gỉ. Sau đó người ta luyện chỗ gỉ với than c
 Kim loại, calx, kim loại. Vòng trên kể bằng phlogiston, vòng dưới kể bằng oxygen. Các mũi tên của kim loại thì giống nhau. Các mũi tên nhỏ ở bên cạnh thì chỉ ngược chiều.
 :::
 
-Vì thế mà lí thuyết ấy dùng tốt đến vậy. Nó không phải là một phỏng đoán liều lĩnh gặp may tám lần. Nó là một quy luật có thật, chỉ bị đổi dấu. Bên này cho thì bên kia nhận, và đã có kẻ cho thì phải có kẻ nhận. Các nhà hoá học ngày nay vẫn nghĩ theo lối ấy về sự cháy, về gỉ và về pin. Họ đã đặt một thứ khác vào chỗ của phlogiston, và tập S20 kể cho bạn biết cái gì đi từ bên này sang bên kia. Và quả thật nó đi *ra khỏi* kim loại.
+Vì thế mà lí thuyết ấy dùng tốt đến vậy. Nó không phải là một phỏng đoán liều lĩnh gặp may tám lần. Nó là một quy luật có thật, chỉ bị đổi dấu. Bên này cho thì bên kia nhận, và đã có kẻ cho thì phải có kẻ nhận. Các nhà hoá học ngày nay vẫn nghĩ theo lối ấy về sự cháy, về gỉ và về pin. Họ đã đặt một thứ khác vào chỗ của phlogiston, và Tập S19 kể cho bạn biết cái gì đi từ bên này sang bên kia. Và quả thật nó đi *ra khỏi* kim loại.
 
 Một cuốn từ điển làm quy luật ấy hiện ra.
 

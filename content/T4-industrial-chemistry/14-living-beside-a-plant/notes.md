@@ -42,7 +42,7 @@ A class may have pupils whose parents work in a plant, and pupils who live besid
 
 ## Where it goes
 
-This is the last chapter of the volume. The method of finding what could go wrong in a plant before it is built is the subject of Volume T8. Volume E2 has the dose and the limit, Volume E7 the air, and Volume T3 the waste. The layers for one bench are in Volume F2.
+This is the last chapter of the volume. The method of finding what could go wrong in a plant before it is built is the subject of Volume T8. Volume E2 has the dose and the limit, Volume E5 the air, and Volume T3 the waste. The layers for one bench are in Volume F2.
 
 ## Other books
 

@@ -51,7 +51,7 @@ Học xong chương này, bạn có thể:
 
 > **Nhiệt mà nhiệt kế nhìn thấy.** Muốn làm khối lượng $m$ ấm lên $\Delta T$ thì cần nhiệt lượng $mc_p\Delta T$ (@def:enf-sensible-heat). Nhiệt dung $c_p$ của nước là 4180 J/(kg K). Một kilôgam gạch hay kim loại cần ít hơn nhiều.
 
-> **Logarit là một diện tích.** Diện tích dưới đường $1/x$ từ $a$ đến $b$ là $\ln(b/a)$. Chỉ tỉ số là đáng kể: từ 1 đến 2, diện tích bằng từ 5 đến 10.
+> **Logarit là một diện tích.** Diện tích dưới đường $1/x$ từ $a$ đến $b$ là $\ln(b/a)$. Chỉ tỉ số là quan trọng: từ 1 đến 2, diện tích bằng từ 5 đến 10.
 
 ## Chương này đứng ở đâu
 

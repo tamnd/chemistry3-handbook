@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.3pt" height="234.07pt" viewBox="0 0 349.3 234.07">
 <!-- figure p8-08-problem-ten from figs/P8/p8-08-problem-ten.py, function ten; fig:mcl-problem-ten -->
-<metadata id="m3-figure">{"name": "p8-08-problem-ten", "source": "figs/P8/p8-08-problem-ten.py", "function": "ten", "labels": ["fig:mcl-problem-ten"], "sha256": "82610fea338976ca62481d645d2c3b3305b6d4429ca3e5d1e7cb23342f14962f", "kind": "graph", "alt": "The share of the soap in balls in percent against the total from 0 to 20 millimoles per litre. For groups of ten the curve leaves zero gently at about 5 and passes 5 percent at 6. For groups of sixty it stays at zero until nearly 8 and then rises with a corner. Both pass 50 percent at 16."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-problem-ten", "source": "figs/P8/p8-08-problem-ten.py", "function": "ten", "labels": ["fig:mcl-problem-ten"], "sha256": "d4a3c14077f3410d1c946fb547a0a257e6dfdad64423bc1af7270ba30c462b20", "kind": "graph", "alt": "The share of the soap in balls in percent against the total from 0 to 20 millimoles per litre. For groups of ten the curve leaves zero gently at about 5 and passes 5 percent at 6. For groups of sixty it stays at zero until nearly 8 and then rises with a corner. Both pass 50 percent at 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

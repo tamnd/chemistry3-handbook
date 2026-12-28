@@ -60,7 +60,7 @@ $$ \frac{0.173}{w} + 2.59\,\frac{1-w}{w} = 13.1 , \qquad w = 0.176 . $$
 At 17.6 percent the cold way needs as much as the hot way at 20. All the degrees and all the hours are worth two and a half points of strength.
 
 ::: figure fig:nrj-cold-or-hot {fig=t3-06-nrj-cold-or-hot width=1 interactive=nrj-cold-or-hot}
-Energy for one kilogram of dry product against the strength of the mixture. The steep line is the cold way with 48 hours of stirring, the broken one is the hot way with 130 degrees of warming. In the moving figure you choose strength, temperature, time and the heat that is brought back.
+Energy for one kilogram of dry product against the strength of the mixture. On paper the full line is the cold way with 48 hours of stirring, and the broken one is the hot way with 130 degrees of warming. On the screen the broken line is the cold way. The full line is yours: you choose strength, temperature, time and the heat that is brought back.
 :::
 
 Look how close the two curves of @fig:nrj-cold-or-hot run. A paper that reports the temperature and not the strength has told you which of the two curves it is on. It has not told you where.

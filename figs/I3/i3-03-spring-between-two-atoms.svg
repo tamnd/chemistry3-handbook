@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-03-spring-between-two-atoms from figs/I3/i3-03-line.py, function two_balls; fig:cbo-spring -->
-<metadata id="m3-figure">{"name": "i3-03-spring-between-two-atoms", "source": "figs/I3/i3-03-line.py", "function": "two_balls", "labels": ["fig:cbo-spring"], "sha256": "6457f79ad1e0a83fa2e67098e3289ec912e492ebd8a82bd59b969fa5787bc05e", "kind": "drawing", "alt": "Two panels. Left carbon and oxygen with a strong spring between them, a band at 2143 and a stiffness of 1855 newton per metre. Right the same pair on chromium with a thinner spring, a band at 2000 and a stiffness of 1616."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-spring-between-two-atoms", "source": "figs/I3/i3-03-line.py", "function": "two_balls", "labels": ["fig:cbo-spring"], "sha256": "de679f8acbafbd00a07918eb8023ce3a688123021cd0b06193fe30f738b4fa14", "kind": "drawing", "alt": "Two panels. Left carbon and oxygen with a strong spring between them, a band at 2143 and a stiffness of 1855 newton per metre. Right the same pair on chromium with a thinner spring, a band at 2000 and a stiffness of 1616."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

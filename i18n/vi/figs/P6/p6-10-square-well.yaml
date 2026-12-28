@@ -1,0 +1,6 @@
+"distance $r$": "khoảng cách $r$"
+"energy $u(r)$": "năng lượng $u(r)$"
+"no centre": "không tâm nào"
+"comes here": "vào được đây"
+"drawn for argon: $d$ = 0.307 nm, $\\lambda$ = 1.70": "vẽ cho argon: $d$ = 0,307 nm, $\\lambda$ = 1,70"
+"A line of the energy against the distance. It comes down from the top as an upright wall at the distance d, runs flat at the depth epsilon under zero until lambda times d, jumps up to zero and stays there. Arrows show d, lambda d and epsilon.": "Đường biểu diễn năng lượng theo khoảng cách. Nó đi từ trên xuống thành một bức tường thẳng đứng ở khoảng cách d, chạy ngang ở độ sâu epsilon dưới số không đến lambda nhân d, nhảy lên số không rồi ở lại đó. Các mũi tên chỉ d, lambda d và epsilon."

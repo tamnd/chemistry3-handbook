@@ -38,7 +38,7 @@ No class makes yoghurt, sauerkraut or beer for this chapter. The paper cards nee
 
 ## Where it goes
 
-The way of glucose through a cell is in B2 (@def:nrg-fermentation). The balls of casein are in Chapter 4, the browning is in Chapter 5, and the limits of growth are in Chapter 11 (@sec:jam-dry-in-a-wet-place). Chapter 13 has the poisons that some moulds make in grain, and Chapter 14 asks what is known about claims for fermented food.
+Fermentation is at home in B1 (@def:nrg-fermentation), and the way of glucose through a cell is told in B2. The balls of casein are in Chapter 4, the browning is in Chapter 5, and the limits of growth are in Chapter 11 (@sec:jam-dry-in-a-wet-place). Chapter 13 has the poisons that some moulds make in grain, and Chapter 14 asks what is known about claims for fermented food.
 
 ## Talk about it
 

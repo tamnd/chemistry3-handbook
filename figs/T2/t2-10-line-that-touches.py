@@ -7,8 +7,8 @@ from chb.figlib import FULL, figure
 
 
 @figure("t2-10-line-that-touches", size=(FULL, 3.4), kind="graph",
-        alt="A graph with a straight line of agreement and four operating lines that start at the same point. With 2.0 mol of water "
-            "for each mole of gas the line is steep, with 1.7 flatter, with 1.14 it touches the agreement, and with 0.8 it crosses "
+        alt="A graph with a straight line of agreement and four operating lines that start at the same point. With 2.28 mol of water "
+            "for each mole of gas the line is steep, with 1.71 flatter, with 1.14 it touches the agreement, and with 0.8 it crosses "
             "it.")
 def views(c):
     page(c, FULL, 3.4)

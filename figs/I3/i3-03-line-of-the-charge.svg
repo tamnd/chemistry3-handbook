@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure i3-03-line-of-the-charge from figs/I3/i3-03-line.py, function line; fig:cbo-line -->
-<metadata id="m3-figure">{"name": "i3-03-line-of-the-charge", "source": "figs/I3/i3-03-line.py", "function": "line", "labels": ["fig:cbo-line"], "sha256": "c0d57895557f19280ea1fa75c5dfd176eb29915966b476a10b089c7c81f5276d", "kind": "graph", "alt": "The band of five octahedra against the charge: 1747 for titanium 2-, 1860 for vanadium 1-, 2000 for chromium, 2098 for manganese 1+, 2204 for iron 2+. A straight line goes through them. Below, the distance of each point from the line: minus 4, minus 7, plus 18, plus 1, minus 8."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-line-of-the-charge", "source": "figs/I3/i3-03-line.py", "function": "line", "labels": ["fig:cbo-line"], "sha256": "de679f8acbafbd00a07918eb8023ce3a688123021cd0b06193fe30f738b4fa14", "kind": "graph", "alt": "The band of five octahedra against the charge: 1747 for titanium 2-, 1860 for vanadium 1-, 2000 for chromium, 2098 for manganese 1+, 2204 for iron 2+. A straight line goes through them. Below, the distance of each point from the line: minus 4, minus 7, plus 18, plus 1, minus 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

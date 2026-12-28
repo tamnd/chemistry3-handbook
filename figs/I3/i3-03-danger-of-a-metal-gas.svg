@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.14pt" height="136.87pt" viewBox="0 0 377.14 136.87">
 <!-- figure i3-03-danger-of-a-metal-gas from figs/I3/i3-03-nickel.py, function danger; fig:cbo-danger -->
-<metadata id="m3-figure">{"name": "i3-03-danger-of-a-metal-gas", "source": "figs/I3/i3-03-nickel.py", "function": "danger", "labels": ["fig:cbo-danger"], "sha256": "5b3dff233c9ba2aff2c4baae213fa2b415bca8dbadae1a75cd45f07017029913", "kind": "drawing", "alt": "A table of danger lines. Carbon monoxide: a gas without colour and smell, it burns easily, poisonous if breathed in. Nickel carbonyl: a liquid, its vapour burns easily, fatal if breathed in, suspected of causing cancer. Last line: only people in a plant built for it work with them."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-danger-of-a-metal-gas", "source": "figs/I3/i3-03-nickel.py", "function": "danger", "labels": ["fig:cbo-danger"], "sha256": "722be7c6317007563d969ae5864901f6bc6965d58f36c3ff13882032ff9832df", "kind": "drawing", "alt": "A table of danger lines. Carbon monoxide: a gas without colour and smell, it burns easily, poisonous if breathed in. Nickel carbonyl: a liquid, its vapour burns easily, fatal if breathed in, suspected of causing cancer. Last line: only people in a plant built for it work with them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.62pt" height="158.67pt" viewBox="0 0 377.62 158.67">
 <!-- figure i3-03-ruler-of-stiffness from figs/I3/i3-03-line.py, function ruler; fig:cbo-ruler -->
-<metadata id="m3-figure">{"name": "i3-03-ruler-of-stiffness", "source": "figs/I3/i3-03-line.py", "function": "ruler", "labels": ["fig:cbo-ruler"], "sha256": "6457f79ad1e0a83fa2e67098e3289ec912e492ebd8a82bd59b969fa5787bc05e", "kind": "graph", "alt": "A ruler from 0.55 to 1.1, the stiffness as a share of the free molecule. Octahedra: 0.67 titanium 2-, 0.75 vanadium 1-, 0.87 chromium, 0.96 manganese 1+, 1.06 iron 2+, which lies above the free molecule. Tetrahedra: 0.72 iron 2-, 0.78 cobalt 1-, 0.92 nickel. On two metals 0.73, on three metals 0.57."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-ruler-of-stiffness", "source": "figs/I3/i3-03-line.py", "function": "ruler", "labels": ["fig:cbo-ruler"], "sha256": "de679f8acbafbd00a07918eb8023ce3a688123021cd0b06193fe30f738b4fa14", "kind": "graph", "alt": "A ruler from 0.55 to 1.1, the stiffness as a share of the free molecule. Octahedra: 0.67 titanium 2-, 0.75 vanadium 1-, 0.87 chromium, 0.96 manganese 1+, 1.06 iron 2+, which lies above the free molecule. Tetrahedra: 0.72 iron 2-, 0.78 cobalt 1-, 0.92 nickel. On two metals 0.73, on three metals 0.57."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -381,30 +381,30 @@
 <use xlink:href="#glyph-3-0" x="256.838" y="31.766"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-7" x="267.365" y="52.263"/>
+<use xlink:href="#glyph-0-7" x="264.055" y="52.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-20" x="270.47" y="52.263"/>
-<use xlink:href="#glyph-1-4" x="277.977" y="52.263"/>
+<use xlink:href="#glyph-1-20" x="267.16" y="52.263"/>
+<use xlink:href="#glyph-1-4" x="274.667" y="52.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="282.826" y="52.263"/>
+<use xlink:href="#glyph-0-8" x="279.517" y="52.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-16" x="286.012" y="52.263"/>
-<use xlink:href="#glyph-1-17" x="291.792" y="52.263"/>
+<use xlink:href="#glyph-1-16" x="282.702" y="52.263"/>
+<use xlink:href="#glyph-1-17" x="288.482" y="52.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="298.073" y="52.263"/>
+<use xlink:href="#glyph-0-9" x="294.764" y="52.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="301.259" y="54.142"/>
+<use xlink:href="#glyph-3-0" x="297.949" y="54.142"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="304.53" y="52.263"/>
+<use xlink:href="#glyph-0-10" x="301.22" y="52.263"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-1" x="307.635" y="48.907"/>
+<use xlink:href="#glyph-4-1" x="304.325" y="48.907"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-7" x="319.697" y="29.887"/>

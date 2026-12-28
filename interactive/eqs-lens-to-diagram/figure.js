@@ -41,8 +41,8 @@ chbFigure("eqs-lens-to-diagram", (function () {
       out.push(line("path", LEFT + SIDE * x, h, LEFT + SIDE * y, h), line("ref", LEFT + SIDE * x, h, LEFT + SIDE * x, TOP + SIDE), line("ref", LEFT + SIDE * y, h, LEFT + SIDE * y, TOP + SIDE));
       out.push(line("ref", RIGHT + SIDE * x, TOP + SIDE * (1 - y), RIGHT + SIDE * x, TOP + SIDE), line("ref", RIGHT, TOP + SIDE * (1 - y), RIGHT + SIDE * x, TOP + SIDE * (1 - y)));
       [[LEFT + SIDE * x, h], [LEFT + SIDE * y, h], [RIGHT + SIDE * x, TOP + SIDE * (1 - y)]].forEach(function (p) { out.push('<circle class="dot" r="4.5" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '"/>'); });
-      out.push(text("lab", LEFT - 30, 24, vi ? "nhiệt độ, °C" : "temperature, °C", "start"), text("lab", RIGHT - 30, 24, vi ? "% benzen trong hơi" : "% of benzene in the vapour", "start"));
-      out.push(text("lab", LEFT + SIDE / 2, TOP + SIDE + 38, vi ? "% benzen" : "% of benzene"), text("lab", RIGHT + SIDE / 2, TOP + SIDE + 38, vi ? "% benzen trong chất lỏng" : "% of benzene in the liquid"));
+      out.push(text("lab", LEFT - 30, 24, vi ? "nhiệt độ, °C" : "temperature, °C", "start"), text("lab", RIGHT - 30, 24, vi ? "% benzene trong hơi" : "% of benzene in the vapour", "start"));
+      out.push(text("lab", LEFT + SIDE / 2, TOP + SIDE + 38, vi ? "% benzene" : "% of benzene"), text("lab", RIGHT + SIDE / 2, TOP + SIDE + 38, vi ? "% benzene trong chất lỏng" : "% of benzene in the liquid"));
       return out.join("");
     },
   };

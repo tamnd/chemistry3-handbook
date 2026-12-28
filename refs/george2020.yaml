@@ -1,0 +1,15 @@
+key: george2020
+type: article
+authors: [Janine George, David Waroquiers, Davide Di Stefano, Guido Petretto, Gian-Marco Rignanese, Geoffroy Hautier]
+title: "The Limited Predictive Power of the Pauling Rules"
+journal: Angewandte Chemie International Edition
+volume: 59
+number: 19
+year: 2020
+pages: "7569-7575"
+doi: 10.1002/anie.202000829
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read in parts, from the archive of the university of Louvain: the test of each of the five rules on about 5000 oxides."
+uses:
+  M2/04: "The share of the oxides that follow each rule of Pauling, and the shares of corners, edges and faces."

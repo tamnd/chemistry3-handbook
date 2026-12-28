@@ -2,14 +2,14 @@
 # 1 µA/cm² at -0.610 V and ten times as much for each 0.118 V. The still picture is figs/P7/p7-12-pull-it-down.py.
 inputs:
   - key: wire
-    label: {en: "Current through the wire, µA/cm²", vi: "Dòng qua dây, µA/cm²"}
+    label: {en: "Current through the wire, µA/cm²", vi: "Dòng điện qua dây, µA/cm²"}
     min: 0
     max: 21.4
     step: 0.2
     start: 10.8
 readout:
   - key: e
-    label: {en: "Potential of the pipe", vi: "Thế của ống"}
+    label: {en: "Potential of the pipe", vi: "Điện thế của ống"}
     unit: V
     digits: 3
   - key: j
@@ -17,22 +17,22 @@ readout:
     unit: "µA/cm²"
     digits: 1
   - key: loss
-    label: {en: "Loss in a year", vi: "Hao mòn trong một năm"}
+    label: {en: "Loss in a year", vi: "Phần mất trong một năm"}
     unit: "µm"
     digits: 0
 say:
   free:
     en: "No current comes through the wire. The iron pays for all of the oxygen."
-    vi: "Không có dòng nào đi qua dây. Sắt trả cho toàn bộ oxygen."
+    vi: "Không có dòng điện nào đi qua dây. Sắt trả cho toàn bộ oxygen."
   part:
     en: "The wire pays a part. The oxygen takes as much as before, and the pipe lies lower."
-    vi: "Dây trả một phần. Oxygen vẫn lấy nhiều như trước, còn thế của ống thấp hơn."
+    vi: "Dây trả một phần. Oxygen vẫn lấy nhiều như trước, còn ống nằm thấp hơn."
   rule:
     en: "The pipe is at or below −0.536 V, the limit of the rule in the example. The iron pays less than a fifth."
-    vi: "Ống nằm ở mức −0,536 V hoặc thấp hơn, tức giới hạn của quy tắc trong ví dụ. Sắt trả chưa tới một phần năm."
+    vi: "Ống nằm ở mức −0,536 V hoặc thấp hơn, giới hạn của quy định trong ví dụ. Sắt trả chưa tới một phần năm."
   far:
     en: "The iron pays less than one part in twenty. More current saves little metal from here on."
-    vi: "Sắt trả chưa tới một phần hai mươi. Từ đây trở đi, thêm dòng chỉ giữ lại được rất ít kim loại."
+    vi: "Sắt trả chưa tới một phần hai mươi. Từ đây trở đi, thêm dòng điện chỉ giữ lại được rất ít kim loại."
 # By hand for the start: 21.6 minus 10.8 is 10.8, lg 10.8 = 1.0334, and -0.610 + 0.118 times 1.0334 is -0.4881.
 checks:
   - in: {wire: 10.8}

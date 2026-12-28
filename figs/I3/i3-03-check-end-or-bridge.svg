@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.63pt" height="180.27pt" viewBox="0 0 376.63 180.27">
 <!-- figure i3-03-check-end-or-bridge from figs/I3/i3-03-bridges.py, function check_bridge; fig:cbo-check-bridge -->
-<metadata id="m3-figure">{"name": "i3-03-check-end-or-bridge", "source": "figs/I3/i3-03-bridges.py", "function": "check_bridge", "labels": ["fig:cbo-check-bridge"], "sha256": "875d752ed45aa7c5af89349da0d8b74704ea7f16d169cbdffeff51c7c1278e48", "kind": "spectrum", "alt": "Three spectra over one ruler from 2150 to 1700. The first has one band at 1815, the second one band at 2057, the third two bands at 2018 and 1826."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-check-end-or-bridge", "source": "figs/I3/i3-03-bridges.py", "function": "check_bridge", "labels": ["fig:cbo-check-bridge"], "sha256": "e11f4c501bdb01fd75b83279913f8d3257bcfbc2ccd1fc4b067b538ad9bd59de", "kind": "spectrum", "alt": "Three spectra over one ruler from 2150 to 1700. The first has one band at 1815, the second one band at 2057, the third two bands at 2018 and 1826."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

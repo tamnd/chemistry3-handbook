@@ -39,10 +39,10 @@ readout:
 say:
   peak:
     en: "This is the regular octahedron, on the peak."
-    vi: "Đây là hình bát diện đều, ở trên đỉnh."
+    vi: "Đây là hình bát diện đều, trên chóp nhọn."
   ring:
     en: "Without the small terms the energy is the same in all directions."
-    vi: "Khi không có các số hạng nhỏ, năng lượng như nhau theo mọi hướng."
+    vi: "Không có các số hạng nhỏ, năng lượng như nhau theo mọi hướng."
   long:
     en: "In this direction the octahedron is long along one axis. Here lie the dips."
     vi: "Theo hướng này hình bát diện dài theo một trục. Các chỗ trũng nằm ở đây."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure i3-03-two-arrows-add from figs/I3/i3-03-count.py, function two; fig:cbo-two-arrows -->
-<metadata id="m3-figure">{"name": "i3-03-two-arrows-add", "source": "figs/I3/i3-03-count.py", "function": "two", "labels": ["fig:cbo-two-arrows"], "sha256": "1e953c88738010ddc7beb2fe2f075f8cf62b36c14feec502dc7288d65b56fea1", "kind": "drawing", "alt": "Two panels with one metal and two carbon monoxide at an angle of 80 degrees. In step both arrows point outward, and the sum points up between them, length 1.53. Against each other one arrow points inward, and the sum lies at a right angle to the first one, length 1.29."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-two-arrows-add", "source": "figs/I3/i3-03-count.py", "function": "two", "labels": ["fig:cbo-two-arrows"], "sha256": "1704936e0809ae10af90f83a68b1fd2cb01263799a2595e6e83b7c70e90b9d21", "kind": "drawing", "alt": "Two panels with one metal and two carbon monoxide at an angle of 80 degrees. In step both arrows point outward, and the sum points up between them, length 1.53. Against each other one arrow points inward, and the sum lies at a right angle to the first one, length 1.29."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

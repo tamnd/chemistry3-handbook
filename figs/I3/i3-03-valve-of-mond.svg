@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i3-03-valve-of-mond from figs/I3/i3-03-nickel.py, function valve; fig:cbo-valve -->
-<metadata id="m3-figure">{"name": "i3-03-valve-of-mond", "source": "figs/I3/i3-03-nickel.py", "function": "valve", "labels": ["fig:cbo-valve"], "sha256": "5b3dff233c9ba2aff2c4baae213fa2b415bca8dbadae1a75cd45f07017029913", "kind": "apparatus", "alt": "Two drawings of one valve. Left, in the laboratory, the plate lies tight on its seat, hot vapour comes from one side and later hot air from the other. Right, in the plant, a black crust sits on plate and seat, the plate no longer closes, and gas slips past."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-valve-of-mond", "source": "figs/I3/i3-03-nickel.py", "function": "valve", "labels": ["fig:cbo-valve"], "sha256": "722be7c6317007563d969ae5864901f6bc6965d58f36c3ff13882032ff9832df", "kind": "apparatus", "alt": "Two drawings of one valve. Left, in the laboratory, the plate lies tight on its seat, hot vapour comes from one side and later hot air from the other. Right, in the plant, a black crust sits on plate and seat, the plate no longer closes, and gas slips past."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

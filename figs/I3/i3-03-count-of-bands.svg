@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.46pt" height="162.07pt" viewBox="0 0 372.46 162.07">
 <!-- figure i3-03-count-of-bands from figs/I3/i3-03-count.py, function count; fig:cbo-count -->
-<metadata id="m3-figure">{"name": "i3-03-count-of-bands", "source": "figs/I3/i3-03-count.py", "function": "count", "labels": ["fig:cbo-count"], "sha256": "bbe7e33ccbfede2b9a71ae8c330e050394479c8a66b46ce4ba1faa68a172a9ca", "kind": "drawing", "alt": "Table of seven shapes with the number of bands in the infrared and in the Raman spectrum: all six 1 and 2, five 3 and 4, trans 1 and 2, cis 4 and 4, fac 2 and 2, mer 3 and 3, the tetrahedron with four 1 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-count-of-bands", "source": "figs/I3/i3-03-count.py", "function": "count", "labels": ["fig:cbo-count"], "sha256": "1704936e0809ae10af90f83a68b1fd2cb01263799a2595e6e83b7c70e90b9d21", "kind": "drawing", "alt": "Table of seven shapes with the number of bands in the infrared and in the Raman spectrum: all six 1 and 2, five 3 and 4, trans 1 and 2, cis 4 and 4, fac 2 and 2, mer 3 and 3, the tetrahedron with four 1 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

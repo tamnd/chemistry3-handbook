@@ -49,7 +49,7 @@ Diện tích dưới đường $1/(1-y)$ từ $y_2$ đến $y_1$ là $\ln\frac{1
 Phần của hơi nước trong màng, cho nước 20 °C và nước 80 °C dưới không khí khô. Ở 20 °C bạn thấy một đường thẳng. Ở 80 °C, đường ấy cong: thoải ở gần mặt nước, nơi dòng khí mang được nhiều, và dốc ở miệng cốc, nơi hơi nước phải tự đi. Do tính ra.
 :::
 
-## Khi nào thì đáng kể? {#sec:mfx-when-it-counts}
+## Khi nào thì dòng trôi đáng kể? {#sec:mfx-when-it-counts}
 
 Hãy chia mật độ dòng đầy đủ cho mật độ dòng đơn giản. *Hệ số trôi* này là
 $$ \frac{\ln\frac{1-y_2}{1-y_1}}{y_1 - y_2} . $$
@@ -77,7 +77,7 @@ Có một quy tắc để tính nhẩm. Khi các phần nhỏ, hệ số là kho
 Lượng nước mà một cái cốc có miệng 35 cm² mất trong một ngày ở 20 °C, theo độ sâu của mặt nước dưới miệng cốc, cho ba độ ẩm của phòng. Tính có cả dòng trôi.
 :::
 
-Dùng hằng ngày thì @fig:mfx-loss-against-depth là đủ. Cả ba đường cong đều đi theo một chia cho độ sâu. Độ ẩm của phòng đẩy chúng lên hay xuống, còn dòng trôi thì gần như không thấy.
+Dùng hằng ngày thì @fig:mfx-loss-against-depth là đủ. Cả ba đường cong đều tỉ lệ với một chia cho độ sâu. Độ ẩm của phòng đẩy chúng lên hay xuống, còn dòng trôi thì gần như không thấy.
 
 ## Một cái ống ở Vienna {#sec:mfx-history}
 
@@ -87,7 +87,7 @@ Một cái ống hẹp, một chất lỏng ở đáy, và một chất khí th�
 
 Josef Stefan sinh năm 1835 và làm việc ở Vienna. Người ta biết đến ông nhờ định luật về nhiệt mà một vật nóng sáng phát ra. Ông còn nghiên cứu chất lỏng bay hơi thế nào, và dòng chậm kia mang tên ông [@wikipediajosefstefan2026]. Năm 1874, ông dùng một cái ống cho việc này (@fig:mfx-history-stefan). Một chất lỏng dễ bay hơi đứng ở đáy một cái ống hẹp dựng thẳng, và một chất khí chảy ngang miệng ống. Người ta đo xem mực chất lỏng hạ nhanh bao nhiêu. Rồi @eq:mfx-stefan, đọc ngược lại, cho ra $D$. Đến nay loại ống như thế vẫn được dùng [@wikipediastefantube2026].
 
-Mẹo này rất hay. Một thứ không ai nhìn thấy, là các phân tử đang đi trong chất khí, trở thành một độ dài đọc được trên thước. Thí nghiệm ở nhà của chương này cũng làm như vậy, với hai cái cốc và một cái cân.
+Mẹo này rất hay. Một chuyện không ai nhìn thấy, là các phân tử đi trong chất khí, trở thành một độ dài đọc được trên thước. Thí nghiệm ở nhà của chương này cũng làm như vậy, với hai cái cốc và một cái cân.
 
 ::: check chk:through-a-gas-that-stands-still
 1. Trong cốc, không khí có độ dốc, mà mật độ dòng toàn phần của nó bằng không. Hai phần nào triệt tiêu nhau?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-03-end-bridge-and-roof from figs/I3/i3-03-bridges.py, function places; fig:cbo-places -->
-<metadata id="m3-figure">{"name": "i3-03-end-bridge-and-roof", "source": "figs/I3/i3-03-bridges.py", "function": "places", "labels": ["fig:cbo-places"], "sha256": "c7d7c45662ecfb019a7355e17e0b81e001d3749ccc2df77fbec0f0cbad21c95f", "kind": "drawing", "alt": "Three panels. Terminal: one metal holds carbon, band 2018, stiffness 0.89. Bridge: two metals hold one carbon atom, band 1826, stiffness 0.73. Cap: three metals in a triangle hold one carbon atom, band 1620, stiffness 0.57. In each oxygen points away from the metals, and an arrow from each metal shows its gift."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-end-bridge-and-roof", "source": "figs/I3/i3-03-bridges.py", "function": "places", "labels": ["fig:cbo-places"], "sha256": "e11f4c501bdb01fd75b83279913f8d3257bcfbc2ccd1fc4b067b538ad9bd59de", "kind": "drawing", "alt": "Three panels. Terminal: one metal holds carbon, band 2018, stiffness 0.89. Bridge: two metals hold one carbon atom, band 1826, stiffness 0.73. Cap: three metals in a triangle hold one carbon atom, band 1620, stiffness 0.57. In each oxygen points away from the metals, and an arrow from each metal shows its gift."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

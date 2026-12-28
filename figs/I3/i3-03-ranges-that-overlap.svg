@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.67pt" viewBox="0 0 378.1 176.67">
 <!-- figure i3-03-ranges-that-overlap from figs/I3/i3-03-bridges.py, function ranges; fig:cbo-ranges -->
-<metadata id="m3-figure">{"name": "i3-03-ranges-that-overlap", "source": "figs/I3/i3-03-bridges.py", "function": "ranges", "labels": ["fig:cbo-ranges"], "sha256": "faa1e44079065807301020b827223c418e5bf72aa64b3617ad30ae013bf5be0a", "kind": "graph", "alt": "A ruler of wavenumbers from 2250 to 1590. Bars: one metal 2120 to 1850, two metals 1850 to 1700, three metals 1730 to 1620. Above them eight marks of complexes with one single metal: 2204 above all bars, 2098, 2057, 2000, 1890 and 1860 in the first bar, 1815 and 1747 in the range of the bridges."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-ranges-that-overlap", "source": "figs/I3/i3-03-bridges.py", "function": "ranges", "labels": ["fig:cbo-ranges"], "sha256": "e11f4c501bdb01fd75b83279913f8d3257bcfbc2ccd1fc4b067b538ad9bd59de", "kind": "graph", "alt": "A ruler of wavenumbers from 2250 to 1590. Bars: one metal 2120 to 1850, two metals 1850 to 1700, three metals 1730 to 1620. Above them eight marks of complexes with one single metal: 2204 above all bars, 2098, 2057, 2000, 1890 and 1860 in the first bar, 1815 and 1747 in the range of the bridges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

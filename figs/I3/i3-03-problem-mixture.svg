@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.67pt" viewBox="0 0 378.1 140.67">
 <!-- figure i3-03-problem-mixture from figs/I3/i3-03-spectra.py, function mixture; fig:cbo-problem-mixture -->
-<metadata id="m3-figure">{"name": "i3-03-problem-mixture", "source": "figs/I3/i3-03-spectra.py", "function": "mixture", "labels": ["fig:cbo-problem-mixture"], "sha256": "ca44ef76ab3b17ce7bca1db83af059091a31cc97047c4db661fbc983576d1c11", "kind": "spectrum", "alt": "A computed spectrum of a mixture with a small band at 1972, a larger one at 1934 and a high hill between 1848 and 1820. Dashed marks stand at 1972, 1934, 1848, 1835 and 1820."}</metadata>
+<metadata id="m3-figure">{"name": "i3-03-problem-mixture", "source": "figs/I3/i3-03-spectra.py", "function": "mixture", "labels": ["fig:cbo-problem-mixture"], "sha256": "f7a0d95dad2977b499a0f6481e953b7e551eec42c59b11d7a4f8a34ce87ab2c0", "kind": "spectrum", "alt": "A computed spectrum of a mixture with a small band at 1972, a larger one at 1934 and a high hill between 1848 and 1820. Dashed marks stand at 1972, 1934, 1848, 1835 and 1820."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
