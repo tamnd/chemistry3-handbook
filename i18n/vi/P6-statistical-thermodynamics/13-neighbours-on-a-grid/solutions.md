@@ -85,7 +85,7 @@ reviewed_by: ""
 
 *(b)* $2\times3{,}086^3 = 58{,}79$. Xếp theo số chỗ đứt: $2(\mathrm{e}^{3} + 3\mathrm{e}^{1} + 3\mathrm{e}^{-1} + \mathrm{e}^{-3})$ cũng bằng 58,79.
 
-*(c)* Vòng có cùng 16 cách ấy và thêm một cặp. Trong phần lớn trọng số, cặp này bằng nhau, và điều đó hạ năng lượng xuống.
+*(c)* Vòng có cùng 16 cách ấy và thêm một cặp. Trong phần lớn trường hợp, cặp này bằng nhau, và điều đó hạ năng lượng xuống.
 
 *(d)* Không ai phải trở lại ô đầu tiên. Ô cuối được phép có màu kia.
 :::
