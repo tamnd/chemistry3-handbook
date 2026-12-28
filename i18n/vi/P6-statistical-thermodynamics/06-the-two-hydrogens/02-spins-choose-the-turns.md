@@ -1,7 +1,7 @@
 ---
 title: Spin chọn cách quay
 source: content/P6-statistical-thermodynamics/06-the-two-hydrogens/02-spins-choose-the-turns.md
-source_hash: 2187af57
+source_hash: 2c0fd8aa
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
