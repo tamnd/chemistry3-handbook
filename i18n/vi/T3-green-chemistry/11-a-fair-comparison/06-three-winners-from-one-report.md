@@ -14,7 +14,7 @@ reviewed_by: ""
 
 **Chưa có người nào làm thử.** Bài thực hành này cần giấy, bút chì và máy tính bỏ túi. Chưa lớp nào làm thử, và bốn mươi phút là con số chúng tôi đoán.
 
-**Câu hỏi.** Một cái bảng có ba loại bao bì đựng trái cây ép. Loại nào thắng, và ai quyết định điều đó?
+**Câu hỏi.** Một cái bảng có ba loại bao bì cho cùng một đồ uống. Loại nào thắng, và ai quyết định điều đó?
 
 **Những thứ cần có.** Cái bảng dưới đây. Mọi con số trong đó do chúng tôi đặt ra cho bài này, và chúng không tả một chai, một hộp giấy hay một lon có thật nào.
 
@@ -32,13 +32,13 @@ Chai được dùng 20 lần. Vì vậy hàng đầu tiên của nó đã chỉ 
 
 1. *Đoán.* Bạn nghĩ loại nào sẽ thắng? Hãy viết ra trước khi tính.
 2. *Bảng cân đối thứ nhất.* Đơn vị là một vật đựng. Ranh giới dừng ở cửa hàng. Hãy cộng hai hàng đầu cho từng loại trong ba loại.
-3. *Bảng cân đối thứ hai.* Chỉ thay đổi đơn vị: một lít trái cây ép.
+3. *Bảng cân đối thứ hai.* Chỉ thay đổi đơn vị: một lít đồ uống.
 4. *Bảng cân đối thứ ba.* Giữ đơn vị một lít, và vẽ ranh giới rộng hơn, sao cho đoạn kết thúc nằm ở trong.
 5. *Bảng cân đối thứ tư.* Giữ đơn vị một lít và ranh giới rộng. Bây giờ có người tìm ra rằng nhà máy thu 80 phần trăm số tiền của mình từ bìa và 20 phần trăm từ bột giấy. Hãy chia việc làm ra hộp giấy theo tiền.
 6. Hãy viết tên bên thắng cạnh mỗi bảng cân đối.
 7. *Trở lại với cái chai.* Nó phải được dùng bao nhiêu lần thì hoà với hộp giấy của bảng cân đối thứ ba? Bao nhiêu lần với hộp giấy của bảng thứ tư?
 
-**Bạn ghi lại gì.** Bốn bên thắng, mỗi bên kèm đơn vị, ranh giới và quy tắc chia, trong một câu ngắn. Rồi trả lời: bạn sẽ cho một người bạn muốn mua trái cây ép xem bảng nào trong bốn bảng, và vì sao?
+**Bạn ghi lại gì.** Bốn bên thắng, mỗi bên kèm đơn vị, ranh giới và quy tắc chia, trong một câu ngắn. Rồi trả lời: bạn sẽ cho một người bạn muốn mua đồ uống ấy xem bảng nào trong bốn bảng, và vì sao?
 :::
 
 ## Kết quả ra sao {#sec:fpr-what-came-out}

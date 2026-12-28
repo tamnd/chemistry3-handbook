@@ -18,7 +18,7 @@ Bảng đếm của một tháng, như chúng tôi hình dung. Mỗi gạch là 
 
 **Câu hỏi.** Với nhịp của bạn, một chiếc túi cần bao nhiêu năm để hoà với những chiếc túi mỏng?
 
-**Những thứ cần có.** Một tờ giấy, một cây bút chì, và một chiếc túi mà nhà bạn vẫn đang dùng. Đừng mua túi mới cho bài này, và đừng đi thêm chuyến nào. Một chuyến đi chỉ để có thêm một gạch sẽ làm hỏng phép đếm, và có khi còn tốn cả xăng.
+**Những thứ cần có.** Một tờ giấy, một cây bút chì, và một chiếc túi mà nhà bạn vẫn đang dùng. Đừng mua túi mới cho bài này, và đừng đi thêm chuyến nào. Một chuyến đi chỉ để có thêm một gạch sẽ làm hỏng phép đếm, và có khi còn tốn thêm nhiên liệu.
 
 **An toàn.** Chiếc túi chỉ làm việc nó vẫn làm hằng ngày. Hãy hỏi người đi chợ trong nhà. Túi nhựa loại nào cũng phải để xa trẻ nhỏ, vì một chiếc túi trùm lên mặt làm trẻ ngừng thở. Khi hết tháng, hãy trả túi về chỗ của chúng, ngoài tầm tay trẻ em.
 
