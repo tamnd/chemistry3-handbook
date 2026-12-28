@@ -16,7 +16,7 @@ What the enzymes of the mould do. Above, amylases cut the long chain of starch i
 
 Each cut takes one molecule of water. The equation for starch, link by link, is
 
-$$ \ce{(C6H10O5)_n + $n$ H2O -> $n$ C6H12O6} . $$ {#eq:mbc-cut-starch}
+$$ \ce{(C6H10O5)_n} + n\,\ce{H2O} \to n\,\ce{C6H12O6} . $$ {#eq:mbc-cut-starch}
 
 ::: example ex:mbc-heavier (More sugar than starch)
 *How much glucose comes from 100 g of starch, if all of it is cut? One link, $\ce{C6H10O5}$, has 162.1 g/mol, and glucose has 180.2 g/mol.*

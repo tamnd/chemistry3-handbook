@@ -10,7 +10,7 @@ Somebody reads the three labels aloud. Nobody poured an acid into the milk. Nobo
 Three jars, and what was in each of them before. In no jar was the new thing added from outside. An invented table.
 :::
 
-The short answer is: somebody very small, and in great numbers. Bacteria, yeasts and moulds live on the food and change it. They do not work for us. A cell takes a sugar in, wins a little energy from it and throws the rest out. What it throws out is the acid of yoghurt, the gas of bread, the alcohol of beer. We eat what is waste for them.
+The short answer is: somebody too small to see, and in great numbers. Bacteria, yeasts and moulds live on the food and change it. They do not work for us. A cell takes a sugar in, wins a little energy from it and throws the rest out. What it throws out is the acid of yoghurt, the gas of bread, the alcohol of beer. We eat what is waste for them.
 
 Many people put all this in one box. They call it spoiling, or they call it "fermentation" and think of one reaction. Both boxes are too small. One and the same molecule of glucose can go at least three ways. Which way it goes is decided by the enzymes that a cell has. And whether we call the result a food or a loss is decided by which cells are there, and how sour and how salty it gets.
 

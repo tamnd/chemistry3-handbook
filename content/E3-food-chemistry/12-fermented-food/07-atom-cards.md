@@ -26,7 +26,7 @@ The cards on the table. Above, the 24 atoms of one glucose. Below, the four extr
 
 4. *Lactic acid.* Sort the 24 cards into two equal heaps. Write the formula of one heap. Fill in the second row of the table.
 5. *Alcohol and gas.* Put the cards together again. Now make two heaps of $\ce{C2H6O}$ first, and look at what is left. Can you make two molecules of $\ce{CO2}$ from it, with no card left over?
-6. *Vinegar.* Take the two $\ce{CO2}$ away. They have left as gas. Give each of the two alcohols one pair of O. Make acetic acid, $\ce{C2H4O2}$, and look at what is left.
+6. *The third acid.* Take the two $\ce{CO2}$ away. They have left as gas. Give each of the two alcohols one pair of O. Make acetic acid, $\ce{C2H4O2}$, and look at what is left.
 
 **The count.** For the masses take 12 for C, 1 for H and 16 for O. For the oxidation number of carbon use the rule that H counts +1, O counts −2, and a whole molecule counts 0.
 
@@ -36,7 +36,7 @@ The cards on the table. Above, the 24 atoms of one glucose. Below, the four extr
 | 2 lactic acid | | | |
 | 2 alcohol and 2 $\ce{CO2}$ | | | |
 | 2 alcohol and 2 $\ce{O2}$ | | | |
-| 2 acetic acid and 2 water | | | |
+| 2 acetic acid and 2 $\ce{H2O}$ | | | |
 
 7. In the third row there are two kinds of carbon. Write two numbers. Then multiply each one by the number of its carbon atoms and add.
 
@@ -56,10 +56,10 @@ Fill in your table first. These are our numbers.
 | 2 alcohol and 2 $\ce{O2}$ | 4, 12, 6 | 92 + 64 = 156 | −2 |
 | 2 acetic acid and 2 water | 4, 12, 6 | 120 + 36 = 156 | 0 |
 
-- **No card is left over** in any row. That is what @eq:mbc-lactic, @eq:mbc-alcohol and @eq:mbc-vinegar say.
-- **A third of the carbon** leaves as gas on the way to beer: two cards of six.
-- **The sum of the carbon numbers** in the third row is $4 \times (-2) + 2 \times (+4) = 0$. It is the same as in glucose, because nothing from outside took electrons.
-- **In the last step** the four carbon atoms go from −2 to 0 on average. They give away $4 \times 2 = 8$ electrons, and the four O cards from the air take two each.
+- *No card is left over* in any row. That is what @eq:mbc-lactic, @eq:mbc-alcohol and @eq:mbc-vinegar say.
+- *A third of the carbon* leaves as gas on the way to beer: two cards of six.
+- *The sum of the carbon numbers* in the third row is $4 \times (-2) + 2 \times (+4) = 0$. It is the same as in glucose, because nothing from outside took electrons.
+- *In the last step* the four carbon atoms go from −2 to 0 on average. They give away $4 \times 2 = 8$ electrons, and the four O cards from the air take two each.
 
 | You see | It may be |
 | -------------------------------- | ------------------------------------------ |

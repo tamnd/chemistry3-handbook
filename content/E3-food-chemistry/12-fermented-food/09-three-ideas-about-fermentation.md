@@ -17,7 +17,7 @@ The wrong picture, crossed out, and the right one. Left, all of the alcohol leav
 ::: misconception mis:mbc-spoiled (Fermented means spoiled)
 Milk that was forgotten in the warmth is sour. Yoghurt is sour too. Is yoghurt spoiled milk?
 
-The acid is the same molecule, and the milk sets by the same net. The difference is who made it. In the dairy the milk was heated and a known group of bacteria was added in great number (@def:mbc-starter). In the forgotten milk nobody knows who grew. Harmful ones may be among them, and the sour taste does not tell. So the word "fermented" does not mean spoiled. It also does not turn a spoiled food into a good one.
+The acid is the same molecule, and the milk sets by the same net. The difference is who made it. In the dairy the milk was heated and a known group of bacteria was added in great number (@sec:mbc-night-in-the-dairy). In the forgotten milk nobody knows who grew. Harmful ones may be among them, and the sour taste does not tell. So the word "fermented" does not mean spoiled. It also does not turn a spoiled food into a good one.
 :::
 
 ::: misconception mis:mbc-air-in-bread (Yeast makes bread rise with air)
