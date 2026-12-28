@@ -1,0 +1,1 @@
+- Fixed: Twelve Vietnamese sentences of I3 Chapter 1 and two labels of its moving figure now say what the English says, and a lobe has one Vietnamese name.
