@@ -1,0 +1,15 @@
+key: shibuya2007
+type: article
+authors: [Kengo Shibuya, Eiji Yoshida, Fumihiko Nishikido, Toshikazu Suzuki, Tomoaki Tsuda, Naoko Inadama, Taiga Yamaya, Hideo Murayama]
+title: "Annihilation photon acollinearity in PET: volunteer and phantom FDG studies"
+journal: "Physics in Medicine and Biology"
+year: 2007
+volume: 52
+number: 17
+pages: "5249-5261"
+doi: 10.1088/0031-9155/52/17/010
+accessed: 2026-12-28
+open: false
+note: "Abstract read. The two photons miss a straight line by a little, and the blur is 0.00243 times the diameter of the ring."
+uses:
+  P10/13: "The blur that comes from the angle of the two photons."

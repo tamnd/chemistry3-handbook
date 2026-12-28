@@ -1,0 +1,11 @@
+key: fdactrisks2026
+type: web
+title: "What are the Radiation Risks from CT?"
+publisher: "U.S. Food and Drug Administration"
+year: 2026
+url: "https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/what-are-radiation-risks-ct"
+accessed: 2026-12-28
+open: true
+note: "Typical effective doses: chest X-ray (front) 0.02 mSv, CT of the head 2 mSv, CT of the chest 7 mSv; CT in general 1 to 10 mSv. The year is the year of reading."
+uses:
+  P10/13: "The marks of two pictures on the ladder of doses."
