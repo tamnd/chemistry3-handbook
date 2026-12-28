@@ -21,6 +21,14 @@ The website is separate: `chb site deploy` updates https://chemistry3.tamnd.com 
 - Safety comes before a regular release. Somebody reads the new text for safety only before it goes out: as a curious reader of 14 who does what a sentence says before reading the next one. Each place that can hurt gets an issue with the label `safety`, and the release waits until the issue is closed.
 - Regular releases matter more than perfect ones. A reader who finds a fault in a draft helps the project; a reader who finds no book cannot.
 
+## The emergency number in the Vietnamese books
+
+The Vietnamese safety boxes say "gọi 115, và nếu không gọi được thì gọi 113". Viet Nam is joining 113, 114 and 115 into the one number 113 (rule 7 of [47-languages.md](plan/47-languages.md)). Before each release with a Vietnamese book, somebody looks whether 115 still works, and adds a row here. When the last row is older than a change of the law, or when 115 stops, open an issue with the label `safety`: the release then waits.
+
+| Day | What was read | Result | Look again |
+| --- | --- | --- | --- |
+| 28 December 2026 | The text of [Decision 1166/QĐ-TTg](https://luatvietnam.vn/thong-tin/quyet-dinh-1166-qd-ttg-2026-phe-duyet-de-an-tich-hop-so-dich-vu-khan-cap-439306-d1.html) of 29 June 2026, whole, with its annex, in the copy of LuatVietnam | The line agrees with it. All three numbers work until the change is complete, and the calls are led to 113. No day for the end of 115 | From 1 January 2027, when two changed laws are planned to begin, and in any case before 1 August 2027 |
+
 ## The files
 
 Each volume with at least one written chapter gets four files, with no version in the name:
