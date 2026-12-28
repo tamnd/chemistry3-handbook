@@ -2783,7 +2783,7 @@
   term:
     en: ionizing radiation
     vi: bức xạ ion hoá
-  home: P10/01-the-fogged-plate
+  home: P10/01-the-fogged-plate/02-three-kinds-of-rays
   prerequisites: [radioactive-decay, photon]
 - id: nuclide
   term:
