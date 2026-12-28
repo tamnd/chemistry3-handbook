@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m1-10-problem-two-blocks from figs/M1/m1-10-problem-two-blocks.py, function before_after; fig:ctl-problem-blocks -->
-<metadata id="m3-figure">{"name": "m1-10-problem-two-blocks", "source": "figs/M1/m1-10-problem-two-blocks.py", "function": "before_after", "labels": ["fig:ctl-problem-blocks"], "sha256": "93a21ac241ee1ea52e13a53bbbc79de108d839af83d40d138a0a7cd9fa346912", "kind": "graph", "alt": "Two graphs of the mass against the logarithm of the chain mass. Before: one peak at 20,000 g/mol. After: a large peak at 60,000 and a small hump at 20,000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-problem-two-blocks", "source": "figs/M1/m1-10-problem-two-blocks.py", "function": "before_after", "labels": ["fig:ctl-problem-blocks"], "sha256": "6de310eafec4330218dcee6ebf25fb86deef68b12f3993cbea75e1f9245fdbc5", "kind": "graph", "alt": "Two graphs of the mass against the logarithm of the chain mass. Before: one peak at 20,000 g/mol. After: a large peak at 60,000 and a small hump at 20,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

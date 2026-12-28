@@ -1,2 +1,0 @@
-- Added: The detailed plan of B3, "Molecular Biology for Chemists": 14 chapters with their sections, worked numbers, figures, labs, data sets and sources. One gene, that of human insulin, goes through the whole volume from 1431 letters to 5807.6 g/mol; its pieces, frame and masses were computed from the public texts of Ensembl and UniProt.
-- Changed: The entry of B3 in the roadmap follows the plan. All labs with things are paper labs. The test strip on a sample of the body and the PCR as an instruction are gone.

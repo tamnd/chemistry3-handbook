@@ -4,7 +4,7 @@ title: Three Cells and Their Doubt
 
 ## Why there is no home lab {#sec:adp-no-home-lab}
 
-This chapter has no lab with things on a table. ATP and its enzymes belong into a laboratory, and nothing in a kitchen shows them. A thing that only looks like ATP would teach you something wrong. So you get real numbers and a question that every number should be asked: *how sure are you?*
+This chapter has no lab with things on a table. ATP and its enzymes belong in a laboratory, and nothing in a kitchen shows them. A thing that only looks like ATP would teach you something wrong. So you get real numbers and a question that every number should be asked: *how sure are you?*
 
 ## How sure is a price? {#sec:adp-lab}
 

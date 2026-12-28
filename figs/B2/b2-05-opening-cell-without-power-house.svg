@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-05-opening-cell-without-power-house from figs/B2/b2-05-scenes.py, function opening; fig:gly-opening -->
-<metadata id="m3-figure">{"name": "b2-05-opening-cell-without-power-house", "source": "figs/B2/b2-05-scenes.py", "function": "opening", "labels": ["fig:gly-opening"], "sha256": "39f8291738a87e8728797953c00dcd76d8371b68568fa8341b81a8704e80ec5d", "kind": "drawing", "alt": "A flat red cell. At the left glucose, a chain of six carbon atoms, comes in by a door. Inside it is cut into two chains of three, pyruvate, which leave by a door at the right. Above the way two ATP go in and four ATP come out. Oxygen molecules sit in a field of their own at the bottom, and no arrow touches them."}</metadata>
+<metadata id="m3-figure">{"name": "b2-05-opening-cell-without-power-house", "source": "figs/B2/b2-05-scenes.py", "function": "opening", "labels": ["fig:gly-opening"], "sha256": "a54c6c6220442099847bb91f8d04e4ac8b30db5887e540316de7229a047a01f1", "kind": "drawing", "alt": "A flat red cell. At the left glucose, a chain of six carbon atoms, comes in by a door. Inside it is cut into two chains of three, pyruvate, which leave by a door at the right. Above the way two ATP go in and four ATP come out. Oxygen molecules sit in a field of their own at the bottom, and no arrow touches them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

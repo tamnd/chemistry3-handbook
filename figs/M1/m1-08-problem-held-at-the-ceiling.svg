@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m1-08-problem-held-at-the-ceiling from figs/M1/m1-08-problem-held-at-the-ceiling.py, function f; fig:cei-problem-held -->
-<metadata id="m3-figure">{"name": "m1-08-problem-held-at-the-ceiling", "source": "figs/M1/m1-08-problem-held-at-the-ceiling.py", "function": "f", "labels": ["fig:cei-problem-held"], "sha256": "229cb8a81c893edb38a990708f7b07f9b6d78105078b3935f4be61ea7f587b04", "kind": "graph", "alt": "Number of chains against their length in steps of 20 units. Before, one tall bar: all 2000 chains have 100 units. After, a broad hill from 0 to about 280 with its top near 100, and at zero a bar of 87 chains that are gone."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-problem-held-at-the-ceiling", "source": "figs/M1/m1-08-problem-held-at-the-ceiling.py", "function": "f", "labels": ["fig:cei-problem-held"], "sha256": "fc5983dc516f7df6a600784bd6abe60c9c5defde9387f83816a56adbdb54c8b1", "kind": "graph", "alt": "Number of chains against their length in steps of 20 units. Before, one tall bar: all 2000 chains have 100 units. After, a broad hill from 0 to about 280 with its top near 100, and at zero a bar of 87 chains that are gone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

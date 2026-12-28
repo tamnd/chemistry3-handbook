@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure o1-07-can-you-bottle-it from figs/O1/o1-07-can-you-bottle-it.py, function three; fig:hil-can-you-bottle-it -->
-<metadata id="m3-figure">{"name": "o1-07-can-you-bottle-it", "source": "figs/O1/o1-07-can-you-bottle-it.py", "function": "three", "labels": ["fig:hil-can-you-bottle-it"], "sha256": "99169236f563105439290bb740844fecff957501f6a0a82dc654e788b68172d2", "kind": "drawing", "sidecar": "1053879515eb73238120207ccad9f24466b0d2525e139c716918eeed39a8daa0", "alt": "Three columns. A pass is never seen for itself, its height comes from the rate, and it cannot be bottled. A shallow valley lives some picoseconds and is seen by a flash of light, and it cannot be bottled. A deep valley gives a crystal with measured lengths and angles, and it can be bottled."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-can-you-bottle-it", "source": "figs/O1/o1-07-can-you-bottle-it.py", "function": "three", "labels": ["fig:hil-can-you-bottle-it"], "sha256": "c7b9ac556d29ebd62dcc0a1bc823a0bad159efdefc017542c9d3bfe73695cd08", "kind": "drawing", "sidecar": "1053879515eb73238120207ccad9f24466b0d2525e139c716918eeed39a8daa0", "alt": "Three columns. A pass is never seen for itself, its height comes from the rate, and it cannot be bottled. A shallow valley lives some picoseconds and is seen by a flash of light, and it cannot be bottled. A deep valley gives a crystal with measured lengths and angles, and it can be bottled."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

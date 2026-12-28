@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m1-01-line-of-densities from figs/M1/m1-01-line-of-densities.py, function line; fig:btl-line-of-densities -->
-<metadata id="m3-figure">{"name": "m1-01-line-of-densities", "source": "figs/M1/m1-01-line-of-densities.py", "function": "line", "labels": ["fig:btl-line-of-densities"], "sha256": "3c887a326461b75a218acbc88b516e1ee22b7bc4060c3afd8a3898d63e18a99e", "kind": "graph", "alt": "A line of densities from 0.86 to 1.44 grams per cubic centimetre with two walls, tap water at 0.998 and salt water at 1.148. In the left room stand PP at 0.90, soft PE at 0.92 and stiff PE at 0.96. PS is a bar from 0.96 to 1.05 that goes through the first wall. In the right room stand PET at 1.38 and PVC at 1.4. The middle room is empty to the right of PS."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-line-of-densities", "source": "figs/M1/m1-01-line-of-densities.py", "function": "line", "labels": ["fig:btl-line-of-densities"], "sha256": "c42101318ce3b0ce382dcc8b651848dcadf117233c364ffc9f4c1629e24f2941", "kind": "graph", "alt": "A line of densities from 0.86 to 1.44 grams per cubic centimetre with two walls, tap water at 0.998 and salt water at 1.148. In the left room stand PP at 0.90, soft PE at 0.92 and stiff PE at 0.96. PS is a bar from 0.96 to 1.05 that goes through the first wall. In the right room stand PET at 1.38 and PVC at 1.4. The middle room is empty to the right of PS."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

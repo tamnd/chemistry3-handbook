@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.4pt" height="241.27pt" viewBox="0 0 373.4 241.27">
 <!-- figure m1-03-datalab-axes from figs/M1/m1-03-datalab-axes.py, function axes; fig:avg-lab-axes -->
-<metadata id="m3-figure">{"name": "m1-03-datalab-axes", "source": "figs/M1/m1-03-datalab-axes.py", "function": "axes", "labels": ["fig:avg-lab-axes"], "sha256": "e781d38bfeb9ad1b36e88e9e25f4df3d216aa56d07eb52c526682896be977ff3", "kind": "graph", "alt": "Empty axes on a fine grid: log M from 2.7 to 6.0 at the bottom, and the percentage of the mass below from 0 to 100 at the side. Only the first three points at the left end and the last three at the right end are drawn."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-datalab-axes", "source": "figs/M1/m1-03-datalab-axes.py", "function": "axes", "labels": ["fig:avg-lab-axes"], "sha256": "65083326f79e9cfd6f154940b09a0351271b197e76aacb90f2cb212842328788", "kind": "graph", "alt": "Empty axes on a fine grid: log M from 2.7 to 6.0 at the bottom, and the percentage of the mass below from 0 to 100 at the side. Only the first three points at the left end and the last three at the right end are drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

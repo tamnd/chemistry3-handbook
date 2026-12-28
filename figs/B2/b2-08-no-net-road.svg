@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-08-no-net-road from figs/B2/b2-08-road.py, function no_road; fig:ket-no-net-road -->
-<metadata id="m3-figure">{"name": "b2-08-no-net-road", "source": "figs/B2/b2-08-road.py", "function": "no_road", "labels": ["fig:ket-no-net-road"], "sha256": "caab65e08b98d6b64baba3e7209f74ae2bfb9c1f58412a53cd5b93b73a062f0c", "kind": "mechanism", "alt": "A circle. At the top oxaloacetate with four carbon atoms and an acetyl group with two become six. On the way round two carbon atoms leave as carbon dioxide. Four come back. Beside it the count: four and two and minus two are four."}</metadata>
+<metadata id="m3-figure">{"name": "b2-08-no-net-road", "source": "figs/B2/b2-08-road.py", "function": "no_road", "labels": ["fig:ket-no-net-road"], "sha256": "f45447e7dc0f222d0969483d90722d470f65d7079b37726c5c6cf15e49d80a06", "kind": "mechanism", "alt": "A circle. At the top oxaloacetate with four carbon atoms and an acetyl group with two become six. On the way round two carbon atoms leave as carbon dioxide. Four come back. Beside it the count: four and two and minus two are four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

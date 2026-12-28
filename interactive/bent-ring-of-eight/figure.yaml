@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: show
-    label: {en: "Ring (1 the real tub, 2 imagined flat, 3 both)", vi: "Vòng (1 hình bồn có thật, 2 vòng phẳng tưởng tượng, 3 cả hai)"}
+    label: {en: "Ring (1 the real tub, 2 imagined flat, 3 both)", vi: "Vòng (1 cái bồn có thật, 2 vòng phẳng tưởng tượng, 3 cả hai)"}
     min: 1
     max: 3
     step: 1
@@ -31,13 +31,13 @@ readout:
 say:
   tub:
     en: "The real ring. The p orbitals of one double bond stand side by side, and those of the next one point another way."
-    vi: "Vòng có thật. Hai orbital p của cùng một liên kết đôi đứng cạnh nhau, còn hai orbital của liên kết đôi kế tiếp chỉ về hướng khác."
+    vi: "Vòng có thật. Hai orbital p của cùng một liên kết đôi đứng cạnh nhau, còn hai orbital của liên kết đôi kế tiếp hướng về phía khác."
   flat:
     en: "Nobody finds this ring in a bottle. All eight orbitals stand side by side, but its angles are 135° and two levels would be half full."
     vi: "Không ai tìm thấy vòng này trong lọ. Cả tám orbital đứng cạnh nhau, nhưng các góc là 135° và có hai mức chỉ đầy một nửa."
   both:
     en: "Left the real tub, right the imagined flat ring. Tilt them to the edge and compare. The numbers are those of the tub."
-    vi: "Bên trái là hình bồn có thật, bên phải là vòng phẳng tưởng tượng. Hãy nghiêng đến khi nhìn từ cạnh và so sánh. Các con số là của hình bồn."
+    vi: "Bên trái là cái bồn có thật, bên phải là vòng phẳng tưởng tượng. Hãy nghiêng đến khi nhìn từ cạnh và so sánh. Các con số là của cái bồn."
 # With an angle a in the ring and a single bond s: k = -s cos a, 4 h h = s s - 2 k k, and the cosine is k k/(k k + 4 h h).
 checks:
   - in: {show: 1}

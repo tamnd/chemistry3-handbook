@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-05-check-what-happened from figs/M1/m1-05-check-what-happened.py, function happened; fig:flr-check-what-happened -->
-<metadata id="m3-figure">{"name": "m1-05-check-what-happened", "source": "figs/M1/m1-05-check-what-happened.py", "function": "happened", "labels": ["fig:flr-check-what-happened"], "sha256": "489e1decc37bbb8a33c29a7b1308687391057b956fe86d6247a33904ec04ab64", "kind": "graph", "alt": "The mass for each factor of ten in percent against the length from 1 to 10,000 units, in factors of ten. K is a high, narrow hill at 100 units. L is a hill of 125 percent with its top at 200 units. M has two low hills, with tops near 60 and near 2000 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-check-what-happened", "source": "figs/M1/m1-05-check-what-happened.py", "function": "happened", "labels": ["fig:flr-check-what-happened"], "sha256": "ef5e3701894b5d52369747f09cdb10999a8eaa48b7a2bfb8bc7bbeb90ffed16b", "kind": "graph", "alt": "The mass for each factor of ten in percent against the length from 1 to 10,000 units, in factors of ten. K is a high, narrow hill at 100 units. L is a hill of 125 percent with its top at 200 units. M has two low hills, with tops near 60 and near 2000 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

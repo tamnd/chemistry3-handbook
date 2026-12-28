@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.29pt" height="244.93pt" viewBox="0 0 351.29 244.93">
 <!-- figure m1-05-lab-digits-sheet from figs/M1/m1-05-lab-digits-sheet.py, function digits; fig:flr-lab-digits-sheet -->
-<metadata id="m3-figure">{"name": "m1-05-lab-digits-sheet", "source": "figs/M1/m1-05-lab-digits-sheet.py", "function": "digits", "labels": ["fig:flr-lab-digits-sheet"], "sha256": "ab23ca197d24692604a2d1f0fd6f4b445fef10882a31ac83d842f25b862cdf62", "kind": "drawing", "alt": "A sheet with 1000 random digits in 20 rows of 50 digits each. The rows have numbers from 1 to 20 at the left side. The first row begins 3 4 6 0 3 3 6 9."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-lab-digits-sheet", "source": "figs/M1/m1-05-lab-digits-sheet.py", "function": "digits", "labels": ["fig:flr-lab-digits-sheet"], "sha256": "59ea34876eda27f47cfd6daa9047ef95b797669ce10ad6945221e9919a2c9e9e", "kind": "drawing", "alt": "A sheet with 1000 random digits in 20 rows of 50 digits each. The rows have numbers from 1 to 20 at the left side. The first row begins 3 4 6 0 3 3 6 9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

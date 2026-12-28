@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure m1-03-column-in-four-moments from figs/M1/m1-03-column-in-four-moments.py, function column; fig:avg-column -->
-<metadata id="m3-figure">{"name": "m1-03-column-in-four-moments", "source": "figs/M1/m1-03-column-in-four-moments.py", "function": "column", "labels": ["fig:avg-column"], "sha256": "e98f80e0956ed34213979f087e8c8fb116e1608235440172b0481455191e8e08", "kind": "story", "alt": "The same column four times. First large orange and small blue coils are together at the top. Then the orange ones are ahead. Then the orange ones drip out at the bottom while the blue ones are still in the middle. In the last picture the blue ones drip out."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-column-in-four-moments", "source": "figs/M1/m1-03-column-in-four-moments.py", "function": "column", "labels": ["fig:avg-column"], "sha256": "b3788700889807ab3c3814876014bf55e703e12eb0fc8bb76740c9dd819b806e", "kind": "story", "alt": "The same column four times. First large orange and small blue coils are together at the top. Then the orange ones are ahead. Then the orange ones drip out at the bottom while the blue ones are still in the middle. In the last picture the blue ones drip out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

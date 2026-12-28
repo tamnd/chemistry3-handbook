@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.16pt" height="194.47pt" viewBox="0 0 360.16 194.47">
 <!-- figure m1-02-degrees-of-size from figs/M1/m1-02-degrees-of-size.py, function degrees; fig:gnt-degrees -->
-<metadata id="m3-figure">{"name": "m1-02-degrees-of-size", "source": "figs/M1/m1-02-degrees-of-size.py", "function": "degrees", "labels": ["fig:gnt-degrees"], "sha256": "9586654a193724f10e8860efdc43043485c7ab0dbb6639047147d7d4c3a7c80b", "kind": "story", "alt": "A table with four rows for chains of 1 to 10, 10 to 100, 100 to 500 and 500 to 3000 units, each with a chain drawn longer and longer. From top to bottom the solid goes from a powder to long tough fibres, and the solution from thin to a jelly."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-degrees-of-size", "source": "figs/M1/m1-02-degrees-of-size.py", "function": "degrees", "labels": ["fig:gnt-degrees"], "sha256": "0672e7885d0a29ffd96410963719ebf92c025aa5d37f69605ef20c5b8bd07cf2", "kind": "story", "alt": "A table with four rows for chains of 1 to 10, 10 to 100, 100 to 500 and 500 to 3000 units, each with a chain drawn longer and longer. From top to bottom the solid goes from a powder to long tough fibres, and the solution from thin to a jelly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

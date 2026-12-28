@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.5pt" height="169.27pt" viewBox="0 0 349.5 169.27">
 <!-- figure b2-03-store-and-coin from figs/B2/b2-03-store.py, function jars; fig:adp-store-and-coin -->
-<metadata id="m3-figure">{"name": "b2-03-store-and-coin", "source": "figs/B2/b2-03-store.py", "function": "jars", "labels": ["fig:adp-store-and-coin"], "sha256": "7e5c6852051e9c9893b4cb5bb6cc238d9dfe05aa6e799d4ff7384a02a2f18a85", "kind": "drawing", "alt": "On the left a full jar with the word phosphocreatine, on the right an empty jar with the word creatine. An arrow in work leads from left to right and takes an ADP in and gives an ATP out. An arrow in rest leads back and does the opposite."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-store-and-coin", "source": "figs/B2/b2-03-store.py", "function": "jars", "labels": ["fig:adp-store-and-coin"], "sha256": "6d6b69455c7c17834be6cc3b73d215bfcd6915729806dc0ea00b4bf70c484f06", "kind": "drawing", "alt": "On the left a full jar with the word phosphocreatine, on the right an empty jar with the word creatine. An arrow in work leads from left to right and takes an ADP in and gives an ATP out. An arrow in rest leads back and does the opposite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

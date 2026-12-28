@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure m1-10-one-awake-many-asleep from figs/M1/m1-10-one-awake-many-asleep.py, function crowd; fig:ctl-one-awake -->
-<metadata id="m3-figure">{"name": "m1-10-one-awake-many-asleep", "source": "figs/M1/m1-10-one-awake-many-asleep.py", "function": "crowd", "labels": ["fig:ctl-one-awake"], "sha256": "e1d2e5d9d31b55c29a6de7d54522aeaa3b8ff0574467a8ec7cc53a3fb2c9f1e4", "kind": "particles", "alt": "Thirty-two short chains of blue beads. Each one has a grey cap at its end, only one in the middle has a bright red end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-one-awake-many-asleep", "source": "figs/M1/m1-10-one-awake-many-asleep.py", "function": "crowd", "labels": ["fig:ctl-one-awake"], "sha256": "e0ec054d4c3a984ddd1cbd5c002d5bdf5c755e68b304413e02e425f55cb9217c", "kind": "particles", "alt": "Thirty-two short chains of blue beads. Each one has a grey cap at its end, only one in the middle has a bright red end."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 2.61 120 L 57 120 L 57 151 L 2.61 151 Z M 2.61 120 "/>

@@ -1,0 +1,47 @@
+# O3, chapter 14. The seven carbon atoms of norbornane with their numbers, to turn. The places are those of
+# data/O3/norbornyl-cation-computed (molecule "norbornane"), turned as in figs/O3/_o3_14.py. The still picture is
+# figs/O3/o3-14-seven-carbons-turn.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: away
+    label: {en: "Your view is away from the line that runs through C1 and C4 by, degrees", vi: "Hướng nhìn lệch khỏi đường thẳng qua C1 và C4, độ"}
+    digits: 0
+say:
+  front:
+    en: "You look along the line from C1 to C4. The two wings go down like a roof, and C7 is the handle at the top."
+    vi: "Bạn nhìn dọc theo đường nối C1 với C4. Hai cánh dốc xuống như mái nhà, còn C7 là cái quai ở trên cùng."
+  above:
+    en: "You look from above, on the handle C7. You see a ring of six carbon atoms, and C7 lies over it."
+    vi: "Bạn nhìn từ trên xuống, vào cái quai C7. Bạn thấy một vòng sáu nguyên tử carbon, và C7 nằm phía trên vòng đó."
+  below:
+    en: "You look into the cage from below. C7 is now behind."
+    vi: "Bạn nhìn vào khung từ phía dưới. Bây giờ C7 ở phía sau."
+  other:
+    en: "Count the bonds of C1 and C4. Each of these two heads holds three carbon atoms, and the other five hold two."
+    vi: "Hãy đếm liên kết của C1 và C4. Mỗi nguyên tử đầu cầu này nối với ba nguyên tử carbon, năm nguyên tử còn lại nối với hai."
+# By hand: the line through C1 and C4 points at the reader at the start of the scales. A turn of 90 degrees puts it across. With a turn of 60 and
+# a tilt of 0 the view is 60 degrees away. With a tilt of 90 the handle points at the reader, and with -90 it points away.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {away: 0, say: front}
+  - in: {turn: 60, tilt: 0}
+    out: {away: 60, say: other}
+  - in: {turn: 0, tilt: 90}
+    out: {away: 90, say: above}
+  - in: {turn: 0, tilt: -90}
+    out: {away: 90, say: below}
+  - in: {turn: 180, tilt: 0}
+    out: {away: 0, say: front}

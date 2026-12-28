@@ -228,7 +228,7 @@ Phần thứ hai và phần thứ tư triệt tiêu nhau. Còn lại là công t
 
 *Kiểm tra.* Với $[\mathrm{P}] = 0$, nó trở thành @eq:mmk-law.
 
-(c) Tốc độ bằng không khi $k_1k_2[\mathrm{S}] = k_{-1}k_{-2}[\mathrm{P}]$. Ở cân bằng, $[\mathrm{P}]/[\mathrm{S}]$ là hằng số cân bằng $K$. Vậy $K = k_1k_2/(k_{-1}k_{-2})$. Bốn hằng số của một enzyme bị buộc vào nhau bởi một con số mà trong đó không có enzyme nào.
+(c) Tốc độ bằng 0 khi $k_1k_2[\mathrm{S}] = k_{-1}k_{-2}[\mathrm{P}]$. Ở cân bằng, $[\mathrm{P}]/[\mathrm{S}]$ là hằng số cân bằng $K$. Vậy $K = k_1k_2/(k_{-1}k_{-2})$. Bốn hằng số của một enzyme bị buộc vào nhau bởi một con số mà trong đó không có enzyme nào.
 
 (d) Không. Ở cân bằng, số phân tử đi tới bằng số phân tử đi lui, dù enzyme là gì. Nếu một thay đổi của enzyme làm $k_2$ lớn hơn, thì $k_1$ phải nhỏ đi, hoặc $k_{-1}$ hay $k_{-2}$ phải lớn lên. Một enzyme có thể khởi đầu từ P *chậm* hơn từ S khi cả hai đều ở xa cân bằng. Nó không bao giờ dời được cân bằng.
 :::
@@ -244,7 +244,7 @@ Viết định luật thành $r = r_\mathrm{max}\,(1 - K_\mathrm{M}/(K_\mathrm{M
 ::: solution exr:mmk-no-bend
 (a) $K_\mathrm{M}/(K_\mathrm{M} + K_\mathrm{M}) = \tfrac12$.
 
-(b) Độ dốc của $-K_\mathrm{M}/(K_\mathrm{M} + [\mathrm{S}])$ là $K_\mathrm{M}/(K_\mathrm{M} + [\mathrm{S}])^2$. Ở số không, nó bằng $1/K_\mathrm{M}$, còn ở $K_\mathrm{M}$, nó bằng $1/(4K_\mathrm{M})$, cả hai nhân với $r_\mathrm{max}$.
+(b) Độ dốc của $-K_\mathrm{M}/(K_\mathrm{M} + [\mathrm{S}])$ là $K_\mathrm{M}/(K_\mathrm{M} + [\mathrm{S}])^2$. Ở $[\mathrm{S}] = 0$, nó bằng $1/K_\mathrm{M}$, còn ở $K_\mathrm{M}$, nó bằng $1/(4K_\mathrm{M})$, cả hai nhân với $r_\mathrm{max}$.
 
 (c) Cứ thêm chút cơ chất là độ dốc nhỏ đi, vì $[\mathrm{S}]$ chỉ có ở mẫu số. Một đường cong có độ dốc luôn giảm thì luôn cong về cùng một phía. Không có chỗ nào mà ở đó nó mới bắt đầu cong.
 

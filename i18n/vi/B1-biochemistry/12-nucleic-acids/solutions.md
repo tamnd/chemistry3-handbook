@@ -173,7 +173,7 @@ $$ 6\,\frac{\mathrm{d}f}{\mathrm{d}T} = \frac{\Delta H^\circ}{RT_\mathrm{m}^2}. 
 
 *(3)* $6 \times 8{,}314 \times 331^2/299\,800 = 18$ độ. Hãy nhìn @fig:dna-melting: từ gần như đóng đến gần như mở, đường cong cần khoảng gấp đôi chừng ấy. *(4)* $6 \times 8{,}314 \times 360^2/(3{,}5 \times 10^7) = 0{,}18$ độ. *(5)* Giả định "tất cả hoặc không có gì". Một chuỗi xoắn dài mở ra trước ở vài chỗ, nơi có nhiều A và T đứng cạnh nhau, trong khi các đoạn khác vẫn đóng. Mỗi đoạn nóng chảy như một chuỗi xoắn có vài trăm cặp hoặc ít hơn.
 
-*Nhìn lại lần nữa.* Nhiệt càng lớn thì sự thay đổi càng gọn. Một tinh thể nước đá là trường hợp giới hạn: vô số phân tử thay đổi cùng nhau, và bề rộng bằng không.
+*Nhìn lại lần nữa.* Nhiệt càng lớn thì sự thay đổi càng gọn. Một tinh thể nước đá là trường hợp giới hạn: vô số phân tử thay đổi cùng nhau, và bề rộng bằng 0.
 :::
 
 ::: hint exr:dna-equal-shares

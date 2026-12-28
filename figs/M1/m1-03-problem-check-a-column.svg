@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.5pt" height="194.47pt" viewBox="0 0 367.5 194.47">
 <!-- figure m1-03-problem-check-a-column from figs/M1/m1-03-problem-check-a-column.py, function mondays; fig:avg-problem-column -->
-<metadata id="m3-figure">{"name": "m1-03-problem-check-a-column", "source": "figs/M1/m1-03-problem-check-a-column.py", "function": "mondays", "labels": ["fig:avg-problem-column"], "sha256": "4c77dd4b4f5f106f0a71218ea973fc72fc693210a2ce2673286c3fcbe6507c15", "kind": "graph", "alt": "Two hills of the same form against the counts from 31 to 43, nearly on top of each other. The dashed one of this Monday lies to the right of the solid one by 0.2 counts. A small box enlarges one place of the slope and shows the step of 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-problem-check-a-column", "source": "figs/M1/m1-03-problem-check-a-column.py", "function": "mondays", "labels": ["fig:avg-problem-column"], "sha256": "c1307a95235f42b204e54e3d6c1d27411191393aefa8e2a21f6e2cae5c321edb", "kind": "graph", "alt": "Two hills of the same form against the counts from 31 to 43, nearly on top of each other. The dashed one of this Monday lies to the right of the solid one by 0.2 counts. A small box enlarges one place of the slope and shows the step of 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

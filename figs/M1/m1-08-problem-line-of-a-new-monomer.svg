@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="183.75pt" viewBox="0 0 365.91 183.75">
 <!-- figure m1-08-problem-line-of-a-new-monomer from figs/M1/m1-08-problem-line-of-a-new-monomer.py, function f; fig:cei-problem-line -->
-<metadata id="m3-figure">{"name": "m1-08-problem-line-of-a-new-monomer", "source": "figs/M1/m1-08-problem-line-of-a-new-monomer.py", "function": "f", "labels": ["fig:cei-problem-line"], "sha256": "d86b9fe42cbe35637ba43ea671d7350f125855cfa3077a955e5f0d69d62beeee", "kind": "graph", "alt": "Five points on squared paper, without a line. From the left: 2.54 and 0.98, 2.68 and 0.20, 2.83 and minus 0.67, 3.00 and minus 1.66, 3.19 and minus 2.76."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-problem-line-of-a-new-monomer", "source": "figs/M1/m1-08-problem-line-of-a-new-monomer.py", "function": "f", "labels": ["fig:cei-problem-line"], "sha256": "8da5e11494fc343e8ea2f26e53816630acc993f444a978cb152692650993a7c8", "kind": "graph", "alt": "Five points on squared paper, without a line. From the left: 2.54 and 0.98, 2.68 and 0.20, 2.83 and minus 0.67, 3.00 and minus 1.66, 3.19 and minus 2.76."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

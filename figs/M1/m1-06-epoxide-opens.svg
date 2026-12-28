@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure m1-06-epoxide-opens from figs/M1/m1-06-epoxide-opens.py, function epoxide_opens; fig:gel-epoxide-opens -->
-<metadata id="m3-figure">{"name": "m1-06-epoxide-opens", "source": "figs/M1/m1-06-epoxide-opens.py", "function": "epoxide_opens", "labels": ["fig:gel-epoxide-opens"], "sha256": "f6f305c83d8ce723147fff41a1d0f0706ae1314b4228fa0e5e2684a45fe3d1e8", "kind": "structure", "alt": "Three states in a row with arrows. First R with an NH2 group. Then R, NH and one chain CH2, CH with an OH group, and R prime. Then R and a nitrogen atom with two such chains. Over each arrow stands a ring with an oxygen atom and R prime."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-epoxide-opens", "source": "figs/M1/m1-06-epoxide-opens.py", "function": "epoxide_opens", "labels": ["fig:gel-epoxide-opens"], "sha256": "5ce4076acfbb765c7e15ff07fc6613f15fd549b107be0f6616fa60d81ef150d1", "kind": "structure", "alt": "Three states in a row with arrows. First R with an NH2 group. Then R, NH and one chain CH2, CH with an OH group, and R prime. Then R and a nitrogen atom with two such chains. Over each arrow stands a ring with an oxygen atom and R prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.82pt" height="140.47pt" viewBox="0 0 369.82 140.47">
 <!-- figure m1-10-time-line-1956-to-1998 from figs/M1/m1-10-time-line-1956-to-1998.py, function years; fig:ctl-time-line -->
-<metadata id="m3-figure">{"name": "m1-10-time-line-1956-to-1998", "source": "figs/M1/m1-10-time-line-1956-to-1998.py", "function": "years", "labels": ["fig:ctl-time-line"], "sha256": "f41f36d8fde7bfa45b9f4fa76b5b35ce9e1d3b83a63508dea1b3e1c69f9cc571", "kind": "story", "alt": "A line of years from 1930 to 2000. Marks at 1936, a guess of Ziegler, at 1956, the living chains of Szwarc, at 1993 the nitroxide cap, at 1995 the halogen and a metal, and at 1998 the relay with sulfur. An arrow of 37 years runs from 1956 to 1993."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-time-line-1956-to-1998", "source": "figs/M1/m1-10-time-line-1956-to-1998.py", "function": "years", "labels": ["fig:ctl-time-line"], "sha256": "b891b718b78bd624dfdf9aec3bbda3943b69a125775621b67bb98b475ddb706c", "kind": "story", "alt": "A line of years from 1930 to 2000. Marks at 1936, a guess of Ziegler, at 1956, the living chains of Szwarc, at 1993 the nitroxide cap, at 1995 the halogen and a metal, and at 1998 the relay with sulfur. An arrow of 37 years runs from 1956 to 1993."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

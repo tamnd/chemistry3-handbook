@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure m1-10-check-is-it-living from figs/M1/m1-10-check-is-it-living.py, function is_it_living; fig:ctl-check-living -->
-<metadata id="m3-figure">{"name": "m1-10-check-is-it-living", "source": "figs/M1/m1-10-check-is-it-living.py", "function": "is_it_living", "labels": ["fig:ctl-check-living"], "sha256": "9815ceb904259f98f5d1bdec8190478f0c40158e87d38f8c61d166682a5eb8fa", "kind": "graph", "alt": "Two rows of two graphs with points. Sample P: the logarithm against the time is straight, the length against the conversion bends down. Sample Q: the logarithm bends down, the length is straight."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-check-is-it-living", "source": "figs/M1/m1-10-check-is-it-living.py", "function": "is_it_living", "labels": ["fig:ctl-check-living"], "sha256": "6e494d25a9afbcb64adcd125fa3c0110d88e291fa08b4106467fcab4416faab0", "kind": "graph", "alt": "Two rows of two graphs with points. Sample P: the logarithm against the time is straight, the length against the conversion bends down. Sample Q: the logarithm bends down, the length is straight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure m1-02-error-pile-of-monomers from figs/M1/m1-02-error-pile-of-monomers.py, function pile; fig:gnt-error-pile -->
-<metadata id="m3-figure">{"name": "m1-02-error-pile-of-monomers", "source": "figs/M1/m1-02-error-pile-of-monomers.py", "function": "pile", "labels": ["fig:gnt-error-pile"], "sha256": "319a01a6abd8ad873f2ea2a97b65d01742e5024694c65acbd112b8468ad1b407", "kind": "particles", "alt": "Left, struck out: a pile of balls that touch, and an arrow takes one ball away without the others. Right, with a hook: a chain of balls lies on the ground, and an arrow pulls at its end so that the next ones are lifted along with it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-error-pile-of-monomers", "source": "figs/M1/m1-02-error-pile-of-monomers.py", "function": "pile", "labels": ["fig:gnt-error-pile"], "sha256": "a0dd8d4e30cd979e01a79abf84bc47ba0f9b6ed7d463579200f24b1b85c4f7d4", "kind": "particles", "alt": "Left, struck out: a pile of balls that touch, and an arrow takes one ball away without the others. Right, with a hook: a chain of balls lies on the ground, and an arrow pulls at its end so that the next ones are lifted along with it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m1-03-answer-two-peaks from figs/M1/m1-03-answer-two-peaks.py, function answer; fig:avg-answer-two-peaks -->
-<metadata id="m3-figure">{"name": "m1-03-answer-two-peaks", "source": "figs/M1/m1-03-answer-two-peaks.py", "function": "answer", "labels": ["fig:avg-answer-two-peaks"], "sha256": "e7098937cbb65253a4718e36cd0d9d56433d7bfba089d4b55df820d0dce6e9c3", "kind": "graph", "alt": "The two hills over a logarithmic axis of the molar mass: a high one with its top near 11,600 and a low one with its top near 221,000 grams per mole. The number average, 16,200, stands on the slope of the left hill. The mass average, 74,000, stands in the valley."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-answer-two-peaks", "source": "figs/M1/m1-03-answer-two-peaks.py", "function": "answer", "labels": ["fig:avg-answer-two-peaks"], "sha256": "0016f9ff65927183c8046b0b3d9b61175700735754c3b857f4a7833fc318d81b", "kind": "graph", "alt": "The two hills over a logarithmic axis of the molar mass: a high one with its top near 11,600 and a low one with its top near 221,000 grams per mole. The number average, 16,200, stands on the slope of the left hill. The mass average, 74,000, stands in the valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

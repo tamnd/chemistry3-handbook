@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-02-sediment-in-a-spinning-cell from figs/M1/m1-02-sediment-in-a-spinning-cell.py, function cell; fig:gnt-cell -->
-<metadata id="m3-figure">{"name": "m1-02-sediment-in-a-spinning-cell", "source": "figs/M1/m1-02-sediment-in-a-spinning-cell.py", "function": "cell", "labels": ["fig:gnt-cell"], "sha256": "65956b6d7b71d6c83650386f07c1663366088c25813583f4ed619ecd84f87470", "kind": "apparatus", "alt": "Left: a wheel seen from above, with an axis and one small cell near the rim, and an arrow for the turning. Right: the cell three times. At the start the molecules fill it. Later the inner part is clear and a sharp border stands in the middle. At the end the border is near the outer wall."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-sediment-in-a-spinning-cell", "source": "figs/M1/m1-02-sediment-in-a-spinning-cell.py", "function": "cell", "labels": ["fig:gnt-cell"], "sha256": "5b69fde0be23fdfbc701cf4e29eba9e5815f021c00a84904d3c102abad807cac", "kind": "apparatus", "alt": "Left: a wheel seen from above, with an axis and one small cell near the rim, and an arrow for the turning. Right: the cell three times. At the start the molecules fill it. Later the inner part is clear and a sharp border stands in the middle. At the end the border is near the outer wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

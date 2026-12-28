@@ -35,11 +35,11 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:lip-parts
-Cái đầu: phosphate cùng nhóm nhỏ ở sau nó. Điện âm ở nhóm phosphate và điện dương ở nguyên tử nitrogen, tổng bằng không. Hai phân tử nước, hai acid mạch dài.
+Cái đầu: phosphate cùng nhóm nhỏ ở sau nó. Điện âm ở nhóm phosphate và điện dương ở nguyên tử nitrogen, tổng bằng 0. Hai phân tử nước, hai acid mạch dài.
 :::
 
 ::: solution exr:lip-parts
-*(1)* Phần tròn của kí hiệu là nhóm phosphate, nhóm nhỏ ở sau nó và chỗ nối glycerol. Hai đường kẻ là hai mạch dài. *(2)* Nhóm phosphate có −1 và nguyên tử nitrogen có +1. Tổng bằng không, nhưng hai điện tích đứng ở hai chỗ. *(3)* Hai phân tử nước, mỗi ester một phân tử. Ta được hai acid mạch dài, và glycerol vẫn còn mang đầu phosphate. *(4)* Chất béo có ba đường kẻ và không có đầu tròn. Cholesterol có một cái đầu bé xíu và một khối cứng, ở cuối có một đường ngắn. Xà phòng có một đầu tròn mang điện âm và một đường kẻ.
+*(1)* Phần tròn của kí hiệu là nhóm phosphate, nhóm nhỏ ở sau nó và chỗ nối glycerol. Hai đường kẻ là hai mạch dài. *(2)* Nhóm phosphate có −1 và nguyên tử nitrogen có +1. Tổng bằng 0, nhưng hai điện tích đứng ở hai chỗ. *(3)* Hai phân tử nước, mỗi ester một phân tử. Ta được hai acid mạch dài, và glycerol vẫn còn mang đầu phosphate. *(4)* Chất béo có ba đường kẻ và không có đầu tròn. Cholesterol có một cái đầu bé xíu và một khối cứng, ở cuối có một đường ngắn. Xà phòng có một đầu tròn mang điện âm và một đường kẻ.
 :::
 
 ::: answer exr:lip-ten-micrometres

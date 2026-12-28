@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure b3-01-three-views-dna-in-a-glass from figs/B3/b3-01-three-views-dna-in-a-glass.py, function three_views; fig:tfp-three-views -->
-<metadata id="m3-figure">{"name": "b3-01-three-views-dna-in-a-glass", "source": "figs/B3/b3-01-three-views-dna-in-a-glass.py", "function": "three_views", "labels": ["fig:tfp-three-views"], "sha256": "0a5157faa78b28140bd785fc6ec01b8093192e89cdc4f9b975ed41fdeed3c655", "kind": "three-views", "alt": "Three panels. For the eye: a dark glass rod lifts a tangle of white threads out of a clear liquid. The molecule: a double helix that stands upright, 20 angstroms wide and with a step of 3.32 angstroms. On paper: six letters with their six partners below."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-three-views-dna-in-a-glass", "source": "figs/B3/b3-01-three-views-dna-in-a-glass.py", "function": "three_views", "labels": ["fig:tfp-three-views"], "sha256": "c0959dcc5ad7944c27be1bf25f5082bbc511a9b52106af56d814c042fec0a62f", "kind": "three-views", "alt": "Three panels. For the eye: a dark glass rod lifts a tangle of white threads out of a clear liquid. The molecule: a double helix that stands upright, 20 angstroms wide and with a step of 3.32 angstroms. On paper: six letters with their six partners below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

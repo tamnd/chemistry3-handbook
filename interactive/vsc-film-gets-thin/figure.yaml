@@ -1,0 +1,47 @@
+# T2, chapter 2. A sheet of 10 cm x 10 cm, wet on both sides, drains. Syrup with 60 % sugar: 58.5 mPa s and 1286 kg/m3; water: 1.00 mPa s and 998 kg/m3
+# (figs/T2/_t2_numbers.py). mean = 2/3 root(eta 0.1 / (rho g t)) in micrometres, mass = 2 x 100 cm2 x mean x rho in grams.
+# The film on the sheet is drawn far too thick. The still picture is figs/T2/t2-02-film-gets-thin (in t2-02-film.py).
+inputs:
+  - key: minutes
+    label: {en: "Time in minutes", vi: "Thời gian, tính bằng phút"}
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 1
+  - key: liquid
+    label: {en: "0 = syrup, 1 = water", vi: "0 = xi-rô, 1 = nước"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: mean
+    label: {en: "Mean film in micrometres", vi: "Màng trung bình, tính bằng micromét"}
+    digits: 1
+  - key: mass
+    label: {en: "Liquid on the sheet in grams", vi: "Chất lỏng trên tấm nhựa, tính bằng gam"}
+    digits: 2
+say:
+  runs:
+    en: "The film is still thick, and it runs."
+    vi: "Màng còn dày, và nó chảy."
+  slower:
+    en: "Four times the time leaves half the film."
+    vi: "Thời gian gấp bốn thì màng còn một nửa."
+  stays:
+    en: "Hardly anything changes now. There is no last drop."
+    vi: "Bây giờ hầu như không còn gì thay đổi. Không có giọt cuối cùng."
+  water:
+    en: "The same law, and a film seven times thinner. Real water also dries."
+    vi: "Vẫn định luật ấy, và màng mỏng hơn bảy lần. Nước thật còn bay hơi nữa."
+checks:
+  - in: {minutes: 1, liquid: 0}
+    out: {mean: 58.6078865732, mass: 1.50739484266, say: slower}
+  - in: {minutes: 4, liquid: 0}
+    out: {mean: 29.3039432866, mass: 0.753697421332, say: slower}
+  - in: {minutes: 0.5, liquid: 0}
+    out: {mean: 82.8840680539, mass: 2.13177823035, say: runs}
+  - in: {minutes: 10, liquid: 0}
+    out: {mean: 18.533441042, mass: 0.476680103601, say: stays}
+  - in: {minutes: 1, liquid: 1}
+    out: {mean: 8.69827915494, mass: 0.173617651933, say: water}

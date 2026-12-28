@@ -1,0 +1,4 @@
+drop,first_width_mm,room_C,humidity_percent
+water,1.4,25,50
+ethanol,1.4,25,50
+hexane,1.6,25,50

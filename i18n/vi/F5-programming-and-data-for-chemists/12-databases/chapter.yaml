@@ -46,6 +46,6 @@ sims: []
 data: [F1/cod-1538173-ice]
 sources: [cas2026, cod2026, fourches2010, goto1990, grazulis2012, handbookquartz, heller2015, horai2010, iapws2009, nistfluid2026, pubchemsalt2026, pubchemsolubility2026, rfc6585, rfc9309, swanson1953]
 source: content/F5-programming-and-data-for-chemists/12-databases/chapter.yaml
-source_hash: 6147c109
+source_hash: 73d19643
 translator: agent:vi-2026-12
 reviewed_by: ""

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure o3-07-sigma-ruler from figs/O3/o3-07-sigma-ruler.py, function sigma_ruler; fig:ham-sigma-ruler -->
-<metadata id="m3-figure">{"name": "o3-07-sigma-ruler", "source": "figs/O3/o3-07-sigma-ruler.py", "function": "sigma_ruler", "labels": ["fig:ham-sigma-ruler"], "sha256": "d7260bef80458da1fdd991946856bc94b6629e33567a0961a3742cf62afd6ec2", "kind": "graph", "alt": "A ruler from minus 0.8 to 0.9. Above it the meta guests: NH2 minus 0.16, CH3 minus 0.07, OCH3 0.12, F 0.34, Cl 0.37, Br 0.39, CF3 0.43, CN 0.57, NO2 0.71. Below it the para guests: NH2 minus 0.66, OCH3 minus 0.27, CH3 minus 0.17, F 0.06, Cl and Br 0.23, CF3 0.54, CN 0.62, NO2 0.78. The guest H stands at 0. To the left a guest pushes, to the right it pulls."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-sigma-ruler", "source": "figs/O3/o3-07-sigma-ruler.py", "function": "sigma_ruler", "labels": ["fig:ham-sigma-ruler"], "sha256": "9bb28d681ef7e3be8aca6d2e5598e4617062ae909e482d3a9d4bd27643073c71", "kind": "graph", "alt": "A ruler from minus 0.8 to 0.9. Above it the meta guests: NH2 minus 0.16, CH3 minus 0.07, OCH3 0.12, F 0.34, Cl 0.37, Br 0.39, CF3 0.43, CN 0.57, NO2 0.71. Below it the para guests: NH2 minus 0.66, OCH3 minus 0.27, CH3 minus 0.17, F 0.06, Cl and Br 0.23, CF3 0.54, CN 0.62, NO2 0.78. The guest H stands at 0. To the left a guest pushes, to the right it pulls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

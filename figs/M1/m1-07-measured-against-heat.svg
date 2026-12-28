@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.11pt" height="183.67pt" viewBox="0 0 370.11 183.67">
 <!-- figure m1-07-measured-against-heat from figs/M1/m1-07-measured-against-heat.py, function heat; fig:rdc-against-heat -->
-<metadata id="m3-figure">{"name": "m1-07-measured-against-heat", "source": "figs/M1/m1-07-measured-against-heat.py", "function": "heat", "labels": ["fig:rdc-against-heat"], "sha256": "c321af410c8947c4490e0547ebeb77a05b47838721dcdb4b7a1f5888e8238e9f", "kind": "graph", "alt": "Two graphs from 50 to 90 degrees Celsius with circles for styrene and squares for methyl methacrylate. Left: the constant of the speed climbs by about ten to thirty times. Right: the mean length falls, from about 100 to about 8 for methyl methacrylate and from 29 to about 5 for styrene."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-measured-against-heat", "source": "figs/M1/m1-07-measured-against-heat.py", "function": "heat", "labels": ["fig:rdc-against-heat"], "sha256": "04dc0f0d548d66a0d89f691ad50deb9f97853494b960a674aff46cb50ecad382", "kind": "graph", "alt": "Two graphs from 50 to 90 degrees Celsius with circles for styrene and squares for methyl methacrylate. Left: the constant of the speed climbs by about ten to thirty times. Right: the mean length falls, from about 100 to about 8 for methyl methacrylate and from 29 to about 5 for styrene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

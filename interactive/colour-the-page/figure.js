@@ -4,7 +4,11 @@ chbFigure("colour-the-page", (function () {
   var LINES = ["a piece of green Wood burning in a Chimney", "the smoake by ascending to the top of the chimney", "like a River losing it self in the Sea",
     "sufficiently manifests to what Element it belongs", "The water in its own form boyling and hissing at the ends", "betrayes it self to more than one of our senses",
     "the ashes by their weight, their firiness", "put it past doubt that they belong to the Element of Earth"];
-  var WORDS = { en: { D: "D done", S: "S seen", T: "T thought", next: "Which letter does this piece get?" }, vi: { D: "D làm", S: "S thấy", T: "T nghĩ", next: "Mảnh này được chữ nào?" } };
+  var WORDS = { en: { D: "D done", S: "S seen", T: "T thought", next: "Which letter does this piece get?" }, vi: { D: "L làm", S: "T thấy", T: "N nghĩ", next: "Mảnh này được chữ nào?" } };
+  var LETTERS = { en: { D: "D", S: "S", T: "T" }, vi: { D: "L", S: "T", T: "N" } };
+  var LINES_VI = ["một mẩu Gỗ tươi đang cháy trong Lò sưởi", "khói bay lên đến đầu ống khói", "như một Dòng sông tan mình vào Biển",
+    "đủ tỏ rõ nó thuộc về Nguyên tố nào", "Nước giữ nguyên dạng của mình, sôi và xèo xèo ở hai đầu", "để lộ mình ra cho nhiều giác quan của ta",
+    "tro, qua trọng lượng của nó, qua tính lửa của nó", "khiến ta hết nghi ngờ rằng nó thuộc về Nguyên tố Đất"];
 
   function badge(kind, x, y, t) {
     var a = t.f2(x), b = t.f2(y);
@@ -21,13 +25,13 @@ chbFigure("colour-the-page", (function () {
       return { done: c.D, seen: c.S, thought: c.T, say: n === 0 ? "start" : n === 8 ? "all" : { D: "done", S: "seen", T: "thought" }[KINDS.charAt(n - 1)] };
     },
     draw: function (v, m, t) {
-      var n = Math.round(v.step), w = WORDS[t.lang] || WORDS.en, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], i, y, kind;
+      var n = Math.round(v.step), w = WORDS[t.lang] || WORDS.en, letters = LETTERS[t.lang] || LETTERS.en, lines = t.lang === "vi" ? LINES_VI : LINES, out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], i, y, kind;
       for (i = 0; i < 8; i += 1) {
         y = TOP + ROW * i;
         kind = KINDS.charAt(i);
         if (i === n) out.push('<rect class="fill-soft" x="40" y="' + (y - 13) + '" width="' + (W - 44) + '" height="26"/>');
-        out.push('<text class="lab" x="48" y="' + (y + 4) + '" text-anchor="start">' + LINES[i] + "</text>");
-        if (i < n) out.push(badge(kind, 20, y, t) + '<text class="lab" x="20" y="' + (y + 4) + '" text-anchor="middle">' + kind + "</text>");
+        out.push('<text class="lab" x="48" y="' + (y + 4) + '" text-anchor="start">' + lines[i] + "</text>");
+        if (i < n) out.push(badge(kind, 20, y, t) + '<text class="lab" x="20" y="' + (y + 4) + '" text-anchor="middle">' + letters[kind] + "</text>");
         else out.push('<text class="lab" x="20" y="' + (y + 4) + '" text-anchor="middle">?</text>');
       }
       y = TOP + ROW * 8 + 12;

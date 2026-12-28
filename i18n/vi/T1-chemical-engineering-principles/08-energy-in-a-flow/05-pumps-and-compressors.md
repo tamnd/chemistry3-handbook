@@ -1,7 +1,7 @@
 ---
 title: Bơm và máy nén
 source: content/T1-chemical-engineering-principles/08-energy-in-a-flow/05-pumps-and-compressors.md
-source_hash: 9de9738c
+source_hash: c85b91a8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ $$ c_p\,\mathrm{d}T = \frac{RT}{M}\,\frac{\mathrm{d}p}{p} , \qquad \frac{\mathrm
 :::
 
 ::: lean der:enf-power-law
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra cả hai chiều. Nếu bước nhỏ đúng ở mọi áp suất lớn hơn không thì nhiệt độ đi theo @eq:enf-power-law, và một chất khí đi trên đường cong này thì tuân theo bước nhỏ. Chính bước nhỏ thì đưa vào làm giả thiết. Nó cần ba điều: không có nhiệt ra đi, không có ma sát, và $c_p$ không thay đổi theo nhiệt độ.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra cả hai chiều. Nếu bước nhỏ đúng ở mọi áp suất lớn hơn không thì nhiệt độ đi theo @eq:enf-power-law, và một chất khí đi trên đường cong này thì tuân theo bước nhỏ. Chính bước nhỏ thì đưa vào làm giả thiết. Nó cần bốn điều: không có nhiệt ra đi, không có ma sát, các phân tử không hút nhau, và $c_p$ không thay đổi theo nhiệt độ.
 :::
 
 Với không khí, số mũ là $8{,}314/(28{,}97 \times 1{,}0045) = 0{,}286$, với $c_p$ tính bằng J/(g K). Hãy thử: $293{,}15 \times 8^{0{,}286} = 531$ K, tức là 258 °C. Bảng cũng nói như thế, vậy hai con đường khác nhau đã dẫn đến cùng một con số.

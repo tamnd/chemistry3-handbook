@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="190.87pt" viewBox="0 0 369.74 190.87">
 <!-- figure e2-11-sunlight-on-polystyrene from figs/E2/e2-11-story.py, function light; fig:pop-sunlight -->
-<metadata id="m3-figure">{"name": "e2-11-sunlight-on-polystyrene", "source": "figs/E2/e2-11-story.py", "function": "light", "labels": ["fig:pop-sunlight"], "sha256": "2db0ffb4456a44e14ca09f13fa76da6a8b607a956d9baa179fbd06d00d58bc92", "kind": "structure", "alt": "Left a chain of carbon with a ring on each second carbon atom, and the hydrogen atom beside each ring is marked. Light falls on it. Right two arrows from the foam: carbon dioxide after centuries, and small molecules in the water after decades."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-sunlight-on-polystyrene", "source": "figs/E2/e2-11-story.py", "function": "light", "labels": ["fig:pop-sunlight"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "structure", "alt": "Left a chain of carbon with a ring on each second carbon atom, and the hydrogen atom beside each ring is marked. Light falls on it. Right two arrows from the foam: carbon dioxide after centuries, and small molecules in the water after decades."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

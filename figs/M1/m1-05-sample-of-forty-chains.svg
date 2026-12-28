@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure m1-05-sample-of-forty-chains from figs/M1/m1-05-sample-of-forty-chains.py, function forty; fig:flr-sample-of-forty-chains -->
-<metadata id="m3-figure">{"name": "m1-05-sample-of-forty-chains", "source": "figs/M1/m1-05-sample-of-forty-chains.py", "function": "forty", "labels": ["fig:flr-sample-of-forty-chains"], "sha256": "3b326106384b8264f18da70a6e9bbe04e1ce09e9aa0c8170a27b0ff74bc3d3f8", "kind": "particles", "alt": "Forty bars side by side, one for each chain in the order in which they were drawn. Their heights jump between 1 and 39 units without a rule. Most bars are below the dashed line at 10 units, and a few stand far above it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-sample-of-forty-chains", "source": "figs/M1/m1-05-sample-of-forty-chains.py", "function": "forty", "labels": ["fig:flr-sample-of-forty-chains"], "sha256": "2490e3615fbdecc1509c176b02571ad15c18b7373f61f12fc504128af44eed9d", "kind": "particles", "alt": "Forty bars side by side, one for each chain in the order in which they were drawn. Their heights jump between 1 and 39 units without a rule. Most bars are below the dashed line at 10 units, and a few stand far above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

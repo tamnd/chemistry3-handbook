@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-01-problem-five-pieces from figs/M1/m1-01-problem-five-pieces.py, function five; fig:btl-problem-five-pieces -->
-<metadata id="m3-figure">{"name": "m1-01-problem-five-pieces", "source": "figs/M1/m1-01-problem-five-pieces.py", "function": "five", "labels": ["fig:btl-problem-five-pieces"], "sha256": "a636c3384563ede2897b44b76c1e79d961786281b7b0c7c203965858fbfb2888", "kind": "apparatus", "alt": "Three bowls. In the liquid with 0.94 the pieces A and E are up, B, C and D are down. With 1.00 the pieces A and B are up, C, D and E are down. With 1.15 the pieces A, B, C and E are up, and D is down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-problem-five-pieces", "source": "figs/M1/m1-01-problem-five-pieces.py", "function": "five", "labels": ["fig:btl-problem-five-pieces"], "sha256": "9e29431898437de79cad0e3aba221704b64256cae4e02b146b1ce0af0074410b", "kind": "apparatus", "alt": "Three bowls. In the liquid with 0.94 the pieces A and E are up, B, C and D are down. With 1.00 the pieces A and B are up, C, D and E are down. With 1.15 the pieces A, B, C and E are up, and D is down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

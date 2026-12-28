@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="153.77pt" viewBox="0 0 360.53 153.77">
 <!-- figure o1-07-error-intermediate from figs/O1/o1-07-error-intermediate.py, function error; fig:hil-error-intermediate -->
-<metadata id="m3-figure">{"name": "o1-07-error-intermediate", "source": "figs/O1/o1-07-error-intermediate.py", "function": "error", "labels": ["fig:hil-error-intermediate"], "sha256": "f11a85630b9cfeb6d94947234cbd59255574ab3f7a691dd59f4fa05b5b4501b7", "kind": "drawing", "alt": "Two profiles. At the left the name of the cation stands on the top of one hill, with the mark for wrong. At the right there are two passes, and the name of the cation stands under the small valley between them, with the mark for right."}</metadata>
+<metadata id="m3-figure">{"name": "o1-07-error-intermediate", "source": "figs/O1/o1-07-error-intermediate.py", "function": "error", "labels": ["fig:hil-error-intermediate"], "sha256": "25e3ed7eaf07d5002ad9364df8603de67875aa29c690816229d7ac1508548ea8", "kind": "drawing", "alt": "Two profiles. At the left the name of the cation stands on the top of one hill, with the mark for wrong. At the right there are two passes, and the name of the cation stands under the small valley between them, with the mark for right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

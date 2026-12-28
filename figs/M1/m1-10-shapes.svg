@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure m1-10-shapes from figs/M1/m1-10-shapes.py, function shapes; fig:ctl-shapes -->
-<metadata id="m3-figure">{"name": "m1-10-shapes", "source": "figs/M1/m1-10-shapes.py", "function": "shapes", "labels": ["fig:ctl-shapes"], "sha256": "2b996a49cc5943cb7d248dd82885f6467017ee46fbe21b2fa38bc2eecfc17f50", "kind": "particles", "alt": "Five drawings of beads. A chain of light and dark beads. Four chains that begin at one grey point. A long chain with four side chains. A chain with many side chains close to each other. A closed ring with one grey mark."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-shapes", "source": "figs/M1/m1-10-shapes.py", "function": "shapes", "labels": ["fig:ctl-shapes"], "sha256": "e65cc3c69d4730082720d629fde5053ac132432b1910cd2dfee3fdb22745dee5", "kind": "particles", "alt": "Five drawings of beads. A chain of light and dark beads. Four chains that begin at one grey point. A long chain with four side chains. A chain with many side chains close to each other. A closed ring with one grey mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

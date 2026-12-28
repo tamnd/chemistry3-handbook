@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="91.52pt" viewBox="0 0 386.72 91.52">
 <!-- figure m1-08-problem-order-three from figs/M1/m1-08-problem-order-three.py, function f; fig:cei-problem-order -->
-<metadata id="m3-figure">{"name": "m1-08-problem-order-three", "source": "figs/M1/m1-08-problem-order-three.py", "function": "f", "labels": ["fig:cei-problem-order"], "sha256": "b9041f95e11601d2fc96f330d95ac834ba0073649ea4f54ac9763688e6f80299", "kind": "structure", "alt": "Three formulas. a, but-1-ene. b, 2-methylbut-1-ene. c, 2,3-dimethylbut-1-ene."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-problem-order-three", "source": "figs/M1/m1-08-problem-order-three.py", "function": "f", "labels": ["fig:cei-problem-order"], "sha256": "dd51abe0ae12b2cf82455135310245c1e9f53a139b2d1622d6b025cf128972bb", "kind": "structure", "alt": "Three formulas. a, but-1-ene. b, 2-methylbut-1-ene. c, 2,3-dimethylbut-1-ene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

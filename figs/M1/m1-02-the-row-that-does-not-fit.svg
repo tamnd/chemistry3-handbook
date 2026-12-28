@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="212.47pt" viewBox="0 0 376.2 212.47">
 <!-- figure m1-02-the-row-that-does-not-fit from figs/M1/m1-02-the-row-that-does-not-fit.py, function row; fig:gnt-row -->
-<metadata id="m3-figure">{"name": "m1-02-the-row-that-does-not-fit", "source": "figs/M1/m1-02-the-row-that-does-not-fit.py", "function": "row", "labels": ["fig:gnt-row"], "sha256": "b38797bb9916ca631de1876757a188b7facbab5f07e1ca08d9011b1a4a2da6ca", "kind": "graph", "alt": "The lower part of the plot, up to 400 units and 260 millilitres per gram. Six full points lie along a line. At 145 units an open point stands at 66.5, below the line, and an arrow goes up from it to a green diamond at 96, on the line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-the-row-that-does-not-fit", "source": "figs/M1/m1-02-the-row-that-does-not-fit.py", "function": "row", "labels": ["fig:gnt-row"], "sha256": "bae683f379a781319de335e883b8b77f07d33fb551f2c5a74981f98ff598d2f4", "kind": "graph", "alt": "The lower part of the plot, up to 400 units and 260 millilitres per gram. Six full points lie along a line. At 145 units an open point stands at 66.5, below the line, and an arrow goes up from it to a green diamond at 96, on the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -44,7 +44,7 @@ The red cell has 0.031 mmol/L of fructose 1,6-bisphosphate, 0.14 of the ketone a
 $$ K' = \mathrm{e}^{-23.9/2.579} = 9.4 \times 10^{-5}. $$
 Two molecules come from one, so the constant has a unit behind it: $\qty{9.4e-5}{mol/L}$. In the cell the quotient is
 $$ Q = \frac{(1.4 \times 10^{-4}) \times (1.9 \times 10^{-5})}{3.1 \times 10^{-5}} = \qty{8.6e-5}{mol/L}. $$
-This is a little less than $K'$. So $\Delta G = 2.579 \times \ln(8.6/9.4)$, which is about $-0.25$ kJ/mol. The reaction runs forward, but only barely.
+This is a little less than $K'$. So $\Delta G = 2.579 \times \ln(8.58/9.45)$, which is about $-0.25$ kJ/mol. (Two numbers so near to each other need one more digit.) The reaction runs forward, but only barely.
 
 *Check.* The concentrations must be put in as mol/L, because the standard state is 1 mol/L. If you put in mmol/L, you find $Q = 0.086$ and a value of $+17.6$ kJ/mol. Then the cell would build sugar and not cut it.
 :::

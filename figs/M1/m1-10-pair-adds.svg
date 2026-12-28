@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="127.52pt" viewBox="0 0 386.72 127.52">
 <!-- figure m1-10-pair-adds from figs/M1/m1-10-pair-adds.py, function pair_adds; fig:ctl-pair-adds -->
-<metadata id="m3-figure">{"name": "m1-10-pair-adds", "source": "figs/M1/m1-10-pair-adds.py", "function": "pair_adds", "labels": ["fig:ctl-pair-adds"], "sha256": "fbfd4b3899ef2bb1cc6a8a7004bcc382726fcb5d1e823caaaa9cc7a799150835", "kind": "mechanism", "alt": "A chain that begins with a wavy line and ends in a carbon atom with a ring, a lone pair and a minus charge, and beside it styrene. One full arrow goes from the pair to the CH2 group, a second one from the double bond to the carbon atom beside the ring. Right: the chain, one unit longer."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-pair-adds", "source": "figs/M1/m1-10-pair-adds.py", "function": "pair_adds", "labels": ["fig:ctl-pair-adds"], "sha256": "2be6ee15e994ab6d18402265adc2d92a8c703a2e40f37f2fb195b88836ff3ef6", "kind": "mechanism", "alt": "A chain that begins with a wavy line and ends in a carbon atom with a ring, a lone pair and a minus charge, and beside it styrene. One full arrow goes from the pair to the CH2 group, a second one from the double bond to the carbon atom beside the ring. Right: the chain, one unit longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

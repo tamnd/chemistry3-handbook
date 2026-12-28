@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.5pt" height="166.87pt" viewBox="0 0 364.5 166.87">
 <!-- figure m1-12-back-to-the-ring from figs/M1/m1-12-back-to-the-ring.py, function f; fig:rop-back -->
-<metadata id="m3-figure">{"name": "m1-12-back-to-the-ring", "source": "figs/M1/m1-12-back-to-the-ring.py", "function": "f", "labels": ["fig:rop-back"], "sha256": "00a7e80b3ee3dadb2a56aab3e1dcfae077e00f083148623ed2df3a21ed8d7582", "kind": "graph", "alt": "Percent against time in hours, from 0 to 5. Two full points: 96 percent of the polylactide is lactide after 1 hour and 98 percent after 2 hours. Two open points: 0.7 percent of the lactide is meso after 1 hour and 3.6 percent after 5 hours."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-back-to-the-ring", "source": "figs/M1/m1-12-back-to-the-ring.py", "function": "f", "labels": ["fig:rop-back"], "sha256": "ac2c65c121b9cb6b330eaf71abf1aaf04fccb10d22fc183021320a77d7719b72", "kind": "graph", "alt": "Percent against time in hours, from 0 to 5. Two full points: 96 percent of the polylactide is lactide after 1 hour and 98 percent after 2 hours. Two open points: 0.7 percent of the lactide is meso after 1 hour and 3.6 percent after 5 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

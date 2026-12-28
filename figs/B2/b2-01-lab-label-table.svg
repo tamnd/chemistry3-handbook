@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure b2-01-lab-label-table from figs/B2/b2-01-lab.py, function table; fig:nut-lab-table -->
-<metadata id="m3-figure">{"name": "b2-01-lab-label-table", "source": "figs/B2/b2-01-lab.py", "function": "table", "labels": ["fig:nut-lab-table"], "sha256": "5a80397452cdca12f6c2d623682433020ad7e46c96f607e753e014495bbf0e0b", "kind": "drawing", "alt": "An empty table with five rows. The columns are packet, fat in grams, carbohydrate in grams, protein in grams, printed kilojoules, computed kilojoules, and miss in percent."}</metadata>
+<metadata id="m3-figure">{"name": "b2-01-lab-label-table", "source": "figs/B2/b2-01-lab.py", "function": "table", "labels": ["fig:nut-lab-table"], "sha256": "a322440f2c3037bd7676bba742f154d31e783f68ed3eef9cc325aa15e7ff0cb9", "kind": "drawing", "alt": "An empty table with five rows. The columns are packet, fat in grams, carbohydrate in grams, protein in grams, printed kilojoules, computed kilojoules, and miss in percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

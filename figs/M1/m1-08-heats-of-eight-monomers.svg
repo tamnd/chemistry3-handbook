@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure m1-08-heats-of-eight-monomers from figs/M1/m1-08-heats-of-eight-monomers.py, function f; fig:cei-heats -->
-<metadata id="m3-figure">{"name": "m1-08-heats-of-eight-monomers", "source": "figs/M1/m1-08-heats-of-eight-monomers.py", "function": "f", "labels": ["fig:cei-heats"], "sha256": "22206d2c1c63f6184085318c2189095a3798d01496b6c699176a928e16b41b4f", "kind": "graph", "alt": "Eight monomers in rows with a mark for the heat of growth. From the top: alpha-methylstyrene 36.8 and 42.3, 2-methylpropene 52.7, methyl methacrylate 54.4, 1,1-dichloroethene 60.2, propene 69.0, styrene 69.9, methyl acrylate 78.2, vinyl acetate 89.1. A dashed line stands at 83."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-heats-of-eight-monomers", "source": "figs/M1/m1-08-heats-of-eight-monomers.py", "function": "f", "labels": ["fig:cei-heats"], "sha256": "877c0184798643c5dbdc6c264d1d980702e6a2f27422464983fdda8278ad5152", "kind": "graph", "alt": "Eight monomers in rows with a mark for the heat of growth. From the top: alpha-methylstyrene 36.8 and 42.3, 2-methylpropene 52.7, methyl methacrylate 54.4, 1,1-dichloroethene 60.2, propene 69.0, styrene 69.9, methyl acrylate 78.2, vinyl acetate 89.1. A dashed line stands at 83."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

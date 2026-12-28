@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-05-problem-which-is-which from figs/M1/m1-05-problem-which-is-which.py, function four; fig:flr-problem-which-is-which -->
-<metadata id="m3-figure">{"name": "m1-05-problem-which-is-which", "source": "figs/M1/m1-05-problem-which-is-which.py", "function": "four", "labels": ["fig:flr-problem-which-is-which"], "sha256": "c9aa6d68762207326184f51c5d3b95ae582456531059e4ec7bb989206644f5cf", "kind": "graph", "alt": "Four curves of a share in percent against the length from 0 to 150 units. Curve a starts at 5 percent and falls fast. Curve b starts near zero and has its top of 1.9 percent at 20 units. Curve c starts at 2 percent and falls slowly. Curve d starts near zero and has its top of 0.74 percent at 50 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-problem-which-is-which", "source": "figs/M1/m1-05-problem-which-is-which.py", "function": "four", "labels": ["fig:flr-problem-which-is-which"], "sha256": "a21461715cccd8398cd1136a771cb000af96d9532a544a9b03a61b643a6be316", "kind": "graph", "alt": "Four curves of a share in percent against the length from 0 to 150 units. Curve a starts at 5 percent and falls fast. Curve b starts near zero and has its top of 1.9 percent at 20 units. Curve c starts at 2 percent and falls slowly. Curve d starts near zero and has its top of 0.74 percent at 50 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

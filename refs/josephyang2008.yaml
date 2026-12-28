@@ -1,0 +1,12 @@
+key: josephyang2008
+type: report
+authors: [Daniel D. Joseph, Bobby H. Yang]
+title: "Friction factor correlations for laminar, transition and turbulent flow in smooth pipes"
+publisher: "University of Minnesota"
+year: 2008
+url: "https://dept.aem.umn.edu/~./faculty/joseph/PL-correlations/docs-ln/S1-JFM-Submission-f-Re-Smooth-Pipe.pdf"
+accessed: 2026-12-27
+open: true
+note: "Table 1 prints again the measurements of McKeon, Swanson, Zagarola, Donnelly and Smits, J. Fluid Mech. 511, 41 (2004), from Princeton and Oregon. We read the table here and not in the paper of 2004."
+uses:
+  T2/06: "85 measured friction factors of smooth pipes, from a Reynolds number of 11 to 35 million, and the weights of the two machines."

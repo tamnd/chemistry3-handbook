@@ -234,7 +234,7 @@ About 31 % for the mean, and about 70 % for the one run in a hundred.
 ::: solution exr:cop-how-much-of-the-second
 1. $1 + 4 f_1/f_2 = 10$, so $f_1/f_2 = 9/4$. The share of B is $4/13 = 0.31$.
 2. Let $p$ be the chance that an A is followed by an A. Then $p^{10} = 0.01$, so $p = 0.63$. With $p = 4x/(4x + 1)$ this gives $4x = 1.7$ and $x = 0.43$. The share of B is $1/1.43 = 0.70$.
-3. The second one. What crystallizes is the long run, and the mean says little about it. (How long a run must be for a crystal is a question for Volume M2. Our 10 is only a number for the sum.)
+3. The second one. What crystallizes is the long run, and the mean says little about it. (How long a run must be for a crystal is a question for Volume M4. Our 10 is only a number for the sum.)
 :::
 
 ::: hint exr:cop-without-memory

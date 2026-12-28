@@ -1,7 +1,7 @@
 ---
 title: Một số đoán tốt hơn
 source: content/T1-chemical-engineering-principles/11-the-whole-flow-sheet/04-a-better-guess.md
-source_hash: 4726c930
+source_hash: 5b7eebd1
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Nếu quy tắc của nhà máy là một đường thẳng thì $x^*$ là đi�
 :::
 
 ::: lean thm:wfs-jump
-**Máy tính đã kiểm tra điều này.** Lean kiểm tra đường thẳng qua hai số đoán khác nhau cắt đường hai số bằng nhau ở đâu: tại $x^*$ và không ở chỗ nào khác, nếu $q$ khác 1. Nó cũng kiểm tra rằng bước nhảy rơi đúng vào điểm bất động khi quy tắc của nhà máy là một đường thẳng. Quy tắc của một nhà máy thật thường cong. Khi ấy bước nhảy là một số đoán tốt hơn, và chứng minh này không nói nó tốt đến đâu.
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra đường thẳng qua hai số đoán khác nhau cắt đường hai số bằng nhau ở đâu: tại $x^*$ và không ở chỗ nào khác, nếu $q$ khác 1. Nó cũng kiểm tra rằng bước nhảy rơi đúng vào điểm bất động khi quy tắc của nhà máy là một đường thẳng. Quy tắc của một nhà máy thật thường cong. Khi ấy bước nhảy chỉ là một số đoán mới. Nó thường tốt hơn, nhưng chứng minh này không nói điều đó.
 :::
 
 Bạn đã biết công thức này rồi, chỉ là nó mặc áo khác. $g_1 - x_1$ là mức thay đổi của vòng cuối. Bước nhảy bảo: hãy đi bước ấy, rồi cộng luôn mọi bước sẽ đến sau. Với $q = 0{,}5$, bước dài gấp đôi. Với $q = 0{,}975$, bước dài gấp 40 lần.

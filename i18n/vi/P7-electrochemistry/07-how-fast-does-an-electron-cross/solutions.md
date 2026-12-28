@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P7-electrochemistry/07-how-fast-does-an-electron-cross/solutions.md
-source_hash: ec197162
+source_hash: 9580169b
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -158,7 +158,7 @@ Giai đoạn thứ hai cần một H trên kim loại. Khi giai đoạn thứ nh
 
 (b) Cả hai hàng có 118 mV. Cả hàng có 30 mV nữa, nếu số đo chỉ sai vài milivôn.
 
-(c) Giai đoạn thứ hai (@eq:btv-heyrovsky) lúc nào cũng chậm. Với cái đẩy nhỏ, ít chỗ bị chiếm, và cứ mỗi 59 mV thì số H tăng mười lần: độ dốc là 39 mV. Khi gần hết các chỗ bị chiếm, số H không tăng được nữa, và chỉ còn ngọn đồi của giai đoạn chậm phản ứng với cái đẩy: 118 mV. Giữa 80 và 200 mV, kim loại phủ đầy H.
+(c) Giai đoạn thứ hai @eq:btv-heyrovsky lúc nào cũng chậm. Với cái đẩy nhỏ, ít chỗ bị chiếm, và cứ mỗi 59 mV thì số H tăng mười lần: độ dốc là 39 mV. Khi gần hết các chỗ bị chiếm, số H không tăng được nữa, và chỉ còn ngọn đồi của giai đoạn chậm phản ứng với cái đẩy: 118 mV. Giữa 80 và 200 mV, kim loại phủ đầy H.
 
 (d) Hai câu chuyện cho 119 mV. Hãy nhờ anh ấy đo xem có bao nhiêu H trên kim loại, hoặc dòng điện phụ thuộc vào số H ấy thế nào. Trên chì, số ấy phải nhỏ nếu giai đoạn thứ nhất chậm, và phải lớn nếu giai đoạn thứ hai chậm và các chỗ đã đầy. Tìm một chỗ gãy ở cái đẩy nhỏ hơn cũng giúp được, nếu ở đó dòng điện vẫn đủ lớn để thấy.
 :::

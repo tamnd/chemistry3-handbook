@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="208.87pt" viewBox="0 0 373.79 208.87">
 <!-- figure m1-02-log-log-of-1953 from figs/M1/m1-02-log-log-of-1953.py, function loglog; fig:gnt-log-log -->
-<metadata id="m3-figure">{"name": "m1-02-log-log-of-1953", "source": "figs/M1/m1-02-log-log-of-1953.py", "function": "loglog", "labels": ["fig:gnt-log-log"], "sha256": "7a34424690dc82f71f6cafcaaab4685687e65e6e3a9631ba526523819061ee80", "kind": "graph", "alt": "A graph with two logarithmic axes: the limiting viscosity number from 30 to 1000 millilitres per gram against the number of units from 50 to 1000. Seven full points lie along a straight line with the slope 1.01. An open point at 145 units lies below it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-log-log-of-1953", "source": "figs/M1/m1-02-log-log-of-1953.py", "function": "loglog", "labels": ["fig:gnt-log-log"], "sha256": "747d520969f0cd4a4e699b0a5f6cc193ecb48cc96fe47245a9b04c91f93e61f9", "kind": "graph", "alt": "A graph with two logarithmic axes: the limiting viscosity number from 30 to 1000 millilitres per gram against the number of units from 50 to 1000. Seven full points lie along a straight line with the slope 1.01. An open point at 145 units lies below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

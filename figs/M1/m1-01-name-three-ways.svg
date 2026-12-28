@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure m1-01-name-three-ways from figs/M1/m1-01-name-three-ways.py, function names; fig:btl-name-three-ways -->
-<metadata id="m3-figure">{"name": "m1-01-name-three-ways", "source": "figs/M1/m1-01-name-three-ways.py", "function": "names", "labels": ["fig:btl-name-three-ways"], "sha256": "6799447c5c39315c920984c3386eeab37c1563404ba79868f6aaa07ee5032257", "kind": "map", "alt": "In the middle the repeat unit of polystyrene. Three boxes: polystyrene, with an arrow from the drawing of the monomer styrene; poly(1-phenylethylene), with an arrow from the unit; PS, with an arrow from the name polystyrene."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-name-three-ways", "source": "figs/M1/m1-01-name-three-ways.py", "function": "names", "labels": ["fig:btl-name-three-ways"], "sha256": "4d3338c158d161a487932d8fd51899c90dcdf74723f62466608bb57052e891a5", "kind": "map", "alt": "In the middle the repeat unit of polystyrene. Three boxes: polystyrene, with an arrow from the drawing of the monomer styrene; poly(1-phenylethylene), with an arrow from the unit; PS, with an arrow from the name polystyrene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

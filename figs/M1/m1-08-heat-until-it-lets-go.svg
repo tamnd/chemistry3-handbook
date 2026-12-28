@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.38pt" height="144.07pt" viewBox="0 0 364.38 144.07">
 <!-- figure m1-08-heat-until-it-lets-go from figs/M1/m1-08-heat-until-it-lets-go.py, function f; fig:cei-heat-until -->
-<metadata id="m3-figure">{"name": "m1-08-heat-until-it-lets-go", "source": "figs/M1/m1-08-heat-until-it-lets-go.py", "function": "f", "labels": ["fig:cei-heat-until"], "sha256": "865d8b10d2b518c0cee51f2dd97240b3e86803ddbf9946b843daf0ce6682f3e1", "kind": "particles", "alt": "Five tall panels at 25, 200, 300, 350 and 395 degrees Celsius. In the first two a chain of ten units stands whole. At 300 degrees one unit is free, at 350 degrees four, and at 395 degrees nine."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-heat-until-it-lets-go", "source": "figs/M1/m1-08-heat-until-it-lets-go.py", "function": "f", "labels": ["fig:cei-heat-until"], "sha256": "8488a8aa0195c80a4ecbbddc0571c3da5d023381437d2bbc34f016e34545c778", "kind": "particles", "alt": "Five tall panels at 25, 200, 300, 350 and 395 degrees Celsius. In the first two a chain of ten units stands whole. At 300 degrees one unit is free, at 350 degrees four, and at 395 degrees nine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

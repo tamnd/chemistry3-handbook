@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="113.12pt" viewBox="0 0 386.72 113.12">
 <!-- figure m1-08-check-zip-or-tear from figs/M1/m1-08-check-zip-or-tear.py, function f; fig:cei-check-zip -->
-<metadata id="m3-figure">{"name": "m1-08-check-zip-or-tear", "source": "figs/M1/m1-08-check-zip-or-tear.py", "function": "f", "labels": ["fig:cei-check-zip"], "sha256": "a0db8e93e85400025a05da0995ef94a699ea154fc3790d64983c2d2ee8c01b0b", "kind": "structure", "alt": "Three repeat units between brackets. a: a CH2 group and a carbon atom with a methyl group and a benzene ring. b: a CH2 group and a carbon atom with one methyl group and one hydrogen atom. c: two carbon atoms with two fluorine atoms each."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-check-zip-or-tear", "source": "figs/M1/m1-08-check-zip-or-tear.py", "function": "f", "labels": ["fig:cei-check-zip"], "sha256": "43107dc071dcbbc9816ea55521afbf39cdca01c31941b04f2e17f7566040dea4", "kind": "structure", "alt": "Three repeat units between brackets. a: a CH2 group and a carbon atom with a methyl group and a benzene ring. b: a CH2 group and a carbon atom with one methyl group and one hydrogen atom. c: two carbon atoms with two fluorine atoms each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

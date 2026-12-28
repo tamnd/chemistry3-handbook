@@ -42,7 +42,7 @@ Một **phospholipid** có một glycerol mang hai đuôi dài và, ở vị tr�
 
 Một phía hợp với nước, phía kia thì không. Đây là tính chất quan trọng, và nó có tên: một phân tử như vậy là phân tử *lưỡng phần*. Xà phòng cũng là một phân tử như thế, với một đuôi.
 
-Hãy đếm điện tích của đầu. Nhóm phosphate có −1. Nguyên tử nitrogen có bốn nguyên tử carbon bên cạnh và mang +1 ở mọi pH. Tổng bằng không, nhưng đây không phải một cái đầu không có điện tích. Nó là một cái đầu có hai điện tích đứng gần nhau, và nước quay về phía cả hai.
+Hãy đếm điện tích của đầu. Nhóm phosphate có −1. Nguyên tử nitrogen có bốn nguyên tử carbon bên cạnh và mang +1 ở mọi pH. Tổng bằng 0, nhưng đây không phải một cái đầu không có điện tích. Nó là một cái đầu có hai điện tích đứng gần nhau, và nước quay về phía cả hai.
 
 ## Cả họ {#sec:lip-family}
 

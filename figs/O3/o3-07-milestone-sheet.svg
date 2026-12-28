@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure o3-07-milestone-sheet from figs/O3/o3-07-milestone-sheet.py, function milestone_sheet; fig:ham-milestone-sheet -->
-<metadata id="m3-figure">{"name": "o3-07-milestone-sheet", "source": "figs/O3/o3-07-milestone-sheet.py", "function": "milestone_sheet", "labels": ["fig:ham-milestone-sheet"], "sha256": "1783df4091a3326b071047b629af346a58c655042f16da287e816381184674ff", "kind": "drawing", "alt": "Left: squared paper with the axes sigma from minus 0.4 to 0.8 and the logarithm of the rate from minus 1 to 2.25, without points. Right: a table with the nine guests, the acid constants and the rate constants. The columns for sigma and for the logarithm are empty, but for the zeros of the ester without a guest."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-milestone-sheet", "source": "figs/O3/o3-07-milestone-sheet.py", "function": "milestone_sheet", "labels": ["fig:ham-milestone-sheet"], "sha256": "2c3b05100a771ba7e33b983238b5dc2b3d21a9cde1bc0002a93ec09c8a32182b", "kind": "drawing", "alt": "Left: squared paper with the axes sigma from minus 0.4 to 0.8 and the logarithm of the rate from minus 1 to 2.25, without points. Right: a table with the nine guests, the acid constants and the rate constants. The columns for sigma and for the logarithm are empty, but for the zeros of the ester without a guest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

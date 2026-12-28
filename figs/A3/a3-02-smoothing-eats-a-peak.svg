@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.26pt" height="191.07pt" viewBox="0 0 369.26 191.07">
 <!-- figure a3-02-smoothing-eats-a-peak from figs/A3/a3-02-smooth.py, function smoothing; fig:noi-smooth -->
-<metadata id="m3-figure">{"name": "a3-02-smoothing-eats-a-peak", "source": "figs/A3/a3-02-smooth.py", "function": "smoothing", "labels": ["fig:noi-smooth"], "sha256": "5f32ff22bbf0e1210ded014ae401bd605e33bd191f0991d44b96e885f41062bd", "kind": "spectrum", "alt": "Four graphs with the same scale beside each other. In each a pale grey hill with the height 100 shows the true peak. The raw record trembles around it. With a window of 3 points the line is a little calmer. With 9 points it is calm and its top is at 83. With 27 points it is a low wide hill with its top at 37."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-smoothing-eats-a-peak", "source": "figs/A3/a3-02-smooth.py", "function": "smoothing", "labels": ["fig:noi-smooth"], "sha256": "3a982e977504980e799c967c911d0d187f60d0d66af27de046bf5029813d1dd2", "kind": "spectrum", "alt": "Four graphs with the same scale beside each other. In each a pale grey hill with the height 100 shows the true peak. The raw record trembles around it. With a window of 3 points the line is a little calmer. With 9 points it is calm and its top is at 83. With 27 points it is a low wide hill with its top at 37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

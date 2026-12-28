@@ -1,0 +1,16 @@
+key: chen2026prefire
+type: article
+authors: [Xiuhong Chen, Xianglei Huang, Qing Yue, Brian H. Kahn, Tim Michaels, Kyle Mattingly, Nathaniel B. Miller, Aronne Merrelli, Brian J. Drouin]
+title: "Spectral Outgoing Longwave Radiation Derived From the Polar Radiant Energy in the Far Infrared Experiment (PREFIRE) Measurements: Algorithms and Validations"
+journal: "Journal of Geophysical Research: Atmospheres"
+volume: "131"
+number: "4"
+year: 2026
+pages: e2025JD045879
+doi: 10.1029/2025jd045879
+url: https://zenodo.org/records/17477038
+accessed: 2026-12-26
+open: true
+note: "The numbers are from the open record of the paper at Zenodo, record 17477038, licence CC BY 4.0. Of the paper we read the abstract. The record holds the heat light of the instrument AIRS and of the two PREFIRE satellites above the same places."
+uses:
+  P5/13: "The heat light of the Earth in thirteen strips of the spectrum above three places."

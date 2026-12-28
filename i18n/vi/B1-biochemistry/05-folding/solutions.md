@@ -257,11 +257,11 @@ Mỗi điểm thuộc về một gốc và những láng giềng gần của nó
 :::
 
 ::: solution exr:fld-cold-side
-(a) Đường cong đi qua số không ở gần 0 °C và gần 47 °C. Điểm thấp nhất của nó ở gần 23 °C, là −7,6 kJ/mol. Với $RT = 2{,}46$ kJ/mol, ngay cả ở đó vẫn có khoảng 4 phần trăm số chuỗi đang mở. Đây là một protein yếu.
+(a) Đường cong đi qua 0 ở gần 0 °C và gần 47 °C. Điểm thấp nhất của nó ở gần 23 °C, là −7,6 kJ/mol. Với $RT = 2{,}46$ kJ/mol, ngay cả ở đó vẫn có khoảng 4 phần trăm số chuỗi đang mở. Đây là một protein yếu.
 
 (b) @eq:fld-stability coi $\Delta H$ và $\Delta S$ là cố định. Đường thẳng uốn cong khi $\Delta H$ thay đổi theo nhiệt độ. Điều đó xảy ra khi chuỗi mở cùng với nước của nó cần nhiều nhiệt cho mỗi độ hơn chuỗi cuộn gấp.
 
-(c) Ở phía lạnh, làm ấm lên thì giúp sự cuộn gấp. Nóng giúp những phản ứng thu nhiệt, vậy ở đây $\Delta H$ của sự cuộn gấp *dương*. Ở phía ấm nó âm. Ở giữa, nó đi qua số không, gần 22 °C.
+(c) Ở phía lạnh, làm ấm lên thì giúp sự cuộn gấp. Nóng giúp những phản ứng thu nhiệt, vậy ở đây $\Delta H$ của sự cuộn gấp *dương*. Ở phía ấm nó âm. Ở giữa, nó đi qua 0, ở gần 22 °C.
 
 (d) Quanh một bề mặt như dầu, nước có trật tự hơn. Trong cái lạnh, trật tự này tốn ít hơn, vì entropy được nhân với $T$, và nước thậm chí có thể toả nhiệt khi xếp thành trật tự ấy. Vậy giấu bề mặt đi thì được lợi ít hơn. Chuỗi có thể mở ra trong nước lạnh. Hiệu ứng kị nước yếu đi khi lạnh, và đường cong cho bạn thấy điều đó.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure m1-03-problem-three-crowds from figs/M1/m1-03-problem-three-crowds.py, function crowds; fig:avg-problem-three-crowds -->
-<metadata id="m3-figure">{"name": "m1-03-problem-three-crowds", "source": "figs/M1/m1-03-problem-three-crowds.py", "function": "crowds", "labels": ["fig:avg-problem-three-crowds"], "sha256": "9995eb28fbc5e9dfed08925f2acdf256ab11517b26a2e37586cf0b122c47d790", "kind": "drawing", "alt": "Three boxes with six chains of beads each. In A every chain has four beads. In B the chains have 3, 4, 4, 4, 4 and 5 beads. In C they have 1, 1, 2, 2, 3 and 15 beads. One bead is 5 kilograms per mole."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-problem-three-crowds", "source": "figs/M1/m1-03-problem-three-crowds.py", "function": "crowds", "labels": ["fig:avg-problem-three-crowds"], "sha256": "a282079c35d2e2a692809f32eccda471d687d4138e505b0797d525ec20889407", "kind": "drawing", "alt": "Three boxes with six chains of beads each. In A every chain has four beads. In B the chains have 3, 4, 4, 4, 4 and 5 beads. In C they have 1, 1, 2, 2, 3 and 15 beads. One bead is 5 kilograms per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

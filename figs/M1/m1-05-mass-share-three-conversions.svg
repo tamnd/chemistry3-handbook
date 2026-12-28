@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-05-mass-share-three-conversions from figs/M1/m1-05-mass-share-three-conversions.py, function hills; fig:flr-mass-share-three-conversions -->
-<metadata id="m3-figure">{"name": "m1-05-mass-share-three-conversions", "source": "figs/M1/m1-05-mass-share-three-conversions.py", "function": "hills", "labels": ["fig:flr-mass-share-three-conversions"], "sha256": "1293fe7d8ef669d106ae4056c9c4c3a8b373894cee9e4e6556660b60b1721fe2", "kind": "graph", "alt": "The share of the mass in percent against the length from 0 to 500 units. For 90 percent conversion a narrow hill of 3.9 percent stands at 10 units. For 98 percent a lower hill of 0.74 percent stands at 50 units. For 99.5 percent a flat hill of 0.18 percent has its top at 200 units and reaches beyond the right side."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-mass-share-three-conversions", "source": "figs/M1/m1-05-mass-share-three-conversions.py", "function": "hills", "labels": ["fig:flr-mass-share-three-conversions"], "sha256": "0504647bb52c2bb38e694586f43db1f6b451958ffab093081eb968d77397c85a", "kind": "graph", "alt": "The share of the mass in percent against the length from 0 to 500 units. For 90 percent conversion a narrow hill of 3.9 percent stands at 10 units. For 98 percent a lower hill of 0.74 percent stands at 50 units. For 99.5 percent a flat hill of 0.18 percent has its top at 200 units and reaches beyond the right side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

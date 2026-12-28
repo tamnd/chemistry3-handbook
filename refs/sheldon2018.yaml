@@ -1,0 +1,16 @@
+key: sheldon2018
+type: article
+title: "Metrics of Green Chemistry and Sustainability: Past, Present, and Future"
+authors: [Roger A. Sheldon]
+journal: ACS Sustainable Chemistry & Engineering
+year: 2018
+volume: 6
+number: 1
+pages: "32-48"
+doi: 10.1021/acssuschemeng.7b03505
+url: https://pure.tudelft.nl/ws/files/45735975/acssuschemeng.pdf
+accessed: 2026-12-27
+open: true
+note: "Read in parts, in the accepted manuscript that the library of the university in Delft offers: the pages on atom economy, E factor, simple and complete E factor, process mass intensity, waste of the medicines, bought intermediates and the unfriendliness multiplier. Table 1 has the four branches with their tonnes a year. The remark that waste counts by its harm and the range 100 to 1000 for a salt of a heavy metal are his examples and no measurement."
+uses:
+  T3/03: "The E factors of four branches, the shares of solvent and water in the waste, and the ways to count."

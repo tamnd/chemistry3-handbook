@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure o3-04-indicators-overlap from figs/O3/o3-04-indicators-overlap.py, function chain; fig:sup-overlap -->
-<metadata id="m3-figure">{"name": "o3-04-indicators-overlap", "source": "figs/O3/o3-04-indicators-overlap.py", "function": "chain", "labels": ["fig:sup-overlap"], "sha256": "7e67568f3b786e6a2a934c56d69c99da181bd637e847570db8d1ad6ee6c6992b", "kind": "graph", "alt": "A model: five S-shaped curves for five dyes, share with the proton in percent against the acidity function from 4 down to -9. Each curve rises from 0 to 100 percent over about two units, and each next one starts before the last one is full."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-indicators-overlap", "source": "figs/O3/o3-04-indicators-overlap.py", "function": "chain", "labels": ["fig:sup-overlap"], "sha256": "66e3f4cd9e64d5f624c1ea518c449badaf32bfd08ac20912e8a82904ad41ae46", "kind": "graph", "alt": "A model: five S-shaped curves for five dyes, share with the proton in percent against the acidity function from 4 down to -9. Each curve rises from 0 to 100 percent over about two units, and each next one starts before the last one is full."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

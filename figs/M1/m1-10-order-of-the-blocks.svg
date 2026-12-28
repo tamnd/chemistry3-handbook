@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.18pt" height="122.47pt" viewBox="0 0 375.18 122.47">
 <!-- figure m1-10-order-of-the-blocks from figs/M1/m1-10-order-of-the-blocks.py, function order; fig:ctl-order -->
-<metadata id="m3-figure">{"name": "m1-10-order-of-the-blocks", "source": "figs/M1/m1-10-order-of-the-blocks.py", "function": "order", "labels": ["fig:ctl-order"], "sha256": "ffdc3e97a5aee97e27c54fd92b3a51d99f47b922cd90b4dd267a17c47d0d51e1", "kind": "drawing", "alt": "A table with three rows for the living ends and three columns for the monomers, both in the order styrene, methacrylate, cyanoacrylate. The end of styrene starts all three. The end of methacrylate starts methacrylate and cyanoacrylate. The end of cyanoacrylate starts only cyanoacrylate."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-order-of-the-blocks", "source": "figs/M1/m1-10-order-of-the-blocks.py", "function": "order", "labels": ["fig:ctl-order"], "sha256": "63eb5afc706193bd96a1e205c311017c2a8c169042753baf411cf7dfd3e56fab", "kind": "drawing", "alt": "A table with three rows for the living ends and three columns for the monomers, both in the order styrene, methacrylate, cyanoacrylate. The end of styrene starts all three. The end of methacrylate starts methacrylate and cyanoacrylate. The end of cyanoacrylate starts only cyanoacrylate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

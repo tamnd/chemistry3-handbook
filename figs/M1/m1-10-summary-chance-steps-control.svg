@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure m1-10-summary-chance-steps-control from figs/M1/m1-10-summary-chance-steps-control.py, function three_crowds; fig:ctl-summary -->
-<metadata id="m3-figure">{"name": "m1-10-summary-chance-steps-control", "source": "figs/M1/m1-10-summary-chance-steps-control.py", "function": "three_crowds", "labels": ["fig:ctl-summary"], "sha256": "7cee7d47adbe7bce24724243dbb8f6fe537ffeef8e1f355f8ed998f1f291b771", "kind": "graph", "alt": "Three graphs of the share of the chains against the length from 0 to 300 units, each with a dashed line at the mean of 100. Ended by chance: a slope that falls from the first unit on. Joined in pairs: a broad hill. Equal age: a narrow hill at 100, four times as high as the scale of the others."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-summary-chance-steps-control", "source": "figs/M1/m1-10-summary-chance-steps-control.py", "function": "three_crowds", "labels": ["fig:ctl-summary"], "sha256": "0a4784bb7556033fe8cf6c40ddd49f1252eaed8280b9dabe3f057ea8bcde5840", "kind": "graph", "alt": "Three graphs of the share of the chains against the length from 0 to 300 units, each with a dashed line at the mean of 100. Ended by chance: a slope that falls from the first unit on. Joined in pairs: a broad hill. Equal age: a narrow hill at 100, four times as high as the scale of the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

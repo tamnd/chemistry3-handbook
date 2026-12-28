@@ -163,7 +163,7 @@ The charge is $+2$ on the left and $-2 + 4 = +2$ on the right.
 
 *(c)* In the $\ce{COO-}$ group, one of its two oxygen atoms. Steps 8, 9 and 10 do not touch this group.
 
-*(d)* All four heavy atoms in ATP, and none in the acid. So one can weigh which bond opens. A curved arrow is a claim, and this is a way to test it.
+*(d)* All four heavy atoms in ATP, and none in the acid. The acid would get its oxygen from ADP. So one can weigh which bond opens. A curved arrow is a claim, and this is a way to test it.
 :::
 
 ::: answer exr:gly-handle-not-wasted
@@ -258,7 +258,7 @@ Think of a crowd in a corridor with three doors that open one way only. Between 
 
 ::: answer exr:gly-three-are-enough
 1. In the cut $\mathrm{e}^{-0.25/2.579} = 0.91$, so 91 come back for 100 forward. In step 1 it is $\mathrm{e}^{-33.9/2.579} = 2 \times 10^{-6}$. On 100 turns forward there are 0.0002 turns back, one in 500,000.
-2. It may be cut, and the pieces may join again, many times over. Behind it is step 3, and this one hardly ever goes back. Before it is step 10. Sooner or later a piece goes through that door as well. By this road it cannot become glucose again.
+2. It may be cut, and the pieces may join again, many times over. Behind it is step 3, and this one hardly ever goes back. In front of it is step 10. Sooner or later a piece goes through that door as well. By this road it cannot become glucose again.
 3. For the direction one gate is enough, for nobody comes back through it. With three there is more than one place at which a cell can open and close. And between two gates it can take something out for other uses, without the rest running back.
 4. For example: "Most steps run both ways nearly equally. A small surplus is enough, as long as somebody takes the product away. The force sits in three places, and it pulls the others along."
 :::

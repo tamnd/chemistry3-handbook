@@ -1,0 +1,41 @@
+# O3, chapter 14. MODEL. Two parabolas over the place x of C6 (-1 at C1, +1 at C2) and a help h that lowers the middle:
+# E(x) = 50 (x^2 + 1) - sqrt((100 x)^2 + h^2) in kJ/mol, as `middle` in figs/O3/_o3_14.py. The still picture is figs/O3/o3-14-lower-the-middle.py.
+inputs:
+  - key: help
+    label: {en: "How strongly the shared pair holds in the middle (model)", vi: "Cặp electron chung giữ C6 ở chính giữa mạnh đến đâu (mô hình)"}
+    unit: "kJ/mol"
+    min: 30
+    max: 200
+    step: 1
+    start: 60
+readout:
+  - key: pass
+    label: {en: "Height of the pass in the middle", vi: "Độ cao của đèo ở giữa"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: rest
+    label: {en: "C6 rests this far from the middle, in percent of the way to C1 or C2", vi: "Chỗ nghỉ của C6 cách điểm giữa bao nhiêu phần trăm quãng đường đến C1 hoặc C2"}
+    digits: 0
+say:
+  two:
+    en: "Model A: two valleys, and the bridge is the pass between them. Each ion is one form or the other."
+    vi: "Mô hình A: hai thung lũng, và cầu nối là đèo ở giữa. Mỗi ion ở dạng này hoặc dạng kia."
+  low:
+    en: "Still two valleys, but the pass is so low that the ion changes its form nearly as fast as it shakes."
+    vi: "Vẫn còn hai thung lũng, nhưng đèo thấp đến mức ion đổi dạng gần như nhanh bằng nhịp rung của nó."
+  one:
+    en: "Model B: one valley, and the bridge lies at its bottom. There is no left form and no right form any more."
+    vi: "Mô hình B: chỉ một thung lũng, và cầu nối nằm ở đáy. Không còn dạng trái hay dạng phải nữa."
+# By hand: the slope is zero where sqrt((100 x)^2 + h^2) = 100, so x^2 = 1 - (h/100)^2, and the pass is 50 (1 - h/100)^2 high.
+# With h = 60: 50 * 0.16 = 8 and x = 0.8. With h = 80: 50 * 0.04 = 2 and x = 0.6. From h = 100 on there is one valley in the middle.
+checks:
+  - in: {help: 60}
+    out: {pass: 8, rest: 80, say: two}
+  - in: {help: 80}
+    out: {pass: 2, rest: 60, say: low}
+  - in: {help: 100}
+    out: {pass: 0, rest: 0, say: one}
+  - in: {help: 152}
+    out: {pass: 0, rest: 0, say: one}
+  - in: {help: 30}
+    out: {pass: 24.5, rest: 95.3939201417, say: two}

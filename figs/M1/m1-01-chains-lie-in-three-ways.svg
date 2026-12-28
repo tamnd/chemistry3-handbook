@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-01-chains-lie-in-three-ways from figs/M1/m1-01-chains-lie-in-three-ways.py, function three; fig:btl-chains-lie-in-three-ways -->
-<metadata id="m3-figure">{"name": "m1-01-chains-lie-in-three-ways", "source": "figs/M1/m1-01-chains-lie-in-three-ways.py", "function": "three", "labels": ["fig:btl-chains-lie-in-three-ways"], "sha256": "690c6c9b3c51ed75f21c5ee95b48a49daa546866bfe12fdb2055064708568243", "kind": "particles", "alt": "Three panels with nine chains of the same length. Left they are tangled. In the middle each chain goes up and down in folds, side by side. Right they lie stretched beside each other in one direction."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-chains-lie-in-three-ways", "source": "figs/M1/m1-01-chains-lie-in-three-ways.py", "function": "three", "labels": ["fig:btl-chains-lie-in-three-ways"], "sha256": "ea362b27a62819f68701dd42178aff7caae10805966d406c4126dc1939628432", "kind": "particles", "alt": "Three panels with nine chains of the same length. Left they are tangled. In the middle each chain goes up and down in folds, side by side. Right they lie stretched beside each other in one direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

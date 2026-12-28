@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.4pt" height="151.27pt" viewBox="0 0 329.4 151.27">
 <!-- figure b1-02-problem-two-leucines from figs/B1/b1-02-oil.py, function leucines; fig:wat-problem-leucines -->
-<metadata id="m3-figure">{"name": "b1-02-problem-two-leucines", "source": "figs/B1/b1-02-oil.py", "function": "leucines", "labels": ["fig:wat-problem-leucines"], "sha256": "a344b01dbfc207c8f60448d73582273e8be229ff959cde462728f185eac60cf8", "kind": "particles", "alt": "Three pictures. Left, two oily molecules apart, hidden 0. Middle, the two touch with their broad sides, hidden 1.0 nm² together. Right, one of them in the middle of six others, hidden 2.39 nm² for this one."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-problem-two-leucines", "source": "figs/B1/b1-02-oil.py", "function": "leucines", "labels": ["fig:wat-problem-leucines"], "sha256": "2763a4f2ad42787b7981f9874b4f2b9aa89ef9d462556de062ef47fe934b38ab", "kind": "particles", "alt": "Three pictures. Left, two oily molecules apart, hidden 0. Middle, the two touch with their broad sides, hidden 1.0 nm² together. Right, one of them in the middle of six others, hidden 2.39 nm² for this one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

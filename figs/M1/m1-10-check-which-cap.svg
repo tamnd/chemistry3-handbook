@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure m1-10-check-which-cap from figs/M1/m1-10-check-which-cap.py, function which; fig:ctl-check-cap -->
-<metadata id="m3-figure">{"name": "m1-10-check-which-cap", "source": "figs/M1/m1-10-check-which-cap.py", "function": "which", "labels": ["fig:ctl-check-cap"], "sha256": "0359f76d05b98b2ca08fff5fb1ec5130a25a1d1314d7723edd2d325281696f4d", "kind": "structure", "alt": "Three ends of polystyrene chains. The first one holds a bromine atom, the second one an oxygen atom with a nitrogen atom in a ring with four methyl groups, the third one a sulfur atom, a carbon atom with the group Z, and a second sulfur atom with a double bond."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-check-which-cap", "source": "figs/M1/m1-10-check-which-cap.py", "function": "which", "labels": ["fig:ctl-check-cap"], "sha256": "11fbbd314d7b218065e456d49b7e85fe2021c7c11ddd19e8534e298588ce3911", "kind": "structure", "alt": "Three ends of polystyrene chains. The first one holds a bromine atom, the second one an oxygen atom with a nitrogen atom in a ring with four methyl groups, the third one a sulfur atom, a carbon atom with the group Z, and a second sulfur atom with a double bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

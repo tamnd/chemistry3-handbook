@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.26pt" height="126.07pt" viewBox="0 0 361.26 126.07">
 <!-- figure m1-01-name-with-brackets from figs/M1/m1-01-name-with-brackets.py, function names; fig:btl-name-with-brackets -->
-<metadata id="m3-figure">{"name": "m1-01-name-with-brackets", "source": "figs/M1/m1-01-name-with-brackets.py", "function": "names", "labels": ["fig:btl-name-with-brackets"], "sha256": "48f3fbe5f8ac39efe3f9f86300a37582acb0c40394577a13446381cb5f97ea7c", "kind": "map", "alt": "Four names in two boxes each. Poly and styrene. Poly and, in brackets, vinyl chloride. Polyvinyl and chloride, with a red cross, because it reads as a chloride of polyvinyl. Poly and, in brackets, 4-methylstyrene."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-name-with-brackets", "source": "figs/M1/m1-01-name-with-brackets.py", "function": "names", "labels": ["fig:btl-name-with-brackets"], "sha256": "65fb6eb4ea325ce0e77377906290fed9dd02477c9b85212b9017602e29f7189d", "kind": "map", "alt": "Four names in two boxes each. Poly and styrene. Poly and, in brackets, vinyl chloride. Polyvinyl and chloride, with a red cross, because it reads as a chloride of polyvinyl. Poly and, in brackets, 4-methylstyrene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m1-10-the-extra-radical-wins from figs/M1/m1-10-the-extra-radical-wins.py, function persistent; fig:ctl-extra -->
-<metadata id="m3-figure">{"name": "m1-10-the-extra-radical-wins", "source": "figs/M1/m1-10-the-extra-radical-wins.py", "function": "persistent", "labels": ["fig:ctl-extra"], "sha256": "3e5d8b530fac8c83b5cf000507596869d4d2052536bc7cc14ea2d1a6e0a33104", "kind": "graph", "alt": "Concentrations against the time, both in steps of ten. The free caps rise from 0.000007 mol/L after one second to 0.00025 after ten hours. The dead chains rise in the same way at half the height. The awake chains fall from 0.00000005 to below 0.000000002."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-the-extra-radical-wins", "source": "figs/M1/m1-10-the-extra-radical-wins.py", "function": "persistent", "labels": ["fig:ctl-extra"], "sha256": "5c8128ba3b1058aea3e41dfeb07ad00d3f3260ede0d63019ea5c7ccb3b454f82", "kind": "graph", "alt": "Concentrations against the time, both in steps of ten. The free caps rise from 0.000007 mol/L after one second to 0.00025 after ten hours. The dead chains rise in the same way at half the height. The awake chains fall from 0.00000005 to below 0.000000002."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

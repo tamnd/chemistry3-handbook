@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure b2-03-problem-change-one-atom from figs/B2/b2-03-chain.py, function one_atom; fig:adp-problem-atom -->
-<metadata id="m3-figure">{"name": "b2-03-problem-change-one-atom", "source": "figs/B2/b2-03-chain.py", "function": "one_atom", "labels": ["fig:adp-problem-atom"], "sha256": "ceaf3365e0d60aacfaca9e8900ce006d4e3778615d36b39715045a3682d1a861", "kind": "structure", "alt": "Above: the chain of ATP with an oxygen atom between each two of its three phosphorus atoms. Below: the same chain, and between the last two phosphorus atoms stands a CH2 group in the place of the oxygen atom. All the other atoms are the same."}</metadata>
+<metadata id="m3-figure">{"name": "b2-03-problem-change-one-atom", "source": "figs/B2/b2-03-chain.py", "function": "one_atom", "labels": ["fig:adp-problem-atom"], "sha256": "7d25d5dad1b555b92349c66714f2f189f30b497873c5740527d76fc8c139e02e", "kind": "structure", "alt": "Above: the chain of ATP with an oxygen atom between each two of its three phosphorus atoms. Below: the same chain, and between the last two phosphorus atoms stands a CH2 group in the place of the oxygen atom. All the other atoms are the same."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

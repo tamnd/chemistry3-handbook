@@ -157,7 +157,7 @@ Với giấm thì hãy đếm điện tích. Tính theo trình tự, hai casein 
 
 Giấm có 50 g acetic acid trong một lít thì có nồng độ 0,83 mol/L, vậy một thìa nhỏ 5 mL chứa 4,2 mmol. Ở pH 4,6 chỉ 41 phần trăm của nó đã nhả proton, tức là 1,7 mmol.
 
-*Kiểm tra.* Vậy casein cần nhiều hơn *một* thìa nhỏ. Sữa còn có phosphate và citrate, chúng cũng nhận proton, nên hãy chờ đợi vài thìa. Bạn có thể tự đếm trong @lab:ami-casein.
+*Kiểm tra.* Vậy casein cần nhiều hơn *một* thìa nhỏ. Sữa còn có phosphate và citrate, chúng cũng nhận proton, nên có lẽ sẽ cần vài thìa. Bạn có thể tự đếm trong @lab:ami-casein.
 :::
 
 ## Trở lại hai danh sách {#sec:ami-two-lists}

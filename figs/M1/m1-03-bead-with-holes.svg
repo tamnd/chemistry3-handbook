@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-03-bead-with-holes from figs/M1/m1-03-bead-with-holes.py, function bead; fig:avg-bead -->
-<metadata id="m3-figure">{"name": "m1-03-bead-with-holes", "source": "figs/M1/m1-03-bead-with-holes.py", "function": "bead", "labels": ["fig:avg-bead"], "sha256": "6792eaf718973c287cb998ae690b03f6f70858ea63720375c868c119250bf7f5", "kind": "particles", "alt": "A round bead of gel, cut open. It is full of holes that are joined by narrow ways and open to the outside. Small blue coils sit in several holes and drift outside. Two large orange coils are wider than every hole and stay outside, where an arrow shows the stream."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-bead-with-holes", "source": "figs/M1/m1-03-bead-with-holes.py", "function": "bead", "labels": ["fig:avg-bead"], "sha256": "f21b871a01d485bd4e1c666271cb869b72aebb0f65f6a204372302f3185e15bc", "kind": "particles", "alt": "A round bead of gel, cut open. It is full of holes that are joined by narrow ways and open to the outside. Small blue coils sit in several holes and drift outside. Two large orange coils are wider than every hole and stay outside, where an arrow shows the stream."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

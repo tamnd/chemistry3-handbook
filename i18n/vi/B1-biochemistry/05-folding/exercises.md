@@ -157,5 +157,5 @@ Một chương trình đoán trước cấu trúc của một protein có 260 g�
 :::
 
 ::: figure fig:fld-problem-cold {fig=b1-05-problem-cold width=0.97}
-Cho @exr:fld-cold-side. Cán cân của một protein mở ra cả khi nóng lẫn khi lạnh. Bên dưới đường số không, hình cuộn gấp có lợi hơn.
+Cho @exr:fld-cold-side. Cán cân của một protein mở ra cả khi nóng lẫn khi lạnh. Bên dưới đường số 0, hình cuộn gấp có lợi hơn.
 :::

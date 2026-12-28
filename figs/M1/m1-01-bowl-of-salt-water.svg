@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure m1-01-bowl-of-salt-water from figs/M1/m1-01-bowl-of-salt-water.py, function pieces; fig:btl-bowl-of-salt-water -->
-<metadata id="m3-figure">{"name": "m1-01-bowl-of-salt-water", "source": "figs/M1/m1-01-bowl-of-salt-water.py", "function": "pieces", "labels": ["fig:btl-bowl-of-salt-water"], "sha256": "1e2be3407c951015c862b4a7c072f8a4b9d9b6b805528e2cdd8943f5bbbbf627", "kind": "apparatus", "alt": "A bowl of salt water in section. Four pieces float: from a clear cup, a milk bottle, a soft lid and a yoghurt cup. Two lie on the bottom: from a drink bottle and a blister pack."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-bowl-of-salt-water", "source": "figs/M1/m1-01-bowl-of-salt-water.py", "function": "pieces", "labels": ["fig:btl-bowl-of-salt-water"], "sha256": "3a1459fad867a789c442620672b205cc2740ee42eb5251a2c670be04d8a79458", "kind": "apparatus", "alt": "A bowl of salt water in section. Four pieces float: from a clear cup, a milk bottle, a soft lid and a yoghurt cup. Two lie on the bottom: from a drink bottle and a blister pack."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

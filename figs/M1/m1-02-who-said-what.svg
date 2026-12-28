@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.42pt" height="219.67pt" viewBox="0 0 363.42 219.67">
 <!-- figure m1-02-who-said-what from figs/M1/m1-02-who-said-what.py, function who; fig:gnt-who -->
-<metadata id="m3-figure">{"name": "m1-02-who-said-what", "source": "figs/M1/m1-02-who-said-what.py", "function": "who", "labels": ["fig:gnt-who"], "sha256": "c8d8d7b8c1f7a627768125cd91d1c99c73aef4a4480d7feb5a312b9dd3af2002", "kind": "story", "alt": "A table with six rows. Karrer, Bergmann, Pummerer and Hess: crowds of small molecules, given up. Staudinger: one long molecule, held. Meyer and Mark: chains in bundles, the chains held. Haworth and Freudenberg: rings tied to a chain, held. Svedberg: a protein has one size, held. Carothers: a giant can be built, held."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-who-said-what", "source": "figs/M1/m1-02-who-said-what.py", "function": "who", "labels": ["fig:gnt-who"], "sha256": "74d5a69d3e0f511225893ecda1a44f4aa05fc4f0e755bfe2228d10e132871a05", "kind": "story", "alt": "A table with six rows. Karrer, Bergmann, Pummerer and Hess: crowds of small molecules, given up. Staudinger: one long molecule, held. Meyer and Mark: chains in bundles, the chains held. Haworth and Freudenberg: rings tied to a chain, held. Svedberg: a protein has one size, held. Carothers: a giant can be built, held."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

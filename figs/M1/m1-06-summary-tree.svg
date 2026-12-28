@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-06-summary-tree from figs/M1/m1-06-summary-tree.py, function summary_tree; fig:gel-summary-tree -->
-<metadata id="m3-figure">{"name": "m1-06-summary-tree", "source": "figs/M1/m1-06-summary-tree.py", "function": "summary_tree", "labels": ["fig:gel-summary-tree"], "sha256": "be3006a8083e32d6084d38b8c6c13a08eef842b61e1bd5b1c09a65ad92f36adf", "kind": "graph", "alt": "Left: a dot with an arrow that comes in and two arms that lead out, with the rule for the gel point under it. Right: the mass average climbs without a top at p = 0.5, the number average stays small, and the share of the net begins at the same place and climbs to 1."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-summary-tree", "source": "figs/M1/m1-06-summary-tree.py", "function": "summary_tree", "labels": ["fig:gel-summary-tree"], "sha256": "37da6a50c2c73910534fe6274401730009a3ddd7a59cd717070fc19ef17cdc83", "kind": "graph", "alt": "Left: a dot with an arrow that comes in and two arms that lead out, with the rule for the gel point under it. Right: the mass average climbs without a top at p = 0.5, the number average stays small, and the share of the net begins at the same place and climbs to 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

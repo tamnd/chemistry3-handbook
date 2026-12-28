@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-10-raft-2018 from figs/M1/m1-10-raft-2018.py, function raft; fig:ctl-raft-2018 -->
-<metadata id="m3-figure">{"name": "m1-10-raft-2018", "source": "figs/M1/m1-10-raft-2018.py", "function": "raft", "labels": ["fig:ctl-raft-2018"], "sha256": "029b2a387a0e4f72be893699fdde185e42fea1a4b9b40a9dc65778fcc46b1f4a", "kind": "graph", "alt": "Measured against expected mass in thousands of g/mol, from 0 to 30, with a thin line of equality. The points at 5.1, 7.4 and 9.3 lie a little above the line, the one at 10.2 a little below, 19.6 against 17.7 and 29.4 against 24.3 further below."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-raft-2018", "source": "figs/M1/m1-10-raft-2018.py", "function": "raft", "labels": ["fig:ctl-raft-2018"], "sha256": "d79954af5bab7d39ab73735adac6292b4145f46da92eb0a60a28c96328abfa3b", "kind": "graph", "alt": "Measured against expected mass in thousands of g/mol, from 0 to 30, with a thin line of equality. The points at 5.1, 7.4 and 9.3 lie a little above the line, the one at 10.2 a little below, 19.6 against 17.7 and 29.4 against 24.3 further below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

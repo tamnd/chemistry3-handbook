@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.79pt" height="209.07pt" viewBox="0 0 370.79 209.07">
 <!-- figure p5-08-arrow-straight-up from figs/P5/p5-08-arrow-straight-up.py, function draw; fig:fcp-straight-up -->
-<metadata id="m3-figure">{"name": "p5-08-arrow-straight-up", "source": "figs/P5/p5-08-arrow-straight-up.py", "function": "draw", "labels": ["fig:fcp-straight-up"], "sha256": "90f2fed169fab8cd4eff674c8665ca91940c12f5df14722abef1f9068804e420", "kind": "three-views", "alt": "Left: the measured absorption of iodine vapour, a hill with many teeth, highest near 530 nanometres. Middle: the iodine molecule before the jump and right after it. The two nuclei stand in the same places, and the cloud of the electrons has changed. Right: a lower valley and an upper valley that lies further out. A vertical arrow goes from the bottom of the lower valley to the wall of the upper one."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-arrow-straight-up", "source": "figs/P5/p5-08-arrow-straight-up.py", "function": "draw", "labels": ["fig:fcp-straight-up"], "sha256": "6f61db3111cb60b23f8b5305825b83944bc0ede43945d6f6365353ce09ff77bc", "kind": "three-views", "alt": "Left: the measured absorption of iodine vapour, a hill with many teeth, highest near 530 nanometres. Middle: the iodine molecule before the jump and right after it. The two nuclei stand in the same places, and the cloud of the electrons has changed. Right: a lower valley and an upper valley that lies further out. A vertical arrow goes from the bottom of the lower valley to the wall of the upper one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

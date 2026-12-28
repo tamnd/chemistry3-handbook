@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-13-error-strong-bonds from figs/M1/m1-13-error-strong-bonds.py, function bonds; fig:hrd-error-strong-bonds -->
-<metadata id="m3-figure">{"name": "m1-13-error-strong-bonds", "source": "figs/M1/m1-13-error-strong-bonds.py", "function": "bonds", "labels": ["fig:hrd-error-strong-bonds"], "sha256": "868a216dc81e458646d83adac6f13f3236e076e44d6734b45f7575c7cf4d34ce", "kind": "drawing", "alt": "A table with the columns cup, bag and band. Bonds along the chain: carbon to carbon three times. Can pieces of the chain move at 20 degrees Celsius? No, in the tangle, yes. What holds the piece together? The stopped tangle, crystals, ties."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-error-strong-bonds", "source": "figs/M1/m1-13-error-strong-bonds.py", "function": "bonds", "labels": ["fig:hrd-error-strong-bonds"], "sha256": "324c667e6b43c3b9b1ca448e66f95cf1c8687a48f05a2757aecfa30d4e961ab1", "kind": "drawing", "alt": "A table with the columns cup, bag and band. Bonds along the chain: carbon to carbon three times. Can pieces of the chain move at 20 degrees Celsius? No, in the tangle, yes. What holds the piece together? The stopped tangle, crystals, ties."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

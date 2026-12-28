@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="357.18pt" height="108.07pt" viewBox="0 0 357.18 108.07">
 <!-- figure m1-05-each-link-one-throw from figs/M1/m1-05-each-link-one-throw.py, function throw; fig:flr-each-link-one-throw -->
-<metadata id="m3-figure">{"name": "m1-05-each-link-one-throw", "source": "figs/M1/m1-05-each-link-one-throw.py", "function": "throw", "labels": ["fig:flr-each-link-one-throw"], "sha256": "05f7c61e77c26c33e44bd96a195cd77aa14c804cc6cb610ea686809df7220b76", "kind": "drawing", "alt": "Five squares in a row with the numbers 1 to 5. Between neighbours is a line, and over each of the four lines stands yes, with p below it. To the right of the fifth square is a cross, with no above it and one minus p below it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-each-link-one-throw", "source": "figs/M1/m1-05-each-link-one-throw.py", "function": "throw", "labels": ["fig:flr-each-link-one-throw"], "sha256": "4606d41f15e84f8ef4987a3117eba3b159261c54c8c3363768598b774067a2c2", "kind": "drawing", "alt": "Five squares in a row with the numbers 1 to 5. Between neighbours is a line, and over each of the four lines stands yes, with p below it. To the right of the fifth square is a cross, with no above it and one minus p below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

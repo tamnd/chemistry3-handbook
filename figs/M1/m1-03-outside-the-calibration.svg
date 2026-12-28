@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.8pt" height="194.47pt" viewBox="0 0 369.8 194.47">
 <!-- figure m1-03-outside-the-calibration from figs/M1/m1-03-outside-the-calibration.py, function outside; fig:avg-outside -->
-<metadata id="m3-figure">{"name": "m1-03-outside-the-calibration", "source": "figs/M1/m1-03-outside-the-calibration.py", "function": "outside", "labels": ["fig:avg-outside"], "sha256": "44bbd99a4fbc7dc410519b4c31436df03f40dcb801aff075260d58068c68da5c", "kind": "graph", "alt": "The calibration line from count 26 to 46. Between count 31 and count 42.4 it is solid, over a shaded ground, and marked: known substances. Left and right of it it is dashed. On the left dashed part an open circle at count 28 is marked 2.3 million, with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-outside-the-calibration", "source": "figs/M1/m1-03-outside-the-calibration.py", "function": "outside", "labels": ["fig:avg-outside"], "sha256": "563a4f18f0d345e693c9170f595cbeac3276c828ec24dc851fc0a126fde493a0", "kind": "graph", "alt": "The calibration line from count 26 to 46. Between count 31 and count 42.4 it is solid, over a shaded ground, and marked: known substances. Left and right of it it is dashed. On the left dashed part an open circle at count 28 is marked 2.3 million, with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

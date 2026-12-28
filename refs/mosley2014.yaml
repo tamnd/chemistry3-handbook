@@ -1,0 +1,14 @@
+key: mosley2014
+type: article
+authors: [Jonathan D. Mosley, Justin W. Young, Jay Agarwal, Henry F. Schaefer, Paul v. R. Schleyer, Michael A. Duncan]
+title: "Structural Isomerization of the Gas-Phase 2-Norbornyl Cation Revealed with Infrared Spectroscopy and Computational Chemistry"
+journal: Angewandte Chemie International Edition
+volume: 53
+number: 23
+year: 2014
+pages: 5888-5891
+doi: 10.1002/anie.201311326
+open: false
+note: "We read the abstract only."
+uses:
+  O3/14: "The ion that turned into a ring of five in the gas."

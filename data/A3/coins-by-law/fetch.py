@@ -22,7 +22,7 @@ PAGES = {
 }
 WORDS = {
     "usc.html": ["5-cent coin that is 0.835 inch in diameter", "5 grams, with respect to such coin", "75 percent copper and 25 percent nickel"],
-    "canada.html": ["4.54 g", "4.6 g", "3.95 g", "99.9% nickel (1946–1951)", "Chrome plated steel (1951–1952)", "Chrome plated steel (1953–1954)", "75% copper, 25% nickel", "94.5% steel, 3.5% copper, 2% nickel plating", "1.76 mm"],
+    "canada.html": ["4.54 g", "4.6 g", "3.95 g", "99.9% nickel (1946\u20131951)", "Chrome plated steel (1951\u20131952)", "Chrome plated steel (1953\u20131954)", "75% copper, 25% nickel", "94.5% steel, 3.5% copper, 2% nickel plating", "1.76 mm"],
     "states.html": ["5.000 g", "21.21 mm", "1.95 mm"],
     "euro.html": ["8.5 g", "25.75 mm", "2.20 mm", "nickel brass, nickel, nickel brass"],
 }

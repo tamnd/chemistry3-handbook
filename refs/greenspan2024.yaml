@@ -1,0 +1,13 @@
+key: greenspan2024
+type: article
+authors: ["Neil S. Greenspan", "Emily Kukan"]
+title: "Historical Highlight: The Luria-Delbrück Fluctuation Test, A Study of the Nature of Bacterial Mutations Conferring Resistance to Infection by Bacteriophage"
+journal: "Pathogens and Immunity"
+volume: "10"
+year: 2024
+pages: "12-18"
+doi: 10.20411/pai.v10i1.763
+open: true
+note: "Under CC BY 4.0. It explains the paper of 1943 and prints its variances again."
+uses:
+  B3/05: "The numbers of the experiment of 1943."

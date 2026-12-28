@@ -1,0 +1,11 @@
+key: pubchemsucrose2026
+type: web
+title: "PubChem, compound 5988, sucrose"
+publisher: "PubChem, National Library of Medicine"
+year: 2026
+url: https://pubchem.ncbi.nlm.nih.gov/compound/5988
+accessed: 2026-12-26
+open: true
+note: "The density of the solid, 1.59 g/cm³ at 20 °C, and the solubility in water, 2.12 kg/L at 25 °C."
+uses:
+  T2/11: "The density of solid sugar."

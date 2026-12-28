@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure m1-02-problem-osmosis-graph from figs/M1/m1-02-problem-osmosis-graph.py, function problem; fig:gnt-problem-osmosis -->
-<metadata id="m3-figure">{"name": "m1-02-problem-osmosis-graph", "source": "figs/M1/m1-02-problem-osmosis-graph.py", "function": "problem", "labels": ["fig:gnt-problem-osmosis"], "sha256": "ad5fa0ba4a11785f10e2e551720471cb5fd34c6418062b055a6206a91ce9aaf5", "kind": "graph", "alt": "A graph with a fine grid: the osmotic pressure divided by the mass in a litre, from 20 to 40, against the mass in a litre from 0 to 9 grams. Four points: 27.3 at 2, 29.7 at 4, 32.2 at 6 and 34.7 at 8."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-problem-osmosis-graph", "source": "figs/M1/m1-02-problem-osmosis-graph.py", "function": "problem", "labels": ["fig:gnt-problem-osmosis"], "sha256": "83d3a5f06ee023f7ffde62e2da92340a2924ee9b61ab758f355c9ae80aa70b24", "kind": "graph", "alt": "A graph with a fine grid: the osmotic pressure divided by the mass in a litre, from 20 to 40, against the mass in a litre from 0 to 9 grams. Four points: 27.3 at 2, 29.7 at 4, 32.2 at 6 and 34.7 at 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

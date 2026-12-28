@@ -197,7 +197,7 @@ Khoảng 5 g, $1{,}9 \times 10^{22}$ mắt xích, $9{,}6 \times 10^{12}$ m. Như
 :::
 
 ::: solution exr:swe-one-sheet
-*(1)* $0{,}210 \times 0{,}297 = 0{,}0624$ m², nhân với 80 g được 4,99 g. *(2)* $4{,}99/162{,}14 = 0{,}0308$ mol, tức là $1{,}85 \times 10^{22}$ mắt xích. *(3)* Nhân với $5{,}19 \times 10^{-10}$ m được $9{,}6 \times 10^{12}$ m, gấp 64 lần đường đến Mặt Trời. *(4)* Một mắt xích có thể tích $162{,}14/(6{,}022 \times 10^{23} \times 1{,}5) = 1{,}8 \times 10^{-22}$ cm³, tức là 0,18 nm³. Chia cho chiều dài 0,519 nm của nó được 0,35 nm². Một hình vuông có diện tích ấy thì cạnh là 0,59 nm. Vòng glucose kể cả các nhóm rộng khoảng 0,5 nm, vậy đó đúng là điều ta chờ đợi.
+*(1)* $0{,}210 \times 0{,}297 = 0{,}0624$ m², nhân với 80 g được 4,99 g. *(2)* $4{,}99/162{,}14 = 0{,}0308$ mol, tức là $1{,}85 \times 10^{22}$ mắt xích. *(3)* Nhân với $5{,}19 \times 10^{-10}$ m được $9{,}6 \times 10^{12}$ m, gấp 64 lần đường đến Mặt Trời. *(4)* Một mắt xích có thể tích $162{,}14/(6{,}022 \times 10^{23} \times 1{,}5) = 1{,}8 \times 10^{-22}$ cm³, tức là 0,18 nm³. Chia cho chiều dài 0,519 nm của nó được 0,35 nm². Một hình vuông có diện tích ấy thì cạnh là 0,59 nm. Vòng glucose kể cả các nhóm rộng khoảng 0,5 nm, vậy đó đúng là điều ta nghĩ sẽ gặp.
 
 *(5)* Tờ giấy không tinh khiết. Giấy văn phòng có bột khoáng, và thường có một ít tinh bột. Với 80 phần trăm cellulose, đường ấy vẫn dài gấp 51 lần đường đến Mặt Trời. Chiều dài của một mắt xích thì đã biết chính xác hơn 1 phần trăm, nên chỗ yếu là khối lượng cellulose. Sai đến hai lần thì không thể.
 

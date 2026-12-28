@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-10-poisson-and-flory from figs/M1/m1-10-poisson-and-flory.py, function crowds; fig:ctl-poisson-flory -->
-<metadata id="m3-figure">{"name": "m1-10-poisson-and-flory", "source": "figs/M1/m1-10-poisson-and-flory.py", "function": "crowds", "labels": ["fig:ctl-poisson-flory"], "sha256": "82f327a41785ec2b39041bcf1766a1b18e82ba22f9c0210fd38f6a0e0b11706b", "kind": "graph", "alt": "Share of the chains against the length from 0 to 300 units. A narrow hill stands round 100 units and reaches 0.04. A flat slope begins at 0.01 at one unit and falls slowly. A shaded band goes from 80 to 120 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-poisson-and-flory", "source": "figs/M1/m1-10-poisson-and-flory.py", "function": "crowds", "labels": ["fig:ctl-poisson-flory"], "sha256": "eda1fd48d4f37f8b44ecb3e4abddc0d0b18267a4c07e3f1bb7474c80d953a212", "kind": "graph", "alt": "Share of the chains against the length from 0 to 300 units. A narrow hill stands round 100 units and reaches 0.04. A flat slope begins at 0.01 at one unit and falls slowly. A shaded band goes from 80 to 120 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

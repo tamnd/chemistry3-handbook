@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
 <!-- figure p5-08-edge-of-a-band from figs/P5/p5-08-edge-of-a-band.py, function draw; fig:fcp-edge -->
-<metadata id="m3-figure">{"name": "p5-08-edge-of-a-band", "source": "figs/P5/p5-08-edge-of-a-band.py", "function": "draw", "labels": ["fig:fcp-edge"], "sha256": "a5461abee739c56ea287f105152e0091dc8726dee23abac68a97dab5ba1a9a26", "kind": "graph", "alt": "Above, dots for the lines of one band: the turning number J upwards, the distance from the edge to the right. The dots begin near the edge at the right, turn back at once, and run in a bow to the left, further for larger J. Below, their sum: a curve that is steep on the right at the edge and has a long foot to the left."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-edge-of-a-band", "source": "figs/P5/p5-08-edge-of-a-band.py", "function": "draw", "labels": ["fig:fcp-edge"], "sha256": "0bc17c582a3ccc3ea191c94e4873c264d0db8440b027094167bd4b0c4d8f2698", "kind": "graph", "alt": "Above, dots for the lines of one band: the turning number J upwards, the distance from the edge to the right. The dots begin near the edge at the right, turn back at once, and run in a bow to the left, further for larger J. Below, their sum: a curve that is steep on the right at the edge and has a long foot to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

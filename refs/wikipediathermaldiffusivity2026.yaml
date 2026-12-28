@@ -1,0 +1,11 @@
+key: wikipediathermaldiffusivity2026
+type: web
+title: "Thermal diffusivity"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Thermal_diffusivity
+accessed: 2026-12-26
+open: true
+note: "In mm2/s: aluminium 97, stainless steel 3.4 and 4.2, air 19, sandstone 1.15, brick 0.52, window glass 0.34, water 0.143, yellow pine 0.082. We did not open the works that the page cites. The year is the year of reading."
+uses:
+  T2/03: "The table of thermal diffusivities."

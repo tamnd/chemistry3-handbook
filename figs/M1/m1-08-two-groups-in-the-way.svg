@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure m1-08-two-groups-in-the-way from figs/M1/m1-08-two-groups-in-the-way.py, function f; fig:cei-two-groups -->
-<metadata id="m3-figure">{"name": "m1-08-two-groups-in-the-way", "source": "figs/M1/m1-08-two-groups-in-the-way.py", "function": "f", "labels": ["fig:cei-two-groups"], "sha256": "27b211278cdca62cb7e86a80eff502fed39559f305461ac42d3b42bdbb9b9e5e", "kind": "structure", "alt": "Left, styrene and its repeat unit: the second carbon atom carries a benzene ring. Right, alpha-methylstyrene and its repeat unit: the same atom carries a benzene ring and a methyl group."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-two-groups-in-the-way", "source": "figs/M1/m1-08-two-groups-in-the-way.py", "function": "f", "labels": ["fig:cei-two-groups"], "sha256": "e31dbb7a47fbe223ccfbe78853d3b26b0dbb0a2286686ebb84d1d4e438a8709e", "kind": "structure", "alt": "Left, styrene and its repeat unit: the second carbon atom carries a benzene ring. Right, alpha-methylstyrene and its repeat unit: the same atom carries a benzene ring and a methyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

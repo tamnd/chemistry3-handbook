@@ -1,0 +1,32 @@
+code: S15
+title: Mol và phương trình
+description: >-
+  Ngân hàng không đếm từng đồng xu. Họ đem cân. Nhà hoá học cũng làm thế với các nguyên tử, thứ mà không ai đếm được và cũng không ai nhìn thấy. Tập này mở đầu bằng một túi đồng xu và một cái cân nhà bếp, và kết thúc bằng một con số bạn nói ra trước khi đo: một thìa baking soda gặp giấm thì cho bao nhiêu gam khí. Trên đường đi, bạn học một từ để đếm là mol, đọc một phương trình thành lời, tìm xem chất nào hết trước, và biết bằng cách nào các nhà hoá học đã nhận ra rằng nước là H₂O. Dành cho bạn đọc từ 13 đến 16 tuổi, ở trường hoặc ở nhà, có các bài thực hành tại nhà, nhiều hình, và một con đường ngắn cho lớp 8.
+slug: moles-and-equations
+level: high
+status: draft                    # all chapters, the milestone page, the front and the back matter are here; nobody has read the whole volume as a person or done its labs
+grades: [10]
+budget: 465                      # counted in the draft of the whole volume: front matter 16, chapters 388, back matter with the index 19, solutions 42
+prerequisites: [S13]
+math3: [S15]
+phys3: []
+cas: []
+units: SI
+lean_lib: S15
+chapters:
+  - 01-a-scale-that-counts
+  - 02-the-chemists-dozen
+  - 03-from-table-to-balance
+  - 04-the-quarrel-at-karlsruhe
+  - 05-percent-and-formula
+  - 06-reading-an-equation-aloud
+  - 07-the-first-to-run-out
+  - 08-never-all-of-it
+  - 09-moles-in-water
+  - 10-moles-of-gas
+  - 11-counting-with-a-burette
+  - 12-honest-numbers
+source: content/S15-moles-and-equations/volume.yaml
+source_hash: cd244893
+translator: agent:vi-2026-12
+reviewed_by: ""

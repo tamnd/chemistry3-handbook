@@ -45,16 +45,16 @@ Ba thời điểm: những hạt đầu tiên, sữa đông trong giấy lọc, 
 :::
 
 ::: figure fig:ami-lab-table {fig=b1-03-lab-curd-against-ph width=0.9}
-Điều bạn có thể chờ đợi, vẽ *phác*. Mỗi thìa làm pH giảm, lúc đầu nhanh rồi chậm dần, và gần pH 4,6 thì chất lỏng trở nên trong. Chúng tôi chưa đo đường cong này.
+Điều có lẽ bạn sẽ thấy, vẽ *phác*. Mỗi thìa làm pH giảm, lúc đầu nhanh rồi chậm dần, và gần pH 4,6 thì chất lỏng trở nên trong. Chúng tôi chưa đo đường cong này.
 :::
 
 ## Hãy so sánh {#sec:ami-lab-compare}
 
 Hãy tự làm phần của bạn trước.
 
-*Số thìa.* Casein cần hơn một thìa một chút (@ex:ami-casein). Phosphate và citrate của sữa cũng nhận proton, và chúng tôi không tính xem bao nhiêu. Vì vậy chúng tôi chờ đợi *nhiều hơn hai* thìa và ít hơn mười hai thìa. Nếu sữa của bạn tách ra chỉ sau một thìa thì thìa của bạn to, hoặc sữa đã chua sẵn.
+*Số thìa.* Casein cần hơn một thìa một chút (@ex:ami-casein). Phosphate và citrate của sữa cũng nhận proton, và chúng tôi không tính xem bao nhiêu. Vì vậy chúng tôi đoán là *nhiều hơn hai* thìa và ít hơn mười hai thìa. Nếu sữa của bạn tách ra chỉ sau một thìa thì thìa của bạn to, hoặc sữa đã chua sẵn.
 
-*Khối lượng.* Từ 200 mL, chúng tôi chờ đợi khoảng 5 g casein. Trong sữa đông khô còn lại một ít chất vốn tan trong sữa, khoảng một phần mười nước, và gần hết chất béo. Sữa có 0,5 phần trăm chất béo góp vào đến 1 g, còn sữa nguyên kem góp khoảng 7 g. Vậy với sữa ít béo, bất cứ kết quả nào từ 4 đến 7 g cũng là tốt. Sữa đông nặng 15 g thì vẫn còn ướt hoặc nhiều chất béo.
+*Khối lượng.* Từ 200 mL, chúng tôi đoán sẽ được khoảng 5 g casein. Trong sữa đông khô còn lại một ít chất vốn tan trong sữa, khoảng một phần mười nước, và gần hết chất béo. Sữa có 0,5 phần trăm chất béo góp vào đến 1 g, còn sữa nguyên kem góp khoảng 7 g. Vậy với sữa ít béo, bất cứ kết quả nào từ 4 đến 7 g cũng là tốt. Sữa đông nặng 15 g thì vẫn còn ướt hoặc nhiều chất béo.
 
 *Cái cân làm được gì.* Ở đây một cái cân bỏ túi hiện đến 0,1 g là đủ. Giấy lọc hút nước từ không khí và có thể nặng nhẹ khác đi vài phần mười gam. Vì thế, lúc cuối bạn cân cả hai trong cùng một phòng.
 

@@ -1,0 +1,14 @@
+key: lehmann2008
+type: article
+authors: [Peter Lehmann, Shmuel Assouline, Dani Or]
+title: "Characteristic lengths affecting evaporative drying of porous media"
+journal: Physical Review E
+volume: 77
+number: 5
+year: 2008
+pages: "056309"
+doi: 10.1103/PhysRevE.77.056309
+open: false
+note: "Only the abstract was read, on the page of the ETH library. Two columns of sand; the drying slows down when the front is about 90 mm deep in the coarse sand and 140 mm deep in the fine one."
+uses:
+  T2/11: "The depth of the wet front at which the drying of two sands slows down. The abstract only."

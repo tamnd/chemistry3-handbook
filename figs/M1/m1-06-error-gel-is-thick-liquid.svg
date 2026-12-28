@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-06-error-gel-is-thick-liquid from figs/M1/m1-06-error-gel-is-thick-liquid.py, function error_gel_is_thick_liquid; fig:gel-error-gel-is-thick-liquid -->
-<metadata id="m3-figure">{"name": "m1-06-error-gel-is-thick-liquid", "source": "figs/M1/m1-06-error-gel-is-thick-liquid.py", "function": "error_gel_is_thick_liquid", "labels": ["fig:gel-error-gel-is-thick-liquid"], "sha256": "ec2b75c4e35ad8d30160ebcef06d82552dad6341a9343af2bc6513a5a0eed035", "kind": "drawing", "alt": "Two rows with three pictures. A block of a thick liquid gets flat under a weight and stays flat when the weight is gone. A block of a net bends a little under the same weight and is as before when the weight is gone."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-error-gel-is-thick-liquid", "source": "figs/M1/m1-06-error-gel-is-thick-liquid.py", "function": "error_gel_is_thick_liquid", "labels": ["fig:gel-error-gel-is-thick-liquid"], "sha256": "431cb34b0c7b5066a088e7a5c9f7dee26f8d480225a8ae75afd9718c96ccd164", "kind": "drawing", "alt": "Two rows with three pictures. A block of a thick liquid gets flat under a weight and stays flat when the weight is gone. A block of a net bends a little under the same weight and is as before when the weight is gone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

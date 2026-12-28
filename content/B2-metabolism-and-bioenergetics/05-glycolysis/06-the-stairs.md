@@ -42,12 +42,12 @@ In the cell the same sum gives −98.0 kJ/mol. Now without the steps. In the quo
 $$ Q = \frac{(5.1 \times 10^{-5})^2 \times (1.85 \times 10^{-3})^2}{(5.0 \times 10^{-3}) \times (1.4 \times 10^{-4})^2 \times (1.0 \times 10^{-3})^2} \times \frac{1}{1000^2} = 9.1 \times 10^{-5}. $$
 So $\Delta G = -74.0 + 2.579 \ln(9.1 \times 10^{-5}) = -74.0 - 24.0 = \qty{-98.0}{kJ/mol}$.
 
-*Check.* The amounts of the eight substances in between do not appear, and they must not.
+*Check.* The amounts of the nine substances in between do not appear, and they must not.
 :::
 
 ## Three gates {#sec:gly-three-gates}
 
-Here is the answer to the question from the start of the chapter. In a red cell the *first* step gives off the most for one run, 33.9 kJ/mol. If you chose the last one, you were near: it gives 23.0, and it runs twice. If you chose the cut, the word misled you. It sounds like a blow, and it is nearly at rest.
+Here is the answer to the question from the start of the chapter. In a red cell the *first* step gives off the most for one run, 33.9 kJ/mol. If you chose the last one, you are right for one *glucose*: it gives 23.0, but it runs twice, and that makes 46.0. If you chose the cut, the word misled you. It sounds like a blow, and it is nearly at rest.
 
 Three steps are far from rest: 1, 3 and 10. Add them for one glucose: $-33.9 - 18.8 - 46.0 = -98.7$ kJ/mol. That is the whole fall! The other seven add up to nothing, within one kJ/mol.
 
@@ -73,9 +73,9 @@ The law gives you a tool: *in a path that runs, no step may have a plus sign*. I
 
 ## How sure is the sum? {#sec:gly-how-sure}
 
-The standard values have doubts of their own. The table above comes from a textbook. There is a database that fits all the known constants of thousands of reactions together, so that they agree with each other [@beber2022]. At pH 7.0 it gives −93.2 ± 4.8 kJ/mol for the whole path, where our table gives −74.0. This is a difference of 19 kJ/mol. The largest single one is in the cut and in step 3, where the database itself has a doubt of 14 kJ/mol. A group that measured the steps anew in 2021 also writes that the values in the literature are uncertain for most reactions [@greinert2021].
+The standard values have doubts of their own. The table above comes from a textbook. In 2011 a group took 686 entries from measurements on 33 reactions of cells and looked for the one set of values that fits them all best [@li2011]. For pH 7, 37 °C and the salts of a muscle cell this set gives −88 kJ/mol for the whole path, where our table gives −74. This is a difference of 14 kJ/mol. For one run the two largest are in step 9, with 6.3 kJ/mol down, and in step 10, with 4.5 up. Step 9 runs twice, so it has the largest part of the 14. Some of the difference is no fault of anybody: our table holds for 25 °C, and it does not say which salts were there. A group that measured the steps anew in 2021 also writes that the values in the literature are uncertain for most reactions [@greinert2021].
 
-Do the main sentences of this chapter survive? With the values of the database the whole path falls even further. The first and the last step stay the steep ones. The cut stays a step that is bad at 1 mol/L and possible in a cell. What does *not* survive is the third digit. So read −98.0 as "about −100, and perhaps −120".
+Do the main sentences of this chapter survive? With the second set of values the whole path falls even further. The first and the last step stay the steep ones. The cut stays a step that is bad at 1 mol/L and possible in a cell. What does *not* survive is the third digit. So read −98.0 as "about −100, and perhaps −110".
 
 ::: figure fig:gly-check-stairs {fig=b2-05-check-the-stairs width=0.95}
 For the check below. The stairway of an invented path with five steps, in a cell that is alive.

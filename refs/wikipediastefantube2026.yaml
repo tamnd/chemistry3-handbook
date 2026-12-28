@@ -1,0 +1,11 @@
+key: wikipediastefantube2026
+type: web
+title: "Stefan tube"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Stefan_tube
+accessed: 2026-12-26
+open: true
+note: "A vertical tube with a volatile liquid at the bottom and a stream of gas over the top, devised by Josef Stefan in 1874, by which one measures diffusion coefficients. The papers that the page cites were not opened."
+uses:
+  T2/04: "The tube of Stefan in the history of the chapter."

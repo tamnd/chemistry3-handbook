@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m1-10-two-straight-lines from figs/M1/m1-10-two-straight-lines.py, function two_lines; fig:ctl-two-lines -->
-<metadata id="m3-figure">{"name": "m1-10-two-straight-lines", "source": "figs/M1/m1-10-two-straight-lines.py", "function": "two_lines", "labels": ["fig:ctl-two-lines"], "sha256": "b36e577df179b9904e2d6044bf4ae688731dde909ad1ed5857823043086ba8b5", "kind": "graph", "alt": "Left: the logarithm of the monomer ratio against the time in half-lives is a straight line through zero, 0.69 at 1 and 2.77 at 4. Right: the mean length against the conversion is a straight line through zero up to 100 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-two-straight-lines", "source": "figs/M1/m1-10-two-straight-lines.py", "function": "two_lines", "labels": ["fig:ctl-two-lines"], "sha256": "b336a577c22b67145e68a68a5447bfb10723dd4ece390fa941329cc743f69760", "kind": "graph", "alt": "Left: the logarithm of the monomer ratio against the time in half-lives is a straight line through zero, 0.69 at 1 and 2.77 at 4. Right: the mean length against the conversion is a straight line through zero up to 100 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

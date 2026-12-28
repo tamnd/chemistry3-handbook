@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m1-02-viscosity-number from figs/M1/m1-02-viscosity-number.py, function limit; fig:gnt-viscosity-number -->
-<metadata id="m3-figure">{"name": "m1-02-viscosity-number", "source": "figs/M1/m1-02-viscosity-number.py", "function": "limit", "labels": ["fig:gnt-viscosity-number"], "sha256": "6f1f484826398a3480d81be4cac749f31a2b115b7d5b821484baef129c22b26f", "kind": "graph", "alt": "A graph: the thickening divided by the mass in a litre, in millilitres per gram, against the mass in a litre from 0 to 9 grams. Four points at 2, 4, 6 and 8 rise from 108 to 132. A dashed line goes back to 100 at zero, and this value is the limiting viscosity number."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-viscosity-number", "source": "figs/M1/m1-02-viscosity-number.py", "function": "limit", "labels": ["fig:gnt-viscosity-number"], "sha256": "a51322b0adc36a8489d468a64338a309f0a1cc2cc3de6d2b7c32cc600410fcd8", "kind": "graph", "alt": "A graph: the thickening divided by the mass in a litre, in millilitres per gram, against the mass in a litre from 0 to 9 grams. Four points at 2, 4, 6 and 8 rise from 108 to 132. A dashed line goes back to 100 at zero, and this value is the limiting viscosity number."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

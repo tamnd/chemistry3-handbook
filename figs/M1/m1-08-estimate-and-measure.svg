@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-08-estimate-and-measure from figs/M1/m1-08-estimate-and-measure.py, function f; fig:cei-estimate-and-measure -->
-<metadata id="m3-figure">{"name": "m1-08-estimate-and-measure", "source": "figs/M1/m1-08-estimate-and-measure.py", "function": "f", "labels": ["fig:cei-estimate-and-measure"], "sha256": "338ae25e00113a761fcdda7a090f4f4ca745132c4baaf7a435647d0c17ea573d", "kind": "graph", "alt": "A table with a bar for each of four monomers. Guess 83 in each row. Measured: methyl acrylate 78, styrene 70, methyl methacrylate 54, alpha-methylstyrene 37. Missing: 5, 13, 29 and 46."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-estimate-and-measure", "source": "figs/M1/m1-08-estimate-and-measure.py", "function": "f", "labels": ["fig:cei-estimate-and-measure"], "sha256": "6e8fa4e01cf6af9b17d71a3775145a3bfbff67e4edb057943ec4b7d3e7de7daa", "kind": "graph", "alt": "A table with a bar for each of four monomers. Guess 83 in each row. Measured: methyl acrylate 78, styrene 70, methyl methacrylate 54, alpha-methylstyrene 37. Missing: 5, 13, 29 and 46."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

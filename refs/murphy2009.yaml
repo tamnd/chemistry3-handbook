@@ -1,0 +1,15 @@
+key: murphy2009
+type: article
+authors: [Michael P. Murphy]
+title: "How mitochondria produce reactive oxygen species"
+journal: Biochemical Journal
+volume: 417
+issue: 1
+pages: "1-13"
+year: 2009
+doi: "10.1042/BJ20081386"
+accessed: 2026-12-26
+open: true
+note: "A review. CC BY-NC."
+uses:
+  B2/10: "How much oxygen gets one electron only, and how a number was carried from book to book."

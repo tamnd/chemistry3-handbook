@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure a3-13-check-read-the-chart from figs/A3/a3-13-groups.py, function check; fig:vad-check-chart -->
-<metadata id="m3-figure">{"name": "a3-13-check-read-the-chart", "source": "figs/A3/a3-13-groups.py", "function": "check", "labels": ["fig:vad-check-chart"], "sha256": "676f642f3693429fda3bcd35acc0e1acad39a59bb78f2cf83e80cf02f9168270", "kind": "graph", "alt": "Two square charts with twelve dots each, a cross of the two means and a slanted line. On the left the dots are strewn widely in all four fields. On the right eleven dots lie close to the slanted line, from far down to far up, and one dot in a ring lies far to the right of the line, at the height of the mean."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-check-read-the-chart", "source": "figs/A3/a3-13-groups.py", "function": "check", "labels": ["fig:vad-check-chart"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "alt": "Two square charts with twelve dots each, a cross of the two means and a slanted line. On the left the dots are strewn widely in all four fields. On the right eleven dots lie close to the slanted line, from far down to far up, and one dot in a ring lies far to the right of the line, at the height of the mean."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

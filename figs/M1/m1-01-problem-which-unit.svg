@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="213.92pt" viewBox="0 0 386.72 213.92">
 <!-- figure m1-01-problem-which-unit from figs/M1/m1-01-problem-which-unit.py, function three; fig:btl-problem-which-unit -->
-<metadata id="m3-figure">{"name": "m1-01-problem-which-unit", "source": "figs/M1/m1-01-problem-which-unit.py", "function": "three", "labels": ["fig:btl-problem-which-unit"], "sha256": "c35dc67860c3a6eedc5e222bc8709bf003c9bf3a04083f4a935dc1f8b4930115", "kind": "structure", "alt": "Three brackets. P holds CH2, CH2, O, CO, a ring, CO, O. Q holds a ring, CO, O, CH2, CH2, O, CO. R holds O, CH2, CH2, O, CO, a ring, CO, O."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-problem-which-unit", "source": "figs/M1/m1-01-problem-which-unit.py", "function": "three", "labels": ["fig:btl-problem-which-unit"], "sha256": "93937b5c9437aa79705e7cdba405f5d1b391597dec63a2b9bb3d8ce8b5f9f43e", "kind": "structure", "alt": "Three brackets. P holds CH2, CH2, O, CO, a ring, CO, O. Q holds a ring, CO, O, CH2, CH2, O, CO. R holds O, CH2, CH2, O, CO, a ring, CO, O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

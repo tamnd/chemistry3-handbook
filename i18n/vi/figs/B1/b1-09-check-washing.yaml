@@ -1,0 +1,4 @@
+"time in minutes": "thời gian, phút"
+"rate as a share of the full rate": "tốc độ, phần của tốc độ đầy đủ"
+"washed": "rửa"
+"The rate as a share of the full rate against time from 0 to 90 minutes, washed at 30 minutes. A falls along a curve to 0.25 and climbs slowly afterwards to 0.91. B falls along a curve through 0.5 at 10 minutes and 0.125 at 30 minutes and stays there. C drops at once to 0.6 and is back at 1 at once after washing.": "Tốc độ tính theo phần của tốc độ đầy đủ theo thời gian từ 0 đến 90 phút, rửa ở phút 30. A giảm theo một đường cong đến 0,25 rồi sau đó đi lên chậm đến 0,91. B giảm theo một đường cong qua 0,5 ở phút 10 và 0,125 ở phút 30 rồi ở lại đó. C xuống ngay 0,6 và về lại 1 ngay sau khi rửa."

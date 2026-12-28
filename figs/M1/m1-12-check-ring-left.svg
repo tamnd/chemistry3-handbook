@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.27pt" height="177.67pt" viewBox="0 0 295.27 177.67">
 <!-- figure m1-12-check-ring-left from figs/M1/m1-12-check-ring-left.py, function f; fig:rop-check-left -->
-<metadata id="m3-figure">{"name": "m1-12-check-ring-left", "source": "figs/M1/m1-12-check-ring-left.py", "function": "f", "labels": ["fig:rop-check-left"], "sha256": "a08f33d7e08d6cf4f046fca42026cd843ac230e81128373018541d775063ee05", "kind": "graph", "alt": "The ring that is left, from 0 to 2.5 moles for each litre, against the temperature from 0 to 200 degrees Celsius. A line bends upward. It meets 2 moles for each litre near 180 degrees. The point P on the line is at 80 degrees and about 0.45 moles for each litre."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-check-ring-left", "source": "figs/M1/m1-12-check-ring-left.py", "function": "f", "labels": ["fig:rop-check-left"], "sha256": "ef91cac43ae596a8ae19630baa8d841845730d208bb203466937068e54f80207", "kind": "graph", "alt": "The ring that is left, from 0 to 2.5 moles for each litre, against the temperature from 0 to 200 degrees Celsius. A line bends upward. It meets 2 moles for each litre near 180 degrees. The point P on the line is at 80 degrees and about 0.45 moles for each litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
