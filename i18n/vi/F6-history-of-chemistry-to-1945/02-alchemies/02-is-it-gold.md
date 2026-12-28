@@ -1,7 +1,7 @@
 ---
 title: Đây có phải là vàng không?
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/02-is-it-gold.md
-source_hash: c3585523
+source_hash: b86a4502
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -162,7 +162,7 @@ Bạn sống vào năm 1100. Bạn đã thấy một hòn đá xanh lục đi v�
 Vậy người ta đã tranh cãi về chuyện ấy, và cả hai bên đều có lí lẽ. Al-Khazini không có một bảng các nguyên tố. Ông có một cái cân và một phép so sánh hay. Vào thời ông, không ai có thể *chứng minh* rằng ông đúng.
 
 ::: remark rem:alc-today-nucleus (Điều chúng ta biết ngày nay)
-Cái làm cho vàng là vàng là hạt nhân của nguyên tử, với 79 proton. Lửa, acid và cái cân chỉ chạm đến các electron ở bên ngoài. Không cái lò nào đủ nóng để biến đổi một hạt nhân. Việc ấy làm được, trong lò phản ứng và bằng các hạt bay nhanh, như các Tập S13 và I11 kể. Lượng thu được thì bé tí, và tốn hơn giá của số vàng ấy rất nhiều. Không ai trong chương này có cách nào để tìm ra điều đó.
+Cái làm cho vàng là vàng là hạt nhân của nguyên tử, với 79 proton. Lửa, acid và cái cân chỉ chạm đến các electron ở bên ngoài. Không cái lò nào đủ nóng để biến đổi một hạt nhân. Việc ấy làm được, trong lò phản ứng và bằng các hạt bay nhanh, như các Tập S13 và P10 kể. Lượng thu được thì bé tí, và tốn hơn giá của số vàng ấy rất nhiều. Không ai trong chương này có cách nào để tìm ra điều đó.
 :::
 
 Người mua có thể thử một chiếc nhẫn. Nhưng họ làm gì với một *cuốn sách* tự nói rằng nó do một bậc thầy lớn, đã mất từ lâu và biết cách làm vàng, viết ra? Có cái cân nào cho sách không?

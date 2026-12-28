@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/summary.md
-source_hash: bcc48f2f
+source_hash: 26aa500a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

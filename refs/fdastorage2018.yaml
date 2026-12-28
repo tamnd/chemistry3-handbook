@@ -1,0 +1,11 @@
+key: fdastorage2018
+type: web
+title: "Refrigerator and Freezer Storage Chart"
+publisher: "U.S. Food and Drug Administration"
+year: 2018
+url: https://www.fda.gov/media/74435/download
+accessed: 2026-12-27
+open: true
+note: "Times for foods at 4 °C and at −18 °C. The times for the freezer are for quality only."
+uses:
+  E3/01: "The days that cooked ham keeps at 4 °C, and what a freezer does."

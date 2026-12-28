@@ -1,0 +1,15 @@
+key: mccabethiele1925
+type: article
+authors: [Warren L. McCabe, Ernest W. Thiele]
+title: "Graphical Design of Fractionating Columns"
+journal: Industrial and Engineering Chemistry
+volume: 17
+issue: 6
+year: 1925
+pages: 605-611
+doi: 10.1021/ie50186a023
+url: https://doi.org/10.1021/ie50186a023
+open: false
+note: "Not opened. The names, the title, the year and the pages come from the record of the open index OpenAlex. Nothing else is taken from it."
+uses:
+  T2/09: "Who published the stairs between two lines, and when."

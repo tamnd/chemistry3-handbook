@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure b3-01-gene-of-insulin from figs/B3/b3-01-gene-of-insulin.py, function gene_of_insulin; fig:tfp-gene-of-insulin -->
-<metadata id="m3-figure">{"name": "b3-01-gene-of-insulin", "source": "figs/B3/b3-01-gene-of-insulin.py", "function": "gene_of_insulin", "labels": ["fig:tfp-gene-of-insulin"], "sha256": "5fb6e8705366e9db9fe4f57e22f8fb7e6931b8b2d158da948b9a462491dcd602", "kind": "map", "alt": "A line of 1431 letters with three boxes. Exon 1 has 42 letters, exon 2 has 204 and exon 3 has 219. Intron 1 between them has 179 letters and intron 2 has 787. The dark text begins in exon 2 with ATG and ends in exon 3 with TAG."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-gene-of-insulin", "source": "figs/B3/b3-01-gene-of-insulin.py", "function": "gene_of_insulin", "labels": ["fig:tfp-gene-of-insulin"], "sha256": "98dc4db6ae4e2c4fc14af082359353ddca1263920974c75c7cfd91271a975baf", "kind": "map", "alt": "A line of 1431 letters with three boxes. Exon 1 has 42 letters, exon 2 has 204 and exon 3 has 219. Intron 1 between them has 179 letters and intron 2 has 787. The dark text begins in exon 2 with ATG and ends in exon 3 with TAG."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

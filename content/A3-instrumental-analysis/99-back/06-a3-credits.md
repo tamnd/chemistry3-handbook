@@ -33,7 +33,7 @@ We are in debt to these people. Five groups of students let the world see that t
 
 ## The words
 
-Each chapter ends with its own notes, where a claim or a story has its source, and with the list of the works that it cites. For some wrong ideas in the boxes there is a study with learners, and the page names it. For noise, limits, columns, mass spectrometers and electrodes we found none. There the idea is our own guess of what goes wrong, and the page says that too.
+Each chapter ends with its own notes, where a claim or a story has its source, and with the list of the works that it cites. For some wrong ideas in the boxes there is a study with learners, and the page names it. For limits, columns, mass spectrometers and electrodes we found none, and for noise we found some for one idea only. In all other cases the idea is our own guess of what goes wrong, and the page says that too.
 
 ## Where to go next
 

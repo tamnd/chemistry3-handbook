@@ -10,3 +10,5 @@ pages: 838-841
 doi: 10.1021/ja410569g
 open: true
 note: "Open copy in PubMed Central, PMC4578730. The bonds: O-H of tocopherol 77.1 kcal/mol, C-H between two double bonds 76.4 kcal/mol; we multiplied by 4.184. When few chains start and there is much tocopherol, its radical can carry the chain."
+uses:
+  E3/07: "The bond between two double bonds, and the vitamin E radical that carries the chain."

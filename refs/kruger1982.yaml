@@ -1,0 +1,13 @@
+key: kruger1982
+type: article
+authors: ["Kelly Kruger", "Paula J. Grabowski", "Arthur J. Zaug", "Julie Sands", "Daniel E. Gottschling", "Thomas R. Cech"]
+title: "Self-splicing RNA: Autoexcision and autocyclization of the ribosomal RNA intervening sequence of Tetrahymena"
+journal: "Cell"
+volume: "31"
+year: 1982
+pages: "147-157"
+doi: 10.1016/0092-8674(82)90414-7
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/07: "An RNA that cuts itself without a protein."

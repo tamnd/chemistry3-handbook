@@ -2,13 +2,13 @@
 # passes at 1 and 0.86 and a valley at 0.72 of the first pass, joined by halves of a cosine, as in figs/I2/i2-12-ways.py.
 inputs:
   - key: way
-    label: {en: "Way: 1 is one out first, 2 is one in first", vi: "Đường: 1 là một ra trước, 2 là một vào trước"}
+    label: {en: "Way: 1 is one out first, 2 is one in first", vi: "Cách: 1 là một ra trước, 2 là một vào trước"}
     min: 1
     max: 2
     step: 1
     start: 1
   - key: s
-    label: {en: "How far the exchange has gone", vi: "Sự thay thế đã đi được bao xa"}
+    label: {en: "How far the exchange has gone", vi: "Sự trao đổi đã đi được bao xa"}
     min: 0
     max: 100
     step: 2
@@ -25,7 +25,7 @@ readout:
     unit: ""
     digits: 0
   - key: energy
-    label: {en: "Energy, as a part of the first pass", vi: "Năng lượng, so với đèo thứ nhất"}
+    label: {en: "Energy, as a part of the first pass", vi: "Năng lượng, so với con đèo thứ nhất"}
     unit: ""
     digits: 2
   - key: rate
@@ -41,16 +41,16 @@ say:
     vi: "Liên kết với một phối tử cũ dài ra. Phối tử mới không tham gia bước này."
   up7:
     en: "The newcomer pushes in while all six old ones are still there. It has a part in this step."
-    vi: "Phối tử mới chen vào khi cả sáu phối tử cũ vẫn còn đó. Nó tham gia bước này."
+    vi: "Phối tử mới chen vào khi cả sáu phối tử cũ vẫn còn đó. Nó có tham gia bước này."
   five:
     en: "Five for a moment, in a shallow valley between two passes."
-    vi: "Năm láng giềng trong khoảnh khắc, ở một thung lũng nông giữa hai đèo."
+    vi: "Năm láng giềng trong chốc lát, ở một thung lũng nông giữa hai con đèo."
   seven:
     en: "Seven for a moment, in a shallow valley between two passes."
-    vi: "Bảy láng giềng trong khoảnh khắc, ở một thung lũng nông giữa hai đèo."
+    vi: "Bảy láng giềng trong chốc lát, ở một thung lũng nông giữa hai con đèo."
   end:
     en: "Six again, and one of them is new. From the end alone you cannot see which way it was."
-    vi: "Lại sáu láng giềng, và một trong số đó là mới. Chỉ nhìn kết quả thì không thấy được đã đi đường nào."
+    vi: "Lại sáu láng giềng, và một cái là mới. Chỉ nhìn lúc cuối thì bạn không biết nó đã đi theo cách nào."
 # Half-way between two stops the curve is at the mean of both heights.
 checks:
   - in: {way: 1, s: 0, c: 1}

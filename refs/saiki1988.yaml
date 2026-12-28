@@ -1,0 +1,12 @@
+key: saiki1988
+type: article
+authors: ["Randall K. Saiki", "David H. Gelfand", "Susanne Stoffel", "Stephen J. Scharf", "Russell Higuchi", "Glenn T. Horn", "Kary B. Mullis", "Henry A. Erlich"]
+title: "Primer-Directed Enzymatic Amplification of DNA with a Thermostable DNA Polymerase"
+journal: "Science"
+volume: "239"
+year: 1988
+pages: "487-491"
+doi: 10.1126/science.2448875
+note: "Only the abstract was read. It gives more than 10 million times, texts up to 2000 pairs, and one molecule in 100,000 cells."
+uses:
+  B3/12: "What an enzyme that stands heat changed."

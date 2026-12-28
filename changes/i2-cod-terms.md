@@ -1,0 +1,2 @@
+- Fixed: The notes of six chapters of I2 said that all records of the Crystallography Open Database are in the public domain. They now say what each record says, and give the credit to the papers.
+- Changed: The moving figure and the drawing of the luteo ion in I2 use ideal directions and the cited distances only.

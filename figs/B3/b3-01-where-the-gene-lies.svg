@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure b3-01-where-the-gene-lies from figs/B3/b3-01-where-the-gene-lies.py, function where_the_gene_lies; fig:tfp-where-the-gene-lies -->
-<metadata id="m3-figure">{"name": "b3-01-where-the-gene-lies", "source": "figs/B3/b3-01-where-the-gene-lies.py", "function": "where_the_gene_lies", "labels": ["fig:tfp-where-the-gene-lies"], "sha256": "7117403640cf65f01ff0ae43b6002492055abe66713f27a51ffffccfe4a2551b", "kind": "map", "alt": "Three lines, each a closer look at a piece of the one above. The first is chromosome 11 with 135 million pairs, with a red mark near its left end. The second is a stretch of one million pairs with a mark in it. The third is the gene with its three boxes, 1431 pairs."}</metadata>
+<metadata id="m3-figure">{"name": "b3-01-where-the-gene-lies", "source": "figs/B3/b3-01-where-the-gene-lies.py", "function": "where_the_gene_lies", "labels": ["fig:tfp-where-the-gene-lies"], "sha256": "cfc25c001e25b2d1e9796a0ed1a99bea10b9c12d04e595557dff04f173755f6d", "kind": "map", "alt": "Three lines, each a closer look at a piece of the one above. The first is chromosome 11 with 135 million pairs, with a red mark near its left end. The second is a stretch of one million pairs with a mark in it. The third is the gene with its three boxes, 1431 pairs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
