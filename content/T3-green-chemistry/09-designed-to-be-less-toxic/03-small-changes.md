@@ -45,7 +45,7 @@ For the questions below. Four changes that make a molecule milder, each with a b
 :::
 
 ::: check chk:dlt-what-was-lost
-1. A wood preservative is made larger so it cannot cross skin. Why might the same change keep it from doing its job in the wood, and which property of the job decides whether the move is safe to make?
+1. A wood stain, a colour meant to soak deep into the wood, is made larger so it cannot cross skin. Why might the same change keep it from doing its job in the wood, and which property of the job decides whether the move is safe to make?
 2. A surface coating is given a water-loving group so the body sends it out. Name one way this can spoil the coating's own job.
 3. A colour acts on the body through the same grouping that makes it coloured. Can the *act* gate be closed here without losing the colour? Say what that tells you about when the third move works.
 :::

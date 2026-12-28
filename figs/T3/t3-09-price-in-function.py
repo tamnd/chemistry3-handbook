@@ -26,5 +26,5 @@ def price(c):
     # the costly end
     fx, fy = p.at(0.9, 1.0 - 0.95 * 0.9 ** 2)
     c.circle((fx, fy), 0.11, fill=WATER, color=WATER, width=1.0)
-    words(c, fx - 1.9, fy + 0.95, ["safe, but", "barely works"], colour=WATER, size="small")
+    words(c, *p.at(0.60, 0.30), ["safe, but", "barely works"], colour=WATER, size="small")
     says(c, 12.6, 0.5, "invented to show the shape of the trade")

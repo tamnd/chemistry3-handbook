@@ -43,7 +43,7 @@ The culprit is the $s$ in the formula, and it is worth feeling how it bites. Whe
 One fixed test, finding 80 and clearing 80 of 100, against how common harm is. When one molecule in ten is harmful, a yes is worth 31 percent. When only one in fifty is harmful, the same test, its yes is worth about 7.5 percent. The rarer the harm, the weaker the yes. Computed from the formula.
 :::
 
-This is the trap of the whole chapter. New molecules that act are rare, so a yes from a flag or a program is weak almost by nature, no matter how clever the tool looks. That is why @def:dlt-structural-alert called an alert a question: the number behind the question is usually small.
+This is the trap of the whole chapter. In a large library of new molecules, the ones that truly act are usually a small share, so a yes from a flag or a program is weak almost by nature, no matter how clever the tool looks. That is why @def:dlt-structural-alert called an alert a question: the number behind the question is usually small.
 
 ## But a no is worth a great deal
 

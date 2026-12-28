@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="197.62pt" viewBox="0 0 378.1 197.62">
 <!-- figure t3-09-price-in-function from figs/T3/t3-09-price-in-function.py, function price; fig:dlt-price-in-function -->
-<metadata id="m3-figure">{"name": "t3-09-price-in-function", "source": "figs/T3/t3-09-price-in-function.py", "function": "price", "labels": ["fig:dlt-price-in-function"], "sha256": "27ba631a1cace53ebf20978b4548edcc4aa8009a95a43891c00f87c2287dbc1c", "kind": "graph", "alt": "A graph. Across: how far the molecule is pushed toward safety, from none to far. Up: how well it still does its job, from full down to little. A curve falls from top left to bottom right. A marked point low on the across axis sits where the curve is still high: a small push buys real safety for little lost function. Invented, as the note says."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-price-in-function", "source": "figs/T3/t3-09-price-in-function.py", "function": "price", "labels": ["fig:dlt-price-in-function"], "sha256": "4d0b0247652904ba2cbbe1f10b4958a5d06f00dc2b9c5da8d0b3c6eedabb3016", "kind": "graph", "alt": "A graph. Across: how far the molecule is pushed toward safety, from none to far. Up: how well it still does its job, from full down to little. A curve falls from top left to bottom right. A marked point low on the across axis sits where the curve is still high: a small push buys real safety for little lost function. Invented, as the note says."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -201,37 +201,37 @@
 <use xlink:href="#glyph-0-11" x="245.294" y="17.172"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-3" x="254.343" y="91.462"/>
-<use xlink:href="#glyph-0-6" x="257.832" y="91.462"/>
-<use xlink:href="#glyph-0-5" x="261.92" y="91.462"/>
-<use xlink:href="#glyph-0-2" x="264.693" y="91.462"/>
+<use xlink:href="#glyph-0-3" x="220.606" y="107.723"/>
+<use xlink:href="#glyph-0-6" x="224.095" y="107.723"/>
+<use xlink:href="#glyph-0-5" x="228.183" y="107.723"/>
+<use xlink:href="#glyph-0-2" x="230.956" y="107.723"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-19" x="268.611" y="91.462"/>
+<use xlink:href="#glyph-0-19" x="234.874" y="107.723"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-18" x="272.806" y="91.462"/>
-<use xlink:href="#glyph-0-9" x="277.216" y="91.462"/>
-<use xlink:href="#glyph-0-11" x="281.966" y="91.462"/>
+<use xlink:href="#glyph-0-18" x="239.069" y="107.723"/>
+<use xlink:href="#glyph-0-9" x="243.479" y="107.723"/>
+<use xlink:href="#glyph-0-11" x="248.229" y="107.723"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-18" x="245.832" y="102.265"/>
-<use xlink:href="#glyph-0-6" x="250.242" y="102.265"/>
-<use xlink:href="#glyph-0-7" x="254.33" y="102.265"/>
+<use xlink:href="#glyph-0-18" x="212.095" y="118.526"/>
+<use xlink:href="#glyph-0-6" x="216.505" y="118.526"/>
+<use xlink:href="#glyph-0-7" x="220.593" y="118.526"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-2" x="257.595" y="102.265"/>
-<use xlink:href="#glyph-0-15" x="261.593" y="102.265"/>
-<use xlink:href="#glyph-0-14" x="263.955" y="102.265"/>
+<use xlink:href="#glyph-0-2" x="223.858" y="118.526"/>
+<use xlink:href="#glyph-0-15" x="227.856" y="118.526"/>
+<use xlink:href="#glyph-0-14" x="230.218" y="118.526"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-12" x="270.789" y="102.265"/>
+<use xlink:href="#glyph-0-12" x="237.052" y="118.526"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-1" x="277.408" y="102.265"/>
-<use xlink:href="#glyph-0-7" x="281.917" y="102.265"/>
-<use xlink:href="#glyph-0-20" x="285.244" y="102.265"/>
-<use xlink:href="#glyph-0-3" x="289.824" y="102.265"/>
+<use xlink:href="#glyph-0-1" x="243.671" y="118.526"/>
+<use xlink:href="#glyph-0-7" x="248.179" y="118.526"/>
+<use xlink:href="#glyph-0-20" x="251.507" y="118.526"/>
+<use xlink:href="#glyph-0-3" x="256.087" y="118.526"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-16" x="204.383" y="183.342"/>

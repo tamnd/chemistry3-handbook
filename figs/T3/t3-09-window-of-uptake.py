@@ -21,9 +21,9 @@ def window(c):
              names=["0.01", "1", "100", "10,000", "$10^6$"])
     p.left([0, 500, 1000], "size, daltons")
     # names of the outside regions
-    words(c, *p.at(-1.3, 950), "too fond\nof water".replace("\n", " "), colour=GREY, pos="center")
+    words(c, *p.at(-1.1, 900), ["too fond", "of water"], colour=GREY, pos="center")
     words(c, *p.at(5.2, 500), "too fond of fat", colour=GREY, pos="center")
-    words(c, *p.at(2.0, 1180), "too large", colour=GREY)
+    words(c, *p.at(1.1, 1150), "too large", colour=GREY)
     for u, v in [(0.5, 300), (1.6, 250), (2.6, 500)]:
         bead(c, *p.at(u, v))
     for u, v in [(-1.5, 400), (5.0, 300), (2.0, 1150)]:

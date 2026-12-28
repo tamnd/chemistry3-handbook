@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.68pt" height="231.12pt" viewBox="0 0 374.68 231.12">
 <!-- figure t3-09-window-of-uptake from figs/T3/t3-09-window-of-uptake.py, function window; fig:dlt-window-of-uptake -->
-<metadata id="m3-figure">{"name": "t3-09-window-of-uptake", "source": "figs/T3/t3-09-window-of-uptake.py", "function": "window", "labels": ["fig:dlt-window-of-uptake"], "sha256": "a873bc87fab5f7f0fa3707c53d8a8cff2ff0e41849961c218fc6757c2e577952", "kind": "graph", "alt": "A graph. The across axis is how fat-loving the molecule is, as log K ow from minus two to six. The up axis is the size of the molecule, from small to about 1200 daltons. A pale rounded window sits in the lower middle: inside it uptake is good. Three regions outside are named: too fond of water on the left, too fond of fat on the right, too large along the top. Three dots sit inside the window and three outside it."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-window-of-uptake", "source": "figs/T3/t3-09-window-of-uptake.py", "function": "window", "labels": ["fig:dlt-window-of-uptake"], "sha256": "96659c50906da8092c48d723da398f222f0bc35feb85985b15abe7ce7e0fcc54", "kind": "graph", "alt": "A graph. The across axis is how fat-loving the molecule is, as log K ow from minus two to six. The up axis is the size of the molecule, from small to about 1200 daltons. A pale rounded window sits in the lower middle: inside it uptake is good. Three regions outside are named: too fond of water on the left, too fond of fat on the right, too large along the top. Three dots sit inside the window and three outside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -239,28 +239,28 @@
 <use xlink:href="#glyph-0-7" x="66.176" y="9.712"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="24.606" y="67.997"/>
-<use xlink:href="#glyph-0-9" x="27.429" y="67.997"/>
+<use xlink:href="#glyph-0-2" x="49.365" y="68.816"/>
+<use xlink:href="#glyph-0-9" x="52.187" y="68.816"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-9" x="31.993" y="67.997"/>
+<use xlink:href="#glyph-0-9" x="56.752" y="68.816"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-17" x="38.728" y="67.997"/>
-<use xlink:href="#glyph-0-9" x="41.497" y="67.997"/>
-<use xlink:href="#glyph-0-21" x="45.999" y="67.997"/>
-<use xlink:href="#glyph-0-10" x="50.841" y="67.997"/>
+<use xlink:href="#glyph-0-17" x="63.487" y="68.816"/>
+<use xlink:href="#glyph-0-9" x="66.256" y="68.816"/>
+<use xlink:href="#glyph-0-21" x="70.758" y="68.816"/>
+<use xlink:href="#glyph-0-10" x="75.599" y="68.816"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-9" x="57.593" y="67.997"/>
-<use xlink:href="#glyph-0-17" x="62.095" y="67.997"/>
+<use xlink:href="#glyph-0-9" x="49.543" y="81.241"/>
+<use xlink:href="#glyph-0-17" x="54.045" y="81.241"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-16" x="67.097" y="67.997"/>
-<use xlink:href="#glyph-0-3" x="73.77" y="67.997"/>
-<use xlink:href="#glyph-0-2" x="77.852" y="67.997"/>
-<use xlink:href="#glyph-0-5" x="80.675" y="67.997"/>
-<use xlink:href="#glyph-0-25" x="84.667" y="67.997"/>
+<use xlink:href="#glyph-0-16" x="59.047" y="81.241"/>
+<use xlink:href="#glyph-0-3" x="65.72" y="81.241"/>
+<use xlink:href="#glyph-0-2" x="69.802" y="81.241"/>
+<use xlink:href="#glyph-0-5" x="72.625" y="81.241"/>
+<use xlink:href="#glyph-0-25" x="76.617" y="81.241"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="304.702" y="131.394"/>
@@ -285,17 +285,17 @@
 <use xlink:href="#glyph-0-2" x="354.044" y="131.394"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-2" x="179.487" y="35.579"/>
-<use xlink:href="#glyph-0-9" x="182.31" y="35.579"/>
+<use xlink:href="#glyph-0-2" x="141.477" y="39.815"/>
+<use xlink:href="#glyph-0-9" x="144.299" y="39.815"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-9" x="186.874" y="35.579"/>
+<use xlink:href="#glyph-0-9" x="148.864" y="39.815"/>
 </g>
 <g fill="#6b7280">
-<use xlink:href="#glyph-0-19" x="193.609" y="35.579"/>
-<use xlink:href="#glyph-0-3" x="195.967" y="35.579"/>
-<use xlink:href="#glyph-0-25" x="200.049" y="35.579"/>
-<use xlink:href="#glyph-0-8" x="203.372" y="35.579"/>
-<use xlink:href="#glyph-0-5" x="207.838" y="35.579"/>
+<use xlink:href="#glyph-0-19" x="155.599" y="39.815"/>
+<use xlink:href="#glyph-0-3" x="157.957" y="39.815"/>
+<use xlink:href="#glyph-0-25" x="162.039" y="39.815"/>
+<use xlink:href="#glyph-0-8" x="165.362" y="39.815"/>
+<use xlink:href="#glyph-0-5" x="169.828" y="39.815"/>
 </g>
 </svg>

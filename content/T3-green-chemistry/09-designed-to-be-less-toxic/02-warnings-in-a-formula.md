@@ -2,7 +2,7 @@
 title: Warnings in a formula
 ---
 
-The third gate, *act*, lives in the shape of the molecule. So a chemist looking at a drawing, before any gram is made, would like to read the shape and guess whether the molecule will act. Over a century of work, chemists have gathered small groupings of atoms that, in the molecules tested so far, turned up more often in the ones that acted than in the ones that stayed quiet. Each such grouping is a flag. A program can scan a new drawing for the known flags in a blink and raise its hand.
+The third gate, *act*, lives in the shape of the molecule. So a chemist looking at a drawing, before any gram is made, would like to read the shape and guess whether the molecule will act. Over many decades of work, chemists have gathered small groupings of atoms that, in the molecules tested so far, turned up more often in the ones that acted than in the ones that stayed quiet. Each such grouping is a flag. A program can scan a new drawing for the known flags in a blink and raise its hand.
 
 This section is about what that raised hand means, and, more important, what it does not mean.
 

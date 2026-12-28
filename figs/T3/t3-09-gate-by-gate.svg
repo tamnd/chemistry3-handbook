@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t3-09-gate-by-gate from figs/T3/t3-09-gate-by-gate.py, function gatebygate; fig:dlt-gate-by-gate -->
-<metadata id="m3-figure">{"name": "t3-09-gate-by-gate", "source": "figs/T3/t3-09-gate-by-gate.py", "function": "gatebygate", "labels": ["fig:dlt-gate-by-gate"], "sha256": "21fe04bd8bcf3efec8faa6a9c2986a83af6524bdb6f1e9b34d24b7ea22a9b29a", "kind": "drawing", "alt": "Three narrow walls stand in a row, each with one gap, labelled reach, uptake and act, with the word and between them. A single dot travels left to right and passes through all three gaps to a label harm on the far right. Below, a second row shows the middle gate closed with a cross, and there the dot stops before it and no harm follows."}</metadata>
+<metadata id="m3-figure">{"name": "t3-09-gate-by-gate", "source": "figs/T3/t3-09-gate-by-gate.py", "function": "gatebygate", "labels": ["fig:dlt-gate-by-gate"], "sha256": "1ca8ab82d8abae094b574376bde9e1d125cfdffd3f8d84e5f1efb07e815f09da", "kind": "drawing", "alt": "Three narrow walls stand in a row, each with one gap, labelled reach, uptake and act, with the word and between them. A single dot travels left to right and passes through all three gaps to a label harm on the far right. Below, a second row shows the middle gate closed with a cross, and there the dot stops before it and no harm follows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -99,10 +99,10 @@
 <use xlink:href="#glyph-0-7" x="247.501" y="12.789"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-0-4" x="299.841" y="54.503"/>
-<use xlink:href="#glyph-0-2" x="304.651" y="54.503"/>
-<use xlink:href="#glyph-0-0" x="308.736" y="54.503"/>
-<use xlink:href="#glyph-0-9" x="312.062" y="54.503"/>
+<use xlink:href="#glyph-0-4" x="316.086" y="54.503"/>
+<use xlink:href="#glyph-0-2" x="320.896" y="54.503"/>
+<use xlink:href="#glyph-0-0" x="324.981" y="54.503"/>
+<use xlink:href="#glyph-0-9" x="328.306" y="54.503"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-2" x="101.019" y="30.282"/>

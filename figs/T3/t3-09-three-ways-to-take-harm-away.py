@@ -3,9 +3,11 @@ large to pass (uptake), make it love water so it leaves (uptake), take away the 
 
 import math
 
-from _t3 import WATER, page, words
+from _t3 import page, words
 from _t3_09 import ASK, CHAIN, SMALL, bead, chain
 from chb.figlib import figure
+
+WET = "#3EA7C4"   # water, a cyan kept clear of the molecule's blue (SMALL)
 
 
 @figure("t3-09-three-ways-to-take-harm-away", size=(5.3, 2.8), kind="drawing",
@@ -27,12 +29,12 @@ def three(c):
 
     # middle: a dot with a water-loving tag, an arrow leaving
     bead(c, xs[1] - 0.2, 3.6, r=0.16, colour=SMALL)
-    c.circle((xs[1] + 0.25, 3.6), 0.16, fill=WATER, color=WATER, width=1.0)
+    c.circle((xs[1] + 0.25, 3.6), 0.16, fill=WET, color=WET, width=1.0)
     c.segment((xs[1] - 0.06, 3.6), (xs[1] + 0.09, 3.6), color="ink", width=0.9)
     for i in range(3):
         a = math.radians(-20)
         c.segment((xs[1] + 0.5 + i * 0.3, 3.6 + 0.3), (xs[1] + 0.5 + i * 0.3 + 0.2 * math.cos(a), 3.6 + 0.3 + 0.2 * math.sin(a)),
-                  color=WATER, width=1.0)
+                  color=WET, width=1.0)
     words(c, xs[1], 2.4, ["loves water,", "so it leaves"], colour="ink", size="small")
 
     # right: a dot with its fitting notch struck out

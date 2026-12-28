@@ -22,7 +22,7 @@ def gatebygate(c):
         arrow(c, [(a + 0.3, y), (b - 0.3, y)], colour=SMALL, width=1.0)
     for x in [1.0] + xs:
         bead(c, x, y)
-    words(c, 11.9, y, "harm", colour=WRONG, pos="left")
+    words(c, 11.5, y, "harm", colour=WRONG, pos="right")
     for mx in [(xs[0] + xs[1]) / 2, (xs[1] + xs[2]) / 2]:
         words(c, mx, y + 0.9, "and", colour=GREY)
     # bottom row: the middle gate is closed, the molecule stops
