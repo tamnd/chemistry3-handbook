@@ -1,7 +1,7 @@
 "throw": "lần tung"
 "coin": "đồng xu"
 "start": "điểm đầu"
-"end, 2 links to the right": "đầu cuối, cách 2 mắt xích về bên phải"
+"end, 2 links to the right": "đầu cuối, lệch phải 2 mắt xích"
 "H: link to the right": "H (ngửa): sang phải"
 "T: link to the left": "T (sấp): sang trái"
 "Ten throws, H T H H T H T T H H, and beside them ten links, one under the other. A link for H points to the right, one for T to the left. The end lies two links to the right of the start.": "Mười lần tung, H T H H T H T T H H, với H là mặt ngửa và T là mặt sấp. Bên cạnh là mười mắt xích, cái nọ dưới cái kia. Mắt xích của H chỉ sang phải, mắt xích của T chỉ sang trái. Đầu cuối nằm cách điểm đầu hai mắt xích về bên phải."
