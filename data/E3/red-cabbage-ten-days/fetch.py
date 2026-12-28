@@ -27,10 +27,11 @@ def table():
 def words(folder):
     request = urllib.request.Request(PAPER, headers={"User-Agent": "Mozilla/5.0 (compatible; reader/1.0)"})
     with urllib.request.urlopen(request, timeout=120) as page:
-        text = page.read().decode("utf-8")
+        raw = page.read()
+    with open(os.path.join(folder, "paper.xml"), "wb") as f:
+        f.write(raw)
+    text = raw.decode("utf-8")
     text = re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", text)))
-    with open(os.path.join(folder, "paper.txt"), "w", encoding="utf-8") as f:
-        f.write(text)
     for row in table():
         for key in ("day_1", "day_5", "day_10", "k_per_day", "half_life_d"):
             if row[key] and row[key] not in text:
