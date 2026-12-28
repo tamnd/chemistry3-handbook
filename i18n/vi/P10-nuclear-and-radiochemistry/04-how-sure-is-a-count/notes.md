@@ -33,7 +33,7 @@ Chưa có người nào làm @lab:sur-is-it-chance hay @lab:sur-name-the-peaks. 
 
 Trong tập này không có bài thực hành nào dùng máy đếm, và chúng tôi không gợi ý bài nào như thế.
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 5 kể electron làm gì với năng lượng của một tia gamma. Chương 6 biến các phân rã thành một liều. Chương 7 mang căn bậc hai vào tuổi của những thứ cổ xưa (@exr:sur-one-percent là bước đầu tiên của nó). Chương 12 đếm từng nguyên tử một và sống trong Mục 4.2.
 

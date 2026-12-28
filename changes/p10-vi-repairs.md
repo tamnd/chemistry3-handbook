@@ -1,0 +1,1 @@
+- Fixed: Small repairs in P10 after the first readings. In Chapter 10 a few lorries, and not one, could carry the 62 t of natural carbon-14, and the Monday value with washes on Saturday and Sunday is 0.151. In Vietnamese, seven sentences of Chapters 6, 10, 12 and 13 are clearer, and the last section of the notes has the same heading as in the other volumes.

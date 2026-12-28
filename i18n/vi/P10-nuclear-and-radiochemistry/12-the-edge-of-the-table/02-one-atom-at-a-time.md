@@ -35,7 +35,7 @@ Nhìn quy tắc lần thứ hai thì thấy chỗ yếu của nó. *Nhiều lầ
 
 *Cách làm.* Xác suất để một nguyên tử ở trên là $4/5 = 0{,}8$. Xác suất để có đúng 8 trên 10 lấy từ @eq:cha-binomial, và là $45 \times 0{,}8^8 \times 0{,}2^2 = 0{,}30$. Với 7, 8 hoặc 9 gộp lại, đó là $0{,}20 + 0{,}30 + 0{,}27 = 0{,}77$.
 
-*Đọc ngược lại.* Bạn không biết $D_\mathrm{r}$, và bạn thấy 7 trên 10. Khi đó giá trị tốt nhất của bạn là $7/3 = 2{,}3$, chứ không phải 4. Với 9 trên 10, nó là 9. Vậy mười nguyên tử chỉ định được một hằng số trong phạm vi hai, ba lần, và không hơn.
+*Đọc ngược lại.* Bạn không biết $D_\mathrm{r}$, và bạn thấy 7 trên 10. Khi đó giá trị tốt nhất của bạn là $7/3 = 2{,}3$, chứ không phải 4. Với 9 trên 10, nó là 9. Vậy mười nguyên tử chỉ xác định được một hằng số trong phạm vi hai, ba lần, và không hơn.
 
 *Nhìn lại.* Với một nhà hoá học quen bốn chữ số thì điều này thật đau. Với người hỏi "giống chì hơn hay giống radon (rađon) hơn?" thì có thể đã đủ, vì hai thứ ấy khác nhau hơn ba lần rất nhiều.
 :::

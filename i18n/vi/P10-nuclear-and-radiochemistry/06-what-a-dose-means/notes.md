@@ -34,7 +34,7 @@ Người học hay đổi một becquerel thành một milisievert bằng một 
 Một số người học có người nhà bị ung thư hoặc vừa điều trị xong. Trang về đường thẳng nói về các nhóm người. Hãy nói sớm rằng nó không thể nói gì về nguyên nhân của một ca bệnh, và đừng thu thập các ca bệnh từ lớp học. Trong bài thực hành về một năm của chính mình, cả lớp làm với người tự nghĩ ra.
 :::
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 7 chủ ý lấy năng lượng ra khỏi hạt nhân. Chương 13 cân một liều với những gì mà một tấm phim hay một đợt điều trị có thể đem lại. Chương 14 đọc các bảng thật về các tai nạn. Tế bào sửa các bản vẽ của mình thế nào thì thuộc về các tập hoá sinh.
 

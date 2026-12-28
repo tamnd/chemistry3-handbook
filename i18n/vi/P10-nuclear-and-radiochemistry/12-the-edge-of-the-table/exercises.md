@@ -165,6 +165,6 @@ Các lời đoán của chúng tôi: từ cửa đến con kênh, một nguyên 
 1. Theo lí thuyết K và theo lí thuyết L, xác suất của năm trên tám là bao nhiêu?
 2. K khớp tốt hơn bao nhiêu lần? L đã chết chưa?
 3. Hai nguyên tử nữa đến, và cả hai ở lại nửa ấm. Bây giờ tỉ số là bao nhiêu?
-4. Nếu lí thuyết K đúng, nó thường cho ra một kết quả khớp với L hơn đến mức nào? Hãy thử mọi số đếm từ 0 đến 8.
+4. Nếu lí thuyết K đúng, bao nhiêu lần trên 100 nó cho ra một kết quả khớp với L hơn? Hãy thử mọi số đếm từ 0 đến 8.
 5. Trước đợt chạy, bạn nghĩ L có xác suất đúng gấp bốn lần K. Sau tám nguyên tử, bạn nghĩ gì?
 :::

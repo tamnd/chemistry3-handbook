@@ -18,7 +18,7 @@ Câu chuyện về Oklo bắt đầu năm 1972 với một chênh lệch nhỏ t
 
 Chiếc đồng hồ của hai mùa xuân định tuổi được bùn, và cùng với bùn là các trận lụt, các vụ sạt lở và lượng đất mất đi từ một sườn dốc [@eyrolle2024; @meusburger2020]. Hệ số chuyển có mặt khi người ta lập kế hoạch cho các nông trại trên đất có lắng đọng. Dấu vân tay của các đồng vị phân biệt được ô nhiễm cũ với ô nhiễm mới, và nó dùng được cho chì và carbon cũng như cho caesium (xesi).
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Lò phản ứng, nhiên liệu của lò và những gì nhiên liệu ấy trở thành nằm ở tập nói về công nghệ hạt nhân (T16). Đất sét, các loại đất và nước trong đất thuộc về kệ sách nói về Trái Đất và môi trường. Phải lập một nghiên cứu như thế nào để nó thấy được một tác động nhỏ là câu hỏi của thống kê, và Chương 4 có bước đầu tiên (@law:sur-square-root). Carbon-14 với vai trò đồng hồ có một chương riêng trong tập này, Chương 7.
 

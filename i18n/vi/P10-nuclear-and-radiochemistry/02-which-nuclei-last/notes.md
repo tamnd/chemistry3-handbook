@@ -51,7 +51,7 @@ Chữ *phân rã* nghe như mục nát. Nó gợi ý nghĩ rằng có gì đó b
 Parabol được vẽ với thấp là tốt. Có sách vẽ năng lượng liên kết hướng lên trên, và khi ấy đỉnh mới là tốt. Lần nào cũng hãy nói rõ hướng lên là gì. Chưa ai dạy thử chương này ở một lớp học.
 :::
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 3 biến chu kì bán rã thành một chiếc đồng hồ và đi xuống chuỗi dài từ uranium đến chì. Chương 11 bắt đầu ở sườn phải của đường cong, và Chương 12 bắt đầu ở cuối bản đồ. Lực mạnh hoạt động ra sao, và người ta tính các lớp thế nào, là chuyện của vật lí (physics3:H1). Các ngôi sao đã làm ra sắt và mọi nguyên tố khác như thế nào cũng được kể ở vật lí (physics3:A2).
 

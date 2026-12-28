@@ -40,7 +40,7 @@ Các con số của trang thực hành là cố ý tự nghĩ ra. Một lớp h�
 
 Vì sao giá của một cặp gần như bằng nhau, 34 eV, với một hạt alpha chậm và một electron nhanh, và cả trên một khoảng năng lượng rộng? Người ta đo được nó chính xác đến nửa phần trăm và tính được nó khi đưa vào từng lần ghé một. Một lí do ngắn, nói gọn được trong một câu, thì vẫn chưa có.
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 6 chia năng lượng cho một khối lượng và làm ra một liều. Chương 10 có những tia thật sự làm thay đổi một hạt nhân. Chương 13 dựng ảnh bằng hai photon của một positron. Các electron bị giật ra làm gì trong nước là chủ đề của *Hoá học bức xạ*.
 

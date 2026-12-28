@@ -101,7 +101,7 @@ Now to the sky. Carbon-14 has the half-life 5700 years [@iaealivechart2026], so 
 
 The stock is the stream times the mean life: 7.5 kg in a year for 8220 years are 62,000 kg, or 62 t.
 
-*Look back.* In each year 7.5 kg are made *and* 7.5 kg decay. A lorry could carry all the natural carbon-14 of the world, and it is in every leaf.
+*Look back.* In each year 7.5 kg are made *and* 7.5 kg decay. A few lorries could carry all the natural carbon-14 of the world, and it is in every leaf.
 :::
 
 How can one test such a number? Libby did it with a sum. The carbon that takes part in the exchange, in the sea, in the air and in everything that lives, is about 8.5 g for each square centimetre of the Earth. At the limit as many nuclei decay as are made: two in each second, 120 in a minute. They are spread over 8.5 g. So a gram of living carbon should show $120/8.5$ = 14 decays in a minute. He measured living matter from many places, and he found this number [@nobellibby1960].

@@ -1,7 +1,7 @@
 ---
 title: Một con bò cho technetium
 source: content/P10-nuclear-and-radiochemistry/10-making-nuclei/04-a-cow-for-technetium.md
-source_hash: 9c86bc1a
+source_hash: 4ca19350
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -116,7 +116,7 @@ Sau 168 giờ, mẹ còn $\mathrm{e}^{-0{,}010514 \times 168}$ = 0,171, tức 17
 *Nhìn lại.* Đến thứ sáu, hộp vẫn cho gần một nửa lượng của thứ ba. Sau một tuần, nó yếu chứ không rỗng. Nó sẽ không bao giờ rỗng vào một ngày nhất định nào. Nó chỉ trở nên quá yếu cho công việc của mình.
 :::
 
-Thế còn cuối tuần? Nếu từ thứ sáu đến thứ hai không ai rửa, technetium không chất đống lên. Thứ hai có 0,165. Nếu thứ bảy và chủ nhật đều rửa thì sẽ là 0,152. Ba ngày chờ hầu như không đem lại nhiều hơn một ngày.
+Thế còn cuối tuần? Nếu từ thứ sáu đến thứ hai không ai rửa, technetium không chất đống lên. Thứ hai có 0,165. Nếu thứ bảy và chủ nhật đều rửa thì sẽ là 0,151. Ba ngày chờ hầu như không đem lại nhiều hơn một ngày.
 
 ::: misconception mis:mkn-a-store (Máy phát là một kho technetium)
 *Vì sao người ta nghĩ vậy.* Nó là một chiếc hộp, nó được giao đến, và người ta lấy thứ gì đó ra khỏi nó. Một cái chai cũng hoạt động như thế.
@@ -144,7 +144,7 @@ Dùng cho @chk:mkn-when-to-milk. Các chấm đặc đánh dấu những lần r
 
 ## Kích thích suốt sáu giờ {#sec:mkn-excited}
 
-Chữ m nhỏ nghĩa là gì? Hãy nhìn @fig:mkn-excited. Khi molybdenum-99 phân rã, hạt nhân mới chưa yên nghỉ. Giống như lớp electron, hạt nhân có các bậc năng lượng, và nó đi xuống bằng cách phát ra tia gamma. Phần lớn hạt nhân làm việc đó trong khoảng một phần tỉ của một miligiây [@wikipedianuclearisomer2026]. Technetium-99 có một bậc, cao hơn mặt đất 143 keV, và nó đứng lại ở đó hàng giờ.
+Chữ m nhỏ nghĩa là gì? Hãy nhìn @fig:mkn-excited. Khi molybdenum-99 phân rã, hạt nhân mới chưa yên nghỉ. Giống như lớp electron, hạt nhân có các bậc năng lượng, và nó đi xuống bằng cách phát ra tia gamma. Phần lớn hạt nhân làm việc đó trong khoảng một phần tỉ của một miligiây [@wikipedianuclearisomer2026]. Technetium-99 có một bậc, cao hơn trạng thái cơ bản 143 keV, và nó đứng lại ở đó hàng giờ.
 
 ::: definition def:mkn-isomer (Đồng phân hạt nhân) {lean="none: một định nghĩa"}
 Một **đồng phân hạt nhân** là một hạt nhân ở lại trong trạng thái kích thích một khoảng thời gian đo được. Nó có cùng số proton và cùng số neutron như trạng thái cơ bản, và có nhiều năng lượng hơn. Chữ m đứng sau số khối đánh dấu nó.

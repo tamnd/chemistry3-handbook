@@ -36,7 +36,7 @@ Bài báo về IntCal20, chúng tôi biết qua phần tóm tắt và tệp củ
 Libby và nhóm của ông dùng carbon phóng xạ của không khí như nó có vào thời của chính họ. Trước tiên họ thử phương pháp với những vật đã biết tuổi, rồi mới đến những vật khác. Libby nhận Giải Nobel Hoá học năm 1960. Trong bài giảng, ông tự hỏi liệu chu kì bán rã hay một điều khác làm cho các điểm cổ của ông nằm cao [@nobellibby1960]. Năm 1967, Hans Suess công bố một đường cong từ vòng năm của những cây thông hàng nghìn năm tuổi ở California. Ông vẽ các con sóng của nó bằng tay, và trong một thời gian không ai chắc chúng có thật. Chúng có thật [@wikipediaradiocarboncalibration2026].
 :::
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Tập E10 lấy đường cong của chương này và lật ngược câu hỏi. Nếu cây cối cho biết năm, thì carbon phóng xạ kể Mặt Trời, từ trường và biển đã làm gì trong năm ấy. Cũng tập ấy vẽ hai chiếc đồng hồ uranium (urani) cho nhiều tinh thể cùng một lúc. Tập E9 cần những chiếc đồng hồ loại này cho tuổi của Trái Đất. Từ năm 1950, bom và than đá đã làm thay đổi carbon-14 của không khí nhiều hơn tự nhiên đã làm trong hàng nghìn năm. Tập E2 kể người ta học được gì từ đó.
 

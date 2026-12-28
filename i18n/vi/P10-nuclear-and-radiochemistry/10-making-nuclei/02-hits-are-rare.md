@@ -34,7 +34,7 @@ $$ \qty{9.0}{} \times 10^{19} \times \qty{4.1}{} \times 10^{-25}\ \mathrm{cm^2} 
 
 ## Một kích thước không phải là kích thước {#sec:mkn-not-a-size}
 
-Nếu trúng hay trượt chỉ là chuyện của các hình tròn, bạn có thể dừng ở đây. Nhưng không phải vậy. Có loại hạt nhân bắt một neutron chậm nhiều gấp bao nhiêu lần so với mức hình tròn của nó cho phép. Có loại khác thì hầu như không bao giờ bắt. Vậy người ta giữ lại hình ảnh hình tròn và bỏ kích thước của nó. Bạn đếm xem một phản ứng xảy ra thường xuyên đến mức nào, rồi hỏi: một hình tròn *phải* lớn bao nhiêu thì mới bị trúng thường xuyên đến thế?
+Nếu trúng hay trượt chỉ là chuyện của các hình tròn, bạn có thể dừng ở đây. Nhưng không phải vậy. Có loại hạt nhân bắt neutron chậm thường xuyên gấp nhiều lần mức mà hình tròn của nó cho phép. Có loại khác thì hầu như không bao giờ bắt. Vậy người ta giữ lại hình ảnh hình tròn và bỏ kích thước của nó. Bạn đếm xem một phản ứng xảy ra thường xuyên đến mức nào, rồi hỏi: một hình tròn *phải* lớn bao nhiêu thì mới bị trúng thường xuyên đến thế?
 
 ::: definition def:mkn-cross-section (Tiết diện hạt nhân) {lean="none: một định nghĩa"}
 **Tiết diện hạt nhân** $\sigma$ của một hạt nhân đối với một phản ứng nào đó là diện tích cho ra đúng số phản ứng đo được. Nếu mỗi giây có $\phi$ hạt đi qua mỗi xentimét vuông, và có $N$ hạt nhân nằm trên đường của chúng, thì
