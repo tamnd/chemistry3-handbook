@@ -13,10 +13,10 @@ readout:
     unit: "%"
     digits: 1
   - key: number
-    label: {en: "Spread of the number", vi: "Độ lệch của số chấm"}
+    label: {en: "Spread of the number", vi: "Độ phân tán của số chấm"}
     digits: 1
   - key: share
-    label: {en: "Spread of the share", vi: "Độ lệch của tỉ lệ"}
+    label: {en: "Spread of the share", vi: "Độ phân tán của tỉ lệ"}
     unit: "%"
     digits: 1
 say:
@@ -28,7 +28,7 @@ say:
     vi: "Ngọn đồi bắt đầu nằm gọn trong dải. Số chấm lệch nhiều hơn trước, còn tỉ lệ lệch ít hơn."
   narrow:
     en: "With 400 squares or more, two spreads to each side fit into the band, and at least 95 of 100 throws end inside."
-    vi: "Từ 400 mảnh giấy trở lên, hai lần độ lệch về mỗi phía nằm gọn trong dải, và ít nhất 95 trong 100 lần tung rơi vào trong."
+    vi: "Từ 400 mảnh giấy trở lên, hai độ phân tán về mỗi phía nằm gọn trong dải, và ít nhất 95 trong 100 lần tung rơi vào trong."
 checks:
   - in: {squares: 10}
     out: {inside: 24.609375, number: 1.5811388300841898, share: 15.811388300841896, say: wide}
