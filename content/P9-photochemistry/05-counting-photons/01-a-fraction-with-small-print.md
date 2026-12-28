@@ -67,7 +67,7 @@ There is a fifth word that is so obvious that people forget it: how large is the
 Now to the word that causes the most trouble, "absorbed".
 
 ::: figure fig:qyd-three-fractions {fig=p9-05-three-fractions width=1 interactive=three-fractions}
-One flask and three fractions. The width of a stream is a number of photons. In the reader you change how strongly the solution absorbs. The share of the photons that were *taken* and that gave product does not change. The share of the photons that were *sent* does.
+One flask and three fractions. The width of a stream shows how many photons it has. In the reader you change how strongly the solution absorbs. The share of the photons that were *taken* and that gave product does not change. The share of the photons that were *sent* does.
 :::
 
 ::: example ex:qyd-one-flask-three-numbers (One flask, three numbers)

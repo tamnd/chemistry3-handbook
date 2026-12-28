@@ -48,7 +48,7 @@ The cure is to stop early. This is why photochemists like to turn the lamp off w
 
 Must there be a reference at all? For a glow there is another way. The sample is put into a hollow ball that is white inside. All light, from wherever it comes, is thrown to and fro until it gets out through a small hole to a detector. First the ball is empty, then the sample is in it. Some of the lamp light is missing now, and some glow is new. The one divided into the other is the yield, and nobody had to be believed.
 
-Nobody? The detector must judge blue and red light alike, and the ball must do so too. That is a reference again, only a better hidden one. In 2024 three laboratories measured the same samples in this way. For liquids their numbers agreed. For cloudy pieces of ceramic the choice of the "empty" measurement alone made a doubt of more than 20 percent [@fiedler2024].
+Nobody? The detector must judge blue and red light alike, and the ball must do so too. That is a reference again, only a better hidden one. In 2024 three laboratories measured the same samples in this way. For liquids their numbers agreed. For cloudy pieces of ceramic the choice of the "empty" measurement made a doubt of more than 20 percent [@fiedler2024].
 
 ::: figure fig:qyd-check-correct {fig=p9-05-check-correct-for-light width=1}
 For @chk:qyd-correct. A cell with invented numbers. The light that is thrown back at the rear face is so little that you may forget it.

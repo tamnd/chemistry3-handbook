@@ -1,0 +1,15 @@
+key: bolton2011
+type: article
+authors: [James R. Bolton, Mihaela I. Stefan, Ping-Shine Shaw, Keith R. Lykke]
+title: "Determination of the quantum yields of the potassium ferrioxalate and potassium iodide-iodate actinometers and a method for the calibration of radiometer detectors"
+journal: "Journal of Photochemistry and Photobiology A: Chemistry"
+year: 2011
+volume: "222"
+number: "1"
+pages: "166-169"
+doi: "10.1016/j.jphotochem.2011.05.017"
+url: "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=904114"
+open: true
+note: "Read in the copy of the National Institute of Standards and Technology."
+uses:
+  P9/05: "The value 1.25 of 1956 at 254 nm and how it was used, the new values at 240, 253.0, 253.7 and 255.3 nm, the light that a cell throws back, and the iodide counter whose yield falls."

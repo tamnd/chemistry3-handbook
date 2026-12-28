@@ -8,7 +8,7 @@ Three benches, one molecule, one wavelength, three numbers. The benches are draw
 
 Here is a flask of acetone vapour, on paper. A flash of ultraviolet light of 248 nm goes through it. A molecule that takes a photon breaks, and at first there are two pieces:
 
-$$\ce{CH3COCH3} + h\nu \ce{-> CH3 + CH3CO}$$
+$$\ce{CH3COCH3 ->[\text{light}] CH3 + CH3CO}$$
 
 The smaller piece is a methyl radical. The larger one, $\ce{CH3CO}$, is an acetyl radical. Often it falls apart a moment later. So one can ask a plain question. *For each photon that is taken, how many acetyl radicals stay whole when no other gas helps them?*
 
@@ -18,7 +18,7 @@ These are not guesses. Each number comes from people who knew their work, checke
 
 *How can one photon have so many answers?*
 
-You will find that a yield is a fraction with something difficult above the line and something more difficult below it. Molecules can be counted. The photons that were really taken are the hard part, and hardly anybody counts them. Most people compare. They hold the unknown against a reference, and somebody else has measured the reference. So a small number in a new paper hangs on an old one, and this one hangs on another, like coats on one hook.
+You will find that a yield is a fraction with something difficult above the line and something more difficult below it. Molecules can be counted. The photons that were taken are the hard part, and hardly anybody counts them. Most people compare. They hold the unknown against a reference, and somebody else has measured the reference. So a small number in a new paper hangs on an old one, and this one hangs on another, like coats on one hook.
 
 What if the hook moves? This has happened. For about fifty years people used a number that was too small by a tenth. You will see what it did to all the coats.
 

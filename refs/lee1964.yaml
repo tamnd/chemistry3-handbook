@@ -1,0 +1,14 @@
+key: lee1964
+type: article
+authors: [John Lee, H. H. Seliger]
+title: "Quantum Yield of the Ferrioxalate Actinometer"
+journal: "The Journal of Chemical Physics"
+year: 1964
+volume: "40"
+number: "2"
+pages: "519-523"
+doi: "10.1063/1.1725147"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "The yield of the ferrioxalate counter near 254 nm and at 365.6 nm against a detector for warmth."

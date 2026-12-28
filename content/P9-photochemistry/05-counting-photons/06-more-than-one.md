@@ -29,7 +29,7 @@ The famous case is hydrogen with chlorine. Up to a million molecules of hydrogen
 
 *Count the photons.* A mole of photons of 400 nm has $119{,}627/400 = 299$ kJ. One joule is $1/299{,}000$ of it, or 3.34 µmol.
 
-*Count the product.* $3.34\ \mathrm{\mu mol} \times 10^6 = 3.3$ mol.
+*Count the product.* $3.34\ \text{µmol} \times 10^6 = 3.3$ mol.
 
 *Look back.* Suppose that each mole of product sets 100 kJ free. Then 330 kJ of heat come out, and one joule went in. Did the light bring this energy? No. It was in the starting substances all the time. The photon has *opened a door*. A yield counts how often something happens, and it says nothing about who pays.
 :::
@@ -57,7 +57,7 @@ Half. A strong lamp makes more, and it makes it less well. So for a chain a yiel
 Now to the other end. Is a yield of 0.0001 not the same as nothing?
 
 ::: figure fig:qyd-ten-powers {fig=p9-05-ten-powers-of-yield width=1}
-Yields from the literature on one axis, where each step is a factor of ten. The acetone point stands for 327.5 nm on the scale 0.37.
+Yields from the literature on one axis, where each step is a factor of ten. The acetone point stands for 327.5 nm on the scale 0.37, and the point of quinine is from the report on a standard [@velapoldi1980].
 :::
 
 Fires fill the air with fine brown droplets, and light can bleach them. In 2026 a group in Bristol held single droplets with a brown substance in a trap and shone light of 405 nm on them. They found the yield $(9.6 \pm 3.0) \times 10^{-5}$ for the bleaching [@zhang2026droplet]. So for each molecule that is bleached, about 10,400 photons had to be taken, and 10,399 of them only made some heat.

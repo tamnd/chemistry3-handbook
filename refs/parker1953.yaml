@@ -1,0 +1,14 @@
+key: parker1953
+type: article
+authors: [C. A. Parker]
+title: "A new sensitive chemical actinometer. I. Some trials with potassium ferrioxalate"
+journal: "Proceedings of the Royal Society of London. Series A. Mathematical and Physical Sciences"
+year: 1953
+volume: "220"
+number: "1140"
+pages: "104-116"
+doi: "10.1098/rspa.1953.0175"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "The first trials with ferrioxalate as a counter of photons."

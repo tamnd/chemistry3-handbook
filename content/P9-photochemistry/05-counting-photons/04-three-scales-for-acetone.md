@@ -58,7 +58,7 @@ The same points on three scales. The axis has equal steps for equal factors, so 
 | 325 | 0.211 ± 0.005 | 0.078 | 0.095 | 0.113 |
 | 327.5 | 0.133 ± 0.006 | 0.049 | 0.060 | 0.071 |
 
-Table: Yields of whole acetyl radicals at 295 K without helium, on three scales. The doubts are those of our lines alone. At several colours the points scatter more than their own errors allow, so the true doubts are larger.
+Table: Yields of whole acetyl radicals at 295 K without helium, on three scales. The doubts are only those of our lines. At several colours the points scatter more than their own errors allow, so the true doubts are larger.
 
 Which sentences can you defend, whatever the scale is? "Light of 302 nm is about ten times as good as light of 320 nm." This is a *ratio*, and the scale drops out: $2.89/0.299 = 9.7$. Which sentences hang on the scale? "Every photon of 302 nm breaks a molecule." On one scale this may be so, and on the others the sentence is nonsense, as you will see now.
 
