@@ -38,7 +38,7 @@ Walk along the picture from left to right.
 - *Above 4000* the points fall slowly, along a curve that gets flatter and flatter.
 
 For this last part there is a formula that was fitted to measurements:
-$$ \frac{1}{\sqrt f} = 2\log_{10}\!\left(\frac{\mathrm{Re}\,\sqrt f}{2.51}\right) . $$ {#eq:pum-smooth}
+$$ \frac{1}{\sqrt f} = 2\log_{10}\!\left(\frac{\mathrm{Re}\,\sqrt f}{\qty{2.51}{}}\right) . $$ {#eq:pum-smooth}
 It is a *correlation*. It holds for polished pipes with a rough flow, from 4000 up to the end of the picture at 35 million, and all 44 points there lie within 5 % of it. The unknown $f$ stands on both sides. This looks worse than it is. Put in 0.02 on the right, get a better $f$, put it in again. After three rounds it stands still.
 
 ::: figure fig:pum-walk-through-the-chart {fig=t2-06-walk-through-the-chart width=1 interactive=pum-walk-through-the-chart}
@@ -73,12 +73,12 @@ Look at one row of points in @fig:pum-rough-pipes. At first it runs down with th
 Why does the sand not count at first? Close to the wall there is a thin layer where the water moves slowly and in order. While the grains lie inside this layer, the eddies do not feel them. A faster flow makes the layer thinner. Then the grains look out.
 
 Write $k_\mathrm{s}$ for the height of the grains. Colebrook and White found one formula that joins the polished wall and the flat part [@wikipediafrictionformulae2026]:
-$$ \frac{1}{\sqrt f} = -2\log_{10}\!\left(\frac{k_\mathrm{s}}{3.7\,d} + \frac{2.51}{\mathrm{Re}\,\sqrt f}\right) . $$ {#eq:pum-rough}
+$$ \frac{1}{\sqrt f} = -2\log_{10}\!\left(\frac{k_\mathrm{s}}{\qty{3.7}{}\,d} + \frac{\qty{2.51}{}}{\mathrm{Re}\,\sqrt f}\right) . $$ {#eq:pum-rough}
 This is a correlation, too. It holds above 4000. Without the first part in the bracket it is @eq:pum-smooth. Without the second it is the law of the flat part,
-$$ f = \frac{1}{\left(2\log_{10}(3.7\,d/k_\mathrm{s})\right)^2} . $$ {#eq:pum-flat}
+$$ f = \frac{1}{\left(2\log_{10}(\qty{3.7}{}\,d/k_\mathrm{s})\right)^2} . $$ {#eq:pum-flat}
 In the bracket stands $k_\mathrm{s}/d$, and this is what counts: the height of the bumps *measured with the width of the pipe*.
 
-| New pipe of | $k_\mathrm{s}$ in mm | $f$ at most in a pipe of 100 mm |
+| New pipe of | $k_\mathrm{s}$ in mm | $f$ at least in a pipe of 100 mm |
 | --- | ---: | ---: |
 | plastic, drawn tube | 0.0015 | 0.009 |
 | steel | 0.046 | 0.016 |
