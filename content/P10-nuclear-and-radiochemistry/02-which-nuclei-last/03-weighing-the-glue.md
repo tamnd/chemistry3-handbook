@@ -93,7 +93,7 @@ The top is nickel-62. The difference is 0.0042 MeV, one part in two thousand. Th
 In every change of nuclei one rule tells the energy. Add the masses before, add the masses after, and take the difference.
 
 ::: law law:nls-released (Energy that is set free) {lean="none: a relation of measured masses"}
-$$Q = (m_\mathrm{before} - m_\mathrm{after})\,c^2$$ {#eq:nls-released}
+$$Q = (m_\text{before} - m_\text{after})\,c^2$$ {#eq:nls-released}
 $Q$ is positive if the change sets energy free. If the numbers of protons and of neutrons stay the same, $Q$ is also the binding energy after the change minus the binding energy before it.
 :::
 
