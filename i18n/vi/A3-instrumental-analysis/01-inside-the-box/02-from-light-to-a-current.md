@@ -46,7 +46,7 @@ $$ E = \frac{hc}{\lambda} = \frac{\qty{6.626e-34}{J.s} \times \qty{2.998e8}{m/s}
 
 Mỗi giây có \qty{1.0e-6}{J} đi tới, nên $N = \qty{1.0e-6}{}/\qty{3.97e-19}{} = \qty{2.52e12}{}$. Rồi đến dòng điện:
 
-$$ i = 0.7 \times \qty{2.52e12}{}\ \unit{s^{-1}} \times \qty{1.602e-19}{C} = \qty{2.8e-7}{A} = \qty{0.28}{\micro A} . $$
+$$ i = \qty{0.7}{} \times \qty{2.52e12}{}\ \unit{s^{-1}} \times \qty{1.602e-19}{C} = \qty{2.8e-7}{A} = \qty{0.28}{\micro A} . $$
 
 *Kiểm tra.* Cũng có thể tính trong một dòng. Năng lượng của photon tính bằng electronvolt là $1240/500 = 2{,}48$. Một oát sẽ cho $1/2{,}48 = \qty{0.403}{A}$ nếu không mất photon nào, và bảy phần mười của số này là \qty{0.28}{A}. Với một phần triệu oát thì là \qty{0.28}{\micro A}.
 
