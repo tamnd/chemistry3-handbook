@@ -76,7 +76,7 @@ $$ r = k_1[\mathrm{A}][\mathrm{B}] . $$
 Trường hợp thứ ba đáng được nhìn lần nữa, vì nó là cái bẫy dành cho người thông minh. Giả sử bạn có một máy đo tinh tường và *nhìn thấy* một chất mới trong bình. Bạn mừng: "Mình đã tìm ra chất trung gian!" Biết đâu bạn đã tìm ra D. Một chất có mặt ở đó chưa chắc đã nằm trên đường đi. Nó có thể ngồi trong một ngõ nhỏ mà chờ.
 
 ::: figure fig:evi-three-mechanisms-by-steps {fig=o3-01-three-mechanisms-by-steps width=1 interactive=three-mechanisms-by-steps}
-Lượng của mỗi chất theo thời gian, cho chính ba cơ chế ấy với các hằng số bịa ra. Chất ẩn được vẽ cao gấp mười lần, vì nó quá ít. Ba đường cong của sản phẩm gần như nằm chồng lên nhau.
+Lượng của mỗi chất theo thời gian, cho chính ba cơ chế ấy với các hằng số do chúng tôi đặt ra. Chất ẩn được vẽ cao gấp mười lần, vì nó quá ít. Ba đường cong của sản phẩm gần như nằm chồng lên nhau.
 :::
 
 Còn ba cuốn sách của chúng ta thì sao? B là trường hợp thứ nhất: một giai đoạn. C là trường hợp thứ hai, và I là ion đã mất proton. A cũng có một chất trung gian, chất có bốn liên kết đơn ở @def:acy-tetrahedral-intermediate, và nó không sống lâu. Và trong bình của cuốn sách A, rất có thể có cả ion của cuốn sách C, với vai của D. Một nhà hoá học nhìn thấy nó thì vẫn chưa phân định được gì.

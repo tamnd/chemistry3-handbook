@@ -1,0 +1,16 @@
+key: tang2018
+type: article
+title: "Excited State Structural Evolution of a GFP Single-Site Mutant Tracked by Tunable Femtosecond-Stimulated Raman Spectroscopy"
+authors: [Longteng Tang, Liangdong Zhu, Miles A. Taylor, Yanli Wang, S. James Remington, Chong Fang]
+journal: Molecules
+year: 2018
+volume: 23
+number: 9
+pages: "2226"
+doi: 10.3390/molecules23092226
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6225354/
+accessed: 2026-12-28
+open: true
+note: "Read in part: the introduction, with the yield, the Stokes shift and the moving proton of the natural protein. Licence CC BY 4.0."
+uses:
+  P9/03: "The natural green protein, whose glow is far from a mirror image because a proton leaves the excited dye."

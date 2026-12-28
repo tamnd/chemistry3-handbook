@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-02-small-gap-large-gap from figs/P9/p9-02-graphs.py, function gap; fig:jab-gap -->
-<metadata id="m3-figure">{"name": "p9-02-small-gap-large-gap", "source": "figs/P9/p9-02-graphs.py", "function": "gap", "labels": ["fig:jab-gap"], "sha256": "ca29d38b0468b6ac3c500afd8740d0e547e66420952ea35100004ac9d6e080b6", "kind": "graph", "alt": "The loss without light against the gap in kilojoules per mole, on a scale of powers of ten. Filled dots for ordinary hydrogen fall from 7.3 times ten to the eighth at 144 to 1.1 at 161. Filled squares for heavy hydrogen lie about half as high, from 4 to 0.6."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-small-gap-large-gap", "source": "figs/P9/p9-02-graphs.py", "function": "gap", "labels": ["fig:jab-gap"], "sha256": "e1949543b93a4ad9572f6a7f6eaa615d02a430a6aaadb096db2aa4762ba0001b", "kind": "graph", "alt": "The loss without light against the gap in kilojoules per mole, on a scale of powers of ten. Filled dots for ordinary hydrogen fall from 7.3 times ten to the eighth at 144 to 1.1 at 161. Filled squares for heavy hydrogen lie about half as high, from 4 to 0.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

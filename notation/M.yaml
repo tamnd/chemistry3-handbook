@@ -1202,6 +1202,18 @@ symbols:
     concept: critical-fibre-length
     volume: M3/12-joining-unlike-things
     local: true
+  - latex: 'E_\parallel'
+    macro: ""
+    meaning: "modulus of a composite when both partners stretch alike, the upper limit"
+    concept: rule-of-mixtures
+    volume: M3/12-joining-unlike-things
+    local: true
+  - latex: 'E_\perp'
+    macro: ""
+    meaning: "modulus of a composite when both partners feel the same stress, the lower limit"
+    concept: rule-of-mixtures
+    volume: M3/12-joining-unlike-things
+    local: true
   - latex: N
     macro: ""
     meaning: "number of loads until a bar breaks"

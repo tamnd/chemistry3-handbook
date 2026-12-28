@@ -4,7 +4,7 @@ chbFigure("half-life-at-ph", (function () {
   var W = 460, H = 220, X0 = 112, X1 = 440, YEAR = 365.25 * 86400, BLUE = "#1D4ED8", BROWN = "#B45309";
   var ESTER = [1.1e-4, 1.5e-10, 0.11], AMIDE = [8.36e-6, 0, 4.71e-5];
   var MARKS = [[60, "1 minute", "1 phút"], [3600, "1 hour", "1 giờ"], [86400, "1 day", "1 ngày"], [YEAR, "1 year", "1 năm"], [100 * YEAR, "100 years", "100 năm"],
-    [1e4 * YEAR, "10,000 years", "10.000 năm"], [1e6 * YEAR, "1 million years", "1 triệu năm"]];
+    [1e4 * YEAR, "10,000 years", "10\u202f000 năm"], [1e6 * YEAR, "1 million years", "1 triệu năm"]];
   var UNITS = [[YEAR, "years", "năm"], [86400, "days", "ngày"], [3600, "hours", "giờ"], [60, "minutes", "phút"], [1, "seconds", "giây"]];
   function f1(q) { return q.toFixed(1); }
   function ink(kind, hex) { return 'style="' + kind + ":color-mix(in srgb, " + hex + ' 78%, var(--ink, #1a1a1a))"'; }

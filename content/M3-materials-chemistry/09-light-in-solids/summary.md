@@ -11,14 +11,14 @@ The chapter on one page: electrons that lean, faces, a thread, free electrons, a
 :::
 
 - *Lean.* The refractive index says how many times slower the crests move (@def:lum-refractive-index). Many electrons that are easy to lean make it large.
-- *One face.* It throws back $\left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2$ (@eq:lum-face). Water 2 percent, glass 4, diamond 17.
-- *Many faces make white.* Twenty faces of paper fibre throw back half of the light, and with oil between them two percent (@eq:lum-stack). The worst pores are as wide as a wave.
+- *One face.* It throws back $\left(\frac{n_1 - n_2}{n_1 + n_2}\right)^2$ @eq:lum-face. Water 2 percent, glass 4, diamond 17.
+- *Many faces make white.* Twenty faces of paper fibre throw back half of the light, and with oil between them two percent @eq:lum-stack. The worst pores are as wide as a wave.
 - *Four looks.* Clear and white differ in the build. Coloured and mirror differ in the electrons.
 - *Total reflection.* Beyond the critical angle nothing leaves (@def:lum-total-reflection). A fibre has this face inside, between core and coat (@def:lum-fibre).
-- *Loss.* The share left is $10^{-\beta L/10}$ (@eq:lum-decibel). Purity took the loss from 1,000 to below 0.2 dB/km. What is left belongs to the net.
+- *Loss.* The share left is $10^{-\beta L/10}$ @eq:lum-decibel. Purity took the loss from 1,000 to below 0.2 dB/km. What is left belongs to the net.
 - *Clear and conducting.* A wide gap and some $10^{27}$ free electrons in a cubic metre (@def:lum-clear-conductor). Four times the electrons, half the wavelength of the edge.
-- *A square.* $R_\square = 1/\kappa d$, whatever its size (@eq:lum-square).
-- *Giving light back.* One photon in, one out, and at least $1 - \lambda_\text{in}/\lambda_\text{out}$ stays as heat (@eq:lum-least-heat). With a trap the answer comes later.
+- *A square.* $R_\square = 1/\kappa d$, whatever its size @eq:lum-square.
+- *Giving light back.* One photon in, one out, and at least $1 - \lambda_\text{in}/\lambda_\text{out}$ stays as heat @eq:lum-least-heat. With a trap the answer comes later.
 - *The window.* Emissivity 0.83 for glass, 0.03 for a film of silver (@def:lum-emissivity). One film in the gap halves the loss.
 
 ## What goes wrong, and what helps

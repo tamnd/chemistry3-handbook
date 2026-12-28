@@ -6,6 +6,9 @@ chbFigure("builder-for-your-water", (function () {
   var HEX = ["#0F6868", "#1D4ED8", "#6D28D9", "#B45309"], GRAMS = [105.99, 2191.0 / 6, 294.10, 2 * 306.46], INK = "#5A6470";
 
   function ink(kind, hex, part) { return kind + ":color-mix(in srgb, " + hex + " " + (part || 78) + "%, var(--" + (part ? "paper, #ffffff" : "ink, #1a1a1a") + "))"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -29,7 +32,7 @@ chbFigure("builder-for-your-water", (function () {
         out.push('<text class="lab" x="' + (LEFT - 8) + '" y="' + (y + 18) + '" text-anchor="end">' + words[i] + "</text>");
         out.push('<text class="lab" x="' + (at(g) + 6) + '" y="' + (y + 18) + '">' + g.toFixed(g < 10 ? 2 : 1) + " g</text>");
       });
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

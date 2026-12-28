@@ -14,6 +14,9 @@ chbFigure("level-of-the-tub", (function () {
   function level(v, m) { return Math.min(40, v.k === 0 ? 12 + v.a * m / 5 : v.a / v.k + (12 - v.a / v.k) * Math.exp(-v.k * m / 5)); }
   function Y(c) { return FOOT - c / 40 * (FOOT - TOP); }
   function X(m) { return X0 + m / 60 * (X1 - X0); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -40,7 +43,7 @@ chbFigure("level-of-the-tub", (function () {
         if (Math.abs(end - 12) > 0.5) out += line(X(h), FOOT, X(h), Y(level(v, h)), GREY, 1.2, "2 3") + text(X(h) + 4, FOOT - 7, vi ? "nửa đường" : "half of the way", "start");
       }
       out += '<path d="' + d + '" fill="none" stroke-width="2.4" ' + ink("stroke", BLUE) + "/>" + '<circle cx="' + f1(X(v.m)) + '" cy="' + f1(Y(m.l)) + '" r="5" ' + ink("fill", BLUE) + "/>";
-      return out + text(X0 - 20, 46, vi ? "mực nước, cm" : "level, cm", "start") + text((X0 + X1) / 2, 252, vi ? "thời gian, min" : "time, min");
+      return decimals(out + text(X0 - 20, 46, vi ? "mực nước, cm" : "level, cm", "start") + text((X0 + X1) / 2, 252, vi ? "thời gian, min" : "time, min"), t);
     },
   };
 })());

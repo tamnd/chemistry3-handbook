@@ -1,7 +1,7 @@
 ---
 title: Bốn cốc bọt
 source: content/P2-general-chemistry-reactions-and-energy/07-the-way-over-the-hill/09-four-cups-of-foam.md
-source_hash: 66026c16
+source_hash: 7d6018e8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,7 @@ Bốn cốc nhận cùng một lượng peroxide. Ba cốc nhận những lượ
 Một người lớn ngồi ở bàn từ lúc mở gói đầu tiên đến lúc rửa xong lần cuối.
 
 - **Mặc và đeo:** mọi người ngồi ở bàn đeo kính bảo hộ trong suốt buổi làm, và mặc áo cũ. Bọt bắn ra những giọt nhỏ, và peroxide làm xót mắt. Nó còn làm vải phai màu. Mở gói men và gói tinh bột từ từ, để không hít phải bụi.
+- **Dị ứng:** hãy hỏi mọi người trước. Người dị ứng với men hay nấm mốc không làm bài này và không ở trong phòng, kể cả người lớn. Nếu có người bị sưng môi, sưng mặt hoặc sưng lưỡi, hoặc khó thở, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113) [@nhsanaphylaxis2026].
 - **Chỉ dùng cốc hở.** Mỗi cốc sinh ra khoảng 200 mL oxygen, và một vật đựng đậy kín có thể vỡ tung. Không bao giờ làm bài này trong chai, trong túi hay trong lọ có nắp, và không làm trong bất cứ thứ gì có cổ hẹp. Hãy lấy cốc trong, rộng miệng, dung tích nửa lít. Cốc như thế đủ chỗ cho toàn bộ chất lỏng cùng toàn bộ khí.
 - **Làm trong bồn rửa hoặc trên một cái khay.** Bọt có thể tràn ra, và cốc ấm lên khoảng 10 độ. Không ghé mặt lên trên cốc, và mở cửa sổ. Oxygen làm lửa cháy mạnh hơn, nên không để nến hay ngọn lửa nào khác ở gần các cốc.
 - **Không trộn:** không để peroxide gặp giấm, thuốc tẩy hay bất cứ chất tẩy rửa nào. Chỉ lấy peroxide 3 phần trăm, không lấy loại đặc hơn.
