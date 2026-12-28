@@ -73,10 +73,14 @@ This is a trap for everybody who chooses a set by comparing with one measured nu
 
 ## Not everything settles at once {#sec:bas-settle}
 
-{{SHAPETEXT}}
+So far the shape was held. Now we let the program search the bottom of the valley in each set, and we ask for three numbers at once: the length of the bond, the wavenumber of the bend and the dipole moment.
+
+The length of the bond settles first. In STO-3G it is 5 percent too long. From 6-31G on, each set gives it within 1 percent of the last one, 94.10 pm. The bend starts 24 percent too high and is within 5 percent after one step. The dipole moment is the restless one. It is 29 percent too high in 6-31G, comes down, and jumps up again by 9 percent in def2-TZVP. This set has 43 functions, but no wide one.
+
+So there is no "good set" for a molecule. There is a good set for a question.
 
 ::: figure fig:bas-three-settle {fig=q2-03-three-numbers-settle width=1}
-{{SETTLECAP}}
+Three numbers of water by HF, each at the bottom of the valley of its own set. The height is the distance from the value in the last set, aug-cc-pVTZ. The number under each name counts the functions. Computed here.
 :::
 
 ::: figure fig:bas-add-rung {fig=q2-03-add-one-rung width=1 interactive=add-one-rung}

@@ -5,8 +5,8 @@ LINES = (("length_pm", "length of the bond", HF, "solid"), ("wave1_cm", "wave of
 
 
 @figure("q2-03-three-numbers-settle", size=(FULL, 3.2), aspect="auto", kind="graph",
-        alt="A graph with nine sets from STO-3G to aug-cc-pVTZ to the right and the distance from the value in the last set in percent upwards. The line of the bond length lies close to zero almost from the start. "
-            "The line of the bending wave moves more, and the line of the dipole moment swings the most and comes to zero only with the wide functions.")
+        alt="A graph with nine sets from STO-3G to aug-cc-pVTZ to the right and the distance from the value in the last set in percent upwards. The line of the bond length starts 5 percent too high and lies close to zero from the third set on. "
+            "The line of the bending wave starts 24 percent too high. The line of the dipole moment swings the most, up to 29 percent, and stays near zero only in the last two sets.")
 def settle(c):
     page(c, FULL, 3.2)
     data = sorted(table("set-trials", "shapes"), key=lambda r: int(r["functions"]))
@@ -24,6 +24,6 @@ def settle(c):
         c.path(at, color=colour, width=1.3, dash=dash)
         for p in at:
             computed(c, p, colour, r=2.4)
-        c.segment((8.4, 6.9 - 0.5 * j), (9.2, 6.9 - 0.5 * j), color=colour, width=1.7, dash=dash)
-        c.text((9.35, 6.9 - 0.5 * j), STRUT + words, pos="right", gap=0, color=colour)
-    c.text((0.05, 7.75), STRUT + "distance from the last set, %", pos="right", gap=0)
+        c.segment((8.4, 6.9 - 0.98 * j), (9.2, 6.9 - 0.98 * j), color=colour, width=1.7, dash=dash)
+        c.text((9.35, 6.9 - 0.98 * j), STRUT + words, pos="right", gap=0, color=colour)
+    c.text((0.05, 7.9), STRUT + "distance from the last set, \\%", pos="right", gap=0)

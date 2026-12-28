@@ -32,9 +32,11 @@ The leaning is a small effect on the energy, and it can be a large one on a shap
 The angle between two bonds of ammonia at the bottom of the valley, by HF in six sets. The black line is the measured angle, and the dashed line is a flat molecule. Computed here.
 :::
 
-{{AMMONIATEXT}}
+In 6-31G the angle is 116.1 degrees. That is 9.4 degrees too large, and the molecule is almost flat. The star brings it to 107.2 degrees. The two largest sets agree on 107.6 degrees. The last degree between them and the measured angle belongs to the method, and no set repairs it.
 
-Why does it go wrong in this direction? The pyramid has its lone pair on one side of the nitrogen. For this the cloud must lean strongly. In a flat molecule both sides are equal, and no leaning is needed. A set that cannot lean well makes the pyramid too dear, and the valley moves toward the flat shape.
+Why does it go wrong in this direction? The pyramid has its lone pair on one side of the nitrogen. For this the cloud must lean strongly. In a flat molecule both sides are equal, and no leaning is needed. In 6-31G the cloud cannot lean well. The pyramid becomes too dear, and the valley moves toward the flat shape.
+
+STO-3G does not follow this story. It cannot lean either, and its angle is too small. With 8 functions many errors come together, and nobody can say in advance which one wins.
 
 ## A cloud that reaches far {#sec:bas-loose}
 
@@ -48,9 +50,21 @@ A **diffuse function** is a bell curve with a small exponent. It reaches far fro
 The outer part of the cloud of the chloride ion, $\ce{Cl-}$, by HF with and without wide functions. The curve is the number of electrons in a thin shell at each distance. Computed here.
 :::
 
-{{CHLORIDETEXT}}
+Count the electrons farther out than 300 pm. In cc-pVDZ there are 0.002 of them, and in aug-cc-pVDZ 0.040. The largest set, aug-cc-pVQZ, also gives 0.040. So nine wide functions put the edge of the cloud into the right place.
 
-The same holds for every number that lives at the edge of the cloud. The dipole moment is one: a small charge far out counts as much as a large one near the middle. This is why 6-31G has 2.63 D and the sets with wide functions agree on 1.98 D. The answer of a molecule to a field is another one. And the third is the pull between two molecules, which touch with their outer parts.
+The energy shows the same. We computed what is gained when a chlorine atom takes up one electron. All numbers are HF numbers, so they are a test of the sets and not of the method.
+
+| Set | Functions | Gain, kJ/mol | Set with wide functions | Functions | Gain, kJ/mol |
+| --- | --- | --- | --- | --- | --- |
+| cc-pVDZ | 18 | 186.6 | aug-cc-pVDZ | 27 | 238.6 |
+| cc-pVTZ | 34 | 208.0 | aug-cc-pVTZ | 50 | 229.8 |
+| cc-pVQZ | 59 | 219.7 | aug-cc-pVQZ | 84 | 228.9 |
+
+Table: The energy that a chlorine atom gives off with one more electron, by HF. Computed here.
+
+Without wide functions the gain is far too small, and it creeps upward from set to set. With 59 functions it is still 9 kJ/mol away from the last value. With wide functions 50 are enough to come within 1 kJ/mol.
+
+The same holds for every number that lives at the edge of the cloud. The dipole moment is one: a small charge far out counts as much as a large one near the middle. This is why 6-31G has 2.63 D and the sets with wide functions give 1.98 to 2.00 D. The answer of a molecule to a field is another one. And the third is the pull between two molecules, which touch with their outer parts.
 
 ::: figure fig:bas-field {fig=q2-03-field-pulls-a-cloud width=1}
 How the cloud of water moves in a field along its axis, by HF in 6-31G and in aug-cc-pVTZ. The field pulls the electrons {{FIELDWORD}}. Red places gain, and blue places lose. Computed here, for the same field.
