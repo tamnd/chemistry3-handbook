@@ -6,7 +6,7 @@ A mole of A reacts and gives 39 kJ. In one vessel the mixture gets as much warme
 
 ## Who shares the heat? {#sec:wrm-who-shares}
 
-When A reacts, the new molecule comes out of the event with a lot of motion. It hits its neighbours and gives it away, blow after blow. After a very short time all that is around has a part of it. So the question is not how much heat there is. The question is *how many share it*.
+When A reacts, the new molecule comes out of the event with a lot of motion. It hits its neighbours and gives it away, blow after blow. Soon all that is around has a part of it. So the question is not how much heat there is. The question is *how many share it*.
 
 In a litre of water with 1 mol of A, each A has 55 molecules of water around it. In the gas of our bed each molecule of carbon monoxide has 9 companions. Three are steam, and six take no part.
 
