@@ -4,8 +4,8 @@ title: Paper lab, two bills
 
 Every home dries something. So every home has a small version of the longest band. In this lab you find it on paper, without touching a machine.
 
-::: lab lab:nrj-two-bills (To warm water, or to take it out) {kind=activity materials=none}
-**Question.** Which kilowatt hour in a home warms water, and which one takes water out of cloth?
+::: lab lab:nrj-two-bills (To warm, or to dry) {kind=activity materials=none}
+**Question.** Which kilowatt hour in a home warms something, and which one dries something?
 
 **You need.** A pen, a sheet, and the web pages of the makers of one kettle, one washing machine and one dryer. The energy label or the data sheet of each is on such a page. A page of a public office does as well. The three need not be your own.
 
@@ -13,14 +13,14 @@ Every home dries something. So every home has a small version of the longest ban
 
 **Do this.**
 
-1. *The kettle.* Find its power in watts and the most water that it holds. Compute how many kilowatt hours it takes to bring one litre from 20 to 100 °C. Use 4.18 kJ for each kilogram and degree.
+1. *The kettle.* Find its power in watts and the most litres that it holds. Compute how many kilowatt hours it takes to bring one litre from 20 to 100 °C. Use 4.18 kJ for each kilogram and degree.
 2. *The washing machine.* Find the kilowatt hours for one cycle. Find how wet the cloth is after the spin. The data sheet calls it "remaining moisture", in percent of the dry cloth.
-3. *The water in the cloth.* Multiply this percentage by the dry mass of a full machine. That is what the dryer gets.
-4. *The dryer.* Find the kilowatt hours for one full cycle, and divide by the kilograms of water of step 3.
+3. *The moisture in kilograms.* Multiply this percentage by the dry mass of a full machine. That is what the dryer gets.
+4. *The dryer.* Find the kilowatt hours for one full cycle, and divide by the kilograms of moisture of step 3.
 5. *Compare* with the 2.59 MJ of this chapter. First turn them into kilowatt hours.
 6. Draw three bars to one scale: the kettle for one litre, one wash, one turn of the dryer.
 
-**What you write down.** Three bars, one number for a kilogram of water, and the date and the address of each page that you read.
+**What you write down.** Three bars, one number for a kilogram of moisture, and the date and the address of each page that you read.
 
 **Not yet tested by a person.**
 :::
