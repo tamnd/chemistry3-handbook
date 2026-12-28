@@ -104,7 +104,7 @@ The curve has a flat piece in the middle, and its height is not given by the aci
 
 1. In which glass did all excited molecules keep the proton?
 2. In which glass did most of them lose it, and how do you see that it happened after the photon?
-3. One of the glasses holds the dye in a liquid that is a poor taker of protons. Which one is it likely to be?
+3. In glass C both bands are there. Name two different reasons that could make the race end so evenly.
 :::
 
 ::: figure fig:nap-check-form {fig=p9-08-check-which-form-shone width=1}

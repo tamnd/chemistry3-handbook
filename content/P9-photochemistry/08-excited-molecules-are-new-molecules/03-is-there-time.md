@@ -73,7 +73,7 @@ In @fig:nap-check-time the curve is drawn for an excited acid with a lifetime of
 
 1. In which liquid is the race even? Read $k_\mathrm{PT}$ there and compare it with the lifetime.
 2. In liquid R the step is a hundred times quicker than in Q. How large is the share?
-3. Somebody finds a second molecule with the same three rate constants and a lifetime of 1 ns. In which liquid does this change the result most?
+3. Somebody finds a second molecule with the same three rate constants and a lifetime of 1 ns. What are its three shares?
 :::
 
 ::: figure fig:nap-check-time {fig=p9-08-check-enough-time width=1}

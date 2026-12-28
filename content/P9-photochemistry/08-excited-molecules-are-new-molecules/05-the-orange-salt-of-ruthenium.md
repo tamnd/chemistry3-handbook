@@ -41,7 +41,7 @@ The square of the ion, with the potentials of the table. Each arrow is a reactio
 *Look back.* The glow is 0.10 V short. This is not a fault. The strongest glow ends on a higher rung of the ground state, so it brings less than $E_{00}$. For 2-naphthol you corrected this with the mean of two maxima. Here the absorption is no help, for it goes to another state, a singlet, and the glow comes from the triplet.
 :::
 
-In water, on the scale of the hydrogen electrode, the same four are +1.26, −0.84, +0.84 and −1.26 V [@bock1979]. Compare them with water itself. At pH 7 it takes an electron and gives hydrogen at −0.41 V, and it gives an electron and becomes oxygen at +0.81 V. By energy the excited ion could do both. The authors say so in their paper [@bock1979]. But a glass of the orange solution in the sun does not make a single bubble of oxygen by itself. For one molecule of oxygen four electrons must leave, and one excited ion takes one. *Can it, by energy? Yes. Is there time? No.*
+In water, on the scale of the hydrogen electrode, the same four are +1.26, −0.84, +0.84 and −1.26 V [@bock1979]. Compare them with water itself. At pH 7 it takes an electron and gives hydrogen at −0.41 V, and it gives an electron and becomes oxygen at +0.81 V. By energy the excited ion could do both. The authors say so in their paper [@bock1979]. But the orange solution does not split water by itself. For one molecule of oxygen four electrons must leave, and one excited ion takes one. *Can it, by energy? Yes. Is there time? No.*
 
 The ion has another odd property. Two excited ions could react with each other. One gives, the other takes, and $0.77 - (-0.81)$ = 1.58 V would be set free.
 
@@ -63,12 +63,12 @@ Now the test. Take a row of partners, each a little harder to give an electron t
 The middle column is ours: the potential of the partner minus −0.81 V.
 
 ::: figure fig:nap-reach {fig=p9-08-reach-of-an-electron width=1}
-The rate constant of eight partners against the jump in volts. On the right, downhill, nearly every meeting counts. On the left, uphill, the rate falls by powers of ten.
+The rate constant of eight partners against the jump in volts. On the right, downhill, the rate comes near to that of the meetings. On the left, uphill, the rate falls by powers of ten.
 :::
 
-Read it from the right. Where the jump goes downhill, the points lie on a roof. There $k_\mathrm{q}$ is nearly as large as the rate of the meetings, and more energy does not help any more. The partners cannot do better than react each time they meet (@def:cro-diffusion-limit). Where the jump goes uphill, the points fall, by seven thousand times within a quarter of a volt.
+Read it from the right. Where the jump goes downhill, the points lie on a roof. There $k_\mathrm{q}$ comes near the rate of the meetings, for which the authors give $2.1 \times 10^{10}$ L/(mol s), and more energy hardly helps any more. The partners cannot do better than react each time they meet (@def:cro-diffusion-limit). Where the jump goes uphill, the points fall, by seven thousand times within a quarter of a volt.
 
-And do you see the points between, with a jump of −0.09 V and still more than 10⁹? A little uphill is not forbidden. It is only slower. The border is not a wall but a slope, and the slope begins where the square says that it should. This is how the authors found the −0.81 V. They looked for the place where the roof ends, since no electrode could tell them.
+And do you see the points between, with a jump of −0.09 V and still more than 10⁹? A little uphill is not forbidden. It is only slower. The border is not a wall but a slope, and the slope begins where the square says that it should. This is how the authors found the −0.81 V. They worked it out from the place where the roof bends, since no electrode could tell them.
 
 ## The way back {#sec:nap-way-back}
 
@@ -80,11 +80,11 @@ The books of one photon, with a partner of −0.52 V. The jump spends 0.29 V. Wh
 
 Do the sum for the partner with −0.52 V. The jump forward spends $-0.52 - (-0.81)$ = 0.29 V. The way back spends $1.29 - (-0.52)$ = 1.81 V. Together they are 2.10 V, the whole loan. *Every jump forward has a way back, and the two always add up to the energy of the light.* If the way back wins, the photon has warmed the water and nothing else.
 
-So whoever wants to use the light must part the two before they meet again. A leaf does this with a chain of partners, each a little farther away and a little lower (@sec:psn-parted). A chemist can do it with a third substance that fills the hole in the metal at once. Then Q⁻ has nobody to give its electron back to. The next volumes of light, Chapters 13 and 14, live from this idea.
+So whoever wants to use the light must part the two before they meet again. A leaf does this with a chain of partners, each a little farther away and a little lower (@sec:psn-parted). A chemist can do it with a third substance that fills the hole in the metal at once. Then Q⁻ has nobody to give its electron back to. Chapters 13 and 14 live from this idea.
 
 ## Why a long life pays {#sec:nap-long-life}
 
-Now you can say why this salt became so popular. It is not its potentials, for other dyes have better ones. It is its patience.
+Now you can say why this salt became so popular. It is not only its potentials. It is its patience.
 
 Take a partner with 0.010 mol/L in water. Partners of usual size meet with about $7.4 \times 10^{9}$ L/(mol s) (@eq:cro-limit). So an excited molecule has $7.4 \times 10^{9} \times 0.010 = 7.4 \times 10^{7}$ meetings in each second.
 
