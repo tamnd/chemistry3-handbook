@@ -1,0 +1,47 @@
+# Q2, chapter 13. The folder of the small study is broken in five ways, and the figure shows the answers of examples/Q2/cmd/13-check-my-study.
+# holes is the number in the last line of the program. The still picture is figs/Q2/q2-13-break-it-on-purpose.py.
+inputs:
+  - key: way
+    label: {en: "Way to break the folder (0: as on the first day)", vi: "Cách phá thư mục (0: như ngày đầu)"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: holes
+    label: {en: "Holes that the program finds", vi: "Số lỗ hổng mà chương trình tìm thấy"}
+    unit: ""
+    digits: 0
+say:
+  whole:
+    en: "Nothing is broken yet. Move the slider and guess what the program will say."
+    vi: "Chưa có gì hỏng. Hãy kéo thanh trượt và đoán xem chương trình sẽ nói gì."
+  digits:
+    en: "213 has become 231 in a raw output. The sum does not fit, and the table comes out different."
+    vi: "213 đã thành 231 trong một đầu ra thô. Tổng kiểm tra không khớp, và bảng làm lại ra khác."
+  lost:
+    en: "The file of versions is gone. The list still has its line, and the word version is nowhere."
+    vi: "Tệp ghi phiên bản đã mất. Danh sách vẫn còn dòng của nó, và không đâu có từ version."
+  seeds:
+    en: "The input has lost its line with the seeds, and somebody made a new list. All sums fit. Only the question for the word finds it."
+    vi: "Tệp đầu vào mất dòng ghi hạt giống, và ai đó đã làm danh sách mới. Mọi tổng đều khớp. Chỉ câu hỏi về từ khóa tìm ra lỗi."
+  hidden:
+    en: "Somebody changed a raw output, made the table again and then a new list. The program finds nothing. The list needs a second home."
+    vi: "Ai đó sửa một đầu ra thô, làm lại bảng rồi làm danh sách mới. Chương trình không tìm thấy gì. Danh sách cần một chỗ cất thứ hai."
+  question:
+    en: "The push was 400 K, and the question was about 300 K. No program finds a wrong question."
+    vi: "Cú đẩy là 400 K, còn câu hỏi là về 300 K. Không chương trình nào tìm ra một câu hỏi sai."
+# The numbers of the checks are those of the tests in examples/Q2/folder/folder_test.go.
+checks:
+  - in: {way: 0}
+    out: {holes: 0, say: whole}
+  - in: {way: 1}
+    out: {holes: 2, say: digits}
+  - in: {way: 2}
+    out: {holes: 2, say: lost}
+  - in: {way: 3}
+    out: {holes: 1, say: seeds}
+  - in: {way: 4}
+    out: {holes: 0, say: hidden}
+  - in: {way: 5}
+    out: {holes: 0, say: question}

@@ -1,0 +1,7 @@
+program   examples/Q2/cmd/09-first-run
+model     108 balls, Lennard-Jones, box that goes on at its walls
+push      400 K
+step      10 fs
+length    10 ps
+seed      1 2 3
+command   go run ./Q2/cmd/09-first-run SEED 10

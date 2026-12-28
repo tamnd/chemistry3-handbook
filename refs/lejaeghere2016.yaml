@@ -1,0 +1,15 @@
+key: lejaeghere2016
+type: article
+authors: [Kurt Lejaeghere, Gustav Bihlmayer, Torbjörn Björkman, and others]
+title: "Reproducibility in density functional theory calculations of solids"
+journal: Science
+volume: 351
+number: 6280
+pages: "aad3000"
+year: 2016
+doi: 10.1126/science.aad3000
+accessed: 2026-12-28
+open: false
+note: "We read only the abstract, at Europe PMC. It gives 15 programs, 40 sets of potentials or functions, 71 crystals of one element and the functional PBE."
+uses:
+  Q2/13: "Fifteen programs got the same question, and the sentence about recent and older methods."
