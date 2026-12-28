@@ -42,7 +42,7 @@ Số hình mẫu mà không phép nào làm thay đổi bằng trung bình của
 **Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho mỗi nhóm hữu hạn tác động lên những hình mẫu có số hướng hữu hạn. Số hình mẫu độc lập mà không phép nào làm thay đổi bằng tổng đặc biểu của mọi phép, chia cho $h$. Tổng này đi qua các phép, chứ không phải qua các lớp.
 :::
 
-*Điều này đã chứng minh, cho mọi nhóm có số phép hữu hạn.* Không có chỗ nào chỉ thử trên ví dụ. Và hãy để ý thêm một điều: $n$ đếm số hướng, mà đếm thì ra số nguyên. Với mười hai mũi tên của ammonia, trung bình là $(12 + 2 \cdot 0 + 3 \cdot 2)/6 = 3$. Có ba hình mẫu giữ nguyên qua cả sáu phép, và bạn đã tìm được $a = 3$ bằng cách nhìn.
+*Điều này đã được chứng minh, cho mọi nhóm có số phép hữu hạn.* Không có chỗ nào chỉ thử trên ví dụ. Và hãy để ý thêm một điều: $n$ đếm số hướng, mà đếm thì ra số nguyên. Với mười hai mũi tên của ammonia, trung bình là $(12 + 2 \cdot 0 + 3 \cdot 2)/6 = 3$. Có ba hình mẫu giữ nguyên qua cả sáu phép, và bạn đã tìm được $a = 3$ bằng cách nhìn.
 
 ::: figure fig:apt-weights {fig=f7-07-weights-of-the-classes width=1}
 Sáu phép, mỗi phép một ô vuông. Trong bảng, ba phép gương dùng chung một cột, nên con số của cột ấy phải lấy ba lần.

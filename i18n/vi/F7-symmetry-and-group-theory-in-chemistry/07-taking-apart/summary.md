@@ -12,7 +12,7 @@ Trên một mẩu giấy có mười con số và không một chữ nào. Bây 
 Từ một dãy đặc biểu đến các phần của nó, cùng hai phép thử đi kèm.
 :::
 
-1. *Trung bình của các đặc biểu đếm những hình mẫu mà không phép nào làm thay đổi* (@der:apt-count-of-ones). Điều này đã chứng minh cho mọi nhóm có số phép hữu hạn.
+1. *Trung bình của các đặc biểu đếm những hình mẫu mà không phép nào làm thay đổi* (@der:apt-count-of-ones). Điều này đã được chứng minh cho mọi nhóm có số phép hữu hạn.
 2. *Công thức khai triển biểu diễn đo cái bóng của một bộ trên một hàng* (@prop:apt-reduction). Nó làm riêng được cho từng hàng, vì các hàng vuông góc với nhau.
 3. *Kết quả là số nguyên và không bao giờ âm* (@prop:apt-whole-numbers). Một phân số chứng minh rằng có chỗ nhầm, và độ lớn của nó chỉ ra lớp bị nhầm (@eq:apt-shift). Số nguyên thì không chứng minh rằng dãy số đã đúng (@pit:apt-whole-and-wrong).
 4. *Các đặc biểu của một tích là tích của các đặc biểu* (@def:apt-row-times-row). Hàng thứ nhất chỉ có mặt trong tích của hai hàng khi hai hàng ấy là một (@prop:apt-only-with-itself). Cả Chương 9 dựa vào câu này.

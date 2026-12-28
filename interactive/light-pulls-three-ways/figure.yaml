@@ -3,32 +3,32 @@
 uses: space
 inputs:
   - key: lean
-    label: {en: "Lean the molecule away from the field, degrees", vi: "Nghiêng phân tử khỏi trường, độ"}
+    label: {en: "Lean the molecule away from the field, degrees", vi: "Nghiêng phân tử khỏi điện trường, độ"}
     min: 0
     max: 180
     step: 5
     start: 90
   - key: about
-    label: {en: "Turn it about its own axis z, degrees", vi: "Quay nó quanh trục z của nó, độ"}
+    label: {en: "Turn it about its own axis z, degrees", vi: "Quay phân tử quanh trục z của chính nó, độ"}
     min: -180
     max: 180
     step: 5
     start: 90
   - key: field
-    label: {en: "Field of the light, percent", vi: "Trường của ánh sáng, phần trăm"}
+    label: {en: "Field of the light, percent", vi: "Điện trường của ánh sáng, phần trăm"}
     min: -100
     max: 100
     step: 10
     start: 100
 readout:
   - key: px
-    label: {en: "Part of the field along x, percent", vi: "Phần của trường dọc x, phần trăm"}
+    label: {en: "Part of the field along x, percent", vi: "Phần của điện trường theo x, phần trăm"}
     digits: 0
   - key: py
-    label: {en: "Part along y, percent", vi: "Phần dọc y, phần trăm"}
+    label: {en: "Part along y, percent", vi: "Phần theo y, phần trăm"}
     digits: 0
   - key: pz
-    label: {en: "Part along z, percent", vi: "Phần dọc z, phần trăm"}
+    label: {en: "Part along z, percent", vi: "Phần theo z, phần trăm"}
     digits: 0
   - key: can
     label: {en: "Vibrations with a fitting row", vi: "Số dao động có hàng phù hợp"}
@@ -36,19 +36,19 @@ readout:
 say:
   none:
     en: "The field goes through zero. At this moment nothing pulls. The next moment it points the other way."
-    vi: "Trường đi qua số không. Lúc này không có gì kéo. Ngay sau đó nó chỉ hướng ngược lại."
+    vi: "Điện trường đi qua 0. Lúc này không có gì kéo. Ngay sau đó, điện trường chỉ theo chiều ngược lại."
   x:
     en: "The field lies along x only, across the plane of the molecule. Its row is B1, and water has no vibration of this row."
-    vi: "Trường chỉ nằm dọc x, vuông góc với mặt phẳng phân tử. Hàng của nó là B1, và nước không có dao động nào thuộc hàng này."
+    vi: "Điện trường chỉ nằm dọc theo x, vuông góc với mặt phẳng phân tử. Hàng của nó là B1, và nước không có dao động nào thuộc hàng này."
   y:
     en: "The field lies along y only. Its row is B2, and one vibration of water has this row: one bond longer, the other one shorter."
-    vi: "Trường chỉ nằm dọc y. Hàng của nó là B2, và một dao động của nước thuộc hàng này: một liên kết dài ra, liên kết kia ngắn lại."
+    vi: "Điện trường chỉ nằm dọc theo y. Hàng của nó là B2, và một dao động của nước thuộc hàng này: một liên kết dài ra, liên kết kia ngắn lại."
   z:
     en: "The field lies along z only. Its row is A1, and two vibrations of water have this row: the bend and the stretch of both bonds together."
-    vi: "Trường chỉ nằm dọc z. Hàng của nó là A1, và hai dao động của nước thuộc hàng này: kiểu uốn và kiểu hai liên kết cùng dãn."
+    vi: "Điện trường chỉ nằm dọc theo z. Hàng của nó là A1, và hai dao động của nước thuộc hàng này: dao động uốn, và dao động kéo dãn của hai liên kết cùng nhau."
   mix:
     en: "The field has more than one part. Each part works by itself and asks its own row."
-    vi: "Trường có hơn một phần. Mỗi phần tác dụng riêng và hỏi hàng của riêng nó."
+    vi: "Điện trường có hơn một phần. Mỗi phần tác dụng riêng và hỏi hàng của riêng mình."
 checks:
   - in: {lean: 0, about: 0, field: 100}
     out: {px: 0, py: 0, pz: 100, can: 2, say: z}
