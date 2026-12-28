@@ -7,9 +7,9 @@ We looked for studies on how learners think about these catalysts and about the 
 ::: misconception mis:zng-order-from-crystal (The crystal makes the order)
 "The chains lie down in the crystal and pull each other straight. That is how the plastic gets its order."
 
-The idea comes from the picture with the rows of spots, where the order was first seen. But no turn about a bond moves a group from one side of the chain to the other (@sec:zng-crystal-cannot). Melt the plastic, and the crystals are gone. The hands of the units are still there. The crystal *shows* an order that a metal made before.
+The idea comes from the picture with the rows of spots, where the order was first seen. But no turn about a bond moves a group from one side of the chain to the other (@sec:zng-crystal-cannot). When the plastic melts, the crystals are gone. The hands of the units are still there. The crystal *shows* an order that a metal made before.
 
-*A test.* Dissolve the plastic. In the solution there is no crystal, and the pentads in the spectrum are still the same.
+*A test.* Think of the plastic in a solution. There is no crystal in it, and the pentads in the spectrum are still the same.
 :::
 
 ::: misconception mis:zng-strong-grip (A good metal holds the alkene tightly)

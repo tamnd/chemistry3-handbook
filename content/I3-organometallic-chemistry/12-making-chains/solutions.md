@@ -160,7 +160,7 @@ A: an arrow from the metal back to the alkene. B: chain and alkene stand opposit
 1. A spectrum that shows the ends. With hydrogen no double bond, with the way over the metal one double bond for each chain. To tell the second way from the hand-over to the next alkene one needs more, because both leave a double bond.
 2. *mmrr* twice as large as *mrrm*: the gate. *mmrr* nearly zero and *mmrm* as large as *mmmr*: the last unit.
 3. A number $M_\mathrm{w}/M_\mathrm{n}$ far above 2 speaks for many kinds. A number near 2 only permits one kind (@pit:zng-two-does-not-prove). A second look at *mmmm* and *mrrm*, as in @lab:zng-read-the-errors, helps.
-4. Take one plastic, cool one part fast and one part slowly, dissolve both and compare the pentads. If the order was there before, they are equal, though the solids look different.
+4. A laboratory takes one plastic, cools one part fast and one part slowly, dissolves both and compares the pentads. If the order was there before, they are equal, though the solids look different.
 :::
 
 ::: answer exr:zng-count-the-branches
