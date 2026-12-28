@@ -2776,5 +2776,5 @@
     vi: số photon cần cho một biến cố
   forms:
     en: [quantum requirements]
-  home: P9/14-the-green-machine
+  home: P9/14-the-green-machine/02-eight-or-nine-and-a-half
   prerequisites: [quantum-yield, photosystem]

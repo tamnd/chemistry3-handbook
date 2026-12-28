@@ -43,7 +43,7 @@ Look at @fig:gma-antenna. Two things decide the race.
 
 *The last step cannot be undone.* All the jumps between equal pigments go both ways. If this were all, the energy would wander until it dies. At the centre an electron moves, within picoseconds, then further away within some hundred picoseconds (@sec:psn-parted). After that the excited state is gone. A trap is a place where the energy stops being energy of excitation.
 
-Is it a miracle, then, that the leaf wins the race? Count. A glow has a rate constant of its own, and it is slow. A chlorophyll that could only shine would live for about 16 ns. (This is an estimate of ours from the strength of its red band. The stronger a band takes light, the faster it gives it back.) Against 16 ns a leaf with 0.56 ns is thirty times faster.
+Is it a miracle, then, that the leaf wins the race? Count. A glow has a rate constant of its own, and it is slow. A chlorophyll that could only shine would live for about 16 ns. (This is an estimate of ours with @eq:glo-strong-is-quick and the measured red band in ether. It gives 15 to 17 ns, depending on where one ends the band.) Against 16 ns a leaf with 0.56 ns is thirty times faster.
 
 ## Where a hundred photons go {#sec:gma-where-hundred-go}
 
