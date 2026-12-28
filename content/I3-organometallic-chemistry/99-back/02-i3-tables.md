@@ -20,7 +20,7 @@ The number of the band is measured. The stiffness comes from it by @eq:cbo-stiff
 | $\ce{Cr(CO)6}$ | 0 | 18 | 2000 | 1616 | 87 % | [@eliasmetalcarbonyls] |
 | $\ce{[V(CO)6]-}$ | 1− | 18 | 1860 | 1398 | 75 % | [@eliasmetalcarbonyls] |
 | $\ce{[Ti(CO)6]^2-}$ | 2− | 18 | 1747 | 1233 | 66 % | [@eliasmetalcarbonyls] |
-| $\ce{[Cr(CO)6]+}$ | 1+ | 17 | 2094 | 1771 | 96 % | [@bohnenberger2019] |
+| $\ce{[Cr(CO)6]+}$ | 1+ | 17 | 2094 | 1771 | 95 % | [@bohnenberger2019] |
 | $\ce{V(CO)6}$ | 0 | 17 | 1976 | 1577 | 85 % | [@eliasmetalcarbonyls] |
 | $\ce{Ni(CO)4}$ | 0 | 18 | 2057 | 1709 | 92 % | [@schmitt2021] |
 | $\ce{[Co(CO)4]-}$ | 1− | 18 | 1890 | 1443 | 78 % | [@eliasmetalcarbonyls] |
@@ -162,7 +162,7 @@ Table: The Schlenk equilibrium (@def:slk-schlenk-equilibrium), constants [@casce
 
 ## Nine steps and what they do to the count {#sec:i3-table-steps}
 
-If you know two of the three numbers, you know the name of the step.
+The three numbers tell most of the steps apart. Two pairs of rows agree. A neighbour that leaves counts like a migratory insertion, and a neighbour that comes counts like a beta elimination. There the numbers do not decide, and you must look at which atoms are still on the metal.
 
 | Step | Neighbours | Total | Oxidation number | Read |
 | :---------------------------------------------------------------------------------------- | ---------------------------------: | ------------------: | -------------------------------------------------------------------: | :----------------------------------------------- |
