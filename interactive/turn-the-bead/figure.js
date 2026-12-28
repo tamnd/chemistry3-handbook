@@ -103,7 +103,7 @@ chbFigure("turn-the-bead", (function () {
     drag: { x: "turn", y: "tilt" },
     model: function (v) {
       var a = PAIRS[v.p + 73], along = 90 - Math.abs(v.tilt);
-      return { gone: Math.abs(GONE[v.p + 73]), off: Math.hypot(a[0], a[2]), along: along, say: along <= 20 ? "above" : along >= 70 ? "side" : "between" };
+      return { gone: Math.abs(GONE[v.p + 73]), away: Math.hypot(a[0], a[2]), along: along, say: along <= 20 ? "above" : along >= 70 ? "side" : "between" };
     },
     draw: function (v, m, t) {
       var f2 = t.f2, vi = t.lang === "vi", o = { turn: v.turn, tilt: v.tilt, cx: 220, cy: 198, scale: 19.2 }, all = [], i;
