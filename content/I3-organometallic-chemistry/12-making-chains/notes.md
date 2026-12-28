@@ -11,7 +11,7 @@ The plastic and the prize are told in M1 (@sec:tac-natta). Here is the side of t
 
 *1963.* Giulio Natta gave his lecture in Stockholm on 12 December. It has the 6.5 ångström, the place of the step and the difference between the two kinds of errors [@nattalecture1963]. He had the question of this chapter, and no molecule on which he could test it.
 
-*1977 to 1980.* Walter Kaminsky and Hansjörg Sinn found that a metallocene of zirconium becomes a very fast catalyst with a helper of aluminium, oxygen and methyl groups [@shamiri2014]. The title of their paper speaks of "living polymers" and of "extremely productive" catalysts [@sinn1980].
+*1977 to 1980.* Walter Kaminsky and Hansjörg Sinn found that a metallocene of zirconium becomes a fast catalyst with a helper of aluminium, oxygen and methyl groups [@shamiri2014]. The title of their paper speaks of "living polymers" and of "extremely productive" catalysts [@sinn1980].
 
 *1984.* John Ewen, in the laboratory of an oil company, made polypropylene with dissolved metallocenes of titanium, and it was isotactic in part [@shamiri2014]. In 1988 Ewen, Jones, Razavi and Ferrara had a zirconium molecule with a mirror and a syndiotactic chain [@wikipediakaminsky2026].
 
@@ -36,7 +36,7 @@ The step itself, with its label and its way back, is in Chapter 8 (@sec:mig-thre
 
 1. A gate that nobody has seen was explained by a gate that somebody built. Is this a proof for the first one, or a hint?
 2. The ratio 2 : 2 : 1 cannot tell one kind of gate from many. Do you know other tests that people take for more than they are?
-3. A plastic lasts for a very long time, and a catalyst makes tonnes of it from a gram of metal. Is a faster catalyst a good thing? What would you want to know first?
+3. A plastic lasts for a long time, and a catalyst makes tonnes of it from a gram of metal. Is a faster catalyst a good thing? What would you want to know first?
 
 ## The hazards of the substances {#sec:zng-hazards}
 

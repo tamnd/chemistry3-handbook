@@ -75,8 +75,8 @@ The oxidation number is +4 everywhere, and zirconium stands in group 4. So there
 ::: solution exr:zng-name-the-windows
 1. *m m r r m m m r m m m*.
 2. From left to right: *mmrr*, *mrrm*, *rrmm*, *rmmm*, *mmmr*, *mmrm*, *mrmm*, *rmmm*. With one direction for each: *mmrr* twice, *mrrm* once, *mmmr* three times, *mmrm* twice.
-3. At the first place one unit stands alone on the wrong side, and the chain goes back. This looks like the rings. At the second place the chain changes its side and stays there. This looks like the last unit.
-4. A gate of rings could also have made the second place, if many units in a row were wrong, though that is a rare accident. And a last unit could have changed the side twice, one after the other. One strip has too few errors. A spectrum counts them in very many chains.
+3. At the first place one single unit stands on the wrong side, and the chain goes back. This looks like the rings. At the second place the chain changes its side and stays there. This looks like the last unit.
+4. A gate of rings could also have made the second place, if many units in a row were wrong, though that is a rare accident. And a last unit could have changed the side twice, one after the other. One strip has too few errors. A spectrum counts them in all the chains of the sample at once.
 :::
 
 ::: answer exr:zng-price-of-two-percent
@@ -108,14 +108,14 @@ The oxidation number is +4 everywhere, and zirconium stands in group 4. So there
 :::
 
 ::: solution exr:zng-unknown-plastic
+::: figure fig:zng-unknown-answer {fig=i3-12-answer-unknown-plastic width=1}
+For @exr:zng-unknown-plastic. A piece of the chain with one error of the gate. The letters under it are *mmrrmmm*.
+:::
+
 1. $14.4/7.2 = 2.0$ for *mmmr* and $14.4/7.2 = 2.0$ for *mmrr*. This is 2 : 2 : 1, so the gate decides. Under the last unit *mmrr* would be small and equal to twice *mrrm*.
 2. $mrrm = p^4(1-p) + p(1-p)^4 = 0.0721$. Try 0.90: 0.0657. Try 0.88: 0.0721. Then $mmmm = 0.88^5 + 0.12^5 = 0.528$, as in the figure.
 3. $2.479 \times \ln(0.88/0.12) = 4.9$ kJ/mol.
 4. One unit on the other side, and the next ones back again (@fig:zng-unknown-answer).
-:::
-
-::: figure fig:zng-unknown-answer {fig=i3-12-answer-unknown-plastic width=1}
-For @exr:zng-unknown-plastic. A piece of the chain with one error of the gate. The letters under it are *mmrrmmm*.
 :::
 
 ::: answer exr:zng-warm-and-short
