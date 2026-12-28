@@ -48,7 +48,7 @@ Now think of the plant. Each step of growth gives off heat, and there is a new s
 ::: example ex:ole-heat-of-growth (The heat of one tonne)
 *The question.* From ethene gas to solid polyethylene 106.3 kJ/mol come out [@roberts1950heats]. How much is that for one tonne? And what would happen if it stayed inside?
 
-*The numbers.* One tonne of ethene is $10^6/28.05 = 35\,650$ mol. So $35\,650\times 106.3 = 3.79\times10^6$ kJ, or 3.79 GJ.
+*The numbers.* One tonne of ethene is $10^6/28.05 = 35{,}650$ mol. So $35{,}650\times 106.3 = 3.79\times10^6$ kJ, or 3.79 GJ.
 
 *If it stayed.* Let the plastic take up 2.3 J for each gram and degree, a round number. It would warm by $3790/2.3 = 1650$ degrees. Long before that there would be no plastic left.
 

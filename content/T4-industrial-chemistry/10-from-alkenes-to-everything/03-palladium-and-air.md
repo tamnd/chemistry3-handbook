@@ -26,7 +26,7 @@ Count the charge of the palladium. On the left it is $\ce{Pd^{2+}}$. On the righ
 
 ## Copper pays it back {#sec:ole-copper}
 
-From 1956 on, chemists of the company Wacker in Germany looked for a new way from ethene and oxygen to ethylene oxide. To their surprise they smelled something else: ethanal [@wikipediawacker2026]. Then they had to find out how the palladium could go on. Two electrons sit on it at the end of each turn. Somebody has to take them away. Oxygen from the air wants them, but it takes them from palladium metal much too slowly.
+From 1956 on, chemists of the company Wacker in Germany looked for a new way from ethene and oxygen to ethylene oxide. To their surprise they smelled something else: ethanal [@wikipediawacker2026]. Then they had to find out how the palladium could go on. Two electrons sit on it at the end of each turn. Somebody has to take them away. Oxygen from the air can do it, but it takes them from palladium metal much too slowly.
 
 Copper can stand between the two. It takes electrons from palladium quickly, and it gives them to oxygen quickly:
 
@@ -76,7 +76,7 @@ Now test the ring with the three questions of P4 (@sec:hel-does-it-close). The e
 
 By @eq:ole-wacker-sum one tonne of ethanal needs 0.637 t of ethene and 0.363 t of oxygen. Do you know these two numbers? They are those of ethylene oxide. The two molecules have the same formula, $\ce{C2H4O}$. Of 100 parts of ethene about 95 become ethanal, and the rest goes into chlorinated aldehydes, carbon dioxide and a little acid [@wikipediawacker2026]. So a real tonne takes 0.67 t.
 
-And again the product is not the end of the road down. The heat of @eq:ole-wacker-sum is −223 kJ/mol, twice that of ethylene oxide [@linstrom2026]. So ethanal lies deeper than the ring, and carbon dioxide lies far deeper than both. Oxygen meets ethene in a solution, and nothing burns. For the oxygen never touches the ethene. It only meets the copper.
+And again the product is not the end of the road down. The heat of @eq:ole-wacker-sum is −223 kJ/mol, twice that of ethylene oxide [@linstrom2026]. So ethanal lies deeper than the ring, and carbon dioxide lies far deeper than both. Oxygen and ethene are in one solution, and nothing burns. For the oxygen does not react with the ethene. It reacts only with the copper.
 
 Today the way is shrinking. In 2013 the world made about 0.44 million tonnes of ethanal [@wikipediaacetaldehyde2026]. Nobody found a fault in the cycle. Another process took over its best customer, acetic acid, and it starts from methanol. That is a story for Chapter 12, and @sec:ole-graveyard says what it means for a good process.
 

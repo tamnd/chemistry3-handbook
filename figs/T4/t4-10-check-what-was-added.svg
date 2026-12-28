@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="333.57pt" height="194.47pt" viewBox="0 0 333.57 194.47">
 <!-- figure t4-10-check-what-was-added from figs/T4/t4-10-check-what-was-added.py, function views; fig:ole-check-what-was-added -->
-<metadata id="m3-figure">{"name": "t4-10-check-what-was-added", "source": "figs/T4/t4-10-check-what-was-added.py", "function": "views", "labels": ["fig:ole-check-what-was-added"], "sha256": "5318b23d9c4230eb1eac6213a3fb0e280e929d8636b8b6070e2d0bf66ac982ce", "kind": "drawing", "alt": "Five structures. A: two carbon atoms, one with OH. B: two carbon atoms, each with a chlorine atom. C: a benzene ring with a chain of two carbon atoms. D: two carbon atoms, each with OH. E: three carbon atoms, the middle one with a double bond to oxygen."}</metadata>
+<metadata id="m3-figure">{"name": "t4-10-check-what-was-added", "source": "figs/T4/t4-10-check-what-was-added.py", "function": "views", "labels": ["fig:ole-check-what-was-added"], "sha256": "e1e2fef04599578a311890b5c9326a626142d52e69546994ee9437bed030dae2", "kind": "drawing", "alt": "Five structures. A: two carbon atoms, one with OH. B: two carbon atoms, each with a chlorine atom. C: a benzene ring with a chain of two carbon atoms. D: two carbon atoms, each with OH. E: three carbon atoms, the middle one with a double bond to oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,10 +85,10 @@
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 110.78 -143.27 L 121.1 -143.27 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 97.66 -135.84 L 92.75 -127.67 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 134.22 -150.72 L 139.13 -158.88 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 207.05 -160.1 L 220.62 -154.21 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 233.55 -154.21 L 247.13 -160.1 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 228.3 -144.34 L 228.3 -131.95 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
-<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 225.87 -144.34 L 225.87 -131.95 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 208.77 -159.36 L 218.86 -154.97 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 235.28 -154.97 L 245.37 -159.36 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 228.3 -142.44 L 228.3 -133.85 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
+<path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 225.87 -142.44 L 225.87 -133.85 " transform="matrix(0.997, 0, 0, -0.997, -4.672, 2.549)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="11.868" y="20.538"/>
 </g>
