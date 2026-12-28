@@ -900,7 +900,7 @@
   term:
     en: translation of a message
     vi: sự dịch mã
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/01-three-places-and-a-step
   prerequisites: [genetic-code, transfer-rna]
 - id: ribosome
   term:
@@ -908,19 +908,19 @@
     vi: ribosome
   forms:
     en: [ribosomes]
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/01-three-places-and-a-step
   prerequisites: [translation-biology]
 - id: peptidyl-transferase-centre
   term:
     en: peptidyl transferase centre
     vi: trung tâm peptidyl transferase
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/02-an-old-enzyme-of-rna
   prerequisites: [ribosome, peptide-bond]
 - id: kinetic-proofreading
   term:
     en: kinetic proofreading
     vi: sự đọc sửa động học
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/03-a-second-chance-to-fall-off
   prerequisites: [ribosome]
 - id: gene-regulation
   term:

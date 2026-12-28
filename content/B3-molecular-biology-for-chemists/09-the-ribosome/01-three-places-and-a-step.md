@@ -28,9 +28,9 @@ The two halves are apart when nothing is to be done. They come together around a
 
 Between the halves is room for three transfer RNAs side by side. The places have letters.
 
-- Place **A** is for the *amino acid* that comes next. A loaded transfer RNA arrives here.
-- Place **P** is for the *peptide*, the chain made so far. It hangs on the transfer RNA in this place.
-- Place **E** is the *exit*. An empty transfer RNA stands here before it leaves.
+- Place A is for the *amino acid* that comes next. A loaded transfer RNA arrives here.
+- Place P is for the *peptide*, the chain made so far. It hangs on the transfer RNA in this place.
+- Place E is the *exit*. An empty transfer RNA stands here before it leaves.
 
 Along the message they stand in the order E, P, A, from the 5′ side to the 3′ side. So a transfer RNA walks from A to P to E, against the direction in which you read the letters. Or, if you like it better, the ribosome walks along the message toward its 3′ end. Both sentences say the same.
 

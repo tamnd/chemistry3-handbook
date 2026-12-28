@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure b3-09-problem-slow-word from figs/B3/b3-09-problem-slow-word.py, function slow; no label -->
-<metadata id="m3-figure">{"name": "b3-09-problem-slow-word", "source": "figs/B3/b3-09-problem-slow-word.py", "function": "slow", "labels": [], "sha256": "3a5add73a7ad51d55c2919228b5933766023b8229f6ccc159e0e1dd6d9568670", "kind": "graph", "alt": "Bars for the 60 words of a message. Nearly all of them stand near 100. Word 30 has 1000 and word 18 has 400."}</metadata>
+<!-- figure b3-09-problem-slow-word from figs/B3/b3-09-problem-slow-word.py, function slow; fig:rbs-problem-slow -->
+<metadata id="m3-figure">{"name": "b3-09-problem-slow-word", "source": "figs/B3/b3-09-problem-slow-word.py", "function": "slow", "labels": ["fig:rbs-problem-slow"], "sha256": "3a5add73a7ad51d55c2919228b5933766023b8229f6ccc159e0e1dd6d9568670", "kind": "graph", "alt": "Bars for the 60 words of a message. Nearly all of them stand near 100. Word 30 has 1000 and word 18 has 400."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

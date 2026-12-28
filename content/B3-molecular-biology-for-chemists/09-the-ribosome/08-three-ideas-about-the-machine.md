@@ -21,13 +21,13 @@ In the lesson you write AUG CUG GCC and below it Met Leu Ala. Where in this line
 
 Nowhere. The line is a sum on paper, and a good one. But it looks as if the message *turned into* the protein, as DNA is copied into RNA. Not one atom of the message ends up in the protein. The message comes out as it went in, and the next ribosome uses it again (@sec:rbs-many).
 
-What really happens is this. An amine attacks an ester, once for each word (@sec:rbs-amine). The letters only decide which amine stands there.
+What happens is this. An amine attacks an ester, once for each word (@sec:rbs-amine). The letters only decide which amine stands there.
 :::
 
 ::: misconception mis:rbs-energy-into-the-bond (The energy goes into the peptide bond)
 The cell pays about 200 kJ/mol for each amino acid in a chain. When you digest the protein, the peptide bonds are cut. Do you get the 200 kJ/mol back?
 
-No. A peptide bond lies only 8 to 16 kJ/mol above its two parts in water (@ex:rbs-price). More than nine tenths of the price became heat while the chain was made. Nothing of it is stored in the bond.
+No. A peptide bond lies only 8 to 16 kJ/mol above its two parts in water (@ex:rbs-price). More than nine tenths of the price became heat while the chain was made (@sec:rbs-price). Nothing of it is stored in the bond.
 
 So what was bought? An order that nobody would get by chance, and few errors. When you cut the chain, the order is gone, and nobody pays you for it. Burn a printed page, and it gives the same heat, whatever the text has cost.
 

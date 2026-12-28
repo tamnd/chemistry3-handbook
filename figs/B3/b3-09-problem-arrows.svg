@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure b3-09-problem-arrows from figs/B3/b3-09-problem-arrows.py, function arrows; no label -->
-<metadata id="m3-figure">{"name": "b3-09-problem-arrows", "source": "figs/B3/b3-09-problem-arrows.py", "function": "arrows", "labels": [], "sha256": "a36b4de9cf9b7eccc249af3baafa7362d4ebc645eba42fa813c2a9283109c441", "kind": "mechanism", "alt": "Three drawings of the ester in place P and the amino group in place A. In A the arrow starts at the carbon of the ester and ends at the nitrogen, and a second one goes from the C to O double bond to its oxygen. In B one arrow goes from the nitrogen to the carbon, and there is no other arrow. In C one arrow goes from the nitrogen to the carbon and one from the double bond to its oxygen."}</metadata>
+<!-- figure b3-09-problem-arrows from figs/B3/b3-09-problem-arrows.py, function arrows; fig:rbs-problem-arrows -->
+<metadata id="m3-figure">{"name": "b3-09-problem-arrows", "source": "figs/B3/b3-09-problem-arrows.py", "function": "arrows", "labels": ["fig:rbs-problem-arrows"], "sha256": "a36b4de9cf9b7eccc249af3baafa7362d4ebc645eba42fa813c2a9283109c441", "kind": "mechanism", "alt": "Three drawings of the ester in place P and the amino group in place A. In A the arrow starts at the carbon of the ester and ends at the nitrogen, and a second one goes from the C to O double bond to its oxygen. In B one arrow goes from the nitrogen to the carbon, and there is no other arrow. In C one arrow goes from the nitrogen to the carbon and one from the double bond to its oxygen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

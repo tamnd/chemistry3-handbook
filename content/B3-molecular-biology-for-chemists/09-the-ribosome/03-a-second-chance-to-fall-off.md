@@ -104,11 +104,11 @@ What is the right price? A patient machine makes few errors. But it also loses m
 Errors against the price, for $D = 100$. Here the first test has all the time that it needs, and only the later ones are in a hurry. At the dot half of the right partners fall off in the second test.
 :::
 
-In @fig:rbs-errors-against-price each curve falls steeply and then goes flat. The first bit of care is cheap. The last bit costs more and more, and a wall stands at $1/D^2$. For a really small share of errors a third test is better than more patience with two.
+In @fig:rbs-errors-against-price each curve falls steeply and then goes flat. The first bit of care is cheap. The last bit costs more and more, and a wall stands at $1/D^2$. For a tiny share of errors a third test is better than more patience with two.
 
 ## Is this how the ribosome does it? {#sec:rbs-is-it-so}
 
-An idea on paper is no proof. Does a ribosome really throw away partners that have paid? In 1977 Robert Thompson and Peter Stone looked. They gave ribosomes a message of nothing but U and added one kind of loaded transfer RNA at a time. With most wrong kinds nothing was paid: they left before the GTP was cut. But transfer RNAs for leucine and isoleucine, which fit at two letters, did something odd. *GTP was cut, and yet the transfer RNA did not stay* [@thompson1977]. That is a partner that passes the first test and fails at the second one.
+An idea on paper is no proof. Does a ribosome indeed throw away partners that have paid? In 1977 Robert Thompson and Peter Stone looked. They gave ribosomes a message of nothing but U and added one kind of loaded transfer RNA at a time. With most wrong kinds nothing was paid: they left before the GTP was cut. But transfer RNAs for leucine and isoleucine, which fit at two letters, did something odd. *GTP was cut, and yet the transfer RNA did not stay* [@thompson1977]. That is a partner that passes the first test and fails at the second one.
 
 Later the single steps were timed, and the picture became richer. In a study of 2004 the two tests gave about equal shares. But the first one did not work as in our model. A nearly right partner was held 350 times less well, and the ribosome made no use of it. It had no time for this, because with the right partner it cut the GTP so fast. It used something else: with the right partner the GTP was cut 650 times faster [@gromadski2004]. The right one is not only held better. It is also sent on faster.
 

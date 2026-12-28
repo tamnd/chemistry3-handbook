@@ -75,4 +75,4 @@ No die in the house? Take these rolls for game two, made by a program, and read 
 
 *There is no clock.* Your card gets one roll at each door. A real partner stays or falls at any moment, and the machine sets how long it waits (@sec:rbs-one-test). How could you build this in? Try it: a patient door asks for two rolls, and a card must stay in both. What happens to the waves, what to the hooks, and what to the time?
 
-*Fallen hooks are not lost.* A right transfer RNA that falls off is still loaded. It drifts away and comes again. In your game it lies in the bin. Only the slip is really gone.
+*Fallen hooks are not lost.* A right transfer RNA that falls off is still loaded. It drifts away and comes again. In your game it lies in the bin. Only the slip is gone for good.
