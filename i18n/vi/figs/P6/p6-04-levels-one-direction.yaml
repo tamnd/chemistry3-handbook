@@ -1,0 +1,5 @@
+"number $j$": "số $j$"
+"energy in lowest steps": "năng lượng / bậc thấp nhất"
+"factor $\\mathrm{e}^{-\\varepsilon/(kT)}$": "thừa số $\\mathrm{e}^{-\\varepsilon/(kT)}$"
+"drawn for a lowest step of $kT/20$": "vẽ với bậc thấp nhất bằng $kT/20$"
+"Eight levels at the heights 1, 4, 9, 16, 25, 36, 49 and 64 of a lowest step, so the distances grow. Beside each level a bar for its Boltzmann factor. With a lowest step of a twentieth of kT the factors are 0.95, 0.82, 0.64, 0.45, 0.29, 0.17, 0.09 and 0.04.": "Tám mức ở các độ cao 1, 4, 9, 16, 25, 36, 49 và 64 lần bậc thấp nhất, nên khoảng cách lớn dần. Bên cạnh mỗi mức là một cột cho thừa số Boltzmann của mức ấy. Khi bậc thấp nhất bằng một phần hai mươi kT, các thừa số là 0,95; 0,82; 0,64; 0,45; 0,29; 0,17; 0,09 và 0,04."

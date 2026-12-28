@@ -1,0 +1,16 @@
+key: wangnitrogen2026
+type: article
+authors: [Sitong Wang, Xiuming Zhang, Ouping Deng, Baojing Gu]
+title: "Interplay of urbanization and agricultural modernization shapes nitrogen use in global croplands"
+journal: "Nature Communications"
+volume: 17
+number: "1"
+pages: "4524"
+year: 2026
+doi: 10.1038/s41467-026-71251-z
+url: "https://europepmc.org/article/PMC/PMC13194721"
+accessed: 2026-12-28
+open: true
+note: "Read in the open copy of Europe PMC. For the world and one hectare: fertilizer nitrogen 9 kg in 1961 and 67 in 2021, nitrogen in the harvest 15 and 46 kg, and a use efficiency of about 45 percent in the 1960s, 35 in the 1990s and 45 in the 2020s."
+uses:
+  T4/05: "Fertilizer, harvest and use efficiency of the world since 1961."

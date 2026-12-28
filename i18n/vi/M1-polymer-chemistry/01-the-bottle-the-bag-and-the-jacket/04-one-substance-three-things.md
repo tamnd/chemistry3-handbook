@@ -22,7 +22,7 @@ Phần kia nằm ở bên trong. Khi làm sợi, người ta kéo các mạch, v
 Vẫn chín mạch ấy, ba lần: rối vào nhau, gấp lại thành hàng, và kéo thẳng theo một hướng. Đây là hình vẽ, không phải ảnh chụp.
 :::
 
-Bạn đã thấy điều này ở mì ống. Trong nồi, các sợi mì nằm lung tung, và bạn khuấy được. Trong gói, chúng nằm cạnh nhau, và gói mì thì cứng. Vẫn là những sợi mì ấy. Với một mạch, điều này quan trọng ở chỗ nào? Kéo dọc theo một mạch là bạn kéo vào các liên kết giữa những nguyên tử carbon. Kéo ngang thì bạn chỉ kéo mạch rời khỏi hàng xóm của nó. Cách thứ nhất khó hơn rất nhiều.
+Bạn đã thấy điều này ở mì Ý. Trong nồi, các sợi mì nằm lung tung, và bạn khuấy được. Trong gói, chúng nằm cạnh nhau, và gói mì thì cứng. Vẫn là những sợi mì ấy. Với một mạch, điều này quan trọng ở chỗ nào? Kéo dọc theo một mạch là bạn kéo vào các liên kết giữa những nguyên tử carbon. Kéo ngang thì bạn chỉ kéo mạch rời khỏi hàng xóm của nó. Cách thứ nhất khó hơn rất nhiều.
 
 ## Ngay ngắn hay rối bời {#sec:btl-tidy-or-tangled}
 

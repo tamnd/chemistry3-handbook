@@ -1,7 +1,7 @@
 ---
 title: Nước ở giữa
 source: content/O2-organic-chemistry-ii/03-nitrogen-meets-carbonyl/06-water-in-the-middle.md
-source_hash: 62ed8a6f
+source_hash: d20e3ff9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Một amine và một aldehyde thành một phân tử, và nước đi ra. Những nguyên tử nào nằm trong nước, và bạn có thể đặt chúng trở lại sao cho không ai biết là đã có chuyện gì xảy ra không?
 
-::: lab lab:imi-water-in-the-middle (Cắt nước ra) {kind=activity materials=none}
+::: lab lab:imi-water-in-the-middle (Cắt nước ra) {kind=activity kit=models adult=true materials="scissors 1 piece"}
 
 Bài này mất khoảng 20 phút. Hãy dùng kéo đầu tù, và cắt theo hướng ra xa ngón tay. Trẻ em cắt khi có người lớn bên cạnh. Hãy để các mẩu giấy xa trẻ nhỏ còn hay cho đồ vật vào miệng.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t4-04-check-read-a-point from figs/T4/t4-04-check-read-a-point.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-check-read-a-point", "source": "figs/T4/t4-04-check-read-a-point.py", "function": "way", "labels": [], "sha256": "3c521c24b728cc61cae66eff1c022ea98cae614bc27f64899d97bd557f0ecaaf", "kind": "graph", "alt": "A graph of the ammonia at equilibrium in percent against the pressure from 0 to 300 bar, for three temperatures A, B and C without a name. A rises to 41 percent, B to 30 percent and C to 20 percent at 300 bar. All three curves bend to the right."}</metadata>
+<!-- figure t4-04-check-read-a-point from figs/T4/t4-04-check-read-a-point.py, function way; fig:hab-check-point -->
+<metadata id="m3-figure">{"name": "t4-04-check-read-a-point", "source": "figs/T4/t4-04-check-read-a-point.py", "function": "way", "labels": ["fig:hab-check-point"], "sha256": "07fa50413f8b37622440e74580640dfbf8e5c87cafe6d0924aa2ddd5566fa2be", "kind": "graph", "alt": "A graph of the ammonia at equilibrium in percent against the pressure from 0 to 300 bar, for three temperatures A, B and C without a name. A rises to 41 percent, B to 30 percent and C to 20 percent at 300 bar. All three curves bend to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,3 @@
+- Added: The detailed plan of T6, "Chemical Reaction Engineering": 13 chapters with their sections, worked numbers, figures, labs, data sets and sources. The milestone is computed from an open tracer test of a teaching vessel: between 60 and 72 percent conversion where an ideal tank has 67.
+- Changed: The entry of T6 in the roadmap follows the plan. The labs with vitamin C tablets, with iodine tincture and with the hydrolysis of an ester are out. Five home labs with tap water, food colour, sugar and wet sand are in, and all other labs are on paper or with open data.
+- Fixed: The roadmap named T6 as the home of residence time. That concept has its home in E2, and T6 has the distribution.

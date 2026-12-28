@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t4-12-summary-one-carbon-map from figs/T4/t4-12-summary-one-carbon-map.py, function way; fig:mtl-summary-one-carbon-map -->
-<metadata id="m3-figure">{"name": "t4-12-summary-one-carbon-map", "source": "figs/T4/t4-12-summary-one-carbon-map.py", "function": "way", "labels": ["fig:mtl-summary-one-carbon-map"], "sha256": "9b1a4cd6d39a25c425e6d19f929acb9f04e141550805c5f9cbff5d6ce01c57e4", "kind": "drawing", "alt": "A map with arrows from left to right. Natural gas, coal, wood and waste, and carbon dioxide with hydrogen lead to synthesis gas. From it one road goes up to methanol and one down to chains of many lengths. Methanol leads to glue, fuel, alkenes for plastics, and with carbon monoxide to acetic acid. The chains lead to petrol, diesel and wax."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-summary-one-carbon-map", "source": "figs/T4/t4-12-summary-one-carbon-map.py", "function": "way", "labels": ["fig:mtl-summary-one-carbon-map"], "sha256": "96bec8250b4ce96fd1fbbee5e622ab2ec13c36005062eda17057f06b6470e9d3", "kind": "drawing", "alt": "A map with arrows from left to right. Natural gas, coal, wood and waste, and carbon dioxide with hydrogen lead to synthesis gas. From it one road goes up to methanol and one down to chains of many lengths. Methanol leads to glue, fuel, alkenes for plastics, and with carbon monoxide to acetic acid. The chains lead to petrol, diesel and wax."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

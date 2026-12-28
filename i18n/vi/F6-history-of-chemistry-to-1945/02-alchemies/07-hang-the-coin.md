@@ -1,7 +1,7 @@
 ---
 title: Treo đồng xu
 source: content/F6-history-of-chemistry-to-1945/02-alchemies/07-hang-the-coin.md
-source_hash: 9543bac0
+source_hash: 257b840c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Bạn cần khoảng 40 phút. Bạn cần mười đồng xu cùng loại, mộ
 
 ## So sánh {#sec:alc-coin-compare}
 
-::: figure fig:alc-lab-spread {fig=f6-02-lab-spread-of-coins width=0.9}
+::: figure fig:alc-lab-spread {fig=f6-02-lab-spread-of-coins width=0.95}
 Mười đồng xu cùng loại. Các con số là tự nghĩ ra. Các vạch đứng cho thấy một vạch của cân, 0,01 g, làm gì với kết quả. Điểm rỗng là đồng xu 7 ở lần thử đầu, khi có một bọt khí bám vào. Hãy vẽ thêm các điểm của bạn bên cạnh.
 :::
 

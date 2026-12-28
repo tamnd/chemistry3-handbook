@@ -310,7 +310,7 @@
     vi: mạng Bravais
   forms:
     en: [Bravais lattices]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/02-seven-systems-fourteen-lattices
   prerequisites: [primitive-cell, plane-lattice]
 - id: screw-axis
   term:
@@ -318,7 +318,7 @@
     vi: trục xoắn
   forms:
     en: [screw axes]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/03-turn-and-climb
   prerequisites: [symmetry-operation, bravais-lattice]
 - id: glide-plane
   term:
@@ -326,7 +326,7 @@
     vi: mặt trượt
   forms:
     en: [glide planes]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/03-turn-and-climb
   prerequisites: [symmetry-operation, bravais-lattice]
 - id: space-group
   term:
@@ -334,7 +334,7 @@
     vi: nhóm không gian
   forms:
     en: [space groups]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/04-reading-a-symbol
   prerequisites: [plane-group, screw-axis, glide-plane]
 - id: asymmetric-unit
   term:
@@ -342,7 +342,7 @@
     vi: đơn vị bất đối xứng
   forms:
     en: [asymmetric units]
-  home: M2/02-which-patterns-can-repeat
+  home: M2/02-which-patterns-can-repeat/05-one-molecule-fills-the-cell
   prerequisites: [space-group, fractional-coordinate]
 - id: packing-fraction
   term:
@@ -404,7 +404,7 @@
     vi: giản đồ nhiễu xạ bột
   forms:
     en: [powder patterns]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/01-a-powder-has-every-direction
   prerequisites: [x-ray-diffraction, miller-indices]
 - id: structure-factor
   term:
@@ -412,7 +412,7 @@
     vi: thừa số cấu trúc
   forms:
     en: [structure factors]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/04-lines-that-are-missing
   prerequisites: [powder-pattern, fractional-coordinate]
 - id: systematic-absence
   term:
@@ -420,7 +420,7 @@
     vi: sự tắt hệ thống
   forms:
     en: [systematic absences]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/04-lines-that-are-missing
   prerequisites: [structure-factor]
 - id: crystallographic-record
   term:
@@ -428,7 +428,7 @@
     vi: tệp thông tin tinh thể học
   forms:
     en: [records of a crystal structure]
-  home: M2/05-reading-a-structure
+  home: M2/05-reading-a-structure/06-a-record-read-with-doubt
   prerequisites: [asymmetric-unit, fractional-coordinate]
 - id: lattice-sum
   term:
@@ -458,7 +458,7 @@
     vi: vùng năng lượng
   forms:
     en: [energy bands]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/03-the-band
   prerequisites: [molecular-orbital, huckel-method, metallic-bond]
 - id: density-of-states
   term:
@@ -466,7 +466,7 @@
     vi: mật độ trạng thái
   forms:
     en: [densities of states]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/04-where-the-levels-crowd
   prerequisites: [energy-band]
 - id: band-gap
   term:
@@ -474,7 +474,7 @@
     vi: vùng cấm
   forms:
     en: [band gaps]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/05-a-chain-that-pairs
   prerequisites: [energy-band]
 - id: peierls-distortion
   term:
@@ -482,7 +482,7 @@
     vi: biến dạng Peierls
   forms:
     en: [Peierls distortions]
-  home: M2/07-from-molecule-to-band
+  home: M2/07-from-molecule-to-band/05-a-chain-that-pairs
   prerequisites: [band-gap, jahn-teller-theorem]
 - id: valence-band
   term:
@@ -530,7 +530,7 @@
     vi: khuyết tật điểm
   forms:
     en: [point defects]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/01-four-kinds-of-fault
   prerequisites: [unit-cell]
 - id: vacancy
   term:
@@ -538,7 +538,7 @@
     vi: nút khuyết
   forms:
     en: [vacancies]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/01-four-kinds-of-fault
   prerequisites: [point-defect]
 - id: schottky-defect
   term:
@@ -546,7 +546,7 @@
     vi: khuyết tật Schottky
   forms:
     en: [Schottky defects]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/02-pairs-that-keep-the-charge
   prerequisites: [vacancy, entropy]
 - id: frenkel-defect
   term:
@@ -554,13 +554,13 @@
     vi: khuyết tật Frenkel
   forms:
     en: [Frenkel defects]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/02-pairs-that-keep-the-charge
   prerequisites: [vacancy, tetrahedral-hole]
 - id: kroger-vink-notation
   term:
     en: Kröger-Vink notation
     vi: kí hiệu Kröger-Vink
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/02-pairs-that-keep-the-charge
   prerequisites: [vacancy, schottky-defect, frenkel-defect]
 - id: colour-centre
   term:
@@ -568,7 +568,7 @@
     vi: tâm màu
   forms:
     en: [colour centres]
-  home: M2/09-what-is-missing
+  home: M2/09-empty-places/05-salt-that-turned-yellow
   prerequisites: [vacancy, kroger-vink-notation]
 - id: nonstoichiometry
   term:

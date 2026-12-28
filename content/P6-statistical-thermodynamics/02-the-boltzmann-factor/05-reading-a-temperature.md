@@ -13,11 +13,11 @@ The bond of the molecule $\ce{I2}$ is weak and its atoms are heavy. So its steps
 
 ::: example ex:bol-iodine (A thousand molecules of iodine)
 From the table of Huber and Herzberg the first step is 213.3 cm⁻¹ [@huberherzberg2026]. Divided by $k$ this is an energy of $\varepsilon/k = \qty{306.9}{K}$. At $T = \qty{298.15}{K}$ each step keeps
-$$ \mathrm{e}^{-306.9/298.15} = \qty{0.357}{} $$
+$$ \mathrm{e}^{-\qty{306.9}{}/\qty{298.15}{}} = \qty{0.357}{} $$
 of the molecules. Of a thousand there are 643 on the lowest level, then 230, 82, 29, 10 and 6 on all higher ones (@fig:bol-iodine-ladder).
 
 Now the other way round. A spectrum of another sample shows 300 molecules on the second level for each thousand on the first. Then
-$$ \frac{306.9}{\ln(1000/300)} = \qty{254.9}{}, $$
+$$ \frac{\qty{306.9}{}}{\ln(1000/300)} = \qty{254.9}{}, $$
 so this vapour had 255 K.
 
 *Look back.* We took all steps as equal. The real ones of iodine get smaller by 0.6 % from step to step, and the third digit of the numbers would feel it.
@@ -43,7 +43,7 @@ The next level lies only a little higher. Radio waves of 2.64 mm carry a molecul
 
 ::: example ex:bol-cyanogen (How cold is a cloud?)
 The next level has *three* states with the same energy, and the lowest has one. So by @eq:bol-ratio $n_1/n_0 = 3\,\mathrm{e}^{-\varepsilon/(kT)}$. In front of the star Zeta Persei the measured temperature is 2.79 K [@kaiser1990]. What did the astronomers count?
-$$ 3\times\mathrm{e}^{-5.45/2.79} = \qty{0.425}{}. $$
+$$ 3\times\mathrm{e}^{-\qty{5.45}{}/\qty{2.79}{}} = \qty{0.425}{}. $$
 On the next level there were 42 or 43 molecules for each hundred on the lowest. @fig:bol-two-numbers shows the way back.
 
 *Look back.* This is a calculation backwards and no test, because the 2.79 K came from such a count. But look what it says about the method. At 2.6 K the number would be 0.369 and at 3.0 K it would be 0.488. So a count that is good to 2 % gives the temperature to about 0.03 K.

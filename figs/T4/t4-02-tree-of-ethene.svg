@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.58pt" height="238.27pt" viewBox="0 0 368.58 238.27">
-<!-- figure t4-02-tree-of-ethene from figs/T4/t4-02-tree-of-ethene.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-tree-of-ethene", "source": "figs/T4/t4-02-tree-of-ethene.py", "function": "views", "labels": [], "sha256": "f68b9ccf5dcab7ae394b4e85060a316182f4558d9c7ddefbf4f3f6094d9bbbd9", "kind": "drawing", "alt": "A trunk of 21.9 million tonnes of ethene comes apart: polyethylene 12.2, dichloroethane 2.6, ethylene oxide 2.1, ethylbenzene 1.7 and everything else 3.3. Smaller branches go on to PVC, glycol and styrene with their uses."}</metadata>
+<!-- figure t4-02-tree-of-ethene from figs/T4/t4-02-tree-of-ethene.py, function views; fig:fed-tree-of-ethene -->
+<metadata id="m3-figure">{"name": "t4-02-tree-of-ethene", "source": "figs/T4/t4-02-tree-of-ethene.py", "function": "views", "labels": ["fig:fed-tree-of-ethene"], "sha256": "3dc9b5a9cd8301a2fac77787a2273d725d079bd58138e8b7a8be08cd7b86f0e8", "kind": "drawing", "alt": "A trunk of 21.9 million tonnes of ethene comes apart: polyethylene 12.2, dichloroethane 2.6, ethylene oxide 2.1, ethylbenzene 1.7 and everything else 3.3. Smaller branches go on to PVC, glycol and styrene with their uses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

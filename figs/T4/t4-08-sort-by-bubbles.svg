@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure t4-08-sort-by-bubbles from figs/T4/t4-08-sort-by-bubbles.py, function f; fig:ore-bubbles -->
-<metadata id="m3-figure">{"name": "t4-08-sort-by-bubbles", "source": "figs/T4/t4-08-sort-by-bubbles.py", "function": "f", "labels": ["fig:ore-bubbles"], "sha256": "0a454b413a403e2a79e799bbabd38271fdd9b6cbfc712fdfb6248db4a5c43206", "kind": "particles", "alt": "Left: a violet grain of potassium chloride. On its faces sit molecules with a round head on the crystal and a long tail outwards; two bubbles hold on to the tails, and an arrow points up. Right: a blue-grey grain of table salt in the same water, without molecules on it, and an arrow points down. Below, the sizes: head 0.143 nanometres, potassium ion 0.135, sodium ion 0.10."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-sort-by-bubbles", "source": "figs/T4/t4-08-sort-by-bubbles.py", "function": "f", "labels": ["fig:ore-bubbles"], "sha256": "d165c69b63e40df6692a3fefea2f1e7fd27ae0dc1b454c448f5fd2fc3ba4856b", "kind": "particles", "alt": "Left: a violet grain of potassium chloride. On its faces sit molecules with a round head on the crystal and a long tail outwards; two bubbles hold on to the tails, and an arrow points up. Right: a blue-grey grain of table salt in the same water, without molecules on it, and an arrow points down. Below, the sizes: head 0.143 nanometres, potassium ion 0.135, sodium ion 0.10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

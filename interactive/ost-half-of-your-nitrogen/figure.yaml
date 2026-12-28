@@ -1,0 +1,40 @@
+# T4, chapter 5. A hundred nitrogen atoms in the protein of an average person of the world, in each tenth year from 1900 to 2020.
+# works = people fed with nitrogen from works / all people, with the estimate of Erisman and others as Our World in Data gives it
+# (data/T4/people-and-nitrogen/extract/world.csv, thousand millions of people with three digits). Which dots are filled has no meaning.
+# The still picture is figs/T4/t4-05-half-of-your-nitrogen.
+inputs:
+  - key: year
+    label: {en: "Year", vi: "Năm"}
+    min: 1900
+    max: 2020
+    step: 10
+    start: 2020
+readout:
+  - key: works
+    label: {en: "From a works, of 100 atoms", vi: "Từ nhà máy, trên 100 nguyên tử"}
+    digits: 0
+  - key: people
+    label: {en: "People, thousand million", vi: "Dân số, tỉ người"}
+    digits: 2
+  - key: without
+    label: {en: "Fed without it, thousand million", vi: "Nuôi được khi không có nó, tỉ người"}
+    digits: 2
+say:
+  none:
+    en: "No atom comes from a works. Lightning, bacteria, manure and saltpetre feed everybody."
+    vi: "Chưa nguyên tử nào đến từ nhà máy. Sét, vi khuẩn, phân chuồng và diêm tiêu nuôi tất cả."
+  few:
+    en: "Works feed a part of the people. The rest eats the old nitrogen."
+    vi: "Nhà máy nuôi một phần dân số. Phần còn lại sống nhờ nitơ kiểu cũ."
+  half:
+    en: "Nearly every second atom has been through a works. This is a mean of the world and not a measurement of you."
+    vi: "Gần như cứ hai nguyên tử thì một đã đi qua nhà máy. Đây là trung bình thế giới, không phải số đo của bạn."
+checks:
+  - in: {year: 1900}
+    out: {works: 0.0, people: 1.627, without: 1.627, say: none}
+  - in: {year: 1950}
+    out: {works: 7.982350581628562, people: 2.493, without: 2.294, say: few}
+  - in: {year: 2000}
+    out: {works: 44.0051847051199, people: 6.172, without: 3.4559999999999995, say: half}
+  - in: {year: 2020}
+    out: {works: 48.00304298212249, people: 7.887, without: 4.100999999999999, say: half}

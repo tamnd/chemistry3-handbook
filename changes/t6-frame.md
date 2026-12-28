@@ -1,0 +1,2 @@
+- Added: the frame of Volume T6, Chemical Reaction Engineering, with thirteen chapters, 30 concepts, the signs and the quantities.
+- Added: Vietnamese terms for the concepts and the quantities of T6. They are choices of this project.

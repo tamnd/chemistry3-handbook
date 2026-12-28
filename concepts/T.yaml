@@ -824,7 +824,7 @@
     vi: dấu hiệu cảnh báo trong cấu trúc
   forms:
     en: [structural alerts]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/02-warnings-in-a-formula
   prerequisites: [functional-group, hazard]
 - id: predictive-value
   term:
@@ -832,7 +832,7 @@
     vi: giá trị dự báo của phép thử
   forms:
     en: [predictive value, predictive values]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/04-what-a-test-is-worth
   prerequisites: []
 - id: functional-unit
   term:
@@ -904,13 +904,13 @@
     vi: sự thay thế đáng tiếc
   forms:
     en: [regrettable substitutions]
-  home: T3/12-greenwash-and-rules
+  home: T3/12-greenwash-and-rules/03-out-of-one-fire
   prerequisites: [functional-substitution]
 - id: greenwashing
   term:
     en: greenwashing
     vi: tẩy xanh
-  home: T3/12-greenwash-and-rules
+  home: T3/12-greenwash-and-rules/04-words-on-a-package
   prerequisites: [carbon-footprint]
 - id: coal-tar
   term:
@@ -1028,7 +1028,7 @@
   term:
     en: Ostwald process
     vi: quá trình Ostwald
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/01-a-millisecond-on-platinum
   prerequisites: [haber-bosch-process, catalyst]
 - id: fertilizer-grade
   term:
@@ -1036,19 +1036,19 @@
     vi: chỉ số N-P-K của phân bón
   forms:
     en: [grades of a fertilizer]
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/03-three-numbers-on-a-bag
   prerequisites: [ostwald-process]
 - id: reactive-nitrogen
   term:
     en: reactive nitrogen
     vi: nitơ hoạt động
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/04-from-air-to-plate
   prerequisites: [haber-bosch-process]
 - id: nitrogen-use-efficiency
   term:
     en: nitrogen use efficiency
     vi: hiệu suất sử dụng đạm
-  home: T4/05-nitric-acid-and-fertilizer
+  home: T4/05-nitric-acid-and-fertilizer/05-what-gets-away
   prerequisites: [reactive-nitrogen]
 - id: contact-process
   term:
@@ -1150,13 +1150,13 @@
     vi: nhóm BTX (benzene, toluene, xylene)
   forms:
     en: [BTX]
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/01-three-rings
   prerequisites: [steam-cracking, coal-tar]
 - id: cumene-process
   term:
     en: cumene process
     vi: quá trình cumene
-  home: T4/11-aromatics-dyes-and-intermediates
+  home: T4/11-aromatics-dyes-and-intermediates/03-two-products-from-one
   prerequisites: [btx, co-product]
 - id: c1-chemistry
   term:
@@ -1212,3 +1212,227 @@
     en: [fence-line communities]
   home: T4/14-living-beside-a-plant/05-who-lives-at-the-fence
   prerequisites: [right-to-know, exposure]
+
+# T6 Chemical Reaction Engineering (docs/plan/volumes/T6.md, section 4.3). The home is the folder of the chapter until its text comes; the writer then moves it to the section.
+- id: batch-reactor
+  term:
+    en: batch reactor
+    vi: thiết bị phản ứng gián đoạn
+  forms:
+    en: [batch reactors]
+  home: T6/01-tank-or-tube
+  prerequisites: [rate-law, conversion]
+- id: stirred-tank-reactor
+  term:
+    en: stirred tank reactor
+    vi: thiết bị phản ứng khuấy trộn liên tục
+  forms:
+    en: [stirred tank reactors]
+  home: T6/01-tank-or-tube
+  prerequisites: [mean-time-in-a-tank, rate-law]
+- id: plug-flow-reactor
+  term:
+    en: plug flow reactor
+    vi: thiết bị phản ứng dòng đẩy lý tưởng
+  forms:
+    en: [plug flow reactors]
+  home: T6/01-tank-or-tube
+  prerequisites: [batch-reactor]
+- id: space-time
+  term:
+    en: space time
+    vi: thời gian thể tích
+  forms:
+    en: [space times]
+  home: T6/01-tank-or-tube
+  prerequisites: [mean-time-in-a-tank]
+- id: damkohler-number
+  term:
+    en: Damköhler number
+    vi: số Damköhler
+  forms:
+    en: [Damköhler numbers]
+  home: T6/01-tank-or-tube
+  prerequisites: [space-time, rate-constant]
+- id: differential-reactor
+  term:
+    en: differential reactor
+    vi: thiết bị phản ứng vi phân
+  forms:
+    en: [differential reactors]
+  home: T6/02-rate-from-data
+  prerequisites: [plug-flow-reactor, initial-rate]
+- id: tanks-in-series
+  term:
+    en: tanks in series
+    vi: dãy bình khuấy nối tiếp
+  home: T6/03-many-tanks-many-reactions
+  prerequisites: [stirred-tank-reactor, plug-flow-reactor]
+- id: semi-batch-operation
+  term:
+    en: semi-batch operation
+    vi: vận hành bán gián đoạn
+  home: T6/03-many-tanks-many-reactions
+  prerequisites: [batch-reactor, stirred-tank-reactor]
+- id: adiabatic-line
+  term:
+    en: adiabatic line
+    vi: đường đoạn nhiệt
+  forms:
+    en: [adiabatic lines]
+  home: T6/04-reactors-with-heat
+  prerequisites: [energy-balance, conversion]
+- id: steady-state-multiplicity
+  term:
+    en: steady-state multiplicity
+    vi: đa trạng thái dừng
+  home: T6/05-two-steady-states
+  prerequisites: [steady-state, stirred-tank-reactor, adiabatic-line]
+- id: ignition-and-extinction
+  term:
+    en: ignition and extinction
+    vi: bắt cháy và tắt
+  home: T6/05-two-steady-states
+  prerequisites: [steady-state-multiplicity]
+- id: thermal-runaway
+  term:
+    en: thermal runaway
+    vi: mất kiểm soát nhiệt
+  home: T6/06-runaway
+  prerequisites: [steady-state-multiplicity, overall-heat-transfer-coefficient]
+- id: semenov-number
+  term:
+    en: Semenov number
+    vi: số Semenov
+  forms:
+    en: [Semenov numbers]
+  home: T6/06-runaway
+  prerequisites: [thermal-runaway, activation-energy]
+- id: residence-time-distribution
+  term:
+    en: residence time distribution
+    vi: phân bố thời gian lưu
+  forms:
+    en: [residence time distributions]
+  home: T6/07-residence-time
+  prerequisites: [residence-time, space-time]
+- id: tracer-experiment
+  term:
+    en: tracer experiment
+    vi: thí nghiệm chất chỉ thị dòng
+  forms:
+    en: [tracer experiments]
+  home: T6/07-residence-time
+  prerequisites: [residence-time-distribution]
+- id: dead-zone
+  term:
+    en: dead zone
+    vi: vùng chết
+  forms:
+    en: [dead zones]
+  home: T6/07-residence-time
+  prerequisites: [residence-time-distribution]
+- id: axial-dispersion
+  term:
+    en: axial dispersion
+    vi: phân tán dọc trục
+  home: T6/08-mixing-models
+  prerequisites: [residence-time-distribution, diffusion-coefficient]
+- id: segregated-flow
+  term:
+    en: segregated flow
+    vi: dòng phân tách
+  home: T6/08-mixing-models
+  prerequisites: [residence-time-distribution, batch-reactor]
+- id: effective-diffusivity
+  term:
+    en: effective diffusivity
+    vi: hệ số khuếch tán hiệu dụng
+  forms:
+    en: [effective diffusivities]
+  home: T6/09-inside-a-pellet
+  prerequisites: [diffusion-coefficient]
+- id: thiele-modulus
+  term:
+    en: Thiele modulus
+    vi: môđun Thiele
+  forms:
+    en: [Thiele moduli]
+  home: T6/09-inside-a-pellet
+  prerequisites: [effective-diffusivity, rate-constant]
+- id: effectiveness-factor
+  term:
+    en: effectiveness factor
+    vi: hệ số hiệu dụng
+  forms:
+    en: [effectiveness factors]
+  home: T6/09-inside-a-pellet
+  prerequisites: [thiele-modulus]
+- id: transport-limitation
+  term:
+    en: transport limitation
+    vi: giới hạn do truyền khối
+  forms:
+    en: [transport limitations]
+  home: T6/10-outside-a-pellet
+  prerequisites: [effectiveness-factor, mass-transfer-coefficient]
+- id: hot-spot
+  term:
+    en: hot spot
+    vi: điểm nóng
+  forms:
+    en: [hot spots]
+  home: T6/11-packed-fluid-and-trickle-beds
+  prerequisites: [packed-bed, adiabatic-line]
+- id: trickle-bed
+  term:
+    en: trickle bed
+    vi: tầng chảy nhỏ giọt
+  forms:
+    en: [trickle beds]
+  home: T6/11-packed-fluid-and-trickle-beds
+  prerequisites: [packed-bed]
+- id: hatta-number
+  term:
+    en: Hatta number
+    vi: số Hatta
+  forms:
+    en: [Hatta numbers]
+  home: T6/12-gas-and-liquid
+  prerequisites: [gas-absorption, mass-transfer-coefficient]
+- id: enhancement-factor
+  term:
+    en: enhancement factor
+    vi: hệ số tăng cường
+  forms:
+    en: [enhancement factors]
+  home: T6/12-gas-and-liquid
+  prerequisites: [hatta-number]
+- id: catalyst-deactivation
+  term:
+    en: catalyst deactivation
+    vi: sự mất hoạt tính xúc tác
+  home: T6/13-reactors-that-forget
+  prerequisites: [catalyst]
+- id: catalyst-poison
+  term:
+    en: catalyst poison
+    vi: chất đầu độc xúc tác
+  forms:
+    en: [catalyst poisons]
+  home: T6/13-reactors-that-forget
+  prerequisites: [catalyst-deactivation]
+- id: chemostat
+  term:
+    en: chemostat
+    vi: bình nuôi cấy ổn định
+  forms:
+    en: [chemostats]
+  home: T6/13-reactors-that-forget
+  prerequisites: [stirred-tank-reactor]
+- id: washout
+  term:
+    en: washout
+    vi: hiện tượng rửa trôi
+  home: T6/13-reactors-that-forget
+  prerequisites: [chemostat]

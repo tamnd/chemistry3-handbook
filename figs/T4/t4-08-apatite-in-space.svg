@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure t4-08-apatite-in-space from figs/T4/t4-08-apatite-in-space.py, function f; fig:ore-apatite -->
-<metadata id="m3-figure">{"name": "t4-08-apatite-in-space", "source": "figs/T4/t4-08-apatite-in-space.py", "function": "f", "labels": ["fig:ore-apatite"], "sha256": "29edcdf78fb8ddecc39fb7abd82aec5002c3c5097e7cf77974078e2503f7a77c", "kind": "crystal", "alt": "On the left one box of the crystal, a leaning prism with a rhombus as its floor: ten calcium ions in violet, six phosphate groups in brown, each with four pale oxygen atoms, and green fluoride ions on the upright edges. On the right three bars with the count in one box and the share of the mass: calcium 10 and 39.7 percent, phosphate 6 and 56.5 percent, fluoride 2 and 3.8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-08-apatite-in-space", "source": "figs/T4/t4-08-apatite-in-space.py", "function": "f", "labels": ["fig:ore-apatite"], "sha256": "3cc87b5e6b992df72d936e34dce2aa6fd0964e92bb7224c18ccc802eab8c3486", "kind": "crystal", "alt": "On the left one box of the crystal, a leaning prism with a rhombus as its floor: ten calcium ions in violet, six phosphate groups in brown, each with four pale oxygen atoms, and green fluoride ions on the upright edges. On the right three bars with the count in one box and the share of the mass: calcium 10 and 39.7 percent, phosphate 6 and 56.5 percent, fluoride 2 and 3.8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

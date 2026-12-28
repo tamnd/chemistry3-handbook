@@ -607,13 +607,13 @@
   term:
     en: enzymatic browning
     vi: sự hoá nâu do enzyme
-  home: E3/06-enzymes-at-work
+  home: E3/06-enzymes-at-work/01-the-knife-opens-the-doors
   prerequisites: [enzyme]
 - id: blanching
   term:
     en: blanching
     vi: sự chần
-  home: E3/06-enzymes-at-work
+  home: E3/06-enzymes-at-work/03-four-ways-to-stop-it
   prerequisites: [enzyme, denaturation]
 - id: autoxidation
   term:
@@ -737,14 +737,14 @@
     vi: phụ gia thực phẩm
   forms:
     en: [food additives]
-  home: E3/13-additives-and-contaminants
+  home: E3/13-additives-and-contaminants/01-a-number-is-not-a-warning
 - id: acceptable-daily-intake
   term:
     en: acceptable daily intake
     vi: lượng ăn vào hằng ngày chấp nhận được
   forms:
     en: [acceptable daily intakes]
-  home: E3/13-additives-and-contaminants
+  home: E3/13-additives-and-contaminants/02-how-a-limit-is-made
   prerequisites: [risk]
 - id: contaminant
   term:
@@ -752,7 +752,7 @@
     vi: chất nhiễm bẩn
   forms:
     en: [contaminants]
-  home: E3/13-additives-and-contaminants
+  home: E3/13-additives-and-contaminants/05-what-gets-in
   prerequisites: [hazard]
 - id: vitamin
   term:

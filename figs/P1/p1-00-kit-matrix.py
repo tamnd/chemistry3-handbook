@@ -16,7 +16,7 @@ ROWS = [("coin", "coins of one kind"), ("toothpicks", "toothpicks"), ("paper-bag
         ("balloon", "balloons")]
 KEEP = {"coin", "clay", "candle"}            # used again, so the largest amount counts
 REST = {"safety-glasses", "gloves", "pocket-scale", "pencil-lead", "battery-9-v", "battery-1-5-v", "copper-strip", "resistor",
-        "led", "diffraction-film", "old-disc"}
+        "led", "diffraction-film", "old-disc", "multimeter"}
 STUFF = materials()
 assert set(STUFF) == REST | {key for key, _ in ROWS}, set(STUFF) ^ (REST | {key for key, _ in ROWS})
 UNITS = {"piece": "", "pieces": ""}
@@ -31,6 +31,7 @@ def total(key: str) -> str:
     return f"{math.ceil(round(amount / step, 6)) * step} {UNITS.get(unit, unit)}".strip()
 
 
+assert sorted(STUFF["multimeter"]) == sorted(STUFF["battery-9-v"]) == [2]
 MORE = [("pocket scale", sorted(STUFF["pocket-scale"])), ("kitchen scale", [2, 13]), ("meter and 9 V battery", sorted(STUFF["battery-9-v"])),
         ("1.5 V cells, LED, copper", sorted(STUFF["copper-strip"])), ("film for the spectrum", sorted(STUFF["diffraction-film"]))]
 TABLE = [(name, sorted(STUFF[key]), total(key)) for key, name in ROWS] + [(name, chs, "") for name, chs in MORE]

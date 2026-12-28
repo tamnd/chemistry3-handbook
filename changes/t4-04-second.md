@@ -1,0 +1,1 @@
+- Fixed: T4 Chapter 4 says now that two of the measured points of 1923 lie below the curve, and the caption of the six steps on iron says why the hydrogen atoms do not add up.

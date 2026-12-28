@@ -1,7 +1,7 @@
 ---
 title: Bốn hình bát diện bằng giấy
 source: content/F7-symmetry-and-group-theory-in-chemistry/07-taking-apart/06-four-octahedra-from-paper.md
-source_hash: 9663f657
+source_hash: 2cfe126f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 **Câu hỏi.** Nhờ một phép tính, bạn đã biết hai đỉnh đỏ và bốn đỉnh xanh dương làm thành hai thứ khác nhau. Cầm trên tay, bạn có thấy được điều đó không? Và bạn có tìm được một cặp bàn tay mà không phép quay nào làm cho giống nhau không?
 
-:::: lab lab:apt-colour-an-octahedron (Bốn hình bát diện bằng giấy) {kind=home kit=models,kitchen adult=true materials="paper 4 pieces"}
+:::: lab lab:apt-colour-an-octahedron (Bốn hình bát diện bằng giấy) {kind=home kit=models,kitchen adult=true materials="paper 4 pieces, sticky-tape 1 piece"}
 
 Bạn cần hai tờ giấy cứng, hai tờ giấy để ghi, thước kẻ, bút chì mềm, kéo, băng dính trong và bút chì màu đỏ, xanh dương, xanh lá. Bài này mất khoảng 60 phút.
 

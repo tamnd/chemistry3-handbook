@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t4-02-tree-of-ammonia from figs/T4/t4-02-tree-of-ammonia.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-tree-of-ammonia", "source": "figs/T4/t4-02-tree-of-ammonia.py", "function": "views", "labels": [], "sha256": "d04aaad4744a9c4bcdabc0ec2b48fdccf87f55bea784a541863f7587346bb44c", "kind": "drawing", "alt": "A trunk of 12.9 million tonnes of ammonia comes apart: urea 3.0, ammonium phosphates 2.2, nitric acid 1.7, ammonium sulfate 0.5 and everything else 5.5, a part of which goes into the soil as it is."}</metadata>
+<!-- figure t4-02-tree-of-ammonia from figs/T4/t4-02-tree-of-ammonia.py, function views; fig:fed-tree-of-ammonia -->
+<metadata id="m3-figure">{"name": "t4-02-tree-of-ammonia", "source": "figs/T4/t4-02-tree-of-ammonia.py", "function": "views", "labels": ["fig:fed-tree-of-ammonia"], "sha256": "a2f37a28b65f842977d62b361468c8ab9d9ffa0f2b20b327b2deb7b1d3bac47b", "kind": "drawing", "alt": "A trunk of 12.9 million tonnes of ammonia comes apart: urea 3.0, ammonium phosphates 2.2, nitric acid 1.7, ammonium sulfate 0.5 and everything else 5.5, a part of which goes into the soil as it is."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

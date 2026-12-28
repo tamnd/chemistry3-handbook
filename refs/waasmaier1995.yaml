@@ -1,0 +1,16 @@
+key: waasmaier1995
+type: article
+authors: [D. Waasmaier, A. Kirfel]
+title: New analytical scattering-factor functions for free atoms and ions
+journal: Acta Crystallographica Section A
+volume: 51
+number: 3
+pages: 416-431
+year: 1995
+doi: 10.1107/s0108767394013292
+url: https://raw.githubusercontent.com/oasys-kit/DabaxFiles/main/f0_WaasKirf.dat
+accessed: 2026-12-28
+open: false
+note: "The paper was not read. Its coefficients were taken from the open file f0_WaasKirf.dat of the DABAX library, at the address above. The file says that they are fits of five Gaussians to computed values of the International Tables."
+uses:
+  M2/05: "How strongly ions scatter X-rays at each angle."

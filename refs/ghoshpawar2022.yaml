@@ -1,0 +1,15 @@
+key: ghoshpawar2022
+type: article
+authors: ["Amrita Ghosh", "Aiswarya B. Pawar", "Tejas Chirmade", "Swaraj M. Jathar", "Rahul Bhambure", "Durba Sengupta", "Ashok P. Giri", "Mahesh J. Kulkarni"]
+title: "Investigation of the Captopril-Insulin Interaction by Mass Spectrometry and Computational Approaches Reveals that Captopril Induces Structural Changes in Insulin"
+journal: "ACS Omega"
+volume: "7"
+number: "27"
+year: 2022
+pages: "23115-23126"
+doi: 10.1021/acsomega.2c00660
+accessed: 2026-12-28
+open: true
+note: "Read in parts on PubMed Central, only for the mass of human insulin as it was weighed, 5808 Da, and of its two chains when the bridges are open, 2384 and 3430 Da. The rest of the paper is not used."
+uses:
+  B3/00: "The measured mass of human insulin and of its two chains, for the answer to the milestone."

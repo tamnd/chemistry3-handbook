@@ -67,5 +67,5 @@ Một câu hỏi, "ai qua được?", và ba câu trả lời. Mỗi trường h
 1. Bao nhiêu ion làm ra 90 mV? Hãy nói nó là phần nào của ion potassium, và vì sao lại ít đến thế.
 2. Tìm điện áp của một khối gel từ hai cân bằng và một phép cộng điện tích.
 3. Ion potassium cân bằng ở −86 mV và ion sodium ở +67 mV. Hãy nói trong hai câu điều gì quyết định điện áp nằm giữa chúng.
-4. Cái gì bằng không trong một khối gel, và cái gì bằng không trong một dây thần kinh?
+4. Cái gì bằng 0 trong một khối gel, và cái gì bằng 0 trong một dây thần kinh?
 5. Một máy đo chỉ pH 12,0 trong kiềm đặc có sodium. Bạn có tin nó không?

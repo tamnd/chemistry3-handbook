@@ -231,7 +231,7 @@ Keep two sentences apart: "the table is better than most" and "it was chosen bec
 
 ::: solution exr:cdn-better-than-most
 1. He computed how many tables of chance have a smaller mean step than ours. He had to choose which tables may take part: here the groups of words stay, and only the names move. He had to choose the property of the side chains. And he had to choose which errors count, and with which weight.
-2. $\sqrt{3210} = 57$, which is 2 percent of the count. No. Another set of tables or another property moves the result much more than this.
+2. $\sqrt{3011} = 55$, which is 2 percent of the count. No. Another set of tables or another property moves the result much more than this.
 3. The share grows from 3 to 8 in 1000. It is still small, so the main result stands. But one should not take the exact number too seriously. The other two studies in @sec:cdn-neighbours have other numbers again.
 4. By growth. If the first code had fewer amino acids, and a new one took over words of a similar old one, the neighbours are similar without any selection for few errors.
 5. One example: many amino acids are made in the cell from other ones. If those that are made from each other share words even when their side chains are *not* similar, this speaks for growth. If the similar ones are neighbours even when they are made in different ways, this speaks for selection. Your own idea may be better. A good one says before the look what each story expects.

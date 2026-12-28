@@ -1,0 +1,41 @@
+group,setting,entries
+P21/c,P 1 21/c 1,92200
+P21/c,P 1 21/n 1,65639
+P21/c,P 1 21/a 1,3188
+P21/c,P 1 1 21/b,82
+P21/c,P 1 1 21/n,44
+P21/c,P 1 1 21/a,38
+P21/c,P 21/c,3
+P21/c,P 21/n,7
+P-1,P -1,122970
+P-1,C -1,287
+P-1,I -1,75
+C2/c,C 1 2/c 1,39971
+C2/c,I 1 2/a 1,2162
+C2/c,A 1 2/a 1,156
+C2/c,A 1 2/n 1,23
+C2/c,I 1 2/c 1,229
+P212121,P 21 21 21,27997
+P21,P 1 21 1,21114
+P21,P 1 1 21,56
+Pbca,P b c a,14683
+Pbca,P c a b,301
+Pnma,P n m a,7470
+Pnma,P b n m,1208
+Pnma,P m c n,255
+Pnma,P n a m,371
+Pnma,P m n b,77
+Pnma,P c m n,80
+Pna21,P n a 21,6401
+Pna21,P n 21 a,152
+Pna21,P 21 n b,62
+Pna21,P b n 21,56
+Pna21,P c 21 n,93
+Pna21,P 21 c n,80
+Fm-3m,F m -3 m,4656
+P3121,P 31 2 1,551
+P3221,P 32 2 1,453
+P41212,P 41 21 2,969
+P43212,P 43 21 2,852
+P61,P 61,303
+P65,P 65,326

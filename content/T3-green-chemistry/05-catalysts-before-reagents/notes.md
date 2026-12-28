@@ -30,7 +30,7 @@ Three catalysts that came into a factory: a solid, a dissolved one, and an enzym
 
 *What we left out.* We name no complex and no conditions for any sum, because this book prints no recipes. We do not tell how a catalyst is made. Light and electricity can also bring a reaction to begin, and they belong to other volumes. We give no number of turns for a real plant.
 
-*What we have not read in full.* Of the study on learners [@bain2018a] and the one on three solid catalysts in a stream [@newton2024] we know only the summary. The prize text of the two firms is their own claim.
+*What we have not read in full.* Of the study on learners [@bain2018a] we know only the summary. The paper on three solid catalysts in a stream [@newton2024] we have read, without its extra file. The prize text of the two firms is their own claim.
 
 ## One open question
 

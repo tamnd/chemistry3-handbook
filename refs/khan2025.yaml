@@ -1,0 +1,14 @@
+key: khan2025
+type: "article"
+authors: ["Owais Khan", "Andreas Hinterhuber"]
+title: "An experimental study on the susceptibility of purchasing managers to greenwashing"
+journal: "Scientific Reports"
+volume: 15
+number: 1
+pages: "11426"
+year: 2025
+doi: "10.1038/s41598-025-94482-4"
+open: true
+note: "Read in the version of PubMed Central. An experiment with 465 purchasing managers in the European Union. Licence CC BY 4.0."
+uses:
+  T3/12: "Vague words and checked certificates were paid about the same."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-02-barrel-stuff-and-fuel from figs/T4/t4-02-barrel-stuff-and-fuel.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-barrel-stuff-and-fuel", "source": "figs/T4/t4-02-barrel-stuff-and-fuel.py", "function": "views", "labels": [], "sha256": "d81bc53f205711f393b36518e930bbbff8f2a0b7c5eb07b550534a58d891d740", "kind": "graph", "alt": "A long bar for all oil, gas and coal. 94 percent is burned, 6 percent is used as stuff. The part with 6 percent is drawn again below, larger: two thirds become the seven carriers, one third becomes asphalt, lubricants and others."}</metadata>
+<!-- figure t4-02-barrel-stuff-and-fuel from figs/T4/t4-02-barrel-stuff-and-fuel.py, function views; fig:fed-barrel-stuff-and-fuel -->
+<metadata id="m3-figure">{"name": "t4-02-barrel-stuff-and-fuel", "source": "figs/T4/t4-02-barrel-stuff-and-fuel.py", "function": "views", "labels": ["fig:fed-barrel-stuff-and-fuel"], "sha256": "4876eb096e4284263d6479a0894928b7d3abfa6112008d75803c3ec7172d4a44", "kind": "graph", "alt": "A long bar for all oil, gas and coal. 94 percent is burned, 6 percent is used as stuff. The part with 6 percent is drawn again below, larger: two thirds become the seven carriers, one third becomes asphalt, lubricants and others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

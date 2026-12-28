@@ -1,0 +1,52 @@
+# M2, chapter 2. The reader turns and pushes a copy of a crystal with a 2_1 axis. Only half a turn together with half an edge brings it onto the crystal.
+# Ideal: the edge b is 520 pm, and each body stands 180 pm from the axis. The still picture is figs/M2/m2-02-cells.py (m2-02-screw-of-two).
+uses: space
+inputs:
+  - key: half
+    label: {en: "Turn the copy, degrees", vi: "Xoay bản sao, độ"}
+    min: 0
+    max: 180
+    step: 15
+    start: 60
+  - key: push
+    label: {en: "Push the copy up, percent of the edge b", vi: "Đẩy bản sao lên, phần trăm của cạnh b"}
+    min: 0
+    max: 100
+    step: 5
+    start: 15
+readout:
+  - key: gap
+    label: {en: "From a body of the copy to the nearest place, pm", vi: "Từ một vật của bản sao đến chỗ gần nhất, pm"}
+    digits: 0
+say:
+  start:
+    en: "The copy lies on the crystal. Now turn it, or push it."
+    vi: "Bản sao đang nằm trùng lên tinh thể. Bây giờ hãy xoay hoặc đẩy nó."
+  turned:
+    en: "Half a turn without a push: each body of the copy hangs between two others. This is not a move of the crystal."
+    vi: "Quay nửa vòng mà không đẩy: mỗi vật của bản sao treo lơ lửng giữa hai vật khác. Đây không phải là phép của tinh thể."
+  pushed:
+    en: "Half an edge without a turn: each body of the copy stands on the wrong side of the axis."
+    vi: "Đẩy nửa cạnh mà không quay: mỗi vật của bản sao đứng ở sai phía của trục."
+  between:
+    en: "The copy does not fit. Go on with both sliders."
+    vi: "Bản sao chưa khớp. Hãy kéo tiếp cả hai thanh trượt."
+  fits:
+    en: "It fits: nobody can see that you did it. This is a move of the crystal."
+    vi: "Khớp rồi: không ai thấy được là bạn đã làm gì. Đây là một phép của tinh thể."
+# By hand: a turn by w moves a body by 360 sin(w/2) pm. Half a turn: across the axis 360 pm, or half an edge up 260 pm to the next body, so 260.
+checks:
+  - in: {half: 0, push: 0}
+    out: {gap: 0, say: start}
+  - in: {half: 180, push: 0}
+    out: {gap: 260, say: turned}
+  - in: {half: 0, push: 50}
+    out: {gap: 260, say: pushed}
+  - in: {half: 180, push: 50}
+    out: {gap: 0, say: fits}
+  - in: {half: 0, push: 100}
+    out: {gap: 0, say: fits}
+  - in: {half: 60, push: 0}
+    out: {gap: 180, say: between}
+  - in: {half: 180, push: 40}
+    out: {gap: 52, say: between}

@@ -1,0 +1,6 @@
+"thickness of the foam in cm": "bề dày lớp xốp, cm"
+"loss of 1 m of pipe in W": "nhiệt mất đi từ 1 m ống, W"
+"The first centimetre saves 123 W.": "Xentimét đầu bớt được 123 W."
+"The last ten save 5 W together.": "Mười xentimét cuối cộng lại bớt được 5 W."
+"computed": "tính ra"
+"A curve of the loss of a pipe against the thickness of the foam. It starts at 188 watts with no foam, has 65 at 1 centimetre, 43 at 2, 24 at 5, 17 at 10 and 12 at 20 centimetres.": "Đường cong của phần nhiệt mất đi từ ống theo bề dày lớp xốp. Khi không có xốp là 188 oát, 65 ở 1 xentimét, 43 ở 2, 24 ở 5, 17 ở 10 và 12 ở 20 xentimét."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure t4-03-opening-where-is-the-hydrogen from figs/T4/t4-03-opening-where-is-the-hydrogen.py, function way; fig:rfm-opening -->
-<metadata id="m3-figure">{"name": "t4-03-opening-where-is-the-hydrogen", "source": "figs/T4/t4-03-opening-where-is-the-hydrogen.py", "function": "way", "labels": ["fig:rfm-opening"], "sha256": "d4089f543198025de1930cd36bfb88a6b69a76439a689078245bc63376d8a08a", "kind": "drawing", "alt": "Three places to look for hydrogen. A gas pipe with methane: a quarter of its mass is hydrogen, bound to carbon. A water tap: eleven percent of the mass is hydrogen, bound to oxygen. A cube of air of one cubic metre: half a millilitre of free hydrogen."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-opening-where-is-the-hydrogen", "source": "figs/T4/t4-03-opening-where-is-the-hydrogen.py", "function": "way", "labels": ["fig:rfm-opening"], "sha256": "775a7721d9163a84b5feb5f13922e31ab959ea37266cc031f89a74b0a083c773", "kind": "drawing", "alt": "Three places to look for hydrogen. A gas pipe with methane: a quarter of its mass is hydrogen, bound to carbon. A water tap: eleven percent of the mass is hydrogen, bound to oxygen. A cube of air of one cubic metre: half a millilitre of free hydrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

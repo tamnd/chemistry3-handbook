@@ -61,13 +61,15 @@ def check():
 def shuffle(tries):
     pairs = [(a, b) for _, a, b in changes() if b != "*"]
     names, numbers = list(WATER), list(WATER.values())
-    def mean(water):
-        return sum(abs(water[a] - water[b]) for a, b in pairs) / len(pairs)
-    ours, dice, found = mean(WATER), random.Random(20261228), []
+    def mean(water, power=1):
+        return sum(abs(water[a] - water[b]) ** power for a, b in pairs) / len(pairs)
+    ours, squares, dice, found, better = mean(WATER), mean(WATER, 2), random.Random(20261228), [], 0
     for _ in range(tries):
         dice.shuffle(numbers)
-        found.append(mean(dict(zip(names, numbers))))
-    print(f"our table {ours:.2f}; {tries} tables of chance: mean {sum(found) / tries:.2f}, smallest {min(found):.2f}, as good or better {sum(m <= ours + 1e-9 for m in found)}")
+        chance = dict(zip(names, numbers))
+        found.append(mean(chance))
+        better += mean(chance, 2) <= squares + 1e-9
+    print(f"our table {ours:.2f}; {tries} tables of chance: mean {sum(found) / tries:.2f}, smallest {min(found):.2f}, as good or better {sum(m <= ours + 1e-9 for m in found)}, with the square of the change {better}")
 
 
 def fetch(out):

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure t4-04-check-close-a-side from figs/T4/t4-04-check-close-a-side.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-check-close-a-side", "source": "figs/T4/t4-04-check-close-a-side.py", "function": "way", "labels": [], "sha256": "2508f7d21a7e9869fd099aa3f2a03f457987afa2b732b8646f529168210faa5e", "kind": "drawing", "alt": "Left a window with four numbered sides: 1 on the left, 2 above, 3 on the right, 4 below. Right three cards with news. A: a new catalyst is as fast 50 kelvin lower. B: thick steel costs twice as much. C: the works wants 20 percent of ammonia and not 15."}</metadata>
+<!-- figure t4-04-check-close-a-side from figs/T4/t4-04-check-close-a-side.py, function way; fig:hab-check-side -->
+<metadata id="m3-figure">{"name": "t4-04-check-close-a-side", "source": "figs/T4/t4-04-check-close-a-side.py", "function": "way", "labels": ["fig:hab-check-side"], "sha256": "c2900b8edceea16ab686ec14f373e758bc5e4738a4398fa0d726f277c976d9c5", "kind": "drawing", "alt": "Left a window with four numbered sides: 1 on the left, 2 above, 3 on the right, 4 below. Right three cards with news. A: a new catalyst is as fast 50 kelvin lower. B: thick steel costs twice as much. C: the works wants 20 percent of ammonia and not 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

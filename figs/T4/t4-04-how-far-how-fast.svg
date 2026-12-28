@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.45pt" height="244.87pt" viewBox="0 0 373.45 244.87">
-<!-- figure t4-04-how-far-how-fast from figs/T4/t4-04-how-far-how-fast.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-how-far-how-fast", "source": "figs/T4/t4-04-how-far-how-fast.py", "function": "way", "labels": [], "sha256": "dbccc102cf06d5cfd6ea387f4be60387b8cf89cdb260a6d673c681c1f1881876", "kind": "graph", "alt": "Two graphs above each other with the same axis of temperature from 300 to 550 degrees Celsius. Above, the ammonia at equilibrium at 200 bar falls from 61 percent to 10. Below, the speed of a model catalyst rises from almost nothing to 7.5 times its value at 450 degrees. Squares mark 400 and 450 degrees: 34 and 23 percent, 0.29 and 1."}</metadata>
+<!-- figure t4-04-how-far-how-fast from figs/T4/t4-04-how-far-how-fast.py, function way; fig:hab-far-and-fast -->
+<metadata id="m3-figure">{"name": "t4-04-how-far-how-fast", "source": "figs/T4/t4-04-how-far-how-fast.py", "function": "way", "labels": ["fig:hab-far-and-fast"], "sha256": "9ce836c159e5d8d8c6c5874d81987ff9facc8994e48baa7f6ceb518fda13bbb3", "kind": "graph", "alt": "Two graphs above each other with the same axis of temperature from 300 to 550 degrees Celsius. Above, the ammonia at equilibrium at 200 bar falls from 61 percent to 10. Below, the speed of a model catalyst rises from almost nothing to 7.5 times its value at 450 degrees. Squares mark 400 and 450 degrees: 34 and 23 percent, 0.29 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

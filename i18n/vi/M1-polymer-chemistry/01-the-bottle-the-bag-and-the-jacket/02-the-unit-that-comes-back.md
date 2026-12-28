@@ -99,7 +99,7 @@ Mắt xích của sáu loại nhựa. Hai liên kết đi tiếp là hai liên k
 @fig:btl-six-units có sáu mắt xích. Bạn chưa cần học thuộc chúng. Hãy tìm điểm giống nhau: bốn trong số đó có mạch chính gồm hai nguyên tử carbon, và chỉ khác nhau ở thứ treo trên mạch. Chỉ một nhóm bên ấy quyết định mạch sẽ thành cái túi, cái nắp, cái ống hay cái cốc trong.
 
 ::: example ex:btl-chlorine-in-pvc (Hơn một nửa là chlorine)
-Mắt xích của poly(vinyl chloride) là $\ce{-CH2-CHCl}{-}$. Khối lượng của nó là $2 \times 12{,}011 + 3 \times 1{,}008 + 35{,}45 = \qty{62.50}{g/mol}$. Phần của chlorine là
+Mắt xích của poly(vinyl chloride) (poli(vinyl clorua)) là $\ce{-CH2-CHCl}{-}$. Khối lượng của nó là $2 \times 12{,}011 + 3 \times 1{,}008 + 35{,}45 = \qty{62.50}{g/mol}$. Phần của chlorine là
 $$ \frac{\qty{35.45}{g/mol}}{\qty{62.50}{g/mol}} = \qty{0.567}{}. $$
 Vậy 57 phần trăm của loại nhựa này không đến từ dầu mỏ. Nó đến từ muối. Và bạn thấy ngay vì sao PVC nặng hơn nước còn polypropylene thì không: so với chỗ mà nó chiếm, một nguyên tử chlorine nặng.
 :::

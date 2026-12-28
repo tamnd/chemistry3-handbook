@@ -1,0 +1,12 @@
+key: dreyfus1962b
+type: article
+authors: ["R. W. Dreyfus", "A. S. Nowick"]
+title: "Ionic Conductivity of Doped NaCl Crystals"
+journal: "Physical Review"
+volume: "126 (4)"
+year: 1962
+pages: "1367-1377"
+doi: "10.1103/PhysRev.126.1367"
+note: "The abstract was read."
+uses:
+  M2/09: "In the cold the empty places are as many as the foreign ions; colder still they pair up, and then the foreign ions leave the crystal."

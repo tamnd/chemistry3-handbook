@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.05pt" height="248.47pt" viewBox="0 0 374.05 248.47">
 <!-- figure a3-00-five-boxes from figs/A3/a3-00-five-boxes.py, function five_boxes; no label -->
-<metadata id="m3-figure">{"name": "a3-00-five-boxes", "source": "figs/A3/a3-00-five-boxes.py", "function": "five_boxes", "labels": [], "sha256": "94d7c403ed762eab5274092b1939835f8effbb2e09614ececf0842fd3a72d6d0", "kind": "drawing", "alt": "A row of five boxes with the words source, sample, selector, detector and number. Under it a table says what stands in each box in six instruments: a spectrometer, a flame, a liquid column, a mass spectrometer, an electrode and two pans in an oven. A bar under all of them has the question of the volume: what would the number be if the substance were not there?"}</metadata>
+<metadata id="m3-figure">{"name": "a3-00-five-boxes", "source": "figs/A3/a3-00-five-boxes.py", "function": "five_boxes", "labels": ["fig:a3-five-boxes"], "sha256": "94d7c403ed762eab5274092b1939835f8effbb2e09614ececf0842fd3a72d6d0", "kind": "drawing", "alt": "A row of five boxes with the words source, sample, selector, detector and number. Under it a table says what stands in each box in six instruments: a spectrometer, a flame, a liquid column, a mass spectrometer, an electrode and two pans in an oven. A bar under all of them has the question of the volume: what would the number be if the substance were not there?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

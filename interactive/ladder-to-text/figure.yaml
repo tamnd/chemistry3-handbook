@@ -17,16 +17,16 @@ say:
   start:
     en: "Begin at the bottom. The shortest chain stopped at the first letter after the primer."
     vi: "Hãy bắt đầu từ dưới cùng. Chuỗi ngắn nhất dừng ở chữ đầu tiên sau mồi."
-  A:
+  lane-a:
     en: "The next stripe lies in lane A. So the next letter is A."
     vi: "Vạch kế tiếp nằm ở làn A. Vậy chữ tiếp theo là A."
-  C:
+  lane-c:
     en: "The next stripe lies in lane C. So the next letter is C."
     vi: "Vạch kế tiếp nằm ở làn C. Vậy chữ tiếp theo là C."
-  G:
+  lane-g:
     en: "The next stripe lies in lane G. So the next letter is G."
     vi: "Vạch kế tiếp nằm ở làn G. Vậy chữ tiếp theo là G."
-  T:
+  lane-t:
     en: "The next stripe lies in lane T. So the next letter is T."
     vi: "Vạch kế tiếp nằm ở làn T. Vậy chữ tiếp theo là T."
   done:
@@ -37,10 +37,10 @@ checks:
   - in: {rung: 0}
     out: {read: 0, left: 18, say: start}
   - in: {rung: 1}
-    out: {read: 1, left: 17, say: T}
+    out: {read: 1, left: 17, say: lane-t}
   - in: {rung: 5}
-    out: {read: 5, left: 13, say: C}
+    out: {read: 5, left: 13, say: lane-c}
   - in: {rung: 11}
-    out: {read: 11, left: 7, say: A}
+    out: {read: 11, left: 7, say: lane-a}
   - in: {rung: 18}
     out: {read: 18, left: 0, say: done}

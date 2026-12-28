@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.58pt" height="176.1pt" viewBox="0 0 367.58 176.1">
-<!-- figure t4-04-ten-thousand-trials from figs/T4/t4-04-ten-thousand-trials.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-ten-thousand-trials", "source": "figs/T4/t4-04-ten-thousand-trials.py", "function": "way", "labels": [], "sha256": "776cc8070ac0b8dd7254516ae342a7170697e806c45e3298e314b07f3271aca8", "kind": "drawing", "alt": "Left, sixty-five grey dots in five rows: each stands for a hundred runs, 6500 runs with more than 2500 mixtures until 1910. An arrow leads to three circles of different size on the right: iron, a little alumina, a trace of potassium."}</metadata>
+<!-- figure t4-04-ten-thousand-trials from figs/T4/t4-04-ten-thousand-trials.py, function way; fig:hab-trials -->
+<metadata id="m3-figure">{"name": "t4-04-ten-thousand-trials", "source": "figs/T4/t4-04-ten-thousand-trials.py", "function": "way", "labels": ["fig:hab-trials"], "sha256": "55b0b6504095296f1bd8805cc607ceebefc9e25d4493e022c3df78d3358a4dec", "kind": "drawing", "alt": "Left, sixty-five grey dots in five rows: each stands for a hundred runs, 6500 runs with more than 2500 mixtures until 1910. An arrow leads to three circles of different size on the right: iron, a little alumina, a trace of potassium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

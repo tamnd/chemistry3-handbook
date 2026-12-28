@@ -19,7 +19,7 @@ chbFigure("drop-that-splits", (function () {
       if (v.stage === 0) {
         ball(CX, R);
         out.push('<circle cx="110" cy="' + CY + '" r="7" ' + ink("fill", GREY) + '/><line class="line" x1="122" y1="' + CY + '" x2="180" y2="' + CY + '"/><path class="fill-ink" d="M188,' + CY + ' l-10,-5 v10 z"/>');
-        text(110, CY - 18, vi ? "nơtron" : "a neutron");
+        text(110, CY - 18, vi ? "neutron" : "a neutron");
       } else if (v.stage < 3) {
         // the outline runs around two balls that move apart: a swing first, then a waist between them
         L = v.stage === 1 ? 0.45 * (ra + rb) : 0.86 * (ra + rb); xa = CX - L * rb / (ra + rb) - (ra - rb) / 2; xb = xa + L;

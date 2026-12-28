@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t4-04-staircase-of-ammonia from figs/T4/t4-04-staircase-of-ammonia.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-staircase-of-ammonia", "source": "figs/T4/t4-04-staircase-of-ammonia.py", "function": "way", "labels": [], "sha256": "59f3af4796bdec0a41d038cb30d36b5a57ec6a9cf1b201289acec1ed242d348d", "kind": "graph", "alt": "A graph of the ammonia in percent against the temperature from 380 to 640 degrees Celsius. The line of equilibrium at 200 bar falls to the right, and the line of the best temperature runs beside it, about 40 kelvin cooler. The way of the gas is a zigzag: bed 1 from 400 degrees and 3 percent to 523 and 10.7, cooling to 430, bed 2 to 487 and 14.6, cooling to 410, bed 3 to 460 and 18.2 percent."}</metadata>
+<!-- figure t4-04-staircase-of-ammonia from figs/T4/t4-04-staircase-of-ammonia.py, function way; fig:hab-stairs -->
+<metadata id="m3-figure">{"name": "t4-04-staircase-of-ammonia", "source": "figs/T4/t4-04-staircase-of-ammonia.py", "function": "way", "labels": ["fig:hab-stairs"], "sha256": "a5f22f2f2bc92283ebe3ab8a76c40356521f89e94c9ea3737a3cbfbee766ab2b", "kind": "graph", "alt": "A graph of the ammonia in percent against the temperature from 380 to 640 degrees Celsius. The line of equilibrium at 200 bar falls to the right, and the line of the best temperature runs beside it, about 40 kelvin cooler. The way of the gas is a zigzag: bed 1 from 400 degrees and 3 percent to 523 and 10.7, cooling to 430, bed 2 to 487 and 14.6, cooling to 410, bed 3 to 460 and 18.2 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
