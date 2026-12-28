@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-Who took the light from the glass with salt? A chloride ion did, that came by while the molecule was excited. It took the energy, gave it to the water as heat, and swam on. The quinine is all there, and so is the salt. And you can tell that the thief came by chance and did not sit there before, because the *lifetime* of the glow falls together with the glow.
+Who took the light from the glass with salt? A chloride ion that came by while the molecule was excited. It took the energy, gave it to the water as heat, and swam on. The quinine is all there, and so is the salt. And you can tell that the thief came by chance and did not sit there before, because the *lifetime* of the glow falls together with the glow.
 
 ::: figure fig:qch-summary {fig=p9-06-summary-line-rate-judge width=1}
 From the line to the judgement: a slope, a lifetime, a limit and a clock.
