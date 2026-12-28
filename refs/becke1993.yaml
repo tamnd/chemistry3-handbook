@@ -1,0 +1,14 @@
+key: becke1993
+type: article
+authors: [Axel D. Becke]
+title: "Density-functional thermochemistry. III. The role of exact exchange"
+journal: Journal of Chemical Physics
+volume: 98
+number: "7"
+pages: "5648-5652"
+year: 1993
+doi: 10.1063/1.464913
+open: false
+note: "Only the abstract was read: the test energies and the mean absolute deviation of 2.4 kcal/mol for atomization energies."
+uses:
+  Q2/02: "The three fitted numbers of the mixture and their mean error."

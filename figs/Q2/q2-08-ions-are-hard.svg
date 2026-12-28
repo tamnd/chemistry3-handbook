@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-08-ions-are-hard from figs/Q2/q2-08-ions-are-hard.py, function chart; fig:sur-ions-are-hard -->
-<metadata id="m3-figure">{"name": "q2-08-ions-are-hard", "source": "figs/Q2/q2-08-ions-are-hard.py", "function": "chart", "labels": ["fig:sur-ions-are-hard"], "sha256": "72252f4c18b5e68640c50cf36c4f3971a7ba48f726ac1ac837812f4231d163df", "kind": "graph", "alt": "Left, a chloride ion in a hole of 181 pm and a dashed hole of 190 pm in a blue body. Right, two long bars, 378.9 and 360.9 kJ/mol, that look almost alike. Below, on a scale that is ten times larger, a red bar of 18.0 for the loss and a green bar of 5.7 for a factor of ten."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-ions-are-hard", "source": "figs/Q2/q2-08-ions-are-hard.py", "function": "chart", "labels": ["fig:sur-ions-are-hard"], "sha256": "89a07e68191156a4371effc6abc45f9fee2353f20c1f6df7e3c1f01638c089fc", "kind": "graph", "alt": "Left, a chloride ion in a hole of 181 pm and a dashed hole of 190 pm in a blue body. Right, two long bars, 378.9 and 360.9 kJ/mol, that look almost alike. Below, on a scale that is ten times larger, a red bar of 18.0 for the loss and a green bar of 5.7 for a factor of ten."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

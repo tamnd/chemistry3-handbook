@@ -1,0 +1,11 @@
+key: wikipediadft2026
+type: web
+title: "Density functional theory"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Density_functional_theory
+accessed: 2026-12-28
+open: true
+note: "Read in part, version 1383902900. The papers that the page cites were not opened."
+uses:
+  Q2/02: "The exact functional exists and is unknown, and what LDA and PBE look at."

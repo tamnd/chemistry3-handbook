@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-08-three-ways-to-put-water from figs/Q2/q2-08-three-ways-to-put-water.py, function chart; fig:sur-three-ways -->
-<metadata id="m3-figure">{"name": "q2-08-three-ways-to-put-water", "source": "figs/Q2/q2-08-three-ways-to-put-water.py", "function": "chart", "labels": ["fig:sur-three-ways"], "sha256": "4709ca51741871a302033422e5afc5aef202ea68d23e5442c2bd5dccabba872d", "kind": "particles", "alt": "Three squares with the same ion in the middle. Left, an even blue body with a round hole for the ion. Middle, six water molecules around the ion in a larger hole, and the even blue body outside. Right, a box with 26 water molecules and no even body."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-three-ways-to-put-water", "source": "figs/Q2/q2-08-three-ways-to-put-water.py", "function": "chart", "labels": ["fig:sur-three-ways"], "sha256": "529b18c74810df7e362a085a6a97882174101ae94f7e2b8b9d738f36477769cd", "kind": "particles", "alt": "Three squares with the same ion in the middle. Left, an even blue body with a round hole for the ion. Middle, six water molecules around the ion in a larger hole, and the even blue body outside. Right, a box with 26 water molecules and no even body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

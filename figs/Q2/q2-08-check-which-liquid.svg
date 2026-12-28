@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure q2-08-check-which-liquid from figs/Q2/q2-08-check-which-liquid.py, function chart; fig:sur-check-which-liquid -->
-<metadata id="m3-figure">{"name": "q2-08-check-which-liquid", "source": "figs/Q2/q2-08-check-which-liquid.py", "function": "chart", "labels": ["fig:sur-check-which-liquid"], "sha256": "a6bfd6b3b5966df792201157b34910e17f52f65c39b37a6b1a1695cb4ef058f1", "kind": "graph", "alt": "Left, a table of relative permittivities: water 78.4, hexane 1.9, ethanol 24.3, acetic acid 6.2. Right, four bars A to D from 0 to 100 percent of the largest possible gain. A is 84 percent, B 99, C 47 and D 96. The bars have no names."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-check-which-liquid", "source": "figs/Q2/q2-08-check-which-liquid.py", "function": "chart", "labels": ["fig:sur-check-which-liquid"], "sha256": "9e747f36f8d0ccb555858072b6d21f7a9b8d19cfdf8e5313ea37ee0d739cf512", "kind": "graph", "alt": "Left, a table of relative permittivities: water 78.4, hexane 1.9, ethanol 24.3, acetic acid 6.2. Right, four bars A to D from 0 to 100 percent of the largest possible gain. A is 84 percent, B 99, C 47 and D 96. The bars have no names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure q2-03-summary-ladder from figs/Q2/q2-03-summary-ladder.py, function summary; fig:bas-summary -->
-<metadata id="m3-figure">{"name": "q2-03-summary-ladder", "source": "figs/Q2/q2-03-summary-ladder.py", "function": "summary", "labels": ["fig:bas-summary"], "sha256": "b9d00cd83f705185f11a9ae6bd251a280b1d2da7bf4ab1d62db76128c1435afb", "kind": "drawing", "alt": "Four panels. Count: a list 3s2p1d makes 14 functions. Letter: a star lets the cloud lean, a plus lets it reach far. Rung: one step higher in the same family, and see how far your number moves. Limit: two rungs on a line lead to the end, and the end of the method is not the measured value."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-summary-ladder", "source": "figs/Q2/q2-03-summary-ladder.py", "function": "summary", "labels": ["fig:bas-summary"], "sha256": "e1e2ae8e9e8421bdd6d8be5a56bb092733166c8828bf0031d9fbad124ad081e2", "kind": "drawing", "alt": "Four panels. Count: a list 3s2p1d makes 14 functions. Letter: a star lets the cloud lean, a plus lets it reach far. Rung: one step higher in the same family, and see how far your number moves. Limit: two rungs on a line lead to the end, and the end of the method is not the measured value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

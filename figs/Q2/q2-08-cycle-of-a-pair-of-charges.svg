@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-08-cycle-of-a-pair-of-charges from figs/Q2/q2-08-cycle-of-a-pair-of-charges.py, function chart; fig:sur-cycle -->
-<metadata id="m3-figure">{"name": "q2-08-cycle-of-a-pair-of-charges", "source": "figs/Q2/q2-08-cycle-of-a-pair-of-charges.py", "function": "chart", "labels": ["fig:sur-cycle"], "sha256": "8d8a0b11ce1684d9c6b0d79afc67eb1846f6766d92f94b41f8d31ce7183a2535", "kind": "energy-profile", "alt": "A square of four boxes. Upper row, the gas: methanol on the left, a methoxide ion and a proton on the right, with an arrow of plus 1581 kJ/mol between them. Lower row, on a blue ground, the same in water, with an arrow of plus 88. A step down of minus 21 with an error of 3 at methanol, and a step down of minus 1514 at the two ions, with an error of 17 at methoxide."}</metadata>
+<metadata id="m3-figure">{"name": "q2-08-cycle-of-a-pair-of-charges", "source": "figs/Q2/q2-08-cycle-of-a-pair-of-charges.py", "function": "chart", "labels": ["fig:sur-cycle"], "sha256": "fcdaec8db14910f4c32d25e475ea25393d6a24f9d19a850790ae7dbd38ae9798", "kind": "energy-profile", "alt": "A square of four boxes. Upper row, the gas: methanol on the left, a methoxide ion and a proton on the right, with an arrow of plus 1581 kJ/mol between them. Lower row, on a blue ground, the same in water, with an arrow of plus 88. A step down of minus 21 with an error of 3 at methanol, and a step down of minus 1514 at the two ions, with an error of 17 at methoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

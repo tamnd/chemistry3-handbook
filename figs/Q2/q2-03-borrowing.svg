@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure q2-03-borrowing from figs/Q2/q2-03-borrowing.py, function borrowing; fig:bas-borrowing -->
-<metadata id="m3-figure">{"name": "q2-03-borrowing", "source": "figs/Q2/q2-03-borrowing.py", "function": "borrowing", "labels": ["fig:bas-borrowing"], "sha256": "63054b84e69afe84aada8a361d8d0119c53cd7ec4cb8067213b4a77119e7a08a", "kind": "story", "alt": "Left, two rooms with a wall between them. In each stands one person with a toolbox of two tools, blue tools in one room and orange tools in the other. Right, one room with both persons and both boxes. Arrows lead from each person to the box of the other."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-borrowing", "source": "figs/Q2/q2-03-borrowing.py", "function": "borrowing", "labels": ["fig:bas-borrowing"], "sha256": "2629a849cd4ad82ce5f8257cab37167807ba2c87750c41233b7582efb47dc6a8", "kind": "story", "alt": "Left, two rooms with a wall between them. In each stands one person with a toolbox of two tools, blue tools in one room and orange tools in the other. Right, one room with both persons and both boxes. Arrows lead from each person to the box of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

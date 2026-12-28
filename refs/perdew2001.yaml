@@ -1,0 +1,13 @@
+key: perdew2001
+type: article
+authors: [John P. Perdew, Karla Schmidt]
+title: "Jacob's ladder of density functional approximations for the exchange-correlation energy"
+journal: AIP Conference Proceedings
+volume: 577
+pages: "1-20"
+year: 2001
+doi: 10.1063/1.1390175
+open: false
+note: "The paper itself was not opened."
+uses:
+  Q2/02: "The ladder of functionals."

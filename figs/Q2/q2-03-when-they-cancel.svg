@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.91pt" height="194.47pt" viewBox="0 0 373.91 194.47">
 <!-- figure q2-03-when-they-cancel from figs/Q2/q2-03-when-they-cancel.py, function cancel; fig:bas-cancel -->
-<metadata id="m3-figure">{"name": "q2-03-when-they-cancel", "source": "figs/Q2/q2-03-when-they-cancel.py", "function": "cancel", "labels": ["fig:bas-cancel"], "sha256": "db5f164b11092c42089b232248b7a4e884f4b57e68b3aa9c97846d7fcfd4e520", "kind": "graph", "alt": "Five rows for STO-3G, 6-31G, 6-31G*, cc-pVTZ and aug-cc-pVTZ. In each a grey arrow of 0.129 D goes right from the measured value 1.855 D. From its tip an orange arrow leads to the computed value: left to 1.725 for STO-3G, far right to 2.631 for 6-31G, to 2.220 for 6-31G*, to 2.026 for cc-pVTZ, and no arrow for aug-cc-pVTZ."}</metadata>
+<metadata id="m3-figure">{"name": "q2-03-when-they-cancel", "source": "figs/Q2/q2-03-when-they-cancel.py", "function": "cancel", "labels": ["fig:bas-cancel"], "sha256": "0245802c0aaaeea6b1bcbd9b1d0dc2586158e5fc21b0b40ac2dc44c1a63140b0", "kind": "graph", "alt": "Five rows for STO-3G, 6-31G, 6-31G*, cc-pVTZ and aug-cc-pVTZ. In each a grey arrow of 0.129 D goes right from the measured value 1.855 D. From its tip an orange arrow leads to the computed value: left to 1.725 for STO-3G, far right to 2.631 for 6-31G, to 2.220 for 6-31G*, to 2.026 for cc-pVTZ, and no arrow for aug-cc-pVTZ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
