@@ -1,3 +1,5 @@
 - Added: Q2 Chapter 10 has the computed waves of Hartree-Fock, B3LYP and PBE for formaldehyde, and the computed curves of dimethyl ether and ethanol under the two bottles, with the likeness of each pair and its limits.
 - Added: the data set Q2/waves-6-31gs (waves and strengths of eleven small molecules, computed by others) and the program 10-labels.
 - Changed: the lab with four unknowns uses computed rows with strengths in place of measured ones.
+- Added: Q2 Chapter 11 has the charge of oxygen in water by nine sets beside the dipole moment, the highest levels of ten molecules beside the measured price of an electron, and five gaps of ethene beside its light, all computed by others.
+- Added: the data set Q2/levels-and-charges and a problem on it.

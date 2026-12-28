@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-11-charges-against-the-set from figs/Q2/q2-11-charges-against-the-set.py, function fig; fig:chg-set -->
-<metadata id="m3-figure">{"name": "q2-11-charges-against-the-set", "source": "figs/Q2/q2-11-charges-against-the-set.py", "function": "fig", "labels": ["fig:chg-set"], "sha256": "75f968c26dcecf8b74a9130295f6641a510a3aaa6d8ac756fac86399236e31ee", "kind": "graph", "alt": "Five lines between two points each, for the sets STO-3G and 6-31G*. All go down. The lines of Mulliken and of Löwdin fall most, the one of Hirshfeld least. The line of Mulliken crosses two others and ends lowest."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-charges-against-the-set", "source": "figs/Q2/q2-11-charges-against-the-set.py", "function": "fig", "labels": ["fig:chg-set"], "sha256": "8ac64c96e017b58de610129a52a434efdff78ce69bdd5451169c8052eeda94c2", "kind": "graph", "alt": "Five lines between two points each, for the sets STO-3G and 6-31G*. All go down. The lines of Mulliken and of Löwdin fall most, the one of Hirshfeld least. The line of Mulliken crosses two others and ends lowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

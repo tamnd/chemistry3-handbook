@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure q2-11-share-by-halves from figs/Q2/q2-11-share-by-halves.py, function fig; fig:chg-halves -->
-<metadata id="m3-figure">{"name": "q2-11-share-by-halves", "source": "figs/Q2/q2-11-share-by-halves.py", "function": "fig", "labels": ["fig:chg-halves"], "sha256": "b7883a8e1501fc7f483be636931f7b2eaa85fb0070cf576c2e4b0ef50514aed2", "kind": "graph", "alt": "Top, three hills over a line with two atoms: a low one at atom 1, a high one at atom 2, and one between them that is cut by a vertical line. Below, a bar of four pieces, 0.320 and 0.300 for atom 1, and 0.300 and 1.125 for atom 2."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-share-by-halves", "source": "figs/Q2/q2-11-share-by-halves.py", "function": "fig", "labels": ["fig:chg-halves"], "sha256": "0bf12a23e7063ed3c7cfc2b1bf2e32151b66ea77be261d7d1fafb6c02dd3aaf7", "kind": "graph", "alt": "Top, three hills over a line with two atoms: a low one at atom 1, a high one at atom 2, and one between them that is cut by a vertical line. Below, a bar of four pieces, 0.320 and 0.300 for atom 1, and 0.300 and 1.125 for atom 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

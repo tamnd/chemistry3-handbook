@@ -56,10 +56,8 @@ RULE_NAME = {"Mulliken": "Mulliken", "Loewdin": "Löwdin", "intrinsic": "intrins
 RULE_HUE = {"Mulliken": "#BE123C", "Loewdin": "#86198F", "intrinsic": "#1D4ED8", "Hirshfeld": "#0D9488", "field": "#B45309"}
 PLUS, MINUS = "#1D4ED8", "#B45309"                                                       # the two signs of an orbital
 LOW, HIGH = "#BE123C", "#1D4ED8"                                                         # a low and a high potential
-MU = {"carbon-monoxide": 0.112, "water": 1.855, "ammonia": 1.476, "formaldehyde": 2.332, "methanol": 1.672, "dimethyl-ether": 1.302,
+MU = {"carbon-monoxide": 0.112, "water": 1.857, "ammonia": 1.476, "formaldehyde": 2.332, "methanol": 1.672, "dimethyl-ether": 1.302,
       "acetone": 2.880, "propane": 0.084}                                                # D, measured, cccbdbdipoles2022
-PRICE = {"hydrogen": 15.43, "nitrogen": 15.58, "carbon-monoxide": 14.01, "carbon-dioxide": 13.78, "water": 12.62, "ammonia": 10.85,
-         "methane": 13.6, "ethyne": 11.49, "ethene": 10.68, "formaldehyde": 10.88}       # eV, measured, linstrom2026
 FORMULA = {"hydrogen": "H_2", "nitrogen": "N_2", "carbon-monoxide": "CO", "carbon-dioxide": "CO_2", "water": "H_2O", "ammonia": "NH_3",
            "methane": "CH_4", "ethyne": "C_2H_2", "ethene": "C_2H_4", "formaldehyde": "CH_2O"}
 FLAT = ((0, 1, 0), (0, 0, -1), (-1, 0, 0))                                              # water in the plane of the page, hydrogen below
@@ -114,6 +112,23 @@ def levels(structure, method):
     """The highest filled and the lowest empty level in eV."""
     r = [x for x in our("levels") if (x["structure"], x["method"]) == (structure, method)]
     return max(float(x["energy_eV"]) for x in r if x["filled"] == "1"), min(float(x["energy_eV"]) for x in r if x["filled"] == "0")
+
+
+def halves(basis, method="B3LYP"):
+    """Water as computed by others: the dipole moment in D, and the charge of oxygen by halves."""
+    r, = (x for x in rows("Q2/levels-and-charges/extract/water.csv") if (x["method"], x["set"]) == (method, basis))
+    return float(r["dipole_D"]), float(r["charge_by_halves"])
+
+
+def price():
+    """For ten molecules, as computed by others: minus the highest level by HF and by B3LYP, the measured price in eV, and its kind."""
+    return {r["structure"]: (-float(r["level_HF_eV"]), -float(r["level_B3LYP_eV"]), float(r["measured_price_eV"]), r["kind"])
+            for r in rows("Q2/levels-and-charges/extract/levels.csv")}
+
+
+def triangle(c, p, color=HYBRID, r=0.13):
+    """Computed by others."""
+    c.path([(p[0], p[1] + r), (p[0] - 0.87 * r, p[1] - 0.5 * r), (p[0] + 0.87 * r, p[1] - 0.5 * r)], closed=True, color=color, width=1.1, fill="white", layer=MARK)
 
 
 @lru_cache
@@ -499,7 +514,6 @@ __all__ = [
     "MINUS",
     "MU",
     "PLUS",
-    "PRICE",
     "RULES",
     "RULE_HUE",
     "RULE_NAME",
@@ -529,6 +543,7 @@ __all__ = [
     "functions",
     "graph",
     "grid_table",
+    "halves",
     "heading",
     "hue_of",
     "hypot",
@@ -550,6 +565,7 @@ __all__ = [
     "pl",
     "plane",
     "points_potential",
+    "price",
     "radians",
     "reach",
     "rect",
@@ -566,6 +582,7 @@ __all__ = [
     "thin",
     "through",
     "tint",
+    "triangle",
     "true_minus",
     "value",
     "wall_at",

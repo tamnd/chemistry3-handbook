@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure q2-11-error-charge-is-measured from figs/Q2/q2-11-error-charge-is-measured.py, function fig; fig:chg-not-measured -->
-<metadata id="m3-figure">{"name": "q2-11-error-charge-is-measured", "source": "figs/Q2/q2-11-error-charge-is-measured.py", "function": "fig", "labels": ["fig:chg-not-measured"], "sha256": "9455096e960a30f03fb814579c6505defea9407a4d9dff33931c78249167abf3", "kind": "drawing", "alt": "Two rows. Top: gas between two plates, an arrow, a dial, and the result 1.86 debye. Bottom: the cloud of water, an arrow to a card with the words a rule cuts, and a card with three different charges, one for each of three rules."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-error-charge-is-measured", "source": "figs/Q2/q2-11-error-charge-is-measured.py", "function": "fig", "labels": ["fig:chg-not-measured"], "sha256": "93e2344c168d0a05f79de8a3f79d7edf1dd4b96d4b11e9d426f8be578cf35215", "kind": "drawing", "alt": "Two rows. Top: gas between two plates, an arrow, a dial, and the result 1.86 debye. Bottom: the cloud of water, an arrow to a card with the words a rule cuts, and a card with three different charges, one for each of three rules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

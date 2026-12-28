@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure q2-11-lab-dipole-by-three from figs/Q2/q2-11-lab-dipole-by-three.py, function fig; fig:chg-lab-dipole -->
-<metadata id="m3-figure">{"name": "q2-11-lab-dipole-by-three", "source": "figs/Q2/q2-11-lab-dipole-by-three.py", "function": "fig", "labels": ["fig:chg-lab-dipole"], "sha256": "60ab89acacb15faf70c3f2174f7bbcb8a6e05aca10655575639c8016ad9bfa85", "kind": "graph", "alt": "An empty graph with fine squares. Both axes go from 0 to 3 debye. A dashed line shows equal values. Two thin upright lines carry the names of two sets, and each has a filled dot at the measured 1.86 debye, above the dashed line for STO-3G and below it for 6-31G*."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-lab-dipole-by-three", "source": "figs/Q2/q2-11-lab-dipole-by-three.py", "function": "fig", "labels": ["fig:chg-lab-dipole"], "sha256": "f01b2ac7a5d8edd9c6ea9058f1c1fbc7928ba9a9720fcfe66764ab0048e0b90e", "kind": "graph", "alt": "An empty graph with fine squares. Both axes go from 0 to 3 debye. A dashed line shows equal values. Two thin upright lines carry the names of two sets, and each has a filled dot at the measured 1.86 debye, above the dashed line for STO-3G and below it for 6-31G*."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -210,8 +210,8 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 40.96 -83.73 L 43.94 -83.73 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 40.96 -55.96 L 43.94 -55.96 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 40.96 -28.18 L 43.94 -28.18 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
-<path fill="#111827" stroke-width="0.498" stroke="#111827" stroke-miterlimit="10" d="M 221.87 -91.79 C 221.87 -90.58 220.89 -89.61 219.69 -89.61 C 218.48 -89.61 217.51 -90.58 217.51 -91.79 C 217.51 -92.99 218.48 -93.97 219.69 -93.97 C 220.89 -93.97 221.87 -92.99 221.87 -91.79 Z M 221.87 -91.79 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
-<path fill="#111827" stroke-width="0.498" stroke="#111827" stroke-miterlimit="10" d="M 266.97 -91.79 C 266.97 -90.58 265.99 -89.61 264.79 -89.61 C 263.58 -89.61 262.61 -90.58 262.61 -91.79 C 262.61 -92.99 263.58 -93.97 264.79 -93.97 C 265.99 -93.97 266.97 -92.99 266.97 -91.79 Z M 266.97 -91.79 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
+<path fill="#111827" stroke-width="0.498" stroke="#111827" stroke-miterlimit="10" d="M 221.87 -91.67 C 221.87 -90.47 220.89 -89.49 219.69 -89.49 C 218.48 -89.49 217.51 -90.47 217.51 -91.67 C 217.51 -92.88 218.48 -93.86 219.69 -93.86 C 220.89 -93.86 221.87 -92.88 221.87 -91.67 Z M 221.87 -91.67 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
+<path fill="#111827" stroke-width="0.498" stroke="#111827" stroke-miterlimit="10" d="M 266.97 -91.67 C 266.97 -90.47 265.99 -89.49 264.79 -89.49 C 263.58 -89.49 262.61 -90.47 262.61 -91.67 C 262.61 -92.88 263.58 -93.86 264.79 -93.86 C 265.99 -93.86 266.97 -92.88 266.97 -91.67 Z M 266.97 -91.67 " transform="matrix(0.996, 0, 0, -0.996, -3.715, 2.546)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="36.706" y="205.701"/>
 </g>

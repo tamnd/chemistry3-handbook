@@ -184,6 +184,20 @@ One CH₂ and two CH₃ groups make zero, up to 0.02 from the rounding. The CH�
 *(d)* For example: "By the same rule and set, the charges of the two carbon atoms are A and B" with your own numbers. And: "Formaldehyde takes up water more readily than acetone. We did not test whether the charge is the reason."
 :::
 
+::: answer exr:chg-judge-of-a-set
+*(a)* Sadlej pVTZ, aug-cc-pVTZ, aug-cc-pVQZ, cc-pVTZ. *(b)* 1.24, 1.01 and 1.67 D to the right side, and 1.77 D to the wrong side. *(c)* The hit is luck. *(d)* −0.66; the fit to the field.
+:::
+
+::: solution exr:chg-judge-of-a-set
+*(a)* The errors are +0.005 D for Sadlej pVTZ, −0.010 for aug-cc-pVTZ, −0.011 for aug-cc-pVQZ and +0.062 for cc-pVTZ. The first three are equally good for this purpose.
+
+*(b)* The dipole moment is the charge times 59 pm, divided by 20.82 to get D. This gives $0.436\cdot59/20.82 = 1.24$ D, then 1.01 and 1.67 D. In these three rows the arrow points from oxygen to the side of hydrogen, as it does in the cloud. The last row makes 1.77 D, but its oxygen atom is positive, so the arrow points the other way. The size by itself would look good. The best cloud of the four has charges that turn the molecule round.
+
+*(c)* The charge in the "aug" sets goes from −0.36 to −0.59 with one step. It is on its way, and nobody knows where it goes in the next set. So it passes the needed value without resting there. A number that is right by luck in one molecule will not help her with the next one.
+
+*(d)* $1.857\cdot20.82/59 = 0.66$, so −0.66 on oxygen and +0.33 on each hydrogen atom. Try the fit to the field first, for it asks the charges to make the potential of the cloud, and the dipole moment is a large part of this potential. In cc-pVTZ the collection has −0.70 for it.
+:::
+
 ## An evening each
 
 ::: answer exr:chg-turn-and-keep
