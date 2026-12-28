@@ -41,7 +41,7 @@ Four pairs of ends. Invented for this page.
 Now the ends have found each other. How long do they stay?
 
 ::: example ex:gtl-four-letters-hold (What four letters hold)
-**How strong is the hold of AATT on AATT at 37 °C?** *Add the steps, as in* @sec:dhm-ten-steps. They are for 1 mol/L of salt.
+**How strong is the hold of AATT on AATT at 37 °C?** *Add the steps, as in* @sec:dhm-ten-steps [@santalucia1998]. They are for 1 mol/L of salt.
 
 *As a small free helix.* The three steps AA, AT and TT give $-4.25 - 3.65 - 4.25 = -12.15$ kJ/mol. The two ends, each a pair of A with T, cost 8.6, and a word that pairs with its copy costs 1.8 more. The sum is −1.7 kJ/mol. This is less than one $RT$, which is 2.6. Heat shakes such a helix apart as fast as it forms.
 

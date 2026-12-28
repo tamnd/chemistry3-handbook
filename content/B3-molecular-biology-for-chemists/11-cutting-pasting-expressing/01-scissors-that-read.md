@@ -35,7 +35,7 @@ The enzyme on its word. The two chains have two colours, and the DNA runs betwee
 In the crystal one can follow a single "finger". It is the side chain of an asparagine, number 141 in the chain. Its end has an oxygen and an NH₂ group, and it lies between the two letters A of GAATTC. The oxygen takes a hydrogen bond from the first A and one from the second. The NH₂ group gives a hydrogen to the ring of the first A. A letter G has an oxygen where A has this NH₂ group. It has no hydrogen to give there, so a G in place of either A would not fit.
 
 ::: figure fig:gtl-fingers {fig=b3-11-fingers-in-the-groove width=1}
-One side chain and two letters. The distances run between the heavy atoms, in ångström, and were measured in the coordinates of 1ERI [@pdb1eri]. The dashed lines are hydrogen bonds.
+One side chain and two letters. In the helix the letters lie one above the other, and here they are drawn side by side. The distances run between the heavy atoms, in ångström, and were measured in the coordinates of 1ERI [@pdb1eri]. The dashed lines are hydrogen bonds.
 :::
 
 In all, about 15 to 20 such bonds run from an enzyme of this kind to the letters of its word [@pingoud2001]. A wrong letter costs at least one of them. And there is a second test: the enzyme bends the DNA of its word while it grips, and only the right word gives in at the right place. Only then do the cutting groups come together. *It reads first and cuts later, and a wrong word gets no cut.*
@@ -112,7 +112,7 @@ The answer is a second enzyme. It reads the *same* word and does not cut. It put
 Left: the NH₂ group of the second A gives one hydrogen to its partner T and the other one to the finger of the enzyme. Right: a methyl group has taken the place of the second hydrogen. The pair is as before, and the finger finds no hydrogen and no room.
 :::
 
-Look at @fig:gtl-fingers again. The second hydrogen bond from the left is the one that is lost. Two hydrogens sat on this nitrogen. One is needed for the pair, and the other one went to the enzyme. Now a methyl group is there, a ball with a radius of 0.2 nm, just where the oxygen of the asparagine should be.
+Look at @fig:gtl-fingers again. The hydrogen bond at the right, to the second A, is the one that is lost. Two hydrogens sat on this nitrogen. One is needed for the pair, and the other one went to the enzyme. Now a methyl group is there, a ball with a radius of 0.2 nm, just where the oxygen of the asparagine should be.
 
 So the bacterium does not know its own DNA. It *marks* it. A virus that comes in has the same words without the mark, and the scissors close. If the marking enzyme comes first, the virus is safe, and so are its children. That was the rare case in the experiments of 1950: one in a thousand, or one in a hundred thousand.
 

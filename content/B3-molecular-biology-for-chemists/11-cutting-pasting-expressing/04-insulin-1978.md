@@ -9,7 +9,7 @@ Insulin is a small protein with two chains and three bridges of sulfur. You know
 For more than fifty years insulin had been taken from the glands of animals. How different is it?
 
 ::: figure fig:gtl-pig-ox-human {fig=b3-11-pig-ox-human interactive=turn-insulin width=1}
-The two chains of human insulin and the letters that differ in pigs and cattle [@uniprotinsulinhuman2026; @uniprotinsulinpig2026; @uniprotinsulin2026]. The lines are the bridges of sulfur. On the screen you see the molecule in space and find the four places.
+The two chains of human insulin and the letters that differ in pigs and cattle [@uniprotinsulinhuman2026; @uniprotinsulinpig2026; @uniprotinsulin2026]. The lines are the bridges of sulfur. On the screen you turn the insulin of a pig in space [@baker1988] and find the three places that differ.
 :::
 
 The insulin of pigs has one other amino acid, the last one of chain B: alanine in place of threonine. That of cattle has this one and two more in chain A. All the rest is the same, although the last common ancestor of pigs and people lived long before there were either. A text that is kept like this has work to do. Each cell that listens to insulin feels its surface.
