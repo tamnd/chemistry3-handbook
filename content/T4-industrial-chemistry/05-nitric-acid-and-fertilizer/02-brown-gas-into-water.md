@@ -36,7 +36,7 @@ So the gas must be cooled. This also explains the pipe: it does not turn brown *
 
 Now a surprise. Nearly all reactions get faster when they are warm. This one gets slower. Between 25 and 35 °C it loses 6 percent of its speed, and Volume P2 has a picture for the reason: two NO pair up for a moment, and in the warm these pairs break sooner (@sec:fas-two-mechanisms). So cold is good twice, for how far it goes and for how fast.
 
-But fast is not the right word for it. To make NO₂, three molecules must come together, two NO and one O₂. In a gas with 10 percent of NO and 6 percent of oxygen, at 40 °C and 1 bar, half of the NO needs 9 seconds, computed from the measured constant [@atkinson2004, page 1573]. At the net it was a thousandth of a second. The second step is nearly ten thousand times slower than the first one!
+But fast is not the right word for it. To make NO₂, three molecules must come together, two NO and one O₂. In a gas with 10 percent of NO and 6 percent of oxygen, at 40 °C and 1 bar, half of the NO needs 9 seconds even if the oxygen does not get less. We computed this from the measured constant [@atkinson2004, page 1573]. At the net it was a thousandth of a second. The second step is nearly ten thousand times slower than the first one!
 
 And it gets worse on the way. When only a tenth of the NO is left, the meetings of two NO are a hundred times fewer. So the next half needs ten times as long, 90 seconds and more.
 
@@ -85,7 +85,7 @@ An acid and a base give a salt, and in this salt both kinds of nitrogen stand si
 
 ## What leaves at the top {#sec:ost-tail}
 
-Above the last floor a gas goes to the chimney. It is nearly all nitrogen from the air. A little NO and NO₂ is left in it, and old plants had a yellow plume that everybody in the town could see. Today the law sets limits, and one more catalyst cleans the gas before it leaves.
+Above the last floor a gas goes to the chimney. It is nearly all nitrogen from the air. A little NO and NO₂ is left in it, and if it is too much, everybody in the town sees a yellow plume. One more catalyst can take away up to 95 percent of them, and what it needs for this is, once more, ammonia [@alhasan2024].
 
 Another guest is less easy to see. The net has let some ammonia go down the second way of @fig:ost-three-ways, to nitrous oxide, N₂O. It has no colour and no smell. Water does not take it, and no floor of the tower holds it back. For many years nobody asked about it. We will, in @sec:ost-warm-gas.
 
