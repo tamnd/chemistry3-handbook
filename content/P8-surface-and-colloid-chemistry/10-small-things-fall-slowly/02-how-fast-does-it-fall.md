@@ -9,7 +9,7 @@ A grain in water feels the pull of the Earth like every other stone. So it falls
 You know the three forces from the volume on transport (@sec:vsc-three-forces). The weight pulls down, the lift of the water pushes up, and the drag holds back a grain that moves.
 
 ::: figure fig:stl-forces {fig=p8-10-three-forces width=1}
-A large and a small grain that fall with their steady speeds. The long arrows of the weight and the lift cannot be drawn to scale for both: their volumes differ by a factor of eight.
+A large grain and a grain of half its width, both at their steady speed. The arrows of the forces are drawn to one scale, and the dashed arrows of the speeds to another. Each force on the small grain is an eighth of the force on the large one.
 :::
 
 ::: law law:stl-stokes (A small grain falls with the square of its size) {lean="none: a sum of forces with a drag law from a source"}
