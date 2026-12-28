@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.65pt" height="165.67pt" viewBox="0 0 359.65 165.67">
 <!-- figure i3-09-carbon-with-six-neighbours from figs/I3/i3-09-lithium.py, function six; fig:slk-six-neighbours -->
-<metadata id="m3-figure">{"name": "i3-09-carbon-with-six-neighbours", "source": "figs/I3/i3-09-lithium.py", "function": "six", "labels": ["fig:slk-six-neighbours"], "sha256": "330c2b0a07737b057c30aa4c5c18f6fd482e775f6b02bc9906844b6adc78a3fa", "kind": "structure", "alt": "A carbon atom with three lithium atoms on the left and three hydrogen atoms on the right. Behind the hydrogen atoms, further away, stands a fourth lithium atom in a pale tone with a dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "i3-09-carbon-with-six-neighbours", "source": "figs/I3/i3-09-lithium.py", "function": "six", "labels": ["fig:slk-six-neighbours"], "sha256": "34521a91aa94d66fbc242952cfec8f77086719a483be2bddd676b019a24a3b3e", "kind": "structure", "alt": "A carbon atom with three lithium atoms on the left and three hydrogen atoms on the right. Behind the hydrogen atoms, further away, stands a fourth lithium atom in a pale tone with a dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

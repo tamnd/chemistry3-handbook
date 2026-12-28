@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure i3-09-cube-pair-single from figs/I3/i3-09-lithium.py, function sizes; fig:slk-cluster-sizes -->
-<metadata id="m3-figure">{"name": "i3-09-cube-pair-single", "source": "figs/I3/i3-09-lithium.py", "function": "sizes", "labels": ["fig:slk-cluster-sizes"], "sha256": "330c2b0a07737b057c30aa4c5c18f6fd482e775f6b02bc9906844b6adc78a3fa", "kind": "drawing", "alt": "A table with the number of formulas in one particle. Methyl: ether 4, THF 4. Normal butyl: pentane 6, ether 4, THF 4 and 2. Secondary butyl: pentane 6 and 4. Tertiary butyl: pentane 4, THF 1. The other fields are empty."}</metadata>
+<metadata id="m3-figure">{"name": "i3-09-cube-pair-single", "source": "figs/I3/i3-09-lithium.py", "function": "sizes", "labels": ["fig:slk-cluster-sizes"], "sha256": "34521a91aa94d66fbc242952cfec8f77086719a483be2bddd676b019a24a3b3e", "kind": "drawing", "alt": "A table with the number of formulas in one particle. Methyl: ether 4, THF 4. Normal butyl: pentane 6, ether 4, THF 4 and 2. Secondary butyl: pentane 6 and 4. Tertiary butyl: pentane 4, THF 1. The other fields are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i3-09-cube-of-lithium-and-carbon from figs/I3/i3-09-lithium.py, function the_cube; fig:slk-cube -->
-<metadata id="m3-figure">{"name": "i3-09-cube-of-lithium-and-carbon", "source": "figs/I3/i3-09-lithium.py", "function": "the_cube", "labels": ["fig:slk-cube"], "sha256": "330c2b0a07737b057c30aa4c5c18f6fd482e775f6b02bc9906844b6adc78a3fa", "kind": "molecule-3d", "alt": "A cube with four lithium atoms and four carbon atoms at the corners in turn. Each carbon atom also has three hydrogen atoms, which point away from the cube."}</metadata>
+<metadata id="m3-figure">{"name": "i3-09-cube-of-lithium-and-carbon", "source": "figs/I3/i3-09-lithium.py", "function": "the_cube", "labels": ["fig:slk-cube"], "sha256": "34521a91aa94d66fbc242952cfec8f77086719a483be2bddd676b019a24a3b3e", "kind": "molecule-3d", "alt": "A cube with four lithium atoms and four carbon atoms at the corners in turn. Each carbon atom also has three hydrogen atoms, which point away from the cube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
