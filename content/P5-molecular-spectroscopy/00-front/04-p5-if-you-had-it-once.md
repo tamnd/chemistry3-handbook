@@ -10,7 +10,7 @@ Researchers have asked learners about this. Of most of these papers we could rea
 
 - **From the line to the levels.** A line is a difference, but it looks like a thing with one place. In a study on the light of atoms, students and also teachers had trouble with the step from lines to levels. Some let a photon with too much energy give only the part that was needed [@savallalemany2016]. Read @sec:wlt-not-a-level first, even if you read nothing else.
 - **The molecule that stands still.** Students of organic chemistry were asked about infrared spectra. Some pictured molecules at rest that wait for light [@wright2020ir]. In truth they shake and turn before any light comes (@sec:shk-never-at-rest).
-- **The stick and the spring in one pot.** Students of physical chemistry had to explain turning and shaking. Many mixed parts of the two models in one answer [@beck2020]. So this book has first the stick alone, then the spring alone, and only then both together. If you mixed them up, do Chapters 3 and 4 slowly and Chapter 5 will be a pleasure.
+- **The stick and the spring in one pot.** Students of physical chemistry had to explain turning and shaking. Many mixed parts of the two models in one answer [@beck2020]. So this book has first the stick, then the spring, and only then both together. If you mixed them up, do Chapters 3 and 4 slowly and Chapter 5 will be a pleasure.
 - **Yes or no.** Future teachers of physics were asked what red light on a blue paint looks like. Six of eight said that nothing would be seen, and then they saw a red spot [@viennot2011]. A band is a hill with feet and no wall (@sec:cfl-to-a-colour).
 - **The lid.** Pupils in Germany pictured a layer of particles in the air that throws the heat back [@rossbegalle2016]. There is no lid. @sec:sky-no-lid has the better picture.
 
@@ -29,7 +29,7 @@ Eight weeks with half an hour on each day. The Sunday question has no answer pag
 | Week | Two chapters, five days |
 | --- | --- |
 | 3 | @sec:rgd-ladder-and-comb, @sec:rgd-longest-tooth, @sec:shk-one-line, @sec:shk-shorter-steps, @sec:shk-hot |
-| 5 | @sec:nmd-count, @sec:nmd-seen, @sec:ram-two-lamps, @sec:ram-makes-a-dipole, @sec:ram-partners |
+| 5 | @sec:nmd-count, @sec:nmd-coupling, @sec:ram-two-lamps, @sec:ram-makes-a-dipole, @sec:ram-partners |
 | 6 | @sec:fcp-left-behind, @sec:fcp-three-shifts, @sec:fcp-the-spectrum, @sec:cfl-behind-the-leaf, @sec:cfl-the-row-grows |
 | 7 | @sec:wid-molecule-rings, @sec:wid-crowd-as-finger, @sec:wid-black-middle, @sec:ftr-slow-wave, @sec:ftr-out-of-step |
 

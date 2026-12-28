@@ -81,7 +81,7 @@ Places of the first steps in the gas, in cm⁻¹ [@nistwatervib2026; @nistco2vib
 | $\ce{NH3}$ | 3337 | the umbrella, 932.5 and 968.3 above the lowest level | 3444, two dances |
 | $\ce{CH4}$ | not in infrared light | 1306, three dances | 3019, three dances |
 
-This is no full list. Ammonia and methane have one more bend each, and those of methane do not show in infrared light in one step. What the bands of the five gases of Chapter 14 look like stands in @sec:unk-one-table.
+This is no full list. Ammonia and methane have one more bend each, and that of methane does not show in infrared light. What the bands of the five gases of Chapter 14 look like stands in @sec:unk-one-table.
 
 ## How long and how wide {#sec:p5-table-widths}
 
@@ -149,7 +149,7 @@ Here are the laws of the volume, in the order of the chapters. Each line says in
 | @law:ram-turning-lines | teeth at distances $4\tilde B$ | a bond that stretches |
 | @law:ram-partners | with a centre, no dance shows in both | a liquid, where neighbours disturb the centre |
 | @mod:fcp-straight-up | the nuclei stay while the electron jumps | a jump whose strength changes with the length |
-| @law:fcp-overlap | the strength goes with the square of the overlap | the same |
+| @law:fcp-overlap | the strength goes with the square of the overlap | a jump whose strength changes with the length |
 | @law:fcp-sum-is-one | the weights of a row add up to one | none, if states above the end count too |
 | @law:fcp-poisson | the weights of two equal springs | springs of different stiffness |
 | @law:fcp-end-of-the-ladder | the last step and the depth from a straight line | steps that leave the line near the end |

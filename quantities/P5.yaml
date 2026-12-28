@@ -177,3 +177,44 @@
   dim: 1
   unit: 1
   home: P5/13-air-and-stars
+- symbol: D
+  name: debye, the unit of a dipole
+  dim: L T I
+  unit: C m
+  home: P5/02-who-may-jump
+- symbol: q
+  name: place of a spring, counted in its own width
+  dim: 1
+  unit: 1
+  home: P5/02-who-may-jump
+- symbol: g
+  name: strength of the cubic part of a valley
+  dim: M L^-1 T^-2
+  unit: N/m^2
+  home: P5/04-the-shaking-spring
+# A wave function of one length has the unit of one over the root of a length, and chb reads no such unit. So the row counts it times the root of a length.
+- symbol: \chi
+  name: wave function of the distance of two nuclei, times the root of a length
+  dim: 1
+  unit: 1
+  home: P5/08-frozen-nuclei
+- symbol: \sigma
+  name: width of the cloud of the nuclei
+  dim: L
+  unit: m
+  home: P5/08-frozen-nuclei
+- symbol: w
+  name: width of a line, as a wavenumber
+  dim: L^-1
+  unit: 1/m
+  home: P5/13-air-and-stars
+- symbol: \nu_J
+  name: frequency of the line that starts in the state J
+  dim: T^-1
+  unit: Hz
+  home: P5/13-air-and-stars
+- symbol: \tau
+  name: optical depth of a gas
+  dim: 1
+  unit: 1
+  home: P5/13-air-and-stars
