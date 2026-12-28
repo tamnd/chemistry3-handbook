@@ -17,3 +17,4 @@ uses:
   O3/11: "The relative permittivity of water at 25 °C."
   T2/99: "The viscosity of water from 0 to 40 °C, in the tables."
   P8/10: "The viscosity and the density of water at 20 and 25 °C."
+  P8/11: "The viscosity of water at 25 °C."
