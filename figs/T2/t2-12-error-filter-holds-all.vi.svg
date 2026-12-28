@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure t2-12-error-filter-holds-all from figs/T2/t2-12-error-filter-holds-all.py, function views; fig:mbr-error-filter-holds-all -->
-<metadata id="m3-figure">{"name": "t2-12-error-filter-holds-all", "source": "figs/T2/t2-12-error-filter-holds-all.py", "function": "views", "labels": ["fig:mbr-error-filter-holds-all"], "sha256": "0d3c3fa81e388794b48d3d79a3c5d7f2a898f9783f902ec8962a84e00827e5b8", "kind": "graph", "sidecar": "5831f528fcb7d74d7bfb40d7cc9a4ee57969958e32f8d0cb325f5cc38c79e3ce", "alt": "Two graphs of the exit against the time. Left, what people expect: a line at zero for all times. Right, what happens: a substance that is not held comes out almost at once, and a held one stays at zero for a long time and then rises to the value of the entry."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-error-filter-holds-all", "source": "figs/T2/t2-12-error-filter-holds-all.py", "function": "views", "labels": ["fig:mbr-error-filter-holds-all"], "sha256": "0d3c3fa81e388794b48d3d79a3c5d7f2a898f9783f902ec8962a84e00827e5b8", "kind": "graph", "sidecar": "2acfa460b14d798ff7ceba7ec61ddb5427b3a2b53e9d8eceb6a113c950e2c7c7", "alt": "Two graphs of the exit against the time. Left, what people expect: a line at zero for all times. Right, what happens: a substance that is not held comes out almost at once, and a held one stays at zero for a long time and then rises to the value of the entry."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

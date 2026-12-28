@@ -21,12 +21,12 @@ readout:
     label: {en: "Water in litres per square metre and hour", vi: "Nước, tính bằng lít trên mét vuông và giờ"}
     digits: 3
   - key: work
-    label: {en: "Least work for the first cubic metre in kWh", vi: "Công nhỏ nhất cho mét khối đầu tiên, tính bằng kWh"}
+    label: {en: "Least work for the first cubic metre in kWh", vi: "Công tối thiểu cho mét khối đầu tiên, tính bằng kWh"}
     digits: 2
 say:
   back:
     en: "The push is weaker than the osmotic pressure. Fresh water runs into the salt water."
-    vi: "Lực đẩy yếu hơn áp suất thẩm thấu. Nước ngọt chảy vào nước mặn."
+    vi: "Áp suất đẩy nhỏ hơn áp suất thẩm thấu. Nước ngọt chảy vào nước mặn."
   rest:
     en: "Push and osmotic pressure are about equal. Hardly any water passes."
     vi: "Áp suất đẩy và áp suất thẩm thấu gần bằng nhau. Hầu như không có nước đi qua."

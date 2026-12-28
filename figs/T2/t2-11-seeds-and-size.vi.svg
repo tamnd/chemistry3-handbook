@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t2-11-seeds-and-size from figs/T2/t2-11-seeds-and-size.py, function views; fig:scd-seeds-and-size -->
-<metadata id="m3-figure">{"name": "t2-11-seeds-and-size", "source": "figs/T2/t2-11-seeds-and-size.py", "function": "views", "labels": ["fig:scd-seeds-and-size"], "sha256": "547f196e73b9eead9bee3f577a823c5df1d5b6405280dc6cf17357c208f2e608", "kind": "graph", "sidecar": "c8f66303a5e01f68ae5dc158679d26d807bfdba107b426c806e0e518d9b09b5a", "alt": "A straight line that falls from the left to the right on axes in powers of ten. With 0.1 percent of seed the crystals get 10 times as wide as the seeds, with 1 percent 4.6 times, with 10 percent 2.2 times."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-seeds-and-size", "source": "figs/T2/t2-11-seeds-and-size.py", "function": "views", "labels": ["fig:scd-seeds-and-size"], "sha256": "547f196e73b9eead9bee3f577a823c5df1d5b6405280dc6cf17357c208f2e608", "kind": "graph", "sidecar": "ea8c15c45ebe30b72c68719112173a612c6d2ca58a752df3674113b15e45d3b5", "alt": "A straight line that falls from the left to the right on axes in powers of ten. With 0.1 percent of seed the crystals get 10 times as wide as the seeds, with 1 percent 4.6 times, with 10 percent 2.2 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

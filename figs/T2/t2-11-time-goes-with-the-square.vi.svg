@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t2-11-time-goes-with-the-square from figs/T2/t2-11-time-goes-with-the-square.py, function views; fig:scd-time-goes-with-the-square -->
-<metadata id="m3-figure">{"name": "t2-11-time-goes-with-the-square", "source": "figs/T2/t2-11-time-goes-with-the-square.py", "function": "views", "labels": ["fig:scd-time-goes-with-the-square"], "sha256": "df9909a709e8a32a1db2492713e28bbee8b1b90ff921ef0b2cfc9df3fd1f2ef5", "kind": "graph", "sidecar": "7122ce1c2fc5e45169c51fc765438ab714ffb86fe7e7f4fc47001790ca7994ff", "alt": "A curve that climbs steeply at first and then bends over. Four dots stand at 2, 7, 27 and 108 minutes. A steep dashed line shows how it would go on with the speed of the first minute."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-time-goes-with-the-square", "source": "figs/T2/t2-11-time-goes-with-the-square.py", "function": "views", "labels": ["fig:scd-time-goes-with-the-square"], "sha256": "df9909a709e8a32a1db2492713e28bbee8b1b90ff921ef0b2cfc9df3fd1f2ef5", "kind": "graph", "sidecar": "3b0ffb5a3e88c590b66729d12e27794c411a91ddbe87b439b18a771e9aefa8d0", "alt": "A curve that climbs steeply at first and then bends over. Four dots stand at 2, 7, 27 and 108 minutes. A steep dashed line shows how it would go on with the speed of the first minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

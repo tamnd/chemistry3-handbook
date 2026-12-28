@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure t2-12-three-views-membrane from figs/T2/t2-12-three-views-membrane.py, function views; fig:mbr-three-views-membrane -->
-<metadata id="m3-figure">{"name": "t2-12-three-views-membrane", "source": "figs/T2/t2-12-three-views-membrane.py", "function": "views", "labels": ["fig:mbr-three-views-membrane"], "sha256": "e5ed6ff8656e6aabfdb9f16a522bce9a38c927278d8f62c3c9125dc8cf500fc5", "kind": "three-views", "sidecar": "b493e008870f10f948a214119a9fd14b1119f258a795ba0696c1157b989df249", "alt": "Three panels. What you see: a tube with a rolled sheet and three arrows. What the particles do: small water particles inside a skin, and salt particles that stay in front of it. How much comes through: a straight line that crosses zero at 26 bar."}</metadata>
+<metadata id="m3-figure">{"name": "t2-12-three-views-membrane", "source": "figs/T2/t2-12-three-views-membrane.py", "function": "views", "labels": ["fig:mbr-three-views-membrane"], "sha256": "e5ed6ff8656e6aabfdb9f16a522bce9a38c927278d8f62c3c9125dc8cf500fc5", "kind": "three-views", "sidecar": "8c121b1fa8f5886ee6829693454232897e14e745b3b8de5b22430e0e0b11a9e6", "alt": "Three panels. What you see: a tube with a rolled sheet and three arrows. What the particles do: small water particles inside a skin, and salt particles that stay in front of it. How much comes through: a straight line that crosses zero at 26 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
