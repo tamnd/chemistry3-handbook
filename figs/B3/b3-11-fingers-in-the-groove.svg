@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-11-fingers-in-the-groove from figs/B3/b3-11-fingers-in-the-groove.py, function fingers; fig:gtl-fingers -->
-<metadata id="m3-figure">{"name": "b3-11-fingers-in-the-groove", "source": "figs/B3/b3-11-fingers-in-the-groove.py", "function": "fingers", "labels": ["fig:gtl-fingers"], "sha256": "b2b895691473fb4ff545993d9d34a01d6c49a8574d852fafb1901eb80b21bccb", "kind": "structure", "alt": "Two letters A lie side by side, with the edge of the wide groove at the top. Above them is the end of a side chain with C=O and NH2. Its NH2 gives a hydrogen to the ring nitrogen of the first A, 3.06 angstroms. Its oxygen takes a hydrogen from the NH2 of the first A, 2.75, and one from the NH2 of the second A, 2.69."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-fingers-in-the-groove", "source": "figs/B3/b3-11-fingers-in-the-groove.py", "function": "fingers", "labels": ["fig:gtl-fingers"], "sha256": "3259d5d0af1fe87311c7d795cbf9567fbe1d5d97d6dce2b00c4ecb4f32802f01", "kind": "structure", "alt": "Two letters A lie side by side, with the edge of the wide groove at the top. Above them is the end of a side chain with C=O and NH2. Its NH2 gives a hydrogen to the ring nitrogen of the first A, 3.06 angstroms. Its oxygen takes a hydrogen from the NH2 of the first A, 2.75, and one from the NH2 of the second A, 2.69."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -164,19 +164,19 @@
 <path fill="none" stroke-width="1.594" stroke="#0e7490" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 192.82 -73.65 L 161.92 -101.77 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="1.594" stroke="#0e7490" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 202 -72 L 280.18 -103.41 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-0" x="101.978" y="172.915"/>
+<use xlink:href="#glyph-0-0" x="112.271" y="136.382"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-0" x="170.011" y="162.481"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-0" x="112.271" y="136.382"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-0" x="163.507" y="124.11"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-0" x="139.868" y="190.248"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-0" x="101.978" y="172.915"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="180.674" y="121.565"/>
@@ -185,19 +185,19 @@
 <use xlink:href="#glyph-0-1" x="152.483" y="110.622"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-0" x="229.109" y="172.915"/>
+<use xlink:href="#glyph-0-0" x="239.401" y="136.382"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-0" x="297.141" y="162.481"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-0" x="239.401" y="136.382"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-0" x="290.638" y="124.11"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-0" x="266.971" y="190.248"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-0" x="229.109" y="172.915"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="307.804" y="121.565"/>
