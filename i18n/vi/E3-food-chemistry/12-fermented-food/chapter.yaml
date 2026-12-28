@@ -1,0 +1,10 @@
+title: Lên men
+budget: 42
+concepts: [starter-culture, microbial-succession]
+figures: [e3-12-opening-three-jars, e3-12-three-views-yoghurt, e3-12-one-sugar-three-ways, e3-12-carbon-count, e3-12-energy-of-three-ways, e3-12-check-which-way, e3-12-ph-of-setting-milk, e3-12-buffer-of-milk, e3-12-casein-loses-its-hair, e3-12-acid-or-enzyme, e3-12-holes-in-cheese, e3-12-check-same-milk, e3-12-starch-and-protein-cut, e3-12-steps-of-soy-sauce, e3-12-glutamate-to-the-tongue, e3-12-brown-in-the-cold, e3-12-check-leave-out-the-mould, e3-12-malt-and-yeast, e3-12-gas-in-dough, e3-12-alcohol-in-a-hot-dish, e3-12-check-dough-and-beer, e3-12-alcohol-meets-air, e3-12-layer-on-the-wine, e3-12-who-comes-after-whom, e3-12-lab-atom-cards, e3-12-error-alcohol-gone, e3-12-problem-density-of-a-brew, e3-12-summary-who-does-what]
+data: [alcohol-in-dishes]
+sources: [ahmadi2024, augustin1992, carboni2026, gagnaire2022, gaudioso2022, karwacka2024, kettner2013, lugli2025, marco2021, pedersen1982, pubchem2026, romancamacho2023, rounds2020, salvador2022, wajs2023, wikipediaaspergillusoryzae2026, wikipediacasein2026, wikipediacookingalcohol2026, wikipediaemmental2026, wikipediafermentation2026, wikipediafermentationgeneral2026, wikipedialactose2026, wikipediamalt2026, wikipediapropionibacterium2026, wikipediaproteinogenic2026, wikipediarennet2026, wikipediasoysauce2026, wikipediaumami2026, wikipediavinegar2026, wikipediayoghurt2026, zabat2018]
+source: content/E3-food-chemistry/12-fermented-food/chapter.yaml
+source_hash: cafe6f68
+translator: agent:vi-2026-12
+reviewed_by: ""

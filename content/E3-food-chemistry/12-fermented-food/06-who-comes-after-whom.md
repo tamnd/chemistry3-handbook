@@ -13,7 +13,7 @@ On a leaf of cabbage live many sorts of bacteria. A few of them make lactic acid
 
 It grew by the factor $10^{8.4-3.4} = 10^5$. If it doubled $n$ times, $2^n = 10^5$, and
 
-$$ n = \frac{5}{\lg 2} = \frac{5}{0.301} = 16.6 . $$
+$$ n = \frac{5}{\lg 2} = \frac{5}{\qty{0.301}{}} = \qty{16.6}{} . $$
 
 One doubling took $72/16.6 = \qty{4.3}{h}$ on average.
 
