@@ -44,7 +44,7 @@ The colours are the same in the whole volume. Black lasts. Blue is beta, β⁻: 
 The whole map, coloured by the way in which each nuclide changes [@iaealivechart2026]. Of 3386 nuclides 1372 go the blue way, 1093 the violet one, and 479 throw out helium. For 44 the table names no way, and 154 do something rarer.
 :::
 
-Now you can read the map as a whole. Blue lies on the right of the black band, where neutrons are too many. Violet lies on its left, where protons are too many. Yellow begins high up, among the heavy nuclei. No blue square lies far to the left, and no violet one far to the right. Something tells apart the two sides, and in the next section we look for it.
+Now you can read the map as a whole. Blue lies on the right of the black band, where neutrons are too many. Violet lies on its left, where protons are too many. Yellow begins high up, among the heavy nuclei. No blue square lies far to the left, and no violet one far to the right. (The thin blue line that sticks out at 92 protons belongs to uranium. For these nuclides the table names a way, but no half-life and no year in which somebody found them.) Something tells apart the two sides, and in the next section we look for it.
 
 ## What "stable" means {#sec:nls-stable}
 

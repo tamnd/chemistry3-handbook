@@ -2791,13 +2791,13 @@
     vi: nuclit
   forms:
     en: [nuclides]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/01-a-map-of-all-nuclei
   prerequisites: [isotope, proton, neutron]
 - id: valley-of-stability
   term:
     en: valley of stability
     vi: thung lũng bền
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/02-why-a-valley
   prerequisites: [nuclide]
 - id: nuclear-binding-energy
   term:
@@ -2805,23 +2805,23 @@
     vi: năng lượng liên kết hạt nhân
   forms:
     en: [nuclear binding energies]
-  home: P10/02-which-nuclei-last
-  prerequisites: [nuclide]
+  home: P10/02-which-nuclei-last/03-weighing-the-glue
+  prerequisites: [mass-defect]
 - id: mass-defect
   term:
     en: mass defect
     vi: độ hụt khối
   forms:
     en: [mass defects]
-  home: P10/02-which-nuclei-last
-  prerequisites: [nuclear-binding-energy]
+  home: P10/02-which-nuclei-last/03-weighing-the-glue
+  prerequisites: [nuclide]
 - id: beta-decay
   term:
     en: beta decay
     vi: phân rã beta
   forms:
     en: [beta decays]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/04-rolling-sideways
   prerequisites: [radioactive-decay, nuclide]
 - id: electron-capture
   term:
@@ -2829,7 +2829,7 @@
     vi: sự bắt electron
   forms:
     en: [electron captures]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/04-rolling-sideways
   prerequisites: [beta-decay]
 - id: alpha-decay
   term:
@@ -2837,7 +2837,7 @@
     vi: phân rã alpha
   forms:
     en: [alpha decays]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/05-too-big-to-last
   prerequisites: [radioactive-decay, alpha-particle]
 - id: magic-number
   term:
@@ -2845,7 +2845,7 @@
     vi: số magic
   forms:
     en: [magic numbers]
-  home: P10/02-which-nuclei-last
+  home: P10/02-which-nuclei-last/06-pairs-and-round-numbers
   prerequisites: [nuclide]
 - id: decay-constant
   term:
