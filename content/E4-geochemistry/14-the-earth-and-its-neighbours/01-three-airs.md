@@ -80,7 +80,7 @@ The Earth gains 33 degrees, Mars 4 and Venus 510. At 464 °C the ground of Venus
 But look at Mars. It has 25 times more carbon dioxide over each square metre than the Earth, and it gains only 4 degrees. How can that be? Three things work together.
 
 - *Little company.* On the Earth water vapour does most of the work (@sec:ghg-water). The cold air of Mars holds nearly none.
-- *Little pressure.* A molecule that is bumped often takes light over a wider band of colours. In thin air each line of the spectrum is narrow, and light passes between the lines.
+- *Little pressure.* A molecule that is bumped often takes light over a wider band of colours. In thin air each line of the spectrum is narrow (@law:wid-pressure), and light passes between the lines.
 - *A cold ground.* The ground of Mars sends out only about 120 W for each square metre. There is not much to hold back.
 
 So a greenhouse is not a matter of one gas and its amount. Pressure, water and temperature belong to it. That is why nobody can take the 510 degrees of Venus, divide them by its carbon dioxide and compute our next century from it.

@@ -10,9 +10,9 @@ Now go the other way, to the planet farther out. In 1971 the first probe went ro
 Nirgal Vallis, a dry valley on Mars, seen from the orbiter Mars Odyssey. Side valleys run into a main valley, as on the Earth. No river has flowed here for billions of years. Photograph: NASA, instrument THEMIS, public domain; cut out by us.
 :::
 
-More than 40,000 such valleys are on the map by now [@wikipediamarswater2026]. Many of them branch like a tree, as if rain or springs had fed them. There are dry lakes too, with mud at the bottom and clay in the mud. Clay needs water and time (@sec:wea-feldspar). Most of the valleys are older than 3.7 billion years.
+More than 40,000 such valleys are on the map by now [@wikipediamarswater2026]. Many of them branch like a tree, as if rain or springs had fed them. There are dry lakes too, with mud at the bottom and clay in the mud. Clay needs water and time (@sec:wea-feldspar). The branched ones are old, from a time before about 3.8 billion years ago.
 
-Today a glass of water would not last there. The mean pressure is 0.0064 bar, and that is close to the pressure at which water boils at 0 °C. The rest of the water is ice, or it sits in minerals. Both planets beside us once had more water, it seems, and both have lost it. But they lost it in two ways.
+Today a glass of water would not last there. The mean pressure is 0.0064 bar, and at so little pressure water freezes or boils away. What is left of it is ice, or it sits in minerals. Both planets beside us once had more water, it seems, and both have lost it. But they lost it in two ways.
 
 ## Mass holds an air {#sec:vns-mass-holds}
 
@@ -34,7 +34,7 @@ With 8 a few atoms in ten thousand have enough energy, and this goes on for ages
 $$ \ce{O2+ + e- -> O + O} . $$
 On the Earth, with its wall five times as high, the same atoms fall back.
 
-*The Sun gives it as well.* A stream of charged particles blows from the Sun, the solar wind. The Earth has a magnetic field around it. Mars had one, and it went out about four billion years ago. Since then the solar wind has reached the top of the air, and it carries ions away and knocks out others.
+*The Sun gives it as well.* A stream of charged particles blows from the Sun, the solar wind. The Earth has a magnetic field around it. Mars had one inside, and it went out about four billion years ago [@wikipediamarswater2026]. Since then the solar wind has reached the top of the air, and it carries ions away and knocks out others.
 
 ::: figure fig:vns-mass-holds {fig=e4-14-mass-holds-air width=1}
 How high is the wall? The price of leaving in kJ/mol for five bodies and three particles, on powers of ten. The grey line is the thermal energy at 300 K. Computed from the sheets.
