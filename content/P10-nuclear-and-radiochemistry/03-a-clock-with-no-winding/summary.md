@@ -15,7 +15,7 @@ From one chance to a chain. Each step to the right uses the step before it and n
 - *Two ways out* have two shares and one half-life. Of a hundred decays of potassium-40, 89 give calcium and 11 give argon (@sec:clk-potassium).
 - *A daughter* rises and falls. At her top she is exactly as active as her mother (@sec:clk-top).
 - *In the end* the slowest nuclide sets the pace (@sec:clk-pace).
-- *A long chain keeps step* when its mother hardly changes: the same activity on each stair, and very different numbers of atoms (@def:clk-secular-equilibrium). Radon is there to 99 percent after 25 days (@ex:clk-radon).
+- *A long chain keeps step* when its mother hardly changes: the same activity on each stair, and numbers of atoms that differ by powers of ten (@def:clk-secular-equilibrium). Radon is there to 99 percent after 25 days (@ex:clk-radon).
 - *Nobody can hurry it.* The change that you saw here is 0.8 percent, for beryllium-7 and its own electrons (@sec:clk-beryllium).
 
 ## The formulas and their limits

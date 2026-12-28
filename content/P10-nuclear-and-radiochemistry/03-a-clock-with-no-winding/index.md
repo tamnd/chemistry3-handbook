@@ -14,7 +14,7 @@ Nothing in the jar moves the hands. No atom gets a signal from its neighbours, a
 Three views of one sample that fades. Left, what a counter tells: the clicks become rare. In the middle, full and empty places. Right, the law in one line.
 :::
 
-S13 has shown you the first steps of this, with the half-life as a rule: half, and half again. Here you see where the rule comes from. You need nothing from the other chapters of this volume. A [[nuclide]] is a kind of atom with a certain number of protons and of neutrons, and we write it as radon-222 or ²²²Rn.
+S13 has shown you the first steps of this, with the half-life as a rule: half, and half again. Here you see where the rule comes from. You need nothing from the other chapters of this volume. A nuclide is a kind of atom with a certain number of protons and of neutrons, and we write it as radon-222 or ²²²Rn.
 
 Everything in this chapter happens on paper, with a pencil and at most five dice. No radioactive material is used, and nobody needs to look for any.
 

@@ -33,7 +33,7 @@ A **decay chain** is a row of nuclides in which each one decays into the next, u
 : The chain from uranium-238 to lead-206 [@iaealivechart2026]. Rare side ways with less than one decay in a thousand are left out. The half-life in line 3 is that of the excited nucleus.
 
 ::: figure fig:clk-staircase {fig=p10-03-uranium-staircase width=1 interactive=uranium-staircase}
-The chain on the map of nuclides, with neutrons to the right and protons upward. An alpha step goes two down and two to the left. A beta step goes one up and one to the left. The small picture shows which corner of the whole map this is.
+The chain on the map of nuclides, with neutrons to the right and protons upward. An alpha step goes two down and two to the left. A beta step goes one up and one to the left. The small picture shows which corner of the whole map this is. On the website you can go down the stairs one at a time.
 :::
 
 Count the steps. The mass number falls from 238 to 206, that is by 32, and only an alpha particle takes mass away, 4 each time. So there must be 8 alphas. They would lower the number of protons by 16, from 92 to 76. Lead has 82, so 6 betas have lifted it again. The table has 8 and 6.

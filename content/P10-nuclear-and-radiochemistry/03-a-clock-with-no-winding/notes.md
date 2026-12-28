@@ -48,7 +48,7 @@ Questions about radioactive things at home, in the ground or in the news will co
 
 ## Where it goes
 
-Chapter 4 asks how far a single count may lie from the curve, and what a counter with a background really tells. Chapter 7 turns the law round: from what is left it computes how long ago something began. Chapter 10 takes a short-lived daughter from a long-lived mother, again and again, and @eq:clk-daughter says when it is worth while. In P4 you find the same equations for reactions in a flask, where a warm bath changes each constant.
+Chapter 4 asks how far a single count may lie from the curve, and what a counter with a background tells. Chapter 7 turns the law round: from what is left it computes how long ago something began. Chapter 10 takes a short-lived daughter from a long-lived mother, again and again, and @eq:clk-daughter says when it is worth while. In P4 you find the same equations for reactions in a flask, where a warm bath changes each constant.
 
 ## Talk about it
 
