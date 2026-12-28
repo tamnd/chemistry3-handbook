@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-06-second-band-grows from figs/P9/p9-06-twins.py, function grows; fig:qch-second-band -->
-<metadata id="m3-figure">{"name": "p9-06-second-band-grows", "source": "figs/P9/p9-06-twins.py", "function": "grows", "labels": ["fig:qch-second-band"], "sha256": "d990fb2636296085a471d0f7d83e01a78bfd7a82fffb29a1d34023d8b337416f", "kind": "spectrum", "alt": "A sketch of three spectra of the glow from 350 to 600 nanometres, each with the same height at 374. All three have the same narrow peaks between 350 and 425. A broad band without steps around 475 is not there in the weakest solution, small in the middle one and high in the strongest one."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-second-band-grows", "source": "figs/P9/p9-06-twins.py", "function": "grows", "labels": ["fig:qch-second-band"], "sha256": "91c85d7ca1272e11cdb0d63da29312aa1189bee0ff2bf76a73bd00d97b3c8f3c", "kind": "spectrum", "alt": "A sketch of three spectra of the glow from 350 to 600 nanometres, each with the same height at 374. All three have the same narrow peaks between 350 and 425. A broad band without steps around 475 is not there in the weakest solution, small in the middle one and high in the strongest one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
