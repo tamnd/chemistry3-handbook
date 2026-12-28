@@ -35,7 +35,7 @@ Table: Mười dung dịch chuẩn, một mô hình. Mẫu trắng cho 0.
 3. **Tính phần hụt.** Với mỗi dung dịch: lấy độ dốc nhân nồng độ, trừ đi ánh huỳnh quang. Rồi chia cho độ dốc nhân nồng độ. Viết kết quả bằng phần trăm vào @fig:glw-lab-sheet.
 4. **Tìm giới hạn.** Hãy tìm chỗ phần hụt vượt quá 5 phần trăm. Nó nằm giữa hai dung dịch nào?
 5. **Hỏi độ hấp thụ.** @eq:glw-short nói rằng phần hụt là $1{,}15\,A$. Hãy tính nó cho ba dung dịch có độ hấp thụ.
-6. **Giờ đến một mẫu.** Có người đã pha loãng một loại nước 10 lần và đọc được ánh huỳnh quang 575. Vạch thẳng của bạn cho nồng độ nào? Các dung dịch 8 và 9 cho nồng độ nào, khi bạn đi thẳng từ điểm này đến điểm kia? Cả thảy nên pha loãng thứ nước ấy bao nhiêu lần?
+6. **Giờ đến một mẫu.** Có người đã pha loãng một thứ đồ uống 10 lần và đọc được ánh huỳnh quang 575. Vạch thẳng của bạn cho nồng độ nào? Các dung dịch 8 và 9 cho nồng độ nào, khi bạn đi thẳng từ điểm này đến điểm kia? Cả thảy nên pha loãng thứ nước ấy bao nhiêu lần?
 :::
 
 ::: figure fig:glw-lab-sheet {fig=a3-05-lab-sheet-of-glow width=1}
