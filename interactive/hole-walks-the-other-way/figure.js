@@ -29,7 +29,7 @@ chbFigure("hole-walks-the-other-way", (function () {
         }
       }
       if (free > 0) out.push(arrow(at - 6, at - STEP + 6, Y - 26, BLUE), arrow(X, at, Y + 40, RED));
-      out.push(text("lab", W / 2, 24, vi ? "electron bước sang trái" : "the electrons step to the left"), text("lab", W / 2, H - 22, vi ? "ghế trống đi sang phải" : "the empty seat goes to the right"));
+      out.push(text("lab", W / 2, 24, vi ? "electron bước sang trái" : "the electrons step to the left"), text("lab", W / 2, H - 22, vi ? "chỗ trống đi sang phải" : "the empty seat goes to the right"));
       return out.join("");
     },
   };
