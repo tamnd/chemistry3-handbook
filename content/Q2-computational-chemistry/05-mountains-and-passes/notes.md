@@ -10,6 +10,8 @@ The two heights of @sec:sad-barrier-is-not-the-line were *computed* by others, a
 
 How a real program walks to a pass is from the manual of geomeTRIC [@geometrictransition2026]. Another program has other marks and other names. The errors of @fig:sad-how-far are from two papers whose full text is open to everybody [@shukla2023; @li2025tao].
 
+The two printed heights of ammonia, 24.2 and 24.7 kJ/mol, stand on two pages that differ for no reason that we could find [@wikipedianitrogeninversion2026; @wikipediaammonia2026]. The ball with the names of the ring shapes is explained in a paper of 2025 whose full text is open [@rihon2025]. The caught twists of 1975 we have only from an encyclopedia [@wikipediacyclohexaneconformation2026], and so are the heights beside ours.
+
 The land of the paper lab, the lists of @fig:sad-check-lists, the passes X and Y and the methods paragraph are invented. So are the hiker in the fog, the student with the wrong gate and the blog.
 
 ## History

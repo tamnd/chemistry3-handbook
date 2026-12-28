@@ -28,7 +28,7 @@ So the symmetry gives us the pass for nothing. Start an ordinary optimizer, one 
 Two starts of the same optimizer, by B3LYP-D4/def2-TZVP. The one in the plane settles on the pass. The other one began 3 pm over the plane, 3 % of the length of a bond, and it ends in a valley.
 :::
 
-It is the same thing that annoyed us with the straight water molecule (@sec:min-straight-water). There the program got stuck on a hill, and here we send it there on purpose. The trick is very old and very cheap. It works for each reaction in which start and product are mirror images of each other.
+It is the same thing that annoyed us with the straight water molecule (@sec:min-straight-water). There the program got stuck on a hill, and here we send it there on purpose. The trick is old, and it costs almost nothing. It works for each reaction in which start and product are mirror images of each other.
 
 ::: figure fig:sad-umbrella-moves {fig=q2-05-umbrella-moves width=1 interactive=umbrella-moves}
 Pull the nitrogen atom through the plane. The ball on the curve goes with it. On a screen you move the height and turn the molecule, and you read the energy and the angle between two bonds.
@@ -102,7 +102,7 @@ From cc-pVTZ on the columns come together. We left the two dear methods out in t
 
 You would like to compare the number with an experiment. Look into books for "the inversion barrier of ammonia", and you will find 21 kJ/mol in one and 24 or 25 in the next [@wikipedianitrogeninversion2026; @wikipediaammonia2026]. Who is wrong?
 
-Nobody, perhaps. They answer two different questions. The best calculation that we found gives 1767 ± 12 cm⁻¹ for nuclei at rest, and this is 21.1 kJ/mol [@klopper2001]. A second group came to 1774 cm⁻¹ on a different way [@marquardt2013]. The same paper of 2001 has a second number, 2021 ± 20 cm⁻¹ or 24.2 kJ/mol. It belongs to a curve for the umbrella motion *alone*. While the nitrogen atom goes through the plane, the other five motions go on. Taken together, their zero-point energy is larger in the flat shape. That puts 244 cm⁻¹ on top of the hill.
+Nobody, perhaps. They answer two different questions. The best calculation that we found gives 1767 ± 12 cm⁻¹ for nuclei at rest, and this is 21.1 kJ/mol [@klopper2001]. A second group came to 1774 cm⁻¹ on a different way [@marquardt2013]. The same paper of 2001 has a second number, 2021 ± 20 cm⁻¹ or 24.2 kJ/mol. It belongs to a curve for the umbrella motion *by itself*. While the nitrogen atom goes through the plane, the other five motions go on. Taken together, their zero-point energy is larger in the flat shape. That puts 244 cm⁻¹ on top of the hill.
 
 So when you read a height, ask: does it have the vibrations in it, yes or no?
 

@@ -6,7 +6,7 @@ You have read the rules on ammonia and on a surface without atoms. Here is a lan
 
 ## Four shapes, four lists {#sec:sad-four-shapes}
 
-The ring has $3 \times 18 - 6 = 48$ directions. You can hardly call a height $h$ the "one number that matters" here, so symmetry alone will not do. But four shapes have a name, and you can build all of them from a kit: the chair, the half-chair, the twist and the boat. Which of them are valleys? Take a guess before you look at @fig:sad-ring-lists.
+The ring has $3 \times 18 - 6 = 48$ directions. You can hardly call a height $h$ the "one number that matters" here, so symmetry will not do the work for us. But four shapes have a name, and you can build all of them from a kit: the chair, the half-chair, the twist and the boat. Which of them are valleys? Take a guess before you look at @fig:sad-ring-lists.
 
 ::: figure fig:sad-ring-lists {fig=q2-05-number-of-imaginary-waves width=1}
 The first waves of the four shapes, by B3LYP-D4/def2-SVP. Marks in the shaded part carry the letter i.
@@ -63,7 +63,7 @@ You have seen this before. It is the umbrella again. Two valleys that are mirror
 
 Why does the twist lie lower? In the boat two bonds of the ring are eclipsed, and two hydrogen atoms meet over the middle. A small turn makes both better (@sec:trn-way-of-the-flip). It does not make them *good*, so the twist is still far above the chair.
 
-And is a valley at this height worth its name? In 1975 four chemists put it to the test. In very hot cyclohexane, at 800 °C, a good part of the rings are twists. They cooled such a gas to −233 °C in one stroke, and the twists were caught [@wikipediacyclohexaneconformation2026]. There was not enough heat to climb back over the half-chair. We know of no boat that was caught in this way, and its list tells you why.
+And is a valley at this height worth its name? In 1975 four chemists put it to the test. In cyclohexane gas at 800 °C a good part of the rings are twists. They cooled such a gas to −233 °C in one stroke, and the twists were caught [@wikipediacyclohexaneconformation2026]. There was not enough heat to climb back over the half-chair. We know of no boat that was caught in this way, and its list tells you why.
 
 ::: example ex:sad-ring (From heights to a clock)
 *The table says {{E_HALF}} kJ/mol for the half-chair, {{E_TWIST}} for the twist and {{E_BOAT}} for the boat. How often does the ring leave the chair, and how long does a twist live, at 25 °C?*
