@@ -1,0 +1,13 @@
+key: nirenbergleder1964
+type: article
+authors: ["Marshall Nirenberg", "Philip Leder"]
+title: "RNA Codewords and Protein Synthesis"
+journal: "Science"
+volume: "145"
+year: 1964
+pages: "1399-1407"
+doi: 10.1126/science.145.3639.1399
+open: false
+note: "The abstract was read: three letters hold the partner, and two do not."
+uses:
+  B3/08: "Triplets that hold a loaded transfer RNA on the ribosome."

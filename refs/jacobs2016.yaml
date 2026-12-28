@@ -1,0 +1,14 @@
+key: jacobs2016
+type: article
+authors: [Molly M. Jacobs, Timothy F. Malloy, Joel A. Tickner, Sally Edwards]
+title: "Alternatives Assessment Frameworks: Research Needs for the Informed Substitution of Hazardous Chemicals"
+journal: Environmental Health Perspectives
+volume: 124
+number: 3
+year: 2016
+pages: "265-280"
+doi: 10.1289/ehp.1409581
+open: true
+note: "The part on technical feasibility was read at PubMed Central, PMC4786344: functional use is the purpose that a chemical performs, and some frameworks ask first whether it is necessary."
+uses:
+  T3/02: "What the function of a chemical is, and that a job that nobody needs may go away."

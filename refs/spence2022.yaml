@@ -1,0 +1,13 @@
+key: spence2022
+type: article
+authors: [Charles Spence]
+title: "The tongue map and the spatial modulation of taste perception"
+journal: "Current Research in Food Science"
+volume: 5
+year: 2022
+pages: "598-610"
+doi: 10.1016/j.crfs.2022.02.004
+open: true
+note: "CC BY 4.0. Only the abstract was read."
+uses:
+  E3/09: "That the map of the tongue is wrong, and that small differences between places are real."

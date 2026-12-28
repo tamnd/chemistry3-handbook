@@ -1,0 +1,11 @@
+key: ukmethod2025
+type: report
+title: "2025 Government Greenhouse Gas Conversion Factors for Company Reporting: Methodology paper"
+publisher: "Department for Energy Security and Net Zero, United Kingdom"
+year: 2025
+url: https://assets.publishing.service.gov.uk/media/6846b0870392ed9b784c0187/2025-GHG-CF-methodology-paper.pdf
+accessed: 2026-12-27
+open: true
+note: "Read in the parts on electricity, freight, materials and waste. Factors for materials run from the raw material to the shop; use is left out; the waste factors other than landfill count only collection and way."
+uses:
+  T3/10: "What the factors count and what they leave out."

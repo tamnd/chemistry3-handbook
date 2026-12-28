@@ -36,6 +36,9 @@ Chemists have more quantities than the alphabet has letters. When you change fro
 | $D$, $d$ | the oxygen that is missing (Chapter 8), and the diameter of a grain (Chapter 9) |
 | $x$ | a mixing ratio (Chapter 1), a length along the wind (Chapter 5), a share of the chlorine (Chapter 9) |
 | $v$, $u$ | the speed of a grain (Chapter 9) or of ground water (Chapter 12), and the speed of the wind (Chapter 5) |
+| $a$ | the share of the sunlight that is thrown back (Chapter 6), and the share of a substance that gets through the wall of the gut (Chapter 11) |
+| $g$ | the pull of the earth, 9.81 N/kg (Chapter 3), and the growth of a body in a day (Chapter 11) |
+| $n$ | how many rare grains are in a spoon, or how many readings are taken (Chapter 13), and how many years go by (Chapter 14) |
 | M, $M$ | any molecule of the air (Chapters 4 and 5), and a molar mass |
 
 ## Units {#sec:e2-unit-list}

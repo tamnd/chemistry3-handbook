@@ -1,0 +1,39 @@
+# E3, chapter 4. The temperature halfway in and in the middle of a flat piece of food that goes from 5 degrees C into water of 60 degrees C.
+# The still picture is figs/E3/e3-04-heat-goes-in.py. A model: the skin is hot at once, and alpha is that of water.
+inputs:
+  - key: thick
+    label: {en: "Thickness, cm", vi: "Độ dày, cm"}
+    min: 1
+    max: 4
+    step: 0.5
+    start: 2
+readout:
+  - key: minutes
+    label: {en: "Time d²/4α, minutes", vi: "Thời gian d²/4α, phút"}
+    digits: 1
+  - key: middle
+    label: {en: "The middle at this time, °C", vi: "Nhiệt độ ở giữa lúc đó, °C"}
+    digits: 0
+say:
+  start:
+    en: "Before you move the slider: how long will a piece of 4 cm need?"
+    vi: "Trước khi kéo thanh trượt, hãy đoán: miếng dày 4 cm cần bao lâu?"
+  half:
+    en: "Half as thick as 2 cm: a quarter of the time."
+    vi: "Mỏng bằng một nửa miếng 2 cm: chỉ cần một phần tư thời gian."
+  twice:
+    en: "Twice as thick as 2 cm: four times as long."
+    vi: "Dày gấp đôi miếng 2 cm: cần thời gian gấp bốn."
+  square:
+    en: "The time goes with the square of the thickness. The middle always stands at 54 °C at the dot."
+    vi: "Thời gian tăng theo bình phương độ dày. Tại chấm đỏ, phần giữa luôn ở 54 °C."
+# d^2 / (4 * 1.4e-7) in minutes: 2.98, 11.90, 26.79 and 47.62. The middle has then gone 1 - (4/pi) exp(-pi^2/4) = 0.892 of the way from 5 to 60.
+checks:
+  - in: {thick: 1}
+    out: {minutes: 3.0, middle: 54, say: half}
+  - in: {thick: 2}
+    out: {minutes: 11.9, middle: 54, say: start}
+  - in: {thick: 3}
+    out: {minutes: 26.8, middle: 54, say: square}
+  - in: {thick: 4}
+    out: {minutes: 47.6, middle: 54, say: twice}

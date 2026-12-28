@@ -9,3 +9,4 @@ open: true
 note: "Read for the length of the DNA of a human cell, about 2 m in a nucleus with a radius of a few micrometres."
 uses:
   B1/12: "A check of the length of the DNA in a human cell."
+  B3/03: "The two metres in a nucleus."
