@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="136.87pt" viewBox="0 0 302.5 136.87">
-<!-- figure m2-11-check-three-marks from figs/M2/m2-11-frames.py, function marks; no label -->
-<metadata id="m3-figure">{"name": "m2-11-check-three-marks", "source": "figs/M2/m2-11-frames.py", "function": "marks", "labels": [], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "drawing", "alt": "A table of four invented solids. P: 1 place for one ion, hill 0.12 electronvolts, solid. Q: 5 places, hill 0.15, solid. R: 5 places, hill 0.95, solid. S: 5 places, hill 0.15, melted."}</metadata>
+<!-- figure m2-11-check-three-marks from figs/M2/m2-11-frames.py, function marks; fig:hop-check-marks -->
+<metadata id="m3-figure">{"name": "m2-11-check-three-marks", "source": "figs/M2/m2-11-frames.py", "function": "marks", "labels": ["fig:hop-check-marks"], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "drawing", "alt": "A table of four invented solids. P: 1 place for one ion, hill 0.12 electronvolts, solid. Q: 5 places, hill 0.15, solid. R: 5 places, hill 0.95, solid. S: 5 places, hill 0.15, melted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

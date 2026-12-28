@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure m2-11-silver-iodide-jumps from figs/M2/m2-11-frames.py, function jumps; no label -->
-<metadata id="m3-figure">{"name": "m2-11-silver-iodide-jumps", "source": "figs/M2/m2-11-frames.py", "function": "jumps", "labels": [], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "graph", "alt": "Conductivity of silver iodide on a scale of powers of ten against the temperature from 80 to 200 degrees Celsius. Up to 147 degrees a line rises slowly to about 0.03 siemens per metre. There it jumps about 4000 times to about 100 and stays nearly level. A dashed line for sea water lies at 5."}</metadata>
+<!-- figure m2-11-silver-iodide-jumps from figs/M2/m2-11-frames.py, function jumps; fig:hop-jump -->
+<metadata id="m3-figure">{"name": "m2-11-silver-iodide-jumps", "source": "figs/M2/m2-11-frames.py", "function": "jumps", "labels": ["fig:hop-jump"], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "graph", "alt": "Conductivity of silver iodide on a scale of powers of ten against the temperature from 80 to 200 degrees Celsius. Up to 147 degrees a line rises slowly to about 0.03 siemens per metre. There it jumps about 4000 times to about 100 and stays nearly level. A dashed line for sea water lies at 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

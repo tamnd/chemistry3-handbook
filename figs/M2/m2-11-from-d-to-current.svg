@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="100.87pt" viewBox="0 0 378.1 100.87">
 <!-- figure m2-11-from-d-to-current from figs/M2/m2-11-current.py, function chain; fig:hop-chain -->
-<metadata id="m3-figure">{"name": "m2-11-from-d-to-current", "source": "figs/M2/m2-11-current.py", "function": "chain", "labels": ["fig:hop-chain"], "sha256": "34bbd4f22e82572b6e49be655353c7b7a8f8e29742d65fd90ec8c0495e79742e", "kind": "story", "alt": "Four boxes in a chain with arrows. How high is the hill gives the hops in a second. Hops and length of a step give the diffusion coefficient D. D and the charge give the speed in a field. Speed, charge and number of carriers give the conductivity."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-from-d-to-current", "source": "figs/M2/m2-11-current.py", "function": "chain", "labels": ["fig:hop-chain"], "sha256": "b8c6f1eda760617864b86322d1dbb62755b73d20e4903db605c208fdca14804c", "kind": "story", "alt": "Four boxes in a chain with arrows. How high is the hill gives the hops in a second. Hops and length of a step give the diffusion coefficient D. D and the charge give the speed in a field. Speed, charge and number of carriers give the conductivity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

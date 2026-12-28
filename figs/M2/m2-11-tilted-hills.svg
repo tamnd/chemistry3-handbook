@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m2-11-tilted-hills from figs/M2/m2-11-current.py, function tilted; fig:hop-tilt -->
-<metadata id="m3-figure">{"name": "m2-11-tilted-hills", "source": "figs/M2/m2-11-current.py", "function": "tilted", "labels": ["fig:hop-tilt"], "sha256": "34bbd4f22e82572b6e49be655353c7b7a8f8e29742d65fd90ec8c0495e79742e", "kind": "energy-profile", "alt": "Left, a row of even hills: an ion hops to the left and to the right equally often. Right, the same hills tilted down to the right by a field: the hill at the right is a little lower and the one at the left a little higher, and the arrow to the right is thicker."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-tilted-hills", "source": "figs/M2/m2-11-current.py", "function": "tilted", "labels": ["fig:hop-tilt"], "sha256": "b8c6f1eda760617864b86322d1dbb62755b73d20e4903db605c208fdca14804c", "kind": "energy-profile", "alt": "Left, a row of even hills: an ion hops to the left and to the right equally often. Right, the same hills tilted down to the right by a field: the hill at the right is a little lower and the one at the left a little higher, and the arrow to the right is thicker."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

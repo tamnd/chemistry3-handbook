@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure m2-11-windows-of-four-frames from figs/M2/m2-11-frames.py, function windows; no label -->
-<metadata id="m3-figure">{"name": "m2-11-windows-of-four-frames", "source": "figs/M2/m2-11-frames.py", "function": "windows", "labels": [], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "structure", "alt": "Four ways between rows of frame ions, each with its energy below. One: the windows are narrow, and the hills are high. Two: the windows are nearly as wide as the places, and the hills are low. Three: like two, but a foreign ion closes the way after the second place. Four: the way is so wide that the ion sits in a corner at one side, and the hills are high again."}</metadata>
+<!-- figure m2-11-windows-of-four-frames from figs/M2/m2-11-frames.py, function windows; fig:hop-frames -->
+<metadata id="m3-figure">{"name": "m2-11-windows-of-four-frames", "source": "figs/M2/m2-11-frames.py", "function": "windows", "labels": ["fig:hop-frames"], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "structure", "alt": "Four ways between rows of frame ions, each with its energy below. One: the windows are narrow, and the hills are high. Two: the windows are nearly as wide as the places, and the hills are low. Three: like two, but a foreign ion closes the way after the second place. Four: the way is so wide that the ion sits in a corner at one side, and the hills are high again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

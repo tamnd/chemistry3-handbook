@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure m2-11-more-places-than-ions from figs/M2/m2-11-frames.py, function places; no label -->
-<metadata id="m3-figure">{"name": "m2-11-more-places-than-ions", "source": "figs/M2/m2-11-frames.py", "function": "places", "labels": [], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "crystal", "alt": "A cube with large iodide ions at its corners and in its middle. On each of the three faces that one sees there are four small places. Two of these twelve places hold a silver ion, and ten are dashed rings. A thin line joins the four places of each face to a square."}</metadata>
+<!-- figure m2-11-more-places-than-ions from figs/M2/m2-11-frames.py, function places; fig:hop-places -->
+<metadata id="m3-figure">{"name": "m2-11-more-places-than-ions", "source": "figs/M2/m2-11-frames.py", "function": "places", "labels": ["fig:hop-places"], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "crystal", "alt": "A cube with large iodide ions at its corners and in its middle. On each of the three faces that one sees there are four small places. Two of these twelve places hold a silver ion, and ten are dashed rings. A thin line joins the four places of each face to a square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure m2-11-voltage-from-two-airs from figs/M2/m2-11-frames.py, function airs; no label -->
-<metadata id="m3-figure">{"name": "m2-11-voltage-from-two-airs", "source": "figs/M2/m2-11-frames.py", "function": "airs", "labels": [], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "graph", "alt": "Voltage in volts against the pressure of oxygen in the gas, from 1 bar down to 10 to the minus 20 bar, with air on the other side. Two straight lines start at zero near 0.21 bar. At 1000 kelvin the line rises to 0.96 volts at 10 to the minus 20, and at 800 kelvin to 0.77 volts. A ring lies at 1 percent of oxygen and 0.066 volts."}</metadata>
+<!-- figure m2-11-voltage-from-two-airs from figs/M2/m2-11-frames.py, function airs; fig:hop-airs -->
+<metadata id="m3-figure">{"name": "m2-11-voltage-from-two-airs", "source": "figs/M2/m2-11-frames.py", "function": "airs", "labels": ["fig:hop-airs"], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "graph", "alt": "Voltage in volts against the pressure of oxygen in the gas, from 1 bar down to 10 to the minus 20 bar, with air on the other side. Two straight lines start at zero near 0.21 bar. At 1000 kelvin the line rises to 0.96 volts at 10 to the minus 20, and at 800 kelvin to 0.77 volts. A ring lies at 1 percent of oxygen and 0.066 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

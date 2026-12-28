@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure m2-11-frame-and-flow from figs/M2/m2-11-frames.py, function frame; no label -->
-<metadata id="m3-figure">{"name": "m2-11-frame-and-flow", "source": "figs/M2/m2-11-frames.py", "function": "frame", "labels": [], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "particles", "alt": "Left, a square frame of iodide ions, and four silver ions with the crooked ways that they came between them. Right, two dense blocks of aluminium oxide with a loose layer between them, in which sodium ions move to the left and to the right among a few oxide ions."}</metadata>
+<!-- figure m2-11-frame-and-flow from figs/M2/m2-11-frames.py, function frame; fig:hop-frame -->
+<metadata id="m3-figure">{"name": "m2-11-frame-and-flow", "source": "figs/M2/m2-11-frames.py", "function": "frame", "labels": ["fig:hop-frame"], "sha256": "c4f213efc907ef84b99d2656dfaaaefaa23438b2c3680dc6e1099d6f465380a7", "kind": "particles", "alt": "Left, a square frame of iodide ions, and four silver ions with the crooked ways that they came between them. Right, two dense blocks of aluminium oxide with a loose layer between them, in which sodium ions move to the left and to the right among a few oxide ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

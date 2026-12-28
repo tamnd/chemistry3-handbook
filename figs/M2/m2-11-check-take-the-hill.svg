@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="165.67pt" viewBox="0 0 302.5 165.67">
 <!-- figure m2-11-check-take-the-hill from figs/M2/m2-11-current.py, function take; fig:hop-check-line -->
-<metadata id="m3-figure">{"name": "m2-11-check-take-the-hill", "source": "figs/M2/m2-11-current.py", "function": "take", "labels": ["fig:hop-check-line"], "sha256": "34bbd4f22e82572b6e49be655353c7b7a8f8e29742d65fd90ec8c0495e79742e", "kind": "graph", "alt": "Conductivity times temperature in powers of ten against 1000 over T. A straight line goes from 10 to the 3 at 1.0 to 1 at 2.0, and both ends have rings."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-check-take-the-hill", "source": "figs/M2/m2-11-current.py", "function": "take", "labels": ["fig:hop-check-line"], "sha256": "b8c6f1eda760617864b86322d1dbb62755b73d20e4903db605c208fdca14804c", "kind": "graph", "alt": "Conductivity times temperature in powers of ten against 1000 over T. A straight line goes from 10 to the 3 at 1.0 to 1 at 2.0, and both ends have rings."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

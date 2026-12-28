@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.16pt" height="212.47pt" viewBox="0 0 364.16 212.47">
 <!-- figure m2-11-two-slopes-read-again from figs/M2/m2-11-current.py, function two; fig:hop-slopes -->
-<metadata id="m3-figure">{"name": "m2-11-two-slopes-read-again", "source": "figs/M2/m2-11-current.py", "function": "two", "labels": ["fig:hop-slopes"], "sha256": "34bbd4f22e82572b6e49be655353c7b7a8f8e29742d65fd90ec8c0495e79742e", "kind": "graph", "alt": "Log paper: conductivity times temperature of salt with 20 foreign ions in a million, against the temperature spaced as one over T. The line bends near 884 kelvin. The hot part is steep, 1.86 electronvolts, and the cold part is less steep, 0.80 electronvolts."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-two-slopes-read-again", "source": "figs/M2/m2-11-current.py", "function": "two", "labels": ["fig:hop-slopes"], "sha256": "b8c6f1eda760617864b86322d1dbb62755b73d20e4903db605c208fdca14804c", "kind": "graph", "alt": "Log paper: conductivity times temperature of salt with 20 foreign ions in a million, against the temperature spaced as one over T. The line bends near 884 kelvin. The hot part is steep, 1.86 electronvolts, and the cold part is less steep, 0.80 electronvolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
