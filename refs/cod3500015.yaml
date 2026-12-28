@@ -1,0 +1,11 @@
+key: cod3500015
+type: web
+title: "Crystallography Open Database, entry 3500015: sucrose"
+publisher: Crystallography Open Database
+year: 2013
+url: https://www.crystallography.net/cod/3500015.html
+accessed: 2026-12-28
+open: true
+note: "From L. Russo, S. Grazulis and G. Bagdziunas, a personal communication to the database, 2013, measured at 293 K. The box has 778.9, 874.3 and 1088.3 pm with one slanted angle of 102.76 degrees, and two molecules."
+uses:
+  M2/01: "The slanted angle of the cell of sugar, and the molecules in a grain."

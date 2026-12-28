@@ -31,7 +31,7 @@ def angles(p):
         alt="Three outlines with six sides each. The sides have different lengths, and the angles 125, 145, 90, 125, 145 and 90 degrees stand in the corners of all three.")
 def f(c):
     page(c, FULL, 1.95)
-    shapes = ((1.5, 1.3, 1.5, 1.5, 1.3, 1.5), (2.0, 1.25, 1.2, 2.0, 1.15, 1.2), (1.35, 0.55, 1.55, 1.35, 1.35, 1.55))
+    shapes = ((1.5, 1.3, 1.5, 1.5, 1.3, 1.5), (2.0, 1.25, 1.2, 2.0, 1.15, 1.2), (1.55, 0.95, 1.2, 1.55, 1.5, 1.2))
     for x, far, name in zip((2.2, 6.75, 11.3), shapes, ("grown on all sides", "one long", "one with a large slope"), strict=True):
         p = outline(far)
         assert angles(p) == [125, 145, 90, 125, 145, 90]

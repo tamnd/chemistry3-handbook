@@ -13,7 +13,7 @@ def f(c):
     page(c, FULL, 2.25)
     x = panels(c, (0.05, 4.52, 8.94, W - 0.05), 0.1, 5.05, HEADS)
     for m, o in zip(x, START, strict=True):
-        s = Scene(c, (m, 2.62), 2.35, 17, 12, middle=(0.75, 0.5, 0.5))
+        s = Scene(c, (m, 2.62), 2.15, 17, 12, middle=(0.75, 0.5, 0.5))
         for i in range(4):
             for j in range(3):
                 for k in range(3):

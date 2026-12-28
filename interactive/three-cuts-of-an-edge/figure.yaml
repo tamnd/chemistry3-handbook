@@ -1,0 +1,72 @@
+# M2, Chapter 1. The planes (hkl) in the cube of salt. The still picture is figs/M2/m2-01-three-cuts-of-an-edge.py.
+# The checks: the distance a/sqrt(h2 + k2 + l2) with a = 564.01 pm, computed in Python.
+uses: space
+inputs:
+  - key: h
+    label: {en: "Index h", vi: "Chỉ số h"}
+    min: 0
+    max: 4
+    step: 1
+    start: 2
+  - key: k
+    label: {en: "Index k", vi: "Chỉ số k"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: l
+    label: {en: "Index l", vi: "Chỉ số l"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 30
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: d
+    label: {en: "From one plane to the next in salt, pm", vi: "Từ một mặt đến mặt kế tiếp trong muối, pm"}
+    digits: 1
+  - key: sets
+    label: {en: "Steps from the marked corner to the far corner", vi: "Số bước từ góc được đánh dấu đến góc xa nhất"}
+    digits: 0
+say:
+  none:
+    en: "Three zeros name no plane."
+    vi: "Ba số không thì không gọi tên mặt nào."
+  two:
+    en: "Two zeros: the plane runs along two edges. This is a face of the cube."
+    vi: "Hai số không: mặt này chạy dọc theo hai cạnh. Đây là một mặt của hình lập phương."
+  one:
+    en: "One zero: the plane runs along one edge and cuts the other two."
+    vi: "Một số không: mặt này chạy dọc theo một cạnh và cắt hai cạnh kia."
+  zero:
+    en: "No zero: the plane cuts all three edges, each at one divided by its index."
+    vi: "Không có số không nào: mặt này cắt cả ba cạnh, mỗi cạnh ở chỗ một chia cho chỉ số của nó."
+  common:
+    en: "The three numbers have a common factor. The planes look the same way as those with the smaller numbers, but they lie closer together."
+    vi: "Ba số có một ước chung. Các mặt này quay về cùng một hướng như các mặt có số nhỏ hơn, nhưng chúng nằm sát nhau hơn."
+checks:
+  - in: {h: 2, k: 1, l: 1, turn: 30, tilt: 20}
+    out: {d: 230.2561, sets: 4, say: zero}
+  - in: {h: 1, k: 0, l: 0, turn: 30, tilt: 20}
+    out: {d: 564.0100, sets: 1, say: two}
+  - in: {h: 1, k: 1, l: 0, turn: 30, tilt: 20}
+    out: {d: 398.8153, sets: 2, say: one}
+  - in: {h: 1, k: 1, l: 1, turn: 30, tilt: 20}
+    out: {d: 325.6313, sets: 3, say: zero}
+  - in: {h: 2, k: 0, l: 0, turn: 30, tilt: 20}
+    out: {d: 282.0050, sets: 2, say: common}
+  - in: {h: 3, k: 2, l: 1, turn: -50, tilt: 35}
+    out: {d: 150.7380, sets: 6, say: zero}
+  - in: {h: 0, k: 0, l: 0, turn: 30, tilt: 20}
+    out: {d: 0.0000, sets: 0, say: none}

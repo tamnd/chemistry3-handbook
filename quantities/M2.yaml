@@ -203,13 +203,13 @@
   unit: 1
   home: M2/09-what-is-missing
   chapters: [M2/10-formulas-that-are-not-whole, M2/11-ions-that-walk]
-- symbol: \Delta H_\mathrm{S}
+- symbol: H_\mathrm{S}
   name: enthalpy of one mole of Schottky pairs
   dim: M L^2 T^-2 N^-1
   unit: J/mol
   home: M2/09-what-is-missing
   chapters: [M2/11-ions-that-walk]
-- symbol: \Delta H_\mathrm{F}
+- symbol: H_\mathrm{F}
   name: enthalpy of one mole of Frenkel pairs
   dim: M L^2 T^-2 N^-1
   unit: J/mol

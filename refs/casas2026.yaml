@@ -1,0 +1,14 @@
+key: casas2026
+type: article
+authors: [Lluís Casas]
+title: "Common misconceptions in crystallography and crystal optics"
+journal: Journal of Applied Crystallography
+volume: 59
+number: 1
+year: 2026
+pages: "239-247"
+doi: 10.1107/s1600576725010635
+open: true
+note: "CC BY. Read in parts."
+uses:
+  M2/01: "The mistake that a lattice point is an atom, and the mistake that the cell is the smallest unit."

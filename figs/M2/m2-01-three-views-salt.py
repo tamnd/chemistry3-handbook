@@ -15,7 +15,7 @@ def f(c):
     s = Scene(c, (x[1], 2.75), 2.55, 20, 13)
     s.box()
     for p, e, q in salt_sites():
-        s.ball(p, e, 0.075 if e == "Na" else 0.105, show="mark" if e == "Na" else "none")
+        s.ball(p, e, 0.075 if e == "Na" else 0.105, show="none")
     s.paint()
     c.arrow(s.on((0, 0, 0)) + (0, -0.45), s.on((1, 0, 0)) + (0, -0.45), both=True, color="muted", width=0.8)
     words(c, x[1] - 0.5, 0.5, f"{A:.0f} pm", GREY)

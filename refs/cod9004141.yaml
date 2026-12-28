@@ -1,0 +1,11 @@
+key: cod9004141
+type: web
+title: "Crystallography Open Database, entry 9004141: titanium dioxide, rutile"
+publisher: Crystallography Open Database
+year: 1979
+url: https://www.crystallography.net/cod/9004141.html
+accessed: 2026-12-28
+open: true
+note: "From E. P. Meagher and G. A. Lager, The Canadian Mineralogist 17, 1979, pages 77 to 85. The box has 459.3, 459.3 and 295.9 pm at 25 degrees Celsius."
+uses:
+  M2/01: "The edges of a box that is no cube, its density and the distances of its planes."

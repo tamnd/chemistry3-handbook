@@ -1,0 +1,54 @@
+# M2, Chapter 1. Three cells of salt in the same crystal. The still picture is figs/M2/m2-01-cube-and-small-cell.py.
+# The checks: edge, angle and volume of each box, computed in Python from the edge 564.01 pm of record 9003308.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Cell: 1 the cube, 2 the smallest, 3 the half", vi: "Ô: 1 hình lập phương, 2 ô nhỏ nhất, 3 ô bằng một nửa"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: pairs
+    label: {en: "Pairs NaCl in the cell", vi: "Số cặp NaCl trong ô"}
+    digits: 0
+  - key: edge
+    label: {en: "Shortest edge, pm", vi: "Cạnh ngắn nhất, pm"}
+    digits: 1
+  - key: angle
+    label: {en: "Angle between two edges, degrees", vi: "Góc giữa hai cạnh, độ"}
+    digits: 0
+  - key: volume
+    label: {en: "Volume, nm³", vi: "Thể tích, nm³"}
+    digits: 4
+say:
+  cube:
+    en: "The cube holds four pairs. It shows at once that three directions of salt are alike."
+    vi: "Hình lập phương chứa bốn cặp. Nó cho thấy ngay ba hướng của muối là như nhau."
+  small:
+    en: "The smallest cell holds one pair. Turn it, and look for the cube in it: it is hard to see."
+    vi: "Ô nhỏ nhất chứa một cặp. Hãy xoay nó và tìm hình lập phương trong đó: rất khó thấy."
+  half:
+    en: "This box has right angles and two pairs. But one of its edges is longer than the other two."
+    vi: "Ô này có các góc vuông và hai cặp. Nhưng một cạnh của nó dài hơn hai cạnh kia."
+checks:
+  - in: {which: 1, turn: 25, tilt: 15}
+    out: {pairs: 4, edge: 564.0100, angle: 90, volume: 0.179416, say: cube}
+  - in: {which: 2, turn: 25, tilt: 15}
+    out: {pairs: 1, edge: 398.8153, angle: 60, volume: 0.044854, say: small}
+  - in: {which: 3, turn: 25, tilt: 15}
+    out: {pairs: 2, edge: 398.8153, angle: 90, volume: 0.089708, say: half}
+  - in: {which: 2, turn: -100, tilt: 40}
+    out: {pairs: 1, edge: 398.8153, angle: 60, volume: 0.044854, say: small}

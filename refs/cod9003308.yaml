@@ -1,0 +1,11 @@
+key: cod9003308
+type: web
+title: "Crystallography Open Database, entry 9003308: sodium chloride"
+publisher: Crystallography Open Database
+year: 2004
+url: https://www.crystallography.net/cod/9003308.html
+accessed: 2026-12-28
+open: true
+note: "From D. Walker and co-workers, American Mineralogist 89, 2004, pages 204 to 210. A cube of 564.01 pm at 25 degrees Celsius."
+uses:
+  M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
