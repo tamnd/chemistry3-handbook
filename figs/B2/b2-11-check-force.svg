@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-11-check-force from figs/B2/b2-11-check-force.py, function draw; fig:mtc-check-force -->
-<metadata id="m3-figure">{"name": "b2-11-check-force", "source": "figs/B2/b2-11-check-force.py", "function": "draw", "labels": ["fig:mtc-check-force"], "sha256": "4956d8807fc78cc8f6fd3ee6844415dcac1a27a9da4a7a401c12cee4b47b0553", "kind": "drawing", "alt": "Three round cells A, B and C. A: 150 millivolts, pH 7.0 outside and 7.6 inside. B: 60 millivolts, pH 6.0 outside and 7.8 inside. C: 180 millivolts, pH 8.4 outside and 7.8 inside."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-check-force", "source": "figs/B2/b2-11-check-force.py", "function": "draw", "labels": ["fig:mtc-check-force"], "sha256": "5ae5c12d87ec46137c3ba76b9bd1fd546c95e2fc8b93a6d82a0de3eb9df295d0", "kind": "drawing", "alt": "Three round cells A, B and C. A: 150 millivolts, pH 7.0 outside and 7.6 inside. B: 60 millivolts, pH 6.0 outside and 7.8 inside. C: 180 millivolts, pH 8.4 outside and 7.8 inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

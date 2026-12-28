@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure b2-11-few-make-much from figs/B2/b2-11-few-make-much.py, function draw; fig:mtc-few-make-much -->
-<metadata id="m3-figure">{"name": "b2-11-few-make-much", "source": "figs/B2/b2-11-few-make-much.py", "function": "draw", "labels": ["fig:mtc-few-make-much"], "sha256": "b56498d96374e61d7a0681af253ca4c12b5f9416314afe7498699da52c20940a", "kind": "drawing", "alt": "A round sac. Along the outer face of its wall stands a dense row of plus signs, and along the inner face a dense row of minus signs. In the water inside are only five hydrogen ions. Words at the right: 50,000 charges make 160 millivolts, and 5 H+ are free inside at pH 7.8."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-few-make-much", "source": "figs/B2/b2-11-few-make-much.py", "function": "draw", "labels": ["fig:mtc-few-make-much"], "sha256": "e1c468a5327a0b0ed482da007993fbaaabd828e56af07c35aa54829b145a9cc9", "kind": "drawing", "alt": "A round sac. Along the outer face of its wall stands a dense row of plus signs, and along the inner face a dense row of minus signs. In the water inside are only five hydrogen ions. Words at the right: 50,000 charges make 160 millivolts, and 5 H+ are free inside at pH 7.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

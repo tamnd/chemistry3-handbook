@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-11-carrier-takes-one from figs/B2/b2-11-carrier-takes-one.py, function draw; fig:mtc-carrier -->
-<metadata id="m3-figure">{"name": "b2-11-carrier-takes-one", "source": "figs/B2/b2-11-carrier-takes-one.py", "function": "draw", "labels": ["fig:mtc-carrier"], "sha256": "f1a360d2c44321b4ab3b032aa0e59a686a6f9c99bc675b52dcd9407c7f3f4432", "kind": "drawing", "alt": "A wall with two machines, outside above and inside below. The left one brings ADP with three minus charges in and ATP with four out. The right one brings a phosphate and a hydrogen ion in together. Under the left one: one charge goes out. Under the right one: one hydrogen ion comes in. Below both: together as much as one hydrogen ion that comes in."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-carrier-takes-one", "source": "figs/B2/b2-11-carrier-takes-one.py", "function": "draw", "labels": ["fig:mtc-carrier"], "sha256": "a4b392e2adff9d1d37aef812ca254cc08af1eaad540d896874f48113dc46e5c5", "kind": "drawing", "alt": "A wall with two machines, outside above and inside below. The left one brings ADP with three minus charges in and ATP with four out. The right one brings a phosphate and a hydrogen ion in together. Under the left one: one charge goes out. Under the right one: one hydrogen ion comes in. Below both: together as much as one hydrogen ion that comes in."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

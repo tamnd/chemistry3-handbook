@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-11-ledger-of-one-glucose from figs/B2/b2-11-ledger-of-one-glucose.py, function draw; fig:mtc-ledger -->
-<metadata id="m3-figure">{"name": "b2-11-ledger-of-one-glucose", "source": "figs/B2/b2-11-ledger-of-one-glucose.py", "function": "draw", "labels": ["fig:mtc-ledger"], "sha256": "0e247003e2a662e959b466446b1e71e0d5a1d2ab0f30931395acc41ce5c0afef", "kind": "drawing", "alt": "Three columns: glycolysis with two round trays, pyruvate to acetyl-CoA with two round trays, the citric acid cycle with six round and two square trays. Under them the hydrogen ions: 20, 20 and 72, together 112. An arrow leads through the wheel to 30.5 ATP. Two ATP and two GTP that are made directly come to it. At the bottom an axis from 28 to 36 ATP with a stripe from 30 to 34.5."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-ledger-of-one-glucose", "source": "figs/B2/b2-11-ledger-of-one-glucose.py", "function": "draw", "labels": ["fig:mtc-ledger"], "sha256": "d6a41f47e2e4491c393a07910fd995fe9ea6d2b42c14a13d1db7b1eab8836ef5", "kind": "drawing", "alt": "Three columns: glycolysis with two round trays, pyruvate to acetyl-CoA with two round trays, the citric acid cycle with six round and two square trays. Under them the hydrogen ions: 20, 20 and 72, together 112. An arrow leads through the wheel to 30.5 ATP. Two ATP and two GTP that are made directly come to it. At the bottom an axis from 28 to 36 ATP with a stripe from 30 to 34.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

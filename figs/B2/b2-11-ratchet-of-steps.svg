@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.36pt" height="198.07pt" viewBox="0 0 370.36 198.07">
 <!-- figure b2-11-ratchet-of-steps from figs/B2/b2-11-ratchet-of-steps.py, function draw; fig:mtc-ratchet -->
-<metadata id="m3-figure">{"name": "b2-11-ratchet-of-steps", "source": "figs/B2/b2-11-ratchet-of-steps.py", "function": "draw", "labels": ["fig:mtc-ratchet"], "sha256": "f9a001cd5385f74385fecf845ec643da695c5234b5fc88d0be4236d8dead0703", "kind": "graph", "alt": "Two zigzag lines on a graph with 600 random steps to the right and passed teeth upwards. The grey line wanders up and down near zero. The green line shakes as much, but it never goes back over a tooth that it has passed, and so it climbs like a staircase."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-ratchet-of-steps", "source": "figs/B2/b2-11-ratchet-of-steps.py", "function": "draw", "labels": ["fig:mtc-ratchet"], "sha256": "cc454858c3212d2bff533e44762c6555e8f9f7a7250d2559622f860a4c4079fb", "kind": "graph", "alt": "Two zigzag lines on a graph with 600 random steps to the right and passed teeth upwards. The grey line wanders up and down near zero. The green line shakes as much, but it never goes back over a tooth that it has passed, and so it climbs like a staircase."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

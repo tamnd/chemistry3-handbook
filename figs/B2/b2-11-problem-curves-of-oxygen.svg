@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-11-problem-curves-of-oxygen from figs/B2/b2-11-problem-curves-of-oxygen.py, function draw; fig:mtc-problem-curves -->
-<metadata id="m3-figure">{"name": "b2-11-problem-curves-of-oxygen", "source": "figs/B2/b2-11-problem-curves-of-oxygen.py", "function": "draw", "labels": ["fig:mtc-problem-curves"], "sha256": "df40fcb26e8742460e2b019ae24e7c389afc4d6fe8952d1049c93e649bae7228", "kind": "graph", "alt": "A graph of oxygen in micromoles per litre from 0 to 250 against time from 0 to 6 minutes. Curve A goes from 240 slowly to 230 at 2 minutes, then steeply to 170 at 4 minutes, and then slowly to 160 at 6 minutes. Curve B is one straight line from 240 to 48. An arrow at 2 minutes says that ADP is added."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-problem-curves-of-oxygen", "source": "figs/B2/b2-11-problem-curves-of-oxygen.py", "function": "draw", "labels": ["fig:mtc-problem-curves"], "sha256": "4eaa5d17735b01295a6b945484f7f7b32018fdd88efc09e3f04e66cca2d175d9", "kind": "graph", "alt": "A graph of oxygen in micromoles per litre from 0 to 250 against time from 0 to 6 minutes. Curve A goes from 240 slowly to 230 at 2 minutes, then steeply to 170 at 4 minutes, and then slowly to 160 at 6 minutes. Curve B is one straight line from 240 to 48. An arrow at 2 minutes says that ADP is added."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

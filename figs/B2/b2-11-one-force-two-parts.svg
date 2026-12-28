@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure b2-11-one-force-two-parts from figs/B2/b2-11-one-force-two-parts.py, function draw; fig:mtc-one-force -->
-<metadata id="m3-figure">{"name": "b2-11-one-force-two-parts", "source": "figs/B2/b2-11-one-force-two-parts.py", "function": "draw", "labels": ["fig:mtc-one-force"], "sha256": "884f30629592f08226dcd7a248d35bf03237303d8af794cbcd3108be34b50eb9", "kind": "graph", "alt": "Three bars that lie on their sides, on an axis in millivolts from 0 to 250. The mitochondrion has 150 of voltage and 31 of pH, together 181. The acid bath has no voltage and 237 of pH. The leaf in the light, a model, has 30 of voltage and 148 of pH, together 178."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-one-force-two-parts", "source": "figs/B2/b2-11-one-force-two-parts.py", "function": "draw", "labels": ["fig:mtc-one-force"], "sha256": "4c92043a201896eb4b39eb1570bc88653e8b6a88738c0f67d91d19d8313f2edd", "kind": "graph", "alt": "Three bars that lie on their sides, on an axis in millivolts from 0 to 250. The mitochondrion has 150 of voltage and 31 of pH, together 181. The acid bath has no voltage and 237 of pH. The leaf in the light, a model, has 30 of voltage and 148 of pH, together 178."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

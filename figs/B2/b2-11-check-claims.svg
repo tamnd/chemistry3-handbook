@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-11-check-claims from figs/B2/b2-11-check-claims.py, function draw; fig:mtc-check-claims -->
-<metadata id="m3-figure">{"name": "b2-11-check-claims", "source": "figs/B2/b2-11-check-claims.py", "function": "draw", "labels": ["fig:mtc-check-claims"], "sha256": "62e3630655c1bb12b59db2cf9cec93bd678d70df7e4eb6d85ece004d39cfe482", "kind": "drawing", "alt": "A large oval sac. In its wall stand two pumps with arrows outward, a wheel with its head inside, and at the right a gap in the wall. Inside are food, oxygen, ADP and phosphate, and hydrogen ions are on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-check-claims", "source": "figs/B2/b2-11-check-claims.py", "function": "draw", "labels": ["fig:mtc-check-claims"], "sha256": "ef7b6adec59da141214356ae6dd4a02a7737f4b1457d466a64aa28e00f9a3338", "kind": "drawing", "alt": "A large oval sac. In its wall stand two pumps with arrows outward, a wheel with its head inside, and at the right a gap in the wall. Inside are food, oxygen, ADP and phosphate, and hydrogen ions are on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

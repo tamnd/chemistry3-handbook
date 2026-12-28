@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-11-ring-of-eight from figs/B2/b2-11-ring-of-eight.py, function draw; fig:mtc-ring-of-eight -->
-<metadata id="m3-figure">{"name": "b2-11-ring-of-eight", "source": "figs/B2/b2-11-ring-of-eight.py", "function": "draw", "labels": ["fig:mtc-ring-of-eight"], "sha256": "4f7d3c261f44d900669b9668b45ba453c556186d41d93fd3b19718052d116137", "kind": "molecule-3d", "alt": "Eight equal proteins stand in a closed ring, each one a hairpin of two spirals, seen from above along the axis. Halfway out on each lies a dark red spot, the acid group. All eight spots stand on one circle. In the middle of the ring is a wide open space. A bar has the length of 10 angstrom."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-ring-of-eight", "source": "figs/B2/b2-11-ring-of-eight.py", "function": "draw", "labels": ["fig:mtc-ring-of-eight"], "sha256": "94160f18cfe3066e22f1e3a4e019ed3e6ac24abffed31ee0c6b87598cd508e3c", "kind": "molecule-3d", "alt": "Eight equal proteins stand in a closed ring, each one a hairpin of two spirals, seen from above along the axis. Halfway out on each lies a dark red spot, the acid group. All eight spots stand on one circle. In the middle of the ring is a wide open space. A bar has the length of 10 angstrom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

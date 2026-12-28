@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-11-check-ledger from figs/B2/b2-11-check-ledger.py, function draw; fig:mtc-check-ledger -->
-<metadata id="m3-figure">{"name": "b2-11-check-ledger", "source": "figs/B2/b2-11-check-ledger.py", "function": "draw", "labels": ["fig:mtc-check-ledger"], "sha256": "5d25cc5f7c099575d3bcc886237ef5cc899b5234f98fdb77f2701471169635b6", "kind": "drawing", "alt": "A table for one pyruvate in a mitochondrion. Pyruvate to acetyl-CoA: one NADH. One turn of the cycle: three NADH, one FADH2 and one GTP. Below are three empty boxes with the numbers 1, 2 and 3: the hydrogen ions of all trays, the ATP at the limit with the GTP, and what is left for glycolysis when two pyruvate are taken from 34.5."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-check-ledger", "source": "figs/B2/b2-11-check-ledger.py", "function": "draw", "labels": ["fig:mtc-check-ledger"], "sha256": "9e889c4b96acdd9c4bac93131eaaee1caf6f039cf467a852efa1ebbc684b8b5c", "kind": "drawing", "alt": "A table for one pyruvate in a mitochondrion. Pyruvate to acetyl-CoA: one NADH. One turn of the cycle: three NADH, one FADH2 and one GTP. Below are three empty boxes with the numbers 1, 2 and 3: the hydrogen ions of all trays, the ATP at the limit with the GTP, and what is left for glycolysis when two pyruvate are taken from 34.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

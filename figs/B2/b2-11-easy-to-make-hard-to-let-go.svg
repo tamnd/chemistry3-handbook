@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-11-easy-to-make-hard-to-let-go from figs/B2/b2-11-easy-to-make-hard-to-let-go.py, function draw; fig:mtc-easy -->
-<metadata id="m3-figure">{"name": "b2-11-easy-to-make-hard-to-let-go", "source": "figs/B2/b2-11-easy-to-make-hard-to-let-go.py", "function": "draw", "labels": ["fig:mtc-easy"], "sha256": "94ca21282736225659c13e8229317c3d7ba9b9f23457516818bbe9be1392dc5b", "kind": "energy-profile", "alt": "A sketch of the price along the way. A dashed line, in water: from ADP and phosphate straight up by 50 kilojoules per mole to ATP. A strong line, in the enzyme: ADP and phosphate in the pocket stand a little higher, ATP in the tight pocket stands at nearly the same height, and the climb comes at the end, where the pocket opens and lets ATP go. Both lines end at the same height."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-easy-to-make-hard-to-let-go", "source": "figs/B2/b2-11-easy-to-make-hard-to-let-go.py", "function": "draw", "labels": ["fig:mtc-easy"], "sha256": "cf85c0e5153f0afea1bc3dcdb1b90174d5b3667dfe9e97ef8022fa754a587aae", "kind": "energy-profile", "alt": "A sketch of the price along the way. A dashed line, in water: from ADP and phosphate straight up by 50 kilojoules per mole to ATP. A strong line, in the enzyme: ADP and phosphate in the pocket stand a little higher, ATP in the tight pocket stands at nearly the same height, and the climb comes at the end, where the pocket opens and lets ATP go. Both lines end at the same height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

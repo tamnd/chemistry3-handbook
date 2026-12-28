@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure b2-11-yield-of-toads from figs/B2/b2-11-yield-of-toads.py, function draw; fig:mtc-lab-toad -->
-<metadata id="m3-figure">{"name": "b2-11-yield-of-toads", "source": "figs/B2/b2-11-yield-of-toads.py", "function": "draw", "labels": ["fig:mtc-lab-toad"], "sha256": "7347b6cc54dd89f9dfbb79c96f4e3e0a00730b22c934e1ee820ba616da17834a", "kind": "graph", "alt": "An empty graph with fine lines. The oxygen in nanomoles of atoms goes from 0 to 25 to the right, and the ATP in nanomoles from 0 to 25 upwards. A grey line from the origin with the slope 1.64 is the limit for a closed wall."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-yield-of-toads", "source": "figs/B2/b2-11-yield-of-toads.py", "function": "draw", "labels": ["fig:mtc-lab-toad"], "sha256": "9885d08ee83ad7912ba5f6521e7ce928a27032fa90d60a382f0c727c642adcc0", "kind": "graph", "alt": "An empty graph with fine lines. The oxygen in nanomoles of atoms goes from 0 to 25 to the right, and the ATP in nanomoles from 0 to 25 upwards. A grey line from the origin with the slope 1.64 is the limit for a closed wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

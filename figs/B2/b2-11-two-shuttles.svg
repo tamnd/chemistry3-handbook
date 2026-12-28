@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-11-two-shuttles from figs/B2/b2-11-two-shuttles.py, function draw; fig:mtc-shuttles -->
-<metadata id="m3-figure">{"name": "b2-11-two-shuttles", "source": "figs/B2/b2-11-two-shuttles.py", "function": "draw", "labels": ["fig:mtc-shuttles"], "sha256": "2ec58c86a5002c6010bd0441ba41ec20d21100bd6b622fac916dc033088ce1e0", "kind": "drawing", "alt": "A wall with two ways, outside above and inside below. Left: outside, a full NADH tray gives its electrons to oxaloacetate, which becomes malate; malate goes through the wall, and inside it loads an NADH. Right: outside, a full NADH tray loads glycerol 3-phosphate; this gives the electrons to a flavin in the wall, and the flavin loads the square tray Q in the wall. Nothing goes to the inside."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-two-shuttles", "source": "figs/B2/b2-11-two-shuttles.py", "function": "draw", "labels": ["fig:mtc-shuttles"], "sha256": "6e66db900b07318b9c39baa9278e8701c350ad75ec93ed4a639a46eabd9dc985", "kind": "drawing", "alt": "A wall with two ways, outside above and inside below. Left: outside, a full NADH tray gives its electrons to oxaloacetate, which becomes malate; malate goes through the wall, and inside it loads an NADH. Right: outside, a full NADH tray loads glycerol 3-phosphate; this gives the electrons to a flavin in the wall, and the flavin loads the square tray Q in the wall. Nothing goes to the inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

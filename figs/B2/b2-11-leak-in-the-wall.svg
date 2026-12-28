@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure b2-11-leak-in-the-wall from figs/B2/b2-11-leak-in-the-wall.py, function draw; fig:mtc-leak -->
-<metadata id="m3-figure">{"name": "b2-11-leak-in-the-wall", "source": "figs/B2/b2-11-leak-in-the-wall.py", "function": "draw", "labels": ["fig:mtc-leak"], "sha256": "87f2940f18c0e993adbc853809bc2b92f3c4efa005158af03735ba97a522c9fd", "kind": "drawing", "alt": "Two pieces of a wall, outside above and inside below, each with a pump and a wheel. Left, five hydrogen ions go out through the pump and all come back through the wheel, and ATP is made. Right, the wall has a gap beside the wheel; most of the ions come back there, wavy lines of heat rise beside it, and less ATP is made."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-leak-in-the-wall", "source": "figs/B2/b2-11-leak-in-the-wall.py", "function": "draw", "labels": ["fig:mtc-leak"], "sha256": "627a74d8e8f937a00eb069c136d5e147f51f4ae44246246e3f927803e4705f53", "kind": "drawing", "alt": "Two pieces of a wall, outside above and inside below, each with a pump and a wheel. Left, five hydrogen ions go out through the pump and all come back through the wheel, and ATP is made. Right, the wall has a gap beside the wheel; most of the ions come back there, wavy lines of heat rise beside it, and less ATP is made."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -180,6 +180,6 @@ def heat(c, x, y, n=3, s=0.5, color=LABEL):
 
 
 __all__ = ["BODY", "CARBON", "COST", "ELECTRON", "F", "GIBBS", "GREY", "LABEL", "MV25", "MV37", "Map", "OXYGEN", "PHOSPHATE", "PRICE", "PROTON", "Plot", "R", "RIGHT",
-           "SMALL", "STAND", "TURN", "WARM", "WATER", "WRONG", "adp", "atp", "bend", "card", "cross", "electron", "ends", "head", "heat", "hook", "lines", "machine", "mitochondrion",
-           "note", "np", "oval", "page", "per_atp", "person", "phosphate", "proton", "rect", "ring", "round_arrow", "say", "small", "tint", "tray", "two", "wall", "water", "wheel",
-           "yield_of_glucose"]
+           "SMALL", "STAND", "TURN", "WARM", "WATER", "WRONG", "adp", "atp", "bend", "card", "cross", "electron", "ends", "head", "heat", "hook", "lines",
+           "machine", "mitochondrion", "note", "np", "oval", "page", "per_atp", "person", "phosphate", "proton", "rect", "ring", "round_arrow", "say", "small",
+           "tint", "tray", "two", "wall", "water", "wheel", "yield_of_glucose"]

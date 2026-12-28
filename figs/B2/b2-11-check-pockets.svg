@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-11-check-pockets from figs/B2/b2-11-check-pockets.py, function draw; fig:mtc-check-pockets -->
-<metadata id="m3-figure">{"name": "b2-11-check-pockets", "source": "figs/B2/b2-11-check-pockets.py", "function": "draw", "labels": ["fig:mtc-check-pockets"], "sha256": "192f1db1d56a873834a53f693f814413c60ac690551d947c6635e01ff1f37151", "kind": "drawing", "alt": "One round head seen from above with three pockets. A, at the top, is open and empty, and the green shaft leans on it. C, at the lower right, is tight and holds ATP. B, at the lower left, is loose and holds ADP and phosphate. An arrow shows that the shaft turns clockwise."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-check-pockets", "source": "figs/B2/b2-11-check-pockets.py", "function": "draw", "labels": ["fig:mtc-check-pockets"], "sha256": "861f73ff406442fc799819c3adaedae6ea096a4ad1875d6ade74f1aee4bff58e", "kind": "drawing", "alt": "One round head seen from above with three pockets. A, at the top, is open and empty, and the green shaft leans on it. C, at the lower right, is tight and holds ATP. B, at the lower left, is loose and holds ADP and phosphate. An arrow shows that the shaft turns clockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

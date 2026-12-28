@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-11-acid-bath from figs/B2/b2-11-acid-bath.py, function draw; fig:mtc-acid-bath -->
-<metadata id="m3-figure">{"name": "b2-11-acid-bath", "source": "figs/B2/b2-11-acid-bath.py", "function": "draw", "labels": ["fig:mtc-acid-bath"], "sha256": "3b50060d946838cb2da287a4f42b7f5bb199dcedf455a10a36c15c2a28dfe08f", "kind": "story", "alt": "Three pictures of a round sac with two wheels in its wall, heads outward. First: the water is acidic, pH 4, and the hydrogen ions go in until the inside has pH 4 too. Second: the water around the sac is now basic, pH 8, and the inside still has pH 4. Third: hydrogen ions stream out through the wheels, and ATP appears beside the heads. A line below says that all three are in the dark."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-acid-bath", "source": "figs/B2/b2-11-acid-bath.py", "function": "draw", "labels": ["fig:mtc-acid-bath"], "sha256": "d2bbeb8ab17fa28669e466ca1df48e399e2bf707172b45e7c7d5294dc04bcd4d", "kind": "story", "alt": "Three pictures of a round sac with two wheels in its wall, heads outward. First: the water is acidic, pH 4, and the hydrogen ions go in until the inside has pH 4 too. Second: the water around the sac is now basic, pH 8, and the inside still has pH 4. Third: hydrogen ions stream out through the wheels, and ATP appears beside the heads. A line below says that all three are in the dark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

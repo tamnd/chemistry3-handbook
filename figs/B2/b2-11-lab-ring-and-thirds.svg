@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-11-lab-ring-and-thirds from figs/B2/b2-11-lab-ring-and-thirds.py, function draw; fig:mtc-lab-strips -->
-<metadata id="m3-figure">{"name": "b2-11-lab-ring-and-thirds", "source": "figs/B2/b2-11-lab-ring-and-thirds.py", "function": "draw", "labels": ["fig:mtc-lab-strips"], "sha256": "d884ba2b1a720a957c59c17dfe5e4636dfd2603fcc1e47cb13119cf988187a1f", "kind": "drawing", "alt": "Above, a line of 24 centimetres, drawn smaller, with marks at 8, 16 and 24 centimetres and the word ATP on each mark. Under it three strips of paper of the same length, divided into 8, 10 and 14 fields. Widths of the fields: 3.0, 2.4 and 1.7 centimetres. A finger stands at the left end."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-lab-ring-and-thirds", "source": "figs/B2/b2-11-lab-ring-and-thirds.py", "function": "draw", "labels": ["fig:mtc-lab-strips"], "sha256": "84168c53aebd5e249274e55478ae84a53e7754075c9d2fb9ac9152265a77e6fc", "kind": "drawing", "alt": "Above, a line of 24 centimetres, drawn smaller, with marks at 8, 16 and 24 centimetres and the word ATP on each mark. Under it three strips of paper of the same length, divided into 8, 10 and 14 fields. Widths of the fields: 3.0, 2.4 and 1.7 centimetres. A finger stands at the left end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

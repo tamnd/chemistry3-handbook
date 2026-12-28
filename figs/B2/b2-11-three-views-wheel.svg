@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-11-three-views-wheel from figs/B2/b2-11-three-views-wheel.py, function draw; fig:mtc-three-views -->
-<metadata id="m3-figure">{"name": "b2-11-three-views-wheel", "source": "figs/B2/b2-11-three-views-wheel.py", "function": "draw", "labels": ["fig:mtc-three-views"], "sha256": "e36301b1b79ebb87ca54c79680d20ed4d22b1e27d2f76a64c8df94b4b5af6cd1", "kind": "three-views", "alt": "Three panels. What you see: an open hand with wavy lines of heat above it. What the particles do: hydrogen ions stand in a crowd above a wall, and a wheel in the wall lets them through to the other side and makes ATP. What we write: a bar of 150 millivolts and a short one of 31 millivolts on top of it, together 181 millivolts."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-three-views-wheel", "source": "figs/B2/b2-11-three-views-wheel.py", "function": "draw", "labels": ["fig:mtc-three-views"], "sha256": "52adedd6b35ab78e3012f210075c915db8137a2b9e06ad872b254d00a1529fa3", "kind": "three-views", "alt": "Three panels. What you see: an open hand with wavy lines of heat above it. What the particles do: hydrogen ions stand in a crowd above a wall, and a wheel in the wall lets them through to the other side and makes ATP. What we write: a bar of 150 millivolts and a short one of 31 millivolts on top of it, together 181 millivolts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

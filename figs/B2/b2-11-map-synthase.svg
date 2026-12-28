@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure b2-11-map-synthase from figs/B2/b2-11-map-synthase.py, function draw; fig:mtc-map -->
-<metadata id="m3-figure">{"name": "b2-11-map-synthase", "source": "figs/B2/b2-11-map-synthase.py", "function": "draw", "labels": ["fig:mtc-map"], "sha256": "dc8e9fd4dbc14c7857955a42925cf2c6f11ec966cd6f41872e603ad46544b3af", "kind": "map", "alt": "The map of metabolism. The street from the crowd of hydrogen ions outside over ATP synthase to ATP is in strong colour, with the mark of the reader at ATP synthase. A side street goes from the crowd straight to the word heat. The streets of the earlier chapters are thin and dark, and those of later chapters are pale."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-map-synthase", "source": "figs/B2/b2-11-map-synthase.py", "function": "draw", "labels": ["fig:mtc-map"], "sha256": "2b05cfb4672b646541001563be0853735f934bd46fd4ec61a1e28af405282a74", "kind": "map", "alt": "The map of metabolism. The street from the crowd of hydrogen ions outside over ATP synthase to ATP is in strong colour, with the mark of the reader at ATP synthase. A side street goes from the crowd straight to the word heat. The streets of the earlier chapters are thin and dark, and those of later chapters are pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

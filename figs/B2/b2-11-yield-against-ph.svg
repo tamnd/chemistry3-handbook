@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b2-11-yield-against-ph from figs/B2/b2-11-yield-against-ph.py, function draw; fig:mtc-threshold -->
-<metadata id="m3-figure">{"name": "b2-11-yield-against-ph", "source": "figs/B2/b2-11-yield-against-ph.py", "function": "draw", "labels": ["fig:mtc-threshold"], "sha256": "62c352a5c64eed3329931110319dbaf4905f1625c25c6f9db607cd9b5633b639", "kind": "graph", "alt": "A straight line from the origin: what fourteen teeth can pay for a mole of ATP goes up by 26.6 kilojoules per mole for each unit of pH. A grey line lies at 50, and the two meet at 1.9 units. Left of this point is a pale stripe with the words no ATP. At 4 units, the step of the acid bath, the line has reached 107."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-yield-against-ph", "source": "figs/B2/b2-11-yield-against-ph.py", "function": "draw", "labels": ["fig:mtc-threshold"], "sha256": "22a96c92c1bf1b6fc5809a20bae7d854e7a4edfcedf783cc47bd879e9308d223", "kind": "graph", "alt": "A straight line from the origin: what fourteen teeth can pay for a mole of ATP goes up by 26.6 kilojoules per mole for each unit of pH. A grey line lies at 50, and the two meet at 1.9 units. Left of this point is a pale stripe with the words no ATP. At 4 units, the step of the acid bath, the line has reached 107."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

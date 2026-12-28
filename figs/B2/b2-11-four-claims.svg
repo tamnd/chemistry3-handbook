@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure b2-11-four-claims from figs/B2/b2-11-four-claims.py, function draw; fig:mtc-four-claims -->
-<metadata id="m3-figure">{"name": "b2-11-four-claims", "source": "figs/B2/b2-11-four-claims.py", "function": "draw", "labels": ["fig:mtc-four-claims"], "sha256": "53c6d64779f1f99db9fcbcfe110cb3dc2d57993bbbf389d9bb8db6bc10a4e65a", "kind": "drawing", "alt": "Four cards. One: a closed sac with a crossed-out hole, the wall is closed; wrong if a sac with a hole makes ATP as before. Two: a machine that pushes a hydrogen ion out, the chain pumps; wrong if the water outside does not become acidic. Three: a wheel with ATP beside it, a wheel makes ATP; wrong if a push by hand makes no ATP. Four: a wall with a leak and a crossed-out ATP; wrong if ATP is made without a push."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-four-claims", "source": "figs/B2/b2-11-four-claims.py", "function": "draw", "labels": ["fig:mtc-four-claims"], "sha256": "c4f88b7b6572924740d0ec816f47e694d997fb11725a0fd8a275019c196930e1", "kind": "drawing", "alt": "Four cards. One: a closed sac with a crossed-out hole, the wall is closed; wrong if a sac with a hole makes ATP as before. Two: a machine that pushes a hydrogen ion out, the chain pumps; wrong if the water outside does not become acidic. Three: a wheel with ATP beside it, a wheel makes ATP; wrong if a push by hand makes no ATP. Four: a wall with a leak and a crossed-out ATP; wrong if ATP is made without a push."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

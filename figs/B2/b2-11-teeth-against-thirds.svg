@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure b2-11-teeth-against-thirds from figs/B2/b2-11-teeth-against-thirds.py, function draw; fig:mtc-teeth -->
-<metadata id="m3-figure">{"name": "b2-11-teeth-against-thirds", "source": "figs/B2/b2-11-teeth-against-thirds.py", "function": "draw", "labels": ["fig:mtc-teeth"], "sha256": "394033cb2ce92ae649c8875d876b4676ff93730aa461880ab4fc84a1383efaa4", "kind": "drawing", "alt": "Three strips lie under a line that is divided into three thirds. At the end of each third stands an ATP. The strip with 8 teeth has 3, 3 and 2 teeth for the three ATP, the one with 10 teeth has 4, 3 and 3, and the one with 14 teeth has 5, 5 and 4. The fields of each group have their own shade."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-teeth-against-thirds", "source": "figs/B2/b2-11-teeth-against-thirds.py", "function": "draw", "labels": ["fig:mtc-teeth"], "sha256": "9e70342a68577419921bc925b1f38e0d776386a83ceb45721319ab7cb8be070f", "kind": "drawing", "alt": "Three strips lie under a line that is divided into three thirds. At the end of each third stands an ATP. The strip with 8 teeth has 3, 3 and 2 teeth for the three ATP, the one with 10 teeth has 4, 3 and 3, and the one with 14 teeth has 5, 5 and 4. The fields of each group have their own shade."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

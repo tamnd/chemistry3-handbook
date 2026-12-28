@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-11-three-pockets from figs/B2/b2-11-three-pockets.py, function draw; fig:mtc-three-pockets -->
-<metadata id="m3-figure">{"name": "b2-11-three-pockets", "source": "figs/B2/b2-11-three-pockets.py", "function": "draw", "labels": ["fig:mtc-three-pockets"], "sha256": "03c7b4de439913d5795143197750fe1c7200b2ef9d853b8092e6306ff7f0dfc1", "kind": "drawing", "alt": "Three round heads side by side, seen from above, each with three pockets A, B and C and a green shaft in the middle. In the first the shaft leans on A, which is open; C is tight and holds ATP, and B is loose and holds ADP with phosphate. In the second the shaft leans on C, which is open; B is tight and A is loose. In the third it leans on B; A is tight and C is loose."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-three-pockets", "source": "figs/B2/b2-11-three-pockets.py", "function": "draw", "labels": ["fig:mtc-three-pockets"], "sha256": "0e5c8ca8d05b0727f2550c87df1c2ef860067ab10553f3ef96b4c184d184f7f0", "kind": "drawing", "alt": "Three round heads side by side, seen from above, each with three pockets A, B and C and a green shaft in the middle. In the first the shaft leans on A, which is open; C is tight and holds ATP, and B is loose and holds ADP with phosphate. In the second the shaft leans on C, which is open; B is tight and A is loose. In the third it leans on B; A is tight and C is loose."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

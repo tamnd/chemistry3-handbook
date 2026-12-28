@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-11-why-38 from figs/B2/b2-11-why-38.py, function draw; fig:mtc-why-38 -->
-<metadata id="m3-figure">{"name": "b2-11-why-38", "source": "figs/B2/b2-11-why-38.py", "function": "draw", "labels": ["fig:mtc-why-38"], "sha256": "36328d99c82e14cad373361d0b892f324640b791f21afaa342d44b02dbe07600", "kind": "graph", "alt": "Five bars that lie on their sides. 38: whole ATP, three for NADH and two for FADH2. 34.5: count the hydrogen ions, with eight teeth. 33.5: pay the small bills for GTP and malate. 32: take the measured ratios 2.5 and 1.5. 30: the outer trays go the short way."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-why-38", "source": "figs/B2/b2-11-why-38.py", "function": "draw", "labels": ["fig:mtc-why-38"], "sha256": "75c7572ca72aa125077381de04da1fa98a57e385b4f314ebb36f74df275e7d32", "kind": "graph", "alt": "Five bars that lie on their sides. 38: whole ATP, three for NADH and two for FADH2. 34.5: count the hydrogen ions, with eight teeth. 33.5: pay the small bills for GTP and malate. 32: take the measured ratios 2.5 and 1.5. 30: the outer trays go the short way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

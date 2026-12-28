@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure b2-11-opening-missing-molecule from figs/B2/b2-11-opening-missing-molecule.py, function draw; fig:mtc-opening -->
-<metadata id="m3-figure">{"name": "b2-11-opening-missing-molecule", "source": "figs/B2/b2-11-opening-missing-molecule.py", "function": "draw", "labels": ["fig:mtc-opening"], "sha256": "a173d39efbf3bd5ab50e9f3f24bfb920ec360e634e690fd2df7563b7ccb43202", "kind": "drawing", "alt": "Left, a stairway goes down in four steps, and two blue electrons fall on it from NADH to oxygen. Right, an arrow climbs from ADP and phosphate up to ATP. Between them stands an empty box with a dashed border and a question mark, with a dashed arrow in and a dashed arrow out. Under all three runs a pale wall."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-opening-missing-molecule", "source": "figs/B2/b2-11-opening-missing-molecule.py", "function": "draw", "labels": ["fig:mtc-opening"], "sha256": "cc74c5f22c1560f0e0749c95b6abb6be3277ea6e890a32bc60a8af35e3a3a982", "kind": "drawing", "alt": "Left, a stairway goes down in four steps, and two blue electrons fall on it from NADH to oxygen. Right, an arrow climbs from ADP and phosphate up to ATP. Between them stands an empty box with a dashed border and a question mark, with a dashed arrow in and a dashed arrow out. Under all three runs a pale wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

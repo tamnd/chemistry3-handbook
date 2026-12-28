@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.4pt" height="227.58pt" viewBox="0 0 362.4 227.58">
 <!-- figure b2-11-summary-wheel from figs/B2/b2-11-summary-wheel.py, function draw; fig:mtc-summary -->
-<metadata id="m3-figure">{"name": "b2-11-summary-wheel", "source": "figs/B2/b2-11-summary-wheel.py", "function": "draw", "labels": ["fig:mtc-summary"], "sha256": "f7e0ffc9fe0b3f7d8b94e7b2d4b170178da76f22322aab1e75bb562abcb2c478", "kind": "drawing", "alt": "A wall from left to right, outside above and inside below. At the left stand three pumps with blue electrons that run from food to oxygen, and arrows that lift hydrogen ions to the crowd outside. At the right the ions come back through the wheel, whose head hangs into the inside, and ATP leaves the head. Three captions: the chain lifts H+, H+ turns the ring, the shaft opens the pockets."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-summary-wheel", "source": "figs/B2/b2-11-summary-wheel.py", "function": "draw", "labels": ["fig:mtc-summary"], "sha256": "13f6a34aa2311c779de6ef39687f20e0d4a10dfe16f0a47b337ebd2634025f68", "kind": "drawing", "alt": "A wall from left to right, outside above and inside below. At the left stand three pumps with blue electrons that run from food to oxygen, and arrows that lift hydrogen ions to the crowd outside. At the right the ions come back through the wheel, whose head hangs into the inside, and ATP leaves the head. Three captions: the chain lifts H+, H+ turns the ring, the shaft opens the pockets."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

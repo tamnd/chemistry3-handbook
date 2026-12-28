@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure b2-11-field-in-a-thin-wall from figs/B2/b2-11-field-in-a-thin-wall.py, function draw; fig:mtc-field -->
-<metadata id="m3-figure">{"name": "b2-11-field-in-a-thin-wall", "source": "figs/B2/b2-11-field-in-a-thin-wall.py", "function": "draw", "labels": ["fig:mtc-field"], "sha256": "d29b7d51a02b5a317b3ebd2106ead93d5bf6a20391af1520b12ef217a3b3c55d", "kind": "drawing", "alt": "Two gaps of 5 nanometres side by side, each between a row of plus signs above and a row of minus signs below. In the left one is the wall with its oil, and it holds 160 millivolts. In the right one is air, and at 15 millivolts a spark jumps. Two bars below them compare 160 with 15."}</metadata>
+<metadata id="m3-figure">{"name": "b2-11-field-in-a-thin-wall", "source": "figs/B2/b2-11-field-in-a-thin-wall.py", "function": "draw", "labels": ["fig:mtc-field"], "sha256": "74382e479b0248cbdd2b0450f1cbe64087d4d19c37b614cab1e6d7ee1017acf3", "kind": "drawing", "alt": "Two gaps of 5 nanometres side by side, each between a row of plus signs above and a row of minus signs below. In the left one is the wall with its oil, and it holds 160 millivolts. In the right one is air, and at 15 millivolts a spark jumps. Two bars below them compare 160 with 15."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
