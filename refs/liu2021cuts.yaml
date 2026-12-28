@@ -1,0 +1,14 @@
+key: liu2021cuts
+type: article
+authors: ["Mengzhu Liu", "Weiwei Zhang", "Changchang Xin", "Jianhang Yin", "Yafang Shang", "Chen Ai", "Jiaxin Li", "Fei-Long Meng", "Jiazhi Hu"]
+title: "Global detection of DNA repair outcomes induced by CRISPR–Cas9"
+journal: "Nucleic Acids Research"
+volume: "49"
+issue: "15"
+year: 2021
+pages: "8732-8742"
+doi: 10.1093/nar/gkab686
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "Large losses and joined pieces of two chromosomes after a cut."
