@@ -14,7 +14,7 @@ Cân bằng là một ranh giới, không phải là bức hình của một cá
 
 Các số 5,46 t và 1,12 t đến từ phương trình. Các số 6,6 đến 9,3 t của nhà máy thật lấy từ một bách khoa toàn thư [@wikipediahydrogenproduction2026], và chúng tôi chưa mở các bài báo đứng sau nó. Các lượng cho ammonia lấy từ một bài báo mở [@schueth2026].
 
-Các nhà máy trên giấy, giá cả trong các bài tập, thành phố với những bình khí của nó và các tờ rơi đều do chúng tôi tự nghĩ ra. Chưa ai làm hai bài thực hành. Chúng tôi không biết chúng mất bao lâu, hay bước nào khó hiểu.
+Các nhà máy trên giấy, giá cả trong các bài tập, thành phố với những chai nước ngọt của nó và các tờ rơi đều do chúng tôi tự nghĩ ra. Chưa ai làm hai bài thực hành. Chúng tôi không biết chúng mất bao lâu, hay bước nào khó hiểu.
 
 ## Đôi lời về từ ngữ
 
