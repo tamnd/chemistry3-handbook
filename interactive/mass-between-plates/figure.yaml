@@ -9,13 +9,13 @@ inputs:
     start: 0
 readout:
   - key: shift
-    label: {en: "Shift towards plate 1, nm", vi: "Độ dịch về phía bản 1, nm"}
+    label: {en: "Shift towards plate 1, nm", vi: "Độ dịch về phía tấm 1, nm"}
     digits: 1
   - key: one
-    label: {en: "Distance to plate 1, nm", vi: "Khoảng cách đến bản 1, nm"}
+    label: {en: "Distance to plate 1, nm", vi: "Khoảng cách đến tấm 1, nm"}
     digits: 1
   - key: two
-    label: {en: "Distance to plate 2, nm", vi: "Khoảng cách đến bản 2, nm"}
+    label: {en: "Distance to plate 2, nm", vi: "Khoảng cách đến tấm 2, nm"}
     digits: 1
   - key: diff
     label: {en: "Capacitance 1 less capacitance 2, fF", vi: "Điện dung 1 trừ điện dung 2, fF"}
@@ -23,19 +23,19 @@ readout:
 say:
   level:
     en: "The axis is level. The pull of the earth goes across it, and the weight stands in the middle."
-    vi: "Trục nằm ngang. Lực hút của Trái Đất vuông góc với trục, và vật nặng đứng ở giữa."
+    vi: "Trục nằm ngang. Sức hút của Trái Đất cắt ngang trục, và quả nặng đứng chính giữa."
   tilted:
     en: "A part of the pull now goes along the axis. The weight comes nearer to the lower plate, and one degree more changes the difference well."
-    vi: "Một phần lực hút giờ hướng dọc theo trục. Vật nặng đến gần bản ở phía dưới, và thêm một độ làm hiệu số đổi rõ."
+    vi: "Bây giờ một phần sức hút đi dọc theo trục. Quả nặng đến gần tấm phía dưới hơn, và thêm một độ thì hiệu số thay đổi rõ."
   steep:
     en: "The axis is nearly upright. One degree more hardly moves the weight. Here another weight with another axis has to help."
-    vi: "Trục gần như thẳng đứng. Thêm một độ hầu như không làm vật nặng dịch chuyển. Ở đây phải nhờ một vật nặng khác với trục khác."
+    vi: "Trục gần dựng đứng. Thêm một độ thì quả nặng hầu như không dịch. Ở đây phải nhờ một quả nặng khác, có trục khác."
   upright:
     en: "The axis is upright, with plate 1 below. The shift is as large as it gets, 27.6 nm."
-    vi: "Trục thẳng đứng, bản 1 ở dưới. Độ dịch lớn nhất có thể, 27,6 nm."
+    vi: "Trục dựng đứng, tấm 1 ở dưới. Độ dịch lớn đến mức tối đa, 27,6 nm."
   over:
     en: "The axis is upright, with plate 2 below. The shift is as large as before, and the difference has the other sign."
-    vi: "Trục thẳng đứng, bản 2 ở dưới. Độ dịch lớn như trước, và hiệu số mang dấu ngược lại."
+    vi: "Trục dựng đứng, tấm 2 ở dưới. Độ dịch lớn như trước, và hiệu số có dấu ngược lại."
 checks:
   - in: {tilt: 0}
     out: {shift: 0.000000000, one: 2000.000000000, two: 2000.000000000, diff: 0.000000000, say: level}

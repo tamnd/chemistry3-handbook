@@ -3,13 +3,13 @@
 uses: space
 inputs:
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ phía bên, độ"}
     min: -180
     max: 180
     step: 5
     start: 25
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
@@ -27,13 +27,13 @@ readout:
 say:
   side:
     en: "You look from the side. Titanium stands above the middle, and you see the whole shift."
-    vi: "Bạn nhìn từ bên. Titanium ở phía trên tâm, và bạn thấy toàn bộ độ dịch."
+    vi: "Bạn nhìn từ phía bên. Titanium nằm cao hơn chính giữa, và bạn thấy cả độ dịch."
   above:
     en: "You look along the shift. Titanium seems to stand in the middle. One view is not enough to know a crystal."
-    vi: "Bạn nhìn dọc theo độ dịch. Titanium dường như ở chính giữa. Một góc nhìn không đủ để biết một tinh thể."
+    vi: "Bạn nhìn dọc theo độ dịch. Titanium có vẻ nằm chính giữa. Nhìn từ một phía thì chưa đủ để biết một tinh thể."
   space:
     en: "Eight barium ions at the corners, six oxide ions at the faces, one titanium ion inside. Turn the cell until the shift is gone from sight."
-    vi: "Tám ion barium ở các góc, sáu ion oxide ở các mặt, một ion titanium bên trong. Xoay ô mạng cho đến khi không còn thấy độ dịch."
+    vi: "Tám ion barium ở các góc, sáu ion oxide ở các mặt, một ion titanium ở trong. Hãy xoay ô mạng cho đến khi không còn thấy độ dịch."
 checks:
   - in: {turn: 25, tilt: 15}
     out: {seen: 13.233183820, up: 187.200000000, down: 214.600000000, say: space}

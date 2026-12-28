@@ -25,7 +25,7 @@ You are large. Take a ball of half a metre radius as a rough model of a body, fa
 
 *The number.* With @eq:fie-capacitor
 
-$$ C = \frac{8.85 \times 10^{-12} \times 7 \times 50 \times 10^{-6}}{0.70 \times 10^{-3}} = 4.4 \times 10^{-12}\ \mathrm{F} = 4.4\ \mathrm{pF} . $$
+$$ C = \frac{\qty{8.85e-12}{} \times 7 \times 50 \times 10^{-6}}{\qty{0.70e-3}{}} = \qty{4.4e-12}{}\ \mathrm{F} = \qty{4.4}{}\ \mathrm{pF} . $$
 
 *Look back.* With air in the place of the glass it would be 0.63 pF. The glass must be there so that nobody touches the stripes. It must be thin, and it helps that glass leans. One part has three jobs here.
 :::
