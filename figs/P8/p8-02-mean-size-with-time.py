@@ -16,7 +16,7 @@ def mean(c):
     f = ph.Frame(c, (0, 5.2), (0, 1100), box=(1.6, 1.35, 12.6, 6.6))
     f.axes("", "", xticks=range(6), yticks=[0, 250, 500, 750, 1000], grid=True)
     run = [5.2 * (k / 200) ** 2 for k in range(201)]
-    for g, ink, name, at in ((DRY, EDGE, "dry foam, 15 percent liquid", (2.4, 580)), (WET, REPEL, "wet foam, 50 percent liquid", (2.4, 235))):
+    for g, ink, name, at in ((DRY, EDGE, "dry foam, 15 percent liquid", (2.4, 580)), (WET, REPEL, "wet foam, 50 percent liquid", (2.4, 330))):
         f.curve((run, [g(t) for t in run]), color=ink, width=2.2)
         dot(c, f(1, g(1)), ink, 0.1)
         c.text(f(*at), STRUT + name, pos="right", gap=0, color=ink)

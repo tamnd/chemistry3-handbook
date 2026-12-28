@@ -32,6 +32,6 @@ def slow(c):
     for i in range(3):
         for j in range(2):
             drop(10.1 + 1.2 * i, y - 0.6 + 1.2 * j, 0.45)
-    for x, a, b in ((2.3, "a coat", "little gets through"), (6.8, "a prisoner", "cannot leave the drop"), (11.3, "one size", "nobody has more to ask")):
+    for x, a, b in ((2.3, "a coat", "little gets through"), (6.8, "a prisoner", "cannot leave the drop"), (11.3, "one size", "no difference at the start")):
         c.text((x, 5.35), STRUT + a)
         c.text((x, 1.2), STRUT + b, color=GREY)

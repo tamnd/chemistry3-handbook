@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p8-02-mean-size-with-time from figs/P8/p8-02-mean-size-with-time.py, function mean; fig:crv-mean-size-with-time -->
-<metadata id="m3-figure">{"name": "p8-02-mean-size-with-time", "source": "figs/P8/p8-02-mean-size-with-time.py", "function": "mean", "labels": ["fig:crv-mean-size-with-time"], "sha256": "69dbe445f356d8d5966f8c4e4d4a3a0762e2c7159d5ce64df260772b05340bc5", "kind": "graph", "alt": "Mean radius in micrometres against time from 0 to 5 hours. The dry foam rises steeply from 60 to 450 after one hour and to 1000 after five hours. The wet foam rises from 60 to 100 after one hour and to 160 after five hours. Both lines get flatter."}</metadata>
+<metadata id="m3-figure">{"name": "p8-02-mean-size-with-time", "source": "figs/P8/p8-02-mean-size-with-time.py", "function": "mean", "labels": ["fig:crv-mean-size-with-time"], "sha256": "d08f99fa5861a069f49332b63ca45559e191e97cbb2224e7f3f1f3bb6360f6a2", "kind": "graph", "alt": "Mean radius in micrometres against time from 0 to 5 hours. The dry foam rises steeply from 60 to 450 after one hour and to 1000 after five hours. The wet foam rises from 60 to 100 after one hour and to 160 after five hours. Both lines get flatter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -224,45 +224,45 @@
 <use xlink:href="#glyph-1-0" x="279.695" y="92.662"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-19" x="185.622" y="137.263"/>
+<use xlink:href="#glyph-1-19" x="185.622" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-11" x="192.234" y="137.263"/>
+<use xlink:href="#glyph-1-11" x="192.234" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-14" x="196.219" y="137.263"/>
+<use xlink:href="#glyph-1-14" x="196.219" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-3" x="201.276" y="137.263"/>
-<use xlink:href="#glyph-1-4" x="204.045" y="137.263"/>
-<use xlink:href="#glyph-1-5" x="208.548" y="137.263"/>
-<use xlink:href="#glyph-1-6" x="212.631" y="137.263"/>
-<use xlink:href="#glyph-1-7" x="219.69" y="137.263"/>
+<use xlink:href="#glyph-1-3" x="201.276" y="124.976"/>
+<use xlink:href="#glyph-1-4" x="204.045" y="124.976"/>
+<use xlink:href="#glyph-1-5" x="208.548" y="124.976"/>
+<use xlink:href="#glyph-1-6" x="212.631" y="124.976"/>
+<use xlink:href="#glyph-1-7" x="219.69" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-9" x="223.889" y="137.263"/>
-<use xlink:href="#glyph-1-20" x="228.044" y="137.263"/>
+<use xlink:href="#glyph-1-9" x="223.889" y="124.976"/>
+<use xlink:href="#glyph-1-20" x="228.044" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-10" x="234.432" y="137.263"/>
+<use xlink:href="#glyph-1-10" x="234.432" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-11" x="239.131" y="137.263"/>
-<use xlink:href="#glyph-1-1" x="243.125" y="137.263"/>
+<use xlink:href="#glyph-1-11" x="239.131" y="124.976"/>
+<use xlink:href="#glyph-1-1" x="243.125" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-12" x="246.386" y="137.263"/>
-<use xlink:href="#glyph-1-11" x="250.21" y="137.263"/>
-<use xlink:href="#glyph-1-13" x="254.204" y="137.263"/>
-<use xlink:href="#glyph-1-14" x="259.047" y="137.263"/>
+<use xlink:href="#glyph-1-12" x="246.386" y="124.976"/>
+<use xlink:href="#glyph-1-11" x="250.21" y="124.976"/>
+<use xlink:href="#glyph-1-13" x="254.204" y="124.976"/>
+<use xlink:href="#glyph-1-14" x="259.047" y="124.976"/>
 </g>
 <g fill="#c2410c">
-<use xlink:href="#glyph-1-15" x="264.095" y="137.263"/>
-<use xlink:href="#glyph-1-16" x="266.453" y="137.263"/>
-<use xlink:href="#glyph-1-17" x="268.875" y="137.263"/>
-<use xlink:href="#glyph-1-18" x="273.369" y="137.263"/>
-<use xlink:href="#glyph-1-16" x="278.113" y="137.263"/>
-<use xlink:href="#glyph-1-0" x="280.534" y="137.263"/>
+<use xlink:href="#glyph-1-15" x="264.095" y="124.976"/>
+<use xlink:href="#glyph-1-16" x="266.453" y="124.976"/>
+<use xlink:href="#glyph-1-17" x="268.875" y="124.976"/>
+<use xlink:href="#glyph-1-18" x="273.369" y="124.976"/>
+<use xlink:href="#glyph-1-16" x="278.113" y="124.976"/>
+<use xlink:href="#glyph-1-0" x="280.534" y="124.976"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-21" x="87.501" y="103.521"/>

@@ -2,7 +2,7 @@
 title: Which film fits the wire?
 ---
 
-**Not yet tested by a person.** We planned this lab on paper. All heights that we print here are computed.
+**Not yet tested by a person.** We planned this lab on paper, and no person with training in safety has reviewed it. All heights that we print here are computed.
 
 ## The question {#sec:crv-film-on-a-wire}
 
@@ -45,7 +45,7 @@ If there is foam on the frame, touch it to the inner wall of the cup before you 
 :::
 
 ::: figure fig:crv-lab-film-on-a-wire {fig=p8-02-lab-film-on-a-wire width=1}
-The lab. The three frames stand beside the cup, each seen from the side. The tray is below, and both people wear safety glasses. A drawing, because nobody has done the lab yet.
+The lab. The three frames are drawn beside the cup, each seen from the side in front of the paper with its line. There is one pair of safety glasses for each person, on from the first bend of a wire. A drawing, because nobody has done the lab yet.
 :::
 
 ## What to expect
