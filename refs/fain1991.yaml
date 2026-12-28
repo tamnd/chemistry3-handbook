@@ -1,0 +1,14 @@
+key: fain1991
+type: article
+authors: [Alfred R. Fain, J. Eric Line, Alice B. Moran, L. Michele Martin, Richard V. Lechowich, Jerry M. Carosella, William L. Brown]
+title: "Lethality of Heat to Listeria monocytogenes Scott A: D-Value and Z-Value Determinations in Ground Beef and Turkey"
+journal: Journal of Food Protection
+volume: 54
+number: 10
+pages: "756-761"
+year: 1991
+doi: 10.4315/0362-028x-54.10.756
+open: false
+note: "Only the abstract was read."
+uses:
+  E3/11: "Listeria dies more slowly in fat meat than in lean meat."

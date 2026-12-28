@@ -102,7 +102,7 @@ A litre of petrol weighs about 0.74 kg. It is a mix of hydrocarbons, and we take
 A guess first. It cannot be more than went in, so less than 0.74 kg?
 
 The sum. Each $\ce{CH2}$, 14.03 g/mol, becomes one $\ce{CO2}$, 44.01 g/mol:
-$$ 0.74\ \mathrm{kg} \times \frac{44.01}{14.03} = 2.3\ \mathrm{kg}. $$
+$$ \qty{0.74}{}\ \mathrm{kg} \times \frac{\qty{44.01}{}}{\qty{14.03}{}} = \qty{2.3}{}\ \mathrm{kg}. $$
 
 *What this means:* the gas weighs three times as much as the liquid, because each carbon takes two oxygen atoms out of the air. At 15 °C the 2.3 kg fill 1.2 m³. A tank of 50 L becomes 116 kg of CO₂. It weighs more than the driver, and nobody sees it leave.
 :::

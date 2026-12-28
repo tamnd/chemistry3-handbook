@@ -36,7 +36,7 @@ From one crop of crystals to two heaps. A drawing of what he tells. The work nee
 
 Let us put it into numbers. We use invented ones. A solution of the pure right form turns the light by +12.0° in a certain tube. The same amount of the left form gives −12.0°. What does a mixture give? Each part works as if the other one were not there, and the angles add up.
 
-$$\alpha = 12.0° \times (\text{share right} - \text{share left})$$
+$$\alpha = \qty{12.0}{}° \times (\text{share right} - \text{share left})$$
 
 ::: figure fig:smo-light {fig=f6-08-light-turned-both-ways width=1}
 The angle for every mixture of a right form and a left form. In the middle is racemic acid. With the straight line one can read the mixture from the angle.

@@ -1,0 +1,1 @@
+- Changed: The page budget of O3 is counted in the draft of the whole volume: 686 pages, of which 582 are the fourteen chapters, 46 the front matter, the back matter and the index, and 58 the solutions.
