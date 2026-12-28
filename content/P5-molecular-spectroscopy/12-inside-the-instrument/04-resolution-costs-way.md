@@ -28,7 +28,7 @@ Be careful with the word. A *high* resolution is a *small* number of wavenumbers
 In the band of carbon monoxide the teeth are 3.8 cm⁻¹ apart, and in the band of carbon dioxide at 2349 cm⁻¹ only 1.56 cm⁻¹. (Carbon monoxide has no smell and no colour, and it kills. A detector belongs in a home that burns something [@epaco2026]. Here both gases are only numbers.) How far must the mirror go for each comb?
 
 **Solution.** For carbon monoxide
-$$ \delta_\text{max} \approx \frac{1}{3.8\ \mathrm{cm^{-1}}} = 0.26\ \mathrm{cm} = 2.6\ \mathrm{mm}, $$
+$$ \delta_\text{max} \approx \frac{1}{\qty{3.8}{}\ \mathrm{cm^{-1}}} = \qty{0.26}{}\ \mathrm{cm} = \qty{2.6}{}\ \mathrm{mm}, $$
 and for carbon dioxide $1/1.56$ cm = 6.4 mm. The mirror goes 1.3 mm and 3.2 mm.
 
 *That is the least.* With exactly this way you can just see that there are teeth. To see how high they are and how deep the gaps between them, go two to four times as far.
