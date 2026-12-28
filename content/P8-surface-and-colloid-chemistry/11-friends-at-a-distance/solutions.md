@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:dlv-pull
-1. The energy goes with $r/h$. A and B are equal, and for the others divide the radius by the gap.
+1. C is the strongest, then come A and B with the same energy, and D is the weakest. The energy goes with $r/h$, and this is 200, 50, 50 and 10.
 2. It is the same. Twice the radius and twice the gap cancel.
 3. Better. In air $A_\mathrm{H}$ is several times larger, because no water pulls against it.
 4. The formula holds for $h \ll r$. Here the gap is five times the radius, and the true pull is far smaller.
@@ -19,8 +19,8 @@ title: Solutions
 :::
 
 ::: answer chk:dlv-sum
-1. The one without a hill above the zero line clumps at once. The one with the highest hill lasts longest.
-2. In the one with a deep second hole.
+1. A clumps at once, because it has no hill above the zero line. B lasts longest, because its hill is the highest.
+2. In D, which has a deep second hole.
 3. All heights and depths double. The gaps stay where they are.
 4. Salt acts on the push only. The pull is there at every salt, and near the touch it always wins.
 :::

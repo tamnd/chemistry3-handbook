@@ -34,6 +34,10 @@ The energy of two model grains in six salt waters. The pull is the same in all o
 What one would see after a day in six tubes with the same grains and more and more salt. Between two neighbours the picture turns over. A drawing for our model grain, with invented heights of the mud.
 :::
 
+::: figure fig:dlv-three-views {fig=p8-11-three-views-forces width=1}
+Little salt and much salt, in three views. What one sees in the glass, what the grains and their clouds do, and the curve of the energy.
+:::
+
 ## The corner {#sec:dlv-corner}
 
 People have looked for this turn for more than a hundred years, with tubes in a row as in @fig:dlv-tubes. In a works for drinking water it is done to this day (@sec:tap-why-not).
