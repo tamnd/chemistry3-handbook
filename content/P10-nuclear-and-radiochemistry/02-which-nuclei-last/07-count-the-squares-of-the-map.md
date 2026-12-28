@@ -8,7 +8,7 @@ title: Count the Squares of the Map
 
 *The question.* Do even numbers make nuclides last? You count, and then you test the rule on nuclides that were picked by chance.
 
-*Before you start.* Of 74 stable nuclides in the table below, how many have an even number of protons *and* an even number of neutrons? Write down a guess: ______. And of ten rules of thumb that you test on ten cases, how many hits do you expect if the rule is right two times out of three? ______.
+*Before you start.* Of 74 stable nuclides in the table below, how many have an even number of protons *and* an even number of neutrons? Write down a guess: ______. And if you test a rule of thumb on ten cases, how many hits do you expect when the rule is right two times out of three? ______.
 
 *First part: count.* These are all stable nuclides of the elements 40 to 60, by their mass numbers [@iaealivechart2026].
 

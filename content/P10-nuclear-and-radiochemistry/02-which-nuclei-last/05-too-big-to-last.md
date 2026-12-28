@@ -68,7 +68,7 @@ Two pieces fly apart with the same momentum. The arrows show the *speeds*, not t
 
 If uranium-238 can gain 4.27 MeV, why has it not happened long ago? Half of the uranium with which the Earth began is still here.
 
-Think first of a helium nucleus that comes from *outside*. The large nucleus pushes it away, since both are positive. At 60 fm from the centre this push has cost it 4.27 MeV. Closer in it costs more. At 9.6 fm, where the strong force begins to hold, it would be 27 MeV. So there is a wall round the nucleus, and the wall is high.
+Think first of a helium nucleus that comes from *outside*. The large nucleus pushes it away, since both are positive. At 61 fm from the centre this push has cost it 4.27 MeV. Closer in it costs more. At 9.6 fm, where the strong force begins to hold, it would be 27 MeV. So there is a wall round the nucleus, and the wall is high.
 
 Now let the helium be *inside*. It has 4.27 MeV, and the wall is six times as high. After the rules of everyday mechanics it stays for ever.
 
