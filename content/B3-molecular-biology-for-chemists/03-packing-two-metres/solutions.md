@@ -157,14 +157,14 @@ The contacts between plus and minus. In little salt the freed ions gain entropy 
 :::
 
 ::: answer exr:pkg-mark-without-enzyme
-One half and one quarter of the strands. After two copyings half of the double strands have one mark and half have none. After seven copyings it is less than one in a hundred. With the enzyme 77 and 60 percent are left.
+One half and one quarter of the strands. After two copyings half of the double strands have one mark and half have none. After seven copyings it is less than one in a hundred. With the enzyme 88 and 78 percent are left.
 :::
 
 ::: solution exr:pkg-mark-without-enzyme
 1. The two old strands stay, and the number of strands doubles each time: $2/4$, then $2/8$.
 2. Four double strands: two hold one old strand each, and two are new on both sides. So none has both marks, half have one, and half have none.
 3. The share is $1/2^n$. For $n = 6$ it is 1.6 percent, for $n = 7$ it is 0.8 percent.
-4. $0.95^5 = 0.77$ and $0.95^{10} = 0.60$. In cells the pattern lasts better than this, for another enzyme marks places anew. A mark is a note that must be kept up, and a letter is not.
+4. Of two strands the old one has its mark, and the new one has it in 95 of 100 cases. So one copying leaves $(1 + 0.95)/2 = 0.975$ of the share. After five it is $0.975^5 = 0.88$, after ten $0.975^{10} = 0.78$. With no enzyme the same rule gives $1/2$ for each copying, as in step 3. In cells the pattern lasts better than this, for another enzyme marks places anew. A mark is a note that must be kept up, and a letter is not.
 :::
 
 ## A long evening

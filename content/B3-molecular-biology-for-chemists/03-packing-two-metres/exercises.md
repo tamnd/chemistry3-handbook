@@ -111,7 +111,7 @@ At one place CG of a cell both strands carry a methyl group. Then the enzyme tha
 1. What share of the strands carries the mark after one copying, and after two?
 2. What share of the double strands is marked on both sides, on one side and on no side after two copyings?
 3. After how many copyings has less than one strand in a hundred the mark?
-4. With the enzyme, a mark is passed on at 95 of 100 places. What share is left after five copyings, and after ten?
+4. With the enzyme, the new strand gets its mark at 95 of 100 places. The old strand keeps its own. What share of the strands is marked after five copyings, and after ten?
 :::
 
 ## A long evening

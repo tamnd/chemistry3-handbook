@@ -20,7 +20,7 @@ The marks have a quiet history. A methylated C was found in 1948, when paper chr
 - *The estimate of the search* leaves out that proteins slide along the thread and stop at wrong pages. It is good to a factor of ten at best.
 - *The volume of the beads* is that of a drum. The tails and the water inside are not taken apart.
 - *The missing turns of a bacterium.* Six percent is measured on rings that were taken out and freed from protein. In the living cell a part of these turns is held by proteins.
-- *The mark and its enzyme.* The number of 95 percent is a lower limit from work in the tube [@vilkaitis2005]. We read its summary only. A loss of five percent in each copying is therefore the worst case.
+- *The mark and its enzyme.* The number of 95 percent is a lower limit from work in the tube [@vilkaitis2005]. We read its summary only. A miss at five of 100 new places in each copying is therefore the worst case.
 - *Marks on histones* are far more than one. We show the acetyl group, for it changes a charge.
 - *Learners.* For the X and for the fibre of 30 nm we found no study of what learners think.
 - *Invented things.* The map of @fig:pkg-loops, the gel of @fig:pkg-problem-gel, the pages P, Q and R, and the tissue in the problems are made up.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure b3-03-data-distance-round-the-bead from figs/B3/b3-03-data-distance-round-the-bead.py, function distance; fig:pkg-data -->
-<metadata id="m3-figure">{"name": "b3-03-data-distance-round-the-bead", "source": "figs/B3/b3-03-data-distance-round-the-bead.py", "function": "distance", "labels": ["fig:pkg-data"], "sha256": "6c2d137ca906d4b49c220f1e6de2aa2fdff3c1dc7d6beed5743a99d5941fb8a5", "kind": "graph", "alt": "A wave of 146 dots. The distance from the axis goes up and down 14 times between about 3.2 and 5.3 nanometres as one follows the strand from atom minus 72 to 73. A flat line stands at 4.19 nanometres, the mean distance of the pairs. At both ends the dots rise higher."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-data-distance-round-the-bead", "source": "figs/B3/b3-03-data-distance-round-the-bead.py", "function": "distance", "labels": ["fig:pkg-data"], "sha256": "98f395dbf95c2da983a2644e641b5a382f01ae3617ca31475ddbe70d0db36b22", "kind": "graph", "alt": "A wave of 146 dots. The distance from the axis goes up and down 14 times between about 3.0 and 5.5 nanometres as one follows the strand from atom minus 72 to 73. A flat line stands at 4.19 nanometres, the mean distance of the pairs. At both ends the dots rise higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

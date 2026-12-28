@@ -9,7 +9,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("b3-03-data-distance-round-the-bead", size=(FULL, 2.8), aspect="auto", kind="graph",
-        alt="A wave of 146 dots. The distance from the axis goes up and down 14 times between about 3.2 and 5.3 nanometres as one follows the strand from atom minus 72 to 73. A flat line stands at 4.19 nanometres, the mean distance of the pairs. At both ends the dots rise higher.")
+        alt="A wave of 146 dots. The distance from the axis goes up and down 14 times between about 3.0 and 5.5 nanometres as one follows the strand from atom minus 72 to 73. A flat line stands at 4.19 nanometres, the mean distance of the pairs. At both ends the dots rise higher.")
 def distance(c):
     page(c, FULL, 2.8)
     threads, pairs, _ = path()

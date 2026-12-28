@@ -85,7 +85,7 @@ def cross_(c, x, y):
 
 STEPS = ((pair, "one pair", "1", 1), (lambda c, x, y: helix(c, x - 0.95, y, 1.9, turns=1.0, high=0.42), "one turn", "10.5", 1), (lambda c, x, y: bead(c, x, y, 0.72, width=3.4), "a bead", "147", 1),
          (string, "five beads", "1000", 0), (fifty, "a heap of 50", "10,000", 0), (one_loop, "a loop", "185,000", 0), (ten_loops, "ten loops", "2 million", 0),
-         (territory, "a chromosome", "135 million", 0), (nucleus, "a nucleus", "6200 million", 0), (cross_, "two copies: an X", "270 million", 0))
+         (territory, "a chromosome", "135 million", 0), (nucleus, "a nucleus", "6200 million", 0), (cross_, "an X", "270 million", 0))
 
 
 @figure("b3-03-ten-steps-of-scale", size=(FULL, 3.0), aspect="auto", kind="story",
