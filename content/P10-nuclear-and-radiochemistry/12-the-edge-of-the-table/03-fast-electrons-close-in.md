@@ -62,7 +62,7 @@ In flerovium the step is large. It takes more than 3 eV to lift an electron from
 The outer levels of lead and of flerovium, as a sketch. In both the p shell has split. In lead the gap can be paid with bonds. In flerovium it is so wide that the lower p pair acts like a full shell. The heights are not to scale.
 :::
 
-In 1975 the chemist Kenneth Pitzer went through this argument with the computers of his time. His result: copernicium and flerovium should be like noble gases, or liquids that boil away easily. This was more than twenty years before anybody had an atom of flerovium. A lead that behaves like a noble gas: that is a claim which one would like to test.
+In 1975 the chemist Kenneth Pitzer worked this argument out. His result: copernicium and flerovium should be like noble gases, or liquids that boil away easily. This was more than twenty years before anybody had an atom of flerovium. A lead that behaves like a noble gas: that is a claim which one would like to test.
 
 Relativity can also weaken a bond where you would not look for it. In 2026 a group reported on seaborgium, element 106, with carbon monoxide around it. In the column chromium, molybdenum, tungsten this kind of bond gets stronger from row to row. So seaborgium should have the strongest one. The measured bond is *weaker* than the one of tungsten, by 4 kJ/mol with a doubt of 2 [@yakushev2026]. The authors see the looser d electrons at work. The result rests on three atoms.
 

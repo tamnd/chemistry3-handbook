@@ -51,6 +51,6 @@ The substances of this chapter are names and numbers. You need none of them, and
 - *No photographs.* All pictures of this chapter are drawn.
 - *The eight events* are from Table 1 of the open paper of A. Yakushev and others, under the licence CC BY [@yakushev2022]. A program of ours took the table from the paper. We left out the parts on the machine and count the counters in one line. They are in the data folder `eight-atoms`.
 - *The half-lives* are from the Live Chart of Nuclides of the International Atomic Energy Agency [@iaealivechart2026], in the data folder `longest-lived`. The agency has not looked at this chapter.
-- *Our own models* are the gap of 1 mm, the time of 0.4 s for each half of the channel, the brake and the hold of 53 kJ/mol. They are there to show how one gets from a place to an energy. For research the numbers of the papers count.
+- *Our own models* are the gap of 1 mm, the time of 0.4 s for each half of the channel, the brake and the hold of 53 kJ/mol. The real gas was about seven times faster (@ex:edg-place-to-energy). They are there to show how one gets from a place to an energy. For research the numbers of the papers count.
 - *Invented numbers* are the atom that hops in the picture, the 100 looks, the stray clicks, the pairs A to D and the four signs. Each figure and each problem says so.
 - *The digits of the paper lab* come from a program, and so do the two runs. We took a list that was long enough for ten atoms in both runs.
