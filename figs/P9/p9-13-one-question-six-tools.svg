@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.2pt" height="237.67pt" viewBox="0 0 366.2 237.67">
 <!-- figure p9-13-one-question-six-tools from figs/P9/p9-13-silver.py, function six; fig:lgt-six-tools -->
-<metadata id="m3-figure">{"name": "p9-13-one-question-six-tools", "source": "figs/P9/p9-13-silver.py", "function": "six", "labels": ["fig:lgt-six-tools"], "sha256": "8e3cf35c35697119c0424feaf79648fc2ac601e03cfeb25bb358ba67f741e20c", "kind": "drawing", "alt": "A table with four columns. Photograph: a crystal of silver bromide, an electron makes an atom of silver, the bath, up to a billion times. Chip: a substance in the layer, an acid is born, the acid is a catalyst. Fading: the dye, a bond is cut, nothing. Synthesis: a catalyst with a colour, one electron jumps, nothing. Body: a dye or a molecule of the skin, a spin turns or a ring closes, nothing or a cell that reads on. Fuel: a grain of powder, an electron and a hole, nothing."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-one-question-six-tools", "source": "figs/P9/p9-13-silver.py", "function": "six", "labels": ["fig:lgt-six-tools"], "sha256": "ac0135a53b637b2aec0aa6bd2a935a2555e9a93e41fd21d9f0cdae670a13508c", "kind": "drawing", "alt": "A table with four columns. Photograph: a crystal of silver bromide, an electron makes an atom of silver, the bath, about a billion times. Chip: a substance in the layer, an acid is born, the acid is a catalyst. Fading: the dye, a bond is cut, nothing. Synthesis: a catalyst with a colour, one electron jumps, nothing. Body: a dye or a molecule of the skin, a spin turns or a ring closes, nothing or a cell that reads on. Fuel: a grain of powder, an electron and a hole, nothing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -289,12 +289,13 @@
 <use xlink:href="#glyph-1-20" x="300.564" y="37.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-21" x="305.655" y="37.247"/>
-<use xlink:href="#glyph-1-0" x="310.405" y="37.247"/>
+<use xlink:href="#glyph-1-6" x="305.655" y="37.247"/>
+<use xlink:href="#glyph-1-19" x="309.743" y="37.247"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-1-3" x="317.286" y="37.247"/>
-<use xlink:href="#glyph-1-2" x="320.113" y="37.247"/>
+<use xlink:href="#glyph-1-2" x="314.244" y="37.247"/>
+<use xlink:href="#glyph-1-21" x="318.753" y="37.247"/>
+<use xlink:href="#glyph-1-3" x="323.504" y="37.247"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-6" x="270.547" y="49.239"/>

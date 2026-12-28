@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-13-energies-around-the-cycle from figs/P9/p9-13-cycle.py, function energies; fig:lgt-energies -->
-<metadata id="m3-figure">{"name": "p9-13-energies-around-the-cycle", "source": "figs/P9/p9-13-cycle.py", "function": "energies", "labels": ["fig:lgt-energies"], "sha256": "e027d1f6edce9c7b90943c64678b65e40bcb27f60920160a7c2486708e3a64b7", "kind": "energy-profile", "alt": "Four levels from left to right with an axis in volts for one electron. Station 1 at 0. A blue arrow up to station 2 at 2.10. A short wavy arrow down by 0.21 to station 3 at 1.89. A wavy arrow down by 0.39 to station 1 again at 1.50. At the right a bracket from 0 to 1.50 for what stays."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-energies-around-the-cycle", "source": "figs/P9/p9-13-cycle.py", "function": "energies", "labels": ["fig:lgt-energies"], "sha256": "a9a85da105c93dd8063349800f82a429058e2f6c4f7eaabb0cac0bd8c2af10ae", "kind": "energy-profile", "alt": "Four levels from left to right with an axis in volts for one electron. Station 1 at 0. A blue arrow up to station 2 at 2.10. A short wavy arrow down by 0.21 to station 3 at 1.89. A wavy arrow down by 0.39 to station 1 again at 1.50. At the right a bracket from 0 to 1.50 for what stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

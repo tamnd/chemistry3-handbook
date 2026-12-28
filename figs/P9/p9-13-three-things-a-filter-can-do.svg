@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure p9-13-three-things-a-filter-can-do from figs/P9/p9-13-body.py, function filters; fig:lgt-filter -->
-<metadata id="m3-figure">{"name": "p9-13-three-things-a-filter-can-do", "source": "figs/P9/p9-13-body.py", "function": "filters", "labels": ["fig:lgt-filter"], "sha256": "8c6c9b1ead9a4954fb7d2c3278e9db52609157bba0bcfe912af08af9918f36c0", "kind": "drawing", "alt": "Three fields. In each one a violet arrow for a photon meets a layer. Heat: a molecule in the layer sends out grey wavy arrows. Thrown aside: the photon bounces off a round grain and leaves to the upper right. Something reacts on: a broken molecule with two dots lies in the layer."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-three-things-a-filter-can-do", "source": "figs/P9/p9-13-body.py", "function": "filters", "labels": ["fig:lgt-filter"], "sha256": "9fa1992dc3cb86a61507928a4749ac52226ab9c6b0f67bd2e1d4344436a8a9f1", "kind": "drawing", "alt": "Three fields. In each one a violet arrow for a photon meets a layer. Heat: a molecule in the layer sends out grey wavy arrows. Thrown aside: the photon bounces off a round grain and leaves to the upper right. Something reacts on: a broken molecule with two dots lies in the layer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

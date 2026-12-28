@@ -69,12 +69,12 @@ def opening(c):
 
 
 @figure("p9-13-one-question-six-tools", size=(FULL, 3.35), aspect="auto", kind="drawing",
-        alt="A table with four columns. Photograph: a crystal of silver bromide, an electron makes an atom of silver, the bath, up to a billion times. Chip: a substance in the layer, an acid is born, the acid is a catalyst. Fading: the dye, a bond is cut, nothing. Synthesis: a catalyst with a colour, one electron jumps, nothing. Body: a dye or a molecule of the skin, a spin turns or a ring closes, nothing or a cell that reads on. Fuel: a grain of powder, an electron and a hole, nothing.")
+        alt="A table with four columns. Photograph: a crystal of silver bromide, an electron makes an atom of silver, the bath, about a billion times. Chip: a substance in the layer, an acid is born, the acid is a catalyst. Fading: the dye, a bond is cut, nothing. Synthesis: a catalyst with a colour, one electron jumps, nothing. Body: a dye or a molecule of the skin, a spin turns or a ring closes, nothing or a cell that reads on. Fuel: a grain of powder, an electron and a hole, nothing.")
 def six(c):
     """P9, Chapter 13, fig:lgt-six-tools."""
     page(c, FULL, 3.35)
     grid(c, (0.2, 2.5, 6.2, 9.95), 8.1, ("tool", "who takes the photon", "first step", "what makes it large"), (
-        ("photograph", "a crystal of AgBr", "one atom of silver", ("the bath: up to", "a billion times")),
+        ("photograph", "a crystal of AgBr", "one atom of silver", ("the bath: about", "a billion times")),
         ("chip", "a substance in a layer", "an acid is born", "the acid cuts on and on"),
         ("print, curtain", "the dye", "a bond is cut", "nothing"),
         ("synthesis", ("a catalyst with", "a colour"), "one electron jumps", ("nothing, unless a", "chain begins")),

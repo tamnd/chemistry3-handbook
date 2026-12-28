@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-13-problem-broken-cycle from figs/P9/p9-13-cycle.py, function broken; fig:lgt-problem-broken -->
-<metadata id="m3-figure">{"name": "p9-13-problem-broken-cycle", "source": "figs/P9/p9-13-cycle.py", "function": "broken", "labels": ["fig:lgt-problem-broken"], "sha256": "e027d1f6edce9c7b90943c64678b65e40bcb27f60920160a7c2486708e3a64b7", "kind": "energy-profile", "alt": "Four levels from left to right with an axis in volts for one electron, as a student has drawn them: station 1 at 0, station 2 at 2.10, station 3 at 1.70, station 1 again at 1.50."}</metadata>
+<metadata id="m3-figure">{"name": "p9-13-problem-broken-cycle", "source": "figs/P9/p9-13-cycle.py", "function": "broken", "labels": ["fig:lgt-problem-broken"], "sha256": "a9a85da105c93dd8063349800f82a429058e2f6c4f7eaabb0cac0bd8c2af10ae", "kind": "energy-profile", "alt": "Four levels from left to right with an axis in volts for one electron, as a student has drawn them: station 1 at 0, station 2 at 2.10, station 3 at 1.70, station 1 again at 1.50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
