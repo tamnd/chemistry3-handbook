@@ -1,0 +1,14 @@
+key: mcgann2017
+type: article
+authors: [John P. McGann]
+title: "Poor human olfaction is a 19th-century myth"
+journal: "Science"
+volume: 356
+number: 6338
+year: 2017
+pages: "eaam7263"
+doi: 10.1126/science.aam7263
+open: false
+note: "Only the abstract was read."
+uses:
+  E3/09: "That the sense of smell of humans is not poor."

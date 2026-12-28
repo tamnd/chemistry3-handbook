@@ -1,0 +1,11 @@
+key: wikipediaodourthreshold2026
+type: web
+title: "Odor detection threshold"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Odor_detection_threshold
+accessed: 2026-12-27
+open: true
+note: "Read in parts: what a threshold is, that it depends on the medium, and the odour activity value."
+uses:
+  E3/09: "What a threshold is, that it depends on the medium, and the odour activity value."
