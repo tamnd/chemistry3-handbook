@@ -9,10 +9,10 @@ inputs:
     start: 4
 readout:
   - key: right
-    label: {en: "Found: to the right of the middle, cm", vi: "Tìm được: về bên phải tâm, cm"}
+    label: {en: "Found: to the right of the middle, cm", vi: "Tìm được: về bên phải điểm giữa, cm"}
     digits: 1
   - key: up
-    label: {en: "Found: above the middle, cm", vi: "Tìm được: phía trên tâm, cm"}
+    label: {en: "Found: above the middle, cm", vi: "Tìm được: phía trên điểm giữa, cm"}
     digits: 1
   - key: miss
     label: {en: "Distance from the true place, cm", vi: "Khoảng cách tới vị trí thật, cm"}

@@ -62,9 +62,9 @@ Is so much fluorine not a poison? Count it.
 A sample of the double has an activity of one megabecquerel. We chose this number, and it is no amount for a person. How many marked molecules are in it?
 
 Chapter 3 has the way. The number of atoms is the activity times the mean life, and the mean life is the half-life over $\ln 2$:
-$$ N = \frac{\mathcal{A}\,t_{1/2}}{\ln 2} = \frac{10^{6}\ \mathrm{s^{-1}}\times 109.77\times \qty{60}{s}}{0.6931} = 9.5\times 10^{9}. $$
+$$ N = \frac{\mathcal{A}\,t_{1/2}}{\ln 2} = \frac{10^{6}\ \mathrm{s^{-1}}\times \qty{109.77}{}\times \qty{60}{s}}{\qty{0.6931}{}} = \qty{9.5e9}{}. $$
 In moles:
-$$ n = \frac{9.5\times 10^{9}}{6.022\times 10^{23}\ \mathrm{mol^{-1}}} = 1.6\times 10^{-14}\ \mathrm{mol}, $$
+$$ n = \frac{\qty{9.5e9}{}}{\qty{6.022e23}{}\ \mathrm{mol^{-1}}} = \qty{1.6e-14}{}\ \mathrm{mol}, $$
 which is 16 femtomoles.
 
 *Check, by another road.* If all of them went at the speed of the first second, the sample would last for its mean life, 9,500 s. A million each second for 9,500 s makes $9.5\times 10^{9}$.
