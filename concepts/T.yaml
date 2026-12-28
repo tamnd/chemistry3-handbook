@@ -772,7 +772,7 @@
   term:
     en: energy for one kilogram of product
     vi: năng lượng cho một kilôgam sản phẩm
-  home: T3/06-energy
+  home: T3/06-energy/01-where-the-energy-goes
   prerequisites: [e-factor]
 - id: biomass-feedstock
   term:
