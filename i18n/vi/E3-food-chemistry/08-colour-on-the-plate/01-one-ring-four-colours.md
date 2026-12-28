@@ -23,7 +23,7 @@ Myoglobin có oxygen, mỗi quả cầu là một mắt xích của chuỗi. Cá
 Chuỗi này có khoảng 154 amino acid, và nó là protein đầu tiên mà có người nhìn thấy hình dạng. John Kendrew và nhóm của ông công bố điều đó năm 1958, nhờ tia X mà một tinh thể đã làm tán xạ [@kendrew1958]. Một chuỗi có một chỗ. Vì vậy myoglobin không có kiểu chuyển đột ngột của haemoglobin, nơi bốn chỗ giúp nhau (@sec:hbn-half-full). Nó chỉ giữ chặt, thế thôi. Một nửa số chỗ của nó đã có khách ở áp suất oxygen 0,31 kPa [@seiyama2006]. Trong không khí, oxygen có 21 kPa, gấp khoảng 70 lần.
 
 ::: example ex:rgo-iron (Trong màu đỏ có bao nhiêu sắt?)
-**Một gam thịt bò.** *Lấy 8 mg myoglobin trong 1 g thịt, một lượng tự nghĩ ra nhưng thường gặp ở thịt bò, và khối lượng mol 17 000 g/mol. Vậy trong 100 g thịt có bao nhiêu sắt? Ở 25 °C và 1 bar, myoglobin của 1 g thịt giữ được thể tích oxygen là bao nhiêu?*
+**Một gam thịt bò.** *Lấy 8 mg myoglobin trong 1 g thịt, một lượng tự nghĩ ra nhưng thường gặp ở thịt bò, và khối lượng mol 17 000 g/mol. Số myoglobin trong 100 g thịt ấy chứa bao nhiêu sắt? Ở 25 °C và 1 bar, myoglobin của 1 g thịt giữ được thể tích oxygen là bao nhiêu?*
 
 *Lời giải.* Lượng chất là
 $$ n = \frac{\qty{8e-3}{g}}{\qty{17000}{g/mol}} = \qty{4.7e-7}{mol} = \qty{0.47}{µmol}. $$

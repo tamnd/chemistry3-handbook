@@ -73,7 +73,7 @@ Bây giờ đến câu hỏi thứ hai của chương. Phải đun nóng bao lâ
 
 @eq:hur-survivors không có câu trả lời. Số 0 không có logarit, và đường ấy không bao giờ đến được đó. Sau đủ thời gian, nó nói còn 0,01 tế bào. Một phần trăm tế bào là cái gì? Đó là một xác suất. Nếu bạn có một trăm gói như thế, thì trung bình một gói có một tế bào sống, còn 99 gói kia thì không.
 
-Luật thực phẩm suy nghĩ như vậy. Nó không nói "không có". Nó nói phép xử lí phải lấy đi bao nhiêu bậc mười. Với sữa thanh trùng, yêu cầu thường gặp là năm bậc mười của loài vi khuẩn nguy hiểm khó giết nhất mà người ta nghĩ là có trong sữa [@wittwer2022]. Với đồ hộp để nhiều năm trong tủ bếp, không có lạnh, ngành công nghiệp lấy mười hai bậc mười của bào tử *Clostridium botulinum* (@sec:hur-cans). Con số ấy tuỳ vào lúc đầu có thể có gì và chuyện ấy tệ đến đâu.
+Luật thực phẩm suy nghĩ như vậy. Nó không nói "không có". Nó nói phép xử lí phải lấy đi bao nhiêu bậc mười. Với sữa thanh trùng, yêu cầu thường gặp là năm bậc mười của loài vi khuẩn nguy hiểm khó giết nhất mà người ta nghĩ là có trong sữa [@wittwer2022]. Với đồ hộp để nhiều năm trong tủ bếp, không ướp lạnh, ngành công nghiệp lấy mười hai bậc mười của bào tử *Clostridium botulinum* (@sec:hur-cans). Con số ấy tuỳ vào lúc đầu có thể có gì và chuyện ấy tệ đến đâu.
 
 ::: pitfall pit:hur-start (Con số lúc đầu cũng đáng kể)
 "Cách xử lí này giết 99,999 phần trăm." Như thế đã đủ chưa? Với 10 tế bào trong một gói thì còn 0,0001, vậy cứ mười nghìn gói lại có một gói còn một tế bào. Với mười triệu tế bào trong một gói thì còn 100, trong gói nào cũng vậy. Không biết con số lúc đầu thì phép xử lí không có câu trả lời. Vì thế làm việc sạch sẽ trước khi đun nóng không phải là chuyện cho đẹp mà là một nửa công việc.

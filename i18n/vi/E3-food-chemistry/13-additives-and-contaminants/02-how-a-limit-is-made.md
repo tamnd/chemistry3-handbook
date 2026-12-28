@@ -16,7 +16,7 @@ Không ai được phép thử trên người xem bao nhiêu chất mới thì l
 Sáu nhóm với liều tăng dần, tự nghĩ ra. Ở bốn nhóm đầu, người ta không tìm thấy chỗ nào khác so với nhóm không nhận chất. Nhóm thứ tư là liều cuối cùng không có tác động. Đường cong giữa các điểm là một mô hình.
 :::
 
-Liều cao nhất mà ở đó không ai tìm thấy chỗ khác nhau là điểm xuất phát. Hãy nói câu này thật chậm: mà ở đó không ai *tìm thấy*. Mười con vật trong một nhóm sẽ không cho bạn thấy điều chỉ xảy ra với một trong một trăm con. Vì thế số con vật là quan trọng, và vì thế một nghiên cứu có ít con vật thì càng đáng ngờ hơn. Trong một báo cáo như vậy, không chỗ nào ghi rằng tác hại "bằng không".
+Liều cao nhất mà ở đó không ai tìm thấy chỗ khác nhau là điểm xuất phát. Hãy nói câu này thật chậm: mà ở đó không ai *tìm thấy*. Mười con vật trong một nhóm sẽ không cho bạn thấy điều chỉ xảy ra với một trong một trăm con. Vì thế số con vật là quan trọng, và vì thế một nghiên cứu có ít con vật thì phải tính thêm nhiều phần không chắc chắn. Trong một báo cáo như vậy, không chỗ nào ghi rằng tác hại "bằng không".
 
 Nhiều chất có một đường cong với một đoạn bằng như thế này. Cơ thể thải một lượng nhỏ ra, hay sửa lại những gì đã hỏng, và chỉ khi vượt quá một liều nào đó nó mới không theo kịp. Với những chất khác, người ta không biết đoạn bằng nào, và @sec:jdg-line-or-slope đã cho thấy khi ấy điều gì trở nên khó. Cuối mục này ta sẽ trở lại với chúng.
 
