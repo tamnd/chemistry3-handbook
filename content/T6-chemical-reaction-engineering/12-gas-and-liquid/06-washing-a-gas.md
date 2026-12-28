@@ -7,7 +7,7 @@ The gas of a chimney has carbon dioxide in it, and people want it out. Volume T2
 ## A film full of partners {#sec:bub-chimney}
 
 ::: figure fig:bub-chimney-wash {fig=t6-12-chimney-wash width=1}
-A wash with a loop, and one drop of its film enlarged. The gas goes up, the liquid runs down over the packing. In the second tower heat sets the gas free again. Not to scale.
+A wash with a loop, and one piece of its film enlarged. The gas goes up, the liquid runs down over the packing. In the second tower heat sets the gas free again. Not to scale.
 :::
 
 Water takes carbon dioxide slowly, because nearly all of the resistance is in the water (@ex:abx-side). So put a partner into the water that catches it in the film. For this wash they are *amines*, relatives of ammonia, dissolved in water.
