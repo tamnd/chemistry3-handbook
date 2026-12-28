@@ -1,0 +1,15 @@
+key: demangeat2024
+type: article
+authors: [C. Demangeat, M. Remond, T. Roisnel, C. Quinton, L. Favereau]
+title: "Halogen Impact on the Supramolecular Organization of Chiral Phthalimide Emitters Displaying Room Temperature Phosphorescence"
+journal: "Chemistry - A European Journal"
+volume: "30"
+issue: "67"
+pages: "e202401506"
+year: 2024
+doi: 10.1002/chem.202401506
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY-NC-ND 4.0. Three measured numbers are used, and no text and no picture."
+uses:
+  P9/04: "The lifetimes of the late light of a phthalimide with eight hydrogen, fluorine or bromine atoms at the edge, frozen at 77 K, and the warning about crystals. In data/P9/halogen-levels."

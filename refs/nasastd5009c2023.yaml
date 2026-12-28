@@ -1,0 +1,11 @@
+key: nasastd5009c2023
+type: report
+title: "Nondestructive evaluation requirements for fracture-critical metallic components (NASA-STD-5009C)"
+publisher: "National Aeronautics and Space Administration"
+year: 2023
+url: https://standards.nasa.gov/standard/NASA/NASA-STD-5009
+accessed: 2026-12-28
+open: true
+note: "Read in part: Table 1 gives the flaw that a trained inspector finds nine times in ten, with a confidence of 95 percent. It has no line for the eye."
+uses:
+  M3/13: "How small a crack can be found, with dye and with a coil."

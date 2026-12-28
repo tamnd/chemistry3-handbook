@@ -1,0 +1,14 @@
+key: marsh2012
+type: article
+authors: [E. Neil G. Marsh, Gabriel D. Román Meléndez]
+title: "Adenosylcobalamin enzymes: Theory and experiment begin to converge"
+journal: "Biochimica et Biophysica Acta, Proteins and Proteomics"
+year: 2012
+volume: "1824"
+number: "11"
+pages: "1154-1164"
+doi: "10.1016/j.bbapap.2012.03.012"
+open: true
+note: "Read in the copy of PubMed Central, PMC3580769."
+uses:
+  I3/14: "The balance in the enzyme near one, the computed 4 kcal/mol, and the cage round the radical."

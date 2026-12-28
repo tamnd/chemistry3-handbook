@@ -25,7 +25,7 @@ Sau chương này, bạn có thể:
 - tự mình gọi tên từng vạch của một dải bằng chữ cái và con số;
 - tìm hằng số quay của trạng thái dưới và của trạng thái trên từ hiệu của các vạch;
 - nói vì sao có cái hố, vì sao có các cặp sinh đôi, và điều gì làm nên hình dạng của hai ngọn đồi;
-- tìm độ dài và độ cứng của một liên kết từ một dải, kèm một độ không chắc chắn trung thực;
+- tìm độ dài và độ cứng của một liên kết từ một dải, kèm một độ không đảm bảo trung thực;
 - đọc nhiệt độ của một chất khí từ dải của nó;
 - nói khi nào một dải có cái kim ở giữa, và khi nào cứ hai chiếc răng lại thiếu một.
 

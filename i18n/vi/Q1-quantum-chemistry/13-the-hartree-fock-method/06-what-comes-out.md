@@ -52,13 +52,13 @@ Năng lượng liên kết thì tệ hơn. Với $\ce{H2}$, một định thức
 ```text
 from math import sqrt
 
-S = 0.4508                                   # tấm thẻ của HeH+
+S = 0.4508                                   # dữ liệu cho HeH+
 H11, H12, H22 = -2.6527, -1.3472, -1.7318
 J1, J2, J = 1.3072, 0.7746, 0.6057           # (11|11), (22|22), (11|22)
 K, A, B = 0.1773, 0.4373, 0.3118             # (12|12), (11|12), (22|12)
 nuclei = 2/1.4632
 
-P11 = P12 = P22 = 0                          # lúc đầu không có lực đẩy
+P11 = P12 = P22 = 0                          # chưa có tương tác giữa các electron
 for number in range(1, 9):
     F11 = H11 + P11*J1/2 + P12*A + P22*(J - K/2)
     F22 = H22 + P22*J2/2 + P12*B + P11*(J - K/2)

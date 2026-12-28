@@ -37,7 +37,7 @@ Hai người ở phòng thí nghiệm quốc gia của Hoa Kỳ gửi ánh sáng
 Với vạch ở đầu chương, họ tìm được 0,315 pm cho mỗi kilôpascal. Theo đơn vị của chúng ta, đó là 0,00128 cm⁻¹, và ở áp suất thường thì thành 0,130 cm⁻¹.
 
 ::: figure fig:wid-against-pressure {fig=p5-10-width-against-pressure width=1}
-Bề rộng của vạch ở 6377,4 cm⁻¹ theo áp suất, trên các thang lôgarit. Đường đi lên là mức tăng đo được, 0,00128 cm⁻¹ cho mỗi kilôpascal. Đường nằm ngang là bề rộng do chuyển động, tính từ khối lượng. Đường cong là cả hai gộp lại.
+Bề rộng của vạch ở 6377,4 cm⁻¹ theo áp suất, trên các thang logarit. Đường đi lên là mức tăng đo được, 0,00128 cm⁻¹ cho mỗi kilôpascal. Đường nằm ngang là bề rộng do chuyển động, tính từ khối lượng. Đường cong là cả hai gộp lại.
 :::
 
 @fig:wid-against-pressure cho thấy hai thế giới. Ở bên trái, khí loãng, và bề rộng chẳng bận tâm gì đến áp suất, vì chuyển động thắng. Ở bên phải, các cuộc gặp thắng, và bề rộng leo lên. Ở giữa là một chỗ rẽ.
@@ -108,7 +108,7 @@ $$ \text{do chuyển động (Gauss):}\quad 2^{-(2u)^2}, \qquad \text{do sóng b
 Cả hai bằng $\tfrac12$ tại $u = \tfrac12$, và phải như thế. Ra xa hơn, chúng chia tay nhau. Ở cách điểm giữa hai bề rộng rưỡi, dạng Gauss đã hạ xuống còn 3 phần 100 triệu. Dạng Lorentz ở đó vẫn còn 4 phần trăm (@fig:wid-two-shapes). Người ta gọi những cái chân dài này là *cánh* của vạch.
 
 ::: figure fig:wid-two-shapes {fig=p5-10-two-shapes width=1}
-Hình dạng do chuyển động và hình dạng của một sóng bị cắt, có cùng độ cao và cùng bề rộng. Bên phải là chính hai đường cong ấy trên một thang lôgarit. Tính ra.
+Hình dạng do chuyển động và hình dạng của một sóng bị cắt, có cùng độ cao và cùng bề rộng. Bên phải là chính hai đường cong ấy trên một thang logarit. Tính ra.
 :::
 
 Các cánh trông chẳng đáng gì, vậy mà chúng mang nhiều thứ. Trong phạm vi toàn bộ bề rộng quanh điểm giữa có 76 phần trăm diện tích của một vạch dạng Gauss, và chỉ 50 phần trăm của một vạch dạng Lorentz. Nửa kia nằm ở ngoài. Trong Chương 13, các cánh của carbon dioxide sẽ lấy ánh sáng mà không điểm giữa nào còn lấy được nữa.

@@ -1,0 +1,43 @@
+# M3, chapter 13. The life of a bar from the highest stress. The two lines are fits to the lives in data/M3/fatigue-naca: 24S-T3 (four bars, 172 to
+# 345 MPa) and SAE 4130 (five bars, 328 to 517 MPa). The steel gets a number only where bars broke. The still picture is figs/M3/m3-13-load-and-life.py.
+inputs:
+  - key: stress
+    label: {en: "Highest stress of each load", vi: "Ứng suất lớn nhất của mỗi lần tải"}
+    unit: MPa
+    min: 175
+    max: 345
+    step: 5
+    start: 200
+readout:
+  - key: alloy
+    label: {en: "Life of the aluminium alloy, in thousand loads", vi: "Tuổi thọ của hợp kim nhôm, nghìn lần tải"}
+    digits: 0
+  - key: less
+    label: {en: "The same with 10 percent less load, in thousand loads", vi: "Khi tải nhẹ đi 10 phần trăm, nghìn lần tải"}
+    digits: 0
+say:
+  low:
+    en: "Far below the strength, and still the bar of the aluminium alloy has a number. Ten percent less load gives about twice the life."
+    vi: "Thấp hơn độ bền rất nhiều, vậy mà thanh hợp kim nhôm vẫn có một con số. Tải nhẹ đi 10 phần trăm thì thanh sống lâu gần gấp đôi."
+  middle:
+    en: "A little more load, and the life is much shorter. The steel still has no number."
+    vi: "Tải nặng thêm một chút, tuổi thọ ngắn đi nhiều. Thép vẫn chưa có con số nào."
+  both:
+    en: "Now both have a number. At the same stress the steel lives about a hundred times as long."
+    vi: "Bây giờ cả hai đều có con số. Ở cùng ứng suất, thép sống lâu hơn khoảng một trăm lần."
+# Computed again in Python with 40 digits, without the program of the figure.
+checks:
+  - in: {stress: 175}
+    out: {alloy: 988.126192219, less: 1944.243585, say: low}
+  - in: {stress: 200}
+    out: {alloy: 419.065685045, less: 824.556393969, say: low}
+  - in: {stress: 255}
+    out: {alloy: 88.0040761319, less: 173.157398135, say: low}
+  - in: {stress: 260}
+    out: {alloy: 77.6836401222, less: 152.850840466, say: middle}
+  - in: {stress: 325}
+    out: {alloy: 18.5266237748, less: 36.4531066068, say: middle}
+  - in: {stress: 330}
+    out: {alloy: 16.795872988, less: 33.0476699925, say: both}
+  - in: {stress: 345}
+    out: {alloy: 12.623784708, less: 24.838641694, say: both}

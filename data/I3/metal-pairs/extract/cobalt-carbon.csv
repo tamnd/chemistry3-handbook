@@ -1,0 +1,5 @@
+form,where,kcal_mol,kJ_mol,how,source
+adenosylcobalamin,water,31.4,131,measured,tsybizova2023
+adenosylcobinamide,gas,41,172,measured,tsybizova2023
+adenosylcobalamin,enzyme,16,67,upper bound from the speed of the enzyme,tsybizova2023
+adenosylcobalamin,enzyme,4,17,computed,marsh2012

@@ -1274,6 +1274,108 @@ symbols:
     concept: embodied-energy
     volume: M3/14-the-whole-life
     local: true
+  - latex: 'Q_\mathrm{make}'
+    macro: ""
+    meaning: "the energy that is spent once, before a thing works"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "the energy that a thing uses for each step of its work, or for each year"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'q_\mathrm{year}'
+    macro: ""
+    meaning: "energy for one year of a thing, with its share of the making"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'q_0'
+    macro: ""
+    meaning: "the use of a new thing in its first year"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 't'
+    macro: ""
+    meaning: "time in years"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'T_\ast'
+    macro: ""
+    meaning: "the life in years at which the energy for each year is smallest"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "how much the use grows from year to year"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: "how often a thing is used or carried"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'N_\ast'
+    macro: ""
+    meaning: "the number of uses after which two bills are equal"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'c'
+    macro: ""
+    meaning: "share of a metal that is collected"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: "share of a metal that is lost in the melt"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number of rounds through the melt"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'x'
+    macro: ""
+    meaning: "mole fraction of a guest; in the sum of the guests its share"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'x_\infty'
+    macro: ""
+    meaning: "the share of a guest after many rounds"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "share of a guest that each round adds"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "share of new metal in each round"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
+  - latex: 'w_\mathrm{least}'
+    macro: ""
+    meaning: "the least work that unmixes one mole of a guest"
+    concept: ""
+    volume: M3/14-the-whole-life
+    local: true
   - latex: '(BH)_\mathrm{max}'
     macro: ""
     meaning: "energy product of a magnet: the largest area of a rectangle under its curve, in kJ/m³"

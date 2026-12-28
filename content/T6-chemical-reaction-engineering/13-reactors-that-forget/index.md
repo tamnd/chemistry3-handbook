@@ -18,7 +18,7 @@ The difficulty is that two times run in one vessel. A molecule is inside for sec
 An old catalyst in three views. What you see is a lower number on a sheet of paper. What happened is that places on the metal are covered or gone.
 :::
 
-> **A page to read, not to try.** The plants of this chapter are models with invented numbers. The cells are cells on paper: *no culture is grown at home*, because nobody can see which kind of cell has settled in a warm soup, and some kinds make people ill. We name no species, and we say of none how it is grown. The lamp of Section 13.6 is a sum. Lamps for chemistry often give ultraviolet light, which harms eyes and skin, so none is used at home. The labs need paper, a pencil and coins.
+> **A page to read, not to try.** The plants of this chapter are models with invented numbers. The cells are cells on paper: *no culture is grown at home*, because nobody can see which kind of cell has settled in a warm soup, and some kinds make people ill. We name no species, and we say of none how it is grown. The lamp of Section 13.6 is a sum. Lamps for chemistry often give ultraviolet light, which harms eyes and skin, so none is used at home. The labs need paper, a pencil, a calculator and forty counters of card.
 
 ## Goals
 
@@ -49,7 +49,7 @@ Compare. In question 1 the tube gives $1 - e^{-3} = 0.95$, and the tank $3/(1+3)
 
 ## Where this chapter stands
 
-Chapter 9 asked how deep a reaction goes into a grain. Chapter 11 let grains fly in a circle, because they turn black in seconds. Chapter 12 ended with cells that need air. All three come back here. Why metals make bonds easy to break is the matter of Volumes T5 and P9. How cells work is told in Volume B1, and how they became a trade in Volume T18.
+Chapter 9 asked how deep a reaction goes into a grain. Chapter 11 let grains fly in a circle, because they turn black in seconds. Chapter 12 ended with cells that need air. All three come back here. Why metals make bonds easy to break is the matter of Volumes T5 and P8. How cells work is told in Volume B1, and how they became a trade in Volume T13.
 
 This is also the last chapter of the volume. After it comes no new kind of vessel, but one more question for each vessel that you know: *what will it do in a year?*
 

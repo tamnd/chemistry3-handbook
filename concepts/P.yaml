@@ -2564,25 +2564,25 @@
   term:
     en: intersystem crossing
     vi: sự chuyển giữa các hệ
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/02-a-door-that-is-nearly-shut
   prerequisites: [singlet-and-triplet, jablonski-diagram]
 - id: heavy-atom-effect
   term:
     en: heavy-atom effect
     vi: hiệu ứng nguyên tử nặng
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/03-heavy-atoms-open-it
   prerequisites: [intersystem-crossing]
 - id: phosphorescence
   term:
     en: phosphorescence
     vi: sự lân quang
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/04-late-light
   prerequisites: [intersystem-crossing, excited-state-lifetime]
 - id: singlet-oxygen
   term:
     en: singlet oxygen
     vi: oxy đơn bội
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/05-the-gas-that-is-a-triplet
   prerequisites: [singlet-and-triplet]
 - id: persistent-luminescence
   term:
@@ -2590,7 +2590,7 @@
     vi: sự phát quang kéo dài
   forms:
     en: [light from traps]
-  home: P9/04-forbidden-afterglow
+  home: P9/04-forbidden-afterglow/06-the-star-on-the-ceiling
   prerequisites: [phosphorescence, activation-energy]
 - id: actinometer
   term:
@@ -2674,7 +2674,7 @@
     vi: sự đồng phân hoá quang
   forms:
     en: [photoisomerizations]
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/01-one-blink
   prerequisites: [cis-trans-isomers, photochemical-reaction]
 - id: photostationary-state
   term:
@@ -2682,7 +2682,7 @@
     vi: trạng thái quang dừng
   forms:
     en: [photostationary states]
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/03-where-a-switch-comes-to-rest
   prerequisites: [photoisomerization, quantum-yield]
 - id: conical-intersection
   term:
@@ -2690,13 +2690,13 @@
     vi: giao điểm nón
   forms:
     en: [conical intersections]
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/04-two-surfaces-that-touch
   prerequisites: [potential-energy-surface, born-oppenheimer-approximation]
 - id: landau-zener-formula
   term:
     en: Landau-Zener formula
     vi: công thức Landau-Zener
-  home: P9/09-bonds-that-turn
+  home: P9/09-bonds-that-turn/05-stay-or-change
   prerequisites: [conical-intersection]
 - id: norrish-reactions
   term:
@@ -2720,7 +2720,7 @@
     vi: phản ứng điện vòng
   forms:
     en: [electrocyclic reactions]
-  home: P9/11-rings-from-light
+  home: P9/11-rings-from-light/01-two-ways-to-close
   prerequisites: [conjugation, orbital]
 - id: photocycloaddition
   term:
@@ -2728,7 +2728,7 @@
     vi: phản ứng cộng vòng quang hoá
   forms:
     en: [photocycloadditions]
-  home: P9/11-rings-from-light
+  home: P9/11-rings-from-light/04-two-and-two
   prerequisites: [orbital, photochemical-reaction]
 - id: excited-oxygen-atom
   term:
@@ -2736,7 +2736,7 @@
     vi: nguyên tử oxy kích thích
   forms:
     en: [excited oxygen atoms]
-  home: P9/12-air-in-the-sun
+  home: P9/12-air-in-the-sun/04-an-atom-with-a-choice
   prerequisites: [chapman-cycle, singlet-and-triplet]
 - id: latent-image
   term:

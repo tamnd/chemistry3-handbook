@@ -1,0 +1,14 @@
+key: woodward1965
+type: article
+authors: [R. B. Woodward, Roald Hoffmann]
+title: "Stereochemistry of Electrocyclic Reactions"
+journal: "Journal of the American Chemical Society"
+volume: 87
+number: 2
+year: 1965
+pages: 395-397
+doi: 10.1021/ja01080a054
+open: false
+note: "The first paper with the rule. We know its title, its authors and its place, and did not read it."
+uses:
+  P9/11: "The first paper with the rule."

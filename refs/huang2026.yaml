@@ -1,0 +1,16 @@
+key: huang2026
+type: article
+authors: ["Shaozuo Huang", "Bowen Kang", "Xin Xie", "Xiangtai Xi"]
+title: "Plasmonic Tilted Nanocavity Modulation of Quantum Dot Luminescence"
+journal: Nanomaterials
+volume: "16"
+number: "4"
+pages: "280"
+year: 2026
+doi: 10.3390/nano16040280
+url: https://doi.org/10.3390/nano16040280
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read in Europe PMC, only for one number: a film of alumina that was grown layer by layer got about 0.1 nm in each round."
+uses:
+  M3/11: "About 0.1 nm of alumina in each round."

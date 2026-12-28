@@ -10,3 +10,4 @@ open: true
 note: "Report of 8 October 2002 on 167 incidents in the United States from January 1980 to June 2001. Read: the summary, the part on where the incidents happened, and the table of causes for the 37 incidents with known causes. A work of the government of the United States. SHA-256 of the file as read 84713ed0dfa6e8d307d7126ac12938a10d104d8c83ab64f504f2f671f2a1bf2a."
 uses:
   T6/06: "Where 167 incidents happened and what caused 37 of them, as shares."
+  T6/99: "The count of 167 cases, on the page of three reports."

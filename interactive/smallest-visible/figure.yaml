@@ -37,7 +37,7 @@ say:
     vi: "Có lần thấy vạch, có lần không. Đúng ở mức ba lần nhiễu thì cứ hai lần thấy một."
   sure:
     en: "Nearly every try finds the line. A sentence like \"not found, and less than\" would now carry weight."
-    vi: "Gần như lần nào cũng thấy vạch. Lúc này câu \"không thấy, và ít hơn\" mới thật có sức nặng."
+    vi: "Gần như lần nào cũng thấy vạch. Lúc này câu \"không tìm thấy, và ít hơn\" mới thật có sức nặng."
 # From a second program in Python with the normal scatter of its own library.
 checks:
   - in: {high: 0, times: 1}

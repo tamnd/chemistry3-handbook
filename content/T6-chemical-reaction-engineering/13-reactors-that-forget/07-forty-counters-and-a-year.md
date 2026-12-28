@@ -113,9 +113,9 @@ Do the rows for the days 0, 112, 196, 224 and 364 by hand, also if a spreadsheet
 | 224 | 2.88 | 2.88 | 2.99 | 0.32 | −1.13 |
 | 364 | 1.98 | 1.98 | 3.43 | 0.19 | −1.65 |
 
-*The death began on the first day.* The points lie on a straight line from the start, with a half-life of about 200 days. The even conversion was the work of the operators, who turned up the heat by a few degrees every week. By day 196 half of the activity was gone, and the sheet still said 94.8.
+*The death began on the first day.* The points lie on a straight line from the start, with a half-life of about 200 days. The even conversion was the work of the operators, who turned up the heat by about four degrees every month. By day 196 half of the activity was gone, and the sheet still said 94.8.
 
-*Something happened between day 196 and day 224.* There the line has a step. Before and after it the slope is the same. At the step the activity fell to 0.70 of what it was, within four weeks. Fading would explain 0.91. A steady death does not make a step. *Something came with the feed.* The temperature shows it as well, if one knows where to look: 18 degrees in one month, after four in each month before.
+*Something happened between day 196 and day 224.* There the line has a step. Before and after it the slope is the same. At the step the activity fell from 0.51 to 0.32, that is to 0.63 of what it was, within four weeks. Fading would explain 0.91. A steady death does not make a step. *Something came with the feed.* The temperature shows it as well, if one knows where to look: 18 degrees in one month, after about four in each month before.
 
 *And October?* On day 252 the plant reached its 650 K. From there on nothing was left to turn, and the conversion showed what the catalyst did. The sheet that "ran like a clock" had hidden it for eight months.
 
