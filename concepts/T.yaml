@@ -1280,7 +1280,7 @@
     vi: đường đoạn nhiệt
   forms:
     en: [adiabatic lines]
-  home: T6/04-reactors-with-heat
+  home: T6/04-reactors-with-heat/02-the-adiabatic-line
   prerequisites: [energy-balance, conversion]
 - id: steady-state-multiplicity
   term:

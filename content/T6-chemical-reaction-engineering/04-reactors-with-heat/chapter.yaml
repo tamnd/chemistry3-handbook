@@ -1,0 +1,37 @@
+title: Reactors with Heat
+budget: 40
+concepts: [adiabatic-line]
+figures:
+  - t6-04-opening-bed-that-heats-itself
+  - t6-04-three-views-heat
+  - t6-04-rise-in-water-and-gas
+  - t6-04-box-of-heat
+  - t6-04-check-what-warms
+  - t6-04-line-in-the-map
+  - t6-04-three-feeds
+  - t6-04-inert-gas-tilts
+  - t6-04-check-slope
+  - t6-04-equilibrium-of-the-shift
+  - t6-04-line-meets-curve
+  - t6-04-start-colder
+  - t6-04-cold-bed-sleeps
+  - t6-04-faster-and-less-far
+  - t6-04-rate-along-the-line
+  - t6-04-valley-from-heat
+  - t6-04-tank-at-the-hot-end
+  - t6-04-check-first-tank
+  - t6-04-four-ways-to-cool
+  - t6-04-two-beds
+  - t6-04-beds-and-coolers
+  - t6-04-cooled-tube-profile
+  - t6-04-cold-shot
+  - t6-04-best-road
+  - t6-04-hot-then-cool
+  - t6-04-reaction-that-takes-heat
+  - t6-04-lab-line-on-film
+  - t6-04-error-hotter-is-better
+  - t6-04-problem-a-bed-in-summer
+  - t6-04-summary-line-and-curve
+sims: []
+data: []
+sources: [davis2003, nhscarbonmonoxide2025, nistcarbonmonoxide2026, nistheats2026, prince2010, wagman1968, wikipediawatergasshift2026]
