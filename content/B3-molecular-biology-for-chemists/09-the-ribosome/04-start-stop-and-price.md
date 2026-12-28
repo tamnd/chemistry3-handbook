@@ -44,7 +44,7 @@ Now the bill. We count in phosphate bonds, because that is the coin of the cell.
 | The shift by three letters (GTP becomes GDP) | 1 |
 | Together | 4 |
 
-The third line surprises most people. The bond itself costs nothing at the ribosome. It was paid for at the loading, as we saw in @sec:rbs-amine. The exact sum for a chain of $n$ amino acids is $4n - 1$ [@wikipediatranslation2026], because the first one makes no shift. For a long chain we say $4n$.
+The third line surprises most people. The bond itself costs nothing at the ribosome. It was paid for at the loading, as we saw in @sec:rbs-amine. The exact sum for a chain of $n$ amino acids is $4n - 1$ [@wikipediatranslation2026], because the first one goes straight into place P. For a long chain we say $4n$.
 
 ::: example ex:rbs-price (The price of one chain)
 What does the chain of 110 amino acids cost that insulin is cut from? How does this compare with what the bonds need?

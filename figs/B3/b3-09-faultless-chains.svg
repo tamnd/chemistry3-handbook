@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure b3-09-faultless-chains from figs/B3/b3-09-faultless-chains.py, function faultless; no label -->
-<metadata id="m3-figure">{"name": "b3-09-faultless-chains", "source": "figs/B3/b3-09-faultless-chains.py", "function": "faultless", "labels": [], "sha256": "43dd93b35751ed129be872f1b89f2494abc8c7a7abf08cd70854c1052b9b7563", "kind": "graph", "alt": "Three falling curves against the number of amino acids from 0 to 1000. One error in 10,000: 99 percent at 110, 97 at 300 and 90 at 1000. One in 1000: 90, 74 and 37. One in 100: 33, 5 and nearly 0."}</metadata>
+<!-- figure b3-09-faultless-chains from figs/B3/b3-09-faultless-chains.py, function faultless; fig:rbs-faultless -->
+<metadata id="m3-figure">{"name": "b3-09-faultless-chains", "source": "figs/B3/b3-09-faultless-chains.py", "function": "faultless", "labels": ["fig:rbs-faultless"], "sha256": "43dd93b35751ed129be872f1b89f2494abc8c7a7abf08cd70854c1052b9b7563", "kind": "graph", "alt": "Three falling curves against the number of amino acids from 0 to 1000. One error in 10,000: 99 percent at 110, 97 at 300 and 90 at 1000. One in 1000: 90, 74 and 37. One in 100: 33, 5 and nearly 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

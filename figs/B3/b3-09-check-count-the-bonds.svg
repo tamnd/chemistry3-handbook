@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure b3-09-check-count-the-bonds from figs/B3/b3-09-check-count-the-bonds.py, function bills; no label -->
-<metadata id="m3-figure">{"name": "b3-09-check-count-the-bonds", "source": "figs/B3/b3-09-check-count-the-bonds.py", "function": "bills", "labels": [], "sha256": "022c7d76c348575f3de7a3704867b70ff5f8074fa743d1a9d7f4c37845237de7", "kind": "drawing", "alt": "A table with three bills for a chain of 300 amino acids. A: loading 300, test 300, shift 300, joining 0, sum 900. B: loading 600, test 300, shift 300, joining 0, sum 1200. C: loading 600, test 300, shift 300, joining 300, sum 1500."}</metadata>
+<!-- figure b3-09-check-count-the-bonds from figs/B3/b3-09-check-count-the-bonds.py, function bills; fig:rbs-check-bill -->
+<metadata id="m3-figure">{"name": "b3-09-check-count-the-bonds", "source": "figs/B3/b3-09-check-count-the-bonds.py", "function": "bills", "labels": ["fig:rbs-check-bill"], "sha256": "022c7d76c348575f3de7a3704867b70ff5f8074fa743d1a9d7f4c37845237de7", "kind": "drawing", "alt": "A table with three bills for a chain of 300 amino acids. A: loading 300, test 300, shift 300, joining 0, sum 900. B: loading 600, test 300, shift 300, joining 0, sum 1200. C: loading 600, test 300, shift 300, joining 300, sum 1500."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure b3-09-price-of-a-protein from figs/B3/b3-09-price-of-a-protein.py, function price; no label -->
-<metadata id="m3-figure">{"name": "b3-09-price-of-a-protein", "source": "figs/B3/b3-09-price-of-a-protein.py", "function": "price", "labels": [], "sha256": "4e265713152592ff61ab2d821230174c73bb0505daa6657fc24b3f91f0cb4280", "kind": "graph", "alt": "Four bars on a scale in kilojoules per mole of amino acids. Making the chain: loading 100, test 50, shift 50, together 200. The message, if it is used once: 423. The message, if it is used 100 times: 4. What the peptide bond itself needs: 8 to 16."}</metadata>
+<!-- figure b3-09-price-of-a-protein from figs/B3/b3-09-price-of-a-protein.py, function price; fig:rbs-price -->
+<metadata id="m3-figure">{"name": "b3-09-price-of-a-protein", "source": "figs/B3/b3-09-price-of-a-protein.py", "function": "price", "labels": ["fig:rbs-price"], "sha256": "4e265713152592ff61ab2d821230174c73bb0505daa6657fc24b3f91f0cb4280", "kind": "graph", "alt": "Four bars on a scale in kilojoules per mole of amino acids. Making the chain: loading 100, test 50, shift 50, together 200. The message, if it is used once: 423. The message, if it is used 100 times: 4. What the peptide bond itself needs: 8 to 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

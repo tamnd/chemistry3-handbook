@@ -44,7 +44,7 @@ Look at the lowest curve of @fig:rbs-faultless. With one error in 100 words near
 
 Then why not one error in a million? Three reasons come together.
 
-**A wrong protein is one of many, and it does not last.** Most changes of one amino acid do little to a protein, in particular at its surface. If one copy is bad, hundreds of others do the work. After some time the cell takes it apart. An error in the gene is quite another thing. It gives bad copies as long as the cell lives, and it is handed down. So the care stands where the errors stay. *A cell is most careful with the original and least careful with the throwaway copy.*
+**A wrong protein is one of many, and it does not last.** Many changes of one amino acid do little to a protein. If one copy is bad, hundreds of others do the work. After some time the cell takes it apart. An error in the gene is quite another thing. It gives bad copies as long as the cell lives, and it is handed down. So the care stands where the errors stay. *A cell is most careful with the original and least careful with the throwaway copy.*
 
 **Care costs right ones.** You saw it in @fig:rbs-errors-against-price. A machine that waits longer throws out more right partners after they have paid.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure b3-09-ladder-of-errors from figs/B3/b3-09-ladder-of-errors.py, function ladder; no label -->
-<metadata id="m3-figure">{"name": "b3-09-ladder-of-errors", "source": "figs/B3/b3-09-ladder-of-errors.py", "function": "ladder", "labels": [], "sha256": "e48a848421c43ccc850126850cb5e3ecaa131d40b84d3ea89a612abfe4c21fa1", "kind": "graph", "alt": "Four marks on a scale of powers of ten from 10 to the minus 10 to 10 to the minus 2. Copying DNA: 2.2 times 10 to the minus 10 for a letter. Loading: about 10 to the minus 6. Making the message: 2.3 to 5.2 times 10 to the minus 5. The ribosome: 10 to the minus 4 to 10 to the minus 3 for a word."}</metadata>
+<!-- figure b3-09-ladder-of-errors from figs/B3/b3-09-ladder-of-errors.py, function ladder; fig:rbs-ladder -->
+<metadata id="m3-figure">{"name": "b3-09-ladder-of-errors", "source": "figs/B3/b3-09-ladder-of-errors.py", "function": "ladder", "labels": ["fig:rbs-ladder"], "sha256": "e48a848421c43ccc850126850cb5e3ecaa131d40b84d3ea89a612abfe4c21fa1", "kind": "graph", "alt": "Four marks on a scale of powers of ten from 10 to the minus 10 to 10 to the minus 2. Copying DNA: 2.2 times 10 to the minus 10 for a letter. Loading: about 10 to the minus 6. Making the message: 2.3 to 5.2 times 10 to the minus 5. The ribosome: 10 to the minus 4 to 10 to the minus 3 for a word."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
