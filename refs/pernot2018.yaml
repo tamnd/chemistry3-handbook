@@ -1,0 +1,16 @@
+key: pernot2018
+type: article
+authors: [Pascal Pernot, Andreas Savin]
+title: "Probabilistic performance estimators for computational chemistry methods: The empirical cumulative distribution function of absolute errors"
+journal: The Journal of Chemical Physics
+volume: 148
+number: "24"
+year: 2018
+pages: "241707"
+doi: 10.1063/1.5016248
+url: https://arxiv.org/abs/1801.03305
+accessed: 2026-12-28
+open: true
+note: "Read as the preprint of January 2018. Table I has five numbers for the errors of nine functionals on the energies that take the molecules of one set apart into atoms, in kcal/mol. The paper says that such errors are neither bell-shaped nor centred on zero, and asks for the error that 95 percent of the cases do not pass."
+uses:
+  Q2/12: "The errors of nine functionals on one list, and the share of errors that are smaller than the mean absolute error."
