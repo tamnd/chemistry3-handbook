@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Mùa xuân năm 1952, hình vẽ thứ hai xuất hiện. Geoffrey Wilkinson nghĩ đến một muối cũ, trong đó ethene nằm trên platinum bằng cạnh rộng của nó, và ông viết ra mọi cách mà một cái vòng có thể giữ sắt. Nếu nguyên tử carbon nào cũng làm được thì tất cả đều làm theo cùng một cách [@wilkinsonlecture1973]. Thế là ông đặt sắt vào giữa hai vòng phẳng.
+Mùa xuân năm 1952, hình vẽ thứ hai xuất hiện. Geoffrey Wilkinson nghĩ đến một muối cũ, trong đó ethene áp mặt rộng của nó lên platinum, và ông viết ra mọi cách mà một cái vòng có thể giữ sắt. Nếu nguyên tử carbon nào cũng làm được thì tất cả đều làm theo cùng một cách [@wilkinsonlecture1973]. Thế là ông đặt sắt vào giữa hai vòng phẳng.
 
 ## Đặt chúng cạnh nhau {#sec:snd-side-by-side}
 
@@ -64,7 +64,7 @@ Vậy một tín hiệu trong bức ảnh chậm *không* loại được hình 
 
 Chất rắn này không bị kéo vào nam châm [@wikipediaferrocene2026]. Mọi electron của nó đều có bạn ghép. Hai hình vẽ nói gì về điều đó?
 
-Hãy đếm cho hình bên trái. Sắt có 8 electron ở ngoài phần khí hiếm của nó. Hai electron đi vào hai nét nối. Còn sáu electron cho năm đám mây d. Khi có ít láng giềng, ta dự đoán các electron sẽ trải ra: một cặp và bốn electron độc thân. Như thế thì là một nam châm mạnh. Nhưng chúng cũng *có thể* xếp thành ba cặp. Vậy hình bên trái nói "có lẽ là nam châm", và nó không nói "chắc chắn".
+Hãy đếm cho hình bên trái. Sắt có 8 electron ở ngoài lõi khí hiếm của nó. Hai electron đi vào hai nét nối. Còn sáu electron cho năm đám mây d. Khi có ít láng giềng, ta dự đoán các electron sẽ trải ra: một cặp và bốn electron độc thân. Như thế thì là một nam châm mạnh. Nhưng chúng cũng *có thể* xếp thành ba cặp. Vậy hình bên trái nói "có lẽ là nam châm", và nó không nói "chắc chắn".
 
 ::: figure fig:snd-no-moment {fig=i3-01-no-moment width=1}
 Sáu electron trong năm đám mây. Bên trái là cách chúng xếp trong ion sắt(II) có ít láng giềng hoặc láng giềng yếu: bốn electron không có bạn ghép. Bên phải là cách chúng phải xếp trong ferrocene: ba cặp. Moment đo được bằng không.
@@ -92,7 +92,7 @@ Vậy phép đo này vô ích sao? Không. Nó loại đi hình vẽ thứ ba m�
 Ba phép đo đối diện hai hình vẽ. Dấu chéo: phép đo không cho phép hình ấy. Vòng tròn: cho phép. Dấu hỏi: hình vẽ không cho câu trả lời rõ ràng.
 :::
 
-Hãy đi dọc theo từng cột. Hình bên trái ngã vì một ô, các loại hydrogen. Chiếc bánh kẹp qua được, với một dấu hỏi ở nam châm. Không có gì trong bảng *chứng minh* nó. Các phép đo bỏ hình vẽ đi, và hình còn lại là hình đã sống sót đến lúc này. Nếu có một hình vẽ mà chưa ai nghĩ ra thì bảng cũng không biết.
+Hãy đi dọc theo từng cột. Hình bên trái bị loại vì một ô, ô số loại hydrogen. Chiếc bánh kẹp qua được, với một dấu hỏi ở nam châm. Không có gì trong bảng *chứng minh* nó. Các phép đo bỏ hình vẽ đi, và hình còn lại là hình đã sống sót đến lúc này. Nếu có một hình vẽ mà chưa ai nghĩ ra thì bảng cũng không biết.
 
 Năm 1952, ba nhóm đi đến chiếc bánh kẹp, độc lập với nhau. Bài báo của Wilkinson và Woodward ra vào tháng Tư. Ernst Otto Fischer và Wolfgang Pfab ở Munich cũng tìm ra tính đối xứng cao, và Fischer gọi hình ấy là một hình nón kép. Philip Eiland và Raymond Pepinsky xác nhận nó bằng tia X [@wikipediaferrocene2026; @wilkinsonwoodward1952]. Mark Whiting, người làm việc cùng Woodward, tìm ra cái tên vào tháng Ba hoặc tháng Tư: *ferrocene*, ghép từ tên Latin của sắt và benzene [@wilkinsonlecture1973; @daihou2010].
 

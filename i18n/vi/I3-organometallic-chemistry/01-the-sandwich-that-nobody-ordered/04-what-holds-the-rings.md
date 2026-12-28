@@ -20,7 +20,7 @@ Năm đám mây của một vòng, nhìn từ trên xuống, với dấu ở m�
 
 Hãy đếm các mặt phẳng nơi dấu đổi. Đám mây thứ nhất không có mặt phẳng nào. Nó nằm thấp nhất. Rồi đến hai đám, mỗi đám có một mặt phẳng, cao bằng nhau. Rồi đến hai đám có hai mặt phẳng, và chúng nằm cao. Quy tắc vòng tròn cho các vòng phẳng cũng cho cùng một bức tranh: một, hai, hai (@law:bnz-polygon). Ba đám mây thấp có chỗ cho sáu electron. Vòng trung hoà có năm. Ion $\ce{C5H5^-}$ có sáu, và nó bình thản.
 
-Ở đây, hai đám mây có một mặt phẳng là quan trọng nhất. Chúng giữ những electron mà vòng dễ chia sẻ nhất. Fischer gọi liên kết với kim loại là liên kết "qua một hệ electron π giải toả khép vòng" [@fischerlecture1973]. Vòng cho với tư cách cả vòng. Không đỉnh nào của nó cho riêng một mình.
+Ở đây, hai đám mây có một mặt phẳng là quan trọng nhất. Chúng giữ những electron mà vòng dễ chia sẻ nhất. Fischer gọi liên kết với kim loại là liên kết "qua một hệ electron π giải toả khép vòng" [@fischerlecture1973]. Cả cái vòng cùng cho. Không đỉnh nào của nó cho riêng một mình.
 
 ## Hai vòng làm thành từng cặp {#sec:snd-two-rings}
 
@@ -34,7 +34,7 @@ Vậy là mười. Bây giờ hãy đưa từng đám mây của sắt vào gi�
 
 Sắt có chín đám mây để đưa ra: năm đám d, một đám s và ba đám p. Gọi trục đi qua hai vòng là $z$.
 
-- Đám mây $\mathrm{d}_{xz}$ là một lá cỏ dựng đứng. Cánh trên bên phải của nó mang dấu cộng, cánh trên bên trái mang dấu trừ. Ở dưới thì ngược lại. Vậy nó cần một đám mây của vòng có một mặt phẳng, và dấu ngược nhau ở hai mặt trong. Có đúng một đám như thế. Cho $\mathrm{d}_{yz}$ thì có đám kia, cũng một mặt phẳng.
+- Đám mây $\mathrm{d}_{xz}$ là một lá cỏ dựng đứng. Thuỳ trên bên phải của nó mang dấu cộng, thuỳ trên bên trái mang dấu trừ. Ở dưới thì ngược lại. Vậy nó cần một đám mây của vòng có một mặt phẳng, và dấu ngược nhau ở hai mặt trong. Có đúng một đám như thế. Cho $\mathrm{d}_{yz}$ thì có đám kia, cũng một mặt phẳng.
 - Các đám mây $\mathrm{d}_{x^2-y^2}$ và $\mathrm{d}_{xy}$ nằm bẹt giữa hai vòng. Chúng có hai mặt phẳng. Ở trên và ở dưới, dấu của chúng giống nhau. Chúng khớp với các đám mây của vòng có hai mặt phẳng và cùng dấu ở mặt trong.
 - Đám mây $\mathrm{d}_{z^2}$ và đám mây s không có mặt phẳng nào chứa trục. Chúng khớp với đám mây của vòng không có mặt phẳng nào và cùng dấu ở mặt trong.
 - Ba đám mây p lấy những gì còn lại, với dấu ngược nhau hoặc giống nhau: $\mathrm{p}_z$ không có mặt phẳng chứa trục, $\mathrm{p}_x$ và $\mathrm{p}_y$ có một.
@@ -51,7 +51,7 @@ Một đám mây của sắt giữa hai vòng. Trên màn hình, bạn đi lần
 
 Khớp nhau là một giấy phép. Nó không nói liên kết mạnh đến đâu. Điều đó tuỳ vào hai chuyện.
 
-*Đám mây có chỉ vào các nguyên tử carbon không?* Ta tính được điều này từ hình dạng. Nhìn từ sắt, mỗi nguyên tử carbon lệch khỏi trục 36,4°, vì $\sin\theta = 122{,}5/206{,}4$. Hãy đặt góc này vào công thức của các đám mây d. Giá trị lớn nhất mà một đám mây như thế đạt được theo hướng một cánh là 1 với $\mathrm{d}_{z^2}$ và 0,87 với bốn lá cỏ. Ở các nguyên tử carbon, $\mathrm{d}_{xz}$ và $\mathrm{d}_{yz}$ có 0,83, gần như tất cả những gì chúng có thể cho. $\mathrm{d}_{z^2}$ có 0,47. Hai lá cỏ nằm bẹt chỉ có 0,31. Chúng nhìn trượt qua hai vòng.
+*Đám mây có chỉ vào các nguyên tử carbon không?* Ta tính được điều này từ hình dạng. Nhìn từ sắt, mỗi nguyên tử carbon lệch khỏi trục 36,4°, vì $\sin\theta = 122{,}5/206{,}4$. Hãy đặt góc này vào công thức của các đám mây d. Giá trị lớn nhất mà một đám mây như thế đạt được theo hướng một thuỳ là 1 với $\mathrm{d}_{z^2}$ và 0,87 với bốn lá cỏ. Ở các nguyên tử carbon, $\mathrm{d}_{xz}$ và $\mathrm{d}_{yz}$ có 0,83, gần như tất cả những gì chúng có thể cho. $\mathrm{d}_{z^2}$ có 0,47. Hai lá cỏ nằm bẹt chỉ có 0,31. Chúng nhìn trượt qua hai vòng.
 
 *Độ cao có hợp không?* Các đám mây hoà vào nhau tốt khi năng lượng của chúng gần nhau. Các đám mây của vòng có một mặt phẳng là những đám cao nhất còn đầy, và chúng gần các đám mây d của sắt nhất [@libretextscyclicpi2026]. Những đám có hai mặt phẳng thì trống và nằm cao.
 

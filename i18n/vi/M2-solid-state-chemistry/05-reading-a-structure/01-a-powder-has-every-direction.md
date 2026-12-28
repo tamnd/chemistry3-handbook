@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Một tinh thể thì kén chọn {#sec:pdr-one-crystal}
 
-Đặt một tinh thể vào một tia X. Tia có một bước sóng, và tinh thể đứng yên. Cái gì đi ra? Phần lớn là không có gì. Một chồng mặt phẳng chỉ trả lời khi nó đứng đúng góc với tia (@law:brg-bragg). Một tinh thể đứng thế nào cũng được thì tình cờ có vài chồng đứng đúng góc, hoặc không có chồng nào.
+Đặt một tinh thể vào một tia X. Tia có một bước sóng, và tinh thể đứng yên. Cái gì đi ra? Phần lớn là không có gì. Một chồng mặt phẳng chỉ trả lời khi nó đứng đúng góc với tia (@law:brg-bragg). Một tinh thể đặt tuỳ ý thì tình cờ có vài chồng đứng đúng góc, hoặc không có chồng nào.
 
 Bây giờ lấy mười tinh thể, mỗi cái xoay một kiểu. Có nhiều cái hơn tình cờ đứng đúng, và mỗi cái cho đốm của riêng nó. Rồi lấy một thứ bột. Trong một milimét khối có chỗ cho 1 000 000 000 hạt có cạnh 1 µm. Với mỗi chồng mặt phẳng, có rất nhiều hạt đứng đúng góc, xoay quanh tia theo đủ mọi hướng. Các đốm của chúng nằm sát nhau và nối thành một vòng.
 
@@ -16,7 +16,7 @@ Bây giờ lấy mười tinh thể, mỗi cái xoay một kiểu. Có nhiều c
 Muối trong một tia, trên một màn đặt phía sau. Đĩa đen là tia đi thẳng qua. Cách xoay của các tinh thể là những số ngẫu nhiên do máy tính cho, và một mặt phẳng trả lời khi nó lệch không quá 1,2° so với góc đúng. Hãy thay đổi số tinh thể: các vòng hiện ra từ các đốm.
 :::
 
-Hãy nhìn hình thứ ba. Các đốm không phủ kín màn. Chúng nằm trên năm đường tròn, vì muối có năm khoảng cách giữa các mặt phẳng trả lời được trong phạm vi của hình này. Thêm tinh thể thì các đường tròn khép kín lại, nhưng không có đường tròn thứ sáu. *Chỗ đứng* của một vòng thuộc về chất rắn. Vòng được lấp đầy đến đâu thì thuộc về thứ bột.
+Hãy nhìn hình thứ ba. Các đốm không phủ kín màn. Chúng nằm trên năm đường tròn, vì muối có năm khoảng cách giữa các mặt phẳng trả lời được trong phạm vi của hình này. Thêm tinh thể thì các đường tròn khép kín lại, nhưng không có đường tròn thứ sáu. *Chỗ đứng* của một vòng do chất rắn quyết định. Vòng được lấp đầy đến đâu thì do thứ bột quyết định.
 
 Vì vậy người ta nghiền mẫu. Trong một thứ bột chỉ có ít hạt to, các vòng bị đứt quãng, và một vạch có thể trông yếu chỉ vì có ít hạt đứng đúng góc.
 
@@ -34,7 +34,7 @@ Vì sao trục ghi $2\theta$ chứ không ghi $\theta$? Tia chiếu vào các m�
 **Giản đồ nhiễu xạ bột** là số tia X mà một thứ bột phát ra ở mỗi góc $2\theta$ so với tia đi thẳng, với một bước sóng đã biết. Các pic của nó gọi là vạch. *Chỗ đứng* của một vạch là do khoảng cách giữa các mặt phẳng. *Cường độ* của một vạch là do những gì nằm trên các mặt phẳng ấy.
 :::
 
-Người ta nói "vạch" vì trên một dải phim hẹp, các vòng trông như những vạch. Trong chương này, phần lớn các giản đồ được vẽ từ những bảng đo vào các năm 1950 bằng tia phát ra từ đồng, dài 154,05 pm [@swanson1953; @swanson1953a; @swanson1955]. Chúng tôi tính với 154,06 pm, giá trị của một bảng mới hơn [@nistxray2026]. Sự khác nhau ấy không làm thay đổi chữ số nào bạn đọc ở đây.
+Người ta nói "vạch" vì trên một dải phim hẹp, các vòng trông như những vạch. Trong chương này, phần lớn các giản đồ được vẽ từ những bảng đo vào những năm 1950 bằng tia phát ra từ đồng, dài 154,05 pm [@swanson1953; @swanson1953a; @swanson1955]. Chúng tôi tính với 154,06 pm, giá trị của một bảng mới hơn [@nistxray2026]. Sự khác nhau ấy không làm thay đổi chữ số nào bạn đọc ở đây.
 
 > **Các giản đồ của chúng tôi được vẽ thế nào.** Một vạch có cường độ 4 đứng cạnh một vạch 100 thì như ngọn cỏ đứng cạnh cái cây. Vì vậy độ cao của một pic đi theo *căn bậc hai* của cường độ: vạch có cường độ 25 được vẽ cao bằng nửa vạch 100. Hình nào dùng chính cường độ thì chú thích của hình nói rõ.
 

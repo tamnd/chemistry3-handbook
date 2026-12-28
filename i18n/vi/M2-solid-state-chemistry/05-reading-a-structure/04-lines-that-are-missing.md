@@ -20,7 +20,7 @@ Chính các electron hắt tia X trở lại. Ion $\ce{Cl-}$ có 18 electron và
 
 ## Tới và lui: các mũi tên trong ô mạng {#sec:pdr-two-arrows}
 
-Ta cần một quy tắc ghi sổ cho bất kì nguyên tử nào ở bất kì chỗ nào. Hãy lấy các mặt phẳng $(hkl)$ và một nguyên tử ở chỗ $(x, y, z)$, viết bằng phần của cạnh. Từ một mặt phẳng đến mặt phẳng kế tiếp, sóng đi hết một vòng trọn. Con số
+Ta cần một quy tắc ghi sổ cho bất kì nguyên tử nào ở bất kì chỗ nào. Hãy lấy các mặt phẳng $(hkl)$ và một nguyên tử ở chỗ $(x, y, z)$, viết thành phân số của các cạnh. Từ một mặt phẳng đến mặt phẳng kế tiếp, sóng đi hết một vòng trọn. Con số
 $$ hx + ky + lz $$
 cho biết nguyên tử cách mặt phẳng qua đỉnh gốc bao nhiêu vòng. Nếu là số nguyên thì nguyên tử nằm trên một mặt phẳng, và sóng của nó cùng nhịp. Nếu là số nguyên cộng một nửa thì nó nằm chính giữa hai mặt phẳng, và sóng của nó lộn ngược.
 

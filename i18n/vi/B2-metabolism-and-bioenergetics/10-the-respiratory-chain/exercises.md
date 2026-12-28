@@ -49,7 +49,7 @@ Với mỗi trường hợp, hãy nói nó trả được nhiều nhất cho bao
 ## Hai ý cùng một lúc
 
 ::: exercise exr:rsp-horse {level=2 kind=computation}
-**Một con ngựa đang làm việc.** Một con ngựa tự đặt ra biến 4000 W thức ăn thành nhiệt và công. Một mol $\ce{O2}$ ứng với 460 kJ thức ăn.
+**Một con ngựa đang làm việc.** Một con ngựa do chúng tôi đặt ra biến 4000 W thức ăn thành nhiệt và công. Một mol $\ce{O2}$ ứng với 460 kJ thức ăn.
 
 - *(a)* Mỗi giây nó dùng bao nhiêu milimol $\ce{O2}$?
 - *(b)* Dòng electron trong tất cả các chuỗi của nó cộng lại lớn chừng nào?
@@ -117,7 +117,7 @@ Dành cho @exr:rsp-new-carrier. Cái thang có thêm một bậc cho W. W là do
 **Một Phức hệ IV lười biếng.** Ở Phức hệ IV, cứ mỗi $\ce{O2}$ thì tám H⁺ rời khỏi bên trong. Bốn H⁺ kết thúc trong nước, và bốn H⁺ được bơm.
 
 - *(a)* Hãy cho thấy có tám điện tích đi qua tường cho mỗi $\ce{O2}$. Nhớ xem electron đến từ phía nào.
-- *(b)* Ở một vi khuẩn tự đặt ra, cỗ máy này làm ra nước nhưng không bơm gì. Giờ có bao nhiêu điện tích đi qua cho mỗi $\ce{O2}$?
+- *(b)* Ở một vi khuẩn do chúng tôi đặt ra, cỗ máy này làm ra nước nhưng không bơm gì. Giờ có bao nhiêu điện tích đi qua cho mỗi $\ce{O2}$?
 - *(c)* Trong cả chuỗi của nó, bao nhiêu điện tích đi qua cho mỗi NADH?
 - *(d)* Bức tường của nó giữ lại phần nào của 220 kJ/mol? So sánh với 79 phần trăm.
 :::
@@ -134,7 +134,7 @@ Dành cho @exr:rsp-new-carrier. Cái thang có thêm một bậc cho W. W là do
 :::
 
 ::: exercise exr:rsp-how-many-machines {level=3 kind=estimation}
-**Bao nhiêu cỗ máy?** Người tự đặt ra trong @ex:rsp-current có 97 A.
+**Bao nhiêu cỗ máy?** Người do chúng tôi đặt ra trong @ex:rsp-current có 97 A.
 
 - *(a)* Đó là bao nhiêu electron trong một giây?
 - *(b)* Trong ti thể đang làm việc, mỗi giây có khoảng 10 electron đi qua một Phức hệ IV. Trong ống nghiệm, ở tốc độ cao nhất, con số ấy là 200 đến 600 [@vygodina2013]. Với tốc độ của ti thể, người ấy cần ít nhất bao nhiêu cỗ máy?

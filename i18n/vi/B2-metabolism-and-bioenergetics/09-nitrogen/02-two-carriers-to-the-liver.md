@@ -15,7 +15,7 @@ Phần của NH₃ theo pH, tính cho 25 °C. Ở pH 7,4 nó nhỏ, và nó khô
 :::
 
 ::: example ex:ure-at-ph-74 (Phần ở pH 7,4)
-Ammonium có p$K_\mathrm{a}$ bằng 9,24 ở 25 °C [@bates1949]. Phần nào là NH₃ ở pH 7,4?
+Ammonium có p$K_\mathrm{a}$ bằng 9,24 ở 25 °C [@bates1949]. Ở pH 7,4, NH₃ chiếm bao nhiêu phần?
 
 Theo @eq:wat-share, công thức mà Tập B1 có cho mọi acid yếu, tỉ số là
 
@@ -44,7 +44,7 @@ Hai lối từ cơ đến gan. Glutamine chở hai N, còn alanine chở một. 
 
 *Glutamine.* Glutamate có một nhóm acid thứ hai ở cuối mạch bên. Một enzyme buộc một ammonia vào đó và tiêu một ATP. Kết quả là glutamine, không có điện tích ở đầu này. Nó chở hai N: cái cũ ở phía trước và cái mới ở cuối. Glutamine là amino acid tự do có nhiều nhất trong máu người [@wikipediaglutamine2026]. Trong gan, nước lại cắt phần cuối ra, và ammonia đi ra đúng nơi cần dùng nó.
 
-*Alanine.* Một cơ đang làm việc có nhiều pyruvate, từ sự đường phân. Nó cũng có các nhóm amino từ amino acid của chính mình. Pyruvate nhận một nhóm như thế từ glutamate và thành alanine theo @eq:ure-swap, đọc ngược lại. Alanine đi đến gan và trao nhóm ấy ở đó. Phần còn lại lại là pyruvate, và gan có thể dựng glucose từ nó rồi gửi về cho cơ [@wikipediacahillcycle2026]. Vậy là một N đi nhờ trên một phân tử đằng nào cũng đi.
+*Alanine.* Một cơ đang làm việc có nhiều pyruvate, từ sự đường phân. Nó cũng có các nhóm amino từ amino acid của chính mình. Pyruvate nhận một nhóm như thế từ glutamate và thành alanine theo @eq:ure-swap, đọc ngược lại. Alanine đi đến gan và trao nhóm ấy ở đó. Thứ còn lại là pyruvate như lúc đầu, và gan có thể dựng glucose từ nó rồi gửi về cho cơ [@wikipediacahillcycle2026]. Vậy là một N đi nhờ trên một phân tử đằng nào cũng đi.
 
 | | Glutamine | Alanine |
 | --- | --- | --- |

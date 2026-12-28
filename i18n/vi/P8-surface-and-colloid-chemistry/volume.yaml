@@ -1,0 +1,34 @@
+code: P8
+title: Hoá học bề mặt và hệ keo
+description: >-
+  Mưa không vẽ góc nào, và chẳng ai đi mài tròn những giọt nước. Bề mặt của một chất lỏng có một cái giá, với nước là khoảng bảy phần trăm jun cho mỗi mét vuông, và phần lớn những gì bạn thấy trong bếp, trong đất và trong một ống màu vẽ là cuộc tìm kiếm một bề mặt rẻ hơn. Tập này bắt đầu với một giọt nước và cái giá của nó. Bạn thấy chỗ cong làm gì với cái giá ấy, vì sao có những chiếc lá luôn khô, và làm sao một lớp chỉ dày một phân tử lại chặn được một con thuyền giấy. Rồi đến các chất bột: một gam của vài chất rắn có nhiều bề mặt hơn một sân quần vợt. Bạn tự đo bề mặt ấy từ số liệu của một thí nghiệm có thật, và biết vì sao sáu mươi mốt phòng thí nghiệm không đồng ý với nhau về nó. Nửa sau hỏi vì sao sữa cứ trắng còn bùn thì lắng xuống. Bạn theo dõi xà phòng khi nó làm thành những quả cầu, những hạt vừa rơi vừa nhảy múa, và một nhúm muối làm cho một chất lỏng đục trong trở lại. Cuối cùng, bạn nói được cái gì giữ cho bọt, kem hay thạch không rã ra, và cái gì kết thúc nó.
+slug: surface-and-colloid-chemistry
+level: undergraduate
+year: 4
+budget: 668                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 580, front matter 14, back matter 22, solutions 50, index 2
+prerequisites: [P7]
+math3: []
+phys3: []
+cas: [66]
+units: SI
+lean_lib: P8
+thermo: codata
+status: draft                    # all chapters, the front matter and the back matter are here; no person has read the volume
+chapters:
+  - 01-why-are-drops-round
+  - 02-curved-is-different
+  - 03-wet-or-not-wet
+  - 04-one-layer-deep
+  - 05-seats-for-molecules
+  - 06-layers-on-layers
+  - 07-holes
+  - 08-heads-and-tails
+  - 09-shape-from-packing
+  - 10-small-things-fall-slowly
+  - 11-friends-at-a-distance
+  - 12-guards-films-and-foams
+  - 13-creams-and-gels
+source: content/P8-surface-and-colloid-chemistry/volume.yaml
+source_hash: 39c2cac9
+translator: agent:vi-2026-12
+reviewed_by: ""

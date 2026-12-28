@@ -11,7 +11,7 @@ Chúng tôi đã tìm những nghiên cứu xem người học nghĩ gì về fe
 ::: misconception mis:snd-formula-is-structure (Công thức nói lên cấu trúc)
 "Kết quả phân tích cho $\ce{FeC10H10}$, vậy ta biết nó là gì rồi."
 
-Hai hình vẽ của chương này có cùng công thức và gần như chẳng có gì khác chung nhau. Chúng khác nhau ở số loại hydrogen, ở các khoảng cách, và ở những gì người ta dám làm với chúng. Phép phân tích đếm các nguyên tử. Nó không hỏi chúng nằm ra sao (@sec:snd-shares). Với @chk:snd-another-analysis thì ngược lại: công thức khác mà cấu trúc giống nhau.
+Hai hình vẽ của chương này có cùng công thức và gần như không còn điểm chung nào khác. Chúng khác nhau ở số loại hydrogen, ở các khoảng cách, và ở những gì người ta dám làm với chúng. Phép phân tích đếm các nguyên tử. Nó không hỏi chúng nằm ra sao (@sec:snd-shares). Với @chk:snd-another-analysis thì ngược lại: công thức khác mà cấu trúc giống nhau.
 :::
 
 ::: misconception mis:snd-only-x-rays (Chỉ tia X tìm ra cấu trúc)
@@ -23,5 +23,5 @@ Hãy nhìn các ngày tháng. Chất bột được mô tả vào cuối năm 19
 ::: misconception mis:snd-five-lines (Năm nét buộc cái vòng)
 "Mỗi đỉnh của vòng có một liên kết với sắt, vậy sắt có mười liên kết."
 
-Trong nhiều sách, chiếc bánh kẹp được vẽ với năm nét từ sắt đến mỗi vòng, và hình ấy chỉ muốn nói rằng năm khoảng cách bằng nhau. Hãy đếm electron. Mười liên kết cần mười cặp. Mọi đám mây có liên quan gộp lại có 18 electron, và chỉ một phần trong số đó giữ hai vòng (@sec:snd-ladder). Một vòng trung hoà mang đến năm electron, hoặc sáu nếu bạn đếm nó như một ion. Nó mang đến với tư cách cả vòng. Vì thế chúng tôi vẽ *một* nét đến giữa vòng, hoặc không vẽ nét nào.
+Trong nhiều sách, chiếc bánh kẹp được vẽ với năm nét từ sắt đến mỗi vòng, và hình ấy chỉ muốn nói rằng năm khoảng cách bằng nhau. Hãy đếm electron. Mười liên kết cần mười cặp. Mọi đám mây có liên quan gộp lại có 18 electron, và chỉ một phần trong số đó giữ hai vòng (@sec:snd-ladder). Một vòng trung hoà mang đến năm electron, hoặc sáu nếu bạn đếm nó như một ion. Cả cái vòng cùng mang chúng đến. Vì thế chúng tôi vẽ *một* nét đến giữa vòng, hoặc không vẽ nét nào.
 :::

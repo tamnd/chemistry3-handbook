@@ -1,0 +1,8 @@
+"no gap": "\\shortstack{không có\\\\vùng cấm}"
+"$2.0 \\text{ and } 2.0$": "$2{,}0 \\text{ và } 2{,}0$"
+"$2.2 \\text{ and } 1.8$": "$2{,}2 \\text{ và } 1{,}8$"
+"$2.6 \\text{ and } 1.4$": "$2{,}6 \\text{ và } 1{,}4$"
+"links": "mối nối"
+"in eV": "tính bằng eV"
+"\\strut links": "\\strut mối nối"
+"Three drawings of energy over k for a chain that is described with two atoms in each step. With links of 2.0 and 2.0 electronvolts the two curves touch at the right. With 2.2 and 1.8 they leave a gap of 0.8 electronvolts. With 2.6 and 1.4 the gap is 2.4 electronvolts. The lower curve is filled.": "Ba hình vẽ năng lượng theo k của một chuỗi được kể theo từng bước hai nguyên tử. Với các mối nối 2,0 và 2,0 electronvolt, hai đường cong chạm nhau ở bên phải. Với 2,2 và 1,8 chúng để lại một vùng cấm 0,8 electronvolt. Với 2,6 và 1,4 vùng cấm là 2,4 electronvolt. Đường cong dưới đã được lấp."

@@ -14,7 +14,7 @@ Ten corners give ten levels. Two corners at the same height give a pair.
 
 ::: example ex:rtb-ring-of-ten (The levels of a ring of ten)
 The corners stand 36° apart. From the bottom corner the angles are 0°, 36°, 72°, 108°, 144° and 180°, and twice the cosine gives
-$$ 2, \quad 1.618, \quad 0.618, \quad -0.618, \quad -1.618, \quad -2 $$
+$$ 2\text{, }\quad \qty{1.618}{}\text{, }\quad \qty{0.618}{}\text{, }\quad -\qty{0.618}{}\text{, }\quad -\qty{1.618}{}\text{, }\quad -2 $$
 times $\beta$, above or below $\alpha$. The first and the last come once and the other four twice. This makes $1 + 2\cdot 4 + 1 = 10$ levels.
 
 *Check.* Their sum must be zero. For each positive number the same negative one is there.

@@ -796,7 +796,7 @@
 - id: chondrite
   term:
     en: chondrite
-    vi: chondrit
+    vi: chondrite
   forms:
     en: [chondrites]
   home: E4/01-the-recipe-of-the-earth/03-stones-from-the-sky
@@ -1016,28 +1016,28 @@
     vi: hoạt áp của oxygen
   forms:
     en: [oxygen fugacities]
-  home: E4/10-redox-in-the-earth
+  home: E4/10-redox-in-the-earth/02-the-price-of-oxygen
   prerequisites: [fugacity]
 - id: mineral-buffer
   term:
     en: mineral buffer
-    vi: bộ đệm khoáng vật
+    vi: hệ đệm khoáng vật
   forms:
     en: [mineral buffers]
-  home: E4/10-redox-in-the-earth
+  home: E4/10-redox-in-the-earth/02-the-price-of-oxygen
   prerequisites: [oxygen-fugacity, phase-rule]
 - id: banded-iron-formation
   term:
     en: banded iron formation
-    vi: quặng sắt dải
+    vi: thành hệ sắt dải
   forms:
     en: [banded iron formations]
-  home: E4/10-redox-in-the-earth
+  home: E4/10-redox-in-the-earth/04-iron-in-bands
 - id: great-oxidation
   term:
     en: Great Oxidation Event
     vi: sự kiện oxi hoá lớn
-  home: E4/10-redox-in-the-earth
+  home: E4/10-redox-in-the-earth/05-the-first-lasting-oxygen
   prerequisites: [banded-iron-formation]
 - id: aquifer
   term:

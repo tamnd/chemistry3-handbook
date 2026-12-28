@@ -1,0 +1,14 @@
+key: hu2024
+type: article
+authors: [Fangyang Hu, Hehe Jiang, Bo Wan, Mihai N. Ducea, Lei Gao, Fu-Yuan Wu]
+title: "Latitude-dependent oxygen fugacity in arc magmas"
+journal: "Nature Communications"
+year: 2024
+volume: "15"
+number: "1"
+pages: "6050"
+doi: "10.1038/s41467-024-50337-6"
+open: true
+note: "Read in part."
+uses:
+  E4/10: "The oxygen fugacity of lavas above sinking plates, and how it is measured in glass drops."

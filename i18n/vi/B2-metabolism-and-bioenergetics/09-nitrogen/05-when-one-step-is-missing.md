@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Con đường chuyển hoá là một hàng enzyme. Bây giờ một enzyme trong hàng làm việc chậm, hoặc thiếu từ lúc mới sinh. Chuyện gì xảy ra với các phân tử trong hàng?
 
-Hãy nghĩ đến một con đường có một chỗ hẹp. Xe cộ dồn lại ở *trước* chỗ ấy. Sau nó thì thưa. Trong con đường chuyển hoá, tự đám đông ấy chưa phải là một điều hại. Nó còn làm một việc có ích: trước một enzyme càng có nhiều phân tử thì enzyme ấy càng làm nhanh, cho đến khi mọi chỗ của nó đều có người ngồi (@eq:mmk-law).
+Hãy nghĩ đến một con đường có một chỗ hẹp. Xe cộ dồn lại ở *trước* chỗ ấy. Sau nó thì thưa. Trong con đường chuyển hoá, tự đám đông ấy chưa phải là một điều hại. Nó còn làm một việc có ích: trước một enzyme càng có nhiều phân tử thì enzyme ấy càng làm nhanh, cho đến khi mọi chỗ của nó đều bị chiếm (@eq:mmk-law).
 
 ::: figure fig:ure-closed-step {fig=b2-09-closed-step width=1}
 Bốn mức trong một hàng, tự đặt ra cho trang này. Bên trái, mọi enzyme đều làm việc tốt. Bên phải, enzyme thứ ba chỉ còn một phần năm sức. Dòng chảy qua cả hàng ở hai hình là như nhau.

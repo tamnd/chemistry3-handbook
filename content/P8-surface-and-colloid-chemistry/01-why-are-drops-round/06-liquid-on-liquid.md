@@ -48,7 +48,7 @@ The spreading coefficient of six pairs. To the right of zero the first liquid sp
 
 *The first drop changes the water.* Look at olive oil twice. On clean water $S$ is $+16.5$. Rayleigh found that the oil film brings the tension of the water down from 74.0 to 41.0 [@maxwell1911]. Put this into @eq:dro-spreading:
 
-$$ S = 41.0-36.9-20.6 = \qty{-16.5}{mN/m}. $$
+$$ S = \qty{41.0}{}-\qty{36.9}{}-\qty{20.6}{} = \qty{-16.5}{mN/m}. $$
 
 So the first small drop spreads, and the second one stays a lens. That is why the fat on a soup makes eyes. The water between the eyes only looks clean. It has been covered long ago by a film that nobody can see. What a film of one layer does to the price of water is the story of Chapter 4.
 

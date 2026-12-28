@@ -1614,10 +1614,12 @@ melted share of a rock: phần đá đã nóng chảy
 share of a trace element in the melt: phần khối lượng của một nguyên tố vết trong khối nóng chảy
 bulk partition coefficient of crystals over melt: hệ số phân bố chung của tinh thể so với khối nóng chảy
 time since a system closed: thời gian từ khi hệ đóng lại
-slope of an isochron: hệ số góc của đường đẳng thời
+slope of an isochron: độ dốc của đường đẳng thời
 isotope delta: delta đồng vị
-ratio of the isotope ratios of two substances: tỉ số giữa tỉ lệ đồng vị của hai chất
+ratio of the isotope ratios of two substances: tỉ số giữa các tỉ số đồng vị của hai chất
 amount that dissolves from each area in each second: lượng chất tan ra từ mỗi đơn vị diện tích trong mỗi giây
 oxygen fugacity divided by one bar: hoạt áp của oxygen chia cho một bar
 potential against the hydrogen electrode: thế so với điện cực hydrogen
 saturation index: chỉ số bão hoà
+"molecules of a gas in a volume": "số phân tử khí trong một thể tích"
+"height over which a gas gets thinner by a factor e": "độ cao mà qua đó một chất khí loãng đi e lần"

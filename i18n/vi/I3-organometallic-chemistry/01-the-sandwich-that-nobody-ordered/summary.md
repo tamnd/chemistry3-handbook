@@ -32,7 +32,7 @@ Năm câu hỏi, câu trả lời của mỗi hình vẽ, và điều đo đư�
 | hai khoảng cách từ sắt đến "cái vòng" | đến tâm, hoặc đến một nguyên tử carbon | vẽ tam giác |
 | các liên kết 133 và 147 pm trong một vòng | một chỗ bị nhoè, có phần nhỏ | xem các phần và nhiệt độ |
 | "mười nét, mười liên kết" | những nét chỉ muốn nói khoảng cách bằng nhau | đếm electron |
-| "không có nam châm, vậy là bánh kẹp" | một câu hỏi mà cả hai hình vẽ đều có thể trả lời có | trước hết hỏi mỗi hình vẽ báo trước điều gì |
+| "không bị kéo vào nam châm, vậy là bánh kẹp" | một câu hỏi mà cả hai hình vẽ đều có thể trả lời có | trước hết hỏi mỗi hình vẽ báo trước điều gì |
 
 ## Năm câu hỏi cho ngày mai
 
