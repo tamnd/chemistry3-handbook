@@ -6,11 +6,13 @@ title: Two ways to a tonne
 
 Which way is cheaper, the one from natural gas or the one from carbon dioxide? The equation cannot tell. But it can tell you *at which price of electricity* the two cost the same. This is a better answer, because you can look the price up tomorrow.
 
-::: lab lab:mtl-two-ways-to-a-tonne (When do the two cost the same?) {kind=activity materials=none}
+::: lab lab:mtl-two-ways-to-a-tonne (When do the two cost the same?) {kind=data data=T4/two-ways-to-a-tonne materials=none}
+
+This is a sum with a table. It needs only paper and a pencil, and nothing is made. All prices are invented.
 
 **Guess first.** A home pays about 30 cents for a kilowatt hour in some countries. Take one coin as one euro. At which price for a kilowatt hour does methanol from carbon dioxide cost the same as from natural gas? My guess: ______.
 
-**The data for one tonne of methanol.**
+**The data for one tonne of methanol, with invented prices.**
 
 | What | From gas | From carbon dioxide |
 | :---------------- | :-------------- | :-------------- |

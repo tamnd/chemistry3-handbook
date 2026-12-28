@@ -30,5 +30,5 @@ figures:
   - t4-12-problem-two-feeds
   - t4-12-summary-one-carbon-map
 sims: []
-data: []
+data: [T4/two-ways-to-a-tonne]
 sources: [bioenergykasso2025, methanex2024, nhscarbonmonoxide2025, njaceticacid2016, njformaldehyde2016, njmethanol2016, schueth2026, wikipediaaceticacid2026, wikipediacativaprocess2026, wikipediadirectaircapture2026, wikipediafischertropsch2026, wikipediaformaldehyde2026, wikipediamethanol2026, wikipediamethanolde2026, wikipediamonsantoprocess2026, wikipediamonsantoprozess2026]
