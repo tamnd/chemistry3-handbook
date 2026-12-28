@@ -101,7 +101,7 @@ Four events in one cubic centimetre of a street, for each second at noon. The ai
 | $\ce{O3}$ gives an excited atom | $3.2\times 10^{7}$ | below about 320 nm |
 | two radicals are born from water | $3.5\times 10^{6}$ | the same |
 
-The first two run in rings and give nothing in the sum (@sec:smg-steady). The last is the smallest by a factor of a thousand, and it is the one that begins the slow work. The new radicals attack the vapours of petrol and solvents, and their products let the ring make more ozone than it eats. For this E2 has a chapter of its own.
+The first two run in rings and give nothing in the sum (@sec:smg-steady). The last is a thousand times smaller than the first, and it is the one that begins the slow work. The new radicals attack the vapours of petrol and solvents, and their products let the ring make more ozone than it eats. For this E2 has a chapter of its own.
 
 So smog needs two kinds of photons: many soft ones for the ring, and a few hard ones for the start. In winter the soft ones come through and the hard ones do not. *That is one reason why smog of this kind belongs to the summer.*
 

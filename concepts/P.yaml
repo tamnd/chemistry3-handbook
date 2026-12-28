@@ -2624,7 +2624,7 @@
   term:
     en: Förster energy transfer
     vi: sự truyền năng lượng Förster
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/02-the-sixth-power
   prerequisites: [quenching, excited-state-lifetime]
 - id: forster-radius
   term:
@@ -2632,13 +2632,13 @@
     vi: khoảng cách Förster
   forms:
     en: [Förster distances]
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/02-the-sixth-power
   prerequisites: [forster-transfer]
 - id: dexter-exchange
   term:
     en: Dexter exchange
     vi: sự trao đổi Dexter
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
   prerequisites: [forster-transfer, singlet-and-triplet]
 - id: photosensitizer
   term:
@@ -2646,7 +2646,7 @@
     vi: chất nhạy quang
   forms:
     en: [photosensitizers]
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
   prerequisites: [intersystem-crossing, dexter-exchange]
 - id: photoacid
   term:
@@ -2654,19 +2654,19 @@
     vi: axit quang
   forms:
     en: [photoacids]
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/01-an-acid-for-nanoseconds
   prerequisites: [acid, jablonski-diagram]
 - id: forster-cycle
   term:
     en: Förster cycle
     vi: chu trình Förster
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/02-around-a-square
   prerequisites: [photoacid]
 - id: excited-state-redox
   term:
     en: redox of an excited state
     vi: tính oxi hoá khử của trạng thái kích thích
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/04-giver-and-taker-at-once
   prerequisites: [electrode-potential, jablonski-diagram]
 - id: photoisomerization
   term:
@@ -2704,7 +2704,7 @@
     vi: phản ứng Norrish
   forms:
     en: [Norrish type I, Norrish type II]
-  home: P9/10-bonds-that-break
+  home: P9/10-bonds-that-break/02-two-roads-of-a-ketone
   prerequisites: [photochemical-reaction, radical]
 - id: photodegradation
   term:
@@ -2712,7 +2712,7 @@
     vi: sự lão hoá do ánh sáng
   forms:
     en: [ageing in light]
-  home: P9/10-bonds-that-break
+  home: P9/10-bonds-that-break/05-a-chair-and-a-newspaper
   prerequisites: [autoxidation, chain-scission]
 - id: electrocyclic-reaction
   term:

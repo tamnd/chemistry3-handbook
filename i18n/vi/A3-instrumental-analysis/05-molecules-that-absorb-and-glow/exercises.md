@@ -1,5 +1,5 @@
 ---
-title: "title: Bài tập"
+title: Bài tập
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/exercises.md
 source_hash: 210bd865
 translator: agent:vi-2026-12

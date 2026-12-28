@@ -73,7 +73,7 @@ Go back to the stack of sheets and its open side, the direction in which no thre
 
 *The share.* $0.2/34$ is six parts in a thousand.
 
-*Look back.* The price for pulling two sheets apart rose by 34 percent, and for sliding them by 62 percent [@furtado2024]. The modulus of the stack hardly notices such a trace. The crack does, for the trace stands exactly where the crack wants to go. After that the crack leaves the face and has to run through the sheet itself.
+*Look back.* The price to start a crack rose by 34 percent when the sheets are pulled apart, and by 62 percent when they slide [@furtado2024]. The modulus of the stack hardly notices such a trace. The crack does, for the trace stands exactly where the crack wants to go. After that the crack leaves the face and has to run through the sheet itself.
 :::
 
 This is the lesson of the whole chapter. For the modulus each part of the volume counts alike, and one percent changes one percent. For the crack the *place* counts. Small amounts at the right face can do more than half of the volume elsewhere.

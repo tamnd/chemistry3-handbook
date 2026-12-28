@@ -27,7 +27,7 @@ Look at the third and the fourth line. Ozone is a trace. Of a million molecules 
 ::: example ex:chp-break-oxygen (Which photon breaks oxygen?)
 The bond in $\ce{O2}$ costs 498.3 kJ/mol at 25 °C [@demore1997]. Up to which wavelength can one photon pay for it?
 
-*A guess first.* The strongest bond of the list in Chapter 1 needed about 250 nm, and this one is stronger. So the wave must be a little shorter.
+*A guess first.* The bond O-H in Chapter 1 needed 258 nm, and this one is stronger. So the wave must be a little shorter.
 
 *The sum.* One mole of photons has $119{,}627/\lambda$ kilojoules, by @eq:mea-mole-of-photons. So
 $$ \lambda = \frac{119{,}627}{\qty{498.3}{}} = \qty{240.1}{}\ \text{nm}. $$

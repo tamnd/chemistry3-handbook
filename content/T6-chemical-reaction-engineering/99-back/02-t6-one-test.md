@@ -5,7 +5,7 @@ title: One test for every vessel
 A first-order reaction, one temperature, a liquid that keeps its volume, and $k\tau = 2$. The vessels are compared at the same volume and the same flow. This page puts all the answers of the book on one sheet, with the formula, so that you can put in another $k\tau$.
 
 | Vessel | $X$ | How | Read |
-| :------------------------ | -----: | :--------------------------------------- | :------------------ |
+| :----------------------------------- | -----: | :------------------------- | :--------------- |
 | stirred tank, a fifth of its volume dead | 0.615 | a tank with $0.8\,k\tau$ | @sec:mdl-pieces-together |
 | stirred tank, a tenth of the flow runs past it | 0.621 | 0.9 of a tank with $k\tau/0.9$ | @sec:mdl-pieces-together |
 | **one stirred tank** | 0.667 | $k\tau/(1 + k\tau)$ | @sec:tnk-chances |

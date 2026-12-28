@@ -1,0 +1,1 @@
+- Fixed: In the Vietnamese text of B2 Chapter 5 a sentence about fructose is clear now, and the moving figure of the ten steps uses the same words as the page.

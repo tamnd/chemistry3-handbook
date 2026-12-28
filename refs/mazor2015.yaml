@@ -1,0 +1,14 @@
+key: mazor2015
+type: article
+authors: [Yuval Mazor, Anna Borovikova, Nathan Nelson]
+title: "The structure of plant photosystem I super-complex at 2.8 Å resolution"
+journal: "eLife"
+year: 2015
+volume: "4"
+pages: "e07433"
+doi: "10.7554/eLife.07433"
+url: "https://europepmc.org/articles/PMC4487076"
+open: true
+note: "CC BY 4.0. Read in parts in the archive Europe PMC."
+uses:
+  P9/07: "Distances between chlorophylls at the four places where the antenna of a plant touches photosystem I."

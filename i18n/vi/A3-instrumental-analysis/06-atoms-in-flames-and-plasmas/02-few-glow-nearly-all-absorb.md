@@ -1,5 +1,5 @@
 ---
-title: "title: Ít nguyên tử phát sáng, gần như tất cả hấp thụ"
+title: Ít nguyên tử phát sáng, gần như tất cả hấp thụ
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/02-few-glow-nearly-all-absorb.md
 source_hash: 04cac883
 translator: agent:vi-2026-12
@@ -61,7 +61,7 @@ Mức dưới của kẽm có 1 trạng thái và mức trên có 3 [@kramida202
 
 *Quy tắc:* $3 \times \mathrm e^{-26{,}9} = 6 \times 10^{-12}$.
 
-*Đọc kết quả.* Trong 160 nghìn triệu nguyên tử chỉ có một nguyên tử bị kích thích. Nếu nước có 1 mg kẽm trong một lít thì mỗi xentimét khối của ngọn lửa chứa chừng 23 nghìn triệu nguyên tử kẽm. Vậy phần lớn thời gian, trong khoảng không ấy không có lấy một nguyên tử nào ở trên cao.
+*Đọc kết quả.* Trong 160 tỉ nguyên tử chỉ có một nguyên tử bị kích thích. Nếu nước có 1 mg kẽm trong một lít thì mỗi xentimét khối của ngọn lửa chứa chừng 23 tỉ nguyên tử kẽm. Vậy phần lớn thời gian, trong khoảng không ấy không có lấy một nguyên tử nào ở trên cao.
 :::
 
 Bậc tăng 2,8 lần, còn phần bị kích thích giảm 28 triệu lần. Hàm mũ là như thế. Một thay đổi nhỏ ở số mũ là một thay đổi lớn ở kết quả.
