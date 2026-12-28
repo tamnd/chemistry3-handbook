@@ -1,0 +1,1 @@
+- Added: Volume P7, Electrochemistry, has its front and back pages in Vietnamese: the preface, how to use the book, the kit and the rules, two pages for readers who come back, the first test and its answers, the tables, the symbols, the word list and the credits, with six figures.
