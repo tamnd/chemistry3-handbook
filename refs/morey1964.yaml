@@ -1,0 +1,12 @@
+key: morey1964
+type: report
+authors: [George W. Morey]
+title: "Data of Geochemistry, Sixth Edition, Chapter L. Phase-Equilibrium Relations of the Common Rock-Forming Oxides Except Water"
+publisher: U.S. Geological Survey
+number: Professional Paper 440-L
+year: 1964
+url: https://pubs.usgs.gov/pp/0440l/report.pdf
+open: true
+note: "A public report that collects older measurements. The lowest melting point of diopside and anorthite after Bowen (1915) and the melting diagram of plagioclase after Bowen (1913), read from figure 60, are in data/E4/melting-of-minerals."
+uses:
+  E4/04: "The measured lowest point of diopside and anorthite, the melting loop of plagioclase, the melting points of the two pure olivines and the slope of the melting line of diopside. Read on 2026-12-28."
