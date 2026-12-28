@@ -10,13 +10,13 @@ When does more washing-up liquid stop helping? You make a row of seven cups, eac
 
 Write your prediction first. From the cup without liquid to the cup with the most, the number of drops will be ______ times as large. After ______ drops of liquid in the cup it will hardly grow any more, because ______.
 
-::: lab lab:mcl-count-the-drops (Seven cups and one syringe) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="washing-up-liquid 4 mL, water 1 L, syringe 1 piece, safety-glasses 2 pieces, paper 1 piece"}
+::: lab lab:mcl-count-the-drops (Seven cups and one syringe) {kind=home kit=kitchen,measuring,pharmacy adult=true materials="washing-up-liquid 4 mL, water 1 L, syringe 1 piece, safety-glasses 2 pieces, plastic-cup 7 pieces, drinking-glass 1 piece, paper 1 piece"}
 
 Take an hour and a half. A quiet table and a patient friend help.
 
 ::: safety {}
 
-- **Wear:** everybody at the table wears safety glasses, from the first drop to the last rinse. Washing-up liquid stings in the eye.
+- **Wear:** everybody at the table wears safety glasses, one pair for each person, from the first drop to the last rinse. Washing-up liquid stings in the eye.
 - **An adult** is at the table the whole time. The adult reads the label of the bottle before the lab starts and pours the cups out at the end.
 - **Which liquid:** only washing-up liquid for washing by hand. No tablet, powder or capsule for a machine, no cleaner for floors, glass or toilets. If the label has the sign for corrosion or the word *bleach* or *chlorine*, do not use this bottle. The label goes before this page.
 - **Nothing else goes into the water:** no bleach, no vinegar, no citric acid, no soda and no other cleaner. They do not stand on the table or in the sink either, also not when you pour the cups out. Mixed cleaners can give dangerous fumes [@poisoncontroldishsoap2026].
@@ -25,14 +25,14 @@ Take an hour and a half. A quiet table and a patient friend help.
 - **Small children and animals:** no child under six years is in the room, and animals stay outside. The small cap of the syringe goes into the bin at once, because a small child can choke on it. The bottle stands where no small child can reach it.
 - **Not for drinking.** Write LAB, DO NOT DRINK on each cup, and nobody tastes anything. The cups and the syringe do not go back to food or medicine. If you use a glass of the kitchen to catch the drops, wash it before food or drink goes into it.
 - **A spill:** wipe it at once, because a floor with this water is slippery.
-- **Throw away:** everything goes down the empty sink with much water.
-- **In an eye:** rinse at once with running water, and somebody calls the poison centre while you rinse.
+- **Throw away:** the water goes down the empty sink with much tap water after it. The cups go into the bin, or you keep them for the next lab. Wash the teaspoon before it touches food again.
+- **In an eye:** rinse at once with running water for 15 to 20 minutes, and somebody calls the poison centre while you rinse [@poisoncontrol2026].
 - **Swallowed:** rinse the mouth, take small sips of water, and call the poison centre [@poisoncontroldishsoap2026]. Do not make the person throw up.
 - **If something goes wrong, call the poison centre. If somebody cannot breathe or cannot be woken, call the emergency number of your country at once.** Write both numbers here before you start: ______ and ______
 
 :::
 
-**What you need.** Washing-up liquid for washing by hand, about 3 mL in all. 700 mL of tap water at the temperature of the room. Seven clean plastic cups and a pen. A teaspoon. A syringe of 5 mL without a needle, from the pharmacy. A small clear glass to catch the drops. A clock with seconds. A sheet of squared paper. @fig:mcl-lab-count shows the table.
+**What you need.** Washing-up liquid for washing by hand, about 3 mL in all. 700 mL of tap water at the temperature of the room. Seven clean plastic cups and a pen. A teaspoon. A syringe of 5 mL without a needle, from the pharmacy. A small clear glass to catch the drops. A clock with seconds. A sheet of squared paper. Safety glasses, one pair for each person at the table. @fig:mcl-lab-count shows the table.
 
 ::: figure fig:mcl-lab-count {fig=p8-08-lab-count width=1}
 Seven cups in a row, from no liquid to 32 drops of it, and one syringe held low over a glass.

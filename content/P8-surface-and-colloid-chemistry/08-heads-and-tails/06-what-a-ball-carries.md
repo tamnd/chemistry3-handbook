@@ -88,7 +88,7 @@ It makes edges cheap. It keeps drops apart. It gives oily molecules a dry place.
 It does not destroy fat, and it does not react with it. It does not get stronger without end. And it is no medicine: that soap helps to keep us well has to do with what leaves the hands with the water, not with a cure.
 
 ::: check chk:mcl-carries
-1. A dye does not dissolve in water. You put a grain of it into soap water at half the cmc and into soap water at three times the cmc. In which one does the water get a colour? How could you use this to find a cmc?
+1. A dye does not dissolve in water. Somebody in a laboratory puts a grain of it into soap water at half the cmc and into soap water at three times the cmc. In which one does the water get a colour? How can this show where the cmc is?
 2. You dilute clear soap water that holds oil in its balls until the soap is below its cmc. What happens to the oil?
 3. The fat in a sink is broken into drops with an edge of 2 m² in all. One molecule of soap covers about 0.5 nm². How much soap sits at this edge? Compare it with the soap in 5 L at 0.5 mmol/L.
 4. Which of the four steps of washing would stop if the heads had no charge and were small?
