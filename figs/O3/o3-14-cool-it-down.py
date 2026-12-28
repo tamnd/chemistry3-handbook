@@ -6,7 +6,7 @@ from _o3_14_draw import FULL, page, model, np, words, figure
 
 @figure("o3-14-cool-it-down", size=(FULL, 2.4), aspect="auto", kind="spectrum",
         alt="Four small spectra with one pass of 5 kJ/mol. At 60 K one sharp line, at 40 K one broader line, at 32 K a flat "
-            "hump, and at 25 K two lines.")
+            "hump, and at 24 K two lines.")
 def cool_it_down(c):
     page(c, FULL, 2.4)
     f = np.linspace(-2200, 2200, 441)

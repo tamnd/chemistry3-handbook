@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure o3-14-cool-it-down from figs/O3/o3-14-cool-it-down.py, function cool_it_down; fig:nor-cool-down -->
-<metadata id="m3-figure">{"name": "o3-14-cool-it-down", "source": "figs/O3/o3-14-cool-it-down.py", "function": "cool_it_down", "labels": ["fig:nor-cool-down"], "sha256": "015e6290e4968df4a705e8ec957742f7b18b206e1374b919ace98de890d21302", "kind": "spectrum", "sidecar": "1364cdbe8b04898b02fb73b5521d61b6f99df89d0d54f2583862a90610455e8e", "alt": "Four small spectra with one pass of 5 kJ/mol. At 60 K one sharp line, at 40 K one broader line, at 32 K a flat hump, and at 25 K two lines."}</metadata>
+<metadata id="m3-figure">{"name": "o3-14-cool-it-down", "source": "figs/O3/o3-14-cool-it-down.py", "function": "cool_it_down", "labels": ["fig:nor-cool-down"], "sha256": "2e18b1650945f93fa53d667c104b53771a2596d50e7ceab6a01f7799ccffe72a", "kind": "spectrum", "sidecar": "f058ce5533ff5de2978f62f011b21137c203901be83977d1794ed0e192ecce6d", "alt": "Four small spectra with one pass of 5 kJ/mol. At 60 K one sharp line, at 40 K one broader line, at 32 K a flat hump, and at 24 K two lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

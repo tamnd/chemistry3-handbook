@@ -31,9 +31,9 @@ Bốn tốc độ của các tosylate trong acid ethanoic ở 25 °C, trên mộ
 ::: example ex:nor-normal (Hai phân tử bình thường, hai câu trả lời)
 Các hằng số đo được ở 25 °C, theo đơn vị $10^{-8}$ mỗi giây, là 158 cho vòng năm và 8,28 cho *endo* [@brown1966]. Vòng năm nhanh gấp 32,4 lần vòng sáu, và *exo* nhanh gấp 280 lần *endo* [@brown1974]. Vậy vòng sáu có $158/32{,}4 = 4{,}9$, và *exo* có $280 \times 8{,}28 = 2300$.
 
-*So với vòng năm.* *Exo* nhanh quá 15 lần, và *endo* chậm quá 19 lần. Một nửa của con số là được giúp và một nửa là bị cản trở.
+*So với vòng năm.* *Exo* nhanh gấp 15 lần vòng năm, và *endo* chậm hơn nó 19 lần. Một nửa của con số là được giúp và một nửa là bị cản trở.
 
-*So với vòng sáu.* *Exo* nhanh quá 475 lần, còn *endo* có tốc độ gần như bình thường, chỉ hơn 1,7 lần. Bây giờ cả con số là được giúp.
+*So với vòng sáu.* *Exo* nhanh gấp 475 lần vòng sáu, còn *endo* có tốc độ gần như bình thường, chỉ gấp 1,7 lần. Bây giờ cả con số là được giúp.
 
 *Bên nào đúng?* Không vòng nào trong hai vòng là norbornane không có phần giúp. Khi nhóm rời ra đi, vòng năm bớt được phần nào sự chen chúc giữa các nguyên tử hydrogen của nó, còn vòng sáu thì không. Cái lồng không giống vòng nào cả. Câu trả lời cho "được giúp hay bị cản trở?" nấp trong việc chọn *mốc*.
 :::
