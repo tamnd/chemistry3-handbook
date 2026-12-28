@@ -10,3 +10,4 @@ open: true
 note: "World data: iron 218.04(44) emu/g and nickel 55.24(11) emu/g near room temperature. A table has 222, 164 and 58.6 emu/g at 0 K for iron, cobalt and nickel, and Curie temperatures of 1043, 1400 and 631 K."
 uses:
   M3/08: "The moments of iron, cobalt and nickel, and their Curie temperatures."
+  M3/99: "Magnets, Table F."

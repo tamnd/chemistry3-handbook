@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure p9-05-check-correct-for-light from figs/P9/p9-05-lost-light.py, function correct; fig:qyd-check-correct -->
-<metadata id="m3-figure">{"name": "p9-05-check-correct-for-light", "source": "figs/P9/p9-05-lost-light.py", "function": "correct", "labels": ["fig:qyd-check-correct"], "sha256": "e021b1279bb94beebbe8301820021a201f8448ae1bca89810257a9dbb3fd33bf", "kind": "apparatus", "alt": "A cell with a pale liquid. 5.00 micromoles of photons come to the front face, 4.45 percent are thrown back. The liquid has the absorbance 0.20. A label says 0.90 micromoles of product."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-check-correct-for-light", "source": "figs/P9/p9-05-lost-light.py", "function": "correct", "labels": ["fig:qyd-check-correct"], "sha256": "b2e700fdd6f58520b3c92786a9dd8771d9a4a52d72b7584624a4d7fb3c97cb9f", "kind": "apparatus", "alt": "A cell with a pale liquid. 5.00 micromoles of photons come to the front face, 4.45 percent are thrown back. The liquid has the absorbance 0.20. A label says 0.90 micromoles of product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

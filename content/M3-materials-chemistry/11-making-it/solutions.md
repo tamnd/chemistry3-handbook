@@ -55,11 +55,11 @@ title: Answers
 
 *(b)* The same factor holds: $8.0/0.849 = \qty{9.4}{mm}$.
 
-*(c)* Now $L = \qty{117.8}{mm}\times(55/98)^{1/3} = \qty{117.8}{mm}\times 0.825 = \qty{97.1}{mm}$. Five percent less powder in the mould make the tile 3 mm too small. In a wall you would see it at once. So factories weigh the powder for each piece.
+*(c)* Now $L = \qty{117.8}{mm}\times(55/98)^{1/3} = \qty{117.8}{mm}\times 0.825 = \qty{97.1}{mm}$. With 8 percent less powder in the mould the tile is 3 mm too small. In a wall you would see it at once. So factories weigh the powder for each piece.
 :::
 
 ::: answer exr:rte-twenty-nanometres
-(a) 200. (b) 8 µg. (c) 57. (d) 1 dm², or 100 cm².
+(a) 200. (b) 8 µg. (c) 57. (d) 125 cm².
 :::
 
 ::: solution exr:rte-twenty-nanometres
@@ -69,7 +69,7 @@ title: Answers
 
 *(c)* $20/0.35 = 57$. So three or four rounds make one layer.
 
-*(d)* One percent must be 0.01 mg, so the film must weigh at least 1 mg. That takes $1000/8.0 = 125$ cm². A round 100 cm² gives 0.8 mg and an error of 1.3 percent. If the film is on both sides, half of the plate is enough.
+*(d)* One percent must be 0.01 mg, so the film must weigh at least 1 mg. That takes $1000/8.0 = 125$ cm². A piece of only 100 cm² gives 0.8 mg and an error of 1.3 percent. If the film is on both sides, half of the plate is enough.
 :::
 
 ::: answer exr:rte-four-kitchen-things
@@ -229,7 +229,7 @@ One mole has the volume $M/\rho = \qty{25.6}{cm^3}$.
 
 *(d)* The energy gets free only when atoms jump, and they jump only when it is hot. The furnace pays nothing for the change. It opens the road. And 0.7 K does not keep anything hot.
 
-*(e)* To a single crystal all border energy gets free: $0.5\times 3V/d = 69$ J. So $d = 0.5\times3\times25.6\times10^{-6}/69 = \qty{0.56}{\micro m}$. The last step from 5 µm to one crystal brings only 7.7 J. This is why grains grow ever more slowly.
+*(e)* A single crystal has no borders inside, so all their energy gets free: $0.5\times 3V/d = 69$ J. So $d = 0.5\times3\times25.6\times10^{-6}/69 = \qty{0.56}{\micro m}$. The last step from 5 µm to one crystal brings only 7.7 J. This is why grains grow ever more slowly.
 :::
 
 ::: hint exr:rte-slope-of-a-line
@@ -289,7 +289,7 @@ Use $t = L^2/D_\mathrm{th}$ with $L$ of 5 mm.
 
 *(b)* The heat goes into the cold plates on both sides. So long grains grow from both edges towards the middle line. There the last liquid is, with the foreign atoms, and a weld often cracks along this line.
 
-*(c)* $(\qty{1e-4}{m})^2/\qty{1.17e-5}{m^2/s} = \qty{8.5e-4}{s}$. So printed metal cools many hundred times faster than a weld.
+*(c)* $(\qty{1e-4}{m})^2/\qty{1.17e-5}{m^2/s} = \qty{8.5e-4}{s}$. This is about 2500 times shorter than the time of the steel weld in (a).
 
 *(d)* They grew, because in the heat borders can move, and large grains eat small ones. Welders know this zone: the plate often breaks beside the weld and not in it.
 

@@ -12,3 +12,4 @@ open: true
 note: "The tables of the elements and the alloys were read, pages 3 to 11, and the first column of the plastics. The values are in data/M3/heat-in-solids."
 uses:
   M3/10: "The expansion of eighteen metals and other solids at 293 K, in data/M3/heat-in-solids."
+  M3/99: "Solids and heat, Table G, and a line in the list of the data."

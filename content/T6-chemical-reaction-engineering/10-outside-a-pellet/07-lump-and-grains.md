@@ -22,7 +22,7 @@ You need half an hour. A spoon and a tray come from the kitchen, and a pen and a
 - **The cups:** clear plastic, always open. They serve only for labs after this.
 - **The lumps:** the adult puts the lumps down and counts them.
 - **The floor:** the cups stand on a tray. Wipe up each spill at once, because a wet or sticky floor makes people fall.
-- **Eyes:** sugar and water do not burn, and nothing splashes when you stir slowly, so safety glasses are not needed. If something is in an eye, rinse it with clean water, and ask the poison centre if it still hurts.
+- **Eyes:** sugar and water do not burn, and nothing splashes when you stir slowly, so safety glasses are not needed. If something is in an eye: rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **The end:** pour the water down the sink and let the tap run. Wash the cups, the jug, the spoon and your hands with soap, because the jug and the spoon go back to the kitchen.
 
 :::

@@ -70,7 +70,7 @@ title: Answers and Solutions
 
 ::: solution exr:ply-ski
 1. The ski gets a curve with its middle down. The lower layer is stretched and the upper one pressed. The core near the middle is stretched and pressed little.
-2. The two layers come together, or they slide on each other. In both cases the stiffness falls to a small part. The core keeps the layers far from the middle, and the stiffness grows with that distance (@eq:idx-plate).
+2. The two layers come together, or they slide on each other. In both cases the stiffness falls to a small part. The core keeps the layers far from the middle, and the stiffness grows with that distance @eq:idx-plate.
 3. It must stop the sliding. All that the upper layer hands to the lower one goes through the glue and through the core.
 4. It must bite into ice and stay sharp. For this it has to be *hard*, and wood is worn away.
 :::

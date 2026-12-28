@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="169.27pt" viewBox="0 0 367.64 169.27">
 <!-- figure b2-06-problem-other-fermentations from figs/B2/b2-06-labs.py, function three; fig:fer-problem-books -->
-<metadata id="m3-figure">{"name": "b2-06-problem-other-fermentations", "source": "figs/B2/b2-06-labs.py", "function": "three", "labels": ["fig:fer-problem-books"], "sha256": "455561e401f7e71db351651c84a2f42a40e8277a08328140f5a05dc8b8292c47", "kind": "drawing", "alt": "Three rows, each from 10 millimoles of glucose. First: 20 lactate. Second: 10 lactate, 10 ethanol and 10 carbon dioxide. Third: 14 ethanol, 6 acetate, 20 carbon dioxide and an empty box with a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-problem-other-fermentations", "source": "figs/B2/b2-06-labs.py", "function": "three", "labels": ["fig:fer-problem-books"], "sha256": "04b5bc2de93ee6bdeddb512f6bc3d5e9ad9d95c0f7cd4d4fdfac326bd37deb1b", "kind": "drawing", "alt": "Three rows, each from 10 millimoles of glucose. First: 20 lactate. Second: 10 lactate, 10 ethanol and 10 carbon dioxide. Third: 14 ethanol, 6 acetate, 20 carbon dioxide and an empty box with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

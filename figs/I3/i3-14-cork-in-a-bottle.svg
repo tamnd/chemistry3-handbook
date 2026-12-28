@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i3-14-cork-in-a-bottle from figs/I3/i3-14-ways-to-break.py, function cork; fig:cbl-cork -->
-<metadata id="m3-figure">{"name": "i3-14-cork-in-a-bottle", "source": "figs/I3/i3-14-ways-to-break.py", "function": "cork", "labels": ["fig:cbl-cork"], "sha256": "34d45e3f8f215293094e0009ffdd8f70ced39aa09fc959bc64c634e872f91842", "kind": "mechanism", "alt": "Three pictures. In the open the radical of carbon moves away from the cobalt between small round solvent molecules. In a narrow pocket with walls it stays beside the cobalt, and an arrow with two heads says that they can join again. In a pocket with a guest the radical takes a hydrogen atom from the guest."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-cork-in-a-bottle", "source": "figs/I3/i3-14-ways-to-break.py", "function": "cork", "labels": ["fig:cbl-cork"], "sha256": "97a04b7721a6b644c739a903a79aa93144f70e18c1d548385858f4ba05cc03ad", "kind": "mechanism", "alt": "Three pictures. In the open the radical of carbon moves away from the cobalt between small round solvent molecules. In a narrow pocket with walls it stays beside the cobalt, and an arrow with two heads says that they can join again. In a pocket with a guest the radical takes a hydrogen atom from the guest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

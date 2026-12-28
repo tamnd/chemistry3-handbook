@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.16pt" height="183.67pt" viewBox="0 0 350.16 183.67">
 <!-- figure p9-05-all-results-move-with-it from figs/P9/p9-05-reference.py, function together; fig:qyd-all-results -->
-<metadata id="m3-figure">{"name": "p9-05-all-results-move-with-it", "source": "figs/P9/p9-05-reference.py", "function": "together", "labels": ["fig:qyd-all-results"], "sha256": "b64a60443bd97438594dbfd78f15d2fbc4b97ef82a8076169d8143ede29b39ce", "kind": "graph", "alt": "Ten pairs of bars. For the reference 1.25 the yields run from 0.05 to 0.90. For the reference 1.39 each is larger by a factor of 1.112, so the largest grows from 0.90 to 1.00."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-all-results-move-with-it", "source": "figs/P9/p9-05-reference.py", "function": "together", "labels": ["fig:qyd-all-results"], "sha256": "2947989831abcb4aa54569670838db6b79c9957604746df4bc8791f1b1064c71", "kind": "graph", "alt": "Ten pairs of bars. For the reference 1.25 the yields run from 0.05 to 0.90. For the reference 1.39 each is larger by a factor of 1.112, so the largest grows from 0.90 to 1.00."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

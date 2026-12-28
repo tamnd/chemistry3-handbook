@@ -6,9 +6,9 @@ title: Four Electrons for Oxygen
 
 The air is full of oxygen, and yet the books in your shelf do not burn. Oxygen takes electrons, that is true: +0.82 V is the lowest rung of our ladder. But how does it take them? Look at the books of the way in halves.
 
-$$ \ce{O2 + 2 e- + 2 H+ -> H2O2}, \qquad E^{\circ\prime} = +0.30\ \mathrm{V} $$ {#eq:rsp-peroxide}
+$$ \ce{O2 + 2 e- + 2 H+ -> H2O2}, \qquad E^{\circ\prime} = +\qty{0.30}{}\ \mathrm{V} $$ {#eq:rsp-peroxide}
 
-$$ \ce{H2O2 + 2 e- + 2 H+ -> 2 H2O}, \qquad E^{\circ\prime} = +1.34\ \mathrm{V} $$ {#eq:rsp-peroxide-water}
+$$ \ce{H2O2 + 2 e- + 2 H+ -> 2 H2O}, \qquad E^{\circ\prime} = +\qty{1.34}{}\ \mathrm{V} $$ {#eq:rsp-peroxide-water}
 
 The first value is in our table [@wikipediahalfreactions2026]. Where does the second one come from? You can compute it. Four electrons at 0.82 V must be worth as much as two at 0.30 V and two more at $x$. So $4 \times 0.82 = 2 \times 0.30 + 2x$, and $x = 1.34$ V.
 

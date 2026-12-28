@@ -44,8 +44,8 @@ chbFigure("no-net-road", (function () {
         x = CX - 39 + 26 * (k % 4) - 4.5; y = CY - 32 + 25 * Math.floor(k / 4) - 4.5;
         out += dot(x, y, 4.2, BROWN) + dot(x + 9, y, 4.2, BROWN) + dot(x, y + 9, 4.2, BROWN) + dot(x + 9, y + 9, 4.2, BROWN);
       }
-      out += text(CX, CY + 46, (vi ? "chất giúp việc: " : "helpers: ") + m.h);
-      out += text(14, 190, vi ? "pyruvate lấp đầy chu trình" : "pyruvate, in by filling", "start");
+      out += text(CX, CY + 46, (vi ? "phụ tá: " : "helpers: ") + m.h);
+      out += text(14, 190, vi ? "pyruvate đổ đầy chu trình" : "pyruvate, in by filling", "start");
       for (k = 0; k < v.f; k++) out += beads(20 + 44 * (k % 4), 208 + 17 * Math.floor(k / 4), 3, BROWN, 4.2, 11);
       out += text(446, 190, vi ? "glucose làm ra" : "glucose made", "end");
       for (k = 0; k < m.u; k++) out += beads(306 + 79 * (k % 2), 208 + 17 * Math.floor(k / 2), 6, BROWN, 4.2, 11);

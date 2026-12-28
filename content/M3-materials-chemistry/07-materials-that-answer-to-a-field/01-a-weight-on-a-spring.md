@@ -52,7 +52,7 @@ The constant $\varepsilon_0$ is the permittivity of empty space. The formula is 
 
 *The change.* The distance shrinks from 2000 to 1972.4 nm, so $C$ grows by 1.4 percent. That is 12.4 fF.
 
-*Look back.* Is this much? At 1 V it means $1.24 \times 10^{-14}$ C, and that is 77 000 electrons. A single electron is hard to count. Seventy-seven thousand are easy. When you turn the phone from upright to upside down, the weight goes from one side to the other, and the change is twice as large.
+*Look back.* Is this much? At 1 V it means $1.24 \times 10^{-14}$ C, and that is 77,000 electrons. A single electron is hard to count. Seventy-seven thousand are easy. When you turn the phone from upright to upside down, the weight goes from one side to the other, and the change is twice as large.
 :::
 
 So the third guess in "Predict" was the right one. One degree of tilt from level moves the weight by half a nanometre, and the change is 0.2 fF. Even this is more than a thousand electrons at one volt.

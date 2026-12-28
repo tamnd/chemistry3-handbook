@@ -23,7 +23,7 @@ def views(c):
     assert (round(A(25) / 365.25), round(B(25) / 365.25, 1), round(both(25) / 365.25, 1)) == (29, 6.8, 5.5)
     meet = root(lambda T: A(T) - B(T), 30, 60)
     assert round(meet) == 44
-    at = plot(c, (1.75, 1.7, 9.7, 7.4), (20, 90), (1, 4.4), range(20, 91, 10), range(1, 5), "temperature in °C", "days until the plastic is ruined", grid=True, ytick=lambda p: ("10", "100", "1000", "10 000")[p - 1])
+    at = plot(c, (1.75, 1.7, 9.7, 7.4), (20, 90), (1, 4.4), range(20, 91, 10), range(1, 5), "temperature in °C", "days until the plastic is ruined", grid=True, ytick=lambda p: ("10", "100", "1000", "10,000")[p - 1])
     g = lambda f: lambda T: math.log10(f(T))
     curve(c, at, g(both), 21, 86.5, colour="#9CA3AF", width=5.0)
     curve(c, at, g(A), 62, 86.5, colour=A_WAY, width=2.0)

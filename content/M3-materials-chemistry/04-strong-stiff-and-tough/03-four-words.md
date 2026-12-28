@@ -42,9 +42,9 @@ This part comes back when the load goes. The rest does not. It has moved rows of
 
 *The strips.* Cut the curve of @fig:tou-three-words into strips that are 5 percent wide. Read the stress in the middle of each one. We read 404, 445, 452, 450, 442, 419 and 368 MPa. The sum is 2,980 MPa.
 
-*The area.* Each strip is 0.05 wide, so the sum is $2\,980\times0.05 = \qty{149}{MJ/m^3}$. The last strip is not full, for the curve ends at 34 percent and not at 35. This takes away about 4. We get 145 MJ/m³. A computer that uses all readings finds 144.
+*The area.* Each strip is 0.05 wide, so the sum is $2980\times0.05 = \qty{149}{MJ/m^3}$. The last strip is not full, for the curve ends at 34 percent and not at 35. This takes away about 4. We get 145 MJ/m³. A computer that uses all readings finds 144.
 
-*The spring part.* With $E = \qty{200}{GPa}$ and the yield strength of 337 MPa, @eq:tou-spring-energy gives $337^2/(2\times200\,000) = \qty{0.28}{MJ/m^3}$.
+*The spring part.* With $E = \qty{200}{GPa}$ and the yield strength of 337 MPa, @eq:tou-spring-energy gives $337^2/(2\times200{,}000) = \qty{0.28}{MJ/m^3}$.
 
 *Look back.* The spring holds a five-hundredth of the whole. A steel that is only allowed to be a spring takes nearly no energy. A steel that may bend takes a lot of it. This is why the front of a car is made to fold.
 :::

@@ -79,7 +79,7 @@ Set the stress and read the life, for the two alloys of @fig:tir-measured-curve.
 So far each stress had one life. But the engineers did not trust one bar. Four times they put in the same kind of bar, cut from the same sheets, polished in the same way, and set the same load.
 
 ::: example ex:tir-scatter (Four bars, one load)
-*The question.* At a highest stress of 414 MPa the four bars broke after 15,900, 18,900, 34,200 and 43,000 loads. How sure is a life?
+*The question.* At a highest stress of 414 MPa the four bars were pulled and let go again, but never pushed. They broke after 15,900, 18,900, 34,200 and 43,000 loads. How sure is a life?
 
 *The spread.* The longest life is $43{,}000/15{,}900 = 2.7$ times the shortest. The mean is 28,000, and not one bar is near it.
 
@@ -91,7 +91,7 @@ So far each stress had one life. But the engineers did not trust one bar. Four t
 Why? The strength is an average over the whole bar, for all rows of atoms share the load. The life hangs on the *worst place* of the bar: the deepest scratch, the largest grain that lies badly, a hard speck near the surface. Each bar has another worst place.
 
 ::: figure fig:tir-four-equal-bars {fig=m3-13-four-equal-bars width=1}
-Ten bars of each of two aluminium alloys, all at 379 MPa. One line is one bar. Data from [@grover1951].
+Ten bars of each of two aluminium alloys, all at 379 MPa and never pushed. One line is one bar. Data from [@grover1951].
 :::
 
 The same report has a larger series, and it teaches more. Ten bars of the first alloy lived from 73,000 to 180,000 loads. Ten bars of a second one, 75S-T6, lived from 53,800 to 361,800. The mean of the second alloy is 102,000 loads, but seven of its ten bars did not reach even 80,000. One single bar pulled the mean up. *Which number would you print in a book for engineers?* Certainly not the mean. A part is not safe because the average part is safe.

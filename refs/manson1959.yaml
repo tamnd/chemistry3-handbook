@@ -10,3 +10,4 @@ open: true
 note: "Read in part, with the page picture of Table III. Free for public use. It says that the constant 20 was the first choice and that other values fit better for many metals."
 uses:
   M3/13: "The nickel alloy under a steady load at three temperatures; the data set M3/fatigue-naca."
+  M3/99: "A line in the list of the data, on the page of credits."

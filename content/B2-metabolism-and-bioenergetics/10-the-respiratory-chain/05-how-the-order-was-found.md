@@ -39,7 +39,7 @@ The word *real* in the first line matters. A carrier can stand a little higher o
 A carrier of one electron has $E^{\circ\prime}$ = +0.25 V. How large is its loaded share when its real potential is +0.25 V, and when it is 61.5 mV higher? Take 37 °C.
 
 *Solution.* Turn @eq:nad-real-potential around. For one electron, each step of 61.5 mV is a factor of ten between empty and loaded:
-$$ \text{loaded share} = \frac{1}{1 + 10^{(E - E^{\circ\prime})/61.5\,\mathrm{mV}}} . $$ {#eq:rsp-share}
+$$ \text{loaded share} = \frac{1}{1 + 10^{(E - E^{\circ\prime})/\qty{61.5}{}\,\mathrm{mV}}} . $$ {#eq:rsp-share}
 At +0.25 V the exponent is 0, and the share is 1/2. At 61.5 mV more it is 1, and the share is $1/(1 + 10) = 1/11$, or 9 percent.
 
 *Check.* 123 mV give 1/101, about 1 percent. So the share tells the potential well only near $E^{\circ\prime}$. A carrier that is 99 percent loaded could stand anywhere far above.

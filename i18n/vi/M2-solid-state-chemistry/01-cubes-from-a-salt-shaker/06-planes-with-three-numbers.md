@@ -86,7 +86,7 @@ Trong đồng không có điện tích nào làm rối chuyện, và ta hỏi đ
 | $(100)$ | 2,00 | 15,3 | 180,8 |
 | $(110)$ | 1,41 | 10,8 | 127,8 |
 
-Những mặt phẳng đông nhất thì nằm xa nhau nhất. Không thể khác được, vì dù bạn cắt theo hướng nào, một nanômét khối vẫn có ngần ấy nguyên tử: số nguyên tử trên lớp chia cho khoảng cách đều là 84,7 cho cả ba. Mặt phẳng $(111)$ thắng. Ở Chương 3 bạn sẽ dựng nó bằng những quả cam, và khi một sợi dây đồng bị uốn cong, các lớp trượt chính theo những mặt phẳng này.
+Những mặt phẳng đông nhất thì nằm xa nhau nhất. Không thể khác được, vì dù bạn cắt theo hướng nào, một nanômét khối vẫn có ngần ấy nguyên tử: số nguyên tử trên lớp chia cho khoảng cách đều là 84,7 cho cả ba. Mặt phẳng $(111)$ thắng. Ở Chương 3 bạn sẽ dựng nó bằng những quả cam, và khi một sợi dây đồng bị uốn cong, các lớp trượt dọc theo đúng những mặt phẳng này.
 
 ::: check chk:planes-with-three-numbers
 1. Mặt phẳng trong @fig:cub-check-plane tên là gì? Nó cắt $a$ ở chính giữa, chạy dọc theo $b$, và cắt $c$ ở cuối cạnh.

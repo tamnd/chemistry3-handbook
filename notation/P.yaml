@@ -2643,6 +2643,18 @@ symbols:
     concept: forster-transfer
     volume: P9/07-energy-that-jumps
     local: false
+  - latex: 'k_\mathrm{X}'
+    macro: ""
+    meaning: "rate constant of the exchange of two electrons between molecules that touch"
+    concept: dexter-exchange
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "how fast the exchange falls with the distance; an angle in other volumes"
+    concept: dexter-exchange
+    volume: P9/07-energy-that-jumps
+    local: true
   - latex: 'n'
     macro: ""
     meaning: "refractive index; where photons or moles are counted the text says so"

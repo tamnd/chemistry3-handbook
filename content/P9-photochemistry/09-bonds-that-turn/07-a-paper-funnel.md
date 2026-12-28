@@ -4,7 +4,7 @@ title: A Paper Funnel
 
 A molecule at the touch goes on or goes back, and nobody can say beforehand what *this* one will do. Only the share is known. With paper and a row of random digits you can play this, and see how much thirty molecules can tell about a share.
 
-::: lab lab:ret-a-paper-funnel (Thirty molecules and a share of 0.65) {kind=activity materials=none}
+::: lab lab:ret-a-paper-funnel (Thirty molecules and a share of 0.65) {kind=activity kit=kitchen materials="paper 2 pieces"}
 
 **Not yet tested by a person.** We planned it on paper, and a program played it. There is no lamp and no substance, only paper and a pencil. The marker of the molecule is a scrap of paper with a dot on it.
 

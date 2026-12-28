@@ -1,0 +1,5 @@
+pair,giver,taker,direction_factor,refractive_index,giver_yield,taker_epsilon,overlap,reach_nm,reach_doubt_nm
+1,Atto 550,Atto 647N,0.6667,1.40,0.765,150000,5.180e15,6.26,0.40
+2,Atto 550,Alexa Fluor 647,0.6667,1.40,0.765,270000,8.502e15,6.80,0.50
+3,Alexa Fluor 488,Alexa Fluor 594,,1.40,,,,4.93,
+4,Alexa Fluor 488,Atto 647N,,1.40,,,,5.70,

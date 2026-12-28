@@ -18,12 +18,14 @@
 | `rounds.csv` | `kept` | the share of the collected mass that is new product after one round |
 | `device.csv` | `amount`, `unit` | grams in one device, and the carbon dioxide of a phone |
 
-One million Btu for a short ton is 1.163 MJ/kg. The rows were typed once and compared with the text of the sources by the same writer on 2026-12-28.
+One million Btu for a short ton is 1.163 MJ/kg. The rows were typed once and compared with the text of the sources by the same writer on 2026-12-28. The second reader of the chapter, a program and not a person, compared all rows with the sources on the same day and added eight.
 
 ## Uncertainty
 
 - **Two sources rarely agree.** For new aluminium they give 135, 194 and 224 MJ/kg. The first has much water power, the last counts the heat that a power plant loses. A number belongs to a country, a year and a way of counting.
-- **Nuss and Eckelman** give a range beside each number. It is about 25 to 50 percent wide on each side. For gold the burden of the ore is shared with other metals by price.
+- **Nuss and Eckelman** give a range beside each number. It is about 25 to 50 percent wide on each side. For gold the burden of the ore is shared with other metals by price. The rows for gold, silver and palladium with the route `mix` hold the supply of the world in 2008, and some of it is old metal (gold: 35 percent). The row for neodymium is for the *oxide*; the source has none for the metal.
+- **The aluminium cans in `rounds.csv`** have 1.00 because the EPA puts the loss of the melt into the energy and not into the mass. This is a rule of counting and no measured share, and no figure uses it.
+- **New glass** of the EPA has 5 percent of recycled glass in it.
 - **EPA** has no line for a finished tube or a window. The number for scrap aluminium comes from the makers of cans.
 - **PVC** has 36.6 at the EPA and 77.2 in the encyclopedia. One reason may be the oil inside the plastic; no source that we read says it.
-- **Devices.** The grams are estimates of 2012 for devices of 2010. Newer ones have others.
+- **Devices.** The grams are estimates of 2012 for devices of 2010. Those of the phone are values of older mobile phones, scaled with the mass, and the neodymium is that of the loudspeakers only. Newer ones have others.

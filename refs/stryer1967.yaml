@@ -1,0 +1,14 @@
+key: stryer1967
+type: article
+authors: [Lubert Stryer, Richard P. Haugland]
+title: "Energy transfer: a spectroscopic ruler"
+journal: "Proceedings of the National Academy of Sciences"
+year: 1967
+volume: "58"
+number: "2"
+pages: "719-726"
+doi: "10.1073/pnas.58.2.719"
+open: true
+note: "Only the title was read."
+uses:
+  P9/07: "The name spectroscopic ruler in the title."

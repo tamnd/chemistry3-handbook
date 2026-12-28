@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m3-12-check-pulled-or-broken from figs/M3/m3-12-check-pulled-or-broken.py, function two; fig:ply-check-face -->
-<metadata id="m3-figure">{"name": "m3-12-check-pulled-or-broken", "source": "figs/M3/m3-12-check-pulled-or-broken.py", "function": "two", "labels": ["fig:ply-check-face"], "sha256": "65f508c80e96de3d6ee60332891524333fb20af9d40d8dbd0cb43f0d6023df32", "kind": "drawing", "alt": "Two blocks of resin with upright threads, broken at the top. On the left long clean threads stand out of the face, and between them are deep empty holes. On the right all threads end close to the face, and there is no hole."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-check-pulled-or-broken", "source": "figs/M3/m3-12-check-pulled-or-broken.py", "function": "two", "labels": ["fig:ply-check-face"], "sha256": "53a7e9de4c146fac9f441a3f37d565ec94c718a632bf3038f7244ee84d4a49e6", "kind": "drawing", "alt": "Two blocks of resin with upright threads, broken at the top. On the left long clean threads stand out of the face, and between them are deep empty holes. On the right all threads end close to the face, and there is no hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
