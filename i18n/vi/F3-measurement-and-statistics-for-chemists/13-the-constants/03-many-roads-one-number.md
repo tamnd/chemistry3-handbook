@@ -73,7 +73,7 @@ Hãy nhìn @fig:con-net-of-measurements. Các quả cầu muốn một $N_\mathr
 Phép *hiệu chỉnh các hằng số* tìm một bộ giá trị cho nhiều hằng số cùng một lúc. Nó dùng mọi phép đo tốt cùng với độ không đảm bảo của chúng, và mọi phương trình nối các hằng số với nhau. Nó chọn những giá trị làm cho tổng $\chi^2$ của tất cả các phép đo nhỏ nhất có thể.
 :::
 
-Một nhóm tên là CODATA làm việc này bốn năm một lần. Lần hiệu chỉnh năm 2022 gộp 133 con số đo được. Lúc đầu $\chi^2$ là 110, trong khi người ta chờ khoảng 54. Nhóm đã làm đúng như chúng ta làm với bảy giá trị. Họ làm một số độ không đảm bảo lớn lên, gấp 1,7 và 2,5 lần, và khi ấy $\chi^2$ là 44 [@mohr2025]. Khi chép một hằng số từ bảng, bạn đang chép một vòng tròn của tấm lưới này. Đó cũng là lí do không nên trộn các bảng: hãy lấy mọi hằng số của bạn từ cùng một năm, nếu không các sợi dây nối sẽ không khớp.
+Một nhóm tên là CODATA làm việc này bốn năm một lần. Lần hiệu chỉnh năm 2022 gộp 133 con số đo được. Lúc đầu $\chi^2$ là 110, trong khi người ta dự đoán khoảng 54. Nhóm đã làm đúng như chúng ta làm với bảy giá trị. Họ làm một số độ không đảm bảo lớn lên, gấp 1,7 và 2,5 lần, và khi ấy $\chi^2$ là 44 [@mohr2025]. Khi chép một hằng số từ bảng, bạn đang chép một vòng tròn của tấm lưới này. Đó cũng là lí do không nên trộn các bảng: hãy lấy mọi hằng số của bạn từ cùng một năm, nếu không các sợi dây nối sẽ không khớp.
 
 ## Hằng số không chịu hợp nhau {#sec:con-gravity}
 

@@ -74,7 +74,7 @@ Nếu bạn theo đúng danh sách mà không nhầm, thì sau lượt 200 mư�
 
 Các con số dự đoán lấy từ phép đếm của @ex:bol-ten-players. Con số thứ hai cho biết trung bình của mười lần ghi lệch đi bao xa trong một phần ba số ván chơi, hoặc xa hơn. Chúng tôi tìm ra nó bằng nhiều ván chơi của một chương trình.
 
-| Số mảnh trong tay | Chờ đợi | Chữ số | Của bạn |
+| Số mảnh trong tay | Dự đoán | Chữ số | Của bạn |
 | ---------------------- | ------------ | ------------ | ------------ |
 | 0 | 2,31 ± 0,55 | 2,4 | |
 | 1 | 1,82 ± 0,40 | 1,9 | |
