@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.27pt" height="162.07pt" viewBox="0 0 364.27 162.07">
-<!-- figure i3-07-balance-of-both-ways from figs/I3/i3-07-way-back.py, function balance; no label -->
-<metadata id="m3-figure">{"name": "i3-07-balance-of-both-ways", "source": "figs/I3/i3-07-way-back.py", "function": "balance", "labels": [], "sha256": "b90957428c1172f9d60794174ffb84931feda87131795e5c17aed34c219c6844", "kind": "graph", "alt": "Bars in kilojoules per mole. Hydrogen costs 436 for its bond and 39 for the lost disorder, 475 in all. Two bonds of 220 give 440, and hydrogen leaves. Two of 238 give 476, and the two sides are even. Two of 260 give 520, and hydrogen stays."}</metadata>
+<!-- figure i3-07-balance-of-both-ways from figs/I3/i3-07-way-back.py, function balance; fig:oxa-balance -->
+<metadata id="m3-figure">{"name": "i3-07-balance-of-both-ways", "source": "figs/I3/i3-07-way-back.py", "function": "balance", "labels": ["fig:oxa-balance"], "sha256": "b90957428c1172f9d60794174ffb84931feda87131795e5c17aed34c219c6844", "kind": "graph", "alt": "Bars in kilojoules per mole. Hydrogen costs 436 for its bond and 39 for the lost disorder, 475 in all. Two bonds of 220 give 440, and hydrogen leaves. Two of 238 give 476, and the two sides are even. Two of 260 give 520, and hydrogen stays."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

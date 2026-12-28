@@ -9,3 +9,4 @@ open: true
 note: "2169.81 and 13.29 per centimetre for the first and the second constant of the vibration, so the first step is 2143.2. From the tables of Huber and Herzberg. The year is the year of reading."
 uses:
   A2/05: "The first step of carbon monoxide, 2143 per centimetre."
+  I3/07: "The band of free carbon monoxide, 2143 per centimetre."

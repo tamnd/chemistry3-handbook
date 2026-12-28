@@ -580,7 +580,7 @@
     vi: cộng oxi hoá
   forms:
     en: [oxidative additions]
-  home: I3/07-oxidative-addition-and-reductive-elimination
+  home: I3/07-oxidative-addition-and-reductive-elimination/01-a-gas-in-a-gas-out
   prerequisites: [oxidation-number, vacant-site]
 - id: reductive-elimination
   term:
@@ -588,7 +588,7 @@
     vi: tách khử
   forms:
     en: [reductive eliminations]
-  home: I3/07-oxidative-addition-and-reductive-elimination
+  home: I3/07-oxidative-addition-and-reductive-elimination/05-the-way-back
   prerequisites: [oxidative-addition]
 - id: migratory-insertion
   term:

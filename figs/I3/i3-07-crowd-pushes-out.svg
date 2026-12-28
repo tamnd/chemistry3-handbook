@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure i3-07-crowd-pushes-out from figs/I3/i3-07-way-back.py, function crowd; no label -->
-<metadata id="m3-figure">{"name": "i3-07-crowd-pushes-out", "source": "figs/I3/i3-07-way-back.py", "function": "crowd", "labels": [], "sha256": "b90957428c1172f9d60794174ffb84931feda87131795e5c17aed34c219c6844", "kind": "drawing", "alt": "Two drawings of one metal with two methyl groups and a neighbour that holds with two arms. Left the arms are close together and the methyl groups far apart. Right the arms are spread wide and push the methyl groups toward each other."}</metadata>
+<!-- figure i3-07-crowd-pushes-out from figs/I3/i3-07-way-back.py, function crowd; fig:oxa-crowd -->
+<metadata id="m3-figure">{"name": "i3-07-crowd-pushes-out", "source": "figs/I3/i3-07-way-back.py", "function": "crowd", "labels": ["fig:oxa-crowd"], "sha256": "b90957428c1172f9d60794174ffb84931feda87131795e5c17aed34c219c6844", "kind": "drawing", "alt": "Two drawings of one metal with two methyl groups and a neighbour that holds with two arms. Left the arms are close together and the methyl groups far apart. Right the arms are spread wide and push the methyl groups toward each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
