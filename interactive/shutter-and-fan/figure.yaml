@@ -15,7 +15,7 @@ inputs:
     start: 3
 readout:
   - key: way
-    label: {en: "The fan turns on by, degrees", vi: "Trong lúc đó quạt quay thêm, độ"}
+    label: {en: "The fan turns on by, degrees", vi: "Trong lúc ấy quạt quay thêm, độ"}
     digits: 1
   - key: uneven
     label: {en: "Darkest place minus lightest place, percent", vi: "Chỗ đậm nhất trừ chỗ nhạt nhất, phần trăm"}
@@ -26,7 +26,7 @@ say:
     vi: "Bức ảnh cho thấy các cánh. Đây là ảnh tĩnh, còn quạt quay 20 vòng trong một giây."
   shade:
     en: "The edges are soft. The time is too long for the blades and does not fit for an even disc."
-    vi: "Các mép bị nhòe. Thời gian này quá dài để thấy các cánh và cũng không cho một đĩa đều."
+    vi: "Các mép bị nhoè. Thời gian này quá dài để thấy các cánh và cũng không cho một đĩa đều."
   disc:
     en: "An even disc. In this time each place was covered for the same share of the time."
     vi: "Một đĩa đều. Trong thời gian này, mọi chỗ bị che cùng một phần thời gian như nhau."

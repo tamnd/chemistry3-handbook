@@ -32,7 +32,7 @@ Chất rắn tạo thành từ một dung dịch và tách khỏi dung dịch �
 
 Đây là mục đầu tiên chạy ngược lại, khi nước kéo một tinh thể rời ra. Nước vẫn kéo các ion này. Nhưng khi một $\ce{Mg^2+}$ gặp một $\ce{CO3^2-}$, hai ion giữ nhau chặt hơn nước giữ chúng. Nhiều ion khác nhập vào, và một tinh thể lớn dần. Khi đã có vài tỉ ion, bạn nhìn thấy nó, và nó chìm xuống.
 
-Trong những thứ của căn bếp, cặp nào làm như vậy? @fig:sol-mixing-grid có bốn chất lỏng, từng đôi một trộn với nhau, và cho thấy điều chúng tôi chờ đợi. Một trong sáu cặp hoá trắng. Hai cặp khác sủi bọt, vì acid biến carbonate thành carbon dioxide. Đó là một phản ứng khác, và Chương 1 nói về nó. Trong bài thực hành của chương này, bạn sẽ tự tay làm chiếc đĩa ấy.
+Trong những thứ của căn bếp, cặp nào làm như vậy? @fig:sol-mixing-grid có bốn chất lỏng, từng đôi một trộn với nhau, và cho thấy điều chúng tôi dự đoán. Một trong sáu cặp hoá trắng. Hai cặp khác sủi bọt, vì acid biến carbonate thành carbon dioxide. Đó là một phản ứng khác, và Chương 1 nói về nó. Trong bài thực hành của chương này, bạn sẽ tự tay làm chiếc đĩa ấy.
 
 ::: figure fig:sol-mixing-grid {fig=p2-02-mixing-grid width=1}
 Các giọt trên một chiếc đĩa sẫm màu, mỗi hàng và mỗi cột là một chất lỏng trong bếp. Mỗi cặp xuất hiện hai lần, ở hai bên đường chéo. Đây là dự báo theo các quy tắc của mục này. Chúng tôi chưa làm chiếc đĩa ấy.

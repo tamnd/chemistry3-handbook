@@ -46,7 +46,7 @@ chbFigure("volts-and-gap", (function () {
       out.push('<rect x="368" y="' + t.f2(FOOT - high * LEAST / m.volts) + '" width="34" height="' + t.f2(high * LEAST / m.volts) + '" style="' + ink("fill", BLUE, 45) + '"/>');
       out.push('<text class="lab" x="385" y="' + t.f2(FOOT - high - 7) + '" text-anchor="middle">' + m.energy.toFixed(0) + "</text>");
       out.push('<text class="lab" x="385" y="' + (FOOT + 16) + '" text-anchor="middle">' + (vi ? "kWh cho" : "kWh for") + "</text>");
-      out.push('<text class="lab" x="385" y="' + (FOOT + 32) + '" text-anchor="middle">' + (vi ? "1 t clo" : "1 t chlorine") + "</text>");
+      out.push('<text class="lab" x="385" y="' + (FOOT + 32) + '" text-anchor="middle">' + (vi ? "1 t chlorine" : "1 t chlorine") + "</text>");
       return out.join("");
     },
   };

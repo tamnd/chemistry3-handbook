@@ -10,13 +10,13 @@ inputs:
     step: 0.05
     start: 1.65
   - key: d
-    label: {en: "Share of A in the top product", vi: "Phần của A trong sản phẩm đỉnh"}
+    label: {en: "Share of A in the top product", vi: "Phần mol của A trong sản phẩm đỉnh"}
     min: 0.8
     max: 0.99
     step: 0.01
     start: 0.95
   - key: b
-    label: {en: "Share of A in the bottom product", vi: "Phần của A trong sản phẩm đáy"}
+    label: {en: "Share of A in the bottom product", vi: "Phần mol của A trong sản phẩm đáy"}
     min: 0.01
     max: 0.2
     step: 0.01
@@ -35,7 +35,7 @@ readout:
     label: {en: "Stage of the feed", vi: "Bậc nhận nguyên liệu"}
     digits: 0
   - key: least
-    label: {en: "Least reflux ratio", vi: "Tỉ số hồi lưu tối thiểu"}
+    label: {en: "Least reflux ratio", vi: "Tỉ số hồi lưu nhỏ nhất"}
     digits: 2
   - key: heat
     label: {en: "Heat for one mole of feed, in kJ", vi: "Nhiệt cho một mol nguyên liệu, tính bằng kJ"}
@@ -46,7 +46,7 @@ say:
     vi: "Các bước không bao giờ xuống tới sản phẩm đáy. Với tỉ số hồi lưu này, tháp cao đến đâu cũng không cho được hai sản phẩm này."
   near:
     en: "You stand close to the least reflux ratio. The steps crowd at the feed, and the tower gets high."
-    vi: "Bạn đang ở sát tỉ số hồi lưu tối thiểu. Các bước chen nhau quanh chỗ nạp nguyên liệu, và tháp phải cao."
+    vi: "Bạn đang ở sát tỉ số hồi lưu nhỏ nhất. Các bước chen nhau quanh chỗ nạp nguyên liệu, và tháp phải cao."
   good:
     en: "The lines leave room under the curve, and the steps are of a fair size."
     vi: "Hai đường để lại khoảng trống dưới đường cong, và các bước đủ lớn."

@@ -43,6 +43,24 @@ conventions:
   - "In P8 a tension is in mN/m, an uptake in mmol/g, an area in m²/g and the energy of one grain or one pair in units of kT, which is 4.1 × 10⁻²¹ J at 25 °C. The film pressure is \\Pi_\\mathrm{f} and the disjoining pressure \\Pi_\\mathrm{d}; \\Pi with no index stays the osmotic pressure."
   - "In P8 a grain is a small solid piece, a drop is liquid and a bubble is gas. A place on a surface that takes one molecule is a seat, with the word site beside it at its first use."
   - "In P8 water is blue, oil and tails are yellow, heads are red, grains are grey, and molecules on seats are green. An attraction is drawn below the line in blue and a repulsion above it in orange. A colour never carries a fact alone."
+  - "In P9 a photon is a reagent and is counted in moles. The old unit \"einstein\" is named once and not used."
+  - "In P9 a quantum yield has its event, its wavelength and its reference. A yield without them is no result."
+  - "In P9 a decay has a lifetime and not a half-life. A caption with a decay says which one it shows."
+  - "In P9 a straight arrow is light and a wavy arrow is no light. Up is absorption, down is loss of energy, and a dashed sideways arrow is a change of spin."
+  - "In P9 an energy map has no axis to the right: two states stand side by side because of their spin. A drawing with a real axis for a shape says so in its caption."
+  - "In P9 the widths of the streams that leave a state add up to the width of the stream that enters it."
+  - "In P9 heat is grey, glow blue, afterglow orange and reaction green, and the word stands beside the colour."
+  - "In P9 a measured point is a filled dot, an invented one an open ring, and a curve from an equation with chosen numbers has the word model under it. A spectrum has its source or the words \"sketch, not measured\"."
+  - "In P10 a count is a whole number with a doubt. When a conclusion follows from \"100 counts\", the 10 stands beside it."
+  - "In P10 decays and counts are two things. A rate of a counter has \"counts per minute\", an activity has Bq, and the share \\varepsilon stands between them."
+  - "In P10 a nuclide has its mass number, as ¹³⁷Cs in a figure and caesium-137 in a sentence."
+  - "In P10 the time of a decay is the half-life. Where the mean life is used, the sentence says so."
+  - "In P10 the curie, the rad and the rem stand in one box of Chapter 6 with their factor, and nowhere else."
+  - "In P10 the chart of nuclides has protons upward and neutrons to the right. A figure with a part of the chart has a small picture of the whole chart with the part marked."
+  - "In P10 alpha is yellow, beta blue, gamma green and the capture of an electron violet, and the letter stands beside the colour. A mother is a full disc, a daughter an open one."
+  - "In P10 a curve from an equation with chosen numbers has \"model\" under it, a measured point is a filled dot, and an invented one is an open ring."
+  - "In P10 a dose has its time and its body: \"120 mSv\" needs \"to whom\" and \"in how long\". No figure says at which dose a person dies."
+  - "In P10 a date is a range with its probability and never one year. Zero of the radiocarbon scale is the year 1950, and a radiocarbon age has the letters BP and never \"years ago\"."
   - "Numbers use SI units, with the litre and the mol/L of the laboratory beside them, and a space between the number and the unit. A constant comes from constants/."
 
 symbols:
@@ -2138,6 +2156,24 @@ symbols:
     concept: bending-energy
     volume: P8/09-shape-from-packing
     local: false
+  - latex: \Lambda
+    macro: ""
+    meaning: energy of one length of the edge of a sheet
+    concept: ""
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: R_1
+    macro: ""
+    meaning: radius of a flat disc above which the closed bag has less energy
+    concept: bending-energy
+    volume: P8/09-shape-from-packing
+    local: true
+  - latex: \tau
+    macro: ""
+    meaning: time after which a tangle of worms has forgotten its shape
+    concept: wormlike-micelle
+    volume: P8/09-shape-from-packing
+    local: true
   - latex: \eta
     macro: ""
     meaning: viscosity; the overpotential of P7 does not occur in P8
@@ -2196,5 +2232,667 @@ symbols:
     macro: ""
     meaning: disjoining pressure of a thin film
     concept: disjoining-pressure
-    volume: P8/12-foams-gels-and-guards
+    volume: P8/12-guards-films-and-foams
+    local: false
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of a swing"
+    concept: ""
+    volume: P4/14-back-and-forth
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of the light"
+    concept: ""
+    volume: P5/01-what-can-a-molecule-do-with-light
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: "angular frequency of a disc that turns"
+    concept: ""
+    volume: P7/09-the-way-to-the-electrode
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "constant of Newton's law of cooling for a calorimeter"
+    concept: ""
+    volume: P3/03-the-heat-tables
+    local: true
+  - latex: 'g'
+    macro: ""
+    meaning: "steepness of the wall of the upper valley"
+    concept: ""
+    volume: P5/08-frozen-nuclei
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "height of a grain"
+    concept: ""
+    volume: P6/02-the-boltzmann-factor
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "steepness of the fall in a column of grains, one divided by a length"
+    concept: ""
+    volume: P6/02-the-boltzmann-factor
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "one divided by kT, in other books"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "ratio of the two heat capacities"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "reduced mass"
+    concept: ""
+    volume: P6/07-equilibrium-from-spectra
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "function of Mayer"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "share of the tray that the beads cover"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "outer edge of a ring in units of the bead"
+    concept: ""
+    volume: P6/11-the-structure-of-a-liquid
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "radius of a ball in a liquid"
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "electric potential"
+    concept: ""
+    volume: P7/01-can-water-carry-a-current
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "speed constant of the crossing at an electrode, in cm/s"
+    concept: ""
+    volume: P7/07-how-fast-does-an-electron-cross
+    local: true
+  - latex: 'r_0'
+    macro: ""
+    meaning: "radius of a small ball"
+    concept: ""
+    volume: P7/09-the-way-to-the-electrode
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "current of a simulation, without a unit"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: '\mathrm{i}'
+    macro: ""
+    meaning: "imaginary unit"
+    concept: ""
+    volume: P5/10-how-wide-is-a-line
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "any quantity that depends on the temperature"
+    concept: ""
+    volume: P6/03-one-sum-that-knows-everything
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "factor of a full place"
+    concept: ""
+    volume: P6/13-neighbours-on-a-grid
+    local: true
+  - latex: '\mu'
+    macro: ""
+    meaning: "reduced mass"
+    concept: ""
+    volume: P6/14-rates-from-counting
+    local: true
+  - latex: '\varphi'
+    macro: ""
+    meaning: "electric potential at a place"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "resistance inside one pair of the pile"
+    concept: ""
+    volume: P7/02-where-the-voltage-sits
+    local: true
+  - latex: 'r_0'
+    macro: ""
+    meaning: "radius of a tiny ball"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "surface step, a part of the inner potential"
+    concept: ""
+    volume: P7/14-the-absolute-question
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "short name for J(J+1)"
+    concept: ""
+    volume: P6/05-spinning-and-shaking
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance from the middle of an ion or a ball"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "force times the length of a link, divided by kT"
+    concept: ""
+    volume: P6/12-ups-and-downs
+    local: true
+  - latex: 'y'
+    macro: ""
+    meaning: "short name for an energy divided by kT"
+    concept: ""
+    volume: P6/13-neighbours-on-a-grid
+    local: true
+  - latex: '\gamma'
+    macro: ""
+    meaning: "activity coefficient"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: "activity"
+    concept: ""
+    volume: P7
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "selectivity constant of an electrode, a plain number"
+    concept: ""
+    volume: P7/08-walls-that-choose
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant"
+    concept: ""
+    volume: P3
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "speed of the crossing at an electrode, in metres in a second"
+    concept: ""
+    volume: P7/10-the-curve-with-two-peaks
+    local: true
+  - latex: 'k'
+    macro: ""
+    meaning: "number that the text names at its place; no rate constant of a first-order step"
+    concept: ""
+    volume: P7
+    local: true
+  # P9 Photochemistry
+  - latex: 'h\nu'
+    macro: ""
+    meaning: 'one photon in a reaction arrow, never a substance; its energy is E_\mathrm{ph}'
+    concept: photon
+    volume: P9
+    local: false
+  - latex: 'E_\mathrm{ph}'
+    macro: ""
+    meaning: 'energy of one photon, hc/\lambda; a mole of photons has N_\mathrm{A}E_\mathrm{ph}, and the text says for one mole'
+    concept: photon
+    volume: P9
+    local: false
+  - latex: 'I_0'
+    macro: ""
+    meaning: "photons that arrive in each second for one litre, in mol/(L s); in Chapter 12 the light before the air, as in P5"
+    concept: ""
+    volume: P9/01-the-meal-of-light
+    local: false
+  - latex: 'I_\mathrm{a}'
+    macro: ""
+    meaning: "photons absorbed in each second by one litre, in mol/(L s)"
+    concept: laws-of-photochemistry
+    volume: P9/01-the-meal-of-light
+    local: false
+  - latex: '\mathrm{S}_0'
+    macro: ""
+    meaning: "lowest state of a molecule with all spins paired; S1 and S2 are the first and the second excited singlet"
+    concept: jablonski-diagram
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\mathrm{T}_1'
+    macro: ""
+    meaning: "lowest triplet of a molecule"
+    concept: singlet-and-triplet
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\mathrm{A}^*'
+    macro: ""
+    meaning: "an excited molecule; the star means excited and never special"
+    concept: ""
+    volume: P9
+    local: false
+  - latex: 'k_\mathrm{f}'
+    macro: ""
+    meaning: "rate constant of the glow, in 1/s"
+    concept: fluorescence
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{ic}'
+    macro: ""
+    meaning: "rate constant of the loss without light and without a change of spin"
+    concept: internal-conversion
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{isc}'
+    macro: ""
+    meaning: "rate constant of the change of spin"
+    concept: intersystem-crossing
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{ph}'
+    macro: ""
+    meaning: "rate constant of the afterglow"
+    concept: phosphorescence
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: 'k_\mathrm{r}'
+    macro: ""
+    meaning: "rate constant of a reaction of an excited molecule by itself; in P6 the same sign is a rate constant at the temperature T"
+    concept: ""
+    volume: P9
+    local: true
+  - latex: 'k_\mathrm{nr}'
+    macro: ""
+    meaning: "sum of the rate constants of all ways that give no light"
+    concept: ""
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: "lifetime of an excited state, one divided by the sum of the rate constants; 37 percent are left after it"
+    concept: excited-state-lifetime
+    volume: P9
+    local: true
+  - latex: '\tau_0'
+    macro: ""
+    meaning: "lifetime without a quencher and without a partner"
+    concept: excited-state-lifetime
+    volume: P9
+    local: false
+  - latex: '\tau_\mathrm{n}'
+    macro: ""
+    meaning: 'natural lifetime, 1/k_\mathrm{f}: the lifetime if light were the only way out'
+    concept: excited-state-lifetime
+    volume: P9/02-a-map-after-the-flash
+    local: false
+  - latex: '\Phi'
+    macro: ""
+    meaning: "quantum yield: events divided by photons absorbed; the index names the event"
+    concept: quantum-yield
+    volume: P9
+    local: false
+  - latex: 'E_{00}'
+    macro: ""
+    meaning: "energy between the lowest levels of two states, for one mole; divided by F it is a voltage"
+    concept: ""
+    volume: P9/03-the-glow
+    local: false
+  - latex: '\Delta\tilde\nu_\mathrm{St}'
+    macro: ""
+    meaning: "Stokes shift, in 1/cm"
+    concept: stokes-shift
+    volume: P9/03-the-glow
+    local: false
+  - latex: '\zeta'
+    macro: ""
+    meaning: "size of the spin-orbit coupling of an atom, here only as a ratio of two atoms; the zeta potential of P8 does not occur in P9"
+    concept: heavy-atom-effect
+    volume: P9/04-forbidden-afterglow
+    local: true
+  - latex: 's'
+    macro: ""
+    meaning: "how often a caught charge tries to leave its trap, in 1/s"
+    concept: persistent-luminescence
+    volume: P9/04-forbidden-afterglow
+    local: true
+  - latex: 'F'
+    macro: ""
+    meaning: "strength of the glow that a detector sees, F_0 without a quencher; in Chapter 8 the constant of Faraday"
+    concept: fluorescence
+    volume: P9/06-putting-out-the-light
+    local: true
+  - latex: '[\mathrm{Q}]'
+    macro: ""
+    meaning: "concentration of the quencher, in mol/L"
+    concept: quenching
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'k_\mathrm{q}'
+    macro: ""
+    meaning: "rate constant of quenching, in L/(mol s)"
+    concept: quenching
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'K_\mathrm{SV}'
+    macro: ""
+    meaning: 'slope of a line of Stern and Volmer, in L/mol; it is k_\mathrm{q}\tau_0 only for collisions'
+    concept: stern-volmer-law
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'K_\mathrm{s}'
+    macro: ""
+    meaning: "equilibrium constant of a dark pair, in L/mol"
+    concept: static-quenching
+    volume: P9/06-putting-out-the-light
+    local: false
+  - latex: 'k_\mathrm{T}'
+    macro: ""
+    meaning: "rate constant of the jump of energy"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: false
+  - latex: 'R_0'
+    macro: ""
+    meaning: "distance at which half of the energy jumps; in P5 a bond length"
+    concept: forster-radius
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: 'r'
+    macro: ""
+    meaning: "distance between two molecules"
+    concept: ""
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: 'J_\mathrm{ov}'
+    macro: ""
+    meaning: "overlap of the glow of the giver with the absorption of the taker, in L nm^4/(mol cm); papers write J"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: false
+  - latex: '\kappa^2'
+    macro: ""
+    meaning: "factor of the directions of two molecules, always with its square"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: '\Phi_\mathrm{T}'
+    macro: ""
+    meaning: "share of the energy that jumps; papers write E"
+    concept: forster-transfer
+    volume: P9/07-energy-that-jumps
+    local: false
+  - latex: 'k_\mathrm{X}'
+    macro: ""
+    meaning: "rate constant of the exchange of two electrons between molecules that touch"
+    concept: dexter-exchange
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: '\beta'
+    macro: ""
+    meaning: "how fast the exchange falls with the distance; an angle in other volumes"
+    concept: dexter-exchange
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: "refractive index; where photons or moles are counted the text says so"
+    concept: ""
+    volume: P9/07-energy-that-jumps
+    local: true
+  - latex: '\mathrm{p}K_\mathrm{a}^*'
+    macro: ""
+    meaning: "acid strength of an excited molecule"
+    concept: photoacid
+    volume: P9/08-excited-molecules-are-new-molecules
+    local: false
+  - latex: 'E^\circ(\mathrm{M}^+/\mathrm{M}^*)'
+    macro: ""
+    meaning: "electrode potential of a pair with an excited partner, in V, always with its pair in brackets"
+    concept: excited-state-redox
+    volume: P9/08-excited-molecules-are-new-molecules
+    local: false
+  - latex: 'x_\mathrm{pss}'
+    macro: ""
+    meaning: "share of one form in the photostationary state"
+    concept: photostationary-state
+    volume: P9/09-bonds-that-turn
+    local: false
+  - latex: 'P_\mathrm{LZ}'
+    macro: ""
+    meaning: "chance that a pair of surfaces is crossed with the same electronic character"
+    concept: landau-zener-formula
+    volume: P9/09-bonds-that-turn
+    local: false
+  - latex: 'H_{12}'
+    macro: ""
+    meaning: 'half of the smallest distance of two surfaces; printed in kJ/mol and divided by N_\mathrm{A} before it stands in the formula'
+    concept: landau-zener-formula
+    volume: P9/09-bonds-that-turn
+    local: false
+  - latex: 'J'
+    macro: ""
+    meaning: "rate constant of a reaction with sunlight, in 1/s, as in E2"
+    concept: ""
+    volume: P9/12-air-in-the-sun
+    local: true
+  - latex: 'N'
+    macro: ""
+    meaning: "molecules of a gas above one square centimetre"
+    concept: ozone-layer
+    volume: P9/12-air-in-the-sun
+    local: true
+  - latex: 'F_\lambda'
+    macro: ""
+    meaning: "photons that arrive for each area, time and step of wavelength, always with its unit beside it"
+    concept: ""
+    volume: P9/12-air-in-the-sun
+    local: false
+  # P10 Nuclear and Radiochemistry
+  - latex: 'N'
+    macro: ""
+    meaning: "number of nuclei of one kind"
+    concept: ""
+    volume: P10
+    local: true
+  - latex: 'N_\mathrm{n}'
+    macro: ""
+    meaning: "number of neutrons in a nucleus; S13 writes N"
+    concept: nuclide
+    volume: P10/02-which-nuclei-last
+    local: false
+  - latex: 'Z'
+    macro: ""
+    meaning: "number of protons of a nucleus"
+    concept: ""
+    volume: P10
+    local: false
+  - latex: 'M'
+    macro: ""
+    meaning: "mass number, protons and neutrons together, at the upper left of the sign of the element; books write A, and here a script A is an activity; beside a mass in grams M is the molar mass of P1, with its unit"
+    concept: nuclide
+    volume: P10/02-which-nuclei-last
+    local: true
+  - latex: '\mathcal{A}'
+    macro: ""
+    meaning: "activity, decays in each second, in Bq: the decay constant times the number of nuclei"
+    concept: radioactivity-activity
+    volume: P10
+    local: false
+  - latex: '\mathcal{A}_\mathrm{m}'
+    macro: ""
+    meaning: "decays in each second in one gram or one kilogram, always with its unit; the words specific activity belong to the enzymes of B1"
+    concept: radioactivity-activity
+    volume: P10
+    local: false
+  - latex: '\mathcal{A}_\mathrm{s}'
+    macro: ""
+    meaning: "decays in each second on one square metre of ground, in Bq/m^2"
+    concept: radioactivity-activity
+    volume: P10/14-after-the-accident
+    local: false
+  - latex: '\lambda'
+    macro: ""
+    meaning: "decay constant, in 1/s; no wavelength stands in this volume"
+    concept: decay-constant
+    volume: P10
+    local: true
+  - latex: 't_{1/2}'
+    macro: ""
+    meaning: "half-life; S13 writes T_{1/2}"
+    concept: half-life
+    volume: P10
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: "mean life, one divided by the decay constant; 37 percent are left after it"
+    concept: mean-life
+    volume: P10
+    local: true
+  - latex: 'f'
+    macro: ""
+    meaning: "share of the decays that take one way, in percent"
+    concept: branching-ratio
+    volume: P10
+    local: true
+  - latex: 'E_\mathrm{b}'
+    macro: ""
+    meaning: "binding energy of a nucleus, in MeV and for each particle in it"
+    concept: nuclear-binding-energy
+    volume: P10
+    local: false
+  - latex: 'Q'
+    macro: ""
+    meaning: "energy that a nuclear change sets free, in MeV for one nucleus; the heat q of P3 is not used here"
+    concept: nuclear-reaction
+    volume: P10
+    local: true
+  - latex: 'n'
+    macro: ""
+    meaning: "number of counts, a whole number; an amount in mol has its unit beside it"
+    concept: counting-statistics
+    volume: P10/04-how-sure-is-a-count
+    local: true
+  - latex: 'r_\mathrm{g}'
+    macro: ""
+    meaning: "gross rate of a counter, in counts per minute"
+    concept: background-count
+    volume: P10
+    local: false
+  - latex: 'r_\mathrm{b}'
+    macro: ""
+    meaning: "rate of the background, in counts per minute"
+    concept: background-count
+    volume: P10
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: "net rate of a counter, r_\\mathrm{g} minus r_\\mathrm{b}, in counts per minute and never in Bq"
+    concept: background-count
+    volume: P10
+    local: true
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: "share of the decays that a counter sees; the absorption coefficient is not used here"
+    concept: counting-efficiency
+    volume: P10/04-how-sure-is-a-count
+    local: true
+  - latex: 'L_\mathrm{C}'
+    macro: ""
+    meaning: "count above which we say that something is there"
+    concept: background-count
+    volume: P10/04-how-sure-is-a-count
+    local: false
+  - latex: 'L_\mathrm{D}'
+    macro: ""
+    meaning: "count of the smallest activity that is found nearly always"
+    concept: background-count
+    volume: P10/04-how-sure-is-a-count
+    local: false
+  - latex: '\mu/\rho'
+    macro: ""
+    meaning: "attenuation coefficient divided by the density, in cm^2/g"
+    concept: half-value-layer
+    volume: P10
+    local: false
+  - latex: 'd_{1/2}'
+    macro: ""
+    meaning: "layer that halves a beam"
+    concept: half-value-layer
+    volume: P10
+    local: false
+  - latex: 'D'
+    macro: ""
+    meaning: "absorbed dose, in Gy, which is J/kg"
+    concept: absorbed-dose
+    volume: P10
+    local: true
+  - latex: 'H'
+    macro: ""
+    meaning: "equivalent dose, in Sv"
+    concept: effective-dose
+    volume: P10/06-what-a-dose-means
+    local: true
+  - latex: 'E'
+    macro: ""
+    meaning: "effective dose, in Sv, in Chapters 6, 13 and 14; elsewhere the energy of a ray or of a particle"
+    concept: effective-dose
+    volume: P10/06-what-a-dose-means
+    local: true
+  - latex: 'F'
+    macro: ""
+    meaning: "share of the radiocarbon of the standard that is left; no Faraday constant stands in this volume"
+    concept: radiocarbon-age
+    volume: P10/07-reading-old-things
+    local: true
+  - latex: 'D_\mathrm{r}'
+    macro: ""
+    meaning: "distribution ratio, as in A3; the index keeps it apart from a dose"
+    concept: distribution-ratio
+    volume: P10/08-chemistry-with-invisible-amounts
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: "cross-section of a nucleus for one reaction, in barn, 10^{-24} cm^2; a standard deviation is u"
+    concept: nuclear-cross-section
+    volume: P10/10-making-nuclei
+    local: true
+  - latex: '\phi'
+    macro: ""
+    meaning: "particles that cross one square centimetre in one second"
+    concept: nuclear-cross-section
+    volume: P10/10-making-nuclei
+    local: true
+  - latex: 'Y'
+    macro: ""
+    meaning: "yield of a fission product, in atoms for 100 splits"
+    concept: fission-yield
+    volume: P10/11-splitting
+    local: true
+  - latex: '\Delta_\mathrm{ads}H'
+    macro: ""
+    meaning: "enthalpy of adsorption, for one mole"
+    concept: adsorption
+    volume: P10/12-the-edge-of-the-table
     local: false

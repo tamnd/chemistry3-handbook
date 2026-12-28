@@ -1,0 +1,13 @@
+key: danan1968
+type: article
+authors: [H. Danan, A. Herr, A. J. P. Meyer]
+title: "New Determinations of the Saturation Magnetization of Nickel and Iron"
+journal: Journal of Applied Physics
+volume: 39
+year: 1968
+pages: "669-670"
+doi: 10.1063/1.2163571
+open: false
+note: "Only the abstract was read. At 0 K iron has 221.71 emu/g or 2.216 Bohr magnetons, and nickel 58.57 emu/g or 0.616."
+uses:
+  M3/08: "The saturation of iron and nickel near absolute zero."

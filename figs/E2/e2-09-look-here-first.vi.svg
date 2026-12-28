@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.22pt" height="104.47pt" viewBox="0 0 356.22 104.47">
 <!-- figure e2-09-look-here-first from figs/E2/e2-09-works.py, function look; fig:tap-look-here -->
-<metadata id="m3-figure">{"name": "e2-09-look-here-first", "source": "figs/E2/e2-09-works.py", "function": "look", "labels": ["fig:tap-look-here"], "sha256": "6e549a8c46f6f7b8e3560a3b57e8a61a16279b6a88afdc510f7069d963219587", "kind": "drawing", "sidecar": "821d7f6467438123f68552822309fb37d5bd1ef0deba48f98378e10f2a1dbb99", "alt": "Five boxes in a row between a brown river on the left and a tap with a glass on the right. They are named grid, salt, settling, sand and chlorine. Lines join them."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-look-here-first", "source": "figs/E2/e2-09-works.py", "function": "look", "labels": ["fig:tap-look-here"], "sha256": "6e549a8c46f6f7b8e3560a3b57e8a61a16279b6a88afdc510f7069d963219587", "kind": "drawing", "sidecar": "520190313bf5c663d0c020b84530993bc5828b05bc0aec72c4b093fe7860307c", "alt": "Five boxes in a row between a brown river on the left and a tap with a glass on the right. They are named grid, salt, settling, sand and chlorine. Lines join them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

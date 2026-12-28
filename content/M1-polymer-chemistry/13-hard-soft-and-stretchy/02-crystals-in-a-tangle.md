@@ -72,7 +72,7 @@ Test the ends. With $\rho = \rho_\mathrm{a}$ the share is 0, and with $\rho = \r
 ::: example ex:hrd-bottle (The wall of a drink bottle)
 The PET of a bottle has a density of about 1.38 g/cm³ [@wikipediapetplastic2026]. The crystal has 1.455 and the glass without crystals 1.335 [@dilorenzo2024]. How much is crystal?
 
-$$ w_\mathrm{c} = \frac{1.455}{1.38} \cdot \frac{1.38 - 1.335}{1.455 - 1.335} = 1.054 \times 0.375 = 0.395 $$
+$$ w_\mathrm{c} = \frac{\qty{1.455}{}}{\qty{1.38}{}} \cdot \frac{\qty{1.38}{} - \qty{1.335}{}}{\qty{1.455}{} - \qty{1.335}{}} = \qty{1.054}{} \times \qty{0.375}{} = \qty{0.395}{} $$
 
 About 40 percent of the mass. But look at the difference in the numerator. It is 0.045, and the density has only two decimals. If the true value is 1.375 or 1.385, the answer is 35 or 44 percent. So the honest result is "between a third and nearly a half".
 :::
@@ -82,7 +82,7 @@ The lesson of this example is general. The method needs a density with three or 
 ::: example ex:hrd-one-sample-two-densities (One polymer, two densities)
 The certificate of SRM 1475 gives two densities for the same polyethylene. As it came from the producer it had 0.954 g/cm³. After a treatment with slow cooling, for which the certificate names a standard procedure, it had 0.978. In its equation for the heat capacity the certificate uses 1.000 for the crystal, and 0.855 for the tangle follows from it [@nbs1475]. What are the shares?
 
-$$ \frac{1.000}{0.954}\cdot\frac{0.099}{0.145} = 0.72 \qquad\text{and}\qquad \frac{1.000}{0.978}\cdot\frac{0.123}{0.145} = 0.87 $$
+$$ \frac{\qty{1.000}{}}{\qty{0.954}{}}\cdot\frac{\qty{0.099}{}}{\qty{0.145}{}} = \qty{0.72}{} \qquad\text{and}\qquad \frac{\qty{1.000}{}}{\qty{0.978}{}}\cdot\frac{\qty{0.123}{}}{\qty{0.145}{}} = \qty{0.87}{} $$
 
 The chains are the same, with the same averages. No bond has changed. Only the time to fold was different, and the sample went from 72 to 87 percent of crystal.
 :::

@@ -15,7 +15,7 @@ Four ideas stand between a reader and a test report. We looked for a study that 
 :::
 
 ::: figure fig:dlt-history-tests-in-a-dish {fig=t3-09-history-tests-in-a-dish width=1}
-From a whole animal, to a slice of liver, to cells in a dish, to a formula in a computer: each step is faster and cheaper, and each sees less. Beside each is the one question it cannot answer. A drawing.
+From a whole animal, to a slice of one organ, to cells in a dish, to a formula in a computer: each step is faster and cheaper, and each sees less. Beside each is the one question it cannot answer. A drawing.
 :::
 
 ::: figure fig:dlt-error-tested-means-harmless {fig=t3-09-error-tested-means-harmless width=1}
@@ -41,7 +41,7 @@ A program's guess against the truth, for molecules inside the family it learned 
 
 **Why it feels right.** Two nines are near one, and the mind reads "finds nine in ten" as "a yes is nine in ten right". The two sound the same and are not.
 
-**What is wrong.** A yes is worth the true alarms over all alarms, and when harm is rare the false alarms are many (@sec:dlt-worth). With that same test, and harm in one molecule of twenty, a yes is right about a third of the time, not nine in ten (@fig:dlt-thousand-dots). How good the test is and how common the harm is are two different numbers, and the yes needs both.
+**What is wrong.** A yes is worth the true alarms over all alarms, and when harm is rare the false alarms are many (@sec:dlt-worth). With that same test, and harm in one molecule of twenty, a yes is right about a third of the time, not nine in ten (@eq:dlt-value-of-a-yes). How good the test is and how common the harm is are two different numbers, and the yes needs both.
 
 **A test.** The same test is used in a library where harm is one molecule in two hundred, not one in twenty. Does a yes grow worth more or less, and roughly how much (@fig:dlt-rare-makes-weak)?
 :::

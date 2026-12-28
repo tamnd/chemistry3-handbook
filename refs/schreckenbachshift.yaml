@@ -1,0 +1,11 @@
+key: schreckenbachshift
+type: web
+title: "A page with the abstract of a paper by Y. Ruiz-Morales, G. Schreckenbach and T. Ziegler on the proton shifts of transition metal hydrides"
+publisher: University of Manitoba
+year: 1996
+url: https://home.cc.umanitoba.ca/~schrecke/Publications/1H_TM_nmr_abst.html
+accessed: 2026-12-28
+open: true
+note: "Only the abstract was read."
+uses:
+  I3/05: "The strange shift comes from currents in the electrons of the metal and not from much electron on the hydrogen."

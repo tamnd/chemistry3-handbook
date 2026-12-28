@@ -1,0 +1,8 @@
+"step 3": "bước 3"
+"step 4": "bước 4"
+"net flow : forward rate": "dòng thực : tốc độ đi tới"
+"forward": "đi tới"
+"back": "đi ngược"
+"net: nearly all of it": "dòng thực: gần như tất cả"
+"net: about a tenth": "dòng thực: khoảng một phần mười"
+"Left: a straight line that falls from 1 to 0 while Q over K prime grows from 0 to 1. Step 3 has a point at the upper left end, step 4 one near the lower right end. Right: for step 3 a long arrow forward and a tiny one back, for step 4 two arrows of nearly the same length.": "Bên trái: một đường thẳng rơi từ 1 xuống 0 khi Q chia K phẩy tăng từ 0 lên 1. Bước 3 có một điểm ở đầu trên bên trái, bước 4 có một điểm gần đầu dưới bên phải. Bên phải: với bước 3 là một mũi tên dài đi tới và một mũi tên bé xíu đi ngược, với bước 4 là hai mũi tên dài gần bằng nhau."

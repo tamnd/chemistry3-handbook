@@ -1,0 +1,1 @@
+- Safety: The hazard row of hexane in Chapter 3 of Photochemistry has the stricter statement on organs, H372, as the regulation of the European Union and the volume on laboratory practice have it.

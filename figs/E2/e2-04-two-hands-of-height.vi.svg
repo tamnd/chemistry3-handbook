@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure e2-04-two-hands-of-height from figs/E2/e2-04-layer.py, function hands; fig:ozn-two-hands -->
-<metadata id="m3-figure">{"name": "e2-04-two-hands-of-height", "source": "figs/E2/e2-04-layer.py", "function": "hands", "labels": ["fig:ozn-two-hands"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "a289d234b48a3c4d0cf5c120167a0c94549bffe24b8fa95d36015da40848cff7", "alt": "Three curves against the height from 14 to 40 km, each as a share of its largest value. The hand of the light rises from zero at the bottom to one at the top. The hand of the air is one at the bottom and falls to nearly zero at the top. Their product, ozone, has one hill at 24 km."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-two-hands-of-height", "source": "figs/E2/e2-04-layer.py", "function": "hands", "labels": ["fig:ozn-two-hands"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "00531d2d74a0bdb0d79bea333a6237a421e4c7427291e5d4939b5ec074380846", "alt": "Three curves against the height from 14 to 40 km, each as a share of its largest value. The hand of the light rises from zero at the bottom to one at the top. The hand of the air is one at the bottom and falls to nearly zero at the top. Their product, ozone, has one hill at 24 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

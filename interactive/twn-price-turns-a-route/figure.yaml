@@ -1,0 +1,47 @@
+# T4, chapter 13. The cost of a tonne of ammonia, all money invented: gas = 400 + 1.5358 p, water = 250 + 8.8779 e.
+# p is the price of a tonne of carbon dioxide, e the price of a megawatt hour. turn = the p at which both cost the same, and 0 if water is cheaper at once.
+# The numbers are those of figs/T4/_t4_13.py. The still picture is figs/T4/t4-13-price-turns-a-route.
+inputs:
+  - key: p
+    label: {en: "Price of carbon dioxide, euros for a tonne", vi: "Giá carbon dioxide, euro mỗi tấn"}
+    min: 0
+    max: 250
+    step: 10
+    start: 100
+  - key: e
+    label: {en: "Price of current, euros for a MWh", vi: "Giá điện, euro mỗi MWh"}
+    min: 10
+    max: 80
+    step: 5
+    start: 50
+readout:
+  - key: gas
+    label: {en: "A tonne from gas, euros", vi: "Một tấn từ khí, euro"}
+    digits: 0
+  - key: water
+    label: {en: "A tonne from water, euros", vi: "Một tấn từ nước, euro"}
+    digits: 0
+  - key: turn
+    label: {en: "Both cost the same at", vi: "Hai bên bằng nhau ở giá"}
+    digits: 0
+say:
+  gas:
+    en: "Gas is cheaper, so nobody changes the route."
+    vi: "Khí vẫn rẻ hơn, nên không ai đổi con đường."
+  water:
+    en: "Water is cheaper. A new plant would take this route."
+    vi: "Nước rẻ hơn. Một nhà máy mới sẽ chọn con đường này."
+  always:
+    en: "Water is cheaper even without a price on carbon dioxide."
+    vi: "Nước rẻ hơn ngay cả khi carbon dioxide không có giá."
+checks:
+  - in: {p: 100, e: 50}
+    out: {gas: 553.5822718548247, water: 693.8964241676942, turn: 191.36090423607163, say: gas}
+  - in: {p: 200, e: 50}
+    out: {gas: 707.1645437096494, water: 693.8964241676942, turn: 191.36090423607163, say: water}
+  - in: {p: 250, e: 80}
+    out: {gas: 783.9556796370616, water: 960.2342786683108, turn: 364.7779603090378, say: gas}
+  - in: {p: 0, e: 10}
+    out: {gas: 400.0, water: 338.77928483353884, turn: 0, say: always}
+  - in: {p: 80, e: 30}
+    out: {gas: 522.8658174838597, water: 516.3378545006166, turn: 75.74953352076092, say: water}

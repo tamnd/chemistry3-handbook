@@ -1,0 +1,11 @@
+key: cod2106999
+type: web
+title: "Crystallography Open Database, entry 2106999: cadmium iodide, 30 layers"
+publisher: Crystallography Open Database
+year: 1970
+url: https://www.crystallography.net/cod/2106999.html
+accessed: 2026-12-28
+open: true
+note: "a = 4.24 Å, c = 102.52 Å, 30 layers of iodine in the cell. The entry takes it from R. K. Jain, G. K. Chadha and G. C. Trigunayat, Acta Crystallographica B 26, 1970, pages 1785 to 1791."
+uses:
+  M2/03: "A long stack of cadmium iodide in letters."

@@ -50,7 +50,7 @@ Sáu phép, mỗi phép một ô vuông. Trong bảng, ba phép gương dùng ch
 
 ## Một cái bóng trên mỗi hàng {#sec:apt-shadow}
 
-Với các hàng khác, hãy quay lại những mũi tên ở @sec:chr-right-angles. Ở đó, bạn vẽ mỗi hàng của ammonia thành một mũi tên trong một không gian có ba trục, mỗi lớp một trục. Ba hàng vuông góc với nhau, và mỗi hàng dài $\sqrt6$. Bộ 12; 0; 2 là một mũi tên trong cũng không gian ấy. Nó do ba đoạn nằm dọc theo các hàng ghép lại: 3 lần hàng thứ nhất, 1 lần hàng thứ hai và 4 lần hàng thứ ba.
+Với các hàng khác, hãy quay lại những mũi tên ở @sec:chr-right-angles. Ở đó, bạn vẽ mỗi hàng của ammonia thành một mũi tên trong một không gian có ba trục, mỗi lớp một trục. Ba hàng vuông góc với nhau, và mỗi hàng dài $\sqrt6$. Bộ 12; 0; 2 là một mũi tên trong chính không gian ấy. Nó do ba đoạn nằm dọc theo các hàng ghép lại: 3 lần hàng thứ nhất, 1 lần hàng thứ hai và 4 lần hàng thứ ba.
 
 ::: figure fig:apt-shadow {fig=f7-07-shadow-on-each-row width=1 interactive=shadow-on-each-row}
 Bộ 12; 0; 2 vẽ thành một mũi tên. Bóng của nó trên ba hàng dài bằng 3, 1 và 4 lần hàng ấy. Tìm mỗi cái bóng thì không cần đến hai cái kia, vì các hàng vuông góc với nhau.

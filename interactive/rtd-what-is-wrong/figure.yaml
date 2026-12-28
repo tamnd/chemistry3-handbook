@@ -1,0 +1,56 @@
+# T6, chapter 7. A stirred tank in which the share s of the stream goes straight to the outlet and the share d of the volume stands still.
+# F = s + (1-s)(1 - exp(-x (1-s)/(1-d))), and its mean is 1 - d for each s. Time in units of the space time. The still picture is figs/T6/t6-07-what-is-wrong.
+inputs:
+  - key: s
+    label: {en: "Short cut, percent of the stream", vi: "Đường tắt, % của dòng"}
+    min: 0
+    max: 50
+    step: 5
+    start: 20
+  - key: d
+    label: {en: "Dead part, percent of the volume", vi: "Phần chết, % của thể tích"}
+    min: 0
+    max: 50
+    step: 5
+    start: 25
+readout:
+  - key: first
+    label: {en: "F at the start", vi: "F lúc đầu"}
+    digits: 2
+  - key: mean
+    label: {en: "Mean in space times", vi: "Trung bình, đơn vị τ"}
+    digits: 2
+  - key: one
+    label: {en: "Out of 100 after one space time", vi: "Đã ra sau một τ, trên 100"}
+    digits: 1
+say:
+  well:
+    en: "A healthy tank. It starts at zero, and its mean is the space time."
+    vi: "Một bình khoẻ. Đường bắt đầu từ 0, và trung bình bằng thời gian thể tích."
+  short:
+    en: "A short cut. The curve starts above zero, and the mean is still one."
+    vi: "Có đường tắt. Đường cong bắt đầu trên 0, mà trung bình vẫn là một."
+  dead:
+    en: "A dead part. The curve starts at zero and climbs too fast. The mean is too short."
+    vi: "Có phần chết. Đường cong bắt đầu từ 0 và lên quá nhanh. Trung bình quá ngắn."
+  both:
+    en: "Both faults. Read the start for the short cut and the mean for the dead part."
+    vi: "Có cả hai lỗi. Đọc điểm đầu để biết đường tắt, đọc trung bình để biết phần chết."
+  hide:
+    en: "Both faults, and the rest falls at the speed of a healthy tank. Only the start and the mean tell."
+    vi: "Có cả hai lỗi, và phần còn lại giảm nhanh y như bình khoẻ. Chỉ điểm đầu và trung bình mới nói thật."
+checks:
+  - in: {s: 0, d: 0}
+    out: {first: 0.0, mean: 1.0, one: 63.212055882855765, say: well}
+  - in: {s: 20, d: 25}
+    out: {first: 0.2, mean: 0.75, one: 72.46769705076701, say: both}
+  - in: {s: 20, d: 0}
+    out: {first: 0.2, mean: 1.0, one: 64.05368287062228, say: short}
+  - in: {s: 0, d: 25}
+    out: {first: 0.0, mean: 0.75, one: 73.64028618842732, say: dead}
+  - in: {s: 25, d: 25}
+    out: {first: 0.25, mean: 0.75, one: 72.40904191214183, say: hide}
+  - in: {s: 50, d: 10}
+    out: {first: 0.5, mean: 0.9, one: 71.31232896312835, say: both}
+  - in: {s: 0, d: 50}
+    out: {first: 0.0, mean: 0.5, one: 86.46647167633873, say: dead}

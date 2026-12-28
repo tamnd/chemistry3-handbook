@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-02-ladder-of-five from figs/T3/t3-02-ladder-of-five.py, function views; fig:hzx-ladder-of-five -->
-<metadata id="m3-figure">{"name": "t3-02-ladder-of-five", "source": "figs/T3/t3-02-ladder-of-five.py", "function": "views", "labels": ["fig:hzx-ladder-of-five"], "sha256": "8f3281f726016f2a355a83215edb28568f80e1ef5b893a87c4bc568187938fb4", "kind": "drawing", "alt": "Five bars under each other, all with the same middle. The first is the widest and the last the narrowest. 1 leave it out, a part that needs no degreasing. 2 another or less, soapy water, a wipe. 3 close it in, a lid, a hood. 4 make a rule, two hours a day. 5 wear something, a mask, gloves."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-ladder-of-five", "source": "figs/T3/t3-02-ladder-of-five.py", "function": "views", "labels": ["fig:hzx-ladder-of-five"], "sha256": "c42415861f1eeabd40c6d1f13b52eb2a804247f03e092a3f5508dc2b16507ca2", "kind": "drawing", "alt": "Five bars under each other, all with the same middle. The first is the widest and the last the narrowest. 1 leave it out, a part that needs no degreasing. 2 another or less, soapy water, a wipe. 3 close it in, a lid, a hood. 4 make a rule, two hours a day. 5 wear something, a mask, gloves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

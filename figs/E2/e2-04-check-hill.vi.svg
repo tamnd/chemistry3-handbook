@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure e2-04-check-hill from figs/E2/e2-04-layer.py, function hill; fig:ozn-check-hill -->
-<metadata id="m3-figure">{"name": "e2-04-check-hill", "source": "figs/E2/e2-04-layer.py", "function": "hill", "labels": ["fig:ozn-check-hill"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "a289d234b48a3c4d0cf5c120167a0c94549bffe24b8fa95d36015da40848cff7", "alt": "Two curves of ozone against the height from 10 to 50 km. P has its hill at 24 km with 8.8 million million molecules. Q is smaller everywhere at the hill and above it, and its hill is a little lower down, at 22 km."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-check-hill", "source": "figs/E2/e2-04-layer.py", "function": "hill", "labels": ["fig:ozn-check-hill"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "00531d2d74a0bdb0d79bea333a6237a421e4c7427291e5d4939b5ec074380846", "alt": "Two curves of ozone against the height from 10 to 50 km. P has its hill at 24 km with 8.8 million million molecules. Q is smaller everywhere at the hill and above it, and its hill is a little lower down, at 22 km."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

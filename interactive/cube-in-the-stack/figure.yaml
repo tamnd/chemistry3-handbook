@@ -1,0 +1,48 @@
+# M2, chapter 3. The face-centred cube on its corner, built from below in four heights. The still picture is figs/M2/m2-03-cubes.py
+# (m2-03-cube-in-the-stack). The balls are drawn small. The number of atoms is counted from their places.
+uses: space
+inputs:
+  - key: heights
+    label: {en: "Heights that are filled (1 to 4)", vi: "Số độ cao đã xếp (1 đến 4)"}
+    min: 1
+    max: 4
+    step: 1
+    start: 4
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: atoms
+    label: {en: "Atoms that are drawn", vi: "Số nguyên tử được vẽ"}
+    digits: 0
+say:
+  h1:
+    en: "The lowest corner is one atom of a layer A."
+    vi: "Đỉnh thấp nhất là một nguyên tử của lớp A."
+  h2:
+    en: "Six atoms at the next height form a triangle. It is a piece of a packed layer B."
+    vi: "Sáu nguyên tử ở độ cao tiếp theo làm thành một tam giác. Đó là một mảnh của lớp khít B."
+  h3:
+    en: "Six more atoms form a triangle that is turned the other way, in a layer C."
+    vi: "Sáu nguyên tử nữa làm thành một tam giác quay ngược lại, thuộc lớp C."
+  h4:
+    en: "The top corner lies over the lowest one, in a layer A again. Look from above, at 90 degrees, to see it."
+    vi: "Đỉnh trên cùng nằm ngay trên đỉnh thấp nhất, lại thuộc một lớp A. Hãy nhìn từ trên xuống, ở 90 độ, để thấy điều đó."
+checks:
+  - in: {heights: 1, turn: 0, tilt: 0}
+    out: {atoms: 1, say: h1}
+  - in: {heights: 2, turn: 20, tilt: 90}
+    out: {atoms: 7, say: h2}
+  - in: {heights: 3, turn: -180, tilt: -90}
+    out: {atoms: 13, say: h3}
+  - in: {heights: 4, turn: 180, tilt: 10}
+    out: {atoms: 14, say: h4}

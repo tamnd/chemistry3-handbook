@@ -1,0 +1,41 @@
+# T6, chapter 3. An invented pair: A + D makes B, and two D make C. One mole of D for each litre is fed to two moles of A over a time that you choose (figs/T6/_t6_03.py: slowly).
+# The still picture is figs/T6/t6-03-level-of-the-scarce-one.py.
+inputs:
+  - key: over
+    label: {en: "Time of the feed, in minutes; 0 is all at once", vi: "Thời gian nạp, tính bằng phút; 0 là đổ hết một lần"}
+    min: 0
+    max: 50
+    step: 5
+    start: 0
+readout:
+  - key: share
+    label: {en: "D that becomes B, in percent", vi: "Phần D trở thành B, tính bằng phần trăm"}
+    digits: 0
+  - key: top
+    label: {en: "Highest level of D, in mol/L", vi: "Nồng độ D cao nhất, tính bằng mol/L"}
+    digits: 2
+  - key: fast
+    label: {en: "Highest rate of the wanted reaction, in mol/(L min)", vi: "Tốc độ cao nhất của phản ứng mong muốn, tính bằng mol/(L min)"}
+    digits: 2
+say:
+  once:
+    en: "All of D is there at once. Nearly half of it finds another D and is lost."
+    vi: "Toàn bộ D có mặt cùng lúc. Gần một nửa gặp một D khác và mất đi."
+  quick:
+    en: "The level of D is lower, but a good part of D is still lost."
+    vi: "Nồng độ D đã thấp hơn, nhưng một phần đáng kể của D vẫn mất."
+  slow:
+    en: "D is scarce the whole time, and most of it meets A. This holds only while D is used up as fast as it comes in."
+    vi: "D luôn khan hiếm, và phần lớn gặp A. Điều này chỉ đúng khi D được dùng hết nhanh như lúc nó vào."
+# From Python (_t6_03.py: slowly, with 60 minutes in 4000 steps).
+checks:
+  - in: {over: 0}
+    out: {share: 52.6387278, top: 1.0, fast: 2.0, say: once}
+  - in: {over: 5}
+    out: {share: 81.498207353, top: 0.1116425987, fast: 0.1597153754, say: quick}
+  - in: {over: 20}
+    out: {share: 92.5601354927, top: 0.0386257168, fast: 0.0468828379, say: slow}
+  - in: {over: 50}
+    out: {share: 96.5143558976, top: 0.0175834684, fast: 0.0194904211, say: slow}
+  - in: {over: 10}
+    out: {share: 87.8207309674, top: 0.0668825359, fast: 0.0883294812, say: quick}

@@ -1,0 +1,12 @@
+key: ruska1986
+type: web
+authors: [Ernst Ruska]
+title: "The Development of the Electron Microscope and of Electron Microscopy: Nobel Lecture"
+publisher: Nobel Foundation
+year: 1986
+url: https://www.nobelprize.org/uploads/2018/06/ruska-lecture.pdf
+accessed: 2026-12-28
+open: true
+note: "Read on pages 355 to 368: the wave of the electron that disappointed him in 1931, the forecast of 2.2 angstroms from 1932 with 75 kV and an aperture of 0.02, and the instrument of 1933 with a magnification of 12000."
+uses:
+  M3/03: "How the electron microscope began, and what its makers expected."

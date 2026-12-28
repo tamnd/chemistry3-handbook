@@ -4,7 +4,7 @@
 uses: space
 inputs:
   - key: n
-    label: {en: "Units in each strand", vi: "Số đơn vị trong mỗi sợi"}
+    label: {en: "Units in each strand", vi: "Số mắt xích trong mỗi sợi"}
     min: 6
     max: 18
     step: 1
@@ -32,7 +32,7 @@ readout:
 say:
   short:
     en: "A piece of about one turn. Each unit moves the strand 0.35 nm along."
-    vi: "Một đoạn dài khoảng một vòng. Mỗi đơn vị đưa sợi đi thêm 0,35 nm."
+    vi: "Một đoạn dài khoảng một vòng. Mỗi mắt xích đưa sợi đi thêm 0,35 nm."
   more:
     en: "Turn it to 90 degrees and look along the pair. Both strands lie on one circle, and each stands where the other is not."
     vi: "Hãy xoay đến 90 độ và nhìn dọc theo cặp sợi. Cả hai sợi nằm trên một vòng tròn, và sợi này đứng ở chỗ không có sợi kia."

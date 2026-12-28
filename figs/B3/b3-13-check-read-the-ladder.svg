@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-13-check-read-the-ladder from figs/B3/b3-13-check-read-the-ladder.py, function check_ladder; fig:sqc-check-ladder -->
-<metadata id="m3-figure">{"name": "b3-13-check-read-the-ladder", "source": "figs/B3/b3-13-check-read-the-ladder.py", "function": "check_ladder", "labels": ["fig:sqc-check-ladder"], "sha256": "7cf6f6a838f83eb78764d0570bc3c587f755cc44c436764889a438a341075936", "kind": "drawing", "alt": "A film with the four lanes G, A, T and C. From the bottom to the top the stripes lie in the lanes T, C, A, G, G, A, T. Then one height has no stripe in any lane, and a question mark stands beside it. After it come C, T, A and A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-check-read-the-ladder", "source": "figs/B3/b3-13-check-read-the-ladder.py", "function": "check_ladder", "labels": ["fig:sqc-check-ladder"], "sha256": "042f5230940753344929fbbb62531de5cb025cfaff049183591c94fb59c294ec", "kind": "drawing", "alt": "A film with the four lanes G, A, T and C. From the bottom to the top the stripes lie in the lanes T, C, A, G, G, A, T. Then one height has no stripe in any lane, and a question mark stands beside it. After it come C, T, A and A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

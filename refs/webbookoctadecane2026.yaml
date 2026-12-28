@@ -1,0 +1,11 @@
+key: webbookoctadecane2026
+type: web
+title: "Octadecane: Phase change data"
+publisher: "NIST Chemistry WebBook, SRD 69"
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C593453&Mask=4
+accessed: 2026-12-28
+open: true
+note: "The enthalpies of fusion were read. The value of 61.706 kJ/mol at 301.33 K is that of Messerly and others, 1967."
+uses:
+  M3/10: "The heat of melting of octadecane, 242 J/g, and its melting point, 28 degrees Celsius."

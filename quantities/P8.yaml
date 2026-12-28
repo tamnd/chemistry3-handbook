@@ -17,6 +17,26 @@
   dim: L
   unit: m
   home: P8/01-why-are-drops-round
+- symbol: S_A
+  name: entropy for each unit of surface
+  dim: M T^-2 K^-1
+  unit: J/(m^2 K)
+  home: P8/01-why-are-drops-round
+- symbol: U_A
+  name: energy for each unit of surface
+  dim: M T^-2
+  unit: J/m^2
+  home: P8/01-why-are-drops-round
+- symbol: S
+  name: spreading coefficient
+  dim: M T^-2
+  unit: N/m
+  home: P8/01-why-are-drops-round
+- symbol: f
+  name: share of the ideal weight of a drop that falls
+  dim: 1
+  unit: "1"
+  home: P8/01-why-are-drops-round
 - symbol: \Delta p
   name: pressure inside minus pressure outside
   dim: M L^-1 T^-2
@@ -83,7 +103,7 @@
   dim: M^-1 N
   unit: mol/kg
   home: P8/05-seats-for-molecules
-  chapters: [P8/06-layers-on-layers, P8/07-holes, P8/12-foams-gels-and-guards]
+  chapters: [P8/06-layers-on-layers, P8/07-holes, P8/13-creams-and-gels]
 - symbol: n_\mathrm{m}
   name: uptake of one full layer
   dim: M^-1 N
@@ -104,7 +124,7 @@
   dim: 1
   unit: 1
   home: P8/06-layers-on-layers
-  chapters: [P8/07-holes, P8/12-foams-gels-and-guards]
+  chapters: [P8/07-holes, P8/13-creams-and-gels]
 - symbol: A_\mathrm{s}
   name: area of one gram
   dim: M^-1 L^2
@@ -124,6 +144,31 @@
   name: number of molecules in a micelle
   dim: 1
   unit: 1
+  home: P8/08-heads-and-tails
+- symbol: \beta
+  name: share of the counter-ions that go with a micelle
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: n_\mathrm C
+  name: number of carbons in a tail
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: X_\mathrm{cmc}
+  name: critical micelle concentration as a share of all molecules
+  dim: 1
+  unit: 1
+  home: P8/08-heads-and-tails
+- symbol: c_\mathrm b
+  name: surfactant in micelles, counted as single molecules
+  dim: L^-3 N
+  unit: mol/m^3
+  home: P8/08-heads-and-tails
+- symbol: c_\mathrm s
+  name: added salt
+  dim: L^-3 N
+  unit: mol/m^3
   home: P8/08-heads-and-tails
 - symbol: v
   name: volume of one tail
@@ -150,13 +195,13 @@
   dim: M L^-1 T^-1
   unit: Pa s
   home: P8/10-small-things-fall-slowly
-  chapters: [P8/11-friends-at-a-distance, P8/12-foams-gels-and-guards]
+  chapters: [P8/11-friends-at-a-distance, P8/12-guards-films-and-foams, P8/13-creams-and-gels]
 - symbol: D
   name: diffusion coefficient
   dim: L^2 T^-1
   unit: m^2/s
   home: P8/10-small-things-fall-slowly
-  chapters: [P8/11-friends-at-a-distance, P8/12-foams-gels-and-guards]
+  chapters: [P8/11-friends-at-a-distance, P8/13-creams-and-gels]
 - symbol: l_\mathrm{g}
   name: gravitational length
   dim: L
@@ -167,13 +212,13 @@
   dim: 1
   unit: 1
   home: P8/10-small-things-fall-slowly
-  chapters: [P8/11-friends-at-a-distance, P8/12-foams-gels-and-guards]
+  chapters: [P8/11-friends-at-a-distance, P8/12-guards-films-and-foams, P8/13-creams-and-gels]
 - symbol: h
   name: gap between two surfaces
   dim: L
   unit: m
   home: P8/11-friends-at-a-distance
-  chapters: [P8/12-foams-gels-and-guards]
+  chapters: [P8/12-guards-films-and-foams, P8/13-creams-and-gels]
 - symbol: V
   name: energy of two grains at a gap
   dim: M L^2 T^-2
@@ -198,4 +243,4 @@
   name: disjoining pressure of a thin film
   dim: M L^-1 T^-2
   unit: Pa
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-guards-films-and-foams

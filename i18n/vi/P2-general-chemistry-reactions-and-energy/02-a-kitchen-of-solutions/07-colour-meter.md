@@ -106,7 +106,7 @@ $$ u(x) = \frac{s}{B} \sqrt{1 + \frac{1}{N} + \frac{(x - \bar{x})^2}{\sum_i (x_i
 Câu trả lời của 2000 bài thực hành mô phỏng cho một cốc chưa biết có 7,0 phần trăm. Đường nét chỉ có sai số của máy ảnh, 0,007 trong $A$. Các cột có thêm sai số 0,1 mL trong mỗi thể tích dung dịch gốc.
 :::
 
-**Điều bài thực hành này không tìm ra.** Bạn biết tỉ lệ của dung dịch gốc, chứ không biết nồng độ tính bằng mol/L, vì không ai cho bạn biết trong một giọt có bao nhiêu phẩm màu. Nếu nhãn ghi phẩm màu là Brilliant Blue FCF, bạn có thể ước lượng nó. Hãy đo bề rộng $l$ của cốc và dùng $\varepsilon = \qty{1.30e5}{L/(mol cm)}$. Điện thoại gom cả một dải đỏ rộng, nên hãy chờ đợi một con số quá nhỏ.
+**Điều bài thực hành này không tìm ra.** Bạn biết tỉ lệ của dung dịch gốc, chứ không biết nồng độ tính bằng mol/L, vì không ai cho bạn biết trong một giọt có bao nhiêu phẩm màu. Nếu nhãn ghi phẩm màu là Brilliant Blue FCF, bạn có thể ước lượng nó. Hãy đo bề rộng $l$ của cốc và dùng $\varepsilon = \qty{1.30e5}{L/(mol cm)}$. Điện thoại gom cả một dải đỏ rộng, nên hãy tính trước rằng con số sẽ quá nhỏ.
 
 **Còn chiếc đĩa?** Hãy so nó với @fig:sol-mixing-grid. Hình ấy vẽ điều các quy tắc dự báo, không phải điều ai đó đã thấy. Hãy nhìn kĩ ô muối Epsom với baking soda. Các quy tắc không có dòng nào cho hydrogencarbonate. Hãy viết ra bạn thấy gì ở đó sau một phần tư giờ, và bạn cần biết thêm điều gì mới giải thích được.
 

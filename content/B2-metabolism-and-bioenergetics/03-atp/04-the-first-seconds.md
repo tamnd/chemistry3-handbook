@@ -43,7 +43,7 @@ Phosphocreatine with water has −43.1 kJ/mol, and ATP with water has −30.5 [@
 
 Now we can compute the first seconds. In the muscle at rest the review gives 42 mmol/L of creatine in all, and 85 percent of it has a phosphate [@valkovic2017]. So we start with 35.7 mmol/L of phosphocreatine, 6.3 of creatine and 8.2 of ATP. How much ADP is there? If the reaction of creatine kinase is at rest, then
 
-$$ [\text{ADP}] = \frac{[\text{ATP}]\,[\text{creatine}]}{K'\,[\text{phosphocreatine}]} = \frac{8.2 \times 6.3}{166 \times 35.7} = 0.0087\ \text{mmol/L}. $$ {#eq:adp-free-adp}
+$$ [\text{ADP}] = \frac{[\text{ATP}]\,[\text{creatine}]}{K'\,[\text{phosphocreatine}]} = \frac{\qty{8.2}{} \times \qty{6.3}{}}{166 \times \qty{35.7}{}} = \qty{0.0087}{mmol/L}. $$ {#eq:adp-free-adp}
 
 About 9 µmol/L! For each ADP that swims free there are more than 900 ATP. This is too little to be seen directly, and it is found by this sum. An open collection of numbers on cells has the same 9 µmol/L for a human muscle at rest [@bionumbersatp2026].
 

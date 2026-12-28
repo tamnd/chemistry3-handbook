@@ -116,7 +116,7 @@ Mẻ cuối cùng ở Morganton, so với một mẻ bình thường [@csb2007].
 
 Bình ấy toả nhiệt đi bằng cách nào? Bằng hồi lưu. Dung môi sôi, một ống sinh hàn ở phía trên biến hơi trở lại thành chất lỏng, và công nhân theo dõi dòng chảy qua một ô kính. Bạn biết đó là một cách tốt. Nhưng một ống sinh hàn chỉ làm được chừng ấy. Không ai ở nhà máy có con số cho nó, và trong 30 năm, các ống của nó đã đóng một lớp cặn lấy mất ít nhất một phần tư khả năng ngày trước.
 
-Sáng hôm ấy, phản ứng khởi đầu yếu hơn người công nhân đứng ở bình chờ đợi. Rồi dòng chảy trong ô kính lớn lên, và trông bình thường. Vài phút sau, hơi rít ra ở nắp bình. Nó gặp một ngọn lửa hay một tia lửa, và toà nhà không còn nữa.
+Sáng hôm ấy, phản ứng khởi đầu yếu hơn điều mà người công nhân đứng ở bình đã nghĩ. Rồi dòng chảy trong ô kính lớn lên, và trông bình thường. Vài phút sau, hơi rít ra ở nắp bình. Nó gặp một ngọn lửa hay một tia lửa, và toà nhà không còn nữa.
 
 Bản báo cáo không đi tìm một người cẩu thả. Những người đứng ở bình chưa bao giờ được cho biết mẻ bình thường đã sát ranh giới đến đâu. Không có chuông báo động, và không có cách làm lạnh thứ hai. Trước đó không ai từng ngồi xuống với câu hỏi: cái gì có thể sai? Bản báo cáo cũng nêu tên điều mà ở trên gọi là sự tích tụ, trong số những thứ phải đo trước khi làm phản ứng lớn lên, với một mẫu nhỏ trong một dụng cụ đo nhiệt.
 

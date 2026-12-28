@@ -30,13 +30,13 @@ $$ \mathrm{e}^{-339/\qty{2.40}{}} \approx 10^{-61}. $$
 
 Cả Trái Đất có khoảng $10^{50}$ nguyên tử. Vậy ở nhiệt độ của một khu vườn, *không* liên kết nào trong hình bị nhiệt bẻ gãy, liên kết bền cũng thế mà liên kết yếu cũng thế. Đường có đúng loại liên kết carbon với carbon như túi nhựa. Trong một cái ao ấm, đường hết sau vài ngày, còn cái túi thì không. Liên kết của đường đâu có yếu hơn. Vậy độ bền của liên kết là một nửa câu trả lời, và nửa kia vẫn còn thiếu.
 
-*Thế thì cái gì bẻ gãy một liên kết?* Một liên kết khác, được tạo ra đúng lúc ấy. Liên kết mới trả tiền cho liên kết cũ, nên con đèo phải vượt thấp hơn 339 kJ rất nhiều. Muốn thế, một phân tử bạn phải lại gần và bám được vào phân tử ấy ở một chỗ nào đó. Ta gọi chỗ này là *chỗ bám*.
+*Thế thì cái gì bẻ gãy một liên kết?* Một liên kết khác, được tạo ra đúng lúc ấy. Liên kết mới trả tiền cho liên kết cũ, nên con đèo phải vượt thấp hơn 339 kJ rất nhiều. Muốn thế, một phân tử khác phải lại gần và bám được vào phân tử ấy ở một chỗ nào đó. Ta gọi chỗ này là *chỗ bám*.
 
 ## Chỗ bám {#sec:pop-handle}
 
 Thứ khác có thể bám vào một phân tử ở đâu? O1 trả lời bằng các mũi tên, còn ở đây hai quy tắc là đủ.
 
-- Một nguyên tử đã mất bớt phần electron của mình thì mở cửa cho một phân tử bạn mang electron đến, chẳng hạn nước. Nguyên tử carbon nằm giữa hai nguyên tử oxygen trong một ester là một chỗ như thế.
+- Một nguyên tử đã mất bớt phần electron của mình thì mở cửa cho một phân tử khác mang electron đến, chẳng hạn nước. Nguyên tử carbon nằm giữa hai nguyên tử oxygen trong một ester là một chỗ như thế.
 - Một nguyên tử hydrogen gắn với carbon có thể bị một gốc tự do như OH lấy đi, hoặc bị một enzyme mang nguyên tử oxygen lấy đi. Sau đó carbon có một chỗ trống, và bước tiếp theo thì dễ.
 
 ::: figure fig:pop-weak-place {fig=e2-11-weak-place width=1}
@@ -62,7 +62,7 @@ Với PFAS, người ta còn tranh luận xem bao nhiêu là do liên kết và 
 Vậy *ba điều khiến một phân tử tồn tại lâu*, và bạn có thể hỏi theo thứ tự này:
 
 1. Các liên kết có bền không, và gần đó có gì trả tiền cho việc bẻ gãy chúng không?
-2. Có chỗ bám nào cho một phân tử bạn không?
+2. Có chỗ nào cho một phân tử khác bám vào không?
 3. Có ai mang dụng cụ không, ở nơi này và ở nhiệt độ này?
 
 Chỉ cần một chữ "không" cho câu thứ hai hoặc câu thứ ba, thế là phân tử nằm chờ.

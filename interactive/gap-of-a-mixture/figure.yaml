@@ -1,0 +1,60 @@
+# M3, chapter 6. The gap of indium gallium nitride by eq:jnc-mix with 3.42 and 0.70 eV at the ends, at a share of indium and with a bend that the reader chooses. A model.
+# The two dots are lamps from gorczyca2026. The still picture is figs/M3/m3-06-slide-the-mixture.py.
+inputs:
+  - key: x
+    label: {en: "Share of indium, <var>x</var>", vi: "Phần indium, <var>x</var>"}
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.2
+  - key: b
+    label: {en: "Bend, <var>b</var>, eV", vi: "Độ võng, <var>b</var>, eV"}
+    min: 0
+    max: 2.5
+    step: 0.01
+    start: 1.43
+readout:
+  - key: gap
+    label: {en: "Gap", vi: "Vùng cấm"}
+    unit: "eV"
+    digits: 2
+  - key: nm
+    label: {en: "Wavelength of its light", vi: "Bước sóng ánh sáng của nó"}
+    unit: "nm"
+    digits: 0
+  - key: sag
+    label: {en: "Below the straight line by", vi: "Thấp hơn đường thẳng"}
+    unit: "eV"
+    digits: 2
+say:
+  uv:
+    en: "The light is ultraviolet, and nobody sees it."
+    vi: "Ánh sáng là tử ngoại, không ai nhìn thấy."
+  blue:
+    en: "Violet or blue light. This is where lamps of this crystal are best."
+    vi: "Ánh sáng tím hoặc lam. Đây là chỗ đèn làm từ tinh thể này tốt nhất."
+  green:
+    en: "Green light on paper. In a real lamp it is hard to make."
+    vi: "Trên giấy là ánh sáng lục. Trong đèn thật thì khó làm."
+  red:
+    en: "Yellow to red light on paper. With so much indium the crystal gets many faults."
+    vi: "Trên giấy là ánh sáng từ vàng đến đỏ. Với nhiều indium như vậy, tinh thể có nhiều lỗi."
+  ir:
+    en: "The light is infrared, and nobody sees it."
+    vi: "Ánh sáng là hồng ngoại, không ai nhìn thấy."
+# The numbers come from a second program in Python.
+checks:
+  - in: {x: 0.2, b: 1.43}
+    out: {gap: 2.6472, nm: 468.359776367, sag: 0.2288, say: blue}
+  - in: {x: 0, b: 1.43}
+    out: {gap: 3.42, nm: 362.526900585, sag: 0, say: uv}
+  - in: {x: 0.15, b: 0}
+    out: {gap: 3.012, nm: 411.634130146, sag: 0, say: blue}
+  - in: {x: 0.28, b: 1.43}
+    out: {gap: 2.370112, nm: 523.115363325, sag: 0.288288, say: green}
+  - in: {x: 0.4, b: 1.43}
+    out: {gap: 1.9888, nm: 623.412107804, sag: 0.3432, say: red}
+  - in: {x: 0.5, b: 1.94}
+    out: {gap: 1.575, nm: 787.201269841, sag: 0.485, say: ir}
+  - in: {x: 1, b: 2.5}
+    out: {gap: 0.7, nm: 1771.20285714, sag: 0, say: ir}

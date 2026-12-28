@@ -12,3 +12,4 @@ open: true
 note: "Measured in eight places. With 700 W on a square metre the formula gives 0.0083 per second."
 uses:
   E2/05: "How fast sunlight splits nitrogen dioxide."
+  P9/12: "How fast sunlight splits nitrogen dioxide at noon."

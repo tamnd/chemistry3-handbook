@@ -1,0 +1,16 @@
+key: ivko2022
+type: article
+authors: ["Ivko, Samuel A.", "James, Alex M.", "Derry, Matthew J.", "Dawson, Robert", "Haynes, Anthony"]
+title: "Heterogenisation of a carbonylation catalyst on dispersible microporous polymer nanoparticles"
+journal: "Catalysis Science and Technology"
+volume: "12"
+number: "2"
+pages: "664-673"
+year: 2022
+doi: 10.1039/d1cy01989a
+accessed: 2026-12-28
+open: true
+note: "The accepted copy at eprints.whiterose.ac.uk was read in part, under CC BY 3.0. Table 3 has the rate constants."
+uses:
+  I3/07: "The rate constant of iodomethane and [Rh(CO)2I2]- at 25 degrees with four positive ions."
+  I3/11: "The square ion on beads without carbon monoxide: its bands, and the acetyl complex that stays until the gas comes in."

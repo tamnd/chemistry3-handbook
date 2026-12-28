@@ -1,0 +1,14 @@
+key: brock1980
+type: article
+authors: [C. P. Brock, E. C. Lingafelter]
+title: "Common misconceptions about crystal lattices and crystal symmetry"
+journal: Journal of Chemical Education
+volume: 57
+number: 8
+year: 1980
+pages: "552"
+doi: 10.1021/ed057p552
+open: false
+note: "Not read. We know the title and the place of the paper from Casas (Casas 2026), who goes on with its theme."
+uses:
+  M2/01: "Named as an early paper on mistakes about lattices; the chapter says that we did not read it."

@@ -1,0 +1,11 @@
+key: wikipediachemostat2026
+type: web
+title: "Chemostat"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Chemostat
+accessed: 2026-12-28
+open: true
+note: "CC BY-SA. Read in part: what the vessel is, the dilution rate, the last flow, and the paper of 1950, which was not opened."
+uses:
+  T6/13: "Who described the tank with a steady flow of food, and the last flow."

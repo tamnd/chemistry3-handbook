@@ -1,0 +1,14 @@
+key: su2026
+type: article
+authors: [Qiangwen Su, Letian Wu, Qiuxing Yue, Xingdong Gao, Xinwei Cao, Huifeng Shi]
+title: "Design and optimization of a butterfly-shaped grafting clip and cutting mechanism based on finite element simulation"
+publisher: "PLoS One 21(1), e0339854"
+year: 2026
+doi: 10.1371/journal.pone.0339854
+url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0339854
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY. Only the section on the tensile test and the sheet S2 were read. An extract stands in data/M3/soft-solids."
+uses:
+  M3/04: "Five curves of polyethylene wire."
+  M3/99: "A line in the list of the data, on the page of credits."

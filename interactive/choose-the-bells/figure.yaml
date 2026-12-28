@@ -1,0 +1,55 @@
+# Q2, chapter 3. Two bell curves with free exponents copy the function of the hydrogen atom, exp(-r). The weights are the best ones: they make the overlap with the
+# function as large as possible, and the sum is normalized. The missed share is one minus the square of that overlap.
+# The numbers of the checks come from a second calculation, with the integrals done by quadrature. The still picture is figs/Q2/q2-03-choose-the-bells.py.
+inputs:
+  - key: wide
+    label: {en: "Exponent of the wide bell", vi: "Số mũ của chuông rộng"}
+    min: 0.05
+    max: 0.4
+    step: 0.01
+    start: 0.1
+  - key: narrow
+    label: {en: "Exponent of the narrow bell", vi: "Số mũ của chuông hẹp"}
+    min: 0.45
+    max: 3
+    step: 0.05
+    start: 0.6
+readout:
+  - key: missed
+    label: {en: "Share that is missed", vi: "Phần còn thiếu"}
+    unit: "%"
+    digits: 2
+  - key: first
+    label: {en: "Best weight of the wide bell", vi: "Trọng số tốt nhất của chuông rộng"}
+    unit: ""
+    digits: 3
+  - key: second
+    label: {en: "Best weight of the narrow bell", vi: "Trọng số tốt nhất của chuông hẹp"}
+    unit: ""
+    digits: 3
+say:
+  close:
+    en: "Close to the best pair. Much less than 0.4 percent is hard to reach with two bells: the best is 0.32."
+    vi: "Gần với cặp tốt nhất. Với hai chuông khó xuống thấp hơn 0,4 phần trăm nhiều: tốt nhất là 0,32."
+  near:
+    en: "A good copy. One of the two bells is still a little too wide or too narrow."
+    vi: "Một bản sao tốt. Một trong hai chuông vẫn hơi quá rộng hoặc quá hẹp."
+  poor:
+    en: "Better than the best single bell, which misses 4.3 percent, but the two bells do not share the work well."
+    vi: "Tốt hơn chuông đơn tốt nhất, vốn thiếu 4,3 phần trăm, nhưng hai chuông chưa chia việc hợp lí."
+  worse:
+    en: "Two bells, and still worse than the best single bell. The number of bells is not enough: the exponents count."
+    vi: "Hai chuông mà vẫn kém chuông đơn tốt nhất. Chỉ số lượng chuông thì chưa đủ: các số mũ cũng quyết định."
+checks:
+  - in: {wide: 0.1, narrow: 0.6}
+    out: {first: 0.508040291968, second: 0.613799308129, missed: 0.735589189952, say: near}
+  - in: {wide: 0.15, narrow: 0.85}
+    out: {first: 0.676237285434, second: 0.434064154855, missed: 0.316646813944, say: close}
+  - in: {wide: 0.05, narrow: 0.45}
+    out: {first: 0.317926966946, second: 0.811800795164, missed: 2.26903013305, say: poor}
+  - in: {wide: 0.05, narrow: 3}
+    out: {first: 0.768221397467, second: 0.549368710006, missed: 32.8209807943, say: worse}
+  - in: {wide: 0.4, narrow: 0.45}
+    out: {first: 2.87981601556, second: -1.89407940607, missed: 5.96966762907, say: worse}
+  - in: {wide: 0.4, narrow: 3}
+    out: {first: 0.974198394647, second: 0.0482330920725, missed: 7.56152568699, say: worse}

@@ -1,0 +1,1 @@
+- Fixed: Thirteen small places in the Vietnamese text of Food Chemistry, Chapter 3 and its moving figure.

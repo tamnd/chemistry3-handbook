@@ -1,0 +1,40 @@
+# M2, chapter 6. Ideal salt at 282 pm, the height of the upper half stays fixed. Energy for one mole of ions of the face, against halves that are far apart.
+# The still picture is figs/M2/m2-06-why-salt-splits-flat.py.
+inputs:
+  - key: shift
+    label: {en: "Shift of the upper half, in steps", vi: "Độ dời của nửa trên, tính bằng bước"}
+    min: 0
+    max: 1
+    step: 0.05
+    start: 0
+readout:
+  - key: push
+    label: {en: "Push (kJ/mol)", vi: "Lực đẩy (kJ/mol)"}
+    digits: 1
+  - key: clouds
+    label: {en: "Clouds (kJ/mol)", vi: "Các đám mây electron (kJ/mol)"}
+    digits: 1
+  - key: pull
+    label: {en: "Charges (kJ/mol)", vi: "Các điện tích (kJ/mol)"}
+    digits: 1
+  - key: all
+    label: {en: "All together (kJ/mol)", vi: "Tất cả cộng lại (kJ/mol)"}
+    digits: 1
+say:
+  holds:
+    en: "Plus stands over minus. The halves hold each other."
+    vi: "Dương đứng trên âm. Hai nửa giữ lấy nhau."
+  edge:
+    en: "The charges cancel now. Nothing holds the halves any more, and they are half a step from their old places."
+    vi: "Các điện tích bây giờ triệt tiêu nhau. Không còn gì giữ hai nửa, khi chúng mới lệch khỏi chỗ cũ chừng nửa bước."
+  apart:
+    en: "Plus stands near plus. The halves push each other away, and the crystal opens along this plane."
+    vi: "Dương đứng gần dương. Hai nửa đẩy nhau ra và tinh thể mở ra theo mặt này."
+# From the Python helper figs/M2/_m2_06.py, which counts more waves.
+checks:
+  - in: {shift: 0}
+    out: {push: 19.310572130, clouds: -7.446980397, pull: -32.145454543, all: -20.281862810, say: holds}
+  - in: {shift: 0.5}
+    out: {push: 15.903074805, clouds: -8.826315402, pull: 0.000000000, all: 7.076759403, say: edge}
+  - in: {shift: 1}
+    out: {push: 27.689758549, clouds: -12.376052600, pull: 32.145454543, all: 47.459160492, say: apart}

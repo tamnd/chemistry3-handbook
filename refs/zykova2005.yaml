@@ -1,0 +1,14 @@
+key: zykova2005
+type: article
+authors: [T. Zykova-Timan, D. Ceresoli, U. Tartaglino, E. Tosatti]
+title: "Physics of Solid and Liquid Alkali Halide Surfaces Near the Melting Point"
+journal: "Journal of Chemical Physics"
+volume: 123
+year: 2005
+pages: "164701"
+doi: 10.1063/1.2035096
+url: https://arxiv.org/abs/cond-mat/0512282
+open: true
+note: "Read in the copy cond-mat/0512282 of arXiv: Table I has the constants of push and clouds for NaCl after Tosi and Fumi, and the part on the solid surface has the energy of the (100) surface, about 206 mJ/m² at 50 K in this model."
+uses:
+  M2/06: "The constants of push and clouds in NaCl, and the energy of its surface in the same model."

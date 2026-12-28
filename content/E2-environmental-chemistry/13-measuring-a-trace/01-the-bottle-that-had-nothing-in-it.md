@@ -16,7 +16,7 @@ You look for a substance at 4 ng/L. The bottle holds a quarter of a litre. How m
 *A guess first.* A grain of salt weighs less than a tenth of a milligram. It will be a small one.
 
 *The sum.* A quarter of 4 ng is 1 ng, or $10^{-9}$ g. A solid with 2 g/cm³ takes $5\times 10^{-10}$ cm³ for it. A ball of this volume has a diameter of
-$$ d = \left(\frac{6V}{\pi}\right)^{1/3} = \left(\frac{6\times 5\times 10^{-10}\ \text{cm}^3}{3.14}\right)^{1/3} = 9.8\times 10^{-4}\ \text{cm} , $$
+$$ d = \left(\frac{6V}{\pi}\right)^{1/3} = \left(\frac{6\times 5\times 10^{-10}\ \text{cm}^3}{\qty{3.14}{}}\right)^{1/3} = \qty{9.8e-4}{}\ \text{cm} , $$
 about 10 µm.
 
 *What this means:* all that you look for fits into one grain that you cannot see. One such grain from a glove, a sleeve or the air of the room, and the bottle has twice as much.

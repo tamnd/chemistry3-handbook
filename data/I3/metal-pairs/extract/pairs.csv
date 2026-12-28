@@ -1,0 +1,14 @@
+name,metal,name_of_bond,counted_from,pairs,bridges,length_pm,radius_pm,length_over_two_radii,record
+decacarbonyldimanganese,Mn,single,18-electron count,1,none,290.3,139,1.044,2103865
+decacarbonyldirhenium,Re,single,18-electron count,1,none,304.2,151,1.007,4344214
+octachlorodirhenate,Re,quadruple,clouds,4,none,223.7,151,0.741,4343761
+tricarbonyl(methylcyclopentadienyl)chromium pair,Cr,single,18-electron count,1,none,324.7,139,1.168,2010320
+chromium acetate with water,Cr,quadruple,clouds,4,four,234.8,139,0.845,2108331
+chromium pair with two aryl groups,Cr,quintuple,clouds,5,two loose contacts,183.5,139,0.660,hlincik2025
+molybdenum pair with four bridges,Mo,quadruple,clouds,4,four,208.8,154,0.678,1518803
+molybdenum pair with two bridges,Mo,quintuple,clouds,5,two,201.6,154,0.655,4104985
+tungsten(V) pair,W,single,clouds,1,two,256.1,162,0.790,1518910
+tungsten(III) pair,W,triple,clouds,3,three,223.4,162,0.690,4311114
+tungsten(II) pair,W,quadruple,clouds,4,none,227.4,162,0.702,4323261
+dodecacarbonyltriruthenium,Ru,single,18-electron count,1,none,284.7,146,0.975,1507140
+dodecacarbonyltriosmium,Os,single,18-electron count,1,none,287.4,144,0.998,4343647

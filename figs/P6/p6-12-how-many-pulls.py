@@ -12,7 +12,7 @@ from chb.figlib import figure
         "3 and 5 kT. For 1 kT the error falls from 0.62 to 0.03, for 5 kT only from 2.6 to 0.37.")
 def f(c):
     page(c, FULL, 2.8)
-    at = logs(c, (1.5, 1.35, 9.6, 6.1), 1, 4, -2, 1, "number of pulls", "error in $kT$", xnames=["10", "100", "1000", "10,000"])
+    at = logs(c, (1.5, 1.35, 9.6, 6.1), 1, 4, -2, 1, "number of pulls", "error in $kT$", xnames=["10", "100", "1000", "$10^4$"])
     rnd = np.random.default_rng(12)
     for waste, table, color, dash in ((1, "0.62 0.23 0.08 0.03", WAY, None), (3, "1.5 0.72 0.33 0.15", MANY, "dashed"),
                                       (5, "2.6 1.3 0.68 0.37", ENERGY, "dotted")):

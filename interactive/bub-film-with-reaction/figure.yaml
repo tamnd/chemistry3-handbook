@@ -1,0 +1,46 @@
+# T6, chapter 12. A gas goes into a film of liquid and reacts there in a first-order reaction; the bulk behind the film is empty. The share at the part u of the
+# way is sinh(Ha (1 - u)) / sinh(Ha), and the enhancement factor is Ha / tanh(Ha). The still picture is figs/T6/t6-12-film-with-reaction.py.
+inputs:
+  - key: hatta
+    label: {en: "Hatta number", vi: "Số Hatta"}
+    min: 0.1
+    max: 12
+    step: 0.1
+    start: 1
+readout:
+  - key: factor
+    label: {en: "Enhancement factor", vi: "Hệ số tăng cường"}
+    unit: ""
+    digits: 2
+  - key: middle
+    label: {en: "Gas in the middle of the film, of the value at the skin", vi: "Lượng khí ở giữa màng, so với giá trị ở bề mặt"}
+    unit: "%"
+    digits: 1
+say:
+  straight:
+    en: "The line is straight. The gas crosses the film before it reacts, and the bulk does the work."
+    vi: "Đường gần như thẳng. Khí đi qua màng trước khi kịp phản ứng, và phần lớn phản ứng xảy ra trong khối chất lỏng."
+  both:
+    en: "The line sags. A part of the gas reacts on the way, and more gas goes in than without a reaction."
+    vi: "Đường võng xuống. Một phần khí phản ứng ngay trên đường đi, và khí vào nhiều hơn so với khi không có phản ứng."
+  film:
+    en: "Hardly any gas reaches the bulk. The factor is now as large as the Hatta number."
+    vi: "Hầu như không còn khí nào tới được khối chất lỏng. Hệ số bây giờ lớn bằng số Hatta."
+# A second calculation: a continued fraction for the factor, and one over the sum of two exponentials for the middle.
+checks:
+  - in: {hatta: 0.1}
+    out: {factor: 1.003331113225, middle: 49.93756503804, say: straight}
+  - in: {hatta: 0.3}
+    out: {factor: 1.029821529097, middle: 49.44272562175, say: straight}
+  - in: {hatta: 1}
+    out: {factor: 1.313035285499, middle: 44.3409441985, say: both}
+  - in: {hatta: 2}
+    out: {factor: 2.074629441455, middle: 32.40271368319, say: both}
+  - in: {hatta: 3}
+    out: {factor: 3.014909469941, middle: 21.25480174711, say: film}
+  - in: {hatta: 5}
+    out: {factor: 5.00045401991, middle: 8.153561596499, say: film}
+  - in: {hatta: 10}
+    out: {factor: 10.00000004122, middle: 0.6737641110652, say: film}
+  - in: {hatta: 12}
+    out: {factor: 12.00000000091, middle: 0.247873694678, say: film}

@@ -1,7 +1,7 @@
 ---
 title: Bộ đồ dùng và các quy tắc
 source: content/P4-chemical-kinetics/00-front/03-p4-kit.md
-source_hash: 2965e62e
+source_hash: 3d9ca697
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,6 +21,7 @@ Các bài thực hành ở nhà cần gì. Các số ở trên cùng là số ch
 - **Nhiệt kế** là loại không có thuỷ ngân.
 - **Nước oxy già** có ghi 3 phần trăm trên nhãn và không hơn. Loại dùng cho tóc hoặc cho bể bơi thì đặc hơn và làm bỏng da.
 - **Cồn iodine (cồn i-ốt)** có 2 phần trăm iodine, và khoảng một nửa là cồn. Người dị ứng với iodine không ngồi ở bàn làm bài này, kể cả khi đó là người lớn.
+- **Men nở khô** chỉ dùng cho Chương 11. Người dị ứng với men hay nấm mốc không làm bài này và không ở trong phòng, kể cả khi đó là người lớn.
 - **Ống tiêm** phải mới, không có kim, và không bao giờ dùng lại cho thuốc hay thức ăn.
 - **Điện thoại** quay phim cái cân, các cốc và cái đồng hồ. Đó là dụng cụ tốt nhất của bộ này, vì bạn có thể xem lại một giây bao nhiêu lần tuỳ thích.
 
@@ -46,7 +47,7 @@ Các quy tắc trong mười hình nhỏ.
 
 ## Nếu có chuyện không ổn {#sec:p4-first-aid}
 
-- **Gọi số cấp cứu ngay lập tức** nếu có người khó thở, gọi không tỉnh hoặc co giật. Cũng làm như vậy nếu có thể có người đã nuốt phải pin cúc áo. Không đợi đến khi có dấu hiệu, và không gây nôn cho người ấy [@poisoncontrolfirstaid2026].
+- **Gọi số cấp cứu ngay lập tức** nếu có người khó thở, gọi không tỉnh hoặc co giật. Cũng làm như vậy khi có người bị sưng môi, sưng mặt hoặc sưng lưỡi [@nhsanaphylaxis2026], hoặc nếu có thể có người đã nuốt phải pin cúc áo. Không đợi đến khi có dấu hiệu, và không gây nôn cho người ấy [@poisoncontrolfirstaid2026].
 - **Có người nuốt phải thứ khác của bài thực hành:** gọi trung tâm chống độc ngay, và không gây nôn cho người ấy.
 - **Vào mắt:** rửa ngay dưới vòi nước chảy, với nhiều nước. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và nước vẫn tiếp tục chảy. Một người gọi trung tâm chống độc hoặc số cấp cứu trong lúc bạn rửa. Đừng ngừng rửa cho đến khi họ bảo ngừng. Nếu không có ai gọi được, hãy rửa ít nhất 15 đến 20 phút trước đã [@poisoncontrol2026].
 - **Lên da:** rửa dưới vòi nước chảy.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure a3-06-flame-furnace-plasma from figs/A3/a3-06-flame-furnace-plasma.py, function places; fig:flm-hot-places -->
-<metadata id="m3-figure">{"name": "a3-06-flame-furnace-plasma", "source": "figs/A3/a3-06-flame-furnace-plasma.py", "function": "places", "labels": ["fig:flm-hot-places"], "sha256": "1e6531a2889446c220faf9e23dd52f29d8ef267eac22003a817c3d3b7d06b68a", "kind": "graph", "alt": "Five bars on a scale from 0 to 11,000 kelvin. The three flames lie between 1,970 and 3,070 kelvin, the furnace between 2,270 and 3,270, and the plasma between 6,000 and 8,000, with a mark at 10,000 for its foot. Two lines show the melting point of iron and the surface of the sun."}</metadata>
+<metadata id="m3-figure">{"name": "a3-06-flame-furnace-plasma", "source": "figs/A3/a3-06-flame-furnace-plasma.py", "function": "places", "labels": ["fig:flm-hot-places"], "sha256": "aebdb420acd8c88fb9129ce78e3cd53f818d20499c623fa59d73a97d5efad9a5", "kind": "graph", "alt": "Five bars on a scale from 0 to 11,000 kelvin. The three flames lie between 1,970 and 3,070 kelvin, the furnace between 2,270 and 3,270, and the plasma between 6,000 and 8,000, with a mark at 10,000 for its foot. Two lines show the melting point of iron and the surface of the sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,50 +124,40 @@
 <use xlink:href="#glyph-0-0" x="138.965" y="182.682"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="172.057" y="182.682"/>
-<use xlink:href="#glyph-0-2" x="175.75" y="182.682"/>
+<use xlink:href="#glyph-0-1" x="172.718" y="182.682"/>
+<use xlink:href="#glyph-0-2" x="176.411" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="178.159" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="181.852" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="185.545" y="182.682"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="178.815" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="182.508" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="186.201" y="182.682"/>
+<use xlink:href="#glyph-0-3" x="212.857" y="182.682"/>
+<use xlink:href="#glyph-0-2" x="216.55" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="218.297" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="221.99" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="225.683" y="182.682"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="212.195" y="182.682"/>
-<use xlink:href="#glyph-0-2" x="215.888" y="182.682"/>
+<use xlink:href="#glyph-0-4" x="253.023" y="182.69"/>
+<use xlink:href="#glyph-0-2" x="256.716" y="182.69"/>
+<use xlink:href="#glyph-0-0" x="258.463" y="182.69"/>
+<use xlink:href="#glyph-0-0" x="262.156" y="182.69"/>
+<use xlink:href="#glyph-0-0" x="265.849" y="182.69"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="218.953" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="222.646" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="226.339" y="182.682"/>
+<use xlink:href="#glyph-0-5" x="293.189" y="182.682"/>
+<use xlink:href="#glyph-0-2" x="296.882" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="298.629" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="302.322" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="306.015" y="182.682"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="252.361" y="182.69"/>
-<use xlink:href="#glyph-0-2" x="256.054" y="182.69"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="259.12" y="182.69"/>
-<use xlink:href="#glyph-0-0" x="262.813" y="182.69"/>
-<use xlink:href="#glyph-0-0" x="266.505" y="182.69"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="292.527" y="182.682"/>
-<use xlink:href="#glyph-0-2" x="296.22" y="182.682"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="299.286" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="302.979" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="306.672" y="182.682"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="330.819" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="334.512" y="182.682"/>
-<use xlink:href="#glyph-0-2" x="338.205" y="182.682"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="341.27" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="344.963" y="182.682"/>
-<use xlink:href="#glyph-0-0" x="348.656" y="182.682"/>
+<use xlink:href="#glyph-0-6" x="331.481" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="335.174" y="182.682"/>
+<use xlink:href="#glyph-0-2" x="338.867" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="340.614" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="344.307" y="182.682"/>
+<use xlink:href="#glyph-0-0" x="348" y="182.682"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="71.529" y="64.867"/>

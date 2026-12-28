@@ -1,0 +1,13 @@
+key: constantinides2012
+type: web
+authors: [Steve Constantinides]
+title: "Demand for rare earth materials in permanent magnets, slides for the conference COM 2012"
+publisher: Arnold Magnetic Technologies
+year: 2012
+url: https://www.arnoldmagnetics.com/wp-content/uploads/2017/10/Demand-for-rare-earth-materials-in-permanent-magnets-Constantinides-COM-2012-psn-hi-res.pdf
+accessed: 2026-12-28
+open: true
+note: "A table after the book of Rollin J. Parker, Advances in Permanent Magnetism, pages 331 and 332: name, year, energy product and coercivity of the magnets from 1931 to 2010."
+uses:
+  M3/08: "The curve of the energy product against the year."
+  M3/99: "Magnets, Table F."

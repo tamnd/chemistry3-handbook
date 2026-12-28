@@ -1,0 +1,15 @@
+key: fakhari2023
+type: article
+authors: [Ahmad Fakhari, Célio Fernandes]
+title: "Single-Bubble Rising in Shear-Thinning and Elastoviscoplastic Fluids Using a Geometric Volume of Fluid Algorithm"
+journal: Polymers
+volume: 15
+number: 16
+year: 2023
+pages: "3437"
+doi: 10.3390/polym15163437
+accessed: 2026-12-28
+open: true
+note: "CC BY. Only the introduction and the test cases were read, for the shapes of rising bubbles."
+uses:
+  T6/12: "Small bubbles are balls, larger ones are flat, and the largest are caps."

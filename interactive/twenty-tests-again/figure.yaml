@@ -1,0 +1,44 @@
+# E3, chapter 14. Foods without any effect, tested once each. The gaps are drawn by luck in figure.js, and each draw number has other
+# luck. The still picture is figs/E3/e3-14-twenty-tests (in e3-14-lots.py), with 20 foods and draw 11.
+inputs:
+  - key: n
+    label: {en: "Foods that are tested", vi: "Số món ăn được kiểm tra"}
+    min: 1
+    max: 60
+    step: 1
+    start: 20
+  - key: draw
+    label: {en: "Number of the draw", vi: "Lần rút số"}
+    min: 1
+    max: 30
+    step: 1
+    start: 11
+readout:
+  - key: hits
+    label: {en: "Foods that seem to do something", vi: "Số món trông như có tác dụng"}
+    digits: 0
+  - key: chance
+    label: {en: "Chance of at least one, in 100 rounds", vi: "Khả năng có ít nhất một món, trong 100 lượt"}
+    digits: 0
+say:
+  none:
+    en: "No false hit this time. Draw again."
+    vi: "Lần này không có kết quả giả nào. Hãy rút lại."
+  one:
+    en: "One food seems to do something. It does nothing, and a headline would not say how many were tested."
+    vi: "Một món trông như có tác dụng. Thật ra không có, và tít báo sẽ không nói đã thử bao nhiêu món."
+  some:
+    en: "Several foods seem to do something. None of them does."
+    vi: "Vài món trông như có tác dụng. Không món nào có cả."
+# The chance is 100 (1 - 0.95^n). The draws are repeated in Python by figs/E3/_e3_14.py (drawn_gaps).
+checks:
+  - in: {n: 20, draw: 11}
+    out: {hits: 1, chance: 64.15140775914581, say: one}
+  - in: {n: 20, draw: 6}
+    out: {hits: 0, chance: 64.15140775914581, say: none}
+  - in: {n: 60, draw: 5}
+    out: {hits: 4, chance: 95.3930201013048, say: some}
+  - in: {n: 1, draw: 1}
+    out: {hits: 0, chance: 5.000000000000004, say: none}
+  - in: {n: 40, draw: 24}
+    out: {hits: 5, chance: 87.1487843434897, say: some}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-13-stopped-at-each-letter from figs/B3/b3-13-stopped-at-each-letter.py, function stopped; fig:sqc-stopped -->
-<metadata id="m3-figure">{"name": "b3-13-stopped-at-each-letter", "source": "figs/B3/b3-13-stopped-at-each-letter.py", "function": "stopped", "labels": ["fig:sqc-stopped"], "sha256": "3bedcd32d433d5e7b259aad3256dfba8fb196f681aa00a36b89bde4efd7d8f33", "kind": "drawing", "alt": "Below, the pattern strand with nine letters, ACACGCCGA. Above it four new chains, all with the same orange primer. They read TG, TGTG, TGTGCG and TGTGCGG, and the last G of each has a red frame. On the right stand their lengths: 2, 4, 6 and 7 letters after the primer."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-stopped-at-each-letter", "source": "figs/B3/b3-13-stopped-at-each-letter.py", "function": "stopped", "labels": ["fig:sqc-stopped"], "sha256": "78d58ad8f24fa55a26d42e422103a2a365f932e4b37abc2c12f4686378f7ce3a", "kind": "drawing", "alt": "Below, the pattern strand with nine letters, ACACGCCGA. Above it four new chains, all with the same orange primer. They read TG, TGTG, TGTGCG and TGTGCGG, and the last G of each has a red frame. On the right stand their lengths: 2, 4, 6 and 7 letters after the primer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

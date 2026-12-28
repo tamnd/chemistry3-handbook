@@ -1,0 +1,39 @@
+# P9, chapter 10. A sketch: an excited molecule has 44 kJ/mol beyond the price of its bond, as acetone at 302 nm, and we let each hit take 15 kJ/mol. Real hits take different amounts.
+# The still picture is figs/P9/p9-10-pictures.py (calm).
+inputs:
+  - key: hits
+    label: {en: "Hits by helium atoms", vi: "Số lần nguyên tử heli va vào"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+readout:
+  - key: spare
+    label: {en: "Energy beyond the price of the bond", vi: "Năng lượng dư so với giá của liên kết"}
+    unit: "kJ/mol"
+    digits: 0
+say:
+  rich:
+    en: "The molecule has taken a photon. It has more than the bond costs, and the bond can open at any moment."
+    vi: "Phân tử đã nhận một photon. Nó có nhiều hơn giá của liên kết, và liên kết có thể mở bất cứ lúc nào."
+  less:
+    en: "A helium atom took some energy away. The bond can still open, but now it takes longer."
+    vi: "Một nguyên tử heli đã lấy bớt năng lượng. Liên kết vẫn có thể mở, nhưng nay phải lâu hơn."
+  poor:
+    en: "The energy is now below the price of the bond. The molecule stays whole."
+    vi: "Năng lượng nay thấp hơn giá của liên kết. Phân tử còn nguyên vẹn."
+  rest:
+    en: "More hits have taken the rest. The photon is spent, and it is heat now."
+    vi: "Những lần va tiếp theo đã lấy phần còn lại. Photon đã hết, và năng lượng của nó nay là nhiệt."
+# By hand: 44 - 2 * 15 = 14 and 44 - 3 * 15 = -1. At the end the molecule has given away all 396 kJ/mol of the photon, so it is 352 below the price.
+checks:
+  - in: {hits: 0}
+    out: {spare: 44, say: rich}
+  - in: {hits: 1}
+    out: {spare: 29, say: less}
+  - in: {hits: 2}
+    out: {spare: 14, say: less}
+  - in: {hits: 3}
+    out: {spare: -1, say: poor}
+  - in: {hits: 4}
+    out: {spare: -352, say: rest}

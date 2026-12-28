@@ -1,0 +1,11 @@
+key: wikipediamaghemite2026
+type: web
+title: "Maghemite"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Maghemite
+accessed: 2026-12-28
+open: true
+note: "Read for the formula with empty places: one iron place in nine of magnetite is empty."
+uses:
+  M2/10: "Magnetite that has lost iron."

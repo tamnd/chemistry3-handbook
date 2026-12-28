@@ -9,21 +9,21 @@ inputs:
     start: 0
 readout:
   - key: clump
-    label: {en: "Pieces of the clump", vi: "Số mảnh của đám"}
+    label: {en: "Pieces of the clump", vi: "Số mẩu của cụm"}
     digits: 0
   - key: chain
-    label: {en: "Pieces of the chain", vi: "Số mảnh của mạch"}
+    label: {en: "Pieces of the chain", vi: "Số mẩu của mạch"}
     digits: 0
 say:
   cold:
     en: "Cold. Left one thing, right one thing. If you only look, you cannot tell the two pictures apart."
-    vi: "Lạnh. Bên trái một khối, bên phải một khối. Nếu chỉ nhìn, bạn không phân biệt được hai hình dung này."
+    vi: "Nguội. Bên trái một vật, bên phải một vật. Nếu chỉ nhìn thì bạn không phân biệt được hai bức tranh."
   warmer:
     en: "The weak forces give way at some places. The clump is four smaller ones now. The chain has only changed its form."
-    vi: "Lực yếu đã nhường ở vài chỗ. Đám phân tử giờ là bốn đám nhỏ. Mạch chỉ đổi hình dạng."
+    vi: "Lực yếu đã chịu thua ở vài chỗ. Cụm giờ thành bốn cụm nhỏ. Mạch chỉ đổi hình dạng."
   loose:
     en: "Every small molecule goes its own way. The chain is still one piece, for its bonds are ordinary ones. This is the test: count the pieces."
-    vi: "Mỗi phân tử nhỏ đi một ngả. Mạch vẫn là một mảnh, vì các liên kết của nó là liên kết bình thường. Phép thử chính là đếm số mảnh."
+    vi: "Mỗi phân tử nhỏ đi một ngả. Mạch vẫn là một mẩu, vì nó gồm những liên kết bình thường. Phép thử là thế này: đếm số mẩu."
 checks:
   - in: {warm: 0}
     out: {clump: 1, chain: 1, say: cold}

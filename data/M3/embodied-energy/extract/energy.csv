@@ -1,0 +1,49 @@
+material,route,process,transport,low,high,unit,source,place
+aluminium ingot,new,115.16,0.56,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+aluminium ingot,scrap,4.50,0.22,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+aluminium cans,new,184.74,0.91,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+aluminium cans,scrap,36.24,0.44,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+steel cans,new,31.58,4.60,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+steel cans,scrap,11.78,4.03,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+copper wire,new,122.52,0.46,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+copper wire,scrap,101.05,2.17,,,million Btu per short ton,epawarmpackaging2023,Exhibit 2-5
+glass,new,6.49,0.58,,,million Btu per short ton,epawarmpackaging2023,Exhibit 1-2
+glass,scrap,4.32,0.34,,,million Btu per short ton,epawarmpackaging2023,Exhibit 1-2
+HDPE,new,23.59,2.74,,,million Btu per short ton,epawarmpackaging2023,Exhibits 5-8 and 5-9
+HDPE,scrap,5.87,1.86,,,million Btu per short ton,epawarmpackaging2023,Exhibits 5-12 and 5-13
+PET,new,28.06,1.00,,,million Btu per short ton,epawarmpackaging2023,Exhibits 5-8 and 5-9
+PET,scrap,12.00,1.55,,,million Btu per short ton,epawarmpackaging2023,Exhibits 5-12 and 5-13
+polypropylene,new,23.52,2.36,,,million Btu per short ton,epawarmpackaging2023,Exhibits 5-8 and 5-9
+polypropylene,scrap,6.43,2.15,,,million Btu per short ton,epawarmpackaging2023,Exhibits 5-12 and 5-13
+PVC,new,30.05,1.46,,,million Btu per short ton,epawarmpackaging2023,Exhibits 5-8 and 5-9
+corrugated board,new,25.13,1.31,,,million Btu per short ton,epawarmpackaging2023,Exhibits 3-13 and 3-14
+corrugated board,scrap,11.73,0.80,,,million Btu per short ton,epawarmpackaging2023,Exhibits 3-18 and 3-19
+newspaper,new,39.92,0.50,,,million Btu per short ton,epawarmpackaging2023,Exhibits 3-13 and 3-14
+newspaper,scrap,21.98,0.03,,,million Btu per short ton,epawarmpackaging2023,Exhibits 3-18 and 3-19
+office paper,new,37.01,,,,million Btu per short ton,epawarmpackaging2023,Exhibits 3-13 and 3-14
+office paper,scrap,20.12,,,,million Btu per short ton,epawarmpackaging2023,Exhibits 3-18 and 3-19
+structural steel,new,23.34,1.80,,,million Btu per short ton,epawarmconstruction2023,Exhibits 9-7 and 9-8
+structural steel,scrap,12.96,0.25,,,million Btu per short ton,epawarmconstruction2023,Exhibits 9-11 and 9-12
+clay bricks,new,5.10,0.03,,,million Btu per short ton,epawarmconstruction2023,Exhibits 4-5 and 4-6
+steel,mix,20.1,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
+stainless steel,mix,56.7,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
+timber,mix,8.5,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
+aluminium with 33 percent recycled,mix,155,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
+copper with 37 percent recycled,mix,42,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
+glass,mix,15,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
+PVC,mix,77.2,,,,MJ/kg,wikipediaembodiedenergy2026,table of materials
+aluminium,new,194,,158,246,MJ/kg,nuss2014,Table S38 of the supplement
+magnesium,new,265,,194,363,MJ/kg,nuss2014,Table S38 of the supplement
+aluminium from new scrap,scrap,8.3,,6.6,10.7,MJ/kg,nuss2014,Table S38 of the supplement
+aluminium from old scrap,scrap,23.8,,18.6,31.1,MJ/kg,nuss2014,Table S38 of the supplement
+pig iron,new,23.1,,20.9,25.5,MJ/kg,nuss2014,Table S38 of the supplement
+titanium,new,703,,503,956,MJ/kg,nuss2014,Table S38 of the supplement
+indium,new,1720,,1170,2520,MJ/kg,nuss2014,Table S38 of the supplement
+gold,mix,208000,,165000,263000,MJ/kg,nuss2014,Table S38 of the supplement
+gold from gold ore,new,245000,,199000,315000,MJ/kg,nuss2014,Table S38 of the supplement
+gold from scrap,scrap,8120,,3690,17800,MJ/kg,nuss2014,Table S38 of the supplement
+silver,mix,3280,,2740,3950,MJ/kg,nuss2014,Table S38 of the supplement
+palladium,mix,72700,,55500,95500,MJ/kg,nuss2014,Table S38 of the supplement
+cobalt,new,128,,93.2,179,MJ/kg,nuss2014,Table S38 of the supplement
+neodymium oxide,new,344,,267,437,MJ/kg,nuss2014,Table S38 of the supplement
+carbon fibre,new,229,,,,MJ/kg,eslamifarsani2026,text

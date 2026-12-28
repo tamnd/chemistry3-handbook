@@ -1,0 +1,10 @@
+card,parent,mass_g,activity
+start,,1000,2000
+A,F,45,90
+B,start,400,1600
+C,H,195,240
+D,F,5,1020
+E,start,600,400
+F,H,50,1110
+G,B,150,100
+H,B,250,1500

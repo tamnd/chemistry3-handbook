@@ -1,0 +1,11 @@
+key: nistdimethylether2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Dimethyl ether"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C115106&Mask=1
+accessed: 2026-12-28
+open: true
+note: "The enthalpy of formation of the gas is -184.1 kJ/mol with an uncertainty of 0.50, from a measurement by Pilcher, Pell and Coleman of 1964. The paper was not opened."
+uses:
+  Q2/01: "The measured enthalpy of formation of dimethyl ether gas, for the gap to ethanol."

@@ -8,7 +8,7 @@ A muscle has the same two pyruvate and the same two full trays. It does without 
 
 The enzyme is *lactate dehydrogenase*. The C=O in the middle of pyruvate takes the hydride on its carbon and an H⁺ on its oxygen (@fig:fer-one-step):
 
-$$ \ce{CH3COCOO- + NADH + H+ -> CH3CH(OH)COO- + NAD+} \qquad \Delta G^{\circ\prime} = -25.1\ \text{kJ/mol} $$ {#eq:fer-lactate-step}
+$$ \ce{CH3COCOO- + NADH + H+ -> CH3CH(OH)COO- + NAD+} \qquad \Delta G^{\circ\prime} = -\qty{25.1}{}\ \text{kJ/mol} $$ {#eq:fer-lactate-step}
 
 ::: figure fig:fer-one-step {fig=b2-06-one-step-to-lactate width=1}
 One step from pyruvate to lactate. The hydride comes from the tray, and the H⁺ comes from an acid group of the enzyme. Compare it with @fig:fer-hydride. The move is the same.
@@ -24,7 +24,7 @@ $$ \ce{C6H12O6} + 2\,\text{ADP}^{3-} + \ce{2HPO4^2-} \to \ce{2CH3CH(OH)COO-} + 2
 Glycolysis with its 2 ATP falls by 74.0 kJ/mol for each glucose under standard conditions at pH 7. *How large is the fall as far as lactate? How large would it be if no ATP were made?*
 
 *Solution.* Two lactate are made, so
-$$ -74.0 + 2 \times (-25.1) = -124\ \text{kJ/mol}. $$
+$$ -\qty{74.0}{} + 2 \times (-\qty{25.1}{}) = -124\ \text{kJ/mol}. $$
 The two ATP hold $2 \times 30.5 = 61$ kJ/mol of what would fall otherwise. Without them the way from glucose to lactate falls by $-124 - 61 = -185$ kJ/mol.
 
 *Check.* The electrons: 24 in the glucose, and $2 \times 12$ in the lactate. The carbon: 6 and $2 \times 3$. No tray is left over.

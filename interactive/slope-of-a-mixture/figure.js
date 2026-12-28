@@ -12,6 +12,9 @@ chbFigure("slope-of-a-mixture", (function () {
     return '<rect x="' + f1(x) + '" y="' + f1(y) + '" width="' + f1(w) + '" height="' + f1(Math.max(h, 0)) + '" fill="' + hex + '" fill-opacity="' + o + '" stroke-width="1.3" ' + ink("stroke", hex) + "/>";
   }
   function A(q) { return 70 + (Math.log(q) / Math.LN10 + 3) / 6 * 370; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -36,7 +39,7 @@ chbFigure("slope-of-a-mixture", (function () {
       out += line(A(m.k), base - 13, A(m.k), base + 5, REST, 5);
       out += '<circle cx="' + f1(A(m.q)) + '" cy="' + base + '" r="5" ' + ink("fill", Q) + "/>";
       out += '<circle cx="18" cy="202" r="5" ' + ink("fill", Q) + "/>" + text(30, 206, "Q", "start") + line(18, 215, 18, 230, REST, 5) + text(30, 227, "K\u2032", "start");
-      return out + text(A(1), 252, vi ? "sản phẩm chia cho chất đầu" : "product divided by start");
+      return decimals(out + text(A(1), 252, vi ? "sản phẩm chia cho chất đầu" : "product divided by start"), t);
     },
   };
 })());

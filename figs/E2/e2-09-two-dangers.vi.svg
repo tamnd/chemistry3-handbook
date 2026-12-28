@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.01pt" height="172.87pt" viewBox="0 0 368.01 172.87">
 <!-- figure e2-09-two-dangers from figs/E2/e2-09-graphs.py, function dangers; fig:tap-two-dangers -->
-<metadata id="m3-figure">{"name": "e2-09-two-dangers", "source": "figs/E2/e2-09-graphs.py", "function": "dangers", "labels": ["fig:tap-two-dangers"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "a568938203ead1c2b0b15abe870a96784b7960b6b100b68505be40d94083bf92", "alt": "Two dots on a scale of powers of ten from 0.1 to 100 for 100,000 people in a year. Typhoid without treatment reaches 43 deaths. By-products of chlorine reach 1.6 cases of bladder cancer, with a range from 0.8 to 2.4."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-two-dangers", "source": "figs/E2/e2-09-graphs.py", "function": "dangers", "labels": ["fig:tap-two-dangers"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "c7ae66a76a137cbff721ade26739bf92dc043b827942944d3678a0780aa83031", "alt": "Two dots on a scale of powers of ten from 0.1 to 100 for 100,000 people in a year. Typhoid without treatment reaches 43 deaths. By-products of chlorine reach 1.6 cases of bladder cancer, with a range from 0.8 to 2.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

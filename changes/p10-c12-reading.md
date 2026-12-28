@@ -1,0 +1,1 @@
+- Fixed: P10 Chapter 12 gives the real size of the gold channel and the time of the real gas, says why a middle hold does not explain the eight atoms, and corrects how long the milligram of the shop problem lasts.

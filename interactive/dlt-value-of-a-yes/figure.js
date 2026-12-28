@@ -27,8 +27,8 @@ chbFigure("dlt-value-of-a-yes", (function () {
         o += text(X + w / 2, y + h + 16, rlab, "middle", RIGHT);
         return o + text(X + (w + FULL) / 2, y + h + 16, wlab, "middle", WRONG);
       }
-      out += bar(60, m.yesworth, vi ? "trong 100 bị gọi có hại" : "of 100 it calls harmful", vi ? "thật có hại" : "truly harmful", vi ? "báo động sai" : "false alarm");
-      out += bar(150, m.noworth, vi ? "trong 100 bị gọi an toàn" : "of 100 it calls safe", vi ? "thật an toàn" : "truly safe", vi ? "bỏ sót" : "missed");
+      out += bar(60, m.yesworth, vi ? "trong 100 nó gọi là có hại" : "of 100 it calls harmful", vi ? "thật sự có hại" : "truly harmful", vi ? "báo động giả" : "false alarm");
+      out += bar(150, m.noworth, vi ? "trong 100 nó gọi là an toàn" : "of 100 it calls safe", vi ? "thật sự an toàn" : "truly safe", vi ? "bỏ sót" : "missed");
       return out;
     }
   };

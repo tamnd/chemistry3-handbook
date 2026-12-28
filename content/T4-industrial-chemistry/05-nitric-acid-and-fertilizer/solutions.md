@@ -147,17 +147,17 @@ title: Answers
 :::
 
 ::: answer exr:ost-people-other-table
-*(a)* 41 kg. *(b)* 47 kg. *(c)* 26 kg. *(d)* 16 kg, about a third.
+*(a)* 42 kg. *(b)* 47 kg. *(c)* 27 kg. *(d)* 16 kg, about a third.
 :::
 
 ::: solution exr:ost-people-other-table
-*(a)* $46/0.60 = 77$ kg in all. Without the 35 kg from other sources 41 are left for the bag, 38 percent less than 67.
+*(a)* $46/0.60 = 77$ kg in all. Without the 35 kg from other sources 42 are left for the bag, 38 percent less than 67 (37 if you round on the way).
 
 *(b)* $37/0.45 = 82$ kg in all, so 47 from the bag, 30 percent less.
 
-*(c)* $37/0.60 = 62$ kg in all, so 26 from the bag. This is 61 percent less. The two together bring nearly as much as the two savings added.
+*(c)* $37/0.60 = 62$ kg in all, so 27 from the bag. This is 60 percent less. The two together bring nearly as much as the two savings added.
 
-*(d)* $35.2 \times 0.45 = 15.9$ kg, which is 34 percent of 46.
+*(d)* $35 \times 0.45 = 15.8$ kg, which is 34 percent of 46.
 
 *Look back.* The rows *(a)* to *(c)* say how much the bag can shrink with the food that is needed. The row *(d)* says why it cannot go to zero in one year.
 :::

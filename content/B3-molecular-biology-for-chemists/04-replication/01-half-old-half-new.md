@@ -32,11 +32,11 @@ How much heavier is it? Less than one percent. Now somebody has to see one perce
 
 ::: example ex:rpl-heavy-by-how-much (Heavy by how much?)
 Can we get this number from a formula? A pair of A and T has 7 nitrogen atoms, and a pair of G and C has 8. *E. coli* has 51 percent of G and C, so the mean is
-$$ 0.49 \times 7 + 0.51 \times 8 = 7.51 . $$
+$$ \qty{0.49}{} \times 7 + \qty{0.51}{} \times 8 = \qty{7.51}{} . $$
 Each ¹⁵N is heavier by 0.997 g/mol, which makes 7.49 g/mol for a pair. In the caesium liquid every phosphate has a caesium ion beside it. A pair then has a mass of about 882 g/mol. The change is $7.49/882 = 0.85$ percent.
 
 The extra neutrons take no space. So the density goes up by the same share. Light DNA has $\qty{1.71}{g/cm^3}$, and
-$$ 0.0085 \times \qty{1.71}{g/cm^3} = \qty{0.0145}{g/cm^3} . $$
+$$ \qty{0.0085}{} \times \qty{1.71}{g/cm^3} = \qty{0.0145}{g/cm^3} . $$
 The food of 1958 had 96.5 percent of the heavy kind and not 100. This brings the number down to 0.0140. *And the paper has measured 0.014.*
 :::
 

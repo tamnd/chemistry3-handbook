@@ -31,7 +31,7 @@ The fit gives $\tilde B_0$ = 10.4405 and $\tilde B_1$ = 10.1371 cm⁻¹. The mas
 A guess first. Chlorine is much larger than carbon, and hydrogen is the smallest atom of all. A length between 110 and 150 pm would surprise nobody.
 
 The sum. $\tilde\alpha_\mathrm{e} = 0.3034$, so $\tilde B_\mathrm{e} = 10.4405 + 0.1517 = 10.5922$ cm⁻¹. The reduced mass is $m_\mathrm{r} = 1.007825 \times 34.968853/35.976678 = 0.979593$ u. With the formula of Chapter 3
-$$ R_\mathrm{e}^2 = \frac{168{,}576}{0.979593 \times 10.5922} = 16{,}247, \qquad R_\mathrm{e} = 127.46\ \mathrm{pm}. $$
+$$ R_\mathrm{e}^2 = \frac{\qty{168576}{}}{\qty{0.979593}{} \times \qty{10.5922}{}} = \qty{16247}{}, \qquad R_\mathrm{e} = \qty{127.46}{}\ \mathrm{pm}. $$
 
 *What this means:* you have a length with five digits, from the places of nineteen lines and two masses. The table of Huber and Herzberg has 127.46 pm too [@huberherzberg2026].
 :::
@@ -52,7 +52,7 @@ The middle of the band lies at 2885.98 cm⁻¹. Compute the stiffness.
 A guess first. The spring of a kitchen scale has some hundred or some thousand newtons per metre. The bond should be of the same kind, strange as it sounds.
 
 The sum. The mass is $0.979593 \times 1.660539\times 10^{-27} = 1.626652\times 10^{-27}$ kg. The frequency is $c\tilde\nu = 2.997925\times 10^{10}\ \mathrm{cm/s} \times 2885.98\ \mathrm{cm^{-1}} = 8.65195\times 10^{13}$ Hz. Then
-$$ k = 1.626652\times 10^{-27} \times (2\pi \times 8.65195\times 10^{13})^2 = 480.7\ \mathrm{N/m}. $$
+$$ k = \qty{1.626652e-27}{} \times (2\pi \times \qty{8.65195e13}{})^2 = \qty{480.7}{}\ \mathrm{N/m}. $$
 
 *What this means:* this is the stiffness that a *perfect* spring would need to have a first step of this size. The real first step is smaller than the shaking at the floor, because the steps shrink. With the overtones of Chapter 4 the floor has 2990.95 cm⁻¹ [@huberherzberg2026], and its stiffness is 516 N/m. The two numbers differ by 7 percent. So always say which one you give.
 :::

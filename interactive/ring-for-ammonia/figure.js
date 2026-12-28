@@ -38,7 +38,7 @@ chbFigure("ring-for-ammonia", (function () {
         out.push('<text class="lab" x="12" y="24" text-anchor="start">' + (vi ? "vào: muối, đá vôi" : "in: salt, limestone") + "</text>");
       }
       if (v.box === 5) {
-        out.push('<text class="lab" x="12" y="206" text-anchor="start">' + (vi ? "ra: sođa Na₂CO₃, canxi clorua CaCl₂" : "out: soda ash Na₂CO₃, calcium chloride CaCl₂") + "</text>");
+        out.push('<text class="lab" x="12" y="206" text-anchor="start">' + (vi ? "ra: soda Na₂CO₃, calcium chloride CaCl₂" : "out: soda ash Na₂CO₃, calcium chloride CaCl₂") + "</text>");
       }
       out.push('<rect x="290" y="38" width="140" height="196" rx="8" style="' + ink("fill", RED, 6) + ";" + ink("stroke", RED) + ';stroke-width:1.4"/>');
       out.push('<text class="lab" x="360" y="28" text-anchor="middle">' + (vi ? "trong nhà máy" : "in the works now") + "</text>");

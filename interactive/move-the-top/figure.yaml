@@ -16,7 +16,7 @@ inputs:
     start: 4
 readout:
   - key: power
-    label: {en: "Logarithm to base ten of the rate constant in 1/s", vi: "Lôgarit cơ số mười của hằng số tốc độ tính bằng 1/s"}
+    label: {en: "Logarithm to base ten of the rate constant in 1/s", vi: "Logarit cơ số mười của hằng số tốc độ tính bằng 1/s"}
     digits: 2
   - key: same
     label: {en: "Height with 4 states that gives the same rate, in kT", vi: "Độ cao cho cùng tốc độ khi đỉnh có 4 trạng thái, tính bằng kT"}

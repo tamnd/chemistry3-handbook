@@ -12,7 +12,7 @@ readout:
     unit: "%"
     digits: 1
   - key: s
-    label: {en: "Sulfur-35 left", vi: "Sulfur-35 còn lại"}
+    label: {en: "Sulfur-35 left", vi: "Lưu huỳnh-35 còn lại"}
     unit: "%"
     digits: 1
   - key: back

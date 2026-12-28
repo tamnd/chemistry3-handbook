@@ -1,0 +1,14 @@
+key: conti2016
+type: article
+authors: [Maurizio Conti, Lars Eriksson]
+title: "Physics of pure and non-pure positron emitters for PET: a review and a discussion"
+journal: "EJNMMI Physics"
+year: 2016
+volume: 3
+pages: "8"
+doi: 10.1186/s40658-016-0144-5
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The table of positron emitters: half-life, share of positrons, energy, mean and largest range in water. Fluorine-18: 0.6 mm and 2.4 mm. Whole-body scanners resolve about 4 mm."
+uses:
+  P10/13: "How far a positron goes in water, for fluorine-18 and others."

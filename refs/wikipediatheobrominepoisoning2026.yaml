@@ -9,3 +9,4 @@ open: true
 note: "Dogs break down theobromine slowly, with a half-life of 17.5 hours, and chocolate can kill them. Cats are at risk as well."
 uses:
   E3/03: "Why no animal is in the room of the lab with chocolate."
+  E3/00: "The kit page: chocolate is a poison for dogs and cats."

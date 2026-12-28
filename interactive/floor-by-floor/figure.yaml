@@ -1,0 +1,59 @@
+# P9, chapter 12. The share of one colour is exp(-sigma N) with the ozone N above each kilometre (data/E2/ozone-light, Sun straight above, nothing thrown aside).
+# The floor is the height where sigma N = 1, by a straight line between two kilometres, and 0 when there is none. The still picture is figs/P9/p9-12-plots.py (floors).
+# The checks come from a second calculation with 40 digits. By hand for 300 nm: 38 * 10^-20 * 9.34 * 10^18 = 3.55, exp(-3.55) = 0.029, and 1/sigma = 2.63 * 10^18 lies between 25 and 30 km.
+inputs:
+  - key: nm
+    label: {en: "Wavelength in nm", vi: "Bước sóng, tính bằng nm"}
+    min: 250
+    max: 330
+    step: 5
+    start: 300
+  - key: ozone
+    label: {en: "Ozone in percent of a mean day", vi: "Ozone, tính theo phần trăm của một ngày trung bình"}
+    min: 30
+    max: 150
+    step: 10
+    start: 100
+readout:
+  - key: floor
+    label: {en: "Floor of this colour", vi: "Tầng của màu này"}
+    unit: "km"
+    digits: 1
+  - key: share
+    label: {en: "Light that reaches the ground, percent", vi: "Phần ánh sáng tới mặt đất, phần trăm"}
+    digits: 1
+say:
+  high:
+    en: "This colour is used up high above most of the ozone."
+    vi: "Màu này bị hấp thụ hết ở rất cao, phía trên phần lớn ozone."
+  low:
+    en: "This colour gets deep into the layer, and a small change of the ozone moves its floor by kilometres."
+    vi: "Màu này xuống sâu trong lớp ozone, và một thay đổi nhỏ của ozone làm tầng của nó dịch đi nhiều kilômét."
+  none:
+    en: "This colour has no floor in the air. More than 37 percent of it reaches the ground."
+    vi: "Màu này không có tầng trong không khí. Hơn 37 phần trăm của nó tới mặt đất."
+checks:
+  - in: {nm: 250, ozone: 30}
+    out: {floor: 39.744326896888, share: 0.000000000004, say: high}
+  - in: {nm: 250, ozone: 150}
+    out: {floor: 46.810191780475, share: 0.000000000000, say: high}
+  - in: {nm: 280, ozone: 100}
+    out: {floor: 40.535433567470, share: 0.000000000000, say: high}
+  - in: {nm: 290, ozone: 100}
+    out: {floor: 35.361149580651, share: 0.000257278909, say: high}
+  - in: {nm: 300, ozone: 30}
+    out: {floor: 8.986882081018, share: 34.452087338038, say: low}
+  - in: {nm: 300, ozone: 100}
+    out: {floor: 27.082840046720, share: 2.866719045149, say: low}
+  - in: {nm: 300, ozone: 150}
+    out: {floor: 29.944436977954, share: 0.485375328559, say: low}
+  - in: {nm: 305, ozone: 70}
+    out: {floor: 16.077060394749, share: 28.092161464609, say: low}
+  - in: {nm: 310, ozone: 100}
+    out: {floor: 0.000000000000, share: 39.566720993343, say: none}
+  - in: {nm: 310, ozone: 150}
+    out: {floor: 17.910633388546, share: 24.888291848174, say: low}
+  - in: {nm: 330, ozone: 30}
+    out: {floor: 0.000000000000, share: 98.286024585022, say: none}
+  - in: {nm: 330, ozone: 150}
+    out: {floor: 0.000000000000, share: 91.718901934585, say: none}

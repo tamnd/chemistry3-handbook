@@ -18,7 +18,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("a3-11-strip-with-an-enzyme", size=(FULL, 2.8), aspect="auto", kind="drawing",
-        alt="A strip cut along its length. Above the electrode there is a layer with three enzymes, each with a pocket. A blue six- "
+        alt="A strip cut along its length. Above the electrode there is a layer with three enzymes, each with a pocket. A blue six-"
             "sided glucose sits in one pocket. A square, the other sugar, stays outside. A round helper carries two electrons from "
             "an enzyme to the electrode, and a wire goes to a meter.")
 def strip_with_an_enzyme(c):

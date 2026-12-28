@@ -24,6 +24,9 @@ chbFigure("k-from-table", (function () {
     for (T = 300; T <= 1500; T += 25) p.push(t.f2(X(T, a, b)) + "," + t.f2(fn(T)));
     return p.join(" ");
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -50,7 +53,7 @@ chbFigure("k-from-table", (function () {
         if (h > 9) out.push(text("lab", 380, y + h / 2 + 4, GASES[i][0], "start"));
       });
       out.push(text("lab", 363, Y0 + 14, vi ? "hỗn hợp" : "mixture"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

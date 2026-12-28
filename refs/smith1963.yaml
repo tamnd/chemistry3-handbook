@@ -1,0 +1,15 @@
+key: smith1963
+type: report
+authors: [R. W. Smith, M. H. Hirschberg, S. S. Manson]
+last_names: [Smith, Hirschberg, Manson]
+title: "Fatigue behavior of materials under strain cycling in low and intermediate life range"
+publisher: "National Aeronautics and Space Administration"
+number: "NASA TN D-1574"
+year: 1963
+url: "https://ntrs.nasa.gov/citations/19630004374"
+accessed: 2026-12-28
+open: true
+note: "The tables of the static properties were read: steel 4130 soft and hard from one heat, and steel 304 ELC annealed and cold drawn from one heat, each a mean of three tests."
+uses:
+  M3/01: "One melt of steel 4130 with two histories and two strengths, and the same for steel 304."
+  M3/99: "A line in the list of the data, on the page of credits."

@@ -1,0 +1,14 @@
+key: boysbernardi1970
+type: article
+authors: [S. F. Boys, F. Bernardi]
+title: "The calculation of small molecular interactions by the differences of separate total energies. Some procedures with reduced errors"
+journal: Molecular Physics
+volume: 19
+number: "4"
+pages: "553-566"
+year: 1970
+doi: 10.1080/00268977000101561
+open: false
+note: "Only the title and the data of the paper were seen (Crossref)."
+uses:
+  Q2/03: "The paper to which the counterpoise correction goes back."

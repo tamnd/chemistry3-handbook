@@ -36,7 +36,7 @@ Two dangers come with such a mixture before it is hard. *The skin:* parts of a r
 
 ## Rubber with a few knots {#sec:gel-rubber}
 
-The sap of the rubber tree gives long chains without knots. In the heat raw rubber gets soft and sticky. In 1839 Charles Goodyear dropped a mixture of rubber and sulfur into a hot pan. It did not melt. It became firm, and with more heat it became harder [@wikipediavulcanization2026]. Thomas Hancock took out a patent in Britain in November 1843, and Goodyear got his in the United States in 1844. Accounts differ on how much Hancock had learned from samples of Goodyear.
+The sap of the rubber tree gives long chains without knots. In the heat raw rubber gets soft and sticky. The story goes that in 1839 Charles Goodyear dropped a mixture of rubber and sulfur into a hot pan. It did not melt. It became firm, and with more heat it became harder [@wikipediavulcanization2026]. Thomas Hancock took out a patent in Britain in November 1843, and Goodyear got his in the United States in 1844. Accounts differ on how much Hancock had learned from samples of Goodyear.
 
 What had the sulfur done? It had tied the chains to each other. A bridge of one or of several sulfur atoms goes from a carbon atom of one chain to a carbon atom of the next one [@wikipediavulcanization2026]. This is [vulcanization]{.idx}.
 
@@ -64,13 +64,13 @@ A jelly for dessert is mostly water. It holds its shape on the spoon, and in the
 
 The chains are [gelatine]{.idx}, pieces of a protein from skin and bones. In cold water they hold on to each other by hydrogen bonds and by parts that avoid the water [@wikipediagelatin2026]. One such link is weak. Many of them side by side make a knot. The melting point of the gel is below the temperature of the body, and this is why it melts on the tongue.
 
-[Alginate]{.idx} comes from brown seaweed. Its chains carry negative charges, and with sodium ions they stay apart. Calcium ions have two charges, and they hold two chains together [@wikipediaalginicacid2026]. The knots of this net are ions (@fig:gel-net-with-weak-links).
+[Alginate]{.idx} comes from brown seaweed. Its chains carry negative charges, and with sodium ions they stay apart. Calcium ions have two charges, and they hold two chains together [@wikipediaalginicacid2026]. The knots of this net are ions (@fig:gel-net-with-weak-links). Warmth does not melt this gel as it melts gelatine. But salt water can open it, because sodium ions take the places of the calcium ions [@lee2012].
 
 ::: figure fig:gel-net-with-weak-links {fig=m1-06-net-with-weak-links width=1}
-Three sorts of knots: a bond in a cured glue, a bundle of hydrogen bonds in gelatine, and calcium ions between two chains of alginate. Only the first one stays when the net gets warm in water.
+Three sorts of knots: a bond in a cured glue, a bundle of hydrogen bonds in gelatine, and calcium ions between two chains of alginate. Warm water opens only the bundle in gelatine. Salt water can take the calcium ions out. The bond stays in both.
 :::
 
-The count of arms holds for all three. But for weak links $p$ is not a history of what has reacted. It is a balance between closing and opening, and it changes with the temperature. So a dessert can pass its gel point in both directions.
+The count of arms holds for all three. But for weak links $p$ is not a history of what has reacted. It is a balance between closing and opening, and it changes with the temperature in gelatine and with the ions of the water in alginate. So a dessert can pass its gel point in both directions.
 
 ## How much water a net can hold {#sec:gel-water}
 

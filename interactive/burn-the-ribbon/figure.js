@@ -33,8 +33,8 @@ chbFigure("burn-the-ribbon", (function () {
       out.push('<line stroke-width="5" stroke-opacity="0.45" ' + ink("stroke", "#6B7280") + ' x1="' + x.toFixed(1) + '" y1="' + Y(0) + '" x2="' + x.toFixed(1) + '" y2="' + Y(v.metal).toFixed(1) + '"/>');
       out.push('<line stroke-width="5" stroke-opacity="0.6" ' + ink("stroke", RED) + ' x1="' + x.toFixed(1) + '" y1="' + Y(v.metal).toFixed(1) + '" x2="' + x.toFixed(1) + '" y2="' + Y(m.oxide).toFixed(1) + '"/>');
       out.push('<circle cx="' + x.toFixed(1) + '" cy="' + Y(m.oxide).toFixed(1) + '" r="5" stroke-width="1" ' + ink("fill", MARK) + "/>");
-      out.push(text("lab", 14, 20, vi ? "khối lượng oxit, g" : "mass of the oxide, g", "start"));
-      out.push(text("lab", (X(0) + X(0.5)) / 2, 248, vi ? "khối lượng magie, g" : "mass of the magnesium, g"));
+      out.push(text("lab", 14, 20, vi ? "khối lượng oxide, g" : "mass of the oxide, g", "start"));
+      out.push(text("lab", (X(0) + X(0.5)) / 2, 248, vi ? "khối lượng magnesium, g" : "mass of the magnesium, g"));
       return out.join("");
     },
   };

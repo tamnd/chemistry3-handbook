@@ -64,6 +64,9 @@ chbFigure("choose-the-stones", (function () {
     var e = Math.floor(Math.log10(q)), up = "⁰¹²³⁴⁵⁶⁷⁸⁹";
     return (q / Math.pow(10, e)).toFixed(1) + " · 10⁻" + String(-e).replace(/\d/g, function (d) { return up.charAt(+d); });
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -93,7 +96,7 @@ chbFigure("choose-the-stones", (function () {
       out.push(text(16, 268, vi ? "bên trái: đổi theo bộ gạch" : "left: changes with the stones", "start", 12, BLUE));
       out.push(text(16, 286, vi ? "bên phải: chỉ đổi khi nước đổi" : "right: changes only when the water changes", "start", 12, GREEN));
       out.push(text(428, 286, vi ? "tính toán" : "computed", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

@@ -43,7 +43,7 @@ Cho con đường đi xuống: khối lượng của nguyên tử, áp suất h�
 
 *(c)* $q = 10^{-3}/(1{,}910\times10^{-11})^3 = 1{,}44\times10^{29}$.
 
-*(d)* Sóng phải dài ra từ 19,1 pm đến 3,45 nm, tức là 181 lần. Vậy nhiệt độ phải giảm $181^2$ lần, tức là chừng 33 000 lần. Đó là 0,009 K. Từ lâu trước đó, nitrogen đã là chất rắn.
+*(d)* Sóng phải dài ra từ 19,1 pm đến 3,45 nm, tức là 181 lần. Vậy nhiệt độ phải giảm $181^2$ lần, tức là chừng 33 000 lần. Đó là 0,009 K. Từ lâu trước đó, nitơ đã là chất rắn.
 :::
 
 ::: solution exr:mon-xenon-hot
@@ -62,7 +62,7 @@ Cho con đường đi xuống: khối lượng của nguyên tử, áp suất h�
 *(c)* và *(d)* Helium trong một lít có $7{,}75\times10^{27}$ trạng thái. Helium trong hai lít có nhiều gấp 2 lần. Helium ở nhiệt độ gấp đôi có nhiều gấp $2^{3/2} = 2{,}83$ lần. Argon trong một lít có nhiều gấp $(39{,}95/4{,}003)^{3/2} = 31{,}5$ lần.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:mon-heat-capacity
 *(a)* $U = \tfrac32NkT$, nên một mol có $C_V = \tfrac32R = 12{,}47$ J/(K mol). Khối lượng nằm trong $\Lambda$ như một thừa số không thay đổi theo $T$. Trong độ dốc của một logarit, thừa số cố định biến mất.
@@ -81,7 +81,7 @@ Cho con đường đi xuống: khối lượng của nguyên tử, áp suất h�
 
 *(c)* $129{,}2 - 74{,}5 = 54{,}7$ J/(K mol). Muốn có một phép thử, ta cần nhiệt dung của argon rắn từ vùng rất lạnh lên đến điểm nóng chảy, nhiệt nóng chảy, và nhiệt dung của chất lỏng lên đến 87,30 K. Đó là con đường đi lên. Chúng tôi không tìm các con số này.
 
-*(d)* Nhỏ hơn. Các nguyên tử hút nhau thì ở gần nhau nhiều hơn mức ngẫu nhiên. Vậy ít chỗ được dùng đều nhau hơn, và có ít cách hơn.
+*(d)* Nhỏ hơn. Các nguyên tử hút nhau thì ở gần nhau nhiều hơn mức ngẫu nhiên. Vậy các chỗ được dùng kém đều hơn, và có ít cách hơn.
 :::
 
 ::: solution exr:mon-mixing
@@ -117,7 +117,7 @@ Cho con đường đi xuống: khối lượng của nguyên tử, áp suất h�
 ::: solution exr:mon-is-this-a-test
 *(a)* 154,85 và 174,97 J/(K mol).
 
-*(b)* Hai chất khí được tính từ khối lượng và các hằng số. Độ không chắc chắn của chúng là của những thứ ấy. Chất lỏng được tìm bằng các phép đo nhiệt, hoặc bằng phép đo nhiệt cùng với hơi, và phép đo nhiệt có sai số lớn hơn.
+*(b)* Hai chất khí được tính từ khối lượng và các hằng số. Độ không đảm bảo của chúng là của những thứ ấy. Chất lỏng được tìm bằng các phép đo nhiệt, hoặc bằng phép đo nhiệt cùng với hơi, và phép đo nhiệt có sai số lớn hơn.
 
 *(c)* Chỉ chất lỏng mới làm được. Bạn cần thêm áp suất hơi và độ dốc của nó, để đi từ chất lỏng đến hơi mà không dùng công thức. Bạn cũng phải hỏi xem số 75,90 được tìm ra thế nào. Nếu người ta đã dùng đến hơi để tìm ra nó thì nó cũng không phải là nhân chứng.
 
@@ -135,7 +135,7 @@ Nhân hai chiều thay cho ba chiều. Rồi đi lại qua @der:mon-sackur-tetro
 
 *(b)* $\ln Q = N(\ln(q/N) + 1)$ như trước. Bây giờ $q$ tăng theo $T$, nên $U = NkT$. $S = U/T + k\ln Q = Nk(\ln(q/N) + 2)$.
 
-*(c)* $\Lambda^2 = 2{,}56\times10^{-22}$ m², nên $q/N = 10^{-17}/(2{,}56\times10^{-22}) = 39\,100$. $S = 8{,}3145\times(10{,}573 + 2) = 104{,}5$ J/(K mol). Con số này nhỏ hơn 50 so với chất khí ở 1 bar.
+*(c)* $\Lambda^2 = 2{,}56\times10^{-22}$ m², nên $q/N = 10^{-17}/(2{,}56\times10^{-22}) = 39\,100$. $S = 8{,}3145\times(10{,}573 + 2) = 104{,}5$ J/(K mol). Con số này kém chất khí ở 1 bar 50 đơn vị.
 
 *(d)* $kT\,\partial\ln Q/\partial A = NkT/A$. Đó là một lực cho mỗi mét của một cạnh, có đơn vị N/m. Một lớp màng đẩy vào thanh chắn nổi trên mặt nước cũng theo cách ấy.
 :::
@@ -147,7 +147,7 @@ Cắt cột khí thành những lớp mỏng. Mỗi lớp là một cái hộp n
 ::: answer exr:mon-column
 *(a)* Một lớp dày $\mathrm{d}z$ cho $\frac{A\,\mathrm{d}z}{\Lambda^3}\,\mathrm{e}^{-mgz/(kT)}$. Diện tích dưới đường cong này từ không trở lên là $kT/(mg)$. Vậy $q = Az_0/\Lambda^3$. Cột khí được tính như một cái hộp cao $z_0$. Ở độ cao ấy, khối lượng riêng của khí bằng $1/\mathrm{e}$ khối lượng riêng ở dưới.
 
-*(b)* 6,33 km cho argon và 9,02 km cho nitrogen, với $g = 9{,}81$ m/s².
+*(b)* 6,33 km cho argon và 9,02 km cho nitơ, với $g = 9{,}81$ m/s².
 
 *(c)* $q$ tăng theo $T^{3/2}\times T$. Độ dốc của $\tfrac52\ln T$ cho $\tfrac52kT$ cho mỗi nguyên tử, và nhiệt dung $\tfrac52R$ cho một mol.
 

@@ -28,10 +28,10 @@ chbFigure("stretch-the-tube", (function () {
       out.push('<rect x="' + (X0 + 6) + '" y="28" width="' + t.f2(end - X0 - 12) + '" height="26" fill="' + GRAIN + '" fill-opacity="0.35" stroke="' + STEEL + '" stroke-width="1.2"/>');
       for (j = 0, x = X0 + 14; x < end - 10; x += 8, j++) out.push('<circle cx="' + t.f2(x) + '" cy="' + (j % 2 ? 36 : 46) + '" r="4" fill="' + GRAIN + '"/>');
       [X0, end - 6].forEach(function (q) { out.push('<rect x="' + t.f2(q) + '" y="24" width="8" height="34" fill="' + STEEL + '"/>'); });
-      out.push(text("lab", 12, 84, vi ? "cả lần chạy" : "the whole run", "start"));
+      out.push(text("lab", 12, 84, vi ? "cả lượt chạy" : "the whole run", "start"));
       var px = hills(0, 25, 150, 62);
       for (j = 0; j <= 24; j += 4) out.push('<line class="axis" x1="' + t.f2(px(j)) + '" x2="' + t.f2(px(j)) + '" y1="150" y2="154"/>', text("num", px(j), 167, String(j)));
-      out.push(text("lab", X1, 184, vi ? "phút" : "minutes", "end"), text("lab", 12, 206, vi ? "hai đỉnh, phóng to: khung rộng 4 phút" : "the pair, enlarged: a window of 4 minutes", "start"));
+      out.push(text("lab", X1, 184, vi ? "phút" : "minutes", "end"), text("lab", 12, 206, vi ? "cặp pic, phóng to: khung rộng 4 phút" : "the pair, enlarged: a window of 4 minutes", "start"));
       hills((first + second) / 2 - 2, (first + second) / 2 + 2, 300, 84);
       return out.join("");
     },

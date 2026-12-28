@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="223.39pt" viewBox="0 0 378.1 223.39">
 <!-- figure b3-13-trace-in-four-colours from figs/B3/b3-13-trace-in-four-colours.py, function trace; fig:sqc-trace -->
-<metadata id="m3-figure">{"name": "b3-13-trace-in-four-colours", "source": "figs/B3/b3-13-trace-in-four-colours.py", "function": "trace", "labels": ["fig:sqc-trace"], "sha256": "2efcd0f18a38ce2354099630f8d5f002aa6baf8b5ca56154d2ab9e1a4ff3c734", "kind": "spectrum", "alt": "A trace in two rows with 42 peaks in four colours. Above each peak stands its letter; the first ones are T, G, T, G, C, G, G, C. In the upper row the peaks are narrow and high. Towards the end of the lower row they are low and broad and run into each other."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-trace-in-four-colours", "source": "figs/B3/b3-13-trace-in-four-colours.py", "function": "trace", "labels": ["fig:sqc-trace"], "sha256": "39f90a16d07ffefec01c0759c37bb846003af6f8acb0b27bb1f5d02279b0ecf1", "kind": "spectrum", "alt": "A trace in two rows with 42 peaks in four colours. Above each peak stands its letter; the first ones are T, G, T, G, C, G, G, C. In the upper row the peaks are narrow and high. Towards the end of the lower row they are low and broad and run into each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

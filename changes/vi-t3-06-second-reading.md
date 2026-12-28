@@ -1,0 +1,1 @@
+- Changed: the Vietnamese of T3 Chapter 6 after its second reading: some forty sentences that sounded translated or could be misread ("nóng hơn lạnh" now "nóng thắng lạnh", "rơi ra" now "kết tủa" or "kết tinh"), and labels in four figures ("dây nóng", which also means a live wire, now "dây đốt nóng").

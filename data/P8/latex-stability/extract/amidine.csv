@@ -1,0 +1,90 @@
+quantity,salt,concentration,value
+stability ratio,NaCl,0.05,21531.6
+stability ratio,NaCl,0.07,3734.56
+stability ratio,NaCl,0.1,362.182
+stability ratio,NaCl,0.12,34.6059
+stability ratio,NaCl,0.15,7.28384
+stability ratio,NaCl,0.18,2.4705
+stability ratio,NaCl,0.2,1.60421
+stability ratio,NaCl,0.35,0.879665
+stability ratio,NaCl,0.6,1.0385
+stability ratio,NaCl,1,0.927127
+mobility,NaCl,0.008,3.645
+mobility,NaCl,0.02,4.025
+mobility,NaCl,0.05,3.247
+mobility,NaCl,0.1,2.679
+mobility,NaCl,0.15,2.541
+mobility,NaCl,0.25,2.091
+mobility,NaCl,0.35,1.436
+mobility,NaCl,0.5,1.417
+mobility,NaCl,1,1.073
+mobility,NaCl,1.5,0.4656
+stability ratio,K3Fe(CN)6,5.18078e-05,347.475
+stability ratio,K3Fe(CN)6,7.25717e-05,102.252
+stability ratio,K3Fe(CN)6,0.000102973,20.1206
+stability ratio,K3Fe(CN)6,0.000153411,4.2293
+stability ratio,K3Fe(CN)6,0.000204737,1.32895
+stability ratio,K3Fe(CN)6,0.000251771,0.923216
+stability ratio,K3Fe(CN)6,0.000407449,1.02465
+stability ratio,K3Fe(CN)6,0.000620254,1.24298
+stability ratio,K3Fe(CN)6,0.000815023,1.35257
+stability ratio,K3Fe(CN)6,0.00101418,1.47186
+stability ratio,K3Fe(CN)6,0.00206422,3.30108
+stability ratio,K3Fe(CN)6,0.00514649,4.82046
+stability ratio,K3Fe(CN)6,0.0102013,6.29946
+stability ratio,K3Fe(CN)6,0.0155082,5.5363
+stability ratio,K3Fe(CN)6,0.020567,2.25043
+stability ratio,K3Fe(CN)6,0.0305021,1.49061
+stability ratio,K3Fe(CN)6,0.0509426,1.09061
+stability ratio,K3Fe(CN)6,0.100579,1.06088
+stability ratio,K3Fe(CN)6,0.153689,1.06003
+mobility,K3Fe(CN)6,1e-06,2.01233
+mobility,K3Fe(CN)6,2e-06,1.83967
+mobility,K3Fe(CN)6,5e-06,1.428
+mobility,K3Fe(CN)6,1e-05,1.33533
+mobility,K3Fe(CN)6,3e-05,0.9526
+mobility,K3Fe(CN)6,0.0001,0.595667
+mobility,K3Fe(CN)6,0.0003,0.140167
+mobility,K3Fe(CN)6,0.001,-0.3665
+mobility,K3Fe(CN)6,0.003,-1.60533
+mobility,K3Fe(CN)6,0.01,-1.53133
+mobility,K3Fe(CN)6,0.02,-1.05237
+mobility,K3Fe(CN)6,0.05,-0.630467
+mobility,K3Fe(CN)6,0.1,-0.439133
+mobility,K3Fe(CN)6,0.15,-0.341933
+stability ratio,K4Fe(CN)6,9.54765e-06,236.105
+stability ratio,K4Fe(CN)6,1.44833e-05,32.2738
+stability ratio,K4Fe(CN)6,1.68203e-05,7.67498
+stability ratio,K4Fe(CN)6,1.98304e-05,2.46953
+stability ratio,K4Fe(CN)6,2.30451e-05,1.36345
+stability ratio,K4Fe(CN)6,3.21443e-05,0.888135
+stability ratio,K4Fe(CN)6,4.98953e-05,0.946294
+stability ratio,K4Fe(CN)6,6.85057e-05,1.35773
+stability ratio,K4Fe(CN)6,8.15688e-05,1.01201
+stability ratio,K4Fe(CN)6,0.000136146,1.3778
+stability ratio,K4Fe(CN)6,0.000142708,1.21233
+stability ratio,K4Fe(CN)6,0.000171293,1.337
+stability ratio,K4Fe(CN)6,0.000209179,2.10735
+stability ratio,K4Fe(CN)6,0.000296872,6.19023
+stability ratio,K4Fe(CN)6,0.000343551,12.9201
+stability ratio,K4Fe(CN)6,0.000386518,30.2046
+stability ratio,K4Fe(CN)6,0.000475511,76.8333
+mobility,K4Fe(CN)6,1e-07,2.61167
+mobility,K4Fe(CN)6,2e-07,2.404
+mobility,K4Fe(CN)6,5e-07,1.97867
+mobility,K4Fe(CN)6,1e-06,1.79467
+mobility,K4Fe(CN)6,2e-06,1.53967
+mobility,K4Fe(CN)6,5e-06,1.19967
+mobility,K4Fe(CN)6,1e-05,0.9115
+mobility,K4Fe(CN)6,2e-05,0.634833
+mobility,K4Fe(CN)6,5e-05,0.267367
+mobility,K4Fe(CN)6,0.0001,0.0924567
+mobility,K4Fe(CN)6,0.0002,-1.04497
+mobility,K4Fe(CN)6,0.0005,-1.35367
+mobility,K4Fe(CN)6,0.001,-2.16467
+mobility,K4Fe(CN)6,0.002,-2.272
+mobility,K4Fe(CN)6,0.005,-3.01133
+mobility,K4Fe(CN)6,0.01,-2.854
+mobility,K4Fe(CN)6,0.02,-2.12833
+mobility,K4Fe(CN)6,0.05,-1.95633
+mobility,K4Fe(CN)6,0.1,-1.82067

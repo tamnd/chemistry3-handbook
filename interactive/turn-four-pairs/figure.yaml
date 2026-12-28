@@ -37,7 +37,7 @@ say:
     vi: "Giờ bạn thấy một mặt và các mép. Liên kết hydrogen nằm trong tấm, còn các mặt chạm vào tấm bên cạnh."
   above:
     en: "Along the axis the four plates make a fan. From the first to the last the turn is 103 degrees."
-    vi: "Nhìn dọc theo trục, bốn tấm xòe ra như chiếc quạt. Từ tấm đầu đến tấm cuối là 103 độ."
+    vi: "Nhìn dọc theo trục, bốn tấm xoè ra như chiếc quạt. Từ tấm đầu đến tấm cuối là 103 độ."
 # The angle is 90 minus the size of the tilt; done again by hand.
 checks:
   - in: {turn: 20, tilt: 14, show: 0}

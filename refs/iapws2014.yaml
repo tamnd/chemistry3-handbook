@@ -1,0 +1,17 @@
+key: iapws2014
+type: report
+authors: [IAPWS]
+title: "Revised Release on Surface Tension of Ordinary Water Substance"
+publisher: International Association for the Properties of Water and Steam
+number: R1-76(2014)
+year: 2014
+url: https://iapws.org/technical-guidance/release/Surf-H2O
+accessed: 2026-12-28
+open: true
+note: "Recommended values of the surface tension of water from 0.01 to 370 °C with their uncertainties, and an equation with three numbers that goes to zero at 647.096 K. The table is in data/P8/water-tension."
+uses:
+  P8/01: "The tension of water from 0 °C to the critical point, and its slope."
+  P8/02: "The tension of water for the pressures, the drops and the hill."
+  P8/03: "The tension of water in the worked numbers."
+  P8/04: "The tension of water in the worked numbers."
+  P8/99: "The tension of water, in the tables and on the page with the data."

@@ -11,4 +11,6 @@ doi: 10.1038/39807
 open: false
 note: "Only the abstract was read."
 uses:
+  M3/14: "the temperature near which heat begins to hurt"
   E3/09: "That one channel opens for capsaicin and for heat."
+  M3/10: "Nerve ends begin to report heat near 43 degrees Celsius."

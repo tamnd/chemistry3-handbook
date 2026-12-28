@@ -1,0 +1,66 @@
+# P10, chapter 3. The mean after n throws is N(5/6)^n. The ten games are simulated: a die goes out with the chance 1/6 at each throw, with the generator
+# mulberry32 and the seed 7919 * size + 104729 * game. The sentence follows the expected relative scatter, the root of (1 - s)/(N s) with s = (5/6)^n: over 25 percent
+# there is no clock, over 5 percent it is a rough one. The checks come from a second program in Python with whole numbers and fractions.
+# By hand: 1000 * (5/6)^4 = 482.25.
+inputs:
+  - key: size
+    label: {en: "Size of the pile, from 10 dice (1) to 10,000 dice (7)", vi: "Cỡ của đống xúc xắc, từ 10 con (1) tới 10 000 con (7)"}
+    min: 1
+    max: 7
+    step: 1
+    start: 5
+  - key: n
+    label: {en: "Number of throws", vi: "Số lần gieo"}
+    min: 1
+    max: 20
+    step: 1
+    start: 4
+readout:
+  - key: dice
+    label: {en: "Dice at the start", vi: "Số xúc xắc lúc đầu"}
+  - key: mean
+    label: {en: "Left by the law of the mean", vi: "Còn lại theo định luật trung bình"}
+    digits: 1
+  - key: least
+    label: {en: "Smallest of the ten games", vi: "Ít nhất trong mười ván"}
+  - key: most
+    label: {en: "Largest of the ten games", vi: "Nhiều nhất trong mười ván"}
+say:
+  none:
+    en: "The games fall apart. With so few dice left, nobody can read the number of throws from the pile."
+    vi: "Các ván tách xa nhau. Khi còn ít xúc xắc như thế, không ai đọc được số lần gieo từ đống xúc xắc."
+  nearly:
+    en: "The games stay near the mean, but one sees each of them. The pile is a rough clock."
+    vi: "Các ván ở gần giá trị trung bình, nhưng vẫn thấy được từng ván. Đống xúc xắc là một chiếc đồng hồ thô."
+  clock:
+    en: "The ten games lie close to one line. The pile is a good clock, although no die has a plan."
+    vi: "Mười ván nằm sát một đường. Đống xúc xắc là một chiếc đồng hồ tốt, dù không con xúc xắc nào có kế hoạch."
+checks:
+  - in: {size: 1, n: 1}
+    out: {dice: 10, mean: 8.333333333333, least: 7, most: 10, say: nearly}
+  - in: {size: 1, n: 4}
+    out: {dice: 10, mean: 4.822530864198, least: 3, most: 7, say: none}
+  - in: {size: 1, n: 20}
+    out: {dice: 10, mean: 0.260840533046, least: 0, most: 1, say: none}
+  - in: {size: 2, n: 4}
+    out: {dice: 30, mean: 14.467592592593, least: 12, most: 16, say: nearly}
+  - in: {size: 3, n: 4}
+    out: {dice: 100, mean: 48.225308641975, least: 43, most: 55, say: nearly}
+  - in: {size: 3, n: 10}
+    out: {dice: 100, mean: 16.150558288985, least: 15, most: 24, say: nearly}
+  - in: {size: 4, n: 4}
+    out: {dice: 300, mean: 144.675925925926, least: 132, most: 149, say: nearly}
+  - in: {size: 5, n: 1}
+    out: {dice: 1000, mean: 833.333333333333, least: 818, most: 853, say: clock}
+  - in: {size: 5, n: 4}
+    out: {dice: 1000, mean: 482.253086419753, least: 463, most: 504, say: clock}
+  - in: {size: 5, n: 10}
+    out: {dice: 1000, mean: 161.505582889846, least: 150, most: 186, say: nearly}
+  - in: {size: 5, n: 20}
+    out: {dice: 1000, mean: 26.084053304589, least: 16, most: 35, say: nearly}
+  - in: {size: 6, n: 10}
+    out: {dice: 3000, mean: 484.516748669537, least: 469, most: 508, say: clock}
+  - in: {size: 7, n: 4}
+    out: {dice: 10000, mean: 4822.530864197531, least: 4737, most: 4864, say: clock}
+  - in: {size: 7, n: 20}
+    out: {dice: 10000, mean: 260.840533045888, least: 234, most: 285, say: nearly}

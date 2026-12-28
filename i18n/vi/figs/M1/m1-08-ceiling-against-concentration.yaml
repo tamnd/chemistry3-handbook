@@ -1,0 +1,6 @@
+"Ceiling temperature against the concentration of the monomer, from 0.001 to 10 moles per litre in steps of ten. The line climbs from 118 over 164, 223 and 301 to 400 degrees Celsius for the pure liquid. Under the line chains can grow, over it they open.": "Nhiệt độ trần theo nồng độ của monomer, từ 0,001 đến 10 mol mỗi lít theo từng bước gấp mười. Đường đi lên từ 118 qua 164, 223 và 301 đến 400 độ C ở chất lỏng nguyên chất. Dưới đường này các mạch lớn lên được, trên đường này chúng mở ra."
+"monomer, mol/L": "monomer, mol/L"
+"ceiling temperature, °C": "nhiệt độ trần, °C"
+"chains open": "mạch mở ra"
+"chains can grow": "mạch lớn lên được"
+"pure": "nguyên chất"

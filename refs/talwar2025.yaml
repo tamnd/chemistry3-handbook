@@ -1,0 +1,16 @@
+key: talwar2025
+type: article
+authors: [Devki N. Talwar, Hao-Hsiung Lin, Jason T. Haraldsen]
+title: "A Modified Model Dielectric Function for Analyzing Optical Spectra of InGaN Nanofilms on Sapphire Substrates"
+journal: Nanomaterials
+volume: 15
+number: 7
+year: 2025
+pages: "485"
+doi: 10.3390/nano15070485
+url: https://doi.org/10.3390/nano15070485
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read as the text of Europe PMC (PMC11990559) for the gaps of gallium nitride and indium nitride, the value for indium nitride that people believed before 2003, and the bend of the gap of the mixture."
+uses:
+  M3/06: "The gap of indium gallium nitride against the share of indium."

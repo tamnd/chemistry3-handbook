@@ -1,0 +1,11 @@
+key: cod4311114
+type: web
+title: "Crystallography Open Database, entry 4311114: a pair of tungsten(III) atoms"
+publisher: Crystallography Open Database
+year: 2004
+url: "https://www.crystallography.net/cod/4311114.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From D. R. Manke, Z.-H. Loh and D. G. Nocera, Inorganic Chemistry 43, 2004, pages 3618 to 3624, doi 10.1021/ic049795r. 193 K. In the public domain."
+uses:
+  I3/14: "W to W 223.4 pm, computed from the record."

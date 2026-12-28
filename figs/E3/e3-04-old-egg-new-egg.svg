@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e3-04-old-egg-new-egg from figs/E3/e3-04-old-egg-new-egg.py, function old_new; fig:egg-old-new -->
-<metadata id="m3-figure">{"name": "e3-04-old-egg-new-egg", "source": "figs/E3/e3-04-old-egg-new-egg.py", "function": "old_new", "labels": ["fig:egg-old-new"], "sha256": "c99c3b5e0cf663a69d33995e10800b4842f751b78d28bb7868631a48666e9293", "kind": "graph", "alt": "Two bars of equal length, one hundred percent of the ovalbumin. New egg: 95 percent opens at 77 degrees Celsius and 5 percent at 83.5 degrees. After half a year in the cold: 20 percent opens at 77 degrees and 80 percent at 83.5 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-old-egg-new-egg", "source": "figs/E3/e3-04-old-egg-new-egg.py", "function": "old_new", "labels": ["fig:egg-old-new"], "sha256": "d27be4b6eecb37e279f8681d87925f31bb8d261396696734238c19aad70c7989", "kind": "graph", "alt": "Two bars of equal length, one hundred percent of the ovalbumin. New egg: 95 percent opens at 77 degrees Celsius and 5 percent at 83.5 degrees. After half a year in the cold: 20 percent opens at 77 degrees and 80 percent at 83.5 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

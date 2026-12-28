@@ -46,7 +46,7 @@ Sau chương này bạn có thể:
 Bạn cần ba công cụ, và bạn đã dùng cả ba.
 
 1. Một mẫu có các giá trị 10; 10 và 40. Trung bình là bao nhiêu, và một giá trị thường cách trung bình bao xa? (Chương 3 của Tập F3 có độ lệch chuẩn.)
-2. 5 g mạch có 20 000 g/mol là bao nhiêu mol? ([[molar-mass|Khối lượng mol]] nằm ở Tập P1.)
+2. Có bao nhiêu mol mạch trong 5 g, nếu mạch có 20 000 g/mol? ([[molar-mass|Khối lượng mol]] nằm ở Tập P1.)
 3. Logarit thập phân của một khối lượng mol tính bằng g/mol là 4,0. Khối lượng mol ấy là bao nhiêu? Còn nếu logarit là 4,3?
 
 Các câu trả lời là: trung bình là 20, và khoảng cách thường gặp là 14 (căn của trung bình các bình phương: các khoảng cách là 10; 10 và 20); 0,00025 mol, một phần tư milimol; 10 000 g/mol, và 4,3 là thêm một hệ số 2, vậy 20 000 g/mol. Hãy nhớ câu cuối. Trên một trục logarit, mỗi bước 0,3 làm mạch dài gấp đôi.

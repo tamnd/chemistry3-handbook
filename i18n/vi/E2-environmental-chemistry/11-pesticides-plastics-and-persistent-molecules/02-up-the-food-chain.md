@@ -16,7 +16,7 @@ Trong sinh vật phù du, họ tìm thấy 0,04 phần triệu. Trong một con 
 Một chuỗi thức ăn trong đầm, với giá trị thấp nhất và cao nhất của nghiên cứu [@woodwell1967]. Các bước ở giữa được vẽ mà không có con số, vì chúng tôi chỉ đọc phần tóm tắt của bài báo, và ba mũi tên không có nghĩa là chuỗi có ba bước. Các con vật không vẽ đúng tỉ lệ.
 :::
 
-Một phần triệu của cơ thể là một miligam trong một kilôgam. Vậy trong một con mòng biển nặng nửa kilôgam có khoảng 40 mg. Nhìn thì chẳng đáng bao nhiêu: một nhúm muối còn nặng hơn vài lần. Nhưng không ai cho con mòng biển ăn DDT bằng thìa. Nó ăn cá. DDT đã đậm lên như thế ở đâu?
+Một phần triệu của cơ thể là một miligam trong một kilôgam. Vậy trong một con mòng biển nặng nửa kilôgam có khoảng 40 mg. Nhìn thì chẳng đáng bao nhiêu: một nhúm muối còn nặng gấp mấy lần thế. Nhưng không ai cho con mòng biển ăn DDT bằng thìa. Nó ăn cá. DDT đã đậm lên như thế ở đâu?
 
 ::: example ex:pop-marsh (Từ sinh vật phù du đến mòng biển)
 Từ 0,04 đến 75 phần triệu: hệ số là bao nhiêu? Và một bước là bao nhiêu, nếu các bước đều như nhau? Có bao nhiêu bước thì chúng tôi không biết, nên hãy lấy bốn, rồi lấy năm.
@@ -63,7 +63,7 @@ $$ \frac{c}{c_\mathrm{food}} = \frac{a f}{k + g}. $$ {#eq:pop-step}
 Hãy đọc nó trước khi dùng. Trên vạch là những gì con vật ăn vào, dưới vạch là những gì nó mất đi. Tỉ số octanol với nước không có trong công thức. Nó trốn trong $k$: thứ gì nằm trong mỡ thì hầu như không ra. Còn một chất mà cơ thể có dụng cụ thì có $k$ lớn, dù nó tan trong mỡ tốt đến đâu. Chính mỡ là một chất như thế. Ngày nào ta cũng ăn mỡ, và ta đốt nó.
 
 ::: example ex:pop-one-step (Một con chim và hai chất)
-Mỗi ngày một con chim ăn lượng cá bằng một phần mười khối lượng của nó. Tám phần mười của một chất trong cá vào được cơ thể nó. Nó đã trưởng thành, nên $g = 0$. Hệ số là bao nhiêu, nếu chu kì bán huỷ trong con chim là 100 ngày? Còn nếu là một ngày? Các con số là tự nghĩ ra, và có cỡ đúng cho một con chim ăn cá.
+Mỗi ngày một con chim ăn lượng cá bằng một phần mười khối lượng của nó. Tám phần mười của một chất trong cá vào được cơ thể nó. Nó đã trưởng thành, nên $g = 0$. Hệ số là bao nhiêu, nếu chu kì bán huỷ trong con chim là 100 ngày? Còn nếu là một ngày? Các con số là tự nghĩ ra, và có cỡ hợp với một con chim ăn cá.
 
 Trước hết hãy đoán: trong 100 ngày con chim ăn gấp mười lần khối lượng của chính nó. Vậy nồng độ có thể tăng lên.
 

@@ -22,7 +22,7 @@ Hãy vẽ tay cả hai đường cong. Rồi với mỗi phản ứng, hãy tìm
 :::
 
 ::: exercise exr:osc-period-of-a-record {level=1 kind=data}
-Trong một phút của lần chạy 5, các chỗ cắt qua một mức đứng ở 601,1; 606,9; 613,0; 618,9; 624,8; 630,8; 636,7; 642,7; 648,6 và 655,0 s. Chu kì trung bình là bao nhiêu? Lượt nào ngắn nhất, lượt nào dài nhất? Với nhịp này, bạn chờ đợi bao nhiêu lượt trong mười phút?
+Trong một phút của lần chạy 5, các chỗ cắt qua một mức đứng ở 601,1; 606,9; 613,0; 618,9; 624,8; 630,8; 636,7; 642,7; 648,6 và 655,0 s. Chu kì trung bình là bao nhiêu? Lượt nào ngắn nhất, lượt nào dài nhất? Với nhịp này, bạn dự đoán có bao nhiêu lượt trong mười phút?
 :::
 
 ::: exercise exr:osc-which-is-dead {level=1 kind=context views=true}
@@ -56,7 +56,7 @@ Cho @exr:osc-two-loops. Bên trái là hai vòng của các phương trình Lotk
 :::
 
 ::: exercise exr:osc-sixth-run {level=2 kind=data}
-Một người bạn thêm một giọt chất mới vào bình đo thứ sáu có hỗn hợp của @lab:osc-five-runs, và tìm được chu kì 5,0 s. "Nó làm đồng hồ chạy nhanh hơn!" Năm lần chạy không có giọt ấy cho 5,51; 5,46; 5,73; 5,33 và 6,25 s. Với độ tin cậy 95 phần trăm, bạn chờ đợi lần chạy thứ sáu *không có* giọt ấy nằm trong khoảng nào? Bạn nói gì với người bạn, và thí nghiệm tiếp theo nên ra sao?
+Một người bạn thêm một giọt chất mới vào bình đo thứ sáu có hỗn hợp của @lab:osc-five-runs, và tìm được chu kì 5,0 s. "Nó làm đồng hồ chạy nhanh hơn!" Năm lần chạy không có giọt ấy cho 5,51; 5,46; 5,73; 5,33 và 6,25 s. Với độ tin cậy 95 phần trăm, bạn dự đoán lần chạy thứ sáu *không có* giọt ấy nằm trong khoảng nào? Bạn nói gì với người bạn, và thí nghiệm tiếp theo nên ra sao?
 :::
 
 ::: exercise exr:osc-wave-against-spreading {level=2 kind=estimation}

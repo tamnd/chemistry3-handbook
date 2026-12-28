@@ -15,6 +15,9 @@ chbFigure("read-the-head", (function () {
     return '<text class="lab" x="' + x + '" y="' + y + '" text-anchor="' + (anchor || "middle") + '" style="' + (colour ? "fill:" + colour + ";" : "") +
       "font-size:" + (size || 16) + 'px">' + s + "</text>";
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     drag: { x: "n" },
@@ -30,7 +33,7 @@ chbFigure("read-the-head", (function () {
       out += '<line class="axis" x1="20" y1="104" x2="220" y2="104"/>' + word(x, 141, cell(m.power), NUMBER, m.power < -14 ? 13 : 16);
       out += word(242, 72, t.lang === "vi" ? "tiêu đề" : "head", "", 14, "start") + word(242, 141, t.lang === "vi" ? "ô" : "cell", "", 14, "start");
       out += word(12, 200, t.lang === "vi" ? "D = 2,296 × 10⁻⁹ m²/s" : "D = 2.296 × 10⁻⁹ m²/s", WHOLE, 16, "start");
-      return out;
+      return decimals(out, t);
     },
   };
 })());

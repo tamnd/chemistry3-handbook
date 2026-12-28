@@ -95,5 +95,5 @@ Vì sao các cuộn lớn lên theo độ dài như chúng vẫn làm, và ngư�
 :::
 
 ::: figure fig:avg-check-first {fig=m1-03-check-who-comes-first width=1}
-Những gì đầu dò đã vẽ. Mẫu là bịa ra, còn trục là trục của cái máy cũ.
+Những gì đầu dò đã vẽ. Mẫu do chúng tôi đặt ra, còn trục là trục của cái máy cũ.
 :::

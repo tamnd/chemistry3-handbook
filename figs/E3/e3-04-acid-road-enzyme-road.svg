@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e3-04-acid-road-enzyme-road from figs/E3/e3-04-acid-road-enzyme-road.py, function roads; fig:egg-two-roads -->
-<metadata id="m3-figure">{"name": "e3-04-acid-road-enzyme-road", "source": "figs/E3/e3-04-acid-road-enzyme-road.py", "function": "roads", "labels": ["fig:egg-two-roads"], "sha256": "44b653c3c2f9135d02e70dba45d3d8409ec0ce09433700fafd437044c4fdea7f", "kind": "drawing", "alt": "Two rows. Above, acid: balls with hair and minus signs become balls with flat hair and no charge, and then stick together to a net. Below, an enzyme: balls with hair and minus signs lose their hair, which floats away as short pieces, and then stick together to a net."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-acid-road-enzyme-road", "source": "figs/E3/e3-04-acid-road-enzyme-road.py", "function": "roads", "labels": ["fig:egg-two-roads"], "sha256": "f32285b10963d02cadfea77682612d717988655b1f2ddffc41617609239a5877", "kind": "drawing", "alt": "Two rows. Above, acid: balls with hair and minus signs become balls with flat hair and no charge, and then stick together to a net. Below, an enzyme: balls with hair and minus signs lose their hair, which floats away as short pieces, and then stick together to a net."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

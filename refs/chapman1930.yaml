@@ -8,6 +8,7 @@ volume: 3
 year: 1930
 pages: "103-125"
 open: false
-note: "Named for its title and its date only; the paper itself was not opened. What the text says about it comes from match2025."
+note: "Named for its title and its date only; the paper itself was not opened. What the text says about it comes from Match et al. 2025."
 uses:
   E2/04: "The date of the four reactions; title only."
+  P9/12: "The date of the four reactions; title only."

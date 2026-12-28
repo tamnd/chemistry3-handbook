@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là một bước đầu tiên. Hai sao cần hai ý, hoặc có một hình mà bạn phải đọc cẩn thận. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao có một gợi ý trong phần lời giải. Bạn cần một cây bút chì và một máy tính bỏ túi, và với một bài thì cần một bảng tính. Ở đâu các con số là bịa ra thì bài tập nói rõ.
+Một sao là một bước đầu tiên. Hai sao cần hai ý, hoặc có một hình mà bạn phải đọc cẩn thận. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao có một gợi ý trong phần lời giải. Bạn cần một cây bút chì và một máy tính bỏ túi, và với một bài thì cần một bảng tính. Ở đâu các con số do chúng tôi đặt ra thì bài tập nói rõ.
 
 ## Những bước đầu tiên
 
@@ -34,7 +34,7 @@ Bốn người có một con số cho cùng một mẫu. Mỗi người có trun
 :::
 
 ::: exercise exr:avg-read-the-calibration (Ba đỉnh trên tờ giấy cũ) {level=1 kind=data}
-Một phòng thí nghiệm gửi một hỗn hợp của ba mẫu hẹp qua cái cột của năm 1972. @fig:avg-problem-three-peaks là tờ giấy của máy ghi. Mẫu là bịa ra. Phép hiệu chuẩn thì có thật, @eq:avg-calibration.
+Một phòng thí nghiệm gửi một hỗn hợp của ba mẫu hẹp qua cái cột của năm 1972. @fig:avg-problem-three-peaks là tờ giấy của máy ghi. Mẫu do chúng tôi đặt ra. Phép hiệu chuẩn thì có thật, @eq:avg-calibration.
 
 ::: figure fig:avg-problem-three-peaks {fig=m1-03-problem-three-peaks width=1}
 Ba đỉnh. Một lần xả là 5 mL.
@@ -47,7 +47,7 @@ Ba đỉnh. Một lần xả là 5 mL.
 :::
 
 ::: exercise exr:avg-two-bottles (Hai chai đổ làm một) {level=1 kind=computation}
-Chai A có $M_\mathrm{n} = 20\,000$ và $M_\mathrm{w} = 40\,000$ g/mol. Chai B có 60 000 và 120 000 g/mol. Có người nấu chảy chung 1 phần A với 3 phần B, tính theo khối lượng. Các con số là bịa ra.
+Chai A có $M_\mathrm{n} = 20\,000$ và $M_\mathrm{w} = 40\,000$ g/mol. Chai B có 60 000 và 120 000 g/mol. Có người nấu chảy chung 1 phần A với 3 phần B, tính theo khối lượng. Các con số do chúng tôi đặt ra.
 
 1. Hai trung bình của hỗn hợp là bao nhiêu?
 2. Độ đa phân tán của nó là bao nhiêu? So nó với độ đa phân tán của A và của B.
@@ -70,7 +70,7 @@ Ba đám đông. Hãy đếm các mạch, rồi đếm các hạt cườm.
 :::
 
 ::: exercise exr:avg-two-peaks (Hai ngọn đồi) {level=2 kind=data}
-Một mẫu cho ngọn đồi của @fig:avg-problem-two-peaks. Mẫu là bịa ra. Phần bên trái chiếm 30 phần trăm của toàn bộ diện tích.
+Một mẫu cho ngọn đồi của @fig:avg-problem-two-peaks. Mẫu do chúng tôi đặt ra. Phần bên trái chiếm 30 phần trăm của toàn bộ diện tích.
 
 ::: figure fig:avg-problem-two-peaks {fig=m1-03-problem-two-peaks width=1}
 Một mẫu, một lần chạy, hai đỉnh.
@@ -83,10 +83,10 @@ Một mẫu, một lần chạy, hai đỉnh.
 :::
 
 ::: exercise exr:avg-lost-tail (Cái lọc) {level=2 kind=context}
-Trước khi chảy vào cột, một dung dịch đi qua một cái lọc mịn. Một hôm các lỗ của cái lọc mịn quá, và những cuộn dài nhất của cái chai ở lại trong đó. @fig:avg-problem-lost-tail cho thấy hai đường cong. Chuyện mất mát là bịa ra: mọi mạch trên 145 000 g/mol đều mất, và chúng là 6,3 phần trăm khối lượng.
+Trước khi chảy vào cột, một dung dịch đi qua một cái lọc mịn. Một hôm các lỗ của cái lọc mịn quá, và những cuộn dài nhất của cái chai ở lại trong đó. @fig:avg-problem-lost-tail cho thấy hai đường cong. Chuyện mất mát do chúng tôi đặt ra: mọi mạch trên 145 000 g/mol đều mất, và chúng là 6,3 phần trăm khối lượng.
 
 ::: figure fig:avg-problem-lost-tail {fig=m1-03-problem-lost-tail width=1}
-Đường cong đo được của SRM 1475, và vẫn đường cong ấy sau một cái lọc hỏng. Chuyện mất mát là bịa ra, phần còn lại là số đo.
+Đường cong đo được của SRM 1475, và vẫn đường cong ấy sau một cái lọc hỏng. Chuyện mất mát do chúng tôi đặt ra, phần còn lại là số đo.
 :::
 
 1. Dùng bảng tám dải (@fig:avg-eight-strips) mà bỏ dòng cuối. Bây giờ hai trung bình là bao nhiêu? (Hãy chia cho khối lượng còn lại.)
@@ -172,7 +172,7 @@ Giấy chứng nhận cho $M_\mathrm{n} = 18\,310 \pm 360$ và $M_\mathrm{w} = 5
 :::
 
 ::: exercise exr:avg-only-two-numbers (Một tờ giấy chứng nhận mỏng) {level=3 kind=context}
-Một nhà cung cấp gửi một tờ giấy cho một polymer. Trên đó có hai con số: "$M_\mathrm{w} = 210\,000$ g/mol" và "$[\eta] = 98$ mL/g". Không có gì khác. Tờ giấy là bịa ra.
+Một nhà cung cấp gửi một tờ giấy cho một polymer. Trên đó có hai con số: "$M_\mathrm{w} = 210\,000$ g/mol" và "$[\eta] = 98$ mL/g". Không có gì khác. Tờ giấy do chúng tôi đặt ra.
 
 1. Bạn biết gì về trung bình số? Bạn có thể nói chắc chắn điều gì?
 2. Hai người mua đọc tờ giấy. Một người làm những cái chai không được vỡ khi rơi. Người kia làm bao bì cho thức ăn, và ông sợ các phân tử nhỏ đi lang thang vào thức ăn. Với ai thì tờ giấy gần đủ? Với ai thì nó gần như vô giá trị?
@@ -180,7 +180,7 @@ Một nhà cung cấp gửi một tờ giấy cho một polymer. Trên đó có 
 :::
 
 ::: exercise exr:avg-check-a-column (Sáng thứ Hai) {level=3 kind=data}
-Một phòng thí nghiệm gửi vẫn một cái chai, SRM 1475, qua cột của mình vào mỗi thứ Hai. Suốt một năm cả hai trung bình đều ra như nhau, 16 800 và 50 000 g/mol với 56 dải. Thứ Hai này cả đường ghi đã dời sang phải một mililit, tức là 0,2 lần xả (@fig:avg-problem-column). Không ai thay đổi phép hiệu chuẩn trong máy tính. Câu chuyện là bịa ra, với đường cong thật và phép hiệu chuẩn thật.
+Một phòng thí nghiệm gửi vẫn một cái chai, SRM 1475, qua cột của mình vào mỗi thứ Hai. Suốt một năm cả hai trung bình đều ra như nhau, 16 800 và 50 000 g/mol với 56 dải. Thứ Hai này cả đường ghi đã dời sang phải một mililit, tức là 0,2 lần xả (@fig:avg-problem-column). Không ai thay đổi phép hiệu chuẩn trong máy tính. Câu chuyện do chúng tôi đặt ra, với đường cong thật và phép hiệu chuẩn thật.
 
 ::: figure fig:avg-problem-column {fig=m1-03-problem-check-a-column width=1}
 Đường ghi của cái chai vào hai ngày thứ Hai, tính từ giấy chứng nhận và từ phép hiệu chuẩn năm 1972.

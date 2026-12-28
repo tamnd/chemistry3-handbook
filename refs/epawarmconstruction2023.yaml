@@ -1,0 +1,12 @@
+key: epawarmconstruction2023
+type: report
+title: "Documentation for Greenhouse Gas Emission and Energy Factors Used in the Waste Reduction Model (WARM): Construction Materials Chapters"
+publisher: U.S. Environmental Protection Agency
+number: EPA-530-R-23-020
+year: 2023
+url: https://www.epa.gov/system/files/documents/2023-12/warm_construction_materials_v16_dec.pdf
+accessed: 2026-12-28
+open: true
+note: "Version 16, December 2023. Energy of process and transport for one short ton of structural steel, bricks and PVC, in million Btu. United States. Our rows are in data/M3/embodied-energy."
+uses:
+  M3/14: "The energy of new steel, of steel from scrap and of PVC."

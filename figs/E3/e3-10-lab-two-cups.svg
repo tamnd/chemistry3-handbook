@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e3-10-lab-two-cups from figs/E3/e3-10-cups.py, function two_cups; fig:yol-lab-cups -->
-<metadata id="m3-figure">{"name": "e3-10-lab-two-cups", "source": "figs/E3/e3-10-cups.py", "function": "two_cups", "labels": ["fig:yol-lab-cups"], "sha256": "0f4c21adbf9374924489a602c7d6e442c48e72001c1016747db76a97d2c7154d", "kind": "drawing", "alt": "Three pairs of open clear cups, A without and B with mustard. Before stirring: a layer of clear oil of the height H on the water; the water of B is yellow with mustard. Right after: both cups are cloudy with many drops. Later: A has a layer of clear oil on top, of the height h, a thin cloudy layer and water; B has a cloudy layer on top and cloudy water below, and no clear oil."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-lab-two-cups", "source": "figs/E3/e3-10-cups.py", "function": "two_cups", "labels": ["fig:yol-lab-cups"], "sha256": "2c36a496c003af49ab0c6cb30e0599cb1261bf730f8055b7b426886e57653f90", "kind": "drawing", "alt": "Three pairs of open clear cups, A without and B with mustard. Before stirring: a layer of clear oil of the height H on the water; the water of B is yellow with mustard. Right after: both cups are cloudy with many drops. Later: A has a layer of clear oil on top, of the height h, a thin cloudy layer and water; B has a cloudy layer on top and cloudy water below, and no clear oil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

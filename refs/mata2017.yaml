@@ -1,0 +1,16 @@
+key: mata2017
+type: article
+authors: [Ricardo A. Mata, Martin A. Suhm]
+title: "Benchmarking Quantum Chemical Methods: Are We Heading in the Right Direction?"
+journal: Angewandte Chemie International Edition
+volume: 56
+number: "37"
+year: 2017
+pages: "11011-11018"
+doi: 10.1002/anie.201611308
+url: https://d-nb.info/1268524689/34
+accessed: 2026-12-28
+open: true
+note: "Read in part, in the copy of the German National Library. The first page tells the story of the energy that parts the hydrogen molecule: 36117.4 per centimetre computed, 36113.6 ± 0.6 measured, and a later measurement that agreed with the computed value."
+uses:
+  Q2/12: "The story of a measured value that was mended after a calculation, with its numbers."

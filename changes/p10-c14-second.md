@@ -1,0 +1,1 @@
+- Fixed: P10 Chapter 14, the caesium-134 of forty years, the maize, the deposit after 300 years and the speed of strontium in soil have the numbers of the arithmetic and of the paper, and the picture of the lost home sets in bold what the report names.

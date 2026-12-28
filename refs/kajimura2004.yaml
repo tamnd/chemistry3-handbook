@@ -9,3 +9,6 @@ pages: "1993-2002"
 doi: 10.1242/jeb.00901
 open: false
 note: "Abstract read through Europe PMC, the paper was not opened. Rainbow trout: 53 to 68 percent of the nitrogen as ammonia, 6 to 10 percent as urea, no uric acid found, and 12 to 20 percent of unknown form. The table is in data/B2/nitrogen-of-animals."
+uses:
+  B2/00: "The tables of structures and data at the back."
+  B2/09: "The nitrogen of six animals, in the data lab."

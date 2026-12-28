@@ -5,14 +5,14 @@ description: >-
 slug: food-chemistry
 level: undergraduate
 year: 3
-budget: 420                      # the entry of the roadmap; the plan asks for 578, and Chapters 1 and 5 are built and counted first (plan, Section 2.3)
+budget: 687                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 584, front matter 16, back matter 28, solutions 58, index 1
 prerequisites: [B1]
 math3: []
 phys3: []
 cas: [17]
 units: SI
 lean_lib: E3
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # all fourteen chapters are written; no person has read the volume yet
 chapters:
   - 01-water
   - 02-sugars-and-starch

@@ -106,7 +106,7 @@ Và mô hình bỏ qua điều gì? Phần lớn hình dạng. Zhabotinsky nói 
 ::: check chk:a-loop-that-all-ways-reach
 1. @fig:osc-check-cycle có hai hỗn hợp, mỗi hỗn hợp có hai chỗ xuất phát. Hỗn hợp nào có chu trình giới hạn?
 2. Cái phanh đang ở 60. Trong mô hình, nó giảm e lần trong mỗi đơn vị thời gian. Bao lâu nữa thì chất tiếp sức có thể tăng?
-3. Bạn làm cho giai đoạn chậm của một hỗn hợp thật nhanh gấp đôi và để nguyên các giai đoạn nhanh. Bạn chờ đợi chu kì thay đổi ra sao?
+3. Bạn làm cho giai đoạn chậm của một hỗn hợp thật nhanh gấp đôi và để nguyên các giai đoạn nhanh. Bạn dự đoán chu kì thay đổi ra sao?
 :::
 
 ::: figure fig:osc-check-cycle {fig=p4-14-check-limit-cycle width=1}

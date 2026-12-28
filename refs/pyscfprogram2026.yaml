@@ -1,0 +1,11 @@
+key: pyscfprogram2026
+type: web
+title: "PySCF: Python-based simulations of chemistry framework, licence file"
+publisher: PySCF developers
+year: 2026
+url: https://github.com/pyscf/pyscf/blob/master/LICENSE
+accessed: 2026-12-28
+open: true
+note: "Apache License, version 2.0. The computed numbers of Q2 come from version 2.15.1."
+uses:
+  Q2/01: "The licence of a program that the box on installing names."

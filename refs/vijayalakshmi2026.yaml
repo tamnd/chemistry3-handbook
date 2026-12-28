@@ -1,0 +1,16 @@
+key: vijayalakshmi2026
+type: article
+authors: [L. Vijayalakshmi, K. Naveen Kumar, Kishor Palle, Jiseok Lim]
+title: "Advanced Multifunctional Optical Coatings for Transparent Glazing: Materials Chemistry, Microstructure, Structure-Property Relationships, and Greenhouse Applications: A Review"
+journal: International Journal of Molecular Sciences
+volume: 27
+number: 17
+year: 2026
+pages: 7750
+doi: 10.3390/ijms27177750
+url: https://doi.org/10.3390/ijms27177750
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. A review of films on window glass, with the emissivity of coats that one can buy."
+uses:
+  M3/09: "The emissivity of coats that one can buy."

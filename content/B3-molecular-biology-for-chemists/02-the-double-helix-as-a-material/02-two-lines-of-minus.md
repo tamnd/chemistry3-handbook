@@ -31,7 +31,7 @@ The second story gives a formula at once. The gain of a particle that goes into 
 ::: law law:dhm-salt (Salt and the helix) {lean="none: a rule fitted to measured melting curves"}
 For a short helix with $n$ steps, in water with $c$ of single positive ions between 0.01 and 1 mol/L, the enthalpy stays the same and the entropy of forming the helix is
 
-$$ \Delta S^\circ(c) = \Delta S^\circ(1\ \text{mol/L}) + 1.54\ \mathrm{J/(mol\,K)} \cdot n \ln\frac{c}{1\ \text{mol/L}} . $$ {#eq:dhm-salt}
+$$ \Delta S^\circ(c) = \Delta S^\circ(1\ \text{mol/L}) + \qty{1.54}{}\ \mathrm{J/(mol\,K)} \cdot n \ln\frac{c}{1\ \text{mol/L}} . $$ {#eq:dhm-salt}
 :::
 
 The number 1.54 is the result of a fit to 26 short helices, and SantaLucia gives an error of more than a quarter for it [@santalucia1998]. Divide it by $R$ and you get 0.19. So in this rule each step sets free about one fifth of an ion. Do not look for the fifth of an ion under a microscope. It is a mean over a cloud.

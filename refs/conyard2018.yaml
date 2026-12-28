@@ -1,0 +1,16 @@
+key: conyard2018
+type: article
+title: "A new twist in the photophysics of the GFP chromophore: a volume-conserving molecular torsion couple"
+authors: [Jamie Conyard, Ismael A. Heisler, Yohan Chan, Philip C. Bulman Page, Stephen R. Meech, Lluís Blancafort]
+journal: Chemical Science
+year: 2018
+volume: 9
+number: 7
+pages: "1803-1812"
+doi: 10.1039/c7sc04091a
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5892128/
+accessed: 2026-12-28
+open: true
+note: "Read in part: the introduction, on the free dye of the green protein, how it loses its energy, and the locked form with a lifetime a thousand times as long. Licence CC BY 3.0."
+uses:
+  P9/03: "The dye of the green protein without its protein: it twists and stays dark."

@@ -1,0 +1,14 @@
+key: karczmarska2025
+type: article
+authors: [Agnieszka Karczmarska, Wiktoria Laskowska, Danuta Stróż, Katarzyna Pawlik]
+title: "Inside the Framework: Structural Exploration of Mesoporous Silicas MCM-41, SBA-15, and SBA-16"
+journal: "Materials"
+volume: 18
+number: 15
+year: 2025
+pages: "3597"
+doi: 10.3390/ma18153597
+open: true
+note: "CC BY. Used for the sizes of the holes and walls."
+uses:
+  P8/09: "How wide the holes of MCM-41 are and how thick its walls."

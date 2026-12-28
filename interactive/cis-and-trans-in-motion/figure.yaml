@@ -1,0 +1,63 @@
+# I3, chapter 3. Four carbon monoxide and two other neighbours L in the shapes trans and cis, with their four patterns each, from the highest band down.
+# The still picture is figs/I3/i3-03-count.py, i3-03-cis-and-trans-in-motion.
+inputs:
+  - key: shape
+    label: {en: "Shape: 0 is trans, 1 is cis", vi: "Hình dạng: 0 là trans, 1 là cis"}
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+  - key: pattern
+    label: {en: "Pattern", vi: "Kiểu dao động"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: swing
+    label: {en: "Swing it to and fro", vi: "Kéo qua lại"}
+    min: -1
+    max: 1
+    step: 0.1
+    start: 1
+readout:
+  - key: strength
+    label: {en: "Strength in the infrared", vi: "Cường độ trong phổ hồng ngoại"}
+    unit: ""
+    digits: 2
+say:
+  cancel:
+    en: "Each arrow has another one against it, and the sum is nothing at every moment. Infrared light does not see this pattern."
+    vi: "Mỗi mũi tên đều có một mũi tên ngược lại, và tổng luôn bằng không. Ánh sáng hồng ngoại không thấy kiểu này."
+  pair:
+    en: "One end gets longer while the other gets shorter, and the arrows add. Patterns 3 and 4 look the same along two axes: one pace, one band."
+    vi: "Một đầu dài ra trong khi đầu kia ngắn lại, và các mũi tên cộng lại. Kiểu 3 và 4 giống nhau theo hai trục: cùng một nhịp, một vạch."
+  loan:
+    en: "All four in step. The pair up and down cancels, and only the two singles have a sum. The band at the top is weak."
+    vi: "Cả bốn cùng nhịp. Cặp trên và dưới triệt tiêu nhau, chỉ hai phân tử lẻ có tổng. Vạch cao nhất thì yếu."
+  singles:
+    en: "The two singles get longer while the pair gets shorter. The pair cancels again, and the singles have a larger sum than before."
+    vi: "Hai phân tử lẻ dài ra trong khi cặp kia ngắn lại. Cặp lại triệt tiêu, và hai phân tử lẻ có tổng lớn hơn trước."
+  against:
+    en: "The two singles swing against each other. At a right angle their arrows still add to something."
+    vi: "Hai phân tử lẻ dao động ngược nhau. Ở góc vuông, các mũi tên của chúng vẫn cộng thành một tổng."
+  across:
+    en: "The pair swings against each other. Its two arrows point the same way: the strongest band."
+    vi: "Hai phân tử của cặp dao động ngược nhau. Hai mũi tên cùng chiều: vạch mạnh nhất."
+# By hand: a matrix of four springs for each shape, solved with numpy; the strength is the square of the sum of the arrows.
+checks:
+  - in: {shape: 0, pattern: 1, swing: 1}
+    out: {strength: 0, band: 2014.68162249, say: cancel}
+  - in: {shape: 0, pattern: 2, swing: 1}
+    out: {strength: 0, band: 1887.176207989, say: cancel}
+  - in: {shape: 0, pattern: 3, swing: 1}
+    out: {strength: 2, band: 1820.07693244, say: pair}
+  - in: {shape: 0, pattern: 4, swing: 1}
+    out: {strength: 2, band: 1820.07693244, say: pair}
+  - in: {shape: 1, pattern: 1, swing: 1}
+    out: {strength: 0.31818035373, band: 1995.023508425, say: loan}
+  - in: {shape: 1, pattern: 2, swing: 1}
+    out: {strength: 0.68181964627, band: 1856.353479495, say: singles}
+  - in: {shape: 1, pattern: 3, swing: 1}
+    out: {strength: 1, band: 1835, say: against}
+  - in: {shape: 1, pattern: 4, swing: 1}
+    out: {strength: 2, band: 1820.07693244, say: across}

@@ -76,7 +76,7 @@ An invented record, so that you see how to read it. The level line at brown 2 gi
 
 2. **Read the times.** Draw a level line at a brown that all three curves reach, and read where they cross it. If the fridge does not get there in an hour, choose a lower line.
 3. **Take the quotient.** In the invented record brown 2 is reached after 21 minutes at 20 °C and after 47 minutes at 6 °C. So $k_{20}/k_6 = 47/21 = 2.24$, and
-$$ E_\mathrm{a} = \frac{R\,T_1\,T_2\,\ln 2.24}{T_2-T_1} = \frac{8.314 \times 279.15 \times 293.15 \times 0.806}{14}\ \mathrm{J/mol} = 39\ \mathrm{kJ/mol}. $$
+$$ E_\mathrm{a} = \frac{R\,T_1\,T_2\,\ln \qty{2.24}{}}{T_2-T_1} = \frac{\qty{8.314}{} \times \qty{279.15}{} \times \qty{293.15}{} \times \qty{0.806}{}}{14}\ \mathrm{J/mol} = 39\ \mathrm{kJ/mol}. $$
 4. **How sure is it?** Your eye is good to half a field. Read the time once for brown 1.5 and once for 2.5, and compute with both. If the slope is small, a half field is ten minutes, and this can change the factor for ten degrees from 1.5 to 2.5. Values between 1.5 and 4 would not surprise us.
 
 **What your data rule out.** "It is the air that does it." The air is the same at all three places. If only the arrival of oxygen counted, the temperature would hardly matter, because oxygen moves through water only a little faster when it is ten degrees warmer. If your factor is near 1.2, take this idea seriously: then the enzyme is waiting for oxygen, and you have measured the wrong step.

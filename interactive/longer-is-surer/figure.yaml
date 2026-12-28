@@ -1,0 +1,58 @@
+# P10, Chapter 4. The doubt of a count of n clicks is its root; in percent 100/sqrt(n). n is the mean number of clicks for the rate and the time that are chosen.
+# The still picture is figs/P10/p10-04-twelve.py. The checks were computed in Python.
+inputs:
+  - key: rate
+    label: {en: "Rate, clicks per minute", vi: "Tốc độ đếm, mỗi phút"}
+    min: 1
+    max: 200
+    step: 1
+    start: 10
+  - key: time
+    label: {en: "Time, minutes", vi: "Thời gian, phút"}
+    min: 1
+    max: 1000
+    step: 1
+    start: 1
+readout:
+  - key: n
+    label: {en: "Clicks, on the average", vi: "Số đếm trung bình"}
+    digits: 0
+  - key: root
+    label: {en: "Their root", vi: "Căn bậc hai của nó"}
+    digits: 1
+  - key: percent
+    label: {en: "Doubt, percent", vi: "Độ không chắc, phần trăm"}
+    digits: 2
+  - key: each
+    label: {en: "Doubt of the rate, per minute", vi: "Độ không chắc của tốc độ đếm, mỗi phút"}
+    digits: 2
+say:
+  rough:
+    en: "At most 25 clicks. The doubt is a fifth of the count or more. Wait longer."
+    vi: "Không quá 25 lần đếm. Độ không chắc bằng một phần năm số đếm hoặc hơn. Hãy đếm lâu hơn."
+  middle:
+    en: "The root has grown, but the count has grown faster. Four times the time halves the doubt in percent."
+    vi: "Căn bậc hai đã tăng, nhưng số đếm tăng nhanh hơn. Thời gian gấp bốn thì độ không chắc tính theo phần trăm giảm một nửa."
+  good:
+    en: "The doubt is 3 percent or less. The next step to one percent costs a lot of time."
+    vi: "Độ không chắc không quá 3 phần trăm. Bước tiếp theo đến một phần trăm tốn nhiều thời gian."
+  fine:
+    en: "Ten thousand clicks or more: the doubt is one percent or less."
+    vi: "Mười nghìn lần đếm hoặc hơn: độ không chắc không quá một phần trăm."
+checks:
+  - in: {rate: 10, time: 10}
+    out: {n: 100.000000000, root: 10.000000000, percent: 10.000000000, each: 1.000000000, say: middle}
+  - in: {rate: 1, time: 1}
+    out: {n: 1.000000000, root: 1.000000000, percent: 100.000000000, each: 1.000000000, say: rough}
+  - in: {rate: 4, time: 25}
+    out: {n: 100.000000000, root: 10.000000000, percent: 10.000000000, each: 0.400000000, say: middle}
+  - in: {rate: 10, time: 1000}
+    out: {n: 10000.000000000, root: 100.000000000, percent: 1.000000000, each: 0.100000000, say: fine}
+  - in: {rate: 200, time: 1000}
+    out: {n: 200000.000000000, root: 447.213595500, percent: 0.223606798, each: 0.447213595, say: fine}
+  - in: {rate: 37, time: 3}
+    out: {n: 111.000000000, root: 10.535653753, percent: 9.491579958, each: 3.511884584, say: middle}
+  - in: {rate: 5, time: 5}
+    out: {n: 25.000000000, root: 5.000000000, percent: 20.000000000, each: 1.000000000, say: rough}
+  - in: {rate: 10, time: 100}
+    out: {n: 1000.000000000, root: 31.622776602, percent: 3.162277660, each: 0.316227766, say: middle}

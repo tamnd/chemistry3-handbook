@@ -1,0 +1,14 @@
+key: illes2020
+type: article
+authors: [B. Illés, A. Skwarek, T. Hurtony, P. Zachariasz, G. Harsányi]
+title: "Investigation of Allotropic β→α-Sn Transition in High Tin Content Solder Alloys with Different Microscopy and Spectroscopy Techniques"
+journal: Acta Materialia Turcica
+volume: 4
+year: 2020
+pages: 20-28
+url: https://real.mtak.hu/112160/
+accessed: 2026-12-28
+open: true
+note: "Tin with a seed at -20 °C: almost nothing for three weeks, fast growth in the weeks three to six, and an end after about eight weeks. The resistance is then about 33 times as large. Lead, bismuth and antimony hold the change back."
+uses:
+  M2/14: "The three phases of the change of tin, with their times."

@@ -3,7 +3,7 @@
 # real cell would not do. Steps 6 to 10 run twice. Red: a step of more than +2.5 kJ/mol for one run. The still picture is figs/B2/b2-05-energy.py.
 inputs:
   - key: n
-    label: {en: "NAD⁺ for one NADH, as a power of ten", vi: "Số NAD⁺ cho một NADH, theo lũy thừa của mười"}
+    label: {en: "NAD⁺ for one NADH, as a power of ten", vi: "Số NAD⁺ cho một NADH, theo luỹ thừa của mười"}
     min: 0
     max: 4
     step: 0.1

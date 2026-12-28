@@ -1,0 +1,64 @@
+# P10, chapter 11. The activity of seven pieces against time, for a million million splits at time zero: 10^12 × yield × decay constant × exp(−decay constant × time).
+# The yields with all mothers are those of data/P10/split-yields, the half-lives are in the table of the chapter. The time is one hour times ten to the power
+# of the slider: 0 is one hour, 6.4 is 287 years. The still picture is p10-11-who-counts-when in figs/P10/p10-11-pieces.py.
+inputs:
+  - key: power
+    label: {en: "Time, as a power of ten of an hour", vi: "Thời gian, theo luỹ thừa mười của một giờ"}
+    min: 0
+    max: 6.4
+    step: 0.05
+    start: 2.85
+readout:
+  - key: days
+    label: {en: "Time after the splits", vi: "Thời gian sau các lần phân hạch"}
+    unit: {en: "days", vi: "ngày"}
+    digits: 1
+  - key: mean
+    label: {en: "Mean life of the leader", vi: "Thời gian sống trung bình của chất dẫn đầu"}
+    unit: {en: "days", vi: "ngày"}
+    digits: 1
+  - key: top
+    label: {en: "Activity of the leader", vi: "Hoạt độ của chất dẫn đầu"}
+    unit: "Bq"
+    digits: 1
+say:
+  mo:
+    en: "Molybdenum-99 leads. It decays fastest of the seven, and it has not yet spent itself."
+    vi: "Molybdenum-99 dẫn đầu. Nó phân rã nhanh nhất trong bảy chất, và chưa cạn."
+  ba:
+    en: "Barium-140 leads. The molybdenum has spent itself, and the slower ones hold back."
+    vi: "Barium-140 dẫn đầu. Molybdenum đã cạn, còn những chất chậm hơn thì vẫn giữ lại."
+  zr:
+    en: "Zirconium-95 leads. Its mean life is about three months."
+    vi: "Zirconium-95 dẫn đầu. Thời gian sống trung bình của nó là khoảng ba tháng."
+  ce:
+    en: "Cerium-144 leads. Its mean life is a little more than a year."
+    vi: "Cerium-144 dẫn đầu. Thời gian sống trung bình của nó hơn một năm một chút."
+  cs:
+    en: "Caesium-137 leads, with strontium-90 close behind. The other five are nearly gone, or soon will be."
+    vi: "Caesium-137 dẫn đầu, strontium-90 theo sát phía sau. Năm chất còn lại gần như đã hết, hoặc sắp hết."
+checks:
+  - in: {power: 0}
+    out: {days: 0.04166666666667, top: 177215.2419205, mean: 3.962842828149, say: mo}
+  - in: {power: 1.4}
+    out: {days: 1.046619346462, top: 137520.2490458, mean: 3.962842828149, say: mo}
+  - in: {power: 2.25}
+    out: {days: 7.409497541829, top: 27608.85104994, mean: 3.962842828149, say: mo}
+  - in: {power: 2.3}
+    out: {days: 8.313592979037, top: 25282.24542754, mean: 18.39580446638, say: ba}
+  - in: {power: 2.85}
+    out: {days: 29.49774101601, top: 7992.690322767, mean: 18.39580446638, say: ba}
+  - in: {power: 2.9}
+    out: {days: 33.09700978018, top: 6572.342856868, mean: 18.39580446638, say: ba}
+  - in: {power: 2.95}
+    out: {days: 37.13545575557, top: 5449.610387483, mean: 92.3786488582, say: zr}
+  - in: {power: 3.65}
+    out: {days: 186.1181633962, top: 1086.329400884, mean: 92.3786488582, say: zr}
+  - in: {power: 3.7}
+    out: {days: 208.8280140114, top: 927.46430758, mean: 411.0382440997, say: ce}
+  - in: {power: 4.55}
+    out: {days: 1478.389121807, top: 42.25764353365, mean: 411.0382440997, say: ce}
+  - in: {power: 4.6}
+    out: {days: 1658.779877306, top: 40.91101535054, mean: 15850.48645964, say: cs}
+  - in: {power: 6.4}
+    out: {days: 104661.9346462, top: 0.0616043400754, mean: 15850.48645964, say: cs}

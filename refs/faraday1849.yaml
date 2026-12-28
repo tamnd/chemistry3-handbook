@@ -8,4 +8,6 @@ year: 1849
 url: https://www.gutenberg.org/ebooks/14986
 accessed: 2026-12-22
 open: true
-note: Reprints from the Philosophical Transactions, read as the text of Project Gutenberg. The new words are in paragraphs 662 to 665, melted tin chloride in 789 to 792 and 819. These belong to the seventh series, read to the Royal Society in January and February 1834.
+note: Reprints from the Philosophical Transactions, read as the text of Project Gutenberg. The new words are in paragraphs 662 to 665, melted tin chloride in 789 to 792 and 819. These belong to the seventh series, read to the Royal Society in January and February 1834. Solids that conduct when they are hot are in 432 to 439 (fourth series, 1833) and 1340 to 1341 (twelfth series, 1838).
+uses:
+  M2/11: "Silver sulphide in paragraphs 432 to 439 (1833) and lead fluoride in 1340 (1838): solids that conduct when they are hot."

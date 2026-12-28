@@ -1,0 +1,11 @@
+key: cod7230851
+type: web
+title: "Crystallography Open Database, entry 7230851: tetracarbonylbis(triphenylphosphine)molybdenum"
+publisher: Crystallography Open Database
+year: 2018
+url: https://www.crystallography.net/cod/7230851.html
+accessed: 2026-12-28
+open: true
+note: "173 K. From N. Tshabang and others, CrystEngComm 20, 2018, page 5137, doi 10.1039/C8CE00337H. The file says that it is in the public domain."
+uses:
+  I3/03: "Molybdenum to carbon 198.3 and 199.2 pm across from phosphorus, 203.0 and 204.2 pm across from CO, and carbon to oxygen 115.4 to 115.7 and 114.0 to 115.0 pm, computed from the record."

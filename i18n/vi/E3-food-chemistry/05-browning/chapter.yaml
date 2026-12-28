@@ -1,0 +1,11 @@
+title: Hoá nâu
+budget: 40
+concepts: [maillard-reaction, amadori-product, caramelization]
+figures: [e3-05-opening-two-powders, e3-05-three-views-a-crust, e3-05-two-ways-to-brown, e3-05-open-end-of-a-sugar, e3-05-check-which-can, e3-05-imine-forms, e3-05-amadori-shift, e3-05-three-stages, e3-05-check-find-the-amadori, e3-05-maillard-map, e3-05-strecker, e3-05-one-amino-acid-one-smell, e3-05-brown-polymer-unknown, e3-05-colour-against-time, e3-05-factor-for-ten-degrees, e3-05-wet-stays-at-100, e3-05-pan-with-sliders, e3-05-water-and-browning, e3-05-check-two-pans, e3-05-caramel-steps, e3-05-asparagine-to-acrylamide, e3-05-potatoes-differ, e3-05-cold-store-makes-sugar, e3-05-ladder-of-evidence, e3-05-lab-seven-grey-fields, e3-05-error-brown-is-coal, e3-05-summary-browning, e3-05-problem-brown-curve, e3-05-problem-arrhenius]
+sims: []
+data: [acrylamide-potatoes]
+sources: [cui2025, efsa2022genotox, efsaacrylamide2026, elhosry2025, filippini2022, iarc1994acrylamide, ishida2025, kaur2024, lasekan2021, le2025longan, liu2018browning, muttucumaru2017, wang2025melanoidins, wikipediaacrylamide2026, wikipediaamadori2026, wikipediacaramelization2026, wikipediamaillard2026, wikipediamelanoidin2026, wikipediastrecker2026]
+source: content/E3-food-chemistry/05-browning/chapter.yaml
+source_hash: aa467393
+translator: agent:vi-2026-12
+reviewed_by: ""

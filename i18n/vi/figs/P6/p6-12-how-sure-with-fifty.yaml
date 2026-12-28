@@ -1,0 +1,7 @@
+"variance divided by mean": "phương sai chia cho trung bình"
+"samples": "số mẫu"
+"lower layer 0.77": "lớp dưới 0,77"
+"upper layer 1.17": "lớp trên 1,17"
+"bars: a program": "cột: chương trình"
+"marks: Perrin": "dấu: Perrin"
+"A heap of bars for 1000 false samples: the variance divided by the mean, from 0.4 to 1.8, highest near 1. Two marks for the measured layers stand at 0.77 and 1.17, both inside the heap.": "Một đống cột cho 1000 mẫu giả: phương sai chia cho trung bình, từ 0,4 đến 1,8, cao nhất ở gần 1. Hai dấu cho hai lớp đo được đứng ở 0,77 và 1,17, cả hai đều ở trong đống cột."

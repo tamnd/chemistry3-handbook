@@ -10,7 +10,7 @@ The least amount of solvent hangs on one number, $K$. So the best way to save so
 Biogas has 40 percent of carbon dioxide and 60 percent of methane. It shall leave with 2 percent. How much water does one cubic metre of it need, at 25 °C and 10 bar?
 
 *The agreement.* At 25 °C and 1 bar water holds $3.4\times10^{-4}$ mol/m³ of carbon dioxide for each pascal [@sander2023]. A cubic metre of water has 55,300 mol. So
-$$ K = \frac{55{,}300}{3.4\times10^{-4}\times10^{5}} = 1630 $$
+$$ K = \frac{\qty{5.53e4}{}}{\qty{3.4e-4}{}\times10^{5}} = 1630 $$
 at 1 bar, and 163 at 10 bar.
 
 *What must go over.* Count per mole of methane, since much gas is lost on the way. Then 0.667 mol of carbon dioxide comes in and 0.0204 mol may stay. So 0.646 mol goes into the water.
@@ -94,7 +94,7 @@ But counter-flow has a limit. It still needs a wash factor above 1.
 
 ::: example ex:abx-weak (A weak solvent)
 Now let $\kappa$ be 0.9, with one litre of solvent for one litre of water, and five stages in counter-flow. Then
-$$ \frac{1}{1 + 0.9 + 0.9^2 + 0.9^3 + 0.9^4 + 0.9^5} = 21 \text{ percent} $$
+$$ \frac{1}{1 + \qty{0.9}{} + \qty{0.9}{}^2 + \qty{0.9}{}^3 + \qty{0.9}{}^4 + \qty{0.9}{}^5} = 21 \text{ percent} $$
 stays. With a hundred stages 10 percent would stay, because $\Phi$ is below 1. Take *two* litres of solvent, and $\Phi$ is 1.8. Now five stages leave 2.4 percent.
 
 *Look back.* A look at $\Phi$ tells you which knob to turn. Below 1 turn the tap, above 1 add stages.

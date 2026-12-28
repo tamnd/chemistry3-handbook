@@ -9,36 +9,36 @@ inputs:
     start: 2
 readout:
   - key: free
-    label: {en: "Ammonia that is free", vi: "Số amoniac tự do"}
+    label: {en: "Ammonia that is free", vi: "Số ammonia tự do"}
     digits: 0
   - key: bound
-    label: {en: "Ammonia that carries a hydrogen ion", vi: "Số amoniac đang mang ion hydro"}
+    label: {en: "Ammonia that carries a hydrogen ion", vi: "Số ammonia đang mang ion hydrogen"}
     digits: 0
   - key: gas
-    label: {en: "Carbon dioxide", vi: "Số cacbon đioxit"}
+    label: {en: "Carbon dioxide", vi: "Số carbon dioxide"}
     digits: 0
   - key: ash
-    label: {en: "Soda ash", vi: "Số sođa"}
+    label: {en: "Soda ash", vi: "Số soda"}
     digits: 0
 say:
   start:
     en: "Salt and limestone came from outside. Ammonia, water and one carbon dioxide are left from the last round."
-    vi: "Muối và đá vôi đến từ bên ngoài. Amoniac, nước và một cacbon đioxit còn lại từ vòng trước."
+    vi: "Muối và đá vôi đến từ bên ngoài. Ammonia, nước và một carbon dioxide còn lại từ vòng trước."
   kiln:
     en: "The fire has split the limestone. Now there are two carbon dioxide."
-    vi: "Lửa đã tách đá vôi. Bây giờ có hai cacbon đioxit."
+    vi: "Lửa đã tách đá vôi. Bây giờ có hai carbon dioxide."
   tower:
     en: "The partners have changed. The sodium is in the white powder, the chloride is with the ammonium."
-    vi: "Các cặp đã đổi bạn. Natri nằm trong bột trắng, clorua đi với amoni."
+    vi: "Các cặp đã đổi bạn. Natri nằm trong bột trắng, chloride đi với ammonium."
   drum:
     en: "Soda ash is ready. One carbon dioxide is free again and goes back to the tower."
-    vi: "Sođa đã xong. Một cacbon đioxit lại tự do và quay về tháp."
+    vi: "Soda đã xong. Một carbon dioxide lại tự do và quay về tháp."
   slaker:
     en: "Lime has taken up water. It is ready to take the hydrogen ions away from the ammonium."
-    vi: "Vôi đã hút nước. Nó sẵn sàng lấy ion hydro khỏi amoni."
+    vi: "Vôi đã hút nước. Nó sẵn sàng lấy ion hydrogen khỏi ammonium."
   still:
     en: "Both ammonia are back, as at the start. Soda ash and calcium chloride leave the works."
-    vi: "Cả hai amoniac đã trở lại như lúc đầu. Sođa và canxi clorua rời nhà máy."
+    vi: "Cả hai ammonia đã trở lại như lúc đầu. Soda và calcium chloride rời nhà máy."
 checks:
   - in: {box: 0}
     out: {free: 2, bound: 0, gas: 1, ash: 0, say: start}

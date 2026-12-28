@@ -1,0 +1,14 @@
+key: schreier2007
+type: article
+authors: [Wolfgang J. Schreier, Tobias E. Schrader, Florian O. Koller, Peter Gilch, Carlos E. Crespo-Hernández, Vijay N. Swaminathan, Thomas Carell, Wolfgang Zinth, Bern Kohler]
+title: "Thymine dimerization in DNA is an ultrafast photoreaction"
+journal: "Science"
+volume: 315
+number: 5812
+year: 2007
+pages: 625-629
+doi: 10.1126/science.1135428
+open: false
+note: "The ring is complete about 1 ps after the photon, so only pairs react that lie right at that moment. We read the abstract only."
+uses:
+  P9/11: "The time of the reaction and why it is rare."

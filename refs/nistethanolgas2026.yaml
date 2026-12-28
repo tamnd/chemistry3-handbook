@@ -1,0 +1,11 @@
+key: nistethanolgas2026
+type: web
+title: "NIST Chemistry WebBook, Standard Reference Database 69: Ethanol, gas phase thermochemistry data"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=1
+accessed: 2026-12-28
+open: true
+note: "The enthalpy of formation of the gas is -234 kJ/mol with an uncertainty of 2, an average of nine values. The papers were not opened."
+uses:
+  Q2/01: "The measured enthalpy of formation of ethanol gas, for the gap to dimethyl ether."

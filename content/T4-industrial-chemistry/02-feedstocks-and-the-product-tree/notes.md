@@ -42,7 +42,7 @@ Industry says *ethylene*, *propylene* and *acetone*. This book says ethene, prop
 
 Each chapter that follows is one branch. Chapters 3 and 4 make hydrogen and ammonia, and Chapter 6 takes the sulfur. Chapter 7 splits the salt, and there chlorine and caustic soda are the most famous pair of co-products. Chapters 9 to 12 climb the trees of ethene, propene and benzene. Chapter 13 adds up the carbon of both gates, and Chapter 14 comes back to the risk of a large plant.
 
-Volume T9 has the refinery. Volume T3 grows chemicals in tanks with living cells. Plastics after their use are in Volumes E1 and M1, and the balance around a recycle is in Volume T1.
+Volume T9 has the refinery. Volume T13 grows chemicals in tanks with living cells. Plastics after their use are in Volumes E1 and M1, and the balance around a recycle is in Volume T1.
 
 ## Other books
 

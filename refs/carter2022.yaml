@@ -1,0 +1,13 @@
+key: carter2022
+type: article
+authors: [Carly C. Carter, Ryan A. Klein, Wei Zhou, Terrence J. Udovic, Craig M. Brown, Ting-Bin Wen, Thomas R. Cundari, Muhammed Yousufuddin]
+title: "Investigating the non-classical M-H2 bonding in OsClH3(PPh3)3"
+journal: Journal of Alloys and Compounds
+volume: 894
+pages: "162445"
+year: 2022
+doi: 10.1016/j.jallcom.2021.162445
+open: true
+note: "The copy on the pages of NIST was read."
+uses:
+  I3/05: "The four classes of distances between two hydrogen atoms at a metal, and an osmium complex with 148 and 167 pm."

@@ -1,0 +1,16 @@
+key: hammer2014
+type: article
+authors: [E. Hammer, N. Bukowiecki, M. Gysel, Z. Jurányi, C. R. Hoyle, R. Vogt, U. Baltensperger, E. Weingartner]
+title: "Investigation of the effective peak supersaturation for liquid-phase clouds at the high-alpine site Jungfraujoch, Switzerland (3580 m a.s.l.)"
+journal: Atmospheric Chemistry and Physics
+volume: 14
+number: 2
+pages: "1123-1139"
+year: 2014
+doi: 10.5194/acp-14-1123-2014
+url: https://acp.copernicus.org/articles/14/1123/2014/
+accessed: 2026-12-28
+open: true
+note: "Its Table 3 collects values from many places: clouds 0.17 to 0.8 percent above saturation, fog in the Po Valley less than 0.05 percent."
+uses:
+  P8/02: "How much more vapour than 100 percent real clouds have."

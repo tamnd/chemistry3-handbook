@@ -1,0 +1,64 @@
+# M3, chapter 4. The second bar of steel 4130 of the class, 13.5 mm by 3.2 mm, with 50 mm between the marks. The readings stand in data/M3/tensile-class-bars; the still
+# picture is figs/M3/m3-04-build-the-curve.py. The neck is drawn from the smallest cross section after the test, 29.7 square millimetres; its form is not measured.
+inputs:
+  - key: reading
+    label: {en: "Step of the test", vi: "Bước của phép thử"}
+    min: 0
+    max: 45
+    step: 1
+    start: 24
+readout:
+  - key: load
+    label: {en: "Force", vi: "Lực"}
+    unit: "kN"
+    digits: 1
+  - key: stress
+    label: {en: "Stress", vi: "Ứng suất"}
+    unit: "MPa"
+    digits: 0
+  - key: mark
+    label: {en: "The 50 mm have become", vi: "Đoạn 50 mm đã thành"}
+    unit: "mm"
+    digits: 2
+  - key: strain
+    label: {en: "Strain", vi: "Biến dạng tương đối"}
+    unit: "%"
+    digits: 2
+say:
+  spring:
+    en: "The bar is a spring. Take the load off now, and it is as long as before."
+    vi: "Thanh thép là một lò xo. Nếu bỏ tải lúc này, nó lại dài như cũ."
+  bend:
+    en: "The line bends over. From here on a part of the stretch stays when the load is gone."
+    vi: "Đường cong bắt đầu ngả. Từ đây, khi bỏ tải thì một phần độ dãn vẫn còn lại."
+  harder:
+    en: "The whole bar gets longer and thinner, and the metal gets harder. That is why the curve still climbs."
+    vi: "Cả thanh dài ra và mảnh đi, còn kim loại thì cứng lên. Vì thế đường cong vẫn đi lên."
+  neck:
+    en: "The top is behind us. One place gets thinner than the rest, and now almost all of the stretch happens there."
+    vi: "Đỉnh đã ở phía sau. Một chỗ mảnh hơn phần còn lại, và bây giờ gần như toàn bộ độ dãn xảy ra ở đó."
+  broken:
+    en: "The bar is in two. The curve fell before that because the neck had less area, not because the steel was weaker."
+    vi: "Thanh thép đã đứt đôi. Trước đó đường cong đi xuống vì chỗ thắt có ít diện tích hơn, không phải vì thép yếu đi."
+# A second calculation, straight from the file of the readings: metres and pascals.
+checks:
+  - in: {reading: 0}
+    out: {load: 0, stress: 0, mark: 50, strain: 0, say: spring}
+  - in: {reading: 2}
+    out: {load: 6.758, stress: 156.435185185, mark: 50.0499, strain: 0.0998, say: spring}
+  - in: {reading: 3}
+    out: {load: 9.706, stress: 224.675925926, mark: 50.0751, strain: 0.1502, say: spring}
+  - in: {reading: 6}
+    out: {load: 15.043, stress: 348.217592593, mark: 50.1616, strain: 0.3232, say: bend}
+  - in: {reading: 8}
+    out: {load: 16.236, stress: 375.833333333, mark: 50.2998, strain: 0.5996, say: bend}
+  - in: {reading: 15}
+    out: {load: 20.005, stress: 463.078703704, mark: 52.5146, strain: 5.0292, say: harder}
+  - in: {reading: 24}
+    out: {load: 21.002, stress: 486.157407407, mark: 57.3285, strain: 14.657, say: harder}
+  - in: {reading: 25}
+    out: {load: 20.974, stress: 485.509259259, mark: 57.9676, strain: 15.9352, say: neck}
+  - in: {reading: 33}
+    out: {load: 20.619, stress: 477.291666667, mark: 62.0165, strain: 24.033, say: neck}
+  - in: {reading: 45}
+    out: {load: 15.599, stress: 361.087962963, mark: 68.1836, strain: 36.3672, say: broken}

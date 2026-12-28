@@ -1,0 +1,15 @@
+key: wei2017
+type: article
+title: "Recent Advances in Fluorescence Lifetime Analytical Microsystems: Contact Optics and CMOS Time-Resolved Electronics"
+authors: [L. Wei, W. Yan, D. Ho]
+journal: "Sensors"
+year: 2017
+volume: "17"
+issue: "12"
+pages: "2800"
+doi: 10.3390/s17122800
+accessed: 2026-12-28
+open: true
+note: "Licence CC BY 4.0. Read for how single photons after a flash are timed and counted."
+uses:
+  P9/02: "How a machine counts one photon after each flash."

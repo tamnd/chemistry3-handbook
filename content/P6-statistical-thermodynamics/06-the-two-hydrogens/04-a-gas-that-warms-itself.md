@@ -40,7 +40,7 @@ The heat that normal hydrogen sets free when it is left to rest at the temperatu
 ## The bottle of the first page {#sec:oph-bottle}
 
 Now the riddle of @fig:oph-opening is a small calculation. We need the speed. The paper of 1948 has it. In the liquid an ortho molecule becomes para only when it meets another *ortho* molecule, for only ortho has a magnet to disturb its neighbour. So the speed goes with the square of the ortho share $x$. In each hour $x$ falls by 0.0114 $x^2$ [@woolley1948]. This is the rate law of the second order from P4 (@law:fad-any-order):
-$$ \frac1x = \frac1{0.75} + 0.0114\,t, $$
+$$ \frac1x = \frac1{\qty{0.75}{}} + \qty{0.0114}{}\,t, $$
 with the time $t$ in hours.
 
 After 24 hours $1/x = 1.3333 + 0.2736$, so $x = 0.622$. The share fell by 0.128. The change set free $0.128\times1419 = 181$ J for each mole, and this heat boils one fifth of a mole. (The liquid that has gone needs no more heat. So the exact answer is a bit less, 18 %. @exr:oph-one-percent goes on from here.)

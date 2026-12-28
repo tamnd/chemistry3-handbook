@@ -1,0 +1,12 @@
+key: gong2026
+type: article
+authors: [Junyi Gong, Zijie Qiu, Ben Zhong Tang]
+title: "The Same and Not the Same: A Machine-Checked Genealogy of Photochemical Theory"
+journal: arXiv
+year: 2026
+url: "https://arxiv.org/abs/2609.32251"
+accessed: 2026-12-28
+open: true
+note: "Version 2, not reviewed when it was read. Read in part: the section on quenching and the list of references."
+uses:
+  P9/06: "That the brightness by itself cannot tell a collision from a pair, and that brightness and lifetime together can."
