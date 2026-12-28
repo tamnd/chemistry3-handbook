@@ -66,7 +66,7 @@ At one moment, let $n$ nuclei split. They leave $nY$ atoms of a certain piece. F
 
 $$\mathcal{A}(t) = n\,Y\,\lambda\,\mathrm{e}^{-\lambda t}.$$ {#eq:spt-chain}
 
-Here $Y$ is the yield for *one* split, and we have made a small mistake on purpose. The quick stairs above a landing are taken as already done. After a day this is good to a few percent for the seven pieces of the table.
+Here $Y$ is the yield for *one* split, and we have made a small mistake on purpose. The quick stairs above a landing are taken as already done. After a day this is good to within a tenth for the seven pieces of the table. (The largest gap is that of iodine, because a part of its mass line still waits one stair above it.)
 
 | Piece | Half-life | $Y$ | after 1 day | 30 days | 1 year | 10 years | 100 years |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -84,7 +84,7 @@ Here $Y$ is the yield for *one* split, and we have made a small mistake on purpo
 The seven pieces against time, on scales with equal factors. Each curve is flat until about its mean life, and then it falls. Move the slider from an hour to three hundred years, and see who is on top. Model, with measured yields and half-lives.
 :::
 
-It is a relay race. Molybdenum leads for a week, barium for a month, zirconium until the seventh month, cerium until the fourth year. After that only two of the seven are left, caesium and strontium, side by side. Why does the lead change hands like this?
+It is a relay race. Molybdenum leads for a week, barium for a month, zirconium until the seventh month, cerium until the end of the fourth year. After that only two of the seven are left, caesium and strontium, side by side. Why does the lead change hands like this?
 
 ::: derivation der:spt-who-counts (The leader at time t)
 Take many pieces with the same yield and all sorts of decay constants. At the time $t$ the activity is $\mathcal{A} = nY\lambda\,\mathrm{e}^{-\lambda t}$. For which $\lambda$ is it largest? Take the logarithm, $\ln \lambda - \lambda t + \text{constant}$, and find where its slope against $\lambda$ is zero:

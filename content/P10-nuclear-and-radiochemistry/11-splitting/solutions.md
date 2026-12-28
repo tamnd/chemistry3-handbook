@@ -183,7 +183,7 @@ After an hour yttrium, zirconium and a little niobium. After a day zirconium and
 
 *(d)* Zirconium falls from 1 to 0.72 (30 d), 0.34 (100 d), 0.11 (200 d) and 0.02 (a year). Niobium rises from 0 to 0.38, to its top of 0.48, and then goes to 0.44, 0.21 and 0.04.
 
-*(e)* The *ratio*. For the activities it is $\lambda_2/(\lambda_2 - \lambda_1) = 2.2$. The daughter always stays ahead of her mother, and both fall with 64 days.
+*(e)* The *ratio*. For the activities it is $\lambda_2/(\lambda_2 - \lambda_1) = 2.2$. From its top on, the daughter stays ahead of her mother, and in the end both fall with 64 days.
 :::
 
 ::: answer exr:spt-check-a-sentence

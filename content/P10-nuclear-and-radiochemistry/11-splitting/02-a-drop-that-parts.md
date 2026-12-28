@@ -37,7 +37,7 @@ Divide the second by the first. The ratio that decides is $Z(Z-1)/M$.
 The heavier the nucleus, the more the charge eats up the hold of the skin. Meitner and Frisch estimated that nothing is left of it for elements near number 100. Uranium with its 92 stands close to the edge. It has, they wrote, "only small stability of form" [@meitnerfrisch1939].
 
 ::: figure fig:spt-skin-charge {fig=p10-11-skin-against-charge width=1}
-What the skin gains and what the charge gains when a nucleus changes its shape a little, against the number of protons. A sketch. Where the lines cross, a ball no longer holds. The estimate of 1939 puts this near 100.
+What the skin costs and what the charge gives back when a nucleus changes its shape a little, against the number of protons. A sketch. Where the lines cross, a ball no longer holds. The estimate of 1939 puts this near 100.
 :::
 
 ## A little push is enough {#sec:spt-little-push}
