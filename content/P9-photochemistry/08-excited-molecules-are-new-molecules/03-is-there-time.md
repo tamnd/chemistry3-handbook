@@ -32,7 +32,7 @@ If you wrote "the acid takes the light and the base shines", you have seen what 
 
 ## The same acid in another liquid {#sec:nap-five-liquids}
 
-Put pyranine into alcohol, with no water. The excited molecule is the same kind of molecule. The light is the same. Now the glow comes at 418 nm, and it is the glow of the *acid* [@hurley2021]. Alcohol is a poorer taker of protons than water, and the proton does not get away in time.
+In another laboratory pyranine was dissolved in ethanol and not in water. The excited molecule is the same kind of molecule. The light is the same. But here the glow comes at 418 nm, and it is the glow of the *acid* [@hurley2021]. Ethanol is a poorer taker of protons than water, and the proton does not get away in time.
 
 How large can the difference be? Chemists have made relatives of pyranine that are much stronger. One of them, which the literature calls B, has p$K_\mathrm{a}^*$ = −3.9. In light it is about as eager as a strong mineral acid. For B the rate constants are known in five liquids [@sulzner2025].
 
