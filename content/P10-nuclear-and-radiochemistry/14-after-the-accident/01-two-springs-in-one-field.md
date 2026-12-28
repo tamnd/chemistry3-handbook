@@ -118,11 +118,11 @@ The lowest fields of the study lie in the plain of the Po and have less than 600
 :::
 
 ::: misconception mis:fal-thirty-years (After thirty years it is gone)
-*"The half-life is thirty years, so by now it is over."* After thirty years a half is left, and after sixty a quarter. Others say the opposite: *"It stays for ever."* That is as wrong. After 300 years a thousandth is left. The honest sentence has a time and a share in it, as in @ex:fal-forty-years.
+*"The half-life is thirty years, so by now it is over."* After thirty years a half is left, and after sixty a quarter. Others say the opposite: *"It stays for ever."* That is as wrong. After 300 years a thousandth is left. The honest sentence has a time and a share in it, as in @ex:fal-forty-years. More in @sec:fal-gone.
 :::
 
 ::: figure fig:fal-check-old-new {fig=p10-14-check-old-or-new width=1}
-Three samples on the line between the two ends. Up is the number of caesium-135 atoms for each atom of caesium-137. Invented samples.
+Three samples on the line between the two ends. The numbers are the atoms of caesium-135 for each atom of caesium-137. Invented samples.
 :::
 
 ::: check chk:fal-old-or-new

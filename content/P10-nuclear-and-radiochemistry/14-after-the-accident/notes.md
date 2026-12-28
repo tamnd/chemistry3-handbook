@@ -21,7 +21,7 @@ Reactors, their fuel and what becomes of it are in the volume on nuclear technol
 ## What we could not settle
 
 - *The cancers of the thyroid after 2011.* The committee sees the effect of a sensitive examination, and other scientists see an effect of the radiation [@unscearfukushima2022]. We have not read the papers of the other side in full.
-- *What is normal from nature?* We compare with 2.4 mSv a year, as the page on 1986 does. The report of 2024 has 3.0. The method of adding up has changed, not the Earth (@tbl:dse-ladder).
+- *What is normal from nature?* We compare with 2.4 mSv a year, as the page on 1986 does. The report of 2024 has 3.0. The method of adding up has changed, not the Earth (@sec:dse-where-a-year).
 - *How fast the last small part leaves the body.* We use one half-life of about 100 days for adults [@sartayev2023]. It differs from person to person.
 - *What became of caesium and strontium at Oklo.* The sources that we read do not say it.
 

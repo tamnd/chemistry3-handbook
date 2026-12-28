@@ -5,7 +5,7 @@ title: Three ideas that lead astray
 ## Radioactivity is one stuff {#sec:fal-one-stuff}
 
 ::: misconception mis:fal-one-stuff (Radioactivity is one stuff)
-*"The radioactivity spreads, and then it is in the ground."* In the news it sounds like a green cloud: it comes, it settles, it stays or it goes. In @fig:fal-three-roads there is no such stuff. There is iodine, and it is gone after a summer. There is caesium, and the clay holds it. There is strontium, and it goes after calcium. Two of them can stand side by side in one drop of rain and have nothing to do with each other later.
+*"The radioactivity spreads, and then it is in the ground."* In the news it sounds like a green cloud: it comes, it settles, it stays or it goes. In @fig:fal-three-roads there is no such stuff. There is iodine, and it is gone after a summer. There is caesium, and the clay holds it. There is strontium, and it goes after calcium. Two of them can stand side by side in one drop of rain and have nothing to do with each other later. The iodine is in @sec:fal-short-road and the clay in @sec:fal-clay.
 :::
 
 ::: figure fig:fal-error {fig=p10-14-error-one-stuff width=1}

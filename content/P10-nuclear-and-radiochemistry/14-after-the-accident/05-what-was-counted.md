@@ -75,7 +75,7 @@ What about all the other cancers? The committee found no rise that can be shown,
 So there are two honest sentences. One is "a rise was not found", and the other is "a rise of this size could not have been found". The committee uses the words *no discernible increase* for this case. It means a rise too small to be told from chance, if there is one at all [@unscear2020annexb]. Who writes "no harm proven, so there was none" goes too far. Who multiplies a tiny dose by a whole continent and writes down the result as deaths goes too far as well.
 
 ::: misconception mis:fal-list-of-numbers (A long list means it is proven or hidden)
-*"So many tables, so it must be bad."* Others say: *"So many tables, so they are hiding something."* A long table is neither a proof nor a trick. Look at each number and ask: counted or estimated? For whom? In which time? With which doubt? Take the three columns of @fig:fal-count and put it in. That we call this one wrong idea and not two is our own reading.
+*"So many tables, so it must be bad."* Others say: *"So many tables, so they are hiding something."* A long table is neither a proof nor a trick. Look at each number and ask: counted or estimated? For whom? In which time? With which doubt? Take the three columns of @fig:fal-count and put it in. What a list cannot show is in @sec:fal-too-small. That we call this one wrong idea and not two is our own reading.
 :::
 
 ## Two accidents, two tables {#sec:fal-two-tables}

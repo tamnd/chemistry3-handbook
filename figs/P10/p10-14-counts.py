@@ -50,8 +50,8 @@ def doses(c):
         words(c, 5.7, y, t, pos="left", line=0.38)
         rect(c, 5.9, y - 0.27, 5.9 + s * v, y + 0.27, colour=colour, width=1.0, fill=tint(colour, 0.5))
         words(c, 6.02 + s * v, y, r"\textbf{" + str(v) + "}", pos="right")
-    words(c, 8.6, 0.42, "mean effective dose in mSv", colour="mutedtext")
-    says(c, 13.4, 0.2, "not our numbers: the page of UNSCEAR")
+    words(c, 8.0, 0.45, "mean effective dose in mSv", colour="mutedtext")
+    says(c, 13.4, 0.2, "not ours: UNSCEAR")
 
 
 @figure("p10-14-too-small-to-see", size=(FULL, 2.7), kind="graph",

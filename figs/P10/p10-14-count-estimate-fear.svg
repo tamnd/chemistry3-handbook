@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure p10-14-count-estimate-fear from figs/P10/p10-14-counts.py, function count; fig:fal-count -->
-<metadata id="m3-figure">{"name": "p10-14-count-estimate-fear", "source": "figs/P10/p10-14-counts.py", "function": "count", "labels": ["fig:fal-count"], "sha256": "9a6fdab52f23434be04d694209469a6d151daad3216b6d69b8160f7a36878fa8", "kind": "drawing", "alt": "Three cards. Counted: 30 workers died within weeks; question: who has the list? Estimated: the mean dose of 115,000 people was 30 millisievert; question: with which model, in which range? Feared: nobody will ever be healthy here again; question: who fears it, and what do they miss?"}</metadata>
+<metadata id="m3-figure">{"name": "p10-14-count-estimate-fear", "source": "figs/P10/p10-14-counts.py", "function": "count", "labels": ["fig:fal-count"], "sha256": "7c44d39bbf9231cb1e2ba9cda40d59c591bbfb06d932f24cafad131bb98b40ca", "kind": "drawing", "alt": "Three cards. Counted: 30 workers died within weeks; question: who has the list? Estimated: the mean dose of 115,000 people was 30 millisievert; question: with which model, in which range? Feared: nobody will ever be healthy here again; question: who fears it, and what do they miss?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
