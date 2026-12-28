@@ -79,7 +79,7 @@ But look at what "all" means here. It means the exact answer *for 7 functions*. 
 The energy of $\ce{H2}$ against the distance of the nuclei, by HF, by MP2 and with all determinants, in the set STO-3G. This set has two functions here, so "all" means two determinants. The zero is two hydrogen atoms far apart. Computed here.
 :::
 
-Near the valley, at 74 pm, the three curves run side by side. HF lies 54 kJ/mol above the lowest curve, and MP2 lies 20 above it. Then they part. HF climbs on, and at 529 pm it is 885 kJ/mol too high. MP2 climbs with it at first, turns round near 265 pm and falls. At 529 pm it lies 607 kJ/mol *below* two free atoms. On the way from 74 to 529 pm the gap in the sum of MP2 has shrunk from 2.5 to 0.2 $E_\mathrm{h}$, and MP2 divides by it. The curve with both determinants does what the molecule does. It becomes flat, and it ends at zero.
+Near the valley, at 74 pm, the three curves run side by side. HF lies 54 kJ/mol above the lowest curve, and MP2 lies 19 above it. Then they part. HF climbs on, and at 529 pm it is 885 kJ/mol too high. MP2 climbs with it at first, turns round near 265 pm and falls. At 529 pm it lies 607 kJ/mol *below* two free atoms. On the way from 74 to 529 pm the gap in the sum of MP2 has shrunk from 2.5 to 0.2 $E_\mathrm{h}$, and MP2 divides by it. The curve with both determinants does what the molecule does. It becomes flat, and it ends at zero.
 
 This is not a fault of a program. It is the wrong start, the case of @law:lev-one-determinant. Two determinants are equally good for the stretched bond, and MP2 treats one of them as the truth and the other one as a small correction.
 

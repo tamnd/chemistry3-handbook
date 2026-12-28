@@ -4,7 +4,7 @@ from _q2_03 import FULL, GOOD, HYBRID, INK, STRUT, WAVE, WIDE, card, figure, lin
 
 @figure("q2-03-label-taken-apart", size=(FULL, 3.1), kind="drawing",
         alt="Two names in large letters, cut into pieces with a meaning for each. 6-31G*: 6 is one bundle of six bells for the inner shell; 3 is a bundle of three bells and 1 a single bell for each outer orbital; G stands for Gaussians; "
-            "the star is the next higher kind on heavy atoms. aug-cc-pVTZ: aug adds wide functions, cc is made for correlation, p has higher kinds, V means the outer shell is split, TZ means three functions for each outer orbital.")
+            "the star is the next higher kind on heavy atoms. aug-cc-pVTZ: aug adds wide functions, cc is made for correlation, p has higher kinds, p and d on hydrogen and d and f on oxygen, V means the outer shell is split, TZ means three functions for each outer orbital.")
 def label(c):
     page(c, FULL, 3.1)
 
@@ -19,5 +19,5 @@ def label(c):
 
     name(6.5, [("6", 2.7, 0.9, INK, 1.3, ("inner shell: one", "bundle of 6 bells")), ("3", 4.3, 0.9, HYBRID, 4.45, ("outer shell: a", "bundle of 3 bells")),
                 ("1", 5.4, 0.9, HYBRID, 7.15, ("and a single", "bell")), ("G", 6.5, 0.9, INK, 9.15, ("bell curves", "(Gaussians)")), ("*", 7.6, 0.9, GOOD, 11.9, ("a higher kind", "on heavy atoms"))], [(3.95, "-")])
-    name(2.35, [("aug", 1.6, 1.6, WIDE, 1.35, ("one wide", "function of", "each kind")), ("cc", 3.7, 1.1, WAVE, 4.1, ("made for", "correlation")), ("p", 5.3, 0.9, GOOD, 6.45, ("higher kinds:", "p on H, d on O")),
+    name(2.35, [("aug", 1.6, 1.6, WIDE, 1.35, ("one wide", "function of", "each kind")), ("cc", 3.7, 1.1, WAVE, 4.1, ("made for", "correlation")), ("p", 5.3, 0.9, GOOD, 6.45, ("higher kinds:", "p, d on H,", "d, f on O")),
                 ("V", 6.35, 0.9, INK, 8.95, ("only the outer", "shell is split")), ("TZ", 7.4, 1.3, HYBRID, 11.8, ("triple zeta: three", "functions for each", "outer orbital"))], [(3.45, "-"), (5.05, "-")])

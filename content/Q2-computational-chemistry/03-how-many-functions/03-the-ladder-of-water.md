@@ -75,7 +75,7 @@ This is a trap for everybody who chooses a set by comparing with one measured nu
 
 So far the shape was held. Now we let the program search the bottom of the valley in each set, and we ask for three numbers at once: the length of the bond, the wavenumber of the bend and the dipole moment.
 
-The length of the bond settles first. In STO-3G it is 5 percent too long. From 6-31G on, each set gives it within 1 percent of the last one, 94.10 pm. The bend starts 24 percent too high and is within 5 percent after one step. The dipole moment is the restless one. It is 29 percent too high in 6-31G, comes down, and jumps up again by 9 percent in def2-TZVP. This set has 43 functions, but no wide one.
+The length of the bond settles first. In STO-3G it is 5 percent too long. From 6-31G on, each set gives it within 1 percent of the last one, 94.10 pm. The bend starts 24 percent too high and is within 5 percent after one step. The dipole moment is the restless one. It is 29 percent too high in 6-31G, comes down, and jumps up again, to 9 percent, in def2-TZVP. This set has 43 functions, but no wide one.
 
 So there is no "good set" for a molecule. There is a good set for a question.
 
