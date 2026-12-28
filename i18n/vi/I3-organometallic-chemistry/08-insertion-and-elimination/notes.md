@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Phức methyl của mangan và phản ứng của nó với carbon monoxide được báo cáo năm 1957. T. H. Coffield và các đồng nghiệp đã làm việc này, theo lời kể của một bài báo mở năm 2022 [@weberkirchner2022]. Năm 1962, F. Calderazzo và F. A. Cotton công bố các tốc độ, trong đó có năng lượng hoạt hoá mà chúng tôi đã dùng [@calderazzocotton1962]. Năm 1967, K. Noack và F. Calderazzo theo dõi carbon nặng [@noackcalderazzo1967]. Chúng tôi chỉ thấy các mục tra cứu của hai bài báo cũ ấy. Những gì chúng tôi kể về kết quả của họ đến từ bài báo mở và từ một bài giảng [@johnsoncarbonylation2020].
+Phức methyl của manganese và phản ứng của nó với carbon monoxide được báo cáo năm 1957. T. H. Coffield và các đồng nghiệp đã làm việc này, theo lời kể của một bài báo mở năm 2022 [@weberkirchner2022]. Năm 1962, F. Calderazzo và F. A. Cotton công bố các tốc độ, trong đó có năng lượng hoạt hoá mà chúng tôi đã dùng [@calderazzocotton1962]. Năm 1967, K. Noack và F. Calderazzo theo dõi carbon nặng [@noackcalderazzo1967]. Chúng tôi chỉ thấy các mục tra cứu của hai bài báo cũ ấy. Những gì chúng tôi kể về kết quả của họ đến từ bài báo mở và từ một bài giảng [@johnsoncarbonylation2020].
 
 Hãy nghĩ đến các công cụ thời ấy. Một nguyên tử carbon nặng thì phải mua hoặc phải làm ra, và chưa có cách nào nhìn nhanh một phân tử trong chất lỏng. Cái họ có là một phổ với vài vạch và sự kiên nhẫn để gán mỗi vạch cho một chỗ. Lập luận về 1 : 2 : 1 không cần máy tính. Nó cần một người chịu vẽ bốn bức hình.
 
@@ -29,7 +29,7 @@ Chương 10 đặt bước này vào một chu trình với hydrogen. Chương 1
 ## Các sách khác
 
 - Bài giảng của Adam Johnson có các dải đo được và tỉ lệ, và đặt những câu hỏi hay về chúng [@johnsoncarbonylation2020]. Hãy đọc với một cây bút chì trong tay.
-- Bài báo mở về methyl mangan và carbon monoxide kể toàn bộ lịch sử ở những trang đầu, rồi chuyển sang một bề mặt rắn [@weberkirchner2022].
+- Bài báo mở về methyl manganese và carbon monoxide kể toàn bộ lịch sử ở những trang đầu, rồi chuyển sang một bề mặt rắn [@weberkirchner2022].
 - Các trang bách khoa thư về chèn di chuyển và về tách β-hydride có những danh sách ví dụ [@wikipediamigratoryinsertion2025; @wikipediabetahydride2026].
 
 ## Hãy trò chuyện
@@ -45,7 +45,7 @@ Các chất của chương này là công thức và hình vẽ. Bạn không c�
 | Chất | Các dòng cảnh báo |
 | --- | --- |
 | carbon monoxide, kể cả loại có carbon nặng | một chất độc không màu và không mùi; mọi người ra ngoài trời, rồi từ đó gọi số cấp cứu [@nhscarbonmonoxide2025] |
-| các phức mangan có nhóm methyl hoặc nhóm acetyl | chúng tôi không tìm thấy dòng chính thức nào; hãy coi chúng là những chất độc có thể nhả ra carbon monoxide. Họ hàng của chúng, $\ce{Mn2(CO)10}$, độc nếu nuốt phải, dính vào da hoặc hít phải (H301, H311, H331) [@pubchem2026] |
+| các phức manganese có nhóm methyl hoặc nhóm acetyl | chúng tôi không tìm thấy dòng chính thức nào; hãy coi chúng là những chất độc có thể nhả ra carbon monoxide. Họ hàng của chúng, $\ce{Mn2(CO)10}$, độc nếu nuốt phải, dính vào da hoặc hít phải (H301, H311, H331) [@pubchem2026] |
 | các phức cobalt và phức sắt trong bài tập | công thức để đếm; nhiều carbonyl của các kim loại này là chất độc tác dụng nhanh, và một số tự bốc cháy trong không khí |
 | ethene | chất khí cực kì dễ cháy (H220); có thể gây buồn ngủ hoặc chóng mặt (H336) [@pubchem2026] |
 | hex-1-ene | chất lỏng và hơi dễ cháy (H225); có thể gây chết người nếu nuốt phải và lọt vào đường thở (H304) [@pubchem2026] |
