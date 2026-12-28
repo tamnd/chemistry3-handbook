@@ -2,7 +2,7 @@
 title: Small things that move the number
 ---
 
-A program prints the energy of alanine as {{ENERGY12}} hartree. Which of these digits would a stranger get? We took one shape of the molecule and changed one small thing at a time. Then we looked where the number began to move. All runs in this section are ours, with B3LYP and the small basis def2-SVP unless we say something else, and with version 2.15.1 of PySCF [@sun2026].
+A program prints the energy of alanine as {{ENERGY12}} hartree. Which of these digits would a stranger get? We took one shape of the molecule and changed one small thing at a time. Then we looked where the number began to move. All runs in this section are ours, with B3LYP and the small basis def2-SVP unless we say something else, and with version 2.15.1 of PySCF [@sun2026]. To save time, every run fits the products of two basis functions with a second, larger basis, which is called *density fitting*.
 
 ## The grid {#sec:aga-grid}
 
