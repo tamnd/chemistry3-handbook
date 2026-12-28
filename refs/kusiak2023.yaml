@@ -1,0 +1,13 @@
+key: kusiak2023
+type: article
+authors: ["Monika A. Kusiak", "Richard Wirth", "Simon A. Wilde", "Robert T. Pidgeon"]
+title: "Metallic lead (Pb) nanospheres discovered in Hadean and Eoarchean zircon crystals at Jack Hills"
+journal: "Scientific Reports"
+year: 2023
+volume: "13"
+pages: "895"
+doi: "10.1038/s41598-023-27843-6"
+open: true
+note: "Read in parts on 2026-12-28 in PubMed Central. CC BY 4.0."
+uses:
+  E4/07: "The radii of zirconium and lead, a grain with a core and a younger rim, and lead that moved inside a grain and gave one spot 4463 million years."
