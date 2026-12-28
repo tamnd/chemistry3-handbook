@@ -209,7 +209,7 @@ About 4.4 days in our genome and ten minutes in *E. coli*. After so many visits 
 :::
 
 ::: hint exr:cpr-the-price-of-strictness
-"No wrong place" means that ten places are all left alone. Multiply the chances.
+"No wrong place" means that each of the ten places stays whole. Multiply the chances.
 :::
 
 ::: answer exr:cpr-the-price-of-strictness

@@ -28,7 +28,7 @@ No person has done @lab:cpr-list-of-enemies yet. What it should show was compute
 
 ## Where it goes
 
-This is the last chapter of the volume. How a treatment is tested and what it did for the first patients is a subject of Volume B20. How a small change of a protein becomes an illness is told in Volume B8, and what else goes into a trait than genes, in Volume B7.
+This is the last chapter of the volume. How a treatment is tested and what it did for the first patients is a subject of Volume B20. How a protein of two halves swings and closes is told in Volume B7, and how chemists build RNA and change its letters, in Volume B8. What else goes into a trait than genes belongs to books on biology.
 
 ## Other books
 

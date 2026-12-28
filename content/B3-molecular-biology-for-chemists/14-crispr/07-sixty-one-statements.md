@@ -10,7 +10,7 @@ Sixty-one groups wrote down what they think about changes in the germ line of pe
 
 ::: lab lab:cpr-sixty-one-statements (Sixty-one statements) {kind=data data=B3/sixty-one-statements}
 
-Carolyn Brokowski read the statements and asked each of them nine questions [@brokowski2018]. A plus means that the statement says so expressly. A minus means that it expressly denies it. The third column counts the statements that do not speak of it, or not clearly. We counted the signs in her table.
+Carolyn Brokowski read the statements and asked each of them nine questions [@brokowski2018]. A plus means that the statement says so expressly. A minus means that it expressly denies it. The third column counts the statements that do not speak of it, or that leave it open. We counted the signs in her table.
 
 **Table 1. What the statements say.**
 
