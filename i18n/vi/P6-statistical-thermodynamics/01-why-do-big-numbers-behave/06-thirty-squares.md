@@ -20,7 +20,7 @@ Bạn cần một tờ giấy, một cây bút chì, một cái thước, một 
 - **Trẻ nhỏ:** chỉ làm bài này khi trong phòng không có trẻ dưới sáu tuổi. Trẻ nhỏ hay cho mảnh giấy vào miệng.
 - **Sàn nhà:** giấy nằm trên sàn nhẵn thì trơn. Mảnh nào rơi xuống sàn thì nhặt lên ngay.
 - **Mắt:** ở đây không cần kính bảo hộ, vì không có gì bắn hay văng ra.
-- **Bỏ đi:** cuối buổi, hãy đếm các mảnh giấy. Đủ cả 30 mảnh thì bỏ vào thùng giấy vụn.
+- **Bỏ đi:** cuối buổi, hãy đếm các mảnh giấy. Đủ cả 30 mảnh thì bỏ vào thùng rác, hoặc vào chỗ gom giấy vụn.
 - **Khi cần giúp đỡ:** có người bị hóc, không thở được hoặc chảy máu không cầm thì gọi số cấp cứu ngay. **Nếu có chuyện không ổn, hãy gọi trung tâm chống độc hoặc số cấp cứu của nước bạn. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ____________.
 
 :::
