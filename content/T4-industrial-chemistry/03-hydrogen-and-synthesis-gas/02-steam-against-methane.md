@@ -37,10 +37,10 @@ The proof is one line. $K = 1$ means $\ln K = 0$, so $\Delta G^\circ = 0$, and $
 *The question.* At which temperature does this reaction turn round?
 $$ \ce{CH4(g) + H2O(g) <=> CO(g) + 3 H2(g)} $$
 
-*The numbers.* $\Delta H^\circ = 206.1$ kJ/mol $= 206\,100$ J/mol, and $\Delta S^\circ = 214.6$ J/(K mol).
+*The numbers.* $\Delta H^\circ = 206.1$ kJ/mol $= 206{,}100$ J/mol, and $\Delta S^\circ = 214.6$ J/(K mol).
 
 *The division.*
-$$ T_1 = \frac{206\,100}{214.6} \ \text{K} = \qty{960}{K} = \qty{687}{\degree C} . $$
+$$ T_1 = \frac{206{,}100}{214.6} \ \text{K} = \qty{960}{K} = \qty{687}{\degree C} . $$
 
 *The other reaction.* The shift of the next section has $-41.2$ kJ/mol and $-42.1$ J/(K mol). This gives 979 K or 705 °C, and it wins *below* this temperature.
 

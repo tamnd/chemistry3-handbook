@@ -13,5 +13,5 @@ The numbers were typed by hand. `fetch.py DIR` gets the open text of the paper a
 ## Uncertainty
 
 - At 48 °C the standard deviation is half as large as the rate, and the authors write that they saw no real fall within an hour. The two values of $D$ at 48 °C are therefore weak.
-- The line through all five values of *Listeria* gives $z$ = 10.8 °C. The paper prints 11.3 °C, which is the line without the value at 48 °C.
+- The line through all five values of *Listeria* gives $z$ = 10.8 °C. The paper prints 11.3 °C. The line without the value at 48 °C gives this number too, but the paper does not say that it was left out, and its own table of values from the line does not fit this line.
 - One curd, one laboratory and two strains of each bacterium. The table is no rule for heating a food, and nobody may heat a food after it.

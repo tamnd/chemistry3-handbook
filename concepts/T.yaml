@@ -736,13 +736,13 @@
     vi: tham số Hansen
   forms:
     en: [Hansen parameter]
-  home: T3/04-solvents
+  home: T3/04-solvents/02-a-map-of-liquids
   prerequisites: []
 - id: solvent-recovery
   term:
     en: solvent recovery
     vi: thu hồi dung môi
-  home: T3/04-solvents
+  home: T3/04-solvents/03-again-and-again
   prerequisites: [recycle, e-factor]
 - id: solvent-guide
   term:
@@ -750,7 +750,7 @@
     vi: hướng dẫn chọn dung môi
   forms:
     en: [solvent selection guides, solvent guide, solvent guides]
-  home: T3/04-solvents
+  home: T3/04-solvents/04-the-traffic-light
   prerequisites: [hazard]
 - id: stoichiometric-reagent
   term:
@@ -758,7 +758,7 @@
     vi: tác nhân dùng theo tỉ lệ mol
   forms:
     en: [stoichiometric reagents]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/01-used-up-by-design
   prerequisites: [chemical-equation]
 - id: catalyst-loading
   term:
@@ -766,13 +766,13 @@
     vi: lượng xúc tác
   forms:
     en: [catalyst loadings]
-  home: T3/05-catalysts-before-reagents
+  home: T3/05-catalysts-before-reagents/03-a-crumb-with-a-heap-behind-it
   prerequisites: [catalyst, turnover-number]
 - id: process-energy
   term:
     en: energy for one kilogram of product
     vi: năng lượng cho một kilôgam sản phẩm
-  home: T3/06-energy
+  home: T3/06-energy/01-where-the-energy-goes
   prerequisites: [e-factor]
 - id: biomass-feedstock
   term:
@@ -808,7 +808,7 @@
   term:
     en: design for degradation
     vi: thiết kế để phân huỷ
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/01-foam-on-a-river
   prerequisites: [persistence, half-life]
 - id: ready-biodegradability
   term:
@@ -816,7 +816,7 @@
     vi: khả năng phân huỷ sinh học nhanh
   forms:
     en: [readily biodegradable]
-  home: T3/08-designed-to-disappear
+  home: T3/08-designed-to-disappear/02-twenty-eight-days
   prerequisites: [design-for-degradation]
 - id: structural-alert
   term:
@@ -888,7 +888,7 @@
     vi: số lần dùng hoà vốn
   forms:
     en: [break-even numbers of uses]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/02-how-often
   prerequisites: [functional-unit]
 - id: allocation
   term:
@@ -896,7 +896,7 @@
     vi: phân bổ
   forms:
     en: [allocations]
-  home: T3/11-a-fair-comparison
+  home: T3/11-a-fair-comparison/03-one-plant-three-products
   prerequisites: [life-cycle-inventory]
 - id: regrettable-substitution
   term:
@@ -916,7 +916,7 @@
   term:
     en: coal tar
     vi: nhựa than đá
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/01-the-waste-of-the-gasworks
   prerequisites: [distillation]
 - id: patent
   term:
@@ -924,7 +924,7 @@
     vi: bằng sáng chế
   forms:
     en: [patents]
-  home: T4/01-from-coal-tar-to-colour
+  home: T4/01-from-coal-tar-to-colour/05-what-a-patent-buys
   prerequisites: [research-laboratory]
 - id: feedstock
   term:
@@ -990,7 +990,7 @@
   term:
     en: Haber-Bosch process
     vi: quá trình Haber-Bosch
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/01-bread-from-air
   prerequisites: [chemical-equilibrium, synthesis-gas]
 - id: operating-window
   term:
@@ -998,7 +998,7 @@
     vi: cửa sổ vận hành
   forms:
     en: [operating windows]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/03-the-window
   prerequisites: [haber-bosch-process, activation-energy]
 - id: catalyst-promoter
   term:
@@ -1006,7 +1006,7 @@
     vi: chất trợ xúc tác
   forms:
     en: [promoters of a catalyst]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/04-iron-with-helpers
   prerequisites: [catalyst]
 - id: synthesis-loop
   term:
@@ -1014,7 +1014,7 @@
     vi: vòng tổng hợp
   forms:
     en: [synthesis loops]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/05-around-and-around
   prerequisites: [recycle, purge, single-pass-conversion]
 - id: optimum-temperature-line
   term:
@@ -1022,7 +1022,7 @@
     vi: đường nhiệt độ tối ưu
   forms:
     en: [best temperature line]
-  home: T4/04-the-haber-bosch-process
+  home: T4/04-the-haber-bosch-process/06-beds-with-cooling-between
   prerequisites: [operating-window, conversion]
 - id: ostwald-process
   term:
@@ -1098,19 +1098,19 @@
   term:
     en: superphosphate
     vi: superphosphate
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/01-a-rock-that-will-not-dissolve
   prerequisites: [contact-process]
 - id: phosphogypsum
   term:
     en: phosphogypsum
     vi: thạch cao phospho
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/02-the-white-heap
   prerequisites: [superphosphate, co-product]
 - id: chloride-process
   term:
     en: chloride process for titanium dioxide
     vi: quá trình chloride
-  home: T4/08-phosphorus-potash-and-titanium-white
+  home: T4/08-phosphorus-potash-and-titanium-white/05-white
   prerequisites: [recycle]
 - id: steam-cracking
   term:
@@ -1136,13 +1136,13 @@
   term:
     en: Wacker process
     vi: quá trình Wacker
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/03-palladium-and-air
   prerequisites: [steam-cracking, catalyst]
 - id: hydroformylation
   term:
     en: hydroformylation
     vi: hydroformyl hoá
-  home: T4/10-from-alkenes-to-everything
+  home: T4/10-from-alkenes-to-everything/04-one-carbon-more
   prerequisites: [synthesis-gas, eighteen-electron-rule]
 - id: btx
   term:
@@ -1162,19 +1162,19 @@
   term:
     en: C1 chemistry
     vi: hoá học C1
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/01-one-carbon-at-a-time
   prerequisites: [synthesis-gas]
 - id: methanol-synthesis
   term:
     en: methanol synthesis
     vi: tổng hợp methanol
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/02-methanol
   prerequisites: [synthesis-gas, synthesis-loop]
 - id: carbonylation
   term:
     en: carbonylation
     vi: carbonyl hoá
-  home: T4/12-methanol-and-acetic-acid
+  home: T4/12-methanol-and-acetic-acid/04-two-carbons-meet
   prerequisites: [methanol-synthesis, eighteen-electron-rule]
 - id: industrial-cluster
   term:
@@ -1196,13 +1196,13 @@
   term:
     en: land-use planning around a plant
     vi: quy hoạch sử dụng đất quanh nhà máy
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/03-how-far-is-far-enough
   prerequisites: [hazard, risk]
 - id: right-to-know
   term:
     en: right to know
     vi: quyền được biết
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/04-the-right-to-know
   prerequisites: [risk, exposure]
 - id: fence-line-community
   term:
@@ -1210,5 +1210,5 @@
     vi: cộng đồng sát hàng rào nhà máy
   forms:
     en: [fence-line communities]
-  home: T4/14-living-beside-a-plant
+  home: T4/14-living-beside-a-plant/05-who-lives-at-the-fence
   prerequisites: [right-to-know, exposure]

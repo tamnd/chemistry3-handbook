@@ -10,7 +10,7 @@ title: One turn of paper
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult. Cut on a table and away from the other hand, and do not walk with open scissors.
-- *No child under six years and no pet* is in the room, for a small piece of paper can choke them. Seven pieces fall out of the ladder. Count seven into the paper bin.
+- *No child under six years and no animal* is in the room, for a small piece of paper can choke them. Seven pieces fall out of the ladder. Count seven into the paper bin.
 - *The ladder* never goes around a neck, a wrist or a finger.
 - *Afterwards* put the scissors away.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______

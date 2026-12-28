@@ -1,0 +1,13 @@
+key: gromadski2004
+type: article
+authors: ["K. B. Gromadski", "M. V. Rodnina"]
+title: "Kinetic determinants of high-fidelity tRNA discrimination on the ribosome"
+journal: "Molecular Cell"
+volume: "13"
+year: 2004
+pages: "191-200"
+doi: 10.1016/S1097-2765(04)00005-X
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Two tests on the ribosome give about the same share, and GTP is cut 650 times faster for the right one."

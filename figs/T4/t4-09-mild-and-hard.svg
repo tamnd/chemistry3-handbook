@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t4-09-mild-and-hard from figs/T4/t4-09-mild-and-hard.py, function views; fig:crk-mild-and-hard -->
-<metadata id="m3-figure">{"name": "t4-09-mild-and-hard", "source": "figs/T4/t4-09-mild-and-hard.py", "function": "views", "labels": ["fig:crk-mild-and-hard"], "sha256": "30fac14523761bae664ffedaa4c2517f67e88b7316b2f1f74a3c4620c0d2dd85", "kind": "graph", "alt": "Pairs of bars for five products of heptane after 0.1 and 0.2 seconds. Ethene grows from 56.3 to 61.3 percent, methane from 9.1 to 12.0 and benzene from 0.7 to 1.1. Propene falls from 14.1 to 12.7 and butadiene from 4.2 to 3.9."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-mild-and-hard", "source": "figs/T4/t4-09-mild-and-hard.py", "function": "views", "labels": ["fig:crk-mild-and-hard"], "sha256": "97b6abec6e3414efb2377c8370335227daf964ca3516eeb7f8143147e82d6395", "kind": "graph", "alt": "Pairs of bars for five products of heptane after 0.1 and 0.2 seconds. Ethene grows from 56.3 to 61.3 percent, methane from 9.1 to 12.0 and benzene from 0.7 to 1.1. Propene falls from 14.1 to 12.7 and butadiene from 4.2 to 3.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

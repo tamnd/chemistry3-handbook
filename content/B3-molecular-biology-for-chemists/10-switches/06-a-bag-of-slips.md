@@ -10,7 +10,7 @@ title: A bag of slips
 
 ::: safety
 - *Scissors* cut. A child cuts only beside an adult, and nobody walks with open scissors.
-- *No child under six years and no pet* is in the room, for the slips are small enough to swallow. Count them before you begin and once more at the end. There must be 39.
+- *No child under six years and no animal* is in the room, for the slips are small enough to swallow. Count them before you begin and once more at the end. There must be 39.
 - *Use a bag of cloth or a large envelope*, and no plastic bag. A plastic bag over the face can suffocate a child.
 - *Afterwards* the paper goes into the paper bin.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______

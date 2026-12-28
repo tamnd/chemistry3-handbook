@@ -92,7 +92,7 @@ Phối tử mạch hở khép được số vòng ít hơn số tay một đơn 
 :::
 
 ::: solution exr:che-which-experiment
-1. Các giá trị nhiệt phân định được ngay. Hằng số ở hai nhiệt độ cũng phân định được, vì sự thay đổi của nó theo nhiệt độ chính là nhiệt của phép đổi.
+1. Các giá trị nhiệt phân xử được ngay. Hằng số ở hai nhiệt độ cũng phân xử được, vì sự thay đổi của nó theo nhiệt độ chính là nhiệt của phép đổi.
 2. Kẽm với hai en phải toả *ít* nhiệt hơn kẽm với bốn ammonia. Và hằng số của phép đổi phải tăng khi ấm lên. Các bảng ghi 48,1 so với 54,9 kJ/mol, nên theo các con số này thì B đúng: nhiệt chống lại en 6,8 kJ/mol.
 3. Các tinh thể trả lời cho C. Chúng cho thấy hình dạng trong tinh thể. Trong nước có thể là hình dạng khác, hoặc có thêm một phân tử nước trên kim loại, và tinh thể không biết điều đó. Màu thì vô dụng: kẽm(II) có đủ bộ electron d, và cả hai dung dịch đều không màu.
 :::
@@ -113,7 +113,7 @@ Phối tử mạch hở khép được số vòng ít hơn số tay một đơn 
 ::: solution exr:che-cadmium-unit
 1. Hai en đến và bốn methylamine đi. Thêm hai.
 2. $2 \times 9{,}96 = 19{,}9$ kJ/mol. Phần lợi là $-19{,}1 + 19{,}9 = +0{,}8$ kJ/mol. Nhiệt vẫn là $+3{,}0$, và tự do là $-22{,}1 + 19{,}9 = -2{,}2$ kJ/mol.
-3. Phần lợi chỉ bằng không với những dung dịch 55,5 mol/L, mà không ai có dung dịch như thế. Trong mọi cốc loãng hơn, en thắng, càng loãng càng thắng xa, và không cách chọn đơn vị nào đổi được điều đó.
+3. Phần lợi chỉ bằng 0 với những dung dịch 55,5 mol/L, mà không ai có dung dịch như thế. Trong mọi cốc loãng hơn, en thắng, càng loãng càng thắng xa, và không cách chọn đơn vị nào đổi được điều đó.
 :::
 
 ::: solution exr:che-choosy
@@ -140,7 +140,7 @@ Một picômét là $10^{-11}$ dm, và một đềximét khối là một lít. 
 :::
 
 ::: answer exr:che-ball-and-chain
-1. 12,6, 3,9 và 1,1 mol/L.
+1. 12,6; 3,9 và 1,1 mol/L.
 2. Quả cầu giảm 11 lần, tức là $(710/316)^3$. Mô hình giảm khoảng 45 lần.
 3. Chẳng hạn: bàn tay phải *hướng* về kim loại, chứ không chỉ ở gần. Hai nguyên tử của mạch không thể ở cùng một chỗ. Ở mỗi liên kết, mạch chỉ quay được vào ba tư thế. Kim loại đứng cạnh nitơ thứ nhất, không phải ở tâm quả cầu.
 4. Chỉ để biết một con số lớn cỡ nào. Với hai nguyên tử carbon, nó đúng trong khoảng hai lần, với tám thì nó sai sáu lần, nên lấy nó để so các mạch với nhau sẽ làm bạn lạc hướng.

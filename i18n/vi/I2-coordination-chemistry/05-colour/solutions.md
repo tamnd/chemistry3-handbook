@@ -75,7 +75,7 @@ Fluoride, oxalate, en, cyanide; giữa 13 000 và 34 800; giữa nước và amm
 :::
 
 ::: solution exr:hue-order-four-ligands
-Thứ tự các phối tử gần như giống nhau với mọi kim loại, nên ta dùng được dãy ở @def:hue-spectrochemical-series: $\ce{F-}$, $\ce{C2O4^2-}$, en, $\ce{CN-}$. Hai phức chất kia nằm giữa hai con số ấy. (Với sáu ammonia, cobalt(III) có 22 900, nên với ba en bạn chờ đợi hơn thế một chút.)
+Thứ tự các phối tử gần như giống nhau với mọi kim loại, nên ta dùng được dãy ở @def:hue-spectrochemical-series: $\ce{F-}$, $\ce{C2O4^2-}$, en, $\ce{CN-}$. Hai phức chất kia nằm giữa hai con số ấy. (Với sáu ammonia, cobalt(III) có 22 900, nên với ba en bạn dự đoán hơn thế một chút.)
 
 Với chromium(III), nước cho 17 400 và ammonia cho 21 500. Phối tử chưa biết nằm giữa hai cái ấy. Cyanide cho 26 600 và nước cho 17 400, vậy nó không phải cái nào trong hai cái. Một khe loại được một phối tử. Nó không gọi tên được phối tử, vì có thể có nhiều phối tử cho khe gần như nhau.
 :::
@@ -207,7 +207,7 @@ Q cho biết hình dạng. Cần thêm gì để hình dạng ấy thành độ 
 :::
 
 ::: answer exr:hue-which-decides
-Ada chờ đợi một ngọn đồi ở gần 440 nm, Ben chờ đợi một sườn dốc chỉ đi lên về phía 300 nm. R còn cho cả độ mạnh. S quyết định được khi kim loại có không hoặc mười electron d.
+Ada dự đoán một ngọn đồi ở gần 440 nm, Ben dự đoán một sườn dốc chỉ đi lên về phía 300 nm. R còn cho cả độ mạnh. S quyết định được khi kim loại có không hoặc mười electron d.
 :::
 
 ::: solution exr:hue-which-decides

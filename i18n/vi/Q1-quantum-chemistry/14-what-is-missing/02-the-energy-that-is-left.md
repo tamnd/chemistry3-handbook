@@ -56,7 +56,7 @@ Các electron cùng spin cũng có một phần còn thiếu nhỏ. Nhưng dấu
 
 ## Một phần trăm là một liên kết {#sec:mis-one-percent}
 
-Bây giờ đến câu hỏi lúc đầu. Phần còn thiếu của $\ce{N2}$ lớn bao nhiêu? Phân tử có 14 electron, tức bảy cặp. Theo quy tắc, ta chờ đợi từ 7 đến 14 eV. Một con số tốt hơn đến từ những điều bạn đã biết.
+Bây giờ đến câu hỏi lúc đầu. Phần còn thiếu của $\ce{N2}$ lớn bao nhiêu? Phân tử có 14 electron, tức bảy cặp. Theo quy tắc, ta dự đoán từ 7 đến 14 eV. Một con số tốt hơn đến từ những điều bạn đã biết.
 
 Mỗi nguyên tử nitơ (nitrogen) có phần còn thiếu 5,1 eV. Liên kết đáng giá 9,9 eV, mà một định thức chỉ có 5,2 eV khi bộ hàm lớn. Vậy 4,7 eV thiếu ở đây phải là phần còn thiếu mà phân tử có thêm. Phần còn thiếu của $\ce{N2}$ vì thế là khoảng
 $$ 2 \times \qty{5.1}{} + \qty{4.7}{} = 15\ \text{eV} . $$
@@ -97,7 +97,7 @@ Vậy bạn nói trước được khi nào một định thức làm việc t�
 *Câu hỏi.* Trong hai năng lượng này, một định thức cho năng lượng nào tốt hơn?
 $$ \ce{C2H6 -> 2 CH3} \qquad\text{hay}\qquad \ce{CH4 + CD4 -> CH3D + CD3H} $$
 
-*Đếm.* Ở phản ứng thứ nhất, bên trái có chín cặp. Mỗi mảnh có bốn cặp và một electron độc thân. Một cặp bị tách, nên hãy chờ đợi sai số từ 1 đến 2 eV. Sai số tính được là 1,3 eV. Ở phản ứng thứ hai, mỗi liên kết bên trái có một liên kết cùng kiểu ở bên phải. Các cặp thậm chí không nhận ra có gì thay đổi. Sai số bằng không.
+*Đếm.* Ở phản ứng thứ nhất, bên trái có chín cặp. Mỗi mảnh có bốn cặp và một electron độc thân. Một cặp bị tách, nên hãy nghĩ sẽ có sai số từ 1 đến 2 eV. Sai số tính được là 1,3 eV. Ở phản ứng thứ hai, mỗi liên kết bên trái có một liên kết cùng kiểu ở bên phải. Các cặp thậm chí không nhận ra có gì thay đổi. Sai số bằng không.
 
 *Ở giữa* là những phản ứng như $\ce{C2H6 + H2 -> 2 CH4}$. Cả hai bên đều có mười cặp, nhưng một $\ce{C-C}$ và một $\ce{H-H}$ biến thành hai $\ce{C-H}$. Sai số tính được là 0,13 eV. Thế là tốt hơn 1,3 eV mười lần, mà với nhiều câu hỏi thì vẫn còn quá lớn.
 :::

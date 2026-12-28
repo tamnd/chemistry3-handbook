@@ -1,0 +1,12 @@
+key: ritchie2026battery
+type: web
+authors: [Hannah Ritchie, Pablo Rosado]
+title: "Battery costs have declined by 99% in the last three decades, making electrified transport a reality"
+publisher: "Our World in Data"
+year: 2026
+url: "https://ourworldindata.org/battery-price-decline"
+accessed: 2026-12-28
+open: true
+note: "First written in 2024 and rewritten in March 2026. The costs are in dollars corrected for the change of money."
+uses:
+  T4/01: "The cost of the lithium battery in 1991 and 2024, and the fall for each doubling."

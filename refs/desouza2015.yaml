@@ -1,0 +1,15 @@
+key: desouza2015
+type: article
+authors: [Russell J de Souza, Andrew Mente, Adriana Maroleanu, Adrian I Cozma, Vanessa Ha, Teruko Kishibe, Elizabeth Uleryk, Patrick Budylowski, Holger Schünemann, Joseph Beyene, Sonia S Anand]
+title: "Intake of saturated and trans unsaturated fatty acids and risk of all cause mortality, cardiovascular disease, and type 2 diabetes: systematic review and meta-analysis of observational studies"
+journal: "BMJ"
+volume: 351
+pages: "h3978"
+year: 2015
+doi: 10.1136/bmj.h3978
+url: https://doi.org/10.1136/bmj.h3978
+accessed: 2026-12-28
+open: true
+note: "Read in the open text. Highest against lowest intake of trans fat: death from coronary heart disease 1.28 (1.09 to 1.50), death from any cause 1.34 (1.16 to 1.56). These are studies that watch people, so other habits can take part."
+uses:
+  E3/03: "How much more often people with much trans fat in their food died of heart disease."

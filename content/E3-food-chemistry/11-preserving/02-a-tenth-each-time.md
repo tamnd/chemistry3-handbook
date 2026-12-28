@@ -36,10 +36,10 @@ In the industry one says "a fall by six logs" or "6D". It means that one cell ou
 
 ## Counted in a curd {#sec:hur-counted}
 
-A group in Honduras and Costa Rica measured this in the curd of *quesillo*, a fresh cheese [@marquezgonzalez2022]. They put about ten million cells of *Salmonella* or of *Listeria* into each gram, warmed small samples to a fixed temperature, and counted what was still alive after different times.
+A group in Honduras and Costa Rica measured this in the curd of *quesillo*, a fresh cheese [@marquezgonzalez2022]. They mixed *Salmonella* and *Listeria* into it, about ten million cells to a gram, warmed small flat samples to a fixed temperature, and counted what was still alive after different times.
 
 ::: figure fig:hur-survivors {fig=e3-11-survivors-four-temperatures width=1 interactive=slide-time-and-temperature}
-What is left of *Salmonella* in curd at four temperatures. The lines are drawn from the measured rates [@marquezgonzalez2022]. Slide the temperature and the time. The moving picture takes $D$ from the straight line of @fig:hur-d-against-temperature, so its numbers differ a little from the table.
+What is left of *Salmonella* in curd at four temperatures. The lines are drawn from the measured rates [@marquezgonzalez2022]. They go further than the counts, which ended after 35 minutes at 54 °C, 14 minutes at 60 °C, 6 minutes at 65 °C and 2 minutes at 70 °C. Slide the temperature and the time. The moving picture takes $D$ from the straight line of @fig:hur-d-against-temperature, so its numbers differ a little from the table.
 :::
 
 On the scale with powers of ten each temperature gives a straight line. At 54 °C it goes down slowly, and at 70 °C it falls like a stone. Here is the whole table.
@@ -58,7 +58,7 @@ How to read $D$ from one line. Go down by one power of ten, and look how much ti
 
 *Solution.* Six powers of ten take $6D$. This is $6 \times 91.74 = \qty{550}{min}$ at 48 °C, and in the same way 96 min at 54 °C, 27 min at 60 °C, 9.7 min at 65 °C and 4.8 min at 70 °C.
 
-*Check.* The first number deserves doubt. At 48 °C the group watched for one hour only, and in this time the count hardly moved: $60/91.74 = 0.65$ powers of ten. So the 550 minutes are not measured. They are a line that we made nine times longer than its data. At 60 °C and more the falls were seen in the counts.
+*Check.* The first number deserves doubt. At 48 °C the group watched for one hour only, and the authors write that they saw no fall in this time. The slope gives $60/91.74 = 0.65$ powers of ten, with an error of half this size. So the 550 minutes are not measured. They are a line that we made nine times longer than its data. At the other four temperatures the falls were seen, but only over two to four powers of ten and not over six. At 60 °C the counts ended after 14 minutes, and $14/4.50 = 3.1$. The rest is the line again.
 
 *This is a measurement in one curd in one laboratory. Nobody may heat a food after it.*
 :::

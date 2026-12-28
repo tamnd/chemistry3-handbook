@@ -1,0 +1,12 @@
+key: goyal2014
+type: article
+authors: ["Parveen Goyal", "Petya V. Krasteva", "Nani Van Gerven", "others"]
+title: "Structural and mechanistic insights into the bacterial amyloid secretion channel CsgG"
+journal: "Nature"
+volume: "516"
+year: 2014
+pages: "250-253"
+doi: "10.1038/nature13768"
+note: "The abstract was read."
+uses:
+  B3/13: "Nine chains and a narrow place of 0.9 nm."

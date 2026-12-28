@@ -1,0 +1,57 @@
+# T3, chapter 4. Twelve liquids in the room of the three Hansen parameters, from the table of Larsen and others 2021, and one invented solid at
+# (16, 8, 12) with a radius of 5. The first number counts twice along its axis, so that a length in the drawing is the distance of the formula.
+# The still picture is figs/T3/t3-04-svt-room-of-liquids.py.
+uses: space
+inputs:
+  - key: liquid
+    label: {en: "Liquid, number", vi: "Chất lỏng, số"}
+    min: 1
+    max: 12
+    step: 1
+    start: 6
+  - key: turn
+    label: {en: "Turn the room, degrees", vi: "Xoay căn phòng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: -25
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: distance
+    label: {en: "Distance from the solid", vi: "Khoảng cách tới chất rắn"}
+    digits: 1
+  - key: clouds
+    label: {en: "Moving clouds, δD", vi: "Đám mây electron chuyển động, δD"}
+    digits: 1
+  - key: ends
+    label: {en: "Charged ends, δP", vi: "Đầu mang điện, δP"}
+    digits: 1
+  - key: bonds
+    label: {en: "Hydrogen bonds, δH", vi: "Liên kết hydrogen, δH"}
+    digits: 1
+say:
+  inside:
+    en: "It lies inside the ball of radius 5. This is a place to look first, and not a promise."
+    vi: "Nó nằm trong quả cầu bán kính 5. Đây là chỗ nên tìm trước, không phải lời hứa."
+  outside:
+    en: "It lies outside the ball of radius 5. Turn the room, and see in which direction it is far."
+    vi: "Nó nằm ngoài quả cầu bán kính 5. Hãy xoay căn phòng và xem nó xa theo hướng nào."
+# From Python: the formula of the chapter with the numbers of the table.
+checks:
+  - in: {liquid: 1, turn: 0, tilt: 0}
+    out: {distance: 31.3542660574, clouds: 15.50000000, ends: 16.00000000, bonds: 42.30000000, say: outside}
+  - in: {liquid: 3, turn: -25, tilt: 20}
+    out: {distance: 4.8093658626, clouds: 15.80000000, ends: 6.10000000, bonds: 16.40000000, say: inside}
+  - in: {liquid: 4, turn: 90, tilt: 90}
+    out: {distance: 4.4418464629, clouds: 16.00000000, ends: 5.70000000, bonds: 15.80000000, say: inside}
+  - in: {liquid: 6, turn: -90, tilt: 0}
+    out: {distance: 5.5217750769, clouds: 15.80000000, ends: 5.30000000, bonds: 7.20000000, say: outside}
+  - in: {liquid: 10, turn: 30, tilt: 45}
+    out: {distance: 14.5890369799, clouds: 14.90000000, ends: 0.00000000, bonds: 0.00000000, say: outside}
+  - in: {liquid: 12, turn: -60, tilt: 10}
+    out: {distance: 5.3385391260, clouds: 17.00000000, ends: 7.30000000, bonds: 7.10000000, say: outside}

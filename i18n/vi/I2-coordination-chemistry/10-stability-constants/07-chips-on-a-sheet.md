@@ -51,7 +51,7 @@ Bạn cần một tờ giấy, bút chì, hai con xúc xắc và 36 miếng gi�
 
 ## So lại {#sec:stb-chips-compare}
 
-Sáu kim loại là ít, nên tờ giấy của bạn sẽ khác tờ của người khác. Đây là điều có thể chờ đợi ở trung bình của rất nhiều ván, tính bằng cách đếm:
+Sáu kim loại là ít, nên tờ giấy của bạn sẽ khác tờ của người khác. Đây là điều có thể dự đoán cho trung bình của rất nhiều ván, tính bằng cách đếm:
 
 | Số miếng trên một kim loại | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Sáu kim loại là ít, nên tờ giấy của bạn sẽ khác tờ của ngư
 - *Số nhiều nhất.* Bốn hay năm là thường gặp. Nếu bạn thấy số sáu, bạn đã thấy điều chỉ xảy ra với chừng một trong 70 kim loại.
 - *Tất cả các miếng.* Chừng 18, và cứ bốn ván thì một ván có đúng 18. Con số này luôn chẵn. Nếu số của bạn lẻ thì có một lần tung bị quên hoặc bị đếm hai lần. (Vì sao? Mỗi lần tung làm con số tăng hoặc giảm một, và 72 là số chẵn.)
 
-Số của bạn có xa hơn bạn chờ đợi không? Phần lớn chúng ta tưởng ngẫu nhiên công bằng hơn là nó vốn thế.
+Số của bạn có xa hơn bạn nghĩ không? Phần lớn chúng ta tưởng ngẫu nhiên công bằng hơn là nó vốn thế.
 
 *Bây giờ đến hoá học.* Trò chơi có hằng số 1 cho mỗi ô: một miếng đến dễ như đi. Những chỗ thật có hằng số khác, và khi đó số trung bình cũng khác. Điều trò chơi dạy được là *hình dạng* của sự tản ra. Nickel với số trung bình là ba có 44 trên 100 ion mang đúng ba, nhiều hơn 31 của bạn. Vậy chỗ khác nhau giữa nickel và trò chơi là phần không phải do ngẫu nhiên.
 

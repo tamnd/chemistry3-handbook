@@ -1,0 +1,16 @@
+key: newton2024
+type: article
+authors: [Oliver J. Newton, Matthew J. Takle, Klaus Hellgardt, King Kuok Hii]
+title: "Deconvoluting Substrates, Support, and Temperature Effects on Leaching and Deactivation of Pd Catalysts: An In Situ Study in Flow"
+journal: ACS Catalysis
+year: 2024
+volume: 14
+number: 13
+pages: "9678-9686"
+doi: 10.1021/acscatal.4c02028
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11232010/
+accessed: 2026-12-28
+open: true
+note: "The abstract was read. The authors watched three solid catalysts with palladium while a liquid ran through. All three lost metal; the one on aluminium oxide lost little or none at room temperature."
+uses:
+  T3/05: "A solid catalyst can lose metal to the liquid that runs through it."

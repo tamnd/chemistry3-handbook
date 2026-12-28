@@ -11,7 +11,7 @@ Trước hết là các con số, và chỉ các con số thôi. Mấy trang t�
 ## Từ thể khí vào nước {#sec:hmp-into-water}
 
 ::: figure fig:hmp-three-views {fig=i2-07-three-views-ion-goes-in-water width=1}
-Một ion nickel đi từ thể khí vào nước, theo ba cách nhìn. Con số bên phải được tính với quy ước ion hydrogen trong nước bằng không, xem bên dưới.
+Một ion nickel đi từ thể khí vào nước, theo ba cách nhìn. Con số bên phải được tính với quy ước ion hydrogen trong nước bằng 0, xem bên dưới.
 :::
 
 Hãy lấy một mol ion nickel bay lẻ loi trong một chất khí, cách xa nhau và xa mọi thứ khác. Chẳng ai có một cái bình như thế, nhưng ta cứ tưởng tượng được. Bây giờ cho chúng vào thật nhiều nước. Mỗi ion kéo sáu phân tử nước lại sát mình, và ở phía ngoài còn nhiều phân tử nữa tụ lại. Tất cả những việc ấy giải phóng nhiệt, và rất nhiều nhiệt.
@@ -28,7 +28,7 @@ $$2930{,}1 - (-54{,}0) = \qty{2984.1}{kJ/mol}.$$
 
 Chúng ta gọi đó là *nhiệt toả ra trong nước*, và viết thành số dương. Toả ra càng nhiều nhiệt thì điểm càng cao. Nhiều sách viết cũng con số ấy với dấu trừ, và khi đó các bướu chúc xuống.
 
-Có một chỗ vướng, và bạn nên biết. Không ai cho được ion dương vào nước mà không kèm theo ion âm. Vì thế bảng nhiệt nào cũng cần một quy ước: ion hydrogen trong nước được gán số không. Quy ước này cộng vào mỗi ion mang điện tích 2+ cùng một lượng cố định. Vậy 2984 không phải là nhiệt của riêng nickel, và một câu như "bốn phần trăm của 2984" chẳng có nghĩa gì. Nhưng khi bạn so hai kim loại với nhau thì lượng cố định ấy tự mất đi. Bởi vậy trong chương này chúng ta chỉ so các kim loại với nhau, không làm gì khác.
+Có một chỗ vướng, và bạn nên biết. Không ai cho được ion dương vào nước mà không kèm theo ion âm. Vì thế bảng nhiệt nào cũng cần một quy ước: ion hydrogen trong nước được gán số 0. Quy ước này cộng vào mỗi ion mang điện tích 2+ cùng một lượng cố định. Vậy 2984 không phải là nhiệt của riêng nickel, và một câu như "bốn phần trăm của 2984" chẳng có nghĩa gì. Nhưng khi bạn so hai kim loại với nhau thì lượng cố định ấy tự mất đi. Bởi vậy trong chương này chúng ta chỉ so các kim loại với nhau, không làm gì khác.
 
 ## Tám điểm {#sec:hmp-eight}
 
@@ -59,7 +59,7 @@ Hãy ngắm các điểm một lúc rồi hãy đọc tiếp. Có chỗ nào b�
 
 Bây giờ hãy kẻ một đường. Nhưng kẻ qua những điểm nào?
 
-Có thể kẻ sao cho nó đi gần cả tám điểm nhất. Khi đó một nửa số điểm nằm trên đường, một nửa nằm dưới, và đường ấy chẳng nói cho ta biết gì. Ta cần một đường cho thấy các ion sẽ ra sao khi *không có* cái mà ta đang tìm. Vậy phải chọn những điểm mà ở đó cái ấy bằng không. Từ trang mở đầu bạn đã ngờ ngợ rồi: calcium, manganese, kẽm. Cứ tạm theo thế đã. Lí do sẽ đến ở @sec:hmp-count.
+Có thể kẻ sao cho nó đi gần cả tám điểm nhất. Khi đó một nửa số điểm nằm trên đường, một nửa nằm dưới, và đường ấy chẳng nói cho ta biết gì. Ta cần một đường cho thấy các ion sẽ ra sao khi *không có* cái mà ta đang tìm. Vậy phải chọn những điểm mà ở đó cái ấy bằng 0. Từ trang mở đầu bạn đã ngờ ngợ rồi: calcium, manganese, kẽm. Cứ tạm theo thế đã. Lí do sẽ đến ở @sec:hmp-count.
 
 ::: figure fig:hmp-lay-the-line {fig=i2-07-lay-the-line width=1 interactive=lay-the-line}
 Ở trên là các điểm, với một đường từ calcium đến manganese và một đường từ manganese đến kẽm. Ở dưới là độ cao của mỗi điểm so với hai đường ấy. Trong hình động, bạn tự đặt đường kẻ. (Hình động tính với số nguyên, nên một giá trị có thể lệch một đơn vị.)

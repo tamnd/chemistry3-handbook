@@ -3,13 +3,13 @@
 uses: space
 inputs:
   - key: thing
-    label: {en: "Molecule (1 pyramid on a square, 2 allene)", vi: "Phân tử (1 hình chóp trên hình vuông, 2 allene)"}
+    label: {en: "Molecule (1 pyramid on a square, 2 allene)", vi: "Phân tử (1 hình chóp đáy vuông, 2 allene)"}
     min: 1
     max: 2
     step: 1
     start: 1
   - key: do
-    label: {en: "Move (0 none, 1 and 2 quarter, 3 half turn, 4 to 7 the others)", vi: "Phép (0 không, 1 và 2 góc vuông, 3 nửa vòng, 4 đến 7 các phép khác)"}
+    label: {en: "Move (0 none, 1 and 2 quarter, 3 half turn, 4 to 7 the others)", vi: "Phép (0 không, 1 và 2 một phần tư vòng, 3 nửa vòng, 4 đến 7 các phép khác)"}
     min: 0
     max: 7
     step: 1

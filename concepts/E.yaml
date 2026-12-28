@@ -542,7 +542,7 @@
     vi: triglyceride
   forms:
     en: [triglycerides]
-  home: E3/03-fats
+  home: E3/03-fats/01-three-acids-on-one-back
   prerequisites: [lipid]
 - id: solid-fat-content
   term:
@@ -550,7 +550,7 @@
     vi: hàm lượng chất béo rắn
   forms:
     en: [share of solid fat]
-  home: E3/03-fats
+  home: E3/03-fats/02-melting-is-a-range
   prerequisites: [triglyceride]
 - id: fat-polymorph
   term:
@@ -558,7 +558,7 @@
     vi: dạng tinh thể của chất béo
   forms:
     en: [crystal forms of a fat]
-  home: E3/03-fats
+  home: E3/03-fats/03-six-ways-to-pack
   prerequisites: [triglyceride]
 - id: protein-gel
   term:
@@ -586,7 +586,7 @@
   term:
     en: Maillard reaction
     vi: phản ứng Maillard
-  home: E3/05-browning
+  home: E3/05-browning/01-two-dull-powders
   prerequisites: [imine]
 - id: amadori-product
   term:
@@ -594,7 +594,7 @@
     vi: sản phẩm Amadori
   forms:
     en: [Amadori products]
-  home: E3/05-browning
+  home: E3/05-browning/02-from-imine-to-amadori
   prerequisites: [maillard-reaction]
 - id: caramelization
   term:
@@ -602,7 +602,7 @@
     vi: sự caramel hoá
   forms:
     en: [caramelisation]
-  home: E3/05-browning
+  home: E3/05-browning/05-caramel
 - id: enzymatic-browning
   term:
     en: enzymatic browning
@@ -678,13 +678,13 @@
   term:
     en: joining of drops
     vi: sự hợp nhất giọt
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/03-four-ways-to-fall-apart
   prerequisites: [emulsion, surface-tension]
 - id: overrun
   term:
     en: overrun
     vi: độ nở
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/05-air-in-a-net
 - id: d-value
   term:
     en: decimal reduction time
@@ -723,13 +723,13 @@
     vi: giống khởi động
   forms:
     en: [starter cultures]
-  home: E3/12-fermentation
+  home: E3/12-fermented-food/02-milk-that-sets
   prerequisites: [fermentation]
 - id: microbial-succession
   term:
     en: succession of microbes
     vi: sự kế tiếp của vi sinh vật
-  home: E3/12-fermentation
+  home: E3/12-fermented-food/06-who-comes-after-whom
   prerequisites: [fermentation]
 - id: food-additive
   term:

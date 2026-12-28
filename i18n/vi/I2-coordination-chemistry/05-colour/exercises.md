@@ -19,7 +19,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một hình v�
 ::: exercise exr:hue-colour-of-one-band {level=1 kind=data}
 Bốn dung dịch, mỗi cái có một dải rộng khoảng 80 nm. Các đỉnh nằm ở 420, 530, 590 và 1100 nm. Hãy dùng @fig:hue-move.
 
-1. Bạn chờ đợi màu nào ở mỗi dung dịch?
+1. Bạn dự đoán màu nào ở mỗi dung dịch?
 2. Mỗi dung dịch lấy phần nào của ánh sáng?
 3. Dung dịch thứ năm không có màu gì cả. Nó có lấy ánh sáng không? Bạn nói được gì về các dải của nó?
 :::
@@ -58,11 +58,11 @@ Số nhóm: Sc 3, Ti 4, Cr 6, Mn 7, Cu 11, Zn 12.
 
 1. Điền các dòng.
 2. Dòng nào bạn điền nhờ một quy tắc của chương này, và dòng nào nhờ một quy tắc của chương trước?
-3. Ion này còn có dải thứ hai trong vùng tử ngoại. Bạn chờ đợi dung dịch của nó có màu gì?
+3. Ion này còn có dải thứ hai trong vùng tử ngoại. Bạn dự đoán dung dịch của nó có màu gì?
 :::
 
 ::: exercise exr:hue-three-drawings {level=1 kind=context views=true}
-**Phân xử ba hình vẽ.** Người ta nhờ ba người vẽ quang phổ của một dung dịch màu lục (@fig:hue-three-greens). Họ không thống nhất với nhau xem trục đứng phải cho biết điều gì.
+**Chấm ba hình vẽ.** Người ta nhờ ba người vẽ quang phổ của một dung dịch màu lục (@fig:hue-three-greens). Họ không thống nhất với nhau xem trục đứng phải cho biết điều gì.
 
 1. Mỗi hình vẽ cho màu gì?
 2. Những hình nào đúng?
@@ -71,7 +71,7 @@ Số nhóm: Sc 3, Ti 4, Cr 6, Mn 7, Cu 11, Zn 12.
 :::
 
 ::: figure fig:hue-three-greens {fig=i2-05-problem-three-greens width=1}
-Cho @exr:hue-three-drawings. Ba hình vẽ J, K và L, cả ba đều nhằm vẽ một dung dịch màu lục.
+Dành cho @exr:hue-three-drawings. Ba hình vẽ J, K và L, cả ba đều nhằm vẽ một dung dịch màu lục.
 :::
 
 ## Hai ý cùng một lúc
@@ -86,7 +86,7 @@ Trong tủ có ba chai đóng kín: một chai có cobalt(II) và nước, một
 :::
 
 ::: figure fig:hue-three-solutions {fig=i2-05-problem-three-solutions width=1}
-Cho @exr:hue-three-solutions. Ba quang phổ đo được, không ghi tên, từ 350 đến 750 nm.
+Dành cho @exr:hue-three-solutions. Ba quang phổ đo được, không ghi tên, từ 350 đến 750 nm.
 :::
 
 ::: exercise exr:hue-three-and-three {level=2 kind=computation}
@@ -117,7 +117,7 @@ Một viên ruby có mặt rộng 1 cm² nằm dưới nắng trưa. Mặt trờ
 :::
 
 ::: exercise exr:hue-which-decides {level=2 kind=context}
-**Thí nghiệm nào quyết định?** Một dung dịch màu vàng của một phức chất nằm trong cốc thuỷ tinh đóng kín. Ada nói: "Nó có một dải d-d yếu ở gần 440 nm." Ben nói: "Ở đó không có dải nào. Đó chỉ là chân của một dải chuyển điện tích mạnh trong vùng tử ngoại."
+**Thí nghiệm nào phân xử được?** Một dung dịch màu vàng của một phức chất nằm trong cốc thuỷ tinh đóng kín. Ada nói: "Nó có một dải d-d yếu ở gần 440 nm." Ben nói: "Ở đó không có dải nào. Đó chỉ là chân của một dải chuyển điện tích mạnh trong vùng tử ngoại."
 
 Có bốn thứ đo được, tất cả đều đo qua thành cốc đóng kín hoặc do người của phòng thí nghiệm đo:
 
@@ -126,7 +126,7 @@ Có bốn thứ đo được, tất cả đều đo qua thành cốc đóng kín
 - R: quang phổ và lượng kim loại trong một lít.
 - S: số oxi hoá của kim loại.
 
-1. Với Q, Ada chờ đợi điều gì và Ben chờ đợi điều gì?
+1. Với Q, Ada dự đoán điều gì và Ben dự đoán điều gì?
 2. Vì sao R cho nhiều hơn Q?
 3. Trong trường hợp nào thì S quyết định được mà không cần quang phổ nào?
 4. Nếu chỉ được chọn một, bạn chọn cái nào? Sau đó còn điều gì bạn chưa biết?
@@ -142,7 +142,7 @@ Một đèn tín hiệu có bóng đèn trắng nằm sau một tấm kính ph�
 :::
 
 ::: figure fig:hue-filter {fig=i2-05-problem-filter-of-a-lamp width=1}
-Cho @exr:hue-signal-glass. Một chiếc đèn trắng, một tấm kính màu lục, và một quang phổ trống để bạn vẽ.
+Dành cho @exr:hue-signal-glass. Một chiếc đèn trắng, một tấm kính màu lục, và một quang phổ trống để bạn vẽ.
 :::
 
 ## Cho một buổi tối dài

@@ -10,7 +10,7 @@ $$ \ce{SO2 + 1/2 O2 <=> SO3} \qquad \Delta H^\circ = \qty{-98.9}{kJ/mol} $$ {#eq
 
 One and a half moles of gas become one. So the entropy falls, by 94.0 J/K for each mole. A reaction that gives heat and loses entropy runs when it is cold, and it turns when it is hot (@sec:why-turning-point). The two parts are equal at
 $$ T_1 = \frac{\Delta H^\circ}{\Delta S^\circ} = \frac{\qty{98890}{J}}{\qty{94.0}{J/K}} = \qty{1052}{K}, $$ {#eq:cnt-turning}
-or 779 °C. Above it the equilibrium constant is below 1. This takes the two numbers as if they did not change on the way from 25 °C. With the heat capacities we get 756 °C, and this is no great change.
+or 779 °C. Above it the equilibrium constant is below 1. This takes the two numbers as if they did not change on the way from 25 °C. With the heat capacities of the gases at 25 °C we get 756 °C, and this is no great change.
 
 But we do not ask for $K = 1$. We ask for nearly everything. Let $x$ be the *conversion*, the share of the sulfur dioxide that has become trioxide. Then the equilibrium says
 $$ K = \frac{x}{1-x}\cdot\frac{1}{\sqrt{p_{\ce{O2}}/p^\circ}} . $$ {#eq:cnt-equilibrium}

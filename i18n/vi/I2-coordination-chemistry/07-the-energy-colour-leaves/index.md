@@ -14,7 +14,7 @@ Có người ngồi bên bàn với giấy kẻ ô, một cây bút chì và m�
 
 Kết quả ra sao thì người ấy đã đoán được kha khá. Từ calcium đến kẽm, các ion nhỏ dần. Ion nhỏ hơn để nước đến gần hơn, nên khi vào nước nó phải toả ra nhiều nhiệt hơn. Từ đầu hàng đến cuối hàng, các điểm phải đi lên, chậm rãi và trơn tru.
 
-Người ấy chấm điểm đầu tiên, calcium, thấp ở bên trái. Rồi điểm cuối cùng, kẽm, cao ở bên phải. Đến khi chấm những điểm ở giữa thì chúng không chịu nằm trên đường. Chúng vọt lên trên, quay về, lại vọt lên, rồi lại quay về ở cuối hàng. Có hai cái bướu. Ở giữa hai bướu, đúng giữa hàng, có một kim loại nằm đúng chỗ người ta chờ đợi: manganese.
+Người ấy chấm điểm đầu tiên, calcium, thấp ở bên trái. Rồi điểm cuối cùng, kẽm, cao ở bên phải. Đến khi chấm những điểm ở giữa thì chúng không chịu nằm trên đường. Chúng vọt lên trên, quay về, lại vọt lên, rồi lại quay về ở cuối hàng. Có hai cái bướu. Ở giữa hai bướu, đúng giữa hàng, có một kim loại nằm đúng chỗ người ta dự đoán: manganese.
 
 *Manganese, calcium và kẽm có gì chung?*
 

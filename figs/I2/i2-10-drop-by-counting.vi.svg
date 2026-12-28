@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.23pt" height="176.47pt" viewBox="0 0 365.23 176.47">
 <!-- figure i2-10-drop-by-counting from figs/I2/i2-10-drop-by-counting.py, function fall; fig:stb-drop -->
-<metadata id="m3-figure">{"name": "i2-10-drop-by-counting", "source": "figs/I2/i2-10-drop-by-counting.py", "function": "fall", "labels": ["fig:stb-drop"], "sha256": "72a655405f6c6527fcfda4395356bbd1c360ac76e938931f5cda5eceb407cee6", "kind": "graph", "sidecar": "afd4abcc8e0c73c51986c8d487db8ee06f6cbd726e9c867ba5d063554c97cbba", "alt": "Five bars for the falls of log K: 0.56, 0.51, 0.54, 0.44 and 0.72. The dark lower part, from counting, is 0.38, 0.27, 0.25, 0.27 and 0.38 high."}</metadata>
+<metadata id="m3-figure">{"name": "i2-10-drop-by-counting", "source": "figs/I2/i2-10-drop-by-counting.py", "function": "fall", "labels": ["fig:stb-drop"], "sha256": "72a655405f6c6527fcfda4395356bbd1c360ac76e938931f5cda5eceb407cee6", "kind": "graph", "sidecar": "de6b9f216bcdd120a9c902efb34a9062c7f8f7c9025d02c1d60276fc7008b81e", "alt": "Five bars for the falls of log K: 0.56, 0.51, 0.54, 0.44 and 0.72. The dark lower part, from counting, is 0.38, 0.27, 0.25, 0.27 and 0.38 high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

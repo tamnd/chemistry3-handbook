@@ -34,6 +34,6 @@ def finds_and_leaves(c):
             sigma(c, 4.55, y + 0.62)
         else:
             sigma(c, 4.55, y + 1.05)
-    words(c, 3.75, 5.45, "−35", colour=SIGMA)
-    words(c, 5.35, 5.45, "−10", colour=MACHINE)
+    words(c, 3.75, 4.94, "−35", colour=SIGMA)
+    words(c, 5.35, 4.94, "−10", colour=MACHINE)
     words(c, 5.9, 2.3, "sigma", "right", SIGMA)

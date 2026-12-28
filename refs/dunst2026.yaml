@@ -1,0 +1,14 @@
+key: dunst2026
+type: article
+authors: ["Katharina Dunst", "Benedikt Meixner"]
+title: "Time-resolved energy-share reconstruction of individual glycolytic flux kinetics reveals duration-dependent bias in elite sprint cycling"
+journal: "European Journal of Applied Physiology"
+volume: "126"
+number: "11"
+year: 2026
+pages: "5803-5817"
+doi: 10.1007/s00421-026-06397-1
+open: true
+note: "CC BY. Read in parts: the form of the rules for the three payers. No number of it is used."
+uses:
+  B2/14: "A model of three payers with falling and rising exponentials in a sprint."

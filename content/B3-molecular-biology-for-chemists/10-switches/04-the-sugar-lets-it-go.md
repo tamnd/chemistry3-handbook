@@ -58,7 +58,7 @@ The free share of the gene against the sugar, for a repressor with one lock and 
 
 In @fig:swi-one-lock-two-locks both curves begin and end at the same height. But the way is different. With one lock, the sugar must rise 95-fold to bring the gene from 10 to 90 percent. With two locks 14-fold is enough. *Two pockets that must both be empty make a steeper switch.* The molecule does no arithmetic. It has two pockets, and chances multiply.
 
-The formula is a good first guess and no more. It says that a repressor with full pockets never holds. The truth is milder: also with two sugars in it the protein stands in the holding shape now and then, about once in 800 times by the fit of @razomejia2018. When a cell has many copies, this small rest is felt.
+The formula is a good first guess and no more. It says that a repressor with full pockets never holds. The truth is milder: also with two sugars in it the protein stands in the holding shape now and then, about once in 800 times by the fit of Razo-Mejia and others [@razomejia2018]. When a cell has many copies, this small rest is felt.
 
 ::: check chk:swi-too-much-sugar
 ::: figure fig:swi-check-sugar {fig=b3-10-check-too-much-sugar width=1}

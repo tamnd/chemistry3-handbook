@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-13-problem-a-ligand-for-every-metal from figs/I2/i2-13-problems.py, function bars; fig:wrk-every-metal -->
-<metadata id="m3-figure">{"name": "i2-13-problem-a-ligand-for-every-metal", "source": "figs/I2/i2-13-problems.py", "function": "bars", "labels": ["fig:wrk-every-metal"], "sha256": "315d5ec68e8db2aa3b56ff008b60a5c214da9dcf33dda108f13d7ed7fb8ff5c4", "kind": "graph", "alt": "A graph with six bars for manganese, iron, cobalt, nickel, copper and zinc. The bars rise from manganese to copper and fall to zinc, but cobalt is a little higher than nickel. The axis goes from 8 to 26. Above it stand the words: a computer foretold them."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-problem-a-ligand-for-every-metal", "source": "figs/I2/i2-13-problems.py", "function": "bars", "labels": ["fig:wrk-every-metal"], "sha256": "6504c004d06df1534459f890b54734c395462ff3aa8f265f751eebe4a26760ab", "kind": "graph", "alt": "A graph with six bars for manganese, iron, cobalt, nickel, copper and zinc. The bars rise from manganese to copper and fall to zinc, but cobalt is a little higher than nickel. The axis goes from 8 to 26. Above it stand the words: a computer foretold them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

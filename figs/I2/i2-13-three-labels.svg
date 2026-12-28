@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure i2-13-three-labels from figs/I2/i2-13-problems.py, function labels; fig:wrk-labels -->
-<metadata id="m3-figure">{"name": "i2-13-three-labels", "source": "figs/I2/i2-13-problems.py", "function": "labels", "labels": ["fig:wrk-labels"], "sha256": "315d5ec68e8db2aa3b56ff008b60a5c214da9dcf33dda108f13d7ed7fb8ff5c4", "kind": "drawing", "alt": "Three drawn packages without a brand: a jar of black olives, a bottle of shampoo, a can. Under each stand the words to look for: iron gluconate, E 579; EDTA, etidronate; calcium disodium EDTA, E 385, citrate, E 330."}</metadata>
+<metadata id="m3-figure">{"name": "i2-13-three-labels", "source": "figs/I2/i2-13-problems.py", "function": "labels", "labels": ["fig:wrk-labels"], "sha256": "6504c004d06df1534459f890b54734c395462ff3aa8f265f751eebe4a26760ab", "kind": "drawing", "alt": "Three drawn packages without a brand: a jar of black olives, a bottle of shampoo, a can. Under each stand the words to look for: iron gluconate, E 579; EDTA, etidronate; calcium disodium EDTA, E 385, citrate, E 330."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

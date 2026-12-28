@@ -12,7 +12,7 @@ Một viên ruby và một viên ngọc lục bảo đã mài. Nếu tinh khiế
 
 Hai viên đá dưới ánh sáng trắng. Chẳng ai cần được bảo viên nào là viên nào.
 
-Aluminium oxide tinh khiết không có màu, beryl tinh khiết cũng không. Trong viên đá đỏ, một phần nhỏ các ion aluminium đã nhường chỗ cho ion chromium. Trong viên đá lục cũng thế. Bạn sẽ chờ đợi chromium ở những trạng thái khác nhau. Một nguyên tố thường có nhiều điện tích, và mỗi điện tích có màu của mình. Nhưng ở đây cả hai lần đều là chromium(III), với ba electron d. Vậy thì bạn sẽ chờ đợi những láng giềng khác nhau, như ở muối đồng trắng và muối đồng xanh trong chương trước. Nhưng cả hai lần đều là sáu nguyên tử oxygen. Thế thì ít nhất các khoảng cách phải khác nhau. Cũng không, hoặc chỉ khác ít đến mức những phép đo tốt nhất cũng không phân biệt nổi.
+Aluminium oxide tinh khiết không có màu, beryl tinh khiết cũng không. Trong viên đá đỏ, một phần nhỏ các ion aluminium đã nhường chỗ cho ion chromium. Trong viên đá lục cũng thế. Bạn sẽ nghĩ chromium ở những trạng thái khác nhau. Một nguyên tố thường có nhiều điện tích, và mỗi điện tích có màu của mình. Nhưng ở đây cả hai lần đều là chromium(III), với ba electron d. Vậy thì bạn sẽ nghĩ đến những láng giềng khác nhau, như ở muối đồng trắng và muối đồng xanh trong chương trước. Nhưng cả hai lần đều là sáu nguyên tử oxygen. Thế thì ít nhất các khoảng cách phải khác nhau. Cũng không, hoặc chỉ khác ít đến mức những phép đo tốt nhất cũng không phân biệt nổi.
 
 Vậy người cẩn thận ở Chương 4, người ghi lại mọi điều về ion kim loại, lại một lần nữa viết hai lần cùng một dòng. Lần này sáu láng giềng cũng giống nhau. Thế mà bên cạnh hai dòng ấy là "đỏ" và "lục", hai màu nằm đối diện nhau trên vòng màu của bất kì hoạ sĩ nào.
 

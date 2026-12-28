@@ -85,13 +85,13 @@ Trong mô hình, phần thưởng cho chín electron cứ tăng mãi theo độ 
 
 ## Còn ai làm thế nữa {#sec:hmp-who-else}
 
-Nếu thừa một electron ở kệ trên là đủ gây chuyện, thì chỉ có một electron ở trên đó cũng phải đủ. Những ion nào chỉ có một electron ở tầng trên? Những ion có bốn electron d với spin cao: chromium(II) và manganese(III).
+Nếu thừa một electron ở kệ trên là đủ gây chuyện, thì chỉ có một electron ở trên đó cũng phải đủ. Những ion nào chỉ có một electron ở kệ trên? Những ion có bốn electron d với spin cao: chromium(II) và manganese(III).
 
 ::: figure fig:hmp-also {fig=i2-07-chromium-two-does-it-too width=1}
 Sáu ion có sáu láng giềng trong chất rắn: số electron ở hai chỗ trên, và các khoảng cách đã đo, tính bằng pm. Các oxide [@cod1543900; @cod9001963], còn lại là fluoride [@cod9009095; @cod9007535; @cod9007538; @cod9009094].
 :::
 
-Chúng đây rồi. Chromium(II) có hai ion fluoride ở 242,7 pm và bốn ion gần 200. Lấy đi thêm một electron của chính kim loại ấy, bạn có chromium(III): tầng trên trống không, và sáu ion oxide cách nó đúng bằng nhau. Manganese(III) có hai láng giềng xa. Cho nó thêm một electron, manganese(II) có sáu láng giềng cách gần như bằng nhau.
+Chúng đây rồi. Chromium(II) có hai ion fluoride ở 242,7 pm và bốn ion gần 200. Lấy đi thêm một electron của chính kim loại ấy, bạn có chromium(III): kệ trên trống không, và sáu ion oxide cách nó đúng bằng nhau. Manganese(III) có hai láng giềng xa. Cho nó thêm một electron, manganese(II) có sáu láng giềng cách gần như bằng nhau.
 
 Cùng một kim loại, thêm hay bớt một electron, là hình dạng ấy hiện ra hay biến mất. Bằng chứng này mạnh hơn cả một hàng dài các kim loại khác nhau, vì nó chẳng còn để lại mấy thứ khác mà đổ lỗi.
 
@@ -106,7 +106,7 @@ Hãy nhìn @fig:hmp-check-stretch.
 
 1. Trong bốn ion, những ion nào phải có hai láng giềng ở xa hơn các láng giềng kia?
 2. Với mỗi ion trong hai ion còn lại, hãy nói bằng một câu vì sao nó chẳng được lợi gì.
-3. Ion B nhận sáu phối tử có khe rộng đến mức mọi electron của nó đều ngồi ở dưới. Bạn còn chờ đợi một độ giãn lớn không?
+3. Ion B nhận sáu phối tử có khe rộng đến mức mọi electron của nó đều ngồi ở dưới. Bạn còn nghĩ sẽ có một độ giãn lớn không?
 4. Nếu tất cả đều mang điện tích 2+, thì A đến D có thể là những ion kim loại nào của chương này?
 :::
 

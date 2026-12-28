@@ -55,7 +55,7 @@ Things with the shares 40, 30, 20 and 10 %. The formula from the shares against 
 
 ::: example ex:thr-four-shares (Forty, thirty, twenty, ten)
 For the shares 0.4, 0.3, 0.2 and 0.1 the sum over the shares is
-$$ -(0.4\ln0.4 + 0.3\ln0.3 + 0.2\ln0.2 + 0.1\ln0.1) = \qty{1.280}{}. $$
+$$ -(\qty{0.4}{}\ln\qty{0.4}{} + \qty{0.3}{}\ln\qty{0.3}{} + \qty{0.2}{}\ln\qty{0.2}{} + \qty{0.1}{}\ln\qty{0.1}{}) = \qty{1.280}{}. $$
 So $\ln W$ is about 1.280 for each thing. For ten things that gives 12.80. The true value is $\ln 12{,}600 = 9.44$, which is bad. For a hundred things it is 128.0 against 121.3. For a million it is 1,279,854 against 1,279,834, and nobody could tell the two apart with an instrument.
 :::
 

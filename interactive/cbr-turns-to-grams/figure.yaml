@@ -1,0 +1,55 @@
+# T3, chapter 5. Palladium (106.42 g/mol) for one kilogram of product: 1000 * 106.42 / (M * turns). Both scales go up in steps of ten.
+# The rock is 200 kg for each gram (equal shares). The still picture is figs/T3/t3-05-cbr-turns-to-grams.py.
+inputs:
+  - key: power
+    label: {en: "Zeros in the number of turns", vi: "Số chữ số không trong số vòng"}
+    min: 1
+    max: 5
+    step: 0.1
+    start: 2
+  - key: mass
+    label: {en: "One mole of the product, grams", vi: "Một mol sản phẩm, gam"}
+    min: 50
+    max: 500
+    step: 10
+    start: 150
+readout:
+  - key: turns
+    label: {en: "Turns", vi: "Số vòng"}
+    digits: 0
+  - key: grams
+    label: {en: "Palladium for 1 kg of product", vi: "Palladi cho 1 kg sản phẩm"}
+    unit: "g"
+    digits: 3
+  - key: rock
+    label: {en: "Rock behind it", vi: "Đá phía sau nó"}
+    unit: "kg"
+    digits: 1
+say:
+  spoon:
+    en: "Grams, as heavy as coins. Each step to more turns saves much here."
+    vi: "Cỡ gam, nặng như đồng xu. Ở đây mỗi bước tăng số vòng tiết kiệm được nhiều."
+  crumb:
+    en: "A crumb now. But the rock behind it is still twenty times as heavy as the product, or more."
+    vi: "Giờ chỉ là một mẩu vụn. Nhưng khối đá phía sau vẫn nặng gấp hai mươi lần sản phẩm, hoặc hơn."
+  dust:
+    en: "Less than a tenth of a gram. More turns save little metal now, and other lines of the ledger weigh more."
+    vi: "Chưa tới một phần mười gam. Thêm vòng nữa chỉ tiết kiệm được ít kim loại, các dòng khác của sổ cái nặng hơn."
+# From Python: moles of product divided by the turns, times the molar mass of the metal.
+checks:
+  - in: {power: 1, mass: 150}
+    out: {turns: 10.00000000, grams: 70.9466666667, rock: 14189.33333333, say: spoon}
+  - in: {power: 2, mass: 150}
+    out: {turns: 100.00000000, grams: 7.0946666667, rock: 1418.93333333, say: spoon}
+  - in: {power: 3, mass: 150}
+    out: {turns: 1000.00000000, grams: 0.7094666667, rock: 141.89333333, say: crumb}
+  - in: {power: 4, mass: 150}
+    out: {turns: 10000.00000000, grams: 0.0709466667, rock: 14.18933333, say: dust}
+  - in: {power: 5, mass: 50}
+    out: {turns: 100000.00000000, grams: 0.0212840000, rock: 4.25680000, say: dust}
+  - in: {power: 5, mass: 500}
+    out: {turns: 100000.00000000, grams: 0.0021284000, rock: 0.42568000, say: dust}
+  - in: {power: 1, mass: 50}
+    out: {turns: 10.00000000, grams: 212.8400000000, rock: 42568.00000000, say: spoon}
+  - in: {power: 2.5, mass: 270}
+    out: {turns: 316.22776602, grams: 1.2464058837, rock: 249.28117674, say: crumb}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.96pt" height="140.47pt" viewBox="0 0 327.96 140.47">
 <!-- figure t4-09-check-more-propene from figs/T4/t4-09-check-more-propene.py, function views; fig:crk-check-more-propene -->
-<metadata id="m3-figure">{"name": "t4-09-check-more-propene", "source": "figs/T4/t4-09-check-more-propene.py", "function": "views", "labels": ["fig:crk-check-more-propene"], "sha256": "8bddc5bd975c42763a17ea56ac6f3232058b2f36b8eee0e6ff9dad4f90036e59", "kind": "drawing", "alt": "Two round knobs. The knob of the feed stands on ethane and can turn to A, propane, or B, naphtha. The knob of the furnace can turn to C, milder, or D, harder."}</metadata>
+<metadata id="m3-figure">{"name": "t4-09-check-more-propene", "source": "figs/T4/t4-09-check-more-propene.py", "function": "views", "labels": ["fig:crk-check-more-propene"], "sha256": "87c4659b914fbaf8a3df72c4a2571f275adbcf67346b7e560e410533d1ab477f", "kind": "drawing", "alt": "Two round knobs. The knob of the feed stands on ethane and can turn to A, propane, or B, naphtha. The knob of the furnace can turn to C, milder, or D, harder."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

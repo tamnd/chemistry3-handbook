@@ -1,0 +1,14 @@
+key: ishino1987
+type: article
+authors: ["Y Ishino", "H Shinagawa", "K Makino", "M Amemura", "A Nakata"]
+title: "Nucleotide sequence of the iap gene, responsible for alkaline phosphatase isozyme conversion in Escherichia coli, and identification of the gene product"
+journal: "Journal of Bacteriology"
+volume: "169"
+issue: "12"
+year: 1987
+pages: "5429-5433"
+doi: 10.1128/jb.169.12.5429-5433.1987
+open: true
+note: "Only the summary was read, not the article. It does not speak of the repeats; the review ishino2018 tells of them."
+uses:
+  B3/14: "The 1664 letters with the gene beside which the repeats were seen."
