@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-11-problem-old-bed from figs/T6/t6-11-problem-old-bed.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-problem-old-bed", "source": "figs/T6/t6-11-problem-old-bed.py", "function": "way", "labels": [], "sha256": "ad3e79941afd529394e62d680d93d83f00d9bce0cc2ee5eecf1a52626850c27e", "kind": "graph", "alt": "A curve of the loss of pressure against the empty share of a bed of 3 millimetre grains, for the same flow. It is 1 at 0.40, and climbs to the left. The place at 0.36 is marked with a question mark."}</metadata>
+<!-- figure t6-11-problem-old-bed from figs/T6/t6-11-problem-old-bed.py, function way; fig:bds-problem-old-bed -->
+<metadata id="m3-figure">{"name": "t6-11-problem-old-bed", "source": "figs/T6/t6-11-problem-old-bed.py", "function": "way", "labels": ["fig:bds-problem-old-bed"], "sha256": "ad3e79941afd529394e62d680d93d83f00d9bce0cc2ee5eecf1a52626850c27e", "kind": "graph", "alt": "A curve of the loss of pressure against the empty share of a bed of 3 millimetre grains, for the same flow. It is 1 at 0.40, and climbs to the left. The place at 0.36 is marked with a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

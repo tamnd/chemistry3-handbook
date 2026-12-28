@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-11-cooled-tube from figs/T6/t6-11-cooled-tube.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-cooled-tube", "source": "figs/T6/t6-11-cooled-tube.py", "function": "way", "labels": [], "sha256": "51a4e7a773e823b9c763d52373e57d045dad49268fe2b8347b74bd348f3371b4", "kind": "apparatus", "alt": "A tube cut open, not to scale, with grains in it and a coolant in a jacket round it. A enters on the left. The grains in the first third are drawn red. Red plain arrows show the heat that is made, blue wavy arrows the heat that goes through the wall into the coolant. A small drawing beside it shows the end of a bundle of many tubes."}</metadata>
+<!-- figure t6-11-cooled-tube from figs/T6/t6-11-cooled-tube.py, function way; fig:bds-cooled-tube -->
+<metadata id="m3-figure">{"name": "t6-11-cooled-tube", "source": "figs/T6/t6-11-cooled-tube.py", "function": "way", "labels": ["fig:bds-cooled-tube"], "sha256": "51a4e7a773e823b9c763d52373e57d045dad49268fe2b8347b74bd348f3371b4", "kind": "apparatus", "alt": "A tube cut open, not to scale, with grains in it and a coolant in a jacket round it. A enters on the left. The grains in the first third are drawn red. Red plain arrows show the heat that is made, blue wavy arrows the heat that goes through the wall into the coolant. A small drawing beside it shows the end of a bundle of many tubes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.78pt" height="180.07pt" viewBox="0 0 368.78 180.07">
-<!-- figure t6-11-error-smallest-grain from figs/T6/t6-11-error-smallest-grain.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-error-smallest-grain", "source": "figs/T6/t6-11-error-smallest-grain.py", "function": "way", "labels": [], "sha256": "3028f71a0c527280a222603342e4949d750d5aa43b44d88f4bd6fd2857eeb0ee", "kind": "graph", "alt": "Four rows for grains of 3, 1, 0.3 and 0.1 millimetres. The bed is 21.7, 7.5, 2.7 and 1.6 metres long. The bar of the loss of pressure is 54, 94, 271 and 1254 kilopascals long."}</metadata>
+<!-- figure t6-11-error-smallest-grain from figs/T6/t6-11-error-smallest-grain.py, function way; fig:bds-error-smallest-grain -->
+<metadata id="m3-figure">{"name": "t6-11-error-smallest-grain", "source": "figs/T6/t6-11-error-smallest-grain.py", "function": "way", "labels": ["fig:bds-error-smallest-grain"], "sha256": "3028f71a0c527280a222603342e4949d750d5aa43b44d88f4bd6fd2857eeb0ee", "kind": "graph", "alt": "Four rows for grains of 3, 1, 0.3 and 0.1 millimetres. The bed is 21.7, 7.5, 2.7 and 1.6 metres long. The bar of the loss of pressure is 54, 94, 271 and 1254 kilopascals long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

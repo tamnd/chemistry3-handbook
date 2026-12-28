@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-11-cape-town-fit from figs/T6/t6-11-cape-town-fit.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-cape-town-fit", "source": "figs/T6/t6-11-cape-town-fit.py", "function": "way", "labels": [], "sha256": "09310a5dd8f78f7b88e4369ef6db6c3d3019ed0538cb826bb027968d8a68ce65", "kind": "graph", "alt": "The same slow run as dots, with a model line on it. The line stays at 1 for 1.5 hours and then falls like the curve of a stirred tank of 7.1 hours. It is never more than 0.06 away from the dots. Two dashed lines show a tube, which falls at once at 8.6 hours, and one tank alone, which falls from the start."}</metadata>
+<!-- figure t6-11-cape-town-fit from figs/T6/t6-11-cape-town-fit.py, function way; fig:bds-cape-town-fit -->
+<metadata id="m3-figure">{"name": "t6-11-cape-town-fit", "source": "figs/T6/t6-11-cape-town-fit.py", "function": "way", "labels": ["fig:bds-cape-town-fit"], "sha256": "09310a5dd8f78f7b88e4369ef6db6c3d3019ed0538cb826bb027968d8a68ce65", "kind": "graph", "alt": "The same slow run as dots, with a model line on it. The line stays at 1 for 1.5 hours and then falls like the curve of a stirred tank of 7.1 hours. It is never more than 0.06 away from the dots. Two dashed lines show a tube, which falls at once at 8.6 hours, and one tank alone, which falls from the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

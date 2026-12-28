@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.47pt" height="186.14pt" viewBox="0 0 360.47 186.14">
-<!-- figure t6-11-check-which-column from figs/T6/t6-11-check-which-column.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-check-which-column", "source": "figs/T6/t6-11-check-which-column.py", "function": "way", "labels": [], "sha256": "1ec6f6b838e6848bddda3b8a461ff7c92f0cbc100459fcd7d1594ca171938d0c", "kind": "graph", "alt": "Three curves of the share still to come against the time in mean times. Curve a falls steeply near 1. Curve b falls slowly between 0.3 and 2. Curve c starts to fall at once and has a long tail to 3."}</metadata>
+<!-- figure t6-11-check-which-column from figs/T6/t6-11-check-which-column.py, function way; fig:bds-check-which-column -->
+<metadata id="m3-figure">{"name": "t6-11-check-which-column", "source": "figs/T6/t6-11-check-which-column.py", "function": "way", "labels": ["fig:bds-check-which-column"], "sha256": "1ec6f6b838e6848bddda3b8a461ff7c92f0cbc100459fcd7d1594ca171938d0c", "kind": "graph", "alt": "Three curves of the share still to come against the time in mean times. Curve a falls steeply near 1. Curve b falls slowly between 0.3 and 2. Curve c starts to fall at once and has a long tail to 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

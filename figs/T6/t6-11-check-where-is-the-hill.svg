@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t6-11-check-where-is-the-hill from figs/T6/t6-11-check-where-is-the-hill.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-check-where-is-the-hill", "source": "figs/T6/t6-11-check-where-is-the-hill.py", "function": "way", "labels": [], "sha256": "5286c811e0ccc1de05d7a8c0d3c7276963fc26ca810c50f5569f2cb9aa90ed9f", "kind": "graph", "alt": "The temperature along a tube in percent of its length. A solid line shows a hill of 23 kelvin with its top at 34 percent. Three dashed lines are offered for the doubled flow: a has its top at 17 percent, b at 34 percent, c at 69 percent."}</metadata>
+<!-- figure t6-11-check-where-is-the-hill from figs/T6/t6-11-check-where-is-the-hill.py, function way; fig:bds-check-where-is-the-hill -->
+<metadata id="m3-figure">{"name": "t6-11-check-where-is-the-hill", "source": "figs/T6/t6-11-check-where-is-the-hill.py", "function": "way", "labels": ["fig:bds-check-where-is-the-hill"], "sha256": "5286c811e0ccc1de05d7a8c0d3c7276963fc26ca810c50f5569f2cb9aa90ed9f", "kind": "graph", "alt": "The temperature along a tube in percent of its length. A solid line shows a hill of 23 kelvin with its top at 34 percent. Three dashed lines are offered for the doubled flow: a has its top at 17 percent, b at 34 percent, c at 69 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

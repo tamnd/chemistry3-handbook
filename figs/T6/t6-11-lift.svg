@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-11-lift from figs/T6/t6-11-lift.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-lift", "source": "figs/T6/t6-11-lift.py", "function": "way", "labels": [], "sha256": "71a5d4a85d3f9e7347371c0f8987691f2799ac4acfa0ce84530f0a15bac87b3d", "kind": "graph", "alt": "The loss of pressure of a metre of bed against the speed of the gas, for grains of 0.1, 0.3 and 1 millimetre on an axis with powers of ten. Each line rises until it reaches 8.5 kilopascals, the weight of the grains, and then stays flat. The lines reach it at 7 millimetres, 6 centimetres and 44 centimetres in each second."}</metadata>
+<!-- figure t6-11-lift from figs/T6/t6-11-lift.py, function way; fig:bds-lift -->
+<metadata id="m3-figure">{"name": "t6-11-lift", "source": "figs/T6/t6-11-lift.py", "function": "way", "labels": ["fig:bds-lift"], "sha256": "71a5d4a85d3f9e7347371c0f8987691f2799ac4acfa0ce84530f0a15bac87b3d", "kind": "graph", "alt": "The loss of pressure of a metre of bed against the speed of the gas, for grains of 0.1, 0.3 and 1 millimetre on an axis with powers of ten. Each line rises until it reaches 8.5 kilopascals, the weight of the grains, and then stays flat. The lines reach it at 7 millimetres, 6 centimetres and 44 centimetres in each second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

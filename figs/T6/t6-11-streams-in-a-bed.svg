@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="209.07pt" viewBox="0 0 369.77 209.07">
-<!-- figure t6-11-streams-in-a-bed from figs/T6/t6-11-streams-in-a-bed.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-streams-in-a-bed", "source": "figs/T6/t6-11-streams-in-a-bed.py", "function": "way", "labels": [], "sha256": "8c9c2dae0d1e3d08dbe86eefd030f6c2e1e64c002488d72102b1475ac0314026", "kind": "particles", "alt": "On the left grains between two walls. Six molecules start at the bottom in one line. Three wind through the middle and are at different heights after the same time. One at each wall has gone much further, because the gaps are wider there. On the right a row of small cups, one for each gap: each is stirred and hands on to the next."}</metadata>
+<!-- figure t6-11-streams-in-a-bed from figs/T6/t6-11-streams-in-a-bed.py, function way; fig:bds-streams-in-a-bed -->
+<metadata id="m3-figure">{"name": "t6-11-streams-in-a-bed", "source": "figs/T6/t6-11-streams-in-a-bed.py", "function": "way", "labels": ["fig:bds-streams-in-a-bed"], "sha256": "8c9c2dae0d1e3d08dbe86eefd030f6c2e1e64c002488d72102b1475ac0314026", "kind": "particles", "alt": "On the left grains between two walls. Six molecules start at the bottom in one line. Three wind through the middle and are at different heights after the same time. One at each wall has gone much further, because the gaps are wider there. On the right a row of small cups, one for each gap: each is stirred and hands on to the next."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

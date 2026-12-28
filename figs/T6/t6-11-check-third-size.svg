@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-11-check-third-size from figs/T6/t6-11-check-third-size.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-check-third-size", "source": "figs/T6/t6-11-check-third-size.py", "function": "way", "labels": [], "sha256": "6d974cdfdf224b6534086371be44d7fe5565b1ee671a22609535c7731c4f061c", "kind": "graph", "alt": "The loss of pressure of one metre of bed against the speed from 0 to 1 metre per second, for two sizes of grain, called a and b. At 0.5 metres per second a loses 4.4 and b 1.0 kilopascals. Both curves bend upwards. The curve of b bends more in relation to its height."}</metadata>
+<!-- figure t6-11-check-third-size from figs/T6/t6-11-check-third-size.py, function way; fig:bds-check-third-size -->
+<metadata id="m3-figure">{"name": "t6-11-check-third-size", "source": "figs/T6/t6-11-check-third-size.py", "function": "way", "labels": ["fig:bds-check-third-size"], "sha256": "6d974cdfdf224b6534086371be44d7fe5565b1ee671a22609535c7731c4f061c", "kind": "graph", "alt": "The loss of pressure of one metre of bed against the speed from 0 to 1 metre per second, for two sizes of grain, called a and b. At 0.5 metres per second a loses 4.4 and b 1.0 kilopascals. Both curves bend upwards. The curve of b bends more in relation to its height."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

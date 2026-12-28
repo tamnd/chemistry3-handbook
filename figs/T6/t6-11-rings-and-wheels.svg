@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-11-rings-and-wheels from figs/T6/t6-11-rings-and-wheels.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-rings-and-wheels", "source": "figs/T6/t6-11-rings-and-wheels.py", "function": "way", "labels": [], "sha256": "7ba85aa431129973d20fc0074c62f130f021deab34fcb27b2d27fd0da2e307fe", "kind": "drawing", "alt": "Four forms of a catalyst grain of the same outer width: a ball, a ring, a wheel with spokes and a star. Under them bars show how much of a heap is empty: 0.40 for balls and about 0.55 for rings in our example, and that the loss of pressure of the rings is 3.5 times smaller from the gaps."}</metadata>
+<!-- figure t6-11-rings-and-wheels from figs/T6/t6-11-rings-and-wheels.py, function way; fig:bds-rings-and-wheels -->
+<metadata id="m3-figure">{"name": "t6-11-rings-and-wheels", "source": "figs/T6/t6-11-rings-and-wheels.py", "function": "way", "labels": ["fig:bds-rings-and-wheels"], "sha256": "7ba85aa431129973d20fc0074c62f130f021deab34fcb27b2d27fd0da2e307fe", "kind": "drawing", "alt": "Four forms of a catalyst grain of the same outer width: a ball, a ring, a wheel with spokes and a star. Under them bars show how much of a heap is empty: 0.40 for balls and about 0.55 for rings in our example, and that the loss of pressure of the rings is 3.5 times smaller from the gaps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

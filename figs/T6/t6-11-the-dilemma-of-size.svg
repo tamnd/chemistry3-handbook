@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
-<!-- figure t6-11-the-dilemma-of-size from figs/T6/t6-11-the-dilemma-of-size.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-the-dilemma-of-size", "source": "figs/T6/t6-11-the-dilemma-of-size.py", "function": "way", "labels": [], "sha256": "99dfdc9084e9efb1758d43ac72f2f1131f93a3dabc9dd3e6dab956b7364c6c97", "kind": "graph", "alt": "Two curves against the width of the grain from 0.3 to 8 millimetres. The length of the bed rises nearly in a straight line, from 2.7 metres at 0.3 millimetres to 7.5 at 1, 22 at 3 and 43 at 6 millimetres. The loss of pressure falls steeply from 94 kilopascals at 1 millimetre to 54 at 3 and 44 at 6, and does not go below 38."}</metadata>
+<!-- figure t6-11-the-dilemma-of-size from figs/T6/t6-11-the-dilemma-of-size.py, function way; fig:bds-the-dilemma-of-size -->
+<metadata id="m3-figure">{"name": "t6-11-the-dilemma-of-size", "source": "figs/T6/t6-11-the-dilemma-of-size.py", "function": "way", "labels": ["fig:bds-the-dilemma-of-size"], "sha256": "a02e64e0477019d0a4381c856f2cffc2fa6b6651122cfba7e7ef1b74ad24f282", "kind": "graph", "alt": "Two curves against the width of the grain from 0.3 to 8 millimetres. The length of the bed rises nearly in a straight line, from 2.7 metres at 0.3 millimetres to 7.5 at 1, 22 at 3 and 43 at 6 millimetres. The loss of pressure falls steeply from 94 kilopascals at 1 millimetre to 54 at 3, 44 at 6 and 42 at 8, and hardly falls any more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

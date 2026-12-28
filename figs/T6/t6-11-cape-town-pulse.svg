@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.21pt" height="208.87pt" viewBox="0 0 371.21 208.87">
-<!-- figure t6-11-cape-town-pulse from figs/T6/t6-11-cape-town-pulse.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-cape-town-pulse", "source": "figs/T6/t6-11-cape-town-pulse.py", "function": "way", "labels": [], "sha256": "97615ff1b95785daa87b40af23a2f70575f268c858bd32b7549a7efaeb0c7eaa", "kind": "graph", "alt": "The share of the salt that is still in the column against the hours after the switch, for two flows of water. In the slow run it stays near 1 for an hour, is 0.47 after 7 hours, 0.17 after 14 and 0.03 after 25 hours. In the fast run it falls to 0.46 after 2 hours and 0.06 after 7. Beside the graph a column of rock with a drop of water at the top."}</metadata>
+<!-- figure t6-11-cape-town-pulse from figs/T6/t6-11-cape-town-pulse.py, function way; fig:bds-cape-town-pulse -->
+<metadata id="m3-figure">{"name": "t6-11-cape-town-pulse", "source": "figs/T6/t6-11-cape-town-pulse.py", "function": "way", "labels": ["fig:bds-cape-town-pulse"], "sha256": "97615ff1b95785daa87b40af23a2f70575f268c858bd32b7549a7efaeb0c7eaa", "kind": "graph", "alt": "The share of the salt that is still in the column against the hours after the switch, for two flows of water. In the slow run it stays near 1 for an hour, is 0.47 after 7 hours, 0.17 after 14 and 0.03 after 25 hours. In the fast run it falls to 0.46 after 2 hours and 0.06 after 7. Beside the graph a column of rock with a drop of water at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -38,7 +38,7 @@ You need a pencil and a calculator. Each line below is one card. The gas, the sp
 
 **Task 3, a low roof.** The tower may be 5 m high. Which card fits, and what does it ask of the fan?
 
-**The price.** A cubic metre of balls costs 1 coin, of rings 2 coins and of wheels 3 coins. Which card of task 2 is the cheaper one? Take a tower with an area of 1 m².
+**The price.** A cubic metre of balls costs 1, of rings 2 and of wheels 3, in a money that we invent. Which card of task 2 is the cheaper one? Take a tower with an area of 1 m².
 
 **Your own task.** Write one that only balls can win. Give it to a neighbour.
 :::
@@ -59,24 +59,24 @@ Where does 0.805 m come from? It is $u\ln(1/0.20)/k$ of @eq:bds-bed-length, and 
 
 *Task 3.* Only the wheel of 1 mm, with 4.9 m. The fan has to give 45 kPa.
 
-*The price.* In the tower with rings lie $11.9\times0.45 = \qty{5.4}{m^3}$ of grains for 10.7 coins. In the one with wheels lie 3.6 m³ for 10.8 coins. That is a draw. So the price of the *tower* decides, and the wheels win.
+*The price.* In the tower with rings lie $11.9\times0.45 = \qty{5.4}{m^3}$ of grains, and they cost 10.7. In the one with wheels lie 3.6 m³, and they cost 10.8. That is a draw. So the price of the *tower* decides, and the wheels win.
 
-*Your own task* needs something that is not on the cards. Balls can carry the weight of a tall bed, and thin rings break. Or somebody pays for grains only, and the pressure costs nothing: then the ball of 1 mm wins with 4.5 coins. Did your neighbour find a hole in your task? Then mend it. Real orders are written in this way, too.
+*Your own task* needs something that is not on the cards. Balls can carry the weight of a tall bed, and thin rings break. Or somebody pays for grains only, and the pressure costs nothing: then the ball of 1 mm wins with a price of 4.5. Did your neighbour find a hole in your task? Then mend it. Real orders are written in this way, too.
 
 We put the form of the grain in with volume over surface (@sec:pel-volume-over-surface), and we chose the empty shares. A maker would measure both.
 
 ::: lab lab:bds-a-column-of-rock (What kind of vessel is a heap of rock?) {kind=activity materials=none}
 
-You need squared paper and a calculator. The numbers come from the study in Cape Town [@cherkaevdata2019]. We read them from the curves and rounded them. "Left" is the share of the salt that is still to come.
+You need squared paper and a calculator. The numbers come from the study in Cape Town [@cherkaevdata2019]. We read them from the curves and rounded them. "Left" is the share of the tracer that is still to come.
 
-*The slow run*, 0.0950 litres in an hour, with 0.89 litres of water in the rock:
+*The slow run*, 0.0950 litres in an hour, with 0.89 litres of liquid in the rock:
 
 <!-- chb:allow H003 one table: the washing out of the slow run -->
 | hours | 0 | 1 | 2 | 3 | 5 | 7 | 10 | 14 | 19 | 25 | 32 | 40 | 48 |
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
 | left | 1.00 | 0.98 | 0.92 | 0.84 | 0.67 | 0.47 | 0.29 | 0.17 | 0.07 | 0.03 | 0.02 | 0.01 | 0 |
 
-*The fast run*, 0.276 litres in an hour, with 0.95 litres of water in the rock:
+*The fast run*, 0.276 litres in an hour, with 0.95 litres of liquid in the rock:
 
 <!-- chb:allow H003 one table: the washing out of the fast run -->
 | hours | 0 | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 5.5 | 7 | 8.5 | 10 |
@@ -95,7 +95,7 @@ You need squared paper and a calculator. The numbers come from the study in Cape
 
 **The other run.** Do the same with the fast run.
 
-**The water.** Divide the water in the rock by the flow, for both runs. Compare with the two means.
+**The liquid.** Divide the liquid in the rock by the flow, for both runs. Compare with the two means.
 :::
 
 ::: figure fig:bds-lab-column-curve {fig=t6-11-lab-column-curve width=1}
@@ -112,6 +112,6 @@ and divided by 76.8 this is 0.63. The $\mathrm{Pe}$ that belongs to it is 1.6.
 
 *Both are nearer to a tank than to a tube.* In a plant with grains of one size you would call it a bad bed. In a mine nobody can choose, for the rock comes as it breaks. Is the difference between 1.6 and 1.2 real? We would not bet on it. In @sec:bds-real-column the slow run had 1.3, with all readings in place of 13, and other choices for the zero moved it up to 2.0.
 
-*The water.* Water divided by flow gives 9.4 h and 3.4 h. The means are 0.94 and 0.74 of that. In the fast run a quarter of the water seems not to take part. Where is it? It stands in corners, and its salt comes so slowly that we lost it in the last points of the curve.
+*The liquid.* The tracer was salt, and the liquid was water. Water divided by flow gives 9.4 h and 3.4 h. The means are 0.94 and 0.74 of that. In the fast run a quarter of the water seems not to take part. Where is it? It stands in corners, and its salt comes so slowly that we lost it in the last points of the curve.
 
 *It did not work?* If your spread came out above 1, look at the second row again. Its first value is 0, because the hour is 0. If your mean is near 9.4, you computed the space time and not the area.

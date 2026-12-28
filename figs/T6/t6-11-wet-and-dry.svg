@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-11-wet-and-dry from figs/T6/t6-11-wet-and-dry.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-wet-and-dry", "source": "figs/T6/t6-11-wet-and-dry.py", "function": "way", "labels": [], "sha256": "0dad07d28c6d8236404a5e82473aa817f3657832525a74708b4f4040fdd43f21", "kind": "particles", "alt": "Three grains side by side. A wet grain: A comes with the liquid and B leaves with it, and the liquid carries the heat away. A dry grain when A is only in the liquid: nothing comes, nothing happens. A dry grain when A can also come as a vapour: A reacts, and no liquid carries the heat away, so the grain gets hot."}</metadata>
+<!-- figure t6-11-wet-and-dry from figs/T6/t6-11-wet-and-dry.py, function way; fig:bds-wet-and-dry -->
+<metadata id="m3-figure">{"name": "t6-11-wet-and-dry", "source": "figs/T6/t6-11-wet-and-dry.py", "function": "way", "labels": ["fig:bds-wet-and-dry"], "sha256": "0dad07d28c6d8236404a5e82473aa817f3657832525a74708b4f4040fdd43f21", "kind": "particles", "alt": "Three grains side by side. A wet grain: A comes with the liquid and B leaves with it, and the liquid carries the heat away. A dry grain when A is only in the liquid: nothing comes, nothing happens. A dry grain when A can also come as a vapour: A reacts, and no liquid carries the heat away, so the grain gets hot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

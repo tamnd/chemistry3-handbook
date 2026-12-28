@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
-<!-- figure t6-11-check-lose-by-flying from figs/T6/t6-11-check-lose-by-flying.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-check-lose-by-flying", "source": "figs/T6/t6-11-check-lose-by-flying.py", "function": "way", "labels": [], "sha256": "cec45a0abee688df4fe8e6948c33009f5aec4c3e15efe6e65845872666c3a610", "kind": "drawing", "alt": "Six cards with one word group each, called a to f: one temperature in the whole bed; dust in the outlet; grains that can leave and come back; gas that goes past; tiny grains without a high loss of pressure; walls that are rubbed thin."}</metadata>
+<!-- figure t6-11-check-lose-by-flying from figs/T6/t6-11-check-lose-by-flying.py, function way; fig:bds-check-lose-by-flying -->
+<metadata id="m3-figure">{"name": "t6-11-check-lose-by-flying", "source": "figs/T6/t6-11-check-lose-by-flying.py", "function": "way", "labels": ["fig:bds-check-lose-by-flying"], "sha256": "cec45a0abee688df4fe8e6948c33009f5aec4c3e15efe6e65845872666c3a610", "kind": "drawing", "alt": "Six cards with one word group each, called a to f: one temperature in the whole bed; dust in the outlet; grains that can leave and come back; gas that goes past; tiny grains without a high loss of pressure; walls that are rubbed thin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

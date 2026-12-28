@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-11-summary-lie-fly-trickle from figs/T6/t6-11-summary-lie-fly-trickle.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-summary-lie-fly-trickle", "source": "figs/T6/t6-11-summary-lie-fly-trickle.py", "function": "way", "labels": [], "sha256": "030d15d79a3456f334309fbed8b01a898aeba8176e3d53b47b64302f4057b2de", "kind": "drawing", "alt": "Three vessels. Grains lie: each gap mixes a little, the price is pressure and a hill of heat. Grains fly: one temperature and fresh grains, the price is gas in bubbles and wear. Liquid trickles: three phases meet on a grain, the price is dry places."}</metadata>
+<!-- figure t6-11-summary-lie-fly-trickle from figs/T6/t6-11-summary-lie-fly-trickle.py, function way; fig:bds-summary-lie-fly-trickle -->
+<metadata id="m3-figure">{"name": "t6-11-summary-lie-fly-trickle", "source": "figs/T6/t6-11-summary-lie-fly-trickle.py", "function": "way", "labels": ["fig:bds-summary-lie-fly-trickle"], "sha256": "030d15d79a3456f334309fbed8b01a898aeba8176e3d53b47b64302f4057b2de", "kind": "drawing", "alt": "Three vessels. Grains lie: each gap mixes a little, the price is pressure and a hill of heat. Grains fly: one temperature and fresh grains, the price is gas in bubbles and wear. Liquid trickles: three phases meet on a grain, the price is dry places."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

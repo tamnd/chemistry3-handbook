@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-11-trickle from figs/T6/t6-11-trickle.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-trickle", "source": "figs/T6/t6-11-trickle.py", "function": "way", "labels": [], "sha256": "8a604d2078adb51302139d07102cb27cba5e4ddd86de925a989afa69f91d3ecf", "kind": "drawing", "alt": "On the left grains in a vessel. Blue liquid runs down over them in thin films and hangs in drops between them, and gas goes down through the open gaps. On the right one grain, enlarged: gas, then a film of liquid, then the grain with its pores. A must cross all three."}</metadata>
+<!-- figure t6-11-trickle from figs/T6/t6-11-trickle.py, function way; fig:bds-trickle -->
+<metadata id="m3-figure">{"name": "t6-11-trickle", "source": "figs/T6/t6-11-trickle.py", "function": "way", "labels": ["fig:bds-trickle"], "sha256": "8a604d2078adb51302139d07102cb27cba5e4ddd86de925a989afa69f91d3ecf", "kind": "drawing", "alt": "On the left grains in a vessel. Blue liquid runs down over them in thin films and hangs in drops between them, and gas goes down through the open gaps. On the right one grain, enlarged: gas, then a film of liquid, then the grain with its pores. A must cross all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

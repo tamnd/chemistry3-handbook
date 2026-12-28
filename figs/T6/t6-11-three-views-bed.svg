@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-11-three-views-bed from figs/T6/t6-11-three-views-bed.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-three-views-bed", "source": "figs/T6/t6-11-three-views-bed.py", "function": "way", "labels": [], "sha256": "38e492fc9dc26d3d46d02f47ae0bb9019a18afaf0d3c57c972c8aa2a1ec28694", "kind": "three-views", "alt": "Three views of a bed of grains. What you see: a glass jar full of round grains. What the molecules do: violet A winds through the gaps between the grains, and some of it goes into a grain. What the symbols say: the loss of pressure of a metre of bed grows when the width of the grain falls, and the working share grows, too."}</metadata>
+<!-- figure t6-11-three-views-bed from figs/T6/t6-11-three-views-bed.py, function way; fig:bds-three-views-bed -->
+<metadata id="m3-figure">{"name": "t6-11-three-views-bed", "source": "figs/T6/t6-11-three-views-bed.py", "function": "way", "labels": ["fig:bds-three-views-bed"], "sha256": "38e492fc9dc26d3d46d02f47ae0bb9019a18afaf0d3c57c972c8aa2a1ec28694", "kind": "three-views", "alt": "Three views of a bed of grains. What you see: a glass jar full of round grains. What the molecules do: violet A winds through the gaps between the grains, and some of it goes into a grain. What the symbols say: the loss of pressure of a metre of bed grows when the width of the grain falls, and the working share grows, too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

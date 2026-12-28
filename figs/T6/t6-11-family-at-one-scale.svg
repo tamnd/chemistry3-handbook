@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t6-11-family-at-one-scale from figs/T6/t6-11-family-at-one-scale.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-family-at-one-scale", "source": "figs/T6/t6-11-family-at-one-scale.py", "function": "way", "labels": [], "sha256": "874ee0e4f00bbe10272b176a015dcaf9390e4455a70fd701487e5a8536f076f9", "kind": "drawing", "alt": "Seven things on one ground line at one scale, about an eighth of a centimetre for a metre: the column of Cape Town of 0.30 metres, a person of 1.7 metres, the model tube for methane of 2.4 metres, our beds of 7.5, 22 and 43 metres for grains of 1, 3 and 6 millimetres, and a heap of ore 30 metres high."}</metadata>
+<!-- figure t6-11-family-at-one-scale from figs/T6/t6-11-family-at-one-scale.py, function way; fig:bds-family-at-one-scale -->
+<metadata id="m3-figure">{"name": "t6-11-family-at-one-scale", "source": "figs/T6/t6-11-family-at-one-scale.py", "function": "way", "labels": ["fig:bds-family-at-one-scale"], "sha256": "874ee0e4f00bbe10272b176a015dcaf9390e4455a70fd701487e5a8536f076f9", "kind": "drawing", "alt": "Seven things on one ground line at one scale, about an eighth of a centimetre for a metre: the column of Cape Town of 0.30 metres, a person of 1.7 metres, the model tube for methane of 2.4 metres, our beds of 7.5, 22 and 43 metres for grains of 1, 3 and 6 millimetres, and a heap of ore 30 metres high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

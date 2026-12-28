@@ -172,11 +172,11 @@ $$ T_\text{middle} - T_\mathrm{w} = \frac{q}{\lambda}\,\frac{(w/2)^2}{2} = \frac
 
 *(d)* Both are parabolas with their top in the middle. The one of the plates is twice as high.
 
-*(e)* The plates have the line $q\,x$, the tube has $q\,r/2$. Both are straight from zero in the middle to the largest value at the wall. The second drawing shows how much heat each square metre of *wall* has to take: $q\,w/2$ for the plates and $q\,w/4$ for the tube. From the first drawing alone you would have to read slopes to see it.
+*(e)* The plates have the line $q\,x$, the tube has $q\,r/2$. Both are straight from zero in the middle to the largest value at the wall. The second drawing shows how much heat each square metre of *wall* has to take: $q\,w/2$ for the plates and $q\,w/4$ for the tube. With only the first drawing you would have to read slopes to see it.
 :::
 
 ::: hint exr:bds-how-much-goes-past
-What does the curve go to for a very high bed? Subtract this value from all numbers, and look at the ratios.
+What does the curve go to when the bed gets higher and higher? Subtract this value from all numbers, and look at the ratios.
 :::
 
 ::: solution exr:bds-how-much-goes-past

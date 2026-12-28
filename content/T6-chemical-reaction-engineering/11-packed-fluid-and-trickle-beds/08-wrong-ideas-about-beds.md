@@ -18,7 +18,7 @@ We know of no study that asked learners about beds of catalyst. These three idea
 One task and four sizes of grain. The bed soon stops getting shorter. The loss does not stop.
 :::
 
-You save 1.1 metres and pay 983 kPa, nearly ten times the pressure of the air. If you really need such dust, blow it up and let it fly.
+You save 1.1 metres and pay 983 kPa, nearly ten times the pressure of the air. If you need such dust, blow it up and let it fly.
 
 ::: misconception mis:bds-flying-bed-is-a-tank (In a flying bed everything is stirred, the gas too)
 **The idea.** The bed boils like a pot. The temperature is the same everywhere. So the gas is mixed like the water in a stirred tank.

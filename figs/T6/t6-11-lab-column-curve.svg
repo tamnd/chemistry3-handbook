@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
-<!-- figure t6-11-lab-column-curve from figs/T6/t6-11-lab-column-curve.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-lab-column-curve", "source": "figs/T6/t6-11-lab-column-curve.py", "function": "way", "labels": [], "sha256": "2e80b007d468a6d840c327f7efc0c33e5c46cc21b5ca806ccab95c7def20ff10", "kind": "graph", "alt": "On the left a table of 13 rows: hours after the switch and the share of the salt still to come, from 1.00 at the start to 0.47 after 7 hours and 0 after 48. On the right squared paper from 0 to 50 hours and from 0 to 1, with the first three points in place and room for the others."}</metadata>
+<!-- figure t6-11-lab-column-curve from figs/T6/t6-11-lab-column-curve.py, function way; fig:bds-lab-column-curve -->
+<metadata id="m3-figure">{"name": "t6-11-lab-column-curve", "source": "figs/T6/t6-11-lab-column-curve.py", "function": "way", "labels": ["fig:bds-lab-column-curve"], "sha256": "2e80b007d468a6d840c327f7efc0c33e5c46cc21b5ca806ccab95c7def20ff10", "kind": "graph", "alt": "On the left a table of 13 rows: hours after the switch and the share of the salt still to come, from 1.00 at the start to 0.47 after 7 hours and 0 after 48. On the right squared paper from 0 to 50 hours and from 0 to 1, with the first three points in place and room for the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

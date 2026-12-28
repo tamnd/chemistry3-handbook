@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
-<!-- figure t6-11-grains-in-a-tube from figs/T6/t6-11-grains-in-a-tube.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-grains-in-a-tube", "source": "figs/T6/t6-11-grains-in-a-tube.py", "function": "way", "labels": [], "sha256": "8aec173eb7ec5761d2ad243536bafc0ed2ee1c47d70db64592dcebfa6d211249", "kind": "drawing", "alt": "A glass tube four grains wide with round grains in it, seen from the side and from above. From the side the gaps form crooked ways from the bottom to the top. From above the grains at the wall leave wider gaps than the grains in the middle."}</metadata>
+<!-- figure t6-11-grains-in-a-tube from figs/T6/t6-11-grains-in-a-tube.py, function way; fig:bds-grains-in-a-tube -->
+<metadata id="m3-figure">{"name": "t6-11-grains-in-a-tube", "source": "figs/T6/t6-11-grains-in-a-tube.py", "function": "way", "labels": ["fig:bds-grains-in-a-tube"], "sha256": "8aec173eb7ec5761d2ad243536bafc0ed2ee1c47d70db64592dcebfa6d211249", "kind": "drawing", "alt": "A glass tube four grains wide with round grains in it, seen from the side and from above. From the side the gaps form crooked ways from the bottom to the top. From above the grains at the wall leave wider gaps than the grains in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

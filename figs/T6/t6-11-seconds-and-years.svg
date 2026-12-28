@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t6-11-seconds-and-years from figs/T6/t6-11-seconds-and-years.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-seconds-and-years", "source": "figs/T6/t6-11-seconds-and-years.py", "function": "way", "labels": [], "sha256": "b0349a713e1264ba12f08d5a0e473eacb4ba7d24a874454d894f67be1c55847c", "kind": "graph", "alt": "A line of time with powers of ten from one second to thirty years. Cracking of oil: seconds. Then a wide empty space. Steam reforming 1 to 3 years, methanol 2 to 5 years, methanation 5 to 10 years, ammonia 10 to 15 years. Marks show a minute, an hour, a day, a year."}</metadata>
+<!-- figure t6-11-seconds-and-years from figs/T6/t6-11-seconds-and-years.py, function way; fig:bds-seconds-and-years -->
+<metadata id="m3-figure">{"name": "t6-11-seconds-and-years", "source": "figs/T6/t6-11-seconds-and-years.py", "function": "way", "labels": ["fig:bds-seconds-and-years"], "sha256": "b0349a713e1264ba12f08d5a0e473eacb4ba7d24a874454d894f67be1c55847c", "kind": "graph", "alt": "A line of time with powers of ten from one second to thirty years. Cracking of oil: seconds. Then a wide empty space. Steam reforming 1 to 3 years, methanol 2 to 5 years, methanation 5 to 10 years, ammonia 10 to 15 years. Marks show a minute, an hour, a day, a year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

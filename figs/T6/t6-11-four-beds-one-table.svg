@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
-<!-- figure t6-11-four-beds-one-table from figs/T6/t6-11-four-beds-one-table.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-four-beds-one-table", "source": "figs/T6/t6-11-four-beds-one-table.py", "function": "way", "labels": [], "sha256": "2c6f83f4a56cfd4e795ac8a3221c8720d35f663eeddd0b56c38fca172ee494e8", "kind": "drawing", "alt": "A table with four small drawings at the top: grains at rest, flying grains, grains under a trickling liquid, and a honeycomb. Rows: width of a grain, one temperature, how long it stays in, and what it costs."}</metadata>
+<!-- figure t6-11-four-beds-one-table from figs/T6/t6-11-four-beds-one-table.py, function way; fig:bds-four-beds-one-table -->
+<metadata id="m3-figure">{"name": "t6-11-four-beds-one-table", "source": "figs/T6/t6-11-four-beds-one-table.py", "function": "way", "labels": ["fig:bds-four-beds-one-table"], "sha256": "2c6f83f4a56cfd4e795ac8a3221c8720d35f663eeddd0b56c38fca172ee494e8", "kind": "drawing", "alt": "A table with four small drawings at the top: grains at rest, flying grains, grains under a trickling liquid, and a honeycomb. Rows: width of a grain, one temperature, how long it stays in, and what it costs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

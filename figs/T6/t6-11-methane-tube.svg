@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t6-11-methane-tube from figs/T6/t6-11-methane-tube.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-methane-tube", "source": "figs/T6/t6-11-methane-tube.py", "function": "way", "labels": [], "sha256": "2f0540196d1fa234ea6dc5925f1b7344a964f656c9c678fcdbb84af0303a86d5", "kind": "graph", "alt": "A line of temperature from 200 to 800 degrees Celsius with three marks: the coolant at 280, the limit that the authors set at 550, and the top of the hill at 692. The hill is 142 above the limit and 412 above the coolant. A bar of 48 to each side of 692 shows the largest error of the model against a measured tube."}</metadata>
+<!-- figure t6-11-methane-tube from figs/T6/t6-11-methane-tube.py, function way; fig:bds-methane-tube -->
+<metadata id="m3-figure">{"name": "t6-11-methane-tube", "source": "figs/T6/t6-11-methane-tube.py", "function": "way", "labels": ["fig:bds-methane-tube"], "sha256": "2f0540196d1fa234ea6dc5925f1b7344a964f656c9c678fcdbb84af0303a86d5", "kind": "graph", "alt": "A line of temperature from 200 to 800 degrees Celsius with three marks: the coolant at 280, the limit that the authors set at 550, and the top of the hill at 692. The hill is 142 above the limit and 412 above the coolant. A bar of 48 to each side of 692 shows the largest error of the model against a measured tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

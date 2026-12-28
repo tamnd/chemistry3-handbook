@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="216.07pt" viewBox="0 0 371.7 216.07">
-<!-- figure t6-11-hill-of-heat from figs/T6/t6-11-hill-of-heat.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-hill-of-heat", "source": "figs/T6/t6-11-hill-of-heat.py", "function": "way", "labels": [], "sha256": "552231be53c12e17f6600820e71e2e5d31593249a78bd1f9b9b8cf78b64271d4", "kind": "graph", "alt": "The temperature in the model tube against the time that the gas has been in it, for walls at 335, 340, 345 and 350 kelvin. The hills are 5, 9, 23 and 101 kelvin high. The first three are low waves with their top near 35 seconds. The last is a steep peak at 18 seconds with 451 kelvin."}</metadata>
+<!-- figure t6-11-hill-of-heat from figs/T6/t6-11-hill-of-heat.py, function way; fig:bds-hill-of-heat -->
+<metadata id="m3-figure">{"name": "t6-11-hill-of-heat", "source": "figs/T6/t6-11-hill-of-heat.py", "function": "way", "labels": ["fig:bds-hill-of-heat"], "sha256": "552231be53c12e17f6600820e71e2e5d31593249a78bd1f9b9b8cf78b64271d4", "kind": "graph", "alt": "The temperature in the model tube against the time that the gas has been in it, for walls at 335, 340, 345 and 350 kelvin. The hills are 5, 9, 23 and 101 kelvin high. The first three are low waves with their top near 35 seconds. The last is a steep peak at 18 seconds with 451 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

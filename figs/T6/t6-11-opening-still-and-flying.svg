@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="190.87pt" viewBox="0 0 369.74 190.87">
-<!-- figure t6-11-opening-still-and-flying from figs/T6/t6-11-opening-still-and-flying.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-opening-still-and-flying", "source": "figs/T6/t6-11-opening-still-and-flying.py", "function": "way", "labels": [], "sha256": "c909ee044fcf2523111e1859ef6208e68e9de626bfd84a8289e3b7432891b703", "kind": "drawing", "alt": "Two vessels, not to scale. On the left grains lie still in a tall vessel and a gas goes down between them; a calendar says ten years. On the right grains fly up in one pipe, fall into a second vessel with a fire, and come back; a clock says one round in four minutes."}</metadata>
+<!-- figure t6-11-opening-still-and-flying from figs/T6/t6-11-opening-still-and-flying.py, function way; fig:bds-opening-still-and-flying -->
+<metadata id="m3-figure">{"name": "t6-11-opening-still-and-flying", "source": "figs/T6/t6-11-opening-still-and-flying.py", "function": "way", "labels": ["fig:bds-opening-still-and-flying"], "sha256": "c909ee044fcf2523111e1859ef6208e68e9de626bfd84a8289e3b7432891b703", "kind": "drawing", "alt": "Two vessels, not to scale. On the left grains lie still in a tall vessel and a gas goes down between them; a calendar says ten years. On the right grains fly up in one pipe, fall into a second vessel with a fire, and come back; a clock says one round in four minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

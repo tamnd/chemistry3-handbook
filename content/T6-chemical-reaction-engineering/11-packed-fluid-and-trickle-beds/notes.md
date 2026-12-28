@@ -42,7 +42,7 @@ The cracker is a child of the war years. Before it, several beds at rest took tu
 
 ## Where it goes
 
-Chapter 12 takes the grains away and lets a gas and a liquid meet by themselves. Chapter 13 asks why grains die, and Chapter 14 looks at what a hot spot becomes when nobody computed it.
+Chapter 12 takes the grains away and lets a gas and a liquid meet by themselves. Chapter 13 asks why grains die, and what a plant does about it.
 
 ## Talk about it
 

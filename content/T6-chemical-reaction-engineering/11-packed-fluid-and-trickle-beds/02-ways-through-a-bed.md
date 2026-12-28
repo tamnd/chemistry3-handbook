@@ -27,7 +27,7 @@ Six molecules that started in one line. Those at the walls are ahead. On the rig
 You know what a row of tanks does. With $N$ equal tanks the spread of the residence time, divided by the square of the mean, is $1/N$ (@exr:rtd-two-in-a-row). One gap is about one grain long. So a bed of the length $L$ has about $N = L/d$ cups, and
 $$ \frac{\sigma^2}{\bar t^{\,2}} \approx \frac{d}{L} . $$ {#eq:bds-spread-of-a-bed}
 
-One metre of grains of 3 mm is a row of 333 cups. The spread is 0.003, and the root of it is 0.055. So most molecules come out within some 5 percent of the mean time. For a chemist this is a tube, and a very good one. *A bed with many grains is nearly a tube.* It is the first thing that the owner with the still grains gets for nothing.
+One metre of grains of 3 mm is a row of 333 cups. The spread is 0.003, and the root of it is 0.055. So most molecules come out within some 5 percent of the mean time. For a chemist this is a tube, and a good one. *A bed with many grains is nearly a tube.* It is the first thing that the owner with the still grains gets for nothing.
 
 Engineers often give the same news with another number, the number of Péclet. It counts how much further the stream carries A than the mixing along the way does. For a long bed,
 $$ \mathrm{Pe} \approx \frac{2\,\bar t^{\,2}}{\sigma^2} \approx \frac{2L}{d} , $$ {#eq:bds-peclet-of-a-bed}
@@ -68,13 +68,13 @@ $$ \sigma^2 = 2\int_0^\infty t\,S(t)\,\mathrm{d}t - \bar t^{\,2} . $$ {#eq:bds-s
 *Look back.* A column 30 cm high with lumps of 1 to 2 cm should be some 20 cups in a row, with $\mathrm{Pe} \approx 40$. We found a number close to one. This bed is nearer to a stirred tank than to a tube!
 :::
 
-Nobody stirs in there. So what happened? Try the model line in @fig:bds-cape-town-fit. A wait of 1.5 hours and then *one* tank of 7.1 hours goes through all points, never more than 0.06 away. A beautiful fit, and it is wrong as a story. There is no tank in the column.
+Nobody stirs in there. So what happened? Try the model line in @fig:bds-cape-town-fit. A wait of 1.5 hours and then *one* tank of 7.1 hours goes through all points, never more than 0.06 away. The fit is close, and it is wrong as a story. There is no tank in the column.
 
 ::: figure fig:bds-cape-town-fit {fig=t6-11-cape-town-fit width=1}
 The slow run again, with a model line. The line fits well. What it tells about the column is another matter.
 :::
 
-Look at what the liquid really does. It drips onto one place. It wets some channels, and some of them are short and wide, and others long and thin. It fills only a tenth of the room, and between lumps it stands still in corners. Water that takes the short way is out after two hours, and water in a corner waits for a day. *Many ways of different length, side by side, look like one stirred tank.* Cherkaev himself warns of this trap. The curve tells you how long the parts stay. It does not tell you why (@sec:rtd-short-cut, @sec:rtd-dead).
+Look at what the liquid does. It drips onto one place. It wets some channels, and some of them are short and wide, and others long and thin. It fills only a tenth of the room, and between lumps it stands still in corners. Water that takes the short way is out after two hours, and water in a corner waits for a day. *Many ways of different length, side by side, look like one stirred tank.* Cherkaev himself warns of this trap. The curve tells you how long the parts stay. It does not tell you why (@sec:rtd-short-cut, @sec:rtd-dead).
 
 And how sure is the number? We tried. If you take the level just before the salt as the zero, and not the last value, the spread is 1.02 and not 0.68. If you cut the curve at three mean times, $\mathrm{Pe}$ becomes 1.6 to 2.0. So the honest answer is "about one, within a factor of two". For a question like *tube or tank?* this is good enough.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t6-11-thin-and-thick from figs/T6/t6-11-thin-and-thick.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-thin-and-thick", "source": "figs/T6/t6-11-thin-and-thick.py", "function": "way", "labels": [], "sha256": "0f43c336964c23acb26a1148319cdd05f2cdeac6464871dee8e954b6a164602d", "kind": "graph", "alt": "The excess of the temperature over the wall, from the middle to the wall of two tubes with the same heat made in each litre. In the thin tube, 12.5 millimetres from the middle to the wall, it is 39 kelvin in the middle. In the thick tube, twice as wide, it is 156 kelvin, four times as much. Both curves are parabolas."}</metadata>
+<!-- figure t6-11-thin-and-thick from figs/T6/t6-11-thin-and-thick.py, function way; fig:bds-thin-and-thick -->
+<metadata id="m3-figure">{"name": "t6-11-thin-and-thick", "source": "figs/T6/t6-11-thin-and-thick.py", "function": "way", "labels": ["fig:bds-thin-and-thick"], "sha256": "0f43c336964c23acb26a1148319cdd05f2cdeac6464871dee8e954b6a164602d", "kind": "graph", "alt": "The excess of the temperature over the wall, from the middle to the wall of two tubes with the same heat made in each litre. In the thin tube, 12.5 millimetres from the middle to the wall, it is 39 kelvin in the middle. In the thick tube, twice as wide, it is 156 kelvin, four times as much. Both curves are parabolas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

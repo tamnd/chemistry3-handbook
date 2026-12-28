@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t6-11-two-vessels-one-circle from figs/T6/t6-11-two-vessels-one-circle.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-11-two-vessels-one-circle", "source": "figs/T6/t6-11-two-vessels-one-circle.py", "function": "way", "labels": [], "sha256": "62d7a64d99c7313735520f5e93b7ec8fa7374527f02e50edaf82da6cd780b7c0", "kind": "apparatus", "alt": "A circle of grains, not to scale. In a tall pipe on the left oil vapour carries the grains upwards for 2 to 4 seconds and is cracked. At the top the vapour leaves and the grains fall down. They are dark with coke. In the vessel on the right air burns the coke at about 715 degrees Celsius, and the hot clean grains go back to the foot of the pipe. One round takes about 4 minutes."}</metadata>
+<!-- figure t6-11-two-vessels-one-circle from figs/T6/t6-11-two-vessels-one-circle.py, function way; fig:bds-two-vessels-one-circle -->
+<metadata id="m3-figure">{"name": "t6-11-two-vessels-one-circle", "source": "figs/T6/t6-11-two-vessels-one-circle.py", "function": "way", "labels": ["fig:bds-two-vessels-one-circle"], "sha256": "62d7a64d99c7313735520f5e93b7ec8fa7374527f02e50edaf82da6cd780b7c0", "kind": "apparatus", "alt": "A circle of grains, not to scale. In a tall pipe on the left oil vapour carries the grains upwards for 2 to 4 seconds and is cracked. At the top the vapour leaves and the grains fall down. They are dark with coke. In the vessel on the right air burns the coke at about 715 degrees Celsius, and the hot clean grains go back to the foot of the pipe. One round takes about 4 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
