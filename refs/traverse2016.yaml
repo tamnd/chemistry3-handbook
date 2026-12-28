@@ -10,5 +10,6 @@ doi: 10.1073/pnas.1525329113
 open: true
 note: "Read in parts. A correction was printed in the same volume, page E4257. Only the abstract was read."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/06: "How many wrong letters a message has, in two bacteria."
   B3/09: "Errors in copying to RNA: 2.3 to 5.2 in 100,000 letters."

@@ -1346,3 +1346,6 @@ computed value minus reference: giá trị tính trừ giá trị tham chiếu
 mean error: sai số trung bình
 mean absolute error: sai số tuyệt đối trung bình
 root of the mean square of the errors: căn của trung bình bình phương sai số
+persistence length: độ dài bền
+share of wrong letters, or of the errors that pass a test: phần chữ sai, hoặc phần lỗi lọt qua một lần kiểm tra
+chance that a letter of a read is wrong: xác suất để một chữ của một đoạn đọc bị sai
