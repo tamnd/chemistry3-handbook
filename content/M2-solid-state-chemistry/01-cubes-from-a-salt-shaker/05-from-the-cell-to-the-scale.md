@@ -46,7 +46,7 @@ Here are the cells that you will meet again and again. In the records the edges 
 | Si | 9011998 | 5.4309 | 543.09 | 8 | 2.329 |
 | C, diamond | 9011997 | 3.5670 | 356.70 | 8 | 3.516 |
 
-The records are open to everybody in the Crystallography Open Database, under the numbers of the table [@cod9003308; @cod9003112; @cod9008789; @cod2300449; @cod9000107; @cod9004141; @cod5000216; @cod9011998; @cod9011997].
+The records are open to everybody in the Crystallography Open Database, under the numbers of the table. The notes of this chapter name their sources.
 
 Rutile is no cube. Its box has a square base with $a = b$, and a shorter height $c$, so $V = a^2c$. A cell of this form is called *tetragonal*.
 

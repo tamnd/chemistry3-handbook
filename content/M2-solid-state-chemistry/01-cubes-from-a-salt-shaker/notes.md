@@ -22,6 +22,10 @@ Chapter 2 asks how the content of a cell can be written even shorter, by its sym
 
 The lecture that W. L. Bragg gave in 1922 is free to read and needs no more than this chapter. He tells how the spots became planes, and how the first cell got its length [@bragg1922]. Yvonne Mascarenhas tells the time before the X-rays, with the drawings of Haüy [@mascarenhas2020]. Lluís Casas has collected what is often said wrongly about crystals, also in good books [@casas2026]. The database itself is open, and every cell of this chapter can be looked up there under its number.
 
+## Sources of the cells and the densities
+
+We read the records of the database, and not the papers behind them [@cod9003308; @cod9003112; @cod9008789; @cod2300449; @cod9000107; @cod9004141; @cod5000216; @cod9011998; @cod9011997; @cod9007457; @cod9007497; @cod9008597; @cod9008459; @cod9008463; @cod5000115; @cod9000926; @cod9008694]. The measured densities stand on ten pages of the Handbook of Mineralogy, one for each mineral [@handbookhalite; @handbookrutile; @handbookvilliaumite; @handbookcuprite; @handbookchlorargyrite; @handbooksilver; @handbookgold; @handbookpyrite; @handbookmagnetite; @handbookgalena]. The list of works cited gives the page of each record and each mineral.
+
 ## Talk about it
 
 1. Somebody says: "The cell does not exist, so it is not science." What do you answer? Think of the lines of latitude on a globe.

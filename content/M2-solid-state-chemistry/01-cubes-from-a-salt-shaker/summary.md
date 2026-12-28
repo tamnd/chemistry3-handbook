@@ -14,7 +14,7 @@ The chapter in one row: lattice, basis, cell, content, density. The first arrow 
 - *Cell.* A cell is a box of three steps that fills space with its copies. There are many for one crystal. We take the smallest one that shows the symmetry (@def:cub-unit-cell).
 - *Primitive.* The smallest box holds one point. In salt it is a quarter of the cube, with the edge 398.8 pm and angles of 60° (@ex:cub-small-cell).
 - *Shares.* The place of an atom is given by three shares of the edges. From them follow all distances (@def:cub-fractional).
-- *Density.* A cell must have the right weight. A misfit of some percent means a wrong edge, a poor sample or empty places (@eq:cub-density).
+- *Density.* A cell must have the right weight. A misfit of some percent means a wrong edge, a poor sample or empty places, see @eq:cub-density.
 - *Planes.* Cut, turn over, clear: three whole numbers name a set of planes. Large numbers mean small distances (@def:cub-miller).
 
 ## The formulas and their limits

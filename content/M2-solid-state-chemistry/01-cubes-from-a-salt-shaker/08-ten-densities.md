@@ -1,12 +1,12 @@
 ---
-title: Ten Densities and One Misfit
+title: Ten densities and one misfit
 ---
 
 You have ten cells from a database, and ten measured densities from a handbook. The one side comes from X-rays, the other one from a balance. Do they agree? In nine cases they do. In one case they do not, and nobody planted the mistake for you. We found it when we made this table.
 
 ::: lab lab:cub-ten-densities (Which cell does not fit?) {kind=data data=cells-of-m2}
 
-**What was done.** Ten records were taken from the Crystallography Open Database, each with its cell and its number of formula units. The measured densities stand in the Handbook of Mineralogy, on the page of the mineral with the same formula. The two sides come from different samples and from different people.
+**What was done.** Ten records were taken from the Crystallography Open Database, each with its cell and its number of formula units. The measured densities stand in the Handbook of Mineralogy, on the page of the mineral with the same formula. The two sides come from different samples and from different people. The notes of this chapter name the source of each row.
 
 **The numbers.** A cell with one edge is a cube.
 
@@ -22,8 +22,6 @@ You have ten cells from a database, and ten measured densities from a handbook. 
 | FeS₂ | 5000115 | 541.79 | 4 | 119.97 | 5.018 |
 | Fe₃O₄ | 9000926 | 839.58 | 8 | 231.53 | 5.175 |
 | PbS | 9008694 | 593.62 | 4 | 239.26 | 7.58 |
-
-The sources, in the order of the table: the records [@cod9003308; @cod9004141; @cod9007457; @cod9007497; @cod9008597; @cod9008459; @cod9008463; @cod5000115; @cod9000926; @cod9008694], and the pages of the handbook [@handbookhalite; @handbookrutile; @handbookvilliaumite; @handbookcuprite; @handbookchlorargyrite; @handbooksilver; @handbookgold; @handbookpyrite; @handbookmagnetite; @handbookgalena].
 
 The last solid, lead sulfide, is a mineral that nobody should handle for fun, because lead is poisonous, above all for children. Here you work with its numbers only.
 
