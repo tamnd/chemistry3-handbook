@@ -17,7 +17,7 @@ Hai cuốn sổ để lại một khoảng hụt, hai quy tắc để lại mộ
 - *Một phép đếm ngắn.* Mỗi phân tử có bốn cách đặt, và cứ tám thì ba hợp lệ: $W \approx 1{,}5^N$, tức là 3,37 J/(K mol) (@law:lef-pauling). Nó ăn gian ở chỗ các đường nối khép thành vòng (@sec:lef-cheat).
 - *Một phép đếm đủ.* Tấm phẳng nhỏ nhất có 18 cách hợp lệ trong 256. Các tấm lớn hơn đi từ 2,06 cách cho mỗi phân tử xuống dần đến 1,5396 (@law:lef-flat-ice). Với nước đá phẳng, phép đếm ngắn thấp hơn thật 2,6 %, còn với nước đá thật thì chừng 0,5 %.
 - *Các tinh thể khác.* Một tinh thể biết nhớ khi nằm sai cách chỉ tốn ít, còn ngọn đồi giữa các cách thì cao (@sec:lef-two-ends). Hai cách nằm cho nhiều nhất 5,76 J/(K mol).
-- *Đóng băng là chuyện của đồng hồ.* Ở gần 100 K, một phân tử trong nước đá tinh khiết cần hàng giờ để quay, còn ở 72 K có lẽ là hai mươi năm (@ex:lef-how-long). Trong tủ lạnh, nó cần 0,0001 s. Một vết chất xúc tác giúp nước đá tìm được trật tự (@sec:lef-help).
+- *Đóng băng là chuyện của đồng hồ.* Ở gần 100 K, một phân tử trong nước đá tinh khiết cần hàng giờ để quay, còn ở 72 K có lẽ là hai mươi năm (@ex:lef-how-long). Trong ngăn đá, nó cần 0,0001 s. Một vết chất xúc tác giúp nước đá tìm được trật tự (@sec:lef-help).
 - *Định luật thứ ba.* Ở gần 0 K, entropy là $k\ln W_0$. Nó bằng không chỉ khi còn đúng một cách (@law:lef-third-law).
 
 ## Các công thức và giới hạn của chúng
