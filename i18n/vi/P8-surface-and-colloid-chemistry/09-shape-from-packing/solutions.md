@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/P8-surface-and-colloid-chemistry/09-shape-from-packing/solutions.md
-source_hash: 9f0e915c
+source_hash: 3a866683
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -163,7 +163,7 @@ $$ \frac{4\pi r^2}{2\pi r^2\,(1-\cos\frac{\alpha}{2})} = \frac{2}{1-\cos(180°/n
 
 ::: solution exr:pck-drops-by-weight
 *(a)* Trong một lít có $0{,}20 \times 6{,}02\times10^{23} = 1{,}2\times10^{23}$ phân tử. Trong một mét khối thì gấp một nghìn lần, $n = 1{,}2\times10^{26}$. Vậy
-$$ r = \frac{3 \times 0.10}{1.2\times10^{26} \times 0.60\times10^{-18}} = \qty{4.2e-9}{m} . $$
+$$ r = \frac{3 \times \qty{0.10}{}}{\qty{1.2}{}\times10^{26} \times \qty{0.60}{}\times10^{-18}} = \qty{4.2e-9}{m} . $$
 
 *(b)* Một giọt có $\tfrac43\pi\,(4{,}15)^3 = 300$ nm³. Dầu trong một lít có $10^{-4}$ m³, vậy có $10^{-4}/(3{,}0\times10^{-25}) = 3{,}3\times10^{20}$ giọt.
 

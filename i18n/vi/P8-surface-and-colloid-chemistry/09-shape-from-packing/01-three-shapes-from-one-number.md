@@ -1,7 +1,7 @@
 ---
 title: Ba hình dạng từ một con số
 source: content/P8-surface-and-colloid-chemistry/09-shape-from-packing/01-three-shapes-from-one-number.md
-source_hash: f377a7dc
+source_hash: 6257a1ce
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Số này không có đơn vị.
 Có thể bạn đã biết con số này từ các lipid của Tập B1, nơi nó phân loại quả cầu và tấm phẳng (@law:lip-packing). Ở đó, giới hạn cho quả cầu được suy ra, còn hai giới hạn kia chỉ được nêu tên. Ở đây chúng ta muốn có cả ba. Chúng ta cũng hỏi cái gì làm con số này thay đổi.
 
 Với một cái đuôi có $n$ carbon trong một mạch thẳng, hai đại lượng về đuôi trong hình vẽ đã được biết khá rõ:
-$$ v = (0.0274 + 0.0269\,n)\ \text{nm}^3, \qquad l = (0.15 + 0.1265\,n)\ \text{nm} $$ {#eq:pck-tail}
+$$ v = (\qty{0.0274}{} + \qty{0.0269}{}\,n)\ \text{nm}^3, \qquad l = (\qty{0.15}{} + \qty{0.1265}{}\,n)\ \text{nm} $$ {#eq:pck-tail}
 [@nagy2022]. Với mười hai carbon thì đó là 0,350 nm³ và 1,67 nm, cái đuôi của *người dẫn đường của chúng ta*, natri dodecyl sulfate. Đại lượng thứ ba là chuyện khác. Diện tích $a$ không có trong bảng nào. Nó là chỗ mà một cuộc mặc cả dừng lại: các phần giống dầu muốn chạm vào nước càng ít càng tốt, nên chúng kéo các đầu lại gần, còn các đầu thì đẩy nhau ra. *Muối, nhiệt và một láng giềng có điện tích khác làm thay đổi cuộc mặc cả này, và vì thế làm thay đổi $a$.*
 
 ::: figure fig:pck-three-solids {fig=p8-09-three-solids width=1}
@@ -99,7 +99,7 @@ Diện tích nhỏ nhất của đầu cho quả cầu, que và tấm phẳng th
 :::
 
 Nhờ vậy số xếp rất dễ dùng. Với các đuôi thẳng dài bao nhiêu cũng được
-$$ p \approx \frac{0.21\ \text{nm}^2 \times \text{số đuôi}}{a} . $$ {#eq:pck-short}
+$$ p \approx \frac{\qty{0.21}{}\ \text{nm}^2 \times \text{số đuôi}}{a} . $$ {#eq:pck-short}
 
 ## Cái đuôi thứ hai {#sec:pck-second-tail}
 
