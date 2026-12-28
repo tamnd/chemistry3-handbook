@@ -17,13 +17,13 @@ title: Answers
 :::
 
 ::: answer chk:tou-four-words
-1. Stiff, hard, strong, tough, and tough again in the last one.
+1. Stiff, hard, strong, tough. The plate in the last sentence is not *tough*, although it was strong enough for the pan.
 2. The steel is strongest (452 MPa) and stiffest (200 GPa), and it takes the most energy (144 MJ/m³). The glass is second in stiffness, with 70 GPa. The polyethylene is second in energy, with 56.
 3. It uses the triangle at the start, the spring part. Its area is $\sigma_\mathrm{y}^2/2E$. A high yield strength counts twice, for it is squared. The long curve behind it is of no use to a spring.
 :::
 
 ::: answer chk:tou-where-the-stress-crowds
-1. Plate a: at the slit across the pull, for the lines have to go around its ends. Plate b: at the oval hole that lies across, because its ends are sharper. Plate c: at the round hole, for the standing oval is slimmer and the lines pass it easily. Plate d: at the long slit, for the radius is the same and $a$ is larger.
+1. Plate a: at 1, the slit across the pull, for the lines have to go around its ends. Plate b: at 2, the oval hole that lies across, because its ends are sharper. Plate c: at 1, the round hole, for the lines pass the standing oval more easily. Plate d: at 1, the long slit, for the radius is the same and $a$ is larger.
 2. In a wide plate nothing changes: the factor is 3 for each size. In a narrow strip less material is left beside the larger hole, so the stress goes up.
 3. $1 + 2\sqrt{4/0.5} = 6.7$. After drilling, $1 + 2\sqrt{5.5/2} = 4.3$. The slit is longer and still less dangerous.
 :::
