@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-03-error-glow-as-a-mirror from figs/P9/p9-03-pictures.py, function mirror; fig:glo-error-mirror -->
-<metadata id="m3-figure">{"name": "p9-03-error-glow-as-a-mirror", "source": "figs/P9/p9-03-pictures.py", "function": "mirror", "labels": ["fig:glo-error-mirror"], "sha256": "1259feeeab4d515885e515251fc07bde731461856504ea79b6f09cc21f269a54", "kind": "drawing", "alt": "Left, a violet ray meets a mirror and leaves it in violet at the same angle. Right, a violet ray meets a molecule. The molecule rests with a star, and green photons leave it to all sides."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-error-glow-as-a-mirror", "source": "figs/P9/p9-03-pictures.py", "function": "mirror", "labels": ["fig:glo-error-mirror"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "drawing", "alt": "Left, a violet ray meets a mirror and leaves it in violet at the same angle. Right, a violet ray meets a molecule. The molecule rests with a star, and green photons leave it to all sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

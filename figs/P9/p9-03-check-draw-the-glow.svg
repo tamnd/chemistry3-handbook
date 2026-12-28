@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.82pt" height="255.67pt" viewBox="0 0 373.82 255.67">
 <!-- figure p9-03-check-draw-the-glow from figs/P9/p9-03-models.py, function draw; fig:glo-check-glow -->
-<metadata id="m3-figure">{"name": "p9-03-check-draw-the-glow", "source": "figs/P9/p9-03-models.py", "function": "draw", "labels": ["fig:glo-check-glow"], "sha256": "9096c616c3b95e47c7fd35ce8b91f14e7235a9c94afd03d15d24e072d0e2d3a5", "kind": "graph", "alt": "Four curves under each other on one axis of wavenumbers from 14,000 to 26,000. Above, an absorption that begins with a line at 20,000 and has weaker lines at 21,300 and 22,600. Curve 1 has its first line at 17,400 and weaker ones to the right of it. Curve 2 has its first line at 20,000 and weaker ones to the left. Curve 3 has its first line at 18,000 and weaker ones to the left."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-check-draw-the-glow", "source": "figs/P9/p9-03-models.py", "function": "draw", "labels": ["fig:glo-check-glow"], "sha256": "5be0168bccb48eb74dd3604f25c15d69855e52ee15bb861553b1ce1eecd934bf", "kind": "graph", "alt": "Four curves under each other on one axis of wavenumbers from 14,000 to 26,000. Above, an absorption that begins with a line at 20,000 and has weaker lines at 21,300 and 22,600. Curve 1 has its first line at 17,400 and weaker ones to the right of it. Curve 2 has its first line at 20,000 and weaker ones to the left. Curve 3 has its first line at 18,000 and weaker ones to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

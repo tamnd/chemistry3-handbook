@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure p9-03-race-from-the-second-floor from figs/P9/p9-03-maps.py, function race; fig:glo-race -->
-<metadata id="m3-figure">{"name": "p9-03-race-from-the-second-floor", "source": "figs/P9/p9-03-maps.py", "function": "race", "labels": ["fig:glo-race"], "sha256": "7ceb74db78d27b7b5938cd8c4c70e56cc87274ed576ae4114d7def4abc216878", "kind": "story", "alt": "A wide stream of 10,000 molecules leaves the state S2. Nearly all of it, 9,995 molecules, flows down to S1 in a picosecond. A thin stream of 5 molecules turns away as light from S2. From S1 the glow begins and takes nanoseconds."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-race-from-the-second-floor", "source": "figs/P9/p9-03-maps.py", "function": "race", "labels": ["fig:glo-race"], "sha256": "48a37c1ce9b5abe5592e39f35304ad1fb928c8248a6905a7666903ab97a7d90d", "kind": "story", "alt": "A wide stream of 10,000 molecules leaves the state S2. Nearly all of it, 9,995 molecules, flows down to S1 in a picosecond. A thin stream of 5 molecules turns away as light from S2. From S1 the glow begins and takes nanoseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

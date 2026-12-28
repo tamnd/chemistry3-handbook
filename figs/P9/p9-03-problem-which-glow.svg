@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p9-03-problem-which-glow from figs/P9/p9-03-models.py, function which; fig:glo-problem-which -->
-<metadata id="m3-figure">{"name": "p9-03-problem-which-glow", "source": "figs/P9/p9-03-models.py", "function": "which", "labels": ["fig:glo-problem-which"], "sha256": "9096c616c3b95e47c7fd35ce8b91f14e7235a9c94afd03d15d24e072d0e2d3a5", "kind": "graph", "alt": "Six small plots with one axis from 13,000 to 26,000 per centimetre. Above, the absorptions of A, B and C. A begins at 20,000 with its highest line. B begins at 20,000, and its second and third lines are the highest. C begins at 18,000. Below, glow 1 ends at 20,000 with lines that grow to the left. Glow 2 ends at 18,000. Glow 3 ends at 20,000 with its highest line."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-problem-which-glow", "source": "figs/P9/p9-03-models.py", "function": "which", "labels": ["fig:glo-problem-which"], "sha256": "5be0168bccb48eb74dd3604f25c15d69855e52ee15bb861553b1ce1eecd934bf", "kind": "graph", "alt": "Six small plots with one axis from 13,000 to 26,000 per centimetre. Above, the absorptions of A, B and C. A begins at 20,000 with its highest line. B begins at 20,000, and its second and third lines are the highest. C begins at 18,000. Below, glow 1 ends at 20,000 with lines that grow to the left. Glow 2 ends at 18,000. Glow 3 ends at 20,000 with its highest line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

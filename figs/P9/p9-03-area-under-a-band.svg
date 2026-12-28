@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-03-area-under-a-band from figs/P9/p9-03-curves.py, function area; fig:glo-area -->
-<metadata id="m3-figure">{"name": "p9-03-area-under-a-band", "source": "figs/P9/p9-03-curves.py", "function": "area", "labels": ["fig:glo-area"], "sha256": "bb55df9cbc4447bf71c4bee3ba61f945a90e6eb6c95cf70230c1ac59cf071f9c", "kind": "graph", "alt": "The way in of the green protein, as the molar absorption divided by the wavenumber, against the wavenumber from 19,000 to 32,000. The curve has its top of 2.7 at 20,450. The area from 350 nanometres to the red end is shaded and is 7,890 litres per mole and centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-area-under-a-band", "source": "figs/P9/p9-03-curves.py", "function": "area", "labels": ["fig:glo-area"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "alt": "The way in of the green protein, as the molar absorption divided by the wavenumber, against the wavenumber from 19,000 to 32,000. The curve has its top of 2.7 at 20,450. The area from 350 nanometres to the red end is shaded and is 7,890 litres per mole and centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

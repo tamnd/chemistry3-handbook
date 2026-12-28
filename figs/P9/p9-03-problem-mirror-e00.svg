@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.82pt" height="212.47pt" viewBox="0 0 373.82 212.47">
 <!-- figure p9-03-problem-mirror-e00 from figs/P9/p9-03-curves.py, function green; fig:glo-problem-e00 -->
-<metadata id="m3-figure">{"name": "p9-03-problem-mirror-e00", "source": "figs/P9/p9-03-curves.py", "function": "green", "labels": ["fig:glo-problem-e00"], "sha256": "bb55df9cbc4447bf71c4bee3ba61f945a90e6eb6c95cf70230c1ac59cf071f9c", "kind": "graph", "alt": "The way in and the way out of the green protein EGFP against the wavenumber from 17,000 to 23,000, on a fine grid. The way out has its top near 19,570, the way in near 20,450, and the two curves cross near 19,970."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-problem-mirror-e00", "source": "figs/P9/p9-03-curves.py", "function": "green", "labels": ["fig:glo-problem-e00"], "sha256": "286cfd2a30878315b1d90ad33682b0641e36f353cdeaf994505b6d2d820e1de1", "kind": "graph", "alt": "The way in and the way out of the green protein EGFP against the wavenumber from 17,000 to 23,000, on a fine grid. The way out has its top near 19,570, the way in near 20,450, and the two curves cross near 19,970."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

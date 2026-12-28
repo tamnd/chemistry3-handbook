@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-03-solvent-turns-round from figs/P9/p9-03-pictures.py, function solvent; fig:glo-solvent -->
-<metadata id="m3-figure">{"name": "p9-03-solvent-turns-round", "source": "figs/P9/p9-03-pictures.py", "function": "solvent", "labels": ["fig:glo-solvent"], "sha256": "c89c4e763d657035ec1c92390c8d99d0ffef5f0dd7f366081e6393859fcdc9fa", "kind": "particles", "alt": "A dye with eight neighbours at three moments. Before the flash the dye has a short arrow and the small arrows around it stand loosely against it. Right after the flash the dye has a long arrow and the small arrows stand as before. Later the small arrows have all turned to fit the long arrow."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-solvent-turns-round", "source": "figs/P9/p9-03-pictures.py", "function": "solvent", "labels": ["fig:glo-solvent"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "particles", "alt": "A dye with eight neighbours at three moments. Before the flash the dye has a short arrow and the small arrows around it stand loosely against it. Right after the flash the dye has a long arrow and the small arrows stand as before. Later the small arrows have all turned to fit the long arrow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

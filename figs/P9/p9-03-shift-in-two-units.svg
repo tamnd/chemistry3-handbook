@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-03-shift-in-two-units from figs/P9/p9-03-models.py, function units; fig:glo-two-units -->
-<metadata id="m3-figure">{"name": "p9-03-shift-in-two-units", "source": "figs/P9/p9-03-models.py", "function": "units", "labels": ["fig:glo-two-units"], "sha256": "9096c616c3b95e47c7fd35ce8b91f14e7235a9c94afd03d15d24e072d0e2d3a5", "kind": "graph", "alt": "Two bar charts for a glow that is shifted by the same amount from light of 300, 400, 500 and 700 nanometres. In wavenumbers all four bars are 1,500. In nanometres they are 14, 26, 41 and 82."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-shift-in-two-units", "source": "figs/P9/p9-03-models.py", "function": "units", "labels": ["fig:glo-two-units"], "sha256": "5be0168bccb48eb74dd3604f25c15d69855e52ee15bb861553b1ce1eecd934bf", "kind": "graph", "alt": "Two bar charts for a glow that is shifted by the same amount from light of 300, 400, 500 and 700 nanometres. In wavenumbers all four bars are 1,500. In nanometres they are 14, 26, 41 and 82."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

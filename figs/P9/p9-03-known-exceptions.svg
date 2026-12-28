@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.29pt" height="248.47pt" viewBox="0 0 369.29 248.47">
 <!-- figure p9-03-known-exceptions from figs/P9/p9-03-maps.py, function exceptions; fig:glo-exceptions -->
-<metadata id="m3-figure">{"name": "p9-03-known-exceptions", "source": "figs/P9/p9-03-maps.py", "function": "exceptions", "labels": ["fig:glo-exceptions"], "sha256": "7ceb74db78d27b7b5938cd8c4c70e56cc87274ed576ae4114d7def4abc216878", "kind": "energy-profile", "alt": "Three maps of states. A usual dye goes up to S2, slides without light to S1 and glows from there: it keeps both rules. Azulene goes up to S2 and glows from S2. Its gap between S2 and S1 is 14,000 per centimetre, and from S1 it falls without light: it breaks Kasha's rule. Benzene vapour goes up to two heights in S1. From the low one it glows, from the high one it takes other ways: it breaks the rule of Vavilov."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-known-exceptions", "source": "figs/P9/p9-03-maps.py", "function": "exceptions", "labels": ["fig:glo-exceptions"], "sha256": "48a37c1ce9b5abe5592e39f35304ad1fb928c8248a6905a7666903ab97a7d90d", "kind": "energy-profile", "alt": "Three maps of states. A usual dye goes up to S2, slides without light to S1 and glows from there: it keeps both rules. Azulene goes up to S2 and glows from S2. Its gap between S2 and S1 is 14,000 per centimetre, and from S1 it falls without light: it breaks Kasha's rule. Benzene vapour goes up to two heights in S1. From the low one it glows, from the high one it takes other ways: it breaks the rule of Vavilov."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

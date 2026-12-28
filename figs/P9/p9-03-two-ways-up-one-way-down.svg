@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p9-03-two-ways-up-one-way-down from figs/P9/p9-03-maps.py, function two_ways; fig:glo-two-ways -->
-<metadata id="m3-figure">{"name": "p9-03-two-ways-up-one-way-down", "source": "figs/P9/p9-03-maps.py", "function": "two_ways", "labels": ["fig:glo-two-ways"], "sha256": "7ceb74db78d27b7b5938cd8c4c70e56cc87274ed576ae4114d7def4abc216878", "kind": "energy-profile", "alt": "Three states, S0, S1 and S2, with thin rungs above each. A violet arrow goes from S0 to S2, and a long wavy arrow leads from there to the lowest rung of S1. A blue arrow goes from S0 to an upper rung of S1, and a short wavy arrow leads to the same lowest rung. From this rung one arrow of light goes down."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-two-ways-up-one-way-down", "source": "figs/P9/p9-03-maps.py", "function": "two_ways", "labels": ["fig:glo-two-ways"], "sha256": "48a37c1ce9b5abe5592e39f35304ad1fb928c8248a6905a7666903ab97a7d90d", "kind": "energy-profile", "alt": "Three states, S0, S1 and S2, with thin rungs above each. A violet arrow goes from S0 to S2, and a long wavy arrow leads from there to the lowest rung of S1. A blue arrow goes from S0 to an upper rung of S1, and a short wavy arrow leads to the same lowest rung. From this rung one arrow of light goes down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

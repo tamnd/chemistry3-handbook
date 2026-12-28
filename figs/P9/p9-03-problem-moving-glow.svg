@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-03-problem-moving-glow from figs/P9/p9-03-models.py, function moving; fig:glo-problem-moving -->
-<metadata id="m3-figure">{"name": "p9-03-problem-moving-glow", "source": "figs/P9/p9-03-models.py", "function": "moving", "labels": ["fig:glo-problem-moving"], "sha256": "9096c616c3b95e47c7fd35ce8b91f14e7235a9c94afd03d15d24e072d0e2d3a5", "kind": "graph", "alt": "Six dots for the top of a glow against the time after the flash. It stands at 20,500 per centimetre at the start, falls quickly and then more slowly, and stays near 17,000 from 200 picoseconds on."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-problem-moving-glow", "source": "figs/P9/p9-03-models.py", "function": "moving", "labels": ["fig:glo-problem-moving"], "sha256": "5be0168bccb48eb74dd3604f25c15d69855e52ee15bb861553b1ce1eecd934bf", "kind": "graph", "alt": "Six dots for the top of a glow against the time after the flash. It stands at 20,500 per centimetre at the start, falls quickly and then more slowly, and stays near 17,000 from 200 picoseconds on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

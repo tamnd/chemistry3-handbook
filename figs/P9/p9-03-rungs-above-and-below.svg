@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377pt" height="226.87pt" viewBox="0 0 377 226.87">
 <!-- figure p9-03-rungs-above-and-below from figs/P9/p9-03-maps.py, function rungs; fig:glo-rungs -->
-<metadata id="m3-figure">{"name": "p9-03-rungs-above-and-below", "source": "figs/P9/p9-03-maps.py", "function": "rungs", "labels": ["fig:glo-rungs"], "sha256": "7ceb74db78d27b7b5938cd8c4c70e56cc87274ed576ae4114d7def4abc216878", "kind": "energy-profile", "alt": "Left: a ladder of four rungs for S0 and one for S1. Four arrows go up from the lowest rung of S0 to the four rungs of S1, and four arrows go down from the lowest rung of S1 to the four rungs of S0. Right: the lines on an axis of wavenumbers. The ways up stand at 20,000, 21,200, 22,400 and 23,600. The ways down stand at 20,000, 18,800, 17,600 and 16,400, with the same four strengths."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-rungs-above-and-below", "source": "figs/P9/p9-03-maps.py", "function": "rungs", "labels": ["fig:glo-rungs"], "sha256": "48a37c1ce9b5abe5592e39f35304ad1fb928c8248a6905a7666903ab97a7d90d", "kind": "energy-profile", "alt": "Left: a ladder of four rungs for S0 and one for S1. Four arrows go up from the lowest rung of S0 to the four rungs of S1, and four arrows go down from the lowest rung of S1 to the four rungs of S0. Right: the lines on an axis of wavenumbers. The ways up stand at 20,000, 21,200, 22,400 and 23,600. The ways down stand at 20,000, 18,800, 17,600 and 16,400, with the same four strengths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

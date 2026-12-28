@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure p9-03-problem-three-lamps from figs/P9/p9-03-models.py, function three; fig:glo-problem-lamps -->
-<metadata id="m3-figure">{"name": "p9-03-problem-three-lamps", "source": "figs/P9/p9-03-models.py", "function": "three", "labels": ["fig:glo-problem-lamps"], "sha256": "9096c616c3b95e47c7fd35ce8b91f14e7235a9c94afd03d15d24e072d0e2d3a5", "kind": "graph", "alt": "An absorption against the wavelength from 260 to 520 nanometres. It is 0.50 at 300, 0.25 at 400 and 1.00 at 450 nanometres. Upright lines mark the three lamps."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-problem-three-lamps", "source": "figs/P9/p9-03-models.py", "function": "three", "labels": ["fig:glo-problem-lamps"], "sha256": "5be0168bccb48eb74dd3604f25c15d69855e52ee15bb861553b1ce1eecd934bf", "kind": "graph", "alt": "An absorption against the wavelength from 260 to 520 nanometres. It is 0.50 at 300, 0.25 at 400 and 1.00 at 450 nanometres. Upright lines mark the three lamps."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

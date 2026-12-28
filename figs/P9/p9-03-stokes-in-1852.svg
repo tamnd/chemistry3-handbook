@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure p9-03-stokes-in-1852 from figs/P9/p9-03-pictures.py, function stokes; fig:glo-stokes -->
-<metadata id="m3-figure">{"name": "p9-03-stokes-in-1852", "source": "figs/P9/p9-03-pictures.py", "function": "stokes", "labels": ["fig:glo-stokes"], "sha256": "1259feeeab4d515885e515251fc07bde731461856504ea79b6f09cc21f269a54", "kind": "apparatus", "alt": "Two pictures of a tube behind a black screen with a hole, and an eye that looks from the right. Left, a smoke-coloured glass stands before the hole: the tube is dark. Right, the same glass stands before the eye: a blue arc shines in the tube behind the hole, and the eye sees it."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-stokes-in-1852", "source": "figs/P9/p9-03-pictures.py", "function": "stokes", "labels": ["fig:glo-stokes"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "apparatus", "alt": "Two pictures of a tube behind a black screen with a hole, and an eye that looks from the right. Left, a smoke-coloured glass stands before the hole: the tube is dark. Right, the same glass stands before the eye: a blue arc shines in the tube behind the hole, and the eye sees it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure p9-03-three-views-green-protein from figs/P9/p9-03-pictures.py, function views; fig:glo-three-views -->
-<metadata id="m3-figure">{"name": "p9-03-three-views-green-protein", "source": "figs/P9/p9-03-pictures.py", "function": "views", "labels": ["fig:glo-three-views"], "sha256": "c89c4e763d657035ec1c92390c8d99d0ffef5f0dd7f366081e6393859fcdc9fa", "kind": "three-views", "alt": "Three panels. What you see: a tube with a liquid that shines green. What is there: a barrel of protein strands with a small dye in its middle. What we write: a thin curve for the light that goes in, with its top at 489 nanometres, and a thick curve for the light that comes out, with its top at 511."}</metadata>
+<metadata id="m3-figure">{"name": "p9-03-three-views-green-protein", "source": "figs/P9/p9-03-pictures.py", "function": "views", "labels": ["fig:glo-three-views"], "sha256": "9bc2e49b84ac0d7a857c66e573a8490546fc556f955ac0f1ec170d4f14a3a364", "kind": "three-views", "alt": "Three panels. What you see: a tube with a liquid that shines green. What is there: a barrel of protein strands with a small dye in its middle. What we write: a thin curve for the light that goes in, with its top at 489 nanometres, and a thick curve for the light that comes out, with its top at 511."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
