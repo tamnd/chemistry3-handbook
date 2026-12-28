@@ -20,7 +20,7 @@ Trong một thời gian dài, chính các nhà hoá học tìm ra các nguyên t
 
 Không ở đâu cả, nếu bạn muốn nói đến các nguyên tố. Thứ dùng được là cách suy nghĩ. Ai phải phán xét vài biến cố hiếm thì cần khoảng nằm sau một số đếm, xác suất của một biến cố lạc, và một quy tắc được đặt ra trước khi có kết quả.
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương này là một điểm cuối của tập sách. Hoá học với một nguyên tử, ở mức sâu, thuộc về Tập I12. Thuyết tương đối trong nguyên tử được tính ở Q13, và I5 nói về nó trong các phức chất của kim loại nặng. Vì sao các lớp proton và neutron khép kín cho đời sống dài hơn thì được kể ở physics3:H18.
 

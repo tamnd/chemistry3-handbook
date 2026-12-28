@@ -25,7 +25,7 @@ Bên trái là hình dung sai, một máy ảnh chụp một cơ quan. Bên ph�
 ::: misconception mis:pet-bright-is-tumour (Một đốm sáng là một khối u)
 *"Có cái gì đó sáng lên, vậy là ung thư."*
 
-Một bộ não bận rộn, một trái tim, một bắp cơ sau khi chạy và một chỗ viêm cũng sáng. Trong các con số của @fig:pet-who-else, cả đường của các chỗ viêm nằm gọn trong đường của các ung thư. Và một chỗ tối cũng chẳng chứng tỏ gì, vì các cục nhỏ không hiện ra (@sec:pet-soft).
+Một bộ não bận rộn, một trái tim, một bắp cơ sau khi chạy và một chỗ viêm cũng sáng. Trong các con số của @fig:pet-who-else, cả vạch của các chỗ viêm nằm gọn trong vạch của các ung thư. Và một chỗ tối cũng chẳng chứng tỏ gì, vì các cục nhỏ không hiện ra (@sec:pet-soft).
 
 *Một phép thử.* Hãy che các tên trong @fig:pet-who-else và thử đoán từ các thanh xem đâu là ung thư.
 

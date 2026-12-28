@@ -46,7 +46,7 @@ Tốt nhất là có một địa chỉ mà chỉ tế bào khối u mới có. 
 Chương này có thể chạm đến ai đó trong lớp. Có những học sinh có mẹ đang ốm, hoặc chính các em từng ốm. Hãy nói ngay từ đầu rằng không ai phải kể điều gì. @sec:pet-one-trial có những con số về việc người ta sống được bao lâu, và có thể bỏ qua mục ấy mà phần còn lại không bị hổng. Câu hỏi về lần chụp của chính mình thì hỏi bác sĩ, không hỏi trước lớp.
 :::
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 10 có cái lồng và hoá học của các kim loại trong đó. Chương 14 kể tuyến giáp gom iodine (iot) như thế nào, và điều này có ý nghĩa gì sau một tai nạn. Tập B24 nói về thuốc nói chung, và nó bắt đầu ở nơi @sec:pet-two-ways-of-loss kết thúc. Con đường của glucose trong tế bào nằm ở tập về chuyển hoá (@sec:gly-step-one).
 

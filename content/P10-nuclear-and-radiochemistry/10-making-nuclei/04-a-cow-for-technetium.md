@@ -112,7 +112,7 @@ After 168 hours the mother has $\mathrm{e}^{-0.010514 \times 168}$ = 0.171, or 1
 *Look back.* On Friday the box still gives almost half of what it gave on Tuesday. After a week it is weak and not empty. It will never be empty on a certain day. It only becomes too weak for its work.
 :::
 
-And what about the weekend? If nobody washes from Friday to Monday, the technetium does not pile up. On Monday there is 0.165. With a wash on Saturday and on Sunday it would be 0.152. Three days of waiting bring hardly more than one.
+And what about the weekend? If nobody washes from Friday to Monday, the technetium does not pile up. On Monday there is 0.165. With a wash on Saturday and on Sunday it would be 0.151. Three days of waiting bring hardly more than one.
 
 ::: misconception mis:mkn-a-store (A generator is a store of technetium)
 *Why people think so.* It is a box, it is delivered, and something is taken out of it. This is how a bottle works.

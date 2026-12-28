@@ -52,7 +52,7 @@ Hai phép đo trong @exr:fog-does-not-fit không có câu trả lời nào mà c
 Sẽ có học sinh hỏi kiếm ở đâu một khoáng vật như thế hay một chiếc đồng hồ cũ như thế. Câu trả lời của cuốn sách này là không, và @rem:irb-old-things nói phải làm gì với một vật đã có sẵn ở đó. Hai bài thực hành chỉ cần giấy. Chưa ai dạy thử chương này trong một lớp học.
 :::
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 2 hỏi hạt nhân nào biến đổi, và đem cân năng lượng. Chương 3 biến chu kì bán rã thành một định luật và đếm nguyên tử từ số phân rã. Chương 5 lấy lại ba cái cổng, lần này với các con số. Chương 6 trở lại với cây bút lông và những cuốn sổ, và hỏi bao nhiêu là quá nhiều. Ngôi sao phát sáng có câu chuyện riêng trong P9, ở chương về ánh sáng còn lại của những bước bị cấm.
 

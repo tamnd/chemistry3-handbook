@@ -52,7 +52,7 @@ Phóng xạ *nhân tạo* là tên cũ của điều bắt đầu năm 1934. B�
 Chương này chỉ làm việc với giấy. Nếu người học hỏi một điều nào đó trong chương được *làm* như thế nào, câu trả lời là: đó là việc của những phòng thí nghiệm có giấy phép và của bệnh viện, và cuốn sách này không mô tả nó. Chưa có ai dạy thử chương này trong một lớp học.
 :::
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 11 kể một nhà hoá học đã tìm ra rằng hạt nhân nặng có thể vỡ làm hai như thế nào, và cho thấy molybdenum-99 thuộc về đâu. Chương 13 đặt những kim loại khác vào lồng. Chương 14 theo dõi phần carbon-14 mà con người đã thêm vào bầu trời. Tập T16 kể người ta tổ chức việc cung cấp một thứ cứ 66 giờ lại giảm một nửa ra sao, và Tập I2 nói thêm về các phối tử nhiều cánh tay.
 

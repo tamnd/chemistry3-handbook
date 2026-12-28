@@ -50,7 +50,7 @@ Vì sao uranium vỡ thành đúng hai cái bướu này mà không phải nhữ
 Người học sẽ hỏi về vũ khí, và về các nhà máy điện. Chương này có một câu cho mỗi thứ và không cho chi tiết nào. Hãy nói thẳng điều đó, và chỉ sang Tập T16 và Tập F12. Những câu hỏi về con người, về lỗi lầm và về vinh dự đáng có một giờ học riêng. Chưa có ai dạy thử chương này trong một lớp học.
 :::
 
-## Câu chuyện đi tiếp đến đâu
+## Chương này dẫn đến đâu
 
 Chương 12 dùng cũng sự cân bằng giữa lớp da và điện tích ấy ở đầu trên của bảng, nơi sự vỡ đôi trở thành kết cục thường gặp. Chương 14 gặp caesium (xesi) và strontium trong không khí và trong đất, và ở đó có một hòn đá mang một bí mật xưa. Tập S14 có phương pháp cân từng mảnh một. Tập F6 kể cũng câu chuyện này cùng những con người của nó, còn Tập F12 kể những gì đến sau.
 

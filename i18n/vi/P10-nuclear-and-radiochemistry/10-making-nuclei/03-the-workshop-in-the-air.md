@@ -1,7 +1,7 @@
 ---
 title: Xưởng thợ trên không
 source: content/P10-nuclear-and-radiochemistry/10-making-nuclei/03-the-workshop-in-the-air.md
-source_hash: a8f0cbe6
+source_hash: e29af465
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
