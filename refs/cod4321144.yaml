@@ -1,0 +1,11 @@
+key: cod4321144
+type: web
+title: "Crystallography Open Database, entry 4321144: methylcobalamin with water"
+publisher: Crystallography Open Database
+year: 2000
+url: "https://www.crystallography.net/cod/4321144.html"
+accessed: 2026-12-28
+open: true
+note: "Read from a mirror of the database. From L. Randaccio and others, Inorganic Chemistry 39, 2000, pages 3403 to 3413, doi 10.1021/ic0001199. 100 K. In the public domain."
+uses:
+  I3/14: "The six neighbours of cobalt, the cell, and the drawing in space, computed from the record."

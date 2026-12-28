@@ -1,0 +1,3 @@
+- Added: the Vietnamese text of the front and back pages of P6, with the words of its six figures.
+- Changed: the ruler of energy steps in the front pages of P6 has its labels at three heights, so that longer words do not touch. No number changed.
+- Changed: the Vietnamese names of 21 quantities of P6 use the same words as the chapters.

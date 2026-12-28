@@ -1,0 +1,13 @@
+key: evans1980
+type: report
+authors: [A. G. Evans, D. B. Marshall, N. H. Burlingame]
+title: "Transformation Toughening in Ceramics"
+publisher: Lawrence Berkeley Laboratory
+number: LBL-11598
+year: 1980
+url: https://www.osti.gov/servlets/purl/1077835
+accessed: 2026-12-28
+open: true
+note: "The zone of changed grains around the tip and along the sides of a crack, its width of 0.6 micrometres, the growth of 5.8 percent, the share of 0.3, and a toughness that is 1.4 times larger in the theory and about 1.6 times in the measurement."
+uses:
+  M2/14: "Why grains that grow at a crack make it harder to go on, with numbers."

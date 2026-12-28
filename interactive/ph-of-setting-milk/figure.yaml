@@ -14,7 +14,7 @@ readout:
     label: {en: "pH of the milk (model)", vi: "pH của sữa (mô hình)"}
     digits: 2
   - key: whole
-    label: {en: "Lactic acid that is not split", vi: "Phần axit lactic chưa phân li"}
+    label: {en: "Lactic acid that is not split", vi: "Phần lactic acid chưa phân li"}
     unit: "%"
     digits: 1
 say:
@@ -29,7 +29,7 @@ say:
     vi: "Trong dải xám, các hạt nối thành lưới và sữa đông lại."
   set:
     en: "The net stands. More and more of the acid is not split, and it slows the bacteria down."
-    vi: "Lưới đã đứng vững. Ngày càng nhiều axit chưa phân li, và nó làm vi khuẩn chậm lại."
+    vi: "Lưới đã đứng vững. Ngày càng nhiều acid chưa phân li, và nó làm vi khuẩn chậm lại."
 # Computed apart with Python. At 4 hours by hand: exp(-1.28/1.37) = 0.393, 1 - exp(-0.393) = 0.325, pH = 4.2 + 0.715 = 4.91.
 checks:
   - in: {time: 0}

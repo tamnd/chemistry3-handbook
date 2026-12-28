@@ -1,7 +1,7 @@
 ---
 title: Chỗ mà thêm nữa không còn ích gì
 source: content/P4-chemical-kinetics/11-helpers/07-where-more-stops-helping.md
-source_hash: 1dfb4616
+source_hash: 2b88d703
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -23,6 +23,7 @@ Bạn rót một ít men trong nước vào một cốc peroxide đặt trên c�
 Một người lớn ở bên bàn từ cốc đầu tiên đến lúc rửa xong lần cuối. Trong phòng không có trẻ em dưới sáu tuổi.
 
 - **Mặc và đeo:** mọi người ở bàn đeo kính bảo hộ trong suốt buổi làm, người rót đeo găng tay, và mặc áo cũ. Bọt bắn ra những giọt nhỏ, và peroxide làm xót mắt và làm vải phai màu. Mở gói men từ từ, để không hít phải bụi.
+- **Dị ứng:** hãy hỏi mọi người trước. Người dị ứng với men hay nấm mốc không làm bài này và không ở trong phòng, kể cả người lớn. Nếu có người bị sưng môi, sưng mặt hoặc sưng lưỡi, hoặc khó thở, hãy gọi số cấp cứu ngay (ở Việt Nam là 115, nếu không được thì 113) [@nhsanaphylaxis2026].
 - **Chỉ dùng cốc hở.** Cốc thứ nhất sinh ra khoảng 400 mL oxygen, và một vật đựng đậy kín có thể vỡ tung. Hãy lấy cốc nhẹ, rộng miệng, dung tích nửa lít. Cốc như thế đủ chỗ cho toàn bộ bọt.
 - **Cốc ấm lên.** Cốc thứ nhất có thể ấm thêm 15 độ. Không ghé mặt lên trên cốc, và mở cửa sổ. Oxygen làm lửa cháy mạnh hơn, nên ở gần không có ngọn lửa nào.
 - **Không trộn:** không để giấm, acid khác hay chất tẩy rửa nào đến gần peroxide, cả sau đó trong bồn rửa cũng không. Chỉ lấy peroxide 3 phần trăm, không lấy loại đặc hơn.
@@ -117,7 +118,7 @@ Chúng tôi không có giá trị nào đã công bố cho thứ men này trong 
 
 ## Không thành công?
 
-Đây là những nguyên nhân mà chúng tôi chờ đợi. Chưa có bạn đọc nào gửi kết quả.
+Đây là những nguyên nhân mà chúng tôi dự đoán. Chưa có bạn đọc nào gửi kết quả.
 
 - **Con số nhảy lên.** Nước men có khối lượng 10 g, và lúc rót nó còn đẩy xuống. Hãy bắt đầu từ giây 10.
 - **Cốc 4 gần như không nhúc nhích.** Trong cả thời gian ấy nó mất 0,04 g. Hãy quay phim nó ba phút, và lấy độ dốc trên đoạn dài hơn.

@@ -1,0 +1,3 @@
+"distance of the two squares, in steps": "khoảng cách giữa hai ô, tính bằng bước"
+"agreement": "độ đồng màu"
+"Distance of two squares from 0 to 20, agreement from 0 to 1. Four falling curves with dots at whole distances. K = 0.2 is near zero after 3 steps, K = 0.5 after 6, K = 1 after 16. K = 2 is still 0.48 at 20 steps.": "Khoảng cách giữa hai ô từ 0 đến 20, độ đồng màu từ 0 đến 1. Bốn đường cong đi xuống, có chấm ở các khoảng cách nguyên. K = 0,2 gần bằng không sau 3 bước, K = 0,5 sau 6 bước, K = 1 sau 16 bước. K = 2 vẫn còn 0,48 ở bước 20."

@@ -1,0 +1,1 @@
+- Fixed: The Vietnamese text of Instrumental Analysis, Chapter 10: clearer sentences on the energy of an ion, one name for the collision cell, and the term for a neutral loss.

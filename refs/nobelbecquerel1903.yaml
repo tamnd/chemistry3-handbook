@@ -1,0 +1,12 @@
+key: nobelbecquerel1903
+type: web
+authors: [Henri Becquerel]
+title: "On radioactivity, a new property of matter, Nobel lecture of 11 December 1903"
+publisher: The Nobel Foundation
+year: 1903
+url: https://www.nobelprize.org/uploads/2018/06/becquerel-lecture.pdf
+accessed: 2026-12-28
+open: true
+note: "Pages 52 to 70 of Nobel Lectures, Physics 1901-1921. Read as the text of the file."
+uses:
+  P10/01: "The idea behind the first trials, the two cylinders of paper, the magnet, the first method that gives numbers, and three numbers for the lab."

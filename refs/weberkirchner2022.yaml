@@ -1,0 +1,14 @@
+key: weberkirchner2022
+type: article
+authors: [Stefan Weber, Karl Kirchner]
+title: "Manganese Alkyl Carbonyl Complexes: From Iconic Stoichiometric Textbook Reactions to Catalytic Applications"
+journal: "Accounts of Chemical Research"
+year: 2022
+volume: "55"
+number: "18"
+pages: "2740-2751"
+doi: 10.1021/acs.accounts.2c00470
+open: true
+note: "CC BY 4.0. The whole text was read in Europe PMC (PMC9494751). The first part tells the history of the step with methyl manganese. The older papers that it cites were not opened."
+uses:
+  I3/08: "The history from 1957, the energies of 14.8 and 44 kcal/mol, the order of the groups, the solvent, the phosphine, and the length of the chain."

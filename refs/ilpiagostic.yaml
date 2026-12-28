@@ -1,0 +1,12 @@
+key: ilpiagostic
+type: web
+authors: [Rob Toreki]
+title: "Agostic interactions, in the Organometallic HyperTextbook"
+publisher: Interactive Learning Paradigms
+year: 2026
+url: https://www.ilpi.com/organomet/agostic.html
+accessed: 2026-12-28
+open: true
+note: "The year is the year of reading."
+uses:
+  I3/05: "Metal to hydrogen 185 to 240 pm in such a contact, and the compound of 1974."

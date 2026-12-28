@@ -67,12 +67,12 @@ chbFigure("colour-of-a-mixture", (function () {
       for (k = 0; k <= 6; k++) out.push(line(X0 + 50 * k, 210, X0 + 50 * k, 214, 'class="axis"'), text("num", X0 + 50 * k, 227, String(400 + 50 * k)));
       out.push(text("lab", X0 + 4, 16, vi ? "phần ánh sáng đi qua, %" : "part of the light that passes, %", "start"));
       out.push(text("lab", (X0 + X1) / 2, 245, vi ? "bước sóng, nm" : "wavelength in nm"));
-      out.push(line(X0, 264, X0 + 22, 264, 'stroke-width="1.4" stroke-dasharray="4 3" ' + ink("stroke", CARROT)), text("lab", X0 + 28, 268, vi ? "chất màu cà rốt" : "carrot dye", "start"));
-      out.push(line(180, 264, 202, 264, 'stroke-width="1.4" stroke-dasharray="2 3" ' + ink("stroke", GREEN)), text("lab", 208, 268, vi ? "diệp lục a" : "chlorophyll a", "start"));
+      out.push(line(X0, 264, X0 + 22, 264, 'stroke-width="1.4" stroke-dasharray="4 3" ' + ink("stroke", CARROT)), text("lab", X0 + 28, 268, vi ? "phẩm cà rốt" : "carrot dye", "start"));
+      out.push(line(180, 264, 202, 264, 'stroke-width="1.4" stroke-dasharray="2 3" ' + ink("stroke", GREEN)), text("lab", 208, 268, vi ? "chlorophyll a" : "chlorophyll a", "start"));
       out.push(line(304, 264, 326, 264, 'class="line"'), text("lab", 332, 268, vi ? "cả hai" : "both", "start"));
       out.push('<rect x="366" y="82" width="80" height="80" fill="#FFFFFF" stroke-width="1" stroke="#6B7280"/><rect x="376" y="92" width="60" height="60" fill="' + colour(function (i) { return pass(v, i); }) + '"/>');
-      out.push(text("lab", 406, 52, vi ? "ly trên" : "the glass"), text("lab", 406, 70, vi ? "giấy trắng" : "on white paper"));
-      out.push(text("lab", 406, 182, vi ? "tính toán" : "computed"));
+      out.push(text("lab", 406, 52, vi ? "cốc trên" : "the glass"), text("lab", 406, 70, vi ? "giấy trắng" : "on white paper"));
+      out.push(text("lab", 406, 182, vi ? "tính ra" : "computed"));
       return out.join("");
     },
   };

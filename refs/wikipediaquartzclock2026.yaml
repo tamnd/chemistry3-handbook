@@ -10,3 +10,6 @@ note: "In nearly all quartz watches a small fork of quartz swings 32 768 times i
 uses:
   F7/03: "The fork in a quartz watch, its number of swings, and the year 1880."
   M2/12: "The fork in a quartz watch and its number of swings."
+  M2/14: "How far a quartz watch goes wrong, and the temperature where it is best."
+  M3/01: "The fork of quartz that swings 32 768 times in a second."
+  M3/07: "The fork that hardly changes its beat near 25 °C."

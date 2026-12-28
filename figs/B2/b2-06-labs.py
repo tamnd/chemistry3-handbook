@@ -42,7 +42,7 @@ def four_cups(c):
     for k, (said, foam) in enumerate((("water", 0.0), ("sugar", 0.0), ("starch", 0.0), ("sugar and salt", 0.0))):
         x = 2.35 + 3.05 * k
         cup(c, x, 1.78, 2.2, 3.6, 1.45, foam)
-        rect(c, x - 0.72, 3.72, x + 0.72, 4.72, "white", GREY, 0.8)
+        rect(c, x - 1.0, 3.72, x + 1.0, 4.72, "white", GREY, 0.8)
         words(c, x, 4.45, "LAB", HEAT, size="footnotesize")
         words(c, x, 4.02, "do not drink", HEAT, size="tiny")
         words(c, x, 1.2, f"cup {k + 1}")

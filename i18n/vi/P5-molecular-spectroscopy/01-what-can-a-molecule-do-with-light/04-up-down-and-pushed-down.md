@@ -19,7 +19,7 @@ Tất cả những gì ánh sáng và hai mức có thể làm với nhau. Trái
 Con đường thứ nhất bạn đã biết. Đó là sự hấp thụ.
 
 ::: definition def:wlt-spontaneous-emission (Phát xạ tự phát) {lean="none: một định nghĩa"}
-Một phân tử ở trạng thái trên có thể rơi xuống trạng thái dưới khi quanh nó không có ánh sáng nào, và nó cho ra một photon. Đó là **phát xạ tự phát**, ánh sáng tự đến. Con số $A_{ul}$ nói chuyện ấy xảy ra thường đến đâu: nó là phần của số phân tử ở tầng trên rơi xuống theo cách này trong mỗi giây.
+Một phân tử ở trạng thái trên có thể rơi xuống trạng thái dưới khi quanh nó không có ánh sáng nào, và nó cho ra một photon. Đó là **phát xạ tự phát**, ánh sáng tự phát ra. Con số $A_{ul}$ nói chuyện ấy xảy ra thường đến đâu: nó là phần của số phân tử ở tầng trên rơi xuống theo cách này trong mỗi giây.
 :::
 
 Hai chữ nhỏ dưới $A$ chỉ trạng thái trên và trạng thái dưới, theo thứ tự ấy. Không ai nói được một phân tử sẽ rơi *lúc nào*, chỉ nói được khả năng nó rơi trong giây kế tiếp, giống như với một nguyên tử phân rã. Photon có thể bay đi theo hướng nào cũng được.
@@ -42,21 +42,21 @@ Sáu phân tử ở tầng trên, hai lần. Ở trên, chúng tự rơi, và c�
 Mười phân tử ở dưới, hai phân tử ở trên, và ánh sáng cho mỗi phân tử cùng một cơ hội. Năm phân tử đi lên và một đi xuống. Chùm sáng đã mất bốn gói. Nếu ở trên đông bằng ở dưới thì nó không mất gói nào.
 :::
 
-Vì vậy, cái bạn thấy là một chỗ khuyết thật ra là một hiệu số:
+Vì vậy, chỗ khuyết mà bạn thấy thật ra là một hiệu số:
 
 $$ \text{số gói bị mất} \;\propto\; N_\mathrm{lower} - N_\mathrm{upper}. $$ {#eq:wlt-net}
 
 Hãy đặt các con số của những mục trước vào đó.
 
-- Với dao động của CO ở 298 K, trạng thái trên trống. Ánh sáng chỉ còn việc nâng lên.
+- Với dao động của CO ở 298 K, trạng thái trên trống. Ánh sáng chỉ làm mỗi một việc là nâng lên.
 - Với bậc quay thứ nhất, trạng thái trên đầy bằng 98 phần trăm trạng thái dưới. Trong mỗi 100 gói bị lấy, 98 gói được trả lại, và vạch là do phần nhỏ còn lại làm ra. Vạch này mạnh lên khi chất khí *lạnh hơn*.
 - Khi ở trên đông hơn ở dưới, hiệu số đổi dấu. Chùm sáng *mạnh lên* trên đường đi.
 
-Nhiệt không bao giờ làm được điều cuối cùng, vì thừa số Boltzmann luôn nhỏ hơn một. Bạn cần một mẹo. Năm 1953, ba người ở Đại học Columbia tại New York, Charles Townes, James Gordon và Herbert Zeiger, đã có một mẹo [@wikipediamaser2026]. Họ lấy ammonia (amoniac). Mức thấp nhất của nó tách thành một cặp, cách nhau 0,80 cm⁻¹, vì nitơ có thể ở một trong hai phía của ba hydrogen (hiđro) (@sec:box-two-wells). Trong một bình ở 298 K, cứ 1000 phân tử của cặp này thì 501 ở trạng thái dưới và 499 ở trạng thái trên. Như thế là gần đều, mà vẫn sai chiều. Vậy là họ cho một chùm phân tử đi qua một điện trường chỉ để những phân tử ở trên đi tiếp vào một cái hộp kim loại. Trong hộp, một chút ánh sáng 24,0 GHz gọi những phân tử đầu tiên xuống, ánh sáng của chúng gọi thêm phân tử nữa, và cái hộp bắt đầu hát. Bài báo năm 1954 mang nhan đề "Molecular Microwave Oscillator and New Hyperfine Structure in the Microwave Spectrum of NH₃" [@gordon1954]. Cỗ máy được đặt tên là *maser*, nghĩa là vi sóng mạnh lên nhờ ánh sáng được gọi ra. Với ánh sáng khả kiến, chính ý tưởng ấy là laser.
+Nhiệt không bao giờ làm được điều cuối cùng, vì thừa số Boltzmann luôn nhỏ hơn một. Bạn cần một mẹo. Năm 1953, ba người ở Đại học Columbia tại New York, Charles Townes, James Gordon và Herbert Zeiger, đã có một mẹo [@wikipediamaser2026]. Họ lấy ammonia (amoniac). Mức thấp nhất của nó tách thành một cặp, cách nhau 0,80 cm⁻¹, vì nitơ có thể ở một trong hai phía của ba hydrogen (hiđro) (@sec:box-two-wells). Trong một bình ở 298 K, cứ 1000 phân tử của cặp này thì 501 ở trạng thái dưới và 499 ở trạng thái trên. Như thế là gần đều, mà vẫn sai chiều. Vậy là họ cho một chùm phân tử đi qua một điện trường, và điện trường ấy chỉ cho những phân tử ở trạng thái trên đi tiếp vào một cái hộp kim loại. Trong hộp, một chút ánh sáng 24,0 GHz gọi những phân tử đầu tiên xuống, ánh sáng của chúng gọi thêm phân tử nữa, và cái hộp bắt đầu hát. Bài báo năm 1954 mang nhan đề "Molecular Microwave Oscillator and New Hyperfine Structure in the Microwave Spectrum of NH₃" [@gordon1954]. Cỗ máy được đặt tên là *maser*, nghĩa là vi sóng mạnh lên nhờ ánh sáng được gọi ra. Với ánh sáng khả kiến, chính ý tưởng ấy là laser.
 
 ## Hai con đường đi xuống có liên quan gì với nhau {#sec:wlt-balance}
 
-Một phân tử ở tầng trên hay đợi được gọi đến mức nào, và hay tự rơi đến mức nào? Để trả lời, bạn không cần biết gì về phân tử. Bạn chỉ cần một cái hộp kín có cùng một nhiệt độ ở mọi chỗ.
+Một phân tử ở tầng trên rơi xuống vì bị gọi nhiều đến đâu, và tự rơi nhiều đến đâu? Để trả lời, bạn không cần biết gì về phân tử. Bạn chỉ cần một cái hộp kín có cùng một nhiệt độ ở mọi chỗ.
 
 ::: derivation der:wlt-einstein (Ánh sáng được gọi ra và ánh sáng tự phát) {lean="none: một lập luận về các tốc độ, đi từ thừa số Boltzmann"}
 Hãy lấy những phân tử có hai trạng thái đơn lẻ, đặt trong một cái hộp kín. Vách hộp, chất khí và ánh sáng trong hộp có nhiệt độ $T$. Hãy đợi đến khi không còn gì thay đổi nữa.
@@ -77,7 +77,7 @@ Bên trái là số phân tử mà ánh sáng gọi xuống, tính cho mỗi ph�
 Ba dòng giữa hai mức, trong một cái hộp có cùng một nhiệt độ. Bề rộng của mỗi mũi tên là độ lớn của dòng. Vẽ cho $x = \ln 2$: khi ấy cứ một phân tử bị gọi xuống thì có một phân tử tự rơi.
 :::
 
-Kết quả không cần biết đó là phân tử nào. Nó có thể là một chất khí, một chất nhuộm hay một kim loại trong ngọn đèn. Vì thế công sức này là đáng.
+Kết quả không cần biết đó là phân tử nào. Nó có thể là một chất khí, một chất nhuộm hay một kim loại trong ngọn đèn. Vì thế bỏ công như vậy là đáng.
 
 ::: example ex:wlt-by-itself-or-called (Tự rơi hay bị gọi?)
 Các phân tử đã được nâng lên nằm trong một căn phòng tối ở 298 K. "Tối" nghĩa là chỉ có nhiệt của các bức tường phát ra ánh sáng. Chúng đi xuống bằng ánh sáng theo con đường nào, (a) từ bậc quay thứ nhất của CO, 3,845 cm⁻¹, (b) từ dao động uốn của CO₂, 667 cm⁻¹?

@@ -42,7 +42,7 @@ You find the way to this form in @der:fas-arrhenius-two-point, and @exr:mad-deri
 *Plan.* Take the logarithm of the law and solve for $E_\mathrm{a}$.
 
 *Work.*
-$$E_\mathrm{a} = \frac{R\,T_1\,T_2\,\ln Q_{10}}{10\ \mathrm{K}} = \frac{8.314 \times 88\,868 \times 0.811}{10}\ \mathrm{J/mol} = 59\,900\ \mathrm{J/mol}.$$
+$$E_\mathrm{a} = \frac{R\,T_1\,T_2\,\ln Q_{10}}{10\ \mathrm{K}} = \frac{\qty{8.314}{} \times 88\,868 \times \qty{0.811}{}}{10}\ \mathrm{J/mol} = 59\,900\ \mathrm{J/mol}.$$
 This is 60 kJ/mol.
 
 *Check.* 100 kJ/mol gave a factor of 3.9. The factor here is smaller, so the energy must be smaller.

@@ -8,7 +8,7 @@ inputs:
     step: 5
     start: 380
   - key: p
-    label: {en: "Powers of ten thinner than the pure liquid", vi: "Loãng hơn chất lỏng tinh khiết mấy lũy thừa của mười"}
+    label: {en: "Powers of ten thinner than the pure liquid", vi: "Loãng hơn chất lỏng tinh khiết mấy luỹ thừa của mười"}
     min: 0
     max: 3
     step: 0.5

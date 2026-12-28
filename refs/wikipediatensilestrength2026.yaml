@@ -1,0 +1,15 @@
+key: wikipediatensilestrength2026
+type: web
+title: "Ultimate tensile strength"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Ultimate_tensile_strength
+accessed: 2026-12-28
+open: true
+note: "Read for the definition, for the neck as the reason why the curve comes down, and for strengths: annealed glass 41 MPa, steel 4130 after one treatment 1,110 MPa, fibres of E-glass 3,450 MPa, copper with a yield strength of 70 MPa, concrete 2 to 5 MPa in a pull, polyethylene of high density 26 to 33 MPa, nylon 75 to 85 MPa. Its table also gives densities: structural steel 7.8, aluminium 6061 2.7 and annealed glass 2.53 g/cm3. The sources that the page cites were not opened. Its table also gives a carbon fibre with 4,137 MPa and 1.75 g/cm3, and bone with 1.6 g/cm3."
+uses:
+  M3/01: "The yield strength of the alloy 6061-T6, and the strength of polyethylene and of its fibre."
+  M3/04: "The strength of a glass pane and of glass fibres, and three densities."
+  M3/05: "Strengths of copper, glass, concrete, polyethylene and nylon."
+  M3/12: "Strength and density of carbon fibre, and the density of bone."
+  M3/99: "Values of Table B, the map."

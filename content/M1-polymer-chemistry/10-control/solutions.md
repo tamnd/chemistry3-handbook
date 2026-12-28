@@ -18,7 +18,7 @@ title: Solutions
 
 ::: answer chk:ctl-who-is-awake
 1. In the crowd with the most awake chains, that is Q. Deaths go with the square of the awake ends.
-2. In P. Most of its chains are asleep, one or two are awake, none is dead. All can take turns. In R half of the chains are dead, and they will not grow any more.
+2. In P. Most of its chains are asleep, two are awake, none is dead. All can take turns. In R half of the chains are dead, and they will not grow any more.
 3. One chain less, two awake ends less, and two caps are left without a chain.
 :::
 

@@ -1,0 +1,11 @@
+key: cod2010658
+type: web
+title: "Crystallography Open Database, entry 2010658: triphenylphosphine"
+publisher: Crystallography Open Database
+year: 2000
+url: https://www.crystallography.net/cod/2010658.html
+accessed: 2026-12-28
+open: true
+note: "180 K. From B. Ziemer, A. Rabis and H.-U. Steinberger, Acta Crystallographica C 56, 2000, pages e58 to e59, doi 10.1107/S0108270100000433."
+uses:
+  I3/06: "P to C 182.5 to 183.6 pm, C-P-C 102.2 to 102.7 degrees, and the cone of the free molecule, computed from the record; the drawing of the molecule."

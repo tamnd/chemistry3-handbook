@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure p8-03-summary-wetting from figs/P8/p8-03-summary-wetting.py, function summary; fig:wtn-summary-wetting -->
-<metadata id="m3-figure">{"name": "p8-03-summary-wetting", "source": "figs/P8/p8-03-summary-wetting.py", "function": "summary", "labels": ["fig:wtn-summary-wetting"], "sha256": "b804bf63d7d9b19eab2441f44bebe7ff72a0581eeb979f8b9b443fa240cfb9b1", "kind": "drawing", "alt": "Four pictures with a formula below each. A rim: the product gamma times the cosine of the contact angle is the dry solid minus the covered solid. A rough floor: full valleys multiply it. A narrow tube: it carries the column. Paper: it drives the front, and the way grows with the root of the time."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-summary-wetting", "source": "figs/P8/p8-03-summary-wetting.py", "function": "summary", "labels": ["fig:wtn-summary-wetting"], "sha256": "f13043a24166bf6412ad6a7531132111a65331626f65099c0a1cea9b04d3707c", "kind": "drawing", "alt": "Four pictures with a formula below each. A rim: the product gamma times the cosine of the contact angle is the dry solid minus the covered solid. A rough floor: full valleys multiply it. A narrow tube: it carries the column. Paper: it drives the front, and the way grows with the root of the time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -35,13 +35,13 @@ readout:
 say:
   stock:
     en: "Now phosphocreatine pays the largest share. A model with chosen times, no measurement."
-    vi: "Lúc này phosphocreatine trả phần lớn nhất. Đây là mô hình với thời gian tự chọn, không phải phép đo."
+    vi: "Lúc này phosphocreatine trả phần lớn nhất. Đây là mô hình với các khoảng thời gian tự chọn, không phải phép đo."
   lactate:
     en: "Now glycogen that ends as lactate pays the largest share. A model with chosen times, no measurement."
-    vi: "Lúc này glycogen kết thúc thành lactate trả phần lớn nhất. Đây là mô hình với thời gian tự chọn, không phải phép đo."
+    vi: "Lúc này glycogen kết thúc thành lactate trả phần lớn nhất. Đây là mô hình với các khoảng thời gian tự chọn, không phải phép đo."
   oxygen:
     en: "Now oxygen pays the largest share. A model with chosen times, no measurement."
-    vi: "Lúc này oxygen trả phần lớn nhất. Đây là mô hình với thời gian tự chọn, không phải phép đo."
+    vi: "Lúc này oxygen trả phần lớn nhất. Đây là mô hình với các khoảng thời gian tự chọn, không phải phép đo."
 checks:
   - in: {first: 10, second: 40, time: 1}
     out: {p: 90.483741804, q: 7.047249399, r: 2.469008797, say: stock}

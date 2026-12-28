@@ -1,0 +1,50 @@
+# I3, chapter 7. Iodomethane comes to a flat rhodium complex with its carbon first. Typical distances; the way is drawn as the model foretells it. The still
+# picture is figs/I3/i3-07-iodomethane.py, i3-07-attack-from-behind.
+uses: space
+inputs:
+  - key: way
+    label: {en: "How far the step has gone, percent", vi: "Bước đã đi được bao xa, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: mc
+    label: {en: "From rhodium to carbon, drawn", vi: "Từ rhodium đến carbon, trên hình vẽ"}
+    unit: "pm"
+    digits: 0
+  - key: ci
+    label: {en: "From carbon to iodine, drawn", vi: "Từ carbon đến iodine, trên hình vẽ"}
+    unit: "pm"
+    digits: 0
+say:
+  far:
+    en: "Rhodium, carbon and iodine stand in one line. The three hydrogen atoms point toward the metal. The total is 16."
+    vi: "Rhodium, carbon và iodine đứng trên một đường thẳng. Ba nguyên tử hydrogen hướng về phía kim loại. Tổng là 16."
+  line:
+    en: "The new bond begins while the old one goes. The three hydrogen atoms turn over like an umbrella in the wind."
+    vi: "Liên kết mới bắt đầu trong khi liên kết cũ mất đi. Ba nguyên tử hydrogen lật ngược như chiếc ô trong gió."
+  free:
+    en: "Methyl sits on rhodium, and iodide is free. Five neighbours, and the total is still 16. Any iodide of the liquid may come now."
+    vi: "Nhóm methyl ngồi trên rhodium, còn iodide được tự do. Năm láng giềng, và tổng vẫn là 16. Bây giờ iodide nào trong chất lỏng cũng có thể đến."
+  arrived:
+    en: "Iodide has taken the empty place opposite methyl. Six neighbours, and the total is 18."
+    vi: "Iodide đã chiếm chỗ trống đối diện với methyl. Sáu láng giềng, và tổng là 18."
+# A second calculation: carbon falls from 3.3 to 2.1 in the first 60 percent; iodine goes from 5.5 above on a half circle that narrows to 2.7 below.
+checks:
+  - in: {way: 0, turn: 25}
+    out: {mc: 330, ci: 214, say: far}
+  - in: {way: 35, turn: 0}
+    out: {mc: 260, ci: 287.5, say: line}
+  - in: {way: 60, turn: -40}
+    out: {mc: 210, ci: 340, say: free}
+  - in: {way: 80, turn: 25}
+    out: {mc: 210, ci: 523.927475897, say: free}
+  - in: {way: 100, turn: 25}
+    out: {mc: 210, ci: 480, say: arrived}

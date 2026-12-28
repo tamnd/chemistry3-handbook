@@ -39,7 +39,7 @@ chbFigure("cnt-move-the-gas", (function () {
       out.push('<path class="muted" d="' + b + '" fill="none"/><path class="line" d="' + a + '"/>');
       out.push('<path class="ref" d="M' + t.f2(px(v.t)) + " " + FOOT + "V" + t.f2(py(x)) + "H" + L + '"/>');
       out.push('<circle class="dot" r="6" cx="' + t.f2(px(v.t)) + '" cy="' + t.f2(py(x)) + '"/>');
-      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hóa, %" : "conversion, %") + "</text>");
+      out.push('<text class="lab" x="6" y="20" text-anchor="start">' + (vi ? "độ chuyển hoá, %" : "conversion, %") + "</text>");
       out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "nhiệt độ, °C" : "temperature, °C") + "</text>");
       out.push('<line class="line" x1="180" y1="16" x2="200" y2="16"/><text class="lab" x="206" y="20" text-anchor="start">' + (vi ? "khí của bạn" : "your gas") + "</text>");
       out.push('<line class="muted" x1="300" y1="16" x2="320" y2="16"/><text class="lab" x="326" y="20" text-anchor="start">10 % / 11 %</text>');

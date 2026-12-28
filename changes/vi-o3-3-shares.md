@@ -1,0 +1,1 @@
+- Fixed: O3 Chapter 3 in Vietnamese, four sentences keep the share of a form apart from the parts of the hill.

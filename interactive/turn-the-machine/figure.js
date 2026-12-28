@@ -72,7 +72,7 @@ chbFigure("turn-the-machine", (function () {
       var g = at(MG);
       all.push({ z: 999, svg: '<circle cx="' + f2(g.x) + '" cy="' + f2(g.y) + '" r="5.5" fill="' + GREEN + '" stroke="#FFFFFF"/>' });
       var out = '<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>' + S.paint(all);
-      [[INK.B, vi ? "mạch được đọc" : "the read strand", 12, 354], [INK.A, vi ? "mạch in trong sách" : "the printed strand", 12, 376], [INK.R, vi ? "bản tin (RNA)" : "the message", 12, 398], [pale(INK.P, 0.55), "protein", 190, 354], [GREEN, vi ? "ion magiê" : "magnesium ion", 190, 376]].forEach(function (e) {
+      [[INK.B, vi ? "mạch được đọc" : "the read strand", 12, 354], [INK.A, vi ? "mạch được in" : "the printed strand", 12, 376], [INK.R, vi ? "lời nhắn (RNA)" : "the message", 12, 398], [pale(INK.P, 0.55), "protein", 190, 354], [GREEN, vi ? "ion magnesium" : "magnesium ion", 190, 376]].forEach(function (e) {
         out += '<line x1="' + e[2] + '" y1="' + (e[3] - 4) + '" x2="' + (e[2] + 20) + '" y2="' + (e[3] - 4) + '" stroke="' + e[0] + '" stroke-width="6"/><text class="lab" x="' + (e[2] + 27) + '" y="' + e[3] + '">' + e[1] + "</text>";
       });
       return out + '<line class="axis" x1="356" y1="376" x2="' + f2(356 + 40 * SCALE) + '" y2="376"/><text class="lab" x="' + f2(356 + 20 * SCALE) + '" y="396" text-anchor="middle">4 nm</text>';

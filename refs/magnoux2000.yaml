@@ -1,0 +1,15 @@
+key: magnoux2000
+type: article
+authors: [P. Magnoux, Y. Boucheffa, M. Guisnet, G. Joly, S. Jullian]
+title: "Mise en évidence de l'adsorption de l'isopentane dans les pores de la zéolithe 5A"
+journal: "Oil & Gas Science and Technology"
+volume: 55
+number: 3
+pages: "307-314"
+year: 2000
+url: https://ogst.ifpenergiesnouvelles.fr/articles/ogst/pdf/2000/03/magnoux_v55n3.pdf
+accessed: 2026-12-28
+open: true
+note: "In French, with a summary in English. Read in parts: the first rates and the last uptakes of n-pentane and isopentane at 50 °C, and the use of the sieve in refineries."
+uses:
+  P8/07: "The straight chain goes in fifty times faster, and in the end both are in."

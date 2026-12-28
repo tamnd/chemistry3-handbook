@@ -4,7 +4,7 @@
 # The still picture is figs/P5/p5-10-more-of-the-same-gas.py.
 inputs:
   - key: p
-    label: {en: "Pressure of the pure gas", vi: "Áp suất của khí nguyên chất"}
+    label: {en: "Pressure of the pure gas", vi: "Áp suất của khí tinh khiết"}
     unit: "kPa"
     min: 1
     max: 133
@@ -12,10 +12,10 @@ inputs:
     start: 5
 readout:
   - key: lost
-    label: {en: "Light missing in the middle, percent", vi: "Ánh sáng bị mất ở giữa vạch, phần trăm"}
+    label: {en: "Light missing in the middle, percent", vi: "Ánh sáng bị thiếu ở giữa vạch, phần trăm"}
     digits: 1
   - key: width
-    label: {en: "Line width", vi: "Độ rộng vạch"}
+    label: {en: "Line width", vi: "Bề rộng vạch"}
     unit: "cm⁻¹"
     digits: 3
 say:
@@ -27,7 +27,7 @@ say:
     vi: "Chỗ giữa lớn lên mỗi lúc một chậm. Hãy nhìn sang hai bên."
   wider:
     en: "The middle has nearly stopped. The new molecules all go into the sides."
-    vi: "Chỗ giữa gần như đứng lại. Các phân tử mới đều dồn sang hai bên."
+    vi: "Chỗ giữa gần như đứng lại. Mọi phân tử mới đều đi vào hai bên."
   end:
     en: "About five times the gas of 27 kPa, and the middle went from 16 to 18 percent."
     vi: "Gấp chừng năm lần lượng khí ở 27 kPa, mà chỗ giữa chỉ đi từ 16 lên 18 phần trăm."

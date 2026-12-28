@@ -8,11 +8,17 @@ isbn: 0-07-245007-X
 url: https://authors.library.caltech.edu/records/arr0q-97509
 accessed: 2026-12-28
 open: true
-note: "Free to read at the library of Caltech, with all rights reserved, so no figure and no table is copied. Read: Sections 3.1 to 3.4 on the batch, the stirred tank, the space time and the tube, with the example of a gas that makes more molecules, the place in Chapter 6 on the Damkoehler number, and pages 260 to 269 of Chapter 8 on layered flow and on the distribution of residence times. Section 6.3 on diffusion in a pellet and Sections 9.1 to 9.4 on heat were read in parts. The rest was not read. In Chapter 6, Section 6.2 on the film was read, and Sections 6.3 to 6.5 in parts: the curve for a ball, the film of heat, and the two studies of 1966 and 1982 as the book tells them."
+note: "Free to read at the library of Caltech, with all rights reserved, so no figure and no table is copied. Read: Sections 3.1 to 3.4 on the batch, the stirred tank, the space time and the tube, with the example of a gas that makes more molecules, Section 3.5 on vessels for measuring rates, the place in Chapter 6 on the Damkoehler number, and pages 260 to 269 of Chapter 8 on layered flow and on the distribution of residence times, and pages 270 to 283 on conversion from a curve, on mixing and on dispersion. Section 6.3 on diffusion in a pellet and Sections 9.1 to 9.4 on heat were read in parts, and Section 9.6 up to its first example, the tank with three states. The rest was not read. In Chapter 6, Section 6.2 on the film was read, and Sections 6.3 to 6.5 in parts: the curve for a ball, the film of heat, and the two studies of 1966 and 1982 as the book tells them. In Section 1.5 the parts on two reactions in a row and side by side were read, and in Section 3.2 the semi-batch vessel."
 uses:
+  T6/00: "The free textbook that was read in parts, in the preface."
   T6/01: "The three ideal reactors, their balances and the words for them."
   T6/02: "The vessels in which a rate is measured, and the loop that comes near to a stirred tank."
+  T6/03: "Tanks in a row, the tube with a loop, the semi-batch vessel, and two reactions in a row and side by side."
   T6/04: "A vessel with a perfect wall for heat and one with none as the two limits."
+  T6/05: "The heat made and the heat removed in a stirred tank, one or three states, and the start that decides between them."
+  T6/06: "A tank with one or three states, as the neighbour of the line and the curve of this chapter."
   T6/07: "The two tests with a tracer, the curve of the stirred tank, and the layered flow."
+  T6/08: "The mean over fluid elements, early and late mixing with a tank and a tube in a row, dispersion as a walk, and how long a tube must be."
   T6/09: "Diffusion in the pores of a pellet: with the walls, with bends, the false order, half of the energy and heat inside."
   T6/10: "The curve for the film around a ball, the order that a film feigns, and two studies in which a film was found."
+  T6/99: "The book that was read in parts, among the credits."

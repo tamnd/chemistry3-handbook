@@ -1,0 +1,6 @@
+name,metal,ring,count,metal_carbon,state,distance_source,moment,moment_source,ionization_eV,ionization_source
+vanadocene,V,C5H5,15,,,,3.78,polarmetallocenes2019,6.78,nistwebbookmetallocenes2026
+ferrocene,Fe,C5H5,18,206.4,gas,wikipediaferrocene2026,0.00,polarmetallocenes2019,6.9,nistwebbookmetallocenes2026
+cobaltocene,Co,C5H5,19,210,crystal,wikipediacobaltocene2026,1.73,polarmetallocenes2019,5.56,nistwebbookmetallocenes2026
+nickelocene,Ni,C5H5,20,,,,2.89,polarmetallocenes2019,6.51,nistwebbookmetallocenes2026
+ruthenocene,Ru,C5H5,18,,,,,,7.45,nistwebbookmetallocenes2026

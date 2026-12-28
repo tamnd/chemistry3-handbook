@@ -1,0 +1,16 @@
+key: bonn2017
+type: article
+authors: [Daniel Bonn, Morton M. Denn, Ludovic Berthier, Thibaut Divoux, Sébastien Manneville]
+title: "Yield Stress Materials in Soft Condensed Matter"
+journal: "Reviews of Modern Physics"
+volume: 89
+number: 3
+year: 2017
+pages: "035005"
+doi: 10.1103/RevModPhys.89.035005
+url: "https://arxiv.org/abs/1502.05281"
+accessed: 2026-12-28
+open: true
+note: "Read in parts, as the preprint of June 2017: whether a start stress exists, how to measure it, and a gel of grains under the microscope at rest and after flow."
+uses:
+  P8/13: "The quarrel about the start stress, and a gel that heals."

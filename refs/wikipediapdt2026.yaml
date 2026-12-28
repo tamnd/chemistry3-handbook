@@ -1,0 +1,11 @@
+key: wikipediapdt2026
+type: web
+title: "Photodynamic therapy"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Photodynamic_therapy"
+accessed: 2026-12-28
+open: true
+note: "Read for the history: Finsen, Raab and von Tappeiner."
+uses:
+  P9/13: "The history of light with a sensitizer."

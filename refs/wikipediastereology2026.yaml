@@ -1,0 +1,11 @@
+key: wikipediastereology2026
+type: web
+title: "Stereology"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Stereology
+accessed: 2026-12-28
+open: true
+note: "How to get lengths, areas and volumes from flat cuts. Martensite was called needles from its look on a cut, and it is plates."
+uses:
+  M3/02: "The plates in quenched steel that were taken for needles."

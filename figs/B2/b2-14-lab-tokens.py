@@ -8,7 +8,7 @@ H = 3.0
 
 
 @figure("b2-14-lab-tokens", size=(FULL, H), kind="apparatus",
-        alt="A sheet of paper with six fields. Blood in the middle holds five round tokens G. Liver three G, muscle four G, fat eight square tokens F. Brain and red cells are empty. A row of cut tokens and a pencil lie beside it.")
+        alt="A sheet of paper with six fields. Blood in the middle holds five tokens G, liver three G, muscle four G, and fat eight tokens F. Brain and red cells are empty. Beside the sheet lie the other tokens and seven empty pieces.")
 def f(c):
     page(c, FULL, H)
     c.rounded_rect(0.2, 0.2, 10.3, 7.4, 0.05, fill="white", color=GREY, width=1.2)

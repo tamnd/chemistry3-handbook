@@ -1,0 +1,5 @@
+name,value,unit,meaning
+bent,50,kJ/mol,energy of the bent form on the lower curve
+top,150,kJ/mol,highest point of the lower curve
+excited_flat,325,kJ/mol,upper curve at 0 and at 180 degrees
+excited_turned,160,kJ/mol,upper curve at 90 degrees

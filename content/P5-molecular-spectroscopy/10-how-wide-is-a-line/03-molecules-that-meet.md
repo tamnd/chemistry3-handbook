@@ -42,7 +42,7 @@ The width of the line at 6377.4 cm⁻¹ against the pressure, on logarithmic sca
 At which pressure are the two widths equal, for the line at 6377.4 cm⁻¹? And for a line at 2143 cm⁻¹?
 
 **Solution.** The width by motion is 0.0148 cm⁻¹. Divide it by the growth:
-$$ p = \frac{0.0148\ \mathrm{cm^{-1}}}{0.00128\ \mathrm{cm^{-1}/kPa}} = 11.6\ \mathrm{kPa}, $$
+$$ p = \frac{\qty{0.0148}{}\ \mathrm{cm^{-1}}}{\qty{0.00128}{}\ \mathrm{cm^{-1}/kPa}} = \qty{11.6}{}\ \mathrm{kPa}, $$
 a bit more than a tenth of the normal pressure. For the line at 2143 cm⁻¹ the motion makes 0.0050 cm⁻¹. *If* a meeting disturbs this line as much as the other one, the corner is at 3.9 kPa. This "if" is our assumption, and we have no measurement for it here. But look at what does not change: the lower a line stands on the scale, the earlier the meetings win. For the turning lines in the radio waves they win nearly always.
 :::
 
@@ -50,7 +50,7 @@ a bit more than a tenth of the normal pressure. For the line at 2143 cm⁻¹ the
 The line has 0.130 cm⁻¹ at normal pressure. How long is one piece of the wave?
 
 **Solution.** The meetings end the *swing*, and most of them leave the energy of the shaking where it is. So we take the life of the swing from @eq:wid-life:
-$$ \tau_\mathrm{s} = \frac{1}{\pi c\,\Gamma} = \frac{1}{\pi\times2.998\times10^{10}\ \mathrm{cm/s}\times0.130\ \mathrm{cm^{-1}}} = 82\ \mathrm{ps}. $$
+$$ \tau_\mathrm{s} = \frac{1}{\pi c\,\Gamma} = \frac{1}{\pi\times\qty{2.998e10}{}\ \mathrm{cm/s}\times\qty{0.130}{}\ \mathrm{cm^{-1}}} = 82\ \mathrm{ps}. $$
 In 82 ps the molecule turns about seventy times and shakes more than five thousand times. Then it loses its step.
 
 *Compare it with a count.* If molecules were hard balls that disturb each other only when they touch, you could count the meetings as P4 Chapter 7 does. With the size of nitrogen, which is nearly that of carbon monoxide, one meeting comes about every 140 ps. The line says 82 ps. So the molecules disturb each other already when they pass at some distance, before they touch.
@@ -111,7 +111,7 @@ The wings look like nothing, and yet they carry much. Within the full width arou
 
 A real line has both shapes in it. Motion spreads the molecules over colours, and then each of them has its own cut wave. The mixed shape has the name of Voigt. How to fit it to points is a craft of its own, and A9 has it. A good guess for the width of the mixture is enough here:
 
-$$ \Gamma \approx 0.53\,\Gamma_\text{meet} + \sqrt{0.22\,\Gamma_\text{meet}^2 + \Gamma_\mathrm{D}^2}. $$ {#eq:wid-both}
+$$ \Gamma \approx \qty{0.53}{}\,\Gamma_\text{meet} + \sqrt{\qty{0.22}{}\,\Gamma_\text{meet}^2 + \Gamma_\mathrm{D}^2}. $$ {#eq:wid-both}
 
 Put zero for one of the two, and the other one comes out, nearly to the last digit. We tested the rule against our own calculation, and it is right to about one percent.
 

@@ -23,29 +23,29 @@ readout:
     unit: "cm⁻¹"
     digits: 0
   - key: depth
-    label: {en: "Depth of the valley", vi: "Độ sâu của giếng"}
+    label: {en: "Depth of the valley", vi: "Độ sâu của thung lũng"}
     unit: "cm⁻¹"
     digits: 0
   - key: energy
-    label: {en: "Energy to break the bond, by this curve", vi: "Năng lượng phá vỡ liên kết theo đường cong này"}
+    label: {en: "Energy to break the bond, by this curve", vi: "Năng lượng cắt đứt liên kết theo đường cong này"}
     unit: "kJ/mol"
     digits: 0
   - key: rungs
-    label: {en: "Number of rungs", vi: "Số mức năng lượng"}
+    label: {en: "Number of rungs", vi: "Số thanh ngang"}
     digits: 0
 say:
   measured:
     en: "These are the lines of hydrogen chloride. The curve gives nearly 500 kJ/mol, and heats give 428. Two lines are a guess, not a measurement of the depth."
-    vi: "Đây là các vạch của hydrogen chloride. Đường cong cho gần 500 kJ/mol, còn phép đo nhiệt cho 428. Hai vạch chỉ cho một ước đoán, không phải phép đo độ sâu."
+    vi: "Đây là các vạch của hydrogen chloride. Đường cong cho gần 500 kJ/mol, còn phép đo nhiệt cho 428. Hai vạch chỉ cho một ước lượng, không phải phép đo độ sâu."
   deep:
     en: "The second line is close to twice the first. The steps shrink slowly, and the valley is deep."
-    vi: "Vạch thứ hai gần hai lần vạch thứ nhất. Các bậc co lại chậm, và giếng sâu."
+    vi: "Vạch thứ hai gần hai lần vạch thứ nhất. Các bậc ngắn đi chậm, và thung lũng sâu."
   shallow:
     en: "The second line is far below twice the first. The steps shrink fast, and the molecule breaks early."
-    vi: "Vạch thứ hai thấp hơn nhiều so với hai lần vạch thứ nhất. Các bậc co lại nhanh, và phân tử sớm bị phá vỡ."
+    vi: "Vạch thứ hai thấp hơn nhiều so với hai lần vạch thứ nhất. Các bậc ngắn đi nhanh, và phân tử vỡ sớm."
   moved:
     en: "The steps shrink as in hydrogen chloride, but the first step has another size. A larger first step gives a deeper valley."
-    vi: "Các bậc co lại như ở hydrogen chloride, nhưng bậc thứ nhất có độ lớn khác. Bậc thứ nhất lớn hơn thì giếng sâu hơn."
+    vi: "Các bậc ngắn đi như ở hydrogen chloride, nhưng bậc thứ nhất có độ lớn khác. Bậc thứ nhất lớn hơn thì thung lũng sâu hơn."
 checks:
   - in: {one: 2886, gap: 104}
     out: {two: 5668, depth: 42981.2500000000, energy: 496.4412935073, rungs: 29, say: measured}

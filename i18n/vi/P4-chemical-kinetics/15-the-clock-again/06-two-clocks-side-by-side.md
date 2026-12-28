@@ -106,7 +106,7 @@ Với bản ghi đặt ra, khoảng tin cậy là 4,5 đến 6,2. Định luật
 
 ## Không thành công?
 
-Đây là những nguyên nhân mà chúng tôi chờ đợi, vì chưa có bạn đọc nào gửi kết quả.
+Đây là những nguyên nhân mà chúng tôi dự đoán, vì chưa có bạn đọc nào gửi kết quả.
 
 - **Lọ A vẫn nâu.** Trong lọ có quá ít vitamin C: dung dịch đã cũ, hoặc các ống tiêm bị lẫn. Hãy pha dung dịch V mới.
 - **Một cốc xanh lam ngay lập tức.** Một ít chất lỏng của lọ I hoặc một ít nước tinh bột đã vào nhầm chỗ.

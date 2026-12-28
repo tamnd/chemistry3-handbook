@@ -20,7 +20,7 @@ Chuyện này lạ hơn ta tưởng. Trộn sữa lạnh và sữa nóng bằng 
 Thiết bị trao đổi nhiệt dưới ba góc nhìn: điều bạn thấy, điều xảy ra ở một tấm, và hai nhiệt độ chạy thế nào dọc đường đi.
 :::
 
-Chương 3 có một bức vách với nhiệt độ cố định ở hai mặt. Ở đây cả hai bên đều chảy (@fig:hxr-three-views-exchanger). Vì thế nhiệt độ thay đổi dọc theo vách, và độ chênh giữa hai bên cũng thay đổi. Độ chênh ấy đẩy nhiệt đi. Cả chương này nói về việc giữ cho nó sống.
+Chương 3 có một bức vách với nhiệt độ cố định ở hai mặt. Ở đây cả hai bên đều chảy (@fig:hxr-three-views-exchanger). Vì thế nhiệt độ thay đổi dọc theo vách, và độ chênh giữa hai bên cũng thay đổi. Độ chênh ấy đẩy nhiệt đi. Cả chương này nói về việc giữ cho độ chênh ấy đừng tắt.
 
 ::: figure fig:hxr-look-here-first {fig=t2-07-look-here-first width=1}
 Hãy nhìn vào đây trước. Một bức vách, một dòng nóng, một dòng lạnh. Chúng chạy ngược chiều nhau, và ở chỗ nào dòng nóng cũng nóng hơn một chút.
@@ -44,7 +44,7 @@ Học xong chương này, bạn có thể:
 
 Đây là câu trả lời. Ở câu 1 là $2\times4{,}18\times30 = 251$ kW (@eq:enf-sensible). Ở câu 2 là 70 % (@thm:cdc-series). Ở câu 3 là 10 (@sec:are-log). Nếu hai trong ba câu bạn trả lời được ngay, hãy đi tiếp. Nếu không, hãy đọc các khung sau.
 
-> **Nhiệt của một dòng.** Một dòng có lưu lượng khối lượng $\dot m$ ấm lên $\Delta T$ thì mỗi giây nhận nhiệt $\dot Q = \dot m c_p\Delta T$. Chúng tôi viết $C = \dot mc_p$ và gọi nó là *dòng nhiệt của một độ*, tính bằng kW/K. Một dòng 4 kW/K nhận 4 kW cho mỗi độ.
+> **Nhiệt của một dòng.** Một dòng có lưu lượng khối lượng $\dot m$ ấm lên $\Delta T$ thì mỗi giây nhận nhiệt $\dot Q = \dot m c_p\Delta T$. Chúng tôi viết $C = \dot mc_p$ và gọi nó là *dòng nhiệt ứng với một độ*, tính bằng kW/K. Một dòng 4 kW/K nhận 4 kW cho mỗi độ.
 
 > **Các nhiệt trở nối tiếp.** Một lớp có nhiệt trở $d/\lambda$, và nhiệt trở của các lớp nối tiếp nhau thì cộng lại. Lớp có nhiệt trở lớn nhất lấy phần lớn nhất của độ giảm (@sec:cdc-series).
 

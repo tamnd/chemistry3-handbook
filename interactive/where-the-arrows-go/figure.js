@@ -29,6 +29,9 @@ chbFigure("where-the-arrows-go", (function () {
       (dash ? ' stroke-dasharray="5 4"' : "") + '/><path d="M' + t.f2(q[0]) + " " + t.f2(q[1]) + "L" + back(0.42) + "L" + back(-0.42) + 'Z" fill="' + colour + '"/>';
   }
   function clean(x) { return Math.abs(x) < 1e-12 ? 0 : x; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -46,7 +49,7 @@ chbFigure("where-the-arrows-go", (function () {
       out.push(arrow([X, Y], tip(m.c, m.d, 1), COLOUR[1], 3, false, t), arrow([X, Y], p, COLOUR[0], 3, false, t));
       out.push(word(tip(m.a, m.b, 1.16), "x", COLOUR[0]), word(tip(m.c, m.d, 1.16), "y", COLOUR[1]));
       out.push(numbers(345, Y, [[m.a, m.c], [m.b, m.d]], ["x", "y"], COLOUR, 56, 44, t));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

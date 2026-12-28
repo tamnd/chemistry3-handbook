@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.86pt" height="137.07pt" viewBox="0 0 354.86 137.07">
 <!-- figure m2-01-same-angle-other-size from figs/M2/m2-01-same-angle-other-size.py, function f; fig:cub-same-angle -->
-<metadata id="m3-figure">{"name": "m2-01-same-angle-other-size", "source": "figs/M2/m2-01-same-angle-other-size.py", "function": "f", "labels": ["fig:cub-same-angle"], "sha256": "4b1038cec06300de3d19612dc889f0ac734e8a5afa10fe7f9714846b55439a1b", "kind": "drawing", "alt": "Three outlines with six sides each. The sides have different lengths, and the angles 125, 145, 90, 125, 145 and 90 degrees stand in the corners of all three."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-same-angle-other-size", "source": "figs/M2/m2-01-same-angle-other-size.py", "function": "f", "labels": ["fig:cub-same-angle"], "sha256": "c84602815004295546c3ef1922feeccde0146ffd2953e626b536fd2d1481faa9", "kind": "drawing", "alt": "Three outlines with six sides each. The sides have different lengths, and the angles 125, 145, 90, 125, 145 and 90 degrees stand in the corners of all three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

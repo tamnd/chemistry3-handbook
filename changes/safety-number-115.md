@@ -1,0 +1,1 @@
+- Safety: The emergency numbers in the Vietnamese safety boxes, 115 and then 113, were checked against the text of Decision 1166/QĐ-TTg. They are right, and the release document now says when to look again.

@@ -1,0 +1,71 @@
+# P8, chapter 9. A point that walks on the map of sodium dodecyl sulfate and water, with a small drawing of the state. The rows of the map
+# are those of data/P8/soap-maps. The still picture is figs/P8/p8-09-map-of-soap-and-water.py.
+inputs:
+  - key: share
+    label: {en: "Soap by mass", vi: "Xà phòng, theo khối lượng"}
+    unit: "%"
+    min: 1
+    max: 100
+    step: 1
+    start: 20
+  - key: warm
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "°C"
+    min: 0
+    max: 100
+    step: 2
+    start: 70
+readout:
+  - key: water
+    label: {en: "Water molecules for each molecule of soap", vi: "Số phân tử nước cho mỗi phân tử xà phòng"}
+    digits: 1
+say:
+  liquid:
+    en: "A clear liquid: single molecules, then balls, then longer balls. Take water away at 70 °C and see what comes next."
+    vi: "Một chất lỏng trong: phân tử đơn lẻ, rồi quả cầu, rồi quả cầu dài ra. Hãy bớt nước ở 70 °C và xem gì đến tiếp theo."
+  rods:
+    en: "Long rods, side by side in a honeycomb. A stiff clear jelly."
+    vi: "Những que dài nằm cạnh nhau như tổ ong. Một khối thạch trong và cứng."
+  sheets:
+    en: "Sheets in a stack, with water between them. They slide over each other."
+    vi: "Những tấm xếp chồng, có nước ở giữa. Chúng trượt lên nhau được."
+  between:
+    en: "A narrow land: two states side by side, or a state between rods and sheets."
+    vi: "Một dải hẹp: hai trạng thái nằm cạnh nhau, hoặc một trạng thái ở giữa que và tấm."
+  mixed:
+    en: "Solid crystals lie beside something with more water. Warm it, and the crystals give their molecules back."
+    vi: "Tinh thể rắn nằm cạnh một phần có nhiều nước hơn. Hãy làm ấm lên, và tinh thể trả lại các phân tử."
+  crystals:
+    en: "Solid crystals. Each molecule has its own place, and nearly all the water has gone."
+    vi: "Tinh thể rắn. Mỗi phân tử có chỗ riêng, và nước gần như đã hết."
+# From the Python program of the still pictures (_p8_09.py), which reads the map from the data folder. By hand: at 50 % each mole of soap,
+# 288.38 g, has 288.38/18.015 = 16.0 moles of water.
+checks:
+  - in: {share: 20, warm: 70}
+    out: {water: 64.03108520677, say: liquid}
+  - in: {share: 50, warm: 70}
+    out: {water: 16.00777130169, say: rods}
+  - in: {share: 41, warm: 70}
+    out: {water: 23.03557333658, say: between}
+  - in: {share: 68, warm: 70}
+    out: {water: 7.533068847856, say: between}
+  - in: {share: 80, warm: 70}
+    out: {water: 4.001942825423, say: sheets}
+  - in: {share: 90, warm: 70}
+    out: {water: 1.778641255744, say: mixed}
+  - in: {share: 95, warm: 70}
+    out: {water: 0.8425142790365, say: crystals}
+  - in: {share: 80, warm: 48}
+    out: {water: 4.001942825423, say: mixed}
+  - in: {share: 80, warm: 30}
+    out: {water: 4.001942825423, say: mixed}
+  - in: {share: 20, warm: 24}
+    out: {water: 64.03108520677, say: liquid}
+  - in: {share: 50, warm: 24}
+    out: {water: 16.00777130169, say: mixed}
+  - in: {share: 1, warm: 0}
+    out: {water: 1584.769358868, say: mixed}
+  - in: {share: 39, warm: 100}
+    out: {water: 25.03779613855, say: liquid}
+  - in: {share: 100, warm: 2}
+    out: {water: 0, say: crystals}

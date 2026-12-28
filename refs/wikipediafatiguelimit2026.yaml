@@ -1,0 +1,11 @@
+key: wikipediafatiguelimit2026
+type: web
+title: "Fatigue limit"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Fatigue_limit
+accessed: 2026-12-28
+open: true
+note: "Read. Some steels have a floor, aluminium and copper do not."
+uses:
+  M3/13: "Which metals have a floor."

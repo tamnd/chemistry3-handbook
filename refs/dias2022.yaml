@@ -1,0 +1,14 @@
+key: dias2022
+type: article
+authors: [André H. Dias, Allan K. Hansen, Ole L. Munk, Lars C. Gormsen]
+title: "Normal values for 18F-FDG uptake in organs and tissues measured by dynamic whole body multiparametric FDG PET in 126 patients"
+journal: "EJNMMI Research"
+year: 2022
+volume: 12
+pages: "15"
+doi: 10.1186/s13550-022-00884-0
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. The tables of uptake (SUV mean, median with lowest and highest value) in organs of people without diabetes, 60 to 70 minutes after the injection, and in 55 findings."
+uses:
+  P10/13: "Uptake in healthy places, in inflammation and in cancer of the lung."

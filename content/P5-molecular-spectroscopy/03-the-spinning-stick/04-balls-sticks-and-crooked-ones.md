@@ -73,7 +73,7 @@ Do not conclude that these molecules have no spectrum. They shake too, and Chapt
 Water is crooked. Its three constants are 27.88, 14.52 and 9.28 cm⁻¹ [@jplwater2026]. No axis is special, so $K$ has lost its meaning. A level still has its $J$ and falls into $2J + 1$ levels, but there is no short formula for their places. One must write a small table for each $J$ and find its eigenvalues.
 
 The lines have no simple order. From 88 to 278 cm⁻¹ the twelve strongest lines of the catalog are
-$$ 88.1,\ 100.5,\ 121.9,\ 127.0,\ 150.5,\ 170.4,\ 202.7,\ 208.5,\ 227.8,\ 247.9,\ 254.0,\ 278.3 . $$
+$$ \qty{88.1}{}\;\; \qty{100.5}{}\;\; \qty{121.9}{}\;\; \qty{127.0}{}\;\; \qty{150.5}{}\;\; \qty{170.4}{}\;\; \qty{202.7}{}\;\; \qty{208.5}{}\;\; \qty{227.8}{}\;\; \qty{247.9}{}\;\; \qty{254.0}{}\;\; \qty{278.3}{} . $$
 Look for a comb in them. There is none (@fig:rgd-four-combs). And yet each line is sharp, and computers find all three constants from such a wood. With $\tilde A$, $\tilde B$ and $\tilde C$ one gets more than from any comb: three moments.
 
 ::: figure fig:rgd-four-combs {fig=p5-03-combs-of-four-shapes width=1}

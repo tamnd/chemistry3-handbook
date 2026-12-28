@@ -1,0 +1,59 @@
+# P9, chapter 4. Three ways out of S1. The glow has 2 x 10^8 per second and the loss 1 x 10^7, as in ex:aft-slow-can-win. The reader moves the change of spin.
+# The still picture is figs/P9/p9-04-maps.py, p9-04-slow-but-still-first.
+inputs:
+  - key: power
+    label: {en: "Change of spin, power of ten per second", vi: "Đổi spin, số mũ của mười, trên giây"}
+    min: 6
+    max: 11
+    step: 0.1
+    start: 6
+readout:
+  - key: glow
+    label: {en: "Share as glow", vi: "Phần ra thành ánh sáng"}
+    unit: "%"
+    digits: 1
+  - key: loss
+    label: {en: "Share lost as heat", vi: "Phần mất thành nhiệt"}
+    unit: "%"
+    digits: 1
+  - key: turned
+    label: {en: "Share that gets to T₁", vi: "Phần tới T₁"}
+    unit: "%"
+    digits: 1
+  - key: life
+    label: {en: "Lifetime of S₁", vi: "Thời gian sống của S₁"}
+    unit: "ns"
+    digits: 2
+say:
+  rare:
+    en: "Fewer than one molecule in a hundred turns its spin. The glow has won the race."
+    vi: "Chưa tới một phân tử trong một trăm đổi spin. Ánh sáng đã thắng cuộc đua."
+  behind:
+    en: "The change of spin is slower than the glow, and still it takes its share."
+    vi: "Đổi spin chậm hơn phát sáng, nhưng vẫn có phần của nó."
+  first:
+    en: "The change of spin is forbidden and is first all the same, because its rivals are slower."
+    vi: "Đổi spin bị cấm mà vẫn về đầu, vì các đối thủ còn chậm hơn."
+  nearly:
+    en: "Nearly every molecule gets to T₁. Benzophenone, with about 10¹¹ per second, is like this."
+    vi: "Gần như mọi phân tử tới T₁. Benzophenone, với khoảng 10¹¹ trên giây, là như thế."
+# From the same formulas in Python.
+checks:
+  - in: {power: 6}
+    out: {glow: 94.78672985782, loss: 4.739336492891, turned: 0.4739336492891, life: 4.739336492891, say: rare}
+  - in: {power: 7}
+    out: {glow: 90.90909090909, loss: 4.545454545455, turned: 4.545454545455, life: 4.545454545455, say: behind}
+  - in: {power: 8}
+    out: {glow: 64.51612903226, loss: 3.225806451613, turned: 32.25806451613, life: 3.225806451613, say: behind}
+  - in: {power: 8.3}
+    out: {glow: 48.8369204749, loss: 2.441846023745, turned: 48.72123350135, life: 2.441846023745, say: behind}
+  - in: {power: 8.4}
+    out: {glow: 43.36620230575, loss: 2.168310115288, turned: 54.46548757896, life: 2.168310115288, say: first}
+  - in: {power: 8.5}
+    out: {glow: 38.00635635665, loss: 1.900317817833, turned: 60.09332582552, life: 1.900317817833, say: first}
+  - in: {power: 9}
+    out: {glow: 16.52892561983, loss: 0.8264462809917, turned: 82.64462809917, life: 0.8264462809917, say: first}
+  - in: {power: 10}
+    out: {glow: 1.958863858962, loss: 0.09794319294809, turned: 97.94319294809, life: 0.09794319294809, say: nearly}
+  - in: {power: 11}
+    out: {glow: 0.1995808801517, loss: 0.009979044007584, turned: 99.79044007584, life: 0.009979044007584, say: nearly}

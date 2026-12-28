@@ -18,7 +18,7 @@ readout:
     label: {en: "R/R₀ in the rest", vi: "R/R₀ trong phần còn lại"}
     digits: 3
   - key: count
-    label: {en: "Carbon-13 at this place, in 100,000 molecules of the rest", vi: "Carbon-13 tại vị trí này, trong 100.000 phân tử còn lại"}
+    label: {en: "Carbon-13 at this place, in 100,000 molecules of the rest", vi: "Carbon-13 tại vị trí này, trong 100 000 phân tử còn lại"}
     digits: 0
 say:
   none:

@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một cái cốc có nước đến nửa cốc. Trên mặt nước có một lớp không khí, và thành cốc che cho nó khỏi gió của căn phòng. Ở đáy lớp này, không khí đầy hơi nước. Ở trên cùng, căn phòng mang hết hơi nước đi. Ở giữa thì sao?
 
-## Không có gì ở lại, nên đường thẳng {#sec:mfx-straight-line}
+## Không có gì ở lại, nên đường phân bố thẳng {#sec:mfx-straight-line}
 
 Lúc đầu, không khí trong cốc khô như trong phòng. Hơi nước leo dần vào, và đường phân bố lớn lên từ dưới. Việc này kéo dài bao lâu? Chiếc đồng hồ ở @sec:stw-clock cho câu trả lời. Với 5 cm không khí thì cần $L^2/2D = 0{,}05^2/(2\times2{,}4\times10^{-5}) = 52$ s. Sau vài phút thì không còn gì thay đổi nữa. Đây là [[steady-state|trạng thái dừng]], và nó giữ nguyên nhiều ngày, vì mỗi ngày mặt nước hạ chưa đến một milimét.
 
@@ -39,7 +39,7 @@ Màng mỏng một nửa thì mật độ dòng gấp đôi. Hai phía có cùng
 Từ đó suy ra ba điều, và điều nào cũng đáng nhìn lại lần nữa.
 
 - *Màng mỏng một nửa cho mật độ dòng gấp đôi* (@fig:mfx-half-the-film). Quãng đường ngắn một nửa thì độ dốc gấp đôi. Ở đây không có bình phương của chiếc đồng hồ. Đồng hồ cho biết những phân tử *đầu tiên* cần bao lâu, còn cái màng đã có từ một lúc rồi thì có phân tử ở khắp quãng đường.
-- *Chỉ độ chênh là đáng kể.* Không khí ẩm ở phía này và ẩm hơn nữa ở phía kia cho cùng mật độ dòng với không khí khô và hơi ẩm, nếu độ chênh bằng nhau.
+- *Chỉ độ chênh là quan trọng.* Một bên ẩm và một bên ẩm hơn nữa cho cùng mật độ dòng như một bên khô và một bên chỉ ẩm chút ít, nếu độ chênh bằng nhau.
 - *Màng không quan tâm ai đi qua.* Oxygen, hơi nước và nước hoa có thể qua màng cùng một lúc, mỗi thứ xuống dốc của mình.
 
 ## Hai mực nước, một hệ số {#sec:mfx-two-levels}
@@ -60,14 +60,14 @@ $$ J = \frac{\qty{2.4e-5}{m^2/s}\times\qty{0.480}{mol/m^3}}{\qty{0.05}{m}} = \qt
 
 *Trong một ngày.* Nhân với 86 400 s và 0,0180 kg/mol thì được 0,36 kg cho mỗi mét vuông. Một lớp nước 0,36 mm có khối lượng như thế.
 
-*Các mực nước khác.* Mật độ dòng đi theo một chia cho độ sâu:
+*Các mực nước khác.* Mật độ dòng tỉ lệ với một chia cho độ sâu:
 
 | Độ sâu dưới miệng cốc | 1 cm | 2 cm | 5 cm | 8 cm |
 | ------------------- | ---: | ---: | ---: | ---: |
 | mực nước hạ trong một ngày | 1,8 mm | 0,9 mm | 0,36 mm | 0,22 mm |
 | nước mất trong một ngày, miệng cốc 35 cm² | 6,3 g | 3,1 g | 1,3 g | 0,8 g |
 
-*Nhìn lại.* Cốc thứ nhất mất gấp năm lần cốc thứ hai, vì màng của nó mỏng bằng một phần năm. Vậy câu trả lời thứ ba của phần dự đoán là đúng. Nếu ở đây chiếc đồng hồ quyết định thì con số là hai mươi lăm, còn nếu chỉ diện tích là đáng kể thì là một.
+*Nhìn lại.* Cốc thứ nhất mất gấp năm lần cốc thứ hai, vì màng của nó mỏng bằng một phần năm. Vậy câu trả lời thứ ba của phần dự đoán là đúng. Nếu ở đây chiếc đồng hồ quyết định thì con số là hai mươi lăm, còn nếu chỉ diện tích là quan trọng thì là một.
 :::
 
 Bạn đã chọn "như nhau", vì hai cốc có cùng bề mặt? Đó là câu trả lời tự nhiên nhất. Ở cả hai cốc, bề mặt gửi đi cùng một số phân tử. Nhưng nó nhận lại gần như tất cả, và cốc có mực nước thấp thì nhận lại nhiều hơn một chút.
@@ -80,7 +80,7 @@ Dùng cho phần tự kiểm tra. Bốn đường phân bố trong một màng k
 
 ## Một cái màng cầm được trong tay {#sec:mfx-plastic-wrap}
 
-Không phải cứ là khí thì mới làm màng được. Tấm màng bọc bằng nhựa, vỏ quả, lớp sơn và kính áp tròng cũng là màng. Phân tử tan vào ở một phía, đi xuyên qua chất rắn, rồi ra ở phía kia (@fig:mfx-plastic-wrap).
+Màng không nhất thiết phải là một lớp khí. Tấm màng bọc bằng nhựa, vỏ quả, lớp sơn và kính áp tròng cũng là màng. Phân tử tan vào ở một phía, đi xuyên qua chất rắn, rồi ra ở phía kia (@fig:mfx-plastic-wrap).
 
 ::: figure fig:mfx-plastic-wrap {fig=t2-04-plastic-wrap width=1}
 Hơi nước đi qua một tấm nhựa mỏng. Trong tấm nhựa có ít hơi nước hơn không khí, và phân tử đi rất chậm. Vì thế một tấm 0,01 mm giữ lại nhiều hơn mấy mét không khí đứng yên.
@@ -96,5 +96,5 @@ Với tấm nhựa, chúng tôi đã nói nó nhận vào bao nhiêu nước, v�
 1. Trong bốn đường phân bố ở @fig:mfx-check-steady, đường nào có thể ở trạng thái dừng trong một màng không có phản ứng? Những đường kia thì sẽ thế nào?
 2. Phòng có 20 °C, và độ ẩm tương đối tăng từ 50 lên 75 phần trăm. Lượng nước mà cốc mất đi thay đổi ra sao?
 3. Một màng 2 mm và một màng 3 mm chồng lên nhau, đều bằng không khí. So với chỉ có màng thứ nhất thì mật độ dòng nhỏ đi bao nhiêu lần?
-4. Thời gian để qua một lớp đi theo bình phương. Vậy vì sao phần nước mất đi của hai cốc không theo tỉ lệ 1 trên 25?
+4. Thời gian để qua một lớp tỉ lệ với bình phương của bề dày. Vậy vì sao phần nước mất đi của hai cốc không theo tỉ lệ 1 trên 25?
 :::

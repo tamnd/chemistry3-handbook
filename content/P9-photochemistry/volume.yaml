@@ -1,0 +1,31 @@
+code: P9
+title: Photochemistry
+description: >-
+  A leaf, a page of old newspaper and your eye have one thing in common. Each one takes a photon, and a reaction begins. A photon of blue light brings about a hundred times the energy of a warm push, and it brings it to one molecule. In this volume you follow this energy. It comes back as light, turns into heat, jumps to a neighbour, or breaks and makes bonds, and these ways out race against each other. You draw their map once and use it in fourteen chapters. You learn why most glows end in a few billionths of a second and some last for minutes, how a measured line tells a collision from a pair, and why an excited molecule is a new molecule with its own acid strength. You count photons, and you see a famous number change by a tenth because its reference moved. Then you go outdoors, to the ozone in the air, to films and catalysts, and to the green leaf that began it. One question comes back in each chapter: of a hundred photons, how many did it? The volume counts and explains. It gives no recipe and no advice on skin, sun or medicine.
+slug: photochemistry
+level: undergraduate
+year: 4
+budget: 654                      # from the built Chapters 1 to 12; the parts stand in the plan, Section 2.3
+prerequisites: [P4, P5]
+math3: []
+phys3: []
+cas: [74]
+units: SI
+lean_lib: P9
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-meal-of-light
+  - 02-a-map-after-the-flash
+  - 03-the-glow
+  - 04-forbidden-afterglow
+  - 05-counting-the-photons
+  - 06-putting-out-the-light
+  - 07-energy-that-jumps
+  - 08-excited-molecules-are-new-molecules
+  - 09-bonds-that-turn
+  - 10-bonds-that-break
+  - 11-rings-from-light
+  - 12-air-in-the-sun
+  - 13-light-as-a-tool
+  - 14-the-green-machine

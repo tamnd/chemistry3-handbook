@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.85pt" height="148.58pt" viewBox="0 0 352.85 148.58">
 <!-- figure e2-14-late-lessons from figs/E2/e2-14-graphs.py, function late; fig:jdg-late -->
-<metadata id="m3-figure">{"name": "e2-14-late-lessons", "source": "figs/E2/e2-14-graphs.py", "function": "late", "labels": ["fig:jdg-late"], "sha256": "a503e6a17bb82d31df56cbc17e04667a0f82320349455666c8f7b298b234ad7e", "kind": "graph", "sidecar": "a53632f368f483ad1221b5acfad103f1598483f6163bfd12ebeb2ba0e1193130", "alt": "Three bars on a scale of years. Mercury in Minamata from 1956 to 1968, twelve years. DDT in the United States from 1962 to 1972, ten years. CFCs from 1974 to 1987, thirteen years."}</metadata>
+<metadata id="m3-figure">{"name": "e2-14-late-lessons", "source": "figs/E2/e2-14-graphs.py", "function": "late", "labels": ["fig:jdg-late"], "sha256": "a503e6a17bb82d31df56cbc17e04667a0f82320349455666c8f7b298b234ad7e", "kind": "graph", "sidecar": "1e9e6d9f900277152e04f85d537690cd04fa5af3a53743d36fbe75b440afd131", "alt": "Three bars on a scale of years. Mercury in Minamata from 1956 to 1968, twelve years. DDT in the United States from 1962 to 1972, ten years. CFCs from 1974 to 1987, thirteen years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

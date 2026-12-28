@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="151.27pt" viewBox="0 0 365.4 151.27">
 <!-- figure m2-01-not-a-lattice from figs/M2/m2-01-not-a-lattice.py, function f; fig:cub-not-a-lattice -->
-<metadata id="m3-figure">{"name": "m2-01-not-a-lattice", "source": "figs/M2/m2-01-not-a-lattice.py", "function": "f", "labels": ["fig:cub-not-a-lattice"], "sha256": "c1f2091837bb999c60a0842d88204701ae9e23caaae9d495505f516b90051192", "kind": "crystal", "alt": "Two pictures of a layer of salt. Left: a mark on every ion; the arrow to the right leads from a chloride ion to sodium, and from a sodium ion to chloride. Right: marks on the chloride ions only; both arrows lead from chloride to sodium."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-not-a-lattice", "source": "figs/M2/m2-01-not-a-lattice.py", "function": "f", "labels": ["fig:cub-not-a-lattice"], "sha256": "5fc73ca5c58cbf7d2682f24c9a935e48c17b1a27dbb2c2a9689dabe11b2c898a", "kind": "crystal", "alt": "Two pictures of a layer of salt. Left: a mark on every ion; the arrow to the right leads from a chloride ion to sodium, and from a sodium ion to chloride. Right: marks on the chloride ions only; both arrows lead from chloride to sodium."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

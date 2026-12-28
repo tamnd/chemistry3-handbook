@@ -2,7 +2,7 @@
 # The noise is the square root of all photons. The still picture, figs/A3/a3-07-choose-the-laser.py, has g = 4.
 inputs:
   - key: laser
-    label: {en: "Laser: 1 is 532 nm, 2 is 633, 3 is 785, 4 is 1064", vi: "Laser: 1 là 532 nm, 2 là 633, 3 là 785, 4 là 1064"}
+    label: {en: "Laser: 1 is 532 nm, 2 is 633, 3 is 785, 4 is 1064", vi: "Tia laser: 1 là 532 nm, 2 là 633, 3 là 785, 4 là 1064"}
     min: 1
     max: 4
     step: 1
@@ -23,7 +23,7 @@ readout:
     unit: ""
     digits: 0
   - key: shine
-    label: {en: "Photons of the glow", vi: "Số photon của ánh phát sáng"}
+    label: {en: "Photons of the glow", vi: "Số photon của ánh huỳnh quang"}
     unit: ""
     digits: 0
   - key: over
@@ -33,13 +33,13 @@ readout:
 say:
   best:
     en: "With this sample no other laser of the four lets the line stand out better."
-    vi: "Với mẫu này, không laser nào khác trong bốn laser làm vạch nổi rõ hơn."
+    vi: "Với mẫu này, trong bốn tia laser không tia nào khác làm vạch nổi rõ hơn."
   glow:
     en: "The glow is the trouble. A laser with a longer wavelength loses light of the line and still wins."
-    vi: "Ánh phát sáng là điều gây khó. Laser có bước sóng dài hơn làm mất ánh sáng của vạch mà vẫn thắng."
+    vi: "Ánh huỳnh quang gây khó ở đây. Tia laser có bước sóng dài hơn làm vạch mất bớt ánh sáng mà vẫn thắng."
   faint:
     en: "The glow is small here, but so is the line. A laser with a shorter wavelength gives more light."
-    vi: "Ở đây ánh phát sáng nhỏ, nhưng vạch cũng nhỏ. Laser có bước sóng ngắn hơn cho nhiều ánh sáng hơn."
+    vi: "Ở đây ánh huỳnh quang yếu, nhưng vạch cũng yếu. Tia laser có bước sóng ngắn hơn cho nhiều ánh sáng hơn."
 checks:
   - in: {laser: 1, glow: 0}
     out: {place: 561.6402, line: 160, shine: 0, over: 12.6491, say: best}

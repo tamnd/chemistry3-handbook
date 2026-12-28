@@ -1,0 +1,11 @@
+key: cod1543059
+type: web
+title: "Crystallography Open Database, entry 1543059: diethylzinc at 100 K"
+publisher: "Crystallography Open Database"
+year: 2011
+url: https://www.crystallography.net/cod/1543059.html
+accessed: 2026-12-28
+open: true
+note: "I 41 m d, 100 K. From J. Bacsa and others, Angewandte Chemie International Edition 50, 2011, page 11685. The file says that the data are in the public domain."
+uses:
+  I3/09: "The bond of 194.8 pm, computed from the record."

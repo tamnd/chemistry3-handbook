@@ -1,0 +1,53 @@
+# M3, chapter 9. A ray in window glass, index 1.523, meets the flat border to a clear stuff outside. The share that turns back is the mean of the two directions of swing.
+# The still picture is figs/M3/m3-09-ray-that-cannot-leave.py.
+inputs:
+  - key: angle
+    label: {en: "Angle from the upright line, degrees", vi: "Góc tính từ đường vuông góc, độ"}
+    min: 0
+    max: 85
+    step: 1
+    start: 25
+  - key: other
+    label: {en: "Index outside, 1.00 is air", vi: "Chiết suất bên ngoài, 1,00 là không khí"}
+    min: 1
+    max: 1.5
+    step: 0.01
+    start: 1
+readout:
+  - key: edge
+    label: {en: "Critical angle", vi: "Góc tới hạn"}
+    unit: "°"
+    digits: 1
+  - key: back
+    label: {en: "Turned back into the glass", vi: "Quay lại vào thuỷ tinh"}
+    unit: "%"
+    digits: 1
+say:
+  straight:
+    en: "Straight on the face. The ray does not bend, and only a small part turns back."
+    vi: "Chiếu thẳng vào mặt. Tia không bị bẻ, và chỉ một phần nhỏ quay lại."
+  leaves:
+    en: "Below the critical angle. Most of the light leaves, bent away from the upright line."
+    vi: "Dưới góc tới hạn. Phần lớn ánh sáng đi ra, bị bẻ ra xa đường vuông góc."
+  along:
+    en: "At the critical angle. The ray outside would lie along the face."
+    vi: "Ở góc tới hạn. Tia bên ngoài sẽ nằm dọc theo mặt."
+  stays:
+    en: "Above the critical angle. Nothing leaves, and the face is a perfect mirror."
+    vi: "Trên góc tới hạn. Không có gì đi ra, và mặt ấy là một tấm gương hoàn hảo."
+# The numbers of the checks were computed in Python from the parts of the waves along the upright line.
+checks:
+  - in: {angle: 0, other: 1}
+    out: {edge: 41.0409922743, back: 4.29703485759, say: straight}
+  - in: {angle: 25, other: 1}
+    out: {edge: 41.0409922743, back: 4.89061978584, say: leaves}
+  - in: {angle: 41, other: 1}
+    out: {edge: 41.0409922743, back: 79.4374996787, say: along}
+  - in: {angle: 60, other: 1}
+    out: {edge: 41.0409922743, back: 100, say: stays}
+  - in: {angle: 60, other: 1.33}
+    out: {edge: 60.8416431628, back: 34.8958172127, say: leaves}
+  - in: {angle: 62, other: 1.33}
+    out: {edge: 60.8416431628, back: 100, say: stays}
+  - in: {angle: 85, other: 1.5}
+    out: {edge: 80.0298964828, back: 100, say: stays}

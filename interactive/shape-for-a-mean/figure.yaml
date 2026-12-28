@@ -1,0 +1,52 @@
+# P10, Chapter 4. The chance of n clicks for the mean m: P(0) = exp(-m), and each next one is the last one times m/n. The line is a bell curve with the spread sqrt(m).
+# The still picture is figs/P10/p10-04-chance.py. The checks were computed in Python with the logarithm of the gamma function.
+inputs:
+  - key: mean
+    label: {en: "Mean number of clicks", vi: "Số đếm trung bình"}
+    min: 0.5
+    max: 30
+    step: 0.5
+    start: 4
+readout:
+  - key: none
+    label: {en: "Chance of no click, percent", vi: "Xác suất không đếm được gì, phần trăm"}
+    digits: 2
+  - key: likely
+    label: {en: "Count with the largest chance", vi: "Số đếm có xác suất lớn nhất"}
+    digits: 0
+  - key: spread
+    label: {en: "Root of the mean", vi: "Căn bậc hai của trung bình"}
+    digits: 2
+  - key: inside
+    label: {en: "Within one root of the mean, percent", vi: "Cách trung bình không quá một căn, phần trăm"}
+    digits: 1
+say:
+  silent:
+    en: "The mean is below 3. To see nothing at all has a chance of more than 5 percent, so a silent minute says little."
+    vi: "Trung bình nhỏ hơn 3. Xác suất không đếm được gì lớn hơn 5 phần trăm, nên một phút im lặng nói lên rất ít."
+  leans:
+    en: "The hill leans against the wall at zero, with a tail on the right. The bell curve does not fit yet."
+    vi: "Ngọn đồi tựa vào bức tường ở số không và có đuôi dài bên phải. Đường cong hình chuông chưa khớp."
+  nearly:
+    en: "The hill has left the wall. The bell curve fits better with each step."
+    vi: "Ngọn đồi đã rời bức tường. Mỗi bước tăng làm đường cong hình chuông khớp hơn."
+  bell:
+    en: "From here on the bell curve will do."
+    vi: "Từ đây trở đi, dùng đường cong hình chuông là đủ."
+checks:
+  - in: {mean: 4}
+    out: {none: 1.831563889, spread: 2.000000000, inside: 79.774782715, likely: 4.000000000, say: leans}
+  - in: {mean: 0.5}
+    out: {none: 60.653065971, spread: 0.707106781, inside: 90.979598957, likely: 0.000000000, say: silent}
+  - in: {mean: 1}
+    out: {none: 36.787944117, spread: 1.000000000, inside: 91.969860293, likely: 1.000000000, say: silent}
+  - in: {mean: 3}
+    out: {none: 4.978706837, spread: 1.732050808, inside: 61.611497105, likely: 3.000000000, say: leans}
+  - in: {mean: 9}
+    out: {none: 0.012340980, spread: 3.000000000, inside: 76.008290833, likely: 9.000000000, say: leans}
+  - in: {mean: 12.5}
+    out: {none: 0.000372665, spread: 3.535533906, inside: 74.439180165, likely: 12.000000000, say: nearly}
+  - in: {mean: 25}
+    out: {none: 0.000000001, spread: 5.000000000, inside: 72.973403507, likely: 25.000000000, say: bell}
+  - in: {mean: 30}
+    out: {none: 0.000000000, spread: 5.477225575, inside: 68.537449833, likely: 30.000000000, say: bell}

@@ -29,13 +29,13 @@ say:
     vi: "Nhiều tinh thể chạm vào nhau. Mạng lưới dày, và dầu nằm trong những lỗ nhỏ."
   net:
     en: "The crystals still form a net, but there is more oil than solid. It gives way when you push."
-    vi: "Các tinh thể vẫn tạo thành mạng lưới, nhưng dầu nhiều hơn chất rắn. Khối này nhường chỗ khi bạn đẩy."
+    vi: "Các tinh thể vẫn tạo thành mạng lưới, nhưng dầu nhiều hơn chất rắn. Khối này lún xuống khi bạn ấn."
   few:
     en: "A few crystals swim in the oil. They do not hold each other any more."
-    vi: "Vài tinh thể nổi trong dầu. Chúng không còn giữ nhau nữa."
+    vi: "Vài tinh thể trôi trong dầu. Chúng không còn giữ nhau nữa."
   clear:
     en: "No crystal is left. The oil has dissolved the hard fat, and it did so below 40 °C."
-    vi: "Không còn tinh thể nào. Dầu đã hòa tan chất béo cứng, và việc đó xong trước khi tới 40 °C."
+    vi: "Không còn tinh thể nào. Dầu đã hoà tan chất béo cứng, và việc đó xong trước khi tới 40 °C."
 # From a second program (Python).
 checks:
   - in: {temp: 5, hard: 30}

@@ -37,7 +37,7 @@ chbFigure("rain-counter", (function () {
       for (k = 0; k <= MOST; k += 200) { x = counts(k); out += line("tick", x, TOP, x, TOP + 4) + text("num", x, TOP + 17, t.num(k, 0)); }
       for (k = -100; k <= 100; k += 50) { x = share(k / 100); out += line("tick", x, LOW, x, LOW + 4) + text("num", x, LOW + 17, (k > 0 ? "+" : "") + t.num(k, 0) + " %"); }
       out += text("num", X0, 22, vi ? "số đếm" : "the count", "start") + text("num", X0, 144, vi ? "lệch khỏi trung bình, phần trăm" : "away from the mean, percent", "start");
-      return out + text("num", X1, 264, vi ? "dải màu cam: một độ lệch chuẩn về mỗi phía" : "orange band: one standard deviation to each side", "end");
+      return out + text("num", X1, 264, vi ? "dải màu cam: mỗi bên một độ lệch chuẩn" : "orange band: one standard deviation to each side", "end");
     },
   };
 })());

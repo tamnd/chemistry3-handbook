@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t3-02-dust-or-grain from figs/T3/t3-02-dust-or-grain.py, function views; fig:hzx-dust-or-grain -->
-<metadata id="m3-figure">{"name": "t3-02-dust-or-grain", "source": "figs/T3/t3-02-dust-or-grain.py", "function": "views", "labels": ["fig:hzx-dust-or-grain"], "sha256": "65de2747a1c0839fccc01f88a86c2e8cd2372589c51e9a9af6cda66c92f11c34", "kind": "drawing", "alt": "Left, one large grain falls to the floor with an arrow. The words say 1 millimetre, half a second. Right, a cloud of small dots hangs in the air, a few of the million pieces. The words say 0.01 millimetres, 8 minutes. Under it stands a line for pieces of 0.001 millimetres, 14 hours."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-dust-or-grain", "source": "figs/T3/t3-02-dust-or-grain.py", "function": "views", "labels": ["fig:hzx-dust-or-grain"], "sha256": "54a6fb241539cf43ce7a70453aaea74799eb76aa45fea267fa5955761f10762d", "kind": "drawing", "alt": "Left, one large grain falls to the floor with an arrow. The words say 1 millimetre, half a second. Right, a cloud of small dots hangs in the air, a few of the million pieces. The words say 0.01 millimetres, 8 minutes. Under it stands a line for pieces of 0.001 millimetres, 14 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

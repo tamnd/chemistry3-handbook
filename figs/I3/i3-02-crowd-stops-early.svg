@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i3-02-crowd-stops-early from figs/I3/i3-02-clouds.py, function crowd; fig:ctn-crowd -->
-<metadata id="m3-figure">{"name": "i3-02-crowd-stops-early", "source": "figs/I3/i3-02-clouds.py", "function": "crowd", "labels": ["fig:ctn-crowd"], "sha256": "1653784cdd0c8844c153e2a73d174bd196c69107c9aa92950403d50914e34dec", "kind": "molecule-3d", "alt": "A molecule from a crystal: palladium in a straight line between two phosphorus atoms, 228.5 pm to each. The three bulky groups of the right phosphine are covered with the spheres of their hydrogen atoms, which reach over the metal."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-crowd-stops-early", "source": "figs/I3/i3-02-clouds.py", "function": "crowd", "labels": ["fig:ctn-crowd"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "molecule-3d", "alt": "A molecule from a crystal: palladium in a straight line between two phosphorus atoms, 228.5 pm to each. The three bulky groups of the right phosphine are covered with the spheres of their hydrogen atoms, which reach over the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

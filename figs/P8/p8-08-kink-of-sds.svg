@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure p8-08-kink-of-sds from figs/P8/p8-08-kink-of-sds.py, function kink; fig:mcl-kink -->
-<metadata id="m3-figure">{"name": "p8-08-kink-of-sds", "source": "figs/P8/p8-08-kink-of-sds.py", "function": "kink", "labels": ["fig:mcl-kink"], "sha256": "17eba4a5c4b211420c6e6819f8c93f4f86fefca297842abd828aa03458f3141f", "kind": "graph", "alt": "The surface tension of soap water against the amount of soap on a logarithmic scale from 2 to 80 millimoles per litre. Thirty measured points fall steeply and then run nearly level. A line through the left points and a line through the right points meet at 8.3 millimoles per litre and 39.8 millinewtons per metre."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-kink-of-sds", "source": "figs/P8/p8-08-kink-of-sds.py", "function": "kink", "labels": ["fig:mcl-kink"], "sha256": "da3be024f7480fe85e52934dcb156beb6d60e306269d624753095541c9f23d27", "kind": "graph", "alt": "The surface tension of soap water against the amount of soap on a logarithmic scale from 2 to 80 millimoles per litre. Thirty measured points fall steeply and then run nearly level. A line through the left points and a line through the right points meet at 8.3 millimoles per litre and 39.8 millinewtons per metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

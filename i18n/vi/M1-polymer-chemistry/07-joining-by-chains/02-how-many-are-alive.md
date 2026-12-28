@@ -58,7 +58,7 @@ $$ [\mathrm{M}\bullet] = \sqrt{\frac{\qty{0.64}{} \times \qty{1.10e-5}{} \times 
 :::
 
 ::: figure fig:rdc-few {fig=m1-07-a-few-among-many width=1}
-Những gì có trong một microlít của bình đựng styrene, một khối lập phương cạnh 1 mm. Các thanh đi theo hệ số mười. Tính từ các hằng số của bài báo.
+Những gì có trong một microlít của bình đựng styrene, một khối lập phương cạnh 1 mm. Trên trục, mỗi vạch gấp vạch trước mười lần. Tính từ các hằng số của bài báo.
 :::
 
 Một trong hai mươi hai triệu. Nếu mỗi monomer là một người thì trong một nước hai mươi hai triệu dân chỉ có *một* cái máy đang chạy, và mọi người đều chờ trước cái máy ấy. Đó là câu trả lời cho nửa sau của câu hỏi. Chất lỏng biến đổi chậm vì hầu như không ai làm việc.
@@ -94,7 +94,7 @@ Khi mực nước không đổi, monomer giảm như trong một phản ứng b�
 
 ::: check chk:rdc-how-many-alive (Ai đang sống ở đây?)
 ::: figure fig:rdc-check-alive {fig=m1-07-check-how-many-alive width=0.8}
-Mực của các mạch đang sống trong ba bình có cùng một monomer. Các con số là bịa ra.
+Mực của các mạch đang sống trong ba bình có cùng một monomer. Các con số do chúng tôi đặt ra.
 :::
 
 1. @fig:rdc-check-alive cho thấy ba bình A, B và C. A và B có cùng mực cuối cùng. Giữa chúng có gì khác nhau, và cái gì phải như nhau?

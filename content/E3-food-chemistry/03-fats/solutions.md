@@ -250,7 +250,7 @@ A cube with the side $a$ has the surface $6a^2$ and the mass $\rho a^3$. So the 
 About 1700 m², as large as six or seven tennis courts.
 
 *The surface of one gram.* With 0.95 g/cm³, or $9.5\times10^5$ g/m³, and $a = 89$ nm it is
-$$ \frac{6}{9.5\times10^5 \times 89\times10^{-9}} = 71\ \text{m}^2/\text{g}. $$
+$$ \frac{6}{\qty{9.5}{}\times10^5 \times 89\times10^{-9}} = 71\ \text{m}^2/\text{g}. $$
 
 *The mass of the crystals.* A bar of 100 g has some 30 g of cocoa butter, and about 80 percent of it may be solid in a room. This makes 24 g.
 

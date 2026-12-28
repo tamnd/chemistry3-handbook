@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.82pt" height="93.67pt" viewBox="0 0 352.82 93.67">
 <!-- figure p8-03-row-of-angles from figs/P8/p8-03-row-of-angles.py, function row_of_angles; fig:wtn-row-of-angles -->
-<metadata id="m3-figure">{"name": "p8-03-row-of-angles", "source": "figs/P8/p8-03-row-of-angles.py", "function": "row_of_angles", "labels": ["fig:wtn-row-of-angles"], "sha256": "a4f15088c874f85ab82f13e0f3d234acb57426a8138624e1b8524ce0baa03831", "kind": "drawing", "alt": "Five drops of the same volume from the side. On clean glass, 0 degrees, a flat film. On glass, 43.7 degrees, a flat cap. On acrylic glass, 77.6 degrees, nearly half a ball. On Teflon, 107.2 degrees, more than half a ball. On a cabbage leaf, 161 degrees, nearly a whole ball."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-row-of-angles", "source": "figs/P8/p8-03-row-of-angles.py", "function": "row_of_angles", "labels": ["fig:wtn-row-of-angles"], "sha256": "1fcc53514994c54341b70a5d945fda1a6c2144abfa12136adb31f7a2dd44e8e7", "kind": "drawing", "alt": "Five drops of the same volume from the side. On clean glass, 0 degrees, a flat film. On glass, 43.7 degrees, a flat cap. On acrylic glass, 77.6 degrees, nearly half a ball. On Teflon, 107.2 degrees, more than half a ball. On a cabbage leaf, 161 degrees, nearly a whole ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

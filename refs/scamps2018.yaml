@@ -1,0 +1,14 @@
+key: scamps2018
+type: article
+authors: [Guillaume Scamps, Cédric Simenel]
+title: "Impact of pear-shaped fission fragments on mass-asymmetric fission in actinides"
+journal: "Nature"
+volume: 564
+year: 2018
+pages: 382-385
+url: https://arxiv.org/abs/1804.03337
+accessed: 2026-12-28
+open: true
+note: "Read in full in the version on arXiv. The version of the journal was not opened."
+uses:
+  P10/11: "Why the heavy piece keeps nearly the same number of protons, 52 to 56."

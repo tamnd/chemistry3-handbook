@@ -1,0 +1,46 @@
+# I3, chapter 14. The heart of methylcobalamin from the crystal of record 4321144 of the Crystallography Open Database, to turn: cobalt, its ring, the
+# methyl group and the base, without the side chains and without hydrogen. The still picture is figs/I3/i3-14-red-crystal.py, i3-14-methylcobalamin-in-space.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 35
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the bond from cobalt to the methyl group, degrees", vi: "Góc giữa hướng nhìn và liên kết từ cobalt tới nhóm methyl, độ"}
+    unit: ""
+    digits: 0
+say:
+  side:
+    en: "From the side: the ring is nearly a line. The methyl group stands on one side of it, the base on the other."
+    vi: "Nhìn từ bên cạnh: vòng gần như là một đường thẳng. Nhóm methyl đứng ở một phía, base ở phía kia."
+  above:
+    en: "From the side of the methyl group: it covers cobalt, and four nitrogen atoms of the ring hold the metal."
+    vi: "Nhìn từ phía nhóm methyl: nó che cobalt, và bốn nguyên tử nitrogen của vòng giữ kim loại."
+  below:
+    en: "From the side of the base: its flat double ring stands upright on the big ring. One of its nitrogen atoms holds cobalt."
+    vi: "Nhìn từ phía base: vòng kép phẳng của nó đứng thẳng trên vòng lớn. Một nguyên tử nitrogen của nó giữ cobalt."
+  other:
+    en: "The short red line is the bond from cobalt to carbon. Turn until you see it from the side."
+    vi: "Đoạn đỏ ngắn là liên kết từ cobalt tới carbon. Hãy xoay đến khi bạn nhìn nó từ bên cạnh."
+# The direction to the methyl group is a = UP in the program. The cosine of the angle is a_y sin(tilt) + (a_z cos(turn) - a_x sin(turn)) cos(tilt).
+checks:
+  - in: {turn: 35, tilt: 15}
+    out: {angle: 76.9444669634, say: side}
+  - in: {turn: 0, tilt: 90}
+    out: {angle: 2.08650001481, say: above}
+  - in: {turn: -120, tilt: -90}
+    out: {angle: 177.913499985, say: below}
+  - in: {turn: 60, tilt: 45}
+    out: {angle: 47.0816373657, say: other}
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 91.1568230877, say: side}

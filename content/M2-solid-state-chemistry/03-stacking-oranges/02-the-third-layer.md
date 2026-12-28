@@ -23,7 +23,7 @@ Now the third layer. The second one lies on B. It has hollows too, of two kinds.
 Most people see only one place here, because they look at the top layer and it looks the same everywhere. It is the same for the ball that you lay. It is not the same for the *first* layer (@fig:ccp-third-layer-has-a-choice).
 
 ::: figure fig:ccp-third-layer-has-a-choice {fig=m2-03-third-layer-has-a-choice width=1 interactive=third-layer-has-a-choice}
-The third layer has a choice. Left: it lies over the first one, and the stack reads A B A. Right: it lies over the free hollows, and the stack reads A B C.
+The third layer has a choice. It lies over the first one, and the stack reads A B A. Or it lies over the free hollows, and the stack reads A B C.
 :::
 
 Go on in both ways:
@@ -52,7 +52,7 @@ The view from the side is the one that you should learn to draw (@fig:ccp-letter
 Is one of these stacks fuller than another?
 
 Think of the floor. In a packed layer each ball owns the same area, the rhombus of @fig:ccp-square-and-hexagon. Think of the height. A ball in a hollow stands on three balls. The four of them are a tetrahedron with the edge $d$, and its height is
-$$ h = \sqrt{\tfrac23}\;d = 0.816\,d . $$ {#eq:ccp-layer-height}
+$$ h = \sqrt{\tfrac23}\;d = \qty{0.816}{}\,d . $$ {#eq:ccp-layer-height}
 It does not ask whether the hollow was a B or a C. So each layer adds the same height with the same number of balls, and the stack fills the same share whatever its letters are.
 
 Why is the height $\sqrt{2/3}\,d$? The top of the tetrahedron stands over the middle of the triangle below, and the middle lies $d/\sqrt3$ from each corner. So $h^2 = d^2 - d^2/3 = \frac23 d^2$.

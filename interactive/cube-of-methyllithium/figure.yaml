@@ -1,0 +1,52 @@
+# I3, chapter 9. One cube of methyllithium from the crystal of COD 4066277, places of the atoms in data/I3/metal-carbon-bonds/extract/cube.csv. The still
+# picture is figs/I3/i3-09-lithium.py, i3-09-cube-of-lithium-and-carbon.
+uses: space
+inputs:
+  - key: atom
+    label: {en: "Mark the carbon atom number", vi: "Đánh dấu nguyên tử carbon số"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Turn the cube, degrees", vi: "Xoay ngang khối, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 145
+  - key: tilt
+    label: {en: "Tilt the cube, degrees", vi: "Nghiêng khối, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 25
+readout:
+  - key: near
+    label: {en: "To the nearest lithium atom", vi: "Đến nguyên tử lithium gần nhất"}
+    unit: "pm"
+    digits: 1
+  - key: third
+    label: {en: "To the third lithium atom", vi: "Đến nguyên tử lithium thứ ba"}
+    unit: "pm"
+    digits: 1
+  - key: across
+    label: {en: "To the lithium atom across the cube", vi: "Đến nguyên tử lithium ở góc đối diện"}
+    unit: "pm"
+    digits: 1
+say:
+  axis:
+    en: "This carbon atom has three lithium neighbours at one and the same distance. The fourth stands across the cube, far away."
+    vi: "Nguyên tử carbon này có ba hàng xóm lithium ở cùng một khoảng cách. Nguyên tử thứ tư đứng ở góc đối diện, xa hẳn."
+  side:
+    en: "Again three lithium neighbours, and their distances differ by about 3 pm. No carbon atom belongs to one lithium atom."
+    vi: "Lại là ba hàng xóm lithium, khoảng cách chênh nhau chừng 3 pm. Không nguyên tử carbon nào thuộc riêng về một nguyên tử lithium."
+# Distances from the places in the figure, computed with Python.
+checks:
+  - in: {atom: 1, turn: 145, tilt: 25}
+    out: {near: 227.057540725, third: 227.1, across: 378.304746071, say: axis}
+  - in: {atom: 2, turn: 0, tilt: 0}
+    out: {near: 223.181395506, third: 226.035955104, across: 378.766765834, say: side}
+  - in: {atom: 3, turn: 180, tilt: 90}
+    out: {near: 223.231086321, third: 226.03527822, across: 378.76904137, say: side}
+  - in: {atom: 4, turn: -180, tilt: -90}
+    out: {near: 223.239976259, third: 226.059453463, across: 378.855023723, say: side}

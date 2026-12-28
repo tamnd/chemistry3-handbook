@@ -1,0 +1,14 @@
+key: holick1981
+type: article
+authors: [M. F. Holick, J. A. MacLaughlin, S. H. Doppelt]
+title: "Regulation of cutaneous previtamin D3 photosynthesis in man: skin pigment is not an essential regulator"
+journal: "Science"
+volume: 211
+number: 4482
+year: 1981
+pages: 590-593
+doi: 10.1126/science.6256855
+open: false
+note: "Previtamin D3 stops at about 10 to 15 percent of the starting substance, because light moves it on to two other forms. We read the abstract only."
+uses:
+  P9/11: "The plateau of previtamin D3."

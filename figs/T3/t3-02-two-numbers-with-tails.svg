@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
 <!-- figure t3-02-two-numbers-with-tails from figs/T3/t3-02-two-numbers-with-tails.py, function views; fig:hzx-two-numbers-with-tails -->
-<metadata id="m3-figure">{"name": "t3-02-two-numbers-with-tails", "source": "figs/T3/t3-02-two-numbers-with-tails.py", "function": "views", "labels": ["fig:hzx-two-numbers-with-tails"], "sha256": "5823dc1d2320f6f221375f84be65b2bbe6e9655cbb93326ef7375b369c498a20", "kind": "graph", "alt": "Two hills on one axis for the amount. The left ochre hill is what people breathe in, the right grey one is the amount at which somebody feels a first sign. Between them stands a broken line, the limit. The right tail of the first hill and the left tail of the second meet in a small dark patch."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-two-numbers-with-tails", "source": "figs/T3/t3-02-two-numbers-with-tails.py", "function": "views", "labels": ["fig:hzx-two-numbers-with-tails"], "sha256": "7c60ec48bf09fe6141020c5e360916f12b2a9d07b71bbc330ac4aeb546ae3585", "kind": "graph", "alt": "Two hills on one axis for the amount. The left ochre hill is what people breathe in, the right grey one is the amount at which somebody feels a first sign. Between them stands a broken line, the limit. The right tail of the first hill and the left tail of the second meet in a small dark patch."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

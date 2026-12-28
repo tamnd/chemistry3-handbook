@@ -1,0 +1,11 @@
+key: wikipediawatersplitting2026
+type: web
+title: "Photocatalytic water splitting"
+publisher: "Wikipedia"
+year: 2026
+url: "https://en.wikipedia.org/wiki/Photocatalytic_water_splitting"
+accessed: 2026-12-28
+open: true
+note: "Read for the 1.23 eV and the 1.6 to 2.4 eV that are needed in practice."
+uses:
+  P9/13: "What a photon must bring for water."

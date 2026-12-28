@@ -1,0 +1,7 @@
+number,who,year,what,value,unit,compare_with
+1,Becquerel,1903,radium against uranium for equal weight,1000000,ratio,ratio of the activities of one gram
+2,Becquerel,1903,heat of pure radium,80,cal per g and h,energy times decays per second
+3,Curie,1911,half-life of polonium,140,days,half-life
+4,Curie,1911,half-life of radium,2000,years,half-life
+5,Curie,1911,radium against polonium by weight in the mineral,5000,ratio,inverse ratio of the activities of one gram
+6,Curie,1911,strongest polonium product against pure radium for equal weight,50,ratio,ratio of the activities of one gram

@@ -1,0 +1,3 @@
+- Fixed: T6 Chapter 11 says how little the salt curve of one rock column can carry: somewhere between 0 and 3 for the number of Peclet, and no number at all with another zero.
+- Fixed: T6 Chapter 11 names the first author of the column study rightly, and counts the five degrees at the wall in one way.
+- Added: The answer to "Methane for a town" in T6 Chapter 11 has its table of four ways.

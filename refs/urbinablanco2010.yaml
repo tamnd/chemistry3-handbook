@@ -1,0 +1,13 @@
+key: urbinablanco2010
+type: article
+authors: [César A. Urbina-Blanco, Xavier Bantreil, Hervé Clavier, Alexandra M. Z. Slawin, Steven P. Nolan]
+title: "Backbone tuning in indenylidene-ruthenium complexes bearing an unsaturated N-heterocyclic carbene"
+journal: Beilstein Journal of Organic Chemistry
+year: 2010
+volume: "6"
+pages: "1120-1126"
+doi: 10.3762/bjoc.6.128
+open: true
+note: "CC BY 2.0. Read at Europe PMC (PMC3002078)."
+uses:
+  I3/06: "The electronic parameter of a carbene from the bands of a rhodium complex instead of nickel, and four carbenes that differ only at the back of the ring: 2048.0, 2050.3, 2053.3, 2054.2."

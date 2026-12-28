@@ -1,0 +1,61 @@
+# I3, chapter 1. Ferrocene with the distances of the gas: iron to carbon 206.4 pm, carbon to carbon 144.0 pm. One ring turns against the other. The still
+# picture is figs/I3/i3-01-rings.py, i3-01-ferrocene-in-space.
+uses: space
+inputs:
+  - key: ring
+    label: {en: "Turn the upper ring, degrees", vi: "Xoay vòng trên, độ"}
+    min: 0
+    max: 72
+    step: 3
+    start: 0
+  - key: turn
+    label: {en: "Turn the molecule, degrees", vi: "Xoay ngang cả phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt the molecule, degrees", vi: "Nghiêng cả phân tử, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Away from corner over corner", vi: "Lệch khỏi vị trí đỉnh trên đỉnh"}
+    unit: "°"
+    digits: 0
+  - key: near
+    label: {en: "Iron to the nearest carbon atom", vi: "Từ sắt đến nguyên tử carbon gần nhất"}
+    unit: "pm"
+    digits: 1
+  - key: far
+    label: {en: "Iron to the farthest carbon atom", vi: "Từ sắt đến nguyên tử carbon xa nhất"}
+    unit: "pm"
+    digits: 1
+  - key: rings
+    label: {en: "Nearest carbon atoms of the two rings", vi: "Hai nguyên tử carbon gần nhất của hai vòng"}
+    unit: "pm"
+    digits: 1
+say:
+  over:
+    en: "Corner over corner, the lowest form in the gas. All ten distances to iron are 206.4 pm."
+    vi: "Đỉnh nằm trên đỉnh, dạng thấp nhất trong pha khí. Cả mười khoảng cách đến sắt đều là 206,4 pm."
+  gap:
+    en: "Corner over gap, the top of the small hill. The ten distances to iron have not changed."
+    vi: "Đỉnh nằm trên khe, đỉnh của quả đồi nhỏ. Mười khoảng cách đến sắt không đổi."
+  between:
+    en: "In between. The angle changes, and the ten distances to iron do not."
+    vi: "Ở giữa hai vị trí. Góc thay đổi, còn mười khoảng cách đến sắt thì không."
+# From triangles: r = 144.0/(2 sin 36), the rings are 2 sqrt(206.4^2 - r^2) apart, and two corners at the angle a are sqrt(gap^2 + (2 r sin(a/2))^2) apart.
+checks:
+  - in: {ring: 0, turn: 20, tilt: 15}
+    out: {angle: 0, near: 206.4, far: 206.4, rings: 332.242378043, say: over}
+  - in: {ring: 36, turn: 0, tilt: 90}
+    out: {angle: 36, near: 206.4, far: 206.4, rings: 340.758400057, say: gap}
+  - in: {ring: 9, turn: -40, tilt: 30}
+    out: {angle: 9, near: 206.4, far: 206.4, rings: 332.797931993, say: between}
+  - in: {ring: 72, turn: 90, tilt: 0}
+    out: {angle: 0, near: 206.4, far: 206.4, rings: 332.242378043, say: over}
+  - in: {ring: 45, turn: 0, tilt: 0}
+    out: {angle: 27, near: 206.4, far: 206.4, rings: 337.12880162, say: between}

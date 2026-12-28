@@ -3,16 +3,26 @@ name: Books
 # The PDF and the EPUB of each volume with a written chapter.
 #   A tag vX.Y.Z:    `chb release` builds the books and makes the release with its notes (docs/releasing.md).
 #   By hand:         the same books of the newest text go to the prerelease "draft".
+#   By hand, tag=vX.Y.Z on main: the release of that tag once more, with this file and not the old one of the tag.
 
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: "A tag vX.Y.Z whose books this run builds and releases. Empty: the draft of main."
+        required: false
+        default: ""
+      hold:
+        description: "With tag: codes of volumes whose Vietnamese book stays out of this release, with spaces between them (F5 O2)."
+        required: false
+        default: ""
 
 permissions: {}
 
 concurrency:
-  group: books-${{ github.ref }}
+  group: books-${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || github.ref }} # two runs for one tag wait for each other
   cancel-in-progress: false # else a day with many merges never gives a draft; GitHub keeps only the newest run that waits
 
 env:
@@ -23,15 +33,28 @@ jobs:
   books:
     if: github.ref_type == 'tag' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 180 # 26 minutes for v0.1.12, with less than a third of the text of v0.1.14
+    timeout-minutes: 350 # 86 minutes for v0.1.16, more for each volume that comes; GitHub stops each job after 360 minutes
     permissions:
       contents: write # the release and its files
       issues: read # the open doubts in the notes
+    env:
+      TAG: ${{ inputs.tag || github.ref_type == 'tag' && github.ref_name || '' }} # the release that this run works for, or empty
     steps:
+      - name: Look at the form of the tag
+        if: env.TAG != ''
+        run: |
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then echo "The tag must look like v1.2.3."; exit 1; fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || '' }} # empty: the commit of the run
           persist-credentials: false
           fetch-depth: 0 # the version comes from the tags
+      - name: Let gh try again while the network fails (scripts/gh-again.sh)
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          git show "$GITHUB_SHA:scripts/gh-again.sh" >"$RUNNER_TEMP/bin/gh" # from the commit of this run: an old tag does not have it
+          chmod +x "$RUNNER_TEMP/bin/gh"
+          echo "$RUNNER_TEMP/bin" >>"$GITHUB_PATH"
       - name: Look for a written chapter
         id: look
         run: |
@@ -61,21 +84,46 @@ jobs:
           pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
           uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
           uv tool dir --bin >>"$GITHUB_PATH"
+      - name: Leave out the translated volumes on the hold list (i18n/vi/hold.txt)
+        if: steps.look.outputs.chapter == 'yes' && env.TAG != ''
+        env:
+          HOLD: ${{ inputs.hold }}
+        run: |
+          if [ -x scripts/hold-translations.sh ]; then scripts/hold-translations.sh; fi # a tag before v0.1.18 has no such file
+          for code in $HOLD; do # the same as the script does, for the codes that the person who starts the run gives
+            if [[ ! "$code" =~ ^[A-Z]+[0-9]+$ ]]; then echo "The code of a volume must look like F5."; exit 1; fi
+            file="$(git ls-files "i18n/vi/$code-*/99-back/*.md" | tail -n 1)"
+            [ -n "$file" ] || file="$(git ls-files "i18n/vi/$code-*/*.md" | tail -n 1)"
+            if [ -z "$file" ]; then echo "No volume $code is in i18n/vi."; exit 1; fi
+            git update-index --skip-worktree "$file"
+            rm -f "$file"
+            echo "$code in Vietnamese is not in this release."
+          done
       - name: Release the books of the tag
-        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'tag'
+        if: steps.look.outputs.chapter == 'yes' && env.TAG != ''
         env:
           GH_TOKEN: ${{ github.token }}
-        run: chb release "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
+        run: chb release "$TAG" --repo "$GITHUB_REPOSITORY"
+      - name: Keep the built books when the release failed
+        if: failure() && steps.look.outputs.chapter == 'yes' && env.TAG != ''
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: books-${{ env.TAG }}
+          path: .cache/release # the PDF and EPUB files and the notes of the release
+          include-hidden-files: true
+          if-no-files-found: ignore # the check stopped the run before the first book
+          compression-level: 0
+          retention-days: 3
       - name: Add the programs of the books and their data to the release
-        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'tag'
+        if: steps.look.outputs.chapter == 'yes' && env.TAG != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          file="chemistry3-examples-${GITHUB_REF_NAME}.zip"
-          scripts/examples-zip.sh "$GITHUB_REF_NAME" "$file"
-          gh release upload "$GITHUB_REF_NAME" "$file" --repo "$GITHUB_REPOSITORY" --clobber
+          file="chemistry3-examples-${TAG}.zip"
+          scripts/examples-zip.sh "$TAG" "$file"
+          gh release upload "$TAG" "$file" --repo "$GITHUB_REPOSITORY" --clobber
       - name: Build the draft books
-        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'branch'
+        if: steps.look.outputs.chapter == 'yes' && env.TAG == ''
         run: |
           version="draft-$(date -u +%Y-%m-%d)"
           chb build --all --formats pdf,epub --version "$version" --out books
@@ -86,7 +134,7 @@ jobs:
           done
           ls -l draft
       - name: Put the draft books in the prerelease
-        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'branch'
+        if: steps.look.outputs.chapter == 'yes' && env.TAG == ''
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}

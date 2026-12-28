@@ -77,7 +77,7 @@ Một tấm vách chia một chiếc bình. Bên trái có $n_1$ mol helium, bê
 
 *(d)* So với @eq:thr-shares. Vì sao lại là cùng một tổng?
 
-*(e)* Bây giờ cả hai bên đều là helium. Phép tính nói gì, và bạn chờ đợi điều gì? Bạn không cần gỡ mâu thuẫn này. Chương 4 sẽ gỡ.
+*(e)* Bây giờ cả hai bên đều là helium. Phép tính nói gì, và bạn nghĩ sẽ thấy điều gì? Bạn không cần gỡ mâu thuẫn này. Chương 4 sẽ gỡ.
 :::
 
 ::: exercise exr:thr-election {level=2 kind=context}

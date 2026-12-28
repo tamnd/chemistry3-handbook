@@ -8,6 +8,9 @@ chbFigure("fill-the-molecule", (function () {
 
   function mix(kind, hex) { return kind + '="' + hex + '" style="' + kind + ":color-mix(in srgb, " + hex + ' 80%, var(--ink, #1a1a1a))"'; }
   function text(c, x, y, s) { return '<text class="' + c + '" x="' + x + '" y="' + y + '" text-anchor="middle">' + s + "</text>"; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -49,7 +52,7 @@ chbFigure("fill-the-molecule", (function () {
       } else {
         out.push(text("lab", cx, 125, vi ? "không có liên kết" : "no bond"));
       }
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

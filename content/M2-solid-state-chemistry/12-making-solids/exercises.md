@@ -40,7 +40,7 @@ Look at the drawings in @fig:mks-touch, @fig:mks-gel and @fig:mks-frame.
 :::
 
 ::: exercise exr:mks-faces-of-spinel {level=1 kind=computation}
-The cell of spinel has 8 units of $\ce{MgAl2O4}$, and its edge is 808 pm. The molar mass is 142.27 g/mol.
+The cell of spinel has 8 units of $\ce{MgAl2O4}$, and its edge is 808 pm, from the volume of a mole [@robie1995]. The molar mass is 142.27 g/mol.
 
 1. Compute the density.
 2. How large are the faces of 1 g, when it consists of cubes with an edge of 0.50 µm?

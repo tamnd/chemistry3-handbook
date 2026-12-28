@@ -1,0 +1,13 @@
+key: vazquez1995
+type: article
+authors: [Gonzalo Vázquez, Estrella Alvarez, José M. Navaza]
+title: "Surface Tension of Alcohol + Water from 20 to 50 °C"
+journal: Journal of Chemical & Engineering Data
+volume: 40
+year: 1995
+pages: 611-614
+doi: 10.1021/je00019a016
+open: false
+note: "Title only. The site of the publisher is closed for us. Two papers that we read take their values from it or agree with it."
+uses:
+  P8/04: "Named as the table on which two sources lean."

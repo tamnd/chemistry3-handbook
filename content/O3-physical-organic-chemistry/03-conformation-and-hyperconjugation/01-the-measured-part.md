@@ -14,7 +14,7 @@ We call the two shapes the *gap form* and the form *on top*. Other books say *st
 
 Three valleys and three tops share the full circle. If the energy had no say, each angle would be as likely as any other. But a molecule at the top needs 12.5 kJ/mol more than one in the valley, and so for each molecule at the exact angle of the valley there are only
 
-$$ \mathrm{e}^{-12.5/2.48} = 0.0065 $$
+$$ \mathrm{e}^{-\qty{12.5}{}/\qty{2.48}{}} = \qty{0.0065}{} $$
 
 at the exact angle of the top. Between them the share changes smoothly.
 
@@ -35,7 +35,7 @@ You know a formula for the speed over a hill (@law:pas-eyring). The factor in fr
 
 *Solution.* The factor at 298 K is $\mathrm{e}^{-12.5/2.479} = 0.00646$. The speed is
 
-$$ k = \frac{k_\mathrm{B}T}{h}\,\mathrm{e}^{-E/RT} = 6.21 \times 10^{12} \times 0.00646 = 4.0 \times 10^{10} \text{ in one second.} $$
+$$ k = \frac{k_\mathrm{B}T}{h}\,\mathrm{e}^{-E/RT} = \qty{6.21}{} \times 10^{12} \times \qty{0.00646}{} = \qty{4.0}{} \times 10^{10} \text{ in one second.} $$
 
 One passage takes on average $1/k = 25$ ps. At 100 K $RT$ is 0.831 kJ/mol. The factor falls to $3.0 \times 10^{-7}$ and the speed to $6.2 \times 10^{5}$ in one second.
 

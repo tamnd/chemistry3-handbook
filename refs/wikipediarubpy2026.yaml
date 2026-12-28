@@ -1,0 +1,14 @@
+key: wikipediarubpy2026
+type: web
+title: "Tris(bipyridine)ruthenium(II) chloride"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Tris(bipyridine)ruthenium(II)_chloride
+accessed: 2026-12-28
+open: true
+note: "Read for the wavelengths, the absorption coefficient, the lifetimes in water and acetonitrile, and the yield of 2.8 percent in water with air in it."
+uses:
+  P9/02: "The row of the ruthenium complex in the table of five substances."
+  P9/08: "The colours, the lifetime in water, the place of the excited electron and the two pictures of its charge."
+  P9/04: "The lifetime of the ruthenium complex, 650 ns in water."
+  P9/13: "The colours and the lifetime of the ruthenium complex."

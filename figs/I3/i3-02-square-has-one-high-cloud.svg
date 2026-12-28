@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure i3-02-square-has-one-high-cloud from figs/I3/i3-02-clouds.py, function square; fig:ctn-square -->
-<metadata id="m3-figure">{"name": "i3-02-square-has-one-high-cloud", "source": "figs/I3/i3-02-clouds.py", "function": "square", "labels": ["fig:ctn-square"], "sha256": "1653784cdd0c8844c153e2a73d174bd196c69107c9aa92950403d50914e34dec", "kind": "orbital", "alt": "A flat square with a metal in the middle and four neighbours. Above and below the plane stands an empty cloud with two lobes. Beside it a list: four bonds 8, four full d clouds 8, one empty p cloud, total 16."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-square-has-one-high-cloud", "source": "figs/I3/i3-02-clouds.py", "function": "square", "labels": ["fig:ctn-square"], "sha256": "0e601c2d09d6003430b33f5543e0dcf18dfdd9b66ea74f43024e8186a50b9aea", "kind": "orbital", "alt": "A flat square with a metal in the middle and four neighbours. Above and below the plane stands an empty cloud with two lobes. Beside it a list: four bonds 8, four full d clouds 8, one empty p cloud, total 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

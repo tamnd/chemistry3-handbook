@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-08-oil-in-a-ball from figs/P8/p8-08-oil-in-a-ball.py, function load; fig:mcl-oil-in-a-ball -->
-<metadata id="m3-figure">{"name": "p8-08-oil-in-a-ball", "source": "figs/P8/p8-08-oil-in-a-ball.py", "function": "load", "labels": ["fig:mcl-oil-in-a-ball"], "sha256": "33c42252519e20042963775af76ea87cd77b7160ac26ff87de0f2ad8872a60c2", "kind": "particles", "alt": "Left: a ball of soap molecules, cut open, and three molecules of oil outside in the water. An arrow. Right: the same ball, a little wider, with the three molecules of oil in its middle between the tails. The oil molecules look the same as before."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-oil-in-a-ball", "source": "figs/P8/p8-08-oil-in-a-ball.py", "function": "load", "labels": ["fig:mcl-oil-in-a-ball"], "sha256": "4eedb656092b3dd48bf6dececed14d1672f7b611cf1e270c4f6ad7f873b049c7", "kind": "particles", "alt": "Left: a ball of soap molecules, cut open, and three molecules of oil outside in the water. An arrow. Right: the same ball, a little wider, with the three molecules of oil in its middle between the tails. The oil molecules look the same as before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

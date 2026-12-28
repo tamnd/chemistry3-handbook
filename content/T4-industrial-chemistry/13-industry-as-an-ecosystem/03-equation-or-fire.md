@@ -42,7 +42,7 @@ Now you can check your guess from the first page. Ammonia keeps 1.13 of 1.54 t, 
 
 ## One table for the volume {#sec:twn-table}
 
-Each chapter has filled its box. Put the lines on carbon dioxide under each other, and @fig:twn-split comes out.
+Most chapters have filled their box. Put the lines on carbon dioxide under each other, and @fig:twn-split comes out.
 
 ::: figure fig:twn-split {fig=t4-13-equation-or-fire width=1}
 Carbon dioxide that leaves the plant for one tonne of six products. Green comes from the equation, orange from the fire. The equation parts of ammonia, lime and cement follow from the raw material. The fire parts are those of good plants or of published means.

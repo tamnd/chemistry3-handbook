@@ -14,7 +14,7 @@ A volume about chemical plants could have a dangerous kit. This one has the smal
 What the three home labs need. A large dot says that the lab of this chapter uses the thing.
 :::
 
-Most of it is in a kitchen already (@fig:t4-kit-matrix). In the shop you may need a small bottle of food colour and a thin cup of clear plastic. Our guess is that this costs less than 5 US dollars, and nobody has checked it in a shop. You also need a tray, two old plastic bowls, a spoon and a clock. What was used in a lab does not go back to the kitchen.
+Most of it is in a kitchen already (@fig:t4-kit-matrix). From the shop you may need a small bottle of food colour, a thin cup of clear plastic, a kitchen thermometer and safety glasses. Our guess is that the colour and the cup together cost less than 5 US dollars. The thermometer and the glasses cost more, and nobody has checked a price in a shop. You also need a tray, two old plastic bowls, a spoon and a clock. What was used in a lab does not go back to the kitchen.
 
 All other labs need paper, a pencil and a calculator, and some of them need coins, dice or scissors with round ends. A child cuts only beside an adult.
 
@@ -36,7 +36,8 @@ Read the rules once with the person who will sit at the table with you. The safe
 ## If something goes wrong {#sec:t4-first-aid}
 
 - **Call the emergency number at once** when somebody chokes, cannot breathe, has a seizure or cannot be awakened. Do the same when somebody has swallowed, or may have swallowed, a battery. Do not wait for signs [@poisoncontrolfirstaid2026; @poisoncontrolbattery2026].
-- **Call the poison centre** when anything else was swallowed or is in an eye. Do not make the person vomit [@poisoncontrolfirstaid2026].
+- **Call the poison centre** when anything else was swallowed. Do not make the person vomit [@poisoncontrolfirstaid2026].
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
 - **Warm water on the skin that hurts:** hold the place under cool running water for 20 minutes. No ice and no butter [@nhsburns2026].
 - **If you are not sure, call.**
 

@@ -1,0 +1,2 @@
+- Fixed: M3 Chapter 3, the last problem about a white solid told the story of an old card the wrong way round. The card had the lines of the oxide and the name of the hydroxide.
+- Fixed: M3 Chapter 3, a line of aluminium oxide hydroxide stands at 38.8° and not at 39.0°, and the table says which of its two crystals is meant.

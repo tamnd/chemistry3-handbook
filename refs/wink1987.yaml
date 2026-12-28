@@ -1,0 +1,14 @@
+key: wink1987
+type: article
+authors: [David A. Wink, Peter C. Ford]
+title: "Reaction dynamics of the tricoordinate intermediates MCl(PPh3)2 (M = Rh or Ir) as probed by the flash photolysis of the carbonyls MCl(CO)(PPh3)2"
+journal: "Journal of the American Chemical Society"
+volume: 109
+number: 2
+pages: 436-442
+year: 1987
+doi: 10.1021/ja00236a022
+open: false
+note: "Only the title and the record in Crossref were read. The text takes from it no more than the title says, and no number."
+uses:
+  I3/10: "The complex with two phosphines was made by a flash of light from the relative with carbon monoxide and followed while it reacted."

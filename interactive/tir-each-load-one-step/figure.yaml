@@ -1,0 +1,53 @@
+# M3, chapter 13. A crack in a wide sheet under equal loads: 1/a = 1/a0 - N/B with a0 = 2.54 mm. B is fixed by the last measured point of the sheets in
+# data/M3/fatigue-naca (40.64 mm at 288,000 loads). One step is a*a/B. The still picture is figs/M3/m3-13-each-load-one-step.py.
+inputs:
+  - key: loads
+    label: {en: "Loads so far, in thousands", vi: "Số lần tải đã qua, nghìn lần"}
+    min: 0
+    max: 288
+    step: 2
+    start: 154
+readout:
+  - key: half
+    label: {en: "Half length of the crack", vi: "Nửa chiều dài của vết nứt"}
+    unit: mm
+    digits: 1
+  - key: step
+    label: {en: "Step for one load", vi: "Một lần tải, vết nứt dài thêm"}
+    unit: nm
+    digits: 0
+  - key: used
+    label: {en: "Used part of the life", vi: "Phần tuổi thọ đã dùng"}
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "The first load. One step is about thirty atoms long, and nobody sees it."
+    vi: "Lần tải đầu tiên. Một bước chỉ dài khoảng ba mươi nguyên tử, không ai nhìn thấy."
+  slow:
+    en: "The counter runs, and the crack hardly changes. All loads are equal."
+    vi: "Máy đếm vẫn chạy mà vết nứt gần như không đổi. Mọi lần tải đều như nhau."
+  faster:
+    en: "More than half of the life is gone. The loads are the same as before, but the steps are longer."
+    vi: "Hơn nửa tuổi thọ đã qua. Tải vẫn như trước, nhưng mỗi bước dài hơn."
+  last:
+    en: "Now the crack grows fast. The last loads are no larger than the first one."
+    vi: "Giờ vết nứt lớn rất nhanh. Những lần tải cuối không nặng hơn lần đầu."
+# Computed again in Python with 40 digits, without the program of the figure.
+checks:
+  - in: {loads: 0}
+    out: {half: 2.54, step: 8.26822916667, used: 0.0, say: start}
+  - in: {loads: 2}
+    out: {half: 2.55664482307, step: 8.37694896156, used: 0.694444444444, say: slow}
+  - in: {loads: 152}
+    out: {half: 5.02762886598, step: 32.394515889, used: 52.7777777778, say: slow}
+  - in: {loads: 154}
+    out: {half: 5.09326370757, step: 33.2458466552, used: 53.4722222222, say: faster}
+  - in: {loads: 230}
+    out: {half: 10.107357513, step: 130.924320116, used: 79.8611111111, say: faster}
+  - in: {loads: 268}
+    out: {half: 19.9053061224, step: 507.788421491, used: 93.0555555556, say: faster}
+  - in: {loads: 270}
+    out: {half: 20.975483871, step: 563.857093306, used: 93.75, say: last}
+  - in: {loads: 288}
+    out: {half: 40.64, step: 2116.66666667, used: 100.0, say: last}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure m2-12-three-views-spinel-grows from figs/M2/m2-12-three-views-spinel-grows.py, function views; fig:mks-three-views -->
-<metadata id="m3-figure">{"name": "m2-12-three-views-spinel-grows", "source": "figs/M2/m2-12-three-views-spinel-grows.py", "function": "views", "labels": ["fig:mks-three-views"], "sha256": "5bbc195b94aae6ae482a8bec9e6d3111975a1569ad7f0c654d4888e0455eeb39", "kind": "three-views", "alt": "Three panels. For the eye: a small heap of white powder. For the ions: a grain of magnesium oxide and a grain of aluminium oxide with a layer of spinel between them; magnesium ions walk through the layer to the right and aluminium ions to the left. On paper: MgO and Al2O3 give MgAl2O4."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-three-views-spinel-grows", "source": "figs/M2/m2-12-three-views-spinel-grows.py", "function": "views", "labels": ["fig:mks-three-views"], "sha256": "d2802a1d413c60fe55d163d8dc0e1eb0ab7504db1d88c0914eb801d1c5b731a6", "kind": "three-views", "alt": "Three panels. For the eye: a small heap of white powder. For the ions: a grain of magnesium oxide and a grain of aluminium oxide with a layer of spinel between them; magnesium ions walk through the layer to the right and aluminium ions to the left. On paper: MgO and Al2O3 give MgAl2O4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

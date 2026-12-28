@@ -6,6 +6,9 @@ chbFigure("cbr-which-saves-more", (function () {
   function px(s) { return X0 + (s - 80) / 20 * (X1 - X0); }
   function py(l) { return Y0 - l / 1.5 * (Y0 - Y1); }
   function wrong(s) { return (1 / s - 1) * (1 + LOST); }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
   return {
     view: "0 0 " + W + " " + H,
     model: function (v) {
@@ -28,7 +31,7 @@ chbFigure("cbr-which-saves-more", (function () {
         out += '<path d="M' + t.f2(X0 - 32 + w - u * r[3] / 1.5) + " " + (r[0] + 4) + 'v26" style="fill:none;stroke:' + ink(r[4]) + ';stroke-width:1.5;stroke-dasharray:3 2"/>';
         out += text(X1, r[0] + 22, (vi ? "giảm nửa: bớt " : "halved: saves ") + r[3].toFixed(2) + " kg", "end", r[4]);
       }
-      return out;
+      return decimals(out, t);
     }
   };
 })());

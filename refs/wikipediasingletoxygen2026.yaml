@@ -1,0 +1,12 @@
+key: wikipediasingletoxygen2026
+type: web
+title: "Singlet oxygen"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Singlet_oxygen
+accessed: 2026-12-28
+open: true
+note: "Read for the lifetime in the gas and for the carotenoids in the leaf."
+uses:
+  P9/04: "Singlet oxygen lives much longer in the gas than in water, and what the carotenoids of a leaf do."
+  P9/07: "The energy of 94.3 kJ/mol, the dyes that make it, and its harm to skin."

@@ -193,7 +193,7 @@ class Paper:
             c.segment(p, (p[0], p[1] - 0.1), width=0.8)
             if grid:
                 c.segment(p, (p[0], self.y[1]), color="light", width=0.5)
-            c.text((p[0], p[1] - 0.12), STRUT + (names[i] if names else f"{t:g}"), pos="below", size="small", gap=0)
+            c.text((p[0], p[1] - 0.12), STRUT + (names[i] if names else f"{t:g}".replace("-", "−")), pos="below", size="small", gap=0)
         if says:
             c.text(((self.x[0] + self.x[1]) / 2, self.y[0] - 0.55), STRUT + says, pos="below", size="small", gap=0)
 
@@ -205,7 +205,7 @@ class Paper:
             c.segment(p, (p[0] - 0.1, p[1]), width=0.8)
             if grid:
                 c.segment(p, (self.x[1], p[1]), color="light", width=0.5)
-            c.text((p[0] - 0.14, p[1]), STRUT + (names[i] if names else f"{t:g}"), pos="left", size="small", gap=0)
+            c.text((p[0] - 0.14, p[1]), STRUT + (names[i] if names else f"{t:g}".replace("-", "−")), pos="left", size="small", gap=0)
         if says:
             c.text((self.x[0] - 0.1, self.y[1] + 0.3), STRUT + says, pos="right", size="small", gap=0)
 

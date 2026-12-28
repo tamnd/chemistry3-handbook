@@ -1,0 +1,13 @@
+key: roth1960
+type: article
+authors: [W. L. Roth]
+title: "Defects in the crystal and magnetic structures of ferrous oxide"
+journal: "Acta Crystallographica"
+volume: 13
+year: 1960
+pages: "140-149"
+doi: 10.1107/S0365110X60000297
+open: false
+note: "Only the title was read. What it found is told after the review gavarri2018."
+uses:
+  M2/10: "The first sign that the faults in wüstite stand together."

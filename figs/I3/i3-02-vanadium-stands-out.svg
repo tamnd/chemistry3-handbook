@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i3-02-vanadium-stands-out from figs/I3/i3-02-row.py, function vanadium; fig:ctn-vanadium -->
-<metadata id="m3-figure">{"name": "i3-02-vanadium-stands-out", "source": "figs/I3/i3-02-row.py", "function": "vanadium", "labels": ["fig:ctn-vanadium"], "sha256": "7ba683a8e684bd024ef8e997a124eec06aaec84555c1b9718c58c24c1dea495c", "kind": "structure", "alt": "Three panels. Left manganese with five carbon monoxide and an empty place at the sixth corner. In the middle vanadium with six, and a second metal finds no place. Right the vanadium ion with one electron more."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-vanadium-stands-out", "source": "figs/I3/i3-02-row.py", "function": "vanadium", "labels": ["fig:ctn-vanadium"], "sha256": "a233d0d6907cc10ff12b119e7f8fc3278dd4db2d8914b7e64d1ade9f8e91f5a3", "kind": "structure", "alt": "Three panels. Left manganese with five carbon monoxide and an empty place at the sixth corner. In the middle vanadium with six, and a second metal finds no place. Right the vanadium ion with one electron more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

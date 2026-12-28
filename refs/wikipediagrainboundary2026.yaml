@@ -1,0 +1,11 @@
+key: wikipediagrainboundary2026
+type: web
+title: "Grain boundary"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Grain_boundary
+accessed: 2026-12-28
+open: true
+note: "Once people thought of an amorphous layer between the grains, and electron microscopes corrected this. Corrosion and precipitation prefer grain boundaries."
+uses:
+  M3/02: "The old idea of a glass between the grains, and what happens at borders."

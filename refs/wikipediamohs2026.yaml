@@ -6,4 +6,7 @@ year: 2026
 url: "https://en.wikipedia.org/wiki/Mohs_scale"
 accessed: 2026-12-23
 open: true
-note: "The hardness of minerals and of some elements and compounds on the scale of Mohs, as graphite 1 to 2, silicon 6.5, quartz 7, moissanite 9 to 9.5 and diamond 10. The papers that the page cites were not opened."
+note: "The hardness of minerals and of some elements and compounds on the scale of Mohs, as graphite 1 to 2, copper 2.5 to 3, ordinary steel 4 to 4.5, glass 5.5, silicon 6.5, quartz 7, moissanite 9 to 9.5 and diamond 10. The papers that the page cites were not opened."
+uses:
+  M3/04: "The order of scratching from copper to diamond."
+  M3/01: "The hardness of a key, of glass, of diamond and of graphite."

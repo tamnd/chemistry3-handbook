@@ -1,0 +1,12 @@
+key: compton1927
+type: lecture
+authors: [Arthur H. Compton]
+title: "X-rays as a branch of optics. Nobel Lecture, 12 December 1927"
+publisher: "The Nobel Foundation"
+year: 1927
+url: "https://www.nobelprize.org/uploads/2018/06/compton-lecture.pdf"
+accessed: 2026-12-28
+open: true
+note: "Read in part: the pages on scattered X-rays and on the recoil electrons."
+uses:
+  P10/05: "A photon that hits an electron like a ball."

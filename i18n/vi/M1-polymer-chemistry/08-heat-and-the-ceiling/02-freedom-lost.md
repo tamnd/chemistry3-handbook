@@ -36,7 +36,7 @@ Con số này có riêng cho styrene không? Hãy làm như vậy với ba monom
 Các chất lỏng lấy từ WebBook [@nistmonomers2026], và các polymer từ ba bảng của cùng một loạt bài [@gaur1982styrene, page 323] [@gaur1982acrylic, page 1073] [@gaur1983carbon, pages 42 and 58].
 
 ::: figure fig:cei-entropy-same {fig=m1-08-entropy-nearly-the-same width=1}
-Nhiệt và entropy của sự lớn lên ở bốn monomer, mỗi giá trị vẽ thành phần của giá trị ở styrene. Nhiệt đi từ khoảng một nửa đến hơn một chút. Entropy thì nằm sát nhau. Entropy là số đo; nhiệt của ba monomer đầu là số đo, còn nhiệt của isoprene được tính từ trần của nó, 466 °C, và entropy của nó.
+Nhiệt và entropy của sự lớn lên ở bốn monomer, mỗi giá trị vẽ thành phần của giá trị ở styrene. Nhiệt đi từ khoảng một nửa giá trị ấy đến nhỉnh hơn giá trị ấy. Entropy thì nằm sát nhau. Entropy là số đo; nhiệt của ba monomer đầu là số đo, còn nhiệt của isoprene được tính từ trần của nó, 466 °C, và entropy của nó.
 :::
 
 Bốn phân tử trông khác nhau, và hai trong số chúng có vòng benzene (benzen). Vậy mà bốn phần mất đi đều nằm giữa 99 và 120. Vì sao? Phân tử tự do nào cũng có cùng những loại tự do để mất, dù nó trông thế nào. Nó đi được theo ba hướng, và quay được quanh ba trục. Tổng cộng là sáu. Còn những gì xảy ra *bên trong* phân tử thì thay đổi ít hơn nhiều khi nó nối vào. Vậy phần mất đi liên quan nhiều đến con số sáu và ít đến các nhóm.
@@ -69,7 +69,7 @@ Hãy lấy $\Delta H = -70$ kJ/mol và $\Delta S = -104$ J/(mol K) cho styrene, 
 Hai mặt của sự lớn lên với các con số của styrene. Nhiệt toả ra là một đường nằm ngang. Giá của sự tự do đã mất, tức $T$ nhân với phần entropy mất đi, thì đi lên. Bên trái chỗ cắt nhau, mạch lớn lên; bên phải, mạch mở ra. Tính từ $-70$ kJ/mol và $-104$ J/(mol K).
 :::
 
-Vậy hơi nóng không phải phá một liên kết mạnh nào để xoay chuyển tình thế. Nó làm cho sự tự do đáng giá hơn. Với nước cũng như thế: nước đá chịu thua ở 0 °C, không phải vì nhiệt đã phá các phân tử nước, mà vì ở nhiệt độ ấy sự tự do của chất lỏng nặng hơn phần nhiệt mà tinh thể giữ lại (@der:why-turning-temperature, Chương 4).
+Vậy khi nóng lên, không cần phá một liên kết mạnh nào mới xoay chuyển được tình thế. Nhiệt độ cao làm cho sự tự do đáng giá hơn. Với nước cũng như thế: nước đá chịu thua ở 0 °C, không phải vì nhiệt đã phá các phân tử nước, mà vì ở nhiệt độ ấy sự tự do của chất lỏng nặng hơn phần nhiệt mà tinh thể giữ lại (@der:why-turning-temperature, Chương 4).
 
 ::: figure fig:cei-check-signs {fig=m1-08-check-sign-of-both width=1}
 Cho câu 2 của phần tự kiểm tra. Bốn loại biến đổi, theo dấu của $\Delta H$ và $\Delta S$. Cột cuối dành cho bạn.

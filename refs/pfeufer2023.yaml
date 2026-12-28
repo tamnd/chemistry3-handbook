@@ -11,3 +11,5 @@ open: true
 note: "Data set, licence CC BY 4.0. The spelling of the title is that of the record. Fits of pictures of hanging drops. No paper to the data was found. The rows that the book uses are in data/P8/hanging-drops."
 uses:
   P8/01: "The tension of water from 250 pictures of two hanging drops, and a drop with a molecule that goes to the surface."
+  P8/04: "The tension of a hanging drop that falls for half an hour."
+  P8/99: "The source of data/P8/hanging-drops, on the page with the data."

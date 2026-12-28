@@ -1,0 +1,15 @@
+key: emmett2017
+type: article
+authors: [Louise Emmett, Kathy Willowson, John Violet, Jane Shin, Ashley Blanksby, Jonathan Lee]
+title: "Lutetium 177 PSMA radionuclide therapy for men with prostate cancer: a review of the current literature and discussion of practical aspects of therapy"
+journal: "Journal of Medical Radiation Sciences"
+year: 2017
+volume: 64
+number: 1
+pages: "52-60"
+doi: 10.1002/jmrs.227
+accessed: 2026-12-28
+open: true
+note: "CC BY-NC-ND, facts only. The protein PSMA on cells of prostate cancer, where else it sits, that some tumours do not have it, and that it is taken into the cell. Amounts and plans of treatment are not printed in the book."
+uses:
+  P10/13: "The address PSMA: where it is found and where it is missing."

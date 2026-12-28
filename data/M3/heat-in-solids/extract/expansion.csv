@@ -1,0 +1,21 @@
+symbol,name,expansion_1e-6_per_K,page
+Al,aluminium,23.0,3
+Be,beryllium,11.2,3
+C,diamond,1.0,4
+Cr,chromium,5.1,4
+Cu,copper,16.7,4
+Au,gold,14.1,4
+Fe,iron,11.6,5
+Pb,lead,29,5
+Mg,magnesium,25.4,5
+Mo,molybdenum,5.07,6
+Ni,nickel,12.6,6
+Pt,platinum,8.9,7
+Si,silicon,2.32,7
+Ag,silver,19.2,7
+Sn,tin,20.5,8
+Ti,titanium,8.3,8
+W,tungsten,4.49,8
+,steel SAE 1020,11.7,10
+,steel SAE 1095,13.2,10
+,steel AISI 304,15.9,11

@@ -1,0 +1,11 @@
+molecule,quantity,value_kJ_mol,error_kJ_mol,reference
+ethene,formation of the gas,52.47,,"Chase, 1998"
+ethene,formation of the gas,52.4,0.5,"Manion, 2002"
+"1,3-butadiene",formation of the gas,108.8,0.79,"Prosen, Maron, et al., 1951"
+"1,3-butadiene",formation of the gas,111.9,0.96,"Prosen and Rossini, 1945"
+cyclobutene,formation of the gas,157,2,"Wiberg and Fenoglio, 1968"
+cyclobutane,formation of the liquid,3.0,,"Kaarsemaker and Coops, 1952"
+cyclobutane,formation of the liquid,3.1,,"Coops and Kaarsemaker, 1950"
+cyclobutane,vaporization,23.92,,"Majer and Svoboda, 1985"
+cyclobutane,vaporization,23.2,,"Kaarsemaker and Coops, 1952"
+cyclobutane,vaporization,23.3,0.4,"Coops and Kaarsemaker, 1950"

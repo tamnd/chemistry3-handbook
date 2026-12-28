@@ -1,0 +1,16 @@
+key: bhattacharjee2021
+type: article
+title: "Key of Suppressed Triplet Nonradiative Transition-Dependent Chemical Backbone for Spatial Self-Tunable Afterglow"
+authors: [I. Bhattacharjee, K. Hayashi, S. Hirata]
+journal: "JACS Au"
+year: 2021
+volume: "1"
+issue: "7"
+pages: "945-954"
+doi: 10.1021/jacsau.1c00132
+accessed: 2026-12-28
+open: true
+note: "Only the abstract read. An afterglow at room temperature with a lifetime of about 2 s."
+uses:
+  P9/02: "The slowest point of the scale, an afterglow of about two seconds."
+  P9/04: "An afterglow of about two seconds in a warm solid."

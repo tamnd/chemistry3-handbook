@@ -8,3 +8,6 @@ url: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nbsspecialpublication260-90.pdf
 accessed: 2026-12-23
 open: true
 note: Stainless steel has 14.3 W/(m K) at 300 K, 16.2 at 400 K and 17.8 at 500 K.
+uses:
+  M3/10: "The conductivity of stainless steel, 14.3 W/(m K) at 300 K."
+  M3/99: "Solids and heat, Table G."

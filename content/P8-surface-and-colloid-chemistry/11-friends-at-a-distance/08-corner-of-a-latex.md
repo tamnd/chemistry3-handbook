@@ -31,7 +31,7 @@ The balls are of latex with a plus charge, and the salt is table salt. $W$ is th
 
 ## What the ten points say {#sec:dlv-what-ten-points-say}
 
-A straight line by the rule of the smallest squares through the seven points that fall gives a slope of −7.4 and a corner at 0.20 mol/L. With the four points up to 0.12 mol/L the corner is at 0.21. So the bend moves it by five percent or so. The authors write that such a number is uncertain by 10 to 20 percent anyway [@galli2020].
+A straight line by the rule of the smallest squares through the six points up to 0.18 mol/L gives a slope of −7.4 and a corner at 0.20 mol/L. With the four points up to 0.12 mol/L the corner is at 0.21. So the bend moves it by five percent or so. The authors write that such a number is uncertain by 10 to 20 percent anyway [@galli2020].
 
 The slope means: twice the salt, about 170 times faster. Try to find another thing in a kitchen that answers so sharply to a dose.
 
@@ -39,7 +39,7 @@ The three times are 4.0 days, 1.6 hours and 26 seconds. For real balls these are
 
 And the 0.88? $W$ compares with the *fastest* clumping that the authors measured, and this has an error like all the others. Ten percent up or down is noise.
 
-We have kept one thing back. The same file holds a second kind of balls. They wait for you at the end of Chapter 12. Do not look yet.
+We have kept one thing back. The same file holds a second kind of balls. They wait for you at the end of Chapter 13. Do not look yet.
 
 ::: check chk:dlv-corner (Check yourself)
 1. Someone measures only at 0.35, 0.60 and 1.0 mol/L. What can he say about the corner?

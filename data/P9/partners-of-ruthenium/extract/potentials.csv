@@ -1,0 +1,6 @@
+# [Ru(bpy)3] in acetonitrile with 0.1 mol/L of salt at 22 C, against the calomel electrode, in V, each with a doubt of 0.07 V
+pair,volts
+Ru3+/Ru2+,1.29
+Ru3+/Ru2+*,-0.81
+Ru2+*/Ru+,0.77
+Ru2+/Ru+,-1.33

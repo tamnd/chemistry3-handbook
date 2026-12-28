@@ -22,7 +22,7 @@ inputs:
     start: 3
 readout:
   - key: carbon
-    label: {en: "Carbon, percent of its mass", vi: "Cacbon, phần trăm khối lượng"}
+    label: {en: "Carbon, percent of its mass", vi: "Carbon, phần trăm khối lượng"}
     digits: 3
   - key: tonnes
     label: {en: "Made in 2020, in million tonnes", vi: "Sản lượng năm 2020, tính bằng triệu tấn"}
@@ -30,19 +30,19 @@ readout:
 say:
   ammonia:
     en: "Ammonia has no carbon. It brings the nitrogen of the air to the fields."
-    vi: "Amoniac không có cacbon. Nó đưa nitơ của không khí ra đồng ruộng."
+    vi: "Ammonia không có carbon. Nó đưa nitơ của không khí ra đồng ruộng."
   methanol:
     en: "Methanol has one carbon atom and one OH group. Glues for wood boards start here."
-    vi: "Methanol có một nguyên tử cacbon và một nhóm OH. Keo dán ván gỗ bắt đầu từ đây."
+    vi: "Methanol có một nguyên tử carbon và một nhóm OH. Keo dán ván gỗ bắt đầu từ đây."
   ethene:
     en: "Ethene is two carbon atoms with a double bond. The double bond is the place where new things join."
-    vi: "Ethene là hai nguyên tử cacbon với một liên kết đôi. Liên kết đôi là chỗ để những phần mới gắn vào."
+    vi: "Ethene là hai nguyên tử carbon với một liên kết đôi. Liên kết đôi là chỗ để những phần mới gắn vào."
   propene:
     en: "Propene is ethene with one more carbon atom. It has the same double bond."
-    vi: "Propene là ethene có thêm một nguyên tử cacbon. Nó có cùng liên kết đôi ấy."
+    vi: "Propene là ethene có thêm một nguyên tử carbon. Nó có cùng liên kết đôi ấy."
   benzene:
     en: "Benzene is a flat ring of six. With one or two extra carbon atoms on it, it is toluene or a xylene."
-    vi: "Benzene là một vòng phẳng sáu cạnh. Gắn thêm một hay hai nguyên tử cacbon, nó thành toluene hay xylene."
+    vi: "Benzene là một vòng phẳng sáu cạnh. Gắn thêm một hay hai nguyên tử carbon, nó thành toluene hay xylene."
 checks:
   - in: {turn: 30, tilt: -30, which: 1}
     out: {carbon: 0, tonnes: 185, say: ammonia}

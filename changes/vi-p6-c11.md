@@ -1,0 +1,2 @@
+- Added: Chapter 11 of P6, The Structure of a Liquid, in Vietnamese, with its figures.
+- Fixed: The description of one problem figure in Chapter 11 of P6 now gives the first peak of curve B as 2.1.

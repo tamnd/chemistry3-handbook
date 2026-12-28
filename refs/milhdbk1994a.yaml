@@ -1,0 +1,17 @@
+key: milhdbk1994a
+type: report
+authors: [U.S. Department of Defense]
+last_names: [U.S. Department of Defense]
+title: "Metallic Materials and Elements for Aerospace Vehicle Structures, MIL-HDBK-5G, Volume 1"
+publisher: U.S. Department of Defense
+year: 1994
+url: https://archive.org/details/DTIC_ADA295150
+accessed: 2026-12-28
+open: true
+note: "Read for the modulus, the density and the design strengths of three metals: Table 2.2.1.0(b) for the steel AISI 1025 (page 2-7), Table 3.6.2.0(b1) for the aluminium alloy 6061-T6 (page 3-244) and Table 4.2.1.0(b) for the magnesium alloy AZ31B (page 4-8). The values stand in pounds and inches. We read them from the pictures of the pages."
+uses:
+  M3/14: "density, modulus and yield stress of the metals in the table of the milestone"
+  M3/05: "Modulus, density and yield strength of the steel, the aluminium alloy and the magnesium alloy."
+  M3/12: "Modulus and yield strength of the steel, in a problem about an advertisement."
+  M3/00: "The aluminium of the tent pole in the first figure of the preface."
+  M3/99: "Metals of Table B, the map."

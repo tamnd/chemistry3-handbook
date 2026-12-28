@@ -47,7 +47,7 @@ say:
     vi: "Nước, cùng nhịp. Hai liên kết cùng dài ra rồi cùng ngắn lại."
   w2:
     en: "Water, the bend. The angle opens and closes."
-    vi: "Nước, điệu múa gập. Góc mở ra rồi khép lại."
+    vi: "Nước, điệu múa uốn. Góc mở ra rồi khép lại."
   w3:
     en: "Water, against each other. One bond gets longer while the other gets shorter."
     vi: "Nước, ngược nhau. Một liên kết dài ra trong khi liên kết kia ngắn lại."
@@ -56,10 +56,10 @@ say:
     vi: "Carbon dioxide, cùng nhịp. Nguyên tử carbon đứng yên."
   c2:
     en: "Carbon dioxide, the bend, up and down. Turn dance 6 and find this one again."
-    vi: "Carbon dioxide, điệu múa gập, lên và xuống. Hãy xoay điệu múa số 6 để gặp lại điệu này."
+    vi: "Carbon dioxide, điệu múa uốn, lên và xuống. Hãy xoay điệu múa số 6 để gặp lại điệu này."
   c2b:
     en: "Carbon dioxide, the same bend, to you and away. Tilt it by 90 degrees, and it looks like dance 5."
-    vi: "Carbon dioxide, vẫn điệu múa gập, về phía bạn rồi ra xa. Nghiêng 90 độ thì nó trông như điệu múa số 5."
+    vi: "Carbon dioxide, vẫn điệu múa uốn, về phía bạn rồi ra xa. Nghiêng 90 độ thì nó trông như điệu múa số 5."
   c3:
     en: "Carbon dioxide, against each other. The carbon atom goes one way and both oxygen atoms go the other way."
     vi: "Carbon dioxide, ngược nhau. Nguyên tử carbon đi một phía, cả hai nguyên tử oxygen đi phía kia."

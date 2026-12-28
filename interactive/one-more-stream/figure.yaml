@@ -1,0 +1,60 @@
+# P9, chapter 6. Excited quinine with one more way out. Light 2.83 and heat 2.35 in 1e7 per second; the partner has k_q times its concentration.
+# The still picture is figs/P9/p9-06-ways.py, p9-06-one-more-stream.
+inputs:
+  - key: conc
+    label: {en: "Partner, mmol/L", vi: "Chất dập tắt, mmol/L"}
+    min: 0
+    max: 20
+    step: 1
+    start: 10
+  - key: speed
+    label: {en: "Rate constant of the partner, in 1,000,000,000 L/(mol s)", vi: "Hằng số tốc độ dập tắt, tính bằng 1.000.000.000 L/(mol s)"}
+    min: 0.2
+    max: 10
+    step: 0.2
+    start: 5.2
+readout:
+  - key: glow
+    label: {en: "Share as light", vi: "Phần ra thành ánh sáng"}
+    unit: "%"
+    digits: 1
+  - key: loss
+    label: {en: "Share as heat", vi: "Phần ra thành nhiệt"}
+    unit: "%"
+    digits: 1
+  - key: robbed
+    label: {en: "Share for the partner", vi: "Phần chất dập tắt lấy"}
+    unit: "%"
+    digits: 1
+  - key: life
+    label: {en: "Lifetime", vi: "Thời gian sống"}
+    unit: "ns"
+    digits: 2
+say:
+  alone:
+    en: "No partner. The molecule has its two own ways, and it lives 19.3 ns."
+    vi: "Không có chất dập tắt. Phân tử chỉ có hai lối ra của riêng nó và sống 19,3 ns."
+  less:
+    en: "The partner takes less than one half. The blue stream is as wide as before, but its share is smaller."
+    vi: "Chất dập tắt lấy ít hơn một nửa. Dòng màu xanh vẫn rộng như trước, nhưng phần của nó nhỏ hơn."
+  half:
+    en: "The partner takes one half or more. The blue stream is still as wide as before."
+    vi: "Chất dập tắt lấy một nửa hoặc hơn. Dòng màu xanh vẫn rộng như trước."
+# From the same formulas in Python.
+checks:
+  - in: {conc: 10, speed: 5.2}
+    out: {glow: 27.26396917148, loss: 22.63969171484, robbed: 50.09633911368, life: 9.633911368015, say: half}
+  - in: {conc: 0, speed: 5.2}
+    out: {glow: 54.6332046332, loss: 45.3667953668, robbed: 0, life: 19.30501930502, say: alone}
+  - in: {conc: 20, speed: 5.2}
+    out: {glow: 18.16431322208, loss: 15.08344030809, robbed: 66.75224646983, life: 6.418485237484, say: half}
+  - in: {conc: 20, speed: 10}
+    out: {glow: 11.23907863384, loss: 9.33280381255, robbed: 79.42811755361, life: 3.971405877681, say: half}
+  - in: {conc: 1, speed: 0.2}
+    out: {glow: 54.42307692308, loss: 45.19230769231, robbed: 0.3846153846154, life: 19.23076923077, say: less}
+  - in: {conc: 5, speed: 10}
+    out: {glow: 27.79960707269, loss: 23.08447937132, robbed: 49.11591355599, life: 9.823182711198, say: less}
+  - in: {conc: 6, speed: 10}
+    out: {glow: 25.31305903399, loss: 21.01967799642, robbed: 53.66726296959, life: 8.944543828265, say: half}
+  - in: {conc: 20, speed: 0.2}
+    out: {glow: 50.71684587814, loss: 42.1146953405, robbed: 7.168458781362, life: 17.92114695341, say: less}
