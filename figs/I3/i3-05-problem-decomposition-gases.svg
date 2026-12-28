@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-05-problem-decomposition-gases from figs/I3/i3-05-tasks.py, function gases; fig:mca-problem-gases -->
-<metadata id="m3-figure">{"name": "i3-05-problem-decomposition-gases", "source": "figs/I3/i3-05-tasks.py", "function": "gases", "labels": ["fig:mca-problem-gases"], "sha256": "9952b19c507d329a6a8223db6a494f62ab57feb1af3f26e30a8e12dc61139c12", "kind": "graph", "alt": "Bars for the gases from four compounds with two equal groups R on one metal. A: ethene 1.0 and ethane 1.0. B: methane 1.4. C: but-1-ene 1.0 and butane 1.0. D: ethane 1.0."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-problem-decomposition-gases", "source": "figs/I3/i3-05-tasks.py", "function": "gases", "labels": ["fig:mca-problem-gases"], "sha256": "7ca8c5651e808eadbab99d160b8184ccc136df1d6ddc43524fb5ecf36e51a87e", "kind": "graph", "alt": "Bars for the gases from four compounds with two equal groups R on one metal. A: ethene 1.0 and ethane 1.0. B: methane 1.4. C: but-1-ene 1.0 and butane 1.0. D: ethane 1.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
