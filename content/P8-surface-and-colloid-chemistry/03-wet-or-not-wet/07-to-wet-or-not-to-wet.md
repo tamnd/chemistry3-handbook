@@ -17,7 +17,7 @@ Now washing-up liquid comes in. Its molecules have a head that likes water and a
 In real life it seldom gets that far. In one study a drop of olive oil lay on glass under water. When fatty acids in the oil were turned to soap, the angle through the oil grew. At last most of the drop rose from the glass in one piece, but a neck formed, and a little oil stayed behind [@tsompou2025]. That is why you still need the sponge. The liquid makes the grease *easy* to move, and the sponge moves it.
 
 ::: pitfall pit:wtn-soap-cuts-grease (Soap does not dissolve the spot in the water first)
-"Soap dissolves fat." At the end tiny drops of fat do float in the water, and Chapter 5 shows how they are wrapped. But the first step is at the rim. A plate gets clean because the water takes the *plate* away from the fat.
+"Soap dissolves fat." At the end tiny drops of fat do float in the water, and Chapter 8 shows how they are wrapped. But the first step is at the rim. A plate gets clean because the water takes the *plate* away from the fat.
 :::
 
 ## Painting and printing: how far shall it run? {#sec:wtn-painting-and-printing}

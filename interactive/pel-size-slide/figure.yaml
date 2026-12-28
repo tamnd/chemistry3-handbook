@@ -1,0 +1,51 @@
+# T6, chapter 9. The effectiveness factor of a sphere with phi = (R/3) sqrt(k/D), for the bead of the chapter: D = 1.0e-9 m2/s, invented.
+# The still picture is figs/T6/t6-09-size-slide.py.
+inputs:
+  - key: width
+    label: {en: "Width of the bead, mm", vi: "Bề rộng của hạt, mm"}
+    min: 0.05
+    max: 4
+    step: 0.05
+    start: 1
+  - key: fast
+    label: {en: "Rate constant k, 1/s", vi: "Hằng số tốc độ k, 1/s"}
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 1
+readout:
+  - key: modulus
+    label: {en: "Modulus φ", vi: "Môđun φ"}
+    digits: 2
+  - key: share
+    label: {en: "Share of the bead that works", vi: "Phần của hạt làm việc"}
+    unit: "%"
+    digits: 1
+  - key: grams
+    label: {en: "Grams for the work of 1 g of fine powder", vi: "Số gam cho bằng việc của 1 g bột mịn"}
+    unit: "g"
+    digits: 1
+say:
+  small:
+    en: "The bead is small enough. A still finer one does hardly more."
+    vi: "Hạt đã đủ nhỏ. Hạt nhỏ hơn nữa cũng hầu như không làm thêm được gì."
+  between:
+    en: "Part of the bead works less than it could. A bead of half the width does more for each gram."
+    vi: "Một phần của hạt làm việc ít hơn khả năng. Hạt rộng bằng một nửa làm được nhiều hơn trên mỗi gam."
+  large:
+    en: "Only a skin works. Half the width gives nearly twice the work for each gram."
+    vi: "Chỉ một lớp vỏ làm việc. Bề rộng giảm một nửa thì việc trên mỗi gam gần gấp đôi."
+# A second calculation: the level in the sphere from its series, and Simpson's rule over the shells.
+checks:
+  - in: {width: 0.05, fast: 1}
+    out: {modulus: 0.2635231383474, share: 96.06676857535, grams: 1.040942684791, say: small}
+  - in: {width: 0.2, fast: 1}
+    out: {modulus: 1.054092553389, share: 65.20890312659, grams: 1.533532925801, say: between}
+  - in: {width: 1, fast: 1}
+    out: {modulus: 5.270462766947, share: 17.77366596101, grams: 5.626301305502, say: large}
+  - in: {width: 4, fast: 1}
+    out: {modulus: 21.08185106779, share: 4.668416490253, grams: 21.42053953601, say: large}
+  - in: {width: 1, fast: 4}
+    out: {modulus: 10.54092553389, share: 9.186832980505, grams: 10.88514401124, say: large}
+  - in: {width: 2, fast: 0.1}
+    out: {modulus: 3.333333333333, share: 27.00000012367, grams: 3.703703686739, say: large}

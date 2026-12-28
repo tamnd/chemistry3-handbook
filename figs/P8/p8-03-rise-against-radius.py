@@ -6,14 +6,14 @@ from chb.figlib import FULL, figure
 from chb.figlib import physics as ph
 
 COLOURS = "real"
-MARKS = [(0.15, "gaps that hold 100 m of water", "right"), (32, "pipes at the tips of a tree, 47 cm", "right"),
-         (54, "pipes at the foot of its trunk, 27 cm", "left"), (500, "a glass tube, 30 mm", "above")]
+MARKS = [(0.15, "gaps that hold 100 m of water", "right"), (32, "pipes at the tips of a tree, 46 cm", "right"),
+         (54, "pipes at the foot of its trunk, 28 cm", "left"), (500, "a glass tube, 30 mm", "above")]
 
 
 @figure("p8-03-rise-against-radius", size=(0.95 * FULL, 2.85), kind="graph",
         alt="Height of water against the radius of the tube, both axes in steps of ten. A straight line falls from 149 metres at 0.1 "
-            "micrometre to 15 millimetres at 1 millimetre. Marks lie at 0.15 micrometre and 100 metres, at 32 micrometres and 47 "
-            "centimetres, at 54 micrometres and 27 centimetres, and at 0.5 millimetre and 30 millimetres.")
+            "micrometre to 15 millimetres at 1 millimetre. Marks lie at 0.15 micrometre and 100 metres, at 32 micrometres and 46 "
+            "centimetres, at 54 micrometres and 28 centimetres, and at 0.5 millimetre and 30 millimetres.")
 def rise(c):
     page(c, 0.95 * FULL, 2.85)
     f = ph.Frame(c, (-1, 3), (-2, 2.3), box=(1.6, 1.15, 10.6, 6.5))

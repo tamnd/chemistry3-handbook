@@ -1,0 +1,32 @@
+# M2, chapter 12. Four steps of a layered titanate, after a paper of 1990. A flat model with fewer atoms than the crystal. The still picture is figs/M2/m2-12-frame-stays.py.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: guests
+    label: {en: "Guests in the picture", vi: "Số ion khách trong hình"}
+    digits: 0
+say:
+  s1:
+    en: "Large potassium ions sit loosely between strong layers of titanium and oxygen."
+    vi: "Các ion kali lớn nằm lỏng lẻo giữa những lớp titan và oxi bền chắc."
+  s2:
+    en: "Hydrogen came in as H₃O⁺, one guest for each guest that left. The layers did not change."
+    vi: "Hiđro đi vào dưới dạng H₃O⁺, cứ một ion khách ra thì một ion khách vào. Các lớp không đổi."
+  s3:
+    en: "Water has left, and each layer has bound to the next one. The same layers now fill less room."
+    vi: "Nước đã đi ra, và mỗi lớp liên kết với lớp kế bên. Vẫn những lớp ấy nay chiếm ít chỗ hơn."
+  s4:
+    en: "The crystal did not shrink. The room that was lost is a void with flat faces inside."
+    vi: "Tinh thể không co lại. Phần thể tích mất đi trở thành một chỗ trống có mặt phẳng ở bên trong."
+checks:
+  - in: {step: 1}
+    out: {guests: 15, say: s1}
+  - in: {step: 2}
+    out: {guests: 15, say: s2}
+  - in: {step: 4}
+    out: {guests: 0, say: s4}

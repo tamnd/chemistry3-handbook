@@ -13,13 +13,13 @@ Nine crystals with long stacks lie in the drawer. Two substances, 12 to 60 layer
 | ---- | -------------- | ---: | ------: |
 | Z16 | zinc sulfide | 16 | 5008 |
 | Z20 | zinc sulfide | 20 | 6260 |
-| Z48 | zinc sulfide | 48 | 15 024 |
-| Z60 | zinc sulfide | 60 | 18 780 |
+| Z48 | zinc sulfide | 48 | 15,024 |
+| Z60 | zinc sulfide | 60 | 18,780 |
 | C12 | cadmium iodide | 12 | 4101 |
 | C14 | cadmium iodide | 14 | 4784.5 |
 | C16 | cadmium iodide | 16 | 5468 |
 | C20 | cadmium iodide | 20 | 6835 |
-| C30 | cadmium iodide | 30 | 10 252 |
+| C30 | cadmium iodide | 30 | 10,252 |
 
 The places of the 12 layers of iodine in C12, from the bottom to the top, as $(x, y)$ in parts of the edges:
 

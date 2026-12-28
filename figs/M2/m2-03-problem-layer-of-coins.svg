@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure m2-03-problem-layer-of-coins from figs/M2/m2-03-layers.py, function small_coins; fig:ccp-problem-layer-of-coins -->
-<metadata id="m3-figure">{"name": "m2-03-problem-layer-of-coins", "source": "figs/M2/m2-03-layers.py", "function": "small_coins", "labels": ["fig:ccp-problem-layer-of-coins"], "sha256": "8f5f0683348d48e2ba7d87e88de8f6dea2b33d07f52be0dd6e0d39c441a26fe6", "kind": "drawing", "alt": "A packed layer of large circles in three rows. In each gap between three of them sits a small circle that touches all three. Beside it one gap is drawn larger, with the radius R of a large circle and r of the small one, and the triangle through the three middles."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-problem-layer-of-coins", "source": "figs/M2/m2-03-layers.py", "function": "small_coins", "labels": ["fig:ccp-problem-layer-of-coins"], "sha256": "01dfe956af45d0c315f23727b2c48f43b4f01aaacb62902cf66c2e6f002d2c8b", "kind": "drawing", "alt": "A packed layer of large circles in three rows. In each gap between three of them sits a small circle that touches all three. Beside it one gap is drawn larger, with the radius R of a large circle and r of the small one, and the triangle through the three middles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -55,7 +55,7 @@
 <path fill="#c77700" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 300.19 -71.32 C 300.19 -68.49 297.9 -66.19 295.06 -66.19 C 292.23 -66.19 289.93 -68.49 289.93 -71.32 C 289.93 -74.15 292.23 -76.45 295.06 -76.45 C 297.9 -76.45 300.19 -74.15 300.19 -71.32 Z M 300.19 -71.32 " transform="matrix(0.998, 0, 0, -0.998, -9.157, 2.627)"/>
 <path fill="none" stroke-width="1.295" stroke="#be123c" stroke-miterlimit="10" d="M 261.81 -90.51 L 295.06 -71.32 " transform="matrix(0.998, 0, 0, -0.998, -9.157, 2.627)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="266.266" y="94.051"/>
+<use xlink:href="#glyph-0-0" x="261.486" y="80.501"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="294.742" y="74.39"/>

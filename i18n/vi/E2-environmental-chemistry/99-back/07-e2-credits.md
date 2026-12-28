@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Các hình vẽ và chương trình
 
-Các chương trình của sách đã vẽ mọi đồ thị và mọi hình vẽ, và chương trình nào cũng nằm trong thư mục `figs/E2` của kho. Các chương trình có giấy phép MIT, nên bạn được phép sửa chúng. Lời văn có giấy phép CC BY-NC-SA 4.0: hãy chia sẻ và sửa đổi, ghi tên nguồn, đừng bán, và chuyển tiếp theo cùng những điều kiện ấy. Con phố, khoảng sân, thị trấn và những người trong các câu chuyện là do chúng tôi nghĩ ra. Các dòng sông, các hồ và các con số thì không.
+Các chương trình của sách đã vẽ mọi đồ thị và mọi hình vẽ, và chương trình nào cũng nằm trong thư mục `figs/E2` của kho. Các chương trình có giấy phép MIT, nên bạn được phép sửa chúng. Lời văn có giấy phép CC BY-NC-SA 4.0: bạn được chia sẻ và sửa đổi, nhưng phải ghi tên nguồn, không được bán, và phải chuyển tiếp theo cùng những điều kiện ấy. Con phố, khoảng sân, thị trấn và những người trong các câu chuyện là do chúng tôi nghĩ ra. Các dòng sông, các hồ và các con số thì không.
 
 ## Các ảnh chụp
 
@@ -71,6 +71,6 @@ Chưa có người nào đem các tệp này so với nguồn của chúng. Con 
 - Tập E6 ở lại trong nước: từng ion của một thứ nước ngầm, và nhà máy làm sạch nó.
 - Tập E7 đi vào đất của một cánh đồng.
 - Tập T3 hỏi làm ra một chất thế nào để sau này không cần viết thêm một chương nào của cuốn sách này về nó.
-- Tập A1 đo. Nếu bạn thích nhất dấu cộng trừ trong cột thứ hai, đó là cuốn sách cho bạn.
+- Tập A1 nói về phép đo. Nếu bạn thích nhất dấu cộng trừ trong cột thứ hai, đó là cuốn sách cho bạn.
 - Tập F3 nói về nghi ngờ đứng sau một con số.
 - Bản báo cáo nước của chính nơi bạn ở. Giờ bạn đọc được nó, và bạn biết phải hỏi về cột nào.

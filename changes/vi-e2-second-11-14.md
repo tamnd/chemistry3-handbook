@@ -1,0 +1,1 @@
+- Fixed: The Vietnamese text of Chapters 11 to 14 of E2, and of its front and back pages, has had a second reading, and sentences that were hard to follow are clearer.

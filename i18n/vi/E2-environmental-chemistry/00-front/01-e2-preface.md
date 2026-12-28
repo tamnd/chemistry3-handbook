@@ -20,7 +20,7 @@ Một câu trong ba cột. Các con số lấy từ Chương 1, ở đó bạn t
 - **Tính ra** là điều suy ra từ các phép đo, nếu một số quy tắc còn đúng. Nó có một khoảng, và bạn có quyền hỏi về các quy tắc ấy.
 - **Còn tranh luận** là điều mà các phép đo chưa quyết định được. Đang có người làm việc với nó, và cột này có ghi ngày tháng.
 
-Một câu không hay hơn nhờ dời sang trái. Một phép tính tốt có thể đáng giá hơn một phép đo tồi. Cái hại bắt đầu khi một câu làm ra vẻ mình đứng ở một cột khác với cột của mình.
+Một câu không tốt hơn chỉ nhờ dời sang cột bên trái. Một phép tính tốt có thể đáng giá hơn một phép đo tồi. Cái hại bắt đầu khi một câu làm ra vẻ mình đứng ở một cột khác với cột của mình.
 
 ## Cuốn sách này nói về điều gì
 
@@ -43,7 +43,7 @@ Trang cuối của Chương 14 là một bài thử sức, và bạn tự chấm
 - **Sách không bảo bạn phải mua gì, bầu cho ai hay sống thế nào.** Sách đưa cho bạn hai cột số, và nói chúng dừng lại ở đâu.
 - **Sách không khuyên bạn về sức khoẻ hay về cái giếng nhà bạn.** Nếu bạn lo về nước nhà mình hay về một lần xét nghiệm máu, hãy hỏi cơ quan y tế ở nơi bạn sống.
 - **Sách không có công thức làm ra chất ô nhiễm nào.** Thuốc trừ sâu, kim loại và khí độc có mặt ở đây dưới dạng phép đo, số liệu và lịch sử. Không chương nào kể cách làm ra một chất như thế, và không bài thực hành nào dùng đến.
-- **Sách không có người đọc nào có lỗi.** Phần lớn những việc kể ở đây do những người muốn có ánh sáng, thức ăn hay quần áo sạch làm ra, và họ không biết đến cột thứ ba.
+- **Sách không buộc tội người đọc nào.** Phần lớn những việc kể ở đây do những người muốn có ánh sáng, thức ăn hay quần áo sạch làm ra, và họ không biết đến cột thứ ba.
 
 ## Sách này được làm và kiểm tra thế nào
 

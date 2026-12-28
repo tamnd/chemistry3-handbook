@@ -1,0 +1,52 @@
+# M2, chapter 8. A metal and a semiconductor with the gap g at the temperature T, each compared with its own value at 300 K.
+# Number of carriers: 1 in the metal, exp(-g/2k (1/T - 1/300)) in the semiconductor. Free path: 300/T in both, a rule of thumb.
+# The still picture is figs/M2/m2-08-two-lines-that-cross.py, with the gap of germanium.
+inputs:
+  - key: T
+    label: {en: "Temperature, in K", vi: "Nhiệt độ, tính bằng K"}
+    min: 200
+    max: 500
+    step: 10
+    start: 300
+  - key: g
+    label: {en: "Gap of the semiconductor, in eV", vi: "Độ rộng vùng cấm của chất bán dẫn, tính bằng eV"}
+    min: 0.2
+    max: 1.2
+    step: 0.1
+    start: 0.7
+readout:
+  - key: metal
+    label: {en: "Conductivity of the metal, 1 at 300 K", vi: "Độ dẫn điện của kim loại, bằng 1 ở 300 K"}
+    digits: 2
+  - key: number
+    label: {en: "Number of carriers in the semiconductor, 1 at 300 K", vi: "Số hạt tải trong chất bán dẫn, bằng 1 ở 300 K"}
+    digits: 4
+  - key: semi
+    label: {en: "Conductivity of the semiconductor, 1 at 300 K", vi: "Độ dẫn điện của chất bán dẫn, bằng 1 ở 300 K"}
+    digits: 4
+say:
+  cold:
+    en: "Colder than 300 K. The metal conducts better, the semiconductor worse."
+    vi: "Lạnh hơn 300 K. Kim loại dẫn điện tốt hơn, chất bán dẫn kém hơn."
+  same:
+    en: "At 300 K both are 1. Here we began to compare."
+    vi: "Ở 300 K cả hai bằng 1. Đây là mốc so sánh."
+  hot:
+    en: "Hotter than 300 K. The metal conducts worse, the semiconductor better."
+    vi: "Nóng hơn 300 K. Kim loại dẫn điện kém hơn, chất bán dẫn tốt hơn."
+# From the two rules above in Python, with k = 8.617333e-5 eV/K.
+checks:
+  - in: {T: 300, g: 0.7}
+    out: {metal: 1, number: 1, semi: 1, say: same}
+  - in: {T: 310, g: 1.1}
+    out: {metal: 0.967741935484, number: 1.98633002389, semi: 1.92225486183, say: hot}
+  - in: {T: 200, g: 0.7}
+    out: {metal: 1.5, number: 0.00114849551206, semi: 0.00172274326809, say: cold}
+  - in: {T: 500, g: 0.7}
+    out: {metal: 0.6, number: 224.851898098, semi: 134.911138859, say: hot}
+  - in: {T: 500, g: 1.2}
+    out: {metal: 0.6, number: 10760.2576614, semi: 6456.15459683, say: hot}
+  - in: {T: 200, g: 0.2}
+    out: {metal: 1.5, number: 0.14455627333, semi: 0.216834409995, say: cold}
+  - in: {T: 400, g: 1.0}
+    out: {metal: 0.75, number: 125.865771187, semi: 94.3993283904, say: hot}

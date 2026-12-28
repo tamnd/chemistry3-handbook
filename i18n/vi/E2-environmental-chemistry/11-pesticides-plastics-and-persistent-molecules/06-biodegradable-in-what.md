@@ -11,7 +11,7 @@ reviewed_by: ""
 Hãy trở lại với cái túi ở trang đầu. Imogen Napper và Richard Thompson, làm việc ở Plymouth, nước Anh, lấy những cái túi in những lời hứa khác nhau: "biodegradable" (phân huỷ sinh học), "oxo-biodegradable", "compostable" (ủ được thành phân), và một cái túi thường không hứa gì. Họ treo chúng ngoài không khí, chôn chúng dưới đất, và thả chúng xuống biển. Rồi họ đợi ba năm [@napper2019].
 
 ::: figure fig:pop-same-bag {fig=e2-11-same-bag-four-places width=1}
-Cái túi có chữ "compostable", ở ba nơi mà nó đã được để lại, và ở nơi thứ tư, nơi mà người ta làm ra nó để dùng [@napper2019]. Trong nghiên cứu này không ai đặt nó vào nơi thứ tư.
+Cái túi có chữ "compostable", ở ba nơi mà nó đã được để lại, và ở nơi thứ tư, nơi người ta đã định cho nó khi làm ra nó [@napper2019]. Trong nghiên cứu này không ai đặt nó vào nơi thứ tư.
 :::
 
 Dưới biển, cái túi ủ được thành phân biến mất trong vòng ba tháng. Dưới đất, sau 27 tháng nó vẫn còn. Có thể đào nó lên, nhưng vừa bỏ thứ gì vào là nó rách. Ngoài không khí, sau chín tháng tất cả các túi đều nát thành mảnh, kể cả cái túi thường.
@@ -20,7 +20,7 @@ Vậy câu trả lời thứ ba cho câu hỏi ở trang đầu là câu đúng:
 
 ## Điều mà cái từ ấy bỏ sót {#sec:pop-four-questions}
 
-Một vật *phân huỷ sinh học được* nếu các sinh vật có thể tháo rời các phân tử của nó, xuống tận những phân tử nhỏ như nước và carbon dioxide. Đó là một câu về điều *có thể* xảy ra. Trong câu ấy có một lỗ hổng, và lỗ hổng có hình của bốn câu hỏi:
+Một vật *phân huỷ sinh học được* nếu các sinh vật có thể tháo rời các phân tử của nó, xuống tận những phân tử nhỏ như nước và carbon dioxide. Đó là một câu về điều *có thể* xảy ra. Trong câu ấy có một chỗ trống, và muốn lấp chỗ trống ấy thì phải trả lời bốn câu hỏi:
 
 1. *Ở đâu?* Trong nhà máy ủ phân, trong vườn, trong sông, dưới biển?
 2. *Ở nhiệt độ nào?* Nhà máy ủ phân thì nóng. Đất mùa đông thì không.
@@ -37,7 +37,7 @@ Hai nhãn do chúng tôi tự nghĩ ra. Nhãn bên trái có một từ. Nhãn b
 
 ## Vải dưới biển {#sec:pop-cloth}
 
-Đây là một nghiên cứu trả lời cả bốn. Từ một cầu tàu ở La Jolla, bang California, một nhóm treo những mảnh vải xuống biển, một số ngay dưới mặt nước và một số gần đáy. Nước ở 14 đến 24 °C. Mỗi tuần họ xem các mảnh vải một lần. Trong một thí nghiệm thứ hai, họ đặt các mảnh vào bình kín với nước biển ở 30 °C, và đo lượng carbon dioxide thoát ra [@royer2023].
+Đây là một nghiên cứu trả lời cả bốn. Từ một cầu tàu ở La Jolla, bang California, một nhóm treo những mảnh vải xuống biển, một số ngay dưới mặt nước và một số gần đáy. Nước ấm từ 14 đến 24 °C. Mỗi tuần họ xem các mảnh vải một lần. Trong một thí nghiệm thứ hai, họ đặt các mảnh vào bình kín với nước biển ở 30 °C, và đo lượng carbon dioxide thoát ra [@royer2023].
 
 | Vải làm từ | Hết ở mặt nước sau (ngày) | Biến thành carbon dioxide trong 28 ngày (phần trăm) |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ Hai nhãn do chúng tôi tự nghĩ ra. Nhãn bên trái có một từ. Nhãn b
 | PET, như trong chai và áo | chưa hết sau 231 ngày | −0,3 ± 2,0 |
 | polypropylene | chưa hết sau 231 ngày | −0,8 ± 0,3 |
 
-Hãy nhìn dòng thứ ba. PLA là một loại nhựa từ cây, và trong chuỗi của nó, bước nào cũng có một nhóm ester. Trên nhiều nhãn, nó là "compostable", và trong một nhà máy nóng thì đúng vậy. Trong nước biển ở 30 °C, suốt bốn tuần nó chẳng làm gì. "Từ cây" cho bạn biết carbon đến từ đâu. Nó không cho bạn biết carbon đi về đâu.
+Hãy nhìn dòng thứ ba. PLA là một loại nhựa từ cây, và trong chuỗi của nó, mắt xích nào cũng có một nhóm ester. Trên nhiều nhãn, nó là "compostable", và trong một nhà máy nóng thì đúng vậy. Trong nước biển ở 30 °C, suốt bốn tuần nó chẳng làm gì. "Từ cây" cho bạn biết carbon đến từ đâu. Nó không cho bạn biết carbon đi về đâu.
 
 *Hai cột liên quan với nhau thế nào?* Cột thứ nhất là điều mắt thấy: mảnh vải đã hết. Đó có thể là vỡ vụn. Cột thứ hai là hoá học: carbon đã thành một chất khí. Chỉ cả hai cùng nhau mới nói được rằng vải đã bị phân huỷ. Và một giá trị nhỏ hơn 0 không phải là phép lạ. Lượng khí của mẫu được tính bằng một hiệu số, nên trong nó có sai số của hai phép đo.
 
@@ -55,7 +55,7 @@ Các mảnh này là vải nỉ mỏng làm từ sợi mới. Một chiếc áo 
 
 ## Khi nó cứ tiếp tục đi vào {#sec:pop-goes-on}
 
-Còn một điều nữa nấp sau chữ "hết". Hãy ghép nó với cái hộp của Chương 1. Nếu một chất đi vào với tốc độ đều, lượng chứa đầy lên cho đến khi lỗ thoát chảy mạnh bằng vòi. Khi ấy lượng chứa bằng dòng vào nhân với thời gian lưu trung bình. Một chất có chu kì bán huỷ vài ngày thì có lượng chứa nhỏ, và sau vài tuần là đầy. Với một chất ở lại hàng thế kỉ, lượng chứa lớn lên trong từng năm của đời ta, và chỉ thôi lớn khi vòi được đóng lại. Một nhóm quanh Ian Cousins nói điều đó trong một câu: nếu nó tồn tại rất lâu và ta cứ tiếp tục thải nó ra, thì sẽ ngày càng có nhiều nó hơn, dù các tính chất khác của nó là gì [@cousins2019].
+Còn một điều nữa nấp sau chữ "hết". Hãy ghép nó với cái hộp của Chương 1. Nếu một chất đi vào với tốc độ đều, lượng chứa đầy lên cho đến khi lỗ thoát chảy mạnh bằng vòi. Khi ấy lượng chứa bằng dòng vào nhân với thời gian lưu trung bình. Một chất có chu kì bán huỷ vài ngày thì có lượng chứa nhỏ, và sau vài tuần là đầy. Với một chất ở lại hàng thế kỉ, lượng chứa lớn lên trong từng năm của đời ta, và chỉ thôi lớn khi vòi được đóng lại. Một nhóm quanh Ian Cousins nói điều đó trong một câu: nếu nó tồn tại rất lâu và ta cứ tiếp tục thải nó ra, thì sẽ ngày càng có nhiều nó hơn, dù các tính chất khác của nó thế nào [@cousins2019].
 
 Vì thế thời gian có mặt trong danh sách bốn tính chất ở @def:pop-persistent, và vì thế có người muốn chỉ riêng nó là đủ. Nếu ba mươi năm nữa mới vỡ lẽ rằng một chất gây hại, thì chất hết trong vài ngày chỉ là một lỗi lầm của quá khứ. Chất ở lại thì vẫn còn đó.
 

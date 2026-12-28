@@ -17,7 +17,7 @@ Từ cánh đồng đến câu văn. Ở mỗi chặng là sai số mà chặng 
 - *Giới hạn phát hiện* đến từ độ phân tán của các mẫu trắng, không phải từ trung bình của chúng: $c_\mathrm{L} = 3s/\text{độ dốc}$ (@ex:trc-limit).
 - *Giới hạn báo cáo* nằm cao hơn. Từ đó trở lên phòng thí nghiệm mới viết một con số (@sec:trc-two-lines).
 - *Khi giới hạn hạ xuống*, người ta tìm thấy nhiều hơn, dù nước vẫn như cũ. Hãy so sánh hai năm bằng cùng một cây thước (@sec:trc-limit-moves).
-- *Việc lấy mẫu* thường gây sai số lớn nhất. Lượng vết nằm trong vài hạt, và một cái thìa có thể bỏ lỡ tất cả với xác suất $\mathrm{e}^{-n}$ (@sec:trc-one-gram).
+- *Việc lấy mẫu* thường gây sai số lớn nhất. Lượng vết nằm trong vài hạt, và một cái thìa có thể bỏ sót tất cả với xác suất $\mathrm{e}^{-n}$ (@sec:trc-one-gram).
 - *Một kế hoạch* hợp với một câu hỏi. Cứ sáu ngày lấy một ngày thì tốt cho trung bình của năm và tệ cho ngày xấu nhất (@sec:trc-days).
 - *Một giá trị dưới giới hạn* là một kết quả và không phải là một con số (@def:trc-censored). Số 0, nửa giới hạn và chính giới hạn là ba thứ bịa ra.
 - *Những gì bạn được phép nói:* một khoảng cho trung bình, trung vị, tỉ lệ nằm trên một vạch, giá trị cao nhất (@sec:trc-allowed).
@@ -39,9 +39,9 @@ Từ cánh đồng đến câu văn. Ở mỗi chặng là sai số mà chặng 
 | "Không phát hiện." | người ta đọc thành số 0 | hỏi: dưới con số nào? |
 | "Tìm thấy ở 785 nhà máy, còn trước kia ở 115." | hai cây thước | đếm cả hai bằng giới hạn kém hơn |
 | "Trung bình là 0,62." | có người đã gõ các số 0 | tính hai lần, và đưa ra khoảng |
-| "1,4372 µg/L" | coi các chữ số là sự thật | tìm mẫu trắng và độ không chắc chắn |
+| "1,4372 µg/L" | coi các chữ số là sự thật | tìm mẫu trắng và độ không đảm bảo |
 | "Chúng tôi đã trừ mẫu trắng." | coi chất bẩn là một lượng cố định | hỏi các mẫu trắng phân tán đến đâu |
-| "Ba mẫu, đều sạch." | coi cái thìa là cánh đồng | hỏi một vết lớn đến đâu có thể đã bị bỏ lỡ |
+| "Ba mẫu, đều sạch." | coi cái thìa là cánh đồng | hỏi một vết lớn đến đâu có thể đã bị bỏ sót |
 | "Bốn mươi cái hộp nói giống nhau." | coi sự đồng ý là sự thật | hỏi chúng có gì chung |
 
 ## Kí hiệu
@@ -50,7 +50,7 @@ Từ cánh đồng đến câu văn. Ở mỗi chặng là sai số mà chặng 
 | ------------ | -------------------------------------------- | ------------ |
 | $c_\mathrm{L}$ | giới hạn phát hiện, viết thành nồng độ, µg/L hoặc ng/L | @eq:trc-limit |
 | $s$ | độ lệch chuẩn của các mẫu trắng, hoặc của từng số đọc, theo đơn vị của số đọc | @ex:trc-limit, @eq:trc-mean |
-| $n$ | số hạt hiếm mà bạn dự đoán, hoặc số lần đọc | @sec:trc-one-gram, @eq:trc-mean |
+| $n$ | số hạt hiếm trung bình trong thìa, hoặc số lần đọc | @sec:trc-one-gram, @eq:trc-mean |
 | $P_0$ | xác suất để trong thìa không có hạt hiếm nào | @ex:trc-one-grain |
 | $b$ | độ lệch chung của mọi số đọc, µg/m³ | @eq:trc-mean |
 | $E$ | sai số điển hình của trung bình, µg/m³ | @eq:trc-mean |
@@ -64,6 +64,6 @@ Hãy gấp sách lại, và một ngày nữa hãy trả lời. Mục cần xem 
 1. Mẫu trắng hiện trường bắt được điều gì mà mẫu trắng vận chuyển không bắt được? (@sec:trc-blanks)
 2. Các mẫu trắng đều cao, nhưng cái nào cũng như nhau. Giới hạn phát hiện là tốt hay xấu? (@sec:trc-hills)
 3. Một phòng thí nghiệm nói 0,8, và một nơi nói "dưới 1". Ai đã làm sai? (@sec:trc-two-lines)
-4. Bạn dự đoán trong thìa có một mảnh sơn. Bao nhiêu lần bạn bỏ lỡ nó? (@sec:trc-one-gram)
+4. Trung bình trong thìa của bạn có một mảnh sơn. Cứ 100 thìa thì bạn bỏ sót nó ở mấy thìa? (@sec:trc-one-gram)
 5. Mười giá trị, năm trong số đó dưới 1. Trung bình là bao nhiêu? (@sec:trc-gaps)
 6. Một trăm cảm biến rẻ chỉ 24, và một trạm tốt chỉ 13. Bạn tin ai, và bước tiếp theo bạn làm gì? (@sec:trc-hundred)

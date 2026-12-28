@@ -10,7 +10,7 @@ All were taken on 2026-12-28.
 
 ## How the numbers were checked
 
-The edges were typed from the text layer of the scans, by a program that reads text. No person has compared them with the pages yet. The check is another number of the same page: the density that the circular prints was not used for the typing, and each cell gives it back within 0.3 percent. There are two exceptions. For ruthenium the printed density is higher by 0.6 percent, and for iridium by 0.5 percent. This is not a fault of the cells. The circular divided by the atomic weights of its time, and its densities fit 101.7 for ruthenium and 193.1 for iridium. Today they are 101.07 and 192.22. For iron the text layer does not show the density.
+The edges were typed from the text layer of the scans, by a program that reads text. No person has compared them with the pages yet. A second reader, also a program, compared 15 of the 23: iron, ruthenium, iridium and osmium on pictures of the pages, and 11 others in the text layer. All 15 agree. The check is another number of the same page: the density that the circular prints was not used for the typing, and each cell gives it back within 0.3 percent. There are two exceptions. For ruthenium the printed density is higher by 0.6 percent, and for iridium by 0.5 percent. This is not a fault of the cells. The circular divided by the atomic weights of its time, and its densities fit 101.7 for ruthenium and 193.1 for iridium. Today they are 101.07 and 192.22. For iron the text layer does not show the density. It was read later from a picture of the page.
 
 ## Uncertainty
 

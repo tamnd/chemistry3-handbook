@@ -18,7 +18,7 @@ Cả bốn phép tính bạn đều đã làm, mỗi phép trong một chương 
 
 ::: lab lab:jdg-check-a-sentence (Kiểm tra một câu) {kind=activity kit=kitchen materials="paper 2 pieces"}
 
-**Trước khi bắt đầu.** Hãy lấy một cây bút, giấy kẻ ô và một máy tính. Đây là việc trên giấy. Hãy dành cho mình một buổi tối, hoặc bốn buổi ngắn. Bạn có thể xem lại mọi chương.
+**Trước khi bắt đầu.** Hãy lấy một cây bút chì, giấy kẻ ô và một máy tính bỏ túi. Đây là việc trên giấy. Hãy dành cho mình một buổi tối, hoặc bốn buổi ngắn. Bạn có thể xem lại mọi chương.
 
 **Với mỗi câu, bạn viết gì.**
 

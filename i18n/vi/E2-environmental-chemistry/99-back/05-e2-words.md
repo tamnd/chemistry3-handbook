@@ -25,7 +25,7 @@ Mỗi dòng cho nghĩa dễ hiểu của một từ và chỗ giải thích từ
 
 | Từ | Nghĩa của nó | Đọc ở | Tiếng Anh |
 | :---------------------- | :---------------------------------------------- | :------------------ | :-------------------- |
-| độ cao đặc trưng | đoạn đi lên mà trên đó áp suất giảm còn 37 phần trăm | @def:atm-scale-height | scale height |
+| độ cao đặc trưng | phải lên cao thêm bao nhiêu thì áp suất giảm còn 37 phần trăm | @def:atm-scale-height | scale height |
 | tầng đối lưu | lớp thấp nhất của không khí, lớp này trộn đều | @def:atm-troposphere | troposphere |
 | tầng bình lưu | lớp nằm trên lớp ấy, ở đó hầu như không có gì bay lên hay chìm xuống | @def:atm-stratosphere | stratosphere |
 | tầng ozone | ozone ở trên cao, chặn một phần ánh sáng tử ngoại | @sec:ozn-three | ozone layer |

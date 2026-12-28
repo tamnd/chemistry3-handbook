@@ -12,9 +12,9 @@ Một chiếc lá và một cái túi trên cùng một hàng rào cây, vào m�
 
 Mùa thu, gió thổi hai thứ vào hàng rào cây: một chiếc lá, và một cái túi nhựa mỏng. Đến mùa xuân, ở chỗ chiếc lá bạn chỉ còn thấy một tấm lưới gân lá màu nâu. Cái túi thì rách một góc. Bạn vẫn đọc được tên cửa hàng.
 
-Bây giờ là thứ thứ ba, và thứ này bạn không nhìn thấy. Tháng 12 năm 2013, thị trấn Ronneby ở Thuỵ Điển đóng cửa một trong hai nhà máy nước của mình. Một phần ba số hộ đã dùng nước từ đó. Từ giữa những năm 1980, đội cứu hoả của một sân bay gần đấy đã tập luyện với một thứ bọt dập được nhiên liệu đang cháy. Một phân tử trong bọt đã thấm qua đất mà vào nước [@li2018]. Vài ngày sau, nước vòi đã sạch. Máu thì chưa. Sau mười năm, trong một người còn lại bao nhiêu phân tử ấy: một nửa, một phần tư, hay một phần tám? Bạn sẽ tự tính ra.
+Bây giờ đến một thứ nữa, và thứ này bạn không nhìn thấy. Tháng 12 năm 2013, thị trấn Ronneby ở Thuỵ Điển đóng cửa một trong hai nhà máy nước của mình. Một phần ba số hộ đã dùng nước từ đó. Từ giữa những năm 1980, đội cứu hoả của một sân bay gần đấy đã tập luyện với một thứ bọt dập được nhiên liệu đang cháy. Một phân tử trong bọt đã thấm qua đất mà vào nước [@li2018]. Vài ngày sau, nước vòi đã sạch. Máu thì chưa. Sau mười năm, trong một người còn lại bao nhiêu phân tử ấy: một nửa, một phần tư, hay một phần tám? Bạn sẽ tự tính ra.
 
-Chiếc lá, cái túi và bọt chữa cháy đều làm từ vài nguyên tố giống nhau, và ở giữa thứ nào cũng có carbon. Vậy vì sao thứ thứ nhất hết trong một mùa đông, thứ thứ hai chưa ai chờ đủ lâu để thấy nó hết, còn thứ thứ ba thì, theo những gì ta biết, không hết bao giờ?
+Chiếc lá, cái túi và bọt chữa cháy đều làm từ vài nguyên tố giống nhau, và ở giữa thứ nào cũng có carbon. Vậy vì sao chiếc lá hết trong một mùa đông, cái túi thì chưa ai chờ đủ lâu để thấy nó hết, còn phân tử trong bọt thì, theo những gì ta biết, không hết bao giờ?
 
 Nói rằng thứ này là của thiên nhiên còn những thứ kia ra từ nhà máy thì chưa đủ. Gỗ là của thiên nhiên, vậy mà có khúc gỗ còn lại hàng thế kỉ. Điều bạn cần là nhìn vào các liên kết, nhìn vào những sinh vật có thể dùng chúng, và một cái đồng hồ (@fig:pop-look-here).
 

@@ -18,7 +18,7 @@ A rim that moves out over dry solid has the *advancing* angle $\theta_\mathrm{a}
 
 You can measure both with a drop on a needle. Press more water in, and the drop first gets steeper and then begins to spread. Suck it back with the needle, and it first gets flatter and then begins to shrink.
 
-| Solid | advancing | receding | difference | range of $\gamma\cos\theta$, mN/m |
+| Solid | advancing | receding | difference | range of $\gamma\cos\theta_\mathrm{c}$, mN/m |
 | -------------------- | ------------ | ------------ | ------------ | ------------------------ |
 | acrylic glass | 77.6° | 60.7° | 17° | 15.6 to 35.5 |
 | Teflon | 107.2° | 87.6° | 20° | −21.4 to 3.0 |

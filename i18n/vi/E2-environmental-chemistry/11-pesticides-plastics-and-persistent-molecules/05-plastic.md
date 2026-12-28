@@ -26,7 +26,7 @@ Phép tính: 79 phần trăm của 6300 là 4977. Bài báo in 4900, với kho�
 *Điều này có nghĩa là:* mỗi người sống vào năm 2015, kể cả em bé, có một phần nặng bằng một con ngựa lớn. Và con số trung thực là con số đã làm tròn, có kèm một khoảng. Số 4977 có bốn chữ số, và hai chữ số trong đó chẳng có nghĩa gì.
 :::
 
-Có thể bạn từng nghe rằng "chín phần trăm nhựa được tái chế". Điều đó đúng cho toàn bộ rác kể từ 1950, và nói rất ít về một quốc gia trong một năm. Cho năm 2014, vẫn các tác giả ấy có 18 phần trăm trên cả thế giới. Gặp một con số như thế, hãy hỏi nó thuộc về nơi nào và năm nào.
+Có thể bạn từng nghe rằng "chín phần trăm nhựa được tái chế". Điều đó đúng cho toàn bộ rác kể từ 1950, và nói rất ít về một quốc gia trong một năm. Riêng năm 2014, chính các tác giả ấy tính ra 18 phần trăm cho cả thế giới. Gặp một con số như thế, hãy hỏi nó thuộc về nơi nào và năm nào.
 
 ## Bụi {#sec:pop-dust}
 
@@ -44,7 +44,7 @@ Một mảnh nhựa một xentimét vuông, được cắt đôi theo cả hai c
 
 Giới hạn 5 mm là một sự thoả thuận, không phải một định luật của tự nhiên [@noaamicroplastics2026]. Nó vào cỡ cục tẩy ở đầu bút chì. Ở đầu nhỏ thì chưa có thoả thuận nào có sức nặng tương đương, và đó là điều phiền cho bất cứ ai đi đếm.
 
-*Một cái túi đã nát thành mảnh không phải là một cái túi đã hết.* Một thứ không còn nhìn thấy nữa thì có thể vì hai lí do. Hoặc các phân tử của nó đã bị tháo ra, xuống tận carbon dioxide và nước, hoặc các mảnh quá nhỏ với mắt. Điều thứ nhất là *phân huỷ*, điều thứ hai là *vỡ vụn*. Trên báo chí, cả hai thường chung một từ: "phân huỷ".
+*Một cái túi đã nát thành mảnh không phải là một cái túi đã hết.* Một thứ không còn nhìn thấy nữa thì có thể vì hai lí do. Hoặc các phân tử của nó đã bị tháo ra, xuống tận carbon dioxide và nước, hoặc các mảnh đã quá nhỏ, mắt không thấy được. Điều thứ nhất là *phân huỷ*, điều thứ hai là *vỡ vụn*. Trên báo chí, cả hai thường chung một từ: "phân huỷ".
 
 ## Nó tồn tại bao lâu? {#sec:pop-how-long-plastic}
 
@@ -76,6 +76,6 @@ Một mô hình mới cho châu Âu trả lời được một phần. Mỗi nă
 
 Trong người có những mảnh nhựa nhỏ không? Nhiều phòng thí nghiệm nói là có. Có bao nhiêu, và nó gây ra gì, thì người ta vẫn đang tranh luận.
 
-Cái khó nằm ở phương pháp. Bạn nung một mẫu cho đến khi nó tan ra thành mảnh, rồi tìm những mảnh mà một polymer để lại. Nhưng polyethylene là một chuỗi dài gồm các nhóm $\ce{CH2}$, và cái đuôi của một phân tử mỡ cũng vậy. Khi vỡ ra, chúng cho cùng những mảnh ấy. Năm 2025, một nhóm ở New Mexico báo cáo có polyethylene trong não của những người đã mất, và trong não có nhiều hơn trong gan và thận [@nihart2025]. Não thì có nhiều mỡ. Năm 2026, một nhóm khác cho thấy rằng xà phòng của mỡ trong mẫu não có thể trông giống một polymer, nếu trước đó người ta không lấy mỡ ra [@dzierzynski2026]. Và một bài tổng quan năm 2026 thuật lại một phép thử với máu từ nhau thai: 10 trong 22 lần tìm thấy polyethylene là sai [@jang2026].
+Cái khó nằm ở phương pháp. Bạn nung một mẫu cho đến khi nó vỡ ra thành mảnh, rồi tìm những mảnh mà một polymer để lại. Nhưng polyethylene là một chuỗi dài gồm các nhóm $\ce{CH2}$, và cái đuôi của một phân tử mỡ cũng vậy. Khi vỡ ra, chúng cho cùng những mảnh ấy. Năm 2025, một nhóm ở New Mexico báo cáo có polyethylene trong não của những người đã mất, và trong não có nhiều hơn trong gan và thận [@nihart2025]. Não thì có nhiều mỡ. Năm 2026, một nhóm khác cho thấy rằng xà phòng của mỡ trong mẫu não có thể trông giống một polymer, nếu trước đó người ta không lấy mỡ ra [@dzierzynski2026]. Và một bài tổng quan năm 2026 thuật lại một phép thử với máu từ nhau thai: 10 trong 22 lần tìm thấy polyethylene là sai [@jang2026].
 
 Điều này không nói rằng trong cơ thể không có nhựa. Nó nói rằng chưa ai biết con số. Và tìm thấy một thứ thì chưa phải là thấy sự gây hại. Muốn nói đến sự gây hại thì cần một liều lượng và một tác động, và Chương 14 cho thấy người ta nghiên cứu chuyện ấy thế nào. Nếu bạn đọc thấy "các nhà khoa học tìm thấy nhựa trong cơ thể", hãy hỏi hai câu: họ phân biệt nó với mỡ bằng cách nào, và trong mẫu trống có gì?

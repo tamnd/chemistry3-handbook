@@ -22,7 +22,7 @@ The sum over the ions of a crystal is of this kind. The term of an ion at the di
 A **lattice sum** has one term for each ion of a crystal without end, and a rule for the order in which the terms are added. For the pull on a plus ion of salt the terms are $\pm r_0/d$: plus for each minus ion at the distance $d$, and minus for each plus ion.
 :::
 
-Which order is the right one? Mathematics has no answer to this. The crystal has. Any real grain has an outside. If you add in growing balls, each ball has a skin with a charge, one time plus and one time minus, and this charge grows with the ball. The sum over balls never settles for salt, and this is a theorem [@borwein1985]. But no grain of salt walks around with such a skin. So we may only use orders in which every step belongs to a piece of matter without a charge. All good orders of this kind give 1.7476.
+Which order is the right one? Mathematics has no answer to this. The crystal has. Any real grain has an outside. If you add in growing balls, each ball has a skin with a charge, one time plus and one time minus, and this charge grows with the ball. The sum over balls never settles for salt, and this is a theorem [@borwein1985]. But no grain of salt walks around with such a skin. So we may only use orders in which every step belongs to a piece of matter without a charge. The piece must also not have a plus side opposite a minus side. All good orders of this kind give 1.7476.
 
 The crystal was right, then, and the question was put badly.
 
@@ -83,7 +83,7 @@ We do not derive the formula here, we test it. But you can see the layers in it:
 
 $$ 1.7327 + 2 \times 0.0073 + 0.0002 = 1.7475 $$
 
-With one digit more in each term it is $1.73267 + 0.01462 + 0.00025 = 1.74754$. The value with many digits is 1.74756. You had to compute three different numbers.
+With two digits more in each term it is $1.732666 + 0.014616 + 0.000245 = 1.747527$. The value with many digits is 1.74756. You had to compute three different numbers.
 :::
 
 ::: figure fig:hld-three-terms {fig=m2-06-three-terms width=1}
