@@ -59,7 +59,7 @@ What is $H$ for our air, and how much of the air is below a mountain or an aerop
 A guess first: aeroplanes fly at ten kilometres, and people inside need a cabin with pressure. So at ten kilometres most of the air must be gone, and $H$ is less than ten.
 
 The sum: at the ground, with 288 K,
-$$ H = \frac{8.314 \times 288}{0.02897 \times 9.81} = 8430\ \text{m}. $$
+$$ H = \frac{\qty{8.314}{} \times 288}{\qty{0.02897}{} \times \qty{9.81}{}} = 8430\ \text{m}. $$
 Ten kilometres up it is about 223 K. The middle of the two is 255 K, and with it $H = 7.5$ km. We use this one for the whole lower air.
 
 One half is left where $\mathrm{e}^{-z/H} = \tfrac12$, at $z = 0.693 \times 7.5 = 5.2$ km. At ten kilometres $\mathrm{e}^{-10/7.5} = 0.26$ is left.

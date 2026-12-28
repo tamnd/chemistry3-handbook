@@ -53,7 +53,7 @@ The substances of this chapter are drawings, distances and numbers. You need non
 - *The piece of a table* in @fig:spn-list is from page 357 of volume 6 of the *International Critical Tables* of 1929, from the scan at the Internet Archive, in the public domain [@ict1929].
 - *The two photographs* in @fig:spn-pressed are Figure 5 of the paper by Cătălin Jureschi, Jorge Linares, Aurelian Rotaru, Marie Ritti, Michel Parlier, Marinela Dîrtu, Mariusz Wolff and Yann Garcia, CC BY 4.0, made smaller [@jureschi2015].
 - *The susceptibilities* are typed from pages 356 to 360 of the same book. The masses, the shares of the closed shells and all moments are our own computation.
-- *The molecule* in two states is drawn from two records of the Crystallography Open Database, whose records are in the public domain [@cod2300187; @cod2300188].
+- *The molecule* in two states is drawn from the places of the atoms in two entries of the Crystallography Open Database [@cod2300187; @cod2300188]. They come from journals of the International Union of Crystallography. The files say that they may be used within the scientific community with credit to the paper: V. Legrand and others, Journal of Applied Crystallography 40, 2007, 1076.
 - *The iron in the ring* is computed from two records of the Protein Data Bank, whose files are free of copyright [@pdb1a6m; @pdb1a6n].
 - *The gaps* are single values from two pages [@libretextscrystalfield2022; @libretextslancashire2023].
 - *The spectra* of @sec:spn-two-lines are computed lines and not measured ones.

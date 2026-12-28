@@ -498,7 +498,7 @@
     vi: hoạt độ nước
   forms:
     en: [water activities]
-  home: E3/01-water
+  home: E3/01-water/02-counting-the-free-water
   prerequisites: [activity, vapour-pressure]
 - id: sorption-isotherm
   term:
@@ -506,7 +506,7 @@
     vi: đường đẳng nhiệt hấp phụ ẩm
   forms:
     en: [sorption isotherms, sorption curve]
-  home: E3/01-water
+  home: E3/01-water/04-the-sorption-curve
   prerequisites: [water-activity, sorption]
 - id: starch
   term:

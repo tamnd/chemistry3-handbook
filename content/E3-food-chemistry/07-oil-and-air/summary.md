@@ -12,7 +12,7 @@ The chapter in one picture: the wheel that oxygen turns, the stick that stops it
 - *The wheel.* A radical takes up oxygen, takes a hydrogen atom from the next chain, and is there again. The oil and the oxygen are used up, and the radical is not (@def:oil-autoxidation).
 - *More wheels.* A hydroperoxide has a weak bond. When it breaks, there are two new radicals (@sec:oil-more-wheels).
 - *The weak place.* A hydrogen atom between two double bonds costs only 320 kJ/mol. Acids with no, one and two such places react as 1 : 40 : 100 (@ex:oil-four-oils).
-- *The guard.* An antioxidant gives its hydrogen atom first. It makes the oil go rancid later and not more slowly (@law:oil-lag), and too much of it can do harm.
+- *The guard.* An antioxidant gives its hydrogen atom first. It makes the oil go rancid later and not more slowly (@law:oil-lag), and too much of it can make the oil go rancid earlier.
 - *The number.* The peroxide value counts first products. It rises and falls, so it needs a second number beside it (@def:oil-peroxide-value).
 - *The pack.* It keeps out light, oxygen and warmth. A half-empty bottle holds enough oxygen to spoil its oil (@ex:oil-headspace).
 - *The lab.* Two oils with 44 times different amounts of tocopherol did not follow the forecast, because their starts were not equal (@lab:oil-45-days).

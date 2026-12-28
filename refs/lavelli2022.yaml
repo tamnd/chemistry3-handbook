@@ -1,0 +1,15 @@
+key: lavelli2022
+type: article
+authors: [Vera Lavelli, Jolanta Sereikaitė]
+title: "Kinetic Study of Encapsulated β-Carotene Degradation in Dried Systems: A Review"
+journal: "Foods"
+volume: 11
+number: "3"
+pages: "437"
+year: 2022
+doi: 10.3390/foods11030437
+url: https://doi.org/10.3390/foods11030437
+open: true
+note: "The oxidation of fat in dried foods is slowest at a water activity of about 0.2 to 0.4, near a full first layer of water, and faster on both sides."
+uses:
+  E3/01: "Where dry fat keeps longest on the scale of water activity."
