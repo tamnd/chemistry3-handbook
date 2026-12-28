@@ -55,7 +55,7 @@ The turning levels of carbon dioxide before and after the jump. The crossed-out 
 :::
 
 So each second tooth is missing, and the distance of those that are left is not $2\tilde B$ but $4\tilde B$. Now $\tilde B$ = 0.390 cm⁻¹, and the measured constant is 0.39021 [@cccbdbcarbondioxide2022]. For three atoms in a row with the carbon in the middle, the moment is $2m_\mathrm{O}R^2$, and
-$$ R^2 = \frac{168{,}576}{2 \times 15.9949 \times 0.39021} = 13{,}505\ \mathrm{pm^2}, \qquad R = 116.2\ \mathrm{pm}. $$
+$$ R^2 = \frac{\qty{168576}{}}{2 \times \qty{15.9949}{} \times \qty{0.39021}{}} = \qty{13505}{}\ \mathrm{pm^2}, \qquad R = \qty{116.2}{}\ \mathrm{pm}. $$
 That is a good length for a double bond between carbon and oxygen.
 
 The missing teeth are even a proof. They say that the two ends of the molecule are equal. If carbon dioxide were O-O-C and not O-C-O, no tooth would be missing. And if you exchange one ¹⁶O by ¹⁸O, the twins are no twins any more, and all the missing teeth come back.
