@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="224.72pt" viewBox="0 0 386.72 224.72">
 <!-- figure o1-10-problem-ring-products from figs/O1/o1-10-problem-ring-products.py, function ring; fig:alk-problem-ring -->
-<metadata id="m3-figure">{"name": "o1-10-problem-ring-products", "source": "figs/O1/o1-10-problem-ring-products.py", "function": "ring", "labels": ["fig:alk-problem-ring"], "sha256": "ecc23aa06953266e8f0518a736e49b5272f5875aa633545ff9cc3ae41a959737", "kind": "drawing", "alt": "1-Methylcyclohexene in the middle, with five arrows to five empty boxes. The partners are HBr, water with acid, Br2, borane and then hydrogen peroxide, and permanganate."}</metadata>
+<metadata id="m3-figure">{"name": "o1-10-problem-ring-products", "source": "figs/O1/o1-10-problem-ring-products.py", "function": "ring", "labels": ["fig:alk-problem-ring"], "sha256": "2df241f563e2802ca51f5ab414be8c6fba1c96b2d785ebaee8e7160f96342fad", "kind": "drawing", "alt": "1-Methylcyclohexene in the middle, with five arrows to five empty boxes. The partners are HBr, water with acid, Br2, borane and then hydrogen peroxide, and permanganate."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

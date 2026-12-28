@@ -1,0 +1,60 @@
+# T3, chapter 12. How many of 64 invented bottles fit a claim that gets its parts one after the other (figs/T3/_t3_12.py: bottles and fits).
+# The old bottle has a body of 16 g and a cap of 4 g. The still picture is figs/T3/t3-12-gwr-build-a-claim.py.
+inputs:
+  - key: parts
+    label: {en: "Number of parts that the claim has gained", vi: "Số phần đã thêm vào câu quảng cáo"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: percent
+    label: {en: "How much less plastic at least, in percent", vi: "Ít nhựa hơn ít nhất bao nhiêu phần trăm"}
+    min: 5
+    max: 35
+    step: 5
+    start: 10
+readout:
+  - key: fits
+    label: {en: "Bottles that fit the claim", vi: "Số chai hợp với câu quảng cáo"}
+    digits: 0
+  - key: out
+    label: {en: "Bottles that the claim throws out", vi: "Số chai bị câu quảng cáo loại ra"}
+    digits: 0
+say:
+  empty:
+    en: "The words fit almost each bottle, so they tell you almost nothing."
+    vi: "Câu này hợp với gần như mọi chai, nên gần như không cho bạn biết gì."
+  some:
+    en: "The claim says more now, but not yet how much."
+    vi: "Câu này đã nói rõ hơn, nhưng chưa nói ít hơn bao nhiêu."
+  much:
+    en: "Now there is a number, and somebody could show that it is wrong."
+    vi: "Bây giờ đã có con số, và người khác có thể chỉ ra là nó sai."
+  ask:
+    en: "The report throws out no bottle. It lets you ask."
+    vi: "Bản báo cáo không loại thêm chai nào. Nó giúp bạn có chỗ để hỏi."
+  none:
+    en: "No bottle fits. Such a claim would be false for each of them."
+    vi: "Không chai nào hợp. Câu này sẽ sai với mọi chai."
+# From Python (_t3_12.py: fits).
+checks:
+  - in: {parts: 0, percent: 10}
+    out: {fits: 54, out: 10, say: empty}
+  - in: {parts: 1, percent: 10}
+    out: {fits: 48, out: 16, say: some}
+  - in: {parts: 2, percent: 10}
+    out: {fits: 40, out: 24, say: some}
+  - in: {parts: 3, percent: 5}
+    out: {fits: 32, out: 32, say: much}
+  - in: {parts: 3, percent: 10}
+    out: {fits: 24, out: 40, say: much}
+  - in: {parts: 3, percent: 20}
+    out: {fits: 16, out: 48, say: much}
+  - in: {parts: 3, percent: 30}
+    out: {fits: 4, out: 60, say: much}
+  - in: {parts: 3, percent: 35}
+    out: {fits: 0, out: 64, say: none}
+  - in: {parts: 4, percent: 10}
+    out: {fits: 24, out: 40, say: ask}
+  - in: {parts: 4, percent: 35}
+    out: {fits: 0, out: 64, say: none}

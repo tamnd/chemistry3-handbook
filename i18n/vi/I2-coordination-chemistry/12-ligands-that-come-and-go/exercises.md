@@ -55,7 +55,7 @@ Dành cho @exr:exg-passport.
 :::
 
 ::: exercise exr:exg-three-drawings {level=1 kind=context views=true}
-**Chấm ba bức vẽ.** @fig:exg-three-drawings có ba bức vẽ về một sự trao đổi theo cách *một ra trước*. Bức nào cũng định vẽ khoảnh khắc ở giữa.
+**Chấm ba hình vẽ.** @fig:exg-three-drawings có ba bức vẽ về một sự trao đổi theo cách *một ra trước*. Bức nào cũng định vẽ khoảnh khắc ở giữa.
 
 1. Bức nào đúng?
 2. Với mỗi bức còn lại, hãy nói nó sai ở đâu và trái với câu nào của chương này.
@@ -110,7 +110,7 @@ Một lít dung dịch màu lam có 0,01 mol đồng(II). Một chỗ trên ion 
 :::
 
 ::: exercise exr:exg-which-experiment {level=2 kind=context}
-**Thí nghiệm nào phân định được?** Với mỗi cặp ý kiến, hãy nêu một phép đo của chương này phân biệt được chúng, và nói mỗi bên đoán trước điều gì.
+**Thí nghiệm nào phân xử được?** Với mỗi cặp ý kiến, hãy nêu một phép đo của chương này phân biệt được chúng, và nói mỗi bên đoán trước điều gì.
 
 1. "Muối lục mất cả hai bromide cùng một lúc." "Nó mất lần lượt từng cái."
 2. "Phức chất này không trao đổi nước." "Nó trao đổi nước với chu kì bán huỷ một ngày."
@@ -142,7 +142,7 @@ Người ta đo ba sự trao đổi với cùng một nồng độ phức chất
 :::
 
 ::: exercise exr:exg-low-spin-loss {level=2 kind=data}
-Hãy dùng các mức của @ex:exg-loss-of-field: với sáu láng giềng là −4, −4, −4, +6, +6, và với năm là −4,57, −4,57, −0,86, +0,86, +9,14, đơn vị là $\Delta/10$. Mọi ion ở đây đều có spin thấp. Số electron độc thân giữ nguyên dọc đường đi, và hai orbital cao nhất của ion có sáu láng giềng luôn trống.
+Hãy dùng các mức của @ex:exg-loss-of-field: với sáu láng giềng là −4, −4, −4, +6, +6, và với năm là −4,57; −4,57; −0,86; +0,86; +9,14, đơn vị là $\Delta/10$. Mọi ion ở đây đều có spin thấp. Số electron độc thân giữ nguyên dọc đường đi, và hai orbital cao nhất của ion có sáu láng giềng luôn trống.
 
 1. Hãy tính phần thiệt cho d³, d⁴, d⁵ và d⁶.
 2. Với cyanide đánh dấu trên các phức chất có sáu cyanide, người ta thấy sự trao đổi "nhanh nhưng đo được" ở manganese(III), và "không đáng kể" ở chromium(III), sắt(III) và sắt(II) [@begun1959]. Hãy đếm electron d của bốn ion này.

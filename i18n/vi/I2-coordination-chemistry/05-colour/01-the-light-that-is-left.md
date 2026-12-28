@@ -83,7 +83,7 @@ Cho @chk:hue-what-colour. Ba quang phổ. Các ngọn đồi cho thấy phần b
 ::: check chk:hue-what-colour
 @fig:hue-check-colour cho thấy ba dung dịch lấy đi những gì từ ánh sáng trắng.
 
-1. Bạn chờ đợi A, B và C có màu gì?
+1. Bạn dự đoán A, B và C có màu gì?
 2. Với dung dịch nào trong ba dung dịch thì vòng màu không giúp được gì?
 3. Một dung dịch thứ tư có màu vàng. Nó có quang phổ của A không? Hãy nêu một lí do.
 4. Có người giảm đèn xuống còn một nửa. Các ngọn đồi có đổi không?

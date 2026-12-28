@@ -81,7 +81,7 @@ The count says what to expect. The spread of one throw is $\tfrac12\sqrt{30} = 2
 The 20 throws of the random digits as crosses, and the numbers that the count expects as bars.
 :::
 
-Put your own crosses beside those of @fig:thr-lab-twenty. Yours will look different, and they should. Twenty throws are a small crowd themselves. Look at the last three rows of the table instead: 30 squares, 150 squares, 600 squares. The number strays more and more, from about 3 to 6 to 12. The share strays less and less, from 9 % to 4 % to 2 %. This is @law:thr-width on your table.
+Put your own crosses beside those of @fig:thr-lab-twenty. Yours will look different, and they should. Twenty throws are a small crowd themselves. Look at the rows for 30, 150 and 600 squares instead. The number strays more and more, from about 3 to 6 to 12. The share strays less and less, from 9 % to 4 % to 2 %. This is @law:thr-width on your table.
 
 What if your mean is 17 or 13? A mean of 20 throws strays by $2.74/\sqrt{20} = 0.61$. A gap of 2 is more than three times as wide. Then look at your squares. Perhaps paper with a dot is curled and likes to land on one side. That would not be an error of yours but a discovery. @exr:thr-bag shows how to go on.
 

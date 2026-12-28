@@ -1,0 +1,16 @@
+key: woods2010
+type: article
+authors: [Jeremy Woods, Adrian Williams, John K. Hughes, Mairi Black, Richard Murphy]
+title: "Energy and the food system"
+journal: "Philosophical Transactions of the Royal Society B"
+volume: 365
+number: "1554"
+pages: "2991-3006"
+year: 2010
+doi: 10.1098/rstb.2010.0172
+url: "https://europepmc.org/article/PMC/PMC2935130"
+accessed: 2026-12-28
+open: true
+note: "Read in the open copy of Europe PMC, with its Table 6: for ammonium nitrate made in Europe 40.74 MJ, 2.30 kg of carbon dioxide and 0.015 kg of nitrous oxide for each kilogram of nitrogen. 70 to 90 percent of the nitrous oxide can be caught."
+uses:
+  T4/05: "The energy, the carbon dioxide and the nitrous oxide of a kilogram of nitrogen in ammonium nitrate."

@@ -24,6 +24,6 @@ def fig(c):
             words(c, x + d, 2.5, "...", colour="mutedtext")
     c.segment((0.2, 3.2), (13.2, 3.2), color="ink", width=1.2, dash="dashed")
     words(c, 0.3, 1.9, "cut here: what lies below is guessed or left out", pos="right")
-    arrow(c, [(8.2, 1.2), (13.05, 1.2), (13.05, 3.9)], "round")
+    arrow(c, [(8.2, 1.2), (12.4, 1.2), (12.4, 3.88)], "round")
     words(c, 8.1, 1.2, "a branch that comes back to the power station", pos="left", colour=ROUND)
     words(c, 6.73, 0.45, "The arrows show what is delivered: upwards, to the service.", colour="mutedtext")

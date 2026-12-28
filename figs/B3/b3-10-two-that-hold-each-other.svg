@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure b3-10-two-that-hold-each-other from figs/B3/b3-10-two-that-hold-each-other.py, function two_genes; fig:swi-two-that-hold -->
-<metadata id="m3-figure">{"name": "b3-10-two-that-hold-each-other", "source": "figs/B3/b3-10-two-that-hold-each-other.py", "function": "two_genes", "labels": ["fig:swi-two-that-hold"], "sha256": "2c3fb608a08393b6544e9b52bfc786892dc90e845feee44604ab7b770530a633", "kind": "drawing", "alt": "Two cells with the same two genes A and B. In the left one there is much of protein A and little of B, so A holds gene B down. In the right one it is the other way round."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-two-that-hold-each-other", "source": "figs/B3/b3-10-two-that-hold-each-other.py", "function": "two_genes", "labels": ["fig:swi-two-that-hold"], "sha256": "46fffa82bf9000fde5163def76f201fcc2c49b666dc2a0c75755792c9ec8a6e0", "kind": "drawing", "alt": "Two cells with the same two genes A and B. In the left one there is much of protein A and little of B, so A holds gene B down. In the right one it is the other way round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

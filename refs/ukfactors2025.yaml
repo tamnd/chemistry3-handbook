@@ -8,4 +8,7 @@ accessed: 2026-12-27
 open: true
 note: "Published 10 June 2025, on data of 2023. Our rows are in data/T3/uk-factors-2025. Open Government Licence v3.0."
 uses:
+  T3/06: "The electricity of the United Kingdom for the five kilowatt hours, and burned gas."
   T3/10: "The table of factors for the shirt, the packs and the electricity."
+  T3/11: "The factors for electricity, plastic, paper and clothing."
+  T3/12: "One kilogram of a cooling gas, and the kilometres of a car."

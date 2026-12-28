@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-08-triplet-holds-its-partner from figs/B3/b3-08-triplet-holds-its-partner.py, function triplet; fig:cdn-filter -->
-<metadata id="m3-figure">{"name": "b3-08-triplet-holds-its-partner", "source": "figs/B3/b3-08-triplet-holds-its-partner.py", "function": "triplet", "labels": ["fig:cdn-filter"], "sha256": "deb0b97e1101105daf91fdd5fe56b5d5b85553023baaa61024501a34a4190b7c", "kind": "drawing", "alt": "Two panels with a filter as a dashed line. Left, no triplet: the ribosome stays on the filter and all transfer RNAs with their loads are below it. Right, with the triplet UUU: the transfer RNA with phenylalanine sits on the ribosome and stays above the filter; those with lysine and valine are below."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-triplet-holds-its-partner", "source": "figs/B3/b3-08-triplet-holds-its-partner.py", "function": "triplet", "labels": ["fig:cdn-filter"], "sha256": "9d7a9aa0c29e78159267a60c93697d37b673a7e972370aad409cdf11fbfea735", "kind": "drawing", "alt": "Two panels with a filter as a dashed line. Left, no triplet: the ribosome stays on the filter and all transfer RNAs with their loads are below it. Right, with the triplet UUU: the transfer RNA with phenylalanine sits on the ribosome and stays above the filter; those with lysine and valine are below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

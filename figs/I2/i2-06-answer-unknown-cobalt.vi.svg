@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="72.07pt" viewBox="0 0 378.1 72.07">
 <!-- figure i2-06-answer-unknown-cobalt from figs/I2/i2-06-answer-unknown-cobalt.py, function answer_unknown_cobalt; fig:spn-answer-cobalt -->
-<metadata id="m3-figure">{"name": "i2-06-answer-unknown-cobalt", "source": "figs/I2/i2-06-answer-unknown-cobalt.py", "function": "answer_unknown_cobalt", "labels": ["fig:spn-answer-cobalt"], "sha256": "ed1c0c044de4ed8f2549ea4308e1d2a1d54ef112aa410b79e5671a4ab0bf8136", "kind": "graph", "sidecar": "3d146b84eece96801326d977fb8d6528b38561f153bb3b022c2c3a23d1af4057", "alt": "A ruler of moments from 0 to 6. One single electron gives 1.73, three give 3.87, and the measured value is 4.88."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-answer-unknown-cobalt", "source": "figs/I2/i2-06-answer-unknown-cobalt.py", "function": "answer_unknown_cobalt", "labels": ["fig:spn-answer-cobalt"], "sha256": "ed1c0c044de4ed8f2549ea4308e1d2a1d54ef112aa410b79e5671a4ab0bf8136", "kind": "graph", "sidecar": "6f129d709a02d7c19cf363ffba5acf07e9bc199aff73474ee1c8f4ea5edd773c", "alt": "A ruler of moments from 0 to 6. One single electron gives 1.73, three give 3.87, and the measured value is 4.88."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

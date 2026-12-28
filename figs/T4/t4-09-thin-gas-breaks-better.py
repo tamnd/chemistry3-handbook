@@ -16,7 +16,7 @@ def broken(start):
 
 
 N = [round(12 * broken(p)) for p in (START, START / 4)]
-assert N == [7, 10] and R > 8
+assert N == [6, 9] and R > 8
 
 
 def spread(n, w, h, seed):
@@ -31,8 +31,8 @@ def spread(n, w, h, seed):
 
 
 @figure("t4-09-thin-gas-breaks-better", size=(FULL, H), kind="drawing",
-        alt="Three boxes. In the small box 7 of 12 ethane molecules have become ethene and hydrogen. In a box four times as large 10 of 12 have. In the "
-            "same large box with many steam molecules between them it is 10 of 12 again.")
+        alt="Three boxes. In the small box 6 of 12 ethane molecules have become ethene and hydrogen. In a box four times as large 9 of 12 have. In the "
+            "same large box with many steam molecules between them it is 9 of 12 again.")
 def views(c):
     page(c, FULL, H)
     side = 4.6

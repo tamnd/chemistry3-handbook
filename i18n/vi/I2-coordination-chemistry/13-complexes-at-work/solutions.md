@@ -1,5 +1,5 @@
 ---
-title: Đáp án và lời giải
+title: Lời giải
 source: content/I2-coordination-chemistry/13-complexes-at-work/solutions.md
 source_hash: 04b962b4
 translator: agent:vi-2026-12
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:wrk-ink-in-a-jar
 1. Ý thứ nhất và ý thứ ba. Nét chữ trong lọ B cũng khô, và phối tử của nó có cả một ngày để đến. Chỉ thiếu oxygen.
-2. Rằng nitrogen không làm hỏng gì. Vẫn nét chữ ấy, có không khí là đen ngay. Điều này cũng loại luôn ý cho rằng nitrogen làm hại mực.
+2. Rằng nitơ không làm hỏng gì. Vẫn nét chữ ấy, có không khí là đen ngay. Điều này cũng loại luôn ý cho rằng nitơ làm hại mực.
 3. Dải chuyển điện tích từ chất của mụn sồi sang sắt(III), rộng, với phần giữa ở 550 đến 580 nm.
 :::
 
@@ -54,7 +54,7 @@ reviewed_by: ""
 
 ::: solution exr:wrk-which-donor
 1. Sáu nguyên tử oxygen. Sắt(III) nhỏ và cứng, và oxygen cứng (Chương 9). Ba cánh tay có hai tay mỗi cánh, hoặc một phân tử có sáu tay, góp thêm sự giúp sức của cái càng (Chương 11).
-2. Hai nitrogen và hai oxygen trên một hình vuông phẳng. Đồng(II) được lợi nhờ khe rộng và thích hình vuông phẳng, kẽm(II) không được gì (Chương 4 và 10, và chương này).
+2. Hai nitơ và hai oxygen trên một hình vuông phẳng. Đồng(II) được lợi nhờ khe rộng và thích hình vuông phẳng, kẽm(II) không được gì (Chương 4 và 10, và chương này).
 3. Hai nguyên tử sulfur. Bạc(I) mềm (Chương 9) và bằng lòng với hai láng giềng trên một đường thẳng (Chương 3).
 4. Vòng khép kín có tám tay. Mạch hở cũng có độ bền tốt. Vòng thì chậm (Chương 11 và 12).
 :::
@@ -91,7 +91,7 @@ Có thể có câu trả lời khác, nếu bạn nêu được lí do. Một c�
 4. Tỉ số là 0,0344. Cứ một phần thì có 0,0344 và 0,0864. Tổng là 1,121. Vậy là 89 %, 3 % và 8 %.
 5. Với 20 mmol/L, chỉ 48 % đã mất một chloride, còn với 4 mmol/L, cũng phép tính ấy cho 82 %. Từ "phần lớn" đúng với con số này mà sai với con số kia. Điều đúng với cả hai là *chiều*: trong tế bào, phần mở nhiều hơn hẳn bên ngoài.
 
-*Kiểm tra.* Hãy cho chloride tăng mãi. Mọi tỉ số tiến về không và chỉ còn dạng đóng. Đó đúng là điều phản ứng nói.
+*Kiểm tra.* Hãy cho chloride tăng mãi. Mọi tỉ số tiến về 0 và chỉ còn dạng đóng. Đó đúng là điều phản ứng nói.
 :::
 
 ::: solution exr:wrk-oil-order
@@ -102,7 +102,7 @@ Có thể có câu trả lời khác, nếu bạn nêu được lí do. Một c�
 :::
 
 ::: solution exr:wrk-visits
-1. $5400\ \text{s}/(1{,}08 \times 10^{-7}\ \text{s}) = 5{,}0 \times 10^{10}$, năm mươi nghìn triệu.
+1. $5400\ \text{s}/(1{,}08 \times 10^{-7}\ \text{s}) = 5{,}0 \times 10^{10}$, năm mươi tỉ.
 2. $5400/(4{,}8 \times 86\,400) = 0{,}013$. Trong 100 trường hợp thì 99 lần chưa có ai đến.
 3. Các spin của nó chỉ tác động lên vài phân tử nước ngồi trên nó. Chúng ở lại hàng ngày trời, nên tin không đến được phần nước còn lại. Sự kiên nhẫn giữ phối tử cũng giữ luôn nước. (Ba electron độc thân cũng là nam châm yếu hơn bảy.)
 4. Không. Nếu một proton ở gần nam châm quá ngắn thì nó gần như chưa bị ảnh hưởng gì đã đi. Có một thời gian tốt nhất ở khoảng giữa. Nhiều lượt ghé hơn chỉ có ích khi mỗi lượt còn làm được việc gì đó.
@@ -116,14 +116,14 @@ Có thể có câu trả lời khác, nếu bạn nêu được lí do. Một c�
 :::
 
 ::: solution exr:wrk-blood
-1. Ở W. Nó giống mực lúc được hoàn thành: sắt(II) đưa một electron cho oxygen. Nhưng ở mực, electron đi hẳn. Ở đây nó trở về khi oxygen rời đi, và đó là toàn bộ ý nghĩa của máu. Ở xanh Phổ, *ánh sáng* đưa electron đi trong chốc lát. Ở đây nó đi, một phần, mà không cần ánh sáng nào.
-2. Ở cả ba, cuối cùng các spin đều triệt tiêu. Nam châm thấy tổng, và tổng lần nào cũng bằng không.
+1. Ở W. Chuyện này giống như ở lọ mực lúc chưa viết: sắt(II) đưa một electron cho oxygen. Nhưng ở mực, electron đi hẳn. Ở đây nó trở về khi oxygen rời đi, và đó là toàn bộ ý nghĩa của máu. Ở xanh Phổ, *ánh sáng* đưa electron đi trong chốc lát. Ở đây nó đi, một phần, mà không cần ánh sáng nào.
+2. Ở cả ba, cuối cùng các spin đều triệt tiêu. Nam châm thấy tổng, và tổng lần nào cũng bằng 0.
 3. Không. 123 ± 8 pm trải từ 115 đến 131 pm, và 126 ± 8 trải từ 118 đến 134. Cả hai khoảng đều chứa 121 pm của oxygen tự do, và cả 128 pm mà I1 ghi cho oxygen có thêm một electron. Các con số không sai. Chúng quá thô cho câu hỏi này.
-4. Câu hỏi đã quá hẹp. Ba bức hình là hình vẽ với những electron nguyên vẹn, còn phân tử thật nằm ở khoảng giữa. Môi trường xung quanh đổi một chút là nó xích lại gần bức này hay bức kia. Vì thế người ta hỏi "mỗi bức bao nhiêu phần?", và đo bằng phép đo nào.
+4. Câu hỏi đã quá hẹp. Ba bức hình là hình vẽ với những electron nguyên vẹn, còn phân tử thật nằm ở khoảng giữa. Môi trường xung quanh đổi một chút là nó xích lại gần bức này hay bức kia. Vì thế người ta hỏi "mỗi bức bao nhiêu phần?", và đo bằng cách nào.
 :::
 
 ::: solution exr:wrk-which-experiment
-1. Để một nét chữ khô trong nitrogen. Ý thứ nhất đoán là đen, ý thứ hai đoán là nhạt.
+1. Để một nét chữ khô trong nitơ. Ý thứ nhất đoán là đen, ý thứ hai đoán là nhạt.
 2. Bỏ dòng điện đi, và cho vi khuẩn mới gặp thứ nước mà dòng điện đã chạy qua. Ý thứ nhất đoán rằng chúng phân chia, ý thứ hai đoán rằng không. (Hoặc dùng kim loại khác làm điện cực.)
 3. Nhìn riêng từng nửa, hoặc cho mọi sắt cùng một điện tích. Ý thứ nhất đoán rằng dung dịch $\ce{[Fe(CN)6]^4-}$ có màu lam và dạng trắng cũng có màu lam. Ý thứ hai đoán là vàng nhạt và trắng.
 4. So một mạch hở với một vòng có hằng số gần như nhau, ở nơi có acid hoặc có kẽm, và đo sự mất theo thời gian. Ý thứ nhất đoán là như nhau, ý thứ hai đoán là khác nhau rất nhiều.
@@ -135,7 +135,7 @@ Có thể có câu trả lời khác, nếu bạn nêu được lí do. Một c�
 2. Ba sắt bên trong không có electron độc thân. Bốn sắt bên ngoài có năm mỗi cái: 20.
 3. Bốn, mỗi sắt(III) một electron. Khi đó cái lưới có điện tích 4−, và bốn ion mang một điện tích phải vào, chẳng hạn $\ce{K+}$.
 4. $7 \times 55{,}85 = 390{,}9$ trong 859,2 g/mol, vậy là 455 g trong 1 kg. Gần một nửa chất màu lam này là sắt.
-5. Sắt có nitrogen vây quanh có khe hẹp, và sáu electron d của nó ở spin cao: bốn electron độc thân. Trắng không có nghĩa là không có spin. Nó có nghĩa là không có dải mạnh nào trong vùng ánh sáng ta thấy.
+5. Sắt có nitơ vây quanh có khe hẹp, và sáu electron d của nó ở spin cao: bốn electron độc thân. Trắng không có nghĩa là không có spin. Nó có nghĩa là không có dải mạnh nào trong vùng ánh sáng ta thấy.
 :::
 
 ## Cho một buổi tối dài
@@ -179,7 +179,7 @@ Viết cả hai hằng số dưới dạng thương rồi chia cho nhau. Phối 
 
 ::: solution exr:wrk-every-metal
 1. Ví dụ: Các hằng số ấy tính cho pH nào, và ở đó bao nhiêu phối tử đã mất H⁺? Chuyện gì xảy ra khi cả hai kim loại ở trong cùng một thứ nước mà không đủ phối tử cho cả hai? Phối tử cần bao lâu để lấy kim loại, và bao lâu để trả lại?
-2. Dãy Irving-Williams (@law:stb-irving-williams). Nó hiện ra với gần như mọi phối tử có nitrogen hoặc oxygen. Vậy hình dạng của dãy cột không phải là thành tích. Cái mới sẽ là một cột phá vỡ dãy ấy, ví dụ cobalt cao hơn nickel, và đó chính là cột mà người ta muốn thấy một phép đo.
+2. Dãy Irving-Williams (@law:stb-irving-williams). Nó hiện ra với gần như mọi phối tử có nitơ hoặc oxygen. Vậy hình dạng của dãy cột không phải là thành tích. Cái mới sẽ là một cột phá vỡ dãy ấy, ví dụ cobalt cao hơn nickel, và đó chính là cột mà người ta muốn thấy một phép đo.
 3. Hiệu là $0{,}6 \pm 3{,}0$. Tỉ số nằm giữa $10^{3{,}6} = 4000$ và $10^{-2{,}4} = 0{,}004$. Bài báo không nói được kim loại nào trong hai kim loại được giữ tốt hơn.
 4. Hai trong số này: hằng số với độ chính xác một luỹ thừa của mười, thời gian kim loại ở lại, phức chất có tan trong dầu không, có sinh ra lớp thứ ba không, nó làm gì trong vật sống.
 :::

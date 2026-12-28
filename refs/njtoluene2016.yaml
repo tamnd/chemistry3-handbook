@@ -1,0 +1,11 @@
+key: njtoluene2016
+type: web
+title: "Hazardous Substance Fact Sheet: Toluene"
+publisher: "New Jersey Department of Health"
+year: 2016
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/1866.pdf
+accessed: 2026-12-28
+open: true
+note: "Revision of April 2016. Affects the nervous system; may damage the developing fetus; flammable. Only the first page was read."
+uses:
+  T4/11: "What the vapour of toluene does."

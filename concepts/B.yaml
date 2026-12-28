@@ -617,7 +617,7 @@
     vi: tác dụng của insulin
   forms:
     en: [actions of insulin]
-  home: B2/14-the-whole-body
+  home: B2/14-the-whole-body/02-after-a-meal
   prerequisites: [gluconeogenesis]
 
 - id: gene
@@ -788,7 +788,7 @@
   term:
     en: transcription
     vi: sự phiên mã
-  home: B3/06-transcription
+  home: B3/06-transcription/01-a-working-copy
   prerequisites: [gene]
 - id: messenger-rna
   term:
@@ -796,7 +796,7 @@
     vi: RNA thông tin
   forms:
     en: [messenger RNAs]
-  home: B3/06-transcription
+  home: B3/06-transcription/01-a-working-copy
   prerequisites: [transcription]
 - id: rna-polymerase
   term:
@@ -804,7 +804,7 @@
     vi: RNA polymerase
   forms:
     en: [RNA polymerases]
-  home: B3/06-transcription
+  home: B3/06-transcription/02-a-bubble-that-walks
   prerequisites: [transcription, enzyme]
 - id: promoter
   term:
@@ -812,7 +812,7 @@
     vi: vùng khởi động
   forms:
     en: [promoters]
-  home: B3/06-transcription
+  home: B3/06-transcription/03-two-boxes-before-the-start
   prerequisites: [rna-polymerase]
 - id: transcription-factor
   term:
@@ -820,7 +820,7 @@
     vi: yếu tố phiên mã
   forms:
     en: [transcription factors]
-  home: B3/06-transcription
+  home: B3/06-transcription/05-the-helpers-of-large-cells
   prerequisites: [promoter]
 - id: intron
   term:
@@ -900,7 +900,7 @@
   term:
     en: translation of a message
     vi: sự dịch mã
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/01-three-places-and-a-step
   prerequisites: [genetic-code, transfer-rna]
 - id: ribosome
   term:
@@ -908,19 +908,19 @@
     vi: ribosome
   forms:
     en: [ribosomes]
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/01-three-places-and-a-step
   prerequisites: [translation-biology]
 - id: peptidyl-transferase-centre
   term:
     en: peptidyl transferase centre
     vi: trung tâm peptidyl transferase
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/02-an-old-enzyme-of-rna
   prerequisites: [ribosome, peptide-bond]
 - id: kinetic-proofreading
   term:
     en: kinetic proofreading
     vi: sự đọc sửa động học
-  home: B3/09-the-ribosome
+  home: B3/09-the-ribosome/03-a-second-chance-to-fall-off
   prerequisites: [ribosome]
 - id: gene-regulation
   term:
@@ -950,7 +950,7 @@
     vi: enzyme giới hạn
   forms:
     en: [restriction enzymes]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/01-scissors-that-read
   prerequisites: [double-helix, enzyme]
 - id: dna-ligase
   term:
@@ -958,13 +958,13 @@
     vi: DNA ligase
   forms:
     en: [DNA ligases]
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/02-ends-that-meet
   prerequisites: [double-helix, enzyme]
 - id: recombinant-dna
   term:
     en: recombinant DNA
     vi: DNA tái tổ hợp
-  home: B3/11-cutting-pasting-expressing
+  home: B3/11-cutting-pasting-expressing/03-a-text-from-two-places
   prerequisites: [restriction-enzyme, dna-ligase]
 - id: polymerase-chain-reaction
   term:
@@ -984,7 +984,7 @@
   term:
     en: DNA sequencing
     vi: sự giải trình tự DNA
-  home: B3/13-sequencing
+  home: B3/13-sequencing/01-stop-at-a-letter
   prerequisites: [dna-polymerase]
 - id: sequencing-read
   term:
@@ -992,29 +992,29 @@
     vi: đoạn đọc
   forms:
     en: [sequencing reads]
-  home: B3/13-sequencing
+  home: B3/13-sequencing/02-a-film-of-a-thousand-million-dots
   prerequisites: [dna-sequencing]
 - id: sequencing-coverage
   term:
     en: sequencing coverage
     vi: độ phủ khi giải trình tự
-  home: B3/13-sequencing
+  home: B3/13-sequencing/04-how-often-must-you-look
   prerequisites: [sequencing-read]
 - id: crispr
   term:
     en: CRISPR
     vi: CRISPR
-  home: B3/14-crispr
+  home: B3/14-crispr/01-a-pattern-nobody-ordered
   prerequisites: [nucleic-acid]
 - id: cas9
   term:
     en: Cas9
     vi: Cas9
-  home: B3/14-crispr
+  home: B3/14-crispr/02-a-protein-with-a-guide
   prerequisites: [crispr, enzyme]
 - id: genome-editing
   term:
     en: genome editing
     vi: sự chỉnh sửa bộ gen
-  home: B3/14-crispr
+  home: B3/14-crispr/04-the-cell-does-the-rest
   prerequisites: [cas9, genome]

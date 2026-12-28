@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:wer-puzzle
 1. Câu nói rằng sáu phân tử ammonia đã trọn vẹn ở lại với cobalt chloride cũng đã trọn vẹn. Theo quy tắc thì không còn gì để giữ chúng.
-2. Số nguyên, và khối lượng lần nào cũng ra như thế, là điều người ta chờ đợi ở một chất tinh khiết. Chúng nói có bao nhiêu, không nói giữ bằng cách nào.
+2. Số nguyên, và khối lượng lần nào cũng ra như thế, là điều ai cũng nghĩ sẽ thấy ở một chất tinh khiết. Chúng nói có bao nhiêu, không nói giữ bằng cách nào.
 3. Một nước cho mỗi cobalt.
 4. Cột ammonia. Đó là những số nguyên, và lần nào cũng ra như thế. Nước trong khăn thì bao nhiêu cũng được.
 :::

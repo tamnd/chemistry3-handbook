@@ -17,7 +17,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một bức hì
 | --- | --- |
 | Kim loại, số oxi hoá, số electron d | |
 | Láng giềng, số lượng và loại | |
-| Electron độc thân, momen theo quy tắc của spin | |
+| Electron độc thân, moment theo quy tắc của spin | |
 | Số nước được giải phóng khi một sắt có sáu nước | |
 | Cái gì mở bàn tay ra | |
 | **Công việc phụ thuộc vào** | |
@@ -29,13 +29,13 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một bức hì
 ::: exercise exr:wrk-free-metal {level=1 kind=computation}
 Một phức chất ML được hoà tan, 0,50 mmol/L. Không có gì khác lấy kim loại hay phối tử.
 
-1. Tính kim loại tự do với $\log K$ = 17,0, 19,0 và 22,5.
+1. Tính kim loại tự do với $\log K$ = 17,0; 19,0 và 22,5.
 2. Khi $\log K$ tăng hai đơn vị thì kim loại tự do giảm bao nhiêu lần?
 3. Bây giờ pha loãng dung dịch thứ nhất một trăm lần. Kim loại tự do tính bằng mol/L thay đổi thế nào, và *phần* tự do thay đổi thế nào?
 :::
 
 ::: exercise exr:wrk-which-donor {level=1 kind=context}
-Bạn cần một phối tử cho mỗi công việc sau. Hãy chọn trong: *sáu nguyên tử oxygen*, *hai nitrogen và hai oxygen trên một hình vuông phẳng*, *hai nguyên tử sulfur*, *một vòng khép kín có tám tay*. Mỗi việc nêu lí do trong một câu, và nói lí do ấy từ chương nào.
+Bạn cần một phối tử cho mỗi công việc sau. Hãy chọn trong: *sáu nguyên tử oxygen*, *hai nitơ và hai oxygen trên một hình vuông phẳng*, *hai nguyên tử sulfur*, *một vòng khép kín có tám tay*. Mỗi việc nêu lí do trong một câu, và nói lí do ấy từ chương nào.
 
 1. Giữ sắt(III) trong nước có không khí.
 2. Lấy đồng(II) ra khỏi nước, nhưng để kẽm(II) ở lại.
@@ -54,14 +54,14 @@ Thêm năm công việc cho phức chất. Mỗi việc phụ thuộc vào câu 
 :::
 
 ::: exercise exr:wrk-three-drawings {level=1 kind=context views=true}
-**Xét ba hình vẽ.** @fig:wrk-three-drawings có ba hình vẽ một chất tương phản. Mỗi hình muốn cho thấy một gadolinium tác động lên nhiều nước ra sao.
+**Chấm ba hình vẽ.** @fig:wrk-three-drawings có ba hình vẽ một chất tương phản. Mỗi hình muốn cho thấy một gadolinium tác động lên nhiều nước ra sao.
 
 1. Hình nào đúng?
 2. Với mỗi hình còn lại, hãy nói nó trái với câu nào ở @sec:wrk-window hoặc @sec:wrk-strong-and-slow.
 3. Một trong hai hình sai cho thấy một phức chất giữ kim loại rất tốt. Vì sao nó vẫn vô dụng cho bức ảnh?
 
 ::: figure fig:wrk-three-drawings {fig=i2-13-problem-three-drawings width=1}
-Cho @exr:wrk-three-drawings. Đĩa lớn là gadolinium, thanh vòng quanh nó là phối tử, các đĩa nhỏ có chữ W là nước.
+Dành cho @exr:wrk-three-drawings. Đĩa lớn là gadolinium, thanh vòng quanh nó là phối tử, các đĩa nhỏ có chữ W là nước.
 :::
 
 :::
@@ -77,7 +77,7 @@ Một lá thư có hai dòng viết bằng hai loại mực. Dưới ánh sáng 
 4. Một người bạn nói: "Dòng có sắt cổ hơn, vì mực sắt là loại mực cổ." Bạn trả lời thế nào?
 
 ::: figure fig:wrk-two-inks {fig=i2-13-problem-two-inks width=1}
-Cho @exr:wrk-two-inks. Một lá thư do chúng tôi đặt ra, nhìn theo ba cách.
+Dành cho @exr:wrk-two-inks. Một lá thư do chúng tôi đặt ra, nhìn theo ba cách.
 :::
 
 :::
@@ -98,7 +98,7 @@ Một thứ nước có kẽm(II), đồng(II), cobalt(II) và nickel(II) đang 
 1. Tính $D$ và phần nằm trong dầu của mỗi kim loại.
 2. Trong dãy kẽm, đồng, cobalt, nickel, hai kim loại liền nhau nào được tách khỏi nhau tốt nhất trong một bước này?
 3. Với chất chiết C, thứ tự là đồng, nickel, cobalt, kẽm. Vì sao kẽm đi đầu với B mà đi cuối với C? Hãy dùng các từ *khe*, *nước* và *mười electron d*.
-4. Calcium không có electron d nào. Nếu kích thước không đáng kể thì với B, bạn chờ nó ở gần kẽm hay gần nickel?
+4. Calcium không có electron d nào. Nếu kích thước không đáng kể thì với B, bạn đoán nó ở gần kẽm hay gần nickel?
 :::
 
 ::: exercise exr:wrk-visits {level=2 kind=estimation}
@@ -107,7 +107,7 @@ Một phân tử nước ở lại trên một chất tương phản gadolinium 
 1. Trong chín mươi phút, bao nhiêu phân tử nước ghé một gadolinium?
 2. Một phân tử nước ở lại trên chromium(III) 4,8 ngày (@sec:exg-clock). Trong chín mươi phút, một chỗ trên chromium có bao nhiêu lượt ghé?
 3. Chromium(III) có ba electron độc thân và giữ phối tử hàng ngày trời, nên nó không dễ tuột ra. Vì sao nó vẫn là lựa chọn tồi cho việc này?
-4. Giả sử có người làm được một chất trong đó nước chỉ ở lại 1 ns. Bạn có chờ một bức ảnh tốt hơn một trăm lần không? Lí do nào nói là không? (Hãy nghĩ xem mỗi lần ghé, một proton ở gần nam châm bao lâu.)
+4. Giả sử có người làm được một chất trong đó nước chỉ ở lại 1 ns. Theo bạn, bức ảnh có tốt hơn một trăm lần không? Lí do nào nói là không? (Hãy nghĩ xem mỗi lần ghé, một proton ở gần nam châm bao lâu.)
 :::
 
 ::: exercise exr:wrk-cobalt-nickel {level=2 kind=data}
@@ -134,13 +134,13 @@ Pin cũ cho một thứ nước có nhiều nickel và một ít cobalt. (Việc
 4. Trong một nghiên cứu, bức hình W khớp nhất với protein trong dung dịch, còn P khớp nhất với tinh thể của chính protein ấy [@lu2022porphyrin]. Điều này làm gì với câu hỏi "bức hình nào đúng"?
 
 ::: figure fig:wrk-blood {fig=i2-13-problem-three-pictures-of-blood width=1}
-Cho @exr:wrk-blood. Sáu electron d của sắt và hai electron ngoài của oxygen, trong ba bức hình.
+Dành cho @exr:wrk-blood. Sáu electron d của sắt và hai electron ngoài của oxygen, trong ba bức hình.
 :::
 
 :::
 
 ::: exercise exr:wrk-which-experiment {level=2 kind=context}
-**Thí nghiệm nào phân xử?** Với mỗi cặp ý kiến, hãy nêu một phép đo trong chương này phân biệt được chúng, và nói mỗi bên đoán trước điều gì.
+**Thí nghiệm nào phân xử được?** Với mỗi cặp ý kiến, hãy nêu một phép đo trong chương này phân biệt được chúng, và nói mỗi bên đoán trước điều gì.
 
 1. "Mực đen vì nó khô đi." "Nó đen vì oxygen của không khí."
 2. "Dòng điện làm vi khuẩn dừng lại." "Một thứ mà dòng điện làm ra trong nước khiến chúng dừng lại."
@@ -152,7 +152,7 @@ Cho @exr:wrk-blood. Sáu electron d của sắt và hai electron ngoài của ox
 ::: exercise exr:wrk-counting-blue {level=2 kind=computation}
 Hãy lấy xanh Phổ là $\ce{Fe4[Fe(CN)6]3}$ và bỏ qua nước của nó.
 
-1. Bảy sắt có những điện tích nào? Hãy cho thấy tổng bằng không.
+1. Bảy sắt có những điện tích nào? Hãy cho thấy tổng bằng 0.
 2. Công thức này có bao nhiêu electron độc thân? Sắt có carbon vây quanh có spin thấp, sắt kia có spin cao.
 3. Phải đưa vào bao nhiêu electron để mọi sắt đều ở +2 và màu biến mất? Còn cái gì phải vào lưới để nó vẫn không có điện tích?
 4. Trong 1 kg chất màu lam này có bao nhiêu gam sắt?
@@ -195,7 +195,7 @@ $$\ce{ML + Z <=> ZL + M}$$
 4. Hãy nêu hai điều ngày nay không ai đoán trước được và bạn sẽ phải đo.
 
 ::: figure fig:wrk-every-metal {fig=i2-13-problem-a-ligand-for-every-metal width=1}
-Cho @exr:wrk-every-metal. Hình trong một bài báo không có thật.
+Dành cho @exr:wrk-every-metal. Hình trong một bài báo không có thật.
 :::
 
 :::

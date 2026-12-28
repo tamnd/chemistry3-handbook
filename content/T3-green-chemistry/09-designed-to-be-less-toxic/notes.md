@@ -14,7 +14,7 @@ Two sets of numbers are not ours.
 
 The gap in what is known (@fig:dlt-known-and-not-known) is counted by others: of 9912 chemicals in the environment, about a quarter had high-quality studies of their harm and about a third had nothing at all in any public source [@judson2009]. We read that paper for these shares and invented nothing in the figure.
 
-The data lab (@lab:dlt-judge-the-judges) works on a public set of 1055 substances, each with a few counts from its formula and the result of the ready-biodegradability test [@mansouri2013; @ucibiodeg2013]. The counts in its table, the share ready (356 of 1055, about 34 in 100), the train-and-test split and every finds and clears of the rules are computed from that set, in the program under `data/T3/ready-in-28-days`, and checked there. We kept seven counts and the class and nothing that names a substance.
+The data lab (@lab:dlt-judge-the-judges) works on a public set of 1055 substances, each with a few counts from its formula and the result of the ready-biodegradability test [@mansouri2013; @ucibiodeg2013]. The counts in its table, the share ready (356 of 1055, about 34 in 100), the two parts and the finds and clears of Rule 1 on the whole set are checked by the program under `data/T3/ready-in-28-days`. The numbers of the two one-sign judges, and of Rule 1 on each part, we counted from the same file. We kept seven counts and the class and nothing that names a substance.
 
 That test asks whether a substance breaks down in water in 28 days, which is not whether it is harmful. We use it only as a real test with a clean yes-or-no answer, so that a reader can judge a judge on real data without any talk of poison.
 

@@ -1,0 +1,12 @@
+key: lander1988
+type: article
+authors: ["Eric S. Lander", "Michael S. Waterman"]
+title: "Genomic mapping by fingerprinting random clones: A mathematical analysis"
+journal: "Genomics"
+volume: "2"
+year: 1988
+pages: "231-239"
+doi: "10.1016/0888-7543(88)90007-9"
+note: "The abstract was read."
+uses:
+  B3/13: "Chance places on a line, for maps and later for reads."

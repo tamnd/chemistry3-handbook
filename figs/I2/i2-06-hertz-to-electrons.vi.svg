@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.59pt" height="104.47pt" viewBox="0 0 374.59 104.47">
 <!-- figure i2-06-hertz-to-electrons from figs/I2/i2-06-hertz-to-electrons.py, function hertz_to_electrons; fig:spn-hertz -->
-<metadata id="m3-figure">{"name": "i2-06-hertz-to-electrons", "source": "figs/I2/i2-06-hertz-to-electrons.py", "function": "hertz_to_electrons", "labels": ["fig:spn-hertz"], "sha256": "6d2f9076b190981f1d8ed57be17815ab39cbf8182bfda9ba2284ac5b44834847", "kind": "drawing", "sidecar": "e927f6bba8ac68ea95af8540587ff4c7716c9262ae4357158eb07a1a1c4f58b9", "alt": "A chain of five boxes: 148 hertz, 0.370 ppm, 4413 millionths of a cubic centimetre per mole, moment 3.18, and two single electrons. Under the arrows: divide by the frequency, divide by the concentration, multiply by the temperature and take the root, compare with the staircase."}</metadata>
+<metadata id="m3-figure">{"name": "i2-06-hertz-to-electrons", "source": "figs/I2/i2-06-hertz-to-electrons.py", "function": "hertz_to_electrons", "labels": ["fig:spn-hertz"], "sha256": "6d2f9076b190981f1d8ed57be17815ab39cbf8182bfda9ba2284ac5b44834847", "kind": "drawing", "sidecar": "269170eadaa64bfa51c0e425fc0bc28d252a310dbe02e6fe0df9e05de6085263", "alt": "A chain of five boxes: 148 hertz, 0.370 ppm, 4413 millionths of a cubic centimetre per mole, moment 3.18, and two single electrons. Under the arrows: divide by the frequency, divide by the concentration, multiply by the temperature and take the root, compare with the staircase."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -244,11 +244,12 @@
 <use xlink:href="#glyph-0-2" x="275.322" y="46.441"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-6" x="258.559" y="24.438"/>
-<use xlink:href="#glyph-1-14" x="265.607" y="24.438"/>
-<use xlink:href="#glyph-1-6" x="270.103" y="24.438"/>
-<use xlink:href="#glyph-1-16" x="277.151" y="24.438"/>
-<use xlink:href="#glyph-1-17" x="281.139" y="24.438"/>
+<use xlink:href="#glyph-1-6" x="257.15" y="24.438"/>
+<use xlink:href="#glyph-1-14" x="264.197" y="24.438"/>
+<use xlink:href="#glyph-1-6" x="268.694" y="24.438"/>
+<use xlink:href="#glyph-1-16" x="275.741" y="24.438"/>
+<use xlink:href="#glyph-1-17" x="279.729" y="24.438"/>
+<use xlink:href="#glyph-1-18" x="284.564" y="24.438"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-9" x="324.179" y="46.989"/>

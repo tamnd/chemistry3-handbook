@@ -27,7 +27,7 @@ Từ một tỉ khối đến một nguyên tử. Với hai bước đầu, mộ
 | "trọng lượng là một nửa của tỉ khối" | chỉ đúng với các cặp | tìm phần trong các hợp chất |
 | "phần nhỏ nhất là 36" | một danh sách quá ngắn | lấy hiệu số của các phần |
 | "phần chung là 4" | những con số có sai số vài phần trăm | cho phép một khoảng, và tìm một bội số nguyên ở gần |
-| "bằng một nửa trọng lượng ta chờ đợi" | một chất hơi tách ra khi nóng | đòi một dấu hiệu thứ hai của hai phần |
+| "bằng một nửa trọng lượng ta dự đoán" | một chất hơi tách ra khi nóng | đòi một dấu hiệu thứ hai của hai phần |
 | "trọng lượng nguyên tử đã được chứng minh" | giá trị lớn nhất còn vừa | hỏi xem chất khí mới nào sẽ làm nó thay đổi |
 | "có 140 người ở đó" | một ước lượng, một danh sách hoặc một hi vọng | hỏi ai đã đếm, và để làm gì |
 

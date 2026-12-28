@@ -6,7 +6,7 @@ You sit in a room. Can all the air go to the other half? F1 has counted this for
 
 ::: example ex:thr-hundred-atoms (Waiting for an empty half)
 Let 100 atoms fly in a box, and look at them ten thousand million times each second. All 100 are in the left half in one of $2^{100} = 1.27\times10^{30}$ looks. So you wait
-$$ \frac{1.27\times10^{30}}{10^{10}\ \mathrm{1/s}} = \qty{1.27e20}{s}, $$
+$$ \frac{\qty{1.27e30}{}}{10^{10}\ \mathrm{1/s}} = \qty{1.27e20}{s}, $$
 which is about 4 million million years. If you are content with either half, the wait is half as long.
 
 *Look back.* Is this number of looks fair? An atom of argon at 25 °C has a mean speed of about 400 m/s. It needs a quarter of a thousandth of a second for 10 cm. So in a real box the picture changes much more slowly, and the true wait is longer.

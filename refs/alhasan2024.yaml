@@ -1,0 +1,16 @@
+key: alhasan2024
+type: article
+authors: [Meshal F. Alhasan, Khaled M. Alanezi, Sabah A. S. Alali, Meshari A. Al-Ebrahim, Sara Bunian, Amro A. Nour]
+title: "Thermal-hydraulic characteristics of nitric acid: An experimental and numerical analysis"
+journal: "Heliyon"
+volume: 10
+number: "1"
+pages: "e23089"
+year: 2024
+doi: 10.1016/j.heliyon.2023.e23089
+url: "https://europepmc.org/article/PMC/PMC10756977"
+accessed: 2026-12-28
+open: true
+note: "Read for one point: a tonne of acid costs 0.25 to 0.4 g of platinum in plants with high pressure, and about 0.05 g in plants without."
+uses:
+  T4/05: "How much platinum leaves with a tonne of acid, the speed of the gas at the nets, and the catalyst that takes nitrous oxide away."

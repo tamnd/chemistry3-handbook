@@ -1,0 +1,11 @@
+key: wikipediastrecker2026
+type: web
+title: "Strecker degradation"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Strecker_degradation
+accessed: 2026-12-28
+open: true
+note: "Adolph Strecker saw in 1862 that an amino acid and alloxan give an aldehyde. The page has the steps. CC BY-SA 4.0."
+uses:
+  E3/05: "The history of the Strecker reaction and its steps."

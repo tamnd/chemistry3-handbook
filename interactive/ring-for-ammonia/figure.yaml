@@ -1,0 +1,54 @@
+# T4, chapter 7. The ring of Solvay, box by box, for one mole of soda ash. The purse holds what is in the works after each box.
+# kiln, tower (two times), drum, slaker, still. The still picture is figs/T4/t4-07-ring-step-by-step.py.
+inputs:
+  - key: box
+    label: {en: "Box: 0 the start, 1 kiln, 2 tower, 3 drum, 4 slaker, 5 still", vi: "Bước: 0 bắt đầu, 1 lò nung, 2 tháp, 3 trống sấy, 4 thùng tôi vôi, 5 tháp chưng"}
+    min: 0
+    max: 5
+    step: 1
+    start: 2
+readout:
+  - key: free
+    label: {en: "Ammonia that is free", vi: "Số amoniac tự do"}
+    digits: 0
+  - key: bound
+    label: {en: "Ammonia that carries a hydrogen ion", vi: "Số amoniac đang mang ion hydro"}
+    digits: 0
+  - key: gas
+    label: {en: "Carbon dioxide", vi: "Số cacbon đioxit"}
+    digits: 0
+  - key: ash
+    label: {en: "Soda ash", vi: "Số sođa"}
+    digits: 0
+say:
+  start:
+    en: "Salt and limestone came from outside. Ammonia, water and one carbon dioxide are left from the last round."
+    vi: "Muối và đá vôi đến từ bên ngoài. Amoniac, nước và một cacbon đioxit còn lại từ vòng trước."
+  kiln:
+    en: "The fire has split the limestone. Now there are two carbon dioxide."
+    vi: "Lửa đã tách đá vôi. Bây giờ có hai cacbon đioxit."
+  tower:
+    en: "The partners have changed. The sodium is in the white powder, the chloride is with the ammonium."
+    vi: "Các cặp đã đổi bạn. Natri nằm trong bột trắng, clorua đi với amoni."
+  drum:
+    en: "Soda ash is ready. One carbon dioxide is free again and goes back to the tower."
+    vi: "Sođa đã xong. Một cacbon đioxit lại tự do và quay về tháp."
+  slaker:
+    en: "Lime has taken up water. It is ready to take the hydrogen ions away from the ammonium."
+    vi: "Vôi đã hút nước. Nó sẵn sàng lấy ion hydro khỏi amoni."
+  still:
+    en: "Both ammonia are back, as at the start. Soda ash and calcium chloride leave the works."
+    vi: "Cả hai amoniac đã trở lại như lúc đầu. Sođa và canxi clorua rời nhà máy."
+checks:
+  - in: {box: 0}
+    out: {free: 2, bound: 0, gas: 1, ash: 0, say: start}
+  - in: {box: 1}
+    out: {free: 2, bound: 0, gas: 2, ash: 0, say: kiln}
+  - in: {box: 2}
+    out: {free: 0, bound: 2, gas: 0, ash: 0, say: tower}
+  - in: {box: 3}
+    out: {free: 0, bound: 2, gas: 1, ash: 1, say: drum}
+  - in: {box: 4}
+    out: {free: 0, bound: 2, gas: 1, ash: 1, say: slaker}
+  - in: {box: 5}
+    out: {free: 2, bound: 0, gas: 1, ash: 1, say: still}

@@ -1,0 +1,54 @@
+# T4, chapter 8. One box of fluorapatite, Ca10(PO4)6F2, to turn, with one kind of ion at a time and its share of the mass.
+# Places: M. E. Fleet and Y. Pan, 1997 (fleet1997 in refs), a = 938.74 pm, c = 689.20 pm, P 63/m. The balls are signs and not sizes.
+# The still picture is figs/T4/t4-08-apatite-in-space.py.
+uses: space
+inputs:
+  - key: show
+    label: {en: "Show: 0 all, 1 calcium, 2 phosphate, 3 fluoride", vi: "Hiện: 0 tất cả, 1 calcium, 2 phosphate, 3 fluoride"}
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 15
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: 0
+    max: 90
+    step: 2
+    start: 16
+readout:
+  - key: ions
+    label: {en: "Ions of this kind in one box", vi: "Số ion loại này trong một hộp"}
+    digits: 0
+  - key: share
+    label: {en: "Share of the mass", vi: "Phần khối lượng"}
+    unit: "%"
+    digits: 1
+say:
+  all:
+    en: "All 18 ions of one box. Show one kind after the other, and count."
+    vi: "Cả 18 ion của một hộp. Hãy hiện từng loại một rồi đếm."
+  calcium:
+    en: "An ion on a face or an edge belongs to more than one box. So you see more balls than the ten that count."
+    vi: "Ion nằm trên một mặt hoặc một cạnh thuộc về nhiều hộp. Vì thế bạn thấy nhiều quả cầu hơn con số mười được tính."
+  phosphate:
+    en: "This is what the plant wants. It is more than half of the mass, and the rest of the ore is taken along with it."
+    vi: "Đây là thứ cây cần. Nó chiếm hơn một nửa khối lượng, và phần còn lại của quặng phải đi theo nó."
+  fluoride:
+    en: "Two fluoride ions for each box, on its upright edges. Each edge belongs to four boxes."
+    vi: "Mỗi hộp có hai ion fluoride, nằm trên các cạnh đứng. Mỗi cạnh thuộc về bốn hộp."
+# By hand: 10 x 40.078 + 6 x 94.970 + 2 x 18.998 = 1008.596 g/mol; shares 400.780, 569.820 and 37.996 of it.
+checks:
+  - in: {show: 0, turn: 15, tilt: 16}
+    out: {ions: 18, share: 100, say: all}
+  - in: {show: 1, turn: 15, tilt: 16}
+    out: {ions: 10, share: 39.736425684813, say: calcium}
+  - in: {show: 2, turn: 0, tilt: 90}
+    out: {ions: 6, share: 56.496357312541, say: phosphate}
+  - in: {show: 3, turn: 0, tilt: 0}
+    out: {ions: 2, share: 3.767217002645, say: fluoride}

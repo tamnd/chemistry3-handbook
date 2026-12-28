@@ -1,0 +1,55 @@
+# T4, chapter 14. The cases of a hundred equal towns in one year by chance alone, and what the rule for chance expects: 100 P(k >= many).
+# The still picture is figs/T4/t4-14-hundred-towns.py, and towns() in figs/T4/_t4_14.py draws the same numbers.
+inputs:
+  - key: mean
+    label: {en: "Cases that a town has on average", vi: "Số ca trung bình của một thị trấn"}
+    min: 1
+    max: 12
+    step: 1
+    start: 5
+  - key: many
+    label: {en: "Colour the towns with at least so many", vi: "Tô màu thị trấn có ít nhất bấy nhiêu ca"}
+    min: 1
+    max: 24
+    step: 1
+    start: 9
+  - key: draw
+    label: {en: "Another year", vi: "Một năm khác"}
+    min: 1
+    max: 50
+    step: 1
+    start: 5
+readout:
+  - key: count
+    label: {en: "Coloured towns", vi: "Số thị trấn được tô màu"}
+    digits: 3
+  - key: rule
+    label: {en: "What the rule for chance expects", vi: "Số mà quy luật ngẫu nhiên dự đoán"}
+    digits: 3
+say:
+  none:
+    en: "No town of this year has so many cases."
+    vi: "Năm này không có thị trấn nào nhiều ca đến thế."
+  usual:
+    en: "The limit is not above the average. A town above it is nothing special."
+    vi: "Mức này không cao hơn trung bình. Một thị trấn vượt qua nó chẳng có gì đặc biệt."
+  some:
+    en: "These towns are high by chance alone. Move the last slider: next year they are others."
+    vi: "Các thị trấn này cao chỉ do ngẫu nhiên. Hãy kéo thanh cuối: năm sau sẽ là những thị trấn khác."
+checks:
+  - in: {mean: 5, many: 9, draw: 5}
+    out: {count: 7, rule: 6.809363472, say: some}
+  - in: {mean: 5, many: 9, draw: 1}
+    out: {count: 4, rule: 6.809363472, say: some}
+  - in: {mean: 1, many: 1, draw: 7}
+    out: {count: 66, rule: 63.212055883, say: usual}
+  - in: {mean: 12, many: 24, draw: 50}
+    out: {count: 1, rule: 0.147287918, say: some}
+  - in: {mean: 12, many: 12, draw: 3}
+    out: {count: 55, rule: 53.840266694, say: usual}
+  - in: {mean: 3, many: 24, draw: 2}
+    out: {count: 0, rule: 0.000000000, say: none}
+  - in: {mean: 8, many: 15, draw: 20}
+    out: {count: 1, rule: 1.725699040, say: some}
+  - in: {mean: 1, many: 6, draw: 1}
+    out: {count: 0, rule: 0.059418482, say: none}

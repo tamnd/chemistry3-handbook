@@ -45,7 +45,7 @@ Bạn cần bốn điều, mỗi điều từ một chương.
 
 *Màu đậm có thể là một electron dọn nhà.* Ở phần lớn phức chất có màu, ánh sáng nâng một electron từ orbital d này sang orbital d khác của kim loại, và màu ấy nhạt. Khi ánh sáng đưa electron từ phối tử sang kim loại, hoặc ngược lại, màu có thể đậm hơn một trăm hay một nghìn lần (@def:hue-charge-transfer-band).
 
-*Cứng và mềm.* Ion nhỏ có điện tích cao, như sắt(III), thích ngồi cạnh oxygen. Ion to và mềm như platinum(II) giữ nitrogen, và nhất là giữ sulfur (@def:hsb-hard-soft).
+*Cứng và mềm.* Ion nhỏ có điện tích cao, như sắt(III), thích ngồi cạnh oxygen. Ion to và mềm như platinum(II) giữ nitơ, và nhất là giữ sulfur (@def:hsb-hard-soft).
 
 *Hằng số nói có bao nhiêu.* Từ $K$ và các tổng lượng, bạn tính được phần tự do và phần bị giữ, và chỉ có đúng một đáp số (@law:stb-one-solution).
 

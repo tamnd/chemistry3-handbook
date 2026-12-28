@@ -1,0 +1,35 @@
+code: P6
+title: Nhiệt động lực học thống kê
+description: >-
+  Ba mươi mảnh giấy vuông rơi xuống bàn, mỗi mảnh có một dấu ở một mặt. Bạn không thể nói trước một mảnh sẽ rơi mặt nào lên trên. Với cả ba mươi mảnh thì bạn nói được, và với số phân tử trong một tách không khí, bạn nói được đến mười chữ số. Từ những mảnh giấy ấy, tập này dựng cây cầu nối hai cách mô tả vật chất không hề nhắc đến nhau: các phân tử với những mức năng lượng của chúng, và nhiệt với entropy của nó. Cây cầu ấy làm bằng phép đếm. Bạn tìm ra thừa số quyết định các phân tử chia nhau năng lượng ra sao, gom tất cả vào một tổng, rồi từ tổng ấy tính ra điều mà một nhiệt lượng kế đo: entropy của một chất khí từ khối lượng của nó, nhiệt mà kim cương không nhận, và entropy mà nước đá giữ lại ở nhiệt độ lạnh nhất. Cuối cùng, bạn tính một hằng số cân bằng của hydrogen chỉ từ các phổ của nó, đặt nó cạnh một con số đo được vào những năm 1930, và nói rõ sự phù hợp nào là một phép thử, sự phù hợp nào không phải.
+slug: statistical-thermodynamics
+level: undergraduate
+year: 3
+budget: 671                      # đếm trong bản nháp của cả tập (bản kế hoạch, Section 2.3): các chương 590, phần đầu và phần cuối sách 36, bảng tra 1, lời giải 44
+prerequisites: [P3, Q1]
+math3: [P1]
+phys3: [T2]
+cas: [69]
+units: SI
+lean_lib: P6
+thermo: codata
+status: draft                    # khung của tập; các chương đến lần lượt
+chapters:
+  - 01-why-do-big-numbers-behave
+  - 02-the-boltzmann-factor
+  - 03-one-sum-that-knows-everything
+  - 04-a-gas-from-its-mass
+  - 05-spinning-and-shaking
+  - 06-the-two-hydrogens
+  - 07-equilibrium-from-spectra
+  - 08-solids-that-go-quiet
+  - 09-leftover-entropy
+  - 10-when-molecules-feel-each-other
+  - 11-the-structure-of-a-liquid
+  - 12-ups-and-downs
+  - 13-neighbours-on-a-grid
+  - 14-rates-from-counting
+source: content/P6-statistical-thermodynamics/volume.yaml
+source_hash: 0dc37fbb
+translator: agent:vi-2026-12
+reviewed_by: ""

@@ -46,7 +46,7 @@ Tờ giấy cho Bước 2. Các đường gạch là những độ cao bạn c�
 
 **Bước 3.** Vẽ một đường cong trơn đi gần các điểm. Nó không cần đi trúng từng điểm.
 
-**Bước 4.** Đọc xem đường của bạn đi qua các độ cao 0,5, 1,5, 2,5 và 3,5 ở đâu. Với độ cao thấp nhất, bạn phải kéo đường dài thêm một tí. Bốn con số ấy, bỏ dấu trừ, là $\log K_1$ đến $\log K_4$ của bạn. (Vì sao lại là những độ cao này? Ở 0,5, bước thứ nhất đi được một nửa. Nếu các bước không chồm lên nhau, số ion có một ammonia sẽ bằng số ion không có ammonia nào, và khi đó $K_1 = 1/[\ce{NH3}]$. Ba độ cao kia cũng vậy.)
+**Bước 4.** Đọc xem đường của bạn đi qua các độ cao 0,5; 1,5; 2,5 và 3,5 ở đâu. Với độ cao thấp nhất, bạn phải kéo đường dài thêm một tí. Bốn con số ấy, bỏ dấu trừ, là $\log K_1$ đến $\log K_4$ của bạn. (Vì sao lại là những độ cao này? Ở 0,5, bước thứ nhất đi được một nửa. Nếu các bước không chồng lên nhau, số ion có một ammonia sẽ bằng số ion không có ammonia nào, và khi đó $K_1 = 1/[\ce{NH3}]$. Ba độ cao kia cũng vậy.)
 
 **Bước 5.** Nhìn cốc 2 và cốc 3, rồi cốc 6 và cốc 7. Cái gì khác, cái gì giống, và điều đó cho bạn biết gì?
 
@@ -73,7 +73,7 @@ Bạn có đến gần trong vòng 0,1 ở hai số giữa và lệch nhiều h�
 
 *Lệch thế có tệ không?* Hãy lấy các con số đọc được và tính xem mỗi cốc phải giữ bao nhiêu. Với cốc 1, chúng cho 0,65, mà đo được 0,54. Với cốc 4 là 1,16, mà đo được 1,06. Với cốc 8 là 2,56, mà đo được 2,64. Các hằng số sau khi chỉnh thì khớp với cả mười ba cốc trong vòng 0,03. Vậy lời đoán đầu tiên đã tốt lên nhờ hỏi xem nó đoán trước điều gì. Năm 1931, Bjerrum đi con đường ấy với một cây bút chì.
 
-*Các cặp sinh đôi.* Cốc 3 có đồng gấp đôi cốc 2, và cốc 7 gấp đôi cốc 6. Nhưng trong mỗi cặp, ammonia tự do gần như bằng nhau, và $\bar n$ cũng vậy: 0,80 và 0,80, 2,09 và 2,13. **Số trung bình phụ thuộc vào ammonia tự do chứ không phụ thuộc vào lượng đồng.** Đó đúng là điều @def:stb-mean-number nói. Nếu hai ion đồng hay dùng chung một ammonia hoặc cùng nằm trong một phức chất, các cốc nhiều đồng sẽ nằm trên một đường cong riêng. Chúng không nằm riêng.
+*Các cặp sinh đôi.* Cốc 3 có đồng gấp đôi cốc 2, và cốc 7 gấp đôi cốc 6. Nhưng trong mỗi cặp, ammonia tự do gần như bằng nhau, và $\bar n$ cũng vậy: 0,80 và 0,80; 2,09 và 2,13. **Số trung bình phụ thuộc vào ammonia tự do chứ không phụ thuộc vào lượng đồng.** Đó đúng là điều @def:stb-mean-number nói. Nếu hai ion đồng hay dùng chung một ammonia hoặc cùng nằm trong một phức chất, các cốc nhiều đồng sẽ nằm trên một đường cong riêng. Chúng không nằm riêng.
 
 *Bạn đã không đo cái gì?* Ammonia tự do. Mọi tài khéo của năm 1931 nằm trong cột ấy, và bạn nhận nó như một món quà. Bảng cũng không cho biết cột ấy chắc chắn đến đâu. Cốc 1 có 0,01147 mol/L ammonia và giữ gần hết, nên sai số trong phần tự do nhỏ xíu hầu như không làm $\bar n$ nhúc nhích. Nó đẩy điểm sang ngang. (Chúng tôi gõ lại bảng từ ảnh chụp các trang. Một chương trình đã so nó với phần chữ của bản quét. Chưa có người nào so lại.)
 

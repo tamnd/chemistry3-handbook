@@ -14,3 +14,4 @@ open: true
 note: "The paper was read. We took the size of drops of water, ethanol and hexane against the time from its Figures 3 and 5."
 uses:
   T2/04: "The data lab with drops that hang in the air."
+  T2/99: "The source of data/T2/drops, on the page with the data."

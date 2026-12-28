@@ -10,7 +10,7 @@ title: Ask the machine
 
 ::: safety
 - *Nothing here cuts or burns.* You need only paper and pencils. Sharpen the pencils before you begin.
-- *No child under six years and no pet* is in the room, for a pencil is a pointed thing and small pieces of paper can choke them.
+- *No child under six years and no animal* is in the room, for a pencil is a pointed thing and small pieces of paper can choke them.
 - *Afterwards* the paper goes into the paper bin.
 - *Call the emergency number at once* when somebody chokes or cannot breathe. Write it here before you start: ______
 :::

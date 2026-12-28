@@ -1,0 +1,14 @@
+key: mojica2005
+type: article
+authors: ["Francisco J. M. Mojica", "César Díez-Villaseñor", "Jesús García-Martínez", "Elena Soria"]
+title: "Intervening Sequences of Regularly Spaced Prokaryotic Repeats Derive from Foreign Genetic Elements"
+journal: "Journal of Molecular Evolution"
+volume: "60"
+issue: "2"
+year: 2005
+pages: "174-182"
+doi: 10.1007/s00239-004-0046-3
+open: false
+note: "Only the summary was read, not the article."
+uses:
+  B3/14: "The texts between the repeats come from phages and other DNA from outside."

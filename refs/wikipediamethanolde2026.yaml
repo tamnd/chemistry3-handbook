@@ -1,0 +1,11 @@
+key: wikipediamethanolde2026
+type: web
+title: "Methanol"
+publisher: "Wikipedia (German)"
+year: 2026
+url: https://de.wikipedia.org/wiki/Methanol
+accessed: 2026-12-28
+open: true
+note: "In German. Read in parts: history. Copper was known early as the better metal, and sulfur in the gas killed it. The plant of 1966 came when the gas could be cleaned to less than 0.1 ppm of sulfur."
+uses:
+  T4/12: "Why copper had to wait until 1966."

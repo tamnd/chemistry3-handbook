@@ -1,0 +1,1 @@
+- Fixed: The Vietnamese text of M1 Chapter 1 names the two English terms for the unit of polyethylene again, and the description of the figure with the three places for the brackets now has its rows in the right order in both languages.

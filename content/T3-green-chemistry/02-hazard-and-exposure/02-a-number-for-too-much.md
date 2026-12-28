@@ -87,11 +87,11 @@ Both inputs of the quotient are spread out (@fig:hzx-two-numbers-with-tails). Th
 - *0.9 is no peace.* The mean hides the one at the can, and the measurement can be off by a third. If you measured on a windy day, you know nothing about January.
 - *1.1 is no death.* The limit lies below the dose with the first sign, often far below. A quotient of 1.1 says: change something here, and look again.
 
-The environment office of the United States uses this quotient for the air of whole towns. It puts the matter in one sentence. Above 1 the chance of harm grows, "but we do not know by how much" [@epaairtox2026].
+The environment office of the United States uses this quotient for the air of whole towns. It puts the matter in one sentence. Above 1 the chance of harm grows, "but we do not know by how much" [@epaairtox2026]. The office uses the quotient only for harms other than cancer. For cancer it estimates a chance over a whole life.
 
 A quotient of 0.8 is therefore not "80 percent of a harm", and it is not a chance. It is a distance from a line. It is good for *ordering* things: which room first, which substance first. And that is just what you need when you have ten rooms and one ventilation engineer.
 
-May you add two quotients when two vapours are in the same air? Sometimes. The office adds them if both act on the same organ, and it calls the sum the hazard index [@epaairtox2026]. If one makes the eyes water and the other harms the liver, the sum has no meaning. You try it in @exr:hzx-two-mild-leaks.
+May you add two quotients when two vapours are in the same air? Sometimes. The office adds them if both act on the same organ, and it calls the sum the hazard index [@epaairtox2026]. A sum above 1 does not yet mean that harm is likely. The office then looks at the single case. If one makes the eyes water and the other harms the liver, the sum has no meaning. You try it in @exr:hzx-two-mild-leaks.
 
 ::: figure fig:hzx-check-quotient {fig=t3-02-check-quotient width=1}
 For question 2. The same vapour in three rooms over one shift. The broken line is the limit.

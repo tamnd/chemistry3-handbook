@@ -74,7 +74,7 @@ A guess first: salt is lighter than sugar and falls into two ions. So it should 
 
 The sum: water gives 5.551 mol. Salt gives $35.9/58.44 = 0.614$ mol, and so 1.229 mol of ions. Then
 $$ x_\mathrm{w} = \frac{5.551}{5.551 + 1.229} = 0.819. $$
-Measured is 0.753 [@kashiwakura2024].
+The published value is 0.753 [@kashiwakura2024].
 
 *What this means:* again the bare count is too high, this time by 0.07. Ions hold the water around them, and they hold it firmly. The measured number is worth a place in your head. Whatever you do with table salt and water, you cannot get below 0.75. The salt that you add after this point lies on the ground.
 :::

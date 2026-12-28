@@ -26,7 +26,7 @@ No person has done @lab:rnp-one-metre-of-message or @lab:rnp-messages-of-insulin
 
 ## Where it goes
 
-Chapter 8 reads the message in words of three. In Chapter 9 an RNA is once more the heart of a machine, the ribosome. Chapter 10 asks who decides which copies are made. In Chapter 12 people use a message without introns, and the missing 787 letters are the trick there. How RNA folds is the matter of *RNA Biochemistry* (B8), and medicines that work on messages belong to B20. The time before cells comes in *The Origins of Life* (X1).
+Chapter 8 reads the message in words of three. In Chapter 9 an RNA is once more the heart of a machine, the ribosome. Chapter 10 asks who decides which copies are made. In Chapter 12 people use a message without introns, and the missing 787 letters are the trick there. How RNA folds is the matter of *Structural Biochemistry* (B7), and medicines that work on messages belong to B20. The time before cells comes in *The Origins of Life* (X1).
 
 ## Other books
 

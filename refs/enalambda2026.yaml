@@ -1,0 +1,13 @@
+key: enalambda2026
+type: dataset
+title: "Escherichia phage Lambda, complete genome (J02459.1)"
+publisher: "European Nucleotide Archive"
+year: 2026
+url: https://www.ebi.ac.uk/ena/browser/api/fasta/J02459.1
+accessed: 2026-12-28
+open: true
+note: "48,502 letters. We counted words in it: data/B3/places-in-lambda. Access is free for all."
+uses:
+  B3/00: "The tables of structures and data at the back."
+  B3/11: "The text of the data lab."
+  B3/13: "The known text of the data lab."

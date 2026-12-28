@@ -1,0 +1,149 @@
+# Q2 Computational Chemistry (quantities/README.md)
+#
+# An energy in Q2 is for one mole of molecules, so that it stands beside RT, and E_\mathrm{h} is then 2625.5 kJ/mol. The letters n, p, T, H, S and G come from P2 and P3. The constant of equilibrium is K_p, because K is the number of functions. A sign that only one chapter uses joins with that chapter.
+
+- symbol: E
+  name: energy of a molecule with its nuclei at rest
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: E_\mathrm{h}
+  name: hartree for one mole of molecules
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: E_0
+  name: energy with the zero-point energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: \Delta^\ddagger E
+  name: height of a pass above the start
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: N
+  name: number of atoms of a molecule
+  dim: 1
+  unit: 1
+  home: Q2
+- symbol: K
+  name: number of functions of a basis set
+  dim: 1
+  unit: 1
+  home: Q2
+- symbol: K_p
+  name: equilibrium constant with pressures in bar
+  dim: 1
+  unit: 1
+  home: Q2
+- symbol: g
+  name: slope of the energy along one coordinate
+  dim: M L T^-2 N^-1
+  unit: J/(mol m)
+  home: Q2
+- symbol: \mathsf{B}
+  name: second derivative of the energy
+  dim: M T^-2 N^-1
+  unit: J/(mol m^2)
+  home: Q2
+- symbol: s
+  name: length of a step along one coordinate
+  dim: L
+  unit: m
+  home: Q2
+- symbol: \tilde\nu
+  name: wavenumber of a vibration
+  dim: L^-1
+  unit: 1/m
+  home: Q2
+- symbol: \tilde\nu_\mathrm{i}
+  name: imaginary wavenumber at a pass
+  dim: L^-1
+  unit: 1/m
+  home: Q2
+- symbol: w
+  name: share of one shape of a molecule
+  dim: 1
+  unit: 1
+  home: Q2
+- symbol: \varepsilon_\mathrm{r}
+  name: relative permittivity of a solvent
+  dim: 1
+  unit: 1
+  home: Q2
+- symbol: \Delta G_\mathrm{hyd}
+  name: Gibbs energy of hydration
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: k_r
+  name: constant of a stretch in a force field
+  dim: M T^-2 N^-1
+  unit: J/(mol m^2)
+  home: Q2/09-balls-and-springs
+- symbol: k_\theta
+  name: constant of a bend in a force field
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2/09-balls-and-springs
+- symbol: V_n
+  name: constant of a twist in a force field
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: V
+  name: height of one part of a twist
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: \varepsilon_\mathrm{LJ}
+  name: depth of the pair potential
+  dim: M L^2 T^-2
+  unit: J
+  home: Q2
+- symbol: \sigma_\mathrm{LJ}
+  name: size of a ball in the pair potential
+  dim: L
+  unit: m
+  home: Q2
+- symbol: \Delta t
+  name: time step of a simulation
+  dim: T
+  unit: s
+  home: Q2
+- symbol: q_\mathrm{A}
+  name: charge that a rule gives to an atom
+  dim: 1
+  unit: 1
+  home: Q2
+- symbol: \sigma
+  name: shielding of a nucleus
+  dim: 1
+  unit: 1
+  home: Q2/10-spectra-from-a-file
+- symbol: f
+  name: scale factor of a wavenumber
+  dim: 1
+  unit: 1
+  home: Q2
+- symbol: d
+  name: computed value minus reference
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2/12-how-wrong-is-it
+- symbol: \mathrm{ME}
+  name: mean error
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: \mathrm{MAE}
+  name: mean absolute error
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2
+- symbol: \mathrm{RMSE}
+  name: root of the mean square of the errors
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: Q2

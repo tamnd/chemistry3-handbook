@@ -1,0 +1,13 @@
+key: noller1992
+type: article
+authors: ["H. F. Noller", "V. Hoffarth", "L. Zimniak"]
+title: "Unusual resistance of peptidyl transferase to protein extraction procedures"
+journal: "Science"
+volume: "256"
+year: 1992
+pages: "1416-1419"
+doi: 10.1126/science.1604315
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Ribosomes of a bacterium from hot springs keep more than 80 percent of the activity after an enzyme, soap and phenol against the proteins, and lose it when the RNA is cut."

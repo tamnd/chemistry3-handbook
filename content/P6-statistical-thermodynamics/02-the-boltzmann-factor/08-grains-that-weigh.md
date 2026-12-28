@@ -43,7 +43,7 @@ $$ \frac{\ln(100/12)}{90} = \qty{0.0236}{} $$
 for each micrometre. Now from the grain. Its volume is $3.99\times10^{-20}$ m³. With the difference of the densities, 206.7 kg/m³, the mass that counts is $m = \qty{8.25e-18}{kg}$. One step of 30 µm costs the store
 $$ m \times \qty{9.81}{m/s^2} \times \qty{3.0e-5}{m} = \qty{2.43e-21}{J}. $$
 This is 0.60 $kT$, and
-$$ \mathrm{e}^{-0.60} = \qty{0.549}{}. $$
+$$ \mathrm{e}^{-\qty{0.60}{}} = \qty{0.549}{}. $$
 The factor says 0.55 for each step, and he found about 0.49.
 :::
 

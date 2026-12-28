@@ -60,7 +60,7 @@ is gluten, counted dry. In the wheats of @fig:egg-flours the wet gluten had abou
 
 ## In the oven {#sec:egg-bread-sets}
 
-The net of a dough is soft. In the oven it gets hot, and then with gluten happens what you know from the egg: chains that were only stuck together get tied by new bridges of sulfur. The net sets. At the same time the starch swells and takes the water. This is why bread stands after baking and dough does not. Starch and bread are the subject of Chapter 3 and Chapter 13 of this volume.
+The net of a dough is soft. In the oven it gets hot, and then with gluten happens what you know from the egg: chains that were only stuck together get tied by new bridges of sulfur. The net sets. At the same time the starch swells and takes the water. This is why bread stands after baking and dough does not. Starch is the subject of Chapter 2 of this volume, and the rising of a dough belongs to Chapter 12.
 
 There are people for whom gluten is no question of baking. In coeliac disease the body turns against the wall of its own gut when gluten is eaten, and wheat allergy is another illness with another cause. Both are matters for a doctor. This book gives no advice on what to eat.
 

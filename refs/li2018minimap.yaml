@@ -1,0 +1,13 @@
+key: li2018minimap
+type: article
+authors: ["Heng Li"]
+title: "Minimap2: pairwise alignment for nucleotide sequences"
+journal: "Bioinformatics"
+volume: "34"
+year: 2018
+pages: "3094-3100"
+doi: "10.1093/bioinformatics/bty191"
+open: true
+note: "Only the title was read. We used version 2.26."
+uses:
+  B3/13: "The program that laid the reads of the data lab beside the known text."

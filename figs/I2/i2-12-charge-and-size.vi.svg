@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure i2-12-charge-and-size from figs/I2/i2-12-clock.py, function charge_size; fig:exg-charge-size -->
-<metadata id="m3-figure">{"name": "i2-12-charge-and-size", "source": "figs/I2/i2-12-clock.py", "function": "charge_size", "labels": ["fig:exg-charge-size"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "graph", "sidecar": "6026e80a36494471abf76b514cc0d958178f6cbdf5c02bc9f354c97df3f2eb72", "alt": "The mean stay on a scale of powers against the distance from metal to oxygen from 194 to 222 pm. Right and low the four ions with two charges, from manganese(II) at 215 to 220 pm to nickel(II) at 204 to 207. Left iron(III) at 197 to 201 pm and 6 ms. Far above it, at 196 pm, chromium(III) with 4.8 days."}</metadata>
+<metadata id="m3-figure">{"name": "i2-12-charge-and-size", "source": "figs/I2/i2-12-clock.py", "function": "charge_size", "labels": ["fig:exg-charge-size"], "sha256": "28edfce003479ee5a6ec94c87737f2df9dbf641c4b4f961ffe2b41fda28fd3a4", "kind": "graph", "sidecar": "16fc0bcb65e5e8a8f61249563f9c91a6d663b83603181faaf07d5084bc58e998", "alt": "The mean stay on a scale of powers against the distance from metal to oxygen from 194 to 222 pm. Right and low the four ions with two charges, from manganese(II) at 215 to 220 pm to nickel(II) at 204 to 207. Left iron(III) at 197 to 201 pm and 6 ms. Far above it, at 196 pm, chromium(III) with 4.8 days."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -105,6 +105,6 @@ Trong @fig:wer-check-ions, các muối P, Q và R ở mức 399,5; 106,8 và 236
 
 1. Mỗi muối có bao nhiêu ion?
 2. P có ba nguyên tử bromine và một nguyên tử cobalt. Có bao nhiêu nguyên tử bromine là lỏng?
-3. Q có một kali, một platinum, ba chlorine và một ammonia. Bạn chờ đợi hai mảnh nào ở trong nước?
+3. Q có một kali, một platinum, ba chlorine và một ammonia. Bạn dự đoán hai mảnh nào ở trong nước?
 4. Có người đo một muối mới trong *125* lít, được 251 và nói "ba ion", vì con số này rất gần với R. Người ấy đã quên hỏi điều gì?
 :::

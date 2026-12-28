@@ -1,0 +1,50 @@
+# E3, chapter 10. The height of one drop of oil in a glass of 8 cm against the time, after Stokes. The still picture is figs/E3/e3-10-graphs.py.
+# A model: one drop, far from all others and from the wall. The oil is 80 kg/m3 lighter than the liquid.
+inputs:
+  - key: size
+    label: {en: "Diameter of the drop, µm", vi: "Đường kính giọt, µm"}
+    min: 1
+    max: 12
+    step: 1
+    start: 5
+  - key: eta
+    label: {en: "Viscosity of the liquid, mPa s", vi: "Độ nhớt của chất lỏng, mPa s"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: way
+    label: {en: "Way in an hour, cm", vi: "Quãng đường trong một giờ, cm"}
+    digits: 2
+  - key: hours
+    label: {en: "Time to the top, hours", vi: "Thời gian lên tới mặt, giờ"}
+    digits: 1
+say:
+  start:
+    en: "Before you move the slider: how much sooner is a drop of 10 µm at the top?"
+    vi: "Trước khi kéo thanh trượt, hãy đoán: giọt 10 µm lên tới mặt sớm hơn bao nhiêu lần?"
+  twice:
+    en: "Twice the size of 5 µm: at the top in a quarter of the time."
+    vi: "Lớn gấp đôi giọt 5 µm: chỉ cần một phần tư thời gian."
+  liquid:
+    en: "A liquid that is twice as thick makes the way take twice as long. The size counts more."
+    vi: "Chất lỏng nhớt gấp đôi thì mất thời gian gấp đôi. Kích thước giọt có ảnh hưởng mạnh hơn."
+  square:
+    en: "The speed goes with the square of the size and with one over the viscosity."
+    vi: "Tốc độ tăng theo bình phương kích thước và tỉ lệ nghịch với độ nhớt."
+  stays:
+    en: "More than a week for 8 cm. Such a drop hardly rises at all."
+    vi: "Mất hơn một tuần để đi 8 cm. Giọt như vậy gần như không nổi lên."
+# v = d^2 * 80 * 9.81 / (18 eta): 5 um 0.392 cm/h, 10 um 1.57 cm/h, 1 um 0.0157 cm/h; 8 cm take 20.4, 5.1 and 509.7 h; with 2 mPa s twice as long.
+checks:
+  - in: {size: 5, eta: 1}
+    out: {way: 0.3924, hours: 20.3873598369, say: start}
+  - in: {size: 10, eta: 1}
+    out: {way: 1.5696, hours: 5.096839959225, say: twice}
+  - in: {size: 1, eta: 1}
+    out: {way: 0.015696, hours: 509.6839959225, say: stays}
+  - in: {size: 5, eta: 2}
+    out: {way: 0.1962, hours: 40.7747196738, say: liquid}
+  - in: {size: 10, eta: 4}
+    out: {way: 0.3924, hours: 20.3873598369, say: square}

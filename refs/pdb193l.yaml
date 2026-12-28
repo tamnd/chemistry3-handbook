@@ -10,3 +10,4 @@ open: true
 note: "The paper is Acta Crystallogr. D 52 (1996) 505 and was not read. The places are from the file. CC0."
 uses:
   O3/12: "The empty pocket of lysozyme with Glu 35 and Asp 52."
+  M2/02: "The cell of a crystal of lysozyme, for a problem."

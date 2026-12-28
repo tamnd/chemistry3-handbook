@@ -6,7 +6,7 @@ from chb.figlib import FULL, figure
 
 
 @figure("m1-01-where-brackets-cut", size=(FULL, 3.35), kind="structure",
-        alt="Three rows with the same piece of a PET chain. In the first row the brackets begin at an oxygen atom beside a carbonyl group. In the second row they cut between the two CH2 groups. "
+        alt="Three rows with the same piece of a PET chain. In the first row the brackets cut between the two CH2 groups. In the second row they cut between an oxygen atom and a carbonyl group. "
             "In the third row they cut between a ring and a carbonyl group. Each bracket holds C10H8O4.")
 def cuts(c):
     page(c, FULL, 3.35)

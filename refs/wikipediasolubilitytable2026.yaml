@@ -1,0 +1,12 @@
+key: wikipediasolubilitytable2026
+type: web
+title: "Solubility table"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Solubility_table
+accessed: 2026-12-28
+open: true
+note: "Grams of a salt in 100 g of water between 0 and 60 deg C for sodium chloride, ammonium chloride, sodium hydrogencarbonate and ammonium hydrogencarbonate; for Chapter 8 also potassium chloride. The page names no source for each value."
+uses:
+  T4/07: "The curves of four salts, for the section on the ring and for the lab on paper."
+  T4/08: "Potassium chloride and table salt in hot and in cold water, for the section on two salts."

@@ -11,4 +11,5 @@ doi: 10.18699/vjgb-23-93
 open: true
 note: "Read on PubMed Central for Table 1, the measured values of 21 short helices. The article has the licence CC BY 4.0."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/02: "The measured short helices in data/B3/short-helices."

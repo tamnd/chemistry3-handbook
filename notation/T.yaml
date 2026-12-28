@@ -53,6 +53,15 @@ conventions:
   - "In T4 the word of the trade stands beside the name of the chemist once: caustic soda (sodium hydroxide), soda ash (sodium carbonate), ethylene (ethene)."
   - "In T4 a co-product comes from the same equation, a by-product from a side reaction, and waste is what nobody takes."
   - "T4 names a firm or a person when they are part of a history with a source. A number of deaths has its range and its source, no picture shows a body, and no problem computes how many would die."
+  - "In T6 one test comes back in each chapter: a first-order reaction with kτ = 2. Each new vessel is given with its conversion in this test."
+  - "In T6 the space time is volume over flow, what the pump and the vessel say. The residence time is what one molecule says. The two agree only in the mean, and only in a steady vessel with no dead corner."
+  - "In T6 heat is positive into the vessel, as in T1. A reaction that gives heat has a negative ΔH, and \"heat made\" is a positive amount with these words beside it."
+  - "In T6 A is the reactant whose conversion is counted, B is what we want and C is what we do not want. A model with letters says \"invented\" once, at its first number."
+  - "In T6 a measured point is a filled dot, an invented one an open ring, and a model is a line with the word \"model\" under it."
+  - "In T6 the stirred tank is blue, the tube orange, and everything real between them grey. Heat made is red and plain, heat removed is blue and wavy, so that no meaning hangs on the colour."
+  - "In T6 the text says stirred tank, tube and batch. The words of the trade, CSTR, PFR and \"batch reactor\", stand once in Section 1.1 and in the word list."
+  - "A vessel in a picture of T6 has no dimension from which one could build, and a cut-away has the words \"not to scale\"."
+  - "In T6 an accident has its source, and the text tells only what was switched off, too small or not known. The dead are people: no picture shows a victim, and no problem counts them."
 
 symbols:
   # T1 Chemical Engineering Principles
@@ -696,6 +705,30 @@ symbols:
     concept: biomass-feedstock
     volume: T3/07-carbon-that-grows
     local: true
+  - latex: a
+    macro: ""
+    meaning: "input into a store for each day, in T3 Chapter 8"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
+  - latex: S
+    macro: ""
+    meaning: "mass in a store such as the mud of a river"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
+  - latex: S_\infty
+    macro: ""
+    meaning: "store in the end, when the input and the loss are equal"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
+  - latex: \theta
+    macro: ""
+    meaning: "temperature in degrees Celsius"
+    concept: design-for-degradation
+    volume: T3/08-designed-to-disappear
+    local: true
   - latex: t_{1/2}
     macro: ""
     meaning: "half-life, always with the place and the temperature"
@@ -883,3 +916,173 @@ symbols:
     concept: cracking-severity
     volume: T4/09-cracking
     local: false
+
+  # T6 Chemical Reaction Engineering
+  - latex: V
+    macro: ""
+    meaning: "volume of the vessel that the fluid fills"
+    concept: ""
+    volume: T6
+    local: false
+  - latex: \tau
+    macro: ""
+    meaning: "space time: volume of the vessel divided by the flow of the feed"
+    concept: space-time
+    volume: T6
+    local: false
+  - latex: r
+    macro: ""
+    meaning: "rate of reaction, amount for each volume of the vessel and each unit of time"
+    concept: rate-law
+    volume: T6
+    local: false
+  - latex: "r'"
+    macro: ""
+    meaning: "rate for each kilogram of catalyst"
+    concept: rate-law
+    volume: T6
+    local: false
+  - latex: c
+    macro: ""
+    meaning: "amount concentration in the vessel or at its outlet"
+    concept: ""
+    volume: T6
+    local: false
+  - latex: c_0
+    macro: ""
+    meaning: "amount concentration in the feed"
+    concept: ""
+    volume: T6
+    local: false
+  - latex: k
+    macro: ""
+    meaning: "rate constant of a first-order reaction; in T6 never a mass transfer coefficient, which is $k_\\mathrm{m}$"
+    concept: rate-constant
+    volume: T6
+    local: false
+  - latex: k_\mathrm{II}
+    macro: ""
+    meaning: "rate constant of a second-order reaction"
+    concept: rate-constant
+    volume: T6
+    local: false
+  - latex: \mathrm{Da}
+    macro: ""
+    meaning: "Damköhler number: chances to react during one space time, $k\\tau$ for first order"
+    concept: damkohler-number
+    volume: T6
+    local: false
+  - latex: E_\mathrm{a}
+    macro: ""
+    meaning: "activation energy"
+    concept: activation-energy
+    volume: T6
+    local: false
+  - latex: \Delta H
+    macro: ""
+    meaning: "reaction enthalpy for one mole of A"
+    concept: ""
+    volume: T6
+    local: false
+  - latex: \theta
+    macro: ""
+    meaning: "rise of temperature counted in steps of $RT_0^2/E_\\mathrm{a}$"
+    concept: semenov-number
+    volume: T6/06-runaway
+    local: true
+  - latex: \psi
+    macro: ""
+    meaning: "Semenov number: heat made divided by the heat that the wall can take, at the temperature of the wall"
+    concept: semenov-number
+    volume: T6/06-runaway
+    local: true
+  - latex: E
+    macro: ""
+    meaning: "residence time distribution, always with its bracket as $E(t)$: share of the molecules that leave at the age $t$, for each unit of time"
+    concept: residence-time-distribution
+    volume: T6/07-residence-time
+    local: true
+  - latex: F
+    macro: ""
+    meaning: "share of the molecules that have left by the time $t$, always with its bracket as $F(t)$"
+    concept: residence-time-distribution
+    volume: T6/07-residence-time
+    local: true
+  - latex: \bar t
+    macro: ""
+    meaning: "mean of the measured curve"
+    concept: residence-time-distribution
+    volume: T6/07-residence-time
+    local: false
+  - latex: \sigma
+    macro: ""
+    meaning: "spread of the curve; $\\sigma^2$ is its variance"
+    concept: residence-time-distribution
+    volume: T6/07-residence-time
+    local: false
+  - latex: N
+    macro: ""
+    meaning: "number of equal tanks in a row, or the number that gives the same spread; it need not be a whole number"
+    concept: tanks-in-series
+    volume: T6/03-many-tanks-many-reactions
+    local: true
+  - latex: D_\mathrm{ax}
+    macro: ""
+    meaning: "dispersion coefficient along a vessel"
+    concept: axial-dispersion
+    volume: T6/08-mixing-models
+    local: false
+  - latex: \mathrm{Pe}
+    macro: ""
+    meaning: "Péclet number of the vessel, $uL/D_\\mathrm{ax}$"
+    concept: axial-dispersion
+    volume: T6/08-mixing-models
+    local: true
+  - latex: D_\mathrm{eff}
+    macro: ""
+    meaning: "diffusion coefficient in a porous grain, counted on the whole cross-section"
+    concept: effective-diffusivity
+    volume: T6/09-inside-a-pellet
+    local: false
+  - latex: \varphi
+    macro: ""
+    meaning: "Thiele modulus, $L\\sqrt{k/D_\\mathrm{eff}}$, with L the volume of the grain divided by its outer surface"
+    concept: thiele-modulus
+    volume: T6/09-inside-a-pellet
+    local: true
+  - latex: \eta_\mathrm{eff}
+    macro: ""
+    meaning: "effectiveness factor"
+    concept: effectiveness-factor
+    volume: T6/09-inside-a-pellet
+    local: false
+  - latex: k_\mathrm{m}
+    macro: ""
+    meaning: "mass transfer coefficient, the $k$ of T2"
+    concept: mass-transfer-coefficient
+    volume: T6/10-outside-a-pellet
+    local: false
+  - latex: a
+    macro: ""
+    meaning: "surface between gas and liquid for each volume of the vessel"
+    concept: ""
+    volume: T6/12-gas-and-liquid
+    local: true
+  - latex: \mathrm{Ha}
+    macro: ""
+    meaning: "Hatta number, $\\sqrt{kD}/k_\\mathrm{m}$"
+    concept: hatta-number
+    volume: T6/12-gas-and-liquid
+    local: false
+  - latex: a
+    macro: ""
+    meaning: "activity of a catalyst, always with its bracket as $a(t)$: rate now divided by the rate when it was fresh"
+    concept: catalyst-deactivation
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: D_\mathrm{dil}
+    macro: ""
+    meaning: "dilution rate, $1/\\tau$; books write $D$"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true

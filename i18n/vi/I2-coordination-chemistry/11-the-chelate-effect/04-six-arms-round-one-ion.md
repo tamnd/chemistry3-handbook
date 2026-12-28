@@ -37,7 +37,7 @@ Vậy đếm như trên còn hơi thiếu. Số nước trong cuộc nhiều hơ
 EDTA với mười hai ion kim loại, ở lực ion 0 và 25 °C. Độ dài của thanh là toàn bộ năng lượng Gibbs, và phần sẫm của nó là tự do. Chỗ nào nhiệt chống lại phức chất thì có một mảnh đỏ cho thấy điều đó. Tính từ cùng một bảng [@phreeqcminteq2024].
 :::
 
-Đọc hàng này, bạn gặp lại một người quen cũ. Từ manganese đến đồng, các hằng số leo lên, 15,6, 16, 18,2, 20,1, 20,5, rồi ở kẽm thì tụt xuống 18. Đó là dãy Irving-Williams (@law:stb-irving-williams). Cái càng không xoá đi sự khác nhau giữa các kim loại. Phần của nó cộng thêm lên trên sự khác nhau ấy. Từ cobalt đến kẽm, chính nhiệt làm nên cái dãy, vì ở đó tự do gần như không đổi, từ 82 đến 89 kJ/mol. Từ manganese đến cobalt thì phần tăng lên là tự do.
+Đọc hàng này, bạn gặp lại một người quen cũ. Từ manganese đến đồng, các hằng số leo lên, 15,6; 16; 18,2; 20,1; 20,5, rồi ở kẽm thì tụt xuống 18. Đó là dãy Irving-Williams (@law:stb-irving-williams). Cái càng không xoá đi sự khác nhau giữa các kim loại. Phần của nó cộng thêm lên trên sự khác nhau ấy. Từ cobalt đến kẽm, chính nhiệt làm nên cái dãy, vì ở đó tự do gần như không đổi, từ 82 đến 89 kJ/mol. Từ manganese đến cobalt thì phần tăng lên là tự do.
 
 ## Nhiều tay hơn, vẫn một kim loại {#sec:che-more-arms}
 

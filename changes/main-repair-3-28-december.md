@@ -1,0 +1,2 @@
+- Fixed: O1 Chapter 12, F2 Chapter 7 and A1 Chapter 9: the lists of material of three home experiments now name the plastic jar and the plastic dishes that the text uses.
+- Fixed: The standard pressure is no longer an entry of its own in the list of quantities of T4. It stopped the program that makes the tables of quantities in the P volumes.

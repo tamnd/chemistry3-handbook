@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="208.87pt" viewBox="0 0 378.1 208.87">
 <!-- figure i2-03-hexol-and-mirror from figs/I2/i2-03-hexol-and-mirror.py, function hexol_and_mirror; fig:cis-hexol -->
-<metadata id="m3-figure">{"name": "i2-03-hexol-and-mirror", "source": "figs/I2/i2-03-hexol-and-mirror.py", "function": "hexol_and_mirror", "labels": ["fig:cis-hexol"], "sha256": "c886acbb6e105c996b53da6ead4444c31083b0fdf643d33b3d1645897d3d5809", "kind": "molecule-3d", "sidecar": "21038577f6d011636805713491c50e33c6d2d9f340a6691a37f9db3e59477bdc", "alt": "Two drawings of an ion with one cobalt in the middle and three cobalt atoms around it. Two red oxygen atoms join each outer cobalt to the middle one, and each outer cobalt has four blue nitrogen atoms. The left drawing has the letter of its hand, and the right one is its mirror image."}</metadata>
+<metadata id="m3-figure">{"name": "i2-03-hexol-and-mirror", "source": "figs/I2/i2-03-hexol-and-mirror.py", "function": "hexol_and_mirror", "labels": ["fig:cis-hexol"], "sha256": "18a4df61050ac8d69e7482ac9e8b321d7732c055e3a4e8fef70ad8dc29d9e663", "kind": "molecule-3d", "sidecar": "21038577f6d011636805713491c50e33c6d2d9f340a6691a37f9db3e59477bdc", "alt": "Two drawings of an ion with one cobalt in the middle and three cobalt atoms around it. Two red oxygen atoms join each outer cobalt to the middle one, and each outer cobalt has four blue nitrogen atoms. The left drawing has the letter of its hand, and the right one is its mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

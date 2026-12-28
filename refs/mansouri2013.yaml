@@ -11,3 +11,6 @@ doi: 10.1021/ci4000213
 accessed: 2026-12-28
 open: false
 note: "Abstract read only. The paper that goes with the UCI set: three models for ready biodegradability on the 1055 substances."
+uses:
+  T3/08: "Where the table with the 1055 substances comes from."
+  T3/09: "The paper behind the table of the data lab on judging a rule."

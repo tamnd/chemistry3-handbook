@@ -1,0 +1,11 @@
+key: oecdbht2002
+type: report
+title: "2,6-Di-tert-butyl-p-cresol (BHT, CAS 128-37-0)"
+publisher: "OECD, Screening Information Dataset"
+year: 2002
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=6d30349e-ef9f-496c-a2af-6d497d4f1cca"
+accessed: 2026-12-28
+open: true
+note: "Report for a meeting in March 2002. Read in parts: the lines on degradation."
+uses:
+  T3/08: "4.5 percent in 28 days."

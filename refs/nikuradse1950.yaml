@@ -11,3 +11,4 @@ open: true
 note: "A translation of a German report of 1933. We read the part on the making of the pipes, the three ranges and Tables 2 to 7, from a scan with many faults of print."
 uses:
   T2/06: "273 measured points of six pipes with sand of one size on the wall, how the sand was glued, and the law of the fully rough pipe."
+  T2/99: "A source of data/T2/pipe-friction, on the page with the data."

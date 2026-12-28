@@ -17,4 +17,4 @@ UniProt, entry P01308, INS_HUMAN, <https://rest.uniprot.org/uniprotkb/P01308.txt
 
 ## Uncertainty
 
-An amino acid at a place is not a measured value with an error. The entry agrees with the translated text of the gene at all 110 places. So two ways that do not need each other give the same chain.
+An amino acid at a place is not a measured value with an error. The entry agrees with the translated text of the gene at all 110 places. For the numbers 25 to 54, 57 to 87 and 90 to 110 the entry also names work on the protein itself. There two ways that do not need each other give the same chain. For the other 28 places the entry has only read genes and messages, so there the agreement tests the reading and not the table.

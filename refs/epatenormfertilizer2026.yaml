@@ -1,0 +1,11 @@
+key: epatenormfertilizer2026
+type: web
+title: "TENORM: Fertilizer and Fertilizer Production Wastes"
+publisher: "U.S. Environmental Protection Agency"
+year: 2026
+url: https://www.epa.gov/radiation/tenorm-fertilizer-and-fertilizer-production-wastes
+accessed: 2026-12-28
+open: true
+note: "Read in full: uranium in the ore, radium in the gypsum, number, area and height of the stacks, and the limits for a use."
+uses:
+  T4/08: "Radium in the gypsum, and the number and size of the heaps in the United States."

@@ -100,7 +100,7 @@ The width that comes from motion at 298 K, computed from @eq:wid-doppler:
 | $\ce{CO}$, shaking, 2143 cm⁻¹ | 0.0050 cm⁻¹ |
 | $\ce{HCl}$, shaking, 2886 cm⁻¹ | 0.0060 cm⁻¹ |
 
-And the width that comes from meetings: 0.130 cm⁻¹ for one line of $\ce{CO}$ at normal pressure, the line R(7) of the third step, measured [@swann2002]. In the air of a room meetings win for each infrared line of a small molecule in these tables, and by far. A shaking $\ce{HCl}$ that nobody meets lives about 26 ms, computed from a transition dipole of 0.072 D with @eq:jmp-life. So its own width can be forgotten.
+And the width that comes from meetings: 0.130 cm⁻¹ for one line of $\ce{CO}$ at normal pressure, the line R(7) of the band from $v$ = 0 to 3, measured [@swann2002]. In the air of a room meetings win for each infrared line of a small molecule in these tables, and by far. A shaking $\ce{HCl}$ that nobody meets lives about 26 ms, computed from a transition dipole of 0.072 D with @eq:jmp-life. So its own width can be forgotten.
 
 ## Which spectrum for which question? {#sec:p5-table-which}
 
@@ -134,12 +134,12 @@ Here are the laws of the volume, in the order of the chapters. Each line says in
 | @prop:jmp-spin | the spin stays | heavy atoms |
 | @law:rgd-lines | teeth at equal distances $2\tilde B$ | a bond that stretches |
 | @law:rgd-stretching | the teeth come closer at high $J$ | still higher $J$, where one more constant is needed |
-| @law:shk-fundamental | one strong line, from stiffness and mass | the perfect spring |
+| @law:shk-fundamental | one strong line, from stiffness and mass | a real bond, whose first step is a little too short |
 | @law:shk-two-constants | all lines from the lowest state, from two constants | high steps, near the end of the ladder |
-| @law:hcl-branches | two branches, one on each side of the middle | a stiff molecule |
-| @law:hcl-same-upper | the lower state by itself | a stiff molecule |
-| @law:hcl-same-lower | the upper state by itself | a stiff molecule |
-| @law:hcl-needle | a needle when the dipole swings across the axis | straight molecules |
+| @law:hcl-branches | two branches, one on each side of the middle | high $J$, where the bond stretches |
+| @law:hcl-same-upper | the lower state by itself | high $J$, where the bond stretches |
+| @law:hcl-same-lower | the upper state by itself | high $J$, where the bond stretches |
+| @law:hcl-needle | a needle when the dipole swings across the axis | bent molecules, which have one in nearly all bands |
 | @law:nmd-count | $3N - 6$ dances, or $3N - 5$ | none, it is a count |
 | @law:nmd-secular | dances from springs and masses | large swings |
 | @law:nmd-two-that-meet | two levels push each other apart | a third level near them |
@@ -158,11 +158,11 @@ Here are the laws of the volume, in the order of the chapters. Each line says in
 | @law:cfl-short-waves-scatter-more | blue is thrown about more than red | grains as large as a wave |
 | @law:wid-swing-lives-twice | the swing lives twice as long as the energy | meetings, which disturb the swing |
 | @law:wid-life-and-width | a short life gives a wide line | a second reason for the width |
-| @law:wid-doppler | the width from motion | a gas with one temperature |
+| @law:wid-doppler | the width from motion | a gas that streams, or has two temperatures |
 | @law:wid-pressure | the width grows in step with the pressure | another temperature needs other numbers |
 | @law:pes-balance | where the energy of the photon goes | a molecule that was not at rest before |
 | @law:pes-length-of-the-row | a long row means a bond that changed | |
-| @law:pes-minus-the-level | the price is about minus the level | levels closer than about 1 eV |
+| @law:pes-minus-the-level | the price is about minus the level | levels closer than about 1 eV, and molecules with single electrons |
 | @law:ftr-one-colour | one colour gives one slow wave | |
 | @law:ftr-sum-of-waves | the raw signal is a sum of waves | |
 | @law:ftr-back | the same sum leads back to the colours | |

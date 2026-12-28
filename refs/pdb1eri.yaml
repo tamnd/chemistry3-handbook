@@ -1,0 +1,12 @@
+key: pdb1eri
+type: dataset
+title: "X-ray structure of the DNA-Eco RI endonuclease-DNA recognition complex (1ERI)"
+publisher: "RCSB Protein Data Bank"
+year: 2026
+url: https://files.rcsb.org/download/1ERI.pdb
+accessed: 2026-12-28
+open: true
+note: "The header and the coordinates were read, and not the paper of Kim and others of 1990. Resolution 2.5 Å. The data of the archive are free (CC0 1.0)."
+uses:
+  B3/00: "The tables of structures and data at the back."
+  B3/11: "The enzyme on its word, and the distances of one side chain."

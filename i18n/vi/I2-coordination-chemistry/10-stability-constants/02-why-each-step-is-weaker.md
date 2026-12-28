@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-2,795, 2,24, 1,73, 1,19, 0,75, 0,03. Cứ thế mà giảm. Phải chăng chỗ thứ sáu ở nickel là một chỗ tồi? Hay các phân tử ammonia đẩy nhau? Trước khi đi tìm một lực, hãy đếm đã.
+2,795; 2,24; 1,73; 1,19; 0,75; 0,03. Cứ thế mà giảm. Phải chăng chỗ thứ sáu ở nickel là một chỗ tồi? Hay các phân tử ammonia đẩy nhau? Trước khi đi tìm một lực, hãy đếm đã.
 
 ## Ghế và khách {#sec:stb-seats}
 
@@ -45,9 +45,9 @@ Với sáu chỗ, tỉ số này là $\dfrac{(6-n)\,n}{(n+1)(7-n)}$.
 ::: example ex:stb-drop-by-counting (Bao nhiêu phần của chỗ giảm là do đếm?)
 *Câu hỏi.* Theo công thức, mỗi lần giảm bao nhiêu, và đo được bao nhiêu?
 
-*Theo phép đếm.* Từ bước 1 sang bước 2: $(5 \times 1)/(2 \times 6) = 0{,}417$, và $\log 0{,}417 = -0{,}38$. Năm lần giảm là 0,38, 0,27, 0,25, 0,27 và 0,38.
+*Theo phép đếm.* Từ bước 1 sang bước 2: $(5 \times 1)/(2 \times 6) = 0{,}417$, và $\log 0{,}417 = -0{,}38$. Năm lần giảm là 0,38; 0,27; 0,25; 0,27 và 0,38.
 
-*Đo được.* $2{,}795 - 2{,}24 = 0{,}555$, rồi 0,51, 0,54, 0,44 và 0,72 [@bjerrum1945].
+*Đo được.* $2{,}795 - 2{,}24 = 0{,}555$, rồi 0,51; 0,54; 0,44 và 0,72 [@bjerrum1945].
 
 *Gộp lại.* Từ bước đầu đến bước cuối, phép đếm cho 1,56 luỹ thừa của mười. Bảng có 2,77. Vậy 56 phần trăm chỗ giảm là do đếm.
 
@@ -60,7 +60,7 @@ Năm lần giảm của nickel với ammonia. Phần sẫm của mỗi cột là
 
 Phần còn lại có gì? Mỗi bước còn 0,17 đến 0,34 luỹ thừa của mười, tức một hai kJ/mol. Thế là ít. Nó nói rằng ion nickel đã có năm ammonia kéo phân tử thứ sáu hơi yếu hơn ion trần kéo phân tử thứ nhất. Mỗi nguyên tử cho đã đẩy một ít electron về phía kim loại, và kim loại có nhiều electron quanh mình hơn thì đòi ít hơn. Đó là cách hiểu thông thường, và là một cách hiểu có lí. Nhưng bảng không cho thấy điều đó. Bảng chỉ cho thấy một phần còn lại.
 
-Chính Jannik Bjerrum đã so như vậy từ năm 1931, cho đồng với *bốn* chỗ: đếm được 0,43, 0,35 và 0,43, đo được 0,64, 0,63 và 0,74 [@bjerrum1931]. Phần còn lại ở đó cũng cỡ như ở đây.
+Chính Jannik Bjerrum đã so như vậy từ năm 1931, cho đồng với *bốn* chỗ: đếm được 0,43; 0,35 và 0,43, đo được 0,64; 0,63 và 0,74 [@bjerrum1931]. Phần còn lại ở đó cũng cỡ như ở đây.
 
 ## Một trò chơi với những miếng giấy {#sec:stb-game}
 
@@ -83,7 +83,7 @@ Không ai đẩy ai, không ai kén chọn, vậy mà hơn hai phần ba số ki
 
 1. Ở mỗi bước trong bốn bước có bao nhiêu cách vào và bao nhiêu cách ra?
 2. Tính các chỗ giảm của $\log K$ theo phép đếm.
-3. Bốn con số của đồng là 4,31, 3,67, 3,04 và 2,30. Ở đây phép đếm có giải thích được hết không?
+3. Bốn con số của đồng là 4,31; 3,67; 3,04 và 2,30. Ở đây phép đếm có giải thích được hết không?
 4. Số *thứ năm* là $-0{,}46$. Giả định nào của @der:stb-seats-and-guests bị phá vỡ ở đây?
 :::
 

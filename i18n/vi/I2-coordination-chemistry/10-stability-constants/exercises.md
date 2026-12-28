@@ -28,7 +28,7 @@ Một dung dịch kẽm(II) có 0,0040 mol/L ammonia tự do. Hãy dùng các co
 :::
 
 ::: exercise exr:stb-price-of-a-step {level=1 kind=computation}
-Sáu hằng số của nickel(II) với ammonia là $\log K$ = 2,795, 2,24, 1,73, 1,19, 0,75 và 0,03.
+Sáu hằng số của nickel(II) với ammonia là $\log K$ = 2,795; 2,24; 1,73; 1,19; 0,75 và 0,03.
 
 1. Tính $\Delta G^\circ$ cho bước đầu và cho bước cuối.
 2. Tính nó cho cả sáu bước gộp lại. Bước nào góp một phần ba của tất cả?
@@ -44,11 +44,11 @@ Sáu hằng số của nickel(II) với ammonia là $\log K$ = 2,795, 2,24, 1,73
 :::
 
 ::: figure fig:stb-passport {fig=i2-10-problem-passport width=1}
-Cho @exr:stb-passport. Một ion nickel và hộ chiếu của nó. Hình dạng là lí tưởng, không phải đo được.
+Dành cho @exr:stb-passport. Một ion nickel và hộ chiếu của nó. Hình dạng là lí tưởng, không phải đo được.
 :::
 
 ::: exercise exr:stb-three-drawings {level=1 kind=context views=true}
-**Chấm ba bức vẽ.** Ba người vẽ các phần của một ion kim loại mang 0, 1, 2 và 3 phối tử theo phối tử tự do (@fig:stb-three-drawings).
+**Chấm ba hình vẽ.** Ba người vẽ các phần của một ion kim loại mang 0, 1, 2 và 3 phối tử theo phối tử tự do (@fig:stb-three-drawings).
 
 1. Đặt thước thẳng đứng rồi đi dọc từng bức, và cộng các phần tại chỗ thước cắt các đường cong. Ở bức nào thì tổng không thể đúng?
 2. Có một bức mà tổng ở đâu cũng là 100 phần trăm, vậy mà vẫn nói sai về nickel với ammonia. Sai điều gì?
@@ -56,7 +56,7 @@ Cho @exr:stb-passport. Một ion nickel và hộ chiếu của nó. Hình dạng
 :::
 
 ::: figure fig:stb-three-drawings {fig=i2-10-problem-three-drawings width=1}
-Cho @exr:stb-three-drawings. Ba bức vẽ P, Q và R về cùng một chuyện.
+Dành cho @exr:stb-three-drawings. Ba bức vẽ P, Q và R về cùng một chuyện.
 :::
 
 ::: exercise exr:stb-where-stands-zinc {level=1 kind=data}
@@ -82,7 +82,7 @@ Quy tắc nói rằng kẽm đứng sau đồng. Nó không nói kẽm tụt xu�
 Một dung dịch có 0,010 mol/L nickel và toàn bộ 0,060 mol/L ammonia, vừa đúng sáu phân tử cho mỗi ion.
 
 1. Đoán trước đã: $\bar n$ gần 6, gần 4 hay gần 3?
-2. Tìm ammonia tự do bằng cách chia đôi, bắt đầu với 0 và 0,060. Năm lần thử là đủ cho hai chữ số. (Mỗi lần thử bạn cần $\bar n$. Công thức ở @der:stb-share-of-each cho 2,31 tại 0,0150, 2,65 tại 0,0225, 2,78 tại 0,0263, 2,89 tại 0,0300, 2,92 tại 0,0309, 2,94 tại 0,0319, 2,99 tại 0,0338, 3,08 tại 0,0375 và 3,23 tại 0,0450.)
+2. Tìm ammonia tự do bằng cách chia đôi, bắt đầu với 0 và 0,060. Năm lần thử là đủ cho hai chữ số. (Mỗi lần thử bạn cần $\bar n$. Công thức ở @der:stb-share-of-each cho 2,31 tại 0,0150; 2,65 tại 0,0225; 2,78 tại 0,0263; 2,89 tại 0,0300; 2,92 tại 0,0309; 2,94 tại 0,0319; 2,99 tại 0,0338; 3,08 tại 0,0375 và 3,23 tại 0,0450.)
 3. Bao nhiêu phần của ammonia là tự do?
 4. Có người viết phương trình $\ce{Ni^2+ + 6NH3 -> [Ni(NH3)6]^2+}$ rồi nói trong cốc này mọi thứ đều đã dùng hết. Bạn sẽ sửa chữ nào?
 :::
@@ -105,19 +105,19 @@ Một dung dịch có 0,010 mol/L nickel và 0,10 mol/L ammonia. Khi đó $\bar 
 :::
 
 ::: figure fig:stb-four-cards {fig=i2-10-problem-four-cards width=1}
-Cho @exr:stb-two-that-may-meet. Bốn hằng số của nickel(II), từ hai nguồn [@bjerrum1945; @phreeqcminteq2024].
+Dành cho @exr:stb-two-that-may-meet. Bốn hằng số của nickel(II), từ hai nguồn [@bjerrum1945; @phreeqcminteq2024].
 :::
 
 ::: exercise exr:stb-two-ligands {level=2 kind=computation}
 Trong một dung dịch có 0,010 mol/L ammonia tự do và 0,010 mol/L en tự do. Với nickel(II) ở lực ion 0: $\log\beta_2 = 4{,}89$ cho hai ammonia và $\log K_1 = 7{,}32$ cho một en [@phreeqcminteq2024].
 
 1. Cứ một ion $\ce{Ni(NH3)2^2+}$ thì có bao nhiêu ion $\ce{Ni(en)^2+}$?
-2. Cả hai ion đều có hai nguyên tử nitrogen ở cạnh nickel. Bây giờ hãy lấy một phần mười của cả hai nồng độ. Tỉ lệ ấy thay đổi ra sao, và vì sao?
+2. Cả hai ion đều có hai nguyên tử nitơ ở cạnh nickel. Bây giờ hãy lấy một phần mười của cả hai nồng độ. Tỉ lệ ấy thay đổi ra sao, và vì sao?
 3. Điều đó đặt ra cho bạn câu hỏi nào? (Chương 11 nói về nó.)
 :::
 
 ::: figure fig:stb-two-ligands {fig=i2-10-problem-two-ligands width=1}
-Cho @exr:stb-two-ligands. Vẫn hai nguyên tử nitrogen ấy ở cạnh nickel, một lần từ hai phân tử và một lần từ một phân tử.
+Dành cho @exr:stb-two-ligands. Vẫn hai nguyên tử nitơ ấy ở cạnh nickel, một lần từ hai phân tử và một lần từ một phân tử.
 :::
 
 ::: exercise exr:stb-ions-you-can-count {level=2 kind=estimation}
@@ -129,16 +129,16 @@ Nickel(II) với en có $\log\beta_3 = 18{,}61$. Một dung dịch có 0,010 mol
 :::
 
 ::: exercise exr:stb-first-half-jump {level=2 kind=data}
-**Thí nghiệm nào phân định được?** Một người có một dung dịch đồng(II) với ammonia. Cô đã đo được ammonia tự do, 0,010 mol/L, và $\bar n = 3{,}62$. Cô cho rằng ion nhảy một cú từ không lên bốn, và tìm được $\log\beta_4 = 9{,}0$. Một đồng nghiệp nói rằng có bốn bước và $\log\beta_4$ là 13,3.
+**Thí nghiệm nào phân xử được?** Một người có một dung dịch đồng(II) với ammonia. Cô đã đo được ammonia tự do, 0,010 mol/L, và $\bar n = 3{,}62$. Cô cho rằng ion nhảy một cú từ 0 lên 4, và tìm được $\log\beta_4 = 9{,}0$. Một đồng nghiệp nói rằng có bốn bước và $\log\beta_4$ là 13,3.
 
 1. Tính lại con số của cô. (Với một cú nhảy, phần của ion mang bốn phối tử là $\bar n/4$.)
-2. Chỉ một dung dịch của cô có phân định được giữa hai người không?
-3. Có ba đề nghị: đo chính dung dịch ấy mười lần; đo một dung dịch có một phần mười ammonia tự do; đo đồng chính xác hơn. Cách nào phân định được, và mỗi người trong hai người sẽ đoán trước điều gì cho nó?
+2. Chỉ một dung dịch của cô có phân xử được giữa hai người không?
+3. Có ba đề nghị: đo chính dung dịch ấy mười lần; đo một dung dịch có một phần mười ammonia tự do; đo đồng chính xác hơn. Cách nào phân xử được, và mỗi người trong hai người sẽ đoán trước điều gì cho nó?
 4. Ở 0,0010 mol/L ammonia tự do, người ta thấy $\bar n = 2{,}51$. Ai đúng?
 :::
 
 ::: exercise exr:stb-zinc-climbs {level=2 kind=context}
-**Thí nghiệm nào phân định được?** Với kẽm(II), phân tử ammonia thứ hai và thứ ba được giữ chặt hơn phân tử thứ nhất (@fig:stb-zinc-climbs). Lời đoán là: giữa đường, ion chuyển từ sáu láng giềng sang một tứ diện, và lúc ấy vài phân tử nước được thả ra.
+**Thí nghiệm nào phân xử được?** Với kẽm(II), phân tử ammonia thứ hai và thứ ba được giữ chặt hơn phân tử thứ nhất (@fig:stb-zinc-climbs). Lời đoán là: giữa đường, ion chuyển từ sáu láng giềng sang một tứ diện, và lúc ấy vài phân tử nước được thả ra.
 
 1. Lời đoán để ngỏ chuyện ấy xảy ra ở bước nào. Hằng số chính xác hơn có giúp được không?
 2. Có người đo nhiệt của từng bước. Bạn sẽ tìm gì trong các con số?
@@ -147,7 +147,7 @@ Nickel(II) với en có $\log\beta_3 = 18{,}61$. Một dung dịch có 0,010 mol
 :::
 
 ::: figure fig:stb-zinc-climbs {fig=i2-10-problem-zinc-climbs width=1}
-Cho @exr:stb-zinc-climbs. Các hằng số của kẽm(II) với ammonia, và bên cạnh là những gì chỉ riêng việc đếm cho ra với bốn chỗ như nhau, đã dời lên xuống cho cùng trung bình.
+Dành cho @exr:stb-zinc-climbs. Các hằng số của kẽm(II) với ammonia, và bên cạnh là những gì chỉ riêng việc đếm cho ra với bốn chỗ như nhau, đã dời lên xuống cho cùng trung bình.
 :::
 
 ## Cho một buổi tối dài
@@ -157,9 +157,9 @@ Cho @exr:stb-zinc-climbs. Các hằng số của kẽm(II) với ammonia, và b�
 
 1. Cho $S = \sum_n \beta_n x^n$, với $\beta_0 = 1$ và $x = [\ce{L}]$. Chứng tỏ rằng $\bar n = x S'/S$.
 2. Chứng tỏ rằng $x\,\dfrac{d\bar n}{dx} = \sum_n n^2\alpha_n - \bar n^2$.
-3. Vì sao vế phải không bao giờ âm? Khi nào nó bằng không?
+3. Vì sao vế phải không bao giờ âm? Khi nào nó bằng 0?
 4. Vế phải có một cái tên trong môn học về ngẫu nhiên. Nó nói gì về cốc dung dịch khi đường cong của $\bar n$ dốc, và khi nó phẳng?
-5. Với nickel ở 0,0646 mol/L ammonia, các phần là 0,0, 0,9, 10,7, 37,0, 37,0, 13,4 và 0,9 phần trăm. Tính vế phải.
+5. Với nickel ở 0,0646 mol/L ammonia, các phần là 0,0; 0,9; 10,7; 37,0; 37,0; 13,4 và 0,9 phần trăm. Tính vế phải.
 :::
 
 ::: exercise exr:stb-top-of-a-hill {level=3 kind=derivation}

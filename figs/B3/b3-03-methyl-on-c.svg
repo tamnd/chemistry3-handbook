@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure b3-03-methyl-on-c from figs/B3/b3-03-methyl-on-c.py, function methyl; fig:pkg-methyl-on-c -->
-<metadata id="m3-figure">{"name": "b3-03-methyl-on-c", "source": "figs/B3/b3-03-methyl-on-c.py", "function": "methyl", "labels": ["fig:pkg-methyl-on-c"], "sha256": "a206448b00449d9f565ca3bdb8a7633f71765b3eb21e6e1f45cd07f32a14d196", "kind": "structure", "alt": "Left: G and C side by side with three dotted hydrogen bonds. At the upper edge of C a red group CH3 stands on the carbon C5 and looks into the wide groove. Right: T with a red CH3 on the same carbon of its ring."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-methyl-on-c", "source": "figs/B3/b3-03-methyl-on-c.py", "function": "methyl", "labels": ["fig:pkg-methyl-on-c"], "sha256": "0b7b7ed7ac6fdd0ff35f35d492c23e08f11c82fb3e454468804c2c0c73aacc92", "kind": "structure", "alt": "Left: G and C side by side with three dotted hydrogen bonds. At the upper edge of C a red group CH3 stands on the carbon C5 and looks into the wide groove. Right: T with a red CH3 on the same carbon of its ring."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -216,19 +216,19 @@
 <use xlink:href="#glyph-0-5" x="313.791" y="19.376"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="45.883" y="109.406"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="75.491" y="123.208"/>
-</g>
-<g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="53.73" y="81.039"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-16" x="45.883" y="109.406"/>
 </g>
 <g fill="#c30503">
 <use xlink:href="#glyph-0-17" x="94.389" y="72.092"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="105.495" y="131.224"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-16" x="75.491" y="123.208"/>
 </g>
 <g fill="#0353c9">
 <use xlink:href="#glyph-0-16" x="98.749" y="101.644"/>
@@ -249,10 +249,10 @@
 <use xlink:href="#glyph-0-17" x="144.008" y="127.018"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="168.747" y="109.406"/>
+<use xlink:href="#glyph-0-16" x="134.821" y="67.746"/>
 </g>
 <g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="134.821" y="67.746"/>
+<use xlink:href="#glyph-0-16" x="168.747" y="109.406"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="121.671" y="69.75"/>
@@ -272,15 +272,6 @@
 <g fill="#c30503">
 <use xlink:href="#glyph-0-17" x="272.574" y="66.955"/>
 </g>
-<g fill="#c30503">
-<use xlink:href="#glyph-0-17" x="279.207" y="126.087"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="276.51" y="96.394"/>
-</g>
-<g fill="#0353c9">
-<use xlink:href="#glyph-0-16" x="304.764" y="109.265"/>
-</g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-11" x="311.21" y="60.012"/>
 </g>
@@ -289,6 +280,15 @@
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="324.442" y="61.887"/>
+</g>
+<g fill="#c30503">
+<use xlink:href="#glyph-0-17" x="279.207" y="126.087"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-16" x="276.51" y="96.394"/>
+</g>
+<g fill="#0353c9">
+<use xlink:href="#glyph-0-16" x="304.764" y="109.265"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-18" x="263.247" y="97.749"/>

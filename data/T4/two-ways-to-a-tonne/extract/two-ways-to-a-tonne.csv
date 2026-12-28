@@ -1,0 +1,11 @@
+# INVENTED PRICES: one tonne of methanol by two ways. No firm has these prices, and the coin is invented, too.
+what,unit,from_gas,from_carbon_dioxide,where_from
+natural gas,GJ,34,0,"invented, in the right size"
+price of natural gas,coins/GJ,8,0,"invented"
+carbon dioxide,t,0,1.37,"from the equation"
+price of carbon dioxide,coins/t,0,50,"invented"
+hydrogen made with electricity,t,0,0.189,"from the equation"
+electricity for one tonne of hydrogen,MWh/t,0,50,"schueth2026"
+electricity for machines,MWh,0,0.6,"invented, in the right size"
+building and people,coins,90,130,"invented"
+share at equilibrium,percent,52,21,"computed in the chapter"

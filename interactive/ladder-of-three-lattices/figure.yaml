@@ -1,0 +1,38 @@
+# M2, chapter 5. Lines of the simple, the body-centred and the face-centred cube between 20 and 100 degrees for rays of 154.06 pm.
+# The numbers at the lines are the sums of the three squares. The still picture is figs/M2/m2-05-index-a-cube.py.
+inputs:
+  - key: a
+    label: {en: "Edge of the cell", vi: "Cạnh ô mạng"}
+    unit: "pm"
+    min: 280
+    max: 700
+    step: 10
+    start: 400
+readout:
+  - key: four
+    label: {en: "Angle of the line with the sum 4, in degrees", vi: "Góc của vạch có tổng bằng 4, tính theo độ"}
+    digits: 1
+  - key: p
+    label: {en: "Lines of the simple cube", vi: "Số vạch của lập phương đơn giản"}
+    digits: 0
+  - key: i
+    label: {en: "Lines of the body-centred cube", vi: "Số vạch của lập phương tâm khối"}
+    digits: 0
+  - key: f
+    label: {en: "Lines of the face-centred cube", vi: "Số vạch của lập phương tâm mặt"}
+    digits: 0
+say:
+  small:
+    en: "A small cell has few lines. Make the edge longer and watch where the lines go."
+    vi: "Ô mạng nhỏ thì ít vạch. Hãy kéo dài cạnh và xem các vạch đi về đâu."
+  large:
+    en: "The lines come closer and move to small angles, but their order stays the same."
+    vi: "Các vạch sít lại và dời về góc nhỏ, nhưng thứ tự vẫn giữ nguyên."
+# From a second program (Python).
+checks:
+  - in: {a: 280}
+    out: {four: 66.76343021118323, p: 6, i: 3, f: 2, say: small}
+  - in: {a: 400}
+    out: {four: 45.3061055208931, p: 13, i: 7, f: 5, say: small}
+  - in: {a: 560}
+    out: {four: 31.93679855449237, p: 25, i: 14, f: 10, say: large}

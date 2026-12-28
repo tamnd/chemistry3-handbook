@@ -26,6 +26,15 @@ conventions:
   - "A concentration or a temperature of a polymerization stands beside a rate constant or a measured point as an input of a computation. It is no list and no instruction."
   - "Each figure with points says measured, computed or simulated. A reading that a program made has the word simulated in the text, in the caption and in the file."
   - "The pressure has no sign in this volume, because p is a share of end groups."
+  - "M2: cell edges and distances stand in picometres. The ångström stands once, in the first table of Chapter 1, because the records of the database use it."
+  - "M2: the lattice is the set of points, and the crystal is what sits on it. The text says \"the caesium chloride structure\" and never \"the caesium chloride lattice\"."
+  - "M2: a drawn cell names the number of its record, the paper and the temperature. A cell without a record has \"ideal\" under it."
+  - "M2: the caption of a cell says whether the balls are small, which shows places, or touch, which shows room."
+  - "M2: a radius is an effective radius of Shannon, with the number of neighbours beside it."
+  - "M2: \"gap\" is the band gap, \"hole\" is the empty place between packed balls, \"electron hole\" is a missing electron, and \"vacancy\" is a missing atom or ion."
+  - "M2: the charge of a defect is counted against the perfect crystal."
+  - "M2: an energy of one particle stands in eV and an energy of one mole in kJ/mol, and both stand at the first use in a chapter."
+  - "M2: a curve from an equation with chosen numbers has the word model under it."
 
 symbols:
   # M1 Polymer Chemistry
@@ -435,4 +444,293 @@ symbols:
     meaning: "mean number of cuts for each chain"
     concept: chain-scission
     volume: M1/14-the-life-of-a-plastic
+    local: true
+  # M2 Solid State Chemistry
+  - latex: a
+    macro: ""
+    meaning: "edge of the cell; an activity has an index, as a_i"
+    concept: unit-cell
+    volume: M2
+    local: false
+  - latex: b
+    macro: ""
+    meaning: "second edge of the cell"
+    concept: unit-cell
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: c
+    macro: ""
+    meaning: "third edge of the cell; the speed of light stands only beside the Planck constant"
+    concept: unit-cell
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: "angle of the cell between b and c; in Chapters 7 and 8 the energy of one orbital"
+    concept: unit-cell
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: true
+  - latex: \beta
+    macro: ""
+    meaning: "angle of the cell between a and c; in Chapters 7 and 8 the link between two neighbours"
+    concept: unit-cell
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: true
+  - latex: \gamma
+    macro: ""
+    meaning: "angle of the cell between a and b"
+    concept: unit-cell
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: '(x, y, z)'
+    macro: ""
+    meaning: "place in the cell as shares of the three edges, from 0 to 1, with no unit"
+    concept: fractional-coordinate
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: Z_\mathrm{f}
+    macro: ""
+    meaning: "number of formula units in one cell; papers write Z, and here Z is the atomic number"
+    concept: unit-cell
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: (hkl)
+    macro: ""
+    meaning: "a set of parallel planes; a negative index has a bar"
+    concept: miller-indices
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: '[uvw]'
+    macro: ""
+    meaning: "a direction in the crystal"
+    concept: miller-indices
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: \{hkl\}
+    macro: ""
+    meaning: "all sets of planes that the symmetry makes equal"
+    concept: miller-indices
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: d_{hkl}
+    macro: ""
+    meaning: "distance between neighbouring planes of a set"
+    concept: miller-indices
+    volume: M2/01-cubes-from-a-salt-shaker
+    local: false
+  - latex: \varphi
+    macro: ""
+    meaning: "packing fraction, the share of space that the balls fill"
+    concept: packing-fraction
+    volume: M2/03-stacking-oranges
+    local: true
+  - latex: r_+
+    macro: ""
+    meaning: "radius of a positive ion, always with the number of its neighbours"
+    concept: ""
+    volume: M2/04-filling-the-holes
+    local: false
+  - latex: r_-
+    macro: ""
+    meaning: "radius of a negative ion, always with the number of its neighbours"
+    concept: ""
+    volume: M2/04-filling-the-holes
+    local: false
+  - latex: F_{hkl}
+    macro: ""
+    meaning: "structure factor of one reflection, always with its index; F alone is the constant of Faraday"
+    concept: structure-factor
+    volume: M2/05-reading-a-structure
+    local: false
+  - latex: f
+    macro: ""
+    meaning: "strength with which one atom or ion scatters, counted in electrons; no number of arms"
+    concept: structure-factor
+    volume: M2/05-reading-a-structure
+    local: true
+  - latex: r_0
+    macro: ""
+    meaning: "nearest distance between two ions, as in I1"
+    concept: ionic-lattice
+    volume: M2/06-what-holds-salt-together
+    local: false
+  - latex: M_\mathrm{A}
+    macro: ""
+    meaning: "Madelung constant with the charges outside, as in I1"
+    concept: madelung-constant
+    volume: M2/06-what-holds-salt-together
+    local: false
+  - latex: n
+    macro: ""
+    meaning: "Born exponent; the text of a number of units says so"
+    concept: ""
+    volume: M2/06-what-holds-salt-together
+    local: true
+  - latex: C
+    macro: ""
+    meaning: "electrostatic energy of one mole of pairs of charges times their distance, 138 935 kJ pm/mol, as in I1"
+    concept: ""
+    volume: M2/06-what-holds-salt-together
+    local: true
+  - latex: \ell
+    macro: ""
+    meaning: "length over which the push of two ions falls by the factor e; papers write \\rho, and here \\rho is the density"
+    concept: ""
+    volume: M2/06-what-holds-salt-together
+    local: true
+  - latex: B
+    macro: ""
+    meaning: "bulk modulus, the pressure for each relative loss of volume, printed in GPa"
+    concept: bulk-modulus
+    volume: M2/06-what-holds-salt-together
+    local: false
+  - latex: \alpha
+    macro: ""
+    meaning: "energy of one orbital in a chain, as in Q1"
+    concept: energy-band
+    volume: M2/07-from-molecule-to-band
+    local: true
+  - latex: \beta
+    macro: ""
+    meaning: "link between two neighbours in a chain, a negative energy as in Q1"
+    concept: energy-band
+    volume: M2/07-from-molecule-to-band
+    local: true
+  - latex: k
+    macro: ""
+    meaning: "counter of the waves in a chain, from 0 to \\pi/a; no rate constant in this volume"
+    concept: energy-band
+    volume: M2/07-from-molecule-to-band
+    local: true
+  - latex: W
+    macro: ""
+    meaning: "width of a band, in eV; no number of ways"
+    concept: energy-band
+    volume: M2/07-from-molecule-to-band
+    local: false
+  - latex: E_\mathrm{g}
+    macro: ""
+    meaning: "band gap, in eV"
+    concept: band-gap
+    volume: M2/07-from-molecule-to-band
+    local: false
+  - latex: g(E)
+    macro: ""
+    meaning: "density of states, the number of levels in a small step of energy"
+    concept: density-of-states
+    volume: M2/07-from-molecule-to-band
+    local: false
+  - latex: \kappa
+    macro: ""
+    meaning: "electric conductivity, as in P7; papers on solids write \\sigma"
+    concept: ""
+    volume: M2/08-metal-semiconductor-insulator
+    local: false
+  - latex: \mathrm{h^{\bullet}}
+    macro: ""
+    meaning: "an electron hole, with one positive charge against the perfect crystal"
+    concept: electron-hole
+    volume: M2/08-metal-semiconductor-insulator
+    local: false
+  - latex: \mathrm{e^{\prime}}
+    macro: ""
+    meaning: "an electron that is free to move, with one negative charge against the perfect crystal"
+    concept: conduction-band
+    volume: M2/08-metal-semiconductor-insulator
+    local: false
+  - latex: x_\mathrm{v}
+    macro: ""
+    meaning: "share of the sites that are empty"
+    concept: vacancy
+    volume: M2/09-what-is-missing
+    local: false
+  - latex: \Delta H_\mathrm{S}
+    macro: ""
+    meaning: "enthalpy of one mole of Schottky pairs, in kJ/mol, with the energy of one pair in eV beside it"
+    concept: schottky-defect
+    volume: M2/09-what-is-missing
+    local: false
+  - latex: \Delta H_\mathrm{F}
+    macro: ""
+    meaning: "enthalpy of one mole of Frenkel pairs, in kJ/mol, with the energy of one pair in eV beside it"
+    concept: frenkel-defect
+    volume: M2/09-what-is-missing
+    local: false
+  - latex: \mathrm{V_{Na}^{\prime}}
+    macro: ""
+    meaning: "an empty sodium place; below stands the place, above the charge against the perfect crystal"
+    concept: kroger-vink-notation
+    volume: M2/09-what-is-missing
+    local: false
+  - latex: \mathrm{Cl_{Cl}^{\times}}
+    macro: ""
+    meaning: "a chloride ion on its own place, with no charge against the perfect crystal"
+    concept: kroger-vink-notation
+    volume: M2/09-what-is-missing
+    local: false
+  - latex: \mathrm{Ca_{Na}^{\bullet}}
+    macro: ""
+    meaning: "a calcium ion on a sodium place, with one positive charge against the perfect crystal"
+    concept: kroger-vink-notation
+    volume: M2/09-what-is-missing
+    local: false
+  - latex: '[\ ]'
+    macro: ""
+    meaning: "share of a defect, counted for each formula unit; no concentration in mol/L"
+    concept: defect-equilibrium
+    volume: M2/10-formulas-that-are-not-whole
+    local: true
+  - latex: \delta
+    macro: ""
+    meaning: "what is missing or too much in a formula"
+    concept: nonstoichiometry
+    volume: M2/10-formulas-that-are-not-whole
+    local: false
+  - latex: x
+    macro: ""
+    meaning: "share in a formula that is not whole, as in \\ce{Fe_{1-x}O}"
+    concept: nonstoichiometry
+    volume: M2/10-formulas-that-are-not-whole
+    local: true
+  - latex: D
+    macro: ""
+    meaning: "diffusion coefficient, as in T2"
+    concept: diffusion-coefficient
+    volume: M2/11-ions-that-walk
+    local: false
+  - latex: \nu_0
+    macro: ""
+    meaning: "tries of an ion to hop in one second"
+    concept: ion-hopping
+    volume: M2/11-ions-that-walk
+    local: false
+  - latex: \Gamma
+    macro: ""
+    meaning: "hops of an ion in one second"
+    concept: ion-hopping
+    volume: M2/11-ions-that-walk
+    local: false
+  - latex: E_\mathrm{m}
+    macro: ""
+    meaning: "height of the hill between two sites, in eV"
+    concept: ion-hopping
+    volume: M2/11-ions-that-walk
+    local: false
+  - latex: t_\mathrm{G}
+    macro: ""
+    meaning: "tolerance factor of Goldschmidt; papers write t, and here t is the time"
+    concept: tolerance-factor
+    volume: M2/13-perovskite-and-spinel
+    local: false
+  - latex: u
+    macro: ""
+    meaning: "place of the oxygen in a spinel, with the origin at a centre of inversion"
+    concept: spinel
+    volume: M2/13-perovskite-and-spinel
+    local: true
+  - latex: T_\mathrm{c}
+    macro: ""
+    meaning: "temperature at which a solid changes into another; no ceiling temperature and no critical temperature"
+    concept: polymorph
+    volume: M2/14-solids-that-change
     local: true

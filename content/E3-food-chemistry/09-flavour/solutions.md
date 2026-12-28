@@ -135,7 +135,7 @@ If you mixed the two lists on purpose to get a wanted winner, nobody could see i
 :::
 
 ::: solution exr:nos-twenty-one
-*(b)* The sum of the bars is 0.0096. So luck is a poor explanation.
+*(b)* The sum of the bars is 0.0095. So luck is a poor explanation.
 
 *(c)* If a share $s$ knows, then $s + (1 - s)/3 = 21/40 = 0.525$. This gives $s = 0.29$, or 11.5 people. "More people were right than luck can explain, and we estimate that between eleven and twelve of them know." Even this is an estimate from one panel.
 
@@ -201,7 +201,7 @@ What does half of a panel do *below* the threshold? And how many substances were
 ::: solution exr:nos-all-below
 First, the threshold is no wall. At 0.6 of the threshold some people already notice the substance. With four substances there are four chances for each person, so more people notice at least one of them.
 
-Second, the receptors are shared. In @fig:nos-pattern most receptors answer to more than one odorant. Four odorants that are each too weak for a signal can wake the same receptor together. If all four acted like one substance, their values would add to 2.4, and this is above 1.
+Second, the receptors are shared. In @fig:nos-pattern the receptors answer to more than one odorant. Four odorants that are each too weak for a signal can wake the same receptor together. If all four acted like one substance, their values would add to 2.4, and this is above 1.
 
 The student may still conclude something: none of the four would lead the smell if it were the only one. And the order by odour activity value was never meant to say more. A sum of values is not a law either. Odorants can also cover each other.
 :::

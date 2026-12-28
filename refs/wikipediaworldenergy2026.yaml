@@ -1,0 +1,13 @@
+key: wikipediaworldenergy2026
+type: web
+title: "World energy supply and consumption"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/World_energy_supply_and_consumption
+accessed: 2026-12-28
+open: true
+note: "Read for the energy of the world in 2024: coal 165.06, oil 199.05 and natural gas 148.6 exajoules. The page also says that 6 percent of the primary production goes into products such as lubricants, asphalt and petrochemicals. The Statistical Review of World Energy, its source for 2024, was not opened. Read again for the electricity of the world in 2024: 30.85 petawatt-hours."
+uses:
+  T4/02: "The oil, gas and coal of the world in one year, to find the share that becomes a material."
+  T4/03: "The electricity of the world in 2024, to compare with the electricity that hydrogen for ammonia would take."
+  T4/12: "The electricity of the world in 2024, to compare with the electricity that hydrogen for all methanol would take."

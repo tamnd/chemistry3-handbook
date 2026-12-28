@@ -12,7 +12,7 @@
 #
 # The amounts and the concentrations are decisions of this project, on the safe side. They are not values from a source. No person has reviewed them yet: the author does it before the first home lab is released.
 #
-# Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
+# Never here (docs/plan/41-experiments.md, "Safety at home"): chlorine bleach and other cleaning products, except washing-up liquid for washing by hand, only in the labs of P8; drain cleaner, strong acids and bases, solvents other than a little rubbing alcohol, mains electricity, and needles.
 #
 # Fruit, flour, the tea candle, the coin, the dice, the beads, the dry beans, the foil, the tea bag, the balloon, the plastic mirror, the paper straw, rain water and cress seeds are not in the table of the kits. The labs and the safety rules of the plan use them, so they are here with their limits.
 
@@ -444,6 +444,17 @@ soap:
   buy: {en: "a food shop, among the things for the body", vi: "cửa hàng tạp hóa, quầy đồ vệ sinh cá nhân"}
   disposal: {en: "the sink, with much water", vi: "đổ vào bồn rửa, xả nhiều nước"}
   note: "A plain bar for the hands and nothing else: no soap powder, no liquid soap, no dish soap, no soap for floors or clothes, for those are cleaning products or mixtures with other surfactants. Flakes are cut from the bar, and the water for them has at most 50 °C and cools before the lab goes on. No pictogram does not mean harmless: soap stings in the eye, so safety glasses for everybody, and nobody swallows it. A jar with soap water is never closed with vinegar, baking soda, yeast or another acid in it. The vessel of the lab does not go back to the food."
+# The Vietnamese words are the long name on purpose: the short "nước rửa bát" stands in seven old labs that only wash up with it or warn against it. A Vietnamese lab of P8 uses the long name in its list of things.
+washing-up-liquid:
+  name: {en: "washing-up liquid for washing by hand", vi: "nước rửa bát loại rửa bằng tay"}
+  words: {en: ["washing-up liquid"], vi: ["nước rửa bát loại rửa bằng tay"]}
+  kit: kitchen
+  limits:
+    undergraduate: {amount: 30 mL}
+  adult: true
+  buy: {en: "the bottle beside the sink, or a food shop: only liquid for washing dishes by hand", vi: "chai cạnh bồn rửa, hoặc cửa hàng tạp hóa: chỉ loại dùng để rửa bát bằng tay"}
+  disposal: {en: "the sink, with much water, and no other cleaner in the sink", vi: "đổ vào bồn rửa, xả nhiều nước, trong bồn không có chất tẩy rửa nào khác"}
+  note: "An exception for the labs of volume P8 and for no other volume, decided on 2026-12-28. No person with training in safety has reviewed it. Only liquid for washing dishes by hand: never tablets, powder, liquid or capsules for a dishwasher, never laundry liquid, never a cleaner for glass, floors or toilets. A bottle with the sign for corrosion, or with the word bleach or chlorine, is not used, and the label of the bottle goes before this row. The liquid meets water, table salt and sugar in the amounts of the page and nothing else: no other cleaner, no bleach, no vinegar, no citric acid or other acid, no soda (poisoncontroldishsoap2026: mixing can give dangerous fumes). No bleach and no other cleaner stands on the table or in the sink when the cups are poured out. Safety glasses for everybody at the table, because it irritates the eye. Not on broken skin, and a reader whose skin reacts to it leaves the lab out; hands are washed after it. No spray, no straw, no blowing, no foam towards a face, no shaking in a closed vessel. Nobody tastes anything. Each cup has the label 'lab, do not drink'. Cups and syringe of the lab do not go back to food or medicine, and a dish of the kitchen is washed before food goes into it. In an eye: rinse at once with water. Swallowed: rinse the mouth, take small sips of water, and call the poison centre (poisoncontroldishsoap2026)."
 toothpaste:
   name: {en: "toothpaste", vi: "kem đánh răng"}
   kit: kitchen
@@ -1079,7 +1090,7 @@ plastic-jar:
   note: "Of 0.5 L at most, and never a jar that held a cleaning product, a medicine or a garden product. It holds cold tap water, table salt and washed sand. It stays open. A jar that stands for more than one hour has a label \"lab, do not drink\" and stands where no child and no animal can reach it, because salt water looks like water. It is not used for food or drink again."
 plastic-dish:
   name: {en: "wide plastic dish", vi: "đĩa nhựa rộng"}
-  words: {en: ["plastic dish", "plastic dishes", "wide dish", "wide dishes"], vi: ["đĩa nhựa"]}
+  words: {en: ["plastic dish", "plastic dishes", "wide dish", "wide dishes"], vi: ["đĩa nhựa rộng"]}
   kit: kitchen
   limits:
     high: {amount: 1 piece}
