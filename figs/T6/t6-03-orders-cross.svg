@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t6-03-orders-cross from figs/T6/t6-03-orders-cross.py, function views; fig:sel-orders-cross -->
-<metadata id="m3-figure">{"name": "t6-03-orders-cross", "source": "figs/T6/t6-03-orders-cross.py", "function": "views", "labels": ["fig:sel-orders-cross"], "sha256": "1574e13b07ef78cdb67651284ce749635895b6c9bf0ed2386a1d32ed03c24e60", "kind": "graph", "alt": "A graph of two rates against the level of A from 0 to 1. The rate of B is a straight line to 1. The rate of C is a parabola to 4. They cross at a quarter of the feed. Left of the crossing B is faster, right of it C."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-orders-cross", "source": "figs/T6/t6-03-orders-cross.py", "function": "views", "labels": ["fig:sel-orders-cross"], "sha256": "9c9e81f3e3617a69d43c2c9ee67cc467c50bebd61d2dfb0bfd593ea1e57a0849", "kind": "graph", "alt": "A graph of two rates against the level of A from 0 to 1. The rate of B is a straight line to 1. The rate of C is a parabola to 4. They cross at a quarter of the feed. Left of the crossing B is faster, right of it C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

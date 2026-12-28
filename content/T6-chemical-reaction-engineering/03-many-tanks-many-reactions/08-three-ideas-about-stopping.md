@@ -13,7 +13,7 @@ We reached 99 percent. Better than this it cannot be.
 
 With one reaction this is right. With a second step it is wrong. For $k_2/k_1 = 0.1$ the tube has 0.774 of B at 92 percent conversion and 0.690 at 99 percent (@ex:sel-stop-at-the-top). The last A brought a little B, and in the same time much more B went on to C.
 
-*A better sentence:* how much of the A that we bought is now B? The conversion says only that A is gone. It does not say where it went.
+*A better sentence:* how much of the A that we bought is now B? The conversion says only that A is gone. It does not say where it went (@sec:sel-top).
 :::
 
 ::: misconception mis:sel-loop-always-helps (A loop always helps)

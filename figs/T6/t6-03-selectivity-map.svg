@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.99pt" height="255.67pt" viewBox="0 0 373.99 255.67">
 <!-- figure t6-03-selectivity-map from figs/T6/t6-03-selectivity-map.py, function views; fig:sel-selectivity-map -->
-<metadata id="m3-figure">{"name": "t6-03-selectivity-map", "source": "figs/T6/t6-03-selectivity-map.py", "function": "views", "labels": ["fig:sel-selectivity-map"], "sha256": "9a6c90b22a69c248f7296a6a82adec9d7415b7d30fbc721215979de354d4dcf8", "kind": "graph", "alt": "A square graph with a thin diagonal. Three pairs of curves for the ratios 0.01, 0.1 and 1 leave the diagonal and bend down to 0 at full conversion. In each pair the full line of the tube lies above the broken line of the tank. The tops lie at 0.955, 0.774 and 0.368 for the tube and at 0.826, 0.577 and 0.250 for the tank."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-selectivity-map", "source": "figs/T6/t6-03-selectivity-map.py", "function": "views", "labels": ["fig:sel-selectivity-map"], "sha256": "49556a2b21479733bec7cec508bcdc0aa0237331f24da169657a2196f131f6d3", "kind": "graph", "alt": "A square graph with a thin diagonal. Three pairs of curves for the ratios 0.01, 0.1 and 1 leave the diagonal and bend down to 0 at full conversion. In each pair the full line of the tube lies above the broken line of the tank. The tops lie at 0.955, 0.774 and 0.368 for the tube and at 0.826, 0.577 and 0.250 for the tank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

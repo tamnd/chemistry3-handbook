@@ -99,7 +99,7 @@ In the tube of @ex:sel-stop-at-the-top somebody finds a buyer for C. He pays a t
 - *(a)* Which number is given, and which number does the sentence claim?
 - *(b)* Give a case in which the sentence is right.
 - *(c)* Give a case with numbers in which it is wrong.
-- *(d)* A pump alone cannot raise the conversion of a tube if it pumps faster. What must it have done?
+- *(d)* A pump that pumps faster cannot raise the conversion of a tube. What must this one have done?
 - *(e)* Which two numbers do you ask for?
 :::
 

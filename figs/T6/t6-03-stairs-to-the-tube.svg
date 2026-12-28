@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="227.07pt" viewBox="0 0 371.13 227.07">
 <!-- figure t6-03-stairs-to-the-tube from figs/T6/t6-03-stairs-to-the-tube.py, function views; fig:sel-stairs-to-the-tube -->
-<metadata id="m3-figure">{"name": "t6-03-stairs-to-the-tube", "source": "figs/T6/t6-03-stairs-to-the-tube.py", "function": "views", "labels": ["fig:sel-stairs-to-the-tube"], "sha256": "48d354e1d5f4cb5eddc5b2cb934a9f5336eb383b08999e0b777a3b43ad002fc5", "kind": "graph", "alt": "Three graphs of c zero over r against the conversion up to 0.9. The first has one rectangle and needs 9.0 chances. The second has three rectangles like a stair and needs 3.5. The third has ten and needs 2.6. The area under the curve is 2.3."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-stairs-to-the-tube", "source": "figs/T6/t6-03-stairs-to-the-tube.py", "function": "views", "labels": ["fig:sel-stairs-to-the-tube"], "sha256": "68d2d32c37d66eaa133601b05ea025153d91327859daf52f2485756d414b1b82", "kind": "graph", "alt": "Three graphs of c zero over r against the conversion up to 0.9. The first has one rectangle and needs 9.0 chances. The second has three rectangles like a stair and needs 3.5. The third has ten and needs 2.6. The area under the curve is 2.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

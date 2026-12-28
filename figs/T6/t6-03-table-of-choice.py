@@ -1,8 +1,7 @@
 """T6, Chapter 3, fig:sel-table-of-choice. Three cases of the two orders, with the level of A that helps B and the vessel for it."""
 
 from _t6 import A, BACK, FILL, GREY, LINE, TANK, TUBE, page, rect, tint, words
-from _t6_03 import same
-from _vessels import batch, tank, tube
+from _vessels import tank, tube
 
 from chb.figlib import FULL, figure
 

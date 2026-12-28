@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="205.27pt" viewBox="0 0 370.93 205.27">
 <!-- figure t6-03-check-at-the-top from figs/T6/t6-03-check-at-the-top.py, function views; fig:sel-check-at-the-top -->
-<metadata id="m3-figure">{"name": "t6-03-check-at-the-top", "source": "figs/T6/t6-03-check-at-the-top.py", "function": "views", "labels": ["fig:sel-check-at-the-top"], "sha256": "4d9c63b6a82cda7a115a825c1be99264a4424ba0a9f4a988c3f726a489536aea", "kind": "graph", "alt": "On the left the hill of B with three marks: 1 on the way up, 2 at the top and 3 on the way down. On the right three pairs of bars called P, Q and R. In P the bar for made is shorter than the bar for used. In Q made is much longer. In R both are equal."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-check-at-the-top", "source": "figs/T6/t6-03-check-at-the-top.py", "function": "views", "labels": ["fig:sel-check-at-the-top"], "sha256": "261e15442fd97eb4ac0330a8336eaa5e2405c286bde05c1588fce55c69157f3e", "kind": "graph", "alt": "On the left the hill of B with three marks: 1 on the way up, 2 at the top and 3 on the way down. On the right three pairs of bars called P, Q and R. In P the bar for made is shorter than the bar for used. In Q made is much longer. In R both are equal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

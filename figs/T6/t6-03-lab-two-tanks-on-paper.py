@@ -1,6 +1,6 @@
 """T6, Chapter 3, fig:sel-lab-two-tanks-on-paper. Stairs between a rate curve and lines of one slope: the first two tanks of the lab."""
 
-from _t6 import A, BACK, REAL, TANK, curve, mark, mol, page, plot, root, says, words
+from _t6 import BACK, REAL, TANK, curve, mark, page, plot, root, says, words
 from _t6_03 import same
 
 from chb.figlib import FULL, figure

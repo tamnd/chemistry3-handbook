@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t6-03-summary-when-to-stop from figs/T6/t6-03-summary-when-to-stop.py, function views; fig:sel-summary-when-to-stop -->
-<metadata id="m3-figure">{"name": "t6-03-summary-when-to-stop", "source": "figs/T6/t6-03-summary-when-to-stop.py", "function": "views", "labels": ["fig:sel-summary-when-to-stop"], "sha256": "971f27e8d3b3bf6d94721709647bec846cf3dac2e2b07e0989436e7f6b469a52", "kind": "drawing", "alt": "Three cards from left to right with arrows between them. Order: side by side, is a high or a low level of A better? Ratio: in a row, how high is the hill of B and where is its top? Price: can A go back? Then stop before the top."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-summary-when-to-stop", "source": "figs/T6/t6-03-summary-when-to-stop.py", "function": "views", "labels": ["fig:sel-summary-when-to-stop"], "sha256": "33c4171ed0fe9bd889185106d518e25dd48bb4c481b32114ddd9ac07c2f7f488", "kind": "drawing", "alt": "Three cards from left to right with arrows between them. Order: side by side, is a high or a low level of A better? Ratio: in a row, how high is the hill of B and where is its top? Price: can A go back? Then stop before the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

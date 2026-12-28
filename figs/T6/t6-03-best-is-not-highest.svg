@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-03-best-is-not-highest from figs/T6/t6-03-best-is-not-highest.py, function views; fig:sel-best-is-not-highest -->
-<metadata id="m3-figure">{"name": "t6-03-best-is-not-highest", "source": "figs/T6/t6-03-best-is-not-highest.py", "function": "views", "labels": ["fig:sel-best-is-not-highest"], "sha256": "cf6440adae685938aa000962b7f66871520e3e67ce78c6a9285732f9c9ad293a", "kind": "graph", "alt": "Two curves over the time from 0 to 7. The conversion climbs to 1. B climbs to 0.774 at 2.56, where the conversion is 0.92, and then falls. At a time of 4.6 the conversion is 0.99 and B is 0.690."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-best-is-not-highest", "source": "figs/T6/t6-03-best-is-not-highest.py", "function": "views", "labels": ["fig:sel-best-is-not-highest"], "sha256": "aa88ce0aaa88a8200b7f931bca2fceac1235436f4834f2b877a7a2cf79b0ac28", "kind": "graph", "alt": "Two curves over the time from 0 to 7. The conversion climbs to 1. B climbs to 0.774 at 2.56, where the conversion is 0.92, and then falls. At a time of 4.6 the conversion is 0.99 and B is 0.690."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 
 import math
 
-from _t6 import A, B, WRONG, cross, mark, page, plot, says, words
+from _t6 import B, WRONG, cross, mark, page, plot, says, words
 from _t6_03 import BEST, hillx
 
 from chb.figlib import FULL, figure

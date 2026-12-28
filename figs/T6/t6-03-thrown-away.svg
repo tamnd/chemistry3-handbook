@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure t6-03-thrown-away from figs/T6/t6-03-thrown-away.py, function views; fig:sel-thrown-away -->
-<metadata id="m3-figure">{"name": "t6-03-thrown-away", "source": "figs/T6/t6-03-thrown-away.py", "function": "views", "labels": ["fig:sel-thrown-away"], "sha256": "8c51f90a59459c5af7b66dc5fd453e96ebd9a5a0cddd6c07e217000503d56c7d", "kind": "graph", "alt": "Two horizontal bars. Stop at the top: 0.19 mol of C and 0.10 mol of A, together 0.29. Stop at half with a way back: 0.04 mol of C."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-thrown-away", "source": "figs/T6/t6-03-thrown-away.py", "function": "views", "labels": ["fig:sel-thrown-away"], "sha256": "54cffbb67bac45d24486b3db22410cb6c9c3fd0bb2d8047934f07b2fe17e20ed", "kind": "graph", "alt": "Two horizontal bars. Stop at the top: 0.19 mol of C and 0.10 mol of A, together 0.29. Stop at half with a way back: 0.04 mol of C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

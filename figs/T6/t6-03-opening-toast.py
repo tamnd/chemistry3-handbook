@@ -1,7 +1,6 @@
 """T6, Chapter 3, fig:sel-opening-toast. One slice of bread before the toaster and after it. The picture is a photograph, and the words stand beside it."""
 
 from _t6 import page, words
-from _t6_03 import same
 
 from chb.figlib import FULL, figure
 

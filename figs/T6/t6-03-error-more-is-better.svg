@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t6-03-error-more-is-better from figs/T6/t6-03-error-more-is-better.py, function views; fig:sel-error-more-is-better -->
-<metadata id="m3-figure">{"name": "t6-03-error-more-is-better", "source": "figs/T6/t6-03-error-more-is-better.py", "function": "views", "labels": ["fig:sel-error-more-is-better"], "sha256": "210e1ae013fef1ef62777ea0173a796dd7d266ce0df53daef1d481a8b4f6210a", "kind": "graph", "alt": "A graph of B against the conversion of A. A dashed red line goes straight up to 1 and carries a cross. A full line rises beside it, reaches 0.774 at 92 percent and falls steeply to 0 at the end. A point marks 0.690 at 99 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-error-more-is-better", "source": "figs/T6/t6-03-error-more-is-better.py", "function": "views", "labels": ["fig:sel-error-more-is-better"], "sha256": "48f3bd7b77a598e6ac3fe0ece5ba0a1165b285bddfc7bfb085a4b278ad29d511", "kind": "graph", "alt": "A graph of B against the conversion of A. A dashed red line goes straight up to 1 and carries a cross. A full line rises beside it, reaches 0.774 at 92 percent and falls steeply to 0 at the end. A point marks 0.690 at 99 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

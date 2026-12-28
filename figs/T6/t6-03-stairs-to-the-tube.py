@@ -2,7 +2,6 @@
 
 from _t6 import REAL, TANK, TUBE, block, curve, page, plot, says, under, words
 from _t6_03 import rowneeds, same
-from _vessels import tube
 
 from chb.figlib import FULL, figure
 

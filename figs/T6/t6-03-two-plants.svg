@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.13pt" height="227.07pt" viewBox="0 0 371.13 227.07">
 <!-- figure t6-03-two-plants from figs/T6/t6-03-two-plants.py, function views; fig:sel-two-plants -->
-<metadata id="m3-figure">{"name": "t6-03-two-plants", "source": "figs/T6/t6-03-two-plants.py", "function": "views", "labels": ["fig:sel-two-plants"], "sha256": "be8c3d8910b3f9bc649976ce6cc2e9aaa3ecc124462d7fa5e7236f3aac3587f8", "kind": "drawing", "alt": "Above, 1.29 mol of A enter a long tube, and a box parts the outlet into 1 mol of B and a waste of 0.10 A and 0.19 C. Below, 1.04 mol of fresh A meet 1.04 mol that come back and enter a short tube. A box parts the outlet into 1 mol of B and 0.04 mol of C, and sends A back."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-two-plants", "source": "figs/T6/t6-03-two-plants.py", "function": "views", "labels": ["fig:sel-two-plants"], "sha256": "12690424e019704b6faadf06399ca369e51e9dd36d69252f55bfaae2d3c5886a", "kind": "drawing", "alt": "Above, 1.29 mol of A enter a long tube, and a box parts the outlet into 1 mol of B and a waste of 0.10 A and 0.19 C. Below, 1.04 mol of fresh A meet 1.04 mol that come back and enter a short tube. A box parts the outlet into 1 mol of B and 0.04 mol of C, and sends A back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

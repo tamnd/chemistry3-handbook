@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t6-03-check-loop from figs/T6/t6-03-check-loop.py, function views; fig:sel-check-loop -->
-<metadata id="m3-figure">{"name": "t6-03-check-loop", "source": "figs/T6/t6-03-check-loop.py", "function": "views", "labels": ["fig:sel-check-loop"], "sha256": "1bbf6ab78947ea2e064b9a0715963888906cb8b9669f8488c94999fa5953a271", "kind": "graph", "alt": "Three curves of the share of A along a tube. One falls from 1.00 to 0.14, one from 0.46 to 0.28, and one is nearly flat, from 0.35 to 0.33. They carry the names P, Q and R and no loop."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-check-loop", "source": "figs/T6/t6-03-check-loop.py", "function": "views", "labels": ["fig:sel-check-loop"], "sha256": "e7e5637850dfb21774eaf2e75ea696a48458125edd5893d91d48d7dd171029f8", "kind": "graph", "alt": "Three curves of the share of A along a tube. One falls from 1.00 to 0.14, one from 0.46 to 0.28, and one is nearly flat, from 0.35 to 0.33. They carry the names P, Q and R and no loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

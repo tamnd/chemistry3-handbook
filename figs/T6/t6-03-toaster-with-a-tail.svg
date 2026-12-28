@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.86pt" height="227.07pt" viewBox="0 0 368.86 227.07">
 <!-- figure t6-03-toaster-with-a-tail from figs/T6/t6-03-toaster-with-a-tail.py, function views; fig:sel-toaster-with-a-tail -->
-<metadata id="m3-figure">{"name": "t6-03-toaster-with-a-tail", "source": "figs/T6/t6-03-toaster-with-a-tail.py", "function": "views", "labels": ["fig:sel-toaster-with-a-tail"], "sha256": "962568f48834ec83da87caa137c96a5206f7311e86fbeb0803afbc8035243255", "kind": "graph", "alt": "Three panels with the time divided by the mean on the axis. In the tube all molecules leave at 1, and 0.774 of B comes out. In three tanks there is a broad hump, and 0.695 comes out. In one tank the curve is highest at time zero and has a long tail, and 0.573 comes out. A band marks the times from 0.8 to 1.2."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-toaster-with-a-tail", "source": "figs/T6/t6-03-toaster-with-a-tail.py", "function": "views", "labels": ["fig:sel-toaster-with-a-tail"], "sha256": "ac3e6e37dcb2efbe34880d5e5ee2b41182e97d0cc43e110948c0a7b6fd29a36e", "kind": "graph", "alt": "Three panels with the time divided by the mean on the axis. In the tube all molecules leave at 1, and 0.774 of B comes out. In three tanks there is a broad hump, and 0.695 comes out. In one tank the curve is highest at time zero and has a long tail, and 0.573 comes out. A band marks the times from 0.8 to 1.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

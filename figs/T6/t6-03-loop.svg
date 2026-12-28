@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure t6-03-loop from figs/T6/t6-03-loop.py, function views; fig:sel-loop -->
-<metadata id="m3-figure">{"name": "t6-03-loop", "source": "figs/T6/t6-03-loop.py", "function": "views", "labels": ["fig:sel-loop"], "sha256": "a6f49538629a0234f6a3bdd7c72914fa012d75bdf34a1020928731d97d4f5f44", "kind": "drawing", "alt": "Fresh feed with a share of A of 1.00 meets a pipe that comes back. The mixture enters a tube with 0.61 and leaves it with 0.23. Behind the tube the stream is split: one litre leaves, and one litre goes back to the inlet through a pipe under the tube."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-loop", "source": "figs/T6/t6-03-loop.py", "function": "views", "labels": ["fig:sel-loop"], "sha256": "975b9a09c41e86ef9dda35acb527ced9dc7898a7836221704113c246dd1be62f", "kind": "drawing", "alt": "Fresh feed with a share of A of 1.00 meets a pipe that comes back. The mixture enters a tube with 0.61 and leaves it with 0.23. Behind the tube the stream is split: one litre leaves, and one litre goes back to the inlet through a pipe under the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

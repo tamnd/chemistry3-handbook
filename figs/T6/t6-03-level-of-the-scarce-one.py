@@ -1,15 +1,15 @@
 """T6, Chapter 3, fig:sel-level-of-the-scarce-one. The level of D over the time when all is given at once and when it is given over 20 minutes (the still picture of a moving one)."""
 
-from _t6 import B, FILL, RIGHT, WRONG, mol, page, plot, rect, says, tint, words
+from _t6 import B, FILL, RIGHT, WRONG, page, plot, rect, says, tint, words
 from _t6_03 import COAL, same, slowly
 
 from chb.figlib import FULL, figure
 
 
 @figure("t6-03-level-of-the-scarce-one", size=(FULL, 3.1), kind="graph",
-        alt="Two panels over the time. Above, D is poured in at once: its level starts at 1 and falls to nearly 0 within five "
-            "minutes. Below, on an axis that is twenty times finer, D comes in over 20 minutes: its level stays between 0.02 and "
-            "0.04 and drops to 0 when the feed ends.")
+        alt="The level of D over 26 minutes. Poured in at once, it starts at 1 and falls to nearly 0 within five minutes. Fed over "
+            "20 minutes, it stays between 0.02 and 0.04 and drops to 0 when the feed ends. Two bars at the right show the share of "
+            "D that becomes B, 0.53 at once and 0.93 over 20 minutes.")
 def views(c):
     page(c, FULL, 3.1)
     once, over = slowly(0, 26), slowly(20, 26)

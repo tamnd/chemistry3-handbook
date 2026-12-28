@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-03-row-of-tanks from figs/T6/t6-03-row-of-tanks.py, function views; fig:sel-row-of-tanks -->
-<metadata id="m3-figure">{"name": "t6-03-row-of-tanks", "source": "figs/T6/t6-03-row-of-tanks.py", "function": "views", "labels": ["fig:sel-row-of-tanks"], "sha256": "fbfc9e7c7421fcfbbf6715a3e316e6b3c3572eea876a5d3b94970d782aeb11c2", "kind": "apparatus", "alt": "Three stirred tanks from left to right, each a step lower than the one before, with pipes between them. The liquid gets paler from tank to tank. Under each tank a column shows the share of A: 0.60, 0.36 and 0.22. A dashed line at 0.33 is the level in one large tank."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-row-of-tanks", "source": "figs/T6/t6-03-row-of-tanks.py", "function": "views", "labels": ["fig:sel-row-of-tanks"], "sha256": "4a0c5522f79ee131810c2d2b87067907b49fd71d8b36e4184209f19aecf29160", "kind": "apparatus", "alt": "Three stirred tanks from left to right, each a step lower than the one before, with pipes between them. The liquid gets paler from tank to tank. Under each tank a column shows the share of A: 0.60, 0.36 and 0.22. A dashed line at 0.33 is the level in one large tank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

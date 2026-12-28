@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t6-03-lab-two-tanks-on-paper from figs/T6/t6-03-lab-two-tanks-on-paper.py, function views; fig:sel-lab-two-tanks-on-paper -->
-<metadata id="m3-figure">{"name": "t6-03-lab-two-tanks-on-paper", "source": "figs/T6/t6-03-lab-two-tanks-on-paper.py", "function": "views", "labels": ["fig:sel-lab-two-tanks-on-paper"], "sha256": "e78528116a1861ad51463236bb8af5ef2d68fe64b2de912eb2d65ad4ba605874", "kind": "drawing", "alt": "A rate curve that rises steeply at first and then flattens, on squared paper. From 1.0 on the bottom axis a line climbs to the left and meets the curve at 0.60. A dotted line goes down from there to the axis. From 0.60 a second line with the same slope climbs to the left and meets the curve at 0.28."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-lab-two-tanks-on-paper", "source": "figs/T6/t6-03-lab-two-tanks-on-paper.py", "function": "views", "labels": ["fig:sel-lab-two-tanks-on-paper"], "sha256": "1a6a4a789b698447f0d4ab88b37cfbdd4ed199333b46bebdb2750fe5a5b27ed1", "kind": "drawing", "alt": "A rate curve that rises steeply at first and then flattens, on squared paper. From 1.0 on the bottom axis a line climbs to the left and meets the curve at 0.60. A dotted line goes down from there to the axis. From 0.60 a second line with the same slope climbs to the left and meets the curve at 0.28."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,6 +1,6 @@
 """T6, Chapter 3, fig:sel-tank-or-tube-for-b. The selectivity for B against the conversion of A in a stirred tank and in a tube, for the pair with orders one and two."""
 
-from _t6 import A, GREY, TANK, TUBE, curve, mark, page, plot, says, words
+from _t6 import GREY, TANK, TUBE, curve, mark, page, plot, says, words
 from _t6_03 import seltank, seltube
 
 from chb.figlib import FULL, figure

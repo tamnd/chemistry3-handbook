@@ -13,7 +13,7 @@ from chb.figlib import FULL, figure
             "of D fall in. Near the place where they enter, some molecules of B with a ring are drawn. No pipe leads out.")
 def views(c):
     page(c, FULL, 2.9)
-    t = batch(c, 5.0, 0.8, w=4.2, h=4.4, level=0.72, left=0.6)
+    batch(c, 5.0, 0.8, w=4.2, h=4.4, level=0.72, left=0.6)
     box = (3.0, 0.95, 7.0, 3.85)
     drops = [(6.35, 5.75), (6.35, 5.2), (6.35, 4.6)]
     near = (6.35, 3.6)

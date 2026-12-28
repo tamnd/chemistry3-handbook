@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-03-table-of-choice from figs/T6/t6-03-table-of-choice.py, function views; fig:sel-table-of-choice -->
-<metadata id="m3-figure">{"name": "t6-03-table-of-choice", "source": "figs/T6/t6-03-table-of-choice.py", "function": "views", "labels": ["fig:sel-table-of-choice"], "sha256": "ab26376629cb2f2e9106b9952f0d6071c6ac33307f68dc9a702d5cecd20c9ddf", "kind": "drawing", "alt": "A table with three rows. The wanted reaction has the higher order: keep A high, take a tube or a batch. The wanted reaction has the lower order: keep A low, take a stirred tank, or feed A slowly. The orders are equal: no vessel helps, change the catalyst or the temperature."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-table-of-choice", "source": "figs/T6/t6-03-table-of-choice.py", "function": "views", "labels": ["fig:sel-table-of-choice"], "sha256": "2b5681e402c287f1939e84ec1d8dbf67bf06b64330090d2460d9a03a3cfa9ed2", "kind": "drawing", "alt": "A table with three rows. The wanted reaction has the higher order: keep A high, take a tube or a batch. The wanted reaction has the lower order: keep A low, take a stirred tank, or feed A slowly. The orders are equal: no vessel helps, change the catalyst or the temperature."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

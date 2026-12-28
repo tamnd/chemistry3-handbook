@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.63pt" height="241.47pt" viewBox="0 0 368.63 241.47">
 <!-- figure t6-03-three-views-middle from figs/T6/t6-03-three-views-middle.py, function views; fig:sel-three-views-middle -->
-<metadata id="m3-figure">{"name": "t6-03-three-views-middle", "source": "figs/T6/t6-03-three-views-middle.py", "function": "views", "labels": ["fig:sel-three-views-middle"], "sha256": "792a149e18420f118398c6a115db11df4c30b05d8d3faee9f6732301848dd10a", "kind": "three-views", "alt": "Three rows. Above, three slices: pale bread, brown toast, black coal. In the middle, three boxes with 20 molecules: at the start all are A, at the best time 2 are A, 15 are B and 3 are C, and later there is no A, 8 are B and 12 are C. Below, a curve of B that rises to a top and falls slowly."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-three-views-middle", "source": "figs/T6/t6-03-three-views-middle.py", "function": "views", "labels": ["fig:sel-three-views-middle"], "sha256": "87bc78ee87d6ed0826637ae1ea9156863a4fb39af5f8402255a4807ce6e515b5", "kind": "three-views", "alt": "Three rows. Above, three slices: pale bread, brown toast, black coal. In the middle, three boxes with 20 molecules: at the start all are A, at the best time 2 are A, 15 are B and 3 are C, and later there is no A, 8 are B and 12 are C. Below, a curve of B that rises to a top and falls slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

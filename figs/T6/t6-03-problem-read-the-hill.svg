@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t6-03-problem-read-the-hill from figs/T6/t6-03-problem-read-the-hill.py, function views; fig:sel-problem-read-the-hill -->
-<metadata id="m3-figure">{"name": "t6-03-problem-read-the-hill", "source": "figs/T6/t6-03-problem-read-the-hill.py", "function": "views", "labels": ["fig:sel-problem-read-the-hill"], "sha256": "899d910be3a9062838b191d642fc60fe03c85b51ced93a65e637b3b0644addf1", "kind": "graph", "alt": "Three curves over the time from 0 to 40 minutes on a grid. A falls from 1 to 0.02. B rises to a top a little above 0.5 near 15 minutes and falls to 0.31. C rises to 0.68."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-problem-read-the-hill", "source": "figs/T6/t6-03-problem-read-the-hill.py", "function": "views", "labels": ["fig:sel-problem-read-the-hill"], "sha256": "63ba8c75c5485e917c63dcd4b3ffce53cc175615b3203c94ab08099f013ea159", "kind": "graph", "alt": "Three curves over the time from 0 to 40 minutes on a grid. A falls from 1 to 0.02. B rises to a top a little above 0.5 near 15 minutes and falls to 0.31. C rises to 0.68."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

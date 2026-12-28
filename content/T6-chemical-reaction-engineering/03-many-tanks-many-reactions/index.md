@@ -55,4 +55,4 @@ A becomes B, and B becomes C at a tenth of the speed. Both steps are of first or
 
 Write down your choice. @ex:sel-stop-at-the-top has the answer, and @ex:sel-stop-early asks whether it was the right question.
 
-> **Paper, counters and dice.** You do not make anything in this chapter. A, B and C are letters, the vessels are pictures, and the two labs need paper, counters and a die.
+> **Paper and dice.** You do not make anything in this chapter. A, B and C are letters, the vessels are pictures, and the two labs need paper, a pencil, a ruler and a die.

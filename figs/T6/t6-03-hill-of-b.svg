@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t6-03-hill-of-b from figs/T6/t6-03-hill-of-b.py, function views; fig:sel-hill-of-b -->
-<metadata id="m3-figure">{"name": "t6-03-hill-of-b", "source": "figs/T6/t6-03-hill-of-b.py", "function": "views", "labels": ["fig:sel-hill-of-b"], "sha256": "4e47fb7f6de9bcef11c2a15c29f0c233b02535530a95cdad72807da42af505b4", "kind": "graph", "alt": "Three curves against the time in units of 1/k1 from 0 to 10. A falls from 1 to 0. B rises to 0.774 at 2.56 and falls slowly. C starts flat and rises to 0.59. A dotted line marks the top of B."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-hill-of-b", "source": "figs/T6/t6-03-hill-of-b.py", "function": "views", "labels": ["fig:sel-hill-of-b"], "sha256": "793d63e0bd08816e3940735131502ff95e214b324091eef5ba76920e604ca483", "kind": "graph", "alt": "Three curves against the time in units of 1/k1 from 0 to 10. A falls from 1 to 0. B rises to 0.774 at 2.56 and falls slowly. C starts flat and rises to 0.59. A dotted line marks the top of B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

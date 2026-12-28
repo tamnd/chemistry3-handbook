@@ -26,7 +26,6 @@ def views(c):
         panel(c, 0.05, y - (1.15 if ink == WRONG else 2.1), 13.4, y + 1.35, None, ink)
         words(c, 0.2, y + 0.85, name, pos="right", gap=0, colour=ink)
         x0 = 3.6 if ink == WRONG else 4.5
-        drop = 2.3 if ink == WRONG else 0.693
         tube(c, x0, y, length=size, h=0.6, left=lambda s: math.exp(-(BEST if ink == WRONG else 0.693) * s), arrows=False)
         c.arrow((x0 + size + 0.05, y), (8.1, y), width=1.6)
         rect(c, 8.15, y - 0.6, 9.55, y + 0.6, colour=LINE, width=1.4, fill="#ffffff", layer=MAIN)

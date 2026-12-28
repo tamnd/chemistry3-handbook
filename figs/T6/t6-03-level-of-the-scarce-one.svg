@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t6-03-level-of-the-scarce-one from figs/T6/t6-03-level-of-the-scarce-one.py, function views; fig:sel-level-of-the-scarce-one -->
-<metadata id="m3-figure">{"name": "t6-03-level-of-the-scarce-one", "source": "figs/T6/t6-03-level-of-the-scarce-one.py", "function": "views", "labels": ["fig:sel-level-of-the-scarce-one"], "sha256": "837a3353717b6474ce498dfe8ea78d47c99f9c1548da9a514f26beb3cddbcdb5", "kind": "graph", "alt": "Two panels over the time. Above, D is poured in at once: its level starts at 1 and falls to nearly 0 within five minutes. Below, on an axis that is twenty times finer, D comes in over 20 minutes: its level stays between 0.02 and 0.04 and drops to 0 when the feed ends."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-level-of-the-scarce-one", "source": "figs/T6/t6-03-level-of-the-scarce-one.py", "function": "views", "labels": ["fig:sel-level-of-the-scarce-one"], "sha256": "b2a1467c20532e98c6c639e1629fe83d9a7511134432d3cde2e7b0a4700b123b", "kind": "graph", "alt": "The level of D over 26 minutes. Poured in at once, it starts at 1 and falls to nearly 0 within five minutes. Fed over 20 minutes, it stays between 0.02 and 0.04 and drops to 0 when the feed ends. Two bars at the right show the share of D that becomes B, 0.53 at once and 0.93 over 20 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

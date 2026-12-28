@@ -1,6 +1,6 @@
 """T6, Chapter 3, fig:sel-orders-cross. The rates of a first-order and a second-order reaction against the level of A, and the place where they are equal."""
 
-from _t6 import A, B, BACK, curve, mark, page, plot, says, tint, words
+from _t6 import B, BACK, curve, mark, page, plot, says, tint, words
 from _t6_03 import COAL, RATIO, same
 
 from chb.figlib import FULL, figure

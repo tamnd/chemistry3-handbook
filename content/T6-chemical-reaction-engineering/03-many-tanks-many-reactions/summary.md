@@ -32,6 +32,23 @@ Three questions for two reactions, in the order in which you ask them.
 | $(k_1/k_2)^{k_2/(k_2 - k_1)}$ | best yield in a tube | @eq:sel-height |
 | $1/\bigl(1 + \sqrt{k_2/k_1}\bigr)^2$ | best yield in a tank | @eq:sel-tank-top |
 
+## When the formulas fail
+
+| Formula | It holds when | It fails when |
+| -------------- | -------------------- | -------------------- |
+| row of $N$ tanks | first order, equal tanks, one temperature | another order: go from tank to tank, or draw the stairs |
+| tube with a loop | the whole outlet goes back, with nothing taken out | A or B is taken out of the loop |
+| rule of the two orders | both reactions run at the same place and temperature | the orders are guessed and not measured |
+| best time, best yield | two steps of first order, one time for all molecules | $k_1 = k_2$ (@pit:sel-equal-constants), or a spread of times |
+
+## What goes wrong
+
+- Taking the highest conversion for the most product (@mis:sel-more-is-better).
+- Sending the outlet back "for a second chance" (@mis:sel-loop-always-helps).
+- Setting only the mean time (@mis:sel-mean-is-enough).
+- Using the flow at the outlet of the plant for the tube inside the loop (@pit:sel-two-flows).
+- Believing that a slow feed is safe by itself (@sec:sel-condition).
+
 ## Words
 
 Tanks in series are in @def:sel-tanks-in-series, and semi-batch operation is in @def:sel-semi-batch. Conversion, selectivity and yield are in Volume T1 (@def:rxb-conversion, @def:rxb-selectivity, @thm:rxb-yield).

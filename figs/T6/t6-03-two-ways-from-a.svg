@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure t6-03-two-ways-from-a from figs/T6/t6-03-two-ways-from-a.py, function views; fig:sel-two-ways-from-a -->
-<metadata id="m3-figure">{"name": "t6-03-two-ways-from-a", "source": "figs/T6/t6-03-two-ways-from-a.py", "function": "views", "labels": ["fig:sel-two-ways-from-a"], "sha256": "610ae306fced5d4144c8c72e1b33ea6165887c70547e0eb4f60231cbacd92d62", "kind": "drawing", "alt": "On the left a violet molecule of A. An upper arrow leads to a molecule of B with a ring, with the words: one changes by itself, rate k1 c. A lower arrow starts from two molecules of A that touch and leads to two dark squares of C, with the words: two must meet, rate k2 c squared."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-two-ways-from-a", "source": "figs/T6/t6-03-two-ways-from-a.py", "function": "views", "labels": ["fig:sel-two-ways-from-a"], "sha256": "95a53ed7d70706e8abb4b549a2ed33f086117799e8e676233ee08f63f753960b", "kind": "drawing", "alt": "On the left a violet molecule of A. An upper arrow leads to a molecule of B with a ring, with the words: one changes by itself, rate k1 c. A lower arrow starts from two molecules of A that touch and leads to two dark squares of C, with the words: two must meet, rate k2 c squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

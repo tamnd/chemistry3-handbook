@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure t6-03-loop-to-tank from figs/T6/t6-03-loop-to-tank.py, function views; fig:sel-loop-to-tank -->
-<metadata id="m3-figure">{"name": "t6-03-loop-to-tank", "source": "figs/T6/t6-03-loop-to-tank.py", "function": "views", "labels": ["fig:sel-loop-to-tank"], "sha256": "868c6b96fffefd781c8da89b009d072e6f0c71cb8cb9fd90712b0112a2b1c933", "kind": "graph", "alt": "A falling curve of the conversion against the litres that go back for each litre that leaves, from 0 to 12. It starts at 0.865, the tube, and falls to 0.775 at 1, 0.722 at 3 and 0.687 at 10. A dashed blue line at 0.667 is the stirred tank."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-loop-to-tank", "source": "figs/T6/t6-03-loop-to-tank.py", "function": "views", "labels": ["fig:sel-loop-to-tank"], "sha256": "efdf09c5649f3f78ed5ee1cb1be75354f651f4ad5a1d5de71643d51e745f6712", "kind": "graph", "alt": "A falling curve of the conversion against the litres that go back for each litre that leaves, from 0 to 12. It starts at 0.865, the tube, and falls to 0.775 at 1, 0.722 at 3 and 0.687 at 10. A dashed blue line at 0.667 is the stirred tank."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

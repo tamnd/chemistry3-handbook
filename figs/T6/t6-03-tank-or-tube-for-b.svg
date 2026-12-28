@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t6-03-tank-or-tube-for-b from figs/T6/t6-03-tank-or-tube-for-b.py, function views; fig:sel-tank-or-tube-for-b -->
-<metadata id="m3-figure">{"name": "t6-03-tank-or-tube-for-b", "source": "figs/T6/t6-03-tank-or-tube-for-b.py", "function": "views", "labels": ["fig:sel-tank-or-tube-for-b"], "sha256": "103cb4c087531aa48e2b6cda411b1223a39e48452f05af898f83b0b99b395c4f", "kind": "graph", "alt": "Two rising curves of selectivity against conversion, both from 0.20. The tank rises steeply to 0.71 at 90 percent and to 1 at the end. The tube rises slowly to 0.35 at 90 percent and to 0.40 at the end."}</metadata>
+<metadata id="m3-figure">{"name": "t6-03-tank-or-tube-for-b", "source": "figs/T6/t6-03-tank-or-tube-for-b.py", "function": "views", "labels": ["fig:sel-tank-or-tube-for-b"], "sha256": "9d7324dae16658503080fee8f0ab2a5dd8757e6df3c15da09cfed2054c014e55", "kind": "graph", "alt": "Two rising curves of selectivity against conversion, both from 0.20. The tank rises steeply to 0.71 at 90 percent and to 1 at the end. The tube rises slowly to 0.35 at 90 percent and to 0.40 at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
