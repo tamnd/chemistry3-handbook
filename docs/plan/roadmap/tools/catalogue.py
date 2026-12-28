@@ -116,7 +116,7 @@ A17|Nontarget Analysis and the Exposome|research||380|A10|||4,80,59
 A18|Chemistry at Synchrotrons and X-ray Lasers|research||400|A6,A8||E5|73,75,79
 I1|Main Group Chemistry|undergraduate|2|751|P2|||78
 I2|Coordination Chemistry|undergraduate|3|440|I1,F7|||78
-I3|Organometallic Chemistry|undergraduate|4|440|I2,O2|||29
+I3|Organometallic Chemistry|undergraduate|4|729|I2,O2|||29
 I4|Bioinorganic Chemistry|graduate||450|I2,B1|||78,6
 I5|Advanced Main Group Chemistry|graduate||440|I1,Q1|||78,29
 I6|Ligand Field Theory and Electronic Structure|graduate||420|I2,P5|A8||73,77,78
@@ -389,6 +389,7 @@ PAGES_FROM_DRAFTS = {
  "B2": "counted in the draft of the whole volume: 14 chapters 538, front matter 18, back matter 30, solutions 52, index 2 (docs/plan/volumes/B2.md, section 2.3).",
  "O3": "counted in the draft of the whole volume: 14 chapters 582, front matter 16, back matter 28, index 2, solutions 58 (docs/plan/volumes/O3.md, section 2.3).",
  "B3": "counted in the draft of the whole volume: 14 chapters 538, front matter 16, back matter 30, index 2, solutions 60 (docs/plan/volumes/B3.md, section 2.3).",
+ "I3": "counted in the draft of the whole volume: 14 chapters 590, front matter 18, back matter 44, index 1, solutions 76 (docs/plan/volumes/I3.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [

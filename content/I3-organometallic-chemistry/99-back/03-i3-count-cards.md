@@ -26,7 +26,7 @@ Many of these substances are poisons, and some catch fire in air. The chapters s
 Thirteen complexes with nothing but carbon monoxide. All but the first have 18. Go down the last column from number 11 to number 14: the metals have the same number of electrons, the charge goes up from 2− to 2+, and the band climbs with it (@sec:cbo-line).
 
 | No. | Complex | With neutral pieces | Oxidation number | With ions | Total | Measured |
-| ---: | :--------------- | :--------------- | ---: | :--------------- | :--------------- | :--------------- |
+| ------------: | :------------------------------------ | :----------------------------------- | --------------------------------: | :--------------------------------- | :------------------------- | :---------------------------------------------------------------- |
 | 1 | $\ce{V(CO)6}$ | 5 + 12 | 0 | 5 + 12 | 17, crowded | band at 1976 cm⁻¹ [@eliasmetalcarbonyls] |
 | 2 | $\ce{Cr(CO)6}$ | 6 + 12 | 0 | 6 + 12 | 18 | Cr−C 191 to 192 pm [@cod2204095] |
 | 3 | $\ce{Mn2(CO)10}$ | 7 + 10 + 1 | 0 | 7 + 10 + 1 | 18 | Mn−Mn 290.3 pm, no bridge [@cod2103865] |
@@ -48,7 +48,7 @@ Table: Only carbon monoxide. The sums come from the data set of the volume, and 
 The metal sits at a flat ring or between two. Cp is the ring $\ce{C5H5}$. Numbers 19, 41, 42, 43 and 8 are one family: take one electron away from ferrocene, or put one or two in, and look at what is measured (@sec:snd-ladder).
 
 | No. | Complex | With neutral pieces | Oxidation number | With ions | Total | Measured |
-| ---: | :--------------- | :--------------- | ---: | :--------------- | :--------------- | :--------------- |
+| ------------: | :--------------------------------------------- | :----------------------------------- | --------------------------------: | :--------------------- | :-------------------- | :---------------------------------------------------------------------- |
 | 7 | $\ce{CpMn(CO)3}$ | 7 + 11 | +1 | 6 + 12 | 18 | all five ring carbon atoms at 214 to 215 pm [@cod1516366] |
 | 8 | $\ce{[Cp2Co]+}$ | 9 + 10 − 1 | +3 | 6 + 12 | 18 | open |
 | 19 | $\ce{Cp2Fe}$ | 8 + 10 | +2 | 6 + 12 | 18 | Fe−C 206.4 pm for all ten, in the gas [@wikipediaferrocene2026] |
@@ -70,7 +70,7 @@ Table: Flat rings. The sums come from the data set of the volume, and a program 
 Here the two ways to count differ most, and the totals agree all the same (@prop:ctn-both-counts-agree). In number 28 the carbene is counted as X₂, in number 27 as L. In number 31 the flat ring of nitrogen atoms round the cobalt brings 7 and the one nitrogen atom below it 2 (@sec:cbl-count).
 
 | No. | Complex | With neutral pieces | Oxidation number | With ions | Total | Measured |
-| ---: | :--------------- | :--------------- | ---: | :--------------- | :--------------- | :--------------- |
+| ------------: | :--------------------------------------------------------------- | :--------------------------------- | -------------------------------: | :--------------------- | :------------------ | :---------------------------------------------------------- |
 | 17 | $\ce{HMn(CO)5}$ | 7 + 11 | +1 | 6 + 12 | 18 | Mn−H 160 pm; the hydrogen atom has a corner of its own [@cod4343805] |
 | 18 | $\ce{CH3Mn(CO)5}$ | 7 + 11 | +1 | 6 + 12 | 18 | a marked CO does not go into the acetyl group [@johnsoncarbonylation2020] |
 | 25 | $\ce{IrH2Cl(CO)(PPh3)2}$ | 9 + 9 | +3 | 6 + 12 | 18 | band at 2034 cm⁻¹ with heavy hydrogen, up from 1967 [@cottonvaska2013] |
@@ -88,7 +88,7 @@ Table: Hydrogen, alkyl groups and carbenes. The sums come from the data set of t
 These have a reason for not having 18, except number 30, which has to lose a neighbour before it does anything (@sec:cbn-aldehyde-wheel). Most of them stand in the wheels of Chapters 10, 11 and 13.
 
 | No. | Complex | With neutral pieces | Oxidation number | With ions | Total | Measured |
-| ---: | :--------------- | :--------------- | ---: | :--------------- | :--------------- | :--------------- |
+| ------------: | :---------------------------------------------------------------- | :--------------------------------- | ------------------------------: | :--------------------- | :------------------------ | :----------------------------------------------------- |
 | 9 | $\ce{IrCl(CO)(PPh3)2}$ | 9 + 7 | +1 | 8 + 8 | 16, square | flat in the crystal [@cod4123289] |
 | 30 | $\ce{HRh(CO)(PPh3)3}$ | 9 + 9 | +1 | 8 + 10 | 18 | open |
 | 34 | $\ce{[PtCl3(C2H4)]-}$ | 10 + 5 + 1 | +2 | 8 + 8 | 16, square | Pt−Cl across from ethene is longer, 234 pm [@wikipediazeisesalt2026] |
@@ -106,7 +106,7 @@ Table: Squares, crowds and catalysts. The sums come from the data set of the vol
 The rule of 18 is not made for these. The neighbours take nothing from the metal, and each total from 12 to 21 can occur (@sec:ctn-weak). They stand here so that nobody forgets it.
 
 | No. | Complex | With neutral pieces | Oxidation number | With ions | Total | Measured |
-| ---: | :--------------- | :--------------- | ---: | :--------------- | :--------------- | :--------------- |
+| ------------: | :-------------------------------------- | :-------------------------------------------------------- | ------------------------------------------------: | :---------------------------- | :---------------------------- | :--------------------------- |
 | 32 | $\ce{[Co(NH3)6]^3+}$ | 9 + 12 − 3 | +3 | 6 + 12 | 18 | open |
 | 33 | $\ce{[CoF6]^3-}$ | 9 + 6 + 3 | +3 | 6 + 12 | 18 | open |
 | 44 | $\ce{[Ni(H2O)6]^2+}$ | 10 + 12 − 2 | +2 | 8 + 12 | 20, weak | open |

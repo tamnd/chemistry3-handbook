@@ -10,10 +10,10 @@ Take the conditions along when you take a number. A distance belongs to one crys
 
 ## Bands of carbon monoxide {#sec:i3-table-bands}
 
-The number of the band is measured. The stiffness comes from it by @eq:cbo-stiffness, and the last column compares it with free carbon monoxide.
+The number of the band is measured. The stiffness comes from it by @eq:cbo-stiffness, and the column *Of free CO* compares it with the free molecule.
 
 | Complex | Charge | Electrons | Band in cm⁻¹ | Stiffness in N/m | Of free CO | Source |
-| :--------------- | ---: | ---: | ---: | ---: | ---: | :--------------- |
+| :------------------------------------ | ---------------------: | ------------------------------: | -------------------------------: | --------------------------------------------: | ---------------------------: | :----------------------------------------------- |
 | $\ce{CO}$ | 0 | no metal | 2143 | 1855 | 100 % | [@nistcovib2026] |
 | $\ce{[Fe(CO)6]^2+}$ | 2+ | 18 | 2204 | 1962 | 106 % | [@berg2025] |
 | $\ce{[Mn(CO)6]+}$ | 1+ | 18 | 2098 | 1778 | 96 % | [@eliasmetalcarbonyls] |
@@ -29,7 +29,7 @@ The number of the band is measured. The stiffness comes from it by @eq:cbo-stiff
 Table: Bands of complexes with six or with four carbon monoxide.
 
 | CO sits on | Range in cm⁻¹ | Example | Its band |
-| :--------------- | :--------------- | :--------------- | :--------------- |
+| :-------------------------------------- | :----------------------------------------- | :--------------------------------------- | :-------------------------- |
 | one metal | 1850 to 2120 | $\ce{[CpFe(CO)2]2}$ | 2018 |
 | two metals | 1700 to 1850 | $\ce{[CpFe(CO)2]2}$ | 1826 |
 | three metals | 1620 to 1730 | $\ce{Cp4Fe4(CO)4}$ | 1620 |
@@ -41,7 +41,7 @@ Table: One metal, two or three (@sec:cbo-ranges). The ranges touch, and a charge
 The first number says how much room a phosphine takes (@def:tol-cone-angle). The second one says how rich it leaves the metal, and a *low* number means rich (@def:tol-electronic-parameter).
 
 | Phosphine | Groups | Cone angle in ° | Electronic parameter in cm⁻¹ |
-| :--------------- | :--------------- | ---: | ---: |
+| :------------------------------- | :----------------------------------------------------------- | -----------------------------------------------: | --------------------------------------------------------------------------------------: |
 | PH₃ | hydrogen | 87 | 2083.2 |
 | PF₃ | fluorine | 104 | 2110.8 |
 | P(OMe)₃ | methoxy | 107 | 2079.5 |
@@ -62,7 +62,7 @@ The first number says how much room a phosphine takes (@def:tol-cone-angle). The
 Table: Sixteen phosphines in the order of their room. Cone angles [@jovercirera2019], parameters [@eliasmetalcarbonyls].
 
 | Carbene with two nitrogen atoms | Groups on nitrogen | Parameter in cm⁻¹ |
-| :--------------- | :--------------- | ---: |
+| :---------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------: |
 | IAd | adamantyl | 2049.5 |
 | ICy | cyclohexyl | 2049.6 |
 | ItBu | *tert*-butyl | 2050.1 |
@@ -73,7 +73,7 @@ Table: Sixteen phosphines in the order of their room. Cone angles [@jovercirera2
 Table: Six carbenes [@gudimetla2022]. Each leaves the metal richer than each phosphine of the table above.
 
 | Three neighbours | High band | Low band | Stiffness in N/m |
-| :--------------- | ---: | ---: | ---: |
+| :----------------------------------------------------------------------------------------------------- | -----------------------------: | --------------------------: | ---------------------------------------------------: |
 | $\ce{PF3}$ | 2090 | 2055 | 1725 |
 | $\ce{PCl3}$ | 2040 | 1991 | 1628 |
 | $\ce{P(OCH3)3}$ | 1977 | 1888 | 1486 |
@@ -85,7 +85,7 @@ Table: Six carbenes [@gudimetla2022]. Each leaves the metal richer than each pho
 Table: The two bands of $\ce{Mo(CO)3L3}$ in the form *fac*, in cm⁻¹ [@eliasmetalcarbonyls]. In the row "three nitrogen atoms in one chain" one molecule takes three places.
 
 | Phosphine | Share of the sphere | Cone angle in ° | Cone in the crystal in ° |
-| :--------------- | ---: | ---: | ---: |
+| :------------------------------------------------------------------------------------------ | --------------------------------------------------------: | ---------------------------------------------: | ----------------------------------------------------------------------: |
 | PPh₃ | 29.9 % | 145 | 153 |
 | PCy₃ | 33.2 % | 170 | 168 |
 | P*t*Bu₃ | 38.1 % | 182 | 175 |
@@ -101,7 +101,7 @@ Table: Seven phosphines on gold [@hu2021]. The share of the sphere is another me
 Five metals between two rings $\ce{C5H5}$. The moment is in Bohr magnetons, and the energy is what it costs to take one electron away.
 
 | Metal | Electrons | From metal to carbon in pm | Moment | Energy in eV |
-| :--------------- | ---: | :--------------- | ---: | ---: |
+| :------------------------------------ | ------------------------------: | :-------------------------------------------------------------------------------------------------- | ---------------------: | ---------------------------------------: |
 | vanadocene | 15 | see the next table | 3.78 | 6.78 |
 | ferrocene | 18 | 206.4, gas [@wikipediaferrocene2026] | 0.00 | 6.9 |
 | cobaltocene | 19 | 210, crystal [@wikipediacobaltocene2026] | 1.73 | 5.56 |
@@ -111,7 +111,7 @@ Five metals between two rings $\ce{C5H5}$. The moment is in Bohr magnetons, and 
 Table: The ladder of the metallocenes. Moments [@polarmetallocenes2019], energies [@nistwebbookmetallocenes2026].
 
 | Metal | Record | K | Share | From metal to carbon in pm | Mean | To the middle of the ring |
-| :--------------- | :--------------- | ---: | ---: | :--------------- | ---: | ---: |
+| :------------------------------------------------ | :-------------------------------------------------------------------- | ------------: | ------------------: | :------------------------------------- | ------------------: | ------------------------------------: |
 | vanadium | [@cod2101468] | 108 | all | 226.0 to 227.8 | 226.9 | 192.3 |
 | chromium, with two benzene rings | [@cod1505734] | 100 | all | 214.1 | 214.1 | 160.5 |
 | iron | [@cod7033930] | 298 | 31 % | 197.7 to 206.7 | 201.3 | 163.3 |
@@ -128,7 +128,7 @@ Table: The same distances from crystals. In six rows the rings stand in two posi
 The sum of the radii is what one expects for one pair between two atoms.
 
 | Substance | Where | From metal to carbon in pm | Sum of the radii | Record |
-| :--------------- | :--------------- | :--------------- | ---: | :--------------- |
+| :-------------------------------------------------------------------------------------- | :------------------------------ | :--------------------------------------- | ----------------------------: | :---------------------------------------------------------------------- |
 | methyllithium, with an amine beside it | first cube | 223.2 to 227.1 | 204 | [@cod4066277] |
 | methyllithium, with an amine beside it | second cube | 221.5 to 228.9 | 204 | [@cod4066277] |
 | methyllithium, with an amine beside it | to the next cube | 238.7 to 241.3 | 204 | [@cod4066277] |
@@ -142,7 +142,7 @@ The sum of the radii is what one expects for one pair between two atoms.
 Table: Four substances and, for comparison, a carbonyl of manganese. There "on the axis" means the CO opposite the other manganese atom. Radii [@cordero2008].
 
 | Bond | Mean energy in kJ/mol |
-| :--------------- | ---: |
+| :--------------------- | ------------------------------------------------------------------: |
 | $\ce{Zn-CH3}$ | 186 |
 | $\ce{Pb-CH3}$ | 162 |
 | $\ce{Hg-CH3}$ | 130 |
@@ -150,7 +150,7 @@ Table: Four substances and, for comparison, a carbonyl of manganese. There "on t
 Table: From the heats of formation of the gases [@nistwebbookalkyls2026]. A weak bond does not mean fire, and a strong one does not mean calm (@sec:slk-fire).
 
 | Reagent | Solvent | $K$ | Share of $\ce{RMgX}$ |
-| :--------------- | :--------------- | ---: | ---: |
+| :-------------------------- | :----------------------------------------- | --------------------------------------------------: | -------------------------------------------: |
 | $\ce{CH3MgBr}$ | diethyl ether | 0.0022 to 0.0031 | 90 to 91 % |
 | $\ce{C2H5MgBr}$ | diethyl ether | 0.0021 | 92 % |
 | $\ce{C6H5MgBr}$ | diethyl ether | 0.017 | 79 % |
@@ -165,7 +165,7 @@ Table: The Schlenk equilibrium (@def:slk-schlenk-equilibrium), constants [@casce
 If you know two of the three numbers, you know the name of the step.
 
 | Step | Neighbours | Total | Oxidation number | Read |
-| :--------------- | ---: | ---: | ---: | :--------------- |
+| :---------------------------------------------------------------------------------------- | ---------------------------------: | ------------------: | -------------------------------------------------------------------: | :----------------------------------------------- |
 | a neighbour with a pair comes | +1 | +2 | 0 | @sec:oxa-relatives |
 | a neighbour with a pair leaves | −1 | −2 | 0 | @sec:oxa-relatives |
 | oxidative addition to one metal | +2 | +2 | +2 | @def:oxa-oxidative-addition |
@@ -183,7 +183,7 @@ Table: Nine steps. The way back of each step has the same numbers with the other
 A wheel is a model. Which of these stations somebody has seen, and which ones only the speeds ask for, stands in @sec:hyg-three-kinds and @sec:cbn-seen. L is a phosphine, S an alkene.
 
 | Station | Total | Oxidation number |
-| :--------------- | ---: | :--------------- |
+| :-------------------------------------------------------------------------- | ------------------: | :-------------------------------------------------- |
 | $\ce{RhClL3}$, beside the wheel | 16 | I |
 | $\ce{RhClL2}$ | 14 | I |
 | $\ce{RhClH2L2}$ | 16 | III |
@@ -194,7 +194,7 @@ A wheel is a model. Which of these stations somebody has seen, and which ones on
 Table: Hydrogen and an alkene (@sec:hyg-turn-it).
 
 | Station | Total | Oxidation number |
-| :--------------- | ---: | :--------------- |
+| :------------------------------------------------------------ | ------------------: | :-------------------------------------------------- |
 | $\ce{[Rh(CO)2I2]-}$ | 16 | I |
 | $\ce{[CH3Rh(CO)2I3]-}$ | 18 | III |
 | $\ce{[(CH3CO)Rh(CO)I3]-}$ | 16 | III |
@@ -204,7 +204,7 @@ Table: Hydrogen and an alkene (@sec:hyg-turn-it).
 Table: Acetic acid (@sec:cbn-four-steps).
 
 | Station | Total | Oxidation number |
-| :--------------- | ---: | :--------------- |
+| :------------------------------------------------------------------------------------ | ------------------: | :-------------------------------------------------- |
 | $\ce{HRh(CO)L3}$, beside the wheel | 18 | I |
 | $\ce{HRh(CO)L2}$ | 16 | I |
 | with the alkene on it | 18 | I |
@@ -217,7 +217,7 @@ Table: Acetic acid (@sec:cbn-four-steps).
 Table: Aldehydes (@sec:cbn-aldehyde-wheel).
 
 | Complex and iodomethane | $\Delta H^\ddagger$ in kJ/mol | $\Delta S^\ddagger$ in J/(K mol) |
-| :--------------- | ---: | ---: |
+| :----------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------: | ------------------------------------------------: |
 | $\ce{[Rh(CO)2I2]-}$ | 50 ± 1 | −165 ± 4 |
 | a relative with an arm of phosphorus and sulfur | 41 ± 1 | −166 ± 4 |
 
@@ -225,28 +225,28 @@ Table: Two barriers from one laboratory [@haynesectoc3]. They were measured betw
 
 ## Metals that hold each other {#sec:i3-table-pairs}
 
-The sixth column divides the length by the sum of two radii. A number below 1 means closer than two radii of single bonds.
+The fifth column divides the length by the sum of two radii. A number below 1 means closer than two radii of single bonds.
 
-| Pair | Metal | Pairs of electrons | Bridges | Length in pm | Length by two radii | Source |
-| :--------------- | :--------------- | ---: | :--------------- | ---: | ---: | :--------------- |
-| decacarbonyldimanganese | Mn | 1 | none | 290.3 | 1.044 | [@cod2103865] |
-| decacarbonyldirhenium | Re | 1 | none | 304.2 | 1.007 | [@cod4344214] |
-| octachlorodirhenate | Re | 4 | none | 223.7 | 0.741 | [@cod4343761] |
-| chromium pair with six CO and two rings | Cr | 1 | none | 324.7 | 1.168 | [@cod2010320] |
-| chromium acetate with water | Cr | 4 | four | 234.8 | 0.845 | [@cod2108331] |
-| chromium pair with two aryl groups | Cr | 5 | two loose contacts | 183.5 | 0.660 | [@hlincik2025] |
-| molybdenum pair with four bridges | Mo | 4 | four | 208.8 | 0.678 | [@cod1518803] |
-| molybdenum pair with two bridges | Mo | 5 | two | 201.6 | 0.655 | [@cod4104985] |
-| tungsten(V) pair | W | 1 | two | 256.1 | 0.790 | [@cod1518910] |
-| tungsten(III) pair | W | 3 | three | 223.4 | 0.690 | [@cod4311114] |
-| tungsten(II) pair | W | 4 | none | 227.4 | 0.702 | [@cod4323261] |
-| dodecacarbonyltriruthenium | Ru | 1 | none | 284.7 | 0.975 | [@cod1507140] |
-| dodecacarbonyltriosmium | Os | 1 | none | 287.4 | 0.998 | [@cod4343647] |
+| Pair | Pairs of electrons | Bridges | Length in pm | Length by two radii | Source |
+| :----------------------------------------------------------------------------------- | -------------------------------: | :----------------------------- | ----------------------: | ------------------------: | :------------------------------------------------------- |
+| decacarbonyldimanganese | 1 | none | 290.3 | 1.044 | [@cod2103865] |
+| decacarbonyldirhenium | 1 | none | 304.2 | 1.007 | [@cod4344214] |
+| octachlorodirhenate | 4 | none | 223.7 | 0.741 | [@cod4343761] |
+| chromium pair with six CO and two rings | 1 | none | 324.7 | 1.168 | [@cod2010320] |
+| chromium acetate with water | 4 | four | 234.8 | 0.845 | [@cod2108331] |
+| chromium pair with two aryl groups | 5 | two loose contacts | 183.5 | 0.660 | [@hlincik2025] |
+| molybdenum pair with four bridges | 4 | four | 208.8 | 0.678 | [@cod1518803] |
+| molybdenum pair with two bridges | 5 | two | 201.6 | 0.655 | [@cod4104985] |
+| tungsten(V) pair | 1 | two | 256.1 | 0.790 | [@cod1518910] |
+| tungsten(III) pair | 3 | three | 223.4 | 0.690 | [@cod4311114] |
+| tungsten(II) pair | 4 | none | 227.4 | 0.702 | [@cod4323261] |
+| dodecacarbonyltriruthenium | 1 | none | 284.7 | 0.975 | [@cod1507140] |
+| dodecacarbonyltriosmium | 1 | none | 287.4 | 0.998 | [@cod4343647] |
 
 Table: Thirteen bonds between metals (@sec:cbl-ladder). Where a crystal has more than one length, this is the shortest. Radii [@cordero2008].
 
 | Cluster | Sum without bonds between metals | 18 for each metal | Bonds by the sum | Edges of the shape |
-| :--------------- | ---: | ---: | ---: | ---: |
+| :----------------------------- | ------------------------------------------------------------------------------------: | ----------------------------------------------: | --------------------------------------------: | -------------------------------------------------: |
 | $\ce{Mn2(CO)10}$ | 34 | 36 | 1 | 1 |
 | $\ce{Fe2(CO)9}$ | 34 | 36 | 1 | 1 |
 | $\ce{Co2(CO)8}$ | 34 | 36 | 1 | 1 |
@@ -257,7 +257,7 @@ Table: Thirteen bonds between metals (@sec:cbl-ladder). Where a crystal has more
 Table: The sum for a whole heap of metals (@sec:ctn-cluster-sum). At the octahedron of six rhodium atoms it fails, and Chapter 2 says why. The sum gives $\ce{Fe2(CO)9}$ one bond. If there is one is still argued about (@sec:cbl-three-questions).
 
 | The cobalt-carbon bond of adenosylcobalamin or its relative | Energy in kJ/mol | How |
-| :--------------- | ---: | :--------------- |
+| :------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------: | :----------------------------------------------------------------------------------- |
 | in water | 131 | measured [@tsybizova2023] |
 | in the gas, without the group below the cobalt | 172 | measured [@tsybizova2023] |
 | in the enzyme | at most 67 | from the speed [@tsybizova2023] |
@@ -280,7 +280,7 @@ Some sets of numbers in the labs on paper are ours. A program made them from a l
 All fifty-seven, with the box that answers each. Read the middle column only and say for each line what is wrong with it. Where you hesitate, go to the box.
 
 | Chapter | The wrong idea | Box |
-| ---: | :--------------- | :--------------- |
+| ------------------------: | :--------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------- |
 | 1 | The formula tells the structure | @mis:snd-formula-is-structure |
 | 1 | Only X-rays find a structure | @mis:snd-only-x-rays |
 | 1 | Five lines tie the ring | @mis:snd-five-lines |
