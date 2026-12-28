@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure b3-07-two-steps-no-loss from figs/B3/b3-07-two-steps-no-loss.py, function two_steps_no_loss; fig:rnp-two-steps -->
-<metadata id="m3-figure">{"name": "b3-07-two-steps-no-loss", "source": "figs/B3/b3-07-two-steps-no-loss.py", "function": "two_steps_no_loss", "labels": ["fig:rnp-two-steps"], "sha256": "179f072fae58f0832ce5d1c9119ee1c1f9f1e4992d20ef8c702587690df4820b", "kind": "drawing", "alt": "Three rows with twelve small squares each: three green, six brown, three blue. Before, they make one chain with eleven discs. After step 1 the brown ones make a noose at a letter A. After step 2 the green and blue ones make one chain and the noose is loose. Each row has eleven discs."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-two-steps-no-loss", "source": "figs/B3/b3-07-two-steps-no-loss.py", "function": "two_steps_no_loss", "labels": ["fig:rnp-two-steps"], "sha256": "31a16dca869a5414c55927e5cb9041744b46d2e7d0c763193946909aadf06a72", "kind": "drawing", "alt": "Three rows with twelve small squares each: three green, six brown, three blue. Before, they make one chain with eleven discs. After step 1 the brown ones make a noose at a letter A. After step 2 the green and blue ones make one chain and the noose is loose. Each row has eleven discs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

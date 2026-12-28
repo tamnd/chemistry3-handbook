@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i2-02-problem-three-bridges from figs/I2/i2-02-problem-three-bridges.py, function problem_three_bridges; fig:lig-three-bridges -->
-<metadata id="m3-figure">{"name": "i2-02-problem-three-bridges", "source": "figs/I2/i2-02-problem-three-bridges.py", "function": "problem_three_bridges", "labels": ["fig:lig-three-bridges"], "sha256": "851de7fd8bef3522b6f38f4d6b0b6cd4f5e6f2a2c37925c9446d12cc787c5d5e", "kind": "molecule-3d", "text": "ticks", "sidecar": "992fc63b38b718ea49a62fec0b8038c8a2a7bdeaf5eab2b541e1b5b9ded056c7", "alt": "Two cobalt ions side by side. Between them stand three hydroxide ions, and each is joined to both cobalt ions. On its outer side each cobalt has three ammonia molecules."}</metadata>
+<metadata id="m3-figure">{"name": "i2-02-problem-three-bridges", "source": "figs/I2/i2-02-problem-three-bridges.py", "function": "problem_three_bridges", "labels": ["fig:lig-three-bridges"], "sha256": "e91b0b7d8b335217498ccdca92aa1be52c07c0f1d5b8661ebb1978f344f41d68", "kind": "molecule-3d", "text": "ticks", "sidecar": "992fc63b38b718ea49a62fec0b8038c8a2a7bdeaf5eab2b541e1b5b9ded056c7", "alt": "Two cobalt ions side by side. Between them stand three hydroxide ions, and each is joined to both cobalt ions. On its outer side each cobalt has three ammonia molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

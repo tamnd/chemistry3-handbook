@@ -12,7 +12,7 @@ In ecology the same question is asked about an animal that hunts. With twice as 
 
 ::: lab lab:hid-one-blind-hand (Does a hand get full?) {kind=home kit=kitchen,measuring materials="dry-beans 40 g"}
 
-Two people need about 30 minutes. One of you picks, and the other one is the clock and puts the beans back.
+Two people need about 30 minutes, and one of them is an adult. One of you picks, and the other one is the clock and puts the beans back.
 
 ::: safety
 

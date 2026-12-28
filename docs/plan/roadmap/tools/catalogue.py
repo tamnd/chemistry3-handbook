@@ -131,7 +131,7 @@ I14|Single-Molecule Magnets and Molecular Qubits|research||400|I8,I9,P15|||77
 I15|High-Pressure Chemistry|research||380|I5,M2||C7|78,69,75
 O1|Organic Chemistry I|undergraduate|1|778|F4,P1|||21,23
 O2|Organic Chemistry II|undergraduate|2|500|O1,P2|||21,25
-O3|Physical Organic Chemistry|undergraduate|3|440|O2,P4|||22
+O3|Physical Organic Chemistry|undergraduate|3|686|O2,P4|||22
 O4|Organic Synthesis|undergraduate|4|480|O3,A2|||21,23,24
 O5|Heterocyclic Chemistry|undergraduate|4|420|O3|||27,28
 O6|Stereochemistry and Conformation|graduate||400|O4|||22,24
@@ -222,7 +222,7 @@ E18|Planets, Exoplanets and the Deep Earth|research||400|E9,E10||A9,A17|53
 E19|Future Food Systems|research||400|E3,E7,B15|||17,18,19,5
 E20|Smell, Taste and the Chemical Senses|research||380|E11,B7,F10|||62,17
 T1|Chemical Engineering Principles|undergraduate|2|634|P2,F1|||48
-T2|Transport Phenomena and Unit Operations|undergraduate|3|577|T1,P3|N4||48,47
+T2|Transport Phenomena and Unit Operations|undergraduate|3|606|T1,P3|N4||48,47
 T3|Green Chemistry|undergraduate|3|380|O2,P3,E2|||60,21
 T4|Industrial Chemistry|undergraduate|3|440|T1,I1,O2|||45,49
 T5|Catalysis|undergraduate|4|420|I2,O3|||67
@@ -374,11 +374,12 @@ PAGES_FROM_DRAFTS = {
  "B1": "counted in the draft of the whole volume: 14 chapters 556, front matter 14, back matter with the index 24, solutions 60 (docs/plan/volumes/B1.md, section 2.3).",
  "F6": "counted in the draft of the whole volume: 14 chapters 650, front matter 20, back matter with the index 29, solutions 66 (docs/plan/volumes/F6.md, section 2.3).",
  "S14": "counted in the draft of the whole volume: 12 chapters 442, front matter 16, back matter with the index 24, solutions 52 (docs/plan/volumes/S14.md, section 2.4).",
- "T2": "from two built chapters: Chapters 1 and 8 have 78 pages, as in the plan, so 12 chapters 498, solutions 46 from the words of these two, index 3, front and back matter 30; to be counted once more in the draft of the whole volume (docs/plan/volumes/T2.md, section 2.3).",
+ "T2": "counted in the draft of the whole volume: 12 chapters 514, front matter 14, back matter 22, solutions 54, index 2 (docs/plan/volumes/T2.md, section 2.3).",
  "S15": "counted in the draft of the whole volume: 12 chapters 388, front matter 16, back matter with the index 19, solutions 42 (docs/plan/volumes/S15.md, section 2.4).",
  "T1": "counted in the draft of the whole volume: 12 chapters 540, front matter 16, back matter with the index 22, solutions 56 (docs/plan/volumes/T1.md, section 2.3).",
  "E2": "counted in the draft of the whole volume: 14 chapters 654, front matter 14, back matter with the index 25, solutions 70 (docs/plan/volumes/E2.md, section 2.3).",
  "M1": "counted in the draft of the whole volume: 14 chapters 522, front matter 18, back matter with the index 28, solutions 56 (docs/plan/volumes/M1.md, section 2.3).",
+ "O3": "counted in the draft of the whole volume: 14 chapters 582, front matter 16, back matter 28, index 2, solutions 58 (docs/plan/volumes/O3.md, section 2.3).",
 }
 # The 80 sections of Chemical Abstracts, https://www.cas.org/training/documentation/references/ca-sections
 CAS_NAMES = [

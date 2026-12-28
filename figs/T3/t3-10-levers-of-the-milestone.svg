@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure t3-10-levers-of-the-milestone from figs/T3/t3-10-levers-of-the-milestone.py, function fig; fig:lca-levers -->
-<metadata id="m3-figure">{"name": "t3-10-levers-of-the-milestone", "source": "figs/T3/t3-10-levers-of-the-milestone.py", "function": "fig", "labels": ["fig:lca-levers"], "sha256": "5c9adbf99c78ae55591e3270ec9974cdc839e8d6fb5fd821980537a30bebbfbf", "kind": "graph", "alt": "Five bars, the longest first. 95 percent of the solvent back takes 19.8 kilograms away from 42.1, half the solvent 13.2, the atom economy of the newer road 4.5, half the heat 3.2, and 95 percent yield in each step 2.6."}</metadata>
+<metadata id="m3-figure">{"name": "t3-10-levers-of-the-milestone", "source": "figs/T3/t3-10-levers-of-the-milestone.py", "function": "fig", "labels": ["fig:lca-levers"], "sha256": "56538631b1e49918ed61d23bad18c3c470d0065737369cc4ef95f42404a4b3cd", "kind": "graph", "alt": "Five bars, the longest first. 95 percent of the solvent back takes 19.8 kilograms away from 42.1, half the solvent 13.2, the atom economy of the newer road 4.5, half the heat 3.2, and 95 percent yield in each step 2.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -171,10 +171,8 @@
 <path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 196.27 -146.1 L 192.16 -142.05 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 176.09 -166.54 L 176.09 -27.75 " transform="matrix(0.998, 0, 0, -0.998, -1.723, 2.55)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="77.099" y="47.349"/>
-<use xlink:href="#glyph-0-1" x="81.258" y="47.349"/>
-</g>
-<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="79.335" y="47.349"/>
+<use xlink:href="#glyph-0-1" x="83.494" y="47.349"/>
 <use xlink:href="#glyph-0-2" x="87.653" y="47.349"/>
 </g>
 <g fill="#1f2328">
@@ -314,15 +312,13 @@
 <use xlink:href="#glyph-1-6" x="217.429" y="129.281"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="82.457" y="155.929"/>
-<use xlink:href="#glyph-0-1" x="86.616" y="155.929"/>
-</g>
-<g fill="#1f2328">
+<use xlink:href="#glyph-0-0" x="84.693" y="155.929"/>
+<use xlink:href="#glyph-0-1" x="88.852" y="155.929"/>
 <use xlink:href="#glyph-0-2" x="93.011" y="155.929"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-17" x="100.944" y="155.929"/>
-<use xlink:href="#glyph-0-21" x="105.55" y="155.929"/>
+<use xlink:href="#glyph-0-21" x="105.551" y="155.929"/>
 <use xlink:href="#glyph-0-7" x="107.974" y="155.929"/>
 <use xlink:href="#glyph-0-9" x="111.972" y="155.929"/>
 <use xlink:href="#glyph-0-20" x="114.334" y="155.929"/>

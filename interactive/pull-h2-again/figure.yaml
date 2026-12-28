@@ -16,7 +16,7 @@ readout:
     label: {en: "Two configurations", vi: "Hai cấu hình"}
     digits: 4
   - key: all
-    label: {en: "All configurations", vi: "Mọi cấu hình"}
+    label: {en: "All configurations", vi: "Tất cả các cấu hình"}
     digits: 4
   - key: gap
     label: {en: "One determinant is too high by", vi: "Một định thức cao hơn"}
@@ -27,19 +27,19 @@ readout:
     unit: "eV"
     digits: 2
   - key: share
-    label: {en: "Share of the second configuration", vi: "Tỉ phần của cấu hình thứ hai"}
+    label: {en: "Share of the second configuration", vi: "Phần góp của cấu hình thứ hai"}
     unit: "%"
     digits: 1
 say:
   dodge:
     en: "The electrons dodge. One configuration has nearly all, and the second one repairs a part of the gap."
-    vi: "Các electron né nhau. Một cấu hình chiếm gần hết, cấu hình thứ hai chỉ sửa được một phần khoảng cách."
+    vi: "Các electron né nhau. Một cấu hình chiếm gần hết, cấu hình thứ hai chỉ sửa được một phần của chỗ còn thiếu."
   between:
     en: "The second configuration grows. The curve of one determinant leaves the other two."
     vi: "Cấu hình thứ hai lớn dần. Đường của một định thức tách khỏi hai đường kia."
   decide:
     en: "The electrons have decided: one at each nucleus. Two configurations are enough, and one determinant is far too high."
-    vi: "Các electron đã chọn chỗ: mỗi hạt nhân một electron. Hai cấu hình là đủ, còn một định thức thì quá cao."
+    vi: "Các electron đã quyết định: mỗi hạt nhân một electron. Hai cấu hình là đủ, còn một định thức thì quá cao."
 checks:
   - in: {R: 1.4}
     out: {one: -1.133027000000, two: -1.151473000000, all: -1.172633000000, gap: 1.07773416366, left: 0.57579293297, share: 1.2000000000, say: dodge}

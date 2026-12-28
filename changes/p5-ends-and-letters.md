@@ -1,0 +1,1 @@
+- Fixed: P5 back pages after the second reading: in the table of the laws the last column names only the place where a law ends, four more letters have all their jobs, and six words are new in the list.

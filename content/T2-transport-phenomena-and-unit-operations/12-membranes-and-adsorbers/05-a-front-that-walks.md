@@ -41,12 +41,12 @@ In an open study a bed of zeolite 13X was 273 mm long and 30 mm wide, and it hel
 
 *Time to fill it.* 0.444/(3.4 × 10⁻⁵) = 13,000 s, or 3.6 h. So the front walks 273 mm in 3.6 h, or 7.6 cm in an hour.
 
-*What did they see?* The nitrogen left after 15 minutes. The carbon dioxide left after 3.0 h.
+*What did they see?* The paper does not count in hours. Its unit of time is the empty volume of the bed divided by the flow of the gas. The nitrogen reached the end after 7.7 units and the carbon dioxide after 94.1. The paper says that one unit is 135.6 s. That makes 17 minutes and 3.5 h. But if we compute the unit from the size of the bed and the flow of 100 mL in a minute, we get 116 s, and then the times are 15 minutes and 3.0 h. We do not know why the two differ, so we give both.
 
-*Is this a fault?* No. The 3.6 h hold for the middle of the front. Its foot comes earlier. When the first carbon dioxide came out, 83 percent of the room was used.
+*Is this a fault of the formula?* No. The 3.6 h hold for the middle of the front. Its foot comes earlier, by a few minutes or by half an hour.
 :::
 
-In the same study thermometers sat inside the bed. When the front went by, it was about 30 degrees warmer there. A molecule that sits down on a wall gives off heat. A warm bed holds less, so the front of a real bed is broader than a front without this heat.
+In the same study thermometers sat inside the bed. It had 21 °C at the start, and when the front went by, they showed 51 to 55 °C. A molecule that sits down on a wall gives off heat. A warm bed holds less, so the front of a real bed is broader than a front without this heat.
 
 ## Why some fronts stay sharp {#sec:mbr-sharp-fronts}
 

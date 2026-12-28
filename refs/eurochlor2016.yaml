@@ -1,0 +1,11 @@
+key: eurochlor2016
+type: report
+title: "Chlorine Industry Review 2015-2016"
+publisher: "Euro Chlor"
+year: 2016
+url: https://eurochlor.org/app/uploads/2019/04/euro_chlor_review_web.pdf
+accessed: 2026-12-28
+open: true
+note: "A report of the makers of chlorine about themselves. Shares of the cells at the end of 2015 (page 8), and 0.68 g of mercury to the air, water and products for each tonne of capacity."
+uses:
+  T4/07: "Shares of the cells in 2015, and the mercury that got lost."

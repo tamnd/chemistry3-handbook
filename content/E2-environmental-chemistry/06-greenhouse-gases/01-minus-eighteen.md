@@ -16,7 +16,7 @@ The earth catches the light of a disc and sends its own light from a whole ball.
 
 Not all of it is kept. Clouds, snow, sand and the air throw a part straight back, as you see on each photo of the earth from space. This part is called the *albedo*, and we write it $a$. For the earth it was measured as 0.294 [@nasaearth2024]. So the earth takes in
 
-$$ \frac{S_0(1 - a)}{4} = \frac{1361 \times 0.706}{4} = 240\ \mathrm{W/m^2}. $$
+$$ \frac{S_0(1 - a)}{4} = \frac{1361 \times \qty{0.706}{}}{4} = 240\ \mathrm{W/m^2}. $$
 
 Now the way out. Each warm body sends light. You see it when iron glows red. You do not see it when the body is as warm as you are, because this light is infrared. A body that is black for this light sends the watts $\sigma T^4$ from each square metre. Here $T$ is its temperature in kelvin, and $\sigma$ is $5.67\times 10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}}$. This is the law of Stefan and Boltzmann. Note the fourth power. A little warmer means much more light: 1 percent more in $T$ gives 4 percent more in watts.
 
@@ -34,7 +34,7 @@ What temperature does @eq:ghg-balance give for the earth? And how much does the 
 A guess first. The sun warms us, so perhaps a cool spring day, 10 °C?
 
 The sum. The earth takes in 240 W/m². So
-$$ T = \left(\frac{240.2}{5.67\times 10^{-8}}\right)^{1/4} = 255\ \mathrm{K}, $$
+$$ T = \left(\frac{\qty{240.2}{}}{\qty{5.67e-8}{}}\right)^{1/4} = 255\ \mathrm{K}, $$
 or −18 °C. The ground at 288 K sends $5.67\times 10^{-8} \times 288^4 = 390$ W/m².
 
 *What this means:* a bare ball in our place is as cold as a freezer. The mean of the real ground is +15 °C, which is 33 degrees more. And the ground sends 150 W/m² more than the earth takes in. The earth is not cooling, so these 150 watts cannot leave.

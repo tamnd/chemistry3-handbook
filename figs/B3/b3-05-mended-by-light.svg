@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-05-mended-by-light from figs/B3/b3-05-mended-by-light.py, function mended_by_light; fig:dmg-mended-by-light -->
-<metadata id="m3-figure">{"name": "b3-05-mended-by-light", "source": "figs/B3/b3-05-mended-by-light.py", "function": "mended_by_light", "labels": ["fig:dmg-mended-by-light"], "sha256": "60523630bdf2cce732da667cf753cb5a18ffc8d84949bd6d87ce79cc2087ce39", "kind": "mechanism", "alt": "Three states from left to right. In the first the dye F has taken blue light and gives an electron to the block of two T. In the second the bond between the two carbons 5 is open and the block has a minus. In the third both bonds are open, two T stand apart, and the electron has gone back to the dye."}</metadata>
+<metadata id="m3-figure">{"name": "b3-05-mended-by-light", "source": "figs/B3/b3-05-mended-by-light.py", "function": "mended_by_light", "labels": ["fig:dmg-mended-by-light"], "sha256": "46035b24e3cb7ec42a1afde9b213058cea790f0e840e17b8daa9cafabbcb5965", "kind": "mechanism", "alt": "Three states from left to right. In the first the dye F has taken blue light and gives an electron to the block of two T. In the second the bond between the two carbons 5 is open and the block has a minus. In the third both bonds are open, two T stand apart, and the electron has gone back to the dye."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

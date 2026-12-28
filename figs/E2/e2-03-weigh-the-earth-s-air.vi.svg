@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.37pt" height="158.47pt" viewBox="0 0 366.37 158.47">
 <!-- figure e2-03-weigh-the-earth-s-air from figs/E2/e2-03-weight.py, function weigh; fig:atm-weigh -->
-<metadata id="m3-figure">{"name": "e2-03-weigh-the-earth-s-air", "source": "figs/E2/e2-03-weight.py", "function": "weigh", "labels": ["fig:atm-weigh"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "story", "sidecar": "7585ef42abb4046ddd10b13cdf334502cc6bd39c8189575b56492421bf098406", "alt": "Four pictures in a row with arrows between them. A barometer: 98,300 pascals of dry air. Divided by 9.81 newtons for a kilogram it is a column of 10,020 kilograms on one square metre. Times 5.1 times ten to the 14 square metres it is the earth with 5.1 times ten to the 18 kilograms of air. Divided by 0.02897 kilograms for a mole it is 1.8 times ten to the 20 moles."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-weigh-the-earth-s-air", "source": "figs/E2/e2-03-weight.py", "function": "weigh", "labels": ["fig:atm-weigh"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "story", "sidecar": "56515a1f95613b4499dd1fff9b8987f84b1546b8bb62690a3a226d782a3e9b60", "alt": "Four pictures in a row with arrows between them. A barometer: 98,300 pascals of dry air. Divided by 9.81 newtons for a kilogram it is a column of 10,020 kilograms on one square metre. Times 5.1 times ten to the 14 square metres it is the earth with 5.1 times ten to the 18 kilograms of air. Divided by 0.02897 kilograms for a mole it is 1.8 times ten to the 20 moles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

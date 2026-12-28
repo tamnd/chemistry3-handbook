@@ -1,0 +1,16 @@
+key: vuksanovic2022
+type: article
+authors: [Nikola Vuksanović, Dunja Demirović Bajrami, Marko D. Petrović, Saša Jotanović Raletić, Goran Radivojević]
+title: "Knowledge about food safety and handling practices: Lessons from the Serbian public universities"
+journal: Slovenian Journal of Public Health
+volume: 61
+number: 3
+pages: "145-154"
+year: 2022
+doi: 10.2478/sjph-2022-0020
+url: https://europepmc.org/article/PMC/PMC9245496
+accessed: 2026-12-28
+open: true
+note: "A survey of students with a sentence on freezing and microbes."
+uses:
+  E3/11: "How many students took freezing for a way to kill microbes."

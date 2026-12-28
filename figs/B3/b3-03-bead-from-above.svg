@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure b3-03-bead-from-above from figs/B3/b3-03-bead-from-above.py, function above; fig:pkg-from-above -->
-<metadata id="m3-figure">{"name": "b3-03-bead-from-above", "source": "figs/B3/b3-03-bead-from-above.py", "function": "above", "labels": ["fig:pkg-from-above"], "sha256": "1b49ea0a5b79d55e45bd4ee675d4f55d17dc60fcaaaebde3ff3301e1878e03c1", "kind": "drawing", "alt": "Two circles, each with one half of the thread, seen along the axis of the bead. The first half runs from pair minus 73 to pair 0, the second half from 0 to pair 73. Each covers a little less than one turn. Pair 0 lies at the same place in both."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-bead-from-above", "source": "figs/B3/b3-03-bead-from-above.py", "function": "above", "labels": ["fig:pkg-from-above"], "sha256": "7636c7991387477bfebbfb1a266ca136ccdd72788caf03aade43b1f63065372a", "kind": "drawing", "alt": "Two circles, each with one half of the thread, seen along the axis of the bead. The first half runs from pair minus 73 to pair 0, the second half from 0 to pair 73. Each covers a little less than one turn. Pair 0 lies at the same place in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

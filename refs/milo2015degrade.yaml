@@ -1,0 +1,12 @@
+key: milo2015degrade
+type: web
+authors: [Ron Milo, Rob Phillips]
+title: "Cell Biology by the Numbers: How fast do RNAs and proteins degrade?"
+publisher: "book.bionumbers.org"
+year: 2015
+url: "https://book.bionumbers.org/how-fast-do-rnas-and-proteins-degrade/"
+accessed: 2026-12-28
+open: true
+note: "Read in parts. Draft of the printed book."
+uses:
+  B3/06: "How long a message lives."

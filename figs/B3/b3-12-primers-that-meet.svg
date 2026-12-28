@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-12-primers-that-meet from figs/B3/b3-12-primers-that-meet.py, function meet; fig:pcr-meet -->
-<metadata id="m3-figure">{"name": "b3-12-primers-that-meet", "source": "figs/B3/b3-12-primers-that-meet.py", "function": "meet", "labels": ["fig:pcr-meet"], "sha256": "188d5024c71549bcbeba839a7fb678bb74966f0a9e314908cf22cafb680f5eef", "kind": "structure", "alt": "Two pictures of two equal strands of 19 letters that run in opposite directions. Above they overlap over their last four letters, GTAC with CATG, and a green arrow shows how each can be written on along the other. Below they overlap over almost their whole length. Eight pairs lie in the middle, and the two 3 prime ends hang free with a red cross."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-primers-that-meet", "source": "figs/B3/b3-12-primers-that-meet.py", "function": "meet", "labels": ["fig:pcr-meet"], "sha256": "aeb001f519adf29b3ed86d9abadaef166ba0d9dce90b1cbe18f3457a941f5e38", "kind": "structure", "alt": "Two pictures of two equal strands of 19 letters that run in opposite directions. Above they overlap over their last four letters, GTAC with CATG, and a green arrow shows how each can be written on along the other. Below they overlap over almost their whole length. Eight pairs lie in the middle, and the two 3 prime ends hang free with a red cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

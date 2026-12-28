@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-03-ten-steps-of-scale from figs/B3/b3-03-ten-steps-of-scale.py, function ten_steps; fig:pkg-ten-steps -->
-<metadata id="m3-figure">{"name": "b3-03-ten-steps-of-scale", "source": "figs/B3/b3-03-ten-steps-of-scale.py", "function": "ten_steps", "labels": ["fig:pkg-ten-steps"], "sha256": "996529d27829d70a5e34b241e8d9b9350b9d641e3d3236474d6689f5ce7a4118", "kind": "story", "alt": "Ten small pictures: one pair, one turn of the helix with 10.5 pairs, a bead with 147, five beads with 1000, a heap of 50 beads with 10,000, a loop with 185,000, ten loops with 2 million, a chromosome with 135 million, a nucleus with 6200 million, and an X of two copies with 270 million pairs. The first three have a green bar, the others a brown one."}</metadata>
+<metadata id="m3-figure">{"name": "b3-03-ten-steps-of-scale", "source": "figs/B3/b3-03-ten-steps-of-scale.py", "function": "ten_steps", "labels": ["fig:pkg-ten-steps"], "sha256": "907e7de9582950f462883dba92f145e56a94e8042e346632ecbe44f7c2d40c46", "kind": "story", "alt": "Ten small pictures: one pair, one turn of the helix with 10.5 pairs, a bead with 147, five beads with 1000, a heap of 50 beads with 10,000, a loop with 185,000, ten loops with 2 million, a chromosome with 135 million, a nucleus with 6200 million, and an X of two copies with 270 million pairs. The first three have a green bar, the others a brown one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

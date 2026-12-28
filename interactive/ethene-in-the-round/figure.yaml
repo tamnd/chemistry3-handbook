@@ -1,0 +1,53 @@
+# T4, chapter 10. Ethene that turns, with the cloud of its second bond as two flat eggs, drawn and not computed. The size of the cloud is chosen for the eye.
+# The still picture is figs/T4/t4-10-ethene-and-its-electrons.py.
+uses: space
+inputs:
+  - key: turn
+    label: {en: "Walk round the molecule, degrees", vi: "Đi vòng quanh phân tử, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 25
+  - key: tilt
+    label: {en: "Go up or down, degrees", vi: "Lên cao hoặc xuống thấp, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 15
+readout:
+  - key: angle
+    label: {en: "Angle between your view and the plate, degrees", vi: "Góc giữa hướng nhìn và mặt phẳng phân tử, độ"}
+    digits: 0
+  - key: near
+    label: {en: "Hydrogen atoms clearly on your side", vi: "Số nguyên tử hydrogen nằm hẳn về phía bạn"}
+    digits: 0
+say:
+  over:
+    en: "You are the partner, and you come from above or below. The first thing that you meet is the cloud."
+    vi: "Bạn là chất phản ứng đi tới từ phía trên hoặc phía dưới. Thứ bạn gặp đầu tiên là đám mây electron."
+  side:
+    en: "You come along the plate. Hydrogen atoms stand in the way, and the cloud lies above and below you."
+    vi: "Bạn đi tới dọc theo mặt phẳng phân tử. Các nguyên tử hydrogen chắn đường, còn đám mây nằm phía trên và phía dưới bạn."
+  between:
+    en: "You come at a slant. Go higher, and the cloud turns its broad side to you."
+    vi: "Bạn đi tới theo hướng chếch. Lên cao hơn nữa thì đám mây quay mặt rộng về phía bạn."
+# Check values: the hydrogen atoms more than 0.5 angstrom nearer to the eye than the middle, counted in Python.
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {angle: 0, near: 2, say: side}
+  - in: {turn: 25, tilt: 15}
+    out: {angle: 15, near: 1, say: side}
+  - in: {turn: 90, tilt: 0}
+    out: {angle: 0, near: 2, say: side}
+  - in: {turn: 45, tilt: 20}
+    out: {angle: 20, near: 1, say: side}
+  - in: {turn: 0, tilt: 90}
+    out: {angle: 90, near: 0, say: over}
+  - in: {turn: 0, tilt: 55}
+    out: {angle: 55, near: 2, say: between}
+  - in: {turn: 0, tilt: 60}
+    out: {angle: 60, near: 0, say: over}
+  - in: {turn: -140, tilt: -75}
+    out: {angle: 75, near: 0, say: over}
+  - in: {turn: 180, tilt: 40}
+    out: {angle: 40, near: 2, say: between}

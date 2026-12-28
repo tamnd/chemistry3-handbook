@@ -14,7 +14,7 @@ Now you hold the court yourself, and you hold it twice. The first time you know 
 
 It takes about 45 minutes. It is best with three people: one speaks for model A, one speaks for model B, and the third is the judge. With one person it works too. Then write down what each side would say.
 
-If you cut the cards out with scissors, cut away from your fingers and away from your eyes, and hand the scissors over with the handles first.
+An adult cuts the cards before the game, away from the fingers and away from the eyes, and hands the scissors over with the handles first. You can also tear the paper.
 
 ::: figure fig:nor-lab-sheet {fig=o3-14-paper-lab-court width=1}
 The sheet of the judge. One row for each card, with four columns: the year, does it look at the pass or at the valley, does it kill A or B, and what could the losing side answer?

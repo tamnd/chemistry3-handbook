@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Đây là một bài thí nghiệm trên giấy với các con số thật. NASA đưa chúng lên mạng, mỗi mùa xuân một dòng, từ năm 1979 [@nasaozonewatch2026]. Bạn đã đọc rằng lỗ thủng được tìm ra năm 1985, và có thể nó đang lành lại. Bây giờ bạn là quan toà.
+Đây là một bài thực hành trên giấy với các con số thật. NASA đưa chúng lên mạng, mỗi mùa xuân một dòng, từ năm 1979 [@nasaozonewatch2026]. Bạn đã đọc rằng lỗ thủng được tìm ra năm 1985, và có thể nó đang lành lại. Bây giờ bạn là quan toà.
 
 ## Hai dãy số {#sec:ozn-find}
 
@@ -54,7 +54,7 @@ Bạn cần bảng này, giấy kẻ ô và một giờ. *Diện tích* là vùn
 *Báo động.* Hai lần độ phân tán ở trên lúc đầu là $0{,}7 + 9{,}2 = 9{,}9$ triệu kilômét vuông. Năm đầu tiên vượt mức này là 1984, với 10,1. Hai lần độ phân tán ở dưới lúc đầu là $212 - 34 = 178$ DU. Năm đầu tiên thấp hơn mức này là 1983, với 173. Từ đó trở đi, năm nào trong bảng cũng lạ ở ít nhất một dãy, cho đến năm 2025 (@fig:ozn-area). Ngay cả năm 2019, với diện tích 9,3, cũng lạ ở dãy kia. Vậy theo quy tắc này, bạn báo động vào năm 1984 hoặc 1985. Ba người viết về căn lều năm 1985 không hề chậm chút nào.
 
 ::: figure fig:ozn-area {fig=e2-04-hole-area-and-minimum width=1}
-Hai dãy số của bài thí nghiệm. Trên là diện tích của lỗ thủng; dưới là lượng ozone thấp nhất. Dải xám là lúc đầu, cộng trừ hai lần độ phân tán của các năm về sau. Các vạch ngắn là trung bình của mười năm. Do các vệ tinh đo [@nasaozonewatch2026].
+Hai dãy số của bài thực hành. Trên là diện tích của lỗ thủng; dưới là lượng ozone thấp nhất. Dải xám là lúc đầu, cộng trừ hai lần độ phân tán của các năm về sau. Các vạch ngắn là trung bình của mười năm. Do các vệ tinh đo [@nasaozonewatch2026].
 :::
 
 *Sự lành lại.* Đến đây thì khó.

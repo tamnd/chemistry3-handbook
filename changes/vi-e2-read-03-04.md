@@ -1,0 +1,1 @@
+- Fixed: In the Vietnamese E2, Chapters 3 and 4, five sentences are clearer, the word for ultraviolet light is the same as in the other volumes, and the months on three graphs are written T1 to T12.
