@@ -1,0 +1,1 @@
+- Fixed: T4 Chapter 5: answers of the problem on another table, one row of the table of the field, the step for *B* in the count of the people, the year behind a number, the range of a rate constant in the notes, and one storage picture that did not follow the text.

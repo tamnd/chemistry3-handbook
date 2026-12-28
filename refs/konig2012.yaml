@@ -13,4 +13,5 @@ accessed: 2026-12-25
 open: true
 note: "Read in part: the start values of the model and where they come from."
 uses:
+  B2/00: "The tables of structures and data at the back."
   B2/13: "The amounts of 20 substances in a model of a liver cell."

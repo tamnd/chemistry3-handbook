@@ -1,6 +1,7 @@
 key: martin1980
 type: article
 authors: ["Francis H. Martin", "Ignacio Tinoco Jr."]
+last_names: [Martin, Tinoco]
 title: "DNA-RNA hybrid duplexes containing oligo(dA:rU) sequences are exceptionally unstable and may facilitate termination of transcription"
 journal: "Nucleic Acids Research"
 volume: "8"

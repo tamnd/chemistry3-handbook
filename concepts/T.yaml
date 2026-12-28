@@ -1182,7 +1182,7 @@
     vi: cụm công nghiệp hoá chất
   forms:
     en: [industrial clusters]
-  home: T4/13-industry-as-an-ecosystem
+  home: T4/13-industry-as-an-ecosystem/01-a-town-of-plants
   prerequisites: [co-product, heat-integration]
 - id: process-emission
   term:
@@ -1190,7 +1190,7 @@
     vi: phát thải từ quá trình
   forms:
     en: [process emissions]
-  home: T4/13-industry-as-an-ecosystem
+  home: T4/13-industry-as-an-ecosystem/03-equation-or-fire
   prerequisites: [steam-reforming, mass-balance]
 - id: land-use-planning
   term:
@@ -1350,7 +1350,7 @@
     vi: hệ số khuếch tán hiệu dụng
   forms:
     en: [effective diffusivities]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/02-walking-in-a-pore
   prerequisites: [diffusion-coefficient]
 - id: thiele-modulus
   term:
@@ -1358,7 +1358,7 @@
     vi: môđun Thiele
   forms:
     en: [Thiele moduli]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/03-wander-or-react
   prerequisites: [effective-diffusivity, rate-constant]
 - id: effectiveness-factor
   term:
@@ -1366,7 +1366,7 @@
     vi: hệ số hiệu dụng
   forms:
     en: [effectiveness factors]
-  home: T6/09-inside-a-pellet
+  home: T6/09-inside-a-pellet/03-wander-or-react
   prerequisites: [thiele-modulus]
 - id: transport-limitation
   term:

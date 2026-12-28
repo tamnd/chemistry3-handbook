@@ -1,0 +1,11 @@
+key: cod1010480
+type: web
+title: "Crystallography Open Database, entry 1010480: nonacarbonyldiiron"
+publisher: Crystallography Open Database
+year: 1939
+url: https://www.crystallography.net/cod/1010480.html
+accessed: 2026-12-28
+open: true
+note: "From H. M. Powell and others, Journal of the Chemical Society 1939, page 286."
+uses:
+  I3/02: "Iron to iron 246.1 pm with three carbon monoxide molecules between them, computed from the record."

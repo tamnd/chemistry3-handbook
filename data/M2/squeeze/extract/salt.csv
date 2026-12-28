@@ -1,0 +1,8 @@
+volume_ratio,xray_kbar,xray_kind,shock_kbar
+0.95,14,measured,14.0
+0.90,32,measured,33.1
+0.85,58,measured,59
+0.80,93,measured,94
+0.75,141,measured,140.9
+0.70,202,measured,203.2
+0.65,290,extrapolated,292.1

@@ -3,13 +3,13 @@
 uses: space
 inputs:
   - key: hold
-    label: {en: "Hold of the two ligands on z", vi: "Độ giữ của hai phối tử trên z"}
+    label: {en: "Hold of the two ligands on z", vi: "Sức giữ của hai phối tử trên z"}
     min: 0
     max: 1
     step: 0.1
     start: 1
   - key: shape
-    label: {en: "Shape in the picture (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình trong tranh (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
+    label: {en: "Shape in the picture (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)", vi: "Hình được vẽ (1 xy, 2 xz, 3 yz, 4 x² − y², 5 z²)"}
     min: 1
     max: 5
     step: 1
@@ -42,10 +42,10 @@ readout:
 say:
   full:
     en: "All six ligands hold equally, and the two orbitals of the pair are level."
-    vi: "Cả sáu phối tử giữ như nhau, và hai orbital của cặp nằm cùng một mức."
+    vi: "Cả sáu phối tử giữ như nhau, và hai orbital của cặp nằm ở cùng một mức."
   part:
     en: "The two ligands on z hold less. The orbital z² comes down, and x² − y² stays."
-    vi: "Hai phối tử trên z giữ yếu hơn. Orbital z² hạ xuống, và x² − y² ở nguyên."
+    vi: "Hai phối tử trên z giữ yếu hơn. Orbital z² đi xuống, còn x² − y² ở nguyên chỗ."
   none:
     en: "Four ligands in a square are left. The orbital z² has only its ring for them, and its strength is 1."
     vi: "Chỉ còn bốn phối tử trong một hình vuông. Orbital z² chỉ còn cái vòng để gặp chúng, và độ mạnh của nó là 1."

@@ -59,7 +59,7 @@ Bạn có hai mẫu, một mẫu gần 3000 g/mol và một mẫu gần 300 000 
 Bốn dung dịch của cùng một polymer đã được đo. @fig:gnt-problem-osmosis cho thấy áp suất chia cho khối lượng trong một đơn vị thể tích.
 
 ::: figure fig:gnt-problem-osmosis {fig=m1-02-problem-osmosis-graph width=1}
-Bốn giá trị của $\Pi/\rho$. Tính cho một mẫu bịa ra.
+Bốn giá trị của $\Pi/\rho$. Tính cho một mẫu do chúng tôi đặt ra.
 :::
 
 1. Đọc bốn giá trị và vẽ một đường thẳng qua chúng. Nó gặp trục ở $\rho = 0$ tại đâu?
@@ -82,7 +82,7 @@ Một phân tử. Các đầu mạch màu đỏ.
 :::
 
 ::: exercise exr:gnt-letter-of-1925 (Một lá thư năm 1925) {level=2 kind=context}
-@fig:gnt-problem-letter có bốn lí lẽ từ một lá thư bịa ra của một người theo cụm.
+@fig:gnt-problem-letter có bốn lí lẽ từ một lá thư do chúng tôi đặt ra, của một người theo cụm.
 
 ::: figure fig:gnt-problem-letter {fig=m1-02-problem-clump-argument width=1}
 Bốn lí lẽ. Chúng tôi đặt ra từ những lí do mà chương này nêu.

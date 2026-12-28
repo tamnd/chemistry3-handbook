@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e2-04-lab-slips from figs/E2/e2-04-pictures.py, function lab; fig:ozn-lab-slips -->
-<metadata id="m3-figure">{"name": "e2-04-lab-slips", "source": "figs/E2/e2-04-pictures.py", "function": "lab", "labels": ["fig:ozn-lab-slips"], "sha256": "16e0fe5bb7506711f0460c9c736444a29a56113f83a735b08f0fc813b158204b", "kind": "drawing", "sidecar": "9e2d592d2b80b57ba34241a3b35433cd955c583bdf6d35cc455aaeff9e1e6153", "alt": "Left the three kinds of slips with front and back: twenty with O3 and O2, twenty with O and O2, one with Cl and ClO. Right one round in two steps. First step: the Cl slip lies at an O3 slip; both are turned over and show ClO and O2. Second step: the ClO slip lies at an O slip; both are turned over and show Cl and O2."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-lab-slips", "source": "figs/E2/e2-04-pictures.py", "function": "lab", "labels": ["fig:ozn-lab-slips"], "sha256": "16e0fe5bb7506711f0460c9c736444a29a56113f83a735b08f0fc813b158204b", "kind": "drawing", "sidecar": "433d566123d03fe18197d9fd673bc169f7dbbb5d6483f00ab4270b9500ae7147", "alt": "Left the three kinds of slips with front and back: twenty with O3 and O2, twenty with O and O2, one with Cl and ClO. Right one round in two steps. First step: the Cl slip lies at an O3 slip; both are turned over and show ClO and O2. Second step: the ClO slip lies at an O slip; both are turned over and show Cl and O2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

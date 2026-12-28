@@ -1,0 +1,36 @@
+# M2, chapter 8. An s band around 0 and a p band around 2.7 eV open as the atoms come closer. Half widths 2.2 and 3.2 eV at 320 pm; both fall by the
+# factor e for each 90 pm. Round numbers. The still picture is figs/M2/m2-08-magnesium-overlaps.py.
+inputs:
+  - key: d
+    label: {en: "Distance of the atoms, in pm", vi: "Khoảng cách giữa các nguyên tử, tính bằng pm"}
+    min: 300
+    max: 700
+    step: 10
+    start: 600
+readout:
+  - key: space
+    label: {en: "From the top of the s band to the bottom of the p band, in eV", vi: "Từ đỉnh vùng s đến đáy vùng p, tính bằng eV"}
+    digits: 2
+say:
+  gap:
+    en: "The s band is full, and there is a gap above it. No current."
+    vi: "Vùng s đã đầy, và phía trên nó có một vùng cấm. Không có dòng điện."
+  overlap:
+    en: "The bands overlap. Some electrons run over into the p band, and both bands have free seats."
+    vi: "Hai vùng chồng lên nhau. Một số electron tràn sang vùng p, và cả hai vùng đều còn chỗ trống."
+# From 2.7 - 5.4 exp(-(d - 320)/90) in Python.
+checks:
+  - in: {d: 300}
+    out: {space: -4.043783893, say: overlap}
+  - in: {d: 320}
+    out: {space: -2.700000000, say: overlap}
+  - in: {d: 380}
+    out: {space: -0.072452443, say: overlap}
+  - in: {d: 390}
+    out: {space: 0.219100550, say: gap}
+  - in: {d: 450}
+    out: {space: 1.426263752, say: gap}
+  - in: {d: 600}
+    out: {space: 2.459422298, say: gap}
+  - in: {d: 700}
+    out: {space: 2.620803508, say: gap}

@@ -22,13 +22,13 @@ inputs:
     start: 20
 readout:
   - key: z
-    label: {en: "Share of the two ligands on z", vi: "Phần của hai phối tử trên z"}
+    label: {en: "Share of the two ligands on z", vi: "Phần đóng góp của hai phối tử trên z"}
     digits: 2
   - key: x
-    label: {en: "Share of the two ligands on x", vi: "Phần của hai phối tử trên x"}
+    label: {en: "Share of the two ligands on x", vi: "Phần đóng góp của hai phối tử trên x"}
     digits: 2
   - key: y
-    label: {en: "Share of the two ligands on y", vi: "Phần của hai phối tử trên y"}
+    label: {en: "Share of the two ligands on y", vi: "Phần đóng góp của hai phối tử trên y"}
     digits: 2
   - key: sum
     label: {en: "Strength, the sum of all six", vi: "Độ mạnh, tổng của cả sáu"}
@@ -36,13 +36,13 @@ readout:
 say:
   axis:
     en: "The mixture has the shape of z², along one of the three axes. Two ligands have 1 each, and the other four have one quarter each."
-    vi: "Hỗn hợp có dạng của z², dọc theo một trong ba trục. Hai phối tử có phần 1 mỗi cái, và bốn phối tử kia có một phần tư mỗi cái."
+    vi: "Hỗn hợp có dạng của z², dọc theo một trong ba trục. Hai phối tử có phần đóng góp 1, và mỗi phối tử trong bốn phối tử còn lại có một phần tư."
   four:
     en: "The mixture has the shape of x² − y², in one of the three planes. Two ligands have nothing."
-    vi: "Hỗn hợp có dạng của x² − y², trong một trong ba mặt phẳng. Hai phối tử không có gì."
+    vi: "Hỗn hợp có dạng của x² − y², nằm ở một trong ba mặt phẳng. Hai phối tử không có gì."
   mix:
     en: "The shape is new, and the shares are new. The sum is still 3."
-    vi: "Hình dạng mới, và các phần cũng mới. Tổng vẫn là 3."
+    vi: "Hình dạng đã khác, và các phần đóng góp cũng khác. Tổng vẫn là 3."
 checks:
   - in: {mix: 0, turn: 0, tilt: 0}
     out: {z: 2, x: 0.5, y: 0.5, sum: 3, say: axis}

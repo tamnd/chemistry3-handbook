@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-13-error-from-first-to-last from figs/B3/b3-13-error-from-first-to-last.py, function first_to_last; fig:sqc-error -->
-<metadata id="m3-figure">{"name": "b3-13-error-from-first-to-last", "source": "figs/B3/b3-13-error-from-first-to-last.py", "function": "first_to_last", "labels": ["fig:sqc-error"], "sha256": "e363b3b27674295a7bdc94cd3987fc9df4b17edf4f28ae180dbc28e35437e1cc", "kind": "story", "alt": "Above, in a red box with a cross, a long tape of coloured squares runs through a machine, and a finished text comes out of it. Below, in a green box, there is a heap of short snips in all directions, then the same snips in rows under each other, and then one row that is the text, with one empty place in it."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-error-from-first-to-last", "source": "figs/B3/b3-13-error-from-first-to-last.py", "function": "first_to_last", "labels": ["fig:sqc-error"], "sha256": "0ff2002e4ea1329e56e3df62533f539832bb95715cdbf82ea26a1eee8d21ffd6", "kind": "story", "alt": "Above, in a red box with a cross, a long tape of coloured squares runs through a machine, and a finished text comes out of it. Below, in a green box, there is a heap of short snips in all directions, then the same snips in rows under each other, and then one row that is the text, with one empty place in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

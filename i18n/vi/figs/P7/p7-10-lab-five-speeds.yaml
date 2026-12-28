@@ -1,0 +1,8 @@
+"potential, V": "điện thế, V"
+"current, µA": "dòng điện, µA"
+"scan speed, mV/s": "tốc độ quét, mV/s"
+"peak / root of the speed": "đỉnh / căn của tốc độ"
+"from zero": "từ số 0"
+"from the current": "từ dòng điện"
+"before the peak": "trước đỉnh"
+"Left: five measured curves, the current in microamperes against the potential from 0 to 0.8 volt; the first peaks near 0.3 volt climb from 42 to 152, the second ones near 0.21 volt go down from minus 34 to minus 129, and above 0.5 volt all currents climb again. Right: the peak over the root of the speed. The upper dots, from zero, climb from 294 to 392; the lower ones stay between 272 and 282.": "Bên trái: năm đường cong đo được, dòng điện tính bằng micrôampe theo điện thế từ 0 đến 0,8 vôn; các đỉnh thứ nhất gần 0,3 vôn leo từ 42 lên 152, các đỉnh thứ hai gần 0,21 vôn xuống từ trừ 34 đến trừ 129, và trên 0,5 vôn mọi dòng điện lại leo lên. Bên phải: đỉnh chia cho căn của tốc độ. Các chấm trên, tính từ số 0, leo từ 294 lên 392; các chấm dưới ở giữa 272 và 282."

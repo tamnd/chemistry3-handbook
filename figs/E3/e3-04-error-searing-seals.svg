@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e3-04-error-searing-seals from figs/E3/e3-04-error-searing-seals.py, function seals; fig:egg-error-seals -->
-<metadata id="m3-figure">{"name": "e3-04-error-searing-seals", "source": "figs/E3/e3-04-error-searing-seals.py", "function": "seals", "labels": ["fig:egg-error-seals"], "sha256": "cfe77cfd520b5061653e576618a1c219c622b2ffc30d8e18947016e2a06710f4", "kind": "graph", "alt": "Two bar graphs of the juice lost in percent, without a sear and with one. Left, crossed out and marked as invented, the bar without a sear is high and the bar with a sear is nearly zero. Right, with a hook, both bars have the same height, 24 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-error-searing-seals", "source": "figs/E3/e3-04-error-searing-seals.py", "function": "seals", "labels": ["fig:egg-error-seals"], "sha256": "d6055c3d808788dd3b80e8f1e63290c23d4d27b8f242c75f9ffd86e21742afeb", "kind": "graph", "alt": "Two bar graphs of the juice lost in percent, without a sear and with one. Left, crossed out and marked as invented, the bar without a sear is high and the bar with a sear is nearly zero. Right, with a hook, both bars have the same height, 24 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

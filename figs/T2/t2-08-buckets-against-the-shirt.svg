@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t2-08-buckets-against-the-shirt from figs/T2/t2-08-buckets-against-the-shirt.py, function views; fig:eqs-buckets-against-the-shirt -->
-<metadata id="m3-figure">{"name": "t2-08-buckets-against-the-shirt", "source": "figs/T2/t2-08-buckets-against-the-shirt.py", "function": "views", "labels": ["fig:eqs-buckets-against-the-shirt"], "sha256": "29142a5f05ae08b236a4eb8c43372afdebb9d0ea7b90bccb7bdb0812adefa00e", "kind": "drawing", "alt": "Three tubs. Shirts go from left to right, water goes from right to left. A volume behind the first tub holds 32.5 percent, behind the second 10 percent, behind the third 2.5 percent. The dirty water that leaves holds 32.5 percent in each of its three volumes."}</metadata>
+<metadata id="m3-figure">{"name": "t2-08-buckets-against-the-shirt", "source": "figs/T2/t2-08-buckets-against-the-shirt.py", "function": "views", "labels": ["fig:eqs-buckets-against-the-shirt"], "sha256": "7ea5b000cc515027178a140225f6a8823b65c6c076c9adcc0fe4aa78a2f53ae9", "kind": "drawing", "alt": "Three tubs. Shirts go from left to right, water goes from right to left. A volume behind the first tub holds 32.5 percent, behind the second 10 percent, behind the third 2.5 percent. The dirty water that leaves holds 32.5 percent in each of its three volumes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -165,31 +165,31 @@
 <use xlink:href="#glyph-0-3" x="286.069" y="181.421"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-10" x="325.56" y="153.01"/>
-<use xlink:href="#glyph-0-11" x="329.387" y="153.01"/>
-<use xlink:href="#glyph-0-12" x="331.748" y="153.01"/>
-<use xlink:href="#glyph-0-13" x="335.745" y="153.01"/>
-<use xlink:href="#glyph-0-14" x="339.831" y="153.01"/>
+<use xlink:href="#glyph-0-10" x="308.585" y="158.438"/>
+<use xlink:href="#glyph-0-11" x="312.412" y="158.438"/>
+<use xlink:href="#glyph-0-12" x="314.773" y="158.438"/>
+<use xlink:href="#glyph-0-13" x="318.77" y="158.438"/>
+<use xlink:href="#glyph-0-14" x="322.856" y="158.438"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-15" x="324.661" y="163.837"/>
-<use xlink:href="#glyph-0-13" x="331.341" y="163.837"/>
-<use xlink:href="#glyph-0-7" x="335.428" y="163.837"/>
-<use xlink:href="#glyph-0-12" x="338.253" y="163.837"/>
-<use xlink:href="#glyph-0-16" x="342.25" y="163.837"/>
+<use xlink:href="#glyph-0-15" x="329.938" y="158.438"/>
+<use xlink:href="#glyph-0-13" x="336.618" y="158.438"/>
+<use xlink:href="#glyph-0-7" x="340.704" y="158.438"/>
+<use xlink:href="#glyph-0-12" x="343.53" y="158.438"/>
+<use xlink:href="#glyph-0-16" x="347.527" y="158.438"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-17" x="20.755" y="153.01"/>
-<use xlink:href="#glyph-0-18" x="25.28" y="153.01"/>
-<use xlink:href="#glyph-0-16" x="27.703" y="153.01"/>
-<use xlink:href="#glyph-0-7" x="31.029" y="153.01"/>
-<use xlink:href="#glyph-0-19" x="33.855" y="153.01"/>
+<use xlink:href="#glyph-0-17" x="14.579" y="158.438"/>
+<use xlink:href="#glyph-0-18" x="19.103" y="158.438"/>
+<use xlink:href="#glyph-0-16" x="21.527" y="158.438"/>
+<use xlink:href="#glyph-0-7" x="24.853" y="158.438"/>
+<use xlink:href="#glyph-0-19" x="27.679" y="158.438"/>
 </g>
 <g fill="#1f6fb8">
-<use xlink:href="#glyph-0-15" x="19.15" y="163.837"/>
-<use xlink:href="#glyph-0-13" x="25.829" y="163.837"/>
-<use xlink:href="#glyph-0-7" x="29.916" y="163.837"/>
-<use xlink:href="#glyph-0-12" x="32.742" y="163.837"/>
-<use xlink:href="#glyph-0-16" x="36.739" y="163.837"/>
+<use xlink:href="#glyph-0-15" x="34.519" y="158.438"/>
+<use xlink:href="#glyph-0-13" x="41.199" y="158.438"/>
+<use xlink:href="#glyph-0-7" x="45.286" y="158.438"/>
+<use xlink:href="#glyph-0-12" x="48.111" y="158.438"/>
+<use xlink:href="#glyph-0-16" x="52.108" y="158.438"/>
 </g>
 </svg>

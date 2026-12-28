@@ -1,0 +1,19 @@
+# I3 Organometallic Chemistry (quantities/README.md)
+#
+# I3 takes the letters of I2, P4 and F7. The entries here are the signs that are new in I3 or that have another meaning than in those volumes (docs/plan/volumes/I3.md, Section 1). The writer of a chapter adds its own.
+
+- symbol: \tilde{\nu}
+  name: wavenumber of a band
+  dim: L^-1
+  unit: 1/m
+  home: I3
+- symbol: k_\mathrm{CO}
+  name: stiffness of a carbon-oxygen bond
+  dim: M T^-2
+  unit: N/m
+  home: I3/03-carbon-monoxide
+- symbol: \theta
+  name: cone angle, or the angle between two neighbours
+  dim: 1
+  unit: rad
+  home: I3/06-phosphines-and-carbenes

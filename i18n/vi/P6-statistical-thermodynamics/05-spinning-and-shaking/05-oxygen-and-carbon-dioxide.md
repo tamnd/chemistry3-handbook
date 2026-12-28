@@ -10,7 +10,7 @@ Ba bậc cầu thang và một đường cong: với chừng ấy, bạn tính �
 
 ## Hai chất khí trong một thiết bị {#sec:stp-1952}
 
-Năm 1952, Joseph Masi và Benjamin Petkof ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ công bố nhiệt dung của carbon dioxide ở bốn nhiệt độ [@masi1952]. Chất khí chảy đều qua một sợi dây đốt bằng điện. Từ công suất, dòng khí và độ ấm lên, họ tìm ra $C_p$. Họ làm thế ở ba áp suất rồi kẻ một đường lùi về áp suất không, nơi chất khí là khí lí tưởng. Trước đó, họ thử thiết bị với oxygen.
+Năm 1952, Joseph Masi và Benjamin Petkof ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ công bố nhiệt dung của carbon dioxide ở bốn nhiệt độ [@masi1952]. Chất khí chảy đều qua một sợi dây đốt bằng điện. Từ công suất, lưu lượng khí và độ tăng nhiệt độ, họ tìm ra $C_p$. Họ làm thế ở ba áp suất rồi kẻ một đường lùi về áp suất không, nơi chất khí là khí lí tưởng. Trước đó, họ thử thiết bị với oxygen.
 
 Họ cũng nói rõ độ không chắc chắn. Ở một áp suất, sai số không quá 0,1 %, và ở áp suất không thì không quá 0,15 %. Không hằng số nào của ta đến từ thiết bị này. Các bậc đến từ ánh sáng, còn các nhiệt dung đến từ dây đốt.
 

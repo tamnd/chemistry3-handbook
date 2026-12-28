@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-11-ligase-closes from figs/B3/b3-11-ligase-closes.py, function ligase; fig:gtl-ligase-closes -->
-<metadata id="m3-figure">{"name": "b3-11-ligase-closes", "source": "figs/B3/b3-11-ligase-closes.py", "function": "ligase", "labels": ["fig:gtl-ligase-closes"], "sha256": "50f01575f5ce6220cb07a79df73ec7c3d4954524fee2b2ab1924bf796c1ef851", "kind": "mechanism", "alt": "Three drawings. 1: the enzyme takes AMP from ATP, and two phosphates leave. 2: at the gap in the upper strand AMP goes to the phosphate of the right piece. 3: an arrow runs from the OH group of the left piece to this phosphate, AMP leaves, and the strand is whole."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-ligase-closes", "source": "figs/B3/b3-11-ligase-closes.py", "function": "ligase", "labels": ["fig:gtl-ligase-closes"], "sha256": "1ed00808e8bb2f7278b98c63c85399d49c423ccbf701af735a5085379ecdf183", "kind": "mechanism", "alt": "Three drawings. 1: the enzyme takes AMP from ATP, and two phosphates leave. 2: at the gap in the upper strand AMP goes to the phosphate of the right piece. 3: an arrow runs from the OH group of the left piece to this phosphate, AMP leaves, and the strand is whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

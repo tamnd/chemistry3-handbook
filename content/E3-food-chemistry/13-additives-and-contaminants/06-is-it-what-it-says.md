@@ -50,7 +50,7 @@ By this test the authors call 12 of the 33 jars false. Two of them had no value 
 
 This test answers one question: is there sugar from maize or cane in it? It is no proof that a honey is honest. The laboratories know this, and they put several tests side by side. They look at the single sugars, at the pollen, at traces of metals from the soil, or at the pattern of hundreds of small signals at once. For wine, olive oil, fish and spices there are such patterns too. They compare a sample with a library of honest ones, so they are as good as the library.
 
-Why does it matter, if a false honey harms nobody? Because the same act has done harm. In 2008 milk in China held a substance that is no food, and a test for protein was deceived by it. About 300 000 children were affected, 54 000 went into a hospital, and six babies died [@wikipediamilkscandal2026].
+Why does it matter, if a false honey harms nobody? Because the same act has done harm. In 2008 milk in China held a substance that is no food, and a test for protein was deceived by it. About 300,000 children were affected, 54,000 went into a hospital, and six babies died [@wikipediamilkscandal2026].
 
 It is worth keeping one thing from this story. Each test measures one thing and is often read as another. A single number on a paper is no proof that a food is honest.
 

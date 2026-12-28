@@ -8,8 +8,9 @@ isbn: 0-07-245007-X
 url: https://authors.library.caltech.edu/records/arr0q-97509
 accessed: 2026-12-28
 open: true
-note: "Free to read at the library of Caltech, with all rights reserved, so no figure and no table is copied. Read: Sections 3.1 to 3.4 on the batch, the stirred tank, the space time and the tube, with the example of a gas that makes more molecules, the place in Chapter 6 on the Damkoehler number, and pages 260 to 269 of Chapter 8 on layered flow and on the distribution of residence times. Sections 9.1 to 9.4 on heat were read in parts. The rest was not read."
+note: "Free to read at the library of Caltech, with all rights reserved, so no figure and no table is copied. Read: Sections 3.1 to 3.4 on the batch, the stirred tank, the space time and the tube, with the example of a gas that makes more molecules, and the place in Chapter 6 on the Damkoehler number. Section 6.3 on diffusion in a pellet and Sections 9.1 to 9.4 on heat were read in parts. The rest was not read."
 uses:
   T6/01: "The three ideal reactors, their balances and the words for them."
   T6/04: "A vessel with a perfect wall for heat and one with none as the two limits."
   T6/07: "The two tests with a tracer, the curve of the stirred tank, and the layered flow."
+  T6/09: "Diffusion in the pores of a pellet: with the walls, with bends, the false order, half of the energy and heat inside."

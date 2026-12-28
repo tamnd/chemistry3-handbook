@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.55pt" height="213.92pt" viewBox="0 0 380.55 213.92">
 <!-- figure e2-04-ice-cloud from figs/E2/e2-04-sky.py, function cloud_photo; fig:ozn-ice-cloud -->
-<metadata id="m3-figure">{"name": "e2-04-ice-cloud", "source": "figs/E2/e2-04-sky.py", "function": "cloud_photo", "labels": ["fig:ozn-ice-cloud"], "sha256": "ffdc47c7ef2bd5e3ffe42019bc5afdf5a1dd7a13c573c36b183f018025064ef4", "kind": "photograph", "sidecar": "9fabf78ddd2ec28a1b28bd67c429e39e9960887d0c0a0e2872cc9bafcbcf76dd", "alt": "A photograph of a wide sky after sunset with a bright cloud in bands of pink, yellow and pale green. Under it a dark hill with a round white cover of an antenna on its top."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-ice-cloud", "source": "figs/E2/e2-04-sky.py", "function": "cloud_photo", "labels": ["fig:ozn-ice-cloud"], "sha256": "23b8eb2e6157758a40f5c9d5d3a537e7c252638d4a1d8e5913bd987bf7a2fa81", "kind": "photograph", "sidecar": "a1b4f06346d734d08501ca05c89fdef57a1e4d7c83f9487a2ff2f6371b57d50d", "alt": "A photograph of a wide sky after sunset with a bright cloud in bands of pink, yellow and pale green. Under it a dark hill with a round white cover of an antenna on its top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

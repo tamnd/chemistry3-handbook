@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="156.32pt" viewBox="0 0 386.72 156.32">
 <!-- figure e2-04-ozone-model from figs/E2/e2-04-rounds.py, function ozone; fig:ozn-model -->
-<metadata id="m3-figure">{"name": "e2-04-ozone-model", "source": "figs/E2/e2-04-rounds.py", "function": "ozone", "labels": ["fig:ozn-model"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "molecule-3d", "sidecar": "e67ab8e75f90395e3e87fc085afd99d8ab7f95743c489988ecd47138296942f8", "alt": "Left a ball and stick model of oxygen with two red atoms, 121 picometres apart. Right ozone, to the same scale: three red atoms in a bent row, with an angle of 117 degrees at the middle one and 128 picometres for each bond."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-ozone-model", "source": "figs/E2/e2-04-rounds.py", "function": "ozone", "labels": ["fig:ozn-model"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "molecule-3d", "sidecar": "2388cc7ecac9ee105a646e1ebb6dce7155a8905c11b2ef00295f9380745b8d16", "alt": "Left a ball and stick model of oxygen with two red atoms, 121 picometres apart. Right ozone, to the same scale: three red atoms in a bent row, with an angle of 117 degrees at the middle one and 128 picometres for each bond."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

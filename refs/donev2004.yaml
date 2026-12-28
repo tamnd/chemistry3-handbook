@@ -1,0 +1,15 @@
+key: donev2004
+type: article
+authors: [Aleksandar Donev, Ibrahim Cisse, David Sachs, Evan A. Variano, Frank H. Stillinger, Robert Connelly, Salvatore Torquato, P. M. Chaikin]
+title: "Improving the Density of Jammed Disordered Packings Using Ellipsoids"
+journal: Science
+volume: 303
+number: 5660
+year: 2004
+pages: 990-993
+doi: 10.1126/science.1093010
+accessed: 2026-12-28
+open: false
+note: "We read the abstract. Balls in disorder fill about 64 percent, flattened ones like the sweets with a chocolate core 68 to 71 percent, other ellipsoids come near 74. Each touches about 10 others in place of 6."
+uses:
+  M2/03: "Flattened sweets fill a jar better than balls."
