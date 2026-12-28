@@ -22,7 +22,7 @@ One step needs care, or the test is empty. From where do you know the heat of va
 
 ::: example ex:mon-mercury (The road down)
 *The gas.* Mercury boils at $\qty{629.73}{K}$ under one atmosphere. An atom has 200.59 u. With @eq:mon-wavelength $\Lambda = \qty{4.91}{pm}$, and
-$$ S_\mathrm{gas} = \qty{8.3145}{J/(mol.K)}\times\left(\ln(7.24\times10^{8}) + 2.5\right) = \qty{190.4}{J/(mol.K)}. $$
+$$ S_\text{gas} = \qty{8.3145}{J/(mol.K)}\times\left(\ln(\qty{7.24}{}\times10^{8}) + \qty{2.5}{}\right) = \qty{190.4}{J/(mol.K)}. $$
 
 *The jump.* Near the boiling point the vapour pressure grows by 13.68 mmHg for each kelvin. For an ideal vapour the entropy of vaporization is
 $$ \frac{\Delta H}{T} = \frac{RT}{p}\,\frac{\mathrm{d}p}{\mathrm{d}T} = \qty{8.3145}{J/(mol.K)}\times\frac{\qty{629.73}{K}}{\qty{760}{mmHg}}\times\qty{13.68}{mmHg/K} = \qty{94.2}{J/(mol.K)}. $$

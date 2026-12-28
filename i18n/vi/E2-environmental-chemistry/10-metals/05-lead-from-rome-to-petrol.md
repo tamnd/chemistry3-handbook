@@ -37,7 +37,7 @@ Băng của thời đế quốc trung bình có 3,0 ng chì trong một kilôgam
 Băng là một kho chứa, và xương là một kho khác. Ở người lớn, 94 phần trăm chì của cơ thể nằm trong xương, và ở trẻ em là 73 phần trăm [@atsdrlead2020]. Một mẫu máu chỉ thấy phần đang trên đường đi.
 
 ::: figure fig:hgm-bone {fig=e2-10-where-lead-sits width=1}
-Bên trái: chì của cơ thể ở đâu, trong người lớn và trong trẻ em. Bên phải: nó rời máu thế nào ở những người đã làm việc với chì nhiều năm rồi thôi. Ba phần ra đi với ba chu kì bán huỷ. Số liệu: [@atsdrlead2020].
+Bên trái: chì của cơ thể ở đâu, trong người lớn và trong trẻ em. Bên phải: nó rời máu thế nào ở những người đã làm việc với chì nhiều năm rồi thôi. Ba phần ra đi, mỗi phần có một thời gian riêng để vơi một nửa. Số liệu: [@atsdrlead2020].
 :::
 
 Bên phải của @fig:hgm-bone là những người đã thôi làm việc với chì. Một phần của chì trong máu họ mất một nửa sau 34 ngày. Phần thứ hai cần 1,2 năm cho việc ấy, và phần lớn nhất cần 13 năm. Vì sao chậm thế, nếu máu nhả chì trong một tháng? Vì xương trả lại. Xương lúc nào cũng được xây lên và dỡ xuống, và chì cũ ra theo calcium. Ở năm người lớn, người ta đã so các đồng vị: từ 40 đến 70 phần trăm chì trong máu họ là từ chính xương của họ mà ra [@atsdrlead2020].

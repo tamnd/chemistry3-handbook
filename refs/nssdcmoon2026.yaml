@@ -1,0 +1,11 @@
+key: nssdcmoon2026
+type: web
+title: "Moon Fact Sheet"
+publisher: NASA Space Science Data Coordinated Archive
+year: 2026
+url: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html
+accessed: 2026-12-28
+open: true
+note: "The surface gravity of the Moon, 1.62 m/s². The year is the year of reading."
+uses:
+  P8/01: "The weight on the Moon, for the size of a round drop there."
