@@ -129,7 +129,7 @@ For @exr:oxa-hydrogen-pressure. Each point has its pressure and its constant bes
 1. Count the total for A, B and C.
 2. Which drawing belongs to an attack from behind *before* the iodide has come back, and which one after it?
 3. Which drawing would you expect from a triangle that came over the line from carbon monoxide to chloride?
-4. Somebody measures only the total and the oxidation number of the product. Can he decide between A and B?
+4. Somebody measures only the total and the oxidation number of the product. Is this enough to decide between A and B?
 5. Does drawing B in a flask after one day rule out the attack from behind?
 :::
 

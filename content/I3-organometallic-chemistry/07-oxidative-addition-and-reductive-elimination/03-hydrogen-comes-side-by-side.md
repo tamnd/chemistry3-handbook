@@ -17,7 +17,7 @@ The two new bonds pay. The metal opens one bond, and it closes two. So the only 
 
 *Check.* The number has the right size. It is a little more than half of the bond H−H. The bond to the metal may be much weaker than the one in the gas, because there are two of it.
 
-*What we left out.* The heat of the reaction and the energy of the bonds are not exactly the same thing, a part of the entropy stays, and the four old neighbours have to move aside, which costs something too. So take the 238 as a border with a broad brush.
+*What we left out.* The heat of the reaction and the energy of the bonds are not exactly the same thing. A part of the entropy stays. And the four old neighbours have to move aside, which costs something too. So take the 238 as a border with a broad brush.
 :::
 
 That is the whole secret of the first page. Nobody opens the bond H−H with force. Two moderate bonds are better than one strong bond. A metal with bonds of 200 kJ/mol to hydrogen could not do it, and a metal with bonds of 300 could do it and would hardly ever let the hydrogen go again. Vaska's complex sits close to the border, and *that* is why it can take and give.

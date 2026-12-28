@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.62pt" height="183.67pt" viewBox="0 0 345.62 183.67">
-<!-- figure i3-07-summary-plus-two from figs/I3/i3-07-problems.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "i3-07-summary-plus-two", "source": "figs/I3/i3-07-problems.py", "function": "summary", "labels": [], "sha256": "53b9fa0b5506a5540cfe3b37a7728282844f6d8fed2e864c5a5615babd73fb9c", "kind": "drawing", "alt": "Left a metal, right the same metal with two new neighbours X and Y. The arrow to the right is oxidative addition, plus two for the neighbours, the total and the number. The arrow to the left is reductive elimination, minus two for each."}</metadata>
+<!-- figure i3-07-summary-plus-two from figs/I3/i3-07-problems.py, function summary; fig:oxa-summary -->
+<metadata id="m3-figure">{"name": "i3-07-summary-plus-two", "source": "figs/I3/i3-07-problems.py", "function": "summary", "labels": ["fig:oxa-summary"], "sha256": "53b9fa0b5506a5540cfe3b37a7728282844f6d8fed2e864c5a5615babd73fb9c", "kind": "drawing", "alt": "Left a metal, right the same metal with two new neighbours X and Y. The arrow to the right is oxidative addition, plus two for the neighbours, the total and the number. The arrow to the left is reductive elimination, minus two for each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

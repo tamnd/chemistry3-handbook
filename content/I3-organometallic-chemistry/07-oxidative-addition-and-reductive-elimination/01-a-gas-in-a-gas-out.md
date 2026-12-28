@@ -4,7 +4,7 @@ title: A Gas In, a Gas Out
 
 ## The square {#sec:oxa-square}
 
-The yellow solid has been called **Vaska's complex** ever since. Its formula is $\ce{IrCl(CO)(PPh3)2}$. Vaska was not the first who had it in his hands, but he was the one who found the right formula, and he was the one who asked what it could do [@cottonvaska2013].
+The yellow solid has been called *Vaska's complex* ever since. Its formula is $\ce{IrCl(CO)(PPh3)2}$. Vaska was not the first who had it in his hands, but he was the one who found the right formula, and he was the one who asked what it could do [@cottonvaska2013].
 
 ::: figure fig:oxa-vaska {fig=i3-07-vaska-in-space width=1 interactive=vaska-in-space}
 Vaska's complex as it stands in a crystal at 120 K, without the hydrogen atoms [@cod4123289]. The two phosphorus atoms are opposite each other, and so are chlorine and carbon monoxide.
@@ -67,7 +67,7 @@ From the three numbers you can read what a metal needs for this step.
 3. *Two d electrons to put to use.* In the ionic count they go from the column "metal" to the column "neighbours". A metal with no d electrons has nothing to put there.
 4. *A metal that can bear it.* The oxidation number that comes out has to be one that the metal is found with. Iridium is known with 1 and with 3, rhodium too. Palladium goes from 0 to 2, and platinum from 0 to 2 and from 2 to 4.
 
-The metals that do this often are therefore easy to find in the table. Flat squares of rhodium(I) and iridium(I) are the classic ones [@cottonvaska2013]. Add palladium(0) and platinum(0) with two or three neighbours, and you have most of what the later chapters need.
+The metals that do this often are therefore easy to find in the table. Flat squares of rhodium(I) and iridium(I) are the classic ones [@cottonvaska2013]. With palladium(0) and platinum(0) and their two or three neighbours you have most of what the later chapters need.
 
 None of the four conditions says that the step *will* happen. They only say that nothing in the count is against it. For the rest we need energies, and they come in Section 3.
 

@@ -42,7 +42,7 @@ The observed constant at 25 °C. The points belong to a rhodium complex with a s
 
 The points lie on the line. A straight line through zero says that the reaction is first order in iodomethane, and that no other way is open that works without it. Keep this figure in mind for the lab in Section 7. There you will compare its slope with a number that was printed beside it.
 
-*Second, the hand of the carbon.* Iodomethane has three equal hydrogen atoms, and nobody can see whether they have turned over. Take a carbon atom with three *different* neighbours, and one can.
+*Second, the hand of the carbon.* Iodomethane has three equal hydrogen atoms, and nobody can see whether they have turned over. On a carbon atom with three *different* neighbours one can.
 
 ::: figure fig:oxa-hand {fig=i3-07-hand-turns-over width=1}
 A carbon atom with a hand of its own, and the two results. The numbers are from a complex of palladium(0) and one allylic chloride (a chloride beside a double bond) in two solvents [@echavarrenhoms2013]. They were measured on the end product, and later steps keep the hand.
@@ -101,7 +101,7 @@ Two complexes, two lines. The full parts lie in the range of the measurements, 1
 :::
 
 ::: example ex:oxa-richer-metal (Nine kilojoules)
-*Question.* In $\ce{[RhI(CO)(dppms)]}$ the neighbour dppms gives electrons to the metal. The barrier there is $\Delta H^\ddagger = 41$ kJ/mol and $\Delta S^\ddagger = -166$ J/(mol K) [@haynesectoc3]. How much faster is it?
+*Question.* In $\ce{[RhI(CO)(\text{dppms})]}$ the neighbour dppms gives electrons to the metal. The barrier there is $\Delta H^\ddagger = 41$ kJ/mol and $\Delta S^\ddagger = -166$ J/(mol K) [@haynesectoc3]. How much faster is it?
 
 *The easy way.* The entropies are nearly the same, so only the 9 kJ/mol count:
 $$

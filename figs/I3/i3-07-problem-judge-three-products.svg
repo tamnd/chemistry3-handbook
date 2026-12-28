@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure i3-07-problem-judge-three-products from figs/I3/i3-07-problems.py, function products; no label -->
-<metadata id="m3-figure">{"name": "i3-07-problem-judge-three-products", "source": "figs/I3/i3-07-problems.py", "function": "products", "labels": [], "sha256": "53b9fa0b5506a5540cfe3b37a7728282844f6d8fed2e864c5a5615babd73fb9c", "kind": "structure", "alt": "Three drawings of iridium with methyl. A: methyl above and iodide below, opposite each other. B: methyl above and iodide on the right, side by side. C: methyl above, no iodide on the metal, the charge plus one, and a free iodide ion beside it. The two phosphines are at the front and at the back each time."}</metadata>
+<!-- figure i3-07-problem-judge-three-products from figs/I3/i3-07-problems.py, function products; fig:oxa-products -->
+<metadata id="m3-figure">{"name": "i3-07-problem-judge-three-products", "source": "figs/I3/i3-07-problems.py", "function": "products", "labels": ["fig:oxa-products"], "sha256": "53b9fa0b5506a5540cfe3b37a7728282844f6d8fed2e864c5a5615babd73fb9c", "kind": "structure", "alt": "Three drawings of iridium with methyl. A: methyl above and iodide below, opposite each other. B: methyl above and iodide on the right, side by side. C: methyl above, no iodide on the metal, the charge plus one, and a free iodide ion beside it. The two phosphines are at the front and at the back each time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -32,7 +32,7 @@ The distance between two methyl carbons round one metal, opposite and side by si
 
 With bonds of 205 pm two carbon atoms on opposite sides are $2 \times 205 = 410$ pm apart, and the metal itself sits between them. Side by side the distance is $205 \times \sqrt{2} = 290$ pm. A bond between two carbon atoms has about 150 pm. From 290 one can get to 150 with a little bending. From 410 one cannot, with a metal in the way.
 
-So the shape is not a matter of taste for a chemist who plans a wheel. A square with the two partners opposite each other can sit there for a long time and do nothing, while its twin with the partners side by side has long given its product away. Changing places can be fast or very slow. For some palladium complexes it was found to be extremely slow [@espinetechavarren2004].
+So the shape is not a matter of taste for a chemist who plans a wheel. A square with the two partners opposite each other can sit there for a long time and do nothing, while its twin with the partners side by side has long given its product away. Changing places can be fast or slow. For some palladium complexes it was found to be extremely slow [@espinetechavarren2004].
 
 A crowded octahedron has another habit. Often one of its *other* neighbours leaves first, and the two partners go from the complex with five [@wikipediareductiveelimination2026]. So the count for such a wheel reads 18, 16, 14, and only then does the next partner come.
 
@@ -40,7 +40,7 @@ A crowded octahedron has another habit. Often one of its *other* neighbours leav
 
 "Two leave as one" is a claim, and somebody can doubt it. Perhaps each methyl group leaves as a radical, and two of them find each other in the liquid. The product would be ethane as well. How do you tell?
 
-Mark them. Heavy hydrogen, D, hardly changes the chemistry, but a balance for molecules sees it. Take a complex with two $\ce{CH3}$ and the same complex with two $\ce{CD3}$, as many of one as of the other, in one flask.
+Mark them. Heavy hydrogen, D, hardly changes the chemistry, but a balance for molecules sees it. A chemist puts a complex with two $\ce{CH3}$ and the same complex with two $\ce{CD3}$ into one flask, as many of one as of the other.
 
 ::: figure fig:oxa-mixed {fig=i3-07-mixed-label-test width=1}
 What the two stories foretell. These are forecasts and no measured shares.
@@ -48,7 +48,7 @@ What the two stories foretell. These are forecasts and no measured shares.
 
 If each metal gives its own pair away, there is no molecule with one light and one heavy end. If the groups swim and meet by chance, the shares are those of two coins: a quarter, a half, a quarter.
 
-It is a beautiful test, and it has a trapdoor. It shows if the groups have *mixed*. It does not show *how* they mixed. Two groups, in Seville and in Virginia, looked at gold complexes with *one* methyl group on each metal. An equal mixture of $\ce{CH3}$ and $\ce{CD3}$ gave all three ethanes, close to the shares of the two coins [@mirandapizarro2021]. Radicals, then? They tested that in another way, with a solvent that would catch methyl radicals, and it caught none. In their picture gold atoms come together in pairs and hand a methyl group on. Then one gold atom holds two of them, and only then does ethane leave. The groups were mixed before the last step.
+The test is short and sharp, and it has a trapdoor. It shows if the groups have *mixed*. It does not show *how* they mixed. Two groups, in Seville and in Virginia, looked at gold complexes with *one* methyl group on each metal. An equal mixture of $\ce{CH3}$ and $\ce{CD3}$ gave all three ethanes, close to the shares of the two coins [@mirandapizarro2021]. Radicals, then? They tested that in another way, with a solvent that would catch methyl radicals, and it caught none. In their picture gold atoms come together in pairs and hand a methyl group on. Then one gold atom holds two of them, and only then does ethane leave. The groups were mixed before the last step.
 
 So read the test like this. No mixed ethane: each metal gave its own pair, and nothing was free. Mixed ethane: something exchanged, and you need another experiment to say what.
 
@@ -69,7 +69,7 @@ For *carbon and hydrogen* the bill looks different. The bond C−H that is made 
 *The hill.* Four things make the step faster, as a rule.
 
 - *A poor metal.* It gets two electrons back in this step, so it goes more easily where electrons are short [@wikipediareductiveelimination2026]. This is the mirror of Section 4: a rich metal takes partners up, and a poor one gives them away.
-- *A small metal.* In a group of the table the step is usually fastest in the first row and slowest in the third, because the bonds to a metal of the third row are stronger [@wikipediareductiveelimination2026].
+- *A small metal.* In a group of the table the step is usually fastest in the first row and slowest in the third. The bonds to a metal of the third row are stronger [@wikipediareductiveelimination2026].
 - *Hydrogen as one of the two.* A hydrogen atom has a round cloud and can turn to any side. Pairs with hydrogen leave fast [@wikipediareductiveelimination2026].
 - *A crowd.* Two leave, and the others have more room. Wide neighbours push from behind.
 

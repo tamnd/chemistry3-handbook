@@ -15,7 +15,7 @@ What helps: say "plus two, plus two, plus two", and leave the word out until you
 ::: misconception mis:oxa-two-electrons-gone (The metal has lost two electrons)
 "Iridium(III) has two electrons less than iridium(I). They are now on the hydrogen atoms."
 
-Then the band of carbon monoxide would have to move by the same amount for each partner, because the assigned number is the same each time. It moves by 67 cm⁻¹ with heavy hydrogen and by 108 with chlorine (@fig:oxa-given). The two electrons are in two bonds, and the metal still has a part in both.
+Then the band of carbon monoxide would have to move by the same amount for each partner, because the assigned number is the same each time. It moves by 67 cm⁻¹ with heavy hydrogen and by 108 with chlorine (@fig:oxa-given). The two electrons are in two bonds, and the metal still has a part in both (@sec:oxa-did-it-give).
 
 The opposite sentence is wrong as well. "It is only bookkeeping" would mean that the band stays where it was. It does not (@rem:oxa-between).
 :::
@@ -23,7 +23,7 @@ The opposite sentence is wrong as well. "It is only bookkeeping" would mean that
 ::: misconception mis:oxa-one-way (The name tells how it happens)
 "An oxidative addition goes through a triangle of three atoms. So both ends arrive together."
 
-For hydrogen this fits all that we have seen. For iodomethane it does not: the hand turns over, the entropy is three times as negative, and iodide is free for a moment (@sec:oxa-behind). Some partners come with single electrons (@sec:oxa-third). The name tells what is different *afterwards*. How it came about is a question for an experiment, and the solvent alone can change the answer.
+For hydrogen this fits all that we have seen. For iodomethane it does not: the hand turns over, the entropy is three times as negative, and iodide is free for a moment (@sec:oxa-behind). Some partners come with single electrons (@sec:oxa-third). The name tells what is different *afterwards*. How it came about is a question for an experiment, and a change of the solvent can be enough to change the answer.
 :::
 
 ::: misconception mis:oxa-last-in-first-out (What came last leaves first)

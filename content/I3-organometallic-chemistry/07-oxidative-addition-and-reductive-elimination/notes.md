@@ -11,7 +11,7 @@ Why did so small a molecule make so much noise? It showed in a bottle what one h
 
 In 1966 P. B. Chock and J. Halpern published on the kinetics of such additions to the same complex, and iodomethane was one of the partners. We know the paper from the list of the same article only [@cottonvaska2013].
 
-The complex is still at work. In 2020 a group computed the barrier for hydrogen on some thousands of its relatives and let a program learn from the results which neighbours make it low [@friederich2020]. In 2016 another group followed its sister with iodide after a flash of light, with a magnet as the clock [@procacci2016].
+The complex is still at work. In 2020 a group computed the barrier for hydrogen on 1947 of its relatives and let a program learn from the results which neighbours make it low [@friederich2020]. In 2016 another group followed its sister with iodide after a flash of light, with a magnet as the clock [@procacci2016].
 :::
 
 ## Where it is used today

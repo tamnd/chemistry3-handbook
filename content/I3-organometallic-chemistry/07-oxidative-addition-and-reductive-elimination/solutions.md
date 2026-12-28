@@ -53,6 +53,10 @@ With neutral pieces: $\ce{Pt(PR3)2}$ is $10 + 4 = 14$, and two hydrogen atoms br
 :::
 
 ::: answer exr:oxa-name-the-step
+a is an oxidative addition, b an insertion, c a neighbour with a pair that comes, d a reductive elimination. In go $\ce{CH3I}$ and $\ce{CO}$, out goes $\ce{CH3COI}$. Each column adds up to zero.
+:::
+
+::: solution exr:oxa-name-the-step
 1. and 2.
 
 | Step | Neighbours | Total | Oxidation number | Name |
@@ -67,10 +71,18 @@ With neutral pieces: $\ce{Pt(PR3)2}$ is $10 + 4 = 14$, and two hydrogen atoms br
 :::
 
 ::: answer exr:oxa-four-sentences
+1 assigned, 2 measured, 3 counted, 4 computed, 5 measured, 6 counted. Another rule could change 1 and 6.
+:::
+
+::: solution exr:oxa-four-sentences
 1 is assigned. 2 is measured. 3 is counted. 4 is computed. 5 is measured. 6 is counted, but it rests on the assigned number of sentence 1. With another rule for the pair between iridium and hydrogen, 1 and 6 would change. The band, the bond length and the computed distance would not.
 :::
 
 ::: answer exr:oxa-one-waiting-time
+0.0107 per second, and it fits. Half is gone after 65 s and 99 percent after about 7 minutes.
+:::
+
+::: solution exr:oxa-one-waiting-time
 1. $0.213 \times 0.0502 = 0.0107$ per second.
 2. Yes. The two values differ by 0.0003, and the error is 0.001.
 3. $0.693/0.0107 = 65$ s. For 1 percent $\ln 100/0.0107 = 431$ s, about 7 minutes.
@@ -78,6 +90,10 @@ With neutral pieces: $\ce{Pt(PR3)2}$ is $10 + 4 = 14$, and two hydrogen atoms br
 :::
 
 ::: answer exr:oxa-how-far-apart
+410, 290 and 274 pm. The distance is 200 pm at an angle of 58°.
+:::
+
+::: solution exr:oxa-how-far-apart
 1. The metal and the two carbon atoms make a triangle with two equal sides. Cut it in the middle. Each half has a right angle, the long side 205 pm and at the metal the angle $\theta/2$. So half of the distance is $205 \sin(\theta/2)$.
 2. 410, 290 and 274 pm.
 3. $\sin(\theta/2) = 200/410 = 0.488$, so $\theta = 58°$.
@@ -114,10 +130,14 @@ For @exr:oxa-hydrogen-pressure. The same four points with both lines.
 
 *Through zero:* the slope is $\sum pk/\sum p^2 = 70.19/92.74 = 0.757$. *Free:* the means are $\bar p = 4.71$ bar and $\bar k = 3.525$ per second, and the slope is $0.956$. The height at zero is $3.525 - 0.956 \times 4.71 = -0.98$ per second.
 
-Both lines pass near all four points. So these four points alone do not say much about zero. The authors saw that their line does not go through zero, and they give a possible reason that lies in the method [@procacci2016]. With the light they found 306 with an error of 40, and that lies between our two values. An honest answer to "is it first order?" is: it fits, in this range of pressures, and a point below 2 bar would help more than a fifth point at the top.
+Both lines pass near all four points. So these four points do not say much about zero. The authors saw that their line does not go through zero, and they give a possible reason that lies in the method [@procacci2016]. With the light they found 306 with an error of 40, and that lies between our two values. An honest answer to "is it first order?" is: it fits, in this range of pressures, and a point below 2 bar would help more than a fifth point at the top.
 :::
 
 ::: answer exr:oxa-methane
+M−C has to bring 239 kJ/mol. With 200 the step runs backwards, with 39 kJ/mol. For ethane to stay on the metal each M−C bond needs 208.5 kJ/mol.
+:::
+
+::: solution exr:oxa-methane
 1. $439 + 40 - 240 = 239$ kJ/mol.
 2. $439 + 40 - 240 - 200 = +39$ kJ/mol. The addition would go uphill, so the step runs the other way: methane leaves.
 3. $(377 + 40)/2 = 208.5$ kJ/mol. With 160 each, ethane would leave with a gain of 97 kJ/mol. If the complex sits quietly in spite of this, a hill holds it, for example because the two groups are opposite each other. Quiet is not the same as stable.
@@ -125,19 +145,31 @@ Both lines pass near all four points. So these four points alone do not say much
 :::
 
 ::: answer exr:oxa-narrow-window
+$K$ is 0.0024, 1 and 425. The window goes from 234.6 to 240.4 kJ/mol, and 17 or 18 of them fit between 200 and 300.
+:::
+
+::: solution exr:oxa-narrow-window
 1. $D = 230$: $+15$ kJ/mol and $K = 0.0024$. $D = 237.5$: 0 and 1. $D = 245$: $-15$ kJ/mol and $K = 425$.
 2. From 234.6 to 240.4 kJ/mol. The window is 5.7 kJ/mol wide.
 3. About 17 or 18 windows fit between 200 and 300. Most metals would therefore only take hydrogen or only refuse it. A metal that does both at room temperature must have hit a small window, and nobody could have foretold it with a rough sum like ours.
 :::
 
 ::: answer exr:oxa-mixed-hands
+First story: 80 from behind and 20 by the triangle. Second story: 60 from behind and 40 with single electrons. A substance that catches radicals can tell them apart.
+:::
+
+::: solution exr:oxa-mixed-hands
 1. 80 from behind and 20 by the triangle.
 2. Half of those that came with single electrons have kept the hand. So 40 came this way, 20 kept and 20 turned over, and 60 came from behind.
-3. Add a trace of something that catches radicals. If the 20 disappear or the reaction gets much slower, the second story is right. (A solvent with a stronger dipole would be a weaker test.)
+3. One with a trace of something that catches radicals. If the 20 disappear or the reaction gets much slower, the second story is right. (A solvent with a stronger dipole would be a weaker test.)
 4. All with single electrons; or half from behind and half by the triangle. A third one: the product was formed with one hand and changed it later.
 :::
 
 ::: answer exr:oxa-eighteen-and-iodomethane
+18 before and 18 after the first half, with the charge 1+ and the oxidation number 3. The iodide is a free ion then.
+:::
+
+::: solution exr:oxa-eighteen-and-iodomethane
 1. $9 + 5 + 2 + 2 = 18$.
 2. An empty cloud and room for two neighbours side by side. A complex with 18 has neither.
 3. It asks for a full cloud of the metal that points outwards. By the count this cobalt has eight d electrons, so there is one.
@@ -146,14 +178,22 @@ Both lines pass near all four points. So these four points alone do not say much
 :::
 
 ::: answer exr:oxa-three-products
+A and B have 18, C has 16. C comes before the iodide is back and A after it. B belongs to the triangle. The answers to 4 and 5 are no.
+:::
+
+::: solution exr:oxa-three-products
 1. A and B 18, C $9 + 1 + 1 + 2 + 4 - 1 = 16$.
 2. C before, A after.
 3. B: methyl is opposite carbon monoxide and iodide is opposite chloride. The two phosphines have not moved.
-4. No. Both have 18 and 3. He needs something that sees the places, for example a crystal or a magnet.
+4. No. Both have 18 and 3. For this one needs something that sees the places, for example a crystal or a magnet.
 5. No. The five neighbours of C can move before the iodide comes, and the finished product can also change its shape. A look after a minute would say more than a look after a day.
 :::
 
 ::: answer exr:oxa-made-up-page
+With 1.0 mol/L the half-life is 9.6 minutes, and the factor between 25 and 35 °C is 2.3. The rest fits.
+:::
+
+::: solution exr:oxa-made-up-page
 1. The barrier gives $1.18 \times 10^{-3}$ L/(mol s), and that is right. The half-life with 0.5 mol/L is $0.693/(1.2 \times 10^{-3} \times 0.5) = 1155$ s, 19 minutes, and that is right too.
 2. "With 1.0 mol/L it is 38 minutes" should read 9.6 minutes. "By a factor of 4.5" should read 2.3.
 3. The half-life. The page says that the reaction is first order in RX. More RX makes it faster, so the half-life has to get shorter.

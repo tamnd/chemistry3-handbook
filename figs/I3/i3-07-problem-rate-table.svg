@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="191.07pt" viewBox="0 0 378.1 191.07">
-<!-- figure i3-07-problem-rate-table from figs/I3/i3-07-problems.py, function table; no label -->
-<metadata id="m3-figure">{"name": "i3-07-problem-rate-table", "source": "figs/I3/i3-07-problems.py", "function": "table", "labels": [], "sha256": "53b9fa0b5506a5540cfe3b37a7728282844f6d8fed2e864c5a5615babd73fb9c", "kind": "graph", "alt": "Four points with error bars: at 3.31 bar 2.1, at 4.42 bar 3.5, at 5.1 bar 3.7 and at 6.02 bar 4.8 per second. No line is drawn."}</metadata>
+<!-- figure i3-07-problem-rate-table from figs/I3/i3-07-problems.py, function table; fig:oxa-pressures -->
+<metadata id="m3-figure">{"name": "i3-07-problem-rate-table", "source": "figs/I3/i3-07-problems.py", "function": "table", "labels": ["fig:oxa-pressures"], "sha256": "53b9fa0b5506a5540cfe3b37a7728282844f6d8fed2e864c5a5615babd73fb9c", "kind": "graph", "alt": "Four points with error bars: at 3.31 bar 2.1, at 4.42 bar 3.5, at 5.1 bar 3.7 and at 6.02 bar 4.8 per second. No line is drawn."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
