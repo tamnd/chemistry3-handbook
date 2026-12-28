@@ -1,0 +1,8 @@
+"A table of three rotational constants in MHz for shape I and shape IIa. For each shape there are three rows: measured, study of 2023, and computed here. The last column has the largest error in percent. For the study it is −1.0 and −1.1 percent. For GFN2-xTB, computed here, it is 1.5 percent for shape I and 3.6 for shape IIa.": "Một bảng có ba hằng số quay tính bằng MHz cho hình dạng I và hình dạng IIa. Mỗi hình dạng có ba hàng: đo được, nghiên cứu năm 2023, và do chúng tôi tự tính. Cột cuối có sai số lớn nhất tính bằng phần trăm. Với nghiên cứu, đó là −1,0 và −1,1 phần trăm. Với GFN2-xTB do chúng tôi tự tính, đó là 1,5 phần trăm cho hình dạng I và 3,6 cho hình dạng IIa."
+"first": "thứ nhất"
+"second": "thứ hai"
+"third": "thứ ba"
+"largest error": "sai số lớn nhất"
+"measured": "đo được"
+"study": "nghiên cứu"
+"here": "ở đây"

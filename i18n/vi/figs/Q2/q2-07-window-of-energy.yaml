@@ -1,0 +1,6 @@
+"A graph with the energy by MMFF94 from 0 to 60 kJ/mol to the right and the energy by GFN2-xTB from 0 to 35 upwards, with a circle for each of eleven shapes. A shaded strip from 0 to 12 holds only shapes 1 and 2, at 10.3 and 12.6 upwards. Shape 4, the lowest one by GFN2-xTB, lies at 17.3 to the right. A dashed line at 27 to the right has shapes 3 to 8 before it.": "Một đồ thị có năng lượng theo MMFF94 từ 0 đến 60 kJ/mol về bên phải và năng lượng theo GFN2-xTB từ 0 đến 35 lên trên, mỗi hình dạng trong mười một hình dạng là một vòng tròn. Một dải tô từ 0 đến 12 chỉ chứa các hình dạng 1 và 2, ở độ cao 10,3 và 12,6. Hình dạng 4, thấp nhất theo GFN2-xTB, nằm ở 17,3 về bên phải. Một nét đứt ở 27 về bên phải có các hình dạng 3 đến 8 nằm trước nó."
+"energy by MMFF94, kJ/mol": "năng lượng theo MMFF94, kJ/mol"
+"energy by GFN2-xTB, kJ/mol": "năng lượng theo GFN2-xTB, kJ/mol"
+"window of": "cửa sổ"
+"12 kJ/mol": "12 kJ/mol"
+"window of 27 kJ/mol": "cửa sổ 27 kJ/mol"

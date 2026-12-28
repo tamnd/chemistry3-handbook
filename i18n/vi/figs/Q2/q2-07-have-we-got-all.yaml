@@ -1,0 +1,5 @@
+"A graph with the number of tries from 0 to 100 to the right and the number of different shapes from 0 to 12 upwards. The line of the list by rule climbs in steps to 11 at try 31 and ends at try 36. The line of the list by chance climbs to 5 at try 11 and to 6 at try 42, and then it stays flat up to try 100.": "Một đồ thị có số lần thử từ 0 đến 100 về bên phải và số hình dạng khác nhau từ 0 đến 12 lên trên. Đường của danh sách theo quy tắc lên từng bậc đến 11 ở lần thử 31 và kết thúc ở lần thử 36. Đường của danh sách ngẫu nhiên lên đến 5 ở lần thử 11 và đến 6 ở lần thử 42, rồi nằm ngang cho đến lần thử 100."
+"number of tries": "số lần thử"
+"different shapes found": "số hình dạng tìm được"
+"36 starts by rule: 11 shapes": "36 lần theo quy tắc: 11 hình dạng"
+"100 starts by chance: 6 shapes": "100 lần ngẫu nhiên: 6 hình dạng"

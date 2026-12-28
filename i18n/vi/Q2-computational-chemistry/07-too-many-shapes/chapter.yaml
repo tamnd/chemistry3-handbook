@@ -1,0 +1,10 @@
+title: "Quá nhiều hình dạng"
+budget: 46
+concepts: [conformer-search, conformational-entropy]
+figures: [q2-07-opening-two-of-twelve, q2-07-three-views-alanine, q2-07-tree-of-choices, q2-07-count-with-equals, q2-07-bump-takes-one-out, q2-07-check-count-the-shapes, q2-07-butane-turns, q2-07-butane-by-two-methods, q2-07-three-terms-of-a-turn, q2-07-check-which-method, q2-07-one-start-one-shape, q2-07-rule-or-chance, q2-07-have-we-got-all, q2-07-funnel-of-methods, q2-07-order-changes, q2-07-window-of-energy, q2-07-same-or-not, q2-07-check-when-to-stop, q2-07-mirror-shapes-count, q2-07-shares-of-butane, q2-07-error-into-share, q2-07-mixture-lies-lower, q2-07-many-poor-against-one-good, q2-07-mean-of-a-property, q2-07-check-share, q2-07-gas-shape-is-not-the-crystal, q2-07-two-bonds-to-hold, q2-07-shapes-of-alanine, q2-07-energies-of-the-shapes, q2-07-rotation-from-a-shape, q2-07-third-shape-slides-away, q2-07-check-who-is-it, q2-07-how-far-to-trust, q2-07-lab-table-of-angles, q2-07-lab-chain-of-clay, q2-07-error-lowest-is-all, q2-07-error-optimizer-finds-lowest, q2-07-problem-hexane, q2-07-problem-axial, q2-07-summary-funnel]
+data: [alanine-shapes, butane-turn]
+sources: [balabin2009, bannwarth2019, barone2023, blanco2004, booth1976, caldeweyher2019, cccbdbrotation2022, goerigk2017, gruzman2009, halgren1996, nhseye2026, pracht2020, riniker2015, sun2026, wikipediagoodturing2026]
+source: content/Q2-computational-chemistry/07-too-many-shapes/chapter.yaml
+source_hash: "fb18d6d0"
+translator: agent:vi-2026-12
+reviewed_by: ""

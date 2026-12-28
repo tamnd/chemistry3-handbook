@@ -1,0 +1,8 @@
+"A table with three constants in MHz in each row. Measured: 4973.05, 3228.34, 2307.81. Candidate A, computed: 5061.61, 3070.85, 2273.39. Candidate B, computed: 4972.03, 3192.26, 2326.00.": "Một bảng có ba hằng số tính bằng MHz trong mỗi hàng. Đo được: 4973,05, 3228,34, 2307,81. Ứng viên A, tính ra: 5061,61, 3070,85, 2273,39. Ứng viên B, tính ra: 4972,03, 3192,26, 2326,00."
+"measured": "đo được"
+"candidate A": "ứng viên A"
+"candidate B": "ứng viên B"
+"first": "thứ nhất"
+"second": "thứ hai"
+"third": "thứ ba"
+"constants in MHz": "hằng số, MHz"
