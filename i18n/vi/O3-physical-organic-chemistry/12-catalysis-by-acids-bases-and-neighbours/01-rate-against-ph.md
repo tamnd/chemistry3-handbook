@@ -78,7 +78,7 @@ Hãy lấy bản động của @fig:nbr-builder và tự giao cho mình ba nhi�
 Bốn hình dạng, đều từ các hằng số bịa ra. Ba hình đầu là tổng của các con đường. Hình thứ tư không phải là một tổng: một nhóm trong phân tử mất proton ở pH 4, và chỉ dạng không có proton mới phản ứng.
 :::
 
-Hình dạng thứ tư của @fig:nbr-shapes là mới. Ở bên trái, đường cong đi lên với độ dốc 1, như thể OH⁻ giúp sức. Rồi nó cong *xuống* thành một phần nằm ngang. Một tổng các con đường không bao giờ làm được như thế. Trong một tổng, đường cao nhất thắng, nên một con đường mới chỉ có thể bẻ đường cong lên. Khi một đường cong cong xuống, có thứ gì đó đã dùng hết. Ở đây đó là proton của một nhóm acid ngay trong phân tử. Trên p$K_\mathrm{a}$ của nhóm này, gần như mọi phân tử đã mất proton ấy, và chẳng còn gì để được thêm.
+Hình dạng thứ tư của @fig:nbr-shapes là mới. Ở bên trái, đường cong đi lên với độ dốc 1, như thể OH⁻ giúp sức. Rồi nó cong *xuống* thành một phần nằm ngang. Một tổng các con đường không bao giờ làm được như thế. Trong một tổng, đường cao nhất thắng, nên một con đường mới chỉ có thể bẻ đường cong lên. Khi một đường cong cong xuống, có thứ gì đó đã dùng hết. Ở đây đó là proton của một nhóm acid ngay trong phân tử. Khi pH cao hơn p$K_\mathrm{a}$ của nhóm này, gần như mọi phân tử đã mất proton ấy, và chẳng còn gì để được thêm.
 
 Hãy nhớ hình dạng thứ tư này. Nó trở lại ở Mục 4 cùng với aspirin.
 

@@ -92,7 +92,7 @@ Có những con số như thế. Một nhóm ở Nhật Bản và một nhóm �
 
 Hãy đọc ester E trước. Cứ 100 phân tử sản phẩm thì có 15 phân tử về nhà với các oxygen đã đổi chỗ, và 8 phân tử về nhà với kiểu bàn tay kia. Anion xoay nhanh hơn cation. Các tác giả cho biết các hằng số của cặp ion này. Nó khép lại với $7\times 10^9$ mỗi giây, gặp dung môi với $6\times 10^9$, và rời nhau với $1{,}6\times 10^{10}$. Cộng lại là $2{,}9\times 10^{10}$, nên cặp ion sống khoảng 34 ps.
 
-Bây giờ đến ester G. Các oxygen đổi chỗ như khi có một cặp ion. Nhưng kiểu bàn tay vẫn còn. Nếu đằng sau đó là một cặp ion thì kiểu bàn tay phải đổi ít nhất 4 lần cho mỗi 100. Con số đo được nhỏ hơn mười lần. Vậy với G, phần lớn các lần đổi chỗ *không* đi qua một cặp ion loại này. Nhóm rời trượt từ oxygen này sang oxygen kế bên trong khi vẫn ở nguyên phía của nó. *Một manh mối thôi thì đã đánh lừa ta. Manh mối thứ hai đã cứu ta.*
+Bây giờ đến ester G. Các oxygen đổi chỗ như khi có một cặp ion. Nhưng kiểu bàn tay vẫn còn. Nếu đằng sau đó là một cặp ion thì kiểu bàn tay phải đổi ít nhất 4 lần cho mỗi 100. Con số đo được chỉ bằng một phần mười. Vậy với G, phần lớn các lần đổi chỗ *không* đi qua một cặp ion loại này. Nhóm rời trượt từ oxygen này sang oxygen kế bên trong khi vẫn ở nguyên phía của nó. *Một manh mối thôi thì đã đánh lừa ta. Manh mối thứ hai đã cứu ta.*
 
 ## Manh mối thứ ba: phía trước bị che {#sec:ipr-third-clue}
 

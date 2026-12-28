@@ -159,7 +159,7 @@ $$ \frac{4\pi r^2}{2\pi r^2\,(1-\cos\frac{\alpha}{2})} = \frac{2}{1-\cos(180°/n
 
 ::: solution exr:pck-drops-by-weight
 *(a)* In one litre there are $0.20 \times 6.02\times10^{23} = 1.2\times10^{23}$ molecules. In one cubic metre it is a thousand times as many, $n = 1.2\times10^{26}$. So
-$$ r = \frac{3 \times 0.10}{1.2\times10^{26} \times 0.60\times10^{-18}} = \qty{4.2e-9}{m} . $$
+$$ r = \frac{3 \times \qty{0.10}{}}{\qty{1.2}{}\times10^{26} \times \qty{0.60}{}\times10^{-18}} = \qty{4.2e-9}{m} . $$
 
 *(b)* A drop has $\tfrac43\pi\,(4.15)^3 = 300$ nm³. The oil of a litre has $10^{-4}$ m³, so there are $10^{-4}/(3.0\times10^{-25}) = 3.3\times10^{20}$ drops.
 

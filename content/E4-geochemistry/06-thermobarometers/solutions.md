@@ -146,7 +146,7 @@ title: Answers and Solutions
 
 ::: solution exr:gba-pressed-coal
 1. Most natural diamonds are one to three and a half billion years old. Land plants came much later, and coal came from them.
-2. On the line the pressure at 950 °C is 3.68 GPa, or 114 km of rock. Coal lies in the upper few kilometres. To get deeper it would have to go down with a sinking plate. It can happen, and such diamonds are rare [@wikipediadiamond2026].
+2. On the line the pressure at 950 °C is 3.67 GPa, or 113 km of rock. Coal lies in the upper few kilometres. To get deeper it would have to go down with a sinking plate. It can happen, and such diamonds are rare [@wikipediadiamond2026].
 3. No. Below the line graphite has less Gibbs energy than diamond. Time lets a rock reach the state with the least energy, and here that is graphite. Time never pushes uphill.
 4. Many sentences are right. Test yours: does it say *deep*, and does it leave out coal?
 :::

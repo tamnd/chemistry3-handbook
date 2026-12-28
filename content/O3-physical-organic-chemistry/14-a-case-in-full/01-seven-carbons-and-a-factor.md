@@ -46,7 +46,7 @@ In ethanoic acid the group leaves, and a molecule of the solvent takes its place
 
 ::: example ex:nor-factor (350 as an energy)
 *From a ratio to a height.* Two rates at one temperature differ by the difference of their two climbs (@law:pas-eyring):
-$$ \Delta\Delta G^\ddagger = RT \ln 350 = \qty{8.314}{J/(mol K)} \times \qty{298}{K} \times 5.86 = \qty{14.5}{kJ/mol}. $$
+$$ \Delta\Delta G^\ddagger = RT \ln 350 = \qty{8.314}{J/(mol K)} \times \qty{298}{K} \times \qty{5.86}{} = \qty{14.5}{kJ/mol}. $$
 
 *A second measurement.* A later paper gives 280 for the same pair of esters at 25 °C [@brown1974]. That is 14.0 kJ/mol. The two numbers look different, and the two energies are nearly the same. A logarithm forgives a lot.
 

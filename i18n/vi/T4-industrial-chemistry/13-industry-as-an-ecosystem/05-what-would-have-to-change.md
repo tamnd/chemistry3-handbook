@@ -35,7 +35,7 @@ Khi điện giá 50 euro, hai đường ở @fig:twn-price-turns cắt nhau ở 
 
 Trong đời thật, một cái giá như thế đã làm được gì? Liên minh châu Âu bắt đầu với nó năm 2005. Ở đó một nhà máy cần một giấy phép cho mỗi tấn, tổng số giấy phép được định sẵn, và người ta mua bán chúng. Tháng Tư năm 2006, một tấn tốn khoảng 30 euro. Rồi người ta nhận ra đã phát quá nhiều giấy phép, và giá tụt xuống. Suốt nhiều năm, cho đến 2017, nó nằm dưới 10 euro. Tháng Hai năm 2022 nó lên đến 97, năm 2023 có lúc hơn 100, rồi lại về khoảng 70 [@wikipediaeuets2026].
 
-Hãy đặt các con số ấy vào hình. Ở 10 euro, chẳng có gì đổi. Ở 100, con đường chỉ đổi nơi nào điện rẻ. Và hãy nghĩ đến bà giám đốc: bà phải chọn cho nhiều thập kỉ, mà cái giá đã thay đổi mười lần trong vòng mười năm. Một cái giá cứ nhảy lên nhảy xuống là một lời hứa yếu.
+Hãy đặt các con số ấy vào hình. Ở 10 euro, chẳng có gì đổi. Ở 100, con đường chỉ đổi nơi nào điện rẻ. Và hãy nghĩ đến bà giám đốc: bà phải chọn cho nhiều thập kỉ, mà trong vòng mười năm cái giá đã chênh nhau tới mười lần. Một cái giá cứ nhảy lên nhảy xuống là một lời hứa yếu.
 
 ## Bốn mươi năm {#sec:twn-forty-years}
 

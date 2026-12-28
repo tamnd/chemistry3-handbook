@@ -57,7 +57,7 @@ chbFigure("pck-ruler-of-p", (function () {
         out += text((X(l[0]) + X(l[1])) / 2, Y + 14, vi ? l[4] : l[3]);
       });
       [[0, "0"], [1 / 3, "1/3"], [0.5, "1/2"], [1, "1"]].forEach(function (p) { out += line(X(p[0]), Y + 20, X(p[0]), Y + 25) + text(X(p[0]), Y + 38, p[1]); });
-      out += text(X1, Y + 38, vi ? "số xếp khít" : "packing number", "end");
+      out += text(X1, Y + 38, vi ? "số xếp" : "packing number", "end");
       out += '<path d="M' + x.toFixed(1) + " " + (Y - 1) + " l-7 -13 h14 z" + '" fill="' + HEAD + '"/>' + text(x, Y - 19, t.num(m.p, 2), "middle", HEAD);
       return out;
     },

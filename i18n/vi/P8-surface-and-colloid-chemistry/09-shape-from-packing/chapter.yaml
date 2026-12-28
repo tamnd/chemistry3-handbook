@@ -1,0 +1,11 @@
+title: P8 Chapter 9 in Vietnamese
+budget: 48
+concepts: [self-assembly, wormlike-micelle, lyotropic-liquid-crystal, vesicle, bending-energy, microemulsion]
+figures: [p8-09-opening-soap-dish, p8-09-three-views-shapes, p8-09-look-here-first, p8-09-three-solids, p8-09-three-limits-derived, p8-09-ball-limit, p8-09-ruler-of-p, p8-09-chain-cancels, p8-09-second-tail, p8-09-check-guess-the-shape, p8-09-rod-has-two-caps, p8-09-worms-tangle, p8-09-salt-hill, p8-09-worm-breaks-and-joins, p8-09-three-crowds, p8-09-colours-between-films, p8-09-map-of-soap-and-water, p8-09-spacing-with-water, p8-09-check-on-the-map, p8-09-disc-becomes-bag, p8-09-edge-or-bend, p8-09-size-of-bags, p8-09-leaky-or-tight, p8-09-clear-or-milky, p8-09-why-it-lasts, p8-09-sponge-of-two-liquids, p8-09-three-tests, p8-09-mould, p8-09-holes-in-a-honeycomb, p8-09-lab-cones, p8-09-lab-salt, p8-09-error-builder, p8-09-summary-packing, p8-09-problem-three-molecules, p8-09-problem-ring-of-cones, p8-09-problem-detergent-tablet, p8-09-problem-rods-or-sheets, p8-09-problem-worm-closes, p8-09-problem-water-inside, p8-09-problem-honeycomb-cell, p8-09-problem-time-to-forget, p8-09-problem-whose-map]
+sims: []
+data: [B1/lipid-ladder, P8/soap-maps]
+sources: [amin2015, hammouda2013, karczmarska2025, leng2024, leomil2021, li2024microemulsion, malodemolina2017, nagy2022, phdat2025, poisoncontrol2026, poisoncontrolbattery2026, poisoncontroldishsoap2026, poisoncontrolfirstaid2026, rummel2025, zabalaferrera2023]
+source: content/P8-surface-and-colloid-chemistry/09-shape-from-packing/chapter.yaml
+source_hash: 50c234d5
+translator: agent:vi-2026-12
+reviewed_by: ""

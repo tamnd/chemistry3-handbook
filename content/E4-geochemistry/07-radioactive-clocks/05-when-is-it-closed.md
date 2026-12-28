@@ -62,7 +62,7 @@ The granite BD-363 on its way down. Each mineral marks the time at which its doo
 
 A closed door can be opened again. Three things do it.
 
-- *Heat.* A new melt comes up nearby, or the rock sinks to a depth where it is hot. If it gets hot enough for long enough, the daughter leaves and the clock starts from the beginning. Argon in biotite goes first, and lead in zircon goes last.
+- *Heat.* A new melt comes up nearby, or the rock sinks to a depth where it is hot. If it gets hot enough for long enough, the daughter leaves and the clock starts from the beginning. Argon in feldspar goes first, and lead in zircon goes last.
 - *Hot water.* It runs through cracks and carries rubidium and strontium with it, for both make ions that dissolve well [@wikipediarubidiumstrontium2026].
 - *The clock itself.* Each uranium nucleus that decays throws out alpha particles, and they damage the crystal around it. After a long time a zircon with much uranium is full of paths on which lead can leave, and then even mild heat is enough [@wikipediauraniumlead2026].
 

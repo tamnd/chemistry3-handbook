@@ -53,7 +53,7 @@ Mục trong ngân hàng dữ liệu không cho thấy các proton. Tia X hầu n
 
 ## Cắt enzyme làm hai {#sec:nbr-pieces}
 
-Đây có phải chỉ là một câu chuyện hay không? Bạn có thể thử. Hãy cắt bỏ một mảnh của enzyme hoặc một mảnh của chất tham gia, để sợi dây không còn. Enzyme trở nên chậm. Rồi thêm mảnh bị thiếu vào dung dịch, dưới dạng một phân tử nhỏ tự do. Enzyme có làm việc trở lại không?
+Hay đây chỉ là một câu chuyện đẹp? Bạn có thể thử. Hãy cắt bỏ một mảnh của enzyme hoặc một mảnh của chất tham gia, để sợi dây không còn. Enzyme trở nên chậm. Rồi thêm mảnh bị thiếu vào dung dịch, dưới dạng một phân tử nhỏ tự do. Enzyme có làm việc trở lại không?
 
 Có, và với hơn một enzyme. Từ hai hằng số tốc độ bạn có một nồng độ mol hiệu dụng: cần bao nhiêu mảnh tự do để tốt bằng mảnh được buộc? J. P. Richard đã thu thập những con số như thế. Chúng đi từ 4 mol/L đến $10^9$ mol/L [@richard2026]. Ông cho rằng khoảng 25 kJ/mol của chỗ chênh là do entropy, tức là một thừa số khoảng mười nghìn. Phần còn lại khác nhau từ enzyme này sang enzyme khác, vì một mảnh tự do cũng có thể ngồi không khéo hoặc không lọt vào.
 

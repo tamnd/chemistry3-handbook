@@ -14,7 +14,7 @@ Hai người đứng trong một ngôi nhà lớn tối om (@fig:nbr-opening). H
 
 Nhanh hơn bao nhiêu? Bạn có thể đếm, nhưng có một cách nói hay hơn. Hãy bỏ sợi dây đi, và thay vào đó đẩy ngày càng nhiều người vào nhà. *Bạn phải đẩy bao nhiêu người vào, để người đầu tiên tìm được một bàn tay nhanh như khi có sợi dây?*
 
-Các nhà hoá học cũng hỏi như vậy. Hai nhóm phản ứng với nhau có thể nằm trong hai phân tử, và khi ấy chúng phải tìm nhau. Hoặc chúng nằm trong một phân tử, ngay cạnh nhau. Câu trả lời cho câu hỏi về ngôi nhà là một nồng độ, và nồng độ ấy có thể lớn đến mức không cái lọ nào chứa nổi. Phần lớn những gì một enzyme làm được nằm ở đó.
+Các nhà hoá học cũng hỏi như vậy. Hai nhóm phản ứng với nhau có thể nằm trong hai phân tử, và khi ấy chúng phải tìm nhau. Hoặc chúng nằm trong một phân tử, ngay cạnh nhau. Câu trả lời cho câu hỏi về ngôi nhà là một nồng độ, và nồng độ ấy có thể lớn đến mức không cái lọ nào chứa nổi. Nhiều điều một enzyme làm được nằm ở đó.
 
 Trước sợi dây là một chuyện trông đơn giản hơn: những acid giúp sức. "Cho thêm chút acid" nghe như một việc duy nhất. Thật ra ít nhất có hai việc. Có trường hợp chỉ pH là quan trọng, còn acid nào tạo ra pH ấy thì không quan trọng. Có trường hợp mỗi acid trong bình tự mình giúp, cả acid yếu cũng vậy. Bốn cái bình là đủ để phân biệt hai trường hợp, nếu bạn pha chúng một cách khéo léo.
 

@@ -17,7 +17,7 @@ inputs:
     start: 1
 readout:
   - key: p
-    label: {en: "Packing number", vi: "Số xếp khít"}
+    label: {en: "Packing number", vi: "Số xếp"}
     digits: 2
   - key: side
     label: {en: "Side of a square with this area, nm", vi: "Cạnh của hình vuông có diện tích này, nm"}

@@ -1,0 +1,1 @@
+- Fixed: E4 Chapter 7: which clock heat opens first, how far chance can move the slope in the paper lab, the uranium in zircon by mass, and the slope in one answer.

@@ -1,0 +1,1 @@
+- Fixed: E3 in Vietnamese counts as fully translated. The mark of one file has only digits and was read as a number, so the program took the file for an old one.
