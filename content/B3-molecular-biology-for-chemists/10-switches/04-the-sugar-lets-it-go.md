@@ -53,7 +53,7 @@ One lock leaves $1/2$, $1/4$ and $1/11$, so 50, 25 and 9.1 percent. Two locks le
 :::
 
 ::: figure fig:swi-one-lock-two-locks {fig=b3-10-one-lock-two-locks interactive=one-lock-two-locks width=1}
-The free share of the gene against the sugar, for a repressor with one lock and for one with two. Without sugar its weight is 60. In the moving figure you choose the weight.
+The free share of the gene against the sugar, for a repressor with one lock and for one with two. Without sugar its weight is 60. In the moving figure you choose the weight and the sugar, and two bars show the way from 10 to 90 percent.
 :::
 
 In @fig:swi-one-lock-two-locks both curves begin and end at the same height. But the way is different. With one lock, the sugar must rise 95-fold to bring the gene from 10 to 90 percent. With two locks 14-fold is enough. *Two pockets that must both be empty make a steeper switch.* The molecule does no arithmetic. It has two pockets, and chances multiply.

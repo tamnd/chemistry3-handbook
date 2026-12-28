@@ -1,0 +1,60 @@
+# B3, chapter 10. The free share of a gene is 1/(1 + w/(1 + x)^m). Here w is the weight of the repressor without sugar, x is the sugar divided by the dissociation constant of one pocket,
+# and m is the number of pockets that must be empty, 1 or 2. The slider of the sugar is in tenths of a power of ten, so 10 is x = 10. The rise is the factor in x between a free share
+# of 10 and of 90 percent. The weights are chosen for the page. The still picture is figs/B3/b3-10-one-lock-two-locks.py.
+inputs:
+  - key: w
+    label: {en: "Weight of the repressor without sugar", vi: "Trọng số của chất ức chế khi không có đường"}
+    min: 20
+    max: 300
+    step: 10
+    start: 60
+  - key: s
+    label: {en: "Sugar, steps of a tenth of a power of ten", vi: "Đường, mỗi bậc một phần mười luỹ thừa của mười"}
+    min: -10
+    max: 40
+    step: 1
+    start: 10
+readout:
+  - key: x
+    label: {en: "Sugar, times its constant", vi: "Đường, gấp hằng số của nó"}
+    digits: 1
+  - key: one
+    label: {en: "Free with one lock", vi: "Trống khi có một ổ khoá"}
+    unit: "%"
+    digits: 1
+  - key: two
+    label: {en: "Free with two locks", vi: "Trống khi có hai ổ khoá"}
+    unit: "%"
+    digits: 1
+  - key: rise1
+    label: {en: "One lock: sugar from 10 to 90 percent, factor", vi: "Một ổ khoá: đường từ 10 đến 90 phần trăm, số lần"}
+    digits: 0
+  - key: rise2
+    label: {en: "Two locks: the same factor", vi: "Hai ổ khoá: cũng số lần đó"}
+    digits: 0
+say:
+  shut:
+    en: "Both genes are nearly shut. The sugar is there, but there is too little of it."
+    vi: "Cả hai gen gần như đóng. Có đường, nhưng còn quá ít."
+  ahead:
+    en: "The gene with two locks opens first, and in a narrow range of sugar. Each lock takes its share of the weight."
+    vi: "Gen có hai ổ khoá mở trước, và mở trong một khoảng đường hẹp. Mỗi ổ khoá lấy đi phần của nó trong trọng số."
+  both:
+    en: "Now both genes are free for more than half of the time. The one with two locks was there much earlier."
+    vi: "Giờ cả hai gen đều trống hơn một nửa thời gian. Gen có hai ổ khoá đã đạt mức này sớm hơn nhiều."
+# Computed again in Python.
+checks:
+  - in: {w: 60, s: 10}
+    out: {x: 10.0, one: 15.492957746478876, two: 66.85082872928176, rise1: 95.11764705882352, rise2: 14.056925502312865, say: ahead}
+  - in: {w: 60, s: -10}
+    out: {x: 0.1, one: 1.800327332242226, two: 1.9768011762783861, rise1: 95.11764705882352, rise2: 14.056925502312865, say: shut}
+  - in: {w: 60, s: 0}
+    out: {x: 1.0, one: 3.225806451612903, two: 6.25, rise1: 95.11764705882352, rise2: 14.056925502312865, say: shut}
+  - in: {w: 60, s: 20}
+    out: {x: 100.0, one: 62.732919254658384, two: 99.41526167040249, rise1: 95.11764705882352, rise2: 14.056925502312865, say: both}
+  - in: {w: 20, s: 10}
+    out: {x: 10.0, one: 35.48387096774193, two: 85.81560283687945, rise1: 146.45454545454544, rise2: 25.302842083635447, say: ahead}
+  - in: {w: 300, s: 40}
+    out: {x: 10000.0, one: 97.08766139209784, two: 99.99970006089063, rise1: 83.4742268041237, rise2: 10.675918191809382, say: both}
+  - in: {w: 300, s: 8}
+    out: {x: 6.309573444801933, one: 2.378570040257746, two: 15.117529500358026, rise1: 83.4742268041237, rise2: 10.675918191809382, say: ahead}
