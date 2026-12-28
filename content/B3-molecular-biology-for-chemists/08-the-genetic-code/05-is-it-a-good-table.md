@@ -67,7 +67,7 @@ Three blocks of the square, in the usual code and in the mitochondria of animals
 
 Look at what has changed in @fig:cdn-dialects. No word has a wild new meaning. AUA goes to its neighbour in the block, and UGA does so too. Both blocks are now cut into two even halves. A mitochondrion has a small DNA with few proteins, so a change can do less harm there than elsewhere.
 
-There are more exceptions, and all known natural codes are much alike [@wikipediageneticcode2026]. In some proteins UGA does not mean "stop" but a 21st amino acid, selenocysteine, if a sign in the message says so [@wikipediageneticcode2026]. And in the laboratory people have changed the list on purpose, by a new enzyme that loads. That is a matter for *Synthetic Biology* (B13).
+There are more exceptions, and all known natural codes are much alike [@wikipediageneticcode2026]. In some proteins UGA does not mean "stop" but a 21st amino acid, selenocysteine, if a sign in the message says so [@wikipediageneticcode2026]. And in the laboratory people have changed the list on purpose, by a new enzyme that loads. That is a matter for *Synthetic Biology and Engineered Metabolism* (B21).
 
 So the genetic code is no law of nature. It is an old agreement. If the words had to fit their amino acids, there would be no dialects.
 

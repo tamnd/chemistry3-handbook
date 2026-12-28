@@ -58,7 +58,7 @@ The difference is $207.15 - 206.40 = 0.75$. That is about 75 times the error. No
 
 Now the dirt. Suppose that the salt had some calcium in it, with 40.1, which counts two chlorines for each atom as lead does. Let *x* be its share of the atoms:
 
-$$207.15\,(1 - x) + 40.1\,x = 206.40, \qquad x = \frac{0.75}{167.05} = 0.0045.$$
+$$\qty{207.15}{}\,(1 - x) + \qty{40.1}{}\,x = \qty{206.40}{}, \qquad x = \frac{\qty{0.75}{}}{\qty{167.05}{}} = \qty{0.0045}{}.$$
 
 One atom in 220 would do. So the objection "it was not pure" was a good one, and he had to answer it. *Check:* the spectrum answers. It would show so much calcium at once, and it showed only traces of copper and silver. A dirt that weighs 206 and that no spectrum and no reaction can see is what we call an isotope.
 :::

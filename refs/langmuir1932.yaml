@@ -7,4 +7,6 @@ year: 1932
 url: https://www.nobelprize.org/uploads/2018/06/langmuir-lecture.pdf
 accessed: 2026-12-23
 open: true
-note: Pages 289 and 290 tell how a hot tungsten wire in hydrogen splits a small part of the molecules into atoms, and how the atoms stick to the cold glass and become molecules there.
+note: "Pages 288 to 290 tell how very small amounts of gas disappear in a bulb with a hot tungsten wire: the wire splits a small part of the hydrogen into atoms, and the atoms stick to the cold glass, at most one layer deep. Pages 307 to 309 derive the simple law of the filled share and say where it holds. Read again on 2026-12-28."
+uses:
+  P8/05: "The gas that disappears in a lamp, and the simple law with its limits."

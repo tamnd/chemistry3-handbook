@@ -9,4 +9,5 @@ accessed: 2026-12-28
 open: true
 note: "The entry was read, and lengths and counts of atoms were computed from the file. CC0. The three transfer RNAs carry no amino acids in this crystal."
 uses:
+  B3/00: "The tables of structures and data at the back."
   B3/09: "The three places, the distances between them, and who stands near the new bond."

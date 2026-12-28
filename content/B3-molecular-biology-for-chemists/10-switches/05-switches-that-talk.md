@@ -86,7 +86,7 @@ What does it leave out?
 
 The last point is a good one to remember. A model with four numbers that fits many cells is a success. The place where it fails is where the next question begins.
 
-Whole networks of such switches are the subject of Volume B13, and Volume B4 tells how hormones act on proteins of this kind in our own cells.
+Whole networks of such switches are the subject of Volume P17, and Volume B13 tells how hormones act on proteins of this kind in our own cells.
 
 ::: check chk:swi-four-cases
 ::: figure fig:swi-check-cases {fig=b3-10-check-four-cases width=1}

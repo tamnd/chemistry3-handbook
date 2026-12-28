@@ -904,13 +904,13 @@
     vi: sự thay thế đáng tiếc
   forms:
     en: [regrettable substitutions]
-  home: T3/12-greenwash-and-rules
+  home: T3/12-greenwash-and-rules/03-out-of-one-fire
   prerequisites: [functional-substitution]
 - id: greenwashing
   term:
     en: greenwashing
     vi: tẩy xanh
-  home: T3/12-greenwash-and-rules
+  home: T3/12-greenwash-and-rules/04-words-on-a-package
   prerequisites: [carbon-footprint]
 - id: coal-tar
   term:

@@ -1,0 +1,75 @@
+kind,name,formula,measured_kcal_per_mol,computed_kcal_per_mol
+alkane,methane,CH4,2.00,2.45
+alkane,ethane,C2H6,1.83,2.46
+alkane,propane,C3H8,2.00,2.50
+alkane,n-butane,C4H10,2.10,2.59
+alkane,n-pentane,C5H12,2.30,2.67
+alkane,hexane,C6H14,2.48,2.85
+alkane,heptane,C7H16,2.67,2.92
+alkane,octane,C8H18,2.88,3.09
+alkane,nonane,C9H20,3.13,3.22
+alkane,decane,C10H22,3.16,3.33
+alkene,ethylene,C2H4,1.28,2.33
+alkene,prop-1-ene,C3H6,1.32,2.33
+alkene,but-1-ene,C4H8,1.38,2.37
+alkene,pent-1-ene,C5H10,1.68,2.53
+alkene,pent-2-ene,C5H10,1.31,2.37
+alkene,hex-1-ene,C6H12,1.58,2.63
+alkene,hept-1-ene,C7H14,1.66,2.76
+alkene,hept-2-ene,C7H14,1.68,2.78
+alkene,oct-1-ene,C8H16,1.92,2.90
+alkene,non-1-ene,C9H18,2.06,3.00
+benzene with a chain,benzene,C6H6,-0.90,-0.81
+benzene with a chain,toluene,C7H8,-0.90,-0.79
+benzene with a chain,ethylbenzene,C8H10,-0.79,-0.61
+benzene with a chain,propylbenzene,C9H12,-0.53,-0.51
+benzene with a chain,butylbenzene,C10H14,-0.40,-0.23
+benzene with a chain,pentylbenzene,C11H16,-0.23,-0.09
+benzene with a chain,hexylbenzene,C12H18,-0.04,-0.10
+alcohol,methanol,CH4O,-5.10,-3.49
+alcohol,ethanol,C2H6O,-5.00,-3.39
+alcohol,propan-1-ol,C3H8O,-4.85,-3.33
+alcohol,propan-2-ol,C3H8O,-4.74,-3.43
+alcohol,butan-1-ol,C4H10O,-4.72,-3.23
+alcohol,butan-2-ol,C4H10O,-4.62,-3.15
+alcohol,pentan-1-ol,C5H12O,-4.57,-3.05
+alcohol,pentan-2-ol,C5H12O,-4.39,-2.94
+alcohol,pentan-3-ol,C5H12O,-4.35,-2.79
+alcohol,hexan-1-ol,C6H14O,-4.40,-3.00
+alcohol,hexan-3-ol,C6H14O,-4.06,-2.58
+alcohol,heptan-1-ol,C7H16O,-4.21,-2.92
+alcohol,octan-1-ol,C8H18O,-4.09,-2.69
+alcohol,nonan-1-ol,C9H20O,-3.88,-2.56
+alcohol,decan-1-ol,C10H22O,-3.64,-2.45
+ketone,acetone,C3H6O,-3.80,-3.51
+ketone,pentan-2-one,C5H10O,-3.52,-3.17
+ketone,pentan-3-one,C5H10O,-3.41,-3.05
+ketone,hexan-2-one,C6H12O,-3.28,-3.01
+ketone,heptan-2-one,C7H14O,-3.04,-2.94
+ketone,heptan-4-one,C7H14O,-2.92,-2.70
+ketone,octan-2-one,C8H16O,-2.88,-2.76
+ketone,nonan-2-one,C9H18O,-2.49,-2.56
+ketone,nonan-5-one,C9H18O,-2.64,-2.36
+ketone,decan-2-one,C10H20O,-2.34,-2.57
+ketone,undecan-2-one,C11H22O,-2.15,-2.20
+ester,methyl formate,C2H4O2,-2.78,-4.03
+ester,ethyl formate,C3H6O2,-2.56,-3.87
+ester,propyl formate,C4H8O2,-2.48,-3.70
+ester,methyl acetate,C3H6O2,-3.13,-3.83
+ester,ethyl acetate,C4H8O2,-2.94,-3.75
+ester,propyl acetate,C5H10O2,-2.79,-3.49
+ester,butyl acetate,C6H12O2,-2.64,-3.41
+ester,pentyl acetate,C7H14O2,-2.51,-2.56
+ester,hexyl acetate,C8H16O2,-2.26,-2.22
+ester,methyl propanoate,C4H8O2,-2.93,-3.65
+ester,ethyl propanoate,C5H10O2,-2.68,-3.22
+ester,propyl propanoate,C6H12O2,-2.44,-2.45
+ester,pentyl propanoate,C8H16O2,-2.11,-2.18
+ester,methyl butanoate,C5H10O2,-2.83,-3.55
+ester,ethyl butanoate,C6H12O2,-2.49,-3.38
+ester,propyl butanoate,C7H14O2,-2.28,-2.75
+ester,methyl pentanoate,C6H12O2,-2.56,-3.49
+ester,ethyl pentanoate,C7H14O2,-2.49,-3.11
+ester,methyl hexanoate,C7H14O2,-2.49,-3.30
+ester,ethyl hexanoate,C8H16O2,-2.23,-2.93
+ester,methyl octanoate,C9H18O2,-2.04,-3.04

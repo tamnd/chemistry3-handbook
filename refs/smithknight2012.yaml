@@ -10,6 +10,7 @@ doi: 10.1534/genetics.111.137810
 open: true
 note: "Read in parts: the question on the gene for the colour of the eyes, and its table of answers. Also the question on a stop word in a message. Also the questions on a letter put in and on two proteins with one task."
 uses:
+  B3/00: "Which cells hold a gene, and the message that ends at a stop word, on the page for those who had it once."
   B3/01: "Which cells hold a gene, as 751 students answered."
   B3/03: "Which cells hold a gene, as students answered."
   B3/05: "One student in four says that a change in DNA is a mutation only if it changes a protein."
