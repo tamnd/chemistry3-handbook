@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.09pt" height="111.67pt" viewBox="0 0 358.09 111.67">
 <!-- figure p5-01-check-unit-slip from figs/P5/p5-01-check-unit-slip.py, function draw; fig:wlt-check-unit-slip -->
-<metadata id="m3-figure">{"name": "p5-01-check-unit-slip", "source": "figs/P5/p5-01-check-unit-slip.py", "function": "draw", "labels": ["fig:wlt-check-unit-slip"], "sha256": "4ceb6f95af51aa4654dddbcdc3e8b23baab660a52aec866f0b29e53fe3dd8da5", "kind": "drawing", "sidecar": "235f9e5b20999dee968e69cf14b2e54f05b23ad28f15c3fa2ae1f02c51fc4f31", "alt": "Four cards. A: 5 micrometres are 2000 waves for each centimetre. B: 1 electronvolt is 8066 waves for each centimetre. C: 2000 waves for each centimetre are 60 gigahertz. D: 100 waves for each centimetre are 1.2 kilojoules for each mole."}</metadata>
+<metadata id="m3-figure">{"name": "p5-01-check-unit-slip", "source": "figs/P5/p5-01-check-unit-slip.py", "function": "draw", "labels": ["fig:wlt-check-unit-slip"], "sha256": "4ceb6f95af51aa4654dddbcdc3e8b23baab660a52aec866f0b29e53fe3dd8da5", "kind": "drawing", "sidecar": "b8268121e24272a4bebcfb1c9cb106632ca5b3a1ad43c169d5d97936772cceb9", "alt": "Four cards. A: 5 micrometres are 2000 waves for each centimetre. B: 1 electronvolt is 8066 waves for each centimetre. C: 2000 waves for each centimetre are 60 gigahertz. D: 100 waves for each centimetre are 1.2 kilojoules for each mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

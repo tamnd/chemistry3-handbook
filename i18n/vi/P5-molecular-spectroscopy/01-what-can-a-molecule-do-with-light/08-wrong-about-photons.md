@@ -48,7 +48,7 @@ Chúng tôi không biết nghiên cứu nào về ý nghĩ này. Hãy đi theo n
 *"Máy cho thấy một đỉnh, vậy mẫu có gì đó ở chỗ ấy."* Máy đếm ánh sáng hai lần rồi chia. Một đỉnh có thể đến từ mẫu, từ không khí, hoặc từ một thay đổi giữa hai lần chạy (@sec:wlt-what-the-machine-did).
 :::
 
-Ở đây chúng tôi cũng không tìm thấy nghiên cứu nào. Cách chữa là một thói quen: trước khi gọi tên một đỉnh, hãy hỏi lần chạy không là gì, và được làm khi nào.
+Ở đây chúng tôi cũng không tìm thấy nghiên cứu nào. Cách chữa là một thói quen: trước khi gọi tên một đỉnh, hãy hỏi lần chạy không có mẫu đã đo cái gì, và được làm khi nào.
 
 ## Ba cái bẫy nhỏ hơn {#sec:wlt-smaller-traps}
 
