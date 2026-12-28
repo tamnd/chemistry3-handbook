@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
-<!-- figure m2-11-everybody-moves-one-step from figs/M2/m2-11-steps.py, function everybody; no label -->
-<metadata id="m3-figure">{"name": "m2-11-everybody-moves-one-step", "source": "figs/M2/m2-11-steps.py", "function": "everybody", "labels": [], "sha256": "d8665a30ddd1686c094aa30eec1ccf719ade33ac086cc5c19e4d8cc25e235b05", "kind": "story", "alt": "Three rows, each with eight numbered positive ions and one empty place between two lines of chloride ions. Before: the empty place is at the right end. After 4 hops: ions 5 to 8 have moved one place to the right and are dark, and the empty place is in the middle. After 8 hops: all ions have moved one place, and the empty place is at the left end."}</metadata>
+<!-- figure m2-11-everybody-moves-one-step from figs/M2/m2-11-steps.py, function everybody; fig:hop-line -->
+<metadata id="m3-figure">{"name": "m2-11-everybody-moves-one-step", "source": "figs/M2/m2-11-steps.py", "function": "everybody", "labels": ["fig:hop-line"], "sha256": "d8665a30ddd1686c094aa30eec1ccf719ade33ac086cc5c19e4d8cc25e235b05", "kind": "story", "alt": "Three rows, each with eight numbered positive ions and one empty place between two lines of chloride ions. Before: the empty place is at the right end. After 4 hops: ions 5 to 8 have moved one place to the right and are dark, and the empty place is in the middle. After 8 hops: all ions have moved one place, and the empty place is at the left end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

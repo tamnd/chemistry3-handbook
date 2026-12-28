@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
-<!-- figure m2-11-far-in-hops-near-in-space from figs/M2/m2-11-steps.py, function table_of_ways; no label -->
-<metadata id="m3-figure">{"name": "m2-11-far-in-hops-near-in-space", "source": "figs/M2/m2-11-steps.py", "function": "table_of_ways", "labels": [], "sha256": "d8665a30ddd1686c094aa30eec1ccf719ade33ac086cc5c19e4d8cc25e235b05", "kind": "story", "alt": "A table for an empty place in salt at 1000 kelvin. After one second: 930 million hops, 37 centimetres of way, 12 micrometres from the start. After one minute: 56 thousand million hops, 22 metres of way, 94 micrometres. After one hour: 3.3 million million hops, 1300 kilometres of way, 0.73 millimetres."}</metadata>
+<!-- figure m2-11-far-in-hops-near-in-space from figs/M2/m2-11-steps.py, function table_of_ways; fig:hop-ways -->
+<metadata id="m3-figure">{"name": "m2-11-far-in-hops-near-in-space", "source": "figs/M2/m2-11-steps.py", "function": "table_of_ways", "labels": ["fig:hop-ways"], "sha256": "d8665a30ddd1686c094aa30eec1ccf719ade33ac086cc5c19e4d8cc25e235b05", "kind": "story", "alt": "A table for an empty place in salt at 1000 kelvin. After one second: 930 million hops, 37 centimetres of way, 12 micrometres from the start. After one minute: 56 thousand million hops, 22 metres of way, 94 micrometres. After one hour: 3.3 million million hops, 1300 kilometres of way, 0.73 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
