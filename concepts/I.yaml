@@ -634,14 +634,14 @@
     vi: chu trình xúc tác
   forms:
     en: [catalytic cycles]
-  home: I3/10-hydrogenation
+  home: I3/10-hydrogenation/02-a-wheel-of-five-steps
   prerequisites: [oxidative-addition, reductive-elimination]
 - id: off-cycle-species
   term:
     en: species beside the cycle
   forms:
     en: [off-cycle species]
-  home: I3/10-hydrogenation
+  home: I3/10-hydrogenation/03-what-was-in-the-flask
   prerequisites: [catalytic-cycle]
 - id: metallocene-catalyst
   term:

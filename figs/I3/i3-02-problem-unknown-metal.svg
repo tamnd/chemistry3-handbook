@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-02-problem-unknown-metal from figs/I3/i3-02-problems.py, function unknown; fig:ctn-problem-metal -->
-<metadata id="m3-figure">{"name": "i3-02-problem-unknown-metal", "source": "figs/I3/i3-02-problems.py", "function": "unknown", "labels": ["fig:ctn-problem-metal"], "sha256": "ace9f3e86754cd465735ff7c226202f9572d2956e26720143525df8ff57882d2", "kind": "molecule-3d", "alt": "Three pieces, each with a metal M under a flat ring that holds with five atoms. A has two carbon monoxide. B has two carbon monoxide and a methyl group. C has three carbon monoxide and the charge minus one."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-problem-unknown-metal", "source": "figs/I3/i3-02-problems.py", "function": "unknown", "labels": ["fig:ctn-problem-metal"], "sha256": "6be199f8dfb0bf27be9c3e9186d6490c0e6296b222468332241e45f1d7f919f6", "kind": "molecule-3d", "alt": "Three pieces, each with a metal M under a flat ring that holds with five atoms. A has two carbon monoxide. B has two carbon monoxide and a methyl group. C has three carbon monoxide and the charge minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

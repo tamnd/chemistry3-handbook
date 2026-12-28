@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.77pt" height="144.07pt" viewBox="0 0 358.77 144.07">
 <!-- figure i3-02-sum-that-fits-five from figs/I3/i3-02-row.py, function total; fig:ctn-sum -->
-<metadata id="m3-figure">{"name": "i3-02-sum-that-fits-five", "source": "figs/I3/i3-02-row.py", "function": "total", "labels": ["fig:ctn-sum"], "sha256": "7ba683a8e684bd024ef8e997a124eec06aaec84555c1b9718c58c24c1dea495c", "kind": "drawing", "alt": "A table with six rows of dots. The electrons of the metal are open dots, those of carbon monoxide filled. Vanadium comes to 17, the other five to 18. Manganese and cobalt take one electron from the other metal."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-sum-that-fits-five", "source": "figs/I3/i3-02-row.py", "function": "total", "labels": ["fig:ctn-sum"], "sha256": "a233d0d6907cc10ff12b119e7f8fc3278dd4db2d8914b7e64d1ade9f8e91f5a3", "kind": "drawing", "alt": "A table with six rows of dots. The electrons of the metal are open dots, those of carbon monoxide filled. Vanadium comes to 17, the other five to 18. Manganese and cobalt take one electron from the other metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
