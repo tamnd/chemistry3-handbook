@@ -104,7 +104,7 @@ A drop of 30 mg of limonene falls on the floor at one end of a room of 40 m³. A
 :::
 
 ::: exercise exr:nos-how-many-tasters {level=3 kind=data}
-A firm wants to know how large a panel must be. It says "there is a difference" when chance would give so many right answers in less than 5 % of the tests. We computed the table with @def:cha-binomial. In the last column, 30 % of the people really know the odd cup, and the others guess.
+A firm wants to know how large a panel must be. It says "there is a difference" when chance would give so many right answers in less than 5 % of the tests. We computed the table with @def:cha-binomial. In the last column, 30 % of the people know the odd cup, and the others guess.
 
 | People | Right answers needed | Chance of this by luck | Chance to find the difference |
 | ------------ | ------------ | ------------ | ------------ |
