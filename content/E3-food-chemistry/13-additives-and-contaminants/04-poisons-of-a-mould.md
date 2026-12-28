@@ -30,7 +30,7 @@ The numbers are from the text of April 2023 [@euregulation915]. Other countries 
 **How many molecules does the limit allow?** *The sum may be 4 µg in a kilogram. Take all of it as aflatoxin B1, with a molar mass of 312 g/mol. How many molecules are in one gram of flour?*
 
 *Solution.* One gram holds a thousandth of 4 µg, so $4 \times 10^{-9}$ g. This is
-$$ \frac{\qty{4e-9}{g}}{\qty{312}{g/mol}} = \qty{1.28e-11}{mol}, \qquad 1.28 \times 10^{-11} \times 6.02 \times 10^{23} = 7.7 \times 10^{12} \ \text{molecules}. $$
+$$ \frac{\qty{4e-9}{g}}{\qty{312}{g/mol}} = \qty{1.28e-11}{mol}, \qquad \qty{1.28}{} \times 10^{-11} \times \qty{6.02}{} \times 10^{23} = \qty{7.7}{} \times 10^{12} \ \text{molecules}. $$
 
 *Check.* Take the flour as starch. One gram has about $8 \times 10^{22}$ atoms. A molecule of the poison has 35 atoms, so all of them together have $2.7 \times 10^{14}$. The ratio is about 3.4 in a billion, near the 4 in a billion that 4 µg in a kilogram are. *What this means:* "not one molecule" cannot be the rule. Nobody could ever show that it is kept. A limit has to say *how much*, and a laboratory has to be able to see it.
 :::

@@ -165,7 +165,7 @@ About $10^4$ kg, ten tonnes. It fills a lorry.
 
 ::: solution exr:enm-colour-in-sweets
 Our guesses: 5 kg of sweets for each person in a year, one half of them coloured, and 50 mg of colour in a kilogram. Then
-$$ 8 \times 10^7 \times \qty{5}{kg} \times 0.5 \times \qty{50}{mg/kg} = \qty{1e10}{mg} = \qty{1e4}{kg}. $$
+$$ 8 \times 10^7 \times \qty{5}{kg} \times \qty{0.5}{} \times \qty{50}{mg/kg} = \qty{1e10}{mg} = \qty{1e4}{kg}. $$
 Each guess can be wrong by a factor of two or three, so the answer lies between one and a hundred tonnes. The same sum for *one* person gives 125 mg in a year, about a third of a milligram a day. Large and small are both true, and a report can choose the one that suits it.
 :::
 
@@ -207,6 +207,6 @@ About $5 \times 10^{10}$ molecules. The largest error is made when the sample is
 
 ::: solution exr:enm-method-limit
 25 g at 0.1 µg/kg hold 2.5 ng. Of 1 mL the machine gets 10 µL, one part in a hundred, so 25 pg. This is
-$$ \frac{\qty{2.5e-11}{g}}{\qty{312}{g/mol}} \times 6.02 \times 10^{23}\ \text{mol}^{-1} = 4.8 \times 10^{10}. $$
+$$ \frac{\qty{2.5e-11}{g}}{\qty{312}{g/mol}} \times \qty{6.02}{} \times 10^{23}\ \text{mol}^{-1} = \qty{4.8}{} \times 10^{10}. $$
 In one gram of flour at the limit there were $7.7 \times 10^{12}$. The number is still huge, and a machine can count molecules in this range. The trouble comes earlier. If the sample missed the bad grains, the best machine measures a zero with great care.
 :::

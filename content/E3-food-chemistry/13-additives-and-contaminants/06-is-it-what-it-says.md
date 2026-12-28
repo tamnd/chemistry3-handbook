@@ -32,7 +32,7 @@ The laboratories agreed on $\delta_\mathrm{s} = -9.7$ ‰ for the syrup of maize
 **How much of it is syrup?** *A jar of the study says "orange blossom". The honey has −22.7 ‰ and its protein −25.0 ‰ [@elhawari2021].*
 
 *Solution.* With @eq:enm-honey
-$$ x = \frac{-22.7 + 25.0}{-9.7 + 25.0} = \frac{2.3}{15.3} = 0.15. $$
+$$ x = \frac{-\qty{22.7}{} + \qty{25.0}{}}{-\qty{9.7}{} + \qty{25.0}{}} = \frac{\qty{2.3}{}}{\qty{15.3}{}} = \qty{0.15}{}. $$
 So about 15 percent of the sugar is from maize or cane.
 
 *Check.* The paper prints 14.9 percent, from values with more digits. How sure is it? The honey is uncertain by 0.2 ‰ and the protein by 0.4 ‰, and the authors give 1.8 percent for the share. So 15 percent is far from zero. A share of 3 percent would not be. The laboratories call a honey false only above 7 percent, which is a difference of about 1 ‰.
