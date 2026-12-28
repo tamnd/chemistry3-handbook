@@ -8,7 +8,7 @@ Two soap bubbles on one tube. The tap is closed, and then it is open. The empty 
 
 A glass tube has two open ends. On each end sits a soap bubble, a small one and a large one. A tap in the middle keeps their air apart. Now somebody turns the tap, and the air can go from one bubble to the other.
 
-What will you see? Think of two buckets of water with a hose between them. The water runs until both stand at the same height. Most people think of the bubbles in the same way, and guess that they become equal. In 1890 C. V. Boys did this in front of a hall full of listeners [@boyscv1890]. The bubbles did not become equal. One of them grew, and the other one nearly vanished. **Which one grew?**
+What will you see? Think of two buckets of water with a hose between them. The water runs until both stand at the same height. It is natural to think of the bubbles in the same way, and to guess that they become equal. In 1890 C. V. Boys did this in front of a hall full of listeners [@boyscv1890]. The bubbles did not become equal. One of them grew, and the other one nearly vanished. **Which one grew?**
 
 You can find it out with a pencil, and the answer goes much further than soap. The same rule says why the small drops of a fog feed the large ones. It says why ice cream gets rough in the freezer, why clean air can hold far too much water without making a cloud, and why water in a narrow hole is still liquid far below 0 °C. All of this comes from Chapter 1 and one new idea. An edge has a price, and a *curved* edge changes its size when the thing behind it grows.
 
