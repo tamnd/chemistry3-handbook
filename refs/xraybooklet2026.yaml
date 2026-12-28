@@ -1,0 +1,11 @@
+key: xraybooklet2026
+type: web
+title: "X-ray Data Booklet, Table 1-2: Photon energies, in electron volts, of principal K-, L-, and M-shell emission lines"
+publisher: Lawrence Berkeley National Laboratory
+year: 2026
+url: https://xdb.lbl.gov/Section1/Table_1-2.pdf
+accessed: 2026-12-28
+open: true
+note: "Read for sixteen elements from carbon to zinc, the column of the line K alpha 1. The year is the year of reading."
+uses:
+  M3/03: "The energies of the lines of the elements, in data/M3/alumina-pattern."
