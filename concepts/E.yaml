@@ -994,7 +994,7 @@
   term:
     en: mineral weathering
     vi: phong hoá khoáng vật
-  home: E4/09-weathering
+  home: E4/09-weathering/01-an-acid-from-the-air
   prerequisites: [weathering, rock-forming-mineral]
 - id: clay-mineral
   term:
@@ -1002,13 +1002,13 @@
     vi: khoáng vật sét
   forms:
     en: [clay minerals]
-  home: E4/09-weathering
+  home: E4/09-weathering/02-the-new-mineral
   prerequisites: [mineral-weathering]
 - id: silicate-thermostat
   term:
     en: silicate thermostat
     vi: bộ điều nhiệt silicate
-  home: E4/09-weathering
+  home: E4/09-weathering/05-the-slow-thermostat
   prerequisites: [mineral-weathering, greenhouse-effect]
 - id: oxygen-fugacity
   term:

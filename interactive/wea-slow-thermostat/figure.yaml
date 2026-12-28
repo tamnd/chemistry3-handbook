@@ -1,0 +1,59 @@
+# E4, Chapter 9. The simplest model of the silicate thermostat: the weathering of silicates goes to the new gain from the volcanoes with a time of 100,000 years, w = v - (v - 1) exp(-t/100). kaufhold2025 gives 80,000 to 105,000 years.
+# The still picture is figs/E4/e4-09-brake.py. The checks were computed in Python in two ways: the closed form, and 2000 small steps.
+inputs:
+  - key: volcano
+    label: {en: "Volcanoes give, times the old gain", vi: "Núi lửa thải ra, so với trước, lần"}
+    min: 0.5
+    max: 2
+    step: 0.1
+    start: 2
+  - key: time
+    label: {en: "Time after the change, thousand years", vi: "Thời gian sau thay đổi, nghìn năm"}
+    min: 0
+    max: 500
+    step: 10
+    start: 100
+readout:
+  - key: weather
+    label: {en: "Silicates take up, times the old loss", vi: "Silicat lấy đi, so với trước, lần"}
+    digits: 2
+  - key: gap
+    label: {en: "Gain minus loss", vi: "Phần thêm trừ phần mất"}
+    digits: 2
+say:
+  steady:
+    en: "Gain and loss are equal. The air does not change."
+    vi: "Phần thêm và phần mất bằng nhau. Không khí không đổi."
+  start:
+    en: "The volcanoes have changed. The weathering has not felt it yet."
+    vi: "Núi lửa đã thay đổi. Phong hóa chưa cảm nhận được."
+  more:
+    en: "Carbon dioxide piles up, the Earth gets warmer, and the weathering runs after the gain."
+    vi: "Carbon dioxide tích lại, Trái Đất ấm lên, và phong hóa đuổi theo phần thêm."
+  less:
+    en: "Carbon dioxide falls, the Earth gets colder, and the weathering slows down."
+    vi: "Carbon dioxide giảm, Trái Đất lạnh đi, và phong hóa chậm lại."
+  near:
+    en: "Loss and gain are nearly equal again, with a new amount of gas in the air."
+    vi: "Phần mất và phần thêm lại gần bằng nhau, với một lượng khí mới trong không khí."
+checks:
+  - in: {volcano: 2, time: 0}
+    out: {weather: 1, gap: 1, say: start}
+  - in: {volcano: 2, time: 50}
+    out: {weather: 1.39346934029, gap: 0.606530659713, say: more}
+  - in: {volcano: 2, time: 100}
+    out: {weather: 1.63212055883, gap: 0.367879441171, say: more}
+  - in: {volcano: 2, time: 300}
+    out: {weather: 1.95021293163, gap: 0.0497870683679, say: near}
+  - in: {volcano: 2, time: 500}
+    out: {weather: 1.993262053, gap: 0.00673794699909, say: near}
+  - in: {volcano: 0.5, time: 0}
+    out: {weather: 1, gap: -0.5, say: start}
+  - in: {volcano: 0.5, time: 100}
+    out: {weather: 0.683939720586, gap: -0.183939720586, say: less}
+  - in: {volcano: 0.5, time: 400}
+    out: {weather: 0.509157819444, gap: -0.00915781944437, say: near}
+  - in: {volcano: 1, time: 200}
+    out: {weather: 1, gap: 0, say: steady}
+  - in: {volcano: 1.3, time: 70}
+    out: {weather: 1.15102440886, gap: 0.148975591137, say: more}
