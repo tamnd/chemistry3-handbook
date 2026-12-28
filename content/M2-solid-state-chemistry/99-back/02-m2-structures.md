@@ -17,7 +17,7 @@ The symbols are those of the *type* in its best form, as the chapters or the rec
 | diamond | cubic stack, and half of the small holes with the same atom | 4 | 0.3401 | $Fd\bar 3m$ | C, 356.70 pm | [@cod9011997] |
 | white tin | a diamond net, pressed flat | 4, then 2 | | $I4_1/amd$ | Sn, 583.1 and 318.1 pm | [@cod9012005] |
 
-*Table: Structures with one kind of atom (Chapters 3, 4 and 14). For magnesium the balls are not quite round to each other, because its $c/a$ is 1.623 and not 1.633 (@sec:ccp-axis-ratio).*
+*Table: Structures with one kind of atom (Chapters 3, 4 and 14). For magnesium the model of round balls is a little off, because its $c/a$ is 1.623 and not 1.633 (@sec:ccp-axis-ratio).*
 
 ## One stack and its holes {#sec:m2-structures-holes}
 

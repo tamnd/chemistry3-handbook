@@ -6,7 +6,7 @@ Read with a pencil, squared paper and a cheap calculator. Each chapter asks for 
 
 ## Four ways through
 
-The fourteen chapters stand in five parts. Part I is about the pattern alone. Part II puts balls and ions into it. Part III gives it electrons, Part IV takes something away, and in Part V a solid is made or changes.
+The fourteen chapters stand in five parts. Part I is only about the pattern. Part II puts balls and ions into it. Part III gives it electrons, Part IV takes something away, and in Part V a solid is made or changes.
 
 ::: figure fig:m2-chapter-graph {fig=m2-00-chapter-graph width=1}
 The fourteen chapters. A line on the left goes from a chapter to a later one that uses it. The four columns are four ways through the book, and a dot says that this way reads the chapter.
@@ -32,7 +32,7 @@ Chapter 2 is the most abstract one. If it stops you, read its first two sections
 Every drawing of a crystal leaves something out. It has to, because atoms fill most of the room, and a true picture would show you the outside of a heap.
 
 ::: figure fig:m2-two-ways-to-draw-a-cell {fig=m2-00-two-ways-to-draw-a-cell width=1}
-One cell of salt, drawn in three ways from the same numbers. The first shows the places, the second the room that the ions take, and the third the frame. No way is the right one.
+One cell of salt, drawn in three ways from the same numbers. The first shows the places, the second the room that the ions take, and the third one sodium ion with its six neighbours. No way is the right one.
 :::
 
 Take any figure with a cell and go through it in this order.
@@ -59,7 +59,7 @@ Two forms belong to this volume.
 Look at the last line of a figure before you believe it.
 
 - **Measured** means that somebody did it, and the caption or the text says who.
-- **From a record** means that a cell or a place comes from a file of the Crystallography Open Database, with a number of seven digits. Behind it stands a paper with authors, and @sec:m2-reading-a-record shows how to read such a file.
+- **From a record** means that a cell or a place comes from a file of the Crystallography Open Database, with seven digits as its name. Behind it stands a paper with authors, and @sec:m2-reading-a-record shows how to read such a file.
 - **Computed** means that a program found it from cells, from an equation or from constants in a table.
 - **Model** or **invented** means that we chose the numbers, so that one idea stands out.
 

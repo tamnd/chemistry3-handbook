@@ -18,7 +18,7 @@ A book has to stop on a day, and this one stopped in December 2026. These questi
 
 7. **Do mixed crystals of salt and potassium chloride stay mixed in the cold?** *We know* that they are one crystal when they are made hot, and that their edge follows Vegard's rule nearly (@sec:fex-vegard-line). *We do not know* from an open source whether they come apart at room temperature if one waits long enough. *What would close it:* a powder pattern of one sample now, and of the same sample in thirty years.
 
-8. **How do the empty places in wüstite stand?** *We know* that they are not alone. They come in groups with iron ions in small holes (@sec:fex-clusters). *We do not know* the exact form of the groups, and a review of 2019 calls the matter open [@gavarri2018]. *What would close it:* rays and neutrons on single crystals, hot and with a known pressure of oxygen, so that nothing changes on the way to the instrument.
+8. **How do the empty places in wüstite stand?** *We know* that they do not stand one by one. They come in groups with iron ions in small holes (@sec:fex-clusters). *We do not know* the exact form of the groups, and a review of 2019 calls the matter open [@gavarri2018]. *What would close it:* rays and neutrons on single crystals, hot and with a known pressure of oxygen, so that nothing changes on the way to the instrument.
 
 9. **When does the first grain of a new form appear?** *We know* how grey tin grows when it is there. *We do not know* when it begins. A piece can wait a year and a half, and two pieces from one bar do not wait equally long (@sec:flp-seed). *What would close it:* many small samples that are watched at the same time, so that one sees the spread and not one lucky or unlucky piece.
 

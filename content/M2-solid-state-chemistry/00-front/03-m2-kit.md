@@ -6,7 +6,7 @@ title: The kit and the rules
 
 **No lab of this volume was done by a person yet.** We planned all of them on paper. What you should find is our own estimate, and you may find something else.
 
-A book about solids could ask you to grow blue crystals, to heat powders or to split a stone. This one does not. It asks for salt, clay, beads and a pencil, and you can learn the whole book without any of them. Five of the six labs have a form with paper alone, and the sixth is made of paper from the start.
+A book about solids could ask you to grow blue crystals, to heat powders or to split a stone. This one does not. It asks for salt, clay, beads and a pencil, and you can learn the whole book without any of them. Five of the six labs have a form that needs only paper, and the sixth is made of paper from the start.
 
 ## What to buy {#sec:m2-what-to-buy}
 
