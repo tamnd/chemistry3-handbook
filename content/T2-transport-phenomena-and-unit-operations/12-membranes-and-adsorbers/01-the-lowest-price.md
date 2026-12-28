@@ -30,7 +30,7 @@ The least work for one mole of an ideal mixture of two substances at 25 °C, aga
 Look at the curve in @fig:mbr-least-work-curve. It is highest in the middle, where the mixture is most mixed. If the products may keep 5 percent of the other substance, the whole curve sinks by a good part. The last percent is dear.
 
 ::: example ex:mbr-least-work (What the column wastes)
-The column of Chapter 8 has a feed with half benzene and half toluene, and its two products have 95 percent. It needs about 42 kJ of heat for one mole of feed. How far is this from the least?
+The column of Chapter 9 has a feed with half benzene and half toluene, and its two products have 95 percent. It needs about 42 kJ of heat for one mole of feed. How far is this from the least?
 
 *Pure products.* $RT\ln 2$ = 2.48 × 0.693 = 1.72 kJ.
 

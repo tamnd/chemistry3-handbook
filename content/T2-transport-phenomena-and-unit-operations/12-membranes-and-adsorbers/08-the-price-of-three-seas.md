@@ -48,9 +48,9 @@ The osmotic pressure at 25 °C against the salt in a kilogram of water from the 
 | with the real value of the ocean: $\Pi$ in bar | 5.0 | 25.8 | 29.5 |
 | least work in kWh/m³ | 0.14 | 0.72 | 0.82 |
 
-The standard ocean has 1.12 mol of particles in a kilogram. Magnesium and sulfate are a twelfth of them, and people who think of the sea as table salt forget them.
+The standard ocean has 1.12 mol of particles in a kilogram. Magnesium and sulfate are a fourteenth of them, and people who think of the sea as table salt forget them.
 
-The ideal value is 10 percent too high. In water with this much salt the ions feel each other. A positive ion has a few more negative ones near it than chance would give, and the water is lowered a little less than by free ions. The table uses the same factor of 0.90 for all three seas. For the thin Baltic Sea the true factor is a little closer to 1, so our 5.0 bar is a little too low.
+The ideal value is 10 percent too high. In water with this much salt the ions feel each other. A positive ion has a few more negative ones near it than chance would give, and the chemical potential of the water is lowered a little less than by free ions. The table uses the same factor of 0.90 for all three seas. For the thin Baltic Sea the true factor is a little closer to 1, so our 5.0 bar is a little too low.
 
 From the Baltic Sea to the Red Sea the least work grows six times. Would a plant at the Baltic need six times less electricity? No. Cleaning the water, the pumps at the inlet and the way to the town cost about the same everywhere.
 
