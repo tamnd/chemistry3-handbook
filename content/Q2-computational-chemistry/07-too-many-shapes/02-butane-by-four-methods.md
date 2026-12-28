@@ -25,7 +25,7 @@ The three curves have the same form: hills at 0° and 120°, and a valley near 6
 
 *For the share of anti at 298 K.* Only the valley counts. With $1/(1 + 2\mathrm e^{-E/RT})$ you get 65, 58 and 60 percent. Both methods are near the measurement, and GFN2-xTB is a little nearer.
 
-*For the speed of the turn.* Here the hill counts. The hill of GFN2-xTB is lower by 4.5 kJ/mol than the fitted one. This makes the turn faster by the factor $\mathrm e^{4.5/2.479} = 6$ (@law:pas-eyring). The hill of MMFF94 is higher by 1.4 kJ/mol and makes it slower by the factor 1.7.
+*For the speed of the turn.* Here the hill counts. The hill of GFN2-xTB is lower by 4.4 kJ/mol than the fitted one. This makes the turn faster by the factor $\mathrm e^{4.4/2.479} = 6$ (@law:pas-eyring). The hill of MMFF94 is higher by 1.4 kJ/mol and makes it slower by the factor 1.7.
 
 *Read it.* The question decides which method is better. A method that is good for valleys need not be good for hills.
 :::
