@@ -42,7 +42,7 @@ $$ P = -\frac{84.46 - 25.30}{-66.10} = \qty{0.895}{GPa}. $$
 
 *What did the guests do?* Pure minerals would need 1.28 GPa. The guests took 0.38 GPa away, nearly a third. Whoever forgets them puts the rock 13 km too deep.
 
-*A test.* The map in @fig:gba-three-fields has kyanite at 650 °C from 0.66 GPa on. Our rock has kyanite, and 0.90 is above 0.66. The two answers fit together, and they come from different crystals.
+*A test.* The map in @fig:gba-three-fields has kyanite at 650 °C from 0.66 GPa on. Our rock has kyanite, and 0.90 is above 0.66. The two answers fit together, and they come from two different reactions.
 :::
 
 ::: figure fig:gba-the-line-slides-down {fig=e4-06-the-line-slides-down interactive=the-line-slides-down width=1}

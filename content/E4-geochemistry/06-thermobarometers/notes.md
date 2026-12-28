@@ -22,11 +22,13 @@ title: Notes
 All but the last are taken from encyclopedia pages [@wikipediametamorphism2026; @wikipediaandalusite2026; @wikipediakyanite2026; @wikipediagarnetbiotite2026]. We did not read the old papers.
 :::
 
-## Where numbers differ
+## Where numbers differ {#sec:gba-notes-differ}
 
 *The meeting point.* Our tables give 532 °C and 0.413 GPa. The experiment of 1991 gives 530 °C and 0.42 GPa [@wikipediakyanite2026]. The two agree better than the doubts of the energies would let you hope. See @sec:gba-how-sure-borders for the reason.
 
 *The ends of the lines at 1 bar.* An encyclopedia page has kyanite and andalusite in balance at about 190 °C, and andalusite and sillimanite at about 800 °C [@wikipediametamorphism2026]. Our lines reach zero pressure near 170 °C and 760 °C. No rock makes these crystals at 1 bar and 170 °C, so the difference shows how far a line may be drawn out, and no more.
+
+*The line of diamond.* Our tables give 3.67 GPa at 950 °C. An encyclopedia draws a straight line from 1.7 GPa at 0 K to 12 GPa at 5000 K [@wikipediadiamond2026], and that is 4.2 GPa at 950 °C. We kept the volumes constant, but graphite is much softer than diamond. Under pressure it loses more of its volume, so the gain of the reaction shrinks, and that moves the line up. Diamond then begins near 130 km and not near 113.
 
 *The rock from Lower Austria.* With our short equation @exr:gba-garnet-with-a-rim gives 0.93 GPa for the ring of the garnet, and the authors find about 1.0 with a full model [@sorger2024].
 
