@@ -670,7 +670,7 @@
     vi: đánh giá vòng đời
   forms:
     en: [life cycle assessments]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/02-where-does-the-line-go
   prerequisites: []
 - id: green-chemistry
   term:
@@ -840,7 +840,7 @@
     vi: đơn vị chức năng
   forms:
     en: [functional units]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/01-for-what-service
   prerequisites: [life-cycle-assessment]
 - id: system-boundary
   term:
@@ -848,7 +848,7 @@
     vi: ranh giới hệ thống
   forms:
     en: [system boundaries]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/02-where-does-the-line-go
   prerequisites: [life-cycle-assessment, control-volume]
 - id: life-cycle-inventory
   term:
@@ -856,7 +856,7 @@
     vi: kiểm kê vòng đời
   forms:
     en: [life cycle inventories]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/03-a-table-of-flows
   prerequisites: [functional-unit, system-boundary]
 - id: characterisation-factor
   term:
@@ -864,7 +864,7 @@
     vi: hệ số đặc trưng
   forms:
     en: [characterisation factors]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/04-many-gases-one-number
   prerequisites: [life-cycle-inventory]
 - id: carbon-footprint
   term:
@@ -872,7 +872,7 @@
     vi: dấu chân carbon
   forms:
     en: [carbon footprints]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/04-many-gases-one-number
   prerequisites: [characterisation-factor]
 - id: sensitivity-analysis
   term:
@@ -880,7 +880,7 @@
     vi: phân tích độ nhạy
   forms:
     en: [sensitivity analyses]
-  home: T3/10-life-cycle-assessment
+  home: T3/10-life-cycle-assessment/05-which-number-matters
   prerequisites: [life-cycle-inventory]
 - id: break-even-use
   term:

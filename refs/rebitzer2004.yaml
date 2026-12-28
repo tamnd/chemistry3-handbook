@@ -1,0 +1,25 @@
+key: rebitzer2004
+type: article
+title: "Life cycle assessment: Part 1: Framework, goal and scope definition, inventory analysis, and applications"
+authors:
+  - "G. Rebitzer"
+  - "T. Ekvall"
+  - "R. Frischknecht"
+  - "D. Hunkeler"
+  - "G. Norris"
+  - "T. Rydberg"
+  - "W.-P. Schmidt"
+  - "S. Suh"
+  - "B. P. Weidema"
+  - "D. W. Pennington"
+journal: "Environment International"
+year: 2004
+volume: "30"
+number: "5"
+pages: "701-720"
+doi: 10.1016/j.envint.2003.11.005
+accessed: 2026-12-27
+open: false
+note: "Only the abstract was read."
+uses:
+  T3/10: "What a life cycle account is and what its parts are."
