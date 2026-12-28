@@ -73,7 +73,7 @@ def ten(c):
 
 
 @figure("p10-04-summary-count-with-its-doubt", size=(FULL, 2.7), aspect="auto", kind="story",
-        alt="Five cards joined by arrows. Count: 1250 clicks in 10 minutes. Doubt: plus or minus 35, the root. Net rate: 125 minus 15 is 110 plus or minus 4 per minute. Line: is the net count above the critical level, 91 clicks? Activity: divide by the efficiency, here 0.10, and by 60: 18.3 plus or minus 0.6 becquerels.")
+        alt="Five cards joined by arrows. Count: 1250 clicks in 10 minutes. Doubt: plus or minus 35, the root. Net rate: 125 minus 15 is 110 plus or minus 4 per minute. Line: is it there, and could I miss it? Activity: divide by the efficiency, here 0.10, and by 60: 18.3 plus or minus 0.6 becquerels.")
 def way(c):
     page(c, FULL, 2.7)
     n, t, b, tb, eff = 1250, 10, 300, 20, 0.10
