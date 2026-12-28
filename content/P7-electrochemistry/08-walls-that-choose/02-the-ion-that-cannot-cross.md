@@ -94,7 +94,7 @@ The choice has a limit. Put the same sheet into salt water with 3 mol/L. Inside 
 ## Water follows {#sec:wal-water-follows}
 
 Count all small ions, not only the charges. In the first water of @ex:wal-donnan the gel holds $0.162 + 0.062 = 0.224$ mol/L, and outside there are 0.200. The gel is stronger by 0.024 mol/L. So water goes in, and the gel swells (@fig:wal-swollen-gel). With @eq:osm-van-t-hoff the pressure is
-$$ \Pi = RT\,\Delta c = 2479\ \text{J/mol} \times 23.6\ \text{mol/m}^3 = \qty{5.9e4}{Pa}, $$
+$$ \Pi = RT\,\Delta c = 2479\ \text{J/mol} \times \qty{23.6}{}\ \text{mol/m}^3 = \qty{5.9e4}{Pa}, $$
 more than half of the pressure of the air. In the thinner water it is $2.0\times10^5$ Pa. The threads stretch until their pull is as strong.
 
 ::: figure fig:wal-swollen-gel {fig=p7-08-swollen-gel width=1}
