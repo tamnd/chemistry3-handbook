@@ -23,7 +23,7 @@ title: Solutions
 :::
 
 ::: answer chk:cta-counted
-1. Report 1: which solvent and which water were counted? Report 2: the same question, and also whether the two years were counted in the same way. Report 3 has nearly all of it, but it does not say if water is in the 45 kg.
+1. Report 1: which solvent and which water were counted? Report 2: the same question, and also whether the two years were counted in the same way. Report 3 has nearly all of it, but it does not say whether the solvent and the water are in the 45 kg.
 2. Yes, if they drew two lines, as in the example: E of 3 without water and 45 with it.
 3. Way 1 stays at 1.2. Way 2 falls from 2.6 to 1.9, Way 3 from 27.6 to 26.9. Way 4 stays at 40.2. The first and the last do not know that solvent comes back at all, so they cannot reward anybody who catches it.
 :::
@@ -129,7 +129,7 @@ Write the true sum and the wrong one under each other, step by step.
 
 - *(a)* $E - S = E_1(m_1 - 1) + E_2(m_2 - 1) + \ldots$ The last term is zero, because $m_k = 1$.
 - *(b)* When each $m_i$ is 1, or when the steps with $m_i \neq 1$ make no waste. It can also be right by accident, if some $m_i$ lie above 1 and others below.
-- *(c)* Yes. $5 m_1 + 5 = 7.5$ gives $m_1 = 0.5$. Half a kilogram of the first product is enough for one kilogram of the last. So more than half of the last molecule comes from another reagent that joins in step 2. When a molecule grows on its way, the first bins count for less.
+- *(c)* Yes. $5 m_1 + 5 = 7.5$ gives $m_1 = 0.5$. Half a kilogram of the first product is enough for one kilogram of the last. So at least half of the last molecule comes from another reagent that joins in step 2. When a molecule grows on its way, the first bins count for less.
 :::
 
 ::: hint exr:cta-where-two-roads-tie

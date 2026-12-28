@@ -1,0 +1,41 @@
+# T4, chapter 7. One pair of electrons after another in a cell with salt water: 2 NaCl + 2 H2O -> Cl2 + H2 + 2 NaOH.
+# Each step takes two electrons and gives one chlorine, one hydrogen and two pairs of caustic soda. The still picture is figs/T4/t4-07-count-by-steps.py.
+inputs:
+  - key: steps
+    label: {en: "Steps: pairs of electrons through the wire", vi: "Số bước: số cặp electron đi qua dây"}
+    min: 0
+    max: 6
+    step: 1
+    start: 3
+readout:
+  - key: electrons
+    label: {en: "Electrons", vi: "Số electron"}
+    digits: 0
+  - key: chlorine
+    label: {en: "Molecules of chlorine", vi: "Số phân tử clo"}
+    digits: 0
+  - key: hydrogen
+    label: {en: "Molecules of hydrogen", vi: "Số phân tử hydro"}
+    digits: 0
+  - key: soda
+    label: {en: "Pairs of caustic soda", vi: "Số cặp xút"}
+    digits: 0
+say:
+  start:
+    en: "No electron has moved. There is no chlorine, and there is no caustic soda."
+    vi: "Chưa có electron nào di chuyển. Chưa có clo, và cũng chưa có xút."
+  going:
+    en: "Look for a step that gives only chlorine. There is none."
+    vi: "Hãy tìm một bước chỉ cho ra clo. Không có bước nào như thế."
+  empty:
+    en: "All chloride of this small cell is used. For six chlorine you have twelve caustic soda and six hydrogen."
+    vi: "Clorua trong bình nhỏ này đã hết. Có sáu phân tử clo thì cũng có mười hai cặp xút và sáu phân tử hydro."
+checks:
+  - in: {steps: 0}
+    out: {electrons: 0, chlorine: 0, hydrogen: 0, soda: 0, say: start}
+  - in: {steps: 1}
+    out: {electrons: 2, chlorine: 1, hydrogen: 1, soda: 2, say: going}
+  - in: {steps: 3}
+    out: {electrons: 6, chlorine: 3, hydrogen: 3, soda: 6, say: going}
+  - in: {steps: 6}
+    out: {electrons: 12, chlorine: 6, hydrogen: 6, soda: 12, say: empty}

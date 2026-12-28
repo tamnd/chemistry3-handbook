@@ -1,0 +1,9 @@
+solid,gas,site,q_mol_per_kg,b0_m3_per_mol,dU_J_per_mol
+zeolite 13X,CO2,1,2.98,3.588e-7,-36600
+zeolite 13X,CO2,2,2.444,1.31e-8,-35700
+zeolite 13X,N2,1,2.309,1.13e-6,-18981
+zeolite 13X,N2,2,3.115,5.26e-8,-18582
+activated carbon,CO2,1,0.88,1.822e-6,-28630
+activated carbon,CO2,2,8.041,1.297e-6,-20370
+activated carbon,N2,1,7.647,7.924e-7,-14807
+activated carbon,N2,2,1.274,4.994e-6,-17501

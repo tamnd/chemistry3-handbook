@@ -59,7 +59,7 @@ For @exr:hur-two-curves. Living cells of two strains against the time at one tem
 :::
 
 ::: exercise exr:hur-two-acids {level=2 kind=data views=true}
-A drink has pH 4.5, and another one pH 5.5. For each compute the share of benzoic acid ($\mathrm{p}K_\mathrm{a} = 4.20$) and of sorbic acid (4.76) that is not split. By which factor is sorbic acid ahead in each drink? Then find two reasons why this factor alone does not decide which acid a factory takes.
+A drink has pH 4.5, and another one pH 5.5. For each compute the share of benzoic acid ($\mathrm{p}K_\mathrm{a} = 4.20$) and of sorbic acid (4.76) that is not split. By which factor is sorbic acid ahead in each drink? Then find two reasons why this factor does not yet decide which acid a factory takes.
 :::
 
 ::: exercise exr:hur-three-labels {level=2 kind=context}

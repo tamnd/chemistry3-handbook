@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-12-problem-odd-curve from figs/B3/b3-12-problem-odd-curve.py, function odd; fig:pcr-problem-odd -->
-<metadata id="m3-figure">{"name": "b3-12-problem-odd-curve", "source": "figs/B3/b3-12-problem-odd-curve.py", "function": "odd", "labels": ["fig:pcr-problem-odd"], "sha256": "2beceeee3f8aa3b3813864490c10948ebda9b331b71bf4adc144843a655bbf86", "kind": "graph", "alt": "Light above the ground on a log scale from 0.001 to 1 against the cycle. Two straight lines cross the red line at 0.1 at the same point, cycle 25. Line A is steep and comes from 0.001 at cycle 17.8. Line B is flatter and comes from 0.001 at cycle 13.6."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-problem-odd-curve", "source": "figs/B3/b3-12-problem-odd-curve.py", "function": "odd", "labels": ["fig:pcr-problem-odd"], "sha256": "fd531d50cc16c382c666c47c29f4a4ed0305c37f01de3f06b1f78801c90bdf36", "kind": "graph", "alt": "Light above the ground on a log scale from 0.001 to 1 against the cycle. Two straight lines cross the red line at 0.1 at the same point, cycle 25. Line A is steep and comes from 0.001 at cycle 17.8. Line B is flatter and comes from 0.001 at cycle 13.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

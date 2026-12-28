@@ -58,7 +58,7 @@ How to read $D$ from one line. Go down by one power of ten, and look how much ti
 
 *Solution.* Six powers of ten take $6D$. This is $6 \times 91.74 = \qty{550}{min}$ at 48 °C, and in the same way 96 min at 54 °C, 27 min at 60 °C, 9.7 min at 65 °C and 4.8 min at 70 °C.
 
-*Check.* The first number deserves doubt. At 48 °C the group watched for one hour only, and in this time the count hardly moved: $60/91.74 = 0.65$ powers of ten. So the 550 minutes are not measured. They are a line that we made nine times longer than its data. At 60 °C and more the falls were really seen.
+*Check.* The first number deserves doubt. At 48 °C the group watched for one hour only, and in this time the count hardly moved: $60/91.74 = 0.65$ powers of ten. So the 550 minutes are not measured. They are a line that we made nine times longer than its data. At 60 °C and more the falls were seen in the counts.
 
 *This is a measurement in one curd in one laboratory. Nobody may heat a food after it.*
 :::

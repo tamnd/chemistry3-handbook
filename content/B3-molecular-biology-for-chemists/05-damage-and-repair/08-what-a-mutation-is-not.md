@@ -15,13 +15,13 @@ It is a mutation (@sec:dmg-two-copyings). The text has another pair than before,
 ::: misconception mis:dmg-because-needed (Mutations come because they are needed)
 A phage meets a glass of cells. A few cells live on, for they are changed. Did they change *because* the phage was there?
 
-It sounds natural, for it is so with us. You feel cold, and so you put on a coat. But a coat is no letter of DNA. In 1943 the cells were changed before they met the phage, and the scatter of the numbers showed it (@sec:dmg-found-in-1943). No molecule in a cell compares a need with a text. What a need does comes later: those that have a useful change live on and those without it do not.
+It sounds natural, for it is so with us. You feel cold, and so you put on a coat. But a coat is no letter of DNA. In 1943 the cells were changed before they met the phage, and the scatter of the numbers showed it (@sec:dmg-found-in-1943). No molecule in this chapter compares a need with a text. (Many bacteria have one special case. They cut a piece out of the DNA of a phage and store it in their own [@wikipediacrispr2026]. Then a change does come from what the cell has met.) What a need does comes later: those that have a useful change live on and those without it do not.
 :::
 
 ::: misconception mis:dmg-all-by-people (All damage is caused by people)
 "In a clean world no DNA would be damaged." Is that right?
 
-Think of a cell in the cleanest water, in the dark. Water takes 5000 purines from it each day (@sec:dmg-rare-and-common), and the oxygen that it breathes robs some G. The first living things already had the trouble with water. Human beings can add to the damage, and some of what they do adds much. But the base line comes from the water inside us, and no law and no filter can take it away. Repair is not there to clean up after people.
+Think of a human cell in the cleanest water, in the dark. Water takes 5000 purines from it each day (@sec:dmg-rare-and-common), and the oxygen that it breathes robs some G. The first living things already had the trouble with water. Human beings can add to the damage, and some of what they do adds much. But the base line comes from the water inside us, and no law and no filter can take it away. Repair is not there to clean up after people.
 :::
 
 What do the three have in common? Each of them looks for a *meaning* where there is only a bond: in the protein, in the need, in the guilt.

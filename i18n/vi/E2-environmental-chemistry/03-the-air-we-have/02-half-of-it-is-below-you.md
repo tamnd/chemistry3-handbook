@@ -92,7 +92,7 @@ Trước hết hãy đoán: 30 m là một phần nhỏ của 8,4 km, giữa m�
 
 Phép tính: trên mỗi mét vuông, một mét không khí này nặng $p/H = 101\,325/8430 = 12{,}0$ Pa. Một tầng là 36 Pa. Mười tầng là 360 Pa, hay 3,6 hPa.
 
-*Điều này có nghĩa là:* câu trả lời ở giữa, 4 hPa, là câu đúng. Một đợt áp thấp đi qua làm áp suất thay đổi gấp năm lần như thế. Vậy điện thoại có thể cho bạn biết bạn ở tầng mấy, nếu nó so với tầng trệt trong cùng một khắc giờ.
+*Điều này có nghĩa là:* câu trả lời ở giữa, 4 hPa, là câu đúng. Một đợt áp thấp đi qua làm áp suất thay đổi gấp năm lần như thế. Vậy điện thoại có thể cho bạn biết bạn ở tầng mấy, nếu nó so với tầng trệt trong cùng khoảng mười lăm phút.
 :::
 
 Còn trên đỉnh một ngọn núi cao thì sao? Phần cho mỗi mét gần như vẫn thế, nhưng đó là phần của một thứ ít hơn. Ở 5,5 km áp suất là 505 hPa và không khí ở 252 K, nên $H = 7{,}4$ km. Một mét lấy đi 6,8 Pa, và mười tầng lấy đi 2,1 hPa. Ngôi nhà trên ấy có cầu thang y như vậy, mà thay đổi chỉ hơn một nửa một chút.

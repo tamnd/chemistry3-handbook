@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure b3-12-check-what-is-missing from figs/B3/b3-12-check-what-is-missing.py, function check_missing; fig:pcr-check-missing -->
-<metadata id="m3-figure">{"name": "b3-12-check-what-is-missing", "source": "figs/B3/b3-12-check-what-is-missing.py", "function": "check_missing", "labels": ["fig:pcr-check-missing"], "sha256": "e3d7b6af6e4496c4982a6c8da973ffabcf335af89f9398d605414155d8f0bf7a", "kind": "drawing", "alt": "Four tubes A, B, C and D over a table. A has a pattern, two primers and letters, but no polymerase. B has no letters. C has only one of the two primers. D has no pattern."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-check-what-is-missing", "source": "figs/B3/b3-12-check-what-is-missing.py", "function": "check_missing", "labels": ["fig:pcr-check-missing"], "sha256": "ba6ba468d971f6ceff0f112ac01e64b424de88c3129f1f371e8fd531983e5038", "kind": "drawing", "alt": "Four tubes A, B, C and D over a table. A has a pattern, two primers and letters, but no polymerase. B has no letters. C has only one of the two primers. D has no pattern."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

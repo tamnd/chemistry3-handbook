@@ -1,0 +1,11 @@
+key: wikipediaglycerolshuttle2026
+type: web
+title: "Glycerol phosphate shuttle"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Glycerol_phosphate_shuttle
+accessed: 2026-12-26
+open: true
+note: "The shorter way, over a flavin to Q. The papers that the page cites were not opened."
+uses:
+  B2/11: "The other way in for the electrons of the outer NADH."

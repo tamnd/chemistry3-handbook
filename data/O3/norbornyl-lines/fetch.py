@@ -25,7 +25,7 @@ def rows(*name):
 
 
 def check():
-    first, second = rows("extract", "lines.csv"), rows("typed-again", "lines.csv")
+    first, second = rows("extract", "lines.csv"), rows("extract", "lines-second-reading.csv")
     for a, b in zip(first, second):
         if (a["temperature_celsius"], a["carbon_atoms"]) != (b["temperature_celsius"], b["carbon_atoms"]):
             fault("the two readings do not name the same lines")

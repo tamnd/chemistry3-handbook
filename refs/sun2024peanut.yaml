@@ -1,0 +1,14 @@
+key: sun2024peanut
+type: article
+authors: [Jie Sun, Chunhua Zhang, Yu Song, Baijun Chu, Mingqing Wang, Zhiran Zhang, Xiangyu Wang]
+title: "Characterization of Key Aroma Compounds and Main Contributing Amino Acids in Hot-Pressed Oil Prepared from Various Peanut Varieties"
+journal: "Molecules"
+volume: 29
+number: 9
+year: 2024
+pages: "1947"
+doi: 10.3390/molecules29091947
+open: true
+note: "CC BY 4.0. Read in parts: the table of thresholds in water, which the authors took from the same handbook as Chen and others."
+uses:
+  E3/09: "A second list of thresholds in water."

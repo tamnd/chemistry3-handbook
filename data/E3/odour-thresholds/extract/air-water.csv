@@ -1,0 +1,9 @@
+name,cas,molar_mass,hcp_mol_per_m3_Pa,temperature_K,reference,log_kow
+limonene,5989-27-5,136.23,3.8e-4,,Schuhfried et al. (2015),4.57
+ethyl butyrate,105-54-4,116.16,2.5e-2,6100,Brockbank (2013),
+hexanal,66-25-1,100.16,4.5e-2,6400,Brockbank (2013),1.78
+ethyl acetate,141-78-6,88.11,6.5e-2,5600,Brockbank (2013),0.73
+linalool,78-70-6,154.25,3.8e-1,,Copolovici and Niinemets (2007),2.97
+diacetyl,431-03-8,86.09,7.3e-1,5700,Burkholder et al. (2019),-1.34
+guaiacol,90-05-1,124.14,9.0,7900,Wieland et al. (2015),1.32
+vanillin,121-33-5,152.15,1.7e3,6800,Brockbank (2013),1.21

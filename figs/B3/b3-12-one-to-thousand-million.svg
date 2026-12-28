@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-12-one-to-thousand-million from figs/B3/b3-12-one-to-thousand-million.py, function growth; fig:pcr-growth -->
-<metadata id="m3-figure">{"name": "b3-12-one-to-thousand-million", "source": "figs/B3/b3-12-one-to-thousand-million.py", "function": "growth", "labels": ["fig:pcr-growth"], "sha256": "6c45be769cf651716d240317e4b9aa3b34586a111fe88245a962b43dc1731f58", "kind": "graph", "alt": "Copies on a log scale against the cycle for three yields. All three lines begin at one copy. After thirty cycles the yield 1 gives 1.07 times ten to the ninth, 0.9 gives 2.3 times ten to the eighth, and 0.8 gives 4.6 times ten to the seventh."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-one-to-thousand-million", "source": "figs/B3/b3-12-one-to-thousand-million.py", "function": "growth", "labels": ["fig:pcr-growth"], "sha256": "05eb3ce601de88040ba808bfa2a873119a146a634bca97e4908d33d7ff430500", "kind": "graph", "alt": "Copies on a log scale against the cycle for three yields. All three lines begin at one copy. After thirty cycles the yield 1 gives 1.07 times ten to the ninth, 0.9 gives 2.3 times ten to the eighth, and 0.8 gives 4.6 times ten to the seventh."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

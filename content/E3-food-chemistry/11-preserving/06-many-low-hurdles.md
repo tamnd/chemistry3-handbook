@@ -2,13 +2,13 @@
 title: Many Low Hurdles
 ---
 
-One high hurdle stops everybody. But who wants to eat behind it? A food at pH 2 or at a water activity of 0.6 is safe from most bacteria, and it is also very sour or dry as dust. There is a second way. Put up several hurdles that are too low to stop a microbe by itself, one behind the other.
+One high hurdle stops everybody. But who wants to eat behind it? A food at pH 2 or at a water activity of 0.6 is safe from most bacteria, and it is also as sour as vinegar or as dry as dust. There is a second way. Put up several hurdles that are too low to stop a microbe by itself, one behind the other.
 
 ## A salami from the factory {#sec:hur-salami}
 
 A group in Germany has measured twenty batches of a salami to which no nitrite is added [@buhler2026]. When it left the factory it had a mean pH of 5.17 and a mean water activity of 0.881. Look for it on the map (@fig:hur-map).
 
-The pH alone does nothing against *Listeria*, which grew down to 4.4. The water activity stops *Listeria* and *Salmonella*, and it does not stop *Staphylococcus aureus*, with its 0.83. So why does this sausage work?
+The pH by itself does nothing against *Listeria*, which grew down to 4.4. The water activity stops *Listeria* and *Salmonella*, and it does not stop *Staphylococcus aureus*, with its 0.83. So why does this sausage work?
 
 Because it does not start with this water activity. In the first days the meat is wet, and there the danger is greatest. Good bacteria are in it from the start, and they make lactic acid out of sugar. After about a week the pH is below 5. They also eat what others would need. While the sausage dries, for weeks, the acid holds the place. Later the dryness takes over, and the pH may go up a little again, as it did here. The smoke guards the skin, and the cool room slows down everybody. The hurdles do not all stand there at the same time. They come one after the other, like runners who hand on a stick.
 

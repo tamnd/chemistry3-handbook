@@ -9,3 +9,4 @@ open: true
 note: "Causes severe skin burns and eye damage (H314)."
 uses:
   O3/11: "The hazard of sodium hydroxide at its first mention."
+  T4/07: "What caustic soda does to skin and eyes."

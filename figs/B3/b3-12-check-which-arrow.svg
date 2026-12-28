@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-12-check-which-arrow from figs/B3/b3-12-check-which-arrow.py, function check_arrow; fig:pcr-check-arrow -->
-<metadata id="m3-figure">{"name": "b3-12-check-which-arrow", "source": "figs/B3/b3-12-check-which-arrow.py", "function": "check_arrow", "labels": ["fig:pcr-check-arrow"], "sha256": "15a1bbf664cfd960a9dde42232bc9c734e9b0e4b8316a0754f8b84d1a8f7d291", "kind": "drawing", "alt": "Four rows with two old strands each. Row 1: the left arrow sits on the lower strand and points to the right, the right one sits on the upper strand and points to the left. Row 2: the left arrow points to the left and the right one to the right. Row 3: both arrows sit on the lower strand and point to the right. Row 4: like row 1, but the arrows are farther apart."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-check-which-arrow", "source": "figs/B3/b3-12-check-which-arrow.py", "function": "check_arrow", "labels": ["fig:pcr-check-arrow"], "sha256": "297b5144fa19fd61a778f8d0d45f7091f1767b6da4d58161e14a03168c81395e", "kind": "drawing", "alt": "Four rows with two old strands each. Row 1: the left arrow sits on the lower strand and points to the right, the right one sits on the upper strand and points to the left. Row 2: the left arrow points to the left and the right one to the right. Row 3: both arrows sit on the lower strand and point to the right. Row 4: like row 1, but the arrows are farther apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

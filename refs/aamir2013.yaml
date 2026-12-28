@@ -2,14 +2,13 @@ key: aamir2013
 type: article
 authors: [Muhammad Aamir, Mahmoudreza Ovissipour, Shyam S. Sablani, Barbara Rasco]
 title: "Predicting the Quality of Pasteurized Vegetables Using Kinetic Models: A Review"
-journal: International Journal of Food Science
+journal: "International Journal of Food Science"
 volume: 2013
-pages: "1-29"
 year: 2013
+pages: "271271"
 doi: 10.1155/2013/271271
-url: https://europepmc.org/article/PMC/PMC4745515
-accessed: 2026-12-28
 open: true
-note: "Tables of D, z and activation energies of microbes, enzymes, vitamins and colours. Read in parts."
+note: "CC BY. A review with rate constants of many vegetables, and tables of D, z and activation energies of microbes, enzymes and vitamins. We read the text in Europe PMC in parts, and none of the papers that it cites."
 uses:
+  E3/08: "How fast the green, the red and the orange of vegetables go when they are warm."
   E3/11: "The activation energy of the loss of vitamin C in mushrooms."

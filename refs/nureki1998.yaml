@@ -1,0 +1,13 @@
+key: nureki1998
+type: article
+authors: ["O. Nureki", "D. G. Vassylyev", "M. Tateno", "A. Shimada", "T. Nakama", "S. Fukai", "M. Konno", "T. L. Hendrickson", "P. Schimmel", "S. Yokoyama"]
+title: "Enzyme structure with two catalytic sites for double-sieve selection of substrate"
+journal: "Science"
+volume: "280"
+year: 1998
+pages: "578-582"
+doi: 10.1126/science.280.5363.578
+open: false
+note: "The abstract was read. It says that the enzyme for isoleucine has two places far from each other, one that loads and one that takes valine off again."
+uses:
+  B3/08: "The two pockets of the enzyme that loads isoleucine."

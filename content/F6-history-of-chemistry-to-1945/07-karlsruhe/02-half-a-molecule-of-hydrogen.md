@@ -26,7 +26,7 @@ Hydrogen is 14.44 times lighter than air. A gas with the density 1 against air h
 
 ::: definition def:krl-vapour-density-method (Vapour density method)
 The **vapour density method** gives the weight of a molecule from the density of its gas or vapour. On the scale with 2 for a molecule of hydrogen, and with $d$ for the density against air at the same temperature and pressure,
-$$ M = 28.87 \times d. $$
+$$ M = \qty{28.87}{} \times d. $$
 *It needs* the idea of Avogadro, and a vapour whose molecules stay whole. *It gives* the weight of the molecule, and not the weight of an atom.
 :::
 

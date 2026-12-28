@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.6pt" height="162.07pt" viewBox="0 0 372.6 162.07">
 <!-- figure b3-12-enzyme-that-stands-heat from figs/B3/b3-12-enzyme-that-stands-heat.py, function stands_heat; fig:pcr-stands-heat -->
-<metadata id="m3-figure">{"name": "b3-12-enzyme-that-stands-heat", "source": "figs/B3/b3-12-enzyme-that-stands-heat.py", "function": "stands_heat", "labels": ["fig:pcr-stands-heat"], "sha256": "4c4bafc1ccc6705af3660418ecc99f146cb4a78e415fb8194311fd4e4780c70d", "kind": "graph", "alt": "The work that is left of two enzymes against the cycle, from 0 to 30. One falls to zero after the first cycle. The other one falls slowly, and after thirty cycles about four tenths are left."}</metadata>
+<metadata id="m3-figure">{"name": "b3-12-enzyme-that-stands-heat", "source": "figs/B3/b3-12-enzyme-that-stands-heat.py", "function": "stands_heat", "labels": ["fig:pcr-stands-heat"], "sha256": "3717f5d4041cf94adec20089249560a67a11752cae42592809a70a4962505370", "kind": "graph", "alt": "The work that is left of two enzymes against the cycle, from 0 to 30. One falls to zero after the first cycle. The other one falls slowly, and after thirty cycles about four tenths are left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

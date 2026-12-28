@@ -2,7 +2,7 @@
 # K1 = 5.3e-3 and pKa = 7.0 as in the section. The end of the matter is computed, not the time that it takes. The checks go another way, from the ratios of neighbours.
 inputs:
   - key: u
-    label: {en: "Chloride in mmol/L, as a power of ten", vi: "Chloride, mmol/L, lũy thừa của mười"}
+    label: {en: "Chloride in mmol/L, as a power of ten", vi: "Chloride, mmol/L, luỹ thừa của mười"}
     min: -1
     max: 3
     step: 0.1
@@ -33,13 +33,13 @@ readout:
 say:
   closed:
     en: "Most of the platinum is closed. There is so much chloride that a place that opens is soon taken again."
-    vi: "Phần lớn platinum đang đóng. Chloride nhiều đến mức chỗ nào vừa mở ra thì sớm bị chiếm lại."
+    vi: "Phần lớn platinum còn đóng. Chloride nhiều đến mức chỗ nào vừa mở ra là sớm bị chiếm lại."
   both:
     en: "Closed and open forms stand side by side, and neither is rare."
-    vi: "Dạng đóng và dạng mở cùng có mặt, và không dạng nào hiếm."
+    vi: "Dạng đóng và dạng mở cùng có mặt, không dạng nào hiếm."
   open:
     en: "Most of the platinum has lost a chloride. This is where it would end. To get there takes many hours."
-    vi: "Phần lớn platinum đã mất một chloride. Đây là trạng thái cuối. Để đến được đó cần nhiều giờ."
+    vi: "Phần lớn platinum đã mất một chloride. Cuối cùng thì đến mức này. Muốn đến đó phải mất nhiều giờ."
 checks:
   - in: {u: 2, ph: 7.4}
     out: {cl: 100.0, closed: 84.30779224267778, water: 4.468312988861922, oh: 11.22389476846029, say: closed}

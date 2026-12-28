@@ -23,7 +23,7 @@ chbFigure("one-cut-per-chain", (function () {
       function curve(x0, d, k, hex, wide, dash, faint) {
         var p = [];
         for (var j = 0; j <= 100; j++) p.push(t.f2(px(x0, 0.1 * j)) + " " + t.f2(py(after(0.1 * j, d)[k])));
-        return '<path d="M' + p.join(" L") + '" style="fill:none;stroke-dasharray:' + dash + ";stroke-width:" + wide + ";stroke-opacity:" + faint + (hex ? ";" + ink("stroke", hex) : "") + '"/>';
+        return '<path class="line" d="M' + p.join(" L") + '" style="fill:none;stroke-dasharray:' + dash + ";stroke-width:" + wide + ";stroke-opacity:" + faint + (hex ? ";" + ink("stroke", hex) : "") + '"/>';
       }
       function dot(x0, y, hex) { return '<circle cx="' + t.f2(px(x0, q)) + '" cy="' + t.f2(py(y)) + '" r="4.5" style="stroke:none' + (hex ? ";" + ink("fill", hex) : ";fill:var(--ink, #1a1a1a)") + '"/>'; }
       [LEFT, RIGHT].forEach(function (x0) {

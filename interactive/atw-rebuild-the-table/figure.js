@@ -4,19 +4,19 @@ chbFigure("atw-rebuild-the-table", (function () {
   // name, name in Vietnamese, atoms of oxygen, weight of all the rest
   var ROWS = [
     ["ammonia", "ammonia", 0, 5.2],
-    ["olefiant gas", "khí olefiant", 0, 5.3],
+    ["olefiant gas", "olefiant gas", 0, 5.3],
     ["gas from stagnant water", "khí từ nước tù", 0, 6.3],
-    ["phosphuretted hydrogen", "hydrogen phosphor hóa", 0, 8.2],
+    ["phosphuretted hydrogen", "hydrogen có phosphorus", 0, 8.2],
     ["ether", "ether", 0, 9.6],
-    ["sulphuretted hydrogen", "hydrogen sulfur hóa", 0, 15.4],
+    ["sulphuretted hydrogen", "hydrogen có lưu huỳnh", 0, 15.4],
     ["water", "nước", 1, 1],
-    ["nitrous gas", "khí nitrous", 1, 4.2],
-    ["gaseous oxide of carbone", "khí oxide của carbon", 1, 4.3],
+    ["nitrous gas", "nitrous gas", 1, 4.2],
+    ["gaseous oxide of carbone", "oxide của carbon", 1, 4.3],
     ["nitrous oxide", "nitrous oxide", 1, 8.4],
-    ["alcohol", "rượu", 1, 9.6],
-    ["sulphureous acid", "acid sulfurơ", 1, 14.4],
+    ["alcohol", "alcohol", 1, 9.6],
+    ["sulphureous acid", "acid sulfurous", 1, 14.4],
     ["nitric acid", "acid nitric", 2, 4.2],
-    ["carbonic acid", "khí carbonic", 2, 4.3],
+    ["carbonic acid", "acid carbonic", 2, 4.3],
     ["sulphuric acid", "acid sulfuric", 2, 14.4]
   ];
 

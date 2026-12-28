@@ -26,7 +26,7 @@ For 50 kJ/mol this is $6014 \times 1.969 \times 10^{-4} = 1.18$, and the factor 
 
 A few degrees count, too. With 60 kJ/mol everything goes 1.4 times faster at 8 °C than at 4 °C. A refrigerator that is set wrong makes each day longer by some hours, and no one sees it.
 
-Microbes are not single reactions, and near their lower limit they slow down more than Arrhenius says. Then they stop. But where they stop is not the same for all. *Salmonella* stopped at 5.2 °C in the tables of a food office. *Listeria* went on down to −0.4 °C [@fdapathogen2011]. So a refrigerator is a closed door for the one and an open one for the other. The food authority therefore sets not only a temperature but also a number of days.
+Microbes are not single reactions, and near their lower limit they slow down more than Arrhenius says. Then they stop. But where they stop is not the same for all. *Salmonella* stopped at 5.2 °C in the tables of a food office. *Listeria* went on down to −0.4 °C [@fdapathogen2011]. So a refrigerator is a closed door for the one and an open one for the other. The food authority therefore sets a temperature and also a limit in days.
 
 ## Ice does not kill {#sec:hur-ice}
 

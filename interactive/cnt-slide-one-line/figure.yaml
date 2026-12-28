@@ -1,0 +1,42 @@
+# T4, chapter 6. The hot streams of a plant with 200 t of acid a day as one line, and 3.2 kg/s of water from 30 °C to steam of 250 °C as another.
+# The numbers are those of figs/T4/t4-06-slide-one-line, which is the still picture. s is the heat at which the cold line starts, so it is also the
+# heat that goes to the cooling water. What reaches past the end of the hot line at 12.37 MW must be bought.
+inputs:
+  - key: s
+    label: {en: "Push the cold line to the right, MW", vi: "Đẩy đường lạnh sang phải, MW"}
+    min: 3
+    max: 7
+    step: 0.05
+    start: 3.75
+readout:
+  - key: near
+    label: {en: "Smallest distance in K", vi: "Khoảng cách nhỏ nhất, K"}
+    digits: 0
+  - key: water
+    label: {en: "To the cooling water in MW", vi: "Bỏ vào nước làm mát, MW"}
+    digits: 2
+  - key: buy
+    label: {en: "Must be bought in MW", vi: "Phải mua thêm, MW"}
+    digits: 2
+say:
+  best:
+    en: "The lines are about 20 K apart where they come nearest, and no heat is bought."
+    vi: "Ở chỗ gần nhất hai đường cách nhau khoảng 20 K, và không phải mua nhiệt."
+  close:
+    en: "Nearer than 20 K. Heat would still flow, but the exchanger gets too large."
+    vi: "Gần hơn 20 K. Nhiệt vẫn truyền, nhưng bộ trao đổi nhiệt phải quá lớn."
+  cross:
+    en: "The lines touch or cross. Heat would have to run from cold to warm, and it does not."
+    vi: "Hai đường chạm hoặc cắt nhau. Nhiệt sẽ phải chạy từ chỗ lạnh sang chỗ nóng, và điều đó không xảy ra."
+  far:
+    en: "Now you pay twice: more heat goes to the cooling water, and as much more is bought."
+    vi: "Giờ bạn trả tiền hai lần: thêm nhiệt bỏ vào nước làm mát, và phải mua thêm đúng bằng ấy."
+checks:
+  - in: {s: 3.75}
+    out: {near: 21.302083333333357, water: 3.75, buy: 0, say: best}
+  - in: {s: 3.5}
+    out: {near: 3.3984375000000284, water: 3.5, buy: 0, say: close}
+  - in: {s: 3}
+    out: {near: -32.40885416666663, water: 3, buy: 0, say: cross}
+  - in: {s: 5}
+    out: {near: 243.33333333333337, water: 5, buy: 1.1900000000000013, say: far}

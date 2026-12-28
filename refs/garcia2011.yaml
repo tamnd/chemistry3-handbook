@@ -1,0 +1,13 @@
+key: garcia2011
+type: article
+authors: ["Hernan G. Garcia", "Rob Phillips"]
+title: "Quantitative dissection of the simple repression input-output function"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "108"
+year: 2011
+pages: "12173-12178"
+doi: 10.1073/pnas.1015616108
+open: true
+note: "Read in parts: the model with one repressor and one place, and the count of about nine whole repressors in a common cell."
+uses:
+  B3/10: "The second set of measured shares, and the idea of a count from a share."

@@ -1,0 +1,1 @@
+- Safety: T4 Chapter 7 names hydrogen sulfide with its harm, says that hydrogen explodes with air, and tells two reactions as descriptions.

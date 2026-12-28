@@ -1,0 +1,14 @@
+key: borlinghaus2014
+type: article
+authors: [Jan Borlinghaus, Frank Albrecht, Martin C. H. Gruhlke, Ifeanyi D. Nwachukwu, Alan J. Slusarenko]
+title: "Allicin: Chemistry and Biological Properties"
+journal: "Molecules"
+volume: 19
+number: 8
+year: 2014
+pages: "12591-12618"
+doi: 10.3390/molecules190812591
+open: true
+note: "CC BY. Read in parts: how alliin, an enzyme and water give allicin after the cells are broken."
+uses:
+  E3/09: "How allicin forms when garlic is cut."

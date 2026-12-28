@@ -1,0 +1,45 @@
+# T4, chapter 2. One run costs 131 and gives one tonne of A with some B. A must bring what B does not pay (price in figs/T4/_t4_02.py).
+# The still picture is figs/T4/t4-02-two-products-one-price.py. The numbers are invented.
+inputs:
+  - key: price
+    label: {en: "Price of one tonne of B", vi: "Giá một tấn B"}
+    min: -40
+    max: 100
+    step: 10
+    start: 50
+  - key: much
+    label: {en: "Tonnes of B that come with one tonne of A", vi: "Số tấn B sinh ra cùng một tấn A"}
+    min: 0.2
+    max: 1.2
+    step: 0.02
+    start: 0.62
+readout:
+  - key: a
+    label: {en: "What one tonne of A must bring", vi: "Một tấn A phải bán được bao nhiêu"}
+    digits: 3
+  - key: b
+    label: {en: "What B pays of one run", vi: "Phần B trả cho một mẻ"}
+    digits: 3
+say:
+  pays:
+    en: "B pays a part of the run, so A can be cheaper than the run."
+    vi: "B trả một phần chi phí của mẻ, nên A có thể rẻ hơn chi phí của mẻ."
+  gift:
+    en: "B is given away. A pays the whole run of 131."
+    vi: "B được cho không. A trả toàn bộ chi phí 131 của mẻ."
+  waste:
+    en: "Nobody wants B, and it costs money to be rid of it. A pays more than the run."
+    vi: "Không ai cần B, và phải tốn tiền để bỏ nó đi. A phải trả nhiều hơn chi phí của mẻ."
+checks:
+  - in: {price: 50, much: 0.62}
+    out: {a: 100, b: 31, say: pays}
+  - in: {price: 0, much: 0.62}
+    out: {a: 131, b: 0, say: gift}
+  - in: {price: -40, much: 0.62}
+    out: {a: 155.8, b: -24.8, say: waste}
+  - in: {price: 100, much: 1.2}
+    out: {a: 11, b: 120, say: pays}
+  - in: {price: -40, much: 1.2}
+    out: {a: 179, b: -48, say: waste}
+  - in: {price: 100, much: 0.2}
+    out: {a: 111, b: 20, say: pays}

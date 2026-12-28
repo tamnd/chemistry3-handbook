@@ -8,4 +8,5 @@ accessed: 2026-12-24
 open: true
 note: "The temperature at which grains of starch swell depends on the plant, 55 to 85 °C."
 uses:
+  E3/02: "The temperatures at which grains swell, and the cross that they lose."
   B1/10: "Why warm water parts the chains of starch."

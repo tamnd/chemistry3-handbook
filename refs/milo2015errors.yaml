@@ -1,0 +1,12 @@
+key: milo2015errors
+type: web
+authors: [Ron Milo, Rob Phillips]
+title: "Cell Biology by the Numbers: What is the error rate in transcription and translation?"
+publisher: "book.bionumbers.org"
+year: 2015
+url: "https://book.bionumbers.org/what-is-the-error-rate-in-transcription-and-translation/"
+accessed: 2026-12-28
+open: true
+note: "Read in parts. Draft of the printed book."
+uses:
+  B3/06: "The range of the older values, and the second look of the machine."

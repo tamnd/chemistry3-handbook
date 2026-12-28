@@ -28,7 +28,7 @@ We need one number for "at rest with each other". Let $y$ be the share of the su
 $$ y^* = K\,x . $$ {#eq:abx-equilibrium}
 Read $y^*$ as "the share that a gas would have, at rest with this liquid". It is a *law with a limit*: it holds for thin mixtures at one temperature and one pressure.
 
-The number $K$ says how badly the liquid holds the substance. A small $K$ is a firm grip. With $K$ = 1.2 a gas at rest has a little more than the water, share against share. This is our round number for the wash of this chapter, and it is close to ammonia over warm water. For carbon dioxide over water at 25 °C and 1 bar $K$ is about 1,600. Water is a poor wash for it.
+The number $K$ says how badly the liquid holds the substance. A small $K$ is a firm grip. With $K$ = 1.2 a gas at rest has a little more than the water, share against share. This is our round number for the wash of this chapter, and it is close to ammonia over warm water. For carbon dioxide over water at 25 °C and 1 bar $K$ is about 1600. Water is a poor wash for it.
 
 Two things make $K$ smaller, and both are for sale. One is *cold*. Most gases dissolve better in cold water, and @lab:abx-which-gas has a table for ten of them. The other is *pressure*. At ten times the pressure the gas has ten times as many molecules in a cubic metre. The same share $y$ then presses ten times as hard, and $K$ falls to a tenth.
 
@@ -64,7 +64,7 @@ $$ x_\mathrm{out} = \frac{0.019}{1.71} = 0.0111 . $$
 
 ## When there is much of it {#sec:abx-ratios}
 
-The gas of the farm loses 38 of its 100 molecules on the way. So $\dot n_\mathrm{G}$ is not the same at the top and at the bottom, and the line of @eq:abx-line bends. There is a trick that makes it straight again. Do not count per mole of *gas*. Count per mole of what stays in the gas, here the methane:
+The gas of the farm loses 39 of its 100 molecules on the way. So $\dot n_\mathrm{G}$ is not the same at the top and at the bottom, and the line of @eq:abx-line bends. There is a trick that makes it straight again. Do not count per mole of *gas*. Count per mole of what stays in the gas, here the methane:
 $$ Y = \frac{y}{1-y} , \qquad X = \frac{x}{1-x} . $$ {#eq:abx-ratios}
 Such numbers are called [mole ratios]{.idx}. With 40 percent, 40 molecules of carbon dioxide come with 60 of methane, and $Y$ = 0.667. With 2 percent $Y$ is 0.0204. The flow of methane and the flow of water do not change on the way. So in $X$ and $Y$ the balance is a straight line (@fig:abx-in-ratios-it-is-straight).
 

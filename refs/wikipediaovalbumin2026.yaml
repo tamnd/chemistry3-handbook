@@ -9,3 +9,4 @@ open: true
 note: "Read for the 385 residues, the share in egg white and the melting."
 uses:
   B1/05: "The size of ovalbumin, its share of egg white and the temperature at which it opens."
+  E3/04: "The size of ovalbumin."
