@@ -1,0 +1,3 @@
+"Two frames with a grey net of hexagons and a blue copy of it. On the left the copy is pushed from one corner to the neighbour corner, and most of its lines fall between the grey ones. On the right it is pushed by the distance of two cells, and all lines fit.": "Hai khung, mỗi khung có một lưới hình sáu cạnh màu xám và một bản sao màu xanh dương của nó. Bên trái, bản sao bị đẩy từ một góc đến góc láng giềng, và phần lớn các nét của nó rơi vào giữa các nét xám. Bên phải, nó bị đẩy từ một ô đến ô bên cạnh, và mọi nét đều khớp."
+"from a corner to its neighbour: no step": "từ góc đến góc láng giềng: không phải bước"
+"from cell to cell: a step": "từ ô sang ô: một bước"

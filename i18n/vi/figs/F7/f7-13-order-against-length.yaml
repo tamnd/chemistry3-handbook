@@ -1,0 +1,4 @@
+"A graph with the order of the turn from 3 to 12 to the right and the length of the shortest sum of two turned steps upward. A line marks the length 1. The points for 3 and 6 lie on the line, the point for 4 above it. All the others lie below it.": "Một đồ thị có bậc của phép quay từ 3 đến 12 theo chiều ngang và độ dài của tổng ngắn nhất của hai bước đã quay theo chiều dọc. Một đường kẻ chỉ độ dài 1. Điểm của bậc 3 và bậc 6 nằm trên đường ấy, điểm của bậc 4 nằm trên cao hơn. Mọi điểm khác nằm thấp hơn."
+"the shortest step itself": "chính bước ngắn nhất"
+"order of the turn": "bậc của phép quay"
+"shortest sum of two turned steps": "tổng ngắn nhất của hai bước đã quay"
