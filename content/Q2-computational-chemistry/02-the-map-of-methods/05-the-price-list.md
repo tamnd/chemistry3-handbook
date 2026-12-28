@@ -90,7 +90,7 @@ power 7: twice the size costs 128 times the time
 Each number takes eight bytes. For 115 functions the integrals fill 0.18 gigabytes, and any laptop has room for them. For 1000 functions they would fill about 1000 gigabytes. So a program for larger molecules does not keep them. It makes them again in each round, or it fits them with a smaller table.
 
 ::: figure fig:lev-memory {fig=q2-02-memory-is-a-price-too width=1}
-What has to be kept, against the number of functions: the cloud, the fitted pushes, all pushes, the double lifts of CCSD. The two lines across are 16 gigabytes, a usual laptop, and 1 terabyte.
+What has to be kept, against the number of functions: the cloud, the fitted pushes, all pushes, the double lifts of CCSD. The two lines across are 16 gigabytes, a usual laptop, and 1 terabyte. Counted with three fitting functions for each function, and with one full level for nine empty ones.
 :::
 
 The double lifts of coupled cluster are worse, because the program cannot make them again. There is one number for each two full and two empty levels, and all of them are changed in each round. A run that asks for more memory than the computer has stops, often after hours. So estimate this number first.

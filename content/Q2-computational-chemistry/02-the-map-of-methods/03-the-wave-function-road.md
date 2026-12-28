@@ -9,7 +9,7 @@ One road upwards keeps the determinant and adds others to it. Q1 did this for tw
 The determinant of HF has the lowest levels full and all the others empty. You get a new determinant when you lift electrons from full levels into empty ones (@fig:lev-lifted).
 
 ::: figure fig:lev-lifted {fig=q2-02-pairs-lifted-into-empty-levels width=1}
-The determinant of HF, and three others made from it: one electron lifted, a pair lifted, two pairs lifted. Three electrons lifted at once are the hard part of the most expensive method of this chapter.
+The determinant of HF, and four others made from it: one electron lifted, a pair, two pairs, three electrons. Three electrons lifted at once are the hard part of the most expensive method of this chapter.
 :::
 
 What does such a lift mean for an electron? The empty levels have more nodes, so they let two electrons sit on different sides of a node. A mixture with a little of a lifted pair is a cloud in which the two avoid each other. No single lift does much. Water in the set 6-31G has 1 656 369 determinants, and one of them, that of HF, has most of the weight.
@@ -52,7 +52,7 @@ $$ E \approx E_1 - \frac{K_{12}^2}{E_2 - E_1} . $$ {#eq:lev-small-tie}
 Now do this for every pair and every pair of empty levels, and add it all up. This is the method of Møller and Plesset in the second order, *MP2* for short.
 
 ::: figure fig:lev-mp2 {fig=q2-02-mp2-in-one-picture width=1}
-MP2 in one picture. Each lift has a tie and a gap, and brings the square of the tie over the gap. MP2 adds all of them as if each was alone.
+MP2 in one picture. Each lift has a tie and a gap, and brings the square of the tie over the gap. MP2 adds all of them as if each was alone. The numbers are an example, in hartree for the ties and the gaps.
 :::
 
 One thing is different from the example. The gap in MP2 comes from the levels of HF, those of the two empty places minus those of the two full ones. This is what makes it cheap: one HF run, and then one long sum with no further rounds. Q3 shows where the formula comes from.

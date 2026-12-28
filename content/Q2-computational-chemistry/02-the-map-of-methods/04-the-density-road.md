@@ -15,7 +15,7 @@ A function takes a number and gives a number. A functional takes a whole functio
 :::
 
 ::: figure fig:lev-density {fig=q2-02-one-number-for-each-place width=1}
-Left, the density of the electrons of water, more dots where there is more of it. Right, what a functional does with it: it looks at each small box, computes a share of the energy, and adds all boxes.
+Left, the density of the electrons of water, more dots where there is more of it. It comes from the HF run of @ex:lev-water-rounds; close to the nucleus of oxygen it is far larger than the drawing can show. Right, what a functional does with it: it looks at each small box, computes a share of the energy, and adds all boxes.
 :::
 
 So where is the catch? Nobody knows the rule. The proof says that it exists, and it does not say how to find it. It is known only for electrons spread evenly in space [@wikipediadft2026]. For molecules one has to guess, and each guess has a name.
@@ -64,10 +64,10 @@ It is no surprise when you look at the recipe. LDA, PBE and B3LYP add up small b
 
 ## A repair for the far pull {#sec:lev-repair}
 
-One can add what is missing. For two atoms far apart the pull of leaning clouds goes with $-C_6/R^6$, and the constant $C_6$ can be computed for each pair of atoms. So one adds, for each pair of atoms in the molecule, one such term, and turns it off at short distances, where the functional already does its work.
+One can add what is missing. For two atoms far apart the pull of leaning clouds goes with $-C_6/R^6$, and the constant $C_6$ can be computed for each pair of atoms. So one adds, for each pair of atoms in the molecule, one such term, and puts a brake on it at short distances, where the functional already does its work.
 
 ::: figure fig:lev-repair {fig=q2-02-repair-for-the-far-pull width=1}
-What the correction D4 adds: one line for each pair of atoms, strong where atoms are near and weak where they are far. At short distances a second factor turns it off.
+What the correction D4 adds: one line for each pair of atoms, strong where atoms are near and weak where they are far. Right, the energy of one pair: at short distances a brake keeps it from growing without end.
 :::
 
 The newest form in our table is D4. Its $C_6$ depend on the charge that an atom has in the molecule. For the constants of known pairs its mean error is 3.8 percent [@caldeweyher2019]. The correction costs almost no time, because it needs only the places of the atoms. Bursch and others say that one should always use one, and that it changes the density so little that nobody needs to do the rounds again [@bursch2022].

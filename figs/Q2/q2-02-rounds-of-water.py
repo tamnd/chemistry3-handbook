@@ -21,8 +21,10 @@ def rounds(c):
     c.text((7.25, 0.3), STRUT + "round")
     c.segment(f(0, 0), f(12.4, 0), color="muted", width=1.0, dash="dashed")
     slope = (math.log10(rest[11]) - math.log10(rest[4])) / 7
-    c.segment(f(3, math.log10(rest[4]) - slope), f(12, math.log10(rest[4]) + 8 * slope), color=WAVE, width=1.0)
+    c.segment(f(3, math.log10(rest[4]) - slope), f(11, math.log10(rest[4]) + 7 * slope), color=WAVE, width=1.0)
     for i, v in enumerate(rest[:12]):
         computed(c, f(i, math.log10(v)), HF if i < 4 else INK, r=2.6)
+    for x0, y0, x1, y1 in ((2.85, 5.85, 6.6, 6.55), (7.9, 4.42, 12.35, 5.45)):
+        c.polygon([(x0, y0), (x1, y0), (x1, y1), (x0, y1)], color=None, fill="white")
     lines(c, 3.0, 6.2, "a start without any push", pos="right", color=HF)
-    lines(c, 8.0, 4.85, "from here on each round", "takes the same share of the rest", pos="right", color=WAVE)
+    lines(c, 8.0, 5.15, "from here on each round", "takes the same share of the rest", pos="right", color=WAVE)
