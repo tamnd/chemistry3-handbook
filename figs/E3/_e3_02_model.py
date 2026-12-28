@@ -44,7 +44,7 @@ def opened(t, middle=62.0, wide=2.0):
 
 
 def swelling(t, middle=62.0, cold=1.5, hot=14.0):
-    """Grams of swollen grain for each gram of dry starch. 14 at 95 °C is the number of a wheat starch in li2024, 1.5 in cold water is chosen."""
+    """Grams of swollen grain for each gram of dry starch. 14 at 95 °C is the number of a wheat starch in renzetti2025, 1.5 in cold water is chosen."""
     t = np.asarray(t, float)
     return cold + (hot - cold) * opened(t, middle) * np.clip(0.12 + 0.88 * (t - 55) / 40, 0.12, 1.0)
 
