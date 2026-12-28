@@ -14,7 +14,7 @@ An atom that holds on to gold strongly stops at once, at the entrance. One that 
 The channel, seen from the side. Gold at the temperature of a room in the first half, colder and colder gold in the second. Below about −80 °C a thin layer of ice covers the gold. The walls are made of small counters that feel a decay, one behind the other.
 :::
 
-Three old friends were sent through the same kind of channel to give the scale. *Lead* stops at the entrance. It even stays on quartz glass, where most atoms do not. *Mercury* runs over quartz without stopping and sits down on gold, at the temperature of a room. *Radon*, the noble gas, takes no notice of warm gold. It comes to the cold end, and only there some of it stays [@yakushev2022].
+Three old friends were sent through the same kind of channel to give the scale. *Lead* stops at the entrance. It does so even when the entrance is quartz glass. *Mercury* runs over quartz without stopping and sits down on gold, at the temperature of a room. *Radon*, the noble gas, takes no notice of warm gold. It comes to the cold end, and only there some of it stays [@yakushev2022].
 
 So before the first atom of flerovium arrives we know how to read the answer. At the entrance and also on quartz: like lead. At the entrance on gold only: like mercury. At the cold end: like radon.
 

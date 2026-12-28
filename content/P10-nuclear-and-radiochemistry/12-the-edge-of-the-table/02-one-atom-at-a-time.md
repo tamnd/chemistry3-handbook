@@ -45,7 +45,7 @@ An atom of flerovium lives for two seconds. That sounds like no time for anythin
 
 *The gap is our assumption.* It has the right size, and we use it for all sums of this chapter.
 
-*Speed.* The mean speed is $\bar v = \sqrt{8RT/(\pi M)}$, with $M$ as the molar mass this time, 0.289 kg/mol (@sec:one-molecule-on-its-way). So $\bar v = \sqrt{8 \times 8.314 \times 294 / (3.142 \times 0.289)} = 147$ m/s. A heavy atom is a slow one, and still it is as fast as a racing car.
+*Speed.* The mean speed is $\bar v = \sqrt{8RT/(\pi M)}$, with $M$ as the molar mass this time, 0.289 kg/mol (@sec:one-molecule-on-its-way). So $\bar v = \sqrt{8 \times 8.314 \times 294 / (3.142 \times 0.289)} = 147$ m/s. A heavy atom is a slow one, and still it is faster than a racing car.
 
 *Way.* Between two flat walls an atom covers on average twice the gap from one touch to the next, because it flies at a slant. That is 2 mm.
 
