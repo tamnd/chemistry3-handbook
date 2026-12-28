@@ -35,7 +35,7 @@ Những con số đáng thuộc lòng. Khi ấm, một phần tư là para. Bậ
 
 | Kí hiệu | Ý nghĩa và đơn vị | Ở đâu |
 | ------------ | -------------------------------------------- | ------------ |
-| $q_\mathrm{even}$, $q_\mathrm{odd}$ | tổng theo các mức có $J$ chẵn và theo các mức có $J$ lẻ, không kể spin, không có đơn vị | @law:oph-weights |
+| $q_\mathrm{even}$, $q_\mathrm{odd}$ | tổng theo các mức có $J$ chẵn và theo các mức lẻ, không kể spin, không có đơn vị | @law:oph-weights |
 | $p_\mathrm{para}$ | phần phân tử para, không có đơn vị | @law:oph-equilibrium-share |
 | $C_\mathrm{para}$, $C_\mathrm{ortho}$ | nhiệt dung của chuyển động quay của mỗi loại, J/(K mol) | @law:oph-frozen-mixture |
 | $I$ | spin của một hạt nhân, không có đơn vị | @law:oph-any-spin |
