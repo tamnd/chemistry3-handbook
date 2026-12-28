@@ -11,7 +11,7 @@ Six new strips, and this time nobody helps. Five of them are infrared light, and
 Cover the names in your head too. Look at @fig:unk-blind for one minute and make a forecast: in which strip are the teeth the widest, and in which are they the narrowest? ______ and ______. For which strip will you find only one good witness? ______
 
 ::: figure fig:unk-blind {fig=p5-14-data-blind-five width=1}
-Six gases without a name. The strips 1 to 5 are traced from the records of 1960 [@plyler1960], republished courtesy of the National Institute of Standards and Technology. Strip 6 is the darkness of a plate of 1929 [@rasetti1929]. Each strip has its own axis in cm⁻¹.
+Six gases without a name. The strips 1 to 5 are traced from the records of 1960 [@plyler1960], republished courtesy of the National Institute of Standards and Technology. Strip 6 is the darkness of a plate of 1929 [@rasetti1929a]. Each strip has its own axis in cm⁻¹.
 :::
 
 ::: lab lab:unk-five-bottles (Six strips and one report) {kind=data data=P5/nbs-gas-bands-1960 materials="none"}

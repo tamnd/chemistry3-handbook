@@ -111,7 +111,7 @@ The answer is: *nobody can know from this strip.* A straight line says that no c
 So we need another witness. In Chapter 7 light came back with a changed colour from molecules whose *cloud* changes, and for a molecule with two equal ends this is exactly the case that infrared light does not see (@law:ram-partners).
 
 ::: figure fig:unk-case-e {fig=p5-14-case-e width=1}
-Bottle E in Raman light. The darkness of a photographic plate beside the line of the lamp, traced from the print of 1929 [@rasetti1929].
+Bottle E in Raman light. The darkness of a photographic plate beside the line of the lamp, traced from the print of 1929 [@rasetti1929a].
 :::
 
 ::: example ex:unk-silent-one (The silent one)
@@ -121,7 +121,7 @@ On the plate some teeth stand out, at 59, 75, 91, 107 and 122 cm⁻¹ from the l
 
 *The sum.* From one strong tooth to the next are $8\tilde B$. So $\tilde B$ = 1.97 cm⁻¹, and with the reduced mass 7.00
 $$ R^2 = \frac{168{,}576}{7.00 \times 1.97} = 12{,}220\ \mathrm{pm^2}, \qquad R = 111\ \mathrm{pm}. $$
-*The place.* 2330 is the shaking of $\ce{N2}$. Oxygen would stand at 1553 [@rasetti1929a].
+*The place.* 2330 is the shaking of $\ce{N2}$. Oxygen would stand at 1553 [@rasetti1929].
 
 *What this means:* the silent bottle holds nitrogen. Place and teeth say so, and they do not know each other.
 :::
@@ -131,7 +131,7 @@ $$ R^2 = \frac{168{,}576}{7.00 \times 1.97} = 12{,}220\ \mathrm{pm^2}, \qquad R 
 ## Five gases, one table {#sec:unk-one-table}
 
 ::: figure fig:unk-five-table {fig=p5-14-five-gases-one-table width=1}
-The five gases with their places, their teeth and their needles. Rounded from the records of 1960 and from the plate of 1929 [@plyler1960; @rasetti1929].
+The five gases with their places, their teeth and their needles. Rounded from the records of 1960 and from the plate of 1929 [@plyler1960; @rasetti1929a].
 :::
 
 Read the table by columns and not by rows. The column of the teeth sorts by size. The column of the needles sorts by shape. The column of the places sorts by springs. Each column is one witness, and for each name we wanted two.
