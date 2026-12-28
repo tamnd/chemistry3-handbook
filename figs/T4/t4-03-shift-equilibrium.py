@@ -8,7 +8,7 @@ H = 3.0
 
 
 @figure("t4-03-shift-equilibrium", size=(FULL, H), kind="graph",
-        alt="A graph of the equilibrium constant of the shift on a logarithmic scale against the temperature from 150 to 900 degrees Celsius. The curve falls from about 780 at 150 degrees through 231 at 200 degrees, 39 at 300, 12 at 400 and 5 at 500 degrees to below 1 above 750 degrees.")
+        alt="A graph of the equilibrium constant of the shift on a logarithmic scale against the temperature from 150 to 900 degrees Celsius. The curve falls from about 780 at 150 degrees through 231 at 200 degrees, 38 at 300, 11 at 400 and 4 at 500 degrees to below 1 above 750 degrees.")
 def way(c):
     page(c, FULL, H)
     at = plot(c, (1.4, 1.2, 12.4, 6.6), (150, 900), (-1, 3), (200, 300, 400, 500, 600, 700, 800, 900), (-1, 0, 1, 2, 3), "temperature, °C", "K of the shift, each step ten times", grid=True, ytick=lambda v: {-1: "0.1", 0: "1", 1: "10", 2: "100", 3: "1000"}[v])

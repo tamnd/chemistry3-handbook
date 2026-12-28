@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-03-shift-equilibrium from figs/T4/t4-03-shift-equilibrium.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-shift-equilibrium", "source": "figs/T4/t4-03-shift-equilibrium.py", "function": "way", "labels": [], "sha256": "56fc21608f7511d0136fea4c18aa02e49234f40187e16773e3d667eb606e1e9e", "kind": "graph", "alt": "A graph of the equilibrium constant of the shift on a logarithmic scale against the temperature from 150 to 900 degrees Celsius. The curve falls from about 780 at 150 degrees through 231 at 200 degrees, 39 at 300, 12 at 400 and 5 at 500 degrees to below 1 above 750 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-shift-equilibrium", "source": "figs/T4/t4-03-shift-equilibrium.py", "function": "way", "labels": [], "sha256": "21a28a8cae3190b2b8fb415d1897c2cc3f095bd8b65738f5c0e612d533fb058f", "kind": "graph", "alt": "A graph of the equilibrium constant of the shift on a logarithmic scale against the temperature from 150 to 900 degrees Celsius. The curve falls from about 780 at 150 degrees through 231 at 200 degrees, 38 at 300, 11 at 400 and 4 at 500 degrees to below 1 above 750 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
