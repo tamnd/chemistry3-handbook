@@ -37,7 +37,7 @@ Here is the answer to the question of the start.
 
 47 g is $47/342.3 = \qty{0.137}{mol}$. By @eq:mbc-lactose it could give four times as much, 0.549 mol of lactic acid, and that is
 
-$$ 0.549 \times 90.08 = \qty{49.5}{g}. $$
+$$ \qty{0.549}{} \times \qty{90.08}{} = \qty{49.5}{g}. $$
 
 The yoghurt holds 10 g. The share is $10/49.5 = 0.20$, a fifth.
 
@@ -59,7 +59,7 @@ One percent of lactic acid in pure water would be a much more acid drink than yo
 
 10 g/L is $c = 10/90.08 = \qty{0.111}{mol/L}$. For a weak acid in water @eq:pro-short gives
 
-$$ \mathrm{pH} \approx \tfrac12(\mathrm{p}K_\mathrm{a} - \lg c) = \tfrac12(3.86 + 0.95) = 2.4 . $$
+$$ \mathrm{pH} \approx \tfrac12(\mathrm{p}K_\mathrm{a} - \lg c) = \tfrac12(\qty{3.86}{} + \qty{0.95}{}) = \qty{2.4}{} . $$
 
 For the share that is unsplit take the equation of the buffer, @eq:buf-ratio, and solve it for the acid:
 

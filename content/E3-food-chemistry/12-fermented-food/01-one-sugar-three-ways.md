@@ -51,11 +51,11 @@ On the way to lactic acid all six stay. That is why yoghurt has no bubbles. On t
 
 1.00 g is $1.00/180.2 = \qty{5.55e-3}{mol}$. Each glucose gives two of everything, $\qty{1.11e-2}{mol}$. That is
 
-$$ 0.0111 \times 90.1 = \qty{1.00}{g}\ \text{of lactic acid} $$
+$$ \qty{0.0111}{} \times \qty{90.1}{} = \qty{1.00}{g}\ \text{of lactic acid} $$
 
 on the first way, and on the second way
 
-$$ 0.0111 \times 46.1 = \qty{0.51}{g}\ \text{of alcohol}, \qquad 0.0111 \times 44.0 = \qty{0.49}{g}\ \text{of}\ \ce{CO2}. $$
+$$ \qty{0.0111}{} \times \qty{46.1}{} = \qty{0.51}{g}\ \text{of alcohol}, \qquad \qty{0.0111}{} \times \qty{44.0}{} = \qty{0.49}{g}\ \text{of}\ \ce{CO2}. $$
 
 At 25 °C and 1 bar the gas fills $0.0111 \times 24.8 = \qty{0.275}{L}$.
 
