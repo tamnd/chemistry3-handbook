@@ -14,7 +14,7 @@ Carolyn Brokowski read the statements and asked each of them nine questions [@br
 
 **Table 1. What the statements say.**
 
-| The statement says that … | Plus | Minus | Not said, or not clear |
+| The statement says that | Plus | Minus | Not said, or not clear |
 | --- | ---: | ---: | ---: |
 | work in the laboratory and use in people are two things | 55 | 0 | 6 |
 | there should be a ban for some time | 9 | 3 | 49 |

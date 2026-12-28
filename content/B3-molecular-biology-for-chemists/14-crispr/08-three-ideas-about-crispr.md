@@ -7,7 +7,7 @@ Stop after the question in each box and answer it first. We looked for a study t
 ::: misconception mis:cpr-invented (CRISPR was invented in a laboratory)
 Who made the first protein that finds a text with a guide of RNA and cuts it?
 
-No person did. Bacteria and archaea had such proteins long before there were people, and they use them against phages (@sec:cpr-list). The laboratories did something else, and it was a lot of work. They read the pattern, found out what it was for, took the parts out one by one, and joined two pieces of RNA to one. After that a person could write the guide (@sec:cpr-guide).
+No person did. Bacteria and archaea had such proteins long before there were people, and they use them against phages (@sec:cpr-list). The laboratories did something else, and it took many years. They read the pattern, found out what it was for, took the parts out one by one, and joined two pieces of RNA to one. After that a person could write the guide (@sec:cpr-guide).
 
 The idea has a good core. The *tool* has inventors, and the prize of 2020 was for "the development of a method" [@nobelchemistry2020]. Found and made are two different things, and here you need both words.
 :::
