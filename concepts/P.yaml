@@ -2736,7 +2736,7 @@
     vi: nguyên tử oxy kích thích
   forms:
     en: [excited oxygen atoms]
-  home: P9/12-air-in-the-sun
+  home: P9/12-air-in-the-sun/04-an-atom-with-a-choice
   prerequisites: [chapman-cycle, singlet-and-triplet]
 - id: latent-image
   term:

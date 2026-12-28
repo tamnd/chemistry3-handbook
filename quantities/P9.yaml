@@ -179,6 +179,21 @@
   dim: L^-3 T^-1
   unit: 1/(m^3 s)
   home: P9/12-air-in-the-sun
+- symbol: \sigma
+  name: cross section of a molecule for light
+  dim: L^2
+  unit: m^2
+  home: P9/12-air-in-the-sun
+- symbol: n
+  name: molecules of a gas in a volume
+  dim: L^-3
+  unit: 1/m^3
+  home: P9/12-air-in-the-sun
+- symbol: H
+  name: height over which a gas gets thinner by a factor e
+  dim: L
+  unit: m
+  home: P9/12-air-in-the-sun
 - symbol: \tau_\mathrm{n}
   name: natural lifetime, one divided by the rate constant of the glow
   dim: T
