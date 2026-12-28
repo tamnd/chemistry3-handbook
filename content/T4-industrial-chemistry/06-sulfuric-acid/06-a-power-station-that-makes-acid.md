@@ -20,7 +20,7 @@ Can all of it be used? Heat of 900 °C can make steam for a turbine. Heat of 80 
 The heat of one tonne of acid, sorted by its temperature. Each bar is one cooler. The numbers are computed for our four beds, if the gas goes to the acid at 200 °C and the acid is cooled between 100 and 70 °C.
 :::
 
-Go along the gas of our plant and stop at each cooler (@fig:cnt-heat-by-temperature). From the fire to the first bed the gas cools from 924 to 420 °C and gives 1.7 GJ for each tonne. The three coolers between the beds give 0.9 GJ, and the gas behind the last bed 0.8. Together this is 3.4 GJ, all of it hotter than 200 °C. The remaining 1.9 GJ come out in the acid of the absorber, below 100 °C. So about two thirds can make steam, 1.2 tonnes for each tonne of acid. *The biggest step of all, water and trioxide, gives its heat too cold to be of much use.*
+Go along the gas of our plant and stop at each cooler (@fig:cnt-heat-by-temperature). From the fire to the first bed the gas cools from 924 to 420 °C and gives 1.7 GJ for each tonne. The three coolers between the beds give 0.9 GJ, and the gas behind the last bed 0.8. Together this is 3.4 GJ, all of it hotter than 200 °C. The remaining 1.9 GJ come out in the acid of the absorber, below 100 °C. So about two thirds can make steam, 1.2 tonnes for each tonne of acid. *The largest bar of all, water and trioxide, gives its heat too cold to be of much use.*
 
 And now @sec:cnt-beds-and-coolers looks different. The coolers between the beds are there for the conversion. But they give away their heat at 440 to 615 °C, and this is the best heat of the plant after the fire. *Each cooler does two jobs at once.* The gas goes further, and the turbine runs.
 
