@@ -13,7 +13,7 @@ $$ \ce{CO + H2O <=> CO2 + H2} , \qquad \Delta H^\circ = \qty{-41.2}{kJ/mol} , \q
 
 An oxygen atom moves over from water to carbon monoxide. The water has lost its oxygen, and what stays is hydrogen. In the end the plant gets this hydrogen out of *water*. That was the second place in the picture on the first page.
 
-Now look at the signs again. Both are minus, and that is the opposite of reforming. The heat votes for "go", and the entropy votes for "stay". So the shift wins in the cold. With @eq:rfm-turning the turning temperature is 705 °C, and the products win below it.
+Now look at the signs again. Both are minus, and that is the opposite of reforming. The heat votes for "go", and the entropy votes for "stay". So the shift wins in the cold. With @eq:rfm-turning the turning temperature is 705 °C, and the products win below it. (With the heat capacities it is about 820 °C. The line of the shift lies so flat that a small fault in its height moves the crossing far.)
 
 Two molecules go in, and two come out. So the pressure can do nothing here. In the law
 $$ K = \frac{p_{\mathrm{CO_2}}\; p_{\mathrm{H_2}}}{p_{\mathrm{CO}}\; p_{\mathrm{H_2O}}} $$ {#eq:rfm-shift-law}
@@ -27,7 +27,7 @@ The reaction is old. Felice Fontana found it in 1780, when nobody had a use for 
 The constant of the shift. Each line of the grid stands for ten times as much. Above the dark line the products win.
 :::
 
-At 850 °C, in the tube, $K$ is 0.66 (@fig:rfm-shift-equilibrium). Much of the carbon monoxide stays what it is. At 400 °C it is 11, and at 200 °C it is 231. So the plant should do the shift as cold as possible.
+At 850 °C, in the tube, $K$ is 0.91 (@fig:rfm-shift-equilibrium). Much of the carbon monoxide stays what it is. At 400 °C it is 12, and at 200 °C it is 236. So the plant should do the shift as cold as possible.
 
 But in the cold everything is slow. That is the old quarrel of chemistry: *the equilibrium wants it cool, and the clock wants it hot.* A catalyst helps the clock, and it cannot change the equilibrium. Every catalyst has its own lowest temperature at which it still works fast enough.
 
@@ -39,20 +39,20 @@ The gas of the tube on its way through two beds. The temperatures stand above, a
 
 The answer has two beds and a cooler between them (@fig:rfm-two-beds). The first bed is hot. It has iron oxide with some chromium oxide, works between 310 and 450 °C, and takes most of the carbon monoxide quickly. Then the gas is cooled. The second bed has copper, works between 200 and 250 °C, and takes most of the rest. Less than one percent of carbon monoxide is left [@wikipediawatergasshift2026].
 
-Why not only the cool bed? Copper works at 200 °C, and it suffers when it gets too hot: its small grains grow together. If all the gas of the tube reacted there, the bed would warm itself up to more than 320 °C. The first bed takes away the great heat, so that the second one can stay cool. Copper is also harmed by sulfur, more than iron oxide is.
+Why not only the cool bed? Copper works at 200 °C, and it suffers when it gets too hot: its small grains grow together. If all the gas of the tube reacted there, the bed would warm itself up to almost 300 °C. The first bed takes away the great heat, so that the second one can stay cool. Copper is also harmed by sulfur, more than iron oxide is.
 
 ::: example ex:rfm-two-beds (How warm does the first bed get?)
-*The question.* The gas of @ex:rfm-tube-at-25-bar goes at 350 °C into the first bed. It leaves with 0.209 mol of carbon monoxide. How hot is it then? The heat capacity of all the gas is 178 J/K, and no heat is lost. Is it at rest?
+*The question.* The gas of @ex:rfm-tube-at-25-bar goes at 350 °C into the first bed. It leaves with 0.135 mol of carbon monoxide. How hot is it then? The heat capacity of all the gas is 191 J/K here, the shift gives 38.2 kJ/mol at 400 °C, and no heat is lost. Is it at rest?
 
-*The carbon monoxide that reacted.* $0.613 - 0.209 = 0.404$ mol.
+*The carbon monoxide that reacted.* $0.491 - 0.135 = 0.356$ mol.
 
-*The heat.* $0.404 \times 41.2 = 16.6$ kJ.
+*The heat.* $0.356 \times 38.2 = 13.6$ kJ.
 
-*The rise.* $16\,600 / 178 = 93$ K. So the gas leaves at 443 °C.
+*The rise.* $13\,600 / 191 = 71$ K. So the gas leaves at 421 °C.
 
-*Is it at rest?* Now there is $0.261 + 0.404 = 0.665$ mol of carbon dioxide, $2.880 + 0.404 = 3.284$ mol of hydrogen, and $1.866 - 0.404 = 1.462$ mol of steam. The volume and the pressure cancel, so moles are enough:
-$$ \frac{0.665 \times 3.284}{0.209 \times 1.462} = 7.1 . $$
-At 443 °C the constant is 7.2. It fits.
+*Is it at rest?* Now there is $0.311 + 0.356 = 0.667$ mol of carbon dioxide, $2.717 + 0.356 = 3.073$ mol of hydrogen, and $1.887 - 0.356 = 1.531$ mol of steam. The volume and the pressure cancel, so moles are enough:
+$$ \frac{0.667 \times 3.073}{0.135 \times 1.531} = 9.9 . $$
+At 421 °C the constant is 9.9. It fits.
 
 *Look back.* Rise and equilibrium belong together. More reaction means more heat, and more heat means less reaction. The bed finds the one temperature where both agree.
 :::

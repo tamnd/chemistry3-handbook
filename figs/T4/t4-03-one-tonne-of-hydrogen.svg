@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t4-03-one-tonne-of-hydrogen from figs/T4/t4-03-one-tonne-of-hydrogen.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-one-tonne-of-hydrogen", "source": "figs/T4/t4-03-one-tonne-of-hydrogen.py", "function": "way", "labels": [], "sha256": "94ed5518f5a4e11aa4ded00a588d43286a50fccfa676a6f7598a79a087b79e48", "kind": "drawing", "alt": "The box of one tonne of hydrogen, computed. In: methane for the gas 1.99 tonnes, methane for the fire 0.41 tonnes, water 4.47 tonnes. Out: carbon dioxide from the equation 5.46 tonnes, carbon dioxide from the fire 1.12 tonnes. Heat: 120 gigajoules in all the methane, as much as the tonne of hydrogen gives when it burns."}</metadata>
+<!-- figure t4-03-one-tonne-of-hydrogen from figs/T4/t4-03-one-tonne-of-hydrogen.py, function way; fig:rfm-one-tonne -->
+<metadata id="m3-figure">{"name": "t4-03-one-tonne-of-hydrogen", "source": "figs/T4/t4-03-one-tonne-of-hydrogen.py", "function": "way", "labels": ["fig:rfm-one-tonne"], "sha256": "d06eb74e8218e5c65959facd206e996bd7528fcb70795c0622a60737d9b8726e", "kind": "drawing", "alt": "The box of one tonne of hydrogen, computed. In: methane for the gas 1.99 tonnes, methane for the fire 0.41 tonnes, water 4.47 tonnes. Out: carbon dioxide from the equation 5.46 tonnes, carbon dioxide from the fire 1.12 tonnes. Heat: 120 gigajoules in all the methane, as much as the tonne of hydrogen gives when it burns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

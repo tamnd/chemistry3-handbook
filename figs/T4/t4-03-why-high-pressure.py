@@ -11,7 +11,7 @@ PUMP = 3 * 18.0e-6 * 24e5 / 1000                            # kJ for three moles
 
 
 @figure("t4-03-why-high-pressure", size=(FULL, H), kind="drawing",
-        alt="Two ways to a gas at 25 bar, with the least work for one mole of methane. Press first: one mole of methane takes 8 kilojoules, and three moles of liquid water take a tenth of a kilojoule. Press later: four moles of hydrogen take 32 kilojoules. But at 25 bar 87 percent of the methane reacts, and at 1 bar nearly all.")
+        alt="Two ways to a gas at 25 bar, with the least work for one mole of methane. Press first: one mole of methane takes 8 kilojoules, and three moles of liquid water take a tenth of a kilojoule. Press later: four moles of hydrogen take 32 kilojoules. But at 25 bar 80 percent of the methane reacts, and at 1 bar nearly all.")
 def way(c):
     page(c, FULL, H)
     assert round(PRESS, 1) == 8.0 and round(PUMP, 2) == 0.13 and round(4 * PRESS) == 32

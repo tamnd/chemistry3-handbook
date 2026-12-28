@@ -13,16 +13,16 @@ title: Answers
 
 ::: answer chk:rfm-reforming
 1. $120/0.150 = 800$ K, that is 527 °C. The products win above it, because both signs are positive.
-2. About 48 percent. At 1 bar the same share needs only about 510 °C.
+2. About 44 percent. At 1 bar the same share needs only about 500 °C.
 3. A catalyst does not move the equilibrium. It lets the gas come to rest sooner, at the same place.
 4. It pushes more methane over, and it takes carbon off the nickel.
 :::
 
 ::: answer chk:rfm-shift
-1. About 3.6 percent at 400 °C, and about 0.6 percent at 250 °C.
+1. About 2.8 percent at 400 °C, and about 0.5 percent at 250 °C.
 2. It does nothing for the equilibrium. Two molecules become two molecules.
 3. Yes. Steam stands below the line, so more of it takes more carbon monoxide with it. But steam costs heat, and the plant has to pay for it.
-4. At 600 °C both are done badly. The constant of the reforming is only 0.79 and that of the shift only 2.2. And the copper of the cool bed would grow together in such heat.
+4. At 600 °C both are done badly. The constant of the reforming is only 0.52 and that of the shift only 2.7. And the copper of the cool bed would grow together in such heat.
 :::
 
 ::: answer chk:rfm-fire
@@ -63,17 +63,17 @@ title: Answers
 :::
 
 ::: answer exr:rfm-read-k
-*(a)* 231, 11 and 0.66. *(c)* 94, 77 and 45 percent. *(d)* At about 746 °C by the graph.
+*(a)* 236, 12 and 0.91. *(c)* 94, 78 and 49 percent. *(d)* At about 820 °C by the graph.
 :::
 
 ::: solution exr:rfm-read-k
-*(a)* The curve gives 231, 11 and 0.66. If you have read 200, 10 and 0.7, you have read well, because the axis goes in steps of ten times.
+*(a)* The curve gives 236, 12 and 0.91. If you have read 200, 10 and 0.9, you have read well, because the axis goes in steps of ten times.
 
 *(b)* At rest there are $y$ moles of carbon dioxide and of hydrogen, and $1-y$ of carbon monoxide and of steam. Two molecules become two, so the whole amount and the pressure fall out, and $K = y \cdot y/((1-y)(1-y))$.
 
-*(c)* The root gives $\sqrt K = y/(1-y)$, so $y = \sqrt K/(1 + \sqrt K)$. For 231 it is $15.2/16.2 = 0.94$, for 11 it is 0.77 and for 0.66 it is 0.45.
+*(c)* The root gives $\sqrt K = y/(1-y)$, so $y = \sqrt K/(1 + \sqrt K)$. For 236 it is $15.4/16.4 = 0.94$, for 12 it is 0.78 and for 0.91 it is 0.49.
 
-*(d)* Half of it reacts when $K = 1$. The curve crosses this line near 746 °C. The rule of @prop:rfm-turning gives 705 °C, because it takes the heat at 25 °C and leaves it there. That is a small gap for such a simple rule.
+*(d)* Half of it reacts when $K = 1$. The curve crosses this line near 820 °C. The rule of @prop:rfm-turning gives 705 °C, because it takes the heat and the entropy at 25 °C and leaves them there. The gap is large, and still the rule is off by only 0.4 in $\ln K$. Near $K = 1$ the curve lies so flat that a small step in height is a long way to the side.
 :::
 
 ::: answer exr:rfm-coal-tonne
@@ -107,19 +107,19 @@ One tonne of hydrogen is $10^6/2.016 = 496\,000$ mol. Each mole of carbon gives 
 ## Two ideas at once
 
 ::: answer exr:rfm-ten-bar
-*(a)* About 99, 81 and 62 percent. *(b)* About 821 °C. *(c)* 0.083 of methane, 1.791 of steam, 0.625 of carbon monoxide, 0.292 of carbon dioxide, 3.043 of hydrogen. *(d)* 348, it fits. *(e)* 0.79 to 0.80, it fits.
+*(a)* About 99, 75 and 56 percent. *(b)* About 827 °C. *(c)* 0.134 of methane, 1.791 of steam, 0.523 of carbon monoxide, 0.343 of carbon dioxide, 2.941 of hydrogen. *(d)* 169, it fits. *(e)* 1.08, it fits.
 :::
 
 ::: solution exr:rfm-ten-bar
-*(b)* Go from 81 percent at 750 °C straight to the right until you meet the curve of 25 bar. It is there at about 821 °C. So 15 bar more cost about 70 degrees in the wall of the tube.
+*(b)* Go from 75 percent at 750 °C straight to the right until you meet the curve of 25 bar. It is there at about 827 °C. So 15 bar more cost almost 80 degrees in the wall of the tube.
 
-*(c)* Methane: $1 - 0.917 = 0.083$. Carbon monoxide: what was made less what the shift took, $0.917 - 0.292 = 0.625$. Steam: $3 - 0.917 - 0.292 = 1.791$. Hydrogen: $3 \times 0.917 + 0.292 = 3.043$. Together they are 5.834 mol.
+*(c)* Methane: $1 - 0.866 = 0.134$. Carbon monoxide: what was made less what the shift took, $0.866 - 0.343 = 0.523$. Steam: $3 - 0.866 - 0.343 = 1.791$. Hydrogen: $3 \times 0.866 + 0.343 = 2.941$. Together they are 5.732 mol.
 
-*(d)* Each pressure is the share of the moles times 10 bar: methane 0.142, steam 3.07, carbon monoxide 1.071, carbon dioxide 0.50 and hydrogen 5.216 bar. Then
+*(d)* Each pressure is the share of the moles times 10 bar: methane 0.234, steam 3.125, carbon monoxide 0.912, carbon dioxide 0.598 and hydrogen 5.131 bar. Then
 
-$$ \frac{1.071 \times 5.216^3}{0.142 \times 3.07} = 348 . $$
+$$ \frac{0.912 \times 5.131^3}{0.234 \times 3.125} = 168 . $$
 
-*(e)* $0.50 \times 5.216/(1.071 \times 3.07) = 0.79$. The last digit is lost in our rounding.
+*(e)* $0.598 \times 5.131/(0.912 \times 3.125) = 1.08$. In *(d)* the last digit is lost in our rounding.
 :::
 
 ::: answer exr:rfm-why-two-beds
@@ -127,11 +127,11 @@ The hot bed is quick and the cool bed goes far. The heat is not thrown away, it 
 :::
 
 ::: solution exr:rfm-why-two-beds
-*(a)* A thermometer climbs in the first bed from 350 to about 443 °C, because the shift gives heat, and then nothing more happens. The cooler brings the gas down to 200 °C, and in the second bed it climbs only to 243 °C.
+*(a)* A thermometer climbs in the first bed from 350 to about 421 °C, because the shift gives heat, and then nothing more happens. The cooler brings the gas down to 200 °C, and in the second bed it climbs only to 226 °C.
 
 *(b)* In the hot bed the molecules meet hard and often, so the reaction is quick in both directions. It comes to rest while a good part of the carbon monoxide is still there. In the cool bed the way back is much rarer than the way forward, so nearly all of it can go over. It needs a better catalyst there, because all is slower.
 
-*(c)* At 443 °C the constant is 7, and at 243 °C it is about 98. With so much steam this takes the carbon monoxide from 0.21 mol down to 0.02 mol.
+*(c)* At 421 °C the constant is 10, and at 226 °C it is about 139. With so much steam this takes the carbon monoxide from 0.13 mol down to 0.013 mol.
 
 *(d)* No. The cooler makes steam, and the plant needs three moles of it for each mole of methane.
 :::
@@ -203,7 +203,7 @@ In *(c)* the whole amount is $2 + 2x$, and $(1+x)(1-x) = 1 - x^2$. In *(d)* take
 :::
 
 ::: answer exr:rfm-pressure-and-share
-*(d)* $x = 1\big/\sqrt{1 + \dfrac{\sqrt{27}\;p}{2\sqrt K}}$. *(e)* 0.964, 0.754 and 0.587.
+*(d)* $x = 1\big/\sqrt{1 + \dfrac{\sqrt{27}\;p}{2\sqrt K}}$. *(e)* 0.948, 0.684 and 0.510.
 :::
 
 ::: solution exr:rfm-pressure-and-share
@@ -217,7 +217,7 @@ $$ K = \frac{x\,(3x)^3}{(1-x)^2} \cdot \frac{p^2}{(2+2x)^2} = \frac{27\,x^4 p^2}
 
 *(d)* The root gives $\sqrt K = \dfrac{\sqrt{27}\,x^2 p}{2\,(1-x^2)}$. So $\dfrac{1 - x^2}{x^2} = \dfrac{\sqrt{27}\,p}{2\sqrt K}$, and $\dfrac{1}{x^2}$ is one more than this.
 
-*(e)* $\sqrt{1171} = 34.2$, and $\sqrt{27}/2 = 2.598$. At 1 bar the fraction is 0.0759 and $x = 0.964$. At 10 bar it is 0.759 and $x = 0.754$. At 25 bar it is 1.898 and $x = 0.587$.
+*(e)* $\sqrt{524} = 22.9$, and $\sqrt{27}/2 = 2.598$. At 1 bar the fraction is 0.1135 and $x = 0.948$. At 10 bar it is 1.135 and $x = 0.684$. At 25 bar it is 2.837 and $x = 0.510$.
 
 *(f)* The shift takes a little carbon monoxide, and that pulls the reforming forward. It makes the same amount of hydrogen, and that pushes back. There is three times as much hydrogen as carbon monoxide, so its share grows only by a third as much, but it counts with the power of three. The two just cancel each other. What is left is the steam that the shift has eaten, and there was little of it. So the methane loses. With much steam this loss is small beside the rest.
 :::
@@ -227,17 +227,17 @@ Say first what one mole of methane that goes *in* costs. Only the share $x$ of i
 :::
 
 ::: answer exr:rfm-best-steam
-*(a)* $(a\,S + 400\,(1-x))/x$. *(b)* 404, 273, 264, 291 and 333 kJ. *(c)* 352, 195, 161, 162 and 176 kJ. *(d)* Near 3, and with $a = 30$ between 3 and 4. *(e)* The carbon on the nickel.
+*(a)* $(a\,S + 400\,(1-x))/x$. *(b)* 532, 358, 323, 332 and 362 kJ. *(c)* 471, 271, 211, 195 and 199 kJ. *(d)* Near 3, and with $a = 30$ near 4. *(e)* The carbon on the nickel.
 :::
 
 ::: solution exr:rfm-best-steam
-*(b)* For S = 3: $(180 + 400 \times 0.127)/0.873 = 230.8/0.873 = 264$ kJ. The others go in the same way.
+*(b)* For S = 3: $(180 + 400 \times 0.198)/0.802 = 259.2/0.802 = 323$ kJ. The others go in the same way.
 
-*(d)* The rows fall steeply from 1 to 2, are nearly flat from 2 to 4, and climb slowly. With the dearer steam the lowest point is a little under 3. With the cheaper steam it moves to the right, to about 3.5. A flat bottom is good news: a small mistake costs little.
+*(d)* The rows fall steeply from 1 to 2, are nearly flat around their lowest point, and climb slowly. With the dearer steam the lowest point is a little above 3. With the cheaper steam it moves to the right, to about 4. A flat bottom is good news: a small mistake costs little.
 
-*(e)* The sum says that S/C = 2 costs only 9 kJ more than 3. In a real tube carbon can grow on the ring when the steam gets short, and then the tube is hot and shut (@fig:rfm-carbon-on-ring). That is no price for each mole. It is a wall. A model that does not know the wall will send you through it.
+*(e)* The sum says that S/C = 2 costs 35 kJ more than 3, and that is a price that one could pay. In a real tube carbon can grow on the ring when the steam gets short, and then the tube is hot and shut (@fig:rfm-carbon-on-ring). That is no price for each mole. It is a wall. A model that does not know the wall will send you through it.
 
-Both prices in this problem are invented. The shape of the row is the lesson, and not the 264.
+Both prices in this problem are invented. The shape of the row is the lesson, and not the 323.
 :::
 
 ::: hint exr:rfm-wrong-row
@@ -245,26 +245,26 @@ From @eq:rfm-straight-line: the heat is $-R$ times the change of $\ln K$ divided
 :::
 
 ::: answer exr:rfm-wrong-row
-*(b)* In the shift, at 700 °C. *(c)* 0.22. *(d)* 0.42 for 0.22, one digit. *(e)* No. *(f)* Hardly.
+*(b)* In the shift, at 700 °C. *(c)* 0.48. *(d)* 0.67 for 0.47, one digit. *(e)* No. *(f)* Hardly.
 :::
 
 ::: solution exr:rfm-wrong-row
-*(a)* For the first pair of the shift: $-8.314 \times (2.40 - 3.65)/(1.4856 - 1.7447) = -40.1$ kJ. All of them:
+*(a)* For the first pair of the shift: $-8.314 \times (2.50 - 3.71)/(1.4856 - 1.7447) = -38.8$ kJ. All of them:
 
 | Between | 300 and 400 | 400 and 500 | 500 and 600 | 600 and 700 | 700 and 800 | 800 and 900 | 900 and 1000 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| reforming, kJ | 221 | 226 | 231 | 235 | 240 | 245 | 248 |
-| shift, kJ | −40.1 | −39.8 | −39.9 | −24.7 | −56.4 | −38.7 | −37.3 |
+| reforming, kJ | 219 | 221 | 223 | 225 | 226 | 227 | 227 |
+| shift, kJ | −38.8 | −37.6 | −36.5 | −21.9 | −51.2 | −33.5 | −33.6 |
 
-*(b)* The shift jumps to −24.7 and then to −56.4. The point at 700 °C belongs to both pairs. A point that is too high makes the slope before it too flat and the slope behind it too steep.
+*(b)* The shift jumps to −21.9 and then to −51.2. The point at 700 °C belongs to both pairs. A point that is too high makes the slope before it too flat and the slope behind it too steep.
 
-*(c)* Draw a straight line against $1/T$ from 600 to 800 °C: $0.77 - 1.00 \times (1.1453 - 1.0276)/(1.1453 - 0.9318) = 0.77 - 0.55 = 0.22$. With it both heats become about −39.
+*(c)* Draw a straight line against $1/T$ from 600 to 800 °C: $0.98 - 0.90 \times (1.1453 - 1.0276)/(1.1453 - 0.9318) = 0.98 - 0.50 = 0.48$. The computer had 0.47. With it the two heats become −36 and −34, and they fit between their neighbours.
 
-*(d)* One digit was typed wrongly, 4 for 2. The number still looks good to the eye, because the row still falls.
+*(d)* One digit was typed wrongly, 6 for 4. The number still looks good to the eye, because the row still falls.
 
-*(e)* No. They grow in even steps, and there is a reason: the four molecules of the products take up more heat for each degree than the two before them. That is the bend of @eq:rfm-bend.
+*(e)* No. They grow in small steps that get smaller, and there is a reason. The four molecules of the products take up more heat for each degree than the two before them, and this lead melts away when it gets hot (@sec:rfm-k-compare).
 
-*(f)* The constant would be 1.52 and not 1.24. On an axis that has to reach 38 for 300 °C, this is a shift of less than one percent of its height. A straight line shows it, because the eye is good at straight lines.
+*(f)* The constant would be 1.95 and not 1.60. On an axis that has to reach 41 for 300 °C, this is a shift of less than one percent of its height. A straight line shows it, because the eye is good at straight lines.
 :::
 
 ::: hint exr:rfm-drinks
@@ -304,7 +304,7 @@ $pV = nRT$ for one second. The volume of one second is a cylinder: its length is
 
 *(d)* The volume is 25 times as large, so the pipe is 5 times as wide, 2 to 3 m. And all vessels behind it would grow in the same way. This is another reason to press early.
 
-*(e)* $2040 \times 2.016 \times 86\,400$ g = 355 t. One pipe that a child could put its arms around feeds millions of fields. The steam that did not react is not in our sum, and neither is the loop of the next chapter.
+*(e)* $2040 \times 2.016 \times 86\,400$ g = 355 t. One pipe that you could put your arms around carries the hydrogen for the fertilizer of some six million hectares, if a hectare gets 100 kg of nitrogen in a year. The steam that did not react is not in our sum, and neither is the loop of the next chapter.
 :::
 
 ::: hint exr:rfm-last-bed
@@ -312,7 +312,7 @@ Everything that reacts takes one CO and one H₂O and gives one CO₂ and one H�
 :::
 
 ::: answer exr:rfm-last-bed
-*(b)* $K = \dfrac{(A-c)(C-c)}{c\,(D+c)}$. *(d)* Only its own temperature at the end. *(e)* It fits, and it is 0.6 percent.
+*(b)* $K = \dfrac{(A-c)(C-c)}{c\,(D+c)}$. *(d)* Only its own temperature at the end. *(e)* It fits, and it is 0.5 percent.
 :::
 
 ::: solution exr:rfm-last-bed
@@ -324,5 +324,5 @@ Everything that reacts takes one CO and one H₂O and gives one CO₂ and one H�
 
 *(d)* $A$, $C$ and $D$ are the same before the first bed and behind the last one. So the last $c$ depends on the last $K$ and on nothing else, and $K$ depends on the temperature with which the gas *leaves* the last bed. The beds in front do two other things. They take most of the heat, so that the last bed stays cool. And they save the good catalyst some work.
 
-*(e)* $\dfrac{0.846 \times 3.465}{0.0267 \times 1.281} = 86$. The dry gas is the carbon monoxide and dioxide with 0.873, the hydrogen with 3.465 and the methane with 0.127, together 4.465 mol. $0.0267/4.465 = 0.6$ percent. This is the number that you have read in the question behind Section 3.
+*(e)* $\dfrac{0.782 \times 3.188}{0.0196 \times 1.416} = 90$. The dry gas is the carbon monoxide and dioxide with 0.802, the hydrogen with 3.188 and the methane with 0.198, together 4.188 mol. $0.0196/4.188 = 0.5$ percent. This is the number that you have read in the question behind Section 3.
 :::

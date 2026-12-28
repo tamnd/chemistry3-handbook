@@ -1,25 +1,27 @@
 """T4, Chapter 3, Section 3. A hot bed, a cooler, a cool bed: the carbon monoxide and the temperature after each."""
 
-from _t4_03 import ENERGY, FULL, MASS, SHIFT, TUBE, arrow, bed, dry, figure, page, root, says, standard, stream, unit, words
-from _t4_numbers import GAS
+from _t4_03 import ENERGY, FULL, MASS, SHIFT, TUBE, arrow, bed, dry, figure, page, root, says, stream, unit, words
+from _t4_numbers import GAS, warmed
 
 H = 2.0
-WARM = -1000 * standard("shift")[0] / sum(GAS[g][2] * n for g, n in TUBE.items())            # K for one mole of CO that is shifted
 
 
 def adiabatic(gas, inlet):
     """The temperature after a bed that loses no heat, and the gas."""
-    t = root(lambda t: t - inlet - WARM * (gas["CO"] - bed(gas, t)["CO"]), inlet, inlet + 300)
+    def heat(mix, t):
+        return sum(n * (1000 * GAS[g][0] + warmed(g, t + 273.15)[0]) for g, n in mix.items())
+
+    t = root(lambda t: heat(bed(gas, t), t) - heat(gas, inlet), inlet, inlet + 300)
     return t, bed(gas, t)
 
 
 @figure("t4-03-two-beds-in-a-row", size=(FULL, H), kind="drawing",
-        alt="Gas with 15.8 percent carbon monoxide goes at 350 degrees Celsius into a hot bed and leaves at 443 degrees with 4.9 percent. A cooler takes heat out. The gas goes at 200 degrees into a cool bed and leaves at 243 degrees with 0.5 percent.")
+        alt="Gas with 13.2 percent carbon monoxide goes at 350 degrees Celsius into a hot bed and leaves at 421 degrees with 3.3 percent. A cooler takes heat out. The gas goes at 200 degrees into a cool bed and leaves at 226 degrees with 0.3 percent.")
 def way(c):
     page(c, FULL, H)
     t1, g1 = adiabatic(TUBE, 350)
     t2, g2 = adiabatic(g1, 200)
-    assert (round(t1), round(dry(g1, "CO"), 1), round(t2), round(dry(g2, "CO"), 1)) == (443, 4.9, 243, 0.5), (t1, t2, dry(g1, "CO"), dry(g2, "CO"))
+    assert (round(t1), round(dry(g1, "CO"), 1), round(t2), round(dry(g2, "CO"), 1)) == (421, 3.3, 226, 0.3), (t1, t2, dry(g1, "CO"), dry(g2, "CO"))
     y = 2.95
     hot = unit(c, 3.6, y, ["hot bed", "iron oxide"], w=2.2, h=1.5, colour=ENERGY, strong=True)
     cool = unit(c, 6.75, y, "cooler", w=1.7, h=1.0)

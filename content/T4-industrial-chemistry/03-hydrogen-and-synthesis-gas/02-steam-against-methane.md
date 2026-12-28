@@ -50,7 +50,7 @@ $$ T_1 = \frac{206\,100}{214.6} \ \text{K} = \qty{960}{K} = \qty{687}{\degree C}
 Four pairs of signs. Two of them have a turning temperature. In the moving version you set the heat and the entropy, and the line turns.
 :::
 
-How far can you trust this number? It is a rough guide. Heat and entropy change a little with the temperature, because hot gases take up heat, and three hydrogen and one carbon monoxide take up more than methane and steam. When one counts this, $K = 1$ comes at about 607 °C, 80 degrees earlier. The data lab at the end of this chapter lets you find both numbers. The direction stays the same, and so does the lesson: in a warm room nothing, in a red-hot tube nearly all. From here on, all curves count the heat capacities.
+How far can you trust this number? It is a rough guide. Heat and entropy change a little with the temperature, because hot gases take up heat, and three hydrogen and one carbon monoxide take up more than methane and steam. When one counts this, $K = 1$ comes at about 619 °C, almost 70 degrees earlier. The data lab at the end of this chapter goes a part of this way with you. The direction stays the same, and so does the lesson: in a warm room nothing, in a red-hot tube nearly all. From here on, all curves count the heat capacities, and also that these change with the temperature [@nistheats2026; @nistmethane2026; @nistcarbonmonoxide2026].
 
 ## How much is left? {#sec:rfm-left}
 
@@ -62,22 +62,22 @@ Four pressures stand above the line and two below it. If you press the whole gas
 The share of the methane that has reacted when the gas has come to rest, for three pressures. The three squares are the numbers of the example.
 :::
 
-So in the question at the beginning of the chapter it is the tube with 25 bar that has more methane left. At 1 bar and 850 °C you look for the rest of the methane in vain: it is one part in three thousand. At 25 bar 13 percent are still there (@fig:rfm-methane-left).
+So in the question at the beginning of the chapter it is the tube with 25 bar that has more methane left. At 1 bar and 850 °C you look for the rest of the methane in vain: it is less than one part in a thousand. At 25 bar 20 percent are still there (@fig:rfm-methane-left).
 
 If your answer was "the same, because $K$ is the same", you were half right. $K$ *is* the same in both tubes. It depends on the temperature and on nothing else. But the same $K$ allows different mixtures, and the pressure chooses among them.
 
 ::: example ex:rfm-tube-at-25-bar (A tube at 25 bar)
-*The question.* One mole of methane and three moles of steam come to rest at 850 °C and 25 bar. A program has solved @eq:rfm-law together with the law of the shift: 0.873 mol of the methane has reacted, and 0.261 mol of carbon dioxide is there. What is in the gas? Does it fit $K = 1171$?
+*The question.* One mole of methane and three moles of steam come to rest at 850 °C and 25 bar. A program has solved @eq:rfm-law together with the law of the shift: 0.802 mol of the methane has reacted, and 0.311 mol of carbon dioxide is there. What is in the gas? Does it fit $K = 524$?
 
-*The moles.* Methane: $1 - 0.873 = 0.127$. Carbon atoms that reacted: 0.873, and 0.261 of them are carbon dioxide, so carbon monoxide is 0.612. Each methane that reacted gave 3 hydrogen, and each carbon dioxide one more: $3 \times 0.873 + 0.261 = 2.880$. Steam: $3 - 0.873 - 0.261 = 1.866$. The sum is 5.746 mol.
+*The moles.* Methane: $1 - 0.802 = 0.198$. Carbon atoms that reacted: 0.802, and 0.311 of them are carbon dioxide, so carbon monoxide is 0.491. Each methane that reacted gave 3 hydrogen, and each carbon dioxide one more: $3 \times 0.802 + 0.311 = 2.717$. Steam: $3 - 0.802 - 0.311 = 1.887$. The sum is 5.604 mol.
 
-*The pressures* are the shares times 25 bar: 0.553 bar of methane, 8.119 of steam, 2.663 of carbon monoxide and 12.53 of hydrogen.
+*The pressures* are the shares times 25 bar: 0.883 bar of methane, 8.418 of steam, 2.190 of carbon monoxide and 12.12 of hydrogen.
 
 *The law.*
-$$ \frac{2.663 \times 12.53^3}{0.553 \times 8.119} = 1.17 \times 10^3 . $$
+$$ \frac{2.190 \times 12.12^3}{0.883 \times 8.418} = 525 . $$
 It fits.
 
-*Other temperatures.* The same sum gives 62 percent at 750 °C, 87 percent at 850 °C and 94 percent at 900 °C.
+*Other temperatures.* The same sum gives 56 percent at 750 °C, 80 percent at 850 °C and 89 percent at 900 °C.
 
 *Look back.* A mixture that you did not compute yourself can still be checked by you, with four numbers and one line. Do this with every program.
 :::
@@ -88,7 +88,7 @@ What helps, if the pressure must stay? Two things. The first is heat, as the cur
 The same share against the moles of steam for one mole of methane, at 25 bar. In the moving version you set the steam, the temperature and the pressure.
 :::
 
-The number on the lower axis is called the *steam to carbon ratio*, S/C. From 1 to 2 it wins 20 percent of the methane, from 4 to 5 only 3 (@fig:rfm-steam-helps, the line for 850 °C). Each mole of steam has to be boiled and heated, so one stops where the next mole costs more than it brings. Plants take 2.5 to 3 [@wikipediasteamreforming2026].
+The number on the lower axis is called the *steam to carbon ratio*, S/C. From 1 to 2 it wins 19 percent of the methane, from 4 to 5 only 5 (@fig:rfm-steam-helps, the line for 850 °C). Each mole of steam has to be boiled and heated, so one stops where the next mole costs more than it brings. Plants take 2.5 to 3 [@wikipediasteamreforming2026].
 
 ## Tubes in a fire {#sec:rfm-tubes}
 

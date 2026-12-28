@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t4-03-sum-of-two-heats from figs/T4/t4-03-sum-of-two-heats.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-sum-of-two-heats", "source": "figs/T4/t4-03-sum-of-two-heats.py", "function": "way", "labels": [], "sha256": "729be79bd163396a61766951ba5bb72907052360c01280b0c096f806f2ae8c1c", "kind": "graph", "alt": "A graph of heat in kilojoules for one mole of methane against the moles of oxygen from 0 to 1. The heat of reforming begins at plus 206 and falls to plus 103. The heat of burning falls from 0 to minus 401. The sum begins at plus 206, crosses zero at 0.41 moles of oxygen, and ends at minus 298."}</metadata>
+<!-- figure t4-03-sum-of-two-heats from figs/T4/t4-03-sum-of-two-heats.py, function way; fig:rfm-sum-of-two-heats -->
+<metadata id="m3-figure">{"name": "t4-03-sum-of-two-heats", "source": "figs/T4/t4-03-sum-of-two-heats.py", "function": "way", "labels": ["fig:rfm-sum-of-two-heats"], "sha256": "fd2d2066c979b0329cde2fd89c23f76c38c954e9dcd0707407fac8fe00f1c3af", "kind": "graph", "alt": "A graph of heat in kilojoules for one mole of methane against the moles of oxygen from 0 to 1. The heat of reforming begins at plus 206 and falls to plus 103. The heat of burning falls from 0 to minus 401. The sum begins at plus 206, crosses zero at 0.41 moles of oxygen, and ends at minus 298."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

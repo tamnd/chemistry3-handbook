@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure t4-03-sulfur-first from figs/T4/t4-03-sulfur-first.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-sulfur-first", "source": "figs/T4/t4-03-sulfur-first.py", "function": "way", "labels": [], "sha256": "c63735969311cbcf6921674267d720b49c832e7f50a4819144f1b9d170ca5450", "kind": "particles", "alt": "Two pictures. On the left hydrogen sulfide meets a bed of zinc oxide: the sulfur atom stays in the solid, and water flies off, so methane goes on alone. On the right there is no such bed: sulfur atoms sit on the nickel surface, and a methane molecule finds no free place."}</metadata>
+<!-- figure t4-03-sulfur-first from figs/T4/t4-03-sulfur-first.py, function way; fig:rfm-sulfur-first -->
+<metadata id="m3-figure">{"name": "t4-03-sulfur-first", "source": "figs/T4/t4-03-sulfur-first.py", "function": "way", "labels": ["fig:rfm-sulfur-first"], "sha256": "e56116b531415c8839984391e53dfaa1bda4337a31f4ebc02fe94803c2808f83", "kind": "particles", "alt": "Two pictures. On the left hydrogen sulfide meets a bed of zinc oxide: the sulfur atom stays in the solid, and water flies off, so methane goes on alone. On the right there is no such bed: sulfur atoms sit on the nickel surface, and a methane molecule finds no free place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

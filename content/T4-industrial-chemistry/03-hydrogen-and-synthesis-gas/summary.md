@@ -27,8 +27,8 @@ The chapter as three cards.
 | Sign or formula | Meaning | Where |
 | ----------------------------------- | -------------------------------- | ---------------- |
 | $T_1 = \Delta H^\circ/\Delta S^\circ$ | turning temperature, with $K = 1$ | @eq:rfm-turning |
-| $\ce{CH4 + H2O <=> CO + 3 H2}$ | reforming, $+206.1$ kJ/mol, turns at 687 °C | @eq:rfm-reforming |
-| $\ce{CO + H2O <=> CO2 + H2}$ | shift, $-41.2$ kJ/mol, turns at 705 °C | @eq:rfm-shift |
+| $\ce{CH4 + H2O <=> CO + 3 H2}$ | reforming, $+206.1$ kJ/mol, turns at 687 °C by the simple rule | @eq:rfm-reforming |
+| $\ce{CO + H2O <=> CO2 + H2}$ | shift, $-41.2$ kJ/mol, turns at 705 °C by the simple rule | @eq:rfm-shift |
 | $\ce{CH4 + 2 H2O -> CO2 + 4 H2}$ | both together, $+164.9$ kJ/mol | @eq:rfm-sum-of-both |
 | S/C | moles of steam for one mole of methane, in plants 2.5 to 3 | @sec:rfm-left |
 | $q(x) = 206.1\,(1 - x/2) - 802.3\,x/2$ | heat into the gas in kJ, with $x$ mol of oxygen | @eq:rfm-sum |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.4pt" height="226.87pt" viewBox="0 0 372.4 226.87">
-<!-- figure t4-03-tubes-in-a-furnace from figs/T4/t4-03-tubes-in-a-furnace.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-tubes-in-a-furnace", "source": "figs/T4/t4-03-tubes-in-a-furnace.py", "function": "way", "labels": [], "sha256": "b4b5d5d4f8068076d8f4f0497921252c347e61761e7a3b1f7f61a0393c862d1c", "kind": "apparatus", "alt": "A furnace cut open, with flames between three upright tubes. Methane and steam come from above, carbon monoxide and hydrogen leave below, and the smoke of the fire leaves through a chimney of its own. On the right one tube is drawn larger: it is filled with rings of nickel on a ceramic body, and heat comes through its wall from both sides."}</metadata>
+<!-- figure t4-03-tubes-in-a-furnace from figs/T4/t4-03-tubes-in-a-furnace.py, function way; fig:rfm-tubes -->
+<metadata id="m3-figure">{"name": "t4-03-tubes-in-a-furnace", "source": "figs/T4/t4-03-tubes-in-a-furnace.py", "function": "way", "labels": ["fig:rfm-tubes"], "sha256": "23c2ea998f72fba1d508fff0b1424e922d94dbded8f9ab70b6fa3903c44f115e", "kind": "apparatus", "alt": "A furnace cut open, with flames between three upright tubes. Methane and steam come from above, carbon monoxide and hydrogen leave below, and the smoke of the fire leaves through a chimney of its own. On the right one tube is drawn larger: it is filled with rings of nickel on a ceramic body, and heat comes through its wall from both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
-<!-- figure t4-03-carbon-on-the-ring from figs/T4/t4-03-carbon-on-the-ring.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-carbon-on-the-ring", "source": "figs/T4/t4-03-carbon-on-the-ring.py", "function": "way", "labels": [], "sha256": "6fd944b259e8a5f7e15cfdae3046fe5209ec04b68689cdc6f67817293f721994", "kind": "drawing", "alt": "Two rings of a catalyst. On the left there is much steam: the dots of nickel on the ring are free, and the gas passes. On the right there is too little steam: black carbon covers the nickel dots and fills the hole of the ring, and the gas passes no more."}</metadata>
+<!-- figure t4-03-carbon-on-the-ring from figs/T4/t4-03-carbon-on-the-ring.py, function way; fig:rfm-carbon-on-ring -->
+<metadata id="m3-figure">{"name": "t4-03-carbon-on-the-ring", "source": "figs/T4/t4-03-carbon-on-the-ring.py", "function": "way", "labels": ["fig:rfm-carbon-on-ring"], "sha256": "cc3972345f134b757ee124dec9746a8c196ce76d63ff3bdca68196840509cb46", "kind": "drawing", "alt": "Two rings of a catalyst. On the left there is much steam: the dots of nickel on the ring are free, and the gas passes. On the right there is too little steam: black carbon covers the nickel dots and fills the hole of the ring, and the gas passes no more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

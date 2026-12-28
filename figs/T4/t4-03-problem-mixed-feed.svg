@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure t4-03-problem-mixed-feed from figs/T4/t4-03-problem-mixed-feed.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-problem-mixed-feed", "source": "figs/T4/t4-03-problem-mixed-feed.py", "function": "way", "labels": [], "sha256": "231ca9ac4534df71683a999dcc9b57ad7d449c2e10da72c0f1dc2c89fca78c29", "kind": "graph", "alt": "A graph of the moles of hydrogen for one mole of carbon monoxide against the share of carbon dioxide among the partners of methane, from 0 to 1. The curve falls from 3 at 0 through 2 at one third and 1.67 at one half to 1 at 1, first steeply and then more slowly."}</metadata>
+<!-- figure t4-03-problem-mixed-feed from figs/T4/t4-03-problem-mixed-feed.py, function way; fig:rfm-problem-mixed-feed -->
+<metadata id="m3-figure">{"name": "t4-03-problem-mixed-feed", "source": "figs/T4/t4-03-problem-mixed-feed.py", "function": "way", "labels": ["fig:rfm-problem-mixed-feed"], "sha256": "8f41b1df5239b97d9e5f40fac5f71a038545fb98d17dce71537689b8a47302b0", "kind": "graph", "alt": "A graph of the moles of hydrogen for one mole of carbon monoxide against the share of carbon dioxide among the partners of methane, from 0 to 1. The curve falls from 3 at 0 through 2 at one third and 1.67 at one half to 1 at 1, first steeply and then more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

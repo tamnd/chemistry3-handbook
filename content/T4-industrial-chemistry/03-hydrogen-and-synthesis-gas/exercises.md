@@ -21,7 +21,7 @@ Read the constant of the shift from @fig:rfm-shift-equilibrium.
 - *(a)* What is $K$ at 200, 400 and 850 °C?
 - *(b)* You begin with one mole of carbon monoxide and one mole of steam. The share $y$ reacts. Show that $K = y^2/(1-y)^2$.
 - *(c)* Find $y$ for the three temperatures.
-- *(d)* At which temperature does exactly half react? Read it from the graph.
+- *(d)* At which temperature does exactly half react? Read it from the graph, and compare it with the 705 °C of the simple rule.
 :::
 
 ::: exercise exr:rfm-coal-tonne {level=1 kind=computation}
@@ -53,9 +53,9 @@ Use @fig:rfm-methane-left, with three moles of steam for one mole of methane.
 
 - *(a)* How much of the methane reacts at 750 °C, at 1, 10 and 25 bar?
 - *(b)* To which temperature must a tube at 25 bar go to reach what a tube at 10 bar reaches at 750 °C?
-- *(c)* At 800 °C and 10 bar a program finds 0.917 mol of methane that has reacted, and 0.292 mol of carbon dioxide. List the moles of all five gases.
-- *(d)* Compute the pressures of the five gases and test @eq:rfm-law. The constant is 348.
-- *(e)* Test the shift in the same way. Its constant there is 0.80.
+- *(c)* At 800 °C and 10 bar a program finds 0.866 mol of methane that has reacted, and 0.343 mol of carbon dioxide. List the moles of all five gases.
+- *(d)* Compute the pressures of the five gases and test @eq:rfm-law. The constant is 169.
+- *(e)* Test the shift in the same way. Its constant there is 1.08.
 :::
 
 ::: exercise exr:rfm-why-two-beds {level=2 kind=context views=true}
@@ -115,12 +115,12 @@ How does the pressure act on the share of methane that reacts? Leave the shift o
 - *(b)* Write the moles of the four gases with $x$, and then their pressures.
 - *(c)* Show that $K = \dfrac{27\,x^4 p^2}{4\,(1-x^2)^2}$.
 - *(d)* Solve it for $x$. (There is no need for a quadratic equation.)
-- *(e)* Compute $x$ at 850 °C, where $K = 1171$, for 1, 10 and 25 bar.
-- *(f)* With the shift counted, the program gives 0.961, 0.739 and 0.572. Why is it always a little *less*? Look at what the shift does to the steam and to the hydrogen.
+- *(e)* Compute $x$ at 850 °C, where $K = 524$, for 1, 10 and 25 bar.
+- *(f)* With the shift counted, the program gives 0.941, 0.664 and 0.494. Why is it always a little *less*? Look at what the shift does to the steam and to the hydrogen.
 :::
 
 ::: exercise exr:rfm-best-steam {level=3 kind=computation}
-At 850 °C and 25 bar the share of methane that reacts is 0.572, 0.773, 0.873, 0.926 and 0.955 for S/C = 1, 2, 3, 4 and 5 (@fig:rfm-steam-helps). Each mole of steam costs $a$ kJ of heat, and this is what cannot be got back. Each mole of methane that does *not* react costs 400 kJ, because it is worth less as a fuel than as a raw material. Both numbers are invented.
+At 850 °C and 25 bar the share of methane that reacts is 0.494, 0.686, 0.802, 0.874 and 0.919 for S/C = 1, 2, 3, 4 and 5 (@fig:rfm-steam-helps). Each mole of steam costs $a$ kJ of heat, and this is what cannot be got back. Each mole of methane that does *not* react costs 400 kJ, because it is worth less as a fuel than as a raw material. Both numbers are invented.
 
 - *(a)* Write the cost for one mole of methane that has reacted, as a formula with S, $x$ and $a$.
 - *(b)* Compute it for the five ratios with $a = 60$.
@@ -130,13 +130,13 @@ At 850 °C and 25 bar the share of methane that reacts is 0.572, 0.773, 0.873, 0
 :::
 
 ::: exercise exr:rfm-wrong-row {level=3 kind=data}
-A table of $\ln K$ has been typed from a computer, and one number in it is wrong. We have put the fault in ourselves.
+A table of $\ln K$, made with heat capacities that follow the temperature, has been typed from a computer, and one number in it is wrong. We have put the fault in ourselves.
 
 | °C | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1000 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | $1000/T$ | 1.7447 | 1.4856 | 1.2934 | 1.1453 | 1.0276 | 0.9318 | 0.8524 | 0.7855 |
-| reforming | −16.46 | −9.57 | −4.35 | −0.24 | 3.09 | 5.85 | 8.19 | 10.19 |
-| shift | 3.65 | 2.40 | 1.48 | 0.77 | 0.42 | −0.23 | −0.60 | −0.90 |
+| reforming | −16.54 | −9.73 | −4.62 | −0.65 | 2.53 | 5.13 | 7.30 | 9.13 |
+| shift | 3.71 | 2.50 | 1.63 | 0.98 | 0.67 | 0.08 | −0.24 | −0.51 |
 
 - *(a)* Compute for both rows the slope between each pair of neighbours, and make a heat of reaction of it. That gives twice seven heats.
 - *(b)* In which row does a heat jump, and at which temperature? Why do *two* heats go wrong and not one?
@@ -173,5 +173,5 @@ A plant puts three, four or five shift beds in a row, and the gas comes to rest 
 - *(b)* Write $K$ with $A$, $C$, $D$ and $c = n_\mathrm{CO}$.
 - *(c)* Show that for each $K$ there is exactly one $c$ between 0 and the smaller one of $A$ and $C$, if $D$ is positive. (What does the fraction do when $c$ grows?)
 - *(d)* So what decides how much carbon monoxide leaves the last bed? What do the other beds do then?
-- *(e)* The gas of @ex:rfm-tube-at-25-bar has $A = 0.873$, $C = 3.492$ and $D = 1.254$. Test that $c = 0.0267$ belongs to $K = 86$, the constant at 250 °C. How many percent of the dry gas is that? (There is still 0.127 mol of methane in it.)
+- *(e)* The gas of @ex:rfm-tube-at-25-bar has $A = 0.802$, $C = 3.208$ and $D = 1.396$. Test that $c = 0.0196$ belongs to $K = 90$, the constant at 250 °C. How many percent of the dry gas is that? (There is still 0.198 mol of methane in it.)
 :::

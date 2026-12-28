@@ -48,7 +48,7 @@ Add it to your sixteen numbers, and draw the new points in another colour.
 
 Do your own drawing first.
 
-| °C | $1000/T$ | reforming, line | with heat capacities | shift, line | with heat capacities |
+| °C | $1000/T$ | reforming, line | with the bend | shift, line | with the bend |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 300 | 1.745 | −17.44 | −16.46 | 3.58 | 3.65 |
 | 400 | 1.486 | −11.01 | −9.57 | 2.30 | 2.40 |
@@ -65,10 +65,16 @@ Do your own drawing first.
 
 **The bend.** $\Delta C_p^\circ$ is $+46.7$ J/(K mol) for reforming and $+3.2$ for the shift. With it, the slope of reforming between the first and the last point gives 231 kJ/mol, and that is a kind of mean over the way. At 25 °C it is 206.1, and at 650 °C it is 235. For the shift hardly anything happens, −39 in place of −41.
 
-**How wrong was the simple sum?** At 850 °C the line gives $\ln K = 3.74$, so $K = 42$. With the heat capacities it is 7.07, so $K = 1171$. The simple sum is almost *thirty times* too small. The temperature at which $K = 1$ moves from 687 to 607 °C.
+**How wrong was the simple sum?** At 850 °C the line gives $\ln K = 3.74$, so $K = 42$. With the bend it is 7.07, so $K = 1171$, almost *thirty times* as much. And the bend goes too far. It takes $\Delta C_p^\circ$ as fixed, and that is not true. Hot methane and hot steam begin to swing, and they take up more and more heat, so the lead of the products melts away. For reforming $\Delta C_p^\circ$ is 46 J/(K mol) at 25 °C, 26 at 400 °C and only 7 at 850 °C. When a program follows this with measured heat capacities [@nistheats2026; @nistmethane2026; @nistcarbonmonoxide2026], it finds $K = 524$. All curves of this chapter are made in this way.
 
-Is this much or little? It depends on the question. "Does this reaction need a fire?" Both answers say yes. "How much methane is left at 850 °C and 25 bar?" With the simple sum it is 47 percent, and with the better one 13. With the first number you would build the wrong plant. *A rough number is good for a direction and bad for a size.*
+| At 850 °C and 25 bar, S/C = 3 | $K$ of reforming | methane that is left | $K = 1$ at |
+| --- | ---: | ---: | ---: |
+| the line, heat and entropy fixed | 42 | 47 percent | 687 °C |
+| with the bend, $\Delta C_p^\circ$ fixed | 1171 | 13 percent | 607 °C |
+| heat capacities that follow the temperature | 524 | 20 percent | 619 °C |
 
-**What is still missing.** The heat capacities change with the temperature too, and at 25 bar gases are not quite ideal. We have left both out. So our curves are models, and a table for engineers has slightly different numbers.
+Is this much or little? It depends on the question. "Does this reaction need a fire?" All three answers say yes. "How much methane is left?" With the first number you would build the wrong plant, and with the second one you would promise too much. *A rough number is good for a direction and bad for a size.* And a correction is not yet the truth because it is a correction. Ask what it still leaves out.
+
+**What is still missing.** At 25 bar gases are not quite ideal, and a real tube does not quite come to rest. We have left both out. So our curves are models.
 
 **If your numbers are far away.** $\ln K$ is a thousand times too small: the heat was in kJ and $R$ in J. All points lie on one steep curve: you took degrees Celsius for $T$. The shift has the wrong sign: you took "in, less out".

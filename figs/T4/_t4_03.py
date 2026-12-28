@@ -52,8 +52,8 @@ assert round(turning("reforming") - 273.15) == 687 and round(turning("shift") - 
 assert (round(H_REF, 1), round(H_SHIFT, 1), round(H_ALL, 1), round(BURN_METHANE, 1)) == (206.1, -41.2, 164.9, 802.3)
 assert (round(CO2_EQUATION, 2), round(CO2_FIRE, 2), round(CO2_EQUATION + CO2_FIRE, 2)) == (5.46, 1.12, 6.58)
 assert round(OXYGEN, 3) == 0.409
-assert [round(dry(TUBE, g), 1) for g in ("CH4", "CO", "CO2", "H2")] == [3.3, 15.8, 6.7, 74.2]
-assert [round(dry(bed(TUBE, t), "CO"), 1) for t in (450, 400, 350, 250, 200)] == [5.1, 3.6, 2.3, 0.6, 0.2]
+assert [round(dry(TUBE, g), 1) for g in ("CH4", "CO", "CO2", "H2")] == [5.3, 13.2, 8.4, 73.1]
+assert [round(dry(bed(TUBE, t), "CO"), 1) for t in (450, 400, 350, 250, 200)] == [4.0, 2.8, 1.8, 0.5, 0.2]
 
 
 # ------------------------------------------------------------------------------------------ axes, curves, panels

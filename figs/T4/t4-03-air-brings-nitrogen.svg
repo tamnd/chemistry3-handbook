@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t4-03-air-brings-nitrogen from figs/T4/t4-03-air-brings-nitrogen.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-air-brings-nitrogen", "source": "figs/T4/t4-03-air-brings-nitrogen.py", "function": "way", "labels": [], "sha256": "2987297b756df05fb50677a43eb66b6d6aaf24edf6f8862d55132ce8a98f4d05", "kind": "drawing", "alt": "A row of boxes. One mole of methane with steam goes through tubes in a fire. In a second vessel air comes in: 0.30 mole of oxygen, which burns, and 1.13 mole of nitrogen, which only passes through. After the shift, and after carbon dioxide is taken out, 3.40 moles of hydrogen and 1.13 moles of nitrogen are left, three to one."}</metadata>
+<!-- figure t4-03-air-brings-nitrogen from figs/T4/t4-03-air-brings-nitrogen.py, function way; fig:rfm-air-brings-nitrogen -->
+<metadata id="m3-figure">{"name": "t4-03-air-brings-nitrogen", "source": "figs/T4/t4-03-air-brings-nitrogen.py", "function": "way", "labels": ["fig:rfm-air-brings-nitrogen"], "sha256": "3addfc8e78ebef06f450747fa2299505f073694b15ab83b96bc80bf3c91267e8", "kind": "drawing", "alt": "A row of boxes. One mole of methane with steam goes through tubes in a fire. In a second vessel air comes in: 0.30 mole of oxygen, which burns, and 1.13 mole of nitrogen, which only passes through. After the shift, and after carbon dioxide is taken out, 3.40 moles of hydrogen and 1.13 moles of nitrogen are left, three to one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t4-03-ring-of-nickel from figs/T4/t4-03-ring-of-nickel.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-ring-of-nickel", "source": "figs/T4/t4-03-ring-of-nickel.py", "function": "way", "labels": [], "sha256": "a2700e65937ce9a51903684a72fae4c7d74ae539c003a07d4100a6c7a87aab52", "kind": "particles", "alt": "Four pictures of a nickel surface. First a methane molecule comes near. Then three of its hydrogen atoms sit on the metal beside the carbon atom. Then the carbon atom is bare and an oxygen atom from water sits beside it. At last carbon monoxide and hydrogen molecules leave, and the surface is free again."}</metadata>
+<!-- figure t4-03-ring-of-nickel from figs/T4/t4-03-ring-of-nickel.py, function way; fig:rfm-ring-of-nickel -->
+<metadata id="m3-figure">{"name": "t4-03-ring-of-nickel", "source": "figs/T4/t4-03-ring-of-nickel.py", "function": "way", "labels": ["fig:rfm-ring-of-nickel"], "sha256": "99b1269b46ca97493c63b27040cda446553ea234a50404a925403df66940ae39", "kind": "particles", "alt": "Four pictures of a nickel surface. First a methane molecule comes near. Then three of its hydrogen atoms sit on the metal beside the carbon atom. Then the carbon atom is bare and an oxygen atom from water sits beside it. At last carbon monoxide and hydrogen molecules leave, and the surface is free again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

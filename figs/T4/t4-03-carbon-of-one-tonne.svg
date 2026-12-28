@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t4-03-carbon-of-one-tonne from figs/T4/t4-03-carbon-of-one-tonne.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-carbon-of-one-tonne", "source": "figs/T4/t4-03-carbon-of-one-tonne.py", "function": "way", "labels": [], "sha256": "c5fe78f9cf3b2ce74e19ad1907cedeaceee3a35bbb363c6a01caec81ee0a2598", "kind": "drawing", "alt": "A band of methane, 2.40 tonnes, splits into two. The wide band of 1.99 tonnes goes into the gas and gives 5.46 tonnes of carbon dioxide from the equation, which leaves nearly pure. The narrow band of 0.41 tonnes is burned and gives 1.12 tonnes of carbon dioxide in the smoke, mixed with nitrogen."}</metadata>
+<!-- figure t4-03-carbon-of-one-tonne from figs/T4/t4-03-carbon-of-one-tonne.py, function way; fig:rfm-carbon-of-one-tonne -->
+<metadata id="m3-figure">{"name": "t4-03-carbon-of-one-tonne", "source": "figs/T4/t4-03-carbon-of-one-tonne.py", "function": "way", "labels": ["fig:rfm-carbon-of-one-tonne"], "sha256": "60e7872c015a19f9bd2888d7cbf6824a8bbfe0dd79d7b32ae0d2b18bca3625f5", "kind": "drawing", "alt": "A band of methane, 2.40 tonnes, splits into two. The wide band of 1.99 tonnes goes into the gas and gives 5.46 tonnes of carbon dioxide from the equation, which leaves nearly pure. The narrow band of 0.41 tonnes is burned and gives 1.12 tonnes of carbon dioxide in the smoke, mixed with nitrogen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

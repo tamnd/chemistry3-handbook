@@ -6,7 +6,7 @@ H = 2.7
 
 
 @figure("t4-03-check-one-bed", size=(FULL, H), kind="graph",
-        alt="A graph of the carbon monoxide in the dry gas after a bed at equilibrium, in percent, against the temperature at the end of the bed from 200 to 500 degrees Celsius. The curve rises from 0.2 percent at 200 degrees through 0.6 at 250, 1.3 at 300, 2.3 at 350, 3.6 at 400 and 5.1 at 450 to 6.5 percent at 500 degrees. A dashed line marks the 15.8 percent of the gas that comes in.")
+        alt="A graph of the carbon monoxide in the dry gas after a bed at equilibrium, in percent, against the temperature at the end of the bed from 200 to 500 degrees Celsius. The curve rises from 0.2 percent at 200 degrees through 0.5 at 250, 1.0 at 300, 1.8 at 350, 2.8 at 400 and 4.0 at 450 to 5.4 percent at 500 degrees. A dashed line marks the 13.2 percent of the gas that comes in.")
 def way(c):
     page(c, FULL, H)
     at = plot(c, (1.3, 1.2, 11.2, 5.8), (200, 500), (0, 16), (200, 250, 300, 350, 400, 450, 500), (0, 4, 8, 12, 16), "temperature at the end of the bed, °C", "CO that is left, percent of the dry gas", grid=True)

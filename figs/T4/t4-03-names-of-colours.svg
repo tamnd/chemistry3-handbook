@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t4-03-names-of-colours from figs/T4/t4-03-names-of-colours.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-03-names-of-colours", "source": "figs/T4/t4-03-names-of-colours.py", "function": "way", "labels": [], "sha256": "c4f3b603ddc93d18923ccf6c59fe878d8589c08756495d9de57e3172d4bfe135", "kind": "drawing", "alt": "A table of names. Grey hydrogen comes from gas or coal, and the smoke goes into the air: ask how much for one tonne. Blue comes from the same plant, and a part of the carbon dioxide is caught: ask which part, and what leaks before. Green comes from water and electricity: ask which power plant ran for it. Turquoise comes from methane that heat splits, and the carbon stays solid: ask who takes it."}</metadata>
+<!-- figure t4-03-names-of-colours from figs/T4/t4-03-names-of-colours.py, function way; fig:rfm-names-of-colours -->
+<metadata id="m3-figure">{"name": "t4-03-names-of-colours", "source": "figs/T4/t4-03-names-of-colours.py", "function": "way", "labels": ["fig:rfm-names-of-colours"], "sha256": "e12f049d03b9e0e58a4770b6ad0d9be6439f40a4d6325e9b077d54a4b68c7c36", "kind": "drawing", "alt": "A table of names. Grey hydrogen comes from gas or coal, and the smoke goes into the air: ask how much for one tonne. Blue comes from the same plant, and a part of the carbon dioxide is caught: ask which part, and what leaks before. Green comes from water and electricity: ask which power plant ran for it. Turquoise comes from methane that heat splits, and the carbon stays solid: ask who takes it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

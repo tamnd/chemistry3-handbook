@@ -4,7 +4,7 @@ title: Notes
 
 ## Our numbers
 
-The heats of formation, the entropies and the heat capacities at 25 °C are from the tables of the Bureau of Standards of 1968 [@wagman1968]. We have taken the heat capacities as fixed. Up to 1000 °C this is a rough step, and a table that follows them with the temperature gives constants that differ by some percent and at the hot end by more. The curves are drawn with a small program of our own, and a second program with another way of solving has found the same points.
+The heats of formation, the entropies and the heat capacities at 25 °C are from the tables of the Bureau of Standards of 1968 [@wagman1968]. How the heat capacities grow with the temperature is from the equations of the NIST Chemistry WebBook [@nistheats2026; @nistmethane2026; @nistcarbonmonoxide2026]. Our first drawings had fixed heat capacities, and the constant of reforming at 850 °C came out more than twice too large. We have drawn them again, and the data lab tells the story. The curves come from a small program of our own, and a second one, which looks for the lowest Gibbs energy, has found the same mixtures.
 
 The equilibrium is a border and no picture of a tube. A real gas at 25 bar is a little different from an ideal one, and a real tube comes near to rest and not to it. No one has measured our points for us.
 
@@ -15,7 +15,7 @@ The plants on paper, the prices of the problems, the town with its bottles and t
 ## A word about words
 
 ::: note {for=teachers}
-What we call *reforming* is *steam methane reforming* in full, and in offers it is often only three letters, SMR. Oil people use the word *reforming* for another thing, a petrol with rings (Chapter 11). *Synthesis gas* is also *syngas*. The *turning temperature* is no common name. Books say "the temperature at which $\Delta G^\circ$ changes its sign", and we wanted a short word. Say again and again that $K = 1$ is a mark on the way, and no wall. At 1 bar and with three moles of steam much methane reacts far below 687 °C, and at 25 bar a third is still there far above it. If your class knows $\ln$ but not yet $\Delta G$, begin with the second lab: the straight line can come first and its meaning afterwards.
+What we call *reforming* is *steam methane reforming* in full, and in offers it is often only three letters, SMR. Oil people use the word *reforming* for another thing, a petrol with rings (Chapter 11). *Synthesis gas* is also *syngas*. The *turning temperature* is no common name. Books say "the temperature at which $\Delta G^\circ$ changes its sign", and we wanted a short word. Say again and again that $K = 1$ is a mark on the way, and no wall. At 1 bar and with three moles of steam much methane reacts far below 687 °C, and at 25 bar a fifth is still there far above it. If your class knows $\ln$ but not yet $\Delta G$, begin with the data lab: the straight line can come first and its meaning afterwards.
 :::
 
 ## Where it goes
