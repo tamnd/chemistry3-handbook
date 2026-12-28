@@ -5,7 +5,7 @@ from _m2_14 import COLD, FULL, HOT, figure, page, pl, records, say
 
 @figure("m2-14-lab-volume-of-quartz", size=(FULL, 3.3), kind="graph",
         alt="A sheet with squares. Along the bottom the temperature from 0 to 850 degrees Celsius, upward percent from 99.5 to 105. At 25 degrees all three rows begin at 100. "
-            "At 805 degrees the last points stand at 101.0 for the height c, 101.7 for the edge a and 104.4 for the volume. All other points are missing.")
+            "At 805 degrees the last points stand at 100.9 for the height c, 101.7 for the edge a and 104.4 for the volume. All other points are missing.")
 def sheet(c):
     page(c, FULL, 3.3)
     f = pl.Frame(c, (0, 850), (99.5, 105), box=(1.6, 1.4, 12.3, 7.4))

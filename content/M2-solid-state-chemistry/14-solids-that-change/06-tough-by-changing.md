@@ -27,9 +27,9 @@ Now watch the volume.
 
 *Do.*
 
-$$ V_\text{cold} = \frac{514.77\times520.96\times531.64\times0.9871}{4} = 35.2\times10^6\ \text{pm}^3 $$
+$$ V_\text{cold} = \frac{\qty{514.77}{}\times\qty{520.96}{}\times\qty{531.64}{}\times\qty{0.9871}{}}{4} = \qty{35.2}{}\times10^6\ \text{pm}^3 $$
 
-$$ V_\text{middle} = \frac{359.61^2\times517.7}{2} = 33.5\times10^6\ \text{pm}^3,\qquad V_\text{cube} = \frac{514.34^3}{4} = 34.0\times10^6\ \text{pm}^3 $$
+$$ V_\text{middle} = \frac{\qty{359.61}{}^2\times\qty{517.7}{}}{2} = \qty{33.5}{}\times10^6\ \text{pm}^3,\qquad V_\text{cube} = \frac{\qty{514.34}{}^3}{4} = \qty{34.0}{}\times10^6\ \text{pm}^3 $$
 
 So a grain grows by $35.18/33.47 = 1.051$, that is 5.1 percent in volume and 1.7 percent in length. The cube with yttrium needs 3.3 percent less than the cold form.
 
