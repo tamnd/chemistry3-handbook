@@ -55,7 +55,7 @@ Trong @fig:bol-climb, đỉnh nằm ở 130, 105 và 65 phân tử. Tỉ lệ ch
 
 ## Một đường thẳng, và độ dốc của nó {#sec:bol-slope}
 
-Hãy lấy ba mức bất kì của một cái thang bất kì, và trao đổi các phân tử sao cho năng lượng không đổi. Ở đỉnh, việc ấy phải không đem lại gì. Khi viết các điều kiện ấy bằng logarit, điều kiện nào cũng nói một điều: các điểm $\ln n_i$ theo $\varepsilon_i$ nằm trên một *đường thẳng*. Một điểm nằm trên đường ấy là một mức quá đông, và một sự trao đổi với các mức bên cạnh sẽ tìm ra thêm cách.
+Hãy lấy ba mức bất kì của một cái thang bất kì, và trao đổi các phân tử sao cho năng lượng không đổi. Ở đỉnh, việc ấy phải không đem lại gì. Khi viết các điều kiện ấy bằng logarit, điều kiện nào cũng nói một điều: các điểm $\ln n_i$ theo $\varepsilon_i$ nằm trên một *đường thẳng*. Một điểm nằm cao hơn đường ấy là một mức quá đông, và một sự trao đổi với các mức bên cạnh sẽ tìm ra thêm cách.
 
 Đường thẳng thì có độ dốc. Độ dốc ấy là gì? Các sự trao đổi không nói được, vì chúng không bao giờ làm thay đổi năng lượng. Vậy hãy thay đổi năng lượng. Nâng một phân tử từ trạng thái $i$ lên trạng thái $j$, và đem năng lượng từ ngoài vào.
 
