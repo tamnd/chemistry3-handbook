@@ -1,0 +1,12 @@
+key: davis2014
+type: preprint
+authors: [E. D. Davis, C. R. Gould, E. I. Sharapov]
+title: "Oklo reactors and implications for nuclear science"
+year: 2014
+arxiv: "1404.4948"
+url: https://arxiv.org/abs/1404.4948
+accessed: 2026-12-28
+open: true
+note: "The preprint was read in parts: the history, Table I with the isotopes of neodymium, and the parts on what stayed and what moved."
+uses:
+  P10/14: "The isotopes of neodymium in nature, from splits and in a sample from Oklo, and which elements hardly moved."

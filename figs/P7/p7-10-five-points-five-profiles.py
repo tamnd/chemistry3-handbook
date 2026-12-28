@@ -39,4 +39,4 @@ def five(c):
         g.curve((XS, near), color="accent", width=2.0)
         c.text(g(50, 1.12), rf"\textbf{{{k}}}", pos="above", gap=3)
     c.text((6.7, 0.3), STRUT + "distance from the metal, µm")
-    c.text((0.3, 3.55), STRUT + "partner", pos="right", gap=0)
+    c.text((0.3, 3.7), STRUT + "partner", pos="right", gap=0)

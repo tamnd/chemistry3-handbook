@@ -10,7 +10,7 @@ Người ta thích hỏi *cái* bước nào định nhịp. Bây giờ ta hỏi
 
 ## Một hàng cổng {#sec:trf-row-of-gates}
 
-Hãy lấy cái hàng đơn giản nhất mà vẫn cư xử như một con đường chuyển hoá. Ba bước dẫn từ một chỗ xuất phát có lượng cố định $S_0$ đến một chỗ cuối không giữ lại gì. Mỗi bước đủ gần chỗ nghỉ để tốc độ của nó tăng theo mức sụt qua nó, và theo lượng enzyme của nó. Ta viết *trở lực* của nó là $R_i$: một cái cổng rộng gấp bốn có trở lực bằng một phần tư.
+Hãy lấy cái hàng đơn giản nhất mà vẫn cư xử như một con đường chuyển hoá. Ba bước dẫn từ một chỗ xuất phát có lượng cố định $S_0$ đến một chỗ cuối không giữ lại gì. Mỗi bước đủ gần chỗ nghỉ để tốc độ của nó tỉ lệ với mức sụt qua nó, và với lượng enzyme của nó. Ta viết *trở lực* của nó là $R_i$: một cái cổng rộng gấp bốn có trở lực bằng một phần tư.
 
 Một thông lượng $J$ chạy qua cả ba. Vậy các mức sụt là $JR_1$, $JR_2$ và $JR_3$, và cộng lại chúng làm thành cả cú rơi từ $S_0$ xuống không:
 $$ J = \frac{S_0}{R_1 + R_2 + R_3}. $$ {#eq:trf-row}

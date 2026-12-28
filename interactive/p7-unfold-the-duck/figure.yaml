@@ -25,16 +25,16 @@ readout:
 say:
   there:
     en: "Folded: this is the picture on the screen. The dot is on the way there, and each second adds 100 mV. Now pull the curve open."
-    vi: "Đang gấp lại: đây là hình trên màn hình. Chấm đang ở đường đi, và mỗi giây điện thế tăng thêm 100 mV. Bây giờ hãy kéo đường cong mở ra."
+    vi: "Đang gấp lại: đây là hình trên màn hình. Chấm đang ở lượt đi, và mỗi giây điện thế tăng thêm 100 mV. Bây giờ hãy kéo đường cong mở ra."
   turn:
     en: "Folded: the dot is at the turn, after four seconds. From here the potential falls again, 100 mV in each second."
     vi: "Đang gấp lại: chấm đang ở chỗ quay đầu, sau bốn giây. Từ đây điện thế giảm trở lại, mỗi giây 100 mV."
   back:
     en: "Folded: the dot is on the way back. It stands over potentials that it has passed before, but the current is not the same. Pull the curve open and see why."
-    vi: "Đang gấp lại: chấm đang ở đường về. Nó đi qua những điện thế đã đi qua trước đó, nhưng dòng điện không như cũ. Hãy kéo đường cong mở ra để thấy vì sao."
+    vi: "Đang gấp lại: chấm đang ở lượt về. Nó đi qua những điện thế đã đi qua trước đó, nhưng dòng điện không như cũ. Hãy kéo đường cong mở ra để thấy vì sao."
   pull:
     en: "The way back turns round like the page of a book. No current changes, only its place on the paper. Pull until the end."
-    vi: "Đường về lật sang như một trang sách. Không dòng điện nào thay đổi, chỉ có chỗ của nó trên giấy thay đổi. Hãy kéo cho đến hết."
+    vi: "Lượt về lật sang như một trang sách. Không dòng điện nào thay đổi, chỉ có chỗ của nó trên giấy thay đổi. Hãy kéo cho đến hết."
   open:
     en: "Open: the axis is the time. Two moments with the same potential stand at two places now, and the later one has a longer past."
     vi: "Đã mở: trục bây giờ là thời gian. Hai lúc có cùng điện thế nay đứng ở hai chỗ, và lúc sau có một quá khứ dài hơn."
