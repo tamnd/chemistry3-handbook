@@ -12,7 +12,7 @@ Europium can keep one electron more than the others. Then it is $\ce{Eu^2+}$ and
 Five ions, drawn to one scale. Europium with two charges looks like strontium, and with three charges like samarium and gadolinium. Radii with eight neighbours, data from [@shannonpymatgen2023].
 :::
 
-You know who likes strontium. Plagioclase has seats for calcium, and strontium sits there gladly: $D = 1.83$. So plagioclase takes up $\ce{Eu^2+}$ as well, and the brothers with three charges stay outside. In the table of @sec:ppm-one-mineral you see it at once. Samarium has 0.067, gadolinium 0.063, and europium between them 0.34, five times as much. The number is far below 1.83, because in most melts only a part of the europium has two charges. How large this part is depends on the oxygen fugacity (@def:rbd-oxygen-fugacity). Where there is little oxygen, there is more $\ce{Eu^2+}$.
+You know which mineral takes strontium. Plagioclase has seats for calcium, and strontium sits there gladly: $D = 1.83$. So plagioclase takes up $\ce{Eu^2+}$ as well, and the brothers with three charges stay outside. In the table of @sec:ppm-one-mineral you see it at once. Samarium has 0.067, gadolinium 0.063, and europium between them 0.34, five times as much. The number is far below 1.83, because in most melts only a part of the europium has two charges. How large this part is depends on the oxygen fugacity (@def:rbd-oxygen-fugacity). Where there is little oxygen, there is more $\ce{Eu^2+}$.
 
 Look at the other minerals in the same table. In olivine, orthopyroxene and diopside europium behaves as its neighbours do. Among the common minerals of a basalt, the plagioclase stands apart in this.
 
@@ -66,7 +66,7 @@ The story in three steps, as a model. A deep layer of melt cools. Dark crystals 
 
 The story that most people tell is this one. The young Moon was covered by an ocean of melt. Olivine and pyroxene grew first and sank. When about four fifths had become solid, plagioclase grew. It is lighter than such a melt, so it floated and built the bright crust. It took the europium along. What sank from the melt that was left had the notch, and when it melted again much later, its basalts had the notch from the beginning [@wikipedialunarmagmaocean2026]. People told this story already in 1970, soon after the first stones had come back.
 
-Is it proved? The two anomalies are often named as evidence for the ocean, and they do say that a lot of plagioclase parted from a lot of melt [@rapp2015]. They do not say that it happened in *one* ocean. Many smaller bodies of melt, one after the other, could leave the same two signs, and some people argue for this. One more warning: our two stones are two stones. They were not once one piece, and the sum of their patterns is not the Moon.
+Is it proved? The two anomalies are often named as evidence for the ocean, and they do say that much plagioclase parted from much melt [@rapp2015]. They do not say that it happened in *one* ocean. Many smaller bodies of melt, one after the other, could leave the same two signs, and some people argue for this. One more warning: our two stones are two stones. They were not once one piece, and the sum of their patterns is not the Moon.
 
 ::: figure fig:ppm-check-notch-or-hill {fig=e4-05-check-notch-or-hill width=1}
 Three patterns with the europium left out. The words tell what happened to each. Draw the point in: above the line, on it or below it?

@@ -82,7 +82,7 @@ This is worth more than a fit. The fit of the first stone told us that our story
 *What it means.* The slope has gone from 2.4 to 1.0. The distance to the basalt falls to 24 percent, and from a flat rock it was never below 37. The story of an earlier melt points in the right direction, but one batch is not enough.
 :::
 
-If the earlier melt left drop by drop (@eq:ppm-fractional), it took even more of the light ones. With 4.1 percent in this way and then a batch of 2.4 percent, the distance is 17 percent, nearly as good as for the first stone. Is this what happened? We have used two numbers more to fit it, so it had to get better. What we may say is this: *the mantle below hole 556 was poor in light rare earths before this basalt was born, as it is when a melt has left it.* The people who measured the stone also call its source depleted [@hertogen1985].
+If the earlier melt left drop by drop (@eq:ppm-fractional), it took even more of the light ones. With 4.1 percent in this way and then a batch of 2.4 percent, the distance is 17 percent, nearly as good as for the first stone. Is this what happened? We have used two numbers more to fit it, so the fit had to get better. What may we say? *The mantle below hole 556 was poor in light rare earths before this basalt was born, as it is when a melt has left it.* The people who measured the stone also call its source depleted [@hertogen1985].
 
 ::: figure fig:ppm-melted-twice {fig=e4-05-melted-twice width=1}
 The second basalt and three stories. A flat rock misses it. A rock that has lost a batch before comes nearer. A rock that lost its first melt drop by drop comes nearest. Models computed.

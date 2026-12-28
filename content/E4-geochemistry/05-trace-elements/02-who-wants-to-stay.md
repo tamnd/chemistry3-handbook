@@ -63,11 +63,11 @@ What each mineral adds to $D$ of ytterbium. More than half of the rock is olivin
 
 Look at @fig:ppm-weights. The mineral with the largest share does not decide. Three quarters of $D$ come from the orthopyroxene, which is little more than a quarter of the rock. So a rare mineral can rule a trace. With a few percent of garnet you will see this in its strongest form.
 
-The same table gives $D$ of the other elements in our rock. You will need them again and again:
+The same table gives $D$ of the other rare earths in our rock. You will need them again and again:
 
-| | Ce | Nd | Sm | Eu | Gd | Yb | Lu | Sr |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| $D$ | 0.021 | 0.031 | 0.046 | 0.046 | 0.058 | 0.127 | 0.146 | 0.031 |
+| | Ce | Nd | Sm | Eu | Gd | Yb | Lu |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| $D$ | 0.021 | 0.031 | 0.046 | 0.046 | 0.058 | 0.127 | 0.146 |
 
 Table: Bulk coefficients of the model rock with 57 percent olivine, 28 percent orthopyroxene and 15 percent diopside, computed from [@arth1976].
 

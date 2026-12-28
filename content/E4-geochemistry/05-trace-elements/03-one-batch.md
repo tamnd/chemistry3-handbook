@@ -2,7 +2,7 @@
 title: One batch of melt
 ---
 
-Deep in the mantle a rock begins to melt. A little liquid lies between the grains. It stays there for a while, and then all of it goes up at once. What does it carry?
+Some forty kilometres down, a rock of the mantle begins to melt. A little liquid lies between the grains. It stays there for a while, and then all of it goes up at once. What does it carry?
 
 ## One balance is enough {#sec:ppm-one-balance}
 

@@ -18,14 +18,14 @@ Before you begin, write down your guess. A tenth of the rock is melted, and twen
 
 **Help.** Call the emergency number at once when somebody chokes or cannot breathe. Write the number here before you begin: ____________.
 
-1. Cut 29 slips of the same size, about as large as a playing card. Write *melt* on 20 of them and *seat* on 9. Nobody may see from the back what stands on a slip.
+1. Fold each sheet in half four times, open it, and cut along the folds. This makes 32 slips of the same size. Put three of them away. Write *melt* on 20 slips and *seat* on 9. Nobody may see from the back what stands on a slip.
 2. **A tenth is melted.** Four squares are melt, and 36 are crystal. A quarter of 36 is 9. So take 4 slips *melt* and 9 slips *seat*. Mix them face down on the table.
 3. The first guest draws one slip. Make a stroke in the table below, under *melt* or under *seat*. Put the slip back, face down, and mix again. The guests are a trace, so they never fill the seats.
 4. Do this for twenty guests, and count.
 5. **A fifth is melted.** Now 8 slips *melt* and 8 slips *seat*. Twenty guests again.
 6. **Half is melted.** Now 20 slips *melt* and 5 slips *seat*. Twenty guests again.
 7. Play all three once more. The second round is as good as the first, and the two will not be equal.
-8. Count the slips. Are there 29 again? Then clean up. The slips go into the waste paper.
+8. Count the slips. Are there 32, with the three that you put away? Then clean up. The slips go into the waste paper.
 
 | Melted share | Slips *melt* | Slips *seat* | Guests in the melt, round 1 | Round 2 |
 | :--- | ---: | ---: | ----------- | ----------- |
