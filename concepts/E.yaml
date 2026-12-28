@@ -678,13 +678,13 @@
   term:
     en: joining of drops
     vi: sự hợp nhất giọt
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/03-four-ways-to-fall-apart
   prerequisites: [emulsion, surface-tension]
 - id: overrun
   term:
     en: overrun
     vi: độ nở
-  home: E3/10-foams-emulsions-and-gels
+  home: E3/10-foams-emulsions-and-gels/05-air-in-a-net
 - id: d-value
   term:
     en: decimal reduction time
