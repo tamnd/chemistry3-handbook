@@ -4,12 +4,12 @@ title: Twelve shapes of alanine
 
 Now back to the cold beam. Two shapes were seen, and twelve stand on the list of the calculation. We go through the case in the order of a real piece of work: draw the shapes, compute their energies, compare with a number that was measured, and only then say what happened.
 
-## Alone in the gas {#sec:cnf-free-molecule}
+## One molecule in the gas {#sec:cnf-free-molecule}
 
 In a crystal and in water alanine is a pair of charges. The $\ce{COOH}$ group has given its hydrogen ion to the nitrogen (@sec:ami-two-charges). In the gas there is no neighbour that could hold the two charges, and the hydrogen ion goes back. The free molecule is neutral, $\ce{CH3CH(NH2)COOH}$.
 
 ::: figure fig:cnf-gas-crystal {fig=q2-07-gas-shape-is-not-the-crystal width=1}
-Alanine in the crystal and alone. In the crystal the charges of the neighbours hold the pair of charges. Alone the molecule is neutral, and its own parts hold each other. Drawing.
+Alanine in the crystal and in the gas. In the crystal the charges of the neighbours hold the pair of charges. In the gas the molecule is neutral, and its own parts hold each other. Drawing.
 :::
 
 So the shape in the gas is not the shape in the crystal, and not the shape in water. A calculation of one molecule without neighbours answers a question about the gas.
@@ -38,7 +38,7 @@ The shapes of alanine by three methods, counted from shape I. Computed here. The
 
 {{ENERGYTEXT}}
 
-The study gives us a scale. Its best energies are 1.2 kJ/mol for shape II and 0.4 kJ/mol *less* than zero for shape IIa: by the energy alone IIa is the lowest valley. Two of its good methods do not agree about the sign. Then the vibrations come in, and they change the picture.
+The study gives us a scale. Its best energies are 1.2 kJ/mol for shape II and 0.4 kJ/mol *less* than zero for shape IIa: by the energy IIa is the lowest valley. Two of its good methods do not agree about the sign. Then the vibrations come in, and they change the picture.
 
 ::: example ex:cnf-eighty (From the energy to the measured share)
 *With one of its good methods the study has IIa at 0.35 kJ/mol over I by the energies, and at 2.89 kJ/mol by its Gibbs energies at room temperature. What is the share of I, if only these two shapes are in the gas?*

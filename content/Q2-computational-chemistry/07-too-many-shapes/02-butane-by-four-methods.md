@@ -1,5 +1,5 @@
 ---
-title: The curve of butane
+title: Butane by four methods
 ---
 
 Butane is the smallest chain in which the turn of a bond makes different shapes. It has one angle that matters, and this angle has a measured curve. So it is the right place to ask what a method does to a shape. Later you will have ten angles and no measured curve.
@@ -40,7 +40,7 @@ The energy of the gauche shape above anti, by B3LYP with and without D4, by HF a
 
 {{PULLTEXT}}
 
-The error of one gauche bond is about one kJ/mol, and this looks small. But it has the same sign at every bend of a long chain. It makes stretched chains too common and curled chains too rare. A study of 2009 compared many functionals with very good energies for alkanes of four to eight carbon atoms. It found this for B3LYP and other popular functionals without the far pull. It also found that the corrections of that time pulled *too much* and changed the order of the shapes [@gruzman2009]. So the letters at the end of a name are no decoration. They can change which shape wins.
+The error of one gauche bond is about one kJ/mol, and this looks small. But it has the same sign at every bend of a long chain. It makes stretched chains too common and curled chains too rare. A study of 2009 compared many functionals with good reference energies for alkanes of four to eight carbon atoms. It found this for B3LYP and other popular functionals without the far pull. It also found that the corrections of that time pulled *too much* and changed the order of the shapes [@gruzman2009]. So the letters at the end of a name are no decoration. They can change which shape wins.
 
 ## Three terms make the curve {#sec:cnf-three-terms}
 

@@ -99,7 +99,7 @@ In our search for alanine the rarest valley was reached by six starts of 100.
 :::
 
 ::: exercise exr:cnf-two-methods-two-crowds {level=2 kind=data}
-@fig:cnf-problem-hexane has the shares of the shapes of pentane or hexane by three lists. Here are the energies for pentane, in kJ/mol above the stretched shape. "Reference" are the very good values of @sec:cnf-fifteen.
+@fig:cnf-problem-hexane has the shares of the shapes of hexane by three lists. Here are the energies for pentane, in kJ/mol above the stretched shape. "Reference" are the good values of @sec:cnf-fifteen.
 
 | Shape | Copies | Reference | MMFF94 | GFN2-xTB |
 | --- | --- | --- | --- | --- |

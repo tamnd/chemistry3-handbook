@@ -6,7 +6,7 @@ You have a chain with some bonds that turn. How many shapes can it have? You can
 
 ## Three choices for each bond {#sec:cnf-three-choices}
 
-Look along the middle bond of butane. The far end can stand in three valleys: opposite to the near end, to its left or to its right (@sec:trn-butane). We write **a** for anti, **+** for the gauche shape that turns to the right and **−** for the one that turns to the left.
+Look along the middle bond of butane. The far end can stand in three valleys: opposite to the near end, to its left or to its right (@sec:trn-butane). We write *a* for anti, *+* for the gauche shape that turns to the right and *−* for the one that turns to the left.
 
 Pentane has two such bonds in its middle. For each choice at the first bond there are three at the second. This gives $3 \times 3 = 9$. With every further bond the number is multiplied by three again.
 

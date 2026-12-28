@@ -6,7 +6,7 @@ A list of shares looks exact. Behind it stand a search, a method and a temperatu
 
 ## Fifteen gaps of three chains {#sec:cnf-fifteen}
 
-For the shapes of butane, pentane and hexane there are very good computed energies [@gruzman2009]. The collection GMTKN55 has fifteen of these gaps and the places of all atoms [@goerigk2017]. Each gap is the energy of one shape above the stretched one. We computed the same fifteen with our two cheap methods.
+For the shapes of butane, pentane and hexane there are better computed energies [@gruzman2009]. The collection GMTKN55 has fifteen of these gaps and the places of all atoms [@goerigk2017]. Each gap is the energy of one shape above the stretched one. We computed the same fifteen with our two cheap methods.
 
 ::: figure fig:cnf-trust {fig=q2-07-how-far-to-trust width=1}
 The error of two cheap methods for fifteen gaps, computed minus reference. Orange squares: the force field MMFF94. Grey circles: GFN2-xTB. On the left are the nine shapes without a bump, on the right the six in which two ends meet. Computed here at the shapes of the collection.

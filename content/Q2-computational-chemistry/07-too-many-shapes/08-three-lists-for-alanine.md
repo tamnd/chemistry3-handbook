@@ -25,17 +25,17 @@ In the last family the hydrogen of the acid group is on the far side, and no nit
 
 **Your work.**
 
-1. **Guess.** Which family has the largest share in each list?
-2. **Compute** the share of each family at 298 K. $RT$ is 2.479 kJ/mol. Add the shares of all numbers of a family.
-3. **Do it again** for 20 K, where $RT$ is 0.166 kJ/mol. Use the same energies.
-4. **Judge** these five sentences with each list: true or false?
+1. *Guess.* Which family has the largest share in each list?
+2. *Compute* the share of each family at 298 K. $RT$ is 2.479 kJ/mol. Add the shares of all numbers of a family.
+3. *Do it again* for 20 K, where $RT$ is 0.166 kJ/mol. Use the same energies.
+4. *Judge* these five sentences with each list: true or false?
 
    - *(a)* The shapes in which the hydrogen of the acid group is on the far side and no nitrogen holds it are absent.
    - *(b)* At 298 K more than half of the molecules are in family I.
    - *(c)* At 298 K family III is more common than family II.
    - *(d)* At 298 K no single shape has more than 90 percent.
    - *(e)* At 20 K only one family is left.
-5. **Compare** with the measurement: two shapes were seen in the cold beam, I and IIa.
+5. *Compare* with the measurement: two shapes were seen in the cold beam, I and IIa.
 
 :::
 
@@ -54,7 +54,7 @@ Do your own work first. The shares are in percent.
 
 At 20 K the first list has only family II, and the two others have only shape I.
 
-Sentence (a) is true with each list. So is (d). Sentence (b) is true for GFN2-xTB, false for MMFF94, and with the study it stands on the edge: 49.7 is neither more nor less than half. Sentence (c) is true for GFN2-xTB and false for the two others.
+Sentence (a) is true with each list. So is (d). Sentence (b) is true for GFN2-xTB, false for MMFF94, and with the study nobody can say: 49.7 is so near to half that a small error of one energy decides. Sentence (c) is true for GFN2-xTB and false for the two others.
 
 And (e) is true with each list, but the beam has two shapes. **Three lists agree, and the measurement does not.** All three lists assume that the molecules reach equilibrium at 20 K. They do not, because the pass between I and IIa is closed (@sec:cnf-went). An agreement of methods says nothing about an assumption that they share.
 
@@ -62,7 +62,7 @@ One more step brings you near the measurement. Let the families III, I′ and II
 
 ## The same with a program
 
-These lines do the arithmetic. A shape has an energy and a number of copies. The program first looks for the lowest energy, so that no exponent becomes too large.
+These lines do the arithmetic. Each shape has an energy and its copies. The program first looks for the lowest energy, so that no exponent becomes too large.
 
 ```go file=examples/Q2/shapes/shapes.go region=shares
 // Shape has an energy in kJ/mol and the number of its equal copies.

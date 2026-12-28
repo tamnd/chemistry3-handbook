@@ -15,7 +15,7 @@ For alanine we read the abstract of Blanco and others [@blanco2004]. The measure
 ## History
 
 ::: note {for=history}
-The two shapes of alanine in the gas were found with a laser that heats a small spot of the solid for a very short time [@blanco2004]. A slower heating would break the molecule. A search that pushes the molecule out of each valley that it knows was described in 2020 by Pracht, Bohle and Grimme [@pracht2020]. It finds shapes of long molecules that neither a grid nor a simple lottery reaches.
+The two shapes of alanine in the gas were found with a laser that heats a small spot of the solid for a short time [@blanco2004]. A slower heating would break the molecule. A search that pushes the molecule out of each valley that it knows was described in 2020 by Pracht, Bohle and Grimme [@pracht2020]. It finds shapes of long molecules that neither a grid nor a simple lottery reaches.
 :::
 
 ## For teachers

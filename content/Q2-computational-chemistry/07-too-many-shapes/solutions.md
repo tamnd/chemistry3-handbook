@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:cnf-alanine
-1. Candidate B, shape IIa. Its largest error is 1.1 percent. For candidate A it is 4.9 percent. Look at all three numbers: by the third one alone the two candidates are hard to tell apart.
+1. Candidate B, shape IIa. Its largest error is 1.1 percent. For candidate A it is 4.9 percent. Look at all three numbers: with only the third one the two candidates are hard to tell apart.
 2. More shapes, if the gas cools so fast that the slow turns have no time. Fewer, if the heavier atoms push harder and carry more molecules over the passes. Both happen in real beams, and only the experiment decides.
 3. In a protein the alanine is a part of a chain, and its two ends are bound to neighbours. It has no $\ce{COOH}$ group and no $\ce{NH2}$ group there. The shape of the free molecule in the gas says nothing about it.
 :::

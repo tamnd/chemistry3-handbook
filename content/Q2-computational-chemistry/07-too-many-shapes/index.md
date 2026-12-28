@@ -6,7 +6,7 @@ title: Too Many Shapes
 A thin beam of cold gas with single molecules of alanine. The microwaves find two shapes. Twelve places stand on the list of the calculation, and ten of them stay empty. Drawing.
 :::
 
-Alanine is a small molecule with thirteen atoms. In 2004 a group in Spain wanted to know which shape it has when it is alone. They shot at the solid with short flashes of a laser, let the vapour run into a cold beam, and listened with microwaves [@blanco2004]. They found lines of two shapes.
+Alanine is a small molecule with thirteen atoms. In 2004 a group in Spain wanted to know which shape it has when no neighbour touches it. They shot at the solid with short flashes of a laser, let the vapour run into a cold beam, and listened with microwaves [@blanco2004]. They found lines of two shapes.
 
 A calculation of 2023 has twelve valleys for the same molecule [@barone2023]. In each of them all forces are zero, and each is a proper shape. **Two were seen, and twelve were computed. Where are the other ten?**
 

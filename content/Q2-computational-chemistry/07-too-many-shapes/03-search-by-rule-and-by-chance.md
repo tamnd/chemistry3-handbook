@@ -77,7 +77,7 @@ There is a second sign, and it needs only your own list. Count the shapes that y
 
 *By rule.* The guess is $1/36 = 3$ percent. The rule is made for a lottery, so this is only a hint.
 
-*Read it.* The first guess is right. You could try another hundred times and find the same six. But the list is still wrong, because the other five have $p = 0$ in this lottery. **A flat curve tells you that this way of searching is finished. It does not tell you that the shapes are finished.** Use two ways that differ, and compare.
+*Read it.* The first guess is right. Another hundred tries would probably find the same six. But the list is still wrong, because for the other five $p$ is near zero in this lottery. **A flat curve tells you that this way of searching is finished. It does not tell you that the shapes are finished.** Use two ways that differ, and compare.
 :::
 
 ## First cheap, then good {#sec:cnf-funnel}
@@ -104,9 +104,7 @@ How wide must the first gate be? Each circle is a shape of alanine: its energy b
 
 A window of 12 kJ/mol sounds generous, because it is almost five times $RT$. For alanine it would have thrown away the best shape and kept two others. To keep all shapes within 10 kJ/mol of the best one, the window must have 27 kJ/mol. With only eleven valleys the right choice is to keep them all.
 
-::: warning
-A shape that the first gate has thrown out never comes back. No later method can repair it, as good as it may be. When you read "the most stable conformer was used", ask which method held the gate.
-:::
+**What is thrown out stays out.** A shape that the first gate has thrown out never comes back. No later method can repair it, as good as it may be. When you read "the most stable conformer was used", ask which method held the gate.
 
 ## The same shape, or not? {#sec:cnf-same}
 
