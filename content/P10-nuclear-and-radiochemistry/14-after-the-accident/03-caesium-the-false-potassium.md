@@ -68,7 +68,7 @@ Here is what surprised the researchers most. The caesium in the boars had no rel
 
 A body treats caesium like potassium as well. It goes into the muscles and all the other cells, and like potassium it is washed out again. For adults a half is gone after about 100 days [@sartayev2023]. The decay hardly matters beside this:
 
-$$ \frac{1}{t_\text{both}} = \frac{1}{100\ \text{d}} + \frac{1}{30.08 \times 365.25\ \text{d}}, \qquad t_\text{both} = 99.1\ \text{d} $$
+$$ \frac{1}{t_\text{both}} = \frac{1}{100\ \text{d}} + \frac{1}{\qty{30.08}{} \times \qty{365.25}{}\ \text{d}}, \qquad t_\text{both} = \qty{99.1}{}\ \text{d} $$
 
 Small animals are faster. In dogs that had been left behind near Fukushima it was 38 days, and in cats 31 days [@wada2017].
 

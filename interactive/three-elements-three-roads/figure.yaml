@@ -10,24 +10,24 @@ inputs:
     start: 4
 readout:
   - key: iodine
-    label: {en: "Iodine-131 left, in percent", vi: "Iốt-131 còn lại, tính bằng phần trăm"}
+    label: {en: "Iodine-131 left, in percent", vi: "Iodine-131 còn lại, tính bằng phần trăm"}
     digits: 3
   - key: caesium
-    label: {en: "Caesium-137 left, in percent", vi: "Xesi-137 còn lại, tính bằng phần trăm"}
+    label: {en: "Caesium-137 left, in percent", vi: "Caesium-137 còn lại, tính bằng phần trăm"}
     digits: 1
   - key: strontium
-    label: {en: "Strontium-90 left, in percent", vi: "Stronti-90 còn lại, tính bằng phần trăm"}
+    label: {en: "Strontium-90 left, in percent", vi: "Strontium-90 còn lại, tính bằng phần trăm"}
     digits: 1
 say:
   all:
     en: "All three are still on their roads. The iodine is the fast one: grass, milk, thyroid."
-    vi: "Cả ba vẫn đang trên đường đi của mình. Iốt là chất đi nhanh: cỏ, sữa, tuyến giáp."
+    vi: "Cả ba vẫn đang trên đường đi của mình. Iodine là kẻ đi nhanh: cỏ, sữa, tuyến giáp."
   two:
     en: "The iodine has decayed. Most of the caesium and the strontium is still there, and now the soil decides."
-    vi: "Iốt đã phân rã. Phần lớn xesi và stronti vẫn còn đó, và giờ đất quyết định."
+    vi: "Iodine đã phân rã. Phần lớn caesium và strontium vẫn còn đó, và giờ đất quyết định."
   late:
     en: "About a half or more of the caesium and the strontium has decayed too. The two shrink nearly in step."
-    vi: "Khoảng một nửa xesi và stronti, hoặc hơn, cũng đã phân rã. Hai chất này giảm gần như cùng nhịp."
+    vi: "Khoảng một nửa caesium và strontium, hoặc hơn, cũng đã phân rã. Hai nguyên tố này giảm gần như cùng nhịp."
 checks:
   - in: {time: 1}
     out: {iodine: 100.000000000000, caesium: 100.000000000000, strontium: 100.000000000000, say: all}
