@@ -1,0 +1,46 @@
+# E4, chapter 2. The core takes the gold with D = 10,000, and then stones fall that no core sorts any more. The reader moves the share of these late stones.
+# gold = 150 / (0.325 * 10000 + 0.675) + late / 100 * 150 / 0.675, in ppb: 150 ppb gold in the whole Earth, 32.5 percent of the mass in the core.
+# Found are 1.7 +- 0.5 ppb (Blanchard and others 2026). The still picture is figs/E4/e4-02-air-and-gold.py (too much gold).
+inputs:
+  - key: late
+    label: {en: "Late stones, share of the mass of the Earth", vi: "Đá rơi muộn, phần khối lượng Trái Đất"}
+    unit: "%"
+    min: 0
+    max: 1.5
+    step: 0.05
+    start: 0
+readout:
+  - key: gold
+    label: {en: "Gold in the rocks", vi: "Vàng trong đá"}
+    unit: "ppb"
+    digits: 2
+  - key: part
+    label: {en: "Compared with what is found", vi: "So với lượng tìm thấy"}
+    digits: 2
+say:
+  none:
+    en: "Without late stones the metal has left nearly nothing. We find 37 times more."
+    vi: "Không có đá rơi muộn thì kim loại gần như không để lại gì. Ta tìm thấy nhiều gấp 37 lần."
+  little:
+    en: "Still too little gold. Let more stones fall."
+    vi: "Vẫn còn quá ít vàng. Hãy cho thêm đá rơi xuống."
+  found:
+    en: "This fits to what is found, 1.7 ± 0.5 ppb. It fits, and this does not prove that it happened so."
+    vi: "Con số này khớp với lượng tìm thấy, 1.7 ± 0.5 ppb. Nó khớp, nhưng điều đó chưa chứng minh rằng mọi việc đã xảy ra như thế."
+  much:
+    en: "Now it is too much gold. So the surplus sets a limit to the late stones."
+    vi: "Bây giờ lại quá nhiều vàng. Vậy lượng vàng dư đặt ra giới hạn cho đá rơi muộn."
+# By hand: 0.75 percent of the Earth with 150 ppb gold, in rocks that are 67.5 percent of it, gives 0.75 / 67.5 * 150 = 1.67, and 0.05 were there before.
+checks:
+  - in: {late: 0}
+    out: {gold: 0.0461442623455, part: 0.0271436837327, say: none}
+  - in: {late: 0.3}
+    out: {gold: 0.712810929012, part: 0.419300546478, say: little}
+  - in: {late: 0.5}
+    out: {gold: 1.15725537346, part: 0.680738454974, say: little}
+  - in: {late: 0.75}
+    out: {gold: 1.71281092901, part: 1.0075358406, say: found}
+  - in: {late: 1}
+    out: {gold: 2.26836648457, part: 1.33433322622, say: much}
+  - in: {late: 1.5}
+    out: {gold: 3.37947759568, part: 1.98792799746, say: much}

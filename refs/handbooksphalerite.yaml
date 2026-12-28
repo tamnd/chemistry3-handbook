@@ -8,5 +8,6 @@ accessed: 2026-12-24
 open: true
 note: "Zinc sulfide. The point group is -4 3m."
 uses:
+  E4/02: "Sphalerite as zinc sulfide, and its crystal class."
   F7/03: "The crystal class of sphalerite, for the check with four crystals."
   I2/09: "Zinc sulfide as a mineral."

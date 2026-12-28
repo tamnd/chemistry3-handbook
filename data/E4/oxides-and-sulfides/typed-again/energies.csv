@@ -1,0 +1,28 @@
+kind,mineral,formula,oxygen_atoms,dfG298_kJ_per_mol,uncertainty_kJ_per_mol,log10_Kf,page
+oxide,corundum,Al2O3,3,-1582.3,1.3,277.20,15
+oxide,lime,CaO,1,-603.1,0.9,105.66,15
+oxide,cobalt monoxide,CoO,1,-214.1,1.3,37.52,16
+oxide,eskolaite,Cr2O3,3,-1053.1,8.4,184.49,16
+oxide,cuprite,Cu2O,1,-147.8,0.1,25.89,16
+oxide,wustite,Fe0.947O,1,-244.9,0.8,42.91,16
+oxide,montroydite,HgO,1,-58.5,0.1,10.25,17
+oxide,dipotassium monoxide,K2O,1,-322.1,2.8,56.43,17
+oxide,periclase,MgO,1,-569.3,0.3,99.74,17
+oxide,manganosite,MnO,1,-362.9,0.5,63.58,17
+oxide,disodium monoxide,Na2O,1,-376.0,0.4,65.87,18
+oxide,bunsenite,NiO,1,-211.1,0.4,36.99,18
+oxide,litharge,PbO,1,-188.9,0.8,33.10,18
+oxide,quartz,SiO2,2,-856.3,1.0,150.01,18
+oxide,rutile,TiO2,2,-888.8,1.0,155.70,19
+oxide,uraninite,UO2,2,-1031.7,1.0,180.75,19
+oxide,zincite,ZnO,1,-320.4,0.3,56.12,20
+sulfide,acanthite,Ag2S,0,-39.7,1.0,6.96,11
+sulfide,oldhamite,CaS,0,-469.5,2.1,82.25,11
+sulfide,chalcocite,Cu2S,0,-89.2,1.1,15.62,11
+sulfide,troilite,FeS,0,-101.3,1.5,17.75,12
+sulfide,cinnabar,HgS,0,-40.7,2.7,7.13,12
+sulfide,niningerite,MgS,0,-341.4,4.2,59.81,12
+sulfide,alabandite,MnS,0,-218.7,0.9,38.31,12
+sulfide,galena,PbS,0,-96.8,2.0,16.96,13
+sulfide,sphalerite,ZnS,0,-199.6,1.5,34.97,13
+sulfide,millerite,NiS,0,-88.3,3.0,15.47,137

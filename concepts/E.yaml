@@ -812,13 +812,13 @@
     vi: hệ số làm giàu
   forms:
     en: [enrichment factors]
-  home: E4/02-goldschmidts-rules
+  home: E4/02-goldschmidts-rules/01-measured-against-a-friend
   prerequisites: [mass-fraction, chondrite]
 - id: goldschmidt-classification
   term:
-    en: classes of Goldschmidt
+    en: Goldschmidt classification
     vi: phân loại Goldschmidt
-  home: E4/02-goldschmidts-rules
+  home: E4/02-goldschmidts-rules/02-iron-rock-sulfur-air
   prerequisites: [enrichment-factor]
 - id: siderophile-element
   term:
@@ -826,7 +826,7 @@
     vi: nguyên tố ưa sắt
   forms:
     en: [siderophile elements]
-  home: E4/02-goldschmidts-rules
+  home: E4/02-goldschmidts-rules/02-iron-rock-sulfur-air
   prerequisites: [goldschmidt-classification]
 - id: lithophile-element
   term:
@@ -834,7 +834,7 @@
     vi: nguyên tố ưa đá
   forms:
     en: [lithophile elements]
-  home: E4/02-goldschmidts-rules
+  home: E4/02-goldschmidts-rules/02-iron-rock-sulfur-air
   prerequisites: [goldschmidt-classification]
 - id: chalcophile-element
   term:
@@ -842,7 +842,7 @@
     vi: nguyên tố ưa đồng
   forms:
     en: [chalcophile elements]
-  home: E4/02-goldschmidts-rules
+  home: E4/02-goldschmidts-rules/02-iron-rock-sulfur-air
   prerequisites: [goldschmidt-classification]
 - id: atmophile-element
   term:
@@ -850,7 +850,7 @@
     vi: nguyên tố ưa khí
   forms:
     en: [atmophile elements]
-  home: E4/02-goldschmidts-rules
+  home: E4/02-goldschmidts-rules/02-iron-rock-sulfur-air
   prerequisites: [goldschmidt-classification]
 - id: rock-forming-mineral
   term:
