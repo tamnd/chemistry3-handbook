@@ -2,7 +2,7 @@
 title: Five Gases
 ---
 
-In Chapter 1 you had five strips without names, and one of them you could name (@sec:wlt-five-strips). The others had to wait. Now the waiting is over. To keep the game fair, only eleven gases play in this chapter: carbon monoxide, carbon dioxide, nitrous oxide, methane, ammonia, water, hydrogen chloride, hydrogen bromide, acetylene, nitrogen and oxygen. We call them *the list*.
+In Chapter 1 you had five strips without names, and one of them you could name (@sec:wlt-five-strips). The others had to wait. Now the waiting is over. To keep the game fair, only eleven gases play in this chapter: carbon monoxide, carbon dioxide, nitrous oxide, methane, ammonia, water, hydrogen chloride, hydrogen bromide, acetylene, nitrogen and oxygen. We call them *the list*. Several of them are dangerous. Ammonia, hydrogen chloride and hydrogen bromide eat at the eyes and the lungs [@njammonia2016; @pubchemhydrogenchloride2026; @njhydrogenbromide2009]. Acetylene burns and can explode [@hseacetylene2014]. In this chapter all of them are numbers on paper.
 
 Each bottle of this shelf goes through the same six questions, and we write the answers as short as in a notebook. Cover the page below the figure each time, and do it yourself first.
 
@@ -50,7 +50,7 @@ Methane has one needle at 1306 and none here. The bend of water stands at 1595, 
 Turn it round as well: if the hill in the middle of the umbrella were very high, the two needles would fall on one place. No other gas on the list has a reason for a pair like this.
 :::
 
-*Two witnesses.* The pair of needles, which comes from the turning inside out, and the steps of nearly 20, which come from the size. **B is ammonia.** (It burns the eyes and the lungs [@njammonia2016].)
+*Two witnesses.* The pair of needles, which comes from the turning inside out, and the steps of nearly 20, which come from the size. **B is ammonia.**
 
 ## Bottle C: narrow teeth {#sec:unk-bottle-c}
 

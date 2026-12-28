@@ -36,7 +36,7 @@ In bottle B the two needles had flat bottoms. In a strip of carbon monoxide with
 
 It can get worse. When the detector gets more light than it can count, it also gives a wrong answer, but at the other end. The bright places are cut, and the spectrum gets false hills at places where no light is (@sec:ftr-full).
 
-**The test.** Look at the deepest place. If it lies on zero, or if its bottom is flat, take the measurement again with less gas or with a shorter way for the light. Then a tooth that really is twice as strong becomes twice as large, and one that was full does not follow. The *places* of the lines you may still use. A black line stands where it stood (@rem:wid-what-survives).
+**The test.** Look at the deepest place. If it lies on zero, or if its bottom is flat, the people at the machine measure again with less gas or with a shorter way for the light. Then a tooth that really is twice as strong becomes twice as large, and one that was full does not follow. The *places* of the lines you may still use. A black line stands where it stood (@rem:wid-what-survives).
 
 ## A library that always answers {#sec:unk-library}
 
@@ -56,10 +56,10 @@ Hydrogen chloride became methane, with 0.42. Ammonia became water. Hydrogen brom
 The best match is the best one *in this library*. A name that comes from a library is written with the library, with the number of the match and with the second name on the list. It counts as one witness at most.
 :::
 
-**The test.** Lay the two curves on top of each other and look with your own eyes, first at the lines that the *library* has and your strip has not. Nitrous oxide instead of carbon monoxide has a band at 2224, and your strip is flat there. One look, and the name is gone (@fig:unk-wrong-match).
+**The test.** Lay the two curves on top of each other and look with your own eyes. In @fig:unk-wrong-match nitrous oxide is in the tube and is missing from the library. The first name is carbon monoxide, with 0.23. But it promises teeth on both sides of 2143, and the strip is empty to the left of 2150. And the strip has a band at 2224 for which carbon monoxide has no reason. One look, and the name is gone.
 
 ::: figure fig:unk-wrong-match {fig=p5-14-wrong-match-is-proof width=1}
-A list of names is not a proof. The first name promises a band at 2224, and the strip in the tube says no or yes. Drawn after the calculation of @fig:unk-library.
+The first name on the list is not the gas in the tube. The two curves meet only at their feet. Calculated.
 :::
 
 ## The number is not a chance {#sec:unk-score}
