@@ -42,7 +42,7 @@ If the parts add up, a phosphine with one group A and two groups B lies on the s
 
 $$\tilde\nu(\ce{PAB2}) = \frac{\tilde\nu(\ce{PA3}) + 2\,\tilde\nu(\ce{PB3})}{3}$$ {#eq:tol-groups-add}
 
-For $\ce{PH(C6H5)2}$ this gives $(2083.2 + 2 \times 2068.9)/3 = 2073.7$. Measured is 2073.3. That could be luck, so we tried it on three others that we found in another paper [@hu2021].
+For $\ce{PH(C6H5)2}$ this gives $(2083.2 + 2 \times 2068.9)/3 = 2073.7$. Measured is 2073.3. That could be luck, so we tried it on two others that we found in another paper [@hu2021].
 
 | Phosphine | From the line | In the source |
 | --- | ---: | ---: |

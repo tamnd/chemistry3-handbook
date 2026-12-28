@@ -2,6 +2,8 @@
 title: A Map of Two Scales
 ---
 
+**Not yet tested by a person.** We have computed the numbers and drawn the map with a program, and nobody has drawn it by hand yet. If you do the lab, tell us how long it took and where the page was unclear.
+
 You have seen a finished map. Here you draw your own, and you test a sentence that many people would believe: *the larger, the stronger the giver.*
 
 ## The question {#sec:tol-map-question}

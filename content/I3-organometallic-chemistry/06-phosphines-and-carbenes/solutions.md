@@ -61,7 +61,7 @@ title: Answers and Solutions
 1. $(2097.0 + 2 \times 2068.9)/3 = 2078.3$.
 2. $(2 \times 2079.5 + 2068.9)/3 = 2076.0$.
 3. By a third of the whole difference: $(2110.8 - 2064.1)/3 = 15.6$ upward.
-4. Compare the rule with mixed phosphines that somebody has measured, and also with some that have fluorine or chlorine. Our four tests in the text had groups of carbon and hydrogen only, or iron sandwiches. For groups that pull strongly nobody has shown you a test here.
+4. Compare the rule with mixed phosphines that somebody has measured, and also with some that have fluorine or chlorine. Our tests in the text had groups of carbon and hydrogen only. For groups that pull strongly nobody has shown you a test here.
 :::
 
 ::: answer exr:tol-twenty-percent-larger
@@ -139,7 +139,7 @@ Lay a ruler on the four blue points first. For question 3 ask which of the three
 1. The line falls by about 0.75 kJ/mol for each degree. At 107° it stands at 69. Measured is 43. It is off by 26, much more than we can misread.
 2. *The angle is wrong:* on a real metal the phosphite is much wider than 107°. To stand on the line it would need about 142°. *Not only the room counts:* a phosphite gives less than a phosphine with carbon groups, so its bond is weaker.
 3. It does not hold well. $\ce{PF3}$ leaves the metal poorer than the phosphite does, and still it is held best of all. In the order 2064, 2080, 2111 the heats are 61, 43 and 73: no order at all. One could save the idea by saying that $\ce{PF3}$ takes a lot and is held by that. This would be a third reason, and we would need new data to test it.
-4. Only the angles have changed, the heats are the same. Now all six lie on one line, the two red points too. The square of the correlation is 0.99. The blue points have moved a little and the red ones by 44 to 46°. So the models in the hand were good for most of them and misleading for the phosphites, whose arms had been folded back.
+4. Only the angles have changed, the heats are the same. Now all six lie on one line, the two red points too. The square of the correlation is 0.99. The blue points have moved by 1 to 11° and the red ones by 44 to 46°. So the models in the hand were good for most of them and misleading for the phosphites, whose arms had been folded back.
 5. They are heats and no rates. How *fast* a phosphine leaves is decided by the top of the hill, and by the freedom that it wins. They also belong to one metal, titanium, and there are only six of them, all read from a plot.
 :::
 
