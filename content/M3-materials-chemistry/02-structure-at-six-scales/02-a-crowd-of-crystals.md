@@ -15,7 +15,7 @@ Crystals that grow from many starts. They grow until they touch. Where two of th
 They grow until they meet. Two crystals that lean differently cannot join into one, and neither gives way. So a border stays where they met. In the end no liquid is left, and the whole piece is filled. Nobody shaped these crystals. Each has the shape that its neighbours left to it.
 
 ::: definition def:spo-grain (Grain) {lean="none: a definition"}
-A **grain** is one crystal among others in a solid piece. Inside it the pattern of the atoms keeps one direction. A solid that is made of many grains is **polycrystalline**.
+A **grain** is one crystal among others in a solid piece. Inside it the pattern of the atoms keeps one direction. A solid that is made of many grains is *polycrystalline*.
 :::
 
 Do not mix it up with a grain of salt from the shaker. That one lies loose, and it can show you its flat faces. A grain in a metal has neighbours on all sides.

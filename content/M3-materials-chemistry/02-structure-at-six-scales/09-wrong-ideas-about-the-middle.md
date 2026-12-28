@@ -1,5 +1,5 @@
 ---
-title: Four wrong ideas
+title: Wrong ideas about the middle
 ---
 
 Four ideas stand in the way of this chapter. We found no study that counts how common they are. They are our own reading of what goes wrong.

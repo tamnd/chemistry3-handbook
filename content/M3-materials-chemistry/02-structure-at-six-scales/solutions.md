@@ -142,9 +142,11 @@ title: Answers
 
 ## A long evening
 
-::: solution exr:spo-where-the-rule-fails
-*Hint:* write $u = \delta/d$ and multiply out.
+::: hint exr:spo-where-the-rule-fails
+Write $u = \delta/d$ and multiply out.
+:::
 
+::: solution exr:spo-where-the-rule-fails
 *(a)* $1-(1-u)^3 = 3u-3u^2+u^3$. The next term is $-3u^2$.
 
 *(b)* We need $3u/(3u-3u^2+u^3) = 1.1$, or $1/(1-u+u^2/3) = 1.1$. This gives $u = 0.094$ and $d = 6.4$ nm. So the short form is good down to grains of about 25 atoms in width. Below that take the exact form.
@@ -154,9 +156,11 @@ title: Answers
 *(d)* A border of the area $A$ and the width $\delta$ has the volume $A\delta$. In one unit of volume this is $S\delta$, whatever the form, as long as the layers do not overlap. For cubes $S = 3/d$, and the rule comes back. At corners and edges layers do overlap. That is what the term $-3u^2$ repairs.
 :::
 
-::: solution exr:spo-one-atom-in-ten
-*Hint:* $(1-\delta/d)^3 = 0.9$.
+::: hint exr:spo-one-atom-in-ten
+$(1-\delta/d)^3 = 0.9$.
+:::
 
+::: solution exr:spo-one-atom-in-ten
 *Symbols and numbers.* $1-\delta/d = 0.9^{1/3} = 0.9655$, so $d = 0.6/0.0345 = 17.4$ nm. The short form gives $3\times0.6/0.1 = 18$ nm.
 
 *Particles.* With 0.248 nm from atom to atom there are 70 atoms along the edge. The grain has $17.4^3\times85 = 450{,}000$ atoms.
@@ -168,9 +172,11 @@ title: Answers
 *In a warm place.* One gram has 0.127 cm³. Its borders have $3V/d = 22$ m². Each square metre costs energy, so the grains will grow as soon as atoms can move from one to the next.
 :::
 
-::: solution exr:spo-a-ball-is-cut
-*Hint:* what is the curve $r^2+h^2 = R^2$?
+::: hint exr:spo-a-ball-is-cut
+What is the curve $r^2+h^2 = R^2$?
+:::
 
+::: solution exr:spo-a-ball-is-cut
 *(a)* The radius of the circle, the distance $h$ and the radius $R$ to the edge of the circle make a right-angled triangle. The curve is a quarter of a circle.
 
 *(b)* The mean height of a quarter circle over its base is its area divided by $R$: $\tfrac{\pi}{4}R^2/R = 0.785R$.
@@ -182,9 +188,11 @@ title: Answers
 *(e)* The large ones. A plane hits a ball when it passes within $R$ of its middle. So a ball of twice the radius is hit twice as often. The count of circles shows too many large balls, and at the same time some of their circles are small and look like small balls.
 :::
 
-::: solution exr:spo-points-for-one-percent
-*Hint:* solve @eq:spo-count-error for $n$.
+::: hint exr:spo-points-for-one-percent
+Solve @eq:spo-count-error for $n$.
+:::
 
+::: solution exr:spo-points-for-one-percent
 *(a)* $n = 0.3\times0.7/0.01^2 = 2100$. The product $P(1-P)$ is largest at one half, and there it takes 2500.
 
 *(b)* 70 minutes, without a pause.
@@ -196,9 +204,11 @@ title: Answers
 *(e)* "31", and even this only for this picture. The program must decide from which grey on a point is dark. Move this border a little, and the number moves by some percent. On @fig:spo-pearlite our own program gave 71 to 77 percent, and only this border had been moved.
 :::
 
-::: solution exr:spo-too-dense
-*Hint:* a mixture of two full solids has a density between them.
+::: hint exr:spo-too-dense
+A mixture of two full solids has a density between them.
+:::
 
+::: solution exr:spo-too-dense
 *(a)* No pores at all gives 3.987 g/cm³. Nothing is fuller than full. The difference of 0.07 is seven times the error.
 
 *(b)* The size or the mass is wrong: measure again, and weigh the block in water. The block holds a second, heavier phase: look at a cut, or take an X-ray pattern. The full density in the table belongs to another solid than this one: find out what the block is made of.

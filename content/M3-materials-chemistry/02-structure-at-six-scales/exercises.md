@@ -37,7 +37,7 @@ A grain of iron is a cube of 20 µm. The edge of the cell is 286.6 pm, and two a
 - *(a)* How many cells lie along one edge of the grain?
 - *(b)* How many atoms has the grain?
 - *(c)* How much does it weigh? One atom weighs $\qty{9.27e-23}{g}$.
-- *(d)* Could you see the grain, lying alone on white paper?
+- *(d)* Could you see the grain, when it lies by itself on white paper?
 :::
 
 ## A little further
@@ -97,7 +97,7 @@ On a picture of a metal somebody drew five lines of 500 µm each. They cut 11, 1
 
 - *(a)* What is true in "crystal"?
 - *(b)* How many grains would a steel bottle with 40 cm³ of steel have, at 30 µm? What about "without borders"?
-- *(c)* Suppose the bottle really was one single crystal. Would your drink stay cold for longer? Which part of such a bottle has this job?
+- *(c)* Suppose the bottle was one single crystal. Would your drink stay cold for longer? Which part of such a bottle has this job?
 - *(d)* Write the sentence again, so that it is true and still sells the bottle.
 :::
 

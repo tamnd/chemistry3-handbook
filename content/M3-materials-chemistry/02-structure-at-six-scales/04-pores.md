@@ -9,7 +9,7 @@ Put a drop of water on the back of an old roof tile. It sinks in and is gone. A 
 Many solids began as a powder: tiles, bricks, cups, the white body of a spark plug. The grains of the powder were pressed and then grew together. Some of the room between them stayed.
 
 ::: definition def:spo-porosity (Porosity) {lean="none: a definition"}
-A **pore** is an empty place in a solid that is much larger than an atom. The **porosity** $p$ is the share of the volume that is pores. With the density $\rho$ of the piece and the density $\rho_\mathrm{full}$ of the same solid without pores it is
+A *pore* is an empty place in a solid that is much larger than an atom. The **porosity** $p$ is the share of the volume that is pores. With the density $\rho$ of the piece and the density $\rho_\mathrm{full}$ of the same solid without pores it is
 $$ p = 1-\frac{\rho}{\rho_\mathrm{full}} . $$ {#eq:spo-porosity}
 :::
 
@@ -17,7 +17,7 @@ The formula is quickly found. The pores weigh nothing, or nearly so. If the soli
 
 A place where one single atom is missing is no pore. It is a vacancy, and M2 has it (@def:vac-vacancy).
 
-Now ask who can get in. An **open** pore has a way to the outside. Water, air and dirt find it. A **closed** pore has walls on all sides. The balance feels both kinds alike, and water tells them apart.
+Now ask who can get in. An *open* pore has a way to the outside. Water, air and dirt find it. A *closed* pore has walls on all sides. The balance feels both kinds alike, and water tells them apart.
 
 ::: figure fig:spo-open-and-closed-pores {fig=m3-02-open-and-closed-pores width=1}
 The same piece dry and after a bath. Water has filled the open pores. The closed ones are still empty. Pores with a way out may look closed in a flat cut.

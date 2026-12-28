@@ -711,7 +711,7 @@
     vi: cấu trúc tế vi
   forms:
     en: [microstructures]
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/01-nine-steps-into-a-spoon
   prerequisites: [phase, structure-property-link]
 - id: crystal-grain
   term:
@@ -719,7 +719,7 @@
     vi: hạt tinh thể
   forms:
     en: [grains]
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/02-a-crowd-of-crystals
   prerequisites: [unit-cell, point-defect]
 - id: grain-boundary
   term:
@@ -727,13 +727,13 @@
     vi: biên giới hạt
   forms:
     en: [grain boundaries]
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/03-borders
   prerequisites: [crystal-grain]
 - id: porosity
   term:
     en: porosity
     vi: độ xốp
-  home: M3/02-structure-at-six-scales
+  home: M3/02-structure-at-six-scales/04-pores
   prerequisites: [microstructure]
 - id: electron-microscope
   term:

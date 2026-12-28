@@ -6,7 +6,7 @@ title: Paper lab, count on a grid
 
 A program made a pattern with two phases, and it knows the dark share to four digits. You do not. How near do you get with a hundred points?
 
-::: lab lab:spo-count-on-a-grid (Count on a grid) {kind=paper}
+::: lab lab:spo-count-on-a-grid (Count on a grid) {kind=activity materials="paper 1 piece" kit=kitchen}
 **Guess first.** Look at @fig:spo-lab-pattern for five seconds and close the book. The dark share is ______ percent.
 
 You need a sheet of tracing paper or thin white paper, a pencil and a ruler.
