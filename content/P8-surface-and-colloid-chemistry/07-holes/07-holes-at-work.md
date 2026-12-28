@@ -16,7 +16,7 @@ Why 2.4 nm? Put $r = \qty{1.2}{nm}$ into @eq:por-condensation. Water is liquid i
 
 If the air has to be *dry*, not just less damp, holes of the middle class do not help. For this one takes a zeolite. Its rooms are so narrow that water sits deep in the well of the walls. The price comes later. What goes in gladly comes out only with much heat. Silica gel gives its water back at about 120 °C [@wikipediasilicagel2026], in a factory. A zeolite needs more.
 
-*If you have such a bag at home:* leave the beads in their bag, and keep the bag away from children, because it looks like a sweet. Nobody eats them. When somebody has eaten some, rinse the mouth and ask the poison centre [@poisoncontrolsilicagel2026]. The bag is not for a lab.
+*If you have such a bag at home:* leave the beads in their bag, and keep the bag away from children, because it looks like a sweet and a small child can choke on it. Nobody eats them. When somebody has eaten some, rinse the mouth and ask the poison centre [@poisoncontrolsilicagel2026]. The bag is not for a lab.
 
 ## A brick in the rain {#sec:por-brick}
 

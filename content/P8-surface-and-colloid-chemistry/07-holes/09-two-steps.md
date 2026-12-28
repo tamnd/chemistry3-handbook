@@ -4,7 +4,7 @@ title: Two Steps
 
 **Not yet tested by a person.** A program made the sums. Nobody has done this lab with a pencil and a clock.
 
-You need a pencil, a ruler and a calculator. *You do not need mercury, and it has no place in a home.* If an old thermometer breaks, it is no lab. The environmental agency of the United States says: everybody else and all pets leave the room, windows to the outside go open, and no child helps. Never use a vacuum cleaner, because it puts mercury into the air. Never use a broom, because it breaks the drops into smaller ones. The local health department or the fire department says where the mercury goes [@epathermometer2026].
+You need a pencil, a ruler and a calculator. *You do not need mercury, and it has no place in a home.* If an old thermometer breaks, it is no lab. The environmental agency of the United States says: everybody else and all pets leave the room, windows to the outside go open, and no child helps. Never use a vacuum cleaner, because it puts mercury into the air. Never use a broom, because it breaks the drops into smaller ones. Never pour mercury down a drain. The local health department or the fire department says where the mercury goes [@epathermometer2026].
 
 ::: lab lab:por-two-steps (Two steps and a rest) {kind=data data=P8/mercury-porogram materials=none}
 
