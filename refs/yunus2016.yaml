@@ -1,0 +1,16 @@
+key: yunus2016
+type: article
+authors: [Fakir Md Yunus, Safayet Khan, Priyanka Chowdhury, Abul Hasnat Milton, Sumaira Hussain, Mahfuzar Rahman]
+title: "A Review of Groundwater Arsenic Contamination in Bangladesh: The Millennium Development Goal Era and Beyond"
+journal: International Journal of Environmental Research and Public Health
+year: 2016
+volume: "13"
+pages: "215"
+doi: 10.3390/ijerph13020215
+url: "https://europepmc.org/article/PMC/PMC4772235"
+accessed: 2026-12-28
+open: true
+license: CC-BY-4.0
+note: "An open review. Read for the history: why the wells were made, how many there were, and when arsenic was found in them."
+uses:
+  E4/11: "The history of the wells of Bangladesh, from the 1970s to 1998."
