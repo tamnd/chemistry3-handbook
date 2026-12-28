@@ -31,7 +31,7 @@ say:
     vi: "Khoảng cách lớn hơn 2,40 Å. Các quả cầu ở hai đầu không chạm nhau."
   cut:
     en: "The distance is less than 2.40 Å. Three pairs of balls overlap a little (dashed red lines)."
-    vi: "Khoảng cách nhỏ hơn 2,40 Å. Ba cặp quả cầu lấn vào nhau một chút (các đường đỏ nét đứt)."
+    vi: "Khoảng cách nhỏ hơn 2,40 Å. Ba cặp quả cầu lấn vào nhau một chút (các đường đỏ nét gạch)."
 # By hand: a C-H bond makes 69.10 degrees with the line C-C, so an H stands 1.0192 from the line and 1.1573 from the middle, and two ends
 # that hide each other are 2.3146 apart. In the gap form the root of 2.3146^2 + 1.0192^2 is 2.529.
 checks:

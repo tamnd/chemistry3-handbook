@@ -1,0 +1,45 @@
+# T6, chapter 8. The invented pulse of ten rows (mean 3.35 min) and a first-order reaction with the rate constant k.
+# Left = sum E exp(-k t). Tube with the same mean: exp(-k 3.35). The slider is 10 k. The still picture is figs/T6/t6-08-faster-reaction.
+inputs:
+  - key: k
+    label: {en: "Rate constant, tenths of 1/min", vi: "Hằng số tốc độ, phần mười của 1/phút"}
+    min: 1
+    max: 20
+    step: 1
+    start: 6
+readout:
+  - key: conv
+    label: {en: "X from the curve", vi: "X tính từ đường cong"}
+    digits: 3
+  - key: tube
+    label: {en: "X of a tube with this mean", vi: "X của ống cùng trung bình"}
+    digits: 3
+  - key: first
+    label: {en: "Of what is left, percent from the first two minutes", vi: "Phần còn lại: % từ hai phút đầu"}
+    digits: 0
+say:
+  same:
+    en: "A slow reaction. The curve and its mean say about the same."
+    vi: "Phản ứng chậm. Đường cong và trung bình của nó cho gần như cùng kết quả."
+  some:
+    en: "The early ones begin to count. More is left than the mean promises."
+    vi: "Những phần ra sớm bắt đầu có trọng lượng. Còn lại nhiều hơn mức trung bình hứa."
+  much:
+    en: "More than twice as much is left as in the tube, and most of it came through early."
+    vi: "Còn lại hơn gấp đôi so với ống, và phần lớn là do những phần ra sớm."
+  all:
+    en: "A fast reaction. Nearly all that is left came through in the first minutes."
+    vi: "Phản ứng nhanh. Gần như mọi thứ còn lại đều lọt qua trong những phút đầu."
+checks:
+  - in: {k: 1}
+    out: {conv: 0.2730036200126048, tube: 0.2846619136474401, first: 46.82393342602221, say: same}
+  - in: {k: 3}
+    out: {conv: 0.5820800912629391, tube: 0.6339553651959846, first: 59.419433469009796, say: some}
+  - in: {k: 6}
+    out: {conv: 0.7877287224325336, tube: 0.866011325331195, first: 74.25418087572298, say: some}
+  - in: {k: 10}
+    out: {conv: 0.8973658217311138, tube: 0.964915645899155, first: 86.73108557625079, say: much}
+  - in: {k: 15}
+    out: {conv: 0.9514240021515236, tube: 0.9934284135050704, first: 94.52464827888362, say: much}
+  - in: {k: 20}
+    out: {conv: 0.9745696827640878, tube: 0.9987690880973266, first: 97.83284249612724, say: all}

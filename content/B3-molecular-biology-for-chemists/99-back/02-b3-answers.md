@@ -51,7 +51,7 @@ Chain B has $3411.98 + 18.02 = 3430.0$ g/mol and chain A has $2365.71 + 18.02 = 
 
 Now the balance. Two laboratories weighed human insulin with a mass spectrometer, and both print 5808 [@ghoshpawar2022; @contrerasmontoya2021]. In one of them the bridges were opened, and the two chains came out at 3430 and 2384. These are printed numbers without the spectra. The difference from yours is 0.3 in 5808, one part in 18,000, and most of it is the rounding of the printed number.
 
-**6. The guess.** The double strand has $1431 \times 617 = 883{,}000$ g/mol. *It is 152 times as heavy as the hormone.* The factor has two parts. Three pairs of letters weigh 1851 g/mol, and one amino acid of insulin about 114. This makes 16. And the gene has 1431 pairs, but the 51 amino acids need only 153. This makes 9.4. The product is 152. The rest of the gene is introns, the two ends of the message, the stop word and the pieces that are cut from the chain.
+**6. The guess.** The double strand has $1431 \times 617 = 883{,}000$ g/mol. *It is 152 times as heavy as the hormone.* The factor has two parts. Three pairs of letters weigh 1851 g/mol, and one amino acid of insulin 113.9. This makes 16.25. And the gene has 1431 pairs, but the 51 amino acids need only 153. This makes 9.35. The product is 152. The rest of the gene is introns, the two ends of the message, the stop word and the pieces that are cut from the chain.
 
 **Half a page on care.** Your words are other words. A text with all five things could go like this.
 

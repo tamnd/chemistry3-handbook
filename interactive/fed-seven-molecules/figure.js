@@ -2,7 +2,7 @@
 chbFigure("fed-seven-molecules", (function () {
   var S = chbSpace, W = 440, H = 200, SCALE = 20, MASS = { H: 1.008, C: 12.011, N: 14.007, O: 15.999 };
   var FIVE = [
-    { key: "ammonia", x: 34, name: "ammonia", nameVi: "amoniac", tonnes: 185, atoms: [["N", 0, 0.286, 0], ["H", -0.938, -0.095, 0], ["H", 0.469, -0.095, 0.812], ["H", 0.469, -0.095, -0.812]],
+    { key: "ammonia", x: 34, name: "ammonia", nameVi: "ammonia", tonnes: 185, atoms: [["N", 0, 0.286, 0], ["H", -0.938, -0.095, 0], ["H", 0.469, -0.095, 0.812], ["H", 0.469, -0.095, -0.812]],
       bonds: [[0, 1, 1], [0, 2, 1], [0, 3, 1]] },
     { key: "methanol", x: 100, name: "methanol", nameVi: "methanol", tonnes: 102,
       atoms: [["C", 0.341, -0.151, 0], ["O", -1.086, -0.151, 0], ["H", 0.714, -1.181, 0], ["H", 0.714, 0.364, 0.892], ["H", 0.714, 0.364, -0.892], ["H", -1.396, 0.754, 0]],

@@ -1,0 +1,2 @@
+- Added: the frame of Volume M3, Materials Chemistry, with fourteen chapters, 48 concepts, the signs and the quantities.
+- Added: Vietnamese terms for the concepts and the quantities of M3. They are choices of this project.

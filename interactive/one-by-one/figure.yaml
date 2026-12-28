@@ -17,7 +17,7 @@ readout:
 say:
   come:
     en: "NADH is here with two electrons. The flavin is empty."
-    vi: "NADH đến với hai electron. Flavin còn trống."
+    vi: "NADH đến với hai electron. Flavin còn rỗng."
   full:
     en: "Both electrons went over in one move. The flavin is full, and the empty carrier can go."
     vi: "Cả hai electron sang cùng một lúc. Flavin đã đầy, và chất mang rỗng có thể rời đi."
@@ -29,7 +29,7 @@ say:
     vi: "Electron thứ nhất đã đến nơi. Trong mô hình quay chậm này, electron thứ hai chỉ bắt đầu từ lúc này."
   second:
     en: "The flavin is empty again, and the last electron hops from cluster to cluster."
-    vi: "Flavin lại trống, và electron cuối cùng nhảy từ cụm này sang cụm khác."
+    vi: "Flavin lại rỗng, và electron cuối cùng nhảy từ cụm này sang cụm khác."
   done:
     en: "Two came together, and two have arrived, one after the other. The next NADH may come."
     vi: "Hai electron đến cùng nhau, và cả hai đã tới nơi, lần lượt từng cái. NADH tiếp theo có thể đến."

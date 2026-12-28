@@ -39,7 +39,7 @@ The word *real* in the first line matters. A carrier can stand a little higher o
 A carrier of one electron has $E^{\circ\prime}$ = +0.25 V. How large is its loaded share when its real potential is +0.25 V, and when it is 61.5 mV higher? Take 37 °C.
 
 *Solution.* Turn @eq:nad-real-potential around. For one electron, each step of 61.5 mV is a factor of ten between empty and loaded:
-$$ \text{loaded share} = \frac{1}{1 + 10^{(E - E^{\circ\prime})/61.5\,\mathrm{mV}}} . $$ {#eq:rsp-share}
+$$ \text{loaded share} = \frac{1}{1 + 10^{(E - E^{\circ\prime})/\qty{61.5}{}\,\mathrm{mV}}} . $$ {#eq:rsp-share}
 At +0.25 V the exponent is 0, and the share is 1/2. At 61.5 mV more it is 1, and the share is $1/(1 + 10) = 1/11$, or 9 percent.
 
 *Check.* 123 mV give 1/101, about 1 percent. So the share tells the potential well only near $E^{\circ\prime}$. A carrier that is 99 percent loaded could stand anywhere far above.
@@ -64,7 +64,7 @@ Read @fig:rsp-oxygen-pulse from the left.
 - Then for a while nothing changes: a *steady run*. The nearer to oxygen, the emptier is the carrier.
 - At about 9 the oxygen is used up. Now the carriers fill again. And who is full first? Again the last haem! It can no longer give, and its neighbours still push.
 
-Did you guess this second half? Many think of a tube that is filled from the front. But a chain of carriers is not a tube. When the end is closed, the electrons pile up at the end, as cars do before a red light.
+Did you guess this second half? It is an easy slip to think of a tube that is filled from the front. But a chain of carriers is not a tube. When the end is closed, the electrons pile up at the end, as cars do before a red light.
 
 In the 1940s and 1950s Britton Chance made instruments that could follow such changes in a fraction of a second. He mixed two streams of liquid and looked at the light behind the mixing place [@wikipediachance2026]. With a tool like this one can watch a pulse of oxygen run through a chain. We have not opened his first papers, and the notes say so.
 

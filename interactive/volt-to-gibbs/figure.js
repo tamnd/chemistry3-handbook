@@ -24,6 +24,9 @@ chbFigure("volt-to-gibbs", (function () {
     }
     return out.join("");
   }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -42,7 +45,7 @@ chbFigure("volt-to-gibbs", (function () {
       [48, 118, 188].forEach(function (y) { out.push('<circle cx="' + px.toFixed(1) + '" cy="' + y + '" r="4.5" fill="currentColor"/>'); });
       out.push(text("lab", px, 20, num(v.volt, 2) + " V", px > 380 ? "end" : px < 40 ? "start" : "middle"));
       out.push(text("lab", X0, 224, vi ? "ở lại như cũ" : "stays as it is", "start"), text("lab", X1, 224, vi ? "chạy đến cùng" : "runs to the end", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

@@ -1,0 +1,12 @@
+key: shannoncompiled2026
+type: web
+title: "Shannon Ionic Radii Compiled"
+publisher: "GitHub, ccoverstreet"
+year: 2026
+url: https://github.com/ccoverstreet/Shannon-Ionic-Radii-Compiled
+accessed: 2026-12-28
+open: true
+note: "A second copy of the table of 1976, as one file with commas. The page has no date, so the year is the year of reading."
+uses:
+  M2/04: "The second copy of the table of radii, to check the first."
+  M2/99: "The table of radii, second source."

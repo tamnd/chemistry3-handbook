@@ -6,7 +6,7 @@ title: Notes
 
 **From sources.** The trial with twelve sailors is told after an article of the James Lind Library [@milne2012]. The 18 percent and the groups are from the press release of the agency for cancer research [@iarc2015meat]. The years of the vitamins are from an encyclopedia [@wikipediavitamin2026]. Other books give other years for some of them, because it is not agreed what counts as the discovery.
 
-**Read only as an abstract.** For the coffee drinkers, the pill with beta-carotene, the count of 1981, the trial with folic acid, the two diets, the cookbook, the agreement of the specialists on Nova and the 25 percent we read the abstract and not the whole paper [@freedman2012; @omenn1996; @peto1981; @mrc1991; @hall2019diets; @schoenfeld2013; @braesco2022; @gigerenzer2007].
+**Read only as an abstract.** For the coffee drinkers, the pill with beta-carotene, the count of 1981, the trial with folic acid, the two diets, the cookbook, the agreement of the specialists on Nova and the 25 percent we read the abstract and not the whole paper [@freedman2012; @omenn1996; @peto1981; @mrc1991; @hall2019diets; @schoenfeld2013; @braesco2022; @gigerenzer2007]. That the food without the drinks had about 85 percent more energy in a gram is not in the abstract of the trial. We have it from a review that read the paper [@godsey2025].
 
 **Computed.** The chances of false hits, the typical gaps between two groups, the numbers of people in @exr:trl-how-many-people and all numbers of the two labs come from a small program. The formula of that problem holds for two equal groups, for the limit 0.05 on both sides and for a success in 8 of 10 attempts.
 
@@ -28,7 +28,7 @@ For this chapter the more useful idea is an older one: to compare, and to change
 
 ## One open question
 
-What is it in highly processed food that makes people eat more? The trial with two diets showed that they do, for twenty adults and two weeks. It could be how soft the food is and how fast one can eat it. It could be the energy in a gram, or the way in which fat and sugar meet. These can be tried one by one, with lots, and groups are at work on it. A chemist can help here with something that the class does not have: a property that can be measured.
+What is it in highly processed food that makes people eat more? The trial with two diets showed that they do, for twenty adults and two weeks. It could be how soft the food is and how fast one can eat it. It could be the energy in a gram of the food without the drinks, or the way in which fat and sugar meet. These can be tried one by one, with lots, and groups are at work on it. A chemist can help here with something that the class does not have: a property that can be measured.
 
 ## A word about words
 

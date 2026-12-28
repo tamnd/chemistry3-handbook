@@ -27,7 +27,7 @@ How strongly one molecule of oxygen scatters light. Dots: measured [@he2021]. Li
 
 ::: example ex:cfl-sky (How much bluer is the light from the side?)
 *Compare light of 450 nm with light of 650 nm.* The law gives
-$$ \left(\frac{650}{450}\right)^4 = 4.35. $$
+$$ \left(\frac{650}{450}\right)^4 = \qty{4.35}{}. $$
 Out of the same sunlight, the air throws more than four times as much of the blue to the side as of the red.
 
 *Look back.* Why is the sky not violet, then? The sun sends less violet, and our eye takes violet badly. The eye adds up everything that comes and says: a pale blue.

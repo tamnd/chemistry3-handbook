@@ -7,3 +7,7 @@ url: https://github.com/pvlib/pvlib-python/blob/2d0ed71e1308293b3081979404f8e90f
 accessed: 2026-12-23
 open: true
 note: "The standard spectrum of sunlight outside the air and on the ground, for a clear sky with the sun at a height of about 42 degrees. Licence BSD-3-Clause."
+uses:
+  P9/01: "The photons of sunlight on a square metre in one second."
+  P9/13: "The photons below 400 nm in sunlight."
+  P9/14: "Sunlight on the ground in bands of colour."

@@ -1,0 +1,242 @@
+# The quantities of volume P9, Photochemistry.
+#
+# P9 takes the rate constant of P4, the wavenumber, the cross section and the absorption coefficient of P5 (docs/plan/volumes/P9.md, Section 1). A letter with one meaning in the whole volume has the home P9. A letter with a meaning in some chapters has its home in the chapter that explains it, with the others behind it.
+#
+# An entry with a chapter in chapters holds there too. A chapter that needs one more adds itself.
+- symbol: E_\mathrm{ph}
+  name: energy of one photon
+  dim: M L^2 T^-2
+  unit: J
+  home: P9
+- symbol: I_0
+  name: photons that arrive in each second for each volume
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P9/01-the-meal-of-light
+  chapters: [P9/05-counting-the-photons, P9/06-putting-out-the-light, P9/10-bonds-that-break, P9/14-the-green-machine]
+- symbol: I_\mathrm{a}
+  name: photons absorbed in each second by each volume
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: P9
+- symbol: \Phi
+  name: quantum yield
+  dim: 1
+  unit: 1
+  home: P9
+- symbol: \tau
+  name: lifetime of an excited state
+  dim: T
+  unit: s
+  home: P9
+- symbol: k_\mathrm{f}
+  name: rate constant of the glow
+  dim: T^-1
+  unit: 1/s
+  home: P9
+- symbol: k_\mathrm{ic}
+  name: rate constant of the loss without light
+  dim: T^-1
+  unit: 1/s
+  home: P9
+- symbol: k_\mathrm{isc}
+  name: rate constant of the change of spin
+  dim: T^-1
+  unit: 1/s
+  home: P9
+- symbol: k_\mathrm{ph}
+  name: rate constant of the afterglow
+  dim: T^-1
+  unit: 1/s
+  home: P9
+- symbol: k_\mathrm{r}
+  name: rate constant of a reaction of an excited molecule by itself
+  dim: T^-1
+  unit: 1/s
+  home: P9
+- symbol: k_\mathrm{nr}
+  name: sum of the rate constants of all ways that give no light
+  dim: T^-1
+  unit: 1/s
+  home: P9
+- symbol: E_{00}
+  name: energy between the lowest levels of two states for one mole
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: P9
+- symbol: \zeta
+  name: size of the spin-orbit coupling as a wavenumber
+  dim: L^-1
+  unit: 1/m
+  home: P9/04-forbidden-afterglow
+- symbol: s
+  name: tries of a caught charge to leave its trap in each second
+  dim: T^-1
+  unit: 1/s
+  home: P9/04-forbidden-afterglow
+- symbol: F
+  name: glow that a detector sees
+  dim: 1
+  unit: 1
+  home: P9/06-putting-out-the-light
+  chapters: [P9/02-a-map-after-the-flash, P9/03-the-glow, P9/05-counting-the-photons, P9/07-energy-that-jumps]
+- symbol: k_\mathrm{q}
+  name: rate constant of quenching
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P9
+- symbol: k_\mathrm{D}
+  name: speed limit of a reaction by diffusion
+  dim: L^3 N^-1 T^-1
+  unit: m^3/(mol s)
+  home: P9
+- symbol: K_\mathrm{SV}
+  name: slope of a line of Stern and Volmer
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: P9
+- symbol: K_\mathrm{s}
+  name: equilibrium constant of a dark pair
+  dim: L^3 N^-1
+  unit: m^3/mol
+  home: P9
+- symbol: k_\mathrm{T}
+  name: rate constant of the jump of energy
+  dim: T^-1
+  unit: 1/s
+  home: P9
+- symbol: R_0
+  name: distance at which half of the energy jumps
+  dim: L
+  unit: m
+  home: P9/07-energy-that-jumps
+  chapters: [P9/14-the-green-machine]
+- symbol: r
+  name: distance between two molecules
+  dim: L
+  unit: m
+  home: P9/07-energy-that-jumps
+  chapters: [P9/14-the-green-machine]
+- symbol: J_\mathrm{ov}
+  name: overlap of the glow of the giver with the absorption of the taker
+  dim: L^6 N^-1
+  unit: m^6/mol
+  home: P9
+- symbol: \kappa
+  name: factor of the directions of two molecules
+  dim: 1
+  unit: 1
+  home: P9/07-energy-that-jumps
+- symbol: n
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: P9/07-energy-that-jumps
+  chapters: [P9/03-the-glow]
+- symbol: E
+  name: electrode potential
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: P9/08-excited-molecules-are-new-molecules
+  chapters: [P9/13-light-as-a-tool]
+- symbol: x
+  name: share of one form in a mixture
+  dim: 1
+  unit: 1
+  home: P9/09-bonds-that-turn
+- symbol: P_\mathrm{LZ}
+  name: chance to stay on the same electronic character at a crossing
+  dim: 1
+  unit: 1
+  home: P9
+- symbol: H_{12}
+  name: half of the smallest distance of two surfaces
+  dim: M L^2 T^-2
+  unit: J
+  home: P9
+- symbol: v
+  name: speed of the nuclei at a crossing
+  dim: L T^-1
+  unit: m/s
+  home: P9/09-bonds-that-turn
+- symbol: s
+  name: slope of an energy surface
+  dim: M L T^-2
+  unit: N
+  home: P9/09-bonds-that-turn
+- symbol: J
+  name: rate constant of a reaction with sunlight
+  dim: T^-1
+  unit: 1/s
+  home: P9/12-air-in-the-sun
+- symbol: N
+  name: molecules of a gas above an area
+  dim: L^-2
+  unit: 1/m^2
+  home: P9/12-air-in-the-sun
+- symbol: F_\lambda
+  name: photons for each area, time and step of wavelength
+  dim: L^-3 T^-1
+  unit: 1/(m^3 s)
+  home: P9/12-air-in-the-sun
+- symbol: \sigma
+  name: cross section of a molecule for light
+  dim: L^2
+  unit: m^2
+  home: P9/12-air-in-the-sun
+- symbol: n
+  name: molecules of a gas in a volume
+  dim: L^-3
+  unit: 1/m^3
+  home: P9/12-air-in-the-sun
+- symbol: H
+  name: height over which a gas gets thinner by a factor e
+  dim: L
+  unit: m
+  home: P9/12-air-in-the-sun
+- symbol: \tau_\mathrm{n}
+  name: natural lifetime, one divided by the rate constant of the glow
+  dim: T
+  unit: s
+  home: P9/02-a-map-after-the-flash
+  chapters: [P9/03-the-glow]
+- symbol: N
+  name: number of excited molecules
+  dim: 1
+  unit: 1
+  home: P9/02-a-map-after-the-flash
+- symbol: m
+  name: number of ways out of a state
+  dim: 1
+  unit: 1
+  home: P9/02-a-map-after-the-flash
+- symbol: K
+  name: sum of the rate constants of all ways out
+  dim: T^-1
+  unit: 1/s
+  home: P9/02-a-map-after-the-flash
+- symbol: N_0
+  name: photons that reach a flask while it stands in the light
+  dim: N
+  unit: mol
+  home: P9/05-counting-the-photons
+- symbol: n
+  name: events that are counted in a flask
+  dim: N
+  unit: mol
+  home: P9/05-counting-the-photons
+- symbol: R
+  name: share of the light that a surface throws back
+  dim: 1
+  unit: 1
+  home: P9/05-counting-the-photons
+- symbol: x
+  name: share of the acetyl radicals that break again
+  dim: 1
+  unit: 1
+  home: P9/05-counting-the-photons
+- symbol: s
+  name: yield at the wavelength with which the others are compared
+  dim: 1
+  unit: 1
+  home: P9/05-counting-the-photons

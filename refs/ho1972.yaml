@@ -14,3 +14,5 @@ accessed: 2026-12-23
 note: Recommended values of how well each element conducts heat, in tables from low temperatures up to the melt, with a page and an estimate of the error for each element. The value for calcium is only provisional.
 uses:
   S14/08: The values of twenty metals at 298.2 kelvin, in data/S14/twenty-metals.
+  M3/10: "The conductivities of diamond, silicon, silver, copper, aluminium and iron."
+  M3/99: "Solids and heat, Table G."

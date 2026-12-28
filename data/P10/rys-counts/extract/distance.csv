@@ -1,0 +1,7 @@
+# INVENTED counts, computed in fetch.py from two laws and chance. Nobody measured them.
+distance_cm,counts_in_5_min
+10,10189
+14,5298
+20,2657
+28,1319
+40,756

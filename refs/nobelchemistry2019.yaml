@@ -7,3 +7,5 @@ url: "https://www.nobelprize.org/prizes/chemistry/2019/popular-information/"
 accessed: 2026-12-23
 open: true
 note: Whittingham in the 1970s, more than 2 V; Goodenough 1980 with cobalt oxide, 4 V; Yoshino 1985 with petroleum coke; on the market in 1991. Ions flow between the electrodes and do not react with their surroundings.
+uses:
+  M3/01: "The years of the lithium-ion cell and the step that held it up."

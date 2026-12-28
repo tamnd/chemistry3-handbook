@@ -1,0 +1,3 @@
+- Fixed: P8 Chapter 8 writes $L_0$ for the constant in the line of the tails, because $A$ is the area in this volume, and gives the critical micelle concentration in mmol/L in its table of signs.
+- Fixed: P8 Chapter 8 counts 55.3 mol of water in a litre at 25 °C, and three sentences now agree with the numbers of their own problems.
+- Changed: The lab on one link more in P8 Chapter 8 tells of the second value for 16 carbons in the source and what it does to the guess.

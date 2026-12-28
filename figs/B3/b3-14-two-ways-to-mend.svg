@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure b3-14-two-ways-to-mend from figs/B3/b3-14-two-ways-to-mend.py, function two_ways; fig:cpr-two-ways -->
-<metadata id="m3-figure">{"name": "b3-14-two-ways-to-mend", "source": "figs/B3/b3-14-two-ways-to-mend.py", "function": "two_ways", "labels": ["fig:cpr-two-ways"], "sha256": "4c0af00011fdfb118766f2fc2216ee1aa3fed3000d104de2ae111a794233db1e", "kind": "drawing", "alt": "Two panels, each with three steps under each other. Left, glue the ends: a cut double strand, then two enzymes on the trimmed ends, then one double strand with an orange seam and some letters less. Right, copy a pattern: the same cut, then the broken ends lie above a second green double strand and a new piece is written along it, then two whole double strands with the same text."}</metadata>
+<metadata id="m3-figure">{"name": "b3-14-two-ways-to-mend", "source": "figs/B3/b3-14-two-ways-to-mend.py", "function": "two_ways", "labels": ["fig:cpr-two-ways"], "sha256": "18dd4976d2d73f445f8680c5b86e7a2a0c4b7e08ba69b1930e56c03f4220fa8f", "kind": "drawing", "alt": "Two panels, each with three steps under each other. Left, glue the ends: a cut double strand, then two enzymes on the trimmed ends, then one double strand with an orange seam and some letters less. Right, copy a pattern: the same cut, then the broken ends lie above a second green double strand and a new piece is written along it, then two whole double strands with the same text."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

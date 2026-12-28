@@ -1,0 +1,13 @@
+key: wikipediaaluminiumoxide2026
+type: web
+title: "Aluminium oxide"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Aluminium_oxide
+accessed: 2026-12-28
+open: true
+note: "The density of the solid is given as 3.987 g/cm³."
+uses:
+  M3/01: "The white body of a spark plug is aluminium oxide."
+  M3/02: "The density of alumina without pores."
+  M3/11: "The density of alumina, and its layer on aluminium."

@@ -1,0 +1,12 @@
+key: wikipedianewsprint2026
+type: web
+title: "Newsprint"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Newsprint
+accessed: 2026-12-28
+open: true
+note: "Mechanical pulp keeps the lignin, and the lignin makes the paper yellow and brittle in air or sunlight."
+uses:
+  P9/01: "The yellow page."
+  P9/10: "That lignin makes newspaper yellow and brittle in air and sunlight."

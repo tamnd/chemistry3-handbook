@@ -1,0 +1,8 @@
+"transfer units N": "số đơn vị truyền N"
+"effectiveness E": "độ hiệu quả E"
+"counter-flow, 1 to 2": "ngược chiều, 1 trên 2"
+"counter-flow, equal": "ngược chiều, bằng nhau"
+"co-flow, 1 to 2": "cùng chiều, 1 trên 2"
+"co-flow, equal": "cùng chiều, bằng nhau"
+"computed": "tính ra"
+"Four curves of the effectiveness against 0 to 10 transfer units. Counter-flow with streams 1 to 2 climbs fastest to 1. Counter-flow with equal streams reaches 0.5 at 1, 0.75 at 3 and 0.9 at 9. Co-flow with streams 1 to 2 stops at 0.67, and with equal streams at 0.5.": "Bốn đường cong của độ hiệu quả theo số đơn vị truyền từ 0 đến 10. Dòng ngược chiều với tỉ số 1 trên 2 leo nhanh nhất đến 1. Dòng ngược chiều với hai dòng bằng nhau đạt 0,5 ở 1 đơn vị, 0,75 ở 3 và 0,9 ở 9. Dòng cùng chiều với tỉ số 1 trên 2 dừng ở 0,67, còn với hai dòng bằng nhau thì dừng ở 0,5."

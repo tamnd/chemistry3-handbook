@@ -18,7 +18,7 @@ This is a page to read. It tells you what one sees and what it shows. The workin
 - **Hazard:** an acid chloride in a solvent. It is corrosive, and with water it makes an acid. The solvent can catch fire or do harm.
 - **Hazard:** the thread itself. It carries both liquids with it.
 - **Wear:** safety goggles for everybody in the room, and for the person at the hood also the gloves that the laboratory names, and a coat.
-- **In an eye or on the skin:** the rules of the laboratory hold, and they are known before the start. Rinse at once with plenty of water, and get medical help.
+- **In an eye or on the skin:** the rules of the laboratory hold, and they are known before the start. Rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. Then a doctor looks at it.
 - **Waste:** the laboratory collects the liquids and the thread. Nobody takes a piece home.
 
 :::

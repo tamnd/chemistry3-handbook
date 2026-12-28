@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-10-area-against-size from figs/E3/e3-10-graphs.py, function area_size; fig:yol-area-size -->
-<metadata id="m3-figure">{"name": "e3-10-area-against-size", "source": "figs/E3/e3-10-graphs.py", "function": "area_size", "labels": ["fig:yol-area-size"], "sha256": "ea5d45e7be5fd9cf70092b79fd52f27b6d6194a2c73e6d943b1116a58201e3dc", "kind": "graph", "alt": "A straight falling line. Across: the diameter of the drops from 0.3 to 30 micrometres, in steps of ten. Upward: the area of 100 millilitres of oil from 10 to 3000 square metres, in steps of ten. Dots at 1 micrometre and 600, 3 micrometres and 200, 10 micrometres and 60 square metres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-area-against-size", "source": "figs/E3/e3-10-graphs.py", "function": "area_size", "labels": ["fig:yol-area-size"], "sha256": "6a2ddf0a55ee332a0e38bf217a70cc0d907f8dc2e4c10683bf6d49a7933c5072", "kind": "graph", "alt": "A straight falling line. Across: the diameter of the drops from 0.3 to 30 micrometres, in steps of ten. Upward: the area of 100 millilitres of oil from 10 to 3000 square metres, in steps of ten. Dots at 1 micrometre and 600, 3 micrometres and 200, 10 micrometres and 60 square metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -16,7 +16,7 @@ A **replication fork** is the place where the two strands of a helix are parted 
 
 ::: example ex:rpl-forty-minutes (Forty minutes)
 The ring has 4.64 million pairs. Each fork copies $r = 1000$ of them in a second. How long does it take?
-$$ t = \frac{4.64 \times 10^6}{2 \times 1000\ \text{s}^{-1}} = \qty{2320}{s} = \qty{38.7}{min} . $$
+$$ t = \frac{\qty{4.64}{} \times 10^6}{2 \times 1000\ \text{s}^{-1}} = \qty{2320}{s} = \qty{38.7}{min} . $$
 
 *And you?* A human cell has two sets of 3.1 billion pairs. With one starting place and this speed, one set would take $3.1 \times 10^9/2000 = 1.55$ million seconds, or 18 days. A cell that divides once a day cannot do it like this. It begins at a great many places at once.
 :::
@@ -63,7 +63,7 @@ A second polymerase comes from behind. In front it cuts out the RNA letter by le
 
 ::: example ex:rpl-pieces (How many seams?)
 With pieces of 2000 letters, how many seams does one copy have? Only the lagging strands have pieces. In each half of the ring one of the two new strands is a lagging one, so together they are as long as the ring once:
-$$ \frac{4.64 \times 10^6}{2000} = 2320 . $$
+$$ \frac{\qty{4.64}{} \times 10^6}{2000} = 2320 . $$
 In 2320 seconds this is one seam every second, or one every two seconds at each fork. With pieces of 1000 letters there are twice as many. *All of them must be closed.* A single one that stays open is a break in the text of a daughter.
 :::
 

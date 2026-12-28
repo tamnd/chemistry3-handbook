@@ -80,10 +80,10 @@ $D$ trên một đường, theo luỹ thừa của mười. Các chất khí n�
 Đây là những con số nên giữ trong đầu: *trừ năm, trừ chín, và xa bên dưới* (@fig:stw-scale-of-d). Có chúng, bạn đoán được thời gian cho cả những chất không có trong bảng nào.
 
 ::: figure fig:stw-d-of-water {fig=t2-01-d-of-water-with-temperature width=1}
-$D$ đo được của nước trong nước, từ 0 đến 50 °C. Nước ấm thả cho phân tử của nó đi nhanh gấp ba lần rưỡi so với nước ở điểm đông đặc. Đường vẽ chỉ để nối các điểm.
+$D$ đo được của nước trong nước, từ 0 đến 50 °C. Trong nước ấm, các phân tử đi nhanh gấp ba lần rưỡi so với trong nước ở điểm đông đặc. Đường vẽ chỉ để nối các điểm.
 :::
 
-Chất lỏng ấm lên thì các phân tử đi nhanh hơn, vì các lồng mở ra thường hơn. Với nước, $D$ tăng từ 1,13 đến $3{,}97\times10^{-9}$ m²/s khi đi từ 0 đến 50 °C [@dietrich2018]. Cũng trong khoảng ấy, nhiệt độ kelvin chỉ tăng 18 %. Vậy hơi ấm có giúp đồng hồ khuếch tán, nhanh lên hai ba lần. Nó không cứu được cốc trà. Ở 50 °C, mặt trên ngọt bằng một nửa sau 11 ngày thay vì 20. @lab:stw-water-from-self xem kĩ hơn các con số này.
+Chất lỏng ấm lên thì các phân tử đi nhanh hơn, vì các lồng hay mở ra hơn. Với nước, $D$ tăng từ 1,13 đến $3{,}97\times10^{-9}$ m²/s khi đi từ 0 đến 50 °C [@dietrich2018]. Cũng trong khoảng ấy, nhiệt độ kelvin chỉ tăng 18 %. Vậy hơi ấm có giúp đồng hồ khuếch tán, nhanh lên hai ba lần. Nó không cứu được cốc trà. Ở 50 °C, mặt trên ngọt bằng một nửa sau 11 ngày thay vì 20. @lab:stw-water-from-self xem kĩ hơn các con số này.
 
 ::: check chk:gas-liquid-solid
 1. Hãy đoán $D$ cho hơi ethanol trong không khí, cho ethanol trong nước, và cho bạc trong thuỷ tinh ở nhiệt độ phòng. Hãy cho một luỹ thừa của mười, hoặc nói rằng bạn không đoán được.

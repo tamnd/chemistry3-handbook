@@ -1,0 +1,51 @@
+# P10, Chapter 13. Invented pairs from one spot in a ring with a radius of 40 cm. The found place is the point whose squared distances to all lines have the smallest sum.
+# The still picture is figs/P10/p10-13-lines.py, with the same pairs. The checks were computed in Python by another road, with the normals of the lines.
+inputs:
+  - key: n
+    label: {en: "Pairs counted", vi: "Số cặp đã đếm"}
+    min: 2
+    max: 64
+    step: 1
+    start: 4
+readout:
+  - key: right
+    label: {en: "Found: to the right of the middle, cm", vi: "Tìm được: về bên phải tâm, cm"}
+    digits: 1
+  - key: up
+    label: {en: "Found: above the middle, cm", vi: "Tìm được: phía trên tâm, cm"}
+    digits: 1
+  - key: miss
+    label: {en: "Distance from the true place, cm", vi: "Khoảng cách tới vị trí thật, cm"}
+    digits: 2
+say:
+  few:
+    en: "Two lines always cross somewhere. With so few lines the place is a guess."
+    vi: "Hai đường thẳng luôn cắt nhau ở đâu đó. Với ít đường như vậy, vị trí chỉ là phỏng đoán."
+  luck:
+    en: "Nearly right with five lines? That is luck. Go on by one and two lines."
+    vi: "Gần đúng chỉ với năm đường? Đó là may mắn. Hãy thêm một rồi hai đường nữa."
+  some:
+    en: "A knot begins to show. One new line can still move the place by a few millimetres."
+    vi: "Một nút giao bắt đầu hiện ra. Một đường mới vẫn có thể làm vị trí dịch đi vài milimét."
+  many:
+    en: "Many lines agree. One more line hardly moves the place now."
+    vi: "Nhiều đường cùng chỉ một chỗ. Thêm một đường nữa hầu như không làm vị trí thay đổi."
+checks:
+  - in: {n: 2}
+    out: {right: 11.536416785919, up: 10.539212034883, miss: 0.711097050296, say: few}
+  - in: {n: 3}
+    out: {right: 10.320975834954, up: 10.831013590125, miss: 1.873420864030, say: few}
+  - in: {n: 4}
+    out: {right: 10.235068140614, up: 10.094726378507, miss: 1.767472080419, say: few}
+  - in: {n: 5}
+    out: {right: 11.808082127884, up: 9.905902755467, miss: 0.213744616461, say: luck}
+  - in: {n: 8}
+    out: {right: 11.249854678915, up: 8.594578817578, miss: 1.593087161064, say: some}
+  - in: {n: 16}
+    out: {right: 11.713550006080, up: 8.895869023068, miss: 1.140683485125, say: some}
+  - in: {n: 17}
+    out: {right: 11.577413678856, up: 9.495904215102, miss: 0.657793097539, say: many}
+  - in: {n: 40}
+    out: {right: 11.698247156289, up: 9.786740539543, miss: 0.369505583398, say: many}
+  - in: {n: 64}
+    out: {right: 11.910644062858, up: 10.604645821340, miss: 0.611212772090, say: many}

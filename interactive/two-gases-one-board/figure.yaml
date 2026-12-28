@@ -1,0 +1,49 @@
+# P8, chapter 5. Two gases on the same equal seats: theta_B = K_B p_B / (1 + K_A p_A + K_B p_B), with K_A = 1 and K_B = 5 per bar (chosen).
+# The slider of the pressure holds its logarithm. The still picture is figs/P8/p8-05-pictures.py (two_gases).
+# By hand for 20 percent of B at 1 bar: K_A p_A = 0.8 and K_B p_B = 1, so 0.8/2.8 = 28.6 and 1/2.8 = 35.7 percent, and B has 55.6 percent of the taken seats.
+inputs:
+  - key: y
+    label: {en: "Strongly held gas in the gas space, %", vi: "Khí được giữ mạnh, trong pha khí, %"}
+    min: 5
+    max: 95
+    step: 5
+    start: 20
+  - key: lp
+    label: {en: "Pressure of the mixture (logarithm of <var>p</var> in bar)", vi: "Áp suất hỗn hợp (logarit của <var>p</var> theo bar)"}
+    min: -1.5
+    max: 1.5
+    step: 0.05
+    start: 0.2
+readout:
+  - key: p
+    label: {en: "Pressure of the mixture", vi: "Áp suất hỗn hợp"}
+    unit: "bar"
+    digits: 2
+  - key: weak
+    label: {en: "Seats with the weakly held gas", vi: "Chỗ của khí được giữ yếu"}
+    unit: "%"
+    digits: 0
+  - key: strong
+    label: {en: "Seats with the strongly held gas", vi: "Chỗ của khí được giữ mạnh"}
+    unit: "%"
+    digits: 0
+say:
+  wins:
+    en: "The strongly held gas has more seats than the other one. More pressure fills more seats and does not change who has the larger share."
+    vi: "Khí được giữ mạnh chiếm nhiều chỗ hơn. Tăng áp suất thì nhiều chỗ được lấp hơn, nhưng tỉ lệ giữa hai khí không đổi."
+  loses:
+    en: "The other gas has at least as many seats, because it is so much more common in the gas space."
+    vi: "Khí kia chiếm ít nhất cũng bằng số chỗ đó, vì trong pha khí nó nhiều hơn hẳn."
+checks:
+  - in: {y: 20, lp: 0}
+    out: {p: 1.000000000, weak: 28.571428571, strong: 35.714285714, part: 55.555555556, say: wins}
+  - in: {y: 5, lp: -1.5}
+    out: {p: 0.031622777, weak: 2.894331615, strong: 0.761666214, part: 20.833333333, say: loses}
+  - in: {y: 5, lp: 1.5}
+    out: {p: 31.622776602, weak: 77.134007104, strong: 20.298422922, part: 20.833333333, say: loses}
+  - in: {y: 95, lp: -1.5}
+    out: {p: 0.031622777, weak: 0.137276739, strong: 13.041290212, part: 98.958333333, say: wins}
+  - in: {y: 95, lp: 1.5}
+    out: {p: 31.622776602, weak: 1.034849000, strong: 98.310655025, part: 98.958333333, say: wins}
+  - in: {y: 50, lp: 0.2}
+    out: {p: 1.584893192, weak: 13.770472979, strong: 68.852364895, part: 83.333333333, say: wins}

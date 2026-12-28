@@ -54,7 +54,7 @@ chbFigure("four-shapes", (function () {
         });
       });
       out.push('<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>', pieces.sort(function (a, b) { return a.z - b.z; }).map(function (p) { return p.svg; }).join(""));
-      out.push('<text class="lab" style="font-size:20px" x="14" y="34">' + it.name + "</text>", '<text class="lab" x="14" y="62">' + (vi ? "mômen, u·Å²" : "moment, u Å²") + "</text>");
+      out.push('<text class="lab" style="font-size:20px" x="14" y="34">' + it.name + "</text>", '<text class="lab" x="14" y="62">' + (vi ? "moment, u Å²" : "moment, u Å²") + "</text>");
       [0, 1, 2].forEach(function (k) {
         var n = kind.filter(function (x) { return x === k; }).length;
         if (!n) return;

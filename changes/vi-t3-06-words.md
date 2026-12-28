@@ -1,0 +1,1 @@
+- Fixed: The Vietnamese Chapters 3 to 5 of T3 now have a clearer word for the account of a process, and five sentences read better.

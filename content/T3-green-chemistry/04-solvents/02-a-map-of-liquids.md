@@ -29,7 +29,7 @@ Ethanol (it catches fire easily) has the three numbers 15.8, 8.8 and 19.4. One m
 *From the map.* The squares add up: $\delta^2 = 15.8^2 + 8.8^2 + 19.4^2 = 703$ MPa. The root is 26.5.
 
 *From the heat.* The vapour also pushes the air away, and this costs $RT = 2.5$ kJ of the 42.3. So 39.8 kJ hold one mole together. One mole fills $46.07/0.789 = 58.4$ cm³. Then
-$$ \delta^2 = \frac{39\,800\ \mathrm{J}}{58.4\ \mathrm{cm^3}} = 682\ \mathrm{J/cm^3} = 682\ \mathrm{MPa}, $$
+$$ \delta^2 = \frac{39\,800\ \mathrm{J}}{\qty{58.4}{}\ \mathrm{cm^3}} = 682\ \mathrm{J/cm^3} = 682\ \mathrm{MPa}, $$
 and the root is 26.1.
 
 *Look back.* 26.5 and 26.1, from two tables that know nothing of each other. Water gives 47.8 and 47.9 in the same way, and hexane (it catches fire easily, and it harms the nerves) 14.9 and 14.9. So a place on the map is a heat of boiling, split into three parts.
@@ -78,7 +78,7 @@ What if no liquid is near enough? Then mix two. The place of a blend lies on the
 Our invented solid sits at (16, 8, 12). How far away are ethyl acetate and ethanol? And how far is a blend of 60 parts ethyl acetate and 40 parts ethanol by volume? This is a sum on paper. Nobody has to mix anything.
 
 *Ethyl acetate.* The differences are 0.2, 2.7 and 4.8:
-$$ R_\mathrm{a} = \sqrt{4 \times 0.2^2 + 2.7^2 + 4.8^2} = 5.5. $$
+$$ R_\mathrm{a} = \sqrt{4 \times \qty{0.2}{}^2 + \qty{2.7}{}^2 + \qty{4.8}{}^2} = \qty{5.5}{}. $$
 
 *Ethanol.* The differences are 0.2, 0.8 and 7.4, and $R_\mathrm{a} = 7.5$.
 

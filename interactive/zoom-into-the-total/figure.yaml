@@ -1,0 +1,51 @@
+# Q2, chapter 1. From the total energy of a water molecule (Hartree-Fock, cc-pVDZ, data/Q2/water-ladder: -76.02677 hartree, 199 608 kJ/mol) down to the
+# size of a question, one factor of ten for each step. Step s shows the last 200 000 / 10^(s-1) kJ/mol. The bonds of water are worth 927 kJ/mol, as in the
+# text. The still picture is figs/Q2/q2-01-zoom-into-the-total.py.
+inputs:
+  - key: s
+    label: {en: "Step", vi: "Bậc"}
+    min: 1
+    max: 6
+    step: 1
+    start: 1
+readout:
+  - key: size
+    label: {en: "Length of the bar", vi: "Độ dài của thanh"}
+    unit: "kJ/mol"
+    digits: 0
+  - key: part
+    label: {en: "One part in", vi: "Một phần của"}
+    digits: 0
+say:
+  whole:
+    en: "The whole energy of the molecule. You see nothing of chemistry here."
+    vi: "Toàn bộ năng lượng của phân tử. Ở đây chưa thấy gì về hoá học."
+  atoms:
+    en: "Still far more than all bonds of a small molecule. This part belongs to the atoms."
+    vi: "Vẫn lớn hơn nhiều so với mọi liên kết của một phân tử nhỏ. Phần này thuộc về các nguyên tử."
+  bonds:
+    en: "Now the two bonds of water fit in. They are worth 927 kJ/mol."
+    vi: "Bây giờ hai liên kết của nước đã vừa. Chúng ứng với 927 kJ/mol."
+  one:
+    en: "The size of a reaction that gives much heat."
+    vi: "Cỡ của một phản ứng toả nhiều nhiệt."
+  gaps:
+    en: "Many gaps between shapes have this size, and so has the band of a good calculation, plus or minus 4."
+    vi: "Nhiều khoảng cách giữa các dạng hình học có cỡ này, và dải sai số của một phép tính tốt, cộng trừ 4, cũng vậy."
+  small:
+    en: "The gap between the two shapes of ethanol is 0.5 kJ/mol. You went down by a factor of 100 000 to see it."
+    vi: "Khoảng cách giữa hai dạng của ethanol là 0,5 kJ/mol. Bạn đã đi xuống 100 000 lần để thấy nó."
+# By hand: 200 000 divided by 1, 10, 100, 1000, 10 000, 100 000.
+checks:
+  - in: {s: 1}
+    out: {size: 200000, part: 1, say: whole}
+  - in: {s: 2}
+    out: {size: 20000, part: 10, say: atoms}
+  - in: {s: 3}
+    out: {size: 2000, part: 100, say: bonds}
+  - in: {s: 4}
+    out: {size: 200, part: 1000, say: one}
+  - in: {s: 5}
+    out: {size: 20, part: 10000, say: gaps}
+  - in: {s: 6}
+    out: {size: 2, part: 100000, say: small}

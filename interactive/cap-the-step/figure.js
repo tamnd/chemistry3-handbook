@@ -52,6 +52,9 @@ chbFigure("cap-the-step", (function () {
   }
   function x(n) { return 62 + 19.5 * n; }
   function y(lg) { return 34 + 23 * -lg; }
+  function decimals(s, t) {                                   // in Vietnamese a number in a label has a decimal comma
+    return t.lang === "vi" ? s.replace(/>[^<>]+</g, function (w) { return w.replace(/(\d)\.(?=\d)/g, "$1,"); }) : s;
+  }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -81,7 +84,7 @@ chbFigure("cap-the-step", (function () {
         out.push(text(70, 236, vi ? "điểm cuối nằm dưới trục này" : "the last point lies below this axis", "start"));
       }
       out.push(text(432, 286, vi ? "tính toán" : "computed", "end"));
-      return out.join("");
+      return decimals(out.join(""), t);
     },
   };
 })());

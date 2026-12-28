@@ -14,7 +14,7 @@ A thousand molecules. A hundred are harmful, nine hundred are harmless, because 
 
 Of the 1000 molecules, 100 are harmful and 900 are not. The test rings 80 of the 100 harmful ones: those are the true alarms. But a test that clears only 80 of every 100 harmless molecules wrongly rings the other 20 in 100, and 20 in 100 of 900 harmless molecules is 180 false alarms. So the test rings $80 + 180 = 260$ molecules in all, and only 80 of them were truly harmful. The worth of a single "harmful" is
 
-$$ \frac{80}{260} = 0.308, $$
+$$ \frac{80}{260} = \qty{0.308}{}, $$
 
 about 31 percent. The molecule the test shouted at is more likely harmless than harmful. The number has a name.
 
@@ -26,7 +26,7 @@ Putting the four counts into symbols gives the rule you will reach for every tim
 
 ::: theorem thm:dlt-value-of-a-yes (The value of a yes) {lean="none: the count of true alarms over the count of all alarms"}
 For a test that finds a share $f$ of the harmful, clears a share $c$ of the harmless, on a pile in which a share $s$ is harmful,
-$$ \mathrm{value\ of\ a\ yes} = \frac{f\,s}{f\,s + (1 - c)(1 - s)}. $$ {#eq:dlt-value-of-a-yes}
+$$ \text{value of a yes} = \frac{f\,s}{f\,s + (1 - c)(1 - s)}. $$ {#eq:dlt-value-of-a-yes}
 :::
 
 *Why.* Out of a whole of 1, a share $s$ is harmful and the test rings $f\,s$ of them: the true alarms. A share $1 - s$ is harmless and the test wrongly rings $(1 - c)(1 - s)$ of them: the false alarms. The worth of a yes is the first over their sum. Put $f = c = 0.8$ and $s = 0.1$ and you get $0.08 / (0.08 + 0.18) = 0.308$, the 31 percent from the thousand.

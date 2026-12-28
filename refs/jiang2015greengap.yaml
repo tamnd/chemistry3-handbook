@@ -1,0 +1,15 @@
+key: jiang2015greengap
+type: article
+authors: [Yang Jiang, Yangfeng Li, Yueqiao Li, Zhen Deng, Taiping Lu, Ziguang Ma, Peng Zuo, Longgui Dai, Lu Wang, Haiqiang Jia, Wenxin Wang, Junming Zhou, Wuming Liu, Hong Chen]
+title: "Realization of high-luminous-efficiency InGaN light-emitting diodes in the 'green gap' range"
+journal: Scientific Reports
+volume: 5
+year: 2015
+pages: "10883"
+doi: 10.1038/srep10883
+url: https://doi.org/10.1038/srep10883
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read as the text of Europe PMC (PMC4454147) for the words on the green gap, 535 to 570 nm, and for the reason why phosphides do not reach below 570 nm. How the crystals were made was not used."
+uses:
+  M3/06: "Why the phosphides give no good green light."

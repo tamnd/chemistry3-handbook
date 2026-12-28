@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure m2-01-check-mark-the-points from figs/M2/m2-01-check-mark-the-points.py, function f; fig:cub-check-points -->
-<metadata id="m3-figure">{"name": "m2-01-check-mark-the-points", "source": "figs/M2/m2-01-check-mark-the-points.py", "function": "f", "labels": ["fig:cub-check-points"], "sha256": "867718d915c20dd543067152ccb89122ce1af914663022b5a4a7d33aac4bbc2e", "kind": "drawing", "alt": "Two patterns. Left: circles on a slanted net, with a triangle to the right of each circle. Right: rows of circles; a triangle stands over every second circle only. In each pattern one circle has a dark mark."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-check-mark-the-points", "source": "figs/M2/m2-01-check-mark-the-points.py", "function": "f", "labels": ["fig:cub-check-points"], "sha256": "638189e8bc1c8a97fc4c22878afae98181f8f8501d452fcc5b22fcbe17ace44c", "kind": "drawing", "alt": "Two patterns. Left: circles on a slanted net, with a triangle to the right of each circle. Right: rows of circles; a triangle stands over every second circle only. In each pattern one circle has a dark mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

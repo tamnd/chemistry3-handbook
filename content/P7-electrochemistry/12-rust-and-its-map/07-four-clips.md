@@ -102,7 +102,7 @@ The four open glasses. Each clip is bent open to an S and hangs over the rim. In
 **The particles:** in A and B iron ions leave, and oxygen takes the electrons they leave behind. In C a skin of oxide covers the clip, and few ions get through. In D the electrons come from the zinc, and the iron ions stay at home.
 
 **The symbols:** each reading is a mixed potential of the clip minus the potential of the copper strip,
-$$ U = E_\mathrm{clip} - E_\mathrm{copper}. $$
+$$ U = E_\text{clip} - E_\text{copper}. $$
 And here is the weak point of our home zero. The copper strip is no reference electrode. It has two traffics of its own, and they change with the water. It can lie anywhere between about −0.2 and +0.2 V against SHE. So each of your readings goes onto the map as a bar with a length of 0.4 V, not as a point.
 
 ::: figure fig:pou-lab-clips-on-the-map {fig=p7-12-lab-clips-on-the-map width=1}

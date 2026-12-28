@@ -40,7 +40,7 @@ In @ex:hur-curd six powers of ten of *Salmonella* took 27 minutes at 60 °C. Use
 :::
 
 ::: exercise exr:hur-ten-times-more {level=2 kind=computation}
-Two vats hold the same broth, and both are kept at a temperature at which $D = \qty{1.5}{min}$. Vat A has 200 cells in a millilitre at the start, vat B 200 000, because somebody did not clean the pipe. The numbers are made up. How long must each be heated until one cell is left in ten litres? How much of the longer time could a brush have saved?
+Two vats hold the same broth, and both are kept at a temperature at which $D = \qty{1.5}{min}$. Vat A has 200 cells in a millilitre at the start, vat B 200,000, because somebody did not clean the pipe. The numbers are made up. How long must each be heated until one cell is left in ten litres? How much of the longer time could a brush have saved?
 :::
 
 ::: exercise exr:hur-two-curves {level=2 kind=data}

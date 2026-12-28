@@ -1,0 +1,12 @@
+key: nistxcom2026
+type: web
+authors: [M. J. Berger, J. H. Hubbell, S. M. Seltzer, J. Chang, J. S. Coursey, R. Sukumar, D. S. Zucker, K. Olsen]
+title: "XCOM: Photon Cross Sections Database, NIST Standard Reference Database 8"
+publisher: "National Institute of Standards and Technology"
+year: 2026
+url: "https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html"
+accessed: 2026-12-28
+open: true
+note: "Asked for lead and water at fourteen energies from 0.02 to 10 MeV, with the parts for scattering, the photoelectric effect and pairs. Rights are reserved, so we print single values. The year is the year of reading."
+uses:
+  P10/05: "Attenuation of photons in water and lead, and the shares of the three endings."

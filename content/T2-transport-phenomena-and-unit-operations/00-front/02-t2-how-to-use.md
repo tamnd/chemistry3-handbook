@@ -24,7 +24,7 @@ If you do not know how to begin a problem, draw one of the two. Most of them beg
 
 ## Three questions {#sec:t2-three-questions}
 
-These three come back in the problems of the whole volume, always with the same words.
+These three come back in the problems of the whole volume, nearly always with the same words.
 
 **Which distance?** You get a thing, and you may not compute. You say how far the heat or the molecules have to go. Half a cup? The gap between two folds? The grain, or the bed? A wrong distance spoils the best formula, because it counts with its square. @exr:stw-which-distance and @exr:cdc-which-distance are of this kind.
 

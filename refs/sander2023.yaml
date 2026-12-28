@@ -17,3 +17,5 @@ uses:
   T2/04: "Constants of Henry for four gases, for the jump at the boundary."
   T2/10: "Constants of Henry for ten gases: which film holds back, and how much water a wash of biogas needs."
   T2/99: "Five gases over water, in the tables."
+  E3/00: "The table of the constants between air and water."
+  T6/12: "Oxygen in water and in the air above it, in balance."

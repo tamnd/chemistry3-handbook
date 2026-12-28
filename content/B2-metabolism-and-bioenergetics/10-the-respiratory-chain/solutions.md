@@ -128,7 +128,7 @@ title: Solutions
 ::: solution exr:rsp-short-tail
 **Q without its tail.**
 
-- *(a)* Much of it would be in the water and not in the membrane. The ring with its oxygen atoms likes water better than the tail does.
+- *(a)* Much of it would be in the water and not in the membrane. The ring with its oxygen atoms goes into water more easily than the tail does.
 - *(b)* It gets loaded at Complex I and then swims off into the matrix. It comes to Complex III only now and then. The path in the thin wall was short. In a large room of water it is long, and the crowd of Q is thin.
 - *(c)* The equation stays the same, for it describes the ring. The potential belongs to the ring as well, so we expect no large change. We have not looked up a number.
 - *(d)* Cytochrome *c*. It is too large for the channels of the outer membrane, so it stays in the narrow room between the two walls.

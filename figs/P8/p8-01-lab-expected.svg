@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-01-lab-expected from figs/P8/p8-01-lab-expected.py, function expected; fig:dro-lab-expected -->
-<metadata id="m3-figure">{"name": "p8-01-lab-expected", "source": "figs/P8/p8-01-lab-expected.py", "function": "expected", "labels": ["fig:dro-lab-expected"], "sha256": "f5192170a44ac9e4202b69b94450a8a7b0e2112e7f7cf436c1260c5908e882de", "kind": "graph", "alt": "Mass of fifty drops against temperature from 0 to 50 degrees. For a tip of 2 millimetres the line falls from 3.1 to 2.8 grams. Dashed lines for 1.8 and 2.2 millimetres lie about 0.3 grams lower and higher. A bar of 0.06 grams shows one lost drop."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-lab-expected", "source": "figs/P8/p8-01-lab-expected.py", "function": "expected", "labels": ["fig:dro-lab-expected"], "sha256": "d5761f15f89c288e541c14d725f9870b544eaa54d71d86c35c67a3564d1d75a8", "kind": "graph", "alt": "Mass of fifty drops against temperature from 0 to 50 degrees. For a tip of 2 millimetres the line falls from 3.1 to 2.8 grams. Dashed lines for 1.8 and 2.2 millimetres lie about 0.3 grams lower and higher. A bar of 0.06 grams shows one lost drop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

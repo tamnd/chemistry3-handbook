@@ -1,0 +1,1 @@
+- Fixed: Computational Chemistry, Chapter 1: a larger set of functions does not mend the error of the method in the lab on the dipole moment, and the source of the gap between the shapes of ethanol is named correctly.

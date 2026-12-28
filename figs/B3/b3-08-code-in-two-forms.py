@@ -13,7 +13,7 @@ def code_in_two_forms(c):
     square(c, 0.05, 8.35, w=1.46, line=0.42, gap=0.07)
     wheel(c, 9.82, 4.88, 3.5)
     x = 0.2
-    for kind, name, room in (("oily", "oily", 1.5), ("polar", "polar", 1.65), ("plus", "plus", 1.5), ("minus", "minus", 1.75), ("none", "glycine", 2.0), ("stop", "end of the chain", 3.0)):
+    for kind, name, room in (("oily", "oily", 2.0), ("polar", "polar", 2.1), ("plus", "plus", 1.8), ("minus", "minus", 1.6), ("none", "glycine", 2.0), ("stop", "end of the chain", 3.0)):
         c.circle((x, 0.45), 0.13, fill=KIND[kind], color=None)
         words(c, x + 0.25, 0.45, name, "right")
         x += room

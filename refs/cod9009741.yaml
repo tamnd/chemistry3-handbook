@@ -1,0 +1,11 @@
+key: cod9009741
+type: web
+title: "Crystallography Open Database, entry 9009741: K0.3Rb0.7Cl"
+publisher: Crystallography Open Database
+year: 1969
+url: https://www.crystallography.net/cod/9009741.html
+accessed: 2026-12-28
+open: true
+note: "F m -3 m, a = 6.4958 Å. The entry takes it from M. Ahtee, Annales Academiae Scientiarum Fennicae A6 Physica 313, 1969, pages 1 to 11. Its neighbour 9009736 is RbCl with a = 6.5790 Å. The files may be used if the paper is named."
+uses:
+  M2/10: "A mixed crystal that lies nearly on the straight line."

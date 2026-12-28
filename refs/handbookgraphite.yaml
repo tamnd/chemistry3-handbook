@@ -9,5 +9,7 @@ open: true
 note: The edges of the cell are a = 2.464 and c = 6.711 angstroms, and the cell has two layers. The measured density is 2.09 to 2.23 g/cm3, the calculated one 2.26.
 uses:
   I1/08: The cell of graphite, for the gap between the sheets and the volume of one mole.
+  M2/04: "The gap of 335 pm between two layers, the cleavage and the hardness."
   S14/11: "The edges of the cell, for the bond of 142 pm, the gap of 335 pm and the density 2.26 g/cm3."
   Q1/10: "The gap of 335 pm between two layers, beside a bond with one electron."
+  M3/01: "The density of graphite beside diamond, and the edges of the cell for the moving figure."

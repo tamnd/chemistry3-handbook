@@ -8,7 +8,7 @@ inputs:
     step: 0.5
     start: 32
   - key: apart
-    label: {en: "Distance of the two lines, waves per second", vi: "Khoảng cách hai vạch, số dao động mỗi giây"}
+    label: {en: "Distance of the two lines, waves per second", vi: "Khoảng cách giữa hai vạch, số sóng mỗi giây"}
     min: 500
     max: 6000
     step: 500
@@ -23,10 +23,10 @@ readout:
 say:
   two:
     en: "Two hills. The atoms change places too slowly for this distance. The curve is always drawn to one height."
-    vi: "Hai đỉnh. Với khoảng cách này, các nguyên tử đổi chỗ quá chậm. Đường cong luôn được vẽ cùng một độ cao."
+    vi: "Hai ngọn đồi. Với khoảng cách này, các nguyên tử đổi chỗ quá chậm. Đường cong lúc nào cũng được vẽ cao như nhau."
   wide:
     en: "One wide hill. The two lines have just met in the middle."
-    vi: "Một đỉnh rộng. Hai vạch vừa gặp nhau ở giữa."
+    vi: "Một ngọn đồi rộng. Hai vạch vừa gặp nhau ở giữa."
   one:
     en: "One line in the middle. It gets narrower when the atoms jump still faster."
     vi: "Một vạch ở giữa. Nó hẹp hơn nữa khi các nguyên tử nhảy còn nhanh hơn."

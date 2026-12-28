@@ -11,4 +11,6 @@ uses:
   T1/09: "The heats of formation and the warming of the gases in smoke and in the ammonia loop."
   T4/03: "How the heat capacities of hydrogen, steam and carbon dioxide grow with the temperature."
   T4/04: "How the heat capacities of ammonia, nitrogen and hydrogen grow with the temperature."
+  T4/99: "How the heat capacities of hydrogen, steam and carbon dioxide grow with the temperature, for the tables."
   T6/04: "The heat capacities of steam, hydrogen and carbon dioxide for the equilibrium of the shift."
+  T6/99: "Heat capacities behind the table of the shift."

@@ -40,7 +40,7 @@ def holds(c):
             for v in (3.69, 2.81):
                 c.circle((a, v), 0.27, color="#854D0E", fill="#FACC15", width=1.1)
                 c.text((a, v), "S")
-            words(c, a + 0.5, 3.25, "covalent", pos="right")
+            words(c, a + 0.28, 3.25, "covalent", pos="right")
         if k == 2:
             for (a, b), v, w in ((up(2.05), 4.1, 1), (low(2.05), 2.4, -1)):
                 c.segment((a, b), (a, v + 0.25 * w), color=INK, width=1.8)

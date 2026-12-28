@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure m2-01-five-steps-down from figs/M2/m2-01-five-steps-down.py, function f; fig:cub-five-steps -->
-<metadata id="m3-figure">{"name": "m2-01-five-steps-down", "source": "figs/M2/m2-01-five-steps-down.py", "function": "f", "labels": ["fig:cub-five-steps"], "sha256": "6eecc1c793e87ffead2aad5d574b0e28085916a2668cf5583cc01556c9c1384b", "kind": "drawing", "alt": "Five pictures from left to right: a salt shaker, one grain, a face with steps, a layer of ions, one cell. Below stand the lengths 5 centimetres, 0.3 millimetres, 10 nanometres, 2 nanometres and 564 picometres."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-five-steps-down", "source": "figs/M2/m2-01-five-steps-down.py", "function": "f", "labels": ["fig:cub-five-steps"], "sha256": "60be926f3639f6daef5522054a08b48cec9a1478d66108681b8e93ea77806def", "kind": "drawing", "alt": "Five pictures from left to right: a salt shaker, one grain, a face with steps, a layer of ions, one cell. Below stand the lengths 5 centimetres, 0.3 millimetres, 10 nanometres, 2 nanometres and 564 picometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

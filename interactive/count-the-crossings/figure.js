@@ -40,7 +40,7 @@ chbFigure("count-the-crossings", (function () {
       out += '<line x1="220" y1="' + Y0 + '" x2="220" y2="' + Y1 + '" stroke="' + ENERGY + '" stroke-width="4"/>';
       text(X0, 26, (vi ? "sang phải: " : "to the right: ") + m.count);
       text(X1, 26, (vi ? "độ đông nhân tốc độ: " : "crowd times speed: ") + t.num(m.expected, 1), ' text-anchor="end"');
-      text(X0, 234, vi ? "tô kín: đã vượt vạch sang phải" : "filled: has crossed to the right");
+      text(X0, 234, vi ? "tô kín: đã qua vạch sang phải" : "filled: has crossed to the right");
       text(X1, 234, vi ? "rỗng: chưa" : "open: has not", ' text-anchor="end"');
       text(X0, 256, vi ? "đường dài 10 m, vạch ở giữa; ra ở mép này thì vào ở mép kia" : "10 m of road, line in the middle; out at one edge is in at the other");
       return out;

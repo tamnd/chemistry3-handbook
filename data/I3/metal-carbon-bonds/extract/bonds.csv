@@ -1,0 +1,10 @@
+record,substance,metal,temperature_K,where,atoms,low_pm,high_pm,sum_of_radii_pm
+4066277,methyllithium with an amine,Li,153,first cube,12,223.2,227.1,204
+4066277,methyllithium with an amine,Li,153,second cube,12,221.5,228.9,204
+4066277,methyllithium with an amine,Li,153,to the next cube,1,238.7,241.3,204
+1543060,dimethylzinc,Zn,200,both,2,193.0,193.0,198
+1543059,diethylzinc,Zn,100,both,2,194.8,194.8,198
+2202247,tetramethyllead,Pb,150,on the axis,1,219.5,219.5,222
+2202247,tetramethyllead,Pb,150,the other three,3,221.6,221.6,222
+2103865,decacarbonyldimanganese,Mn,100,beside the axis,4,185.6,186.8,215
+2103865,decacarbonyldimanganese,Mn,100,on the axis,1,182.2,182.2,215

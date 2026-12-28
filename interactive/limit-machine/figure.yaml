@@ -3,13 +3,13 @@
 # from-signal-to-amount in figs/A3/a3-03-amount.py. The value 5 in the sentences is a tenth of the guide value for manganese in data/A3/epa-secondary.
 inputs:
   - key: scatter
-    label: {en: "Scatter of the blank, counts", vi: "Độ tản của mẫu trắng, số đếm"}
+    label: {en: "Scatter of the blank, counts", vi: "Độ phân tán của mẫu trắng, đơn vị"}
     min: 0.5
     max: 5
     step: 0.5
     start: 2
   - key: slope
-    label: {en: "Slope, counts for 1 µg/L", vi: "Độ dốc, số đếm cho 1 µg/L"}
+    label: {en: "Slope, counts for 1 µg/L", vi: "Độ dốc, đơn vị cho 1 µg/L"}
     min: 1
     max: 8
     step: 0.5
@@ -30,10 +30,10 @@ readout:
 say:
   low:
     en: "The limit is below 5 µg/L, a tenth of the guide value for manganese in tap water."
-    vi: "Giới hạn dưới 5 µg/L, một phần mười của giá trị hướng dẫn cho mangan trong nước máy."
+    vi: "Giới hạn thấp hơn 5 µg/L, một phần mười của giá trị hướng dẫn cho manganese trong nước máy."
   high:
     en: "The limit is above 5 µg/L, a tenth of the guide value for manganese in tap water. Take less scatter or a steeper line."
-    vi: "Giới hạn trên 5 µg/L, một phần mười của giá trị hướng dẫn cho mangan trong nước máy. Hãy giảm độ tản hoặc chọn đường dốc hơn."
+    vi: "Giới hạn cao hơn 5 µg/L, một phần mười của giá trị hướng dẫn cho manganese trong nước máy. Hãy giảm độ phân tán hoặc lấy một đường chuẩn dốc hơn."
 checks:
   - in: {scatter: 2, slope: 4}
     out: {line: 0.8224268134757, limit: 1.644853626951, full: 5, say: low}

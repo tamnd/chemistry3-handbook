@@ -105,7 +105,7 @@ Một bài tổng quan nói gọn trong một câu: ắc quy chì chỉ làm vi�
 Bảng thế điện cực nói gì, và dòng trao đổi nói gì. Bạn cần cả hai để biết chuyện gì xảy ra trong một cái cốc.
 :::
 
-Bảng thế điện cực nói một phản ứng có thể đi về phía nào, và nhiều nhất thì nó cho bao nhiêu công. Nó không nói gì về thời gian. Dòng trao đổi nói phản ứng đi nhanh đến đâu, và không nói gì về chiều. Ai chỉ có bảng thứ nhất thì chờ thấy khí trên chì. Ai chỉ có bảng thứ hai thì không biết có chuyện gì phải xảy ra hay không.
+Bảng thế điện cực nói một phản ứng có thể đi về phía nào, và nhiều nhất thì nó cho bao nhiêu công. Nó không nói gì về thời gian. Dòng trao đổi nói phản ứng đi nhanh đến đâu, và không nói gì về chiều. Ai chỉ có bảng thứ nhất thì nghĩ sẽ thấy khí trên chì. Ai chỉ có bảng thứ hai thì không biết có chuyện gì phải xảy ra hay không.
 
 ::: check chk:the-metal-matters
 1. Kim loại A cần 0,20 V cho 1 mA/cm² và kim loại B cần 0,55 V. Cả hai có độ dốc 118 mV. Dòng trao đổi của chúng khác nhau bao nhiêu luỹ thừa của mười?

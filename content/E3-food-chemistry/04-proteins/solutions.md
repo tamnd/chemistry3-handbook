@@ -50,7 +50,7 @@ title: Solutions
 :::
 
 ::: solution exr:egg-three-centimetres
-$$ t = \frac{(0.03\ \text{m})^2}{4 \times 1.4 \times 10^{-7}\ \text{m}^2/\text{s}} = 1610\ \text{s} = 27\ \text{min} $$
+$$ t = \frac{(\qty{0.03}{}\ \text{m})^2}{4 \times \qty{1.4}{} \times 10^{-7}\ \text{m}^2/\text{s}} = 1610\ \text{s} = 27\ \text{min} $$
 
 Folded, the piece is twice as thick, so it takes four times as long: 107 minutes. The amount of fish is the same. Only the way for the heat has changed. If you got 54 minutes, you took the time in proportion to the thickness.
 :::
@@ -144,7 +144,7 @@ P reaches the dashed line after 12 minutes and Q after 48. The time is four time
 
 Turn @eq:egg-square around:
 
-$$ d = \sqrt{4 \alpha t} = \sqrt{4 \times 1.4 \times 10^{-7}\ \text{m}^2/\text{s} \times 3600\ \text{s}} = 0.045\ \text{m} $$
+$$ d = \sqrt{4 \alpha t} = \sqrt{4 \times \qty{1.4}{} \times 10^{-7}\ \text{m}^2/\text{s} \times 3600\ \text{s}} = \qty{0.045}{}\ \text{m} $$
 
 Half the time does not allow half the thickness, but $4.5/\sqrt{2} = 3.2$ cm. Look at the start of the two curves, too. In Q nothing happens for the first minutes. The middle does not know yet that it is in hot water.
 :::

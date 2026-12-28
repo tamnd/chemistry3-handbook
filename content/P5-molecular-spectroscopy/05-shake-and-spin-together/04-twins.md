@@ -28,7 +28,7 @@ The reduced masses are 0.979593 u for H³⁵Cl and 1.007825 × 36.965903/37.9737
 A guess first. The band stands near 2886. If one percent of mass made half a percent of frequency, then a tenth of a percent makes one or two wavenumbers.
 
 The sum. The masses have the ratio 1.001515. For one valley the shaking goes with $1/\sqrt{m_\mathrm{r}}$. So the heavy molecule has the middle
-$$ \frac{2885.98}{\sqrt{1.001515}} = 2883.80\ \mathrm{cm^{-1}}, $$
+$$ \frac{\qty{2885.98}{}}{\sqrt{\qty{1.001515}{}}} = \qty{2883.80}{}\ \mathrm{cm^{-1}}, $$
 which is lower by 2.18 cm⁻¹. The fit of the heavy lines gives 2883.87, and that is a distance of 2.11.
 
 *What this means:* one and a half parts in a thousand of mass, and the machine shows it as two separate teeth. Our sum is a little too large, because the shrinking of the steps is smaller for the heavy molecule as well. With this correction one gets 2.10.

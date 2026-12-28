@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.87pt" height="155.07pt" viewBox="0 0 212.87 155.07">
 <!-- figure m2-01-check-name-the-plane from figs/M2/m2-01-check-name-the-plane.py, function f; fig:cub-check-plane -->
-<metadata id="m3-figure">{"name": "m2-01-check-name-the-plane", "source": "figs/M2/m2-01-check-name-the-plane.py", "function": "f", "labels": ["fig:cub-check-plane"], "sha256": "a3285d0b04791805a470a68e15fcaaac682d8d0ade9cc948fc0adaa97718d258", "kind": "crystal", "alt": "A cube with a marked corner, 0, and its three edges a, b and c. A shaded plane goes from the middle of the edge a to the end of the edge c, and it runs along the edge b through the whole cube."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-check-name-the-plane", "source": "figs/M2/m2-01-check-name-the-plane.py", "function": "f", "labels": ["fig:cub-check-plane"], "sha256": "4b4fdb106d6d3f266fd72da5ca524fbc38023d670a0a18fccc428f76723e269a", "kind": "crystal", "alt": "A cube with a marked corner, 0, and its three edges a, b and c. A shaded plane goes from the middle of the edge a to the end of the edge c, and it runs along the edge b through the whole cube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

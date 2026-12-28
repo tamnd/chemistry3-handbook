@@ -94,7 +94,7 @@ chbFigure("ribonuclease-in-space", (function () {
         var q = [Math.max(28, Math.min(W - 28, a.x + 24 * ux)), Math.max(18, Math.min(H - 10, a.y + 18 * uy + 5))];
         used.push(q);
         return '<text class="lab" style="font-size:14px;font-weight:700" text-anchor="middle" x="' + t.f2(q[0]) + '" y="' + t.f2(q[1]) + '">' + g[1] + "</text>";
-      }).concat([[CA[0], vi ? "đầu amin" : "amino end"], [CA[CA.length - 1], vi ? "đầu axit" : "acid end"]].map(function (e) {
+      }).concat([[CA[0], vi ? "đầu amino" : "amino end"], [CA[CA.length - 1], vi ? "đầu acid" : "acid end"]].map(function (e) {
         var q = on(e[0]), left = q.x < W / 2, x = left ? Math.max(62, q.x - 7) : Math.min(W - 62, q.x + 7), y = Math.max(14, Math.min(H - 8, q.y)), k, step = y < H / 2 ? 9 : -9;
         // a name that would lie on another one goes down or up
         for (k = 0; k < 9 && used.some(function (u) { return Math.abs(u[1] - y) < 14 && Math.abs(u[0] - x - (left ? -28 : 28)) < 54; }); k++) y += step;

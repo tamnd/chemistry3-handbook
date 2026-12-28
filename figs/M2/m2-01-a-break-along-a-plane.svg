@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure m2-01-a-break-along-a-plane from figs/M2/m2-01-a-break-along-a-plane.py, function f; fig:cub-break -->
-<metadata id="m3-figure">{"name": "m2-01-a-break-along-a-plane", "source": "figs/M2/m2-01-a-break-along-a-plane.py", "function": "f", "labels": ["fig:cub-break"], "sha256": "68737409e971eaa883ce8f17c1b401fd6c6387d24a2240702bb8f2faa7398849", "kind": "drawing", "alt": "Left: a box of salt and an arrow to four smaller boxes with flat faces. Right: a round bead of glass and an arrow to four pieces with curved edges, all different."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-a-break-along-a-plane", "source": "figs/M2/m2-01-a-break-along-a-plane.py", "function": "f", "labels": ["fig:cub-break"], "sha256": "8f9504d989dd03c60e7ea8b4b1a74a6811c8767e72bd0892007a2f50b4208762", "kind": "drawing", "alt": "Left: a box of salt and an arrow to four smaller boxes with flat faces. Right: a round bead of glass and an arrow to four pieces with curved edges, all different."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

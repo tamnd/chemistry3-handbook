@@ -1,0 +1,1 @@
+- Fixed: I3 Chapter 2, after the second reading. One solution said that two error bars do not touch, and they overlap a little. The answer to a problem no longer stands beside the problem. The figure of the paper lab shows only what the lab uses.

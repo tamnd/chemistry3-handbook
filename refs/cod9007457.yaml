@@ -9,3 +9,4 @@ open: true
 note: "From V. T. Deshpande, Acta Crystallographica 14, 1961, page 794. A cube of 463.40 pm at 302.75 K."
 uses:
   M2/01: "The edge of the cube and the number of formula units; the density was computed from them."
+  M2/04: "The edge of sodium fluoride, in the data lab and in a problem."

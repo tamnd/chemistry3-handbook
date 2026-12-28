@@ -55,8 +55,8 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pop-mark-the-handle
-1. Ở A và B, fluorine ngồi ở mọi chỗ của chuỗi. Hydrogen duy nhất là hydrogen của nhóm acid, và trong nước nó đã đi mất. C có 25 nguyên tử hydrogen trên chuỗi. Và ở đầu kia của nó, một nguyên tử oxygen nối chuỗi với nhóm sulfate, và liên kết này mở được bằng nước, như trong một ester.
-2. Không. Trong một ester, một trong hai nguyên tử cạnh oxygen là nguyên tử carbon mang thêm một oxygen thứ hai, và một phân tử bạn vào được ở đó. Ở B, cả hai nguyên tử bên cạnh đều mang fluorine, và lớp áo phủ qua cả oxygen.
+1. Ở A và B, fluorine nằm ở mọi chỗ của chuỗi. Hydrogen duy nhất là hydrogen của nhóm acid, và trong nước nó đã đi mất. C có 25 nguyên tử hydrogen trên chuỗi. Và ở đầu kia của nó, một nguyên tử oxygen nối chuỗi với nhóm sulfate, và liên kết này mở được bằng nước, như trong một ester.
+2. Không. Trong một ester, một trong hai nguyên tử cạnh oxygen là nguyên tử carbon mang thêm một oxygen thứ hai, và một phân tử khác vào được ở đó. Ở B, cả hai nguyên tử bên cạnh đều mang fluorine, và lớp áo phủ qua cả oxygen.
 3. A và B, vì cả hai có các nhóm $\ce{CF2}$ và $\ce{CF3}$. C không có fluorine.
 4. Bạn thấy một giọt nước xẹp xuống trên mặt kính. Các hạt: các ion đứng ở bề mặt, đầu mang điện tích ở trong nước và chuỗi ở ngoài. Các kí hiệu: $\ce{C12H25OSO3-}$, hoặc một vạch có vòng tròn ở đầu.
 5. Số nguyên tử carbon nói với ta rất ít. Ở Ronneby, PFHxS có sáu carbon mà ở lại lâu hơn PFOS có tám. Hãy hỏi chu kì bán huỷ trong người, và một liều lượng mà ở đó chưa thấy gây hại. Một câu hỏi hay thứ ba là chuyện gì xảy ra với nó trong một con sông.
@@ -182,7 +182,7 @@ Viết phương trình của chiếc hộp, $\mathrm{d}c/\mathrm{d}t = k c_\inft
 
 ::: solution exr:pop-two-clocks
 1. $1/\log_2(100/54{,}3) = 1{,}1$ năm. Từ 5,1 xuống 2,5 là một nửa, vậy khoảng 10 năm.
-2. Các điểm tạo thành một đường gãy: lúc đầu dốc, về sau thoải. Trong một hai năm đầu, bạn có thể vẽ một đường thẳng qua chúng mà không thấy có gì sai.
+2. Các điểm nằm trên một đường cong: lúc đầu dốc, về sau thoải. Trong một hai năm đầu, bạn có thể vẽ một đường thẳng qua chúng mà không thấy có gì sai.
 3. Sau 10 năm phần chậm còn 5 phần trăm, vậy lúc đầu nó là 10. Bỏ nó đi, các giá trị đầu là 90, 45, 23 và 11, và đó là chu kì bán huỷ một năm.
 4. Nó trả lời tốt câu "bao giờ cánh đồng gần như trở lại bình thường?". Nó trả lời kém câu "cháu chắt ta sẽ tìm thấy gì?", vì phần chậm nấp dưới phần nhanh.
 5. Một chu kì bán huỷ duy nhất 1,1 năm cho $0{,}5^{18} = 3\times 10^{-6}$ sau 20 năm. Bảng có 0,025. Sai khoảng 7000 lần.

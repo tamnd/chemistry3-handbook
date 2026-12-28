@@ -1,0 +1,50 @@
+# M3, chapter 11. A flat model: the solid comes from two cold walls of a bar of 40 mm, and its way goes with the root of the time, as in a melt that loses its heat through
+# the solid. From step 5 on round grains grow in the middle, and step 10 is the end. The starts are invented. The still picture is figs/M3/m3-11-seeds-in-a-melt.py.
+inputs:
+  - key: step
+    label: {en: "Time, in steps", vi: "Thời gian, tính theo bước"}
+    min: 0
+    max: 10
+    step: 1
+    start: 3
+readout:
+  - key: share
+    label: {en: "Share that is solid", vi: "Phần đã đông đặc"}
+    unit: "%"
+    digits: 0
+  - key: crust
+    label: {en: "Thickness of the solid at each wall", vi: "Bề dày phần rắn ở mỗi thành"}
+    unit: "mm"
+    digits: 1
+say:
+  melt:
+    en: "All is liquid. The walls are cold, and the heat goes out through them."
+    vi: "Tất cả còn lỏng. Hai thành lạnh, và nhiệt thoát ra qua đó."
+  skin:
+    en: "A skin of small grains sits on the walls. Many crystals started at once, and none got far."
+    vi: "Một lớp vỏ gồm các hạt nhỏ bám trên hai thành. Nhiều tinh thể bắt đầu cùng lúc, và không tinh thể nào đi được xa."
+  race:
+    en: "Few crystals grow inwards and get long. They close the way for their neighbours."
+    vi: "Một số ít tinh thể lớn vào phía trong và trở nên dài. Chúng chặn đường của các tinh thể bên cạnh."
+  middle:
+    en: "Round grains grow in the middle, on all sides at once. Soon the long ones run into them."
+    vi: "Các hạt tròn lớn lên ở giữa, về mọi phía cùng một lúc. Chẳng bao lâu các hạt dài gặp chúng và dừng lại."
+  solid:
+    en: "No melt is left. The grains still show from where the heat went out."
+    vi: "Không còn chất lỏng. Các hạt vẫn cho thấy nhiệt đã thoát ra ở phía nào."
+# A second calculation: the same areas from the Python program of figs/M3/_micro.py.
+checks:
+  - in: {step: 0}
+    out: {share: 0, crust: 0, say: melt}
+  - in: {step: 1}
+    out: {share: 26.2898675, crust: 5.25797350113, say: skin}
+  - in: {step: 3}
+    out: {share: 45.5353862, crust: 9.10707724881, say: race}
+  - in: {step: 5}
+    out: {share: 58.7859309, crust: 11.7571861724, say: race}
+  - in: {step: 6}
+    out: {share: 67.1519932, crust: 12.8793521588, say: middle}
+  - in: {step: 8}
+    out: {share: 91.3029324, crust: 14.8717948718, say: middle}
+  - in: {step: 10}
+    out: {share: 100, crust: 14.8717948718, say: solid}

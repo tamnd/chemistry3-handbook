@@ -10,9 +10,9 @@ Ba bậc cầu thang và một đường cong: với chừng ấy, bạn tính �
 
 ## Hai chất khí trong một thiết bị {#sec:stp-1952}
 
-Năm 1952, Joseph Masi và Benjamin Petkof ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ công bố nhiệt dung của carbon dioxide ở bốn nhiệt độ [@masi1952]. Chất khí chảy đều qua một sợi dây đốt bằng điện. Từ công suất, dòng khí và độ ấm lên, họ tìm ra $C_p$. Họ làm thế ở ba áp suất rồi kẻ một đường lùi về áp suất không, nơi chất khí là khí lí tưởng. Trước đó, họ thử thiết bị với oxygen.
+Năm 1952, Joseph Masi và Benjamin Petkof ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ công bố nhiệt dung của carbon dioxide ở bốn nhiệt độ [@masi1952]. Chất khí chảy đều qua một sợi dây đốt bằng điện. Từ công suất, lưu lượng khí và độ tăng nhiệt độ, họ tìm ra $C_p$. Họ làm thế ở ba áp suất rồi kẻ một đường lùi về áp suất không, nơi chất khí là khí lí tưởng. Trước đó, họ thử thiết bị với oxygen.
 
-Họ cũng nói rõ độ không chắc chắn. Ở một áp suất, sai số không quá 0,1 %, và ở áp suất không thì không quá 0,15 %. Không hằng số nào của ta đến từ thiết bị này. Các bậc đến từ ánh sáng, còn các nhiệt dung đến từ dây đốt.
+Họ cũng nói rõ độ không đảm bảo. Ở một áp suất, sai số không quá 0,1 %, và ở áp suất không thì không quá 0,15 %. Không hằng số nào của ta đến từ thiết bị này. Các bậc đến từ ánh sáng, còn các nhiệt dung đến từ dây đốt.
 
 ## Oxygen {#sec:stp-oxygen}
 
@@ -38,7 +38,7 @@ Table: Nhiệt dung $C_p$ của oxygen. Các giá trị đo được lấy từ 
 Oxygen. Đường liền là $\tfrac72R$ cộng cái thang của liên kết, tính từ phổ. Các điểm là số đo [@masi1952], và vạch sai số của chúng ứng với 0,15 %. Trục không bắt đầu từ không.
 :::
 
-Cả ba khớp nhau trong độ không chắc chắn (@fig:stp-oxygen). Và hãy để ý xem bây giờ điều gì được thử. Nếu chuyển động quay cho $\tfrac12R$ chứ không phải $R$, đường ấy sẽ nằm tít dưới mép hình.
+Cả ba khớp nhau trong độ không đảm bảo (@fig:stp-oxygen). Và hãy để ý xem bây giờ điều gì được thử. Nếu chuyển động quay cho $\tfrac12R$ chứ không phải $R$, đường ấy sẽ nằm tít dưới mép hình.
 
 ## Bốn chuyển động của carbon dioxide {#sec:stp-co2-motions}
 
@@ -92,7 +92,7 @@ Carbon dioxide. Đường liền tính từ ba số sóng, còn các điểm là
 :::
 
 ::: figure fig:stp-misfit {fig=p6-05-size-of-the-misfit width=1}
-Số tính trừ số đo, tính bằng phần trăm, cho cả hai khí. Dải xám là độ không chắc chắn mà các tác giả đưa ra.
+Số tính trừ số đo, tính bằng phần trăm, cho cả hai khí. Dải xám là độ không đảm bảo mà các tác giả đưa ra.
 :::
 
 Cả bảy con số nằm trong dải 0,15 %. Bốn con số của carbon dioxide lệch nhiều nhất 0,05 %. Vậy phép đếm có đúng đến 0,05 % không? Không. Ta đã bỏ qua việc liên kết dãn ra khi phân tử quay, và việc các bậc nhỏ dần. Ta cũng bỏ qua việc các chuyển động của $\ce{CO2}$ làm phiền nhau đôi chút. Trong bài báo, hai người khác đã tính cũng các nhiệt dung ấy từ phổ, chi tiết hơn. Ở 90 °C, một người được 4,800, người kia được 4,799 [@masi1952], còn ta được 4,803. Vậy sai số của chính ta là chừng 0,1 %. *Ta nằm gần dây đốt hơn họ là nhờ may.*

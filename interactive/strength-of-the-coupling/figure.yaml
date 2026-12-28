@@ -9,7 +9,7 @@ inputs:
     step: 0.05
     start: 0.1
   - key: t
-    label: {en: "Time in swings of one ball", vi: "Thời gian, tính bằng số lần dao động của một quả cầu"}
+    label: {en: "Time in swings of one ball", vi: "Thời gian, tính bằng lượt đung đưa của một quả cầu"}
     min: 0
     max: 12
     step: 0.1

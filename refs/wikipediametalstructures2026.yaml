@@ -1,0 +1,11 @@
+key: wikipediametalstructures2026
+type: web
+title: "Periodic table (crystal structure)"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Periodic_table_(crystal_structure)"
+accessed: 2026-12-28
+open: true
+note: "The kind of stack of each metal at room conditions, among them the four letters of lanthanum and the nine of samarium. The page takes them from a handbook that we did not open."
+uses:
+  M2/03: "Which metal has which stack."

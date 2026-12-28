@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hãy nghĩ đến một mol chất khí trong bình kín, ấm lên một độ. Argon đòi 12,5 jun. Nitơ đòi 20,8, còn hơi iodine (iot) đòi 28,6. Vào một ngày ấm, hydrogen (hiđro) đòi 20,5. Nhưng ở −220 °C, cũng hydrogen ấy chỉ đòi 12,5, đúng như argon. Vì sao lại có những bậc như thế, và vì sao hydrogen bước xuống một bậc khi trời lạnh?
+Hãy nghĩ đến một mol chất khí trong bình kín, ấm lên một độ. Argon đòi 12,5 jun. Nitơ đòi 20,8, còn hơi iodine (iot) đòi 28,6. Vào một ngày ấm, hydrogen (hiđro) đòi 20,5. Nhưng ở −220 °C, cũng hydrogen ấy chỉ đòi 12,5, đúng như argon. Vì sao lại có những bậc như thế, và vì sao hydrogen bước xuống một bậc khi bị làm lạnh?
 
 ::: figure fig:stp-opening {fig=p6-05-opening-staircase width=1}
 Nhiệt dung đẳng tích của sáu mẫu, vẽ thành cầu thang. Mỗi bậc cao hơn bậc trước một $R$. Bên cạnh mỗi bậc là chuyển động góp vào ở đó. Chlorine (clo) ngồi giữa hai bậc.

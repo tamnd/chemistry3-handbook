@@ -63,7 +63,7 @@ Suppose you get a text and no one tells you where it begins. Which frame is the 
 
 ::: example ex:cdn-open-by-chance (A long way without a stop)
 Letters come by chance, and all four are equally common. One word is no stop with the chance 61/64. How far do we get?
-$$ P_{n} = \left(\frac{61}{64}\right)^{n} , \qquad P_{20} = 0.38 , \qquad P_{100} = 0.0082 . $$
+$$ P_{n} = \left(\frac{61}{64}\right)^{n} , \qquad P_{20} = \qty{0.38}{} , \qquad P_{100} = \qty{0.0082}{} . $$
 So 100 words without a stop come in 0.8 % of all tries. As a mean the first stop is the word number $64/3 = 21$. For the 110 words of insulin the chance is 0.5 %.
 
 *Back.* The two other frames of insulin stopped after 25 and 18 words. This is what a text of chance does. The first frame goes on for 110.

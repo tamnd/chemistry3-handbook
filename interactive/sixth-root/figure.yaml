@@ -1,0 +1,45 @@
+# M2, chapter 10. A model with few faults that do not meet. The still picture is figs/M2/m2-10-air.py.
+inputs:
+  - key: p
+    label: {en: "Pressure of oxygen, power of ten (bar)", vi: "Áp suất oxygen, số mũ của 10 (bar)"}
+    min: -10
+    max: -2
+    step: 0.1
+    start: -6
+  - key: q
+    label: {en: "Charges that an empty place keeps", vi: "Số điện tích mà một nút trống giữ"}
+    min: 0
+    max: 2
+    step: 1
+    start: 2
+readout:
+  - key: share
+    label: {en: "Empty places in a million places for iron", vi: "Số nút trống trong một triệu nút sắt"}
+    digits: 0
+  - key: three
+    label: {en: "Free Fe3+ in a million places for iron", vi: "Số Fe3+ tự do trong một triệu nút sắt"}
+    digits: 0
+  - key: ten
+    label: {en: "Factor for ten times the pressure", vi: "Hệ số khi áp suất tăng mười lần"}
+    digits: 2
+say:
+  two:
+    en: "Two charges, slope 1/6. A pressure 64 times higher gives twice the empty places."
+    vi: "Hai điện tích, độ dốc 1/6. Áp suất cao hơn 64 lần cho số nút trống gấp đôi."
+  one:
+    en: "One charge, slope 1/4. A pressure 16 times higher gives twice the empty places."
+    vi: "Một điện tích, độ dốc 1/4. Áp suất cao hơn 16 lần cho số nút trống gấp đôi."
+  none:
+    en: "No charge, slope 1/2. A pressure 4 times higher gives twice the empty places."
+    vi: "Không có điện tích, độ dốc 1/2. Áp suất cao hơn 4 lần cho số nút trống gấp đôi."
+  crowded:
+    en: "More than one place in a hundred is empty. The empty places meet, and the simple law does not hold here."
+    vi: "Hơn một phần trăm số nút để trống. Các nút trống gặp nhau, và định luật đơn giản không còn đúng ở đây."
+# Computed in Python: a share of 0.001 at a millionth of a bar, times the pressure to the power 1/(2q + 2).
+checks:
+  - in: {p: -6, q: 2}
+    out: {share: 1000.000000000, three: 2000.000000000, ten: 1.467799268, say: two}
+  - in: {p: -8.5, q: 1}
+    out: {share: 237.137370566, three: 237.137370566, ten: 1.778279410, say: one}
+  - in: {p: -3, q: 0}
+    out: {share: 31622.776601684, three: 0.000000000, ten: 3.162277660, say: crowded}

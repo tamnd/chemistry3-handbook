@@ -420,3 +420,15 @@ symbols:
     concept: relative-risk
     volume: E3/14-food-and-health
     local: true
+  - latex: 'h'
+    macro: ""
+    meaning: "height of a drop"
+    concept: ""
+    volume: E1/06-pots-and-pans
+    local: true
+  - latex: 'g'
+    macro: ""
+    meaning: "rate constant of growth, which thins a substance"
+    concept: ""
+    volume: E2/11-pesticides-plastics-and-persistent-molecules
+    local: true

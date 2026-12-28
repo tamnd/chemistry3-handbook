@@ -32,7 +32,7 @@ One bell with two scales. Above: how 1000 molecules of carbon monoxide at 298 K 
 
 ::: law law:wid-doppler (The width that motion gives) {evidence=xp:gas-stern lean="none: the width of an exponential of a square, two lines of algebra"}
 In a gas at the temperature $T$ molecules of the mass $m$ give a line at $\tilde\nu$ the width
-$$ \Gamma_\mathrm{D} = \tilde\nu\sqrt{\frac{8\ln2\;kT}{mc^2}} = 7.162\times10^{-7}\;\tilde\nu\sqrt{\frac{T/\mathrm K}{M/(\mathrm{g/mol})}} . $$ {#eq:wid-doppler}
+$$ \Gamma_\mathrm{D} = \tilde\nu\sqrt{\frac{8\ln2\;kT}{mc^2}} = \qty{7.162e-7}{}\;\tilde\nu\sqrt{\frac{T/\mathrm K}{M/(\mathrm{g/mol})}} . $$ {#eq:wid-doppler}
 The line has the shape of the bell of Gauss. This is **Doppler broadening**, after Christian Doppler.
 :::
 
@@ -46,7 +46,7 @@ By @eq:wid-shift a speed becomes a shift when you multiply it by $\tilde\nu/c$. 
 Compute the width by motion at 298 K for the first step of the shaking, near 2143 cm⁻¹. Then do it for the line of the opening, at 6377.4 cm⁻¹ and 22 °C.
 
 **Solution.** $M$ is 28.0 g/mol, so
-$$ \Gamma_\mathrm{D} = 7.162\times10^{-7}\times 2143\ \mathrm{cm^{-1}}\times\sqrt{298/28.0} = 0.0050\ \mathrm{cm^{-1}}. $$
+$$ \Gamma_\mathrm{D} = \qty{7.162e-7}{}\times 2143\ \mathrm{cm^{-1}}\times\sqrt{298/\qty{28.0}{}} = \qty{0.0050}{}\ \mathrm{cm^{-1}}. $$
 The other line stands three times as high on the scale, so its width is three times as large: 0.0148 cm⁻¹. The speeds are the same. *The width by motion is a fixed share of the wavenumber,* here 2.3 parts in a million.
 
 *A check from outside.* The two people of 2002 give the width by motion of their lines as 3.65 pm. At 1568 nm this is 0.0148 cm⁻¹. They computed it too, and they then built it into the curve that they laid through their points [@swann2002].

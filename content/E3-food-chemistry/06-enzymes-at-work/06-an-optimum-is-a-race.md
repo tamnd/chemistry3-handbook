@@ -44,7 +44,7 @@ Read it in words. *The best temperature is the one at which a certain share of t
 *Plan.* Get $k_\mathrm{d}$ at 60 °C from the half-life. Get the $k_\mathrm{d}$ that the top needs from @eq:cut-optimum. Then find the temperature that has it, with the equation of Arrhenius.
 
 *Work.* At 60 °C: $k_\mathrm{d} = \ln 2/(85.6\ \mathrm{min}) = 0.00810$ per minute. For the top one needs $k_\mathrm{d}\,t = 50/155 = 0.323$. In a test of 10 min this is $k_\mathrm{d} = 0.0323$ per minute, 3.98 times as much as at 60 °C. So
-$$ \frac{1}{T_\mathrm{opt}} = \frac{1}{333.15} - \frac{8.314 \times \ln 3.98}{155\,000} = 0.0030016 - 0.0000741 = 0.0029275\ \mathrm{K^{-1}}, $$
+$$ \frac{1}{T_\mathrm{opt}} = \frac{1}{\qty{333.15}{}} - \frac{\qty{8.314}{} \times \ln \qty{3.98}{}}{155\,000} = \qty{0.0030016}{} - \qty{0.0000741}{} = \qty{0.0029275}{}\ \mathrm{K^{-1}}, $$
 and $T_\mathrm{opt} = 341.6$ K = 68 °C. In a test of 1 h it is $k_\mathrm{d} = 0.00538$ per minute, 0.664 times the value at 60 °C, and the same way leads to 58 °C.
 
 *Check.* The longer test has the lower best temperature. At 58 °C the half-life is $\ln 2/0.00538 = 129$ min, longer than at 60 °C, as it should be. After an hour 72 percent are left.

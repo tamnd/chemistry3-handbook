@@ -9,7 +9,7 @@ Fourteen labs of this volume are for the home. Two of them need only your eyes, 
 @fig:f2-kit-matrix shows which chapter uses what. Buy only what your chapters need.
 
 ::: figure fig:f2-kit-matrix {fig=f2-00-kit-matrix width=1.0}
-The kit of the home labs. A dot means that a lab of this chapter uses the thing. The last column gives the amount for one run of all labs, rounded up. Not in the picture: water, safety glasses for everybody at the table, plastic cups and bowls, spoons, old plates, kitchen paper, white paper and scissors.
+The kit of the home labs. A dot means that a lab of this chapter uses the thing. The last column gives the amount for one run of all labs, rounded up. Not in the picture: water, safety glasses for everybody at the table, plastic cups, wide plastic dishes and bowls, spoons, old plates, kitchen paper, white paper and scissors.
 :::
 
 | Kit | What it holds for this volume | Our estimate |
@@ -72,7 +72,8 @@ Eight rules for the table. The text gives the reason for each one. A rule with a
 
 - **Call the emergency number at once** if somebody does not wake up, has trouble breathing or has a fit [@poisoncontrolfirstaid2026]. Do the same if the lips, the mouth, the tongue or the throat swell, or if somebody feels like choking [@nhsanaphylaxis2026].
 - **A button battery, a magnet, a clip or a coin was swallowed, or perhaps was:** call the emergency number at once and go to a hospital. Do not wait for pain, and do not make the person vomit.
-- **In an eye or on the skin.** Rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- **On the skin:** rinse at once with a lot of running water, call the emergency number or the poison centre while you rinse, and do not stop until they tell you to.
 - **Something else from a lab was swallowed:** call the poison centre at once, and do not make the person vomit [@poisoncontrolfirstaid2026].
 - **A strong smell from a cupboard, or it stings in the nose or the eyes:** leave everything as it is, go out into fresh air together, and then call.
 - **Anything else, and also if you are not sure: call.** This book has no page on cuts and burns yet, because a person who is qualified in first aid has to read it first. The people at the other end of the line would rather have ten calls for nothing than miss one.

@@ -34,8 +34,8 @@ chbFigure("add-the-scans", (function () {
       out += '<line class="axis" x1="' + X0 + '" y1="' + MID + '" x2="' + X1 + '" y2="' + MID + '"/>';
       out += '<path fill="none" stroke-width="1.6" ' + ink("stroke", BLUE) + ' d="' + d + '"/>';
       x = 24; u = UNIT * m.noise;
-      out += '<line stroke-width="2.4" ' + ink("stroke", GREY) + ' x1="' + x + '" y1="' + t.f2(MID - u) + '" x2="' + x + '" y2="' + MID + '"/>' + text("num", 16, 253, vi ? "cột bên trái: nhiễu của một điểm" : "bar at the left: the noise of one point", "start");
-      return out + text("num", 16, 18, vi ? "xám: vạch thật" : "grey: the true peak", "start") + text("num", X1, 18, vi ? "xanh: trung bình của các lần quét" : "blue: the mean of the scans", "end");
+      out += '<line stroke-width="2.4" ' + ink("stroke", GREY) + ' x1="' + x + '" y1="' + t.f2(MID - u) + '" x2="' + x + '" y2="' + MID + '"/>' + text("num", 16, 253, vi ? "vạch bên trái: nhiễu của một điểm" : "bar at the left: the noise of one point", "start");
+      return out + text("num", 16, 18, vi ? "xám: pic thật" : "grey: the true peak", "start") + text("num", X1, 18, vi ? "xanh lam: trung bình của các lượt quét" : "blue: the mean of the scans", "end");
     },
   };
 })());

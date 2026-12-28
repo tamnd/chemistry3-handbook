@@ -1,0 +1,7 @@
+"GTP for one right amino acid": "số GTP cho một amino acid đúng"
+"share of errors": "tỉ lệ lỗi"
+"one test": "một phép thử"
+"two tests": "hai phép thử"
+"three tests": "ba phép thử"
+"computed": "số tính được"
+"The share of errors on a scale of powers of ten against the number of GTP for one right amino acid. One test stays at one in a hundred. With two tests the curve falls from one in a hundred at one GTP to nearly one in ten thousand. With three tests it falls to nearly one in a million, for more GTP.": "Tỉ lệ lỗi, trên thang luỹ thừa của mười, theo số GTP cho một amino acid đúng. Một phép thử giữ ở một trên một trăm. Với hai phép thử, đường cong rơi từ một trên một trăm tại một GTP xuống gần một trên mười nghìn. Với ba phép thử, nó rơi xuống gần một trên một triệu, với nhiều GTP hơn."

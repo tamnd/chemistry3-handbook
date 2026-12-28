@@ -1,0 +1,16 @@
+key: eslamifarsani2026
+type: article
+authors: [Reza Eslami-Farsani, Saba Noorsina, Amir Hossein Sadeghi, Abbas Tcharkhtchi]
+title: "Review of conventional and emerging recycling methods for carbon fiber-reinforced thermoset polymer composites: challenges and future perspectives"
+journal: RSC Advances
+year: 2026
+volume: 16
+number: 35
+pages: 33690-33734
+doi: 10.1039/d6ra03142k
+accessed: 2026-12-28
+open: true
+note: "CC BY-NC 3.0; we use single numbers: 229 MJ for one kilogram of new carbon fibre."
+uses:
+  M3/14: "The energy of new carbon fibre."
+  M3/99: "The share of new and old carbon fibre in Table I."

@@ -1,0 +1,16 @@
+key: decker1972
+type: article
+authors: [D. L. Decker, W. A. Bassett, L. Merrill, H. T. Hall, J. D. Barnett]
+title: "High-Pressure Calibration: A Critical Review"
+journal: "Journal of Physical and Chemical Reference Data"
+volume: 1
+number: "3"
+year: 1972
+pages: "773-836"
+doi: 10.1063/1.3253105
+url: https://srd.nist.gov/JPCRD/jpcrd12.pdf
+open: true
+note: "Read in parts on the open server of NIST: pages 807 to 811. Table 13 has the pressures at which the volume of NaCl falls to 0.95, 0.90 and so on, from X-ray and from shock work at 25 °C. The best compressibility at zero pressure is 4.22 thousandths for each kilobar."
+uses:
+  M2/06: "The pressures that squeeze salt, and its compressibility at zero pressure."
+  M2/99: "A line in the list of the data, Appendix H."

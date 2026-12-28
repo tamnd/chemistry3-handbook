@@ -35,10 +35,10 @@ $$ t_L = \frac{L^2}{2D} $$ {#eq:stw-clock}
 một đám đông toả ra đến mức trung bình của các bình phương quãng đường theo một hướng bằng $L^2$.
 :::
 
-Đây là một số trung bình, không phải giờ đến nơi. Ở thời điểm $t_L$, khoảng một phần ba đám đông đã ở xa hơn $L$, về bên này hoặc bên kia. Một số ít đã đến đó từ lâu. Vậy đồng hồ này có thể sai hai ba lần, và ta dùng nó đúng với mức ấy. Nó cho bạn biết phải đợi một giây, một tuần hay một thế kỉ.
+Đây là một số trung bình, không phải giờ đến nơi. Ở thời điểm $t_L$, khoảng một phần ba đám đông đã ở xa hơn $L$, về bên này hoặc bên kia. Một số ít đã đến đó từ lâu. Vậy số của đồng hồ này có thể lớn hay nhỏ hơn thời gian thật hai ba lần, và ta chỉ dùng nó ở mức chính xác ấy. Nó cho bạn biết phải đợi một giây, một tuần hay một thế kỉ.
 
-::: example ex:stw-table-of-ways (Đường đi qua một milimét)
-*Câu hỏi.* Đường cần bao lâu để đi 1 mm trong nước đứng yên?
+::: example ex:stw-table-of-ways (Đường ăn đi qua một milimét)
+*Câu hỏi.* Đường ăn cần bao lâu để đi 1 mm trong nước đứng yên?
 $$ t_L = \frac{(\qty{0.0010}{m})^2}{2\times\qty{5.2e-10}{m^2/s}} = \qty{960}{s} , $$
 tức là 16 phút. Với 1 cm, quãng đường dài gấp mười, nên thời gian dài gấp một trăm: 27 giờ. Với 10 cm là 111 ngày.
 
@@ -69,7 +69,7 @@ Hãy đọc bảng từng dòng. Ở mỗi dòng, quãng đường dài gấp m�
 Quãng đường theo thời gian, cho đường trong nước và cho hơi nước trong không khí. Mỗi nấc sang phải là thời gian gấp một trăm mà quãng đường chỉ gấp mười.
 :::
 
-Có hai cách hiểu sai hay gặp với bảng này. Cách thứ nhất là lấy quãng đường chia cho thời gian rồi gọi đó là tốc độ khuếch tán. Đường đi 1 mm trong 16 phút, tức là 0,001 mm mỗi giây, còn đi 1 cm trong 27 giờ, tức là 0,0001 mm mỗi giây. Vậy không có tốc độ nào như thế: đường càng dài thì trông càng chậm. Cách thứ hai là cho rằng nửa quãng đường thì mất nửa thời gian (@fig:stw-twice-the-way).
+Có hai cách hiểu sai hay gặp với bảng này. Cách thứ nhất là lấy quãng đường chia cho thời gian rồi gọi đó là tốc độ khuếch tán. Đường ăn đi 1 mm trong 16 phút, tức là 0,001 mm mỗi giây, còn đi 1 cm trong 27 giờ, tức là 0,0001 mm mỗi giây. Vậy không có tốc độ nào như thế: quãng đường càng dài thì trông càng chậm. Cách thứ hai là cho rằng nửa quãng đường thì mất nửa thời gian (@fig:stw-twice-the-way).
 
 ::: figure fig:stw-twice-the-way {fig=t2-01-twice-the-way width=1}
 Quãng đường gấp đôi cần thời gian gấp bốn. Quãng đường gấp ba cần thời gian gấp chín.

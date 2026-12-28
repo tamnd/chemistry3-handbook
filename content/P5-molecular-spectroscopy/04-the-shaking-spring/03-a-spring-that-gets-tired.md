@@ -80,7 +80,7 @@ A crooked valley does one thing more. The outer side is flatter than the inner s
 
 ::: example ex:shk-depth-that-is-too-deep (The price of a bond from two lines)
 *The depth.* For $\ce{HCl}$ @eq:shk-depth gives
-$$ D_\mathrm e = \frac{2989.96^2}{4 \cdot 51.99} = 42{,}990\;\mathrm{cm^{-1}}, $$
+$$ D_\mathrm e = \frac{\qty{2989.96}{}^2}{4 \cdot \qty{51.99}{}} = \qty{42990}{}\;\mathrm{cm^{-1}}, $$
 which is 514 kJ/mol. (One cm⁻¹ is 0.0119627 kJ/mol.)
 
 *From the lowest rung.* A molecule starts half a step above the bottom, at $\tfrac12 \cdot 2990 - \tfrac14 \cdot 52 = 1482$ cm⁻¹, or 17.7 kJ/mol. So the forecast for the energy that breaks it is $514.3 - 17.7 = 497$ kJ/mol.

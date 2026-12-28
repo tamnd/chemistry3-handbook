@@ -1,0 +1,11 @@
+key: wikipediachernobyl2026
+type: web
+title: "Chernobyl disaster"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Chernobyl_disaster
+accessed: 2026-12-28
+open: true
+note: "Read only for the alarm in Sweden and the first announcement."
+uses:
+  P10/14: "The alarm in a Swedish power station on 28 April 1986."

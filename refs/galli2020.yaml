@@ -1,0 +1,18 @@
+key: galli2020
+type: article
+authors: [Marco Galli, Szilárd Sáringer, István Szilágyi, Gregor Trefalt]
+title: "A Simple Method to Determine Critical Coagulation Concentration from Electrophoretic Mobility"
+journal: Colloids and Interfaces
+volume: 4
+number: 2
+year: 2020
+pages: "20"
+doi: 10.3390/colloids4020020
+url: "https://www.mdpi.com/2504-5377/4/2/20"
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read as a whole without the list of references: the pull, the push, the condition for the critical concentration, the table of critical concentrations of many grains and salts, and how well the rule of 25 mV does."
+uses:
+  P8/11: "The two parts of the energy, the critical concentrations of two latexes in many salts, and how far the theory is off."
+  P8/13: "What the authors print for the critical salt of two latexes, computed and measured."
+  P8/99: "How many times less salt is enough, in the tables."

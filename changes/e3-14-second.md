@@ -1,0 +1,1 @@
+- Fixed: E3 Chapter 14 says how the two diets of the trial differed in the energy of each gram, with an open source for it.

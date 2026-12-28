@@ -1,0 +1,49 @@
+# P10, chapter 14. Shares left of the three nuclides of one rain, by decay only. Half-lives: iodine-131 8.0252 days, caesium-137 30.08 years, strontium-90 28.91 years; a year is
+# 365.25 days. The times are 0, 8, 30 and 80 days and 1, 10, 30, 60 and 100 years. "all": more than 1 percent of the iodine is left; "two": more than 70 percent of the caesium is left.
+# The checks come from a second program in Python. By hand, 80 days: 2^-(80/8.0252) = 0.001.
+inputs:
+  - key: time
+    label: {en: "Time after the rain, from the day itself (1) to 100 years (9)", vi: "Thời gian sau cơn mưa, từ chính ngày đó (1) tới 100 năm (9)"}
+    min: 1
+    max: 9
+    step: 1
+    start: 4
+readout:
+  - key: iodine
+    label: {en: "Iodine-131 left, in percent", vi: "Iốt-131 còn lại, tính bằng phần trăm"}
+    digits: 3
+  - key: caesium
+    label: {en: "Caesium-137 left, in percent", vi: "Xesi-137 còn lại, tính bằng phần trăm"}
+    digits: 1
+  - key: strontium
+    label: {en: "Strontium-90 left, in percent", vi: "Stronti-90 còn lại, tính bằng phần trăm"}
+    digits: 1
+say:
+  all:
+    en: "All three are still on their roads. The iodine is the fast one: grass, milk, thyroid."
+    vi: "Cả ba vẫn đang trên đường đi của mình. Iốt là chất đi nhanh: cỏ, sữa, tuyến giáp."
+  two:
+    en: "The iodine has decayed. Most of the caesium and the strontium is still there, and now the soil decides."
+    vi: "Iốt đã phân rã. Phần lớn xesi và stronti vẫn còn đó, và giờ đất quyết định."
+  late:
+    en: "About a half or more of the caesium and the strontium has decayed too. The two shrink nearly in step."
+    vi: "Khoảng một nửa xesi và stronti, hoặc hơn, cũng đã phân rã. Hai chất này giảm gần như cùng nhịp."
+checks:
+  - in: {time: 1}
+    out: {iodine: 100.000000000000, caesium: 100.000000000000, strontium: 100.000000000000, say: all}
+  - in: {time: 2}
+    out: {iodine: 50.108946394171, caesium: 99.949541097717, strontium: 99.947499540619, say: all}
+  - in: {time: 3}
+    out: {iodine: 7.493457821236, caesium: 99.810910361122, strontium: 99.803265355429, say: all}
+  - in: {time: 4}
+    out: {iodine: 0.099805094988, caesium: 99.496555182213, strontium: 99.476234005508, say: two}
+  - in: {time: 5}
+    out: {iodine: 0.000000000002, caesium: 97.722001599522, strontium: 97.630910643116, say: two}
+  - in: {time: 6}
+    out: {iodine: 0.000000000000, caesium: 79.418839863326, strontium: 78.681639665361, say: two}
+  - in: {time: 7}
+    out: {iodine: 0.000000000000, caesium: 50.092258839578, strontium: 48.710232792042, say: late}
+  - in: {time: 8}
+    out: {iodine: 0.000000000000, caesium: 25.092343956513, strontium: 23.726867786549, say: late}
+  - in: {time: 9}
+    out: {iodine: 0.000000000000, caesium: 9.982409618653, strontium: 9.093561683924, say: late}

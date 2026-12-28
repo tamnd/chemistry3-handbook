@@ -24,7 +24,7 @@ chbFigure("portions", (function () {
         out += '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="4.6" ' +
           (k < full ? ink("fill", BLUE) : 'fill="none" stroke-width="1.2" ' + ink("stroke", BROWN)) + "/>";
       }
-      out += text("num", 87, 30, vi ? "tròn đặc: trong nước" : "full: in the water") + text("num", 87, 210, vi ? "tròn rỗng: đã sang B" : "open: gone to B");
+      out += text("num", 87, 30, vi ? "chấm đặc: trong nước" : "full: in the water") + text("num", 87, 210, vi ? "chấm rỗng: đã sang B" : "open: gone to B");
       out += line("axis", X0, Y0, X1, Y0) + line("axis", X0, Y0, X0, Y1);
       for (p = 0; p <= 100; p += 20) out += line("axis", X0 - 4, Y(p), X0, Y(p)) + text("num", X0 - 7, Y(p) + 3.5, p, "end");
       out += line("", X0, Y(m.floor), X1, Y(m.floor), ' stroke-width="1.3" stroke-dasharray="5 4" ' + ink("stroke", "#374151"));

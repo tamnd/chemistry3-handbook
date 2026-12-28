@@ -1,0 +1,11 @@
+key: cod9004137
+type: web
+title: "Crystallography Open Database, entry 9004137: brookite, TiO2"
+publisher: Crystallography Open Database
+year: 1979
+url: https://www.crystallography.net/cod/9004137.html
+accessed: 2026-12-28
+open: true
+note: "From E. P. Meagher and G. A. Lager, The Canadian Mineralogist 17, 1979, pages 77 to 85, at 25 degrees Celsius. Orthorhombic, 917.4, 544.9 and 513.8 pm, eight formula units."
+uses:
+  M2/04: "Three titanium neighbours at 295.0 and 306.1 pm over shared edges, and the density of 4.13 g/cm3."

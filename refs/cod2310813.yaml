@@ -1,0 +1,11 @@
+key: cod2310813
+type: web
+title: "Crystallography Open Database, entry 2310813: zinc sulfide, 48 layers"
+publisher: Crystallography Open Database
+year: 1967
+url: https://www.crystallography.net/cod/2310813.html
+accessed: 2026-12-28
+open: true
+note: "a = 3.82 Å, c = 150.24 Å, 48 layers of sulfur in the cell. The entry takes it from S. Mardix, E. Alexander, O. Brafman and I. T. Steinberger, Acta Crystallographica 22, 1967, pages 808 to 812."
+uses:
+  M2/03: "A long stack of zinc sulfide in letters."

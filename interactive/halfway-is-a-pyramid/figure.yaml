@@ -15,20 +15,20 @@ inputs:
     step: 10
     start: 50
   - key: turn
-    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
     min: -180
     max: 180
     step: 5
     start: 24
   - key: tilt
-    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
     min: -90
     max: 90
     step: 5
     start: 16
 readout:
   - key: gap
-    label: {en: "Worst atom from the nearest place, Å", vi: "Nguyên tử tệ nhất cách chỗ gần nhất, Å"}
+    label: {en: "Worst atom from the nearest place, Å", vi: "Nguyên tử lệch nhất cách chỗ gần nhất, Å"}
     digits: 2
 say:
   start:
@@ -36,13 +36,13 @@ say:
     vi: "Các vòng tròn nét đứt đánh dấu các chỗ. Hãy quay hình quanh nguyên tử có vòng và tìm những phép quay khớp."
   quarter:
     en: "A quarter turn fits. This happens only halfway: here the axis has the order 4."
-    vi: "Quay một phần tư vòng thì khớp. Điều này chỉ xảy ra ở nửa đường: ở đây trục có bậc 4."
+    vi: "Quay một phần tư vòng thì khớp. Điều này chỉ xảy ra ở nửa đường: ở đây trục là trục bậc bốn."
   half:
     en: "A half turn fits. It does so on the whole way."
-    vi: "Quay nửa vòng thì khớp. Trên cả quãng đường đều như vậy."
+    vi: "Quay nửa vòng thì khớp. Trên cả con đường đều như vậy."
   wrong:
     en: "Not every atom lies on a place. Try another turn, or another point of the way."
-    vi: "Không phải mọi nguyên tử đều nằm ở một chỗ. Hãy thử góc khác, hoặc điểm khác trên đường."
+    vi: "Có nguyên tử chưa nằm vào chỗ nào. Hãy thử một phép quay khác, hoặc một điểm khác trên con đường."
 checks:
   - in: {step: 50, spin: 0, turn: 24, tilt: 16}
     out: {gap: 0, say: start}

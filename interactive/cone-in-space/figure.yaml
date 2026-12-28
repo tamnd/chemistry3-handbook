@@ -1,0 +1,53 @@
+# I3, chapter 6. Three phosphines on a metal, each in its cone of Tolman, with the tip on the metal and phosphorus 228 pm above it. The still picture is
+# figs/I3/i3-06-cone.py, i3-06-cone-in-space.
+uses: space
+inputs:
+  - key: which
+    label: {en: "Phosphine: 1 trimethyl, 2 triphenyl, 3 tri-tert-butyl", vi: "Phosphine: 1 trimethyl, 2 triphenyl, 3 tri-tert-butyl"}
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+  - key: turn
+    label: {en: "Turn, degrees", vi: "Xoay ngang, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Tilt, degrees", vi: "Nghiêng, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 5
+readout:
+  - key: cone
+    label: {en: "Cone angle of Tolman", vi: "Góc nón của Tolman"}
+    unit: "°"
+    digits: 0
+  - key: share
+    label: {en: "Part of the sphere", vi: "Phần của mặt cầu"}
+    unit: "%"
+    digits: 0
+  - key: outer
+    label: {en: "Farthest edge of a hydrogen atom from the axis, in this drawing", vi: "Mép xa trục nhất của một nguyên tử hydrogen, trong hình này"}
+    unit: "°"
+    digits: 0
+say:
+  small:
+    en: "The smallest of the three. Tilt it to 90 degrees and look along the axis: between the three groups there is room."
+    vi: "Nhỏ nhất trong ba chất. Hãy nghiêng 90 độ và nhìn dọc theo trục: giữa ba nhóm còn chỗ trống."
+  middle:
+    en: "Three flat rings. They stand as the blades of a propeller, and the cone is a poor drawing of the gaps between them."
+    vi: "Ba vòng phẳng. Chúng đứng như ba cánh chong chóng, và hình nón không cho thấy các khe giữa chúng."
+  large:
+    en: "The cone is wider than a flat plate: the outermost hydrogen atoms reach down beside the metal."
+    vi: "Hình nón rộng hơn một mặt phẳng: các nguyên tử hydrogen ngoài cùng vươn xuống bên cạnh kim loại."
+# The share is (1 - cos(angle/2))/2. The farthest edge is acos(y/d) + asin(1/d) over the hydrogen atoms, with d the way from the metal and a radius of 1 angstrom.
+checks:
+  - in: {which: 1, turn: 20, tilt: 15}
+    out: {cone: 118, share: 24.2480962545, outer: 61.9373264195, say: small}
+  - in: {which: 2, turn: -180, tilt: -90}
+    out: {cone: 145, share: 34.9647100248, outer: 75.3456964805, say: middle}
+  - in: {which: 3, turn: 90, tilt: 90}
+    out: {cone: 182, share: 50.8726203219, outer: 87.0486591951, say: large}

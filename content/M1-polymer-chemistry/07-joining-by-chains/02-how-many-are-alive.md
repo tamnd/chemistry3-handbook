@@ -46,7 +46,7 @@ One warning belongs to the table. The paper *measured* how fast the monomer went
 *The births.* $2ek_\mathrm{d}[\mathrm{I}] = 2 \times 0.64 \times 1.10 \times 10^{-5} \times 0.05 = \qty{7.0e-7}{mol/(L s)}$.
 
 *The level.*
-$$ [\mathrm{M}\bullet] = \sqrt{\frac{0.64 \times 1.10 \times 10^{-5} \times 0.05}{3.95 \times 10^{8}}} = \qty{3.0e-8}{mol/L} . $$
+$$ [\mathrm{M}\bullet] = \sqrt{\frac{\qty{0.64}{} \times \qty{1.10e-5}{} \times \qty{0.05}{}}{\qty{3.95e8}{}}} = \qty{3.0e-8}{mol/L} . $$
 
 *In a millilitre* these are $3.0 \times 10^{-11}$ mol, or $1.8 \times 10^{13}$ living chains. Eighteen million million sounds like a crowd.
 

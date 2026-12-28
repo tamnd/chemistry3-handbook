@@ -32,7 +32,8 @@ chbFigure("forecast-slider", (function () {
       [[s.col, BLUE], [s.row, DARK]].forEach(function (p) { out.push('<circle cx="' + X.gap + '" cy="' + t.f2(Y(p[0])) + '" r="5.5" stroke-width="2" fill="#fff" ' + ink("stroke", p[1]) + "/>"); });
       text(X.a - 10, Y(s.al) - 2, "Al " + t.num(s.al, 1), "end");
       text(X.a - 10, Y(s.zn) + 10, "Zn " + t.num(s.zn, 1), "end");
-      text(X.b + 10, Y(s.ind) + (s.ind > s.zn + (v.as - s.zn) * 2 / 3 ? -6 : 16), "In " + t.num(s.ind, 1), "start");
+      if (s.ind > s.zn + (v.as - s.zn) * 2 / 3) text(X.b + 6, Y(s.ind) - 10, "In " + t.num(s.ind, 1), "end");
+      else text(X.b + 10, Y(s.ind) + 16, "In " + t.num(s.ind, 1), "start");
       text(X.c + 9, Y(v.as) + 4, "As " + t.num(v.as, 1), "start");
       text(X.gap, Y0 + 18, "?", "middle");
       return out.join("");

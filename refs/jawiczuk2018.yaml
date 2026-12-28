@@ -1,0 +1,13 @@
+key: jawiczuk2018
+type: article
+authors: [Magdalena Jawiczuk, Angelika Janaszkiewicz, Bartosz Trzaskowski]
+title: "The influence of the cationic carbenes on the initiation kinetics of ruthenium-based metathesis catalysts; a DFT study"
+journal: Beilstein Journal of Organic Chemistry
+year: 2018
+volume: "14"
+pages: "2872-2880"
+doi: 10.3762/bjoc.14.266
+open: true
+note: "CC BY 4.0. The introduction was read at Europe PMC (PMC6278762)."
+uses:
+  I3/13: "The free energies for the loss of the phosphine in three ruthenium catalysts, quoted from older measurements."

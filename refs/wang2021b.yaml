@@ -1,0 +1,15 @@
+key: wang2021b
+type: article
+authors: [Meng Wang, W. J. Huang, F. G. Kondev, G. Audi, S. Naimi]
+title: "The AME 2020 atomic mass evaluation (II). Tables, graphs and references"
+journal: "Chinese Physics C"
+volume: 45
+number: 3
+year: 2021
+pages: "030003"
+doi: 10.1088/1674-1137/abddaf
+open: true
+note: "We used the file mass_1.mas20 of the evaluation from the site of the data centre, and the abstract of the paper. License CC BY 3.0."
+uses:
+  P10/02: "All masses, binding energies and energies of decay."
+  P10/11: "The masses behind the energy of a split and the energy of the joining neutron."

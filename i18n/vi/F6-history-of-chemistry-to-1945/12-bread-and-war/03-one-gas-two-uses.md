@@ -31,7 +31,7 @@ Nhà máy ở Oppau được xây cho 30 tấn ammonia một ngày, và đạt m
 
 *Nitơ trong đó.* Trong NH~3~, nitơ chiếm 14,0 phần trong 17,0, tức 82,2 phần trăm. Như vậy có 9000 tấn nitơ.
 
-*Cũng lượng nitơ ấy dưới dạng diêm tiêu.* Trong NaNO~3~, nitơ chiếm 14,0 phần trong 85,0, hay 16,5 phần trăm. Để đem đến 9000 tấn nitơ, cần 9000 / 0,165, khoảng 55 000 tấn diêm tiêu.
+*Chính lượng nitơ ấy dưới dạng diêm tiêu.* Trong NaNO~3~, nitơ chiếm 14,0 phần trong 85,0, hay 16,5 phần trăm. Để đem đến 9000 tấn nitơ, cần 9000 / 0,165, khoảng 55 000 tấn diêm tiêu.
 
 *Nhìn lại.* Năm 1913 Chile gửi đi 2,74 triệu tấn [@crookes1917, page 63]. Nhà máy mới có thể thay được *hai phần trăm* của số ấy. Nếu đọc tin này trên báo, bạn có gọi đó là một bước ngoặt không?
 :::
@@ -75,7 +75,7 @@ Rồi ông nói tiếp rằng những câu hỏi như vậy là vô ích, vì ti
 Còn Haber? Tháng 6 năm 1920, ông đọc bài giảng ở Stockholm về việc tổng hợp ammonia. Ông nói về bánh mì, và câu cuối cùng của ông là về người nông dân "biến đá thành bánh mì" [@haber1920, page 339]. Chiến tranh xuất hiện một lần, như lí do khiến ông có quá nhiều việc phải làm. Về con đường thứ hai, ông không nói gì. Chúng tôi đã tìm điều ấy trong bản in.
 
 ::: remark rem:brd-today-half (Điều chúng ta biết ngày nay)
-Crookes đã đúng về phương thuốc. Một nghiên cứu năm 2008 tính ra rằng nitơ từ các nhà máy ammonia đã nuôi khoảng 48 phần trăm số người sống trong năm ấy [@erisman2008; @ritchie2017]. Một con số như vậy là kết quả của một mô hình chứ không phải của phép đếm, vì nó hỏi nếu không có nitơ ấy thì nuôi được bao nhiêu người. Phần nitơ mà ruộng không dùng hết thì chảy ra sông và bay vào không khí, và đó là mặt kia của cũng những bao ấy.
+Crookes đã đúng về phương thuốc. Một nghiên cứu năm 2008 tính ra rằng nitơ từ các nhà máy ammonia đã nuôi khoảng 48 phần trăm số người sống trong năm ấy [@erisman2008; @ritchie2017]. Một con số như vậy là kết quả của một mô hình chứ không phải của phép đếm, vì nó hỏi nếu không có nitơ ấy thì nuôi được bao nhiêu người. Phần nitơ mà ruộng không dùng hết thì chảy ra sông và bay vào không khí, và đó là mặt kia của chính những bao ấy.
 :::
 
 ::: check chk:brd-dual

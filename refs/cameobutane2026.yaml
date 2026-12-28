@@ -1,0 +1,13 @@
+key: cameobutane2026
+type: web
+authors: [NOAA]
+title: "CAMEO Chemicals: Butane"
+publisher: National Oceanic and Atmospheric Administration
+year: 2026
+url: https://cameochemicals.noaa.gov/chemical/5668
+accessed: 2026-12-28
+open: true
+note: "The data sheet of butane for fire crews. A colourless gas that is easily ignited, with vapours heavier than air."
+uses:
+  Q2/01: "The hazard, in one clause at the first mention."
+  Q2/04: "The hazard, in one clause at the first mention."

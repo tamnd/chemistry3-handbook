@@ -1,0 +1,16 @@
+key: yang2022cellulose
+type: article
+authors: [Han Yang, Gianni Jacucci, Lukas Schertel, Silvia Vignolini]
+title: "Cellulose-Based Scattering Enhancers for Light Management Applications"
+journal: ACS Nano
+volume: 16
+number: 5
+year: 2022
+pages: 7373-7379
+doi: 10.1021/acsnano.1c09198
+url: https://doi.org/10.1021/acsnano.1c09198
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read in Europe PMC, PMC9134489. White films of cellulose; the mean index of cellulose is about 1.56."
+uses:
+  M3/09: "The mean index of cellulose."

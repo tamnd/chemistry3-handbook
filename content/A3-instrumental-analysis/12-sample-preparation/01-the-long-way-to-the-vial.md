@@ -39,7 +39,7 @@ Back to the sack. The laboratory has looked for the scatter of each part of the 
 ::: example ex:pre-which-step (Which step rules?)
 The four parts know nothing of each other, so their squares add (@eq:sca-squares-add):
 
-$$ s = \sqrt{5^2 + 2^2 + \qty{0.5}{}^2 + \qty{0.2}{}^2} = \sqrt{\qty{29.29}{}} = 5.41 \text{ percent.} $$
+$$ s = \sqrt{5^2 + 2^2 + \qty{0.5}{}^2 + \qty{0.2}{}^2} = \sqrt{\qty{29.29}{}} = \qty{5.41}{} \text{ percent.} $$
 
 Now three offers are on the table, and each of them costs the same.
 

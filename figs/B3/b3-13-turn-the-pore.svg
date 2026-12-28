@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.87pt" viewBox="0 0 378.1 219.87">
 <!-- figure b3-13-turn-the-pore from figs/B3/b3-13-turn-the-pore.py, function the_pore; fig:sqc-turn-the-pore -->
-<metadata id="m3-figure">{"name": "b3-13-turn-the-pore", "source": "figs/B3/b3-13-turn-the-pore.py", "function": "the_pore", "labels": ["fig:sqc-turn-the-pore"], "sha256": "c830aed45d2dbff47554abf5e0add2909ec5e50c147016c6c004259e909b16d2", "kind": "molecule-3d", "alt": "A ring of nine protein chains in three colours that take turns. On the left it stands as from the side: a broad upper part and a narrower lower part. On the right you look down on it: a wheel with nine parts, and in its middle a small round hole with an orange border of side chains."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-turn-the-pore", "source": "figs/B3/b3-13-turn-the-pore.py", "function": "the_pore", "labels": ["fig:sqc-turn-the-pore"], "sha256": "9d8d419e999dc6061a2d24077eded9b8024e5f0e71b9977ea1fb9c6680fcdfef", "kind": "molecule-3d", "alt": "A ring of nine protein chains in three colours that take turns. On the left it stands as from the side: a broad upper part and a narrower lower part. On the right you look down on it: a wheel with nine parts, and in its middle a small round hole with an orange border of side chains."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

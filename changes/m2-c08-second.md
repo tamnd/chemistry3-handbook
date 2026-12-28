@@ -1,0 +1,1 @@
+- Fixed: M2 Chapter 8 gives the conductivity of graphite as its own figure has it, and tells of the second value for tin disulfide and the third one for nickel oxide in the table of gaps, after the second reading.

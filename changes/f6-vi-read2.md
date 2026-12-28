@@ -1,0 +1,2 @@
+- Fixed: F6 Chapter 14, the answer to a check question now counts four names on the paper, as the question does, in both languages.
+- Fixed: F6 in Vietnamese, small repairs after the second reading of Chapters 2, 3, 4, 10 and 14: a wrong volume number, a drawing of a copied book, quotations equal in text and answers, and names of elements.

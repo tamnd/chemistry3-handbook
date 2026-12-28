@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure e3-04-curd-shrinks from figs/E3/e3-04-curd-shrinks.py, function curd; fig:egg-curd -->
-<metadata id="m3-figure">{"name": "e3-04-curd-shrinks", "source": "figs/E3/e3-04-curd-shrinks.py", "function": "curd", "labels": ["fig:egg-curd"], "sha256": "6692f7ba87258e4ff0eaeb1481ea3b5c646aab33173eeab093a3636240e9a507", "kind": "particles", "alt": "Three equal boxes of liquid with the same number of small balls. First the balls are spread out, each alone. Then they are joined to a net with wide gaps that fills the box. Then the net is smaller, its gaps are narrow, each ball touches more others, and clear liquid stands around it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-curd-shrinks", "source": "figs/E3/e3-04-curd-shrinks.py", "function": "curd", "labels": ["fig:egg-curd"], "sha256": "4a90723c1907ed12a0d803a826e0db664062d599aaef78e447689e8310d31046", "kind": "particles", "alt": "Three equal boxes of liquid with the same number of small balls. First the balls are spread out, each alone. Then they are joined to a net with wide gaps that fills the box. Then the net is smaller, its gaps are narrow, each ball touches more others, and clear liquid stands around it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

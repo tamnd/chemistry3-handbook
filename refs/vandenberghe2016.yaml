@@ -1,0 +1,14 @@
+key: vandenberghe2016
+type: article
+authors: [S. Vandenberghe, E. Mikhaylova, E. D’Hoe, P. Mollet, J. S. Karp]
+title: "Recent developments in time-of-flight PET"
+journal: "EJNMMI Physics"
+year: 2016
+volume: 3
+pages: "3"
+doi: 10.1186/s40658-016-0138-3
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0, read in parts. How well scanners tell the two times apart: 585 ps for the first one in hospitals of 2006, 316 to 544 ps for later ones; crystals of 4 mm."
+uses:
+  P10/13: "How well a scanner tells two times apart."

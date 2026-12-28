@@ -1,0 +1,41 @@
+# T6, chapter 5. Heat made and heat removed in our tank, for a feed that the reader chooses. The tank is that of figs/T6/_t6_05.py: 0.010 per second
+# at 350 K, 80 kJ/mol, a rise of 120 K, a space time of 100 s. It belongs to no substance. A full circle is a state that lasts, an open one does not.
+# The still picture is figs/T6/t6-05-three-crossings.
+inputs:
+  - key: feed
+    label: {en: "Feed, K", vi: "Nhiệt độ dòng vào, K"}
+    min: 260
+    max: 330
+    step: 1
+    start: 300
+readout:
+  - key: n
+    label: {en: "Steady states", vi: "Số trạng thái dừng"}
+    digits: 0
+  - key: low
+    label: {en: "The coldest one, K", vi: "Trạng thái lạnh nhất, K"}
+    digits: 0
+  - key: high
+    label: {en: "The hottest one, K", vi: "Trạng thái nóng nhất, K"}
+    digits: 0
+say:
+  three:
+    en: "Three circles. The tank stays at one of the two full ones, and its past says which. The open one does not last."
+    vi: "Có ba vòng tròn. Bình đứng ở một trong hai vòng tô đậm, vòng nào thì tuỳ quá khứ của nó. Vòng rỗng không bền."
+  cold:
+    en: "One circle is left, the cold one. A hot tank goes out here."
+    vi: "Chỉ còn một vòng, vòng lạnh. Bình đang nóng tới đây thì tắt."
+  hot:
+    en: "One circle is left, the hot one. A cold tank jumps up here."
+    vi: "Chỉ còn một vòng, vòng nóng. Bình đang lạnh tới đây thì nhảy vọt lên."
+checks:
+  - in: {feed: 300}
+    out: {n: 3, low: 301.41011123534065, high: 418.695413060947, say: three}
+  - in: {feed: 312}
+    out: {n: 3, low: 322.52039955874795, high: 431.33102518543296, say: three}
+  - in: {feed: 313}
+    out: {n: 1, low: 432.3656154844739, high: 432.3656154844739, say: hot}
+  - in: {feed: 271}
+    out: {n: 1, low: 271.0398755067233, high: 271.0398755067233, say: cold}
+  - in: {feed: 330}
+    out: {n: 1, low: 449.7305457498659, high: 449.7305457498659, say: hot}

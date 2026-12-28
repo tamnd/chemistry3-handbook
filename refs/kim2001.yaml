@@ -1,0 +1,14 @@
+key: kim2001
+type: article
+authors: [Judy E. Kim, Michael J. Tauber, Richard A. Mathies]
+title: "Wavelength dependent cis-trans isomerization in vision"
+journal: "Biochemistry"
+volume: 40
+number: 46
+year: 2001
+pages: 13774-13778
+doi: 10.1021/bi0116137
+open: false
+note: "At 570 nm the yield is smaller by about 5 percent than at 500 nm. We read the abstract."
+uses:
+  P9/09: "The yield falls a little for redder light."

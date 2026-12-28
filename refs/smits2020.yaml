@@ -1,0 +1,15 @@
+key: smits2020
+type: article
+authors: [Odile R. Smits, Jan-Michael Mewes, Paul Jerabek, Peter Schwerdtfeger]
+title: "Oganesson: A Noble Gas Element That Is Neither Noble Nor a Gas"
+journal: "Angewandte Chemie International Edition"
+year: 2020
+volume: "59"
+number: "52"
+pages: "23636-23640"
+doi: "10.1002/anie.202011976"
+accessed: 2026-12-28
+open: true
+note: "CC BY. The text was read in the open archive Europe PMC."
+uses:
+  P10/12: "The computed melting of oganesson with and without relativity, and the count of five atoms."

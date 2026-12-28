@@ -3,33 +3,33 @@
 # The still picture is figs/A3/a3-01-steps-by-bits.py.
 inputs:
   - key: n
-    label: {en: "Bits of the converter", vi: "Số bit của bộ chuyển đổi"}
+    label: {en: "Bits of the converter", vi: "Số bit của bộ số hoá"}
     min: 2
     max: 12
     step: 1
     start: 3
 readout:
   - key: levels
-    label: {en: "Steps on the whole range", vi: "Số bậc trên cả thang đo"}
+    label: {en: "Steps on the whole range", vi: "Số bậc trên cả khoảng đo"}
     digits: 0
   - key: step
     label: {en: "One step", vi: "Một bậc"}
     unit: "mV"
     digits: 2
   - key: error
-    label: {en: "Largest error of the stairs", vi: "Sai số lớn nhất của các bậc thang"}
+    label: {en: "Largest error of the stairs", vi: "Sai số lớn nhất do cầu thang gây ra"}
     unit: "mV"
     digits: 2
 say:
   rough:
     en: "You can count the stairs. Two voltages that differ by less than a step often get the same number."
-    vi: "Bạn đếm được các bậc. Hai điện áp khác nhau ít hơn một bậc thường nhận cùng một con số."
+    vi: "Bạn đếm được các bậc. Hai điện áp khác nhau ít hơn một bậc hay nhận cùng một con số."
   teeth:
     en: "The stairs are small teeth now. Each bit more cuts every step in two."
-    vi: "Các bậc bây giờ là những chiếc răng nhỏ. Mỗi bit thêm vào chia đôi từng bậc."
+    vi: "Các bậc bây giờ là những chiếc răng nhỏ. Thêm một bit là mỗi bậc bị cắt làm đôi."
   smooth:
     en: "Your eye sees no stairs any more, but they are still there."
-    vi: "Mắt bạn không còn thấy các bậc nữa, nhưng chúng vẫn ở đó."
+    vi: "Mắt bạn không còn thấy bậc nào nữa, nhưng chúng vẫn ở đó."
 # By hand: 2 V / 2^3 = 0.25 V, 2 V / 2^6 = 31.25 mV, 2 V / 2^12 = 0.48828125 mV.
 checks:
   - in: {n: 2}

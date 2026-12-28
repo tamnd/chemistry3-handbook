@@ -52,7 +52,7 @@ A wall that you cannot climb you can walk round. Here are three ideas (@fig:dst-
 Three ways round an azeotrope: two towers at two pressures, a third substance, and a skin that sorts by another property. Each picture shows only the idea.
 :::
 
-1. **Move the wall.** The azeotrope sits at another composition when the pressure is different. So take two towers at two pressures. What the first one cannot pass lies on the *other* side of the wall in the second. This works only if the wall moves far enough. For tetrahydrofuran and water it does, and for ethanol and water it hardly does [@wikipediaazeotrope2026].
+1. **Move the wall.** The azeotrope sits at another composition when the pressure is different. So take two towers at two pressures. What the first one cannot pass lies on the *other* side of the wall in the second. This works only if the wall moves far enough. For tetrahydrofuran and water it does. A computation puts the wall at 83 percent of tetrahydrofuran molecules at 1 bar, and at 63 percent at 10 bar [@mtogo2021]. For ethanol and water it hardly moves. A computation gives 89 percent at 101 kPa and still 87 percent at 700 kPa [@susialbadajoz2026].
 2. **Bring in a third one.** Add a substance that holds one of the two much more than the other. Then $\alpha$ changes everywhere. The price is that this helper must be taken out again, in a second tower, and used again. And it must not stay in the product.
 3. **Ask another question.** Boiling asks: who leaves more easily? Ask instead: who fits through a small hole? A skin or a grain with holes can tell a small water molecule from a larger one, and it does not care about an azeotrope at all. This is the subject of Chapter 12.
 
@@ -66,7 +66,7 @@ Up to now there were two substances. Crude oil has many thousands. Nobody wants 
 The first tower of a refinery, as an idea. The hot oil comes in near the bottom. Naphtha leaves at the top, kerosene and two gas oils leave at the side, and the residue leaves at the bottom. The order is that of the boiling points.
 :::
 
-Such a tower has pipes at the side (@fig:dst-crude-oil-tower). Each of them takes liquid from a floor where the right group has gathered. Naphtha leaves at the top, then come kerosene, light gas oil and heavy gas oil at the side, and the residue at the bottom [@wikipediapetroleumrefining2026]. What the residue still holds would fall apart before it boils at one bar. So it goes into a second tower with a low pressure, for the reason of @sec:dst-vacuum.
+Such a tower has pipes at the side (@fig:dst-crude-oil-tower). Each of them takes liquid from a floor where the right group has gathered. Naphtha leaves at the top, then come kerosene, light gas oil and heavy gas oil at the side, and the residue at the bottom [@epacleanfuels2005, p. A-3]. What the residue still holds would fall apart before it boils at one bar. So it goes into a second tower with a low pressure [@eparefineries2012, p. 2-4], for the reason of @sec:dst-vacuum.
 
 A side stream is never as clean as a top product. All that is lighter must climb *past* this floor, and a part of it is in the liquid there. For fuel this is good enough. Fuel is a group and not a substance.
 

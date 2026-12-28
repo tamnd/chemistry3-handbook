@@ -1,0 +1,47 @@
+# I3, chapter 4. The iron walks round a ring of five carbon atoms, one corner at each step. The five hydrogen atoms are numbered. The figure counts for each of them how
+# many of the stations so far were at the iron, beside it and far away. The still picture is figs/I3/i3-04-motion.py, i3-04-ring-that-walks.
+inputs:
+  - key: steps
+    label: {en: "Steps of the iron", vi: "Số bước của sắt"}
+    min: 0
+    max: 24
+    step: 1
+    start: 2
+readout:
+  - key: at
+    label: {en: "Hydrogen 1 at the corner with the iron", vi: "Hydrogen 1 ở góc có sắt"}
+    unit: "%"
+    digits: 0
+  - key: beside
+    label: {en: "Hydrogen 1 beside it", vi: "Hydrogen 1 ở bên cạnh"}
+    unit: "%"
+    digits: 0
+  - key: away
+    label: {en: "Hydrogen 1 far away", vi: "Hydrogen 1 ở xa"}
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "The iron stands still at corner 1. There are three kinds of places: 1 at the iron, 2 and 5 beside it, 3 and 4 far away."
+    vi: "Sắt đứng yên ở góc 1. Có ba loại vị trí: 1 ở góc có sắt, 2 và 5 ở bên cạnh, 3 và 4 ở xa."
+  first:
+    en: "The first round is not complete, and the five bars are different."
+    vi: "Vòng đầu tiên chưa xong, và năm cột còn khác nhau."
+  equal:
+    en: "The iron has been at each corner for the same number of stations. The five bars are equal: 20 % at the iron, 40 % beside it, 40 % far away."
+    vi: "Sắt đã ở mỗi góc với số lần bằng nhau. Năm cột bằng nhau: 20 % ở góc có sắt, 40 % ở bên cạnh, 40 % ở xa."
+  later:
+    en: "The bars differ less with each round. A slow camera sees one mean place."
+    vi: "Sau mỗi vòng, các cột càng ít khác nhau. Máy ảnh chậm thấy một vị trí trung bình."
+# By hand: stations 0 to 7 have the iron at corners 1 2 3 4 5 1 2 3. Hydrogen 1 is at the iron in 2 of 8, beside it in 3 of 8, far away in 3 of 8.
+checks:
+  - in: {steps: 0}
+    out: {at: 100, beside: 0, away: 0, say: start}
+  - in: {steps: 1}
+    out: {at: 50, beside: 50, away: 0, say: first}
+  - in: {steps: 4}
+    out: {at: 20, beside: 40, away: 40, say: equal}
+  - in: {steps: 7}
+    out: {at: 25, beside: 37.5, away: 37.5, say: later}
+  - in: {steps: 24}
+    out: {at: 20, beside: 40, away: 40, say: equal}

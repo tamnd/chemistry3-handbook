@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-01-two-parts-of-the-price from figs/P8/p8-01-two-parts-of-the-price.py, function two_parts; fig:dro-two-parts-of-the-price -->
-<metadata id="m3-figure">{"name": "p8-01-two-parts-of-the-price", "source": "figs/P8/p8-01-two-parts-of-the-price.py", "function": "two_parts", "labels": ["fig:dro-two-parts-of-the-price"], "sha256": "97f4060a24f2898cf959529dfdf1572138879a9757508876652826e6d5c5c1d0", "kind": "graph", "alt": "Energy of a square metre of water surface from 0 to 370 degrees, in two layers. The lower layer, the work, falls from 76 to nearly 0. The upper layer, the heat, grows. Their sum goes from 114 to 146 and falls only near the end."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-two-parts-of-the-price", "source": "figs/P8/p8-01-two-parts-of-the-price.py", "function": "two_parts", "labels": ["fig:dro-two-parts-of-the-price"], "sha256": "298ce4cb0eb84cff6afed297f3829882f9c004cb354e44585c9fd0d784b5eafc", "kind": "graph", "alt": "Energy of a square metre of water surface from 0 to 370 degrees, in two layers. The lower layer, the work, falls from 76 to nearly 0. The upper layer, the heat, grows. Their sum goes from 114 to 146 and falls only near the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

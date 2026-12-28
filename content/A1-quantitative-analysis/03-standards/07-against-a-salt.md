@@ -16,7 +16,7 @@ title: Against a Salt
 - **Hazard:** phenolphthalein. Most companies that report it in the EU label the pure substance H350 (may cause cancer) [@pubchem2026]. A titration uses a few drops of a thin solution, which stays off the skin. Its alcohol burns, so it stays away from flames.
 - **The salt:** some makers of potassium hydrogen phthalate warn of damage to the eyes [@pubchem2026]. Nobody touches it with bare hands or raises its dust.
 - **Wear:** safety glasses or goggles the whole time, and the gloves that the laboratory names.
-- **In an eye:** rinse at once with plenty of water, take out contact lenses if that is easy, and get a doctor [@pubchem2026].
+- **In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026]. Then a doctor looks at the eye [@pubchem2026].
 - **Waste:** the laboratory collects it.
 
 :::

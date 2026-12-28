@@ -1,0 +1,16 @@
+key: bohnenberger2020
+type: article
+authors: [Jan Bohnenberger, Manuel Schmitt, Wolfram Feuerstein, Ivo Krummenacher, Burkhard Butschke, Jakub Czajka, Przemysław J. Malinowski, Frank Breher, Ingo Krossing]
+title: "Completing the triad: synthesis and full characterization of homoleptic and heteroleptic carbonyl and nitrosyl complexes of the group VI metals"
+journal: Chemical Science
+year: 2020
+volume: "11"
+number: "14"
+pages: "3592-3603"
+doi: 10.1039/c9sc06445a
+url: "https://europepmc.org/article/PMC/PMC8152671"
+accessed: 2026-12-28
+open: true
+note: "An open paper, CC BY-NC 3.0. The book cites single numbers and copies no table and no picture."
+uses:
+  I3/03: "The Raman band of chromium hexacarbonyl at 2110 per centimetre, and the bonds in the molecule and in its cation: chromium to carbon 191.5 and 198.2 pm, carbon to oxygen 114.2 and 112.2 pm."

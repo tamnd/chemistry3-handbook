@@ -30,7 +30,7 @@ say:
     vi: "Mỗi vòng thêm một ít, và lần nào cũng ít hơn lần trước."
   still:
     en: "The first two digits behind the point stand still. The account has come to rest."
-    vi: "Hai chữ số đầu sau dấu thập phân đứng yên. Bản tính đã ổn định."
+    vi: "Hai chữ số đầu sau dấu thập phân đứng yên. Bảng cân đối đã ổn định."
 # From Python, twice: round by round, and as the sum of the powers of the table.
 checks:
   - in: {step: 0}

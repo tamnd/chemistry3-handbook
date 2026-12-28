@@ -36,8 +36,8 @@ def path(c):
     c.label((6.2, y1 - d - 0.25), r"\text{extra way } 2d\sin\theta", pos="below", gap=3, color=MARK)
     c.arrow((11.6, y1), (11.6, y1 - d), both=True, width=0.7)
     c.label((11.6, y1 - d / 2), "d", pos="right", gap=3)
-    c.angle(a, a + (1, 0), a + o, r"\theta", r=30)
-    c.angle(a, a - i, a - (1, 0), r"\theta", r=30)
+    c.angle(a, a + (1, 0), a + o, r"\theta", r=21)
+    c.angle(a, a - i, a - (1, 0), r"\theta", r=21)
 
 
 @figure("m2-05-angle-against-distance", size=(WIDE, 2.7), aspect="auto", kind="graph",

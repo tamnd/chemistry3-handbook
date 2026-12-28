@@ -1,0 +1,1 @@
+- Fixed: Volume P8, Chapter 9: five sentences are repaired after the second reading, among them what a dark drop between two crossed films can mean.

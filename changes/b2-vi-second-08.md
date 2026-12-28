@@ -1,0 +1,3 @@
+- Fixed: B2 vi Chapter 8, section 07, the five-digit heats of combustion got a thousands space (12 574,2; 11 274,4; 11 280,1; 10 028,6) to match the rest of the chapter.
+- Fixed: B2 vi Chapter 8, section 05, "đi qua cả hai chỗ" became "đi vòng tránh cả hai chỗ" for "It goes past both places" (the shortcut bypasses the two decarboxylations).
+- Fixed: B2 vi Chapter 7, three places that wrote "nitrogen" now write "nitơ", the Vietnamese name of the element.

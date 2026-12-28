@@ -3,7 +3,7 @@
 # a sigma minus of its own keeps its sigma. The still pictures are figs/O3/o3-07-three-rulers.py and o3-07-phenols-two-rulers.py.
 inputs:
   - key: set
-    label: {en: "0: seven chlorides with water; 1: nine phenols as acids", vi: "0: bảy clorua với nước; 1: chín phenol là axit"}
+    label: {en: "0: seven chlorides with water; 1: nine phenols as acids", vi: "0: bảy chloride với nước; 1: chín phenol là acid"}
     min: 0
     max: 1
     step: 1
@@ -36,7 +36,7 @@ say:
     vi: "Xyano và nitro ở vị trí para nằm cao hơn đường của các điểm khác."
   reason2:
     en: "All nine lie near one line. The reason: the minus of the oxygen atom stands in one row with the ring and these two guests."
-    vi: "Cả chín điểm nằm gần một đường thẳng. Lý do: điện tích âm của nguyên tử oxi đứng cùng một hàng với vòng và hai nhóm thế này."
+    vi: "Cả chín điểm nằm gần một đường thẳng. Lý do: điện tích âm của nguyên tử oxygen đứng cùng một hàng với vòng và hai nhóm thế này."
   wrong:
     en: "This ruler has no reason here, whatever R squared says. The charge in this reaction has the other sign."
     vi: "Ở đây thước này không có lý do nào, dù R bình phương nói gì. Điện tích trong phản ứng này có dấu ngược lại."

@@ -1,0 +1,1 @@
+- Changed: The page budget of I3 is counted in the draft of the whole volume: 729 pages, of which 590 are the fourteen chapters, 63 the front matter, the back matter and the index, and 76 the solutions.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="97.27pt" viewBox="0 0 378.1 97.27">
 <!-- figure b3-13-check-two-orders from figs/B3/b3-13-check-two-orders.py, function check_orders; fig:sqc-check-orders -->
-<metadata id="m3-figure">{"name": "b3-13-check-two-orders", "source": "figs/B3/b3-13-check-two-orders.py", "function": "check_orders", "labels": ["fig:sqc-check-orders"], "sha256": "22d8c7f56d67bdb63bd6afe3e296727f512a367dd55a749cc5fd0511948a6289", "kind": "story", "alt": "Two bars made of pieces. Text 1 is A, R, B, R, C. Text 2 is A, R, B, R, C, R, D. The pieces R are grey and have the same length. A short blue bar beside them shows the length of a read; it is shorter than R."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-check-two-orders", "source": "figs/B3/b3-13-check-two-orders.py", "function": "check_orders", "labels": ["fig:sqc-check-orders"], "sha256": "3668dacc09e2cf687cd7e565da2f2dcd035bc3fc8619f10a5c0fc6dfd16a6c6b", "kind": "story", "alt": "Two bars made of pieces. Text 1 is A, R, B, R, C. Text 2 is A, R, B, R, C, R, D. The pieces R are grey and have the same length. A short blue bar beside them shows the length of a read; it is shorter than R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -54,8 +54,8 @@ Bây giờ hãy đi một vòng quanh ngọn đồi trong đầu, và ở mỗi 
 
 | Lối ra | Cái gì đi ra | Người canh | Điều người canh không làm được |
 | --- | --- | --- | --- |
-| xuống dưới | nước rỉ rác | sàn nhựa và đất sét, cùng các ống trên sàn | đứng mãi mãi |
-| lên trên | methane và carbon dioxide, kèm những lượng vết có mùi | giếng và ngọn lửa, và lớp phủ | bắt được tất cả |
+| xuống dưới | nước rỉ rác | sàn nhựa và đất sét, cùng các ống trên sàn | bền mãi mãi |
+| lên trên | methane và carbon dioxide, kèm vài chất có mùi với lượng rất nhỏ | giếng và ngọn lửa, và lớp phủ | bắt được tất cả |
 | qua bên sườn | bụi, giấy, túi nhựa | một lớp đất trên rác, thường là mỗi ngày, và hàng rào | làm việc trong cơn bão khi đất chưa kịp phủ |
 | theo nước mưa chảy tràn | bùn, và những gì bám vào bùn | con rãnh quanh đồi, và lớp phủ | giúp được gì khi rãnh đã đầy |
 
@@ -73,14 +73,14 @@ Mỗi người canh chỉ đứng ở đúng một lối. Sàn tốt hơn chẳn
 Ba bãi chôn lấp, và ở mỗi bãi một người canh không làm được việc. Mũi tên cho thấy cái gì đi ra. Hình vẽ cho @chk:wst-guard.
 :::
 
-## Ngày hôm sau chiếc xe cuối cùng {#sec:wst-after}
+## Sau chuyến xe cuối cùng {#sec:wst-after}
 
 Một ngày kia, ngọn đồi đầy. Người ta lợp mái cho nó, trên mái trồng cỏ. Thế là xong chưa?
 
 Hãy đặt nó vào chiếc hộp của Chương 1. Rác là lượng chứa, methane là lối thoát. EPA tính nó bằng sự mất mát bậc một: phần còn có thể thành khí thì mỗi năm cùng một tỉ lệ biến thành khí. Với một bãi mỗi năm nhận từ 25 inch mưa trở lên, tức là 640 mm, họ lấy 4 phần trăm một năm, và với một bãi khô là 2 phần trăm [@epaap42landfill1998]. Các chu kì bán huỷ là 17 và 35 năm.
 
 ::: figure fig:wst-after {fig=e2-12-after-it-is-closed width=1}
-Khí của hai bãi chôn lấp nhận rác đều đặn suốt 20 năm rồi đóng cửa. Tính bằng phương trình và hai hằng số của EPA [@epaap42landfill1998], theo phần của tốc độ cao nhất mà một bãi nhận rác như thế có bao giờ đạt được. Vùng xám là 30 năm chăm nom mà quy định của Hoa Kỳ đòi hỏi [@cfrpostclosure2026]. Hai đường cong là một mô hình.
+Khí của hai bãi chôn lấp nhận rác đều đặn suốt 20 năm rồi đóng cửa. Tính bằng phương trình và hai hằng số của EPA [@epaap42landfill1998], theo phần của tốc độ cao nhất mà một bãi nhận rác đều như thế có thể đạt tới. Vùng xám là 30 năm chăm nom mà quy định của Hoa Kỳ đòi hỏi [@cfrpostclosure2026]. Hai đường cong là một mô hình.
 :::
 
 Hãy nhìn vùng xám trong @fig:wst-after. Ở Hoa Kỳ, chủ bãi phải trông nom một bãi đã đóng cửa trong 30 năm: giữ cho mái lành, dẫn nước rỉ rác đi, theo dõi nước ngầm và khí [@cfrpostclosure2026]. Cơ quan phụ trách có thể rút ngắn hoặc kéo dài thời gian này. Sau 30 năm, ngọn đồi ướt vẫn còn 30 phần trăm lượng khí của ngày cuối cùng, và ngọn đồi khô còn 55 phần trăm. Tấm nhựa khi ấy đã một hai thế hệ tuổi. Rác thì không biết rằng ba mươi năm đã hết.

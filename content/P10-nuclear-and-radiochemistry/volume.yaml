@@ -1,0 +1,31 @@
+code: P10
+title: Nuclear and Radiochemistry
+description: >-
+  Chemistry normally leaves the nucleus alone. Here it does not, and three doors open: a clock that dates a scroll, a tracer that finds a tumour, and an energy a million times larger than fire. Nobody can say when one atom will decay. Yet a gram of the same atoms keeps time so well that people date bones and mountains with it. You learn why, and you learn how sure a count is, because every number in this volume begins as a count. Then you follow the rays into matter, turn their energy into a dose, and see what a dose does and does not tell. You read radiocarbon ages, watch a trace of an element stick to glass, follow marked atoms through a leaf, and ask how a chemist can work with one atom at a time. Two chapters look at splitting and at what an accident leaves in the soil. You speak about radiation with numbers, without fear and without comfort talk. One question comes back in each chapter: how many atoms changed, and how do we know? Nobody handles radioactive material for this volume. It gives no recipe for a source and no advice on a medical examination.
+slug: nuclear-and-radiochemistry
+level: undergraduate
+year: 4
+budget: 400                      # the number of the catalogue; the plan guesses 626 and gets a new number from the built Chapters 3 and 4 (plan, Section 2.3)
+prerequisites: [P4, A1]
+math3: []
+phys3: [H1]
+cas: [8, 70]
+units: SI
+lean_lib: P10
+thermo: codata
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-fogged-plate
+  - 02-which-nuclei-last
+  - 03-a-clock-with-no-winding
+  - 04-how-sure-is-a-count
+  - 05-rays-meet-matter
+  - 06-what-a-dose-means
+  - 07-reading-old-things
+  - 08-chemistry-with-invisible-amounts
+  - 09-follow-the-atom
+  - 10-making-nuclei
+  - 11-splitting
+  - 12-the-edge-of-the-table
+  - 13-seeing-and-healing
+  - 14-after-the-accident

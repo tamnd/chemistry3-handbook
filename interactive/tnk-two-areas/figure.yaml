@@ -2,7 +2,7 @@
 # Tank: X (1-X)^(-n). Tube: ln(1/(1-X)) for n = 1, else (1-(1-X)^(1-n))/(1-n). The still picture is figs/T6/t6-01-two-areas.
 inputs:
   - key: x
-    label: {en: "Conversion in percent", vi: "Độ chuyển hóa, %"}
+    label: {en: "Conversion in percent", vi: "Độ chuyển hoá, %"}
     min: 5
     max: 95
     step: 5

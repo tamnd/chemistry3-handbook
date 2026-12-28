@@ -25,6 +25,8 @@ Six rules for the kitchen table. The numbers are those of the list below, and th
 
 Call the emergency number at once if somebody has trouble breathing, or gets a swollen face, lips or tongue [@nhsanaphylaxis2026].
 
+**In an eye:** rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+
 No person has done these labs yet, and no person with training in safety has read their pages. Each page says so.
 
 **Pages for reading only.** Two pages tell what happens in a school laboratory, one with a smell of fruit and one with yellow crystals. They say what one sees and which hazards the work has. They have no amounts and no steps, and nobody does them at home. The rest of the chemistry of this volume stands on paper.

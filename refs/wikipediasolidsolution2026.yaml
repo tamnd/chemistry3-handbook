@@ -1,0 +1,11 @@
+key: wikipediasolidsolution2026
+type: web
+title: "Solid solution"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/Solid_solution
+accessed: 2026-12-28
+open: true
+note: "Read for the difference between a mixed crystal and a mixture of crystals, with a salt of NaCl and KCl as the example."
+uses:
+  M2/10: "A mixed crystal is one phase."

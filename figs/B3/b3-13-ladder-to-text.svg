@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-13-ladder-to-text from figs/B3/b3-13-ladder-to-text.py, function ladder_to_text; fig:sqc-ladder -->
-<metadata id="m3-figure">{"name": "b3-13-ladder-to-text", "source": "figs/B3/b3-13-ladder-to-text.py", "function": "ladder_to_text", "labels": ["fig:sqc-ladder"], "sha256": "5b9780e6e3f62e694bc2b70680d6d04e0d2afd65e09e0e61838740b9e4e3290e", "kind": "drawing", "alt": "A film with four lanes, G, A, T and C, and 18 dark stripes. The gaps between them get smaller towards the top. Beside each stripe stands its letter. From the bottom to the top they are T, G, T, G, C, G, G, C, T, C, A, C, A, C, C, T, G, G. On the right the same text lies as a row of tiles from 5 prime to 3 prime."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-ladder-to-text", "source": "figs/B3/b3-13-ladder-to-text.py", "function": "ladder_to_text", "labels": ["fig:sqc-ladder"], "sha256": "40c0064ec8e2b7490bf1a43d886909411fdd24d1b750513d3cad05c6513b0791", "kind": "drawing", "alt": "A film with four lanes, G, A, T and C, and 18 dark stripes. The gaps between them get smaller towards the top. Beside each stripe stands its letter. From the bottom to the top they are T, G, T, G, C, G, G, C, T, C, A, C, A, C, C, T, G, G. On the right the same text lies as a row of tiles from 5 prime to 3 prime."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

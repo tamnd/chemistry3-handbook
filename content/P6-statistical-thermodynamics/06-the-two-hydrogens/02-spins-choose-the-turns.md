@@ -65,7 +65,7 @@ The states of the first four levels with the spins: $1\times1$, $3\times3$, $5\t
 
 ::: law law:oph-weights (The weights of the nuclei) {lean="none: the sign of the exchange is a law of nature; the four spin states are counted in the text"}
 In hydrogen each state of turning with even $J$ comes with one state of the spins, and each one with odd $J$ comes with three:
-$$ q = \sum_{\text{even }J}(2J+1)\,\mathrm{e}^{-J(J+1)\theta_\mathrm{r}/T} + 3\sum_{\text{odd }J}(2J+1)\,\mathrm{e}^{-J(J+1)\theta_\mathrm{r}/T}. $$ {#eq:oph-full-sum}
+$$ q = \sum_{J\text{ even}}(2J+1)\,\mathrm{e}^{-J(J+1)\theta_\mathrm{r}/T} + 3\sum_{J\text{ odd}}(2J+1)\,\mathrm{e}^{-J(J+1)\theta_\mathrm{r}/T}. $$ {#eq:oph-full-sum}
 Below we write $q_\mathrm{even}$ and $q_\mathrm{odd}$ for the two sums.
 :::
 

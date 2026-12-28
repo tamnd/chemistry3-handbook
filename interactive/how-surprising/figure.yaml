@@ -10,7 +10,7 @@ inputs:
     start: 10
 readout:
   - key: mean
-    label: {en: "Women that you expect among 43", vi: "Số phụ nữ có thể chờ đợi trong 43 người"}
+    label: {en: "Women that you expect among 43", vi: "Số phụ nữ bạn nghĩ sẽ có trong 43 người"}
     digits: 1
   - key: few
     label: {en: "Chance of two or fewer", vi: "Xác suất có hai hoặc ít hơn"}
@@ -19,22 +19,22 @@ readout:
 say:
   chem:
     en: "Doctorates in chemistry in the United States, 1920 to 1974, had about this share. Two or fewer is as good as a coin."
-    vi: "Bằng tiến sĩ hóa học ở Hoa Kỳ từ 1920 đến 1974 có khoảng tỉ lệ này. Hai hoặc ít hơn cũng dễ như tung đồng xu."
+    vi: "Các bằng tiến sĩ hoá học ở Hoa Kỳ từ năm 1920 đến 1974 có khoảng tỉ lệ này. Hai hoặc ít hơn thì chẳng khác gì tung đồng xu."
   all:
     en: "This is the share in all fields together in the United States, 1940 to 1944. Two or fewer would be seldom here."
-    vi: "Đây là tỉ lệ của mọi ngành gộp lại ở Hoa Kỳ, từ 1940 đến 1944. Ở đây hai hoặc ít hơn là hiếm."
+    vi: "Đây là tỉ lệ của mọi ngành gộp lại ở Hoa Kỳ, từ 1940 đến 1944. Ở đây, hai hoặc ít hơn thì hiếm."
   likely:
     en: "Two or fewer comes out more often than not. The number tells you nothing about the committee."
-    vi: "Hai hoặc ít hơn xảy ra nhiều hơn là không. Con số không cho biết gì về ủy ban."
+    vi: "Hai hoặc ít hơn xảy ra nhiều hơn là không. Con số ấy không cho bạn biết gì về uỷ ban."
   often:
     en: "Two or fewer happens by chance often enough. It is not rare enough to accuse anybody."
     vi: "Hai hoặc ít hơn vẫn hay xảy ra do ngẫu nhiên. Nó chưa đủ hiếm để buộc tội ai."
   seldom:
     en: "Two or fewer is seldom now. If this were the true share, you would have to ask further."
-    vi: "Bây giờ hai hoặc ít hơn là hiếm. Nếu đây là tỉ lệ thật thì ta phải hỏi tiếp."
+    vi: "Bây giờ hai hoặc ít hơn thì hiếm. Nếu đây là tỉ lệ thật thì bạn phải hỏi tiếp."
   hardly:
     en: "A blind lot would hardly ever give so few. If this were the true share, it would hardly be chance."
-    vi: "Rút thăm mù gần như không bao giờ cho ít như vậy. Nếu đây là tỉ lệ thật thì đó khó mà là ngẫu nhiên."
+    vi: "Bốc thăm nhắm mắt thì gần như không bao giờ ra ít như thế. Nếu đây là tỉ lệ thật thì khó mà là tình cờ."
 # Computed in Python with fractions.
 checks:
   - in: {share: 2}

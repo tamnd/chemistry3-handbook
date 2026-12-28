@@ -1,0 +1,13 @@
+key: nandi2022
+type: article
+authors: [Apurba Nandi, Riccardo Conte, Chen Qu, Paul L. Houston, Qi Yu, Joel M. Bowman]
+title: "Quantum calculations on a new CCSD(T) machine-learned potential energy surface reveal the leaky nature of gas-phase trans and gauche ethanol conformers"
+journal: Journal of Chemical Theory and Computation
+year: 2022
+doi: 10.1021/acs.jctc.2c00760
+arxiv: "2206.02297"
+url: https://arxiv.org/abs/2206.02297
+open: true
+note: "Version 2 on arXiv was read in part. The introduction gives the measured gap between the two shapes of ethanol, 0.12 kcal/mol or 41 per centimetre in favour of the straight one, and 62 percent of the bent shapes at room temperature. It cites two papers of microwave and infrared work for them, which we did not open."
+uses:
+  Q2/01: "The measured gap between the straight and the bent shape of ethanol, about 0.5 kJ/mol."

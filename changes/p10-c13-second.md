@@ -1,0 +1,1 @@
+- Fixed: P10, Chapter 13, after a second reading: the inflammation line lies wholly inside the cancer line, fluorine pulls harder than oxygen, a wider range from 0.44, the count after ten lines, the size of a cell in the lump, and one reference.

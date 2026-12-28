@@ -34,7 +34,7 @@ $$ I = I_0\,\mathrm{e}^{-n\sigma l}. $$ {#eq:wlt-cross-section}
 :::
 
 It is the law of Beer and Lambert (@law:bee-beer-lambert) for people who count molecules instead of moles. To change over, compare the two laws. A mole in a litre is $6.022\times 10^{20}$ molecules in a cubic centimetre, and between the two kinds of logarithm there is the factor $\ln 10 = 2.303$. So
-$$ \sigma = \frac{1000\,\ln 10}{N_\mathrm{A}}\;\varepsilon = 3.82\times 10^{-21}\,\varepsilon , $$ {#eq:wlt-shadow}
+$$ \sigma = \frac{1000\,\ln 10}{N_\mathrm{A}}\;\varepsilon = \qty{3.82e-21}{}\,\varepsilon , $$ {#eq:wlt-shadow}
 with $\sigma$ in cm² and $\varepsilon$ in L/(mol cm).
 
 ::: example ex:wlt-shadow-of-a-molecule (The shadow of a dye)

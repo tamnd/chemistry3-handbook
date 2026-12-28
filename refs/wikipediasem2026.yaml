@@ -1,0 +1,11 @@
+key: wikipediasem2026
+type: web
+title: "Scanning electron microscope"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Scanning_electron_microscope
+accessed: 2026-12-28
+open: true
+note: "Read for the two kinds of electrons that come back, the depth from which they come, the bright rim, and the smallest distances, from under 1 nm to 20 nm. The papers that the page cites were not opened."
+uses:
+  M3/03: "What the two kinds of electrons show, and from which depth they come."

@@ -1,0 +1,46 @@
+# M2, Chapter 4. Five chains of rutile. The still picture is figs/M2/m2-04-links.py.
+# The checks: corners in common and distance of two titanium ions, computed in Python from record 9004141 (459.3 and 295.9 pm, x = 0.3051).
+uses: space
+inputs:
+  - key: link
+    label: {en: "Pair: 1 in a chain, 2 of two chains", vi: "Cặp: 1 trong một chuỗi, 2 của hai chuỗi"}
+    min: 1
+    max: 2
+    step: 1
+    start: 1
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên cạnh, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: 20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên xuống, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 20
+readout:
+  - key: shared
+    label: {en: "Oxygen ions in common", vi: "Số ion oxygen chung"}
+    digits: 0
+  - key: far
+    label: {en: "From titanium to titanium, pm", vi: "Từ titanium đến titanium, pm"}
+    digits: 1
+say:
+  edge:
+    en: "In a chain two neighbours share an edge, that is two oxygen ions. The red line is short."
+    vi: "Trong một chuỗi, hai khối kề nhau có chung một cạnh, tức hai ion oxygen. Đoạn màu đỏ ngắn."
+  corner:
+    en: "Two chains share only corners, and the red line is longer."
+    vi: "Hai chuỗi chỉ có chung đỉnh, và đoạn màu đỏ dài hơn."
+  above:
+    en: "From above you look along the chains: each blue one touches four green ones."
+    vi: "Nhìn từ trên xuống là nhìn dọc theo các chuỗi: mỗi chuỗi xanh lam chạm bốn chuỗi xanh lục."
+checks:
+  - in: {link: 1, turn: 20, tilt: 20}
+    out: {shared: 2, far: 295.9, say: edge}
+  - in: {link: 2, turn: 20, tilt: 20}
+    out: {shared: 1, far: 356.885762535, say: corner}
+  - in: {link: 1, turn: 0, tilt: 90}
+    out: {shared: 2, far: 295.9, say: above}
