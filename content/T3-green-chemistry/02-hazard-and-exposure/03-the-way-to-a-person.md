@@ -51,7 +51,7 @@ The three liquids of @ex:hzx-two-liquids on the map. From C to A the limit becom
 Does this mean that C is a good choice? Only for the air. If C gets onto the hands each day, the map is silent. A liquid that does not fly stays on the table, on the tool and on the door handle. *Low in the air* often means *long on the skin*. So the map answers one question, and you still have to ask the other three doors.
 
 ::: remark rem:hzx-air-side (Read the map from the side of the air) {lean="none: a remark on the use of a quotient"}
-The quotient over the liquid tells how much fresh air a job needs. A quotient of 400 says: each litre of air from this place needs 400 litres of clean air before it is at the limit, and more to be well below. If nobody can bring so much air, the liquid is wrong for the room. It is not the room that is too small.
+The quotient over the liquid tells how much fresh air a job needs. A quotient of 400 says: each litre of air from this place needs about 400 litres of clean air before it is at the limit, and more to be well below. If nobody can bring so much air, the liquid is wrong for the room. It is not the room that is too small.
 :::
 
 ## What floats {#sec:hzx-dust}

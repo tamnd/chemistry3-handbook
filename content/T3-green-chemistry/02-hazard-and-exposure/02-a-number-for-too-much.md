@@ -68,9 +68,9 @@ Some of these reasons are still worth reading. For one gas the animals had shown
 Limits for benzene in the air of workplaces in the United States, on a scale with steps of ten. They come from different bodies, so they are points and not one line. The ring is a limit of 1978 that a court did not allow [@benzenecourt1980; @morton2022].
 :::
 
-A limit can also move. @fig:hzx-limits-move shows benzene, a liquid that was once in many glues. In 1946 100 parts in a million counted as safe. In 1969 a common standard had 10 [@benzenecourt1980]. The list of the hygienists, which began with 100, has 0.5 since 1997 [@morton2022]. In 51 years the number fell to one two-hundredth.
+A limit can also move. @fig:hzx-limits-move shows benzene, a liquid that is in petrol and was in many solvents [@benzenecourt1980]. In 1946 100 parts in a million counted as safe. In 1969 a common standard had 10 [@benzenecourt1980]. The list of the hygienists, which began with 100, has 0.5 since 1997 [@morton2022]. In 51 years the number fell to one two-hundredth.
 
-Did benzene get worse? Not by one atom. What changed was the list of harms that people looked for. The early limits were made against quick harm, the kind that shows within hours or weeks. That the same vapour can cause leukemia, years later, was called proved in 1976 [@benzenecourt1980].
+Did benzene get worse? Not by one atom. What changed was the list of harms that people looked for. The early limits were made against the harm that shows soon, after short exposures [@borak2015]. That the same vapour can cause leukemia, years later, was called proved in 1976 [@benzenecourt1980].
 
 So write a year beside each limit that you use. And read "below the limit" as "below what was known in that year".
 
