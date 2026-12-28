@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e3-02-chains-come-back from figs/E3/e3-02-chains.py, function back_again; fig:sta-come-back -->
-<metadata id="m3-figure">{"name": "e3-02-chains-come-back", "source": "figs/E3/e3-02-chains.py", "function": "back_again", "labels": ["fig:sta-come-back"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "particles", "sidecar": "160976dbba731be7843034b870e683a32934d154969ad166f68a75992ce5b0b7", "alt": "Three pictures from left to right. In the raw grain all chains lie side by side as short double helices. In hot water the chains are loose and drops of water lie between them. After cooling and a day of waiting, some chains lie side by side again and a drop of water stands outside."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-chains-come-back", "source": "figs/E3/e3-02-chains.py", "function": "back_again", "labels": ["fig:sta-come-back"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "particles", "sidecar": "3887c4d4203077009a02a2bdd266fc10b280fa9d646459ee513d004fcfb8d4be", "alt": "Three pictures from left to right. In the raw grain all chains lie side by side as short double helices. In hot water the chains are loose and drops of water lie between them. After cooling and a day of waiting, some chains lie side by side again and a drop of water stands outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

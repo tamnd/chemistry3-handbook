@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure e3-02-problem-lorry from figs/E3/e3-02-plots.py, function lorry; fig:sta-lorry -->
-<metadata id="m3-figure">{"name": "e3-02-problem-lorry", "source": "figs/E3/e3-02-plots.py", "function": "lorry", "labels": ["fig:sta-lorry"], "sha256": "e2eb2ce3cae8f7b39804514b11803f1620646b97caea13b2f207f1f84931bc51", "kind": "graph", "sidecar": "d10f117679d4450ea5335f9b045f7a6c633334018565c2fe5bc407272286186d", "alt": "Two graphs above each other against the hours of one night, from 0 to 14. Above, the temperature of the loaf falls from 24 to 3 degrees by hour 6, stays until hour 10, and rises to 20. Below, the firmness as open rings, invented: it rises slowly at first, fastest from hour 5 to 10, and slowly at the end."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-problem-lorry", "source": "figs/E3/e3-02-plots.py", "function": "lorry", "labels": ["fig:sta-lorry"], "sha256": "e2eb2ce3cae8f7b39804514b11803f1620646b97caea13b2f207f1f84931bc51", "kind": "graph", "sidecar": "f4a0435fa04fd05c7527758ab58cdd9a53992c598b63255a40703a36681dce3c", "alt": "Two graphs above each other against the hours of one night, from 0 to 14. Above, the temperature of the loaf falls from 24 to 3 degrees by hour 6, stays until hour 10, and rises to 20. Below, the firmness as open rings, invented: it rises slowly at first, fastest from hour 5 to 10, and slowly at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.79pt" height="162.07pt" viewBox="0 0 366.79 162.07">
 <!-- figure e3-02-rings-in-a-grain from figs/E3/e3-02-chains.py, function rings; fig:sta-rings -->
-<metadata id="m3-figure">{"name": "e3-02-rings-in-a-grain", "source": "figs/E3/e3-02-chains.py", "function": "rings", "labels": ["fig:sta-rings"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "particles", "sidecar": "160976dbba731be7843034b870e683a32934d154969ad166f68a75992ce5b0b7", "alt": "Three pictures, each a larger view of a part of the one before. Left a round grain of starch, 15 micrometres wide, with rings like a tree. Middle one ring, 400 nanometres thick, made of thin layers. Right three of these layers, each 9 to 10 nanometres, with short double helices side by side and loose chain between the layers."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-rings-in-a-grain", "source": "figs/E3/e3-02-chains.py", "function": "rings", "labels": ["fig:sta-rings"], "sha256": "0741cdd8d978ea463a07a3e609d0c12b9e30f9f7e7bce70f54ea36adb878e62b", "kind": "particles", "sidecar": "3887c4d4203077009a02a2bdd266fc10b280fa9d646459ee513d004fcfb8d4be", "alt": "Three pictures, each a larger view of a part of the one before. Left a round grain of starch, 15 micrometres wide, with rings like a tree. Middle one ring, 400 nanometres thick, made of thin layers. Right three of these layers, each 9 to 10 nanometres, with short double helices side by side and loose chain between the layers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
