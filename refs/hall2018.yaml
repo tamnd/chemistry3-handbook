@@ -1,0 +1,14 @@
+key: hall2018
+type: article
+authors: ["Heather Hall", "Dalia Perelman", "Alessandra Breschi", "Patricia Limcaoco", "Ryan Kellogg", "Tracey McLaughlin", "Michael Snyder"]
+title: "Glucotypes reveal new patterns of glucose dysregulation"
+journal: "PLOS Biology"
+volume: "16"
+number: "7"
+year: 2018
+pages: "e2005143"
+doi: 10.1371/journal.pbio.2005143
+open: true
+note: "CC BY. Read in parts: the volunteers, the instrument, and the table S1 Data, of which two days are in data/B2/glucose-days. Five of the 57 volunteers met the rules for diabetes in the tests of the study."
+uses:
+  B2/14: "Glucose of two volunteers over a day, measured every five minutes."

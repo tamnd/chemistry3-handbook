@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure t3-04-svt-turns-against-return from figs/T3/t3-04-svt-turns-against-return.py, function curve; fig:svt-turns-against-return -->
-<metadata id="m3-figure">{"name": "t3-04-svt-turns-against-return", "source": "figs/T3/t3-04-svt-turns-against-return.py", "function": "curve", "labels": ["fig:svt-turns-against-return"], "sha256": "99c1b694e199c61c4649d37fb76b469cc7a21bdeac393f5b33e256e5e906f51c", "kind": "graph", "alt": "A curve of the number of turns against the share that comes back, from 50 to 99 percent. It runs low for a long way and shoots up at the end. Marks: 2 turns at 50 percent, 5 at 80, 10 at 90, 20 at 95 and 100 at 99."}</metadata>
+<metadata id="m3-figure">{"name": "t3-04-svt-turns-against-return", "source": "figs/T3/t3-04-svt-turns-against-return.py", "function": "curve", "labels": ["fig:svt-turns-against-return"], "sha256": "1749fd7c76c52a3a92562709ad4ee3d307a945af9b78378eb90ea449041780d0", "kind": "graph", "alt": "A curve of the number of turns against the share that comes back, from 50 to 99 percent. It runs low for a long way and shoots up at the end. Marks: 2 turns at 50 percent, 5 at 80, 10 at 90, 20 at 95 and 100 at 99."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -262,16 +262,16 @@
 <use xlink:href="#glyph-0-6" x="254.162" y="207.48"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="33.386" y="169.215"/>
+<use xlink:href="#glyph-0-1" x="49.958" y="169.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-18" x="39.782" y="169.215"/>
-<use xlink:href="#glyph-0-6" x="43.87" y="169.215"/>
+<use xlink:href="#glyph-0-18" x="56.354" y="169.215"/>
+<use xlink:href="#glyph-0-6" x="60.442" y="169.215"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-20" x="48.933" y="169.215"/>
-<use xlink:href="#glyph-0-0" x="53.092" y="169.215"/>
-<use xlink:href="#glyph-0-28" x="57.252" y="169.215"/>
+<use xlink:href="#glyph-0-20" x="65.504" y="169.215"/>
+<use xlink:href="#glyph-0-0" x="69.664" y="169.215"/>
+<use xlink:href="#glyph-0-28" x="73.823" y="169.215"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="212.226" y="164.719"/>

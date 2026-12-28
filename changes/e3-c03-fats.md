@@ -1,0 +1,3 @@
+- Added: E3 Chapter 3, Fats: why chocolate snaps, how many fats three acids can make, why butter melts over a range, the six forms of cocoa butter, tempering and bloom, hardening and trans fats, and what a smoke point does not tell. It has a home lab with two pieces of one bar, a data lab, 15 problems and three moving figures.
+- Added: Two data folders for E3: what a rest of 40 hours does to cocoa butter, and the solid share of four fats.
+- Fixed: E3 Chapter 2, one sentence sent the reader to the wrong definition for the word seed.

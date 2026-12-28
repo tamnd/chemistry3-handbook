@@ -136,7 +136,7 @@ For each proposed place, make two lists: distances to the liquids that work, and
 *Way and result.*
 
 - *(a)* The mean is (16.0, 6.7, 6.9). The four that work are 1.5, 2.1, 3.1 and 3.9 away. The others are 6.0 (limonene), 8.2 and 9.0 away. Any radius between 3.9 and 6.0 fits.
-- *(b)* Yes. The four are 1.8, 1.9, 3.2 and 4.9 away, the other three 5.8, 7.9 and 8.1. Any radius between 4.9 and 5.8 fits.
+- *(b)* Yes. The four are 1.8, 1.9, 3.2 and 4.9 away, the other three 5.8, 7.9 and 8.1. Any radius from 5.0 to 5.7 fits.
 - *(c)* Seven tests do not give one point. They give a region. A new test helps most when the two proposals say different things about it. Take a blend that lies far on the side of the third number, for example at (16, 6, 12.5): 5.6 from the first place and 4.6 from the second one. With a radius of 5 one says no, the other one says yes.
 - *(d)* No. Both places are about 10 away from hexane. Everybody knows the answer before, and a test whose answer one knows teaches nothing.
 :::
@@ -166,5 +166,5 @@ Follow two numbers from jar to jar: the water, and the salt that is dissolved in
 - *(a)* Each jar keeps 12.5 g, so after $100/12.5 = 8$ jars nothing comes out.
 - *(b)* 4.4, 8.0, 10.9, 12.7, 13.3, 12.2, 8.6 and 0 g. Five jars give most.
 - *(c)* A jar gives 5 g of salt and keeps 12.5 g of water. It keeps as much salt as it gives when 12.5 g of this water hold 5 g of salt, which is 40 g of salt for 100 g of water. The water gets there between the fifth and the sixth jar. The gain gets small long before: 3.6 g from the second jar, 1.8 from the fourth, 0.6 from the fifth.
-- *(d)* In the fifth jar 17.7 g of salt sit in 50 g of water, 35 g for 100 g, just below the limit. In the sixth it would be 49 g for 100 g, and this much does not dissolve. So the last three numbers are wrong, and the true ones are lower. A formula goes on, even when the salt already lies at the bottom.
+- *(d)* In the fifth jar 17.7 g of salt sit in 50 g of water, 35 g for 100 g, just below the limit. In the sixth it would be 49 g for 100 g, and this much does not dissolve. So the sixth and the seventh number are wrong, and the true ones are lower. The 0 of the eighth jar stays right, because no water comes out. A formula goes on, even when the salt already lies at the bottom.
 :::

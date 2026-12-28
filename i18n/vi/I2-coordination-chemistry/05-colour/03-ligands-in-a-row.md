@@ -111,7 +111,7 @@ Với sáu ammonia, khe là 22 900 cho cobalt(III), 34 000 cho rhodium(III) và 
 
 $10^7/22900 = 437$ nm, $10^7/34000 = 294$ nm và $10^7/41000 = 244$ nm.
 
-Cái thứ nhất ở vùng tím, nên còn lại màu vàng. $\ce{[Co(NH3)6]Cl3}$ là muối vàng ở đầu Chương 1. Hai cái kia ở vùng tử ngoại. Mắt ta không thấy thiếu gì, và ta chờ đợi những muối có ít màu hoặc không màu.
+Cái thứ nhất ở vùng tím, nên còn lại màu vàng. $\ce{[Co(NH3)6]Cl3}$ là muối vàng ở đầu Chương 1. Hai cái kia ở vùng tử ngoại. Mắt ta không thấy thiếu gì, và ta dự đoán những muối có ít màu hoặc không màu.
 
 Từ hàng này sang hàng sau, khe tăng 48 %, rồi 21 %.
 :::
@@ -130,5 +130,5 @@ Cho @chk:hue-order. Bốn phức chất của chromium(III) và bốn dải th�
 1. Dải nào thuộc về phức chất nào?
 2. Trong những trường hợp nào thì dải này nằm trong vùng nhìn thấy?
 3. Một bạn cùng lớp nói: "Fluoride có điện tích còn nước thì không, nên fluoride tạo khe lớn hơn." Bạn trả lời thế nào, bằng một con số?
-4. Với một phức chất của chromium(III) có ba ion oxalate, bạn chờ đợi dải thứ nhất ở đâu?
+4. Với một phức chất của chromium(III) có ba ion oxalate, bạn dự đoán dải thứ nhất ở đâu?
 :::

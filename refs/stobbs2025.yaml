@@ -1,0 +1,16 @@
+key: stobbs2025
+type: article
+authors: [Jarvis A. Stobbs, Saeed M. Ghazani, Mary-Ellen Donnelly, Alejandro G. Marangoni]
+title: "Chocolate Tempering: A Perspective"
+journal: "Crystal Growth & Design"
+volume: 25
+number: 9
+pages: "2764-2783"
+year: 2025
+doi: 10.1021/acs.cgd.5c00269
+url: https://doi.org/10.1021/acs.cgd.5c00269
+accessed: 2026-12-28
+open: true
+note: "Read in the open text, CC BY-NC-ND, so only single values are taken. POP, POS and SOS are over 80 percent of cocoa butter. Forms II to IV are two chains long and V and VI three. Tempering: past 50 °C, 27 to 29 °C with stirring, 31 to 32 °C, with 2 to 5 percent of form V as seed. It says that six truly different forms are still debated."
+uses:
+  E3/03: "The way of tempering, the thickness of the layers in the forms, and the open question how many forms there are."

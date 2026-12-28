@@ -31,7 +31,7 @@ No person has done @lab:dmg-dice-and-family-trees or @lab:dmg-cold-and-warm yet.
 
 ## Where it goes
 
-Chapter 6 reads a stretch of DNA into RNA. Chapter 10 comes back to C with a methyl group. Chapter 14 takes up the case that this chapter left open, a cut through both strands. Why two double bonds join in the light and not in the warmth is a matter for Volume P9.
+Chapter 6 reads a stretch of DNA into RNA. What a methyl group on C does for the reading stands in Chapter 3. Chapter 14 takes up the case that this chapter left open, a cut through both strands. Why two double bonds join in the light and not in the warmth is a matter for Volume P9.
 
 ## Other books
 

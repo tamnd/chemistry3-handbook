@@ -1,0 +1,44 @@
+# B3, chapter 13. Simulated reads at chance places, with a fixed seed. The still picture is figs/B3/b3-13-rain-on-a-line.py.
+inputs:
+  - key: reads
+    label: {en: "Reads of 40 letters", vi: "Số đoạn đọc dài 40 chữ"}
+    min: 0
+    max: 125
+    step: 1
+    start: 25
+readout:
+  - key: cover
+    label: {en: "Coverage", vi: "Độ phủ"}
+    digits: 2
+  - key: dry
+    label: {en: "Unread letters here", vi: "Số chữ chưa đọc ở đây"}
+    digits: 0
+  - key: law
+    label: {en: "Unread letters by the law", vi: "Số chữ chưa đọc theo định luật"}
+    digits: 0
+say:
+  dry:
+    en: "A text of 1000 letters, and nobody has read any of them."
+    vi: "Một văn bản 1000 chữ, và chưa ai đọc chữ nào."
+  first:
+    en: "Nearly each new read finds a dry place."
+    vi: "Gần như đoạn đọc mới nào cũng rơi vào chỗ còn khô."
+  once:
+    en: "As many letters read as the text has, or more. Many of them fell on places that were read before."
+    vi: "Số chữ đã đọc bằng hoặc hơn số chữ của văn bản. Nhiều chữ rơi vào chỗ đã được đọc rồi."
+  spots:
+    en: "Most new reads bring nothing new. A few spots stay dry for long, and only chance ends this."
+    vi: "Phần lớn đoạn đọc mới không đem lại gì mới. Vài chỗ còn khô rất lâu, và chỉ có ngẫu nhiên mới lấp được chúng."
+  wet:
+    en: "Each letter has been read at least once."
+    vi: "Mỗi chữ đã được đọc ít nhất một lần."
+# The unread letters were counted with a second program, figs/B3/_b3_13.py; the law is 1000 e^-c by hand.
+checks:
+  - in: {reads: 0}
+    out: {cover: 0, dry: 1000, law: 1000, say: dry}
+  - in: {reads: 25}
+    out: {cover: 1, dry: 356, law: 367.879, say: once}
+  - in: {reads: 75}
+    out: {cover: 3, dry: 61, law: 49.787, say: spots}
+  - in: {reads: 125}
+    out: {cover: 5, dry: 14, law: 6.738, say: spots}

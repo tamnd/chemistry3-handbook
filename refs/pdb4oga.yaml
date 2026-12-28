@@ -1,0 +1,15 @@
+key: pdb4oga
+type: article
+authors: ["J. G. Menting", "Y. Yang", "S. J. Chan", "N. B. Phillips", "B. J. Smith", "J. Whittaker", "N. P. Wickramasinghe", "L. J. Whittaker", "V. Pandyarajan", "Z. L. Wan", "S. P. Yadav", "J. M. Carroll", "N. Strokes", "C. T. Roberts", "F. Ismail-Beigi", "W. Milewski", "D. F. Steiner", "V. S. Chauhan", "C. W. Ward", "M. A. Weiss", "M. C. Lawrence"]
+title: "Protective hinge in insulin opens to enable its receptor engagement"
+journal: Proceedings of the National Academy of Sciences
+volume: 111
+year: 2014
+pages: "E3395-E3404"
+doi: 10.1073/pnas.1412897111
+url: https://www.rcsb.org/structure/4OGA
+accessed: 2026-12-28
+open: true
+note: "The places are in entry 4OGA of the Protein Data Bank, which was read. The paper was not. The extract is in data/B2/insulin-on-its-receptor."
+uses:
+  B2/14: "Insulin on two pieces of its receptor."

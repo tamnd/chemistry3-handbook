@@ -52,7 +52,7 @@ Dành cho @exr:che-passport. Một ion nickel và hộ chiếu của nó. Hình 
 :::
 
 ::: exercise exr:che-three-drawings {level=1 kind=context views=true}
-**Chấm ba bức vẽ.** Ba người vẽ điều xảy ra khi en gặp nickel đang mang ammonia (@fig:che-three-drawings).
+**Chấm ba hình vẽ.** Ba người vẽ điều xảy ra khi en gặp nickel đang mang ammonia (@fig:che-three-drawings).
 
 1. Trong mỗi bức vẽ, hãy đếm số phân tử ammonia lúc trước và lúc sau. Bức nào làm mất vài phân tử?
 2. Trong một bức, có một en làm điều mà mạch hai nguyên tử carbon không làm được. Điều gì?
@@ -111,7 +111,7 @@ Một bảng thứ ba cho cadmium: một en 5,41, hai en 9,90, hai methylamine 4
 :::
 
 ::: exercise exr:che-which-experiment {level=2 kind=context}
-**Thí nghiệm nào phân định được?** Hai học sinh nhìn vào kẽm, ở đó hai en thắng bốn ammonia 2,2 luỹ thừa của mười. A nói: "Nhiệt làm nên điều đó, như ở nickel." B nói: "Tự do làm nên điều đó, dù nhiệt chống lại." Học sinh thứ ba, C, nói: "Các bạn đang so hai hình dạng khác nhau. Một bên là hình tứ diện, và mình không tin bên kia cũng thế."
+**Thí nghiệm nào phân xử được?** Hai học sinh nhìn vào kẽm, ở đó hai en thắng bốn ammonia 2,2 luỹ thừa của mười. A nói: "Nhiệt làm nên điều đó, như ở nickel." B nói: "Tự do làm nên điều đó, dù nhiệt chống lại." Học sinh thứ ba, C, nói: "Các bạn đang so hai hình dạng khác nhau. Một bên là hình tứ diện, và mình không tin bên kia cũng thế."
 
 Có thể đo
 
@@ -120,7 +120,7 @@ Có thể đo
 - hằng số của phép đổi ở 10 °C và ở 40 °C,
 - vị trí các nguyên tử trong tinh thể của cả hai.
 
-1. Trong bốn phép đo, phép nào phân định được giữa A và B? Có hai phép.
+1. Trong bốn phép đo, phép nào phân xử được giữa A và B? Có hai phép.
 2. Nếu B đúng thì phải thấy điều gì?
 3. Phép đo nào trả lời cho C, và vì sao nó vẫn chưa cho biết trong nước có gì?
 :::

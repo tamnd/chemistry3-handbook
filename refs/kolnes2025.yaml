@@ -1,0 +1,14 @@
+key: kolnes2025
+type: article
+authors: ["Kristoffer J. Kolnes", "Emelie T. F. Nilsen", "Steffen Brufladt", "Allison M. Meadows", "Per B. Jeppesen", "Øyvind Skattebo", "Egil I. Johansen", "Jesper B. Birk", "Kurt Højlund", "Janne Hingst", "Bjørn S. Skålhegg", "Rasmus Kjøbsted", "Julian L. Griffin", "Anders J. Kolnes", "Stephen O’Rahilly", "Jørgen F. P. Wojtaszewski", "Jørgen Jensen"]
+title: "Effects of seven days' fasting on physical performance and metabolic adaptation during exercise in humans"
+journal: "Nature Communications"
+volume: "16"
+number: "1"
+year: 2025
+pages: "122"
+doi: 10.1038/s41467-024-55418-0
+open: true
+note: "CC BY. Read in parts: glucose and ketone bodies in the blood, and the nitrogen in the urine, of 13 volunteers whom doctors saw daily."
+uses:
+  B2/14: "Glucose, 3-hydroxybutyrate and loss of nitrogen in days without food, and when the liver is empty of glycogen."

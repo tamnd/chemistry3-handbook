@@ -25,7 +25,7 @@ Các bài thực hành cần gì. Các số ở trên là số chương, và m�
 - **Muối** là muối ăn khô, 200 g và không hơn. Sau bài, muối ấy không còn là đồ ăn.
 - **Cái cân bỏ túi** chạy bằng pin. Hãy nhìn nắp pin trước khi mua: nắp phải đóng bằng một con vít hoặc một cái chốt.
 
-Để làm các bài trên giấy, bạn cần giấy kẻ ô, một cây thước, một cây bút chì, kéo và hai con xúc xắc, hoặc một cái điện thoại biết gieo xúc xắc. Kéo và com-pa có mũi nhọn, nên không đưa chúng cho trẻ nhỏ.
+Để làm các bài trên giấy, bạn cần giấy kẻ ô, một cây thước, một cây bút chì, kéo và hai con xúc xắc, hoặc một cái điện thoại biết gieo xúc xắc. Kéo và compa có mũi nhọn, nên không đưa chúng cho trẻ nhỏ.
 
 ## Quy tắc cho hai bài thực hành {#sec:q1-rules}
 

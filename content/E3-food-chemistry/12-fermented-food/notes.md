@@ -16,7 +16,7 @@ title: Notes
 
 **Not found.** An open record of the pH in the milk of cows with many points, an open curve of milk with acid, a study with learners on these ideas, and the first paper on alcohol in a dish in an open form.
 
-**Left out on purpose.** The chapter has no recipe. Some temperatures, times and the salt of a factory brine stand in it as facts about factories and laboratories. But it gives no set of amounts, warmth and days that somebody could copy at home. For cabbage we say so in the text.
+**Left out on purpose.** The chapter has no recipe. Some temperatures, times and the salt of a factory brine stand in it as facts about factories and laboratories. But it gives no set of amounts, warmth and days that somebody could copy at home. The 42 °C in Section 12.2 is a number from the report of a laboratory. For cabbage we say so in the text.
 
 ## Who had the idea?
 

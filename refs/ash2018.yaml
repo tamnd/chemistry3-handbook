@@ -1,0 +1,16 @@
+key: ash2018
+type: article
+title: "Racial disparities in pollution exposure and employment at US industrial facilities"
+authors: [Michael Ash, James K. Boyce]
+journal: "Proceedings of the National Academy of Sciences of the United States of America"
+year: 2018
+volume: "115"
+number: "42"
+pages: "10636-10641"
+doi: 10.1073/pnas.1721640115
+url: https://europepmc.org/article/PMC/PMC6196500
+accessed: 2026-12-28
+open: true
+note: "Read in the open copy of Europe PMC. 712 plants in the United States: the shares of Black and Hispanic people in the exposure, in the jobs and in the better paid jobs. We cite single values only, for the licence is CC BY-NC-ND."
+uses:
+  T4/14: "Who breathes the air beside 712 plants, and who works in them."

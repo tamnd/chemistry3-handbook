@@ -1,0 +1,13 @@
+key: johansson2012
+type: article
+authors: ["M. Johansson", "J. Zhang", "M. Ehrenberg"]
+title: "Genetic code translation displays a linear trade-off between efficiency and accuracy of tRNA selection"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "109"
+year: 2012
+pages: "131-136"
+doi: 10.1073/pnas.1116480109
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/09: "Speed and accuracy stand on one straight line."
