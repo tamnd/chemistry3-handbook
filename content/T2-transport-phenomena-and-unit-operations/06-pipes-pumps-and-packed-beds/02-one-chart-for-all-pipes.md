@@ -92,7 +92,7 @@ In 1944 Lewis Moody, a professor of hydraulics in Princeton, drew the curves for
 
 ::: check chk:one-chart-one
 1. Oil and water flow through two pipes and have the same Reynolds number. Both pipes are polished. What do you know about their friction factors?
-2. The flow through a pipe with a rough wall is doubled, far to the right in the chart,, and $f$ stays the same. By how much does the pressure rise?
+2. The flow through a pipe with a rough wall is doubled, far to the right in the chart, and $f$ stays the same. By how much does the pressure rise?
 3. Two pipes of the same steel have 20 mm and 200 mm. Which one has the larger friction factor on its flat part?
 :::
 
@@ -109,16 +109,16 @@ Friction of 10 m³/h of water along 1 km of steel pipe against the width, comput
 Compare this with Chapter 2. In a smooth flow at the same $\dot V$ it was the fourth power. In a rough flow the width counts even more.
 
 ::: example ex:pum-four-pipes (Four pipes for one flow)
-A farm needs 10 m³ of water in an hour, day and night, through 1 km of new steel pipe with $k_\mathrm{s} = 0.045$ mm. The land is flat. The pump with its motor turns 65 % of the electric energy into pressure. The power is $P = \dot V\,\Delta p/0.65$.
+A farm needs 10 m³ of water in an hour, day and night, through 1 km of new steel pipe with $k_\mathrm{s} = 0.046$ mm. The land is flat. The pump with its motor turns 65 % of the electric energy into pressure. The power is $P = \dot V\,\Delta p/0.65$.
 
 | $d$ in mm | $\bar u$ in m/s | Re | $f$ | $\Delta p$ in bar | $P$ in W | kWh in a year |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 50 | 1.41 | 70,000 | 0.0227 | 4.5 | 1940 | 17,000 |
-| 63 | 0.89 | 56,000 | 0.0228 | 1.4 | 610 | 5400 |
-| 80 | 0.55 | 44,000 | 0.0232 | 0.44 | 190 | 1700 |
+| 50 | 1.41 | 70,000 | 0.0228 | 4.5 | 1940 | 17,000 |
+| 63 | 0.89 | 56,000 | 0.0229 | 1.4 | 610 | 5400 |
+| 80 | 0.55 | 44,000 | 0.0233 | 0.44 | 190 | 1700 |
 | 100 | 0.35 | 35,000 | 0.0239 | 0.15 | 64 | 560 |
 
-*Look back.* The friction factor is nearly the same in all four rows. The fifth power does all the work. And what does the pipe do with the 17,000 kWh? It warms the water, by a tenth of a degree.
+*Look back.* The friction factor is nearly the same in all four rows. The fifth power does all the work. And where do the 17,000 kWh go? A third of them is lost in the pump and its motor. Friction in the pipe turns the other 11,000 kWh into heat, and this warms the water by a tenth of a degree.
 :::
 
 ::: figure fig:pum-price-of-a-pipe {fig=t2-06-price-of-a-pipe width=1}
