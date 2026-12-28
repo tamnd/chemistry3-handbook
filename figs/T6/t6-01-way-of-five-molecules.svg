@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-01-way-of-five-molecules from figs/T6/t6-01-way-of-five-molecules.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-way-of-five-molecules", "source": "figs/T6/t6-01-way-of-five-molecules.py", "function": "way", "labels": [], "sha256": "164d61ff92d447cf651eaf33d1fa1a40070330cd914a7ae6e2f7d2982158ad97", "kind": "particles", "alt": "Five molecules in three vessels, with a bar for the time that each one stays. In the batch all five bars have one length. In the tube too. In the stirred tank the five bars are different: one is tiny, one is three times as long as the bars of the tube."}</metadata>
+<!-- figure t6-01-way-of-five-molecules from figs/T6/t6-01-way-of-five-molecules.py, function way; fig:tnk-way-of-five-molecules -->
+<metadata id="m3-figure">{"name": "t6-01-way-of-five-molecules", "source": "figs/T6/t6-01-way-of-five-molecules.py", "function": "way", "labels": ["fig:tnk-way-of-five-molecules"], "sha256": "677acec26c9fd1438ab290f7819a4876a21049e88408a6626439856973616ee9", "kind": "particles", "alt": "Five molecules in three vessels, with a bar for the time that each one stays. In the batch all five bars have one length. In the tube too. In the stirred tank the five bars are different: one is tiny, one is three times as long as the bars of the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -20,7 +20,7 @@ def way(c):
     def valley(x):
         return 0.2 + 2.9 * (x - 0.5) ** 2
 
-    for k, name in enumerate(("Tank: one point", "Tube: all points in turn", "Valley: first one, then the other")):
+    for k, name in enumerate(("Tank: one point", "Tube: all points in turn", "Valley: one, then the other")):
         x0 = 0.1 + 4.45 * k
         panel(c, x0, 0.1, x0 + 4.35, 6.85, name, (TANK, TUBE, REAL)[k])
         a, b, w, h = x0 + 0.7, 0.55, 3.0, 2.9

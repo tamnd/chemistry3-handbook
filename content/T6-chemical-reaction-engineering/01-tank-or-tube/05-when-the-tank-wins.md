@@ -13,7 +13,7 @@ Take a reaction in which the product helps: A meets a B and becomes a second B. 
 What does $1/r$ look like then? It begins high, falls, and climbs again. The curve has a valley.
 
 ::: figure fig:tnk-valley-in-the-curve {fig=t6-01-valley-in-the-curve width=1}
-The curve of an invented reaction that makes its own helper. One percent of the feed is B already. To reach half conversion, the block of the tank has the area 2.0. The hill over it, which only the tube must climb, brings the tube to 4.6.
+The curve of an invented reaction that makes its own helper. One percent of the feed is B already. To reach half conversion, the block of the tank has the area 2.0. Only the tube must also climb the hill over it, and this brings the tube to 4.6. The top of the hill is far outside the picture, at 100.
 :::
 
 The tube has to take each slice through the slow start. Every slice comes in with hardly any helper and must wait until it has made some. The tank never starts. It has been in the middle of the reaction since yesterday, and each fresh drop falls into a mixture that is full of helpers. The same mixing that we called a waste is the best thing that can happen here.
@@ -43,7 +43,7 @@ Why choose? Let the tank do what the tank does best, and send its outlet into a 
 A tank brings the stream to the bottom of the valley in one step. From there the curve goes up, and this is the land of the tube. The hill at the left is in neither area.
 :::
 
-The tank works at one point of the curve. So put this point where the reaction is fastest, at the bottom of the valley. In our example this is at a conversion of 0.495, where A and B are equal. The tank needs 1.96. The tube takes over at 0.495 and goes on to 0.9 with 2.21. Together they need 4.17, less than half of one tank and not much more than half of one tube.
+The tank works at one point of the curve. So put this point where the reaction is fastest, at the bottom of the valley. In our example this is at a conversion of 0.495, where A and B are equal. The tank needs 1.96. The tube takes over at 0.495 and goes on to 0.9 with 2.21. Together they need 4.17, less than half of one tank and about six tenths of one tube.
 
 ::: derivation der:tnk-best-cut (Why the cut belongs at the bottom of the valley) {lean="none: a comparison of areas"}
 Move the cut a little to the right of the bottom. The tube loses a thin strip with the height of the curve there. But the whole block of the tank gets higher, over its full width, and it gets the strip as well. So the sum grows.
@@ -55,9 +55,9 @@ Move it a little to the left. The block gets narrower by a strip, and the tube g
 Both vessels together, for 90 percent at the end, against the place of the cut. The curve is flat in the middle, so the tank does not have to hit the best point.
 :::
 
-The flat floor of @fig:tnk-place-the-cut is good news. A plant never knows its rate to the last digit. Any cut between 0.3 and 0.65 costs at most 7 percent more than the best one. Look for such flat places in every calculation. They tell you where you can stop calculating.
+The flat floor of @fig:tnk-place-the-cut is good news. A plant never knows its rate to the last digit. Any cut between 0.3 and 0.65 costs at most 6 percent more than the best one. Look for such flat places in every calculation. They tell you where you can stop calculating.
 
-There is a second trick, and it needs only a pump. Take some of the product and lead it back to the inlet of the tube. Then the fresh feed meets its helpers at the door. Such a *recycle* is in Volume T1 (@sec:rbp-why), and it turns a tube step by step into a tank. The more you lead back, the better all of it is mixed.
+There is a second trick, and it needs only a pump. Take some of the product and lead it back to the inlet of the tube. Then the fresh feed meets its helpers at the door. Such a *recycle* is in Volume T1 (@sec:rec-way-back), and it turns a tube step by step into a tank. The more you lead back, the better all of it is mixed.
 
 ## A reactant that is in its own way {#sec:tnk-in-its-own-way}
 

@@ -29,7 +29,7 @@ def way(c):
         same(v, float(t), 1 if u == 1 else 0)
         p = at(u, math.log10(v))
         mark(c, *p, TANK)
-        words(c, p[0] + (0.1 if u < 3 else -0.1), p[1] - 0.3, t, pos="right" if u < 3 else "left", colour=TANK)
+        words(c, p[0] + 0.1, p[1] - 0.3 - 0.2 * (u == 3), t, pos="right", colour=TANK)
     words(c, 10.75, at(3, 2.88)[1], "second order", pos="right", colour=GREY)
     words(c, 10.75, at(3, 2.16)[1], "first order", pos="right", colour=TANK)
     says(c, 13.3, 7.2, "computed")

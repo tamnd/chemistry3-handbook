@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-01-how-much-larger from figs/T6/t6-01-how-much-larger.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-how-much-larger", "source": "figs/T6/t6-01-how-much-larger.py", "function": "way", "labels": [], "sha256": "d3ff5088a0d36b81c1b5a26439ead3670688a54bcddebdba55edbca09af8767e", "kind": "graph", "alt": "Volume of the tank divided by the volume of the tube, against the share of A that may be left, both on scales of powers of ten. For first order the ratio is 3.9 when a tenth is left, 21 for a hundredth and 145 for a thousandth. For second order it is 10, 100 and 1000."}</metadata>
+<!-- figure t6-01-how-much-larger from figs/T6/t6-01-how-much-larger.py, function way; fig:tnk-how-much-larger -->
+<metadata id="m3-figure">{"name": "t6-01-how-much-larger", "source": "figs/T6/t6-01-how-much-larger.py", "function": "way", "labels": ["fig:tnk-how-much-larger"], "sha256": "975bb0d6e0ac4768217ce7482bea9dabb552292beee7e8aafe5ddc986ab36114", "kind": "graph", "alt": "Volume of the tank divided by the volume of the tube, against the share of A that may be left, both on scales of powers of ten. For first order the ratio is 3.9 when a tenth is left, 21 for a hundredth and 145 for a thousandth. For second order it is 10, 100 and 1000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -259,9 +259,9 @@
 <use xlink:href="#glyph-0-0" x="222.538" y="120.245"/>
 </g>
 <g fill="#1864ab">
-<use xlink:href="#glyph-0-0" x="271.432" y="82.044"/>
-<use xlink:href="#glyph-0-23" x="275.591" y="82.044"/>
-<use xlink:href="#glyph-0-24" x="279.75" y="82.044"/>
+<use xlink:href="#glyph-0-0" x="297.1" y="87.472"/>
+<use xlink:href="#glyph-0-23" x="301.259" y="87.472"/>
+<use xlink:href="#glyph-0-24" x="305.418" y="87.472"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-0-9" x="298.458" y="40.675"/>

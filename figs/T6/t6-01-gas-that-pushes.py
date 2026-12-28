@@ -15,7 +15,7 @@ def way(c):
         a, b = 8 - 2 * k, 4 * k
         w = unit * (a + b)
         for i, p in enumerate(scatter(a + b, x + 0.05, y0 + 0.08, x + w - 0.05, y1 - 0.08, r=0.13, seed=5 + k)):
-            mol(c, *p, "A" if i * 5 % (a + b) < a else "B", r=0.13)
+            mol(c, *p, "A" if i * 11 % (a + b) < a else "B", r=0.13)
         c.segment((x, y0), (x, y1), color="mutedtext", width=0.8, dash="dotted")
         words(c, x + w / 2, 1.15, f"{a + b}")
         c.arrow((x + w / 2 - unit * (a + b) / 4, 3.95), (x + w / 2 + unit * (a + b) / 4, 3.95), width=1.3)

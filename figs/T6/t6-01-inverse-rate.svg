@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-01-inverse-rate from figs/T6/t6-01-inverse-rate.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-inverse-rate", "source": "figs/T6/t6-01-inverse-rate.py", "function": "way", "labels": [], "sha256": "f3a7c2303f780bba60649f38d49f0e95e2ff6f77fbab67e3b8c3c6ef624fd94b", "kind": "graph", "alt": "The time for one more step, c zero over r, against the conversion from 0 to 95 percent, for a first-order reaction. The curve is 1 at the start, 2 at 50 percent, 5 at 80, 10 at 90 and shoots up to 20 at 95."}</metadata>
+<!-- figure t6-01-inverse-rate from figs/T6/t6-01-inverse-rate.py, function way; fig:tnk-inverse-rate -->
+<metadata id="m3-figure">{"name": "t6-01-inverse-rate", "source": "figs/T6/t6-01-inverse-rate.py", "function": "way", "labels": ["fig:tnk-inverse-rate"], "sha256": "058bf5fa75396e85fa94e0bd4ace9e8303b93dfda55127a00f595b5e6d5ca10e", "kind": "graph", "alt": "The time for one more step, c zero over r, against the conversion from 0 to 95 percent, for a first-order reaction. The curve is 1 at the start, 2 at 50 percent, 5 at 80, 10 at 90 and shoots up to 20 at 95."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -241,7 +241,7 @@
 <use xlink:href="#glyph-1-4" x="110.002" y="21.639"/>
 </g>
 <g fill="#5f6b7a">
-<use xlink:href="#glyph-0-2" x="45.765" y="154.895"/>
+<use xlink:href="#glyph-0-2" x="53.091" y="154.895"/>
 </g>
 <g fill="#5f6b7a">
 <use xlink:href="#glyph-0-3" x="161.375" y="148.248"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-01-like-what from figs/T6/t6-01-like-what.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-like-what", "source": "figs/T6/t6-01-like-what.py", "function": "way", "labels": [], "sha256": "eb2cb65481e7e08025484b06b141e858729eb027bc04737e6e9fba74cf93c5e8", "kind": "drawing", "alt": "Three drawings. A teapot with tea inside: everything stays in it for the same time. A lake with a stream that comes in and a stream that leaves. A fine blood vessel, in which red cells follow each other in a row."}</metadata>
+<!-- figure t6-01-like-what from figs/T6/t6-01-like-what.py, function way; fig:tnk-like-what -->
+<metadata id="m3-figure">{"name": "t6-01-like-what", "source": "figs/T6/t6-01-like-what.py", "function": "way", "labels": ["fig:tnk-like-what"], "sha256": "eb2cb65481e7e08025484b06b141e858729eb027bc04737e6e9fba74cf93c5e8", "kind": "drawing", "alt": "Three drawings. A teapot with tea inside: everything stays in it for the same time. A lake with a stream that comes in and a stream that leaves. A fine blood vessel, in which red cells follow each other in a row."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

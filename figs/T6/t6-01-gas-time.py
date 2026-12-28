@@ -22,9 +22,7 @@ def way(c):
     for v, colour, t in ((GAS2, TUBE, "75"), (low, TANK, "56")):
         p = at(2, 100 * v)
         mark(c, *p, colour)
-        words(c, p[0] + 0.15, p[1] - 0.3, t, pos="right", colour=colour)
-    words(c, 10.8, 5.3, ["dotted: volume", "stays the same"], pos="right", colour=GREY)
+        words(c, 10.8, {TUBE: 6.5, TANK: 2.9}[colour], [f"{ {TUBE: 'tube', TANK: 'tank'}[colour]}:", rf"{t} \% at 2"], pos="right", colour=colour)
+    words(c, 10.8, 5.1, ["dotted: volume", "stays the same"], pos="right", colour=GREY)
     words(c, 10.8, 3.9, ["full: one gas", "becomes two"], pos="right")
-    words(c, 10.8, 6.5, "tube", pos="right", colour=TUBE)
-    words(c, 10.8, 2.9, "tank", pos="right", colour=TANK)
     says(c, 13.3, 7.2, "computed, first order, constant pressure")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.79pt" height="252.07pt" viewBox="0 0 373.79 252.07">
-<!-- figure t6-01-slice-that-travels from figs/T6/t6-01-slice-that-travels.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-slice-that-travels", "source": "figs/T6/t6-01-slice-that-travels.py", "function": "way", "labels": [], "sha256": "6a17e9bb282284951b6dd29b86b78a32d4bc9a800a245f149f6607217f98abb3", "kind": "graph", "alt": "Four squares of a hundred molecules stand over a tube, at the inlet and after 0.5, 1 and 2 chances. In the first all hundred are A, then 61, then 37, then 14. Below the tube the curve of the share of A falls through these four values."}</metadata>
+<!-- figure t6-01-slice-that-travels from figs/T6/t6-01-slice-that-travels.py, function way; fig:tnk-slice-that-travels -->
+<metadata id="m3-figure">{"name": "t6-01-slice-that-travels", "source": "figs/T6/t6-01-slice-that-travels.py", "function": "way", "labels": ["fig:tnk-slice-that-travels"], "sha256": "4c5c9425091ff467c72a6f56726521bc1e06b63dec6b7b286200bdbe6c2965b4", "kind": "graph", "alt": "Four squares of a hundred molecules stand over a tube, at the inlet and after 0.5, 1 and 2 chances. In the first all hundred are A, then 61, then 37, then 14. Below the tube the curve of the share of A falls through these four values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,7 +151,6 @@
 <path fill="#1f2328" stroke-width="0.953" stroke="#1f2328" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(0.996, 0, 0, -0.996, 42.241, 105.322)"/>
 <path fill="none" stroke-width="1.295" stroke="#1f2328" stroke-miterlimit="10" d="M 344.98 -103.15 L 356.34 -103.15 " transform="matrix(0.996, 0, 0, -0.996, -3.307, 2.547)"/>
 <path fill="#1f2328" stroke-width="0.953" stroke="#1f2328" stroke-miterlimit="10" d="M 4.24 0 L 1.58 0.97 L 2.48 0 L 1.58 -0.97 Z M 4.24 0 " transform="matrix(0.996, 0, 0, -0.996, 349.492, 105.322)"/>
-<path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 53.01 -134.11 L 53.01 -109.48 " transform="matrix(0.996, 0, 0, -0.996, -3.307, 2.547)"/>
 <path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 125.58 -165.37 L 125.58 -109.48 " transform="matrix(0.996, 0, 0, -0.996, -3.307, 2.547)"/>
 <path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 198.17 -184.31 L 198.17 -109.48 " transform="matrix(0.996, 0, 0, -0.996, -3.307, 2.547)"/>
 <path fill="none" stroke-width="0.697" stroke="#4b5563" stroke-dasharray="0.498 1.494" stroke-miterlimit="10" d="M 343.34 -202.79 L 343.34 -109.48 " transform="matrix(0.996, 0, 0, -0.996, -3.307, 2.547)"/>
