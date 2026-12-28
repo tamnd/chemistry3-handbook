@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.08pt" height="248.47pt" viewBox="0 0 370.08 248.47">
 <!-- figure b3-13-strand-in-a-hole from figs/B3/b3-13-strand-in-a-hole.py, function strand_in_a_hole; fig:sqc-strand-in-a-hole -->
-<metadata id="m3-figure">{"name": "b3-13-strand-in-a-hole", "source": "figs/B3/b3-13-strand-in-a-hole.py", "function": "strand_in_a_hole", "labels": ["fig:sqc-strand-in-a-hole"], "sha256": "873ec4ee8134c22c689930f4e5a2194bc6de32efd72c2b6ca0be3d05f80d96c2", "kind": "drawing", "alt": "A film lies across the picture between two layers of salt water, with a minus above and a plus below. A green pore sits in it, wide above and with a narrow place below. On top of the pore sits a purple motor protein. A double strand comes from the upper left into it, and one single strand goes down through the hole. Small blue and orange ions stand on both sides, and arrows show them passing the narrow place."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-strand-in-a-hole", "source": "figs/B3/b3-13-strand-in-a-hole.py", "function": "strand_in_a_hole", "labels": ["fig:sqc-strand-in-a-hole"], "sha256": "7c2b42fab503f99c488ccc17e6dfdbe98da63e5eee0491b09ec8792e09ffdbd0", "kind": "drawing", "alt": "A film lies across the picture between two layers of salt water, with a minus above and a plus below. A green pore sits in it, wide above and with a narrow place below. On top of the pore sits a purple motor protein. A double strand comes from the upper left into it, and one single strand goes down through the hole. Small blue and orange ions stand on both sides, and arrows show them passing the narrow place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

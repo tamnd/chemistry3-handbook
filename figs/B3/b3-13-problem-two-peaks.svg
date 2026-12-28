@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure b3-13-problem-two-peaks from figs/B3/b3-13-problem-two-peaks.py, function two_peaks; fig:sqc-problem-two-peaks -->
-<metadata id="m3-figure">{"name": "b3-13-problem-two-peaks", "source": "figs/B3/b3-13-problem-two-peaks.py", "function": "two_peaks", "labels": ["fig:sqc-problem-two-peaks"], "sha256": "97e05b0fb46102cb539457df6c529af39cf4847061b7b19b96a8a0f8c8059cd9", "kind": "spectrum", "alt": "A trace with peaks at the places 1 to 13. All are about equally high and have one colour, but at place 8 a green and a brown peak stand in the same place, and both are half as high as the others."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-problem-two-peaks", "source": "figs/B3/b3-13-problem-two-peaks.py", "function": "two_peaks", "labels": ["fig:sqc-problem-two-peaks"], "sha256": "cd6d874dde3c6c257f8c4d8c0c385a649da4b34ecc55bdb66fd5d745e542b7b4", "kind": "spectrum", "alt": "A trace with peaks at the places 1 to 13. All are about equally high and have one colour, but at place 8 a green and a brown peak stand in the same place, and both are half as high as the others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

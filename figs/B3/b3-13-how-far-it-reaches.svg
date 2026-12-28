@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-13-how-far-it-reaches from figs/B3/b3-13-how-far-it-reaches.py, function how_far; fig:sqc-how-far -->
-<metadata id="m3-figure">{"name": "b3-13-how-far-it-reaches", "source": "figs/B3/b3-13-how-far-it-reaches.py", "function": "how_far", "labels": ["fig:sqc-how-far"], "sha256": "179056f35605ce0a6c7efc0f5e05973c4f1c683f304782a88957d00db954a223", "kind": "graph", "alt": "Two falling curves of the share of chains that still grow, against the letter from 0 to 900. The upper one, for a stop in 500 letters, is at 82 percent at letter 100 and at 37 percent at letter 500. The lower one, for a stop in 200 letters, is at 61 and at 8 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-how-far-it-reaches", "source": "figs/B3/b3-13-how-far-it-reaches.py", "function": "how_far", "labels": ["fig:sqc-how-far"], "sha256": "f325bfcea531960a6fdff207b4707708e5c100fd6a0639c236f4f980dc88c658", "kind": "graph", "alt": "Two falling curves of the share of chains that still grow, against the letter from 0 to 900. The upper one, for a stop in 500 letters, is at 82 percent at letter 100 and at 37 percent at letter 500. The lower one, for a stop in 200 letters, is at 61 and at 8 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
