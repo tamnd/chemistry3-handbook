@@ -340,4 +340,4 @@ def table(folder, name):
 
 def foods():
     """The composition of the foods, by name, per 100 g."""
-    return {r["food"]: r for r in table("foods-composition", "foods.csv")}
+    return {r["food"]: r for r in table("sugars-in-foods", "foods.csv")}
