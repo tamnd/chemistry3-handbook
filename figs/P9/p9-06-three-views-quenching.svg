@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-06-three-views-quenching from figs/P9/p9-06-ways.py, function views; fig:qch-three-views -->
-<metadata id="m3-figure">{"name": "p9-06-three-views-quenching", "source": "figs/P9/p9-06-ways.py", "function": "views", "labels": ["fig:qch-three-views"], "sha256": "42b21501c2da455c26a315d86ac61daa9efca770381ab27073eee77a965dacdb", "kind": "three-views", "alt": "Three fields. In the glass: a few grey molecules, one with a star, and many small red squares. At the meeting: a red square touches the excited molecule, and a wavy grey arrow leaves. On the map: from S1 go down a straight blue arrow for the glow, a wavy grey arrow for heat and a second wavy arrow in red, the new way."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-three-views-quenching", "source": "figs/P9/p9-06-ways.py", "function": "views", "labels": ["fig:qch-three-views"], "sha256": "a05af7ddcfba85197a92254bbed2ba3453dee23b4d9e2375ce03d10f2c47982c", "kind": "three-views", "alt": "Three fields. In the glass: a few grey molecules, one with a star, and many small red squares. At the meeting: a red square touches the excited molecule, and a wavy grey arrow leaves. On the map: from S1 go down a straight blue arrow for the glow, a wavy grey arrow for heat and a second wavy arrow in red, the new way."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

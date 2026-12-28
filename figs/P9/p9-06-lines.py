@@ -2,7 +2,6 @@
 
 from _p9_qch import (
     AVOGADRO,
-    BACK,
     FULL,
     GLOW,
     GREY,
@@ -14,14 +13,12 @@ from _p9_qch import (
     Plot,
     acetone,
     bold,
-    card,
     dot,
     figure,
     fit,
     np,
     page,
     ring,
-    tint,
     words,
 )
 

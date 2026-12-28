@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure p9-06-glow-falls-line-rises from figs/P9/p9-06-lines.py, function falls; fig:qch-glow-falls -->
-<metadata id="m3-figure">{"name": "p9-06-glow-falls-line-rises", "source": "figs/P9/p9-06-lines.py", "function": "falls", "labels": ["fig:qch-glow-falls"], "sha256": "3f8b43d82ce867558660b9e4ff526fe9499aff2be7c9acd1e63fc67b13f74d72", "kind": "graph", "alt": "Two plots against the concentration of chloride from 0 to 50 millimoles in a litre. Left the glow that is left falls in a curve from 1 through 0.5 at 10 to 0.17 at 50. Right the old glow divided by the new one rises in a straight line from 1 through 2 at 10 to 6 at 50."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-glow-falls-line-rises", "source": "figs/P9/p9-06-lines.py", "function": "falls", "labels": ["fig:qch-glow-falls"], "sha256": "a82d588b8549fb77fc9843bfdec454b0dac6e7c5a89da91aa1eff4549930f853", "kind": "graph", "alt": "Two plots against the concentration of chloride from 0 to 50 millimoles in a litre. Left the glow that is left falls in a curve from 1 through 0.5 at 10 to 0.17 at 50. Right the old glow divided by the new one rises in a straight line from 1 through 2 at 10 to 6 at 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

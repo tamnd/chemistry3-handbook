@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure p9-06-line-of-acetone from figs/P9/p9-06-lines.py, function one; fig:qch-line-of-acetone -->
-<metadata id="m3-figure">{"name": "p9-06-line-of-acetone", "source": "figs/P9/p9-06-lines.py", "function": "one", "labels": ["fig:qch-line-of-acetone"], "sha256": "3f8b43d82ce867558660b9e4ff526fe9499aff2be7c9acd1e63fc67b13f74d72", "kind": "graph", "alt": "Thirteen points with error bars for 302 nanometres against helium from 0 to 8.2 times ten to the eighteenth atoms in a cubic centimetre. They rise from 0.35 to 1.05, near a straight line with the height 0.346 at zero and the slope 0.0814. Two points lie clearly off the line."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-line-of-acetone", "source": "figs/P9/p9-06-lines.py", "function": "one", "labels": ["fig:qch-line-of-acetone"], "sha256": "a82d588b8549fb77fc9843bfdec454b0dac6e7c5a89da91aa1eff4549930f853", "kind": "graph", "alt": "Thirteen points with error bars for 302 nanometres against helium from 0 to 8.2 times ten to the eighteenth atoms in a cubic centimetre. They rise from 0.35 to 1.05, near a straight line with the height 0.346 at zero and the slope 0.0814. Two points lie clearly off the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure p9-06-line-at-four-colours from figs/P9/p9-06-lines.py, function four; fig:qch-four-colours -->
-<metadata id="m3-figure">{"name": "p9-06-line-at-four-colours", "source": "figs/P9/p9-06-lines.py", "function": "four", "labels": ["fig:qch-four-colours"], "sha256": "3f8b43d82ce867558660b9e4ff526fe9499aff2be7c9acd1e63fc67b13f74d72", "kind": "graph", "alt": "Points and lines for 302, 305.5, 308 and 310.5 nanometres against helium from 0 to 9. All rise. The lines start at 0.35, 0.42, 0.56 and 0.81. The two upper ones are clearly steeper. The first point of 308 nanometres lies far below its line."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-line-at-four-colours", "source": "figs/P9/p9-06-lines.py", "function": "four", "labels": ["fig:qch-four-colours"], "sha256": "a82d588b8549fb77fc9843bfdec454b0dac6e7c5a89da91aa1eff4549930f853", "kind": "graph", "alt": "Points and lines for 302, 305.5, 308 and 310.5 nanometres against helium from 0 to 9. All rise. The lines start at 0.35, 0.42, 0.56 and 0.81. The two upper ones are clearly steeper. The first point of 308 nanometres lies far below its line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

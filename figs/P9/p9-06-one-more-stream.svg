@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="255.67pt" viewBox="0 0 378.1 255.67">
 <!-- figure p9-06-one-more-stream from figs/P9/p9-06-ways.py, function stream; fig:qch-one-more-stream -->
-<metadata id="m3-figure">{"name": "p9-06-one-more-stream", "source": "figs/P9/p9-06-ways.py", "function": "stream", "labels": ["fig:qch-one-more-stream"], "sha256": "42b21501c2da455c26a315d86ac61daa9efca770381ab27073eee77a965dacdb", "kind": "drawing", "alt": "Two pictures with streams. Above, without salt: a stream of 5.18 times ten to the seventh per second parts into light with 2.83 and heat with 2.35. Of a hundred molecules 55 give light. Below, with 10 millimoles of chloride in a litre: the stream is twice as wide, light and heat are as wide as before, and a third stream of 5.20 goes to the partner. Now 27 of a hundred give light."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-one-more-stream", "source": "figs/P9/p9-06-ways.py", "function": "stream", "labels": ["fig:qch-one-more-stream"], "sha256": "a05af7ddcfba85197a92254bbed2ba3453dee23b4d9e2375ce03d10f2c47982c", "kind": "drawing", "alt": "Two pictures with streams. Above, without salt: a stream of 5.18 times ten to the seventh per second parts into light with 2.83 and heat with 2.35. Of a hundred molecules 55 give light. Below, with 10 millimoles of chloride in a litre: the stream is twice as wide, light and heat are as wide as before, and a third stream of 5.20 goes to the partner. Now 27 of a hundred give light."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

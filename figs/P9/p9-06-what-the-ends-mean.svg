@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure p9-06-what-the-ends-mean from figs/P9/p9-06-lines.py, function ends; fig:qch-what-the-ends-mean -->
-<metadata id="m3-figure">{"name": "p9-06-what-the-ends-mean", "source": "figs/P9/p9-06-lines.py", "function": "ends", "labels": ["fig:qch-what-the-ends-mean"], "sha256": "3f8b43d82ce867558660b9e4ff526fe9499aff2be7c9acd1e63fc67b13f74d72", "kind": "graph", "alt": "A straight line that rises from the height a at zero. At the concentration one divided by the Stern-Volmer constant it has the height two a. Words name the left end, the molecule by itself, and the slope, the partner."}</metadata>
+<metadata id="m3-figure">{"name": "p9-06-what-the-ends-mean", "source": "figs/P9/p9-06-lines.py", "function": "ends", "labels": ["fig:qch-what-the-ends-mean"], "sha256": "a82d588b8549fb77fc9843bfdec454b0dac6e7c5a89da91aa1eff4549930f853", "kind": "graph", "alt": "A straight line that rises from the height a at zero. At the concentration one divided by the Stern-Volmer constant it has the height two a. Words name the left end, the molecule by itself, and the slope, the partner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
