@@ -72,6 +72,8 @@ $$ \frac{1}{\Phi} = \frac{1}{\Phi_0}\,\bigl(1 + K\,[\ce{He}]\bigr). $$ {#eq:ktn-
 
 Here $\Phi_0$ is the yield without gas, and $K$ says how well the gas calms. It is the line that you know from the partner that puts out a glow (@sec:glw-partner). Here it is a *reaction* that is put out.
 
+The law is simpler than the molecule. Above 300 nm the measured points bend a little, and with 325 nm they bend much. The people who measured them take this as a sign that acetone can break from two excited states [@blitz2006]. A problem of this chapter looks into it (@exr:ktn-lines-that-bend).
+
 ::: example ex:ktn-gas-calms (How much gas halves it?)
 *The question.* For light of 302 nm the measured points give $K = 142 \pm 5$ L/mol [@link2025]. How much helium halves the yield at 295 K?
 

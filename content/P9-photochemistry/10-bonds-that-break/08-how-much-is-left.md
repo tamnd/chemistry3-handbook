@@ -10,7 +10,7 @@ Eleven colours, eleven yields, and one question that sounds easy: where does the
 
 The bond costs 352 kJ/mol, with a doubt of about 3 (@sec:ktn-ticket). If the energy of the photon decided everything, the yield would be high above this price and zero below it. It would look like a step in a staircase.
 
-For each colour we fitted a line through the points with helium and took the value without gas. The yields stand on the scale on which light of 248 nm gives 0.37. Other scales would stretch all of them by one factor (@sec:qyd-shape-and-height).
+For each colour we fitted a line through the points with helium and took the value without gas. The yields stand on the scale on which light of 248 nm gives 0.37. Other scales would stretch all of them by one factor (@sec:qyd-shape-and-height). The straight line is a rough tool: the points bend. If only the points with little helium count, the yields from 308 to 325 nm grow by 20 to 50 percent. So do not trust the second digit.
 
 | Wavelength in nm | 302 | 305.5 | 308 | 310.5 | 312.5 | 315 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |

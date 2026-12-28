@@ -95,7 +95,7 @@ Table: Your numbers from the scale.
 
 ## Change one thing {#sec:ktn-window-change}
 
-*Another paper.* Take a strip of white office paper beside the strip of newspaper. Many office papers are made without the lignin of the wood. What do you expect? All rules of the safety box stay as they are.
+*Another paper.* Take a strip of white office paper beside the strip of newspaper. If its maker has taken the lignin out of the wood, what do you expect? All rules of the safety box stay as they are.
 
 ## The paper form {#sec:ktn-window-paper-form}
 

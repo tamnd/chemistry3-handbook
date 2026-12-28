@@ -23,7 +23,7 @@ We say *road one* and *road two* in this chapter.
 ## Road one: two radicals {#sec:ktn-road-one}
 
 ::: figure fig:ktn-road-one {fig=p9-10-road-one width=1 interactive=road-one}
-Road one for butan-2-one. Each hook moves one electron. The bond on the side of the ethyl group opens more often, because an ethyl radical lies lower than a methyl radical. Then the acyl radical may lose carbon monoxide. In the reader you go step by step.
+Road one for butan-2-one. Each hook moves one electron. The bond on the side of the ethyl group opens more often, because an ethyl radical lies lower than a methyl radical. Then the acyl radical may lose carbon monoxide. There one arrow with a whole head moves a pair. In the reader you go step by step.
 :::
 
 The bond between the carbon of the C=O group and its neighbour opens in the middle. One piece is an *acyl* radical, with the C=O group in it. The other is an alkyl radical. When the two sides of the ketone differ, the side with the more restful radical goes more often. Butan-2-one gives mostly ethyl radicals and fewer methyl radicals [@wikipedianorrish2026].

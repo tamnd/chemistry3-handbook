@@ -223,11 +223,11 @@ Separate three things: chains that get shorter, a thing that falls into pieces, 
 :::
 
 ::: answer exr:ktn-made-to-break
-1. At the third gate, in the wrong direction for the plastic: it makes radicals out of peroxides sooner. 3. It speaks against "it breaks up soon outside". It does not speak against "its chains get shorter".
+1. At the third gate, in the wrong direction for the plastic: it speeds the wheel up. 3. It speaks against "it breaks up soon outside". It does not speak against "its chains get shorter".
 :::
 
 ::: solution exr:ktn-made-to-break
-1. The additive helps the wheel with oxygen: where a stabilizer takes radicals away, this one makes new ones. (Something that takes light and starts radicals would open the first gate, too.)
+1. The additive is a catalyst for the breakdown [@sciscione2025]. A stabilizer slows the wheel with oxygen, and this one speeds it up. (Something that takes light and starts radicals would open the first gate, too.)
 2. *For:* a bag that nobody picks up holds together for a shorter time, and fewer animals get caught in it. It can be used like a common bag before. *Against:* many small pieces cannot be collected any more, and nobody has shown that they are used up everywhere. The word on the bag may lead people to drop it. And in a recycling plant the additive goes into things that are meant to last. You may have found others.
 3. The chains were much shorter, so *something* had happened. But the cup was a cup. "Falls apart within a year in this climate" is refuted for this product and this field. Nothing is said about a hot dry place or a thin film.
 4. The chamber is warmer and brighter, and the steps do not all get faster by one factor (@sec:ktn-outside). A test shows what it tests.
