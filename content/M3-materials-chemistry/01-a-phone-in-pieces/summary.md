@@ -8,7 +8,7 @@ A material is never good. It is good *for* something, in a state that somebody g
 The chapter in one sketch. The job asks from above, and the history answers from below.
 :::
 
-- *A fall is a sum.* Energy over way gives the mean force (@eq:phn-stop). Ten times more way, a tenth of the force.
+- *A fall is a sum.* Energy over way gives the mean force, @eq:phn-stop. Ten times more way, a tenth of the force.
 - *Each material spends the energy in its own way.* A dent is dear, a crack in glass is cheap, and so the glass cracks (@sec:phn-where-energy-goes).
 - *A part has a job.* Write function, limit, aim and what is free, before you name a material (@def:phn-job).
 - *A limit has a number that is enough.* Glass beats a key, 5.5 to 4.5, and loses to sand (@sec:phn-four-lines).

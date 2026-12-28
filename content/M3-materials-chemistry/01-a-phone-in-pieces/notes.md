@@ -10,7 +10,7 @@ title: Notes
 
 *Chosen by us.* The phone with its 190 g, all ways of stopping, the star of 50 cm, the dent of 1 mm³, the jump of 20 cm and the frame of 5.0 cm³ are invented. They are there so that you have something to count with. Real phones differ.
 
-*Computed.* The price of a crack, 8 J/m², is $K_\mathrm{Ic}^2/E$ with 0.75 MPa m$^{1/2}$ and 70 GPa. Chapter 4 derives it (@eq:tou-k-and-g).
+*Computed.* The price of a crack, 8 J/m², is $K_\mathrm{Ic}^2/E$ with 0.75 MPa m$^{1/2}$ and 70 GPa. Chapter 4 derives it in @eq:tou-k-and-g.
 
 ## What we did not open
 

@@ -13,7 +13,7 @@ You buy a bar of metal, and a paper with a name comes with it. How much does the
 The table has nine pairs. All values are in MPa, except in pair 8, which has GPa.
 
 | Pair | Name | What was measured | First | Second | What the source says about the two |
-| -- | ------------------ | ------------------ | ---- | ---- | -------------------------------------------- |
+| ---- | ------------------ | -------------- | ------ | ------- | ------------------------------------------ |
 | 1 | steel 1018 | strength | 394 | 405 | two bars of a class, no word about treatment |
 | 2 | copper | strength | 209 | 260 | two bars of a class, no word about treatment |
 | 3 | steel 4130 | strength | 452 | 486 | two bars of a class, no word about treatment |
