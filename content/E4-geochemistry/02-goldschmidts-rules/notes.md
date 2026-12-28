@@ -45,7 +45,7 @@ The books write $EF$ or $f$ for our $\mathcal{F}$. In E2 and E10 the friend is o
 :::
 
 ::: note {for=parents}
-Nothing in this chapter needs a stone, a metal or a chemical. The two games use paper cards. A ring and a pan on the kitchen table are enough for the best question of the chapter: which of the two is rare, and *where*?
+Nothing in this chapter needs a stone, a metal or a chemical. The game uses paper cards, and the lab a pencil and a table. A ring and a pan on the kitchen table are enough for the best question of the chapter: which of the two is rare, and *where*?
 :::
 
 ## Where it goes

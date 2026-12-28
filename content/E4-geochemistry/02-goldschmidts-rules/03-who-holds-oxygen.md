@@ -62,7 +62,7 @@ There remain $1.921 - 1.895 = 0.026$ mol. And now iron stands at the door with 0
 
 Be careful with the 0.026. It is a small difference of two large numbers. If one of them is wrong by one percent, it nearly doubles or nearly vanishes. In truth the rocks of the Earth hold about 13 percent of the iron. Perhaps some silicon went into the core without its oxygen, as you heard in @sec:wtc-light-part. But the main result stands firm. The oxygen is enough for the strong ones, and it is far from enough for iron.
 
-You can play with this thought. With a little more oxygen all iron would be in the rocks, and there would be no core. With a little less there would be hardly any iron in the rocks, no red soil and no iron ore. The colour of a planet is a matter of its oxygen budget.
+You can play with this thought. For all its iron the Earth misses $0.585 - 0.026 = 0.559$ mol, so with 30 percent more oxygen all iron would be in the rocks, and there would be no core. In the other direction two percent are enough: with so much less there would be hardly any iron in the rocks, no red soil and no iron ore. The colour of a planet is a matter of its oxygen budget.
 
 ## Nickel changes sides {#sec:gds-nickel-changes-sides}
 

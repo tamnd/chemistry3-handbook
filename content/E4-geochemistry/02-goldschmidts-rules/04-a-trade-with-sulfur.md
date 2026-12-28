@@ -21,7 +21,7 @@ The metal M gives its oxygen to iron and takes the sulfur. If $\Delta G^\circ$ o
 ::: example ex:gds-trade (Does lead make the trade?)
 *For lead the energies of formation are −188.9 kJ/mol for the oxide and −96.8 for the sulfide. For iron they are −244.9 and −101.3 [@robie1995]. Which side does @eq:gds-trade prefer?*
 
-Products minus educts:
+Products minus reactants:
 
 $$ \Delta G = \left(\qty{-96.8}{} - \qty{244.9}{}\right) - \left(\qty{-188.9}{} - \qty{101.3}{}\right) = \qty{-51.5}{kJ/mol} . $$
 

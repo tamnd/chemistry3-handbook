@@ -53,7 +53,7 @@ title: Solutions
 
 *(b)* $25/514 = 0.0486$. Divide by 9.72, and you get 0.0050. One of 200 has stayed.
 
-*(c)* Yes. Its oxide has −214, less than the −245 of iron, so iron takes its oxygen. Nickel has −211, nearly the same. That the crust has lost seven times more nickel than cobalt does not come from this small difference by itself. A good part is the second door (@sec:gds-two-doors).
+*(c)* Yes. Its oxide has −214, less than the −245 of iron, so iron takes its oxygen. Nickel has −211, nearly the same. That the crust has kept seven times less of its nickel than of its cobalt does not come from this small difference by itself. A good part is the second door (@sec:gds-two-doors).
 :::
 
 ::: answer exr:gds-class-from-the-ladder
@@ -221,7 +221,7 @@ Go through the four layers of @fig:gds-furnace, and cross out those that do not 
 
 *(c)* Yes. The class says what nickel would do if metal were there. Here it has no choice.
 
-*(d)* The CI chondrite has 1.1 percent of nickel. So these rocks have kept about all of it, and no metal has taken it away. You may *not* conclude that the planet has more nickel than others, and you may not conclude anything about its core from one sample of one place. (Compare the aluminium first.)
+*(d)* The recipe of the Earth has 1.87 percent of nickel, and with the extra oxygen it is 1.7 percent of the whole. So these rocks have kept more than half of it. The rocks of the Earth have only 0.19 percent, because metal took the rest. Here no large amount of metal has done so. The missing part may sit in the sulfide that sank. You may *not* conclude that the planet has more nickel than others, and you may not conclude anything about its core from one sample of one place. (Compare the aluminium first.)
 :::
 
 ::: hint exr:gds-lost-lead
