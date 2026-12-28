@@ -1,0 +1,1 @@
+- Fixed: in the front and back pages of P8, the kit now says the same as the lab of Chapter 10 about starch water, the two short ways name the sections of Chapters 3 and 4 that they need, and the page of symbols lists four more jobs of its letters.
