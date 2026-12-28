@@ -8,4 +8,5 @@ accessed: 2026-12-25
 open: true
 note: "The uptake of light by chlorophyll a in diethyl ether, measured by J. Li in 1997, with 111,700 L/(mol cm) at 427.8 nm."
 uses:
+  E3/08: "The bands of chlorophyll a, for its colour."
   P5/09: "The spectrum of chlorophyll a, its two strong bands, their areas and the colours that are computed from it."
