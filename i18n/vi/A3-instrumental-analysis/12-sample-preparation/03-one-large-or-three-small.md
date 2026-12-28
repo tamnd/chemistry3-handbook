@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Bột trà đã ở trong nước, và mọi thứ khác mà nước lấy được ra khỏi lá cũng vậy: chất màu, đường, acid. Với hỗn hợp ấy, máy đo sẽ tắc nghẽn, hoặc sẽ thấy mười thứ cùng một lúc. Ta chỉ muốn một thứ. Một cách cũ để lấy nó là dùng một chất lỏng thứ hai không trộn lẫn với nước. Hai chất lỏng nằm trong bình, lớp này trên lớp kia, và chất ấy tự quyết định nó thích ở đâu.
 
-Bạn đã biết việc này từ F2: lắc, chờ, rồi lấy một lớp đi, tức là chiết. Ở đó, hai lớp là cách để lấy được một sản phẩm. Ở đây chúng là cách để có được một con số, vậy ta hỏi còn bao nhiêu ở lại. Trong chương này, chất ấy tên là X và chất lỏng thứ hai tên là B. Cả hai đều do chúng tôi đặt ra, các con số của chúng cũng vậy.
+Bạn đã biết việc này từ F2: lắc, chờ, rồi lấy một lớp đi, tức là [[extraction|chiết]]. Ở đó, hai lớp là cách để lấy được một sản phẩm. Ở đây chúng là cách để có được một con số, vậy ta hỏi còn bao nhiêu ở lại. Trong chương này, chất ấy tên là X và chất lỏng thứ hai tên là B. Cả hai đều do chúng tôi đặt ra, các con số của chúng cũng vậy.
 
 ::: definition def:pre-liquid-extraction (Chiết lỏng-lỏng) {lean="none: định nghĩa của một từ, không có gì để chứng minh"}
 Trong phép **chiết lỏng-lỏng**, một chất đi từ một chất lỏng sang một chất lỏng thứ hai không trộn lẫn với chất lỏng thứ nhất. Người ta lắc hai chất lỏng cho đến khi không có gì thay đổi nữa, rồi tách chúng ra.

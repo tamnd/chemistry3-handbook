@@ -10,7 +10,7 @@ reviewed_by: ""
 
 Tám lần lắc và tám lần chờ là cả một buổi chiều dài. Mà cuối cùng X nằm trong 120 mL B, loãng hơn lúc trước. Điều ta mong thì ngược lại: ít việc, và cuối cùng có một dung dịch *đặc hơn*.
 
-Ý tưởng là đóng đinh chất lỏng thứ hai xuống một chỗ. Hãy hình dung một cái ống ngắn, dài bằng ngón tay, bên trong có một lớp hạt mịn. Các hạt mang một lớp áo mà X thích. Bây giờ không ai phải lắc rồi tách hai lớp nữa. Nước mang X chảy qua, và X ở lại trên các hạt. Đó là pha tĩnh của một bản lớp mỏng (@def:tlc-stationary-phase), nhưng với một mục đích khác. Trên lớp mỏng ai cũng đi, có người đi nhanh hơn người khác. Ở đây X không được đi chút nào. Rồi sau đó, với một chất lỏng khác, nó phải đi ngay lập tức.
+Ý tưởng là đóng đinh chất lỏng thứ hai xuống một chỗ. Hãy hình dung một cái ống ngắn, dài bằng ngón tay, bên trong có một lớp hạt mịn. Các hạt mang một lớp áo mà X thích. Bây giờ không ai phải lắc rồi tách hai lớp nữa. Nước mang X chảy qua, và X ở lại trên các hạt. Đó là [[stationary-phase|pha tĩnh]] của một bản lớp mỏng (@def:tlc-stationary-phase), nhưng với một mục đích khác. Trên lớp mỏng ai cũng đi, có người đi nhanh hơn người khác. Ở đây X không được đi chút nào. Rồi sau đó, với một chất lỏng khác, nó phải đi ngay lập tức.
 
 ::: definition def:pre-solid-phase-extraction (Chiết pha rắn) {lean="none: định nghĩa của một cách làm, không có gì để chứng minh"}
 Trong phép **chiết pha rắn**, một mẫu lỏng chảy qua một lớp hạt ngắn, và lớp hạt giữ lại chất ta cần. Một chất lỏng thứ hai rửa trôi những thứ bị giữ yếu. Một chất lỏng thứ ba, mà chất ta cần thích ở trong đó, lấy chất ấy ra khỏi các hạt trong một thể tích nhỏ.
@@ -67,7 +67,7 @@ X còn lại bao nhiêu sau mỗi bước. Bước rửa làm mất nhiều nh�
 
 Bạn sẽ bỏ công vào đâu? Vào bước rửa. Nếu nó giữ lại 98 phần trăm chứ không phải 90 thì cả chuỗi sẽ có 0,912. Cũng chừng ấy công bỏ vào bước cuối thì chỉ đưa được từ 0,838 lên 0,855, kể cả khi bước ấy trở nên hoàn hảo.
 
-A1 cho thấy tìm $R$ thế nào: thêm vào từ đầu một lượng đã biết rồi tìm lại nó ở cuối. Với máy đo thì có một nhân chứng đi cùng. Trước bước đầu tiên, nhà hoá học thêm vào một chất cư xử gần giống X nhưng máy phân biệt được với X. Đó là một chất nội chuẩn (@def:cal-internal-standard). Nó đi bên cạnh X, mất ở nơi X mất, và cuối cùng con số của chính nó cho biết bao nhiêu phần đã đến nơi. Cách này dùng được cho từng mẫu, không chỉ cho trung bình.
+A1 cho thấy tìm $R$ thế nào: thêm vào từ đầu một lượng đã biết rồi tìm lại nó ở cuối. Với máy đo thì có một nhân chứng đi cùng. Trước bước đầu tiên, nhà hoá học thêm vào một chất cư xử gần giống X nhưng máy phân biệt được với X. Đó là một [[internal-standard|chất nội chuẩn]] (@def:cal-internal-standard). Nó đi bên cạnh X, mất ở nơi X mất, và cuối cùng con số của chính nó cho biết bao nhiêu phần đã đến nơi. Cách này dùng được cho từng mẫu, không chỉ cho trung bình.
 
 *Khi nào thì nó nói dối?* Mỗi khi nó đi một con đường khác với X. X có thể nằm bên trong một mẩu lá vụn, còn nhân chứng thì chỉ được rót lên trên (@sec:sep-witness).
 

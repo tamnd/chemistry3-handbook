@@ -22,7 +22,7 @@ Máy đã thấy bao nhiêu của bao trà? 10 µL là một phần 10 000 của
 **Chuẩn bị mẫu** là tất cả những gì người ta làm với mẫu từ lúc lấy mẫu đến lúc máy đo đọc nó: chia nhỏ, nghiền, sấy, hoà tan, làm sạch, làm đặc lên hoặc loãng đi, và cho vào lọ.
 :::
 
-Vài bước trong số này bạn đã biết từ các tập khác. A1 cho thấy lấy mẫu thế nào để nó nói thay được cho toàn bộ (mẫu đại diện), và làm thế nào để đưa một chất rắn vào dung dịch. Ở đây ta hỏi các bước ấy làm gì với *con số*, và bước nào đáng để bạn chăm chút.
+Vài bước trong số này bạn đã biết từ các tập khác. A1 cho thấy lấy mẫu thế nào để nó nói thay được cho toàn bộ ([[representative-sample|mẫu đại diện]]), và làm thế nào để đưa một chất rắn vào dung dịch. Ở đây ta hỏi các bước ấy làm gì với *con số*, và bước nào đáng để bạn chăm chút.
 
 ## Ba điều không màn hình nào cho thấy {#sec:pre-three-things}
 
@@ -32,7 +32,7 @@ Vài bước trong số này bạn đã biết từ các tập khác. A1 cho th�
 - *Lọt vào một ít.* Cối xay, nước, cái chai hoặc mẫu trước mang vào một ít chất ấy, hoặc một chất khác trông giống hệt. Con số quá cao.
 - *Phần lấy ra không giống toàn bộ.* Trong thìa có nhiều bụi hơn so với trong bao. Con số có thể quá cao hoặc quá thấp, và lần sau lại là một con số khác.
 
-Hai chuyện đầu đẩy về một phía. Đó là độ chệch. Chuyện thứ ba phần lớn là độ phân tán. Bây giờ hãy hỏi câu hỏi của tập này: *nếu bước ấy diễn ra đúng thì máy sẽ chỉ gì?* Nó sẽ chỉ một con số khác, cũng vững như thế, cũng nhiều chữ số như thế. Không đèn nào nhấp nháy. Một cái máy đo một mẫu đã hỏng thì vẫn đo hoàn hảo.
+Hai chuyện đầu đẩy về một phía. Đó là [[bias|độ chệch]]. Chuyện thứ ba phần lớn là độ phân tán. Bây giờ hãy hỏi câu hỏi của tập này: *nếu bước ấy diễn ra đúng thì máy sẽ chỉ gì?* Nó sẽ chỉ một con số khác, cũng vững như thế, cũng nhiều chữ số như thế. Không đèn nào nhấp nháy. Một cái máy đo một mẫu đã hỏng thì vẫn đo hoàn hảo.
 
 Vậy mỗi chuyện trong ba chuyện cần một nhân chứng riêng, và nhân chứng phải đi cả con đường cùng với mẫu. Một lượng đã biết, thêm vào từ đầu, cho thấy cái gì mất đi (@def:sep-recovery). Một bình rỗng đi qua mọi bước cho thấy cái gì lọt vào (@sec:pre-blank-goes-along). Còn các lần đo lặp lại bắt đầu từ cái bao, chứ không phải từ lọ nhỏ, cho thấy các phần khác nhau đến mức nào.
 
