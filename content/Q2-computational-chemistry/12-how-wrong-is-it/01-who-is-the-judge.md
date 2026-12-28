@@ -35,6 +35,14 @@ $$ \tilde\nu_\text{band} = \tilde\nu_\mathrm{e} - 2\,\tilde\nu_\mathrm{e}x_\math
 
 Your program computes the curvature at the bottom of the valley and treats the bond as a perfect spring. So its number belongs beside 2170, and beside 2143 it looks worse, or better, than it is. The gap between the two judges is 27 cm⁻¹, and no method has caused it.
 
+::: figure fig:err-band-or-wave {fig=q2-12-band-or-wave width=1}
+One bond, two references, and four methods in the set cc-pVTZ. The full line is the band of the spectrum, the dashed line the wave of the perfect spring. The two columns are computed minus reference in cm⁻¹.
+:::
+
+See what the wrong judge does (@fig:err-band-or-wave). The four computed waves are from a public database [@cccbdbenergy2022]. Beside the band, PBE looks four times better than B3LYP, −16 against +69. Beside the right number the two are equally far off, one too low by 43 and one too high by 42. So the wrong judge has named a winner where there is none.
+
+CCSD(T), the most expensive of the four, misses the band by 10 and the right number by 17. In the larger set cc-pVQZ it gives 2165. That is 5 below the perfect spring, and 22 above the band. The better calculation comes closer to the right judge and moves away from the wrong one.
+
 You have seen other pairs of this kind. The energy $E$ with the nuclei at rest is not the heat of a reaction at 298 K. The length at the lowest point is not the mean length of a turning molecule. A Gibbs energy in the gas is not one in water. Each time the two have the same unit, and nothing in the output warns you.
 
 ::: law law:err-same-thing (Compare like with like) {lean="none: a rule for work and not a statement of mathematics"}
