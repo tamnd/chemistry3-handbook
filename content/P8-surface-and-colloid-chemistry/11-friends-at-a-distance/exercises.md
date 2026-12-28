@@ -97,7 +97,7 @@ Two bottles of black ink stand on a shelf. In the first one there is a soft dark
 
 - *(a)* In which hole of @fig:dlv-hill-and-hole do the grains of each bottle sit?
 - *(b)* What did the sea water do?
-- *(c)* A friend wants to save the second bottle and thins it with very clean water until the salt is as low as before. Why does this not help?
+- *(c)* A friend wants to save the second bottle and thins it with pure water until the salt is as low as before. Why does this not help?
 - *(d)* What could the maker of the ink do, so that sea water does no harm? (Look at @fig:dlv-what-is-left-out.)
 :::
 
