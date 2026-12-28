@@ -18,7 +18,8 @@ The bag from the bakery had one spot. You make two, one with water and one with 
 - *An adult cuts the paper before the lab* and stays in the room. No child under six years and no animal is there. Children above six sit beside an adult.
 - *Nobody eats or drinks at this table,* and nobody puts the paper or the drops into the mouth. What was used for the drops does not go back to the kitchen before it is washed. The oil that was poured out is not used for food.
 - *Afterwards* wipe the table and wash your hands with soap.
-- *Call the emergency number at once* when somebody chokes, cannot breathe, has a seizure or cannot be awakened [@poisoncontrolfirstaid2026]. Call the poison centre when somebody has swallowed something or has something in an eye. Write both numbers here before you start: ______ and ______
+- *In an eye:* rinse at once with much running water. Contact lenses come out if this is easy, and the water goes on. Somebody calls the poison centre or the emergency number while you rinse. Do not stop until they tell you to. If nobody can call, rinse for at least 15 to 20 minutes first [@poisoncontrol2026].
+- *Call the emergency number at once* when somebody chokes, cannot breathe, has a seizure or cannot be awakened [@poisoncontrolfirstaid2026]. Call the poison centre when somebody has swallowed something. Write both numbers here before you start: ______ and ______
 :::
 
 You need one sheet of white office paper, about ten drops of cold water and about ten drops of cold cooking oil, which is less than 1 mL, a teaspoon for each, a pencil, a dark table or a dark cloth that may get a spot, a plate and a bag that closes. The first part takes ten minutes, and the second look comes an hour later.
