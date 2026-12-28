@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.21pt" height="190.87pt" viewBox="0 0 375.21 190.87">
 <!-- figure i3-06-problem-place-a-new-one from figs/I3/i3-06-map.py, function new_one; no label -->
-<metadata id="m3-figure">{"name": "i3-06-problem-place-a-new-one", "source": "figs/I3/i3-06-map.py", "function": "new_one", "labels": [], "sha256": "eb9b913d9cc40d19fb5cd03e11678c31d82a44cd2305af2ba1882c614d1624cb", "kind": "graph", "alt": "The map with some known phosphines. A dashed level line at 2062.7 marks the band of a new phosphine, and a question mark stands on it."}</metadata>
+<metadata id="m3-figure">{"name": "i3-06-problem-place-a-new-one", "source": "figs/I3/i3-06-map.py", "function": "new_one", "labels": [], "sha256": "eb9b913d9cc40d19fb5cd03e11678c31d82a44cd2305af2ba1882c614d1624cb", "kind": "graph", "alt": "The map with some known phosphines. A dashed level line at 2062.7 marks the band of a new phosphine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

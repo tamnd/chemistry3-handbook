@@ -2,7 +2,7 @@
 title: Wrong Ideas about Phosphines
 ---
 
-We looked for studies in which somebody had asked learners what they think about phosphines, cone angles or carbenes. We found none. The four sentences below are therefore not from a study. They are what we expect from the way the two scales are usually taught.
+We looked for studies in which somebody had asked learners about phosphines, cone angles or carbenes. We searched Crossref and Europe PMC in December 2026 with four questions, and we found none. So the four ideas below are what we expect from the way the two scales are usually taught. We cannot tell you how many people have them. After each one there is a small question, and its answer stands at the end of the solutions.
 
 ::: misconception mis:tol-large-is-strong (A strong giver is a large one)
 "*Tert*-butyl is the largest group and gives most, so size and giving are the same thing."
@@ -23,7 +23,7 @@ They can, and a crystal shows it (@fig:tol-mesh). The cone is the space that a p
 ::: misconception mis:tol-only-sits-there (A phosphine only sits there)
 "The reaction happens between the metal and the other molecules. The phosphine is only a handle to hold the metal."
 
-It keeps its three groups, that is right, and in the equation it does not appear. But it sets how rich the metal is and how many places are taken. When it leaves it makes the empty place, and when it is slow to leave everybody waits. In Chapter 10 the same metal works at very different paces with different phosphines.
+It keeps its three groups, that is right, and in the equation it does not appear. But it sets how rich the metal is and how many places are taken. When it leaves it makes the empty place, and when it is slow to leave everybody waits. Chapter 10 has a rate that a phosphine changes.
 
 *Test yourself:* say in one sentence how a molecule can change the rate of a reaction by going away.
 :::

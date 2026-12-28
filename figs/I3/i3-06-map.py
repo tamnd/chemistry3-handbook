@@ -157,7 +157,7 @@ def corner(c):
 
 
 @figure("i3-06-problem-place-a-new-one", size=(FULL, 2.7), aspect="auto", kind="graph",
-        alt="The map with some known phosphines. A dashed level line at 2062.7 marks the band of a new phosphine, and a question mark stands on it.")
+        alt="The map with some known phosphines. A dashed level line at 2062.7 marks the band of a new phosphine.")
 def new_one(c):
     page(c, FULL, 2.7)
     global TALL
