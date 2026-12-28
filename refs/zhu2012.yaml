@@ -1,14 +1,12 @@
 key: zhu2012
-type: article
-authors: [Guangtian Zhu, Chandralekha Singh]
-title: "Surveying students' understanding of quantum mechanics in one spatial dimension"
-journal: American Journal of Physics
-volume: 80
-number: 3
+type: preprint
+authors: [Qiang Zhu, Artem R. Oganov, Andriy O. Lyakhov]
+title: "Evolutionary Metadynamics: a Novel Method to Predict Crystal Structures"
 year: 2012
-pages: 252-259
-doi: 10.1119/1.3677653
-open: false
-note: "A survey with 226 students at ten institutions. We read the version of the authors, arXiv 1602.05440."
+arxiv: "1204.3650"
+url: https://arxiv.org/abs/1204.3650
+accessed: 2026-12-28
+open: true
+note: "The abstract and the part about Al2SiO5 were read."
 uses:
-  Q1/03: "Wrong ideas of students about eigenstates and measurements. The abstract speaks of ten institutions, the free copy of the authors of eleven."
+  E4/06: "The neighbours of aluminium in the three crystals: half of it has six oxygen ions in all three, the other half has six in kyanite, five in andalusite and four in sillimanite."

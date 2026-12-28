@@ -1,0 +1,11 @@
+key: wikipediaslate2026
+type: web
+title: "Slate"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Slate"
+accessed: 2026-12-28
+open: true
+note: "The papers that the page cites were not opened."
+uses:
+  E4/06: "That slate comes from shale or mudstone with little heat."
