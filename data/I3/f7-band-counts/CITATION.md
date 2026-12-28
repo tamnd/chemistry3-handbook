@@ -7,8 +7,8 @@ No outside source. The counts are those of Chapter 9 of the book F7 of this hand
 | File | What it holds |
 | --- | --- |
 | `extract/counts.csv` | seven shapes with their CO: the rows of the motions, and the number of bands in the infrared and in the Raman spectrum, from F7 and from the model |
-| `extract/lines.csv` | computed spectra of three CO: the shape with three CO at right angles, fitted to two measured bands, and the shape with two CO across from each other, foretold with the same springs |
-| `extract/angles.csv` | for two equal CO on one metal: the strength of the band in step over the strength of the band against each other, for ten angles |
+| `extract/lines.csv` | computed spectra of three CO: the shape with three CO at right angles, fitted to two measured bands, and three shapes foretold with the same springs: three CO with two of them across from each other, and four CO in both ways |
+| `extract/angles.csv` | for two equal CO on one metal: the strength of the band in step over the strength of the band against each other, for ten angles; the same for three equal CO with three equal angles |
 
 ## Uncertainty
 
