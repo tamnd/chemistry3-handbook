@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:sen-opening-glass-in-lemonade {fig=a3-11-opening-glass-in-lemonade width=1}
-Một cái bầu thuỷ tinh mỏng trong cốc nước chanh. Thành của nó không cho nước chanh vào, vậy mà màn hình nhỏ vẫn chỉ 3,10.
+Một cái bầu thuỷ tinh mỏng trong cốc nước chanh. Thành của nó không cho nước chanh vào, vậy mà màn hình nhỏ vẫn hiện 3,10.
 :::
 
 Một cái bầu thuỷ tinh được nhúng vào cốc nước chanh. Thuỷ tinh kín. Không giọt nào vào được, và chất lỏng bên trong cũng không ra ngoài. Trên một màn hình nhỏ, một con số chạy xuống, chậm dần rồi đứng lại ở 3,10. Đó là pH của nước chanh.
@@ -16,7 +16,7 @@ Làm sao một bức tường có thể cho bạn biết phía bên kia của n�
 
 Rồi có người nhấc cái bầu lên, tráng nó và nhúng vào một cốc nước máy. Con số lại chạy. Đọc nó sau năm giây thì bạn đọc một hỗn hợp của hai cốc. Mẫu trước vẫn còn đó, như ở mọi máy đo trong tập này.
 
-Bạn đã gặp cái bầu này ba lần. Trong P2, nó là máy đo độ acid (@sec:ele-ph-meter). Trong A1, bạn lập thang đo bằng hai dung dịch đệm và biết rằng một milivôn là bốn phần trăm (@sec:elc-two-points và @sec:elc-one-millivolt). Trong P7, bạn thấy lớp da của thuỷ tinh (@sec:wal-bulb). Ở những chỗ ấy, cái bầu là một dụng cụ hoặc một câu đố. Ở đây nó là một *máy đo*, và ta mở cái hộp bên cạnh nó. Vì sao máy đo pH cần một lối vào đặc biệt? Nó chỉ gì khi trong cốc có một ion cạnh tranh? Và vì sao có cảm biến hỏi điện áp, còn cảm biến khác lại hỏi dòng điện?
+Bạn đã gặp cái bầu này ba lần. Trong P2, nó là máy đo độ acid (@sec:ele-ph-meter). Trong A1, bạn lập thang đo bằng hai dung dịch đệm và biết rằng một milivôn là bốn phần trăm (@sec:elc-two-points và @sec:elc-one-millivolt). Trong P7, bạn thấy lớp da của thuỷ tinh (@sec:wal-bulb). Ở những chỗ ấy, cái bầu là một dụng cụ hoặc một câu đố. Ở đây nó là một *máy đo*, và ta mở cái hộp bên cạnh nó. Vì sao máy đo pH cần một lối vào đặc biệt? Nó chỉ gì khi trong cốc có một ion cạnh tranh? Và vì sao có cảm biến đo điện áp, còn cảm biến khác lại đo dòng điện?
 
 ::: figure fig:sen-three-views-electrode {fig=a3-11-three-views-electrode width=1}
 Ba cách nhìn một số đọc. Trên bàn, một cái que đứng trong cốc, và một cái hộp chỉ một con số. Ở lớp thuỷ tinh, một bên có ít ion và bên kia có nhiều. Trên giấy, một điểm nằm trên một đường thẳng.

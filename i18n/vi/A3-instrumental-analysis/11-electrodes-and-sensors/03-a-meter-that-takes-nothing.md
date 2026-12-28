@@ -8,9 +8,9 @@ reviewed_by: ""
 
 ## Một trăm triệu ôm {#sec:sen-divider}
 
-Hãy lấy một cái vôn kế thường trong ngăn kéo và nối nó với một que đo pH hoàn hảo. Trong dung dịch đệm pH 4, nó phải chỉ 177,5 mV. Nó chỉ 16. Que hỏng rồi sao?
+Hãy lấy một cái vôn kế thường trong ngăn kéo và nối nó với một que đo pH hoàn hảo. Trong dung dịch đệm pH 4, nó phải chỉ 177,5 mV. Nhưng màn hình hiện 16. Que hỏng rồi sao?
 
-Không. Thuỷ tinh dẫn điện kém, kể cả khi nó mỏng. Thành của một cái bầu có từ 50 đến 500 triệu ôm [@wikipediaglasselectrode2026]. Trong các ví dụ, chúng tôi lấy 100 triệu, tức là $10^8$ Ω. Mà một cái vôn kế cần một chút dòng điện thì mới đọc được. Dòng điện này phải đi qua thuỷ tinh, và ở đó nó dùng hết một phần điện áp.
+Không. Thuỷ tinh dẫn điện kém, kể cả khi nó mỏng. Thành của một cái bầu có từ 50 đến 500 triệu ôm [@wikipediaglasselectrode2026]. Trong các ví dụ, chúng tôi lấy 100 triệu, tức là $10^8$ Ω. Mà một cái vôn kế cần một chút dòng điện thì mới đọc được. Dòng điện này phải đi qua thuỷ tinh, và ở đó một phần điện áp bị mất.
 
 ::: figure fig:sen-voltage-divider {fig=a3-11-voltage-divider width=1}
 Một điện áp và hai điện trở trong một mạch kín. Dòng điện ở mọi nơi đều như nhau, nên mỗi điện trở lấy phần của nó. Máy chỉ cho thấy phần nằm trên chính nó.
@@ -40,7 +40,7 @@ Vậy đầu dò của máy đo này không có *thang đo* tốt hơn cái máy
 
 Có lẽ bạn đã thấy một lối thoát. Cái máy kém làm mất 9,1 phần trăm của *mọi* điện áp. Nếu bạn chỉnh nó bằng hai dung dịch đệm, nó tìm ra độ dốc 53,8 mV thay cho 59,2 và làm việc với con số ấy. Phần mất đi không còn ảnh hưởng nữa!
 
-Điều này đúng, và vào một ngày đẹp trời thì nó dùng được. Nhưng điện trở của thuỷ tinh không phải là hằng số. Khi lạnh, nó khác, và ở cái que kế tiếp, nó cũng khác. Độ dốc sẽ đi theo từng thay đổi ấy, và không ai thấy được. Với $10^{12}$ Ω, điện trở của thuỷ tinh có thể thay đổi tuỳ thích từ 50 đến 500 triệu: phần mất đi vẫn không quá 0,05 phần trăm.
+Điều này đúng, và khi gặp may thì nó dùng được. Nhưng điện trở của thuỷ tinh không phải là hằng số. Khi lạnh, nó khác, và ở cái que kế tiếp, nó cũng khác. Độ dốc sẽ đi theo từng thay đổi ấy, và không ai thấy được. Với $10^{12}$ Ω, điện trở của thuỷ tinh có thể thay đổi tuỳ thích từ 50 đến 500 triệu: phần mất đi vẫn không quá 0,05 phần trăm.
 
 Đó là một cách nghĩ tốt về từng cái hộp của một máy đo. Một mất mát đã biết thì hiệu chỉnh được. Một mất mát tự nó thay đổi thì không. Vậy hãy dựng cái hộp sao cho mất mát ấy nhỏ.
 
@@ -54,7 +54,7 @@ Phía sau một trăm triệu ôm, chỉ một ít điện tích cũng đã là 
 Cùng một số đọc với một sợi dây trần và với một sợi dây nằm trong lưới kim loại, một mô hình. Một bàn tay cử động gần sợi dây ba lần. Giá trị trung bình thì như nhau.
 :::
 
-Cách chữa là một tấm lưới kim loại bọc quanh sợi dây. Lưới bắt lấy các điện tích, và sợi dây bên trong được yên. Đây chính là ý ở Chương 2: trước hết ngăn không cho nhiễu lọt vào, sau đó mới lấy trung bình. Vì lí do này, sợi cáp của que đo pH thì to, và nó ngắn.
+Cách chữa là một tấm lưới kim loại bọc quanh sợi dây. Lưới bắt lấy các điện tích, và sợi dây bên trong được yên. Đây chính là ý ở Chương 2: trước hết ngăn không cho nhiễu lọt vào, sau đó mới lấy trung bình. Vì lí do này, sợi cáp của que đo pH to, và nó cũng ngắn.
 
 ## Hãy chờ {#sec:sen-wait}
 

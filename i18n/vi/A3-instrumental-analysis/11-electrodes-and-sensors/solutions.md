@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Độ dốc là 59,2 mV cho một đơn vị, và $120{,}0/59{,}2 = 2{,}03$. Vậy pH là 9,03.
 2. Nó nằm ngoài khoảng giữa hai dung dịch đệm, và chưa ai kiểm tra đường thẳng ở đó. Sai số của các dung dịch đệm cũng lớn lên: 1 mV cho mỗi số đọc thành 0,035 ở đây và 0,021 ở pH 5.
 3. Dung dịch có pH 10. Nó cho biết đường ấy có thẳng không, và với 7 và 10 thì cái cốc nằm giữa hai dung dịch đệm.
-4. Không, nếu hai dung dịch đệm đã được đọc bằng chính cái que già ấy. Thang đo biết độ dốc của nó. Chỉ có sai số lớn thêm một chút.
+4. Không, nếu hai dung dịch đệm đã được đọc bằng chính cái que cũ ấy. Thang đo biết độ dốc của nó. Chỉ có sai số lớn thêm một chút.
 :::
 
 ::: answer chk:sen-poor-meter
@@ -39,7 +39,7 @@ reviewed_by: ""
 ::: answer chk:sen-volts-or-amperes
 1. A và D đọc điện áp. B và C đọc dòng điện.
 2. B và C. B dùng oxygen, và C dùng glucose.
-3. Với B. Trong nước đứng yên, chỗ trước lớp màng của nó cạn dần oxygen. C được đọc một lúc ngắn sau khi giọt chất lỏng đến, và giọt nhỏ ấy chưa kịp bị dùng hết.
+3. Với B. Trong nước đứng yên, chỗ trước lớp màng của nó cạn dần oxygen. C được đọc chỉ một lúc sau khi giọt chất lỏng đến, và giọt nhỏ ấy chưa kịp bị dùng hết.
 4. Với B và C, và với C thì chỉ ở phần thấp của đường cong. Ở A và D, tín hiệu đi theo logarit.
 :::
 
@@ -88,7 +88,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sen-volt-or-ampere
-*(a)* Hai đầu của khoảng cần đo cách nhau một trăm lần, và một đường thẳng bao được cả khoảng. Một milivôn là 4 phần trăm, nên 5 phần trăm thì vừa đủ với tới. Que phải được chỉnh trong cùng ngày.
+*(a)* Hai đầu của khoảng cần đo cách nhau một trăm lần, và một đường thẳng bao được cả khoảng. Một milivôn là 4 phần trăm, nên mức 5 phần trăm thì vừa đủ đạt được. Que phải được chỉnh trong cùng ngày.
 
 *(b)* Oxygen không có điện tích, và một sợi dây dùng hết được nó. Máy bơm của bể làm nước chuyển động.
 
@@ -112,17 +112,17 @@ reviewed_by: ""
 
 *(d)* $-12 - 150 = -162$ mV.
 
-*(e)* Với 1 mV cho mỗi số đọc, sai số là 0,03. Bể bơi cách cả hai giới hạn 0,2, gấp sáu lần sai số ấy. Một cái que già có thể trả lời một câu hỏi dễ. Một dung dịch đệm có pH cao hơn 7,4 sẽ làm câu trả lời chắc hơn.
+*(e)* Với 1 mV cho mỗi số đọc, sai số là 0,03. Bể bơi cách cả hai giới hạn 0,2, gấp sáu lần sai số ấy. Một cái que cũ có thể trả lời một câu hỏi dễ. Một dung dịch đệm có pH cao hơn 7,4 sẽ làm câu trả lời chắc hơn.
 :::
 
 ::: answer exr:sen-three-meters
-*(a)* 5,6 mV và pH 6,90; 98,6 mV và 5,33; 118,3 mV và 5,00. *(b)* Thuỷ tinh già, hoặc một điện cực so sánh đã dời đi. *(c)* Mỗi lần chỉ đổi một bộ phận.
+*(a)* 5,6 mV và pH 6,90; 98,6 mV và 5,33; 118,3 mV và 5,00. *(b)* Thuỷ tinh cũ, hoặc một điện cực so sánh đã dời đi. *(c)* Mỗi lần chỉ đổi một bộ phận.
 :::
 
 ::: solution exr:sen-three-meters
 *(a)* Các phần nhận được là $1/21 = 0{,}048$, $1/1{,}2 = 0{,}833$ và 1,000. Các điện áp là 5,6; 98,6 và 118,3 mV. Chia cho 59,16 thì chúng thấp hơn pH 7 là 0,10; 1,67 và 2,00 đơn vị.
 
-*(b)* Điện áp nhỏ hơn mức đúng 19,7 mV. Thuỷ tinh mệt mỏi, chỉ còn 83 phần trăm độ dốc, gây ra được điều này. Một điện cực so sánh đã dời đi 20 mV cũng thế. Một cái phích cắm ẩm là khả năng thứ ba.
+*(b)* Điện áp nhỏ hơn mức đúng 19,7 mV. Thuỷ tinh đã cũ, chỉ còn 83 phần trăm độ dốc, gây ra được điều này. Một điện cực so sánh đã dời đi 20 mV cũng thế. Một cái phích cắm ẩm là khả năng thứ ba.
 
 *(c)* Trước hết, nhúng que vào *hai* dung dịch đệm. Độ dốc kém thì nghi thuỷ tinh, phích cắm hoặc máy, còn cả đường dời đi thì nghi điện cực so sánh. Sau đó nối cái que thứ hai với cái máy thứ nhất. Nếu lỗi biến mất thì đó là do que. Đừng bao giờ đổi cả hai cùng một lúc.
 :::
@@ -154,7 +154,7 @@ Câu trả lời cho @exr:sen-hard-and-soft. Một dải 1 mV của số đọc 
 ::: solution exr:sen-never-still
 *(a)* $7{,}00 + (3{,}1 + 71{,}8)/57{,}6 = 8{,}30$, và $7{,}00 + (3{,}1 + 80{,}8)/57{,}6 = 8{,}46$.
 
-*(b)* Bước nào cũng là 1,8 mV. Trong nước mưa, mỗi bước bằng khoảng một phần ba bước trước nó. Một cái que đang tiến đến chỗ nghỉ thì đi những bước ngày càng nhỏ.
+*(b)* Bước nào cũng là 1,8 mV. Trong nước mưa, mỗi bước bằng khoảng một phần ba bước trước nó. Khi một cái que đang ổn định dần, các bước của nó ngày càng nhỏ.
 
 *(c)* Vậy chính mẫu đang thay đổi. Hãy nhúng que vào dung dịch đệm pH 7 trong một phút. Nếu nó chỉ 3,1 mV thì que không có lỗi.
 
@@ -168,7 +168,7 @@ Hãy viết điện áp của đường thẳng tại vị trí $t$ là $(1-t)E_
 :::
 
 ::: answer exr:sen-best-place
-*(b)* Ở chính giữa, với $1{,}22\,u/S$. *(c)* Ra ngoài đúng một khoảng cách nữa, tại $t = -1$ và $t = 2$. *(d)* Số 1 đầu tiên thành 0,01, và sai số chỉ giảm đi 1,7 lần.
+*(b)* Ở chính giữa, với $1{,}22\,u/S$. *(c)* Ở phía ngoài, cách dung dịch đệm gần nhất đúng một khoảng giữa hai dung dịch đệm, tại $t = -1$ và $t = 2$. *(d)* Số 1 đầu tiên thành 0,01, và sai số chỉ giảm đi 1,7 lần.
 :::
 
 ::: solution exr:sen-best-place
@@ -250,7 +250,7 @@ Với hai dung dịch đệm 7 và 4, cái hồ nằm ở $t = -0{,}6$. Giữa 7
 
 *(c)* $7{,}00 + 102{,}0/59{,}17 = 8{,}72$, và $7{,}00 + 102{,}0/56{,}67 = 8{,}80$.
 
-*(d)* Lời chào A làm con số bớt run, nhưng nó vẫn sai 0,08. Sai như thế lớn hơn mức cho phép 0,05. Lời chào B tìm ra lỗi và chữa nó. Bạn chịu mất con số ít run, và nhận thêm một việc nhỏ: dung dịch đệm pH 10 hút carbon dioxide từ không khí, nên nó phải mới.
+*(d)* Phương án A làm con số bớt dao động, nhưng nó vẫn sai 0,08. Sai như thế lớn hơn mức cho phép 0,05. Phương án B tìm ra lỗi và chữa nó. Bạn chịu mất con số ít dao động, và nhận thêm một việc nhỏ: dung dịch đệm pH 10 hút carbon dioxide từ không khí, nên nó phải mới.
 :::
 
 ::: hint exr:sen-hot-day-strip
@@ -262,11 +262,11 @@ Bốn phần trăm cho mỗi độ là một luỹ thừa, như trong một sổ
 :::
 
 ::: solution exr:sen-hot-day-strip
-*(a)* $1{,}04^{12} = 1{,}60$. Dòng điện quá lớn 60 phần trăm, nên thật ra có $8{,}0/1{,}60 = 5{,}0$ g/L.
+*(a)* $1{,}04^{12} = 1{,}60$. Dòng điện lớn hơn mức đúng 60 phần trăm, nên thật ra có $8{,}0/1{,}60 = 5{,}0$ g/L.
 
-*(b)* Bộ chọn: lớp có enzyme làm việc nhanh hơn. Máy điện không có lỗi. *Con số* sai vì thang đo được lập cho một ngày khác.
+*(b)* Bộ chọn: lớp có enzyme làm việc nhanh hơn. Máy đo dòng điện không có lỗi. *Con số* sai vì thang đo được lập cho một ngày khác.
 
-*(c)* Ở 32 °C, độ dốc là 60,55 mV, và pH 4 cho 181,6 mV. Máy chia cho 59,16 và chỉ 3,93. Đó là một lượng quá lớn 18 phần trăm. Như thế ít hại hơn 60 phần trăm của que thử.
+*(c)* Ở 32 °C, độ dốc là 60,55 mV, và pH 4 cho 181,6 mV. Máy chia cho 59,16 và chỉ 3,93. Lượng ấy lớn hơn mức đúng 18 phần trăm. Sai số này ít hại hơn mức 60 phần trăm của que thử.
 
 *(d)* Lập lại thang đo trong căn phòng nóng, với một dung dịch có lượng đường đã biết đặt cạnh nước quả. Hoặc đo nhiệt độ rồi chia cho hệ số đã biết. Cách thứ nhất tốt hơn, vì nó không cần mô hình nào.
 
@@ -284,7 +284,7 @@ Oxygen của một con sông có nhiều cây xanh từ đâu ra, và chuyện g
 ::: solution exr:sen-river-at-noon
 *(a)* $12{,}0/9{,}1 = 1{,}32$. Cây xanh tạo ra oxygen nhanh hơn oxygen thoát ra không khí (@sec:bod-day-and-night). Vậy tự nó, con số lớn hơn 100 phần trăm không phải là một lỗi.
 
-*(b)* Mức 0 của nó là một dòng điện nhỏ, gần như không có gì. Phòng thí nghiệm kiểm tra điều này bằng nước đã được lấy hết oxygen. Đây là mặt tốt của một cảm biến đo dòng điện: mức 0 của nó là một nơi bạn đến thăm được.
+*(b)* Mức 0 của nó là một dòng điện nhỏ, gần như không có gì. Phòng thí nghiệm kiểm tra điều này bằng nước đã được lấy hết oxygen. Đây là mặt tốt của một cảm biến đo dòng điện: bạn có thể tạo ra mức 0 của nó và đo được nó.
 
 *(c)* Không có cây thì không khí là nguồn duy nhất, và nó đưa nước đến nhiều nhất 9,1 mg/L. Động vật và bùn dùng mất một ít, nên sẽ còn ít hơn.
 

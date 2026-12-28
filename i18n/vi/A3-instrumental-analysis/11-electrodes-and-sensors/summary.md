@@ -12,7 +12,7 @@ Một điện cực là một bức tường biết so sánh, kèm một cái m�
 Bức tường, cái máy và thang đo, và một lỗi của mỗi thứ. Hai dung dịch đệm tìm ra lỗi thứ hai. Lỗi thứ ba cần thêm một dung dịch đệm ở ngoài hai dung dịch kia. Chỉ một mẫu có ion cạnh tranh mới tìm ra lỗi đầu tiên.
 :::
 
-- *Một cái màng so sánh hai bên.* Nó trả lời cho tỉ số của các hoạt độ, với 59,16 mV cho hệ số mười ở 25 °C và một điện tích (@def:sen-ion-selective và @law:sen-slope).
+- *Một cái màng so sánh hai bên.* Nó đáp lại tỉ số của các hoạt độ: với ion mang một điện tích ở 25 °C, tỉ số thay đổi mười lần thì điện áp thay đổi 59,16 mV (@def:sen-ion-selective và @law:sen-slope).
 - *Có hai điện cực*, vì một điện áp cần một mặt sàn. Cái gì làm sàn dời đi thì cũng làm con số dời đi (@sec:sen-floor).
 - *Mẫu là nguồn của chính nó.* Bộ chọn là cái màng, và đầu dò là một cái vôn kế (@sec:sen-five-boxes).
 - *Hai dung dịch đệm cho điểm 0 và độ dốc.* Sai số nhỏ nhất ở giữa chúng và lớn dần ra bên ngoài. Một dung dịch đệm thứ ba có thể nói không (@sec:sen-width-of-the-line).

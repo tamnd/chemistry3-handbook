@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn cần một cây bút chì, một cái thước và giấy. Máy đo pH và các dung dịch đệm của nó không phải là đồ trong bếp, nên chúng tôi cho bạn các số đọc. Chúng là một mô hình: chúng tôi tự đặt ra, với một cái que đã hơi già. **Chưa có người nào làm thử.**
+Bạn cần một cây bút chì, một cái thước và giấy. Máy đo pH và các dung dịch đệm của nó không phải là đồ trong bếp, nên chúng tôi cho bạn các số đọc. Chúng là một mô hình: chúng tôi tự đặt ra, với một cái que đã hơi cũ. **Chưa có người nào làm thử.**
 
 ## Hai dung dịch đệm và ba cốc {#sec:sen-pencil}
 
@@ -34,7 +34,7 @@ Sau nước chanh, que được tráng rồi nhúng vào nước mưa. Có ngư�
 4. **Các cốc.** Đọc cả ba giá trị pH trên vạch bạn đã kẻ. Rồi tính chúng. Bút chì của bạn cách máy tính bao xa?
 5. **Sai số.** Tìm vị trí $t$ của mỗi cốc giữa hai dung dịch đệm, và dùng @eq:sen-width.
 6. **Ai nằm ngoài?** Đánh dấu mỗi cốc không nằm giữa hai dung dịch đệm. Bạn sẽ mua dung dịch đệm nào cho cốc ấy?
-7. **Quá sớm.** Sau 10 s, bạn sẽ ghi pH nào cho cốc mưa? Khi ấy lượng acid sai gấp bao nhiêu lần?
+7. **Quá sớm.** Sau 10 s, bạn sẽ ghi pH nào cho cốc nước mưa? Khi ấy lượng acid sai gấp bao nhiêu lần?
 
 :::
 

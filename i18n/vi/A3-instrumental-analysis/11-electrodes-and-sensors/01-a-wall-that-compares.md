@@ -16,12 +16,12 @@ Các ion đi lang thang từ trái sang phải, vì ở bên trái có nhiều i
 Mười ion ở một bên và một ion ở bên kia. Các vòng tròn rỗng là những ion đi cặp với chúng. Có thêm vài ion đã sang bên kia: đó là các dấu cộng ở mặt phải, còn các dấu trừ là những ion đi cặp bị bỏ lại phía sau. Bây giờ điện áp giữa hai mặt tường giữ các ion khác lại.
 :::
 
-Điện áp này lớn bao nhiêu? Bạn đã biết định luật. Khi hai bên khác nhau mười lần, nó là 59,16 mV ở 25 °C, với ion mang một điện tích (@law:ele-nernst). Nó không hỏi có *bao nhiêu* ion. Một trăm so với mười cho cùng một điện áp như mười so với một. Bức tường trả lời cho một tỉ số.
+Điện áp này lớn bao nhiêu? Bạn đã biết định luật. Khi hai bên khác nhau mười lần, nó là 59,16 mV ở 25 °C, với ion mang một điện tích (@law:ele-nernst). Nó không hỏi có *bao nhiêu* ion. Một trăm so với mười cho cùng một điện áp như mười so với một. Bức tường chỉ đáp lại một tỉ số.
 
 Lớp da của bầu thuỷ tinh hơi khác: các ion hydrogen bám vào cả hai mặt mà không đi xuyên qua (@sec:wal-bulb). Kết quả thì như nhau. Mỗi mặt có một điện áp của riêng nó, và máy thấy hiệu của hai điện áp ấy.
 
 ::: definition def:sen-ion-selective (Điện cực chọn lọc ion) {lean="none: tên của một bộ phận"}
-**Điện cực chọn lọc ion** là một điện cực có cái màng trả lời chủ yếu cho một loại ion. Ở mặt trong của màng, hoạt độ của ion này luôn giữ nguyên. Vì vậy điện áp giữa hai mặt màng cho biết hoạt độ ở mặt ngoài.
+**Điện cực chọn lọc ion** là một điện cực có cái màng đáp ứng chủ yếu với một loại ion. Ở mặt trong của màng, hoạt độ của ion này luôn giữ nguyên. Vì vậy điện áp giữa hai mặt màng cho biết hoạt độ ở mặt ngoài.
 :::
 
 Màng có thể là thuỷ tinh, là tinh thể, hoặc là một miếng chất dẻo chứa một chất lỏng như dầu (@sec:elc-doors). Bầu thuỷ tinh đo pH là loại lâu đời nhất và được dùng nhiều nhất.
@@ -42,7 +42,7 @@ Hai pH khác nhau 3,90. Vậy trong mỗi lít, nước chanh có số ion hydro
 Một chiều cao cần một mặt sàn. Nếu sàn lún xuống một bậc thì ngọn đồi như cao thêm một bậc, và nhìn con số thì không ai thấy điều ấy.
 :::
 
-Vì vậy trong cùng một cốc phải có một điện cực thứ hai, và nó phải không để ý đến những gì có trong cốc. Một sợi dây bạc phủ silver chloride đứng trong dung dịch potassium chloride đặc, và một lỗ nhỏ cho dung dịch này chạm vào mẫu (@sec:sit-stores). Bên trong cái bầu cũng có một sợi dây như thế. Ở phần lớn các que, cả hai điện cực nằm trong một ống, cái nọ bao quanh cái kia.
+Vì vậy trong cùng một cốc phải có một điện cực thứ hai, và điện áp của nó không được phụ thuộc vào những gì có trong cốc. Một sợi dây bạc phủ silver chloride đứng trong dung dịch potassium chloride đặc, và một lỗ nhỏ cho dung dịch này chạm vào mẫu (@sec:sit-stores). Bên trong cái bầu cũng có một sợi dây như thế. Ở phần lớn các que, cả hai điện cực nằm trong một ống, cái nọ bao quanh cái kia.
 
 ::: figure fig:sen-inside-an-electrode {fig=a3-11-inside-an-electrode width=1}
 Mặt cắt của một cái que. Con số trong hộp là tổng của mọi thứ nằm giữa hai sợi dây. Khi bạn chuyển sang cốc khác, chỉ một phần được phép thay đổi: mặt ngoài của thuỷ tinh.
@@ -56,7 +56,7 @@ $$ E = K + \frac{RT \ln 10}{zF}\,\log_{10} a . $$ {#eq:sen-slope}
 Hằng số $K$ chứa mọi thứ phải giữ nguyên. Thừa số đứng trước logarit là độ dốc: 59,16 mV với $z = 1$ ở 25 °C, 29,58 mV với $z = 2$, và $-59{,}16$ mV với $z = -1$.
 :::
 
-Dấu có ý nghĩa của nó. Khi có nhiều ion dương hơn, điện áp đi lên. Khi có nhiều ion âm hơn, điện áp đi xuống (@fig:sen-slope-of-three-ions). Theo pH thì đường thẳng đi xuống, vì pH cao nghĩa là ít ion hydrogen.
+Dấu của độ dốc có ý nghĩa. Khi có nhiều ion dương hơn, điện áp đi lên. Khi có nhiều ion âm hơn, điện áp đi xuống (@fig:sen-slope-of-three-ions). Theo pH thì đường thẳng đi xuống, vì pH cao nghĩa là ít ion hydrogen.
 
 ::: figure fig:sen-slope-of-three-ions {fig=a3-11-slope-of-three-ions width=1}
 Ba điện cực hoàn hảo ở 25 °C. Mỗi đường thẳng có hằng số riêng, do chúng tôi chọn để chúng gặp nhau. Khi hoạt độ tăng mười lần, điện áp của potassium tăng 59 mV, của calcium tăng 30 mV và của fluoride giảm 59 mV.
