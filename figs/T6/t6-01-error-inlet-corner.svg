@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-01-error-inlet-corner from figs/T6/t6-01-error-inlet-corner.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-error-inlet-corner", "source": "figs/T6/t6-01-error-inlet-corner.py", "function": "way", "labels": [], "sha256": "82befa13c19d2d70c4a04afe16bc2a5f159ac779ac3657f993f9002dccef6777", "kind": "drawing", "alt": "Two stirred tanks. The left one has a cross: its liquid is dark at the side of the inlet and pale at the side of the outlet. The right one has a hook: its liquid has one pale colour everywhere, the colour of the outlet."}</metadata>
+<!-- figure t6-01-error-inlet-corner from figs/T6/t6-01-error-inlet-corner.py, function way; fig:tnk-error-inlet-corner -->
+<metadata id="m3-figure">{"name": "t6-01-error-inlet-corner", "source": "figs/T6/t6-01-error-inlet-corner.py", "function": "way", "labels": ["fig:tnk-error-inlet-corner"], "sha256": "82befa13c19d2d70c4a04afe16bc2a5f159ac779ac3657f993f9002dccef6777", "kind": "drawing", "alt": "Two stirred tanks. The left one has a cross: its liquid is dark at the side of the inlet and pale at the side of the outlet. The right one has a hook: its liquid has one pale colour everywhere, the colour of the outlet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

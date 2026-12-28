@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="237.67pt" viewBox="0 0 373.06 237.67">
-<!-- figure t6-01-lab-squares from figs/T6/t6-01-lab-squares.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-lab-squares", "source": "figs/T6/t6-01-lab-squares.py", "function": "way", "labels": [], "sha256": "65b20645c21cdc3163fd7d9367ee0293641de52a237b62b3dc9e332e7c14c240", "kind": "graph", "alt": "Two curves of c zero over r on squared paper, from 0 to 90 percent conversion and from 0 to 10 units. Curve 1 begins at 1 and rises to 10. Curve 2 begins at 10, falls to 3.6 near 45 percent and rises to 6 at 80 percent. One square is a tenth of the conversion wide and one unit high."}</metadata>
+<!-- figure t6-01-lab-squares from figs/T6/t6-01-lab-squares.py, function way; fig:tnk-lab-squares -->
+<metadata id="m3-figure">{"name": "t6-01-lab-squares", "source": "figs/T6/t6-01-lab-squares.py", "function": "way", "labels": ["fig:tnk-lab-squares"], "sha256": "65b20645c21cdc3163fd7d9367ee0293641de52a237b62b3dc9e332e7c14c240", "kind": "graph", "alt": "Two curves of c zero over r on squared paper, from 0 to 90 percent conversion and from 0 to 10 units. Curve 1 begins at 1 and rises to 10. Curve 2 begins at 10, falls to 3.6 near 45 percent and rises to 6 at 80 percent. One square is a tenth of the conversion wide and one unit high."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

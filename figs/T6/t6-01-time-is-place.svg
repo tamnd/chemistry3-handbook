@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure t6-01-time-is-place from figs/T6/t6-01-time-is-place.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-time-is-place", "source": "figs/T6/t6-01-time-is-place.py", "function": "way", "labels": [], "sha256": "ab1d9f1a6a262dbdf1e8826611251b1e952e9f0ec3333ca1245e1e6f21578eed", "kind": "graph", "alt": "Two graphs with the same falling curve. Left, the share of A in a batch against the time in minutes, from 0 to 10. Right, the share of A in a tube against the place, from 0 to 10 metres, when the liquid runs one metre in a minute."}</metadata>
+<!-- figure t6-01-time-is-place from figs/T6/t6-01-time-is-place.py, function way; fig:tnk-time-is-place -->
+<metadata id="m3-figure">{"name": "t6-01-time-is-place", "source": "figs/T6/t6-01-time-is-place.py", "function": "way", "labels": ["fig:tnk-time-is-place"], "sha256": "b4d8e60cb11f36d6232a1282a2fab93563243e6e8a8c488cb5735b62ebccc573", "kind": "graph", "alt": "Two graphs with the same falling curve. Left, the share of A in a batch against the time in minutes, from 0 to 10. Right, the share of A in a tube against the place, from 0 to 10 metres, when the liquid runs one metre in a minute."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

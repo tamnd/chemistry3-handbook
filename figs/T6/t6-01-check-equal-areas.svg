@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure t6-01-check-equal-areas from figs/T6/t6-01-check-equal-areas.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-check-equal-areas", "source": "figs/T6/t6-01-check-equal-areas.py", "function": "way", "labels": [], "sha256": "85b543f9b36ab6ba93d99faf870b6dc8af5c4d891a7d2f69d65bbe51131f3e0d", "kind": "graph", "alt": "Three small graphs of one over the rate against the conversion. In P the curve rises. In Q it is level. In R it falls."}</metadata>
+<!-- figure t6-01-check-equal-areas from figs/T6/t6-01-check-equal-areas.py, function way; fig:tnk-check-equal-areas -->
+<metadata id="m3-figure">{"name": "t6-01-check-equal-areas", "source": "figs/T6/t6-01-check-equal-areas.py", "function": "way", "labels": ["fig:tnk-check-equal-areas"], "sha256": "85b543f9b36ab6ba93d99faf870b6dc8af5c4d891a7d2f69d65bbe51131f3e0d", "kind": "graph", "alt": "Three small graphs of one over the rate against the conversion. In P the curve rises. In Q it is level. In R it falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

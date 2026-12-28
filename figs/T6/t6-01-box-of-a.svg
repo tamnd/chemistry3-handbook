@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t6-01-box-of-a from figs/T6/t6-01-box-of-a.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-box-of-a", "source": "figs/T6/t6-01-box-of-a.py", "function": "way", "labels": [], "sha256": "ef47b454ac108445220dc797bfab5af01aa8f6780d489a86c6849b43156f8c02", "kind": "drawing", "alt": "A dotted box around a stirred tank. An arrow brings in the volume flow times the concentration of the feed, an arrow takes out the volume flow times the concentration in the tank. Inside, the rate times the volume is used up. In the tank and in the outlet stands the same concentration c."}</metadata>
+<!-- figure t6-01-box-of-a from figs/T6/t6-01-box-of-a.py, function way; fig:tnk-box-of-a -->
+<metadata id="m3-figure">{"name": "t6-01-box-of-a", "source": "figs/T6/t6-01-box-of-a.py", "function": "way", "labels": ["fig:tnk-box-of-a"], "sha256": "ae1dfb0798c36b5dd5916c0f81b668b77a7740b2d4c7fdae14c47d03295a1f0d", "kind": "drawing", "alt": "A dotted box around a stirred tank. An arrow brings in the volume flow times the concentration of the feed, an arrow takes out the volume flow times the concentration in the tank. Inside, the rate times the volume is used up. In the tank and in the outlet stands the same concentration c."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
-<!-- figure t6-01-one-slice from figs/T6/t6-01-one-slice.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-one-slice", "source": "figs/T6/t6-01-one-slice.py", "function": "way", "labels": [], "sha256": "c4056bb91ff20a1e0d34dc9756421fe9f027d4ba0d56137d8e485cbb5102fe80", "kind": "drawing", "alt": "A tube whose colour fades from left to right. One thin slice is marked and drawn large above. The volume flow times c goes in at its left side, the volume flow times a slightly smaller c goes out at its right side, and the rate times the small volume is used up inside."}</metadata>
+<!-- figure t6-01-one-slice from figs/T6/t6-01-one-slice.py, function way; fig:tnk-one-slice -->
+<metadata id="m3-figure">{"name": "t6-01-one-slice", "source": "figs/T6/t6-01-one-slice.py", "function": "way", "labels": ["fig:tnk-one-slice"], "sha256": "b0f1de0e7ece00fd08a5ae8ce64dc1ce944e7ea7b31de59d19aed30a13fff330", "kind": "drawing", "alt": "A tube whose colour fades from left to right. One thin slice is marked and drawn large above. The volume flow times c goes in at its left side, the volume flow times a slightly smaller c goes out at its right side, and the rate times the small volume is used up inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-01-feed-jumps-down from figs/T6/t6-01-feed-jumps-down.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-feed-jumps-down", "source": "figs/T6/t6-01-feed-jumps-down.py", "function": "way", "labels": [], "sha256": "f7f16d15320bd17aba2602562f4e93778765ee63e5ccc1341220fdb85fb97801", "kind": "graph", "alt": "The concentration of A against the place on the way, from the feed pipe through the vessel to the outlet. In the tank it falls at once from 1 to one third and stays level. In the tube it falls along a curve from 1 to 0.14."}</metadata>
+<!-- figure t6-01-feed-jumps-down from figs/T6/t6-01-feed-jumps-down.py, function way; fig:tnk-feed-jumps-down -->
+<metadata id="m3-figure">{"name": "t6-01-feed-jumps-down", "source": "figs/T6/t6-01-feed-jumps-down.py", "function": "way", "labels": ["fig:tnk-feed-jumps-down"], "sha256": "b65fd7bcb1937cba156cf23008bab7ed481bf7c921056a61cd87c7ab577075c8", "kind": "graph", "alt": "The concentration of A against the place on the way, from the feed pipe through the vessel to the outlet. In the tank it falls at once from 1 to one third and stays level. In the tube it falls along a curve from 1 to 0.14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

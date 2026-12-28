@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
-<!-- figure t6-01-three-views-vessel from figs/T6/t6-01-three-views-vessel.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-three-views-vessel", "source": "figs/T6/t6-01-three-views-vessel.py", "function": "way", "labels": [], "sha256": "b9e27b9818e890783eddae7d6dc06a444067eb3a520853065646f9abb6c938c3", "kind": "three-views", "alt": "Three views of a stirred tank. What you see: a pot with a stirrer, a stream comes in at the top and one leaves at the side. What the molecules do: ten A and twenty B are spread evenly, in the pot and in the outlet. What the symbols say: what comes in minus what goes out minus what reacts is zero."}</metadata>
+<!-- figure t6-01-three-views-vessel from figs/T6/t6-01-three-views-vessel.py, function way; fig:tnk-three-views-vessel -->
+<metadata id="m3-figure">{"name": "t6-01-three-views-vessel", "source": "figs/T6/t6-01-three-views-vessel.py", "function": "way", "labels": ["fig:tnk-three-views-vessel"], "sha256": "1322657101478489ad10b915eea77137bc0eb2bcda08d260afd8cc342cffe80d", "kind": "three-views", "alt": "Three views of a stirred tank. What you see: a pot with a stirrer, a stream comes in at the top and one leaves at the side. What the molecules do: ten A and twenty B are spread evenly, in the pot and in the outlet. What the symbols say: what comes in minus what goes out minus what reacts is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

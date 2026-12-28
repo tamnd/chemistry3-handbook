@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t6-01-three-vessels from figs/T6/t6-01-three-vessels.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-three-vessels", "source": "figs/T6/t6-01-three-vessels.py", "function": "way", "labels": [], "sha256": "6703c5739a62220b2113166fadd9729223b8232bce57081a312445b0a39ecf3d", "kind": "apparatus", "alt": "The three ideal vessels, cut open and not to scale. A batch is a pot with a stirrer and no pipes. A stirred tank has a pipe in and a pipe out and one pale colour everywhere. A tube has a strong colour at its inlet that fades along the way to the outlet."}</metadata>
+<!-- figure t6-01-three-vessels from figs/T6/t6-01-three-vessels.py, function way; fig:tnk-three-vessels -->
+<metadata id="m3-figure">{"name": "t6-01-three-vessels", "source": "figs/T6/t6-01-three-vessels.py", "function": "way", "labels": ["fig:tnk-three-vessels"], "sha256": "a1ca4eb0ed376831eb5b31b1361900a67a45470351fe3a2d482bcba34c87c19e", "kind": "apparatus", "alt": "The three ideal vessels, cut open and not to scale. A batch is a pot with a stirrer and no pipes. A stirred tank has a pipe in and a pipe out and one pale colour everywhere. A tube has a strong colour at its inlet that fades along the way to the outlet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.4pt" height="216.61pt" viewBox="0 0 355.4 216.61">
-<!-- figure t6-01-table-of-slices from figs/T6/t6-01-table-of-slices.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-table-of-slices", "source": "figs/T6/t6-01-table-of-slices.py", "function": "way", "labels": [], "sha256": "ddb0b7b14bf964ee2b3535e54422334430c45223b02b21ec79bccd9825fa75be", "kind": "graph", "alt": "The share of A against k tau from 0 to 2. A smooth curve falls to 0.135. Ten steps with the rate of the start of each slice end lower, at 0.107. Ten steps with the rate of the end of each slice end higher, at 0.162. The smooth curve runs between them."}</metadata>
+<!-- figure t6-01-table-of-slices from figs/T6/t6-01-table-of-slices.py, function way; fig:tnk-table-of-slices -->
+<metadata id="m3-figure">{"name": "t6-01-table-of-slices", "source": "figs/T6/t6-01-table-of-slices.py", "function": "way", "labels": ["fig:tnk-table-of-slices"], "sha256": "ddb0b7b14bf964ee2b3535e54422334430c45223b02b21ec79bccd9825fa75be", "kind": "graph", "alt": "The share of A against k tau from 0 to 2. A smooth curve falls to 0.135. Ten steps with the rate of the start of each slice end lower, at 0.107. Ten steps with the rate of the end of each slice end higher, at 0.162. The smooth curve runs between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

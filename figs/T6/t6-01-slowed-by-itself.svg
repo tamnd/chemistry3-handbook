@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-01-slowed-by-itself from figs/T6/t6-01-slowed-by-itself.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-slowed-by-itself", "source": "figs/T6/t6-01-slowed-by-itself.py", "function": "way", "labels": [], "sha256": "41dcaa93a386d8d63ac73484a304223c2e08a0d5c359528ae89885d7afc01e8c", "kind": "graph", "alt": "Left, the rate against the share of A that is left. From the right end it rises while A gets less, has its top when a fifth is left, and then falls to zero. Right, one over the rate against the conversion. It falls from 36 to 20 at 80 percent and then shoots up. A tank to 80 percent takes 16, a tube 21.6."}</metadata>
+<!-- figure t6-01-slowed-by-itself from figs/T6/t6-01-slowed-by-itself.py, function way; fig:tnk-slowed-by-itself -->
+<metadata id="m3-figure">{"name": "t6-01-slowed-by-itself", "source": "figs/T6/t6-01-slowed-by-itself.py", "function": "way", "labels": ["fig:tnk-slowed-by-itself"], "sha256": "41dcaa93a386d8d63ac73484a304223c2e08a0d5c359528ae89885d7afc01e8c", "kind": "graph", "alt": "Left, the rate against the share of A that is left. From the right end it rises while A gets less, has its top when a fifth is left, and then falls to zero. Right, one over the rate against the conversion. It falls from 36 to 20 at 80 percent and then shoots up. A tank to 80 percent takes 16, a tube 21.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

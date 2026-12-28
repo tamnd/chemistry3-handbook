@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t6-01-check-corner-of-a-tank from figs/T6/t6-01-check-corner-of-a-tank.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-check-corner-of-a-tank", "source": "figs/T6/t6-01-check-corner-of-a-tank.py", "function": "way", "labels": [], "sha256": "0c798d592c06fe989e018a3368a8895cc7cb727759e324f20e76c06d1924b845", "kind": "drawing", "alt": "A stirred tank with five letters. P is in the pipe of the feed. Q is in the liquid close under the feed, R at the bottom in the far corner, S beside the stirrer, T in the outlet pipe. All the liquid in the tank has one colour."}</metadata>
+<!-- figure t6-01-check-corner-of-a-tank from figs/T6/t6-01-check-corner-of-a-tank.py, function way; fig:tnk-check-corner-of-a-tank -->
+<metadata id="m3-figure">{"name": "t6-01-check-corner-of-a-tank", "source": "figs/T6/t6-01-check-corner-of-a-tank.py", "function": "way", "labels": ["fig:tnk-check-corner-of-a-tank"], "sha256": "2225d608640eae4ca742ad20c0678566f9f86a8cfb778825b1de7aa2e946295f", "kind": "drawing", "alt": "A stirred tank with five letters. P is in the pipe of the feed. Q is in the liquid close under the feed, R at the bottom in the far corner, S beside the stirrer, T in the outlet pipe. All the liquid in the tank has one colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

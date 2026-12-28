@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-01-place-the-cut from figs/T6/t6-01-place-the-cut.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-place-the-cut", "source": "figs/T6/t6-01-place-the-cut.py", "function": "way", "labels": [], "sha256": "6b885577b24961df58d53119aba8af5fe69925cd12923552fd3fa8160eb18c35", "kind": "graph", "alt": "The volume of a tank and a tube together, for 90 percent at the end, against the conversion at which the stream goes from the tank to the tube. With no tank it is 6.8. It falls to 4.2 near 50 percent, is nearly flat between 30 and 65 percent, and rises to 10 when the tank does everything."}</metadata>
+<!-- figure t6-01-place-the-cut from figs/T6/t6-01-place-the-cut.py, function way; fig:tnk-place-the-cut -->
+<metadata id="m3-figure">{"name": "t6-01-place-the-cut", "source": "figs/T6/t6-01-place-the-cut.py", "function": "way", "labels": ["fig:tnk-place-the-cut"], "sha256": "6b885577b24961df58d53119aba8af5fe69925cd12923552fd3fa8160eb18c35", "kind": "graph", "alt": "The volume of a tank and a tube together, for 90 percent at the end, against the conversion at which the stream goes from the tank to the tube. With no tank it is 6.8. It falls to 4.2 near 50 percent, is nearly flat between 30 and 65 percent, and rises to 10 when the tank does everything."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

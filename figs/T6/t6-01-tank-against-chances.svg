@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure t6-01-tank-against-chances from figs/T6/t6-01-tank-against-chances.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-tank-against-chances", "source": "figs/T6/t6-01-tank-against-chances.py", "function": "way", "labels": [], "sha256": "e0b3bee199fb1b2370ece71bcc9f702055cab453ee115b0cea7b8431bd840983", "kind": "graph", "alt": "The conversion of a stirred tank against k times tau from 0 to 10. The curve rises fast and then slower and slower: 50 percent at 1, 67 at 2, 80 at 4, 90 at 9. It never reaches the line of 100 percent."}</metadata>
+<!-- figure t6-01-tank-against-chances from figs/T6/t6-01-tank-against-chances.py, function way; fig:tnk-tank-against-chances -->
+<metadata id="m3-figure">{"name": "t6-01-tank-against-chances", "source": "figs/T6/t6-01-tank-against-chances.py", "function": "way", "labels": ["fig:tnk-tank-against-chances"], "sha256": "e0b3bee199fb1b2370ece71bcc9f702055cab453ee115b0cea7b8431bd840983", "kind": "graph", "alt": "The conversion of a stirred tank against k times tau from 0 to 10. The curve rises fast and then slower and slower: 50 percent at 1, 67 at 2, 80 at 4, 90 at 9. It never reaches the line of 100 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

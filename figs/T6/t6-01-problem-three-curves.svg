@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure t6-01-problem-three-curves from figs/T6/t6-01-problem-three-curves.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-problem-three-curves", "source": "figs/T6/t6-01-problem-three-curves.py", "function": "way", "labels": [], "sha256": "32b09c31aad618d82ce4c0a05a7039f94fc685f5e46ad6dc499cab0abaaca47f", "kind": "graph", "alt": "Three curves of c zero over r against the conversion, on a grid, all from 1 at the start. At 60 percent the lowest stands at 1.6, the middle one at 2.5 and the highest at 6.3."}</metadata>
+<!-- figure t6-01-problem-three-curves from figs/T6/t6-01-problem-three-curves.py, function way; fig:tnk-problem-three-curves -->
+<metadata id="m3-figure">{"name": "t6-01-problem-three-curves", "source": "figs/T6/t6-01-problem-three-curves.py", "function": "way", "labels": ["fig:tnk-problem-three-curves"], "sha256": "32b09c31aad618d82ce4c0a05a7039f94fc685f5e46ad6dc499cab0abaaca47f", "kind": "graph", "alt": "Three curves of c zero over r against the conversion, on a grid, all from 1 at the start. At 60 percent the lowest stands at 1.6, the middle one at 2.5 and the highest at 6.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

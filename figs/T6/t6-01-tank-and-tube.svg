@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-01-tank-and-tube from figs/T6/t6-01-tank-and-tube.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t6-01-tank-and-tube", "source": "figs/T6/t6-01-tank-and-tube.py", "function": "way", "labels": [], "sha256": "55ce9e0573afcaf6d952a07fc4b881fd0060c42a4fcc7e7e84d51f3d2f54d5cf", "kind": "graph", "alt": "The conversion against k times tau from 0 to 6 for both vessels. The tube is always higher. At 2 chances the tube has 86 percent and the tank 67. At 6 the tube has nearly 100 and the tank 86."}</metadata>
+<!-- figure t6-01-tank-and-tube from figs/T6/t6-01-tank-and-tube.py, function way; fig:tnk-tank-and-tube -->
+<metadata id="m3-figure">{"name": "t6-01-tank-and-tube", "source": "figs/T6/t6-01-tank-and-tube.py", "function": "way", "labels": ["fig:tnk-tank-and-tube"], "sha256": "55ce9e0573afcaf6d952a07fc4b881fd0060c42a4fcc7e7e84d51f3d2f54d5cf", "kind": "graph", "alt": "The conversion against k times tau from 0 to 6 for both vessels. The tube is always higher. At 2 chances the tube has 86 percent and the tank 67. At 6 the tube has nearly 100 and the tank 86."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
