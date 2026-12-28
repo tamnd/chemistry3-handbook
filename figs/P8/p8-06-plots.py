@@ -1,7 +1,24 @@
 """P8, Chapter 6: the graphs from the open isotherms and from the results of the 61 laboratories."""
 
-from _p8_gas import areas, bet, between, betsi, line, nitrogen, window
-from _p8_seats import BACK, FULL, GREY, INK, OTHER, PRICE, PULL, PUSH, SEAT, Plot, figure, lines, np, page, tint, words
+from _p8_gas import areas, bet, betsi, between, line, nitrogen, window
+from _p8_seats import (
+    BACK,
+    FULL,
+    GREY,
+    INK,
+    OTHER,
+    PRICE,
+    PULL,
+    PUSH,
+    SEAT,
+    Plot,
+    figure,
+    lines,
+    np,
+    page,
+    tint,
+    words,
+)
 
 SILICA = nitrogen("silica")
 

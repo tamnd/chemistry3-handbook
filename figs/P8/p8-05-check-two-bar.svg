@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
-<!-- figure p8-05-check-two-bar from figs/P8/p8-05-plots.py, function two_bar; no label -->
-<metadata id="m3-figure">{"name": "p8-05-check-two-bar", "source": "figs/P8/p8-05-plots.py", "function": "two_bar", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "A curve of the share against pressure with K of 1 per bar. At 1 bar it is at one half, at 2 bar at two thirds, at 3 bar at three quarters, at 9 bar at nine tenths."}</metadata>
+<!-- figure p8-05-check-two-bar from figs/P8/p8-05-plots.py, function two_bar; fig:sts-check-two-bar -->
+<metadata id="m3-figure">{"name": "p8-05-check-two-bar", "source": "figs/P8/p8-05-plots.py", "function": "two_bar", "labels": ["fig:sts-check-two-bar"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "A curve of the share against pressure with K of 1 per bar. At 1 bar it is at one half, at 2 bar at two thirds, at 3 bar at three quarters, at 9 bar at nine tenths."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

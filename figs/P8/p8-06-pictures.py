@@ -1,7 +1,9 @@
 """P8, Chapter 6: the drawings."""
 
+import itertools
 import random
 
+from _p8_gas import bet
 from _p8_seats import (
     BACK,
     FULL,
@@ -21,13 +23,11 @@ from _p8_seats import (
     math,
     np,
     page,
-    solid,
     tint,
     towers,
     way,
     words,
 )
-from _p8_gas import bet
 
 
 def heap(c, x, y, wide, high, seed=3):
@@ -207,7 +207,7 @@ def metres(c):
     page(c, FULL, 2.2)
     chain(c, ((("$2.22\\times10^{-3}$", "mol in a gram"), 3.4, SEAT), (("$\\times\\ 6.022\\times10^{23}$", "per mole"), 3.2, None), (("$1.34\\times10^{21}$", "molecules"), 3.2, SEAT)), 4.3)
     chain(c, ((("$1.34\\times10^{21}$", "molecules"), 3.4, SEAT), (("$\\times\\ 0.162\\times10^{-18}$", "m² for each"), 3.2, None), (("217 m²", "in a gram"), 3.2, PULL)), 1.4)
-    lines(c, 10.4, 4.6, ["count them:", "more than all", "people on Earth,", "many times over"], color=GREY)
+    lines(c, 10.4, 4.6, ["count them:", "a hundred billion", "for each person", "on Earth"], color=GREY)
     lines(c, 10.4, 1.6, ["lay them out,", "one deep"], color=GREY)
 
 
@@ -218,7 +218,7 @@ def units(c):
     page(c, FULL, 1.6)
     card(c, 0.3, 1.4, 13.1, 3.3, color=GREY, fill="#FFFDF5")
     words(c, 6.7, 2.35, "$2.22\\times10^{-3}\\ \\times\\ 6.022\\times10^{23}\\ \\times\\ 0.162\\ =\\ 2\\times10^{20}$ m² in a gram ?")
-    words(c, 6.7, 0.7, "This is about 40 percent of the surface of the Earth.", color=PRICE)
+    words(c, 6.7, 0.7, "The Earth has a surface of $5\\times10^{14}$ m².", color=PRICE)
 
 
 @figure("p8-06-four-rules", size=(FULL, 3.4), aspect="auto", kind="drawing",
@@ -300,7 +300,7 @@ def coast(c):
         amp = 0.5
         for _ in range(n):
             q = []
-            for a, b in zip(p, p[1:], strict=False):
+            for a, b in itertools.pairwise(p):
                 q += [a, (a + b) / 2 + rng.uniform(-amp, amp)]
             p = [*q, p[-1]]
             amp *= 0.56

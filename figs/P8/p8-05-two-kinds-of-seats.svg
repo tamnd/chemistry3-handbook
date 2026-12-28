@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure p8-05-two-kinds-of-seats from figs/P8/p8-05-plots.py, function two_kinds; no label -->
-<metadata id="m3-figure">{"name": "p8-05-two-kinds-of-seats", "source": "figs/P8/p8-05-plots.py", "function": "two_kinds", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "A curve that is the sum of two. Few strong seats fill at once and stay level at 2. Many weak seats rise slowly. The sum rises steeply first and then slowly."}</metadata>
+<!-- figure p8-05-two-kinds-of-seats from figs/P8/p8-05-plots.py, function two_kinds; fig:sts-two-kinds -->
+<metadata id="m3-figure">{"name": "p8-05-two-kinds-of-seats", "source": "figs/P8/p8-05-plots.py", "function": "two_kinds", "labels": ["fig:sts-two-kinds"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "A curve that is the sum of two. Few strong seats fill at once and stay level at 2. Many weak seats rise slowly. The sum rises steeply first and then slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

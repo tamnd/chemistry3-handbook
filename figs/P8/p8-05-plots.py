@@ -1,7 +1,23 @@
 """P8, Chapter 5: the graphs. Stay time, two rates, what K does, the open data on butane, the heat, two gases, two kinds of seats, a power law."""
 
 from _p8_gas import GAS, butane, heat, isostere, langmuir, line, theta
-from _p8_seats import FULL, GREY, INK, OTHER, PRICE, PULL, SEAT, Plot, figure, lines, math, np, page, way, words
+from _p8_seats import (
+    FULL,
+    GREY,
+    INK,
+    OTHER,
+    PRICE,
+    PULL,
+    SEAT,
+    Plot,
+    figure,
+    lines,
+    math,
+    np,
+    page,
+    way,
+    words,
+)
 
 LAWS = ((298, INK, "solid"), (323, SEAT, "dashed"), (348, PRICE, "solid"))
 

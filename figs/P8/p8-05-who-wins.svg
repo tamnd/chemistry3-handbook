@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure p8-05-who-wins from figs/P8/p8-05-plots.py, function wins; no label -->
-<metadata id="m3-figure">{"name": "p8-05-who-wins", "source": "figs/P8/p8-05-plots.py", "function": "wins", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "Shares of two gases on one surface. Gas A stays at 1 bar and gas B rises from 0 to 5 bar. The share of A falls from 0.5 to 0.17 when B holds as strongly, and to 0.04 when B holds five times as strongly."}</metadata>
+<!-- figure p8-05-who-wins from figs/P8/p8-05-plots.py, function wins; fig:sts-who-wins -->
+<metadata id="m3-figure">{"name": "p8-05-who-wins", "source": "figs/P8/p8-05-plots.py", "function": "wins", "labels": ["fig:sts-who-wins"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "Shares of two gases on one surface. Gas A stays at 1 bar and gas B rises from 0 to 5 bar. The share of A falls from 0.5 to 0.17 when B holds as strongly, and to 0.04 when B holds five times as strongly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="205.27pt" viewBox="0 0 368.75 205.27">
-<!-- figure p8-05-time-to-stay from figs/P8/p8-05-plots.py, function stay; no label -->
-<metadata id="m3-figure">{"name": "p8-05-time-to-stay", "source": "figs/P8/p8-05-plots.py", "function": "stay", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "The time that a molecule stays against its hold, at 25 degrees Celsius and at 100. The time axis goes in powers of ten from a picosecond to a thousand years. The lines are straight. At 25 degrees 40 kilojoules per mole give a microsecond, 80 give ten seconds and 120 give three years."}</metadata>
+<!-- figure p8-05-time-to-stay from figs/P8/p8-05-plots.py, function stay; fig:sts-stay -->
+<metadata id="m3-figure">{"name": "p8-05-time-to-stay", "source": "figs/P8/p8-05-plots.py", "function": "stay", "labels": ["fig:sts-stay"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "The time that a molecule stays against its hold, at 25 degrees Celsius and at 100. The time axis goes in powers of ten from a picosecond to a thousand years. The lines are straight. At 25 degrees 40 kilojoules per mole give a microsecond, 80 give ten seconds and 120 give three years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

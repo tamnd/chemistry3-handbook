@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure p8-05-butane-points from figs/P8/p8-05-plots.py, function points; no label -->
-<metadata id="m3-figure">{"name": "p8-05-butane-points", "source": "figs/P8/p8-05-plots.py", "function": "points", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "Measured uptake of butane on a carbon against pressure up to 2.3 bar at 298, 323 and 348 kelvin. All three rise steeply and then more slowly. The warmer the carbon, the lower the curve."}</metadata>
+<!-- figure p8-05-butane-points from figs/P8/p8-05-plots.py, function points; fig:sts-butane-points -->
+<metadata id="m3-figure">{"name": "p8-05-butane-points", "source": "figs/P8/p8-05-plots.py", "function": "points", "labels": ["fig:sts-butane-points"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "Measured uptake of butane on a carbon against pressure up to 2.3 bar at 298, 323 and 348 kelvin. All three rise steeply and then more slowly. The warmer the carbon, the lower the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

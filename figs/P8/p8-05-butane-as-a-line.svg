@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.5pt" height="198.07pt" viewBox="0 0 370.5 198.07">
-<!-- figure p8-05-butane-as-a-line from figs/P8/p8-05-plots.py, function as_line; no label -->
-<metadata id="m3-figure">{"name": "p8-05-butane-as-a-line", "source": "figs/P8/p8-05-plots.py", "function": "as_line", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "Pressure divided by uptake against pressure for butane at three temperatures. The points lie close to three rising straight lines."}</metadata>
+<!-- figure p8-05-butane-as-a-line from figs/P8/p8-05-plots.py, function as_line; fig:sts-butane-line -->
+<metadata id="m3-figure">{"name": "p8-05-butane-as-a-line", "source": "figs/P8/p8-05-plots.py", "function": "as_line", "labels": ["fig:sts-butane-line"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "Pressure divided by uptake against pressure for butane at three temperatures. The points lie close to three rising straight lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

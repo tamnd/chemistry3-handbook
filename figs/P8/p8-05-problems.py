@@ -1,6 +1,21 @@
 """P8, Chapter 5: the graphs of the problems. All points in them are invented."""
 
-from _p8_seats import FULL, GREY, INK, PRICE, PULL, Plot, figure, lines, np, page, solid, ball, way, words
+from _p8_seats import (
+    FULL,
+    GREY,
+    INK,
+    PRICE,
+    PULL,
+    Plot,
+    ball,
+    figure,
+    lines,
+    np,
+    page,
+    solid,
+    way,
+    words,
+)
 
 
 @figure("p8-05-problem-read-a-line", size=(FULL, 2.5), aspect="auto", kind="graph",

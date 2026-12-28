@@ -46,10 +46,11 @@ def lamp(c, x, y, r, free, stuck, glow, seed):
     k = np.linspace(-1, 1, 41)
     c.path([(x + 0.42 * r * u, y + 0.1 * r + 0.1 * r * math.cos(9 * math.pi * u / 2) * (1 if abs(u) < 1 else 0)) for u in k], color=HOT if glow else GREY, width=2.2)
     rng = random.Random(seed)
-    put = []
+    put, gap = [], 0.3 * r
     while len(put) < free:
+        gap *= 0.998                            # the space is small, so the molecules may come nearer after each try
         a, b = rng.uniform(-0.8, 0.8) * r, rng.uniform(-0.75, 0.8) * r
-        if math.hypot(a, b) > 0.8 * r or (abs(a) < 0.55 * r and -r < b < 0.32 * r) or any(math.hypot(a - u, b - v) < 0.3 * r for u, v in put):
+        if math.hypot(a, b) > 0.8 * r or (abs(a) < 0.55 * r and -r < b < 0.32 * r) or any(math.hypot(a - u, b - v) < gap for u, v in put):
             continue
         put.append((a, b))
         t = rng.uniform(0, math.pi)

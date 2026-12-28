@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure p8-05-heat-falls-with-filling from figs/P8/p8-05-plots.py, function falls; no label -->
-<metadata id="m3-figure">{"name": "p8-05-heat-falls-with-filling", "source": "figs/P8/p8-05-plots.py", "function": "falls", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "The heat of adsorption of butane against uptake. It is near 31.5 kilojoules per mole from 3 to 5 millimoles per gram and falls to 27.9 at 8.5. A dashed line at 22.4 marks the heat that butane gives when it becomes a liquid."}</metadata>
+<!-- figure p8-05-heat-falls-with-filling from figs/P8/p8-05-plots.py, function falls; fig:sts-heat-falls -->
+<metadata id="m3-figure">{"name": "p8-05-heat-falls-with-filling", "source": "figs/P8/p8-05-plots.py", "function": "falls", "labels": ["fig:sts-heat-falls"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "The heat of adsorption of butane against uptake. It is near 31.5 kilojoules per mole from 3 to 5 millimoles per gram and falls to 27.9 at 8.5. A dashed line at 22.4 marks the heat that butane gives when it becomes a liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

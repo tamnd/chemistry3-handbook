@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure p8-05-one-uptake-three-pressures from figs/P8/p8-05-plots.py, function one_uptake; no label -->
-<metadata id="m3-figure">{"name": "p8-05-one-uptake-three-pressures", "source": "figs/P8/p8-05-plots.py", "function": "one_uptake", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "The three butane curves at low pressure. A level line at 4 millimoles per gram cuts them at 0.051, 0.119 and 0.317 bar."}</metadata>
+<!-- figure p8-05-one-uptake-three-pressures from figs/P8/p8-05-plots.py, function one_uptake; fig:sts-one-uptake -->
+<metadata id="m3-figure">{"name": "p8-05-one-uptake-three-pressures", "source": "figs/P8/p8-05-plots.py", "function": "one_uptake", "labels": ["fig:sts-one-uptake"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "The three butane curves at low pressure. A level line at 4 millimoles per gram cuts them at 0.051, 0.119 and 0.317 bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -300,6 +300,7 @@
 <use xlink:href="#glyph-1-15" x="71.652" y="145.509"/>
 <use xlink:href="#glyph-1-17" x="75.811" y="145.509"/>
 <use xlink:href="#glyph-1-15" x="79.971" y="145.509"/>
+<use xlink:href="#glyph-1-17" x="84.13" y="145.509"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-18" x="289.668" y="29.28"/>

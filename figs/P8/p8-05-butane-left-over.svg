@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.41pt" height="190.87pt" viewBox="0 0 358.41 190.87">
-<!-- figure p8-05-butane-left-over from figs/P8/p8-05-plots.py, function left_over; no label -->
-<metadata id="m3-figure">{"name": "p8-05-butane-left-over", "source": "figs/P8/p8-05-plots.py", "function": "left_over", "labels": [], "sha256": "f76dfd8aaa304dd362d932dc66a062eaee175fa445bcceed0371ab5bb5808f44", "kind": "graph", "alt": "What is left over: measured uptake minus the fit, at 298 kelvin. The points begin at plus 2, fall below zero at 0.3 bar, reach minus 1 near 0.9 bar and rise above zero again after 1.7 bar. They follow a curve like a smile."}</metadata>
+<!-- figure p8-05-butane-left-over from figs/P8/p8-05-plots.py, function left_over; fig:sts-left-over -->
+<metadata id="m3-figure">{"name": "p8-05-butane-left-over", "source": "figs/P8/p8-05-plots.py", "function": "left_over", "labels": ["fig:sts-left-over"], "sha256": "9dc6dac848e2b369f11ed7b4551aa29c4fd83923be1959d537c04775b0da4ba2", "kind": "graph", "alt": "What is left over: measured uptake minus the fit, at 298 kelvin. The points begin at plus 2, fall below zero at 0.3 bar, reach minus 1 near 0.9 bar and rise above zero again after 1.7 bar. They follow a curve like a smile."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
