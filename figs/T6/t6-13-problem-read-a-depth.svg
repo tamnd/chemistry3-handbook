@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.44pt" height="183.87pt" viewBox="0 0 367.44 183.87">
-<!-- figure t6-13-problem-read-a-depth from figs/T6/t6-13-problem-read-a-depth.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-problem-read-a-depth", "source": "figs/T6/t6-13-problem-read-a-depth.py", "function": "draw", "labels": [], "sha256": "f14f179bf0899199f71fef302068cee9ed47f19f9a07d3893360c0aa23cd5b04", "kind": "graph", "alt": "The share of the light that is left against the depth in millimetres, with a fine grid. The curve starts at 1, passes 0.5 at 1.5 millimetres, 0.25 at 3.0 and 0.125 at 4.5, and is at 0.06 at 6 millimetres."}</metadata>
+<!-- figure t6-13-problem-read-a-depth from figs/T6/t6-13-problem-read-a-depth.py, function draw; fig:fgt-problem-read-a-depth -->
+<metadata id="m3-figure">{"name": "t6-13-problem-read-a-depth", "source": "figs/T6/t6-13-problem-read-a-depth.py", "function": "draw", "labels": ["fig:fgt-problem-read-a-depth"], "sha256": "f14f179bf0899199f71fef302068cee9ed47f19f9a07d3893360c0aa23cd5b04", "kind": "graph", "alt": "The share of the light that is left against the depth in millimetres, with a fine grid. The curve starts at 1, passes 0.5 at 1.5 millimetres, 0.25 at 3.0 and 0.125 at 4.5, and is at 0.06 at 6 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

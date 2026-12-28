@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.52pt" height="194.67pt" viewBox="0 0 368.52 194.67">
-<!-- figure t6-13-half-life-slide from figs/T6/t6-13-half-life-slide.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-half-life-slide", "source": "figs/T6/t6-13-half-life-slide.py", "function": "draw", "labels": [], "sha256": "aafc144fd6835385035f2b29f299d1cfadaaa31b37eee3fa5580ed9dd7a0001b", "kind": "graph", "alt": "Activity and conversion of a tube on each day of a year, for a half-life of 100 days and k tau 3 at the start. The activity falls to one half on day 100, a quarter on day 200 and an eighth on day 300. The conversion falls from 0.950 to 0.777, 0.528 and 0.313."}</metadata>
+<!-- figure t6-13-half-life-slide from figs/T6/t6-13-half-life-slide.py, function draw; fig:fgt-half-life-slide -->
+<metadata id="m3-figure">{"name": "t6-13-half-life-slide", "source": "figs/T6/t6-13-half-life-slide.py", "function": "draw", "labels": ["fig:fgt-half-life-slide"], "sha256": "aafc144fd6835385035f2b29f299d1cfadaaa31b37eee3fa5580ed9dd7a0001b", "kind": "graph", "alt": "Activity and conversion of a tube on each day of a year, for a half-life of 100 days and k tau 3 at the start. The activity falls to one half on day 100, a quarter on day 200 and an eighth on day 300. The conversion falls from 0.950 to 0.777, 0.528 and 0.313."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

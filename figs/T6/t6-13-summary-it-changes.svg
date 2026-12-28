@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.52pt" height="194.67pt" viewBox="0 0 368.52 194.67">
-<!-- figure t6-13-summary-it-changes from figs/T6/t6-13-summary-it-changes.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-summary-it-changes", "source": "figs/T6/t6-13-summary-it-changes.py", "function": "draw", "labels": [], "sha256": "acd4f93a8663026e35c4add2a676e195eafe86a8a558ddb8557fb934083c6da0", "kind": "story", "alt": "Three pictures with the number that decides below each. A bed whose grains get paler to the entrance: activity times k tau. A tank with green cells and a flow: growth rate against dilution rate. A layer of liquid lit from the left: the absorbance."}</metadata>
+<!-- figure t6-13-summary-it-changes from figs/T6/t6-13-summary-it-changes.py, function draw; fig:fgt-summary-it-changes -->
+<metadata id="m3-figure">{"name": "t6-13-summary-it-changes", "source": "figs/T6/t6-13-summary-it-changes.py", "function": "draw", "labels": ["fig:fgt-summary-it-changes"], "sha256": "acd4f93a8663026e35c4add2a676e195eafe86a8a558ddb8557fb934083c6da0", "kind": "story", "alt": "Three pictures with the number that decides below each. A bed whose grains get paler to the entrance: activity times k tau. A tank with green cells and a flow: growth rate against dilution rate. A layer of liquid lit from the left: the absorbance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

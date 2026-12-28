@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.65pt" height="176.67pt" viewBox="0 0 366.65 176.67">
-<!-- figure t6-13-check-larger-pot-of-light from figs/T6/t6-13-check-larger-pot-of-light.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-check-larger-pot-of-light", "source": "figs/T6/t6-13-check-larger-pot-of-light.py", "function": "draw", "labels": [], "sha256": "a58385de0f0f6ebd9044d13d21a819d9f2fb190f7b5faa748a2ece25a3b63591", "kind": "drawing", "alt": "Two pots with a stirrer, each with the same lamp on its left side. The right pot holds ten times as much of the same solution. In both the light goes only a thin layer deep."}</metadata>
+<!-- figure t6-13-check-larger-pot-of-light from figs/T6/t6-13-check-larger-pot-of-light.py, function draw; fig:fgt-check-larger-pot-of-light -->
+<metadata id="m3-figure">{"name": "t6-13-check-larger-pot-of-light", "source": "figs/T6/t6-13-check-larger-pot-of-light.py", "function": "draw", "labels": ["fig:fgt-check-larger-pot-of-light"], "sha256": "a58385de0f0f6ebd9044d13d21a819d9f2fb190f7b5faa748a2ece25a3b63591", "kind": "drawing", "alt": "Two pots with a stirrer, each with the same lamp on its left side. The right pot holds ten times as much of the same solution. In both the light goes only a thin layer deep."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

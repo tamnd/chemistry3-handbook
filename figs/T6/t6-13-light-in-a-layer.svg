@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="209.07pt" viewBox="0 0 369.77 209.07">
-<!-- figure t6-13-light-in-a-layer from figs/T6/t6-13-light-in-a-layer.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-light-in-a-layer", "source": "figs/T6/t6-13-light-in-a-layer.py", "function": "draw", "labels": [], "sha256": "cba900218e5073521a7f8ab3ae1c4da01ffa2c4cdfe7f772506d958830210f98", "kind": "graph", "alt": "Three layers of liquid, lit from the left, for 1, 3 and 10 millimoles per litre. In the first the yellow light fades over the whole 10 millimetres and a tenth is left. In the third all is dark after 2 millimetres. Below, the three curves of the light that is left: 0.10, 0.001 and nothing at 10 millimetres."}</metadata>
+<!-- figure t6-13-light-in-a-layer from figs/T6/t6-13-light-in-a-layer.py, function draw; fig:fgt-light-in-a-layer -->
+<metadata id="m3-figure">{"name": "t6-13-light-in-a-layer", "source": "figs/T6/t6-13-light-in-a-layer.py", "function": "draw", "labels": ["fig:fgt-light-in-a-layer"], "sha256": "cba900218e5073521a7f8ab3ae1c4da01ffa2c4cdfe7f772506d958830210f98", "kind": "graph", "alt": "Three layers of liquid, lit from the left, for 1, 3 and 10 millimoles per litre. In the first the yellow light fades over the whole 10 millimetres and a tenth is left. In the third all is dark after 2 millimetres. Below, the three curves of the light that is left: 0.10, 0.001 and nothing at 10 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

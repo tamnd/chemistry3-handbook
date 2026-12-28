@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.52pt" height="194.67pt" viewBox="0 0 368.52 194.67">
-<!-- figure t6-13-chains-in-a-batch-and-a-tank from figs/T6/t6-13-chains-in-a-batch-and-a-tank.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-chains-in-a-batch-and-a-tank", "source": "figs/T6/t6-13-chains-in-a-batch-and-a-tank.py", "function": "draw", "labels": [], "sha256": "83c1e50fe4de4a87972be291ae4e8b8ebcfa1741147a952665d074f85bb5cf5a", "kind": "drawing", "alt": "Forty chains drawn as horizontal lines. The twenty from a batch are nearly equal, between 82 and 118 units. The twenty from a tank run from 2 to more than 300 units, many short and a few long. The mean is 100 in both cases."}</metadata>
+<!-- figure t6-13-chains-in-a-batch-and-a-tank from figs/T6/t6-13-chains-in-a-batch-and-a-tank.py, function draw; fig:fgt-chains-in-a-batch-and-a-tank -->
+<metadata id="m3-figure">{"name": "t6-13-chains-in-a-batch-and-a-tank", "source": "figs/T6/t6-13-chains-in-a-batch-and-a-tank.py", "function": "draw", "labels": ["fig:fgt-chains-in-a-batch-and-a-tank"], "sha256": "83c1e50fe4de4a87972be291ae4e8b8ebcfa1741147a952665d074f85bb5cf5a", "kind": "drawing", "alt": "Forty chains drawn as horizontal lines. The twenty from a batch are nearly equal, between 82 and 118 units. The twenty from a tank run from 2 to more than 300 units, many short and a few long. The mean is 100 in both cases."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

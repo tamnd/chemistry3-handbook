@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.52pt" height="194.67pt" viewBox="0 0 368.52 194.67">
-<!-- figure t6-13-fall-of-x from figs/T6/t6-13-fall-of-x.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-fall-of-x", "source": "figs/T6/t6-13-fall-of-x.py", "function": "draw", "labels": [], "sha256": "549a5886a35c3cec57771acf8446bcb32214f1bb19698cd2ade11f7e02059193", "kind": "graph", "alt": "Conversion against days for three tubes whose activity has a half-life of 100 days. With k tau 6 at the start the curve is flat for a hundred days and ends near 0.38 after a year; with 3 it falls from 0.95 to 0.21; with 1 from 0.63 to 0.08. A dashed grey line is the activity."}</metadata>
+<!-- figure t6-13-fall-of-x from figs/T6/t6-13-fall-of-x.py, function draw; fig:fgt-fall-of-x -->
+<metadata id="m3-figure">{"name": "t6-13-fall-of-x", "source": "figs/T6/t6-13-fall-of-x.py", "function": "draw", "labels": ["fig:fgt-fall-of-x"], "sha256": "549a5886a35c3cec57771acf8446bcb32214f1bb19698cd2ade11f7e02059193", "kind": "graph", "alt": "Conversion against days for three tubes whose activity has a half-life of 100 days. With k tau 6 at the start the curve is flat for a hundred days and ends near 0.38 after a year; with 3 it falls from 0.95 to 0.21; with 1 from 0.63 to 0.08. A dashed grey line is the activity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

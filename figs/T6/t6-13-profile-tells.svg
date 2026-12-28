@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="173.07pt" viewBox="0 0 363.25 173.07">
-<!-- figure t6-13-profile-tells from figs/T6/t6-13-profile-tells.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-profile-tells", "source": "figs/T6/t6-13-profile-tells.py", "function": "draw", "labels": [], "sha256": "e85218ea2bd9c4c9b54b986afe91612234fffba3aef6b09bb06593951ad9c715", "kind": "graph", "alt": "Three bar charts of the activity in ten pieces of a bed, from the entrance on the left to the exit. Poison: the first four pieces are near zero, one is half dead and the rest is fresh. Sintering: the lowest bars are at the third and fourth piece, near the hot spot. Coke from the product: the bars fall steadily to the exit."}</metadata>
+<!-- figure t6-13-profile-tells from figs/T6/t6-13-profile-tells.py, function draw; fig:fgt-profile-tells -->
+<metadata id="m3-figure">{"name": "t6-13-profile-tells", "source": "figs/T6/t6-13-profile-tells.py", "function": "draw", "labels": ["fig:fgt-profile-tells"], "sha256": "e85218ea2bd9c4c9b54b986afe91612234fffba3aef6b09bb06593951ad9c715", "kind": "graph", "alt": "Three bar charts of the activity in ten pieces of a bed, from the entrance on the left to the exit. Poison: the first four pieces are near zero, one is half dead and the rest is fresh. Sintering: the lowest bars are at the third and fourth piece, near the hot spot. Coke from the product: the bars fall steadily to the exit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

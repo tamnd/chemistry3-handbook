@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.8pt" height="169.47pt" viewBox="0 0 365.8 169.47">
-<!-- figure t6-13-sintering from figs/T6/t6-13-sintering.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-sintering", "source": "figs/T6/t6-13-sintering.py", "function": "draw", "labels": [], "sha256": "c1c5c7b9a3a2359abefac506884ff64e602817ce8310b4915ebf07d0660f4e9a", "kind": "particles", "alt": "On the left 27 small balls of metal lie apart on a carrier, each 2 nanometres wide. An arrow with the word heat leads to one ball of 6 nanometres. It has the same metal and one third of the surface."}</metadata>
+<!-- figure t6-13-sintering from figs/T6/t6-13-sintering.py, function draw; fig:fgt-sintering -->
+<metadata id="m3-figure">{"name": "t6-13-sintering", "source": "figs/T6/t6-13-sintering.py", "function": "draw", "labels": ["fig:fgt-sintering"], "sha256": "c1c5c7b9a3a2359abefac506884ff64e602817ce8310b4915ebf07d0660f4e9a", "kind": "particles", "alt": "On the left 27 small balls of metal lie apart on a carrier, each 2 nanometres wide. An arrow with the word heat leads to one ball of 6 nanometres. It has the same metal and one third of the surface."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

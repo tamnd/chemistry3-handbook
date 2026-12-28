@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
-<!-- figure t6-13-turn-up-the-flow from figs/T6/t6-13-turn-up-the-flow.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-turn-up-the-flow", "source": "figs/T6/t6-13-turn-up-the-flow.py", "function": "draw", "labels": [], "sha256": "70591a8c6278b0ee451f02889250be84b03c0d1ef0f656f525939d7d89ec754a", "kind": "graph", "alt": "Cells in the tank over 96 hours after the flow was turned up from 0.45 per hour, for three new flows. At 0.48 the cells fall slowly to a new steady value of 3.8 grams per litre. At 0.55 they fall to 2.6 after 8 hours, 1.0 after a day and nearly nothing after four days. At 0.60 it goes about twice as fast."}</metadata>
+<!-- figure t6-13-turn-up-the-flow from figs/T6/t6-13-turn-up-the-flow.py, function draw; fig:fgt-turn-up-the-flow -->
+<metadata id="m3-figure">{"name": "t6-13-turn-up-the-flow", "source": "figs/T6/t6-13-turn-up-the-flow.py", "function": "draw", "labels": ["fig:fgt-turn-up-the-flow"], "sha256": "70591a8c6278b0ee451f02889250be84b03c0d1ef0f656f525939d7d89ec754a", "kind": "graph", "alt": "Cells in the tank over 96 hours after the flow was turned up from 0.45 per hour, for three new flows. At 0.48 the cells fall slowly to a new steady value of 3.8 grams per litre. At 0.55 they fall to 2.6 after 8 hours, 1.0 after a day and nearly nothing after four days. At 0.60 it goes about twice as fast."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.52pt" height="194.67pt" viewBox="0 0 368.52 194.67">
-<!-- figure t6-13-tank-of-cells from figs/T6/t6-13-tank-of-cells.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-tank-of-cells", "source": "figs/T6/t6-13-tank-of-cells.py", "function": "draw", "labels": [], "sha256": "f6d2ee59da9e2451f4bbea07dcc18ff9bc5d8d910abde7001aa1816273b8b441", "kind": "drawing", "alt": "A stirred tank with green ovals for the cells. Food, drawn as small ochre dots, runs in from the left, and the mixture of cells and leftover food runs out at the right. Beside it stand the two processes: growth, where one cell and food become two cells, and outflow, where a cell is carried away."}</metadata>
+<!-- figure t6-13-tank-of-cells from figs/T6/t6-13-tank-of-cells.py, function draw; fig:fgt-tank-of-cells -->
+<metadata id="m3-figure">{"name": "t6-13-tank-of-cells", "source": "figs/T6/t6-13-tank-of-cells.py", "function": "draw", "labels": ["fig:fgt-tank-of-cells"], "sha256": "f6d2ee59da9e2451f4bbea07dcc18ff9bc5d8d910abde7001aa1816273b8b441", "kind": "drawing", "alt": "A stirred tank with green ovals for the cells. Food, drawn as small ochre dots, runs in from the left, and the mixture of cells and leftover food runs out at the right. Beside it stand the two processes: growth, where one cell and food become two cells, and outflow, where a cell is carried away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

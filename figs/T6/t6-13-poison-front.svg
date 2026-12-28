@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.87pt" height="237.87pt" viewBox="0 0 371.87 237.87">
-<!-- figure t6-13-poison-front from figs/T6/t6-13-poison-front.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-poison-front", "source": "figs/T6/t6-13-poison-front.py", "function": "draw", "labels": [], "sha256": "92caf4c2b58a28f54c260e94b96c76fb8ec7a8f8b8665526e2e9b5a26291f5fe", "kind": "graph", "alt": "Above, the same bed on days 0, 100, 200 and 300. The dead pale part grows from the entrance: none, a quarter, a half, three quarters. Below, the conversion falls slowly at first and then ever faster: 0.950, 0.895, 0.777, 0.528, and zero on day 400. A dashed line shows a bed that fades everywhere."}</metadata>
+<!-- figure t6-13-poison-front from figs/T6/t6-13-poison-front.py, function draw; fig:fgt-poison-front -->
+<metadata id="m3-figure">{"name": "t6-13-poison-front", "source": "figs/T6/t6-13-poison-front.py", "function": "draw", "labels": ["fig:fgt-poison-front"], "sha256": "92caf4c2b58a28f54c260e94b96c76fb8ec7a8f8b8665526e2e9b5a26291f5fe", "kind": "graph", "alt": "Above, the same bed on days 0, 100, 200 and 300. The dead pale part grows from the entrance: none, a quarter, a half, three quarters. Below, the conversion falls slowly at first and then ever faster: 0.950, 0.895, 0.777, 0.528, and zero on day 400. A dashed line shows a bed that fades everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

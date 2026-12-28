@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.8pt" height="169.47pt" viewBox="0 0 365.8 169.47">
-<!-- figure t6-13-problem-which-bead from figs/T6/t6-13-problem-which-bead.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-problem-which-bead", "source": "figs/T6/t6-13-problem-which-bead.py", "function": "draw", "labels": [], "sha256": "d8f6be1c1d97f3222a7064ddd073d8a8df48c2e32fbd4c3c59ae3d79d5e87303", "kind": "drawing", "alt": "Two round beads cut in half, each with many small places. In bead G the dead pale places form the outer ring, and all inside are green. In bead H the same number of dead places is spread over the whole bead."}</metadata>
+<!-- figure t6-13-problem-which-bead from figs/T6/t6-13-problem-which-bead.py, function draw; fig:fgt-problem-which-bead -->
+<metadata id="m3-figure">{"name": "t6-13-problem-which-bead", "source": "figs/T6/t6-13-problem-which-bead.py", "function": "draw", "labels": ["fig:fgt-problem-which-bead"], "sha256": "d8f6be1c1d97f3222a7064ddd073d8a8df48c2e32fbd4c3c59ae3d79d5e87303", "kind": "drawing", "alt": "Two round beads cut in half, each with many small places. In bead G the dead pale places form the outer ring, and all inside are green. In bead H the same number of dead places is spread over the whole bead."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

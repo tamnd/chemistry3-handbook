@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
-<!-- figure t6-13-growth-and-dilution from figs/T6/t6-13-growth-and-dilution.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-growth-and-dilution", "source": "figs/T6/t6-13-growth-and-dilution.py", "function": "draw", "labels": [], "sha256": "552d5db07404f763cd9053da3d434d1cb584db60687abad3262bb123c4e6cce2", "kind": "graph", "alt": "The growth rate against the leftover food. The curve rises steeply and bends over to a ceiling at 0.50 per hour. A level blue line at 0.40 per hour meets it at 0.40 grams per litre: there the tank is steady. Left of the point the cells are carried off, right of it they become more. A dashed line at 0.55 lies above the ceiling and never meets the curve."}</metadata>
+<!-- figure t6-13-growth-and-dilution from figs/T6/t6-13-growth-and-dilution.py, function draw; fig:fgt-growth-and-dilution -->
+<metadata id="m3-figure">{"name": "t6-13-growth-and-dilution", "source": "figs/T6/t6-13-growth-and-dilution.py", "function": "draw", "labels": ["fig:fgt-growth-and-dilution"], "sha256": "552d5db07404f763cd9053da3d434d1cb584db60687abad3262bb123c4e6cce2", "kind": "graph", "alt": "The growth rate against the leftover food. The curve rises steeply and bends over to a ceiling at 0.50 per hour. A level blue line at 0.40 per hour meets it at 0.40 grams per litre: there the tank is steady. Left of the point the cells are carried off, right of it they become more. A dashed line at 0.55 lies above the ceiling and never meets the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.52pt" height="194.67pt" viewBox="0 0 368.52 194.67">
-<!-- figure t6-13-lamp-in-the-middle from figs/T6/t6-13-lamp-in-the-middle.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-lamp-in-the-middle", "source": "figs/T6/t6-13-lamp-in-the-middle.py", "function": "draw", "labels": [], "sha256": "bf0634edb27b033a90fd310be366b1c603db015a781b428375eb07ced8a5e24c", "kind": "drawing", "alt": "Two vessels seen from above. On the left a lamp stands in the middle of a wide dark pot, and only a thin ring around it is lit. On the right the same lamp is surrounded by a narrow gap with thin turns of tube, and all the liquid there is lit."}</metadata>
+<!-- figure t6-13-lamp-in-the-middle from figs/T6/t6-13-lamp-in-the-middle.py, function draw; fig:fgt-lamp-in-the-middle -->
+<metadata id="m3-figure">{"name": "t6-13-lamp-in-the-middle", "source": "figs/T6/t6-13-lamp-in-the-middle.py", "function": "draw", "labels": ["fig:fgt-lamp-in-the-middle"], "sha256": "bf0634edb27b033a90fd310be366b1c603db015a781b428375eb07ced8a5e24c", "kind": "drawing", "alt": "Two vessels seen from above. On the left a lamp stands in the middle of a wide dark pot, and only a thin ring around it is lit. On the right the same lamp is surrounded by a narrow gap with thin turns of tube, and all the liquid there is lit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

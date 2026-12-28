@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
-<!-- figure t6-13-two-spreads from figs/T6/t6-13-two-spreads.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-two-spreads", "source": "figs/T6/t6-13-two-spreads.py", "function": "draw", "labels": [], "sha256": "3b98c6dc3f3a57f194cae4f2fc5796ee4906acd1e8501262e550a1f7aafb7cf1", "kind": "graph", "alt": "The share of chains with each length. The batch gives a narrow hill around 100 units, 4 percent of the chains at the top. The tank gives a long slope that begins at its highest point, 1 percent, at zero added units and still has a tail beyond 300. A dashed line marks the mean of 100 for both."}</metadata>
+<!-- figure t6-13-two-spreads from figs/T6/t6-13-two-spreads.py, function draw; fig:fgt-two-spreads -->
+<metadata id="m3-figure">{"name": "t6-13-two-spreads", "source": "figs/T6/t6-13-two-spreads.py", "function": "draw", "labels": ["fig:fgt-two-spreads"], "sha256": "3b98c6dc3f3a57f194cae4f2fc5796ee4906acd1e8501262e550a1f7aafb7cf1", "kind": "graph", "alt": "The share of chains with each length. The batch gives a narrow hill around 100 units, 4 percent of the chains at the top. The tank gives a long slope that begins at its highest point, 1 percent, at zero added units and still has a tail beyond 300. A dashed line marks the mean of 100 for both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

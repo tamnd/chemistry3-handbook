@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.44pt" height="183.87pt" viewBox="0 0 367.44 183.87">
-<!-- figure t6-13-problem-plant-with-a-jump from figs/T6/t6-13-problem-plant-with-a-jump.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-problem-plant-with-a-jump", "source": "figs/T6/t6-13-problem-plant-with-a-jump.py", "function": "draw", "labels": [], "sha256": "c7e926afeec7fcd4f47d3ee723b4427344df6b03c5c6f1ad2f572740e07de404", "kind": "graph", "alt": "Eight open rings for the conversion of a plant. Days 0, 30, 60 and 90: 0.950, 0.880, 0.777 and 0.654. Between day 90 and day 100 stands a grey band with the word stop. Days 100, 130, 160 and 190: 0.933, 0.852, 0.741 and 0.615."}</metadata>
+<!-- figure t6-13-problem-plant-with-a-jump from figs/T6/t6-13-problem-plant-with-a-jump.py, function draw; fig:fgt-problem-plant-with-a-jump -->
+<metadata id="m3-figure">{"name": "t6-13-problem-plant-with-a-jump", "source": "figs/T6/t6-13-problem-plant-with-a-jump.py", "function": "draw", "labels": ["fig:fgt-problem-plant-with-a-jump"], "sha256": "c7e926afeec7fcd4f47d3ee723b4427344df6b03c5c6f1ad2f572740e07de404", "kind": "graph", "alt": "Eight open rings for the conversion of a plant. Days 0, 30, 60 and 90: 0.950, 0.880, 0.777 and 0.654. Between day 90 and day 100 stands a grey band with the word stop. Days 100, 130, 160 and 190: 0.933, 0.852, 0.741 and 0.615."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

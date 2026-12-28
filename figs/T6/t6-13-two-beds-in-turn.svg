@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.64pt" height="234.27pt" viewBox="0 0 371.64 234.27">
-<!-- figure t6-13-two-beds-in-turn from figs/T6/t6-13-two-beds-in-turn.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-two-beds-in-turn", "source": "figs/T6/t6-13-two-beds-in-turn.py", "function": "draw", "labels": [], "sha256": "188379382ae9550dec28317a4132e0f054111436ad72637749b2dfa92558d58c", "kind": "drawing", "alt": "Above, two beds side by side. The feed runs through the left one, and the product comes out. The right one gets a cleaning gas with a little oxygen, and carbon dioxide comes out. Below, two saw-tooth curves over three rounds: while one bed works and its conversion falls, the other one is cleaned, and then they swap."}</metadata>
+<!-- figure t6-13-two-beds-in-turn from figs/T6/t6-13-two-beds-in-turn.py, function draw; fig:fgt-two-beds-in-turn -->
+<metadata id="m3-figure">{"name": "t6-13-two-beds-in-turn", "source": "figs/T6/t6-13-two-beds-in-turn.py", "function": "draw", "labels": ["fig:fgt-two-beds-in-turn"], "sha256": "188379382ae9550dec28317a4132e0f054111436ad72637749b2dfa92558d58c", "kind": "drawing", "alt": "Above, two beds side by side. The feed runs through the left one, and the product comes out. The right one gets a cleaning gas with a little oxygen, and carbon dioxide comes out. Below, two saw-tooth curves over three rounds: while one bed works and its conversion falls, the other one is cleaned, and then they swap."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

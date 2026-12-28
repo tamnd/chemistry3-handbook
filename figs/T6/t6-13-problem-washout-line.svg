@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.86pt" height="198.27pt" viewBox="0 0 368.86 198.27">
-<!-- figure t6-13-problem-washout-line from figs/T6/t6-13-problem-washout-line.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-problem-washout-line", "source": "figs/T6/t6-13-problem-washout-line.py", "function": "draw", "labels": [], "sha256": "bb132d253c1d289011af5cddcb1db41b8d9602f89948ad409cca5cd1dd2deac2", "kind": "graph", "alt": "Seventeen points for the cells in a tank, one for each hour, on an axis with a factor of ten for each step. They start at 1.95 grams per litre, fall fast in the first two hours and then lie on a straight line: 0.250 after 6 hours, 0.100 after 9, 0.0301 after 13 and 0.0122 after 16."}</metadata>
+<!-- figure t6-13-problem-washout-line from figs/T6/t6-13-problem-washout-line.py, function draw; fig:fgt-problem-washout-line -->
+<metadata id="m3-figure">{"name": "t6-13-problem-washout-line", "source": "figs/T6/t6-13-problem-washout-line.py", "function": "draw", "labels": ["fig:fgt-problem-washout-line"], "sha256": "bb132d253c1d289011af5cddcb1db41b8d9602f89948ad409cca5cd1dd2deac2", "kind": "graph", "alt": "Seventeen points for the cells in a tank, one for each hour, on an axis with a factor of ten for each step. They start at 1.95 grams per litre, fall fast in the first two hours and then lie on a straight line: 0.250 after 6 hours, 0.100 after 9, 0.0301 after 13 and 0.0122 after 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

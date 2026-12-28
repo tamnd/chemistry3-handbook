@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.61pt" height="234.27pt" viewBox="0 0 371.61 234.27">
-<!-- figure t6-13-lab-invented-plant from figs/T6/t6-13-lab-invented-plant.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-lab-invented-plant", "source": "figs/T6/t6-13-lab-invented-plant.py", "function": "draw", "labels": [], "sha256": "880682e187a246fd544bd60603d3a7ea651e8cd1e5ec80970c385eb812fd28ae", "kind": "graph", "alt": "Fourteen open rings each in two graphs over the days 0 to 364. Above, the conversion lies between 94.4 and 95.3 percent up to day 252 and then falls to 86.2. Below, the temperature climbs from 600 kelvin to 626 on day 196, jumps to 644 on day 224 and stays at 650 from day 280 on."}</metadata>
+<!-- figure t6-13-lab-invented-plant from figs/T6/t6-13-lab-invented-plant.py, function draw; fig:fgt-lab-invented-plant -->
+<metadata id="m3-figure">{"name": "t6-13-lab-invented-plant", "source": "figs/T6/t6-13-lab-invented-plant.py", "function": "draw", "labels": ["fig:fgt-lab-invented-plant"], "sha256": "880682e187a246fd544bd60603d3a7ea651e8cd1e5ec80970c385eb812fd28ae", "kind": "graph", "alt": "Fourteen open rings each in two graphs over the days 0 to 364. Above, the conversion lies between 94.4 and 95.3 percent up to day 252 and then falls to 86.2. Below, the temperature climbs from 600 kelvin to 626 on day 196, jumps to 644 on day 224 and stays at 650 from day 280 on."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.44pt" height="183.87pt" viewBox="0 0 367.44 183.87">
-<!-- figure t6-13-most-stands-at-the-edge from figs/T6/t6-13-most-stands-at-the-edge.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-most-stands-at-the-edge", "source": "figs/T6/t6-13-most-stands-at-the-edge.py", "function": "draw", "labels": [], "sha256": "f8872acd629533624f7cc1fa9a6e92d4fbac49e4f1d7213e11daf27b57bd4ff0", "kind": "graph", "alt": "Cells made in an hour and a litre of tank against the dilution rate. The output climbs in a straight line, reaches its top of 2.05 grams at 0.450 per hour and falls to zero at 0.495. A point at 0.40 has 94 percent of the top."}</metadata>
+<!-- figure t6-13-most-stands-at-the-edge from figs/T6/t6-13-most-stands-at-the-edge.py, function draw; fig:fgt-most-stands-at-the-edge -->
+<metadata id="m3-figure">{"name": "t6-13-most-stands-at-the-edge", "source": "figs/T6/t6-13-most-stands-at-the-edge.py", "function": "draw", "labels": ["fig:fgt-most-stands-at-the-edge"], "sha256": "f8872acd629533624f7cc1fa9a6e92d4fbac49e4f1d7213e11daf27b57bd4ff0", "kind": "graph", "alt": "Cells made in an hour and a litre of tank against the dilution rate. The output climbs in a straight line, reaches its top of 2.05 grams at 0.450 per hour and falls to zero at 0.495. A point at 0.40 has 94 percent of the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

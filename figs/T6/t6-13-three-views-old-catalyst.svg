@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
-<!-- figure t6-13-three-views-old-catalyst from figs/T6/t6-13-three-views-old-catalyst.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-three-views-old-catalyst", "source": "figs/T6/t6-13-three-views-old-catalyst.py", "function": "draw", "labels": [], "sha256": "5a14861920133c35d9f51c486211af201a46b6277bb2bdd0fe7518b636b27248", "kind": "three-views", "alt": "Three views of an old catalyst. What you see: a report with three rows, 95 percent on day 1, 88 on day 50 and 78 on day 100. What the molecules do: of eight places on a metal two are covered by black coke, two hold sulfur, one is gone, and at three places violet molecules can still react. What the symbols say: the activity is the rate now over the rate when fresh, over a falling curve."}</metadata>
+<!-- figure t6-13-three-views-old-catalyst from figs/T6/t6-13-three-views-old-catalyst.py, function draw; fig:fgt-three-views-old-catalyst -->
+<metadata id="m3-figure">{"name": "t6-13-three-views-old-catalyst", "source": "figs/T6/t6-13-three-views-old-catalyst.py", "function": "draw", "labels": ["fig:fgt-three-views-old-catalyst"], "sha256": "5a14861920133c35d9f51c486211af201a46b6277bb2bdd0fe7518b636b27248", "kind": "three-views", "alt": "Three views of an old catalyst. What you see: a report with three rows, 95 percent on day 1, 88 on day 50 and 78 on day 100. What the molecules do: of eight places on a metal two are covered by black coke, two hold sulfur, one is gone, and at three places violet molecules can still react. What the symbols say: the activity is the rate now over the rate when fresh, over a falling curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.44pt" height="183.87pt" viewBox="0 0 367.44 183.87">
-<!-- figure t6-13-depth-slide from figs/T6/t6-13-depth-slide.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-depth-slide", "source": "figs/T6/t6-13-depth-slide.py", "function": "draw", "labels": [], "sha256": "aa816c542ee6b5b3f680cc484073dc3c22305fa1781c3a048e762f172fdfea8e", "kind": "graph", "alt": "A layer of 10 millimetres with a lamp on the left, at 3 millimoles per litre. The liquid is yellow near the lamp and grey behind. Seven of eight green stars, where molecules react, lie in the first 3.3 millimetres. A dashed line there says that nine tenths of the light is gone. Behind it violet molecules wait."}</metadata>
+<!-- figure t6-13-depth-slide from figs/T6/t6-13-depth-slide.py, function draw; fig:fgt-depth-slide -->
+<metadata id="m3-figure">{"name": "t6-13-depth-slide", "source": "figs/T6/t6-13-depth-slide.py", "function": "draw", "labels": ["fig:fgt-depth-slide"], "sha256": "aa816c542ee6b5b3f680cc484073dc3c22305fa1781c3a048e762f172fdfea8e", "kind": "graph", "alt": "A layer of 10 millimetres with a lamp on the left, at 3 millimoles per litre. The liquid is yellow near the lamp and grey behind. Seven of eight green stars, where molecules react, lie in the first 3.3 millimetres. A dashed line there says that nine tenths of the light is gone. Behind it violet molecules wait."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

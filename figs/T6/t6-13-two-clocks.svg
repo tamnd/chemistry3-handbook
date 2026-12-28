@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.29pt" height="165.87pt" viewBox="0 0 365.29 165.87">
-<!-- figure t6-13-two-clocks from figs/T6/t6-13-two-clocks.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-two-clocks", "source": "figs/T6/t6-13-two-clocks.py", "function": "draw", "labels": [], "sha256": "56683306b818033c0ba8560984972c10d9c79ab921298634fdf6bfbfca8c0c5a", "kind": "drawing", "alt": "Two clock faces. On the left one the hand goes round once in 5 seconds, the stay of a molecule. On the right one half of the way takes 100 days, in which half of the activity is lost. Between them stands a factor of 1.7 million."}</metadata>
+<!-- figure t6-13-two-clocks from figs/T6/t6-13-two-clocks.py, function draw; fig:fgt-two-clocks -->
+<metadata id="m3-figure">{"name": "t6-13-two-clocks", "source": "figs/T6/t6-13-two-clocks.py", "function": "draw", "labels": ["fig:fgt-two-clocks"], "sha256": "56683306b818033c0ba8560984972c10d9c79ab921298634fdf6bfbfca8c0c5a", "kind": "drawing", "alt": "Two clock faces. On the left one the hand goes round once in 5 seconds, the stay of a molecule. On the right one half of the way takes 100 days, in which half of the activity is lost. Between them stands a factor of 1.7 million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

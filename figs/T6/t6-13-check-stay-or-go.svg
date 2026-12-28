@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.8pt" height="169.47pt" viewBox="0 0 365.8 169.47">
-<!-- figure t6-13-check-stay-or-go from figs/T6/t6-13-check-stay-or-go.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-check-stay-or-go", "source": "figs/T6/t6-13-check-stay-or-go.py", "function": "draw", "labels": [], "sha256": "e2dd7fa32c87eaa781cedc4729b6dd28e3e85222c17fd843ef67386e556047ca", "kind": "drawing", "alt": "Three equal tanks with cells. Tank 1: ceiling of growth 0.40 per hour, flow 0.30, feed 10 grams per litre. Tank 2: ceiling 0.25, flow 0.30, feed 10. Tank 3: ceiling 0.40, flow 0.30, feed 0.20. In all three the food at half of the ceiling is 0.10 grams per litre."}</metadata>
+<!-- figure t6-13-check-stay-or-go from figs/T6/t6-13-check-stay-or-go.py, function draw; fig:fgt-check-stay-or-go -->
+<metadata id="m3-figure">{"name": "t6-13-check-stay-or-go", "source": "figs/T6/t6-13-check-stay-or-go.py", "function": "draw", "labels": ["fig:fgt-check-stay-or-go"], "sha256": "e2dd7fa32c87eaa781cedc4729b6dd28e3e85222c17fd843ef67386e556047ca", "kind": "drawing", "alt": "Three equal tanks with cells. Tank 1: ceiling of growth 0.40 per hour, flow 0.30, feed 10 grams per litre. Tank 2: ceiling 0.25, flow 0.30, feed 10. Tank 3: ceiling 0.40, flow 0.30, feed 0.20. In all three the food at half of the ceiling is 0.10 grams per litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

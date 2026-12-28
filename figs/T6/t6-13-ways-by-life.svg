@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="212.16pt" viewBox="0 0 370.9 212.16">
-<!-- figure t6-13-ways-by-life from figs/T6/t6-13-ways-by-life.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-ways-by-life", "source": "figs/T6/t6-13-ways-by-life.py", "function": "draw", "labels": [], "sha256": "668d453eed4a8af24bee6ca9b0c01b990f56de53159a91530b2ea8ca27830532", "kind": "graph", "alt": "Bars on an axis from a minute to a hundred years, each step a factor of ten. Cracking of oil about one minute; reactors that make petrol burn better 4 days to half a year; oxidation of ammonia 0.1 to 0.5 years; steam reforming 1 to 3; methanol 2 to 5; sulfuric acid 5 to 10; ammonia 10 to 15 years. The answers below run from a circle, over cleaning in turn, to a larger bed and more warmth."}</metadata>
+<!-- figure t6-13-ways-by-life from figs/T6/t6-13-ways-by-life.py, function draw; fig:fgt-ways-by-life -->
+<metadata id="m3-figure">{"name": "t6-13-ways-by-life", "source": "figs/T6/t6-13-ways-by-life.py", "function": "draw", "labels": ["fig:fgt-ways-by-life"], "sha256": "668d453eed4a8af24bee6ca9b0c01b990f56de53159a91530b2ea8ca27830532", "kind": "graph", "alt": "Bars on an axis from a minute to a hundred years, each step a factor of ten. Cracking of oil about one minute; reactors that make petrol burn better 4 days to half a year; oxidation of ammonia 0.1 to 0.5 years; steam reforming 1 to 3; methanol 2 to 5; sulfuric acid 5 to 10; ammonia 10 to 15 years. The answers below run from a circle, over cleaning in turn, to a larger bed and more warmth."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

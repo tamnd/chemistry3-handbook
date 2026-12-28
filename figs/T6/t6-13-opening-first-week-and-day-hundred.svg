@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="209.07pt" viewBox="0 0 369.77 209.07">
-<!-- figure t6-13-opening-first-week-and-day-hundred from figs/T6/t6-13-opening-first-week-and-day-hundred.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-opening-first-week-and-day-hundred", "source": "figs/T6/t6-13-opening-first-week-and-day-hundred.py", "function": "draw", "labels": [], "sha256": "2e760723288d2cdbe22e539ee2cf03d4219d69f550887a0f1768dd6e3a5e9a20", "kind": "drawing", "alt": "Two cards with the same tube full of grains and the same feed. In the first week the grains are deep green, and of 100 molecules at the exit 95 are ochre and 5 violet. On day 100 the grains are pale green, and 78 are ochre and 22 violet."}</metadata>
+<!-- figure t6-13-opening-first-week-and-day-hundred from figs/T6/t6-13-opening-first-week-and-day-hundred.py, function draw; fig:fgt-opening-first-week-and-day-hundred -->
+<metadata id="m3-figure">{"name": "t6-13-opening-first-week-and-day-hundred", "source": "figs/T6/t6-13-opening-first-week-and-day-hundred.py", "function": "draw", "labels": ["fig:fgt-opening-first-week-and-day-hundred"], "sha256": "2e760723288d2cdbe22e539ee2cf03d4219d69f550887a0f1768dd6e3a5e9a20", "kind": "drawing", "alt": "Two cards with the same tube full of grains and the same feed. In the first week the grains are deep green, and of 100 molecules at the exit 95 are ochre and 5 violet. On day 100 the grains are pale green, and 78 are ochre and 22 violet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

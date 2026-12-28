@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
-<!-- figure t6-13-cells-against-flow from figs/T6/t6-13-cells-against-flow.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-cells-against-flow", "source": "figs/T6/t6-13-cells-against-flow.py", "function": "draw", "labels": [], "sha256": "f4f23ededbaf5eabaf11b4acc562a6e42b224495bbe12522488f527a6739153c", "kind": "graph", "alt": "Cells and leftover food in the steady tank against the dilution rate. The cells stay near 5 grams per litre up to 0.45 per hour and then fall to zero at 0.495. The food is close to zero for a long way and then shoots up to 10 grams per litre. Beyond 0.495 the tank has no cells."}</metadata>
+<!-- figure t6-13-cells-against-flow from figs/T6/t6-13-cells-against-flow.py, function draw; fig:fgt-cells-against-flow -->
+<metadata id="m3-figure">{"name": "t6-13-cells-against-flow", "source": "figs/T6/t6-13-cells-against-flow.py", "function": "draw", "labels": ["fig:fgt-cells-against-flow"], "sha256": "f4f23ededbaf5eabaf11b4acc562a6e42b224495bbe12522488f527a6739153c", "kind": "graph", "alt": "Cells and leftover food in the steady tank against the dilution rate. The cells stay near 5 grams per litre up to 0.45 per hour and then fall to zero at 0.495. The food is close to zero for a long way and then shoots up to 10 grams per litre. Beyond 0.495 the tank has no cells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.84pt" height="162.27pt" viewBox="0 0 364.84 162.27">
-<!-- figure t6-13-poison from figs/T6/t6-13-poison.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-poison", "source": "figs/T6/t6-13-poison.py", "function": "draw", "labels": [], "sha256": "c6cbbf0c6dd4f6c66eb25e0a2d532ff0c8154a4d22f89dba84f23b945bf56efc", "kind": "particles", "alt": "Two metal surfaces with ten working places each. On the left violet molecules come to the places, and ochre ones leave. On the right six places hold a yellow atom of sulfur, and only four are left for the molecules."}</metadata>
+<!-- figure t6-13-poison from figs/T6/t6-13-poison.py, function draw; fig:fgt-poison -->
+<metadata id="m3-figure">{"name": "t6-13-poison", "source": "figs/T6/t6-13-poison.py", "function": "draw", "labels": ["fig:fgt-poison"], "sha256": "c6cbbf0c6dd4f6c66eb25e0a2d532ff0c8154a4d22f89dba84f23b945bf56efc", "kind": "particles", "alt": "Two metal surfaces with ten working places each. On the left violet molecules come to the places, and ochre ones leave. On the right six places hold a yellow atom of sulfur, and only four are left for the molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

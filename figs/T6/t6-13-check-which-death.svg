@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.84pt" height="187.47pt" viewBox="0 0 367.84 187.47">
-<!-- figure t6-13-check-which-death from figs/T6/t6-13-check-which-death.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-check-which-death", "source": "figs/T6/t6-13-check-which-death.py", "function": "draw", "labels": [], "sha256": "2559af795b45db7c601137603809b4cb90bf6ca5130e3ce85aa64cfff878e89d", "kind": "graph", "alt": "Conversion of three plants over a year. U stays high for half a year and then falls ever faster, to zero at the end. V falls, jumps back up in the middle of the year and falls again. W falls fast in the first weeks and then hardly any more."}</metadata>
+<!-- figure t6-13-check-which-death from figs/T6/t6-13-check-which-death.py, function draw; fig:fgt-check-which-death -->
+<metadata id="m3-figure">{"name": "t6-13-check-which-death", "source": "figs/T6/t6-13-check-which-death.py", "function": "draw", "labels": ["fig:fgt-check-which-death"], "sha256": "2559af795b45db7c601137603809b4cb90bf6ca5130e3ce85aa64cfff878e89d", "kind": "graph", "alt": "Conversion of three plants over a year. U stays high for half a year and then falls ever faster, to zero at the end. V falls, jumps back up in the middle of the year and falls again. W falls fast in the first weeks and then hardly any more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

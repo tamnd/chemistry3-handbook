@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="212.67pt" viewBox="0 0 370.05 212.67">
-<!-- figure t6-13-coke from figs/T6/t6-13-coke.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-coke", "source": "figs/T6/t6-13-coke.py", "function": "draw", "labels": [], "sha256": "0ea15fe70bf9ec323922b90babf88cb4612f9c17daaf77699424e37a21252f0c", "kind": "drawing", "alt": "Three pictures of the same pore in a grain, open at the top, with twelve pieces of green metal on its walls. Fresh, all are free. After some time black coke covers four of them. Late, a black plug closes the mouth, and the free pieces below it are cut off from the violet molecules."}</metadata>
+<!-- figure t6-13-coke from figs/T6/t6-13-coke.py, function draw; fig:fgt-coke -->
+<metadata id="m3-figure">{"name": "t6-13-coke", "source": "figs/T6/t6-13-coke.py", "function": "draw", "labels": ["fig:fgt-coke"], "sha256": "0ea15fe70bf9ec323922b90babf88cb4612f9c17daaf77699424e37a21252f0c", "kind": "drawing", "alt": "Three pictures of the same pore in a grain, open at the top, with twelve pieces of green metal on its walls. Fresh, all are free. After some time black coke covers four of them. Late, a black plug closes the mouth, and the free pieces below it are cut off from the violet molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.2pt" height="173.07pt" viewBox="0 0 366.2 173.07">
-<!-- figure t6-13-error-steady-for-ever from figs/T6/t6-13-error-steady-for-ever.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-error-steady-for-ever", "source": "figs/T6/t6-13-error-steady-for-ever.py", "function": "draw", "labels": [], "sha256": "e2669bd6f365d68590c4c8319c2a08e57263bd219be930b3f26c8a7e7d40b8ee", "kind": "mechanism", "alt": "Two rounds of a place on a metal: a free place, a molecule A on it, and B that leaves. On the left the round goes on without an end. On the right a thin red arrow leads out of the round to a place covered by coke or sulfur, and no arrow leads back."}</metadata>
+<!-- figure t6-13-error-steady-for-ever from figs/T6/t6-13-error-steady-for-ever.py, function draw; fig:fgt-error-steady-for-ever -->
+<metadata id="m3-figure">{"name": "t6-13-error-steady-for-ever", "source": "figs/T6/t6-13-error-steady-for-ever.py", "function": "draw", "labels": ["fig:fgt-error-steady-for-ever"], "sha256": "e2669bd6f365d68590c4c8319c2a08e57263bd219be930b3f26c8a7e7d40b8ee", "kind": "mechanism", "alt": "Two rounds of a place on a metal: a free place, a molecule A on it, and B that leaves. On the left the round goes on without an end. On the right a thin red arrow leads out of the round to a place covered by coke or sulfur, and no arrow leads back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

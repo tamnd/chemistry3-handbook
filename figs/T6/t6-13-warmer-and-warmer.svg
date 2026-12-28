@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.18pt" height="191.07pt" viewBox="0 0 368.18 191.07">
-<!-- figure t6-13-warmer-and-warmer from figs/T6/t6-13-warmer-and-warmer.py, function draw; no label -->
-<metadata id="m3-figure">{"name": "t6-13-warmer-and-warmer", "source": "figs/T6/t6-13-warmer-and-warmer.py", "function": "draw", "labels": [], "sha256": "f8640b87e1e177d7f22400988dd91b865153dc7c9ca48c1531d5a02a1b06f44d", "kind": "graph", "alt": "The temperature that holds the product, against the days. With a death that does not depend on warmth the curve climbs almost evenly from 600 kelvin and reaches the limit of 650 on day 178. With a death of twice the barrier it climbs ever faster and reaches 650 on day 66."}</metadata>
+<!-- figure t6-13-warmer-and-warmer from figs/T6/t6-13-warmer-and-warmer.py, function draw; fig:fgt-warmer-and-warmer -->
+<metadata id="m3-figure">{"name": "t6-13-warmer-and-warmer", "source": "figs/T6/t6-13-warmer-and-warmer.py", "function": "draw", "labels": ["fig:fgt-warmer-and-warmer"], "sha256": "f8640b87e1e177d7f22400988dd91b865153dc7c9ca48c1531d5a02a1b06f44d", "kind": "graph", "alt": "The temperature that holds the product, against the days. With a death that does not depend on warmth the curve climbs almost evenly from 600 kelvin and reaches the limit of 650 on day 178. With a death of twice the barrier it climbs ever faster and reaches 650 on day 66."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
