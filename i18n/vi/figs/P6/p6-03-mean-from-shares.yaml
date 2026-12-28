@@ -1,0 +1,8 @@
+"energy": "năng lượng"
+"factor": "thừa số"
+"share": "tỉ lệ"
+"share $\\times$ energy": "tỉ lệ $\\times$ năng lượng"
+"together": "cộng lại"
+"1.000 = mean energy": "1,000 = năng lượng trung bình"
+"The energy is in units of the first step.": "Năng lượng tính bằng bậc thứ nhất."
+"A table with the levels 3, 1 and 0 from the top down. The factors are 0.500, 0.794 and 1, the shares 0.218, 0.346 and 0.436, and the shares multiplied by the energy 0.654, 0.346 and 0. The last line has the sums 2.294, 1.000 and 1.000. Bars show each number.": "Một bảng có các mức 3, 1 và 0 từ trên xuống. Các thừa số là 0,500; 0,794 và 1, các tỉ lệ là 0,218; 0,346 và 0,436, còn tỉ lệ nhân với năng lượng là 0,654; 0,346 và 0. Dòng cuối có các tổng 2,294; 1,000 và 1,000. Mỗi con số có một cột vẽ kèm."
