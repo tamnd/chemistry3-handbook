@@ -148,7 +148,7 @@ A molecule that splits in two when it lands, for @exr:sts-splits-in-two.
 :::
 
 ::: exercise exr:sts-hundred-percent {level=3 kind=context}
-**"Our carbon removes 100 percent."** The page of a shop says this about a filter. It gives one number: "tested".
+**A perfect filter.** "Our carbon removes 100 percent," says the page of a shop about a filter. It gives one number: "tested".
 
 - *(a)* What does @law:sts-langmuir say about 100 percent, for a gas that flows past the carbon?
 - *(b)* Write down four questions that you would ask the shop. Each asks for a number or a condition.

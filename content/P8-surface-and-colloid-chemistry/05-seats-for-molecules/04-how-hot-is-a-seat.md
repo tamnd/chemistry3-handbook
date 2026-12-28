@@ -14,7 +14,7 @@ A level line at 4 mmol/g through the three curves of butane. The three feet on t
 
 This looks like something that you know. A liquid needs a higher pressure of its vapour when it gets warm, and from two such pressures one gets the heat of vaporization. Here the layer plays the part of the liquid.
 
-::: derivation thm:sts-isosteric (Heat from the shift of the pressure) {lean="none: the equation of Clausius and Clapeyron for a layer with a fixed amount"}
+::: derivation der:sts-isosteric (Heat from the shift of the pressure) {lean="none: the equation of Clausius and Clapeyron for a layer with a fixed amount"}
 *The step.* One mole goes from the gas into the layer, and the amount $n$ on the solid is so large that it hardly changes. The layer sets the heat $q_\mathrm{st}$ free. Gas and layer are at rest with each other, so the equation of Clausius and Clapeyron holds along the line of constant $n$ (@der:ice-clausius-clapeyron):
 $$ \left(\frac{\mathrm{d}p}{\mathrm{d}T}\right)_{n} = \frac{q_\mathrm{st}}{T\,\Delta V}. $$
 
@@ -24,7 +24,7 @@ $$ \left(\frac{\mathrm{d}\ln p}{\mathrm{d}(1/T)}\right)_{n} = -\frac{q_\mathrm{s
 Draw $\ln p$ against $1/T$ for one fixed uptake. The slope of the line is $-q_\mathrm{st}/R$.
 :::
 
-The number $q_\mathrm{st}$ is the **isosteric heat**, that is, the heat at "equal filling". We print it as a positive number, the heat that comes *out* when a mole sits down. No assumption about the seats is in it. They need not be alike, and Langmuir need not be right. It needs only that the layer is at rest and that the gas is nearly ideal.
+The number $q_\mathrm{st}$ is the **isosteric heat of adsorption**, that is, the heat at "equal filling". We print it as a positive number, the heat that comes *out* when a mole sits down. No assumption about the seats is in it. They need not be alike, and Langmuir need not be right. It needs only that the layer is at rest and that the gas is nearly ideal.
 
 ::: example ex:sts-heat (The heat of butane on carbon)
 *Question.* What is $q_\mathrm{st}$ at 4 mmol/g?
@@ -62,7 +62,7 @@ So here is a fourth witness against equal seats, and it did not use any fit. The
 
 ## Why is it always warm? {#sec:sts-always-warm}
 
-Nobody has to measure in order to know the *sign*. A molecule in a gas has the whole space. On a seat it has one place. It has lost freedom, so the entropy of the gas goes down, $\Delta S < 0$. Yet it sits down by itself, so $\Delta G = \Delta H - T\,\Delta S$ is below zero. Then $\Delta H$ must be below zero too, and by more than $T\,\Delta S$ (@fig:sts-always-warm).
+The *sign* needs no measurement. A molecule in a gas has the whole space. On a seat it has one place. It has lost freedom, so the entropy of the gas goes down, $\Delta S < 0$. Yet it sits down by itself, so $\Delta G = \Delta H - T\,\Delta S$ is below zero. Then $\Delta H$ must be below zero too, and by more than $T\,\Delta S$ (@fig:sts-always-warm).
 
 ::: figure fig:sts-always-warm {fig=p8-05-why-always-warm width=1}
 Order grows when a gas sits down. It still runs by itself, so heat must go out.

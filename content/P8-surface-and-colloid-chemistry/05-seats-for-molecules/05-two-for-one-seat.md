@@ -8,7 +8,7 @@ Air is a mixture, and so is nearly each gas in a factory. *Two gases want the sa
 
 Take gas A and gas B with the partial pressures $p_\mathrm{A}$ and $p_\mathrm{B}$. An empty seat takes the first one that comes and stays. This is **competitive adsorption**. We write a balance for each gas, as in @eq:sts-balance, and there is only one kind of empty seat for both.
 
-::: derivation thm:sts-two-gases (Two gases on one surface) {lean="none: two balances with one share of empty seats"}
+::: derivation der:sts-two-gases (Two gases on one surface) {lean="none: two balances with one share of empty seats"}
 Let $\theta_0$ be the share of the empty seats. The balance of each gas gives
 $$ \theta_\mathrm{A} = K_\mathrm{A}p_\mathrm{A}\,\theta_0, \qquad \theta_\mathrm{B} = K_\mathrm{B}p_\mathrm{B}\,\theta_0. $$ {#eq:sts-two-balances}
 All shares together are 1, so $\theta_0\,(1 + K_\mathrm{A}p_\mathrm{A} + K_\mathrm{B}p_\mathrm{B}) = 1$, and

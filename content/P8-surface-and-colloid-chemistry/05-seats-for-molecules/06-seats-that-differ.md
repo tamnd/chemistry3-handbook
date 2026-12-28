@@ -56,7 +56,7 @@ A fit is not a bad thing. With $11.6\,p^{0.35}$ an engineer can compute the upta
 
 ## Weak hold or real bond {#sec:sts-weak-or-bond}
 
-In @fig:sts-well there were two wells. They are so different that they have two names (@fig:sts-weak-or-bond). In **physisorption** the molecule stays whole and is held by the forces between molecules. In **chemisorption** electrons are shared, and a new bond joins the molecule or its pieces to the solid.
+In @fig:sts-well there were two wells. They are so different that they have two names (@fig:sts-weak-or-bond). In *physisorption* the molecule stays whole and is held by the forces between molecules. In *chemisorption* electrons are shared, and a new bond joins the molecule or its pieces to the solid.
 
 ::: figure fig:sts-weak-or-bond {fig=p8-05-weak-hold-or-bond width=1}
 Five questions that tell the two apart. In each row there are cases in between.

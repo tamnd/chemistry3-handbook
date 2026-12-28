@@ -1,0 +1,7 @@
+title: "Seats for Molecules"
+budget: 44
+concepts: [adsorption, desorption, surface-coverage, langmuir-isotherm, isosteric-heat, competitive-adsorption, freundlich-isotherm]
+figures: [p8-05-opening-bulb, p8-05-three-views-seats, p8-05-look-here-first, p8-05-words-ad-and-ab, p8-05-hits-on-one-seat, p8-05-well-and-ladder, p8-05-time-to-stay, p8-05-check-warm-the-tube, p8-05-same-share-other-molecules, p8-05-two-rates-cross, p8-05-seats-with-sliders, p8-05-three-k-three-curves, p8-05-check-two-bar, p8-05-count-the-ways, p8-05-four-assumptions, p8-05-butane-points, p8-05-butane-as-a-line, p8-05-butane-left-over, p8-05-one-uptake-three-pressures, p8-05-heat-from-a-slope, p8-05-heat-falls-with-filling, p8-05-why-always-warm, p8-05-two-gases-one-board, p8-05-who-wins, p8-05-swing-the-pressure, p8-05-strong-seats-first, p8-05-two-kinds-of-seats, p8-05-power-law, p8-05-weak-hold-or-bond, p8-05-from-seats-to-rates, p8-05-lab-coins, p8-05-error-full-and-still, p8-05-summary-seats, p8-05-problem-read-a-line, p8-05-problem-two-kinds, p8-05-problem-canister, p8-05-problem-split, p8-05-problem-three-rests, p8-05-history-langmuir]
+sims: []
+data: [P8/butane-on-carbon, P8/methane-on-mof5]
+sources: [bobbin2024, langmuir1918, langmuir1932, pygaps2026, rossini1952, wikipediacarbonfiltering2026]

@@ -68,7 +68,7 @@ If the law were right, only the small errors of the measurement would be left. T
 | 0.05 to 2.2 | 17.1 |
 | 0.5 to 2.2 | 20.9 |
 
-A number of nature does not care which points you take. This one doubles.
+A constant of nature does not care which points you take. This one doubles.
 
 ## Why did $R^2$ not warn us? {#sec:sts-r-squared}
 

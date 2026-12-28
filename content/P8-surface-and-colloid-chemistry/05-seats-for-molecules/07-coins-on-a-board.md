@@ -34,7 +34,7 @@ The board after some rounds. The numbers at its side are the row, and the number
 
 **Prepare.** Draw a board of six by six fields, each 3 cm wide. Write 1 to 6 below the columns and 1 to 6 beside the rows. Say which die is the column and which one is the row. Make a table with 40 lines for the rounds. All coins lie beside the board, as gas.
 
-**One round** has three steps.
+*One round* has three steps.
 
 1. *Who wants to leave?* Throw one die for each coin on the board, field by field. A coin that gets a six is pushed to the edge of its field. It is still there.
 2. *Who lands?* Throw both dice together. They name a field. If the field is empty, a coin from the gas lands on it. If it is taken, also by a coin at its edge, nothing happens. This was one hit. Do as many hits as the run says.

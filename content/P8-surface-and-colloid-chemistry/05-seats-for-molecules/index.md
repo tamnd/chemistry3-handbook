@@ -2,7 +2,7 @@
 title: Seats for Molecules
 ---
 
-In 1909 a young chemist, Irving Langmuir, begins to work in a laboratory of the lamp industry. He puts a very small amount of hydrogen into a glass bulb with a hot tungsten wire in it. Then he watches the pressure. After ten to twenty minutes hardly any gas is left [@langmuir1932].
+In 1909 a young chemist, Irving Langmuir, begins to work in a laboratory of the lamp industry. He puts a tiny amount of hydrogen into a glass bulb with a hot tungsten wire in it. Then he watches the pressure. After ten to twenty minutes hardly any gas is left [@langmuir1932].
 
 The bulb has no hole, because then the pressure would *rise*. The wire has not swallowed the gas either, as a second fresh wire does not help. He lets in a second portion, and it goes away more slowly. Then it stops. *Why does the last bit of gas in a light bulb disappear without a hole in the glass? And why does it stop?*
 

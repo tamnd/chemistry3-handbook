@@ -8,13 +8,13 @@ A surface at rest looks like the most boring thing in the world. *What would you
 
 Langmuir found out where the gas went. The hot wire splits some molecules of hydrogen into atoms. The atoms fly to the glass and stick there. When he put the bulb into liquid air, the glass took up more. When he warmed the glass, a part of the gas came back, and the rest came at 300 °C [@langmuir1932]. So the gas was not used up. It was *on the glass*.
 
-He also measured how much. At most $1.5\times10^{15}$ atoms sat on each square centimetre [@langmuir1932]. That number says a lot. Atoms that lie side by side in one layer give a number of this size. If the glass soaked up gas as a sponge soaks up water, there would be no reason for just one layer.
+He also measured how much. At most $1.5\times10^{15}$ atoms sat on each square centimetre [@langmuir1932]. That number says a lot. Atoms that lie side by side in one layer give a value of this size. If the glass soaked up gas as a sponge soaks up water, there would be no reason for just one layer.
 
 ::: figure fig:sts-look {fig=p8-05-look-here-first width=1}
 Look here first. The surface is a row of places. One molecule lands, one leaves, and the others sit.
 :::
 
-We call such a place a **seat**. (Papers say "site".) A solid holds the atoms in its inside from all sides. At the surface one side is open. This is what an edge costs, and a molecule that sits down pays a part of it back.
+We call such a place a *seat*. (Papers say "site".) A solid holds the atoms in its inside from all sides. At the surface one side is open. This is what an edge costs, and a molecule that sits down pays a part of it back.
 
 ::: definition def:sts-adsorption (Adsorption and desorption) {lean="none: a definition"}
 **Adsorption** is the process in which molecules from a gas or a liquid come to be held on a surface. **Desorption** is the way back. The share of the seats that are taken is the **surface coverage** $\theta$. It has no unit and lies between 0 and 1.
