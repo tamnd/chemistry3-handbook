@@ -2,14 +2,14 @@
 # The numbers are GREEN and GAS_ROUTE of figs/T4/_t4_13.py. The still picture is figs/T4/t4-13-set-the-current.
 inputs:
   - key: g
-    label: {en: "g of carbon dioxide for 1 kWh", vi: "g cacbon đioxit cho 1 kWh"}
+    label: {en: "g of carbon dioxide for 1 kWh", vi: "g carbon dioxide cho 1 kWh"}
     min: 0
     max: 700
     step: 10
     start: 460
 readout:
   - key: water
-    label: {en: "Ammonia from water, t", vi: "Amoniac từ nước, tấn"}
+    label: {en: "Ammonia from water, t", vi: "Ammonia từ nước, tấn"}
     digits: 2
   - key: more
     label: {en: "More than from gas, t", vi: "Nhiều hơn từ khí, tấn"}

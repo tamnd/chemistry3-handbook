@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.55pt" height="122.47pt" viewBox="0 0 375.55 122.47">
 <!-- figure i3-12-two-regular-chains from figs/I3/i3-12-screw.py, function two; fig:zng-two-chains -->
-<metadata id="m3-figure">{"name": "i3-12-two-regular-chains", "source": "figs/I3/i3-12-screw.py", "function": "two", "labels": ["fig:zng-two-chains"], "sha256": "f9c6605de7fdca62534e43e0d6d22caa127c474646ebd049eab01c942252fd2e", "kind": "structure", "alt": "Two rows. Isotactic, all strokes up: 650 pm, three units, 217 pm for each. Syndiotactic, strokes up and down in turn: 740 pm, four units, 185 pm for each."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-two-regular-chains", "source": "figs/I3/i3-12-screw.py", "function": "two", "labels": ["fig:zng-two-chains"], "sha256": "7757286f54f4f3f6d45d1aed54f9f1055b63b0c313ac55c0ae0a2f918c65c33e", "kind": "structure", "alt": "Two rows. Isotactic, all strokes up: 650 pm, three units, 217 pm for each. Syndiotactic, strokes up and down in turn: 740 pm, four units, 185 pm for each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

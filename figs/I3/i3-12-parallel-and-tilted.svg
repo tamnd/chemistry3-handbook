@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-12-parallel-and-tilted from figs/I3/i3-12-rings.py, function parallel; fig:zng-parallel -->
-<metadata id="m3-figure">{"name": "i3-12-parallel-and-tilted", "source": "figs/I3/i3-12-rings.py", "function": "parallel", "labels": ["fig:zng-parallel"], "sha256": "f238ce0fd31a9410cd6dc0305a4599461c22add212d90b2c9e42e48062f7ac98", "kind": "structure", "alt": "Left iron between two parallel rings, count 8 plus 10 is 18, and no room. Right zirconium between two tilted rings, count 4 plus 10 is 14, with two more neighbours in the opening, which make 16."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-parallel-and-tilted", "source": "figs/I3/i3-12-rings.py", "function": "parallel", "labels": ["fig:zng-parallel"], "sha256": "f6b7927c16c4bae390bb347f2484b9ff519ea5b749c87545d302b96b15ad69fc", "kind": "structure", "alt": "Left iron between two parallel rings, count 8 plus 10 is 18, and no room. Right zirconium between two tilted rings, count 4 plus 10 is 14, with two more neighbours in the opening, which make 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

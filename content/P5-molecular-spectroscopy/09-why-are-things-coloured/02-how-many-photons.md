@@ -50,7 +50,7 @@ Physics has one: a single electron that hangs on a spring and can swing in each 
 
 ::: definition def:cfl-oscillator-strength (Oscillator strength) {lean="none: a name for a measured area, divided by a fixed one"}
 The **oscillator strength** $f$ of a band is its area divided by the area that one free electron on a spring would have. With ε in L/(mol cm) and $\tilde\nu$ in cm⁻¹,
-$$ f = 4.32 \times 10^{-9} \int \varepsilon\,\mathrm{d}\tilde\nu. $$
+$$ f = \qty{4.32}{} \times 10^{-9} \int \varepsilon\,\mathrm{d}\tilde\nu. $$
 It is a plain number without a unit.
 :::
 
@@ -62,7 +62,7 @@ Strengths on a scale of powers of ten. Filled dots: from a measured band. The he
 *How high is a band with $f = 1$, if its shape is a bell and it is 3000 cm⁻¹ wide at half of its height?*
 
 The area under a bell is 1.0645 times its height times this width. So
-$$ \varepsilon_\text{top} = \frac{1}{4.32 \times 10^{-9} \times 1.0645 \times 3000} \approx \qty{72500}{L/(mol cm)}. $$
+$$ \varepsilon_\text{top} = \frac{1}{\qty{4.32}{} \times 10^{-9} \times \qty{1.0645}{} \times 3000} \approx \qty{72500}{L/(mol cm)}. $$
 
 *Look back.* This gives a fast rule for each band in a liquid: divide ε at the top by 70,000, and you have about its strength. The rule is good to a factor of two, because bands have widths between 1500 and 6000 cm⁻¹.
 :::
@@ -84,7 +84,7 @@ $$ \mu_x^2 = \frac{e^2\hbar}{2m_\mathrm{e}\omega} = \frac{e^2 h}{8\pi^2 m_\mathr
 $$ C = \frac{8\pi^2 m_\mathrm{e}c}{3 h e^2}. $$
 
 *Step 4.* With μ in debye and $\tilde\nu$ in cm⁻¹, the constants give
-$$ f = 4.70 \times 10^{-7}\;\tilde\nu\,\mu^2. $$ {#eq:cfl-strength-from-dipole}
+$$ f = \qty{4.70}{} \times 10^{-7}\;\tilde\nu\,\mu^2. $$ {#eq:cfl-strength-from-dipole}
 :::
 
 The 3 has a simple meaning for a real dye. Its charge swings along the chain only. In a liquid the molecules point in all directions, and light meets one third of them, so to speak, in the right position.
@@ -93,7 +93,7 @@ The 3 has a simple meaning for a real dye. Its charge swings along the chain onl
 *The band of chlorophyll a in the red has the area $4.95 \times 10^7$ L/(mol cm²), between 600 and 700 nm. How far does the charge swing?*
 
 The strength is $4.32 \times 10^{-9} \times 4.95 \times 10^7 = 0.214$. The middle of the band is at 15,400 cm⁻¹. So
-$$ \mu = \sqrt{\frac{0.214}{4.70 \times 10^{-7} \times 15{,}400}} = \qty{5.4}{}\ \text{debye}. $$
+$$ \mu = \sqrt{\frac{\qty{0.214}{}}{\qty{4.70}{} \times 10^{-7} \times \qty{15400}{}}} = \qty{5.4}{}\ \text{debye}. $$
 One electron that is moved by 100 pm makes 4.80 D. So the swing is as large as one full charge over 113 pm.
 
 *Look back.* The blue band, between 380 and 480 nm, has $f = 1.06$ and 9.6 D, or 200 pm. The molecule has a large flat ring. The charge does not run from one side of it to the other. It swings across a part of the ring.

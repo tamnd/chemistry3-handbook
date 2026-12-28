@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure i3-07-how-much-was-given from figs/I3/i3-07-number.py, function given; fig:oxa-given -->
-<metadata id="m3-figure">{"name": "i3-07-how-much-was-given", "source": "figs/I3/i3-07-number.py", "function": "given", "labels": ["fig:oxa-given"], "sha256": "7d310fc6591ff0b86b8e35b134050cff18524d52fd769cec591ecf492279b2dd", "kind": "graph", "alt": "For six partners two columns. The assigned change of the oxidation number is plus two for oxygen, heavy hydrogen, hydrogen chloride, iodomethane and chlorine, and zero for carbon monoxide. The shift of the band is 48, 67, 79, 80, 108 and minus 6 per centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-how-much-was-given", "source": "figs/I3/i3-07-number.py", "function": "given", "labels": ["fig:oxa-given"], "sha256": "f937001fdfccba7ae8bf0f3213601ca266cf5051be769069376436574b786768", "kind": "graph", "alt": "For six partners two columns. The assigned change of the oxidation number is plus two for oxygen, heavy hydrogen, hydrogen chloride, iodomethane and chlorine, and zero for carbon monoxide. The shift of the band is 48, 67, 79, 80, 108 and minus 6 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

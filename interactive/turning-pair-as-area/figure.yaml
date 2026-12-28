@@ -29,7 +29,7 @@ inputs:
     start: 300
 readout:
   - key: side
-    label: {en: "Side of one tile, nm", vi: "Cạnh của một ô, nm"}
+    label: {en: "Side of one tile, nm", vi: "Cạnh của một viên gạch, nm"}
     digits: 3
   - key: states
     label: {en: "Open states of turning", vi: "Số trạng thái quay mở"}
@@ -37,7 +37,7 @@ readout:
 say:
   few:
     en: "Only a few tiles cover the ball. Here the count by tiles is rough, because the steps between the turning states are wide."
-    vi: "Chỉ vài ô phủ kín quả cầu. Ở đây cách đếm bằng ô còn thô, vì các bậc giữa những trạng thái quay cách nhau xa."
+    vi: "Chỉ vài viên gạch phủ kín quả cầu. Ở đây cách đếm bằng viên gạch còn thô, vì các bậc giữa những trạng thái quay cách nhau xa."
   some:
     en: "Double the distance: the ball has four times the surface and four times the dots. Turn it, and nothing changes in the count."
     vi: "Tăng khoảng cách gấp đôi: mặt cầu rộng gấp bốn và số chấm cũng gấp bốn. Xoay quả cầu thì số đếm không đổi."

@@ -1,0 +1,11 @@
+key: wikipediashockleydiode2026
+type: web
+title: "Shockley diode equation"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Shockley_diode_equation
+accessed: 2026-12-28
+open: true
+note: "Read for the ideality factor, which lies between 1 and 2, and its reason."
+uses:
+  M3/06: "The number between 1 and 2 below the voltage of a real diode."

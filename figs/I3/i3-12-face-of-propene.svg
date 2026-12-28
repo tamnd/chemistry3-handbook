@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure i3-12-face-of-propene from figs/I3/i3-12-rings.py, function face; fig:zng-face -->
-<metadata id="m3-figure">{"name": "i3-12-face-of-propene", "source": "figs/I3/i3-12-rings.py", "function": "face", "labels": ["fig:zng-face"], "sha256": "a10f6a7ed73cc8e69a20db254562cac0e7b10cda633b1709dad49642358607e2", "kind": "drawing", "alt": "Twice the front of the metal with its four quarters. The chain sits left and hangs down in the quarter with room. Left picture: the methyl group of the propene points up, away from the chain. Right picture: it points down, on the side of the chain, and a double arrow marks that they are too close."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-face-of-propene", "source": "figs/I3/i3-12-rings.py", "function": "face", "labels": ["fig:zng-face"], "sha256": "f6b7927c16c4bae390bb347f2484b9ff519ea5b749c87545d302b96b15ad69fc", "kind": "drawing", "alt": "Twice the front of the metal with its four quarters. The chain sits left and hangs down in the quarter with room. Left picture: the methyl group of the propene points up, away from the chain. Right picture: it points down, on the side of the chain, and a double arrow marks that they are too close."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

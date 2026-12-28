@@ -61,12 +61,12 @@ chbFigure("longer-row-redder", (function () {
       if (m.free < 960 && m.free > 150) out.push('<circle cx="' + X(v.row).toFixed(2) + '" cy="' + Y(m.free).toFixed(2) + '" r="4" fill="none" stroke-width="1.6" style="stroke:var(--ink, #1a1a1a)" stroke="#1a1a1a"/>');
       out.push(text("lab", X0 + 4, 14, vi ? "bước sóng của dải, nm" : "wavelength of the band, nm", "start"));
       out.push(text("lab", X(8.6), 62, vi ? "hộp tự do" : "free box", "end"));
-      out.push(text("lab", X(13.2), Y(560), vi ? "hộp có khe" : "box with a gap", "middle", ink("fill", BAND)));
-      out.push(text("lab", X(5.6), Y(236), vi ? "điểm: đo được" : "dots: measured", "start"));
+      out.push(text("lab", X(13.2), Y(560), vi ? "hộp có khoảng cách" : "box with a gap", "middle", ink("fill", BAND)));
+      out.push(text("lab", X(5.6), Y(236), vi ? "chấm: đo được" : "dots: measured", "start"));
       out.push(text("lab", (X0 + X1) / 2, 284, vi ? "số liên kết đôi trong một dãy" : "double bonds in one row"));
       out.push('<rect x="362" y="92" width="80" height="80" fill="#FFFFFF" stroke-width="1" stroke="#6B7280"/><rect x="372" y="102" width="60" height="60" fill="' + hue + '"/>');
       out.push(text("lab", 402, 62, vi ? "dung dịch trên" : "the solution"), text("lab", 402, 80, vi ? "giấy trắng" : "on white paper"));
-      out.push(text("lab", 402, 192, vi ? "tính toán" : "computed", "middle"));
+      out.push(text("lab", 402, 192, vi ? "tính ra" : "computed", "middle"));
       return out.join("");
     },
   };

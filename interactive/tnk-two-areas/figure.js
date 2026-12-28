@@ -36,7 +36,7 @@ chbFigure("tnk-two-areas", (function () {
       if (top <= HIGH) out.push('<circle class="dot" r="5" cx="' + t.f2(px(X)) + '" cy="' + t.f2(py(top)) + '"/>');
       out.push('<text class="lab" x="6" y="15" text-anchor="start">' + (vi ? "c₀/r, so với lúc đầu" : "c₀/r, start = 1") + "</text>");
       if (top > HIGH) out.push('<text class="lab" x="' + R + '" y="15" text-anchor="end">' + (vi ? "khối còn cao hơn hình" : "the block is higher than the picture") + "</text>");
-      out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "độ chuyển hóa, %" : "conversion, %") + "</text>");
+      out.push('<text class="lab" x="' + ((L + R) / 2) + '" y="' + (FOOT + 36) + '" text-anchor="middle">' + (vi ? "độ chuyển hoá, %" : "conversion, %") + "</text>");
       return out.join("");
     },
   };

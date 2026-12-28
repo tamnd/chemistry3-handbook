@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-12-one-error-two-stories from figs/I3/i3-12-errors.py, function stories; fig:zng-two-stories -->
-<metadata id="m3-figure">{"name": "i3-12-one-error-two-stories", "source": "figs/I3/i3-12-errors.py", "function": "stories", "labels": ["fig:zng-two-stories"], "sha256": "c78160fbabfae225bda85fcfab6f331f1964107458b6cd4a3743cce9bec1ffef", "kind": "drawing", "alt": "Two chains of eight units, each a stroke up or down. In both the fourth unit is wrong and points down. Above, the fifth and all later ones point up again, with the letters m m r r m m m. Below, all later ones point down, with the letters m m r m m m m."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-one-error-two-stories", "source": "figs/I3/i3-12-errors.py", "function": "stories", "labels": ["fig:zng-two-stories"], "sha256": "6cb1449e713da7367a7c445e04c0aa1dd0d4521cefd4b045719be1d739f0c8d2", "kind": "drawing", "alt": "Two chains of eight units, each a stroke up or down. In both the fourth unit is wrong and points down. Above, the fifth and all later ones point up again, with the letters m m r r m m m. Below, all later ones point down, with the letters m m r m m m m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

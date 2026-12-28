@@ -61,6 +61,9 @@ jobs:
           pin() { sed -n "s/^$1:[[:space:]]*//p" EDITION | sed 's/[[:space:]]*#.*$//; s/"//g' | head -n 1; }
           uv tool install --python "$(pin python)" "git+https://github.com/$(pin agent_repo)@$(pin agent_version)"
           uv tool dir --bin >>"$GITHUB_PATH"
+      - name: Leave out the translated volumes on the hold list (i18n/vi/hold.txt)
+        if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'tag'
+        run: scripts/hold-translations.sh
       - name: Release the books of the tag
         if: steps.look.outputs.chapter == 'yes' && github.ref_type == 'tag'
         env:

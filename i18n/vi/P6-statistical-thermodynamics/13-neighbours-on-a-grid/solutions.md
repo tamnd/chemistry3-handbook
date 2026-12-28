@@ -78,7 +78,7 @@ reviewed_by: ""
 *(d)* $2{,}479\,\ln4 = 3{,}4$ kJ/mol.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:nei-open-row
 *(a)* Ô đầu tiên có 2 màu. Mỗi cặp trong $N-1$ cặp là bằng nhau, với thừa số $\mathrm{e}^{K}$, hoặc là chỗ đứt, với $\mathrm{e}^{-K}$. Các cặp không ràng buộc nhau, nên tổng là tích của $N-1$ dấu ngoặc giống nhau: $2(\mathrm{e}^{K}+\mathrm{e}^{-K})^{N-1}$.
@@ -209,7 +209,7 @@ Khi ấy $K = \tfrac12\ln(1+\sqrt2) = 0{,}4407$ và $kT_\mathrm{c} = 2{,}269\,\v
 :::
 
 ::: hint exr:nei-island
-Trọng số của mọi bờ có $L$ bước vào khoảng (số hình dạng) × (thừa số). Hãy viết nó thành một số mũ $L$. Khi nào nó lớn lên theo $L$?
+Trọng số của mọi bờ có $L$ bước vào khoảng (số hình dạng) × (thừa số). Hãy viết nó thành một con số nâng lên luỹ thừa $L$. Khi nào nó lớn lên theo $L$?
 :::
 
 ::: solution exr:nei-island

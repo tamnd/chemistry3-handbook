@@ -24,7 +24,7 @@ chbFigure("rfm-sum-of-two-heats", (function () {
         out += '<circle cx="' + x.toFixed(1) + '" cy="' + Y(c[0](v.oxygen)).toFixed(1) + '" r="4.5" fill="' + c[1] + '"/>';
       });
       out += line(x, Y1, x, Y0, "stroke-dasharray:3 3;stroke-opacity:0.6");
-      out += text(X1 + 8, Y(take(1)) + 4, vi ? "reforming thu" : "reforming takes", "start", TAKE) + text(X1 + 8, Y(take(1) + give(1)) + 4, vi ? "tổng cả hai" : "the sum of both", "start", SUM) + text(X1 + 8, Y(give(1)) + 4, vi ? "cháy tỏa ra" : "burning gives", "start", GIVE);
+      out += text(X1 + 8, Y(take(1)) + 4, vi ? "reforming thu" : "reforming takes", "start", TAKE) + text(X1 + 8, Y(take(1) + give(1)) + 4, vi ? "tổng cả hai" : "the sum of both", "start", SUM) + text(X1 + 8, Y(give(1)) + 4, vi ? "cháy toả ra" : "burning gives", "start", GIVE);
       return out + text((X0 + X1) / 2, Y0 + 35, vi ? "oxygen, mol cho một mol methane" : "oxygen, moles for one mole of methane");
     },
   };

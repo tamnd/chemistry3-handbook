@@ -1,0 +1,12 @@
+key: zazybin2009
+type: web
+authors: [Alexey Zazybin]
+title: "Organometallic Chemistry and Homogeneous Catalysis, Lecture 2"
+publisher: University of Tokyo, Kashiwa Campus
+year: 2009
+url: https://sas.k.u-tokyo.ac.jp/AZ/Lecture2.pdf
+accessed: 2026-12-28
+open: true
+note: "Slides of 16 October 2009. The slides do not name the paper of the crystal."
+uses:
+  I3/05: "The two tantalum to carbon distances in one molecule, 2.24 and 2.03 angstrom."

@@ -1,0 +1,11 @@
+key: wikipediaquantumyield2026
+type: web
+title: "Quantum yield"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Quantum_yield
+accessed: 2026-12-28
+open: true
+note: "The definition, and the yield of up to a million for hydrogen with chlorine."
+uses:
+  P9/01: "The yield of the chain of hydrogen and chlorine."

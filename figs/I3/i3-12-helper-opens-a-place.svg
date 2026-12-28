@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-12-helper-opens-a-place from figs/I3/i3-12-rings.py, function helper; fig:zng-helper -->
-<metadata id="m3-figure">{"name": "i3-12-helper-opens-a-place", "source": "figs/I3/i3-12-rings.py", "function": "helper", "labels": ["fig:zng-helper"], "sha256": "a10f6a7ed73cc8e69a20db254562cac0e7b10cda633b1709dad49642358607e2", "kind": "structure", "alt": "Three stations. Zirconium between two rings with two chlorides, count 16. The same with two methyl groups, count 16. A cation with one methyl group and an empty place, count 14, and near it a large anion."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-helper-opens-a-place", "source": "figs/I3/i3-12-rings.py", "function": "helper", "labels": ["fig:zng-helper"], "sha256": "f6b7927c16c4bae390bb347f2484b9ff519ea5b749c87545d302b96b15ad69fc", "kind": "structure", "alt": "Three stations. Zirconium between two rings with two chlorides, count 16. The same with two methyl groups, count 16. A cation with one methyl group and an empty place, count 14, and near it a large anion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

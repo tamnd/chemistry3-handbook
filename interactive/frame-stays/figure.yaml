@@ -13,10 +13,10 @@ readout:
 say:
   s1:
     en: "Large potassium ions sit loosely between strong layers of titanium and oxygen."
-    vi: "Các ion kali lớn nằm lỏng lẻo giữa những lớp titan và oxi bền chắc."
+    vi: "Các ion kali lớn nằm lỏng lẻo giữa những lớp titanium và oxygen bền chắc."
   s2:
     en: "Hydrogen came in as H₃O⁺, one guest for each guest that left. The layers did not change."
-    vi: "Hiđro đi vào dưới dạng H₃O⁺, cứ một ion khách ra thì một ion khách vào. Các lớp không đổi."
+    vi: "Hydrogen đi vào dưới dạng H₃O⁺, cứ một ion khách ra thì một ion khách vào. Các lớp không đổi."
   s3:
     en: "Water has left, and each layer has bound to the next one. The same layers now fill less room."
     vi: "Nước đã đi ra, và mỗi lớp liên kết với lớp kế bên. Vẫn những lớp ấy nay chiếm ít chỗ hơn."

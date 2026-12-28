@@ -1,0 +1,14 @@
+key: andre2014
+type: article
+authors: [Maria Rute de Amorim e Sá Ferreira André, Paulo Sérgio de Brito André]
+last_names: [André, André]
+title: "Classroom fundamentals: measuring the Planck constant"
+journal: "Science in School"
+volume: 28
+year: 2014
+url: "https://scienceinschool.org/article/2014/planck/"
+accessed: 2026-12-28
+open: true
+note: "CC BY-NC-SA. A plan for a class that measures current and voltage of four diodes with clear caps. Read for the four typical wavelengths and voltages, for the rule of the straight part drawn back to zero, and for the result, Planck's constant 0.7 percent too large. The numbers are cited, and no figure and no text was copied."
+uses:
+  M3/06: "Wavelength and voltage of the first glow of four diodes, and the data lab."

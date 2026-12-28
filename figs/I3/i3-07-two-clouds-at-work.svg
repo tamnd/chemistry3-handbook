@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.27pt" height="180.07pt" viewBox="0 0 361.27 180.07">
 <!-- figure i3-07-two-clouds-at-work from figs/I3/i3-07-hydrogen.py, function clouds; fig:oxa-clouds -->
-<metadata id="m3-figure">{"name": "i3-07-two-clouds-at-work", "source": "figs/I3/i3-07-hydrogen.py", "function": "clouds", "labels": ["fig:oxa-clouds"], "sha256": "ffe2ed14a5d09bd70610a3493dac61db670bf397c8964048cb52e2ff5c911c80", "kind": "orbital", "alt": "Two drawings. Left the full cloud between two hydrogen atoms stands above an empty lobe of the metal, and an arrow goes down. Right a full d cloud with two lobes of opposite signs points at the two hydrogen atoms, whose empty cloud has the same two signs, and an arrow goes up."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-two-clouds-at-work", "source": "figs/I3/i3-07-hydrogen.py", "function": "clouds", "labels": ["fig:oxa-clouds"], "sha256": "fb500bb19d758f139357342832037b8efcc58faa5c2d94d5f06dc03fae7712d2", "kind": "orbital", "alt": "Two drawings. Left the full cloud between two hydrogen atoms stands above an empty lobe of the metal, and an arrow goes down. Right a full d cloud with two lobes of opposite signs points at the two hydrogen atoms, whose empty cloud has the same two signs, and an arrow goes up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
