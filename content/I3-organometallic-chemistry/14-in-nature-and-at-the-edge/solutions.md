@@ -29,7 +29,7 @@ title: Answers and Solutions
 1. A one, $\ce{CH3}$ itself. B two, $\ce{CH2}$ itself. C three, like $\ce{CH}$. D one, like $\ce{CH3}$. E two, like $\ce{CH2}$. F one, like $\ce{CH3}$.
 2. $\ce{CH3Re(CO)5}$, methylpentacarbonylrhenium. It is the sister of the molecule with manganese from Chapter 8.
 3. A triangle of one osmium and two carbon atoms: osmium with four carbon monoxide, and two $\ce{CH2}$.
-4. $\ce{Mn(CO)5}$, or $\ce{Re(CO)5}$. Iron with one charge fewer electrons has as many as manganese.
+4. $\ce{Mn(CO)5}$, or $\ce{Re(CO)5}$. Iron with the charge 1+ has as many electrons as manganese.
 :::
 
 ::: answer chk:cbl-ask-the-four
