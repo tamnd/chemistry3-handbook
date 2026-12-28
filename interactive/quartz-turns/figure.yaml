@@ -1,0 +1,38 @@
+# M2, Chapter 14. Quartz seen along its main axis at temperatures from 25 to 800 degrees Celsius. The still picture is figs/M2/m2-14-quartz-turns.py.
+# Edges and places are those of the data set quartz-cells; between two records they are put on a straight line. The checks come from the same data with Python.
+inputs:
+  - key: t
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 25
+    max: 800
+    step: 5
+    start: 25
+readout:
+  - key: turn
+    label: {en: "Turn of a tetrahedron, degrees", vi: "Góc xoay của tứ diện, độ"}
+    digits: 1
+  - key: volume
+    label: {en: "Volume of the cell, million pm³", vi: "Thể tích ô mạng, triệu pm³"}
+    digits: 1
+  - key: edge
+    label: {en: "Edge a of the cell, pm", vi: "Cạnh a của ô mạng, pm"}
+    digits: 1
+say:
+  cold:
+    en: "The cold form. The tetrahedra lean, and the crystal looks the same after a third of a turn."
+    vi: "Dạng lạnh. Các tứ diện nằm nghiêng, và tinh thể trông như cũ sau mỗi một phần ba vòng."
+  near:
+    en: "Still the cold form. The tetrahedra straighten up faster and faster, and the cell grows with them."
+    vi: "Vẫn là dạng lạnh. Các tứ diện dựng thẳng ngày càng nhanh, và ô mạng lớn lên theo."
+  hot:
+    en: "The hot form. The tetrahedra stand straight and stay so. The crystal looks the same after a sixth of a turn, and the cell grows no more."
+    vi: "Dạng nóng. Các tứ diện đứng thẳng và giữ như vậy. Tinh thể trông như cũ sau mỗi một phần sáu vòng, và ô mạng không lớn thêm nữa."
+checks:
+  - in: {t: 25}
+    out: {turn: 16.1734430177, volume: 113.010682937158, edge: 491.37, say: cold}
+  - in: {t: 500}
+    out: {turn: 11.6133099324, volume: 115.948097454049, edge: 496.28, say: near}
+  - in: {t: 570}
+    out: {turn: 8.39983533032, volume: 117.246700174339, edge: 498.41, say: near}
+  - in: {t: 800}
+    out: {turn: 0, volume: 117.929429293730, edge: 499.649242424242, say: hot}
