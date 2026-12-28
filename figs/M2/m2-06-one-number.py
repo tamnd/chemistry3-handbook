@@ -27,12 +27,12 @@ def shells(top):
 
 
 @figure("m2-06-opening-a-sum-that-jumps", size=(FULL, 2.55), kind="graph",
-        alt="The sum over the shells of salt against the distance of the shell, up to seven steps. It jumps between about minus 25 and "
-            "plus 25 and the jumps do not become smaller. A green line stands at 1.7476.")
+        alt="The sum over the shells of salt against the distance of the shell, up to seven steps. It jumps between about minus 9 and "
+            "plus 11 and the jumps do not become smaller. A green line stands at 1.7476.")
 def opening(c):
     page(c, FULL, 2.55)
-    f = plot(c, (0, 7), (-24, 24), (1.2, 0.95, 11.3, 5.9))
-    f.axes(r"d/r_0", "", xticks=range(8), yticks=(-20, -10, 0, 10, 20), over=0.15)
+    f = plot(c, (0, 7), (-12, 12), (1.2, 0.7, 11.3, 5.9))
+    f.axes(r"d/r_0", "", xticks=range(8), yticks=(-10, -5, 0, 5, 10), over=0.15)
     c.text((1.2, 6.2), "sum after this shell", pos="center")
     rows = shells(49)
     xs, ys = [], []
@@ -54,26 +54,25 @@ def opening(c):
             "plus on the second. A list of the pull, the push, the clouds and the motion, with their signs.")
 def views(a, b, s):
     ch.three_views(a, b, s, height=9)
-    u, v = (1.5, 0.9), (0.0, 2.6)
+    u = (1.5, 0.9)
     for x0, y0, w, h in ((1.5, 2.6, 3.4, 3.6), (4.9, 2.6, 2.2, 2.2)):
         a.polygon([(x0, y0), (x0 + w, y0), (x0 + w, y0 + h), (x0, y0 + h)], fill=tint(MINUS, 0.93), color="ink", width=0.8)
         a.polygon([(x0, y0 + h), (x0 + w, y0 + h), (x0 + w + u[0], y0 + h + u[1]), (x0 + u[0], y0 + h + u[1])], fill="white", color="ink", width=0.8)
     a.polygon([(7.1, 2.6), (7.1 + u[0], 2.6 + u[1]), (7.1 + u[0], 4.8 + u[1]), (7.1, 4.8)], fill=tint(MINUS, 0.8), color="ink", width=0.8)
     a.polygon([(4.9, 4.8), (4.9 + u[0], 4.8 + u[1]), (4.9 + u[0], 6.2 + u[1]), (4.9, 6.2)], fill=tint(MINUS, 0.8), color="ink", width=0.8)
     a.text((5, 1.3), "it splits flat")
-    del v
+    b.circle((5, 5.2), 1.55, color=MINUS, width=1.0, dash="dashed")
+    b.circle((5, 5.2), 1.55 * math.sqrt(2), color=PLUS, width=1.0, dash="dashed")
     for i in range(-2, 3):
         for j in range(-2, 3):
-            ion(b, (5 + 1.62 * i, 5.0 + 1.62 * j), (i + j) % 2 == 0, 0.68, mark=abs(i) + abs(j) < 3, faint=abs(i) + abs(j) > 2)
-    b.circle((5, 5), 1.62, color=MINUS, width=1.0, dash="dashed")
-    b.circle((5, 5), 1.62 * math.sqrt(2), color=PLUS, width=1.0, dash="dashed")
-    b.text((5, 0.62), "pull, push, pull")
-    for k, (words, sign, color) in enumerate((("pull", "-861", MINUS), ("push", "+108", WRONG), ("clouds", "-24", MARK), ("motion", "+6", PLUS))):
+            ion(b, (5 + 1.55 * i, 5.2 + 1.55 * j), (i + j) % 2 == 0, 0.62, mark=abs(i) + abs(j) < 3, faint=abs(i) + abs(j) > 2)
+    b.text((5, 0.75), "pull, push, pull")
+    for k, (words, sign, color) in enumerate((("pull", "-861.0", MINUS), ("push", "+107.6", WRONG), ("clouds", "-24.3", MARK), ("motion", "+6.0", PLUS))):
         y = 7.5 - 1.25 * k
         s.text((0.9, y), words, pos="right", gap=0, color=color)
         s.label((8.9, y), sign, pos="left", gap=0)
     s.segment((0.9, 2.95), (9.1, 2.95), width=0.6)
-    s.label((8.9, 2.1), "-771", pos="left", gap=0)
+    s.label((8.9, 2.1), "-772", pos="left", gap=0)
     s.text((0.9, 2.1), "sum", pos="right", gap=0)
     s.text((5, 0.75), "kJ/mol")
 
@@ -148,7 +147,7 @@ def error(a, b):
         b.text((x + 0.45, 4.4), words, pos="above", gap=3, color=color)
         b.label((x + 0.45, max(y, y + 4 * k * v)), tag, pos="above", gap=3, size="footnotesize")
         y += 4 * k * v
-    b.text((4.0, 0.25), "drawn four times higher", pos="center", color="mutedtext", size="footnotesize")
+    b.text((4.0, 0.25), "small bars: four times higher", pos="center", color="mutedtext", size="footnotesize")
 
 
 @figure("m2-06-summary-holding", size=(FULL, 0.98), kind="drawing",
