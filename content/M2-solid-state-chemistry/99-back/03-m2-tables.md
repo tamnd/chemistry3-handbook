@@ -105,9 +105,9 @@ The shares are computed with the entropy of the neighbours. A crystal from a sho
 | Solid | Record | Cell, pm | What to remember |
 | :---------------- | :------- | :------------------------ | :-------------------------------- |
 | ReO₃ | 1010031 | 373.4 | the frame alone |
-| SrTiO₃ | 9006864 | 390.53 | links of 180°, $t_\mathrm{G} = 1.004$ |
-| CaTiO₃ | 1567488 | 537.89; 543.61; 763.88 | links of 156°, $t_\mathrm{G} = 0.969$ |
-| BaTiO₃ | 1513252 | 399.05; 404.12 | titanium off its middle, $t_\mathrm{G} = 1.064$ |
+| SrTiO₃ | 9006864 | 390.53 | links of 180°, $t_\mathrm{G} = 1.002$ |
+| CaTiO₃ | 1567488 | 537.89; 543.61; 763.88 | links of 156°, $t_\mathrm{G} = 0.966$ |
+| BaTiO₃ | 1513252 | 399.05; 404.12 | titanium off its middle, $t_\mathrm{G} = 1.062$ |
 | MgAl₂O₄ | 9002044 | 808.36 | 191.4 pm in the small place, 193.1 pm in the large one |
 | Fe₃O₄ | 9000926 | 839.58 | 188.6 and 206.0 pm; the small place holds $\ce{Fe^3+}$ only |
 

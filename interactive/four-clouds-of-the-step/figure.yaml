@@ -1,0 +1,30 @@
+# I3, chapter 12. The four clouds of the step that makes a chain longer (prop:zng-four-clouds). Drawn from the shapes of orbitals, not computed.
+# The still picture is figs/I3/i3-12-clouds.py.
+inputs:
+  - key: step
+    label: {en: "Station", vi: "Trạm"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: count
+    label: {en: "Electrons counted at the metal", vi: "Số electron đếm được ở kim loại"}
+    digits: 0
+say:
+  lies:
+    en: "The ethene lies in the empty place. Its full cloud points to the empty cloud of the metal. The pair between metal and chain is the second full cloud, and the empty cloud of the ethene is the second empty one."
+    vi: "Ethene nằm ở chỗ trống. Đám mây đầy của nó hướng vào đám mây trống của kim loại. Cặp electron giữa kim loại và mạch là đám mây đầy thứ hai, còn đám mây trống của ethene là đám mây trống thứ hai."
+  moves:
+    en: "Two pairs move at the same time. One becomes the bond from metal to carbon, the other the bond from the chain to the ethene."
+    vi: "Hai cặp electron dời chỗ cùng một lúc. Một cặp trở thành liên kết từ kim loại tới carbon, cặp kia thành liên kết từ mạch tới ethene."
+  longer:
+    en: "The chain is two carbon atoms longer and hangs on the other side. The metal has an empty cloud again."
+    vi: "Mạch dài thêm hai nguyên tử carbon và treo ở phía bên kia. Kim loại lại có một đám mây trống."
+checks:
+  - in: {step: 1}
+    out: {count: 16, say: lies}
+  - in: {step: 2}
+    out: {count: 16, say: moves}
+  - in: {step: 3}
+    out: {count: 14, say: longer}
