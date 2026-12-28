@@ -136,7 +136,7 @@ A maker of a yoghurt pays a university for a trial. A lot is drawn, 300 people t
 - *(a)* Name three things that you can check in the paper, and for each one the answer that would calm you.
 - *(b)* Somebody says: "The maker paid, so it is false." What is wrong with this?
 - *(c)* Somebody else says: "A lot was drawn, so who paid does not matter." What is wrong with that?
-- *(d)* In the review of @lesser2007 no paid trial had a bad result. Think of two explanations. One of them must do without any dishonest person.
+- *(d)* In the review of the studies on drinks [@lesser2007] no paid trial had a bad result. Think of two explanations. One of them must do without any dishonest person.
 :::
 
 ::: exercise exr:trl-nova {level=3 kind=context}

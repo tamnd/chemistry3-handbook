@@ -11,7 +11,6 @@ from _e3_09 import (
     FULL,
     GREY,
     INK,
-    MARK,
     PROTEIN,
     SUGAR,
     WATER,
@@ -38,7 +37,7 @@ from _e3_09 import (
 )
 from _e3_plot import card
 
-ILL, MORE, SMOKE, CALM = "#1F2328", "#BE123C", "#57534E", "#0F6868"       # ill, added by the food, a smoker, a trial
+ILL, MORE, SMOKE, CALM, AMBER = "#1F2328", "#BE123C", "#57534E", "#0F6868", "#B45309"       # ill, added by the food, a smoker, a trial, the other group
 PAPER = "#FBFAF5"
 
 
@@ -89,6 +88,35 @@ def cup(c, x, y, w=0.7, h=0.6, fill="#A47551"):
     c.polygon([(x - 0.4 * w, y), (x + 0.4 * w, y), (x + w / 2, y + h), (x - w / 2, y + h)], fill=fill, color=INK, width=1.2)
 
 
-__all__ = ["BACK", "CALM", "FILL", "FINE", "FULL", "GREY", "ILL", "INK", "MARK", "MORE", "PAPER", "PROTEIN", "SMOKE", "SUGAR", "WATER", "H", "Plot", "W",
+__all__ = ["AMBER", "BACK", "CALM", "FILL", "FINE", "FULL", "GREY", "ILL", "INK", "MORE", "PAPER", "PROTEIN", "SMOKE", "SUGAR", "WATER", "H", "Plot", "W",
            "arrow", "bent", "bold", "card", "chip", "cross", "cup", "dashed", "dot", "draw", "figure", "graph", "grid", "hook", "lines", "math",
            "molecules", "np", "orange", "page", "panel", "person", "record", "smooth", "tint", "words"]
+
+
+def luck(seed):
+    """Random numbers between 0 and 1 (mulberry32): the same ones as in the moving figures of the chapter."""
+    m, a = 0xFFFFFFFF, seed & 0xFFFFFFFF
+    while True:
+        a = (a + 0x6D2B79F5) & m
+        t = ((a ^ (a >> 15)) * (a | 1)) & m
+        t ^= (t + ((t ^ (t >> 7)) * (t | 61) & m)) & m
+        yield ((t ^ (t >> 14)) & m) / 4294967296
+
+
+def drawn_groups(n, draw):
+    """Two groups of n people by lot out of 2n, of whom 3 in 10 smoke. A list of 2n truth values: the first n are group A."""
+    r, k = luck(7919 * draw + 7), round(0.6 * n)
+    people = [i < k for i in range(2 * n)]
+    for i in range(2 * n - 1, 0, -1):
+        j = int(next(r) * (i + 1))
+        people[i], people[j] = people[j], people[i]
+    return people
+
+
+def drawn_gaps(n, draw):
+    """n gaps between two equal groups, in units of their uncertainty."""
+    r = luck(7919 * draw + 7)
+    return [math.sqrt(-2 * math.log(1 - next(r))) * math.cos(2 * math.pi * next(r)) for _ in range(n)]
+
+
+__all__ += ["drawn_gaps", "drawn_groups", "luck"]

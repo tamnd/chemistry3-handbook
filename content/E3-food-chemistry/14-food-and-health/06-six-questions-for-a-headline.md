@@ -23,7 +23,7 @@ The sixth question is not about crooks. In 2007 a group looked at 206 papers on 
 
 You will hear of *ultra-processed food*. The term comes from a system named Nova, made by researchers in São Paulo in 2009. It sorts food by what has been done to it, into four groups: hardly changed, things for the kitchen such as oil and salt, processed, and ultra-processed [@wikipedianova2026].
 
-The diets of the trial by Hall were sorted with it, and many cohorts use it. So the class has found something. But look at it as a chemist. It is no property that you can measure. No instrument shows "processed", and one class holds things with quite different molecules in them. In 2022 specialists were asked to put more than two hundred foods into the four groups. On a scale where 0 is the agreement of people who guess and 1 is full agreement, they reached about 0.33 [@braesco2022].
+The diets of the trial by Hall were sorted with it, and many cohorts use it. So the class has found something. But look at it as a chemist. It is no property that you can measure. No instrument shows "processed", and one class holds things with entirely different molecules in them. In 2022 specialists were asked to put more than two hundred foods into the four groups. On a scale where 0 is the agreement of people who guess and 1 is full agreement, they reached about 0.33 [@braesco2022].
 
 So there are two fair sentences. *People who ate freely from one such diet for two weeks ate more.* And: *we do not know what in it did this, and it is hard to say where the class ends.* Both can stand in one report. @exr:trl-nova lets you argue for both sides.
 

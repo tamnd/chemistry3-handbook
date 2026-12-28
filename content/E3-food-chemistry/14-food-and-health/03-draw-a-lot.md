@@ -72,7 +72,7 @@ Why did they eat more? The trial cannot tell. The processed food may have been s
 
 ## What a lot may not decide {#sec:trl-not-by-lot}
 
-For some questions there will never be a trial. Nobody may give people something that is known to do harm in order to count the dead. Nobody can tell ten thousand people to eat no fruit for thirty years, and if somebody did, they would not obey. So for the slowest and most important questions the cohort stays, with all its holes, and the lot helps with the short ones.
+For some questions there will never be a trial. Nobody may give people something that is known to do harm, only to count the dead. Nobody can tell ten thousand people to eat no fruit for thirty years, and if somebody did, they would not obey. So for the slowest and most important questions the cohort stays, with all its holes, and the lot helps with the short ones.
 
 ::: figure fig:trl-check-trial {fig=e3-14-check-why-not-a-trial width=1}
 Four questions about food. For which of them could you draw lots? For the check questions below.

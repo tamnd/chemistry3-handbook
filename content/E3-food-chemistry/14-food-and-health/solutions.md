@@ -238,7 +238,7 @@ Ask of each argument whether it is about a measurement, about a rule for sorting
 :::
 
 ::: solution exr:trl-nova
-*(a)* A second argument for it: cohorts that use the class find something, and one does not have to wait until the reason is known. Lind's fruit helped before anybody knew why. A second argument against it: one class holds very different foods, so one rule hits all of them.
+*(a)* A second argument for it: cohorts that use the class find something, and one does not have to wait until the reason is known. Lind's fruit helped before anybody knew why. A second argument against it: one class holds foods as different as wine gums and sliced bread, so one rule hits all of them.
 
 *(b)* The two breads can have the same starch, the same protein and the same energy, and the emulsifier is a part of a percent. By a measurement they are nearly one food. By the rule they are two. This does not make the rule useless, but it shows that it sorts by history and not by substance.
 

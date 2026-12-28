@@ -78,13 +78,13 @@ def three(c):
     words(c, 6.05, 5.95, "the enzyme")
     c.circle((6.05, 4.35), 0.5, fill="#D97706", color=INK, width=1.0)
     c.text((6.05, 4.35), r"$\mathrm{Fe^{3+}}$", pos="center", gap=0, color="white")
-    molecules.skeletal(c, record("ascorbic-acid"), at=(6.75, 1.75), bond=0.62)
-    arrow(c, (7.55, 2.65), (6.6, 3.8), INK, 2.0)
-    c.text((8.0, 3.35), r"$\mathrm{e^-}$", pos="center", gap=0)
-    words(c, 6.75, 0.5, "ascorbic acid")
+    molecules.skeletal(c, record("ascorbic-acid"), at=(6.3, 1.95), bond=0.5)
+    arrow(c, (7.4, 2.75), (6.55, 3.85), INK, 2.0)
+    c.text((7.4, 3.55), r"$\mathrm{e^-}$", pos="center", gap=0)
+    words(c, 6.72, 0.5, "ascorbic acid")
     for k, t in enumerate((r"$\mathrm{Fe^{3+} + e^- \to Fe^{2+}}$", r"$\mathrm{C_6H_8O_6 \to}$", r"$\mathrm{C_6H_6O_6 + 2\,H^+ + 2\,e^-}$")):
         c.text((11.27, (5.6, 3.9, 3.3)[k]), t, pos="center", gap=0)
-    lines(c, 11.27, 1.5, ["0.05 percent of", "an orange, and still", r"$1.8\times 10^{20}$ molecules"], leading=0.5)
+    lines(c, 11.27, 1.5, ["in 100 g of an orange", "53 mg, and that is", r"$1.8\times 10^{20}$ molecules"], leading=0.5)
 
 
 @figure("e3-14-lind-twelve-sailors", size=(FULL, 2.9), aspect="auto", kind="drawing",
@@ -143,11 +143,11 @@ def six(c):
             "are empty.")
 def sheet(c):
     page(c, FULL, 2.95)
-    xs, ys = grid(c, 0.15, 7.2, (3.1, 2.5, 2.35, 2.5, 2.7), (1.0, 1.95, 1.95, 1.95), SUGAR, GREY, 0.86)
+    xs, ys = grid(c, 0.15, 7.2, (3.45, 2.4, 2.35, 2.35, 2.6), (1.0, 1.95, 1.95, 1.95), SUGAR, GREY, 0.86)
     for x, t in zip(xs[1:], (("number",), ("comparison",), ("uncertainty", "or limit"), ("two", "sentences")), strict=True):
         lines(c, x, ys[0], [bold(q) for q in t])
     x = 0.15
-    for w in (3.1, 2.5, 2.35, 2.5):
+    for w in (3.45, 2.4, 2.35, 2.35):
         x += w
         c.segment((x, 0.35), (x, 7.2), color=GREY, width=0.6)
     for y, name, sub, unit in zip(ys[1:], ("the jam", "the milk", "the apple"), ("65 g sugar, 35 g water", "63 °C, then 72 °C", "6 °C, then 20 °C"), ("no unit", "seconds", "times as fast"), strict=True):
