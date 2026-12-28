@@ -40,7 +40,7 @@ reviewed_by: ""
 1. $\lg(0{,}80/2{,}0) = -0{,}398$ và $\lg(25/4) = 0{,}796$, nên số mũ là −0,50.
 2. Nó ngắn đi bốn lần, như trong @eq:way-back-side.
 3. Quá nhiều: đám mây ở chỗ giáp ranh phải nạp điện, và dòng điện này cộng thêm vào. Quá ít: việc bước qua chậm, hoặc chất lỏng lấy mất một phần của số vôn.
-4. Nước chuyển động. Sau vài phút, những dòng nhỏ trong chất lỏng không cho lớp dày thêm nữa, và dòng điện nằm trên đường căn bậc hai. Một phản ứng thứ hai, chậm, cũng có thể gây ra điều ấy.
+4. Nước chuyển động. Sau vài phút, những dòng nhỏ trong chất lỏng không cho lớp dày thêm nữa, và dòng điện lớn hơn định luật căn bậc hai cho. Một phản ứng thứ hai, chậm, cũng có thể gây ra điều ấy.
 :::
 
 ::: answer chk:wrong-about-the-way
