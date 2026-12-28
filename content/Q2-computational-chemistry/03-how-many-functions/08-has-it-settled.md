@@ -53,7 +53,7 @@ Do your own work first.
 
 cc-pVDZ misses the first task by a hair, with 0.53 pm. In the second task look at def2-TZVP. It has more functions than aug-cc-pVDZ and misses by far, with 0.17 D.
 
-**The luck.** In the third task 6-31G is only 8 cm⁻¹ off. The next set, 6-31G\*, is larger and 81 cm⁻¹ off. A number that has settled does not jump away again. So do not trust 6-31G here. Take aug-cc-pVDZ, which is 1 cm⁻¹ off, and see that the next two sets stay within 10 cm⁻¹.
+**The luck.** In the third task 6-31G is only 8 cm⁻¹ off. The next set, 6-31G\*, is larger and 81 cm⁻¹ off. A number that has settled does not jump away again. So do not trust 6-31G here. Take aug-cc-pVDZ, which is 1 cm⁻¹ off, and see that the next three sets stay within 10 cm⁻¹.
 
 **The sentence.** One that works: "The bend of water by HF was computed in aug-cc-pVDZ, and in aug-cc-pVTZ it moved by 1 cm⁻¹."
 
