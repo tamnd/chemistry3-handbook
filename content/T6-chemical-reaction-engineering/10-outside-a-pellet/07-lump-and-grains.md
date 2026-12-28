@@ -8,9 +8,9 @@ title: A lump, grains and six tables
 
 Four cups get the same amount of sugar and the same amount of water. Two things differ: the size of the pieces and the stirring. Which of the two makes the larger factor? Write down your guess before you begin.
 
-::: lab lab:coa-lump-and-grains (Four cups of sugar) {kind=home kit=kitchen,measuring adult=true materials="water 800 mL, sugar 16 g, plastic-cup 4 pieces, measuring-jug 1 piece, paper 1 piece"}
+::: lab lab:coa-lump-and-grains (Four cups of sugar) {kind=home kit=kitchen,measuring adult=true materials="water 1000 mL, sugar 20 g, plastic-cup 4 pieces, measuring-jug 1 piece, paper 1 piece"}
 
-You need half an hour. A spoon comes from the kitchen, and a pen and a clock come from your desk. A phone can be the clock.
+You need half an hour. A spoon and a tray come from the kitchen, and a pen and a clock come from your desk. A phone can be the clock.
 
 ::: safety {}
 
@@ -23,7 +23,7 @@ You need half an hour. A spoon comes from the kitchen, and a pen and a clock com
 - **The lumps:** the adult puts the lumps down and counts them.
 - **The floor:** the cups stand on a tray. Wipe up each spill at once, because a wet or sticky floor makes people fall.
 - **Eyes:** sugar and water do not burn, and nothing splashes when you stir slowly, so safety glasses are not needed. If something is in an eye, rinse it with clean water, and ask the poison centre if it still hurts.
-- **The end:** pour the water down the sink and let the tap run. Wash the cups, the spoon and your hands with soap.
+- **The end:** pour the water down the sink and let the tap run. Wash the cups, the jug, the spoon and your hands with soap, because the jug and the spoon go back to the kitchen.
 
 :::
 
@@ -73,7 +73,9 @@ At the end, stir all four cups until they are clear. They look the same and hold
 
 ## Change one thing {#sec:coa-lab-change}
 
-Do cup A again, but turn the lump into a hanging one: let it lie on the spoon just below the surface, and hold the spoon still. Does it take longer or shorter than on the bottom? Think of the heavy syrup first, and where it goes.
+You need one more lump and 200 mL of fresh water. Empty cup A and rinse it first. It keeps its label, and all rules of the lab hold as before.
+
+Now do cup A again, but turn the lump into a hanging one: let it lie on the spoon just below the surface, and hold the spoon still. Does it take longer or shorter than on the bottom? Think of the heavy syrup first, and where it goes.
 
 ## Six tables without a name {#sec:coa-lab-six-tables}
 

@@ -16,7 +16,7 @@ A catalyst has the same trouble. A molecule must reach the grain before it can r
 The way to a grain in three views. The still layer is thinner than a hair, and it can still hold back more than the whole reaction.
 :::
 
-> **A page to read, not to try.** The grains, beds and channels of this chapter are models and pictures. In two places carbon monoxide burns on a catalyst. Nobody can see or smell this gas, and it kills [@nhscarbonmonoxide2025]. A detector belongs in every home that burns something. What you do yourself is a lab with sugar and water, and work on paper.
+> **A page to read, not to try.** The grains, beds and channels of this chapter are models and pictures. In two places carbon monoxide burns on a catalyst. Nobody can see or smell this gas, and it kills [@nhscarbonmonoxide2025]. A detector belongs in every home that burns something. If it sounds, everybody goes out into the air at once and calls for help from there. What you do yourself is a lab with sugar and water, and work on paper.
 
 ## Goals
 

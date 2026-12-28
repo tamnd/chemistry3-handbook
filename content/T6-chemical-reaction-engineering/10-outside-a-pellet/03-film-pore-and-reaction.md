@@ -52,10 +52,10 @@ The word *clear* leaves room. Five percent is a common choice, because few rates
 Warm the grain. The reaction feels it most. With a barrier of 80 kJ/mol it gets 11 times faster from 500 to 570 K. The film feels hardly anything, for diffusion in a gas grows only with a low power of the temperature. With the power 1.75 of our model that is 26 percent. So with rising temperature the green block shrinks and the others stay. *Heat hands the job over: first the reaction is in charge, then the pore, then the film.*
 
 ::: figure fig:coa-map-of-charge {fig=t6-10-map-of-charge width=1}
-Who has the largest block? A map for a model grain in a gas, with its size to the right and its temperature upwards. Small and cool grains belong to the reaction. Hot grains of any size end in the hands of the film.
+Who has the largest block? A map for a model grain in a gas, with its size to the right and its temperature upwards. Small and cool grains belong to the reaction. Large and hot ones belong to the film, and between them the pores rule.
 :::
 
-In a line of Arrhenius you see the three rulers as three slopes (@fig:coa-three-slopes). On the right, where it is cool, the slope is that of the reaction, 80 kJ/mol. In the middle it is a little more than half of it, 44 kJ/mol here. Chapter 9 explains the half: when it gets warmer, the reaction runs faster but in a thinner shell. On the left the line is nearly flat, about 10 kJ/mol. That is no barrier of any reaction. It is the small gain of diffusion in a warmer gas.
+In a line of Arrhenius you see the three rulers as three slopes (@fig:coa-three-slopes). On the right, where it is cool, the slope is that of the reaction, 80 kJ/mol. In the middle it is a little more than half of it, 44 kJ/mol here. Chapter 9 explains the half: when it gets warmer, the reaction runs faster but in a thinner shell. On the left the line is much flatter, about 15 kJ/mol in this model. That is no barrier of any reaction. It is the small gain of diffusion in a warmer gas.
 
 ::: figure fig:coa-three-slopes {fig=t6-10-three-slopes width=1}
 One grain, one reaction, three slopes. The line is computed for a model grain of 4 mm. The dashed line is what the catalyst could do with neither film nor pores in its way.
