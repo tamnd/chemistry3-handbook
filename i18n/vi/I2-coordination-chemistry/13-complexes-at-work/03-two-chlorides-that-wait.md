@@ -59,6 +59,7 @@ Một bài báo năm 2002 lấy những hằng số mà người khác đã đo 
 
 *Lấy hằng số ra từ cốc thứ nhất.*
 
+<!-- chb:allow I001 0,04, 0,11, 0,85 và 5,2 là các số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$K_1 = \frac{0{,}04 \times 0{,}11}{0{,}85} = 5{,}2 \times 10^{-3}$$
 
 *Đoán trước cốc thứ hai.* Ở đó chloride là 0,010 mol/L:

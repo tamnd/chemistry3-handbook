@@ -27,7 +27,7 @@ Trước hết hãy viết ra điều bạn đoán: ______ trong ba gói.
 
 **Chưa có người nào làm thử.** Thời gian là phỏng đoán: khoảng 25 phút, làm một mình hoặc với một người thứ hai giúp tìm những dòng chữ nhỏ.
 
-Hãy tìm ba gói hàng. Một: một lọ hoặc một hộp ô liu đen. Hai: một chai dầu gội, hoặc một bánh xà phòng còn trong giấy gói. Ba: một món ăn để được nhiều tháng, như một lọ mayonnaise hay một hộp cá. Nếu không có ô liu, hãy lấy thêm một món ăn thứ hai.
+Hãy tìm ba gói hàng. Một: một lọ hoặc một hộp ô liu đen. Hai: một chai dầu gội, hoặc một bánh xà bông còn trong giấy gói. Ba: một món ăn để được nhiều tháng, như một lọ mayonnaise hay một hộp cá. Nếu không có ô liu, hãy lấy thêm một món ăn thứ hai.
 
 ::: safety
 
@@ -43,7 +43,7 @@ Hãy tìm ba gói hàng. Một: một lọ hoặc một hộp ô liu đen. Hai: 
 **Bước 1.** Đọc danh sách thành phần của từng gói, từ chữ đầu đến chữ cuối. Chép lại mỗi từ trong bảng ở trên mà bạn tìm thấy, đúng từng chữ như trên gói hàng.
 
 ::: figure fig:wrk-labels {fig=i2-13-three-labels width=1}
-Cần tìm gì. Đây là những tên thường in trên gói hàng ở châu Âu và ở các nước nói tiếng Anh. Ba gói hàng là hình vẽ, không thuộc nhãn hiệu nào.
+Cần tìm gì. Đây là những tên thường in trên gói hàng ở châu Âu và ở những nơi nói tiếng Anh. Ba gói hàng là hình vẽ, không thuộc nhãn hiệu nào.
 :::
 
 **Bước 2.** Với mỗi từ tìm được, hãy viết ba điều: từ ấy nói đến *kim loại* nào, những *nguyên tử* nào giữ nó, và kim loại ấy sẽ làm gì nếu không ai giữ.

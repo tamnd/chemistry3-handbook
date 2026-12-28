@@ -87,6 +87,7 @@ Hãy nhớ đến phía bên kia. Kim loại không từ hư không mà đến. 
 
 Một bài báo năm 2026 đo các khe của kim loại trong dầu và trong nước [@raiguel2026]. Với nickel trong nước, khe là $\qty{8500}{cm^-1}$. Với chất chiết B, nó hẹp hơn, $\qty{8140}{cm^-1}$. Nhờ các electron d, nickel được một phần lợi bằng 1,2 lần khe (@def:hmp-stabilization). Vậy trên đường vào dầu, nó mất
 
+<!-- chb:allow I001 1,2 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$1{,}2 \times (8500 - 8140) = \qty{432}{cm^-1} = \qty{5.2}{kJ/mol}$$
 
 Kẽm có mười electron d. Phần lợi của nó bằng không trong nước và cũng bằng không trong dầu. Nó chẳng có gì để mất, nên đi trước.

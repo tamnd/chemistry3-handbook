@@ -18,6 +18,7 @@ Trong ảnh bên trái, nước của phần não lành và nước của chỗ 
 
 Gadolinium(III) không thuộc khối d. Nó có bảy electron trong bảy orbital f, mỗi orbital một electron, tất cả cùng spin. Không ion nào có được nhiều hơn thế. Theo quy tắc của Chương 6 (@law:spn-spin-only), momen từ của nó là
 
+<!-- chb:allow I001 7,94 là số thập phân có dấu phẩy, công thức giống hệt bản tiếng Anh -->
 $$\sqrt{7 \times 9} = \sqrt{63} = 7{,}94$$
 
 tính theo đơn vị quen dùng. (@ex:spn-gadolinium đã tìm ra gần đúng số này từ một cái cân.) Các electron f lại nằm sâu bên trong ion, nên không phối tử nào ghép cặp chúng được. Bạn chọn phối tử nào cũng được: bảy electron vẫn độc thân.

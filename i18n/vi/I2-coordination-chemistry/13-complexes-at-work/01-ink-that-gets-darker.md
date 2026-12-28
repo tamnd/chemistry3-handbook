@@ -47,7 +47,7 @@ Vậy đây là câu trả lời cho câu hỏi thứ ba của phần *Dự đo�
 
 Tự nó, sắt(III) không có màu đậm. Nó có năm electron d, mỗi orbital một electron, tất cả cùng spin. Nâng electron nào lên thì spin của electron ấy cũng phải lật, mà ánh sáng gần như không bao giờ làm chuyện đó (@law:hue-two-selection-rules). Một dung dịch sắt(III) chỉ có nước vây quanh thì gần như không màu.
 
-Vậy mà nét chữ này đen. Vậy ở đây ánh sáng phải làm việc khác. Khi sắt(III) gặp các chất của mụn sồi trong nước, trên phổ mọc lên một dải mới, rộng, với đỉnh ở khoảng 550 đến 580 nm [@espina2022]. Tính cho một mol, photon như thế mang
+Thế mà nét chữ này đen. Ở đây ánh sáng phải đang làm một việc khác. Khi sắt(III) gặp các chất của mụn sồi trong nước, trên phổ mọc lên một dải mới, rộng, với đỉnh ở khoảng 550 đến 580 nm [@espina2022]. Tính cho một mol, photon như thế mang
 
 $$E = \frac{119\,627\ \text{kJ nm/mol}}{560\ \text{nm}} = \qty{214}{kJ/mol}$$
 
