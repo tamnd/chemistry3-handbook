@@ -40,7 +40,7 @@ Trên một mét vuông có nhiều gấp mười nghìn lần, tức 0,134 mol.
 
 Sáu gam trên một mét vuông. Ít như vậy thì làm được gì?
 
-Nó chặn được ánh sáng, nếu ánh sáng có đúng màu. Mặt Trời gửi cho ta ánh sáng nhìn thấy, từ khoảng 400 đến 700 nm, và bên ngoài đầu tím nó còn gửi *tia cực tím*. Người ta chia tia cực tím thành ba phần theo bước sóng. UV-A đi từ 400 xuống 315 nm, UV-B từ 315 đến 280 nm, và UV-C nằm dưới nữa. Sóng càng ngắn thì mỗi photon càng có nhiều năng lượng, và càng gây hại nhiều trong một tế bào sống.
+Nó chặn được ánh sáng, nếu ánh sáng có đúng màu. Mặt Trời gửi cho ta ánh sáng nhìn thấy, từ khoảng 400 đến 700 nm, và bên ngoài đầu tím nó còn gửi *tia tử ngoại*, còn gọi là tia UV hay tia cực tím. Người ta chia tia tử ngoại thành ba phần theo bước sóng. UV-A đi từ 400 xuống 315 nm, UV-B từ 315 đến 280 nm, và UV-C nằm dưới nữa. Sóng càng ngắn thì mỗi photon càng có nhiều năng lượng, và càng gây hại nhiều trong một tế bào sống.
 
 Định luật ở đây là định luật bạn đã biết từ nước màu (@eq:sol-beer-lambert). Mỗi lát ozone mỏng lấy đi cùng một phần của ánh sáng đi tới nó. Vậy ánh sáng giảm theo luỹ thừa, và một thay đổi nhỏ ở số mũ là một thay đổi lớn ở phần còn lại. @fig:ozn-which-light cho thấy điều đó với cột 300 DU và Mặt Trời ở ngay trên đỉnh đầu.
 
@@ -60,14 +60,14 @@ Hãy đọc lại dòng đầu. Với UV-C, trên đầu bạn có lỗ thủng 
 
 Chiếc máy đo trong căn lều cũng làm việc theo cách này. Nó nhìn hai bước sóng ở trong hoặc ở gần dải ấy. Mặt Trời phát ra cả hai, và lượng xuống tới nơi thì khác nhau tuỳ theo ozone. Nếu bạn biết ozone lấy mỗi bước sóng mạnh đến đâu, *tỉ số* của hai bước sóng cho bạn biết cột ozone. Một đám mây mỏng hay một thấu kính bám bụi làm cả hai yếu đi gần như nhau, và tỉ số vẫn thế.
 
-*Đừng bao giờ nhìn vào Mặt Trời để thử bất cứ điều gì ở đây.* Nó làm hại mắt, và không con mắt nào thấy được tia cực tím. Đã có máy đo nhìn thay bạn.
+*Đừng bao giờ nhìn vào Mặt Trời để thử bất cứ điều gì ở đây.* Nó làm hại mắt, và không con mắt nào thấy được tia tử ngoại. Đã có máy đo nhìn thay bạn.
 
 ::: check chk:ozn-du
 @fig:ozn-check-du cho thấy ozone trên hai nơi, từng lát một.
 
 1. Nơi nào có cột lớn hơn, tính bằng đơn vị Dobson?
 2. Mỗi lớp dày bao nhiêu khi đem xuống mặt đất, và có bao nhiêu gam ozone trên một mét vuông ở A?
-3. Trên B, ozone nằm cao hơn. Ở đó tia cực tím xuống tới mặt đất nhiều hơn hay ít hơn?
+3. Trên B, ozone nằm cao hơn. Ở đó tia tử ngoại xuống tới mặt đất nhiều hơn hay ít hơn?
 :::
 
 ::: figure fig:ozn-check-du {fig=e2-04-check-du width=1}

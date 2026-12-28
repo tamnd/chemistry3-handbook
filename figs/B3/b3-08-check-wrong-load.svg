@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.05pt" height="176.47pt" viewBox="0 0 368.05 176.47">
 <!-- figure b3-08-check-wrong-load from figs/B3/b3-08-check-wrong-load.py, function wrong_load; fig:cdn-check-load -->
-<metadata id="m3-figure">{"name": "b3-08-check-wrong-load", "source": "figs/B3/b3-08-check-wrong-load.py", "function": "wrong_load", "labels": ["fig:cdn-check-load"], "sha256": "eb74f5477a56e170e98ef26059c838875fbb7404d78c197706e8ee8c696b9bcb", "kind": "drawing", "alt": "Three transfer RNAs with their words below, read from left to right as 3 prime to 5 prime: AAG with phenylalanine, CAA with isoleucine, UUU with lysine. At the right the message GUU AAA UUC with three empty beads."}</metadata>
+<metadata id="m3-figure">{"name": "b3-08-check-wrong-load", "source": "figs/B3/b3-08-check-wrong-load.py", "function": "wrong_load", "labels": ["fig:cdn-check-load"], "sha256": "a0b9ce87668cb6f6290fee5772c0006289fafca5281a990263d18f9ef0a028dd", "kind": "drawing", "alt": "Three transfer RNAs with their words below, read from left to right as 3 prime to 5 prime: AAG with phenylalanine, CAA with isoleucine, UUU with lysine. At the right the message GUU AAA UUC with three empty beads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

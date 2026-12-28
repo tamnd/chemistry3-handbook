@@ -6,6 +6,7 @@ year: 2024
 url: https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/ethylene-oxide
 accessed: 2026-12-28
 open: true
-note: "Reviewed on 10 June 2024. The gas burns, it damages DNA, and lymphoma and leukemia are the cancers most often reported."
+note: "Updated on 10 June 2024. A colourless gas that burns, used to make other chemicals such as antifreeze. It damages DNA and causes cancer: lymphoma and leukemia are reported most often in workers."
 uses:
+  T4/02: "Ethylene oxide causes cancer."
   T4/10: "The sentence of harm on ethylene oxide at its first mention."

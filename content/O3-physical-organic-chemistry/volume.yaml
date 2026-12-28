@@ -5,14 +5,14 @@ description: >-
 slug: physical-organic-chemistry
 level: undergraduate
 year: 3
-budget: 440                      # the plan counts 590 for the chapters; Chapters 1 and 7 are built and counted first (docs/plan/volumes/O3.md, Section 2.3)
+budget: 686                      # chapters 582, front matter 16, back matter 28, solutions 58 and index 2, all counted in a built draft
 prerequisites: [O2, P4]
 math3: []
 phys3: []
 cas: [22]
 units: SI
 lean_lib: O3
-status: draft                    # the frame of the volume; the chapters come one by one
+status: draft                    # every chapter has its folder now, but no person has tested the labs yet; remove this line for the release
 chapters:
   - 01-what-counts-as-evidence
   - 02-bond-energies-and-strain

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure a2-03-carbon-slider from figs/A2/a2-03-carbon-slider.py, function carbon_slider; fig:twp-slider -->
-<metadata id="m3-figure">{"name": "a2-03-carbon-slider", "source": "figs/A2/a2-03-carbon-slider.py", "function": "carbon_slider", "labels": ["fig:twp-slider"], "sha256": "9917103b0aa06dedb65417ff5c6848071d5d0206440890edcacdc0e351a620fb", "kind": "spectrum", "sidecar": "8bec104687c516f09d3c0293693b3ad83aa90f1fce4ec8ef4a2294cf0bf14335", "alt": "Four groups of bars. One carbon atom gives one tall bar with a neighbour of 1 percent. Thirty atoms give 100, 32 and 5. Ninety-three atoms give 99, 100, 50, 16 and 4. A hundred and twenty atoms give a hill: 77, 100, 64, 27, 9 and 2."}</metadata>
+<metadata id="m3-figure">{"name": "a2-03-carbon-slider", "source": "figs/A2/a2-03-carbon-slider.py", "function": "carbon_slider", "labels": ["fig:twp-slider"], "sha256": "cee3ad24056db77eb5509f560f2cd03a88e45d99587d941f72baaeb9411df8e6", "kind": "spectrum", "sidecar": "8bec104687c516f09d3c0293693b3ad83aa90f1fce4ec8ef4a2294cf0bf14335", "alt": "Four groups of bars. One carbon atom gives one tall bar with a neighbour of 1 percent. Thirty atoms give 100, 32 and 5. Ninety-three atoms give 99, 100, 50, 16 and 4. A hundred and twenty atoms give a hill: 77, 100, 64, 27, 9 and 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

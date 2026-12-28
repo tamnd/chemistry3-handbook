@@ -1,0 +1,11 @@
+key: njnitricacid2016
+type: web
+title: "Hazardous Substance Fact Sheet: Nitric Acid"
+publisher: "New Jersey Department of Health"
+year: 2016
+url: https://nj.gov/health/eoh/rtkweb/documents/fs/1356.pdf
+accessed: 2026-12-28
+open: true
+note: "Revision of March 2016. Corrosive: contact can burn the skin and the eyes, and inhaling it can irritate the lungs. Only the first page was read."
+uses:
+  T4/02: "Nitric acid burns the skin and the eyes."

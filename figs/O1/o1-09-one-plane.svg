@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure o1-09-one-plane from figs/O1/o1-09-one-plane.py, function one_plane; fig:eli-one-plane -->
-<metadata id="m3-figure">{"name": "o1-09-one-plane", "source": "figs/O1/o1-09-one-plane.py", "function": "one_plane", "labels": ["fig:eli-one-plane"], "sha256": "8d8b4ce1fe031b865e6fd9ccbc97df7e6987f84e6411924e5e8be07ed18a73c3", "kind": "drawing", "alt": "Two Newman circles. In front stand Br at the top and two methyl groups, behind one hydrogen atom and two methyl groups. Left, H points straight down, opposite to Br, with a green hook. Right, H stands at the upper right, 60 degrees from Br, and H points at no free side; a red cross."}</metadata>
+<metadata id="m3-figure">{"name": "o1-09-one-plane", "source": "figs/O1/o1-09-one-plane.py", "function": "one_plane", "labels": ["fig:eli-one-plane"], "sha256": "915ec4672f2e48249da97d1647e973c6a7fc5810872481e668fb1cc6abc4935e", "kind": "drawing", "alt": "Two Newman circles. In front stand Br at the top and two methyl groups, behind one hydrogen atom and two methyl groups. Left, H points straight down, opposite to Br, with a green hook. Right, H stands at the upper right, 60 degrees from Br, and H points at no free side; a red cross."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

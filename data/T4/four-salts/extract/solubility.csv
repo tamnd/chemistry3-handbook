@@ -1,0 +1,8 @@
+# grams of the salt in 100 g of water, Wikipedia, Solubility table, read on 2026-12-28; an empty field: the page has no number
+salt,formula,g_0C,g_10C,g_20C,g_30C,g_40C,g_50C,g_60C
+Sodium chloride,NaCl,35.65,35.72,35.89,36.09,36.37,36.69,37.04
+Ammonium chloride,NH4Cl,29.4,33.2,37.2,41.4,45.8,50.4,55.3
+Sodium hydrogencarbonate,NaHCO3,7,8.1,9.6,11.1,12.7,,16
+Ammonium hydrogencarbonate,NH4HCO3,11.9,16.1,21.7,28.4,36.6,,59.2
+Potassium chloride,KCl,28,31.2,34.2,37.2,40.1,42.6,45.8
+Potassium hydrogencarbonate,KHCO3,22.5,27.4,33.7,39.9,47.5,,65.6

@@ -1,0 +1,14 @@
+key: tan2022
+type: article
+authors: [Si Tan, Yiwen Miao, Chongbing Zhou, Yuping Luo, Zhiru Lin, Ruobing Xie, Wenfeng Li]
+title: "Effects of Hot Air Drying on Drying Kinetics and Anthocyanin Degradation of Blood-Flesh Peach"
+journal: "Foods"
+volume: 11
+number: 11
+year: 2022
+pages: "1596"
+doi: 10.3390/foods11111596
+open: true
+note: "CC BY 4.0. Slices of 2 mm of a red peach in warm air of 50 to 70 degrees Celsius. The differences between the temperatures are not significant."
+uses:
+  E3/08: "Warmth and time work against each other when a fruit dries."

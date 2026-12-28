@@ -9,7 +9,7 @@ A bite of chilli is hot. A thermometer in the same mouth shows 37 °C. A mint sw
 In the skin of the mouth there are nerve ends with channels for warmth and cold. One of them is called TRPV1. It opens when it gets hotter than about 43 °C, and then ions flow in, and the brain hears "hot, it hurts". In 1997 Caterina, Julius and others found that the same channel opens for capsaicin, the sharp substance of chilli [@caterina1997]. Five years later the partner was found, a channel that opens in the cool. It opens for menthol too [@mckemy2002]. It is called TRPM8, and it answers from about 20 °C downwards [@wikipediatrpm82026].
 
 ::: figure fig:nos-channels {fig=e3-09-hot-and-cold-channels width=1}
-Two channels in the wall of a nerve end. Heat or capsaicin opens the first one, cold or menthol the second one. The message to the brain is the same in both cases.
+Two channels in the wall of a nerve end. Heat or capsaicin opens the first one, cold or menthol the second one. Each channel sends its one message, whichever of the two has opened it.
 :::
 
 So "hot" is not a picture that the languages of the world have made up for chilli. It is the exact report of a channel that cannot tell the difference. Nothing is burnt, and no temperature has changed. The channel has been opened with the wrong key.
@@ -21,7 +21,7 @@ The sharpness of mustard and horseradish comes from another molecule, allyl isot
 ## Why water does not help {#sec:nos-chilli}
 
 ::: figure fig:nos-capsaicin {fig=e3-09-capsaicin-likes-fat width=1}
-Capsaicin. At one end is a head that is nearly vanillin, with an OH group. In the middle is an amide. The tail has nine carbon atoms in a row and likes fat.
+Capsaicin. At one end is a head that is nearly vanillin, with an OH group. In the middle is an amide. The tail has nine carbon atoms and likes fat.
 :::
 
 Look at the tail in @fig:nos-capsaicin. Capsaicin hardly dissolves in water. Between octanol and water it goes to the octanol about a thousand to one (the logarithm is 3.04 [@pubchem2026]). A sip of water runs over it as it runs over a greasy pan. It cools the mouth for a moment, and cold does help. When it is gone, the capsaicin is still there.

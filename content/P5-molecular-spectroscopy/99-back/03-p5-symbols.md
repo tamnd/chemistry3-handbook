@@ -24,6 +24,10 @@ Spectroscopy has more ideas than the alphabet has letters. In most cases the uni
 | $\delta$ | the difference of the two ways in the machine | Chapter 12 |
 | $\varepsilon$ | the molar absorption coefficient | Chapters 1, 5 and 9 |
 | | the energy of an orbital | Chapter 11 |
+| $\varepsilon_0$ | the electric constant | Chapter 2 |
+| $g$ | the strength of the cubic part of a valley | Chapter 4 |
+| | the sum of one over the masses of two atoms | Chapter 6 |
+| | the slope of the upper valley | Chapter 8 |
 | $\Gamma$ | the width of a line at half of its height | Chapter 10 |
 | $J$, $K$ | numbers of the turning | from Chapter 3 on |
 | K | the unit kelvin, upright | everywhere |
@@ -31,6 +35,7 @@ Spectroscopy has more ideas than the alphabet has letters. In most cases the uni
 | | the stiffness of a bond | Chapters 5 and 6 |
 | $k_\mathrm{f}$ | the same stiffness, where $kT$ is near | Chapters 4 and 8 |
 | $\lambda$ | a wavelength | everywhere |
+| | the square of a frequency, where dances are computed | Chapter 6 |
 | $M$ | the mass of one mole | Chapter 10 |
 | $\mathbf{M}$ | the table of the masses, in bold | Chapter 6 |
 | $M(\tilde\nu, T)$ | the light of a warm body | Chapter 13 |
@@ -48,6 +53,8 @@ Spectroscopy has more ideas than the alphabet has letters. In most cases the uni
 | $\mathrm{d}\tau$ | a small piece of space, under an integral | Chapter 2 |
 | $v$ | the number of the shaking state | from Chapter 4 on |
 | | a speed, where the text says so | Chapters 10 and 13 |
+| $w$ | how strongly two levels push each other | Chapter 6 |
+| | the width of a line, as a wavenumber | Chapter 13 |
 
 Two letters look almost the same in print: $v$, the number of a shaking state, and $\nu$, the Greek nu of a frequency. We are sorry about it. The whole trade writes them so, and you will meet both on the same line.
 

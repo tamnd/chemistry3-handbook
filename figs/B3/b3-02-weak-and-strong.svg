@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure b3-02-weak-and-strong from figs/B3/b3-02-weak-and-strong.py, function weak_and_strong; fig:dhm-weak-and-strong -->
-<metadata id="m3-figure">{"name": "b3-02-weak-and-strong", "source": "figs/B3/b3-02-weak-and-strong.py", "function": "weak_and_strong", "labels": ["fig:dhm-weak-and-strong"], "sha256": "0e7b090822157209bdd40eea06574c3078f7872abc75b248ad041369214d6623", "kind": "graph", "alt": "A ragged line along the 1431 letters of the gene. It moves about the mean of minus 6.5 kilojoules per mole. Its lowest place, minus 4.8, is near letter 556 in the second intron, and its highest, minus 7.6, near letter 1378 in the last exon."}</metadata>
+<metadata id="m3-figure">{"name": "b3-02-weak-and-strong", "source": "figs/B3/b3-02-weak-and-strong.py", "function": "weak_and_strong", "labels": ["fig:dhm-weak-and-strong"], "sha256": "2c6474d2d14c5216b0f420a9ec2898c99a5aa738601fd71478e6d1826fb8ce27", "kind": "graph", "alt": "A ragged line along the 1431 letters of the gene. It moves about the mean of minus 6.5 kilojoules per mole. Its lowest place, minus 4.8, is near letter 556 in the second intron, and its highest, minus 7.6, near letter 1378 in the last exon."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

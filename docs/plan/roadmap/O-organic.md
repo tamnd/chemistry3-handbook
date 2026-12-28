@@ -18,7 +18,7 @@ Organic chemistry has a bad name. Students remember flash cards, hundreds of rea
 | --- | --- | --- | --- | --- | --- | --- |
 | O1 | Organic Chemistry I | undergraduate | 1 | F4, P1 | 760 | Every SN2 event inverts: racemization runs at twice the rate of exchange |
 | O2 | Organic Chemistry II | undergraduate | 2 | O1, P2 | 500 | Four moves explain two dozen carbonyl reactions |
-| O3 | Physical Organic Chemistry | undergraduate | 3 | O2, P4 | 440 | A mechanism decided by a Hammett slope and an isotope effect |
+| O3 | Physical Organic Chemistry | undergraduate | 3 | O2, P4 | 686 | A mechanism decided by a Hammett slope and an isotope effect |
 | O4 | Organic Synthesis | undergraduate | 4 | O3, A2 | 480 | Three routes to one target, compared by yield and atom economy |
 | O5 | Heterocyclic Chemistry | undergraduate | 4 | O3 | 420 | Nine powers of ten in basicity between pyridine and pyrrole |
 | O6 | Stereochemistry and Conformation | graduate | | O4 | 400 | The nine inositols counted by a group action |
@@ -129,7 +129,7 @@ prereqs: [O2, P4]
 math3: []
 phys3: []
 cas: [22]
-pages: 440
+pages: 686
 status: planned
 ```
 

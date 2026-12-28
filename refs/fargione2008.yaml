@@ -1,0 +1,14 @@
+key: fargione2008
+type: article
+authors: [Joseph Fargione, Jason Hill, David Tilman, Stephen Polasky, Peter Hawthorne]
+title: "Land clearing and the biofuel carbon debt"
+journal: "Science"
+volume: 319
+number: 5867
+year: 2008
+pages: "1235-1238"
+doi: 10.1126/science.1152747
+open: false
+note: "Only the abstract was read. It gives 17 to 420 times the yearly saving as the carbon dioxide that a cleared rainforest, peatland, savanna or grassland gives off."
+uses:
+  T3/07: "The debt of carbon on a cleared field, 17 to 420 years of saving."

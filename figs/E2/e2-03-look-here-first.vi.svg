@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.28pt" height="205.47pt" viewBox="0 0 370.28 205.47">
 <!-- figure e2-03-look-here-first from figs/E2/e2-03-weight.py, function thousand; fig:atm-look-here -->
-<metadata id="m3-figure">{"name": "e2-03-look-here-first", "source": "figs/E2/e2-03-weight.py", "function": "thousand", "labels": ["fig:atm-look-here"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "particles", "sidecar": "7585ef42abb4046ddd10b13cdf334502cc6bd39c8189575b56492421bf098406", "alt": "A thousand dots in fifty columns of twenty. The first 781 are pale blue: nitrogen. The next 209 are red: oxygen. The last column has nine rings for argon, and one black square for all the other gases together."}</metadata>
+<metadata id="m3-figure">{"name": "e2-03-look-here-first", "source": "figs/E2/e2-03-weight.py", "function": "thousand", "labels": ["fig:atm-look-here"], "sha256": "cfb281637212678c60d5186e3dcb0e969912c6d430d51a757cc5611078b69f04", "kind": "particles", "sidecar": "56515a1f95613b4499dd1fff9b8987f84b1546b8bb62690a3a226d782a3e9b60", "alt": "A thousand dots in fifty columns of twenty. The first 781 are pale blue: nitrogen. The next 209 are red: oxygen. The last column has nine rings for argon, and one black square for all the other gases together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

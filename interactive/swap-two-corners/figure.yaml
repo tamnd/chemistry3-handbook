@@ -39,7 +39,7 @@ say:
     vi: "Chưa đổi chỗ lần nào: dạng đầu."
   mirror:
     en: "One swap: the mirror form. No turn brings it back to the form at the left."
-    vi: "Một lần đổi chỗ: dạng trong gương. Xoay kiểu nào cũng không trở lại được dạng bên trái."
+    vi: "Một lần đổi chỗ: dạng gương. Xoay kiểu nào cũng không trở lại được dạng bên trái."
   again:
     en: "Two swaps: the first form again. A turn brings it to the form at the left."
     vi: "Hai lần đổi chỗ: lại là dạng đầu. Xoay một chút là được dạng bên trái."
