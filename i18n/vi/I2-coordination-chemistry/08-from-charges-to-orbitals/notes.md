@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/I2-coordination-chemistry/08-from-charges-to-orbitals/notes.md
-source_hash: 3203bb1d
+source_hash: 65aaae2d
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -50,5 +50,5 @@ Các chất trong chương này là hình vẽ, khoảng cách và con số. B�
 - *Không có ảnh chụp.* Mọi hình của chương này đều là hình vẽ. Cái lọ đựng những hạt trắng trong @fig:mlo-three-views được vẽ theo lời mô tả của một bản ghi [@pubchem2026].
 - *Các đám mây* được vẽ bằng những hình đơn giản. Chúng cho thấy dấu và hướng, không phải một mật độ tính ra.
 - *Các khe* là những giá trị riêng lẻ từ ba trang [@libretextscrystalfield2022; @libretextslancashire2023; @schaller2022].
-- *Các tinh thể* lấy từ Crystallography Open Database. Chúng tôi tính từng khoảng cách từ ô mạng và chỗ của các nguyên tử: chromium hexacarbonyl [@cod2204095], và cyanide trên chromium(III) [@cod2106310], sắt(III) [@cod1529925], sắt(II) [@cod4302110], cobalt(III) [@cod2008007], nickel(II) [@cod1527717] và trong xanh Phổ [@cod4343748]. Mỗi tệp có điều kiện sử dụng riêng. Các bản ghi 1529925, 4302110 và 4343748 ghi rằng dữ liệu của chúng thuộc phạm vi công cộng. Các bản ghi 2204095, 2106310 và 2008007 lấy từ các tạp chí của Liên đoàn Tinh thể học Quốc tế. Các tệp ghi rằng chúng được phép dùng trong cộng đồng khoa học, với điều kiện ghi công bài báo: B. N. Figgis và A. N. Sobolev, Acta Crystallographica E 60, 2004, i93; B. N. Figgis, P. A. Reynolds và G. A. Williams, B 37, 1981, 504; P. Zhou, F. Xue và S. C. F. Au-Yeung, C 54, 1998. Bản ghi 1527717 không mở được khi chúng tôi tìm điều kiện sử dụng vào ngày 28 tháng 12 năm 2026, và chúng tôi ghi công theo cùng một cách: F. K. Larsen, R. G. Hazell và S. E. Rasmussen, 1969.
+- *Các tinh thể* lấy từ Crystallography Open Database. Chúng tôi tính từng khoảng cách từ ô mạng và chỗ của các nguyên tử: chromium hexacarbonyl [@cod2204095], và cyanide trên chromium(III) [@cod2106310], sắt(III) [@cod1529925], sắt(II) [@cod4302110], cobalt(III) [@cod2008007], nickel(II) [@cod1527717] và trong xanh Phổ [@cod4343748]. Mỗi tệp có điều kiện sử dụng riêng. Các bản ghi 1527717, 1529925, 4302110 và 4343748 ghi rằng dữ liệu của chúng thuộc phạm vi công cộng. Các bản ghi 2204095, 2106310 và 2008007 lấy từ các tạp chí của Liên đoàn Tinh thể học Quốc tế. Các tệp ghi rằng chúng được phép dùng trong cộng đồng khoa học, với điều kiện ghi công bài báo: B. N. Figgis và A. N. Sobolev, Acta Crystallographica E 60, 2004, i93; B. N. Figgis, P. A. Reynolds và G. A. Williams, B 37, 1981, 504; P. Zhou, F. Xue và S. C. F. Au-Yeung, C 54, 1998.
 - *Các điện tích tính ra* của titanium lấy từ một bài báo có giấy phép CC BY 4.0 [@koch2021], và của cobalt từ một bài khác có cùng giấy phép [@leach2024].

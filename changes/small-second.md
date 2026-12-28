@@ -1,0 +1,1 @@
+- Fixed: Chapters 4 and 8 of I2 say that the crystal record 1527717 is in the public domain, because its file opens again and says so, and Chapter 4 names the authors of the record 2204139.
