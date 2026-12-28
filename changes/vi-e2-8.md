@@ -1,0 +1,1 @@
+- Added: Chapter 8 of E2, "Oxygen, Nutrients and Dead Rivers", in Vietnamese ("Oxygen, chất dinh dưỡng và những con sông chết"), with its figures.
