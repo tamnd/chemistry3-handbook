@@ -46,7 +46,7 @@ Why? A bromine atom does not only have a stronger magnetism. Its cloud is larger
 *A rule with one number for an atom gives the order and the size. It does not give the second digit.* If you bet on 0.1 s for chlorine, you bet as the rule does, and we would do the same. But we would not bet much.
 
 ::: check chk:aft-lab-rule
-1. Which two rows of the table would change if the lifetime with bromine had been 5 ms?
+1. Which numbers of the table would change if the lifetime with bromine had been 5 ms?
 2. A friend draws $\log_{10}\tau_\mathrm{T}$ against $\log_{10}\Delta$ for fluorine and bromine and measures a slope of $-2.3$. What slope does the rule ask for?
 3. Can two dots tell you that a rule is wrong?
 :::
