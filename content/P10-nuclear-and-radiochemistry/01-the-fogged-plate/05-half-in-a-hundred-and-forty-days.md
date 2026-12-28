@@ -6,7 +6,7 @@ Radium is faithful. Its salts gave the same reading year after year. Polonium is
 
 ## Polonium fades {#sec:fog-polonium-fades}
 
-Marie Curie gave the number in her lecture of 1911. Polonium disappears by half in 140 days [@curie1911lecture]. Half of what? Of what is there at the moment when you begin to look.
+Marie Curie gave the number in her lecture of 1911. Polonium disappears by half in 140 days [@curielecture1911]. Half of what? Of what is there at the moment when you begin to look.
 
 ::: figure fig:fog-polonium {fig=p10-01-polonium-fades width=1 interactive=polonium-fades}
 The share of polonium-210 that is left. After each half-life there is half of what was there before. The ring stands at the 140 days of the lecture. The curve is a model with the half-life of a table of our time, 138.376 days.
@@ -50,7 +50,7 @@ Read down the table. The shorter the half-life, the more decays. Thorium has the
 *Why is there any radium?* The Earth is far older than 1,600 years. All radium of the first days is gone. But uranium makes new radium all the time, and in an old rock it is made just as fast as it decays. So its amount follows that of the uranium, and per second the same number of atoms of each decay. This is what we used in @ex:fog-a-few-decigrams, and Chapter 3 tells it in full.
 
 ::: example ex:fog-five-million (Five million times?)
-The lecture of 1911 says that solid radium salts are about 5 million times as active as the same weight of uranium [@curie1911lecture]. Does the table agree?
+The lecture of 1911 says that solid radium salts are about 5 million times as active as the same weight of uranium [@curielecture1911]. Does the table agree?
 
 *For the first step only.* $3.66\times 10^{10} / 1.24\times 10^{4} = 2.9\times 10^{6}$, so 2.9 million.
 
@@ -88,7 +88,7 @@ $$\Delta T = \frac{2{,}470}{200\times 4.18} = 3.0\ \text{degrees}.$$
 
 So it is the first guess: a few degrees. In a real cup you would notice nothing, because hot tea loses this much in some minutes.
 
-*Check:* the same power is 25 calories in an hour. The lecture of 1911 has 118 [@curie1911lecture]. That is nearly five times as much. Again it is the daughters. The next three alpha steps bring 5.59, 6.11 and 7.83 MeV, and all four together give 0.143 W or 123 calories in an hour. For a measurement of 1911 this is close.
+*Check:* the same power is 25 calories in an hour. The lecture of 1911 has 118 [@curielecture1911]. That is nearly five times as much. Again it is the daughters. The next three alpha steps bring 5.59, 6.11 and 7.83 MeV, and all four together give 0.143 W or 123 calories in an hour. For a measurement of 1911 this is close.
 :::
 
 ::: figure fig:fog-warm {fig=p10-01-warm-all-day width=1}

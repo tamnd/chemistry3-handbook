@@ -21,7 +21,7 @@ How good were the first numbers? Here are six of them, as two people gave them f
 | 5 | Marie Curie, 1911 | In the mineral there is about 5,000 times less polonium than radium. |
 | 6 | Marie Curie, 1911 | The strongest polonium sample was about 50 times as active as the same weight of pure radium. |
 
-: Six numbers in our words, from the lectures [@nobelbecquerel1903; @curie1911lecture].
+: Six numbers in our words, from the lectures [@nobelbecquerel1903; @curielecture1911].
 
 *What you do.*
 

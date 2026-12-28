@@ -14,7 +14,7 @@ Rays make air conduct. Each ray knocks electrons off molecules on its way. The c
 
 The rays knock electrons off molecules of the air. What stays behind is a positive ion. Both are pulled to the plates, each to the opposite one, and that is the current. If the voltage is high enough, every ion arrives before it can meet a partner. Then more voltage gives no more current. The number now depends only on the rays.
 
-Marie Curie began to work in this way in 1897 [@curie1911lecture]. Her plates were 8 cm wide and 3 cm apart. A layer of uranium metal gave $2.3\times 10^{-11}$ ampere [@curie1904, page 11].
+Marie Curie began to work in this way in 1897 [@curielecture1911]. Her plates were 8 cm wide and 3 cm apart. A layer of uranium metal gave $2.3\times 10^{-11}$ ampere [@curie1904, page 11].
 
 *Is this a lot or a little?* An ampere is a coulomb in each second, and an electron carries $1.602\times 10^{-19}$ coulomb. So
 
@@ -65,7 +65,7 @@ Two numbers matter for each part, and people mix them up.
 - *The sum* should stay the same: $20 + 380 = 400$, and $30 + 350 = 380$. Chemistry only moves the guest about, for it cannot make or end an activity. If the sum is too small, a part has got away. Look in the waste, on the filter, and in the air.
 - *The activity of one gram* should grow. It went from 4 to 9.5 and to 44. This says that you throw away the right thing.
 
-The Curies followed two trails in the same ore. On one the activity went with bismuth, and on the other with barium. Two different roads through the same analysis mean two different guests. The first got the name polonium and the second the name radium, before anybody had seen a grain of either [@curie1911lecture].
+The Curies followed two trails in the same ore. On one the activity went with bismuth, and on the other with barium. Two different roads through the same analysis mean two different guests. The first got the name polonium and the second the name radium, before anybody had seen a grain of either [@curielecture1911].
 
 This is worth a stop. What *is* an element for a chemist? It is what keeps together on every road, and what no road takes apart. They had no substance in the hand, but they had a behaviour. The rest was work, and F6 tells it: how a new line in the spectrum came as a second witness, how the weight of the metal climbed for years, and who paid for it (@sec:irb-the-work and @sec:irb-number-climbs).
 
@@ -80,7 +80,7 @@ A tonne is $10^{6}$ g, so the uranium has $10^{6}\times 1.24\times 10^{4} = 1.24
 
 $$m = \frac{1.24\times 10^{10}\ \text{decays per second}}{3.66\times 10^{10}\ \text{decays per second and gram}} = 0.34\ \text{g}.$$
 
-*Check:* in the lecture of 1911 it is "a few decigrams per ton" [@curie1911lecture]. Her ton is not ours. It is a ton of what a factory leaves over when it has taken the uranium out of an ore, and that ore was not pure uranium. So only the size can agree, and it does: tenths of a gram, and neither grams nor milligrams.
+*Check:* in the lecture of 1911 it is "a few decigrams per ton" [@curielecture1911]. Her ton is not ours. It is a ton of what a factory leaves over when it has taken the uranium out of an ore, and that ore was not pure uranium. So only the size can agree, and it does: tenths of a gram, and neither grams nor milligrams.
 :::
 
 ::: figure fig:fog-ton {fig=p10-01-radium-in-a-ton width=1}
