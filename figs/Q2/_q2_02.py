@@ -20,7 +20,7 @@ DATA = Path(__file__).resolve().parents[2] / "data"
 KJ = 2625.5            # kJ/mol for one hartree
 COLOUR = {"HF": HF, "LDA": SLOPE, "PBE": SLOPE, "PBE-D4": SLOPE, "B3LYP": HYBRID, "B3LYP-D4": HYBRID, "PBE0": HYBRID, "wB97X-V": HYBRID, "MP2": WAVE, "CCSD": WAVE,
           "CCSD(T)": WAVE, "all": INK}
-SET = {"sto-3g": "STO-3G", "6-31g": "6-31G", "6-31g*": "6-31G*", "def2-svp": "def2-SVP", "def2-tzvp": "def2-TZVP", "cc-pvdz": "cc-pVDZ", "cc-pvtz": "cc-pVTZ",
+SET = {"sto-3g": "STO-3G", "6-31g": "6-31G", "6-31g*": "6-31G*", "def2-svp": "def2-SVP", "def2-tzvp": "def2-TZVP", "cc-pvdz": "cc-pVDZ", "cc-pvtz": "cc-pVTZ", "aug-cc-pvdz": "aug-cc-pVDZ",
        "cc-pvqz": "cc-pVQZ", "cc-pv5z": "cc-pV5Z", "aug-cc-pvtz": "aug-cc-pVTZ", "aug-cc-pvqz": "aug-cc-pVQZ"}
 
 
