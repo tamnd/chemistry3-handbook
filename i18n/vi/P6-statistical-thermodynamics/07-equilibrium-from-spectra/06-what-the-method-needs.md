@@ -16,7 +16,7 @@ Một cái tổng sai 5 % làm $K$ sai chừng 5 %. Một cái sàn sai 5 % có 
 Một sai số trong $\Delta E_0$ làm gì với $K$: thừa số cho 1, 2 và 5 kJ/mol theo nhiệt độ.
 :::
 
-@fig:keq-exponent vẽ thừa số $\mathrm{e}^{\delta E/(RT)}$ cho một sai số $\delta E$ của sàn. Ở 298 K, 1 kJ/mol làm $K$ thay đổi 1,5 lần, và 5 kJ/mol làm thay đổi 7,5 lần. Khi nóng thì nhẹ hơn: ở 1000 K, 5 kJ/mol cho 1,8. *Vậy câu hỏi đầu tiên với một hằng số tính ra bao giờ cũng là: biết cái sàn chính xác đến đâu?* Với HD, người ta biết nó đến chừng mười joule. Với một phân tử có mười nguyên tử thì có thể chỉ đến vài kilojoule, và khi ấy không ai nên in ra hai chữ số của một hằng số ở nhiệt độ phòng.
+@fig:keq-exponent vẽ thừa số $\mathrm{e}^{\delta E/(RT)}$ cho một sai số $\delta E$ của sàn. Ở 298 K, 1 kJ/mol làm $K$ thay đổi 1,5 lần, và 5 kJ/mol làm thay đổi 7,5 lần. Khi nóng thì nhẹ hơn: ở 1000 K, 5 kJ/mol cho 1,8. *Vậy câu hỏi đầu tiên với một hằng số tính ra bao giờ cũng là: biết cái sàn chính xác đến đâu?* Với HD, người ta biết nó đến chừng mười jun. Với một phân tử có mười nguyên tử thì có thể chỉ đến vài kilôjun, và khi ấy không ai nên in ra hai chữ số của một hằng số ở nhiệt độ phòng.
 
 Hoá học lượng tử cũng tính được các sàn. Q2 nói cách làm, và bạn tin được chúng đến đâu. Điều bạn học ở đây vẫn y nguyên: các tổng biến một cái sàn thành một hằng số.
 
