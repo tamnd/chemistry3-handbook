@@ -69,7 +69,7 @@ Three things are assumed. All four letters are equally frequent, neighbours know
 Expected places by chance in our genome for guides of different lengths, computed with @eq:cpr-near-matches. Each line stands for one count of wrong letters that are let through. The dashed line is one place.
 :::
 
-Play with @fig:cpr-near-matches. Take the phage lambda with its 48,502 pairs. Even a careless protein is safe there, for the text is so short. A bacterium guards a small house. *We ask the same guard to watch a house that is a thousand times bigger.*
+Play with @fig:cpr-near-matches. Take the phage lambda with its 48,502 pairs. Even a careless protein is safe there, for the text is so short. A bacterium guards a small house. *We ask the same guard to watch a house that is more than six hundred times bigger.*
 
 And how about a longer guide? Each more letter gives a factor of four on paper. But the protein holds only about twenty pairs, and a longer text also has more places for a wrong letter that is forgiven.
 

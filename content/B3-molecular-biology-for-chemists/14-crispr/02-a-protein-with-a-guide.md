@@ -26,7 +26,7 @@ Cas9 with its guide and one strand of the target. Pink: the RNA. Blue: the DNA. 
 
 Turn it until you look into the groove. The protein has two halves, like a hand with a thumb. Between them lie the twenty pairs of RNA and DNA, wound to a helix. The groove is lined with plus charges, as you would expect for a place that holds two strands with minus charges. The whole thing is about 10 nanometres wide, and the protein has 1368 amino acids.
 
-This crystal shows a protein that was made harmless. Two of its amino acids were changed, so that it holds and does not cut. And the second strand of the DNA is missing. *A structure shows one moment, and here it shows a moment that was made for the picture.*
+This crystal shows a protein that was made harmless. Two of its amino acids were changed, so that it holds and does not cut. Two others were changed so that it behaves better in solution, and these do no harm to the cut [@nishimasu2014]. And the second strand of the DNA is missing. *A structure shows one moment, and here it shows a moment that was made for the picture.*
 
 ## Two letters first {#sec:cpr-two-letters-first}
 
