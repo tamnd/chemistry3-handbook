@@ -30,7 +30,7 @@ readout:
   - key: gone
     label: {en: "Turns to the left since pair −73", vi: "Số vòng về bên trái kể từ cặp −73"}
     digits: 2
-  - key: off
+  - key: away
     label: {en: "Distance of this pair from the axis", vi: "Khoảng cách từ cặp này đến trục"}
     unit: "nm"
     digits: 1
@@ -51,10 +51,10 @@ say:
 # Computed a second time in Python from the same places.
 checks:
   - in: {turn: 90, tilt: 16, p: -73, show: 0}
-    out: {gone: 0.0, off: 5.035871324805669, along: 74.0, say: side}
+    out: {gone: 0.0, away: 5.035871324805669, along: 74.0, say: side}
   - in: {turn: 90, tilt: 0, p: 0, show: 0}
-    out: {gone: 0.916591321574408, off: 4.13, along: 90.0, say: side}
+    out: {gone: 0.916591321574408, away: 4.13, along: 90.0, say: side}
   - in: {turn: 0, tilt: -40, p: 6, show: 1}
-    out: {gone: 0.994387278454071, off: 4.088826237442721, along: 50.0, say: between}
+    out: {gone: 0.994387278454071, away: 4.088826237442721, along: 50.0, say: between}
   - in: {turn: -35, tilt: 88, p: 73, show: 2}
-    out: {gone: 1.8314405945017924, off: 5.079862202855506, along: 2.0, say: above}
+    out: {gone: 1.8314405945017924, away: 5.079862202855506, along: 2.0, say: above}

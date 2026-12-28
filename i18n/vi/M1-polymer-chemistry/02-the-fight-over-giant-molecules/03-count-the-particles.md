@@ -54,7 +54,7 @@ Chiều cao của cột nước khi có 10 g trong một lít, theo khối lư�
 
 Bây giờ hãy lật ngược ý này lại, vì chìa khoá của cuộc cãi nhau nằm ở đây. Trong bức tranh của cụm, các hạt chỉ tình cờ mà lớn, và sớm muộn gì một dung môi tốt cũng làm chúng rã ra. Khi ấy hàng trăm phân tử nhỏ được thả ra, và cột nước vọt lên hàng mét. Trong bức tranh của mạch, nó ở thấp trong mọi dung môi. *Một hiệu ứng nhỏ và cứ nhỏ mãi*: nhìn từ ngoài, một phân tử khổng lồ trông như thế.
 
-## Sao không làm đông nó? {#sec:gnt-freezing}
+## Sao không làm đông dung dịch? {#sec:gnt-freezing}
 
 Các nhà hoá học năm 1920 có một cuộc điều tra dân số dễ hơn, và ngày nào họ cũng dùng. Một chất tan làm điểm đông đặc hạ xuống, và cái này cũng đếm hạt (@eq:osm-freezing). Chỉ cần một nhiệt kế tốt và ít nước đá. Họ đã có thể thấy gì?
 
@@ -80,7 +80,7 @@ Hai tín hiệu của cùng những dung dịch, 10 g trong một lít. Mỗi t�
 :::
 
 ::: figure fig:gnt-check-method {fig=m1-02-check-which-method width=1}
-Cho @chk:gnt-which-method. Ba mẫu, bịa ra.
+Cho @chk:gnt-which-method. Ba mẫu do chúng tôi đặt ra.
 :::
 
 ## Hai phương pháp, một con số {#sec:gnt-one-number}

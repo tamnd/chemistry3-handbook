@@ -2017,7 +2017,7 @@
   term:
     en: surface energy
     vi: năng lượng bề mặt
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/01-missing-neighbours
   prerequisites: [surface-tension]
 - id: capillary-length
   term:
@@ -2025,13 +2025,13 @@
     vi: độ dài mao dẫn
   forms:
     en: [capillary lengths]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/03-how-large-is-round
   prerequisites: [surface-tension]
 - id: surface-entropy
   term:
     en: surface entropy
     vi: entropy bề mặt
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/05-warm-surfaces
   prerequisites: [surface-energy, entropy]
 - id: interfacial-tension
   term:
@@ -2039,7 +2039,7 @@
     vi: sức căng liên diện
   forms:
     en: [interfacial tensions]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/06-liquid-on-liquid
   prerequisites: [surface-tension]
 - id: spreading-coefficient
   term:
@@ -2047,7 +2047,7 @@
     vi: hệ số lan
   forms:
     en: [spreading coefficients]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/06-liquid-on-liquid
   prerequisites: [interfacial-tension]
 - id: laplace-pressure
   term:

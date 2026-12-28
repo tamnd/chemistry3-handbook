@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:gwr-label
 1. The labels 2, 3 and 6. Each has a number or a place, and one could show that it is wrong.
 2. For "Planet friendly" all of the first four are missing. For "Nothing bad inside" you miss which substances, and who tested. For "30 percent greener" the number is there, and nobody knows what it counts.
-3. The directive forbids the claim that a product is neutral for the climate because emissions were offset. The firm may say what the parcel emits, and it may tell that it pays for a forest, if this does not mislead.
+3. The claim that a product is neutral for the climate because emissions were offset is on the list of what is unfair in all cases. A parcel service counts as a product here, for the directive speaks of goods and services. In its reasons it adds that a firm can still tell of its payment for the forest, if this does not mislead [@eudirective825].
 :::
 
 ::: answer chk:gwr-shelf
@@ -143,7 +143,7 @@ Compute the mass of the parcels in one year, and then what one tree binds in its
 - *(a)* The parcels count 600 tonnes. One tree binds $10 \times 40 = 400$ kg. So the firm needs 1500 trees for each year of parcels.
 - *(b)* $1500 \times 10 = 15{,}000$ kg, or 15 tonnes. That is 2.5 percent of 600. The gas is in the air now, and the trees need 40 years.
 - *(c)* For example: trees that die or burn; whether they would have grown without the money; the parcels of next year; what was on the land before; who counts the trees in year 30; what becomes of the wood (@sec:cgr-word-runs-on).
-- *(d)* A claim that a product is neutral because of offsets is on the list of unfair practices. The rule applies from 27 September 2026 [@eudirective825].
+- *(d)* A claim that a product is neutral because of offsets is on the list of practices that are unfair in all cases. The member states of the European Union apply this from 27 September 2026 [@eudirective825].
 - *(e)* For example: "Sending this parcel emits 0.6 kg of CO₂e, counted from our door to yours. We also pay for the planting of trees. The trees do not undo the emission of today."
 :::
 
@@ -167,7 +167,7 @@ Begin with the third claim, and take parts away until you have the other two.
 There is no single answer. For a home-made jam ours are these.
 
 - *(a)* "Made without petrol."
-- *(b)* "Half as much sugar as before." The portion on the bread is now twice as thick.
+- *(b)* "Half as much sugar as before." The portion on the bread is now twice as thick. And a jam with less sugar spoils sooner, which the label does not say.
 - *(c)* "One jar holds 120 g of sugar and 200 g of fruit. Last year it held 200 g of each. We weighed it on our kitchen scales. The energy of the stove is not in it."
 - *(d)* Most friends break (a) with "what does this tell me?" and (b) with "compared with what?".
 - *(e)* You are done when each hole stands in the claim itself.

@@ -13,7 +13,7 @@ Hãy bắt đầu bằng bàn tay đặt trên trang sách của @fig:chr-openin
 
 Khó khăn thứ nhất là bánh xe. Nhiều người học vẽ một chuyển động quay thành một mũi tên, rồi cho nó các số của mũi tên. Hãy để học sinh khuấy tay trong không khí trước tấm gương treo tường, rồi mới nói con số. Khó khăn thứ hai là cỡ của các lớp. Với hai tổng đầu tiên, hãy viết từng phép trong sáu phép, rồi sau đó mới chuyển sang các lớp.
 
-Lần nào cũng hãy nói rõ một câu là đã chứng minh, đã kiểm tra hay chỉ nêu ra. @fig:chr-marks có thể treo lên tường. Một câu hỏi hay cho cả lớp: "Phải kiểm tra bao nhiêu cái bảng thì các em tin quy tắc này, và bao nhiêu cái thì nó được chứng minh?"
+Lần nào cũng hãy nói rõ một câu là đã được chứng minh, đã được kiểm tra hay chỉ nêu ra. @fig:chr-marks có thể treo lên tường. Một câu hỏi hay cho cả lớp: "Phải kiểm tra bao nhiêu cái bảng thì các em tin quy tắc này, và bao nhiêu cái thì nó được chứng minh?"
 
 Nếu ít thời gian, hãy lấy @sec:chr-three-things, @sec:chr-four-tools, @sec:chr-right-angles và @sec:chr-axes-first. Trang không bắt buộc dành cho học sinh nào hỏi đến nó. Bài thực hành @lab:chr-cards-of-c3v vừa một tiết học. Khung an toàn của nó cũng dùng cho lớp học. Chưa có người nào làm thử bài ấy.
 :::

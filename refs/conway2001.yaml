@@ -1,0 +1,15 @@
+key: conway2001
+type: article
+authors: [John H. Conway, Olaf Delgado Friedrichs, Daniel H. Huson, William P. Thurston]
+title: "On three-dimensional space groups"
+journal: "Beiträge zur Algebra und Geometrie"
+volume: 42
+number: 2
+year: 2001
+pages: "475-507"
+url: https://arxiv.org/abs/math/9911185
+accessed: 2026-12-28
+open: true
+note: "Read in the copy of arXiv: the introduction, with 219 groups, or 230 with mirror images counted apart, and the split into 35 and 184 groups. The proof was not checked."
+uses:
+  M2/02: "The count of the space groups, 219 or 230."

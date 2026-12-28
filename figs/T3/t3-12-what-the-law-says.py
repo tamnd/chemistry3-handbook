@@ -1,4 +1,4 @@
-"""T3, Chapter 12, fig:gwr-what-the-law-says. Four kinds of claim on the list of directive (EU) 2024/825, and a sentence that stays possible. Short words of ours, no legal advice."""
+"""T3, Chapter 12, fig:gwr-what-the-law-says. Four kinds of claim on the list of directive (EU) 2024/825, and a sentence that is not on it. Short words of ours, no legal advice."""
 
 from _t3 import RIGHT, WRONG, cross, hook, page, says, words
 
@@ -7,13 +7,13 @@ from chb.figlib import FULL, figure
 
 @figure("t3-12-what-the-law-says", size=(FULL, 3.2), kind="drawing",
         alt="A table with four rows. A general word, eco-friendly, is out without a proof; a number with a what and a line is "
-            "possible. A seal of the seller is out; a scheme with certificates or a public office is possible. A part as the whole "
-            "is out; the sentence the box is made of old paper is possible. Neutral by payment is out for a product; we pay for a "
-            "forest is possible if it does not mislead.")
+            "not on the list. A seal of the seller is out; a scheme with certificates or a public office is not on the list. A part as the whole "
+            "is out; the sentence the box is made of old paper is not on the list. Neutral by payment is out for a product; we pay for a "
+            "forest is not on the list, if it does not mislead.")
 def views(c):
     page(c, FULL, 3.2)
     words(c, 5.6, 7.75, "on the list", colour=WRONG)
-    words(c, 10.7, 7.75, "still possible", colour=RIGHT)
+    words(c, 10.7, 7.75, "not on the list", colour=RIGHT)
     for k, (name, out, may) in enumerate(((["a general", "word"], ["eco-friendly, and no", "proof behind it"], ["a number with a what", "and a line"]),
                                            (["a seal"], ["a leaf that the seller", "drew himself"], ["a scheme with a certificate,", "or a public office"]),
                                            (["a part as", "the whole"], ["made of old paper, when", "only the box is"], ["the box is made of", "old paper"]),

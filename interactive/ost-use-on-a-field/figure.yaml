@@ -1,0 +1,50 @@
+# T4, chapter 5. A model field: harvest = soil + 90 (1 - exp(-given / 130)), all in kg of nitrogen for a hectare. The use is harvest / given.
+# next = 90 / 130 * exp(-given / 130) * 10: what the next 10 kg would bring if the curve went on straight. left = given - harvest.
+# The numbers are those of figs/T4/_t4_05.py, chosen by us. The still picture is figs/T4/t4-05-use-on-a-field.
+inputs:
+  - key: given
+    label: {en: "Fertilizer, kg N per hectare", vi: "Phân bón, kg N mỗi hecta"}
+    min: 10
+    max: 300
+    step: 10
+    start: 100
+  - key: soil
+    label: {en: "From the soil, kg N", vi: "Từ đất, kg N"}
+    min: 0
+    max: 60
+    step: 5
+    start: 25
+readout:
+  - key: harvest
+    label: {en: "In the harvest, kg N", vi: "Trong thu hoạch, kg N"}
+    digits: 0
+  - key: use
+    label: {en: "Use of nitrogen in percent", vi: "Hiệu suất dùng nitơ, %"}
+    digits: 0
+  - key: next
+    label: {en: "The next 10 kg bring, kg", vi: "10 kg tiếp theo mang lại, kg"}
+    digits: 1
+  - key: left
+    label: {en: "Left over, kg N", vi: "Còn thừa, kg N"}
+    digits: 0
+say:
+  soil:
+    en: "More goes out with the harvest than you gave. The field lives from its soil."
+    vi: "Thu hoạch mang đi nhiều hơn phần bạn bón. Ruộng đang sống nhờ đất."
+  fair:
+    en: "Most of what you gave comes home with the harvest."
+    vi: "Phần lớn những gì bạn bón trở về cùng thu hoạch."
+  much:
+    en: "Much of it stays behind, and it will look for a way out of the field."
+    vi: "Còn thừa nhiều, và phần thừa sẽ tìm đường rời khỏi ruộng."
+checks:
+  - in: {given: 100, soil: 25}
+    out: {harvest: 73.29675676919422, use: 73.29675676919422, next: 3.2079417869850597, left: 26.703243230805782, say: fair}
+  - in: {given: 200, soil: 25}
+    out: {harvest: 95.67599448924724, use: 47.83799724462362, next: 1.4864619623655964, left: 104.32400551075276, say: much}
+  - in: {given: 300, soil: 25}
+    out: {harvest: 106.04584775546273, use: 35.348615918487575, next: 0.6887809418874815, left: 193.95415224453728, say: much}
+  - in: {given: 10, soil: 60}
+    out: {harvest: 66.66350292219155, use: 666.6350292219156, next: 6.410499775216034, left: -56.663502922191554, say: soil}
+  - in: {given: 300, soil: 0}
+    out: {harvest: 81.04584775546273, use: 27.015282585154242, next: 0.6887809418874815, left: 218.95415224453728, say: much}

@@ -18,7 +18,7 @@ This reaction is called *metathesis*, the Greek word for a change of places. The
 Metathesis with a ring. A metal M is bound to a carbon atom by a double bond. It meets the double bond of the ring, and for a moment four atoms form a square. The square opens the other way. Now the ring is open, and the metal sits at its new end. P is the rest of the chain.
 :::
 
-Follow the metal in @fig:rop-metathesis. At the start it has a double bond to the end of the chain. At the end it has a double bond to the end of the chain, too, and the chain has one ring more. This is again the picture of a growth at a living end. Yves Chauvin proposed this way through a square with the metal in 1970, when others still thought of other pictures [@nobelchemistry2005popular]. How the electrons of the metal do it is a subject of I3, Chapter 9.
+Follow the metal in @fig:rop-metathesis. At the start it has a double bond to the end of the chain. At the end it has a double bond to the end of the chain, too, and the chain has one ring more. This is again the picture of a growth at a living end. Yves Chauvin proposed this way through a square with the metal in 1970, when others still thought of other pictures [@nobelchemistry2005popular]. How the electrons of the metal do it is a subject of I3, Chapter 13.
 
 ::: figure fig:rop-story {fig=m1-12-chauvin-grubbs-schrock width=1}
 Thirty-five years from an idea to a prize: Chauvin explained the dance, and Schrock and Grubbs made metals that lead it well [@nobelchemistry2005popular].

@@ -63,7 +63,7 @@ Mười lăm hình vẽ của hai bóng đỏ. Ba hình trong số đó là mộ
 $$ \text{số thứ khác nhau} = \frac1h \sum_R (\text{số hình vẽ được } R \text{ để yên}) . $$ {#eq:apt-things}
 :::
 
-*Điều này đã chứng minh cho mọi nhóm phép*, vì @der:apt-count-of-ones đã được chứng minh như thế. Không cần bảng nào, chỉ cần các phép. Bây giờ bạn chỉ cần năm phép quay, mỗi lớp một phép. Với mỗi phép, bạn đếm xem trong các hình vẽ có bao nhiêu hình đứng yên.
+*Điều này đã được chứng minh cho mọi nhóm phép*, vì @der:apt-count-of-ones cũng đã được chứng minh như thế. Không cần bảng nào, chỉ cần các phép. Bây giờ bạn chỉ cần năm phép quay, mỗi lớp một phép. Với mỗi phép, bạn đếm xem trong các hình vẽ có bao nhiêu hình đứng yên.
 
 ::: example ex:apt-octahedron-two-red (Hai đỏ, bốn xanh dương)
 Một phép quay để yên một hình vẽ nếu mỗi quả bóng đi đến một chỗ có cùng màu với nó.
@@ -105,7 +105,7 @@ $$ \frac{90 + 6\cdot6 + 3\cdot6}{24} = \frac{144}{24} = 6 $$
 
 *Còn khi có gương?* Bây giờ hãy cho cả 48 phép của hình bát diện tác động, để một thứ và ảnh trong gương của nó chỉ tính là một. Phép nghịch đảo để yên 6 hình, một phép gương $\sigma_\mathrm{d}$ để yên 6, một phép gương $\sigma_\mathrm{h}$ để yên 18, còn $S_4$ và $S_6$ không để yên hình nào. Trung bình là $(144 + 6 + 6\cdot6 + 3\cdot18)/48 = 240/48 = 5$.
 
-*Sáu và năm.* Khi chỉ dùng các phép quay, bạn được nhiều hơn một. Vậy trong năm hình dạng có đúng một hình đi thành một cặp bàn tay: hai dạng là ảnh trong gương của nhau, và không quay được dạng này thành dạng kia (@sec:fbd-mirror-picture). Đó là dạng không có màu nào đứng đối diện với chính nó.
+*Sáu và năm.* Khi chỉ dùng các phép quay, bạn được thêm một dạng. Vậy trong năm hình dạng có đúng một hình đi thành một cặp bàn tay: hai dạng là ảnh trong gương của nhau, và không quay được dạng này thành dạng kia (@sec:fbd-mirror-picture). Đó là dạng không có màu nào đứng đối diện với chính nó.
 :::
 
 ::: figure fig:apt-two-two-two {fig=f7-07-two-two-two width=1 interactive=two-two-two}

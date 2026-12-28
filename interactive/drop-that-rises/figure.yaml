@@ -39,12 +39,12 @@ say:
 # v = d^2 * 80 * 9.81 / (18 eta): 5 um 0.392 cm/h, 10 um 1.57 cm/h, 1 um 0.0157 cm/h; 8 cm take 20.4, 5.1 and 509.7 h; with 2 mPa s twice as long.
 checks:
   - in: {size: 5, eta: 1}
-    out: {way: 0.39, hours: 20.4, say: start}
+    out: {way: 0.3924, hours: 20.3873598369, say: start}
   - in: {size: 10, eta: 1}
-    out: {way: 1.57, hours: 5.1, say: twice}
+    out: {way: 1.5696, hours: 5.096839959225, say: twice}
   - in: {size: 1, eta: 1}
-    out: {way: 0.02, hours: 509.7, say: stays}
+    out: {way: 0.015696, hours: 509.6839959225, say: stays}
   - in: {size: 5, eta: 2}
-    out: {way: 0.20, hours: 40.8, say: liquid}
+    out: {way: 0.1962, hours: 40.7747196738, say: liquid}
   - in: {size: 10, eta: 4}
-    out: {way: 0.39, hours: 20.4, say: square}
+    out: {way: 0.3924, hours: 20.3873598369, say: square}

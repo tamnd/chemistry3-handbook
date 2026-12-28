@@ -13,7 +13,7 @@ assert [round(mv(a), -2) for a in (0.5, 0.7, 1.0)] == [38_400, 42_700, 50_000]
 
 
 @figure("m1-03-viscosity-lies-between", size=(FULL, 2.6), aspect="auto", kind="graph",
-        alt="A graph of the average against the exponent a from 0.4 to 1.0. Two level lines mark the number average at 16,800 and the mass average at 50,000 grams per mole. The curve between them rises from 35,900 to the mass average, which it reaches "
+        alt="A graph of the average against the exponent a from 0.4 to 1.0. Two level lines mark the number average at 16,800 and the mass average at 50,000 grams per mole. The curve between them rises from 36,400 to the mass average, which it reaches "
             "at an exponent of 1. The range from 0.5 to 0.8 is shaded.")
 def viscosity(c):
     page(c, FULL, 2.6)

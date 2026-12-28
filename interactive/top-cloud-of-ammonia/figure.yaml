@@ -30,13 +30,13 @@ readout:
 say:
   low:
     en: "All signs are equal, and the electrons sit mostly at the nitrogen atom. The price of this level is computed."
-    vi: "Mọi dấu đều giống nhau, và các electron ở chủ yếu tại nguyên tử nitơ. Giá của mức này là giá tính được."
+    vi: "Mọi dấu đều giống nhau, và các electron ở phần lớn bên nguyên tử nitơ. Giá của mức này là giá trị tính ra."
   pair:
     en: "This is one member of the pair 1e. The other one has the same price, so four electrons share it."
     vi: "Đây là một thành viên của cặp 1e. Thành viên kia có cùng giá, nên bốn electron có chung giá này."
   top:
     en: "The large part stands where the drawing with lines has its two dots."
-    vi: "Phần lớn nằm ở chỗ mà hình vẽ bằng nét có hai dấu chấm."
+    vi: "Phần lớn của đám mây đứng đúng chỗ hai dấu chấm trong hình vẽ bằng các nét gạch."
 checks:
   - in: {level: 1, turn: 0, tilt: 0}
     out: {cost: 26.8, electrons: 2, say: low}

@@ -1,0 +1,34 @@
+# M2, chapter 5. A rock salt cell with chloride ions of 18 electrons and positive ions of n electrons. Each ion counts with the number
+# of its electrons, which is right at small angles only. The still picture is figs/M2/m2-05-lines-that-are-missing.py.
+inputs:
+  - key: n
+    label: {en: "Electrons of the positive ion", vi: "Số electron của ion dương"}
+    min: 10
+    max: 36
+    step: 1
+    start: 10
+readout:
+  - key: odd
+    label: {en: "Sum for 111, in electrons", vi: "Tổng với 111, tính theo electron"}
+    digits: 0
+  - key: even
+    label: {en: "Sum for 200, in electrons", vi: "Tổng với 200, tính theo electron"}
+    digits: 0
+  - key: share
+    label: {en: "Odd plane, in percent of an even one", vi: "Mặt lẻ, tính theo phần trăm mặt chẵn"}
+    digits: 1
+say:
+  gone:
+    en: "Both ions have 18 electrons, and the odd line is gone."
+    vi: "Hai ion đều có 18 electron, và vạch lẻ biến mất."
+  there:
+    en: "The odd line is there. At which number does it go out?"
+    vi: "Vạch lẻ vẫn còn. Ở số nào thì nó tắt?"
+# By hand: 4 x (18 - 10) = 32, 4 x (18 + 10) = 112, and (8/28) squared is 8.16 percent.
+checks:
+  - in: {n: 10}
+    out: {odd: 32, even: 112, share: 8.16326530612245, say: there}
+  - in: {n: 18}
+    out: {odd: 0, even: 144, share: 0, say: gone}
+  - in: {n: 36}
+    out: {odd: 72, even: 216, share: 11.11111111111111, say: there}

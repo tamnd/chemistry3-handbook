@@ -1,0 +1,11 @@
+key: cod2104857
+type: web
+title: "Crystallography Open Database, entry 2104857: aspirin, form I"
+publisher: Crystallography Open Database
+year: 2010
+url: https://www.crystallography.net/cod/2104857.html
+accessed: 2026-12-28
+open: true
+note: "P 1 21/c 1, a = 12.2696 Å, b = 6.5575 Å, c = 11.4960 Å, beta = 68.163°, 300 K, 21 lines of atoms. The entry takes them from E. J. Chan, T. R. Welberry, A. P. Heerdegen and D. J. Goossens, Acta Crystallographica B 66, 2010, pages 696 to 707, doi 10.1107/S0108768110037055."
+uses:
+  M2/02: "The cell of aspirin and the places of its 21 atoms."
