@@ -32,7 +32,7 @@ Hãy đặt phân tử vào chỗ của người và đặt các lớp vào ch�
 Một lớp nhanh và một lớp chậm. Bao nhiêu phân tử đi xuống thì bấy nhiêu phân tử đi lên. Những phân tử đi xuống thì nhanh hơn, nên động lượng đi xuống.
 :::
 
-Vậy động lượng cũng có *mật độ dòng*, y như đường ở Chương 1. Trong một giây có bao nhiêu động lượng đi qua một mét vuông? Đơn vị là kg m/s cho mỗi mét vuông và mỗi giây. Bạn thử tính ra xem: đó là một newton trên một mét vuông, tức là một pascal. Ứng suất cắt và mật độ dòng động lượng là cùng một con số với hai cái tên.
+Vậy động lượng cũng có *mật độ dòng*, y như đường ở Chương 1. Trong một giây có bao nhiêu động lượng đi qua một mét vuông? Đơn vị là kg m/s cho mỗi mét vuông và mỗi giây. Bạn thử tính ra xem: đó là một niutơn trên một mét vuông, tức là một pascal. Ứng suất cắt và mật độ dòng động lượng là cùng một con số với hai cái tên.
 
 ::: pitfall pit:vsc-no-stream (Không có chất lỏng nào chảy từ tấm trên xuống bàn)
 "Động lượng đi xuống, vậy si-rô chảy xuống." Không phải. Si-rô chỉ chuyển động dọc theo hai tấm, sang phải. Thứ đi xuống là động lượng hướng sang phải. Mật độ dòng này có hai hướng: hướng của tốc độ được mang đi, và hướng mà nó được trao lại. Trong mọi hình của chúng tôi, mũi tên màu xám xanh cho biết hướng thứ hai.

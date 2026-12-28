@@ -42,9 +42,9 @@ Học xong chương này, bạn có thể:
 
 Đây là câu trả lời. Ở câu 1 là $3/0{,}010 = 300$ Pa. Ở câu 2, động lượng là 1 kg m/s và lực là 10 N. Ở câu 3 là một hình tam giác có diện tích 12. Nếu hai trong ba câu bạn trả lời được ngay, hãy đi tiếp. Nếu không, hãy đọc các khung sau.
 
-> **Lực làm động lượng thay đổi.** Động lượng của một vật là khối lượng nhân với tốc độ, và có hướng. Lực 1 N làm động lượng thay đổi 1 kg m/s trong mỗi giây. Vậy một newton là một kilôgam mét trên giây, trong mỗi giây. Hãy đọc câu này hai lần. Cả chương dựa vào nó.
+> **Lực làm động lượng thay đổi.** Động lượng của một vật là khối lượng nhân với tốc độ, và có hướng. Lực 1 N làm động lượng thay đổi 1 kg m/s trong mỗi giây. Vậy một niutơn là một kilôgam mét trên giây, trong mỗi giây. Hãy đọc câu này hai lần. Cả chương dựa vào nó.
 
-> **Áp suất là lực trên mỗi đơn vị diện tích,** vuông góc với mặt ấy. Một pascal là một newton trên một mét vuông. Cột nước cao 10 cm ép xuống với khoảng 1000 Pa.
+> **Áp suất là lực trên mỗi đơn vị diện tích,** vuông góc với mặt ấy. Một pascal là một niutơn trên một mét vuông. Cột nước cao 10 cm ép xuống với khoảng 1000 Pa.
 
 > **Lát mỏng.** Chương 1 đã cắt một lát mỏng trong cốc nước. Thứ gì đi vào mà không đi ra thì ở lại bên trong. Khi đường phân bố không thay đổi nữa, phần vào và phần ra bằng nhau.
 
