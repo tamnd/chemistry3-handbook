@@ -1,0 +1,11 @@
+key: wikipediarice2026
+type: web
+title: "Rice"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Rice
+accessed: 2026-12-28
+open: true
+note: "The table of nutrients of cooked white rice, 544 kJ in 100 g, and the mean yield of a hectare in 2022."
+uses:
+  P9/01: "The energy of a bowl of rice."
