@@ -1,5 +1,5 @@
 ---
-title: "title: Ghi chú"
+title: Ghi chú
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/notes.md
 source_hash: 33a36349
 translator: agent:vi-2026-12

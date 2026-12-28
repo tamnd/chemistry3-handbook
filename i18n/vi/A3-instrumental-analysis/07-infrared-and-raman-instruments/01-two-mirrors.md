@@ -1,5 +1,5 @@
 ---
-title: "title: Hai tấm gương"
+title: Hai tấm gương
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/01-two-mirrors.md
 source_hash: 75c8cd25
 translator: agent:vi-2026-12

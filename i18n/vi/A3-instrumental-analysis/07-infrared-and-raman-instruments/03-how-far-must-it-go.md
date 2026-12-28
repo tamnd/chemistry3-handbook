@@ -1,5 +1,5 @@
 ---
-title: "title: Phải đi xa đến đâu?"
+title: Phải đi xa đến đâu?
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/03-how-far-must-it-go.md
 source_hash: 44c7c113
 translator: agent:vi-2026-12

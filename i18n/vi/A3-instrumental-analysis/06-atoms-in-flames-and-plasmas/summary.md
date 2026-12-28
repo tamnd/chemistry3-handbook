@@ -1,5 +1,5 @@
 ---
-title: "title: Tóm tắt"
+title: Tóm tắt
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/summary.md
 source_hash: f7b324e5
 translator: agent:vi-2026-12

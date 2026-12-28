@@ -1,5 +1,5 @@
 ---
-title: "title: Một nam châm biết lắng nghe"
+title: Một nam châm biết lắng nghe
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/05-a-magnet-that-listens.md
 source_hash: 2daa8bcb
 translator: agent:vi-2026-12

@@ -1,5 +1,5 @@
 ---
-title: "title: Từ một tổng đến một phổ"
+title: Từ một tổng đến một phổ
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/02-from-a-sum-to-a-spectrum.md
 source_hash: 471ce0af
 translator: agent:vi-2026-12

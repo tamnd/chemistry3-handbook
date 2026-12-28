@@ -1,5 +1,5 @@
 ---
-title: "title: Câu trả lời và lời giải"
+title: Câu trả lời và lời giải
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/solutions.md
 source_hash: 17f6b3aa
 translator: agent:vi-2026-12

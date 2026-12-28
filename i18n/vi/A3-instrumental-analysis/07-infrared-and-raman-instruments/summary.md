@@ -1,5 +1,5 @@
 ---
-title: "title: Tóm tắt"
+title: Tóm tắt
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/summary.md
 source_hash: f4cf7b75
 translator: agent:vi-2026-12

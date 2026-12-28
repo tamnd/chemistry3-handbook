@@ -1,5 +1,5 @@
 ---
-title: "title: Hiểu sai về các tổng và về tia laser"
+title: Hiểu sai về các tổng và về tia laser
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/07-wrong-ideas-about-sums.md
 source_hash: 07ddb262
 translator: agent:vi-2026-12

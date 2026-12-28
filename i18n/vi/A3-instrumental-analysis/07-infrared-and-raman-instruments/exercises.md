@@ -1,5 +1,5 @@
 ---
-title: "title: Bài tập"
+title: Bài tập
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/exercises.md
 source_hash: 51451353
 translator: agent:vi-2026-12

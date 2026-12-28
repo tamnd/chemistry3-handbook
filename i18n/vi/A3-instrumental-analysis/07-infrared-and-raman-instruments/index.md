@@ -1,5 +1,5 @@
 ---
-title: "title: Máy đo hồng ngoại và máy đo Raman"
+title: Máy đo hồng ngoại và máy đo Raman
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/index.md
 source_hash: 91660b5d
 translator: agent:vi-2026-12

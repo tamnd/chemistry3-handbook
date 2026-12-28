@@ -1,5 +1,5 @@
 ---
-title: "title: Ánh sáng đi vay"
+title: Ánh sáng đi vay
 source: content/A3-instrumental-analysis/05-molecules-that-absorb-and-glow/02-light-on-loan.md
 source_hash: 7d0caeb4
 translator: agent:vi-2026-12

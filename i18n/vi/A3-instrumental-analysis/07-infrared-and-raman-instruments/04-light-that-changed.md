@@ -1,5 +1,5 @@
 ---
-title: "title: Ánh sáng đã thay đổi"
+title: Ánh sáng đã thay đổi
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/04-light-that-changed.md
 source_hash: bd8553b9
 translator: agent:vi-2026-12

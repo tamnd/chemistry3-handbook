@@ -1,5 +1,5 @@
 ---
-title: "title: Ít nguyên tử phát sáng, gần như tất cả hấp thụ"
+title: Ít nguyên tử phát sáng, gần như tất cả hấp thụ
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/02-few-glow-nearly-all-absorb.md
 source_hash: 04cac883
 translator: agent:vi-2026-12

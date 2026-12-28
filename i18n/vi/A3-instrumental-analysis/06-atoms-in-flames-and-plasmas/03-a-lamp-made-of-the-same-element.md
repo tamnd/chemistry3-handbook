@@ -1,5 +1,5 @@
 ---
-title: "title: Ngọn đèn làm bằng chính nguyên tố ấy"
+title: Ngọn đèn làm bằng chính nguyên tố ấy
 source: content/A3-instrumental-analysis/06-atoms-in-flames-and-plasmas/03-a-lamp-made-of-the-same-element.md
 source_hash: 22cab0eb
 translator: agent:vi-2026-12

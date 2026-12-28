@@ -1,5 +1,5 @@
 ---
-title: "title: Giấu hai sóng"
+title: Giấu hai sóng
 source: content/A3-instrumental-analysis/07-infrared-and-raman-instruments/06-hide-two-waves.md
 source_hash: 77efa788
 translator: agent:vi-2026-12
