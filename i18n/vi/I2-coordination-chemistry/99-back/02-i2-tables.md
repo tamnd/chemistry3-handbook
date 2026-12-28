@@ -86,7 +86,7 @@ Tính từ lực hút lên một chất bột, theo một bảng năm 1929 [@ict
 
 ## Nhiệt của các ion trong nước {#sec:i2-table-heats}
 
-Nhiệt mà một mol ion ở thể khí toả ra khi đi vào nước, tính bằng kJ/mol, trên một thang mà bước ấy của $\ce{H+}$ bằng không [@wagman1968; @wagman1969; @parker1971]. Bướu là khoảng cách từ giá trị ấy đến các đường thẳng đi qua calcium, manganese và kẽm (@sec:hmp-eight).
+Nhiệt mà một mol ion ở thể khí toả ra khi đi vào nước, tính bằng kJ/mol, trên một thang mà bước ấy của $\ce{H+}$ bằng 0 [@wagman1968; @wagman1969; @parker1971]. Bướu là khoảng cách từ giá trị ấy đến các đường thẳng đi qua calcium, manganese và kẽm (@sec:hmp-eight).
 
 | Ion | Electron d | Nhiệt | Bướu |
 | --- | --- | --- | --- |
@@ -295,7 +295,7 @@ Mỗi dòng có một ý nghe như đúng, điều thật sự đúng, và cái 
 | Có từ tính nghĩa là giống cái đinh. | Lực hút yếu hơn nhiều, và nó mất khi lấy nam châm đi. | @mis:spn-like-iron-metal |
 | Phối tử mạnh ghép cặp hết mọi thứ. | Với ba electron thì không có gì để ghép cặp. | @mis:spn-strong-pairs-all |
 | Bướu là độ mạnh của liên kết. | Nó là một phần nhỏ nằm trên một lượng nhiệt lớn. | @mis:hmp-hump-holds |
-| Năng lượng bền hoá bằng không nghĩa là không có khe. | Phần được và phần mất triệt tiêu nhau, còn khe thì vẫn ở đó. | @mis:hmp-zero-no-gap |
+| Năng lượng bền hoá bằng 0 nghĩa là không có khe. | Phần được và phần mất triệt tiêu nhau, còn khe thì vẫn ở đó. | @mis:hmp-zero-no-gap |
 | Đồng có bốn láng giềng là do điện tích. | Nó có sáu, trong đó hai láng giềng ở xa hơn. | @mis:hmp-four-from-charge |
 | Trường tinh thể là sai. | Nó đếm giỏi và giải thích kém. Hãy dùng nó để đếm. | @mis:mlo-forget-the-crystal-field |
 | Số oxi hoá là điện tích trên kim loại. | Nó là kết quả đếm theo một quy tắc. | @mis:mlo-number-is-charge |

@@ -126,7 +126,7 @@ Chromium và đồng: hai trong sáu ion fluoride của chúng lùi ra sau các 
 ::: solution exr:hmp-seven-fluorides
 1. Chromium có hai ion ở 242,7 pm và bốn ion gần 200. Đồng có hai ion ở 230,5 và bốn ion gần 192. Ở mọi kim loại khác, sáu khoảng cách chênh nhau nhiều nhất là 12 pm.
 2. Với spin cao: chromium một, manganese, sắt, cobalt và nickel mỗi ion hai, đồng ba, kẽm bốn. Hai chỗ được xếp không đều khi có một và ba electron, và đều khi có hai và bốn. Vậy là có.
-3. Có thể. Sắt(II) có sáu electron d, bốn trong số đó ở ba chỗ dưới, vậy là không đều. Định lí cũng đúng cho trường hợp này, và ở đó người ta chờ đợi một hiệu ứng nhỏ. Điều khiến bạn dè dặt là kệ dưới của cobalt(II) cũng không đều, năm electron trên ba chỗ, mà nó chỉ chênh 4 pm. Và chính tinh thể cũng ép lên các ion: nickel chênh 4 pm mà chẳng có gì không đều cả. Vậy với sắt, lí do ấy là có khả năng, nhưng hình này không chứng minh được nó.
+3. Có thể. Sắt(II) có sáu electron d, bốn trong số đó ở ba chỗ dưới, vậy là không đều. Định lí cũng đúng cho trường hợp này, và ở đó người ta dự đoán một hiệu ứng nhỏ. Điều khiến bạn dè dặt là kệ dưới của cobalt(II) cũng không đều, năm electron trên ba chỗ, mà nó chỉ chênh 4 pm. Và chính tinh thể cũng ép lên các ion: nickel chênh 4 pm mà chẳng có gì không đều cả. Vậy với sắt, lí do ấy là có khả năng, nhưng hình này không chứng minh được nó.
 4. $(197{,}8 + 201{,}2 + 242{,}7)/3 = 213{,}9$ pm cho chromium và $(2 \times 210{,}4 + 4 \times 213{,}1)/6 = 212{,}2$ cho manganese. Không. Hai số trung bình gần như bằng nhau. Số trung bình che mất đúng cái mà bài này hỏi.
 :::
 
@@ -138,7 +138,7 @@ Chromium và đồng: hai trong sáu ion fluoride của chúng lùi ra sau các 
 1. Bướu bằng $1{,}2$ khe. Vậy khe được phép sai $5/1{,}2 = 4{,}2$ kJ/mol, và $4{,}2/11{,}96 \times 1000 = \qty{350}{cm^-1}$. Đó là 4 phần trăm của 8500.
 2. $10^7/8500 = 1176$ nm và $10^7/8850 = 1130$ nm. Chúng cách nhau 46 nm.
 3. Không. Khe được đọc ở đỉnh của dải, và đỉnh của một dải trơn thì tìm được chính xác hơn bề rộng của nó nhiều. Nhưng hãy xem đòi hỏi là bao nhiêu: 4 phần trăm. Nếu dải có một cái vai thì số đọc rất có thể lệch chừng ấy.
-4. Sai số được nhân với con số đứng trước khe. Với manganese, con số ấy bằng không. Nó có khe, bạn cứ việc đọc sai bao nhiêu tuỳ thích, năng lượng bền hoá vẫn là không. Trong các ion có bướu, sắt chịu ít nhất, với 0,4, khi ấy $\qty{350}{cm^-1}$ chưa đến 2 kJ/mol. Nickel chịu nhiều nhất, với 1,2. Vậy nickel là một ví dụ tốt chỉ vì dải của nó đã được biết rõ.
+4. Sai số được nhân với con số đứng trước khe. Với manganese, con số ấy bằng 0. Nó có khe, bạn cứ việc đọc sai bao nhiêu tuỳ thích, năng lượng bền hoá vẫn là 0. Trong các ion có bướu, sắt chịu ít nhất, với 0,4, khi ấy $\qty{350}{cm^-1}$ chưa đến 2 kJ/mol. Nickel chịu nhiều nhất, với 1,2. Vậy nickel là một ví dụ tốt chỉ vì dải của nó đã được biết rõ.
 :::
 
 ::: answer exr:hmp-one-or-two
@@ -201,7 +201,7 @@ Vanadium nằm thấp hơn đường 11 pm, nickel 9. Chỗ trũng nằm đúng 
 
 ::: solution exr:hmp-radius-dips
 1. Vanadium 10,8 pm và nickel 8,6. Rồi đến titanium 7,2, chromium 6,4, cobalt 4,9, sắt 3,2 và đồng 2,8.
-2. Vẫn là bức tranh ấy lộn ngược: bằng không ở không, năm và mười, lớn nhất ở ba và tám.
+2. Vẫn là bức tranh ấy lộn ngược: bằng 0 ở 0, 5 và 10, lớn nhất ở ba và tám.
 3. Các chỗ trên nhắm vào các phối tử. Một electron ở đó đứng chắn đường, và phối tử phải ở xa hơn. Ba electron đầu ngồi xuống dưới, nơi chúng không vướng ai, trong khi điện tích hạt nhân tăng. Thế là ion co lại nhanh. Electron thứ tư và thứ năm lên trên và lại đẩy các phối tử ra. Sau năm electron, mọi chuyện bắt đầu lại từ đầu.
 4. Không. Đó là một câu chuyện, không phải hai. Vì các electron ngồi ở giữa các phối tử nên các phối tử đến gần hơn. Và vì chúng đến gần hơn nên lực hút mạnh hơn, khe cũng rộng hơn. Cái bướu trong nhiệt gộp tất cả những điều ấy lại. Điều người ấy có quyền nói là "1,2 khe" chỉ là một cách đếm, và cách đếm chưa phải là cả cơ chế.
 :::
@@ -245,7 +245,7 @@ Bốn và chín electron được lợi $\delta/2$. Một và sáu được $\va
 :::
 
 ::: solution exr:hmp-who-wins
-1. Một electron ngồi vào chỗ $-\varepsilon/3$ và được lợi $\varepsilon/3$. Hai electron được $2\varepsilon/3$. Electron thứ ba phải vào chỗ $+2\varepsilon/3$, và tổng bằng không. Electron thứ tư vào chỗ $-\delta/2$ và được lợi $\delta/2$. Electron thứ năm vào chỗ $+\delta/2$, và tổng lại bằng không. Từ sáu đến mười, danh sách ấy lặp lại một lần nữa.
+1. Một electron ngồi vào chỗ $-\varepsilon/3$ và được lợi $\varepsilon/3$. Hai electron được $2\varepsilon/3$. Electron thứ ba phải vào chỗ $+2\varepsilon/3$, và tổng bằng 0. Electron thứ tư vào chỗ $-\delta/2$ và được lợi $\delta/2$. Electron thứ năm vào chỗ $+\delta/2$, và tổng lại bằng 0. Từ sáu đến mười, danh sách ấy lặp lại một lần nữa.
 2. Nhờ $\delta$: bốn và chín. Chỉ nhờ $\varepsilon$: một, hai, sáu và bảy. Chẳng được gì: ba, năm, tám, mười.
 3. Bây giờ các độ cao là $-2\varepsilon/3$ một lần, $+\varepsilon/3$ hai lần, rồi lại $-\delta/2$ và $+\delta/2$ nhưng hai chỗ đổi cho nhau. Một và sáu electron được lợi $2\varepsilon/3$, *nhiều hơn* trước. Bốn và chín được $\delta/2$, đúng bằng trước. Vậy chừng nào thay đổi còn nhỏ thì chín electron không có lí do gì để thích "hai xa" hơn "hai gần". Vì thế định lí không cho biết hướng. Với sáu electron, "hai gần" là lựa chọn tốt hơn. (Trong $\ce{FeF2}$ ở @fig:hmp-fluorides, đúng là hai ion fluoride *ở gần* hơn bốn ion kia, gần hơn 12 pm. Nó khớp. Nhưng một trường hợp chẳng chứng minh được gì.)
 4. Chín electron thì có ba electron ở hai chỗ trên. Hai electron đi xuống và một đi lên, nên còn dư một bước. Tám electron thì có hai ở đó, mỗi chỗ một, và chỗ này được bao nhiêu thì chỗ kia mất bấy nhiêu.

@@ -16,12 +16,12 @@ Nghe có lí, vì trong tên gọi có chữ *bền*, và vì trong một đồ 
 Nhưng bướu chỉ là phần *thêm lên trên*. Thang của @fig:hmp-without bắt đầu từ 2800 kJ/mol, phần nằm bên dưới không được vẽ. Một ion nickel cùng hai ion chloride toả ra 2853 kJ/mol khi vào nước, và 122 trong số đó là nhờ các kệ (@sec:hmp-size). Manganese(II) chẳng được gì từ các kệ mà vẫn giữ được nước của mình. Các kệ phân xử giữa những láng giềng trong hàng. Chúng không giữ cho phức khỏi tan rã.
 :::
 
-::: misconception mis:hmp-zero-no-gap (Năng lượng bền hoá bằng không nghĩa là không có khe)
-"Manganese(II) có năng lượng bền hoá bằng không. Vậy các orbital d của nó cao bằng nhau hết."
+::: misconception mis:hmp-zero-no-gap (Năng lượng bền hoá bằng 0 nghĩa là không có khe)
+"Manganese(II) có năng lượng bền hoá bằng 0. Vậy các orbital d của nó cao bằng nhau hết."
 
-Nghe có lí, vì năng lượng bền hoá được tính từ khe, và số không trông như dấu chấm hết của câu chuyện.
+Nghe có lí, vì năng lượng bền hoá được tính từ khe, và số 0 trông như dấu chấm hết của câu chuyện.
 
-Nhưng khe của manganese(II) với sáu nước là $\qty{8500}{cm^-1}$, đúng bằng của nickel(II). Ba electron thấp hơn trước, hai electron cao hơn, và $3 \times 0{,}4 - 2 \times 0{,}6$ bằng không với mọi khe (@sec:hmp-count). Một tài khoản ngân hàng còn số không vẫn có thể đã có rất nhiều tiền ra vào. Và nếu các phối tử tạo ra khe rộng, khiến cả năm electron xuống dưới, thì chính ion ấy được lợi trọn hai khe.
+Nhưng khe của manganese(II) với sáu nước là $\qty{8500}{cm^-1}$, đúng bằng của nickel(II). Ba electron thấp hơn trước, hai electron cao hơn, và $3 \times 0{,}4 - 2 \times 0{,}6$ bằng 0 với mọi khe (@sec:hmp-count). Một tài khoản ngân hàng có số dư 0 đồng vẫn có thể đã có rất nhiều tiền ra vào. Và nếu các phối tử tạo ra khe rộng, khiến cả năm electron xuống dưới, thì chính ion ấy được lợi trọn hai khe.
 :::
 
 ::: misconception mis:hmp-four-from-charge (Đồng có bốn láng giềng là do điện tích)
