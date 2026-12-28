@@ -31,7 +31,7 @@ The next electron would have to go to a cloud with a star. It stands *against* t
 That is the reason for 18: a low level that is full, a high level that is empty, and a wide gap between them.
 
 ::: law law:ctn-eighteen (The rule of 18) {evidence=lab:ctn-forty-complexes lean="none: a habit found in many complexes, with exceptions that have names"}
-Most molecules and ions in which a metal of the groups 6 to 10 holds carbon monoxide, or other neighbours that take electrons from the metal, have the electron count 18.
+Most molecules and ions in which a metal of the groups 6 to 10 holds carbon monoxide, or other neighbours that take electrons from the metal, have the electron count 18. This is the **18-electron rule**.
 
 *Where it stops.* Flat squares of metals with eight d electrons stop at 16. Neighbours that need much room can stop the count earlier. Metals of the groups 3 to 5 often have too few electrons. With neighbours that only push a little, such as water, the count can be anything from 12 to 22.
 :::

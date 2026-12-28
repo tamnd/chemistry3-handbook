@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i3-02-check-find-the-mistake from figs/I3/i3-02-neutral.py, function mistake; fig:ctn-check-mistake -->
-<metadata id="m3-figure">{"name": "i3-02-check-find-the-mistake", "source": "figs/I3/i3-02-neutral.py", "function": "mistake", "labels": ["fig:ctn-check-mistake"], "sha256": "5c127862ae9937f3843ad47617ef58453d1f99fa8a17c87065b9d9d16f427374", "kind": "drawing", "alt": "Left the ion with platinum, three chlorides and ethene, with the charge one minus. Right a sheet: metal 10, neighbours 3 and 2, bonds to metals 0, charge minus 1, total 14."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-check-find-the-mistake", "source": "figs/I3/i3-02-neutral.py", "function": "mistake", "labels": ["fig:ctn-check-mistake"], "sha256": "1317ad6160fcaf708129914e2b1aacf09f88de84a9d67f94e3eb1fa1fe9a472e", "kind": "drawing", "alt": "Left the ion with platinum, three chlorides and ethene, with the charge one minus. Right a sheet: metal 10, neighbours 3 and 2, bonds to metals 0, charge minus 1, total 14."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

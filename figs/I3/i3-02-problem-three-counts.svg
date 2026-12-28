@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i3-02-problem-three-counts from figs/I3/i3-02-problems.py, function three; fig:ctn-problem-counts -->
-<metadata id="m3-figure">{"name": "i3-02-problem-three-counts", "source": "figs/I3/i3-02-problems.py", "function": "three", "labels": ["fig:ctn-problem-counts"], "sha256": "a9d112c0a70ab77925e3a07f0d0e898f72bec11cc00364ce2504bc7a1797774d", "kind": "drawing", "alt": "Three sheets for one complex, CpFe(CO)2CH3. First: iron 8, ring 5, two CO 4, methyl 1. Second: iron(II) 6, ring 6, two CO 4, methyl 2. Third: iron(I) 7, ring 6, two CO 4, methyl 1. Each has the total 18."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-problem-three-counts", "source": "figs/I3/i3-02-problems.py", "function": "three", "labels": ["fig:ctn-problem-counts"], "sha256": "ace9f3e86754cd465735ff7c226202f9572d2956e26720143525df8ff57882d2", "kind": "drawing", "alt": "Three sheets for one complex, CpFe(CO)2CH3. First: iron 8, ring 5, two CO 4, methyl 1. Second: iron(II) 6, ring 6, two CO 4, methyl 2. Third: iron(I) 7, ring 6, two CO 4, methyl 1. Each has the total 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

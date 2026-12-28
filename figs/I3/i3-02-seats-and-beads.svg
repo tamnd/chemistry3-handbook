@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-02-seats-and-beads from figs/I3/i3-02-labs.py, function seats; fig:ctn-seats -->
-<metadata id="m3-figure">{"name": "i3-02-seats-and-beads", "source": "figs/I3/i3-02-labs.py", "function": "seats", "labels": ["fig:ctn-seats"], "sha256": "2247245c12342ba1e86548c0c4f716e93032b9db65e140d16e1f4693223558c8", "kind": "drawing", "alt": "A sheet of paper with nine circles, two seats in each, and a long bench below. Beside it a cup with numbered slips and paper dots in two colours, and a tray on a cloth for those who use beads."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-seats-and-beads", "source": "figs/I3/i3-02-labs.py", "function": "seats", "labels": ["fig:ctn-seats"], "sha256": "48e302b3d557cf6b868374eb5a4c85e8c2ccae82078e489e9e43c44827c52db6", "kind": "drawing", "alt": "A sheet of paper with nine circles, two seats in each, and a long bench below. Beside it a cup with numbered slips and paper dots in two colours, and a tray on a cloth for those who use beads."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -42,7 +42,7 @@ In $\ce{Mn2(CO)10}$ the ten molecules belong to two metals. Count for *one* meta
 
 ## The one that breaks the row {#sec:ctn-vanadium}
 
-And vanadium? $5 + 6 \times 2 = 17$. By what we have said it should look for a partner and become $\ce{V2(CO)12}$. It does not. It stays alone, with an odd number.
+And vanadium? $5 + 6 \times 2 = 17$. By what we have said it should look for a partner and become $\ce{V2(CO)12}$. It does not. It stays single, with an odd number.
 
 An odd number of electrons has a consequence that one can measure. Electrons that share a cloud come in pairs with opposite spins, and a pair is no magnet. With 17 at least one electron has no partner, and one electron without a partner is a small magnet (@sec:spn-staircase). So a magnet can test the count. This is good to know: a sum on paper leads to a balance.
 

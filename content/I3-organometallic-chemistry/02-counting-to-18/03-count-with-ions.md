@@ -15,7 +15,7 @@ This time an X neighbour takes the *whole* pair when it leaves. It goes as an io
 An L neighbour takes its own pair in both ways of cutting. Nothing changes for it.
 
 ::: definition def:ctn-ionic-count (The ionic count) {lean="none: a rule for counting, with nothing to prove"}
-Take each X away with both electrons of the bond, and find the **oxidation number** of the metal: the charge of the complex plus 1 for each X. The number of the group minus the oxidation number gives the d electrons. Then add 2 for each L *and* 2 for each X, for a flat neighbour the electrons of its ion, and 1 for each bond to another metal. The charge has been used already, so it is not subtracted a second time.
+Take each X away with both electrons of the bond, and find the [[oxidation-number]] of the metal: the charge of the complex plus 1 for each X. The number of the group minus the oxidation number gives the d electrons. Then add 2 for each L *and* 2 for each X, for a flat neighbour the electrons of its ion, and 1 for each bond to another metal. The charge has been used already, so it is not subtracted a second time.
 :::
 
 The ring has six electrons as an ion, five of its own and one from the metal. Six in a flat ring is a number that you may know from benzene. This is a reason why many people like the ionic count: its pieces are often ions that one finds in a salt.

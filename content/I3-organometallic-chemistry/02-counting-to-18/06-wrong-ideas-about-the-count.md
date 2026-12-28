@@ -2,7 +2,7 @@
 title: Four Wrong Ideas about the Count
 ---
 
-We looked for studies that asked learners about the count of 18. We searched Crossref and Europe PMC in December 2026, and we found none. What we have is the word of teachers: a group that writes open teaching pages says that students have most trouble at the very beginning, with the first count and the first oxidation number [@ionicviper2009]. The four ideas on this page come from there, from the way books speak, and from the sums themselves. We cannot tell you how many people have them.
+We looked for studies that asked learners about the count of 18. We searched Crossref and Europe PMC in December 2026, and we found none. What we have is the word of teachers: a group that writes open teaching pages says that students have most trouble at the beginning, with the first count and the first oxidation number [@ionicviper2009]. The four ideas on this page come from there, from the way books speak, and from the sums themselves. We cannot tell you how many people have them.
 
 One wrong idea stands already in Section 4 (@mis:ctn-eleven-means-a-gap).
 
@@ -23,7 +23,7 @@ The mistake is easy to make, because in a salt such as sodium chloride the two a
 ::: misconception mis:ctn-ionic-is-true (The ionic count is the true one)
 "Metals make ions. So the count with ions shows what is there, and the other one is a trick."
 
-Think of $\ce{HMn(CO)5}$. The ionic count calls the hydrogen $\ce{H-}$. Yet this molecule is an acid. It gives its hydrogen away as $\ce{H+}$, and a table has a $\mathrm{p}K_\mathrm{a}$ for it: 14.1 in the solvent acetonitrile [@wikipediatransitionmetalhydride2026]. Which ion was it, then? The bond had one pair, and both partners had a part in it. Both counts are bookkeeping. They cut the bond in different places and have the same total at the end (@der:ctn-both-counts-agree).
+Think of $\ce{HMn(CO)5}$. The ionic count calls the hydrogen $\ce{H-}$. Yet this molecule is an acid. It gives its hydrogen away as $\ce{H+}$, and a table has a $\mathrm{p}K_\mathrm{a}$ for it: 14.1 in the solvent acetonitrile [@wikipediatransitionmetalhydride2026]. Which ion was it, then? The bond had one pair, and both partners had a part in it. Both counts are bookkeeping. They cut the bond in different places and have the same total at the end (@sec:ctn-why-same).
 :::
 
 ::: misconception mis:ctn-until-it-is-full (A metal takes electrons until it is full)

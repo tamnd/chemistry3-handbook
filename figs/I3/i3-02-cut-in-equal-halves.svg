@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure i3-02-cut-in-equal-halves from figs/I3/i3-02-neutral.py, function halves; fig:ctn-cut-halves -->
-<metadata id="m3-figure">{"name": "i3-02-cut-in-equal-halves", "source": "figs/I3/i3-02-neutral.py", "function": "halves", "labels": ["fig:ctn-cut-halves"], "sha256": "5c127862ae9937f3843ad47617ef58453d1f99fa8a17c87065b9d9d16f427374", "kind": "structure", "alt": "Two bonds are cut. Left a metal and carbon monoxide: both dots of the pair go with carbon monoxide. Right a metal and a methyl group: one open dot stays with the metal, and one filled dot goes with the methyl group."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-cut-in-equal-halves", "source": "figs/I3/i3-02-neutral.py", "function": "halves", "labels": ["fig:ctn-cut-halves"], "sha256": "1317ad6160fcaf708129914e2b1aacf09f88de84a9d67f94e3eb1fa1fe9a472e", "kind": "structure", "alt": "Two bonds are cut. Left a metal and carbon monoxide: both dots of the pair go with carbon monoxide. Right a metal and a methyl group: one open dot stays with the metal, and one filled dot goes with the methyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -21,7 +21,7 @@ The sheet: nine circles with two seats each, and a waiting bench below. Copy it 
 - **Small things choke.** Squares of paper and beads are small. Work at a table where no child under six and no animal is, and put nothing into the mouth. Somebody who has swallowed a bead, or has one in the nose or the ear, goes to a doctor. Do not try to pull it out.
 - **Beads roll,** and a bead under a shoe makes a person fall. Count them before and after, let the tray stand on the cloth, and look at the floor at the end.
 - **Which beads:** whole ones of glass or plastic, 5 to 8 mm. Never magnetic balls, beads that swell in water, beads that glow, or shot of a metal, because they can hurt a body from inside or poison it.
-- **Eyes and hands:** glasses and gloves are not needed, for nothing is cut, thrown or heated. The paper is torn by hand.
+- **Eyes and hands:** safety glasses and gloves are not needed, for nothing is cut, thrown or heated. The paper is torn by hand.
 - **Throw away:** the paper goes to the waste paper. The beads go back into a closed box and never down the sink.
 - **Help:** when somebody cannot breathe, call the emergency number at once. Write it here before you begin: ____________.
 

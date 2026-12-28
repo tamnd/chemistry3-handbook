@@ -14,7 +14,7 @@ $$\ce{V(CO)6} \quad \ce{Cr(CO)6} \quad \ce{Mn2(CO)10} \quad \ce{Fe(CO)5} \quad \
 
 The metals are neighbours in the table: vanadium, chromium, manganese, iron, cobalt, nickel. The partner is the same each time, carbon monoxide. So you would expect six formulas that look like brothers. What you get is a heap. Two of them have six molecules of carbon monoxide, one has five and one has four. Two others have two metal atoms, and then ten and eight. If a friend sent you this list, you would ask him if he had copied it well.
 
-He had. Each of the six has been measured. And look a little longer: the ones with *two* metal atoms are the third and the fifth. Between them stands one with a single atom. It goes alone, pair, alone, pair, alone. Only the first one spoils the pattern. There should be a pair with vanadium, and there is none.
+He had. Each of the six has been measured. And look a little longer: the ones with *two* metal atoms are the third and the fifth. Between them stands one with a single atom. It goes one, pair, one, pair, one. Only the first one spoils the pattern. There should be a pair with vanadium, and there is none.
 
 *Who counts here, and what is counted?*
 

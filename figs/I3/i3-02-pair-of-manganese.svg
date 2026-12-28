@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="190.87pt" viewBox="0 0 377.56 190.87">
 <!-- figure i3-02-pair-of-manganese from figs/I3/i3-02-clusters.py, function two; fig:ctn-pair -->
-<metadata id="m3-figure">{"name": "i3-02-pair-of-manganese", "source": "figs/I3/i3-02-clusters.py", "function": "two", "labels": ["fig:ctn-pair"], "sha256": "5710e1f71d738cfb49834153e4100a94626d78f30dcf0c00c5117ec20d77203a", "kind": "molecule-3d", "alt": "A molecule from a crystal: two manganese atoms side by side, each with five carbon monoxide. The distance between them is 290 pm. The carbon monoxide of one half stand in the gaps of the other half."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-pair-of-manganese", "source": "figs/I3/i3-02-clusters.py", "function": "two", "labels": ["fig:ctn-pair"], "sha256": "99c00d6b916f7385d5d83e1c92a270dcf855c8fb04aa11c17ba73204a93fac39", "kind": "molecule-3d", "alt": "A molecule from a crystal: two manganese atoms side by side, each with five carbon monoxide. The distance between them is 290 pm. The carbon monoxide of one half stand in the gaps of the other half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

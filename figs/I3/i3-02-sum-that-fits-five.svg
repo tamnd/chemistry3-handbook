@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.77pt" height="144.07pt" viewBox="0 0 358.77 144.07">
 <!-- figure i3-02-sum-that-fits-five from figs/I3/i3-02-row.py, function total; fig:ctn-sum -->
-<metadata id="m3-figure">{"name": "i3-02-sum-that-fits-five", "source": "figs/I3/i3-02-row.py", "function": "total", "labels": ["fig:ctn-sum"], "sha256": "3b101a4f6095daa7c383ebe0d97261e1a4efb157211f50ff9750fcb19d9170f5", "kind": "drawing", "alt": "A table with six rows of dots. The electrons of the metal are open dots, those of carbon monoxide filled. Vanadium comes to 17, the other five to 18. Manganese and cobalt take one electron from the other metal."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-sum-that-fits-five", "source": "figs/I3/i3-02-row.py", "function": "total", "labels": ["fig:ctn-sum"], "sha256": "7ba683a8e684bd024ef8e997a124eec06aaec84555c1b9718c58c24c1dea495c", "kind": "drawing", "alt": "A table with six rows of dots. The electrons of the metal are open dots, those of carbon monoxide filled. Vanadium comes to 17, the other five to 18. Manganese and cobalt take one electron from the other metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -420,17 +420,13 @@
 <use xlink:href="#glyph-0-0" x="309.553" y="34.065"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-11" x="315.763" y="34.065"/>
-<use xlink:href="#glyph-0-18" x="318.177" y="34.065"/>
-</g>
-<g fill="#4b5563">
-<use xlink:href="#glyph-0-9" x="323.879" y="34.065"/>
-<use xlink:href="#glyph-0-11" x="330.917" y="34.065"/>
-<use xlink:href="#glyph-0-18" x="333.331" y="34.065"/>
-<use xlink:href="#glyph-0-18" x="336.805" y="34.065"/>
-<use xlink:href="#glyph-0-11" x="340.28" y="34.065"/>
-<use xlink:href="#glyph-0-6" x="342.694" y="34.065"/>
-<use xlink:href="#glyph-0-12" x="347.523" y="34.065"/>
+<use xlink:href="#glyph-0-9" x="315.763" y="34.065"/>
+<use xlink:href="#glyph-0-11" x="322.801" y="34.065"/>
+<use xlink:href="#glyph-0-18" x="325.215" y="34.065"/>
+<use xlink:href="#glyph-0-18" x="328.689" y="34.065"/>
+<use xlink:href="#glyph-0-11" x="332.164" y="34.065"/>
+<use xlink:href="#glyph-0-6" x="334.578" y="34.065"/>
+<use xlink:href="#glyph-0-12" x="339.407" y="34.065"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="11.796" y="52.091"/>

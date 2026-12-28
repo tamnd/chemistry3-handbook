@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure i3-02-problem-unknown-metal from figs/I3/i3-02-problems.py, function unknown; fig:ctn-problem-metal -->
-<metadata id="m3-figure">{"name": "i3-02-problem-unknown-metal", "source": "figs/I3/i3-02-problems.py", "function": "unknown", "labels": ["fig:ctn-problem-metal"], "sha256": "c7c4e1b378aebb7a6d647a8576427a621cd9fe3e751a2e4393dde113d4e378a3", "kind": "molecule-3d", "alt": "Three pieces, each with a metal M under a flat ring that holds with five atoms. A has two carbon monoxide. B has two carbon monoxide and a methyl group. C has three carbon monoxide and the charge minus one."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-problem-unknown-metal", "source": "figs/I3/i3-02-problems.py", "function": "unknown", "labels": ["fig:ctn-problem-metal"], "sha256": "ace9f3e86754cd465735ff7c226202f9572d2956e26720143525df8ff57882d2", "kind": "molecule-3d", "alt": "Three pieces, each with a metal M under a flat ring that holds with five atoms. A has two carbon monoxide. B has two carbon monoxide and a methyl group. C has three carbon monoxide and the charge minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -393,7 +393,7 @@
 <path fill="#c4cad3" stroke-width="0.996" stroke="#64748b" stroke-miterlimit="10" d="M 323.89 -54.71 C 323.89 -51.99 321.62 -49.78 318.82 -49.78 C 316.01 -49.78 313.74 -51.99 313.74 -54.71 C 313.74 -57.43 316.01 -59.64 318.82 -59.64 C 321.62 -59.64 323.89 -57.43 323.89 -54.71 Z M 323.89 -54.71 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <path fill="#e8b7a3" stroke-width="0.996" stroke="#c2410c" stroke-miterlimit="10" d="M 321 -119.22 C 321 -115.95 318.27 -113.3 314.91 -113.3 C 311.54 -113.3 308.81 -115.95 308.81 -119.22 C 308.81 -122.5 311.54 -125.15 314.91 -125.15 C 318.27 -125.15 321 -122.5 321 -119.22 Z M 321 -119.22 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 265.58 -24.12 L 261.7 -24.12 L 261.7 -135.89 L 265.58 -135.89 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
-<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 362.56 -24.12 L 366.41 -24.12 L 366.41 -135.89 L 362.56 -135.89 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
+<path fill="none" stroke-width="0.996" stroke="#1f2328" stroke-miterlimit="10" d="M 360.32 -24.12 L 364.2 -24.12 L 364.2 -135.89 L 360.32 -135.89 " transform="matrix(0.996, 0, 0, -0.996, -1.378, 2.545)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="10.645" y="17.485"/>
 </g>
@@ -468,7 +468,7 @@
 <use xlink:href="#glyph-1-0" x="308.845" y="82.72"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="366.275" y="25.974"/>
+<use xlink:href="#glyph-4-0" x="363.509" y="25.974"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="279.109" y="154.772"/>

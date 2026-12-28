@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i3-02-sum-for-a-cluster from figs/I3/i3-02-clusters.py, function six; fig:ctn-cluster-table -->
-<metadata id="m3-figure">{"name": "i3-02-sum-for-a-cluster", "source": "figs/I3/i3-02-clusters.py", "function": "six", "labels": ["fig:ctn-cluster-table"], "sha256": "5710e1f71d738cfb49834153e4100a94626d78f30dcf0c00c5117ec20d77203a", "kind": "drawing", "alt": "A table of six molecules with electrons, bonds by the sum, and pairs of metals side by side. Mn2(CO)10, Fe2(CO)9 and Co2(CO)8: 34, 1, 1. Os3(CO)12: 48, 3, 3. Rh4(CO)12: 60, 6, 6. Rh6(CO)16: 86, 11, 12, which does not fit."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-sum-for-a-cluster", "source": "figs/I3/i3-02-clusters.py", "function": "six", "labels": ["fig:ctn-cluster-table"], "sha256": "99c00d6b916f7385d5d83e1c92a270dcf855c8fb04aa11c17ba73204a93fac39", "kind": "drawing", "alt": "A table of six molecules with electrons, bonds by the sum, and pairs of metals side by side. Mn2(CO)10, Fe2(CO)9 and Co2(CO)8: 34, 1, 1. Os3(CO)12: 48, 3, 3. Rh4(CO)12: 60, 6, 6. Rh6(CO)16: 86, 11, 12, which does not fit."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

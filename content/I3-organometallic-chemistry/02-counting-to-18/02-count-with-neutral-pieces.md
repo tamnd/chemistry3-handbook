@@ -14,9 +14,9 @@ Two bonds are cut, and each neighbour leaves as a neutral piece. Left carbon mon
 
 In your mind, take the complex apart into the metal *atom* and *neutral* pieces. For each neighbour ask one question. With how many electrons had it come into the bond?
 
-Carbon monoxide is a complete molecule. It comes with a lone pair and leaves with it. It brings 2. A phosphine, an amine and water do the same. We call such a neighbour **L**.
+Carbon monoxide is a complete molecule. It comes with a lone pair and leaves with it. It brings 2. A phosphine, an amine and water do the same. We call such a neighbour *L*.
 
-A methyl group is not a complete molecule. If you cut its bond in the middle, $\ce{CH3}$ is left with one single electron. It brings 1, and the metal puts in the second electron of the pair. A hydrogen atom and a chlorine atom do the same. We call such a neighbour **X**.
+A methyl group is not a complete molecule. If you cut its bond in the middle, $\ce{CH3}$ is left with one single electron. It brings 1, and the metal puts in the second electron of the pair. A hydrogen atom and a chlorine atom do the same. We call such a neighbour *X*.
 
 Here L and X are only two words for "brings a pair" and "brings one". They are no judgement about how strongly the neighbour holds.
 

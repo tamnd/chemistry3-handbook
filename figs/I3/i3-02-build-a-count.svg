@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
 <!-- figure i3-02-build-a-count from figs/I3/i3-02-neutral.py, function build; fig:ctn-build -->
-<metadata id="m3-figure">{"name": "i3-02-build-a-count", "source": "figs/I3/i3-02-neutral.py", "function": "build", "labels": ["fig:ctn-build"], "sha256": "f9b45971280d7ae5d3e278ec439f8af092359425f4536fecaed0b16939179715", "kind": "drawing", "alt": "Four steps from left to right. Manganese has 7 open dots. With hydrogen it has 8, with three carbon monoxide 14, with five it has 18. A bar under each step fills up to a line at 18."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-build-a-count", "source": "figs/I3/i3-02-neutral.py", "function": "build", "labels": ["fig:ctn-build"], "sha256": "1317ad6160fcaf708129914e2b1aacf09f88de84a9d67f94e3eb1fa1fe9a472e", "kind": "drawing", "alt": "Four steps from left to right. Manganese has 7 open dots. With hydrogen it has 8, with three carbon monoxide 14, with five it has 18. A bar under each step fills up to a line at 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

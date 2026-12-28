@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure i3-02-two-counts-one-total from figs/I3/i3-02-ions.py, function two; fig:ctn-two-counts -->
-<metadata id="m3-figure">{"name": "i3-02-two-counts-one-total", "source": "figs/I3/i3-02-ions.py", "function": "two", "labels": ["fig:ctn-two-counts"], "sha256": "2e8ef207667ef31fb99fa46d0e9b69a1097a839404888db218557c4894fac4ec", "kind": "drawing", "alt": "A table with six complexes. For each the electrons of the metal and of the neighbours with neutral pieces and with ions. The two totals in each row are the same: 18, 18, 18, 16, 16, 18."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-two-counts-one-total", "source": "figs/I3/i3-02-ions.py", "function": "two", "labels": ["fig:ctn-two-counts"], "sha256": "ab0e449e695b1e56133a76b0e59806b11dca338fd04ab6b6dd859f8ad8851d7e", "kind": "drawing", "alt": "A table with six complexes. For each the electrons of the metal and of the neighbours with neutral pieces and with ions. The two totals in each row are the same: 18, 18, 18, 16, 16, 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

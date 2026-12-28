@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.93pt" height="194.47pt" viewBox="0 0 366.93 194.47">
 <!-- figure i3-02-ladder-with-nine-steps from figs/I3/i3-02-clouds.py, function ladder; fig:ctn-ladder -->
-<metadata id="m3-figure">{"name": "i3-02-ladder-with-nine-steps", "source": "figs/I3/i3-02-clouds.py", "function": "ladder", "labels": ["fig:ctn-ladder"], "sha256": "9fda3de4a4803467e686926d875ac05b5b03a04a2f764237d60348f8b1ed3999", "kind": "energy-profile", "alt": "A ladder of levels. Six low levels hold six pairs of carbon monoxide. Three levels above them hold six electrons of chromium. Then a wide gap, and above it two empty levels with a star."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-ladder-with-nine-steps", "source": "figs/I3/i3-02-clouds.py", "function": "ladder", "labels": ["fig:ctn-ladder"], "sha256": "1653784cdd0c8844c153e2a73d174bd196c69107c9aa92950403d50914e34dec", "kind": "energy-profile", "alt": "A ladder of levels. Six low levels hold six pairs of carbon monoxide. Three levels above them hold six electrons of chromium. Then a wide gap, and above it two empty levels with a star."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

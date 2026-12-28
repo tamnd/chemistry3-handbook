@@ -62,7 +62,7 @@ For $\ce{Mn2(CO)10}$ the sum is $(36 - 34)/2 = 1$, and for $\ce{Rh4(CO)12}$ it i
 Six molecules with two metal atoms or more. The electrons, the bonds that the sum foretells, and the pairs of metals that stand side by side in the molecule.
 :::
 
-A bridge of carbon monoxide between two metals brings one electron to each, two together. So it makes no difference for $e$ if a molecule of carbon monoxide sits at the end or in the middle. That is comfortable, and it is also a limit. $\ce{Fe2(CO)9}$ has three bridges, and the iron atoms are 246 pm apart [@cod1010480]. The sum gives one bond. Whether the pair really lies between the two iron atoms, or goes the way over the three bridges, the sum cannot know. It counts pairs and it sees no places.
+A bridge of carbon monoxide between two metals brings one electron to each, two together. So it makes no difference for $e$ if a molecule of carbon monoxide sits at the end or in the middle. That is comfortable, and it is also a limit. $\ce{Fe2(CO)9}$ has three bridges, and the iron atoms are 246 pm apart [@cod1010480]. The sum gives one bond. Whether the pair lies between the two iron atoms, or goes the way over the three bridges, the sum cannot know. It counts pairs and it sees no places.
 
 ## Where the sum fails {#sec:ctn-octahedron}
 

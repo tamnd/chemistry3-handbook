@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-02-check-next-row from figs/I3/i3-02-row.py, function next_row; fig:ctn-check-next-row -->
-<metadata id="m3-figure">{"name": "i3-02-check-next-row", "source": "figs/I3/i3-02-row.py", "function": "next_row", "labels": ["fig:ctn-check-next-row"], "sha256": "e961b202f6292467e075274dc9581420bc49fde9dc1ee5241cda06c57c50bde6", "kind": "periodic-table", "alt": "Two rows of the periodic table under the groups 6, 7 and 8. Above chromium, manganese and iron with their formulas. Below molybdenum, technetium and ruthenium with empty lines."}</metadata>
+<metadata id="m3-figure">{"name": "i3-02-check-next-row", "source": "figs/I3/i3-02-row.py", "function": "next_row", "labels": ["fig:ctn-check-next-row"], "sha256": "7ba683a8e684bd024ef8e997a124eec06aaec84555c1b9718c58c24c1dea495c", "kind": "periodic-table", "alt": "Two rows of the periodic table under the groups 6, 7 and 8. Above chromium, manganese and iron with their formulas. Below molybdenum, technetium and ruthenium with empty lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
