@@ -13,7 +13,7 @@ Trong nhà bạn có đầy những chất đang có việc làm. Phần lớn �
 
 **Những thứ cần có.** Mười gói hàng còn đóng kín do một người lớn chọn, một cây bút, và một tờ giấy có bốn cột: *gói*, *chất*, *công việc*, *có cần không?*
 
-**An toàn.** Một người lớn chọn các gói và đứng cạnh bạn. Những thứ hợp để chọn là đồ ăn, xà phòng, bột giặt còn trong hộp, một hộp màu vẽ cho trẻ em. Thuốc, chất thông cống và chất tẩy lò nướng, các sản phẩm làm vườn, bình xịt và mọi thứ có hình đầu lâu hoặc hình ăn mòn thì để yên tại chỗ. Các gói luôn đóng kín. Không mở, không ngửi, không nếm, không trộn, và không lấy gì ra. Nếu một gói bị rò, hãy đặt nó xuống, báo cho người lớn, rồi rửa tay. Dù sao thì khi làm xong cũng rửa tay. Trung tâm chống độc của nước bạn có một số điện thoại; hãy nhờ người lớn ghi số ấy lên tờ giấy trước khi bạn bắt đầu.
+**An toàn.** Một người lớn chọn các gói và đứng cạnh bạn. Những thứ hợp để chọn là đồ ăn, xà phòng, bột giặt còn trong hộp, một hộp màu vẽ cho trẻ em. Thuốc, chất thông cống và chất tẩy lò nướng, các sản phẩm làm vườn, bình xịt và mọi thứ có hình đầu lâu hoặc hình ăn mòn thì để yên tại chỗ. Các gói luôn đóng kín. Không mở, không ngửi, không nếm, không trộn, và không lấy gì ra. Nếu một gói bị rò, hãy đặt nó xuống, báo cho người lớn, rồi rửa tay. Dù sao thì khi làm xong cũng rửa tay. Trung tâm chống độc ở nơi bạn sống có một số điện thoại; hãy nhờ người lớn ghi số ấy lên tờ giấy trước khi bạn bắt đầu.
 
 **Cách làm.**
 
