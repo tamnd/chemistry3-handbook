@@ -1,0 +1,14 @@
+key: depew1975
+type: article
+authors: ["D E Depew", "J C Wang"]
+title: "Conformational fluctuations of DNA helix"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "72"
+issue: "11"
+year: 1975
+pages: "4275-4279"
+doi: 10.1073/pnas.72.11.4275
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "Closed rings that differ by one turn stand as separate bands in a gel."
