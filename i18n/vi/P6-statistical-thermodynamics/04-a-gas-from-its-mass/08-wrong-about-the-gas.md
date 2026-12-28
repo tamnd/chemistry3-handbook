@@ -27,7 +27,7 @@ Bạn sẽ phải theo dõi nó qua từng lần gặp gỡ. Khi hai sóng đã 
 ::: misconception mis:mon-h-only-light (Hằng số Planck là chuyện của ánh sáng và electron)
 Nguyên tử argon nặng và bay như một quả bóng. Vậy $h$ chẳng có việc gì trong một chất khí?
 
-Trong áp suất thì không có việc gì (@sec:mon-gift). Trong entropy thì có. Không có $h$ thì một chỗ không có cỡ, và số cách là vô tận (@sec:mon-why-h). Với argon, $h$ nằm trong bước sóng 16 pm. Đổi $h$ đi hai lần thì entropy của mọi chất khí gồm các nguyên tử riêng lẻ thay đổi $3R\ln2 = 17{,}3$ J/(K mol). Chúng tôi không tìm thấy nghiên cứu nào về cách hiểu này.
+Trong áp suất thì không có việc gì (@sec:mon-gift). Trong entropy thì có. Không có $h$ thì một chỗ không có cỡ, và số cách là vô tận (@sec:mon-why-h). Với argon, $h$ nằm trong bước sóng 16 pm. Cho $h$ lớn gấp đôi thì entropy của mọi chất khí gồm các nguyên tử riêng lẻ thay đổi $3R\ln2 = 17{,}3$ J/(K mol). Chúng tôi không tìm thấy nghiên cứu nào về cách hiểu này.
 :::
 
 ::: misconception mis:mon-table-proves (Có trong bảng tức là đã đo)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure b3-11-three-kinds-of-ends from figs/B3/b3-11-three-kinds-of-ends.py, function kinds; fig:gtl-three-kinds -->
-<metadata id="m3-figure">{"name": "b3-11-three-kinds-of-ends", "source": "figs/B3/b3-11-three-kinds-of-ends.py", "function": "kinds", "labels": ["fig:gtl-three-kinds"], "sha256": "1da6c716f137aecfc1ed2d7904efe5c4b4f150d8717c5f0213d3186f0862dad2", "kind": "drawing", "alt": "Three rows, each with a cut double strand. GAATTC: each piece has four free letters, AATT, on the strand that ends in 5 prime. CTGCAG: each piece has four free letters, TGCA, on the strand that ends in 3 prime. CAGCTG: both strands of each piece end together."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-three-kinds-of-ends", "source": "figs/B3/b3-11-three-kinds-of-ends.py", "function": "kinds", "labels": ["fig:gtl-three-kinds"], "sha256": "9e9879ac3365a4d4d39cd3ef724f7137b0d9ecc060979a6cae6d8b924a017ac5", "kind": "drawing", "alt": "Three rows, each with a cut double strand. GAATTC: each piece has four free letters, AATT, on the strand that ends in 5 prime. CTGCAG: each piece has four free letters, TGCA, on the strand that ends in 3 prime. CAGCTG: both strands of each piece end together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure e3-13-factor-of-a-hundred from figs/E3/e3-13-limits.py, function hundred; fig:enm-hundred -->
-<metadata id="m3-figure">{"name": "e3-13-factor-of-a-hundred", "source": "figs/E3/e3-13-limits.py", "function": "hundred", "labels": ["fig:enm-hundred"], "sha256": "b70ac5f4e71059601c0bfa87ebd480fb63eec91eb494cbad462ca3fa1b7fd39b", "kind": "drawing", "alt": "Three boxes with two arrows. 4000 milligrams for each kilogram and day, no effect was found in the rat. Divided by ten, from animals to people: 400. Divided by ten, from the average to the most sensitive person: 40, the limit for people."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-factor-of-a-hundred", "source": "figs/E3/e3-13-limits.py", "function": "hundred", "labels": ["fig:enm-hundred"], "sha256": "0a20797453ceacb2853e391e566474beae5c33f0188c226f0b7bf613fc068833", "kind": "drawing", "alt": "Three boxes with two arrows. 4000 milligrams for each kilogram and day, no effect was found in the rat. Divided by ten, from animals to people: 400. Divided by ten, from the average to the most sensitive person: 40, the limit for people."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

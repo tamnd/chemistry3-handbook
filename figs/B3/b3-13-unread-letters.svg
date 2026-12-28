@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-13-unread-letters from figs/B3/b3-13-unread-letters.py, function unread; fig:sqc-unread -->
-<metadata id="m3-figure">{"name": "b3-13-unread-letters", "source": "figs/B3/b3-13-unread-letters.py", "function": "unread", "labels": ["fig:sqc-unread"], "sha256": "f94ed914277b584b6f4d2cbb9c797a10f78a9c54b3b4a8215b7ae8684cb7d33b", "kind": "graph", "alt": "A blue curve of the unread share in percent against the coverage from 0 to 6. It falls from 100 to 37 at coverage 1, to 14 at 2 and to under 1 at 5. Five orange points of real reads lie near it: a little below at 0.5, 1, 2 and 3, and nearly on it at 5."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-unread-letters", "source": "figs/B3/b3-13-unread-letters.py", "function": "unread", "labels": ["fig:sqc-unread"], "sha256": "5b1f976e19a57336ff29ac56945b3dbdd234fd3e2dd0bf8d41fd8db6476ad773", "kind": "graph", "alt": "A blue curve of the unread share in percent against the coverage from 0 to 6. It falls from 100 to 37 at coverage 1, to 14 at 2 and to under 1 at 5. Five orange points of real reads lie near it: a little below at 0.5, 1, 2 and 3, and nearly on it at 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

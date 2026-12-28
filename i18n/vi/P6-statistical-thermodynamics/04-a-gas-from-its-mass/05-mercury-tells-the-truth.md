@@ -1,7 +1,7 @@
 ---
 title: Thuỷ ngân nói sự thật
 source: content/P6-statistical-thermodynamics/04-a-gas-from-its-mass/05-mercury-tells-the-truth.md
-source_hash: b34403b7
+source_hash: 6d6b7c88
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Ta hỏi entropy của thuỷ ngân lỏng ở −38,88 °C. Đó là điểm n�
 Hai con đường đến cùng một chất lỏng. Từ dưới lên: nhiệt dung của chất rắn và nhiệt nóng chảy. Từ trên xuống: công thức cho hơi, nhiệt hoá hơi, và sự nguội đi của chất lỏng.
 :::
 
-Năm 1951, Douglas, Ball và Ginnings ở Cục Tiêu chuẩn Quốc gia Hoa Kì đo nhiệt dung của thuỷ ngân lỏng và ghép mọi thứ lại [@douglas1951]. Các con số trong mục này là của họ. (Họ dùng calo. Chúng tôi đổi với 4,184 J.)
+Năm 1951, Douglas, Ball và Ginnings ở Cục Tiêu chuẩn Quốc gia Hoa Kỳ đo nhiệt dung của thuỷ ngân lỏng và ghép mọi thứ lại [@douglas1951]. Các con số trong mục này là của họ. (Họ dùng calo. Chúng tôi đổi với 4,184 J.)
 
 Có một bước phải cẩn thận, nếu không phép thử thành vô nghĩa. Bạn biết nhiệt hoá hơi từ đâu? Nếu ai đó đã tính nó bằng công thức cho chất khí thì bạn lại so sánh công thức với chính nó. Vậy hãy lấy nó từ một áp kế. Ba người đã đo xem thuỷ ngân sôi ở nhiệt độ nào dưới các áp suất khác nhau, từ 349 đến 362 °C. Các tác giả lấy phương trình của ba người ấy và tin áp suất ở điểm sôi đến 0,03 %. Phương trình Clapeyron biến độ dốc của nó thành nhiệt (@der:ice-clapeyron), và trong phương trình này không có $h$.
 

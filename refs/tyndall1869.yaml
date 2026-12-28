@@ -1,0 +1,14 @@
+key: tyndall1869
+type: article
+authors: [John Tyndall]
+title: "On the Blue Colour of the Sky, the Polarization of Skylight, and on the Polarization of Light by Cloudy Matter generally"
+journal: Proceedings of the Royal Society of London
+volume: 17
+year: 1869
+pages: 223-233
+url: https://archive.org/details/philtrans09721194
+accessed: 2026-12-28
+open: true
+note: "Received on 16 December 1868. Read in parts: a cloud of growing particles is first blue and then white, and the blue of the sky has the same cause."
+uses:
+  P8/10: "A cloud that begins blue and turns white while its grains grow."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure b3-13-check-pore from figs/B3/b3-13-check-pore.py, function check_pore; fig:sqc-check-pore -->
-<metadata id="m3-figure">{"name": "b3-13-check-pore", "source": "figs/B3/b3-13-check-pore.py", "function": "check_pore", "labels": ["fig:sqc-check-pore"], "sha256": "d9f408d502e6d2e045c3f6dda45115090d3f4bc5f3ee26d1c5e0a6680cfd9fd8", "kind": "graph", "alt": "Two pieces of a current. Piece A has eight flat parts, each at another height than the one before, with seven steps between them. Piece B has two short parts, then one flat part about five times as long, and then three short parts."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-check-pore", "source": "figs/B3/b3-13-check-pore.py", "function": "check_pore", "labels": ["fig:sqc-check-pore"], "sha256": "93709201650d4b20ceefa0e59f5762d5d1547362a4ac970b19a9a121d189b242", "kind": "graph", "alt": "Two pieces of a current. Piece A has eight flat parts, each at another height than the one before, with seven steps between them. Piece B has two short parts, then one flat part about five times as long, and then three short parts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

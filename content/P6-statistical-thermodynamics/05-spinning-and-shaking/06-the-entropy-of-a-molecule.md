@@ -15,7 +15,7 @@ $$ S_\mathrm{vib} = R\left(\frac{x}{\mathrm{e}^x-1} - \ln(1-\mathrm{e}^{-x})\rig
 *Flying.* The mass is 28.01 u, and the result was 150.42 J/(K mol) (@exr:mon-nitrogen-wave has the wave).
 
 *Turning.* $T/(2\theta_\mathrm{r}) = 298.15/(2\times2.863) = 52.07$. The logarithm is 3.952, so
-$$ S_\mathrm{rot} = \qty{8.3145}{J/(K mol)}\times(3.952 + 1) = \qty{41.18}{J/(K mol)}. $$
+$$ S_\mathrm{rot} = \qty{8.3145}{J/(K mol)}\times(\qty{3.952}{} + 1) = \qty{41.18}{J/(K mol)}. $$
 
 *Shaking.* $x = 11.2$, and this gives 0.001 J/(K mol).
 
@@ -53,7 +53,7 @@ The lowest state of the electrons in $\ce{N2}$ and in $\ce{O2}$. Nitrogen has on
 :::
 
 ::: example ex:stp-oxygen-spin (Oxygen at 25 °C)
-$$ 152.08 + 43.88 + 0.04 + 9.13 = \qty{205.13}{J/(K mol)}. $$
+$$ \qty{152.08}{} + \qty{43.88}{} + \qty{0.04}{} + \qty{9.13}{} = \qty{205.13}{J/(K mol)}. $$
 
 *Look back.* The heats know nothing of these three states, just as they know nothing of $s$. The factor 3 is the same at each temperature. (Near zero it would show. There the three energies are no longer equal compared with $kT$. But oxygen is a solid long before that.)
 :::
@@ -75,7 +75,7 @@ You see the three squares: each axis brings a factor $\sqrt T$, and so half an $
 
 ::: example ex:stp-water (Steam at 25 °C)
 Half a turn exchanges the two hydrogens, so $s = 2$. Then
-$$ q_\mathrm{rot} = \frac{1.7725}{2}\sqrt{\frac{(\qty{298.15}{K})^3}{\qty{40.11}{K}\times\qty{20.88}{K}\times\qty{13.36}{K}}} = \qty{43.13}{}. $$
+$$ q_\mathrm{rot} = \frac{\qty{1.7725}{}}{2}\sqrt{\frac{(\qty{298.15}{K})^3}{\qty{40.11}{K}\times\qty{20.88}{K}\times\qty{13.36}{K}}} = \qty{43.13}{}. $$
 The energy is $\tfrac32kT$ for each molecule, so
 $$ S_\mathrm{rot} = R\left(\ln\qty{43.13}{} + \tfrac32\right) = \qty{43.77}{J/(K mol)}. $$
 With the flying and the shaking this is $144.91 + 43.77 + 0.03 = 188.7$ J/(K mol).

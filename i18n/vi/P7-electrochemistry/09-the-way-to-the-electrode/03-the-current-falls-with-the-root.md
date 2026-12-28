@@ -1,7 +1,7 @@
 ---
 title: Dòng điện giảm theo căn bậc hai
 source: content/P7-electrochemistry/09-the-way-to-the-electrode/03-the-current-falls-with-the-root.md
-source_hash: ded732e2
+source_hash: c2293c52
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

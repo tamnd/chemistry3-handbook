@@ -760,14 +760,14 @@
     vi: vitamin
   forms:
     en: [vitamins]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/01-small-amounts-that-matter
 - id: cohort-study
   term:
     en: cohort study
     vi: nghiên cứu thuần tập
   forms:
     en: [cohort studies]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/02-who-eats-it-and-who-is-ill
   prerequisites: [bias]
 - id: confounder
   term:
@@ -775,7 +775,7 @@
     vi: yếu tố gây nhiễu
   forms:
     en: [confounders]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/02-who-eats-it-and-who-is-ill
   prerequisites: [cohort-study]
 - id: randomised-trial
   term:
@@ -783,7 +783,7 @@
     vi: thử nghiệm ngẫu nhiên có đối chứng
   forms:
     en: [randomised trials]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/03-draw-a-lot
   prerequisites: [confounder]
 - id: relative-risk
   term:
@@ -791,5 +791,5 @@
     vi: nguy cơ tương đối
   forms:
     en: [relative risks]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/04-eighteen-percent-of-what
   prerequisites: [risk]

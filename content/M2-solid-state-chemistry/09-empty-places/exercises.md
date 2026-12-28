@@ -138,7 +138,7 @@ Estimate first, then compute.
 ::: exercise exr:vac-own-slope {level=3 kind=data}
 You want to see the crystal's own slope of 1.86 eV in the conductivity of salt, even below 700 K.
 
-1. Read in @ex:vac-table which share the crystal has at 700 K and at 600 K.
+1. Which share of empty places does the pure crystal have at 700 K and at 600 K? Compute it as in @ex:vac-table, with the entropy of the neighbours.
 2. The crystal's own part shall be ten times larger than the foreign ions, down to 700 K. How many foreign ions with two charges are allowed in a million sodium places?
 3. The same down to 600 K. Express it as a purity in percent.
 4. The "pure" crystal of 1950 had 4.5 in a million. By which factor would it have to become cleaner for part 2? Name another way to see the own slope with the old crystal.

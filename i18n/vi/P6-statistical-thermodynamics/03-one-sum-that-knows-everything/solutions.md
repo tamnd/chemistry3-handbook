@@ -66,7 +66,7 @@ Khi rất nóng, cả ba trạng thái đông như nhau. Entropy của một mol
 *(d)* $\mathrm{e}^{-3084/300} = 3\times10^{-5}$. Vậy cửa thứ hai đóng, và chỉ một trạng thái mở.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:prt-ladder-energy
 *(a)* $\ln q = -\ln(1-\mathrm{e}^{-x})$. Đạo hàm của nó theo $x$ là $-\mathrm{e}^{-x}/(1-\mathrm{e}^{-x}) = -1/(\mathrm{e}^x-1)$. Khi $T$ thay đổi, $x$ thay đổi $-x/T$ cho mỗi kelvin. Vậy $\partial\ln q/\partial T = \frac{x}{T}\,\frac{1}{\mathrm{e}^x-1}$. Nhân với $kT^2$ rồi dùng $kTx = \varepsilon$. Kết quả là $\varepsilon/(\mathrm{e}^x-1)$.
@@ -93,7 +93,7 @@ Khi rất nóng, cả ba trạng thái đông như nhau. Entropy của một mol
 
 *(b)* $x = 2239/298{,}15 = 7{,}51$, và cái thang cho $0{,}0309\,R$. Hai số chênh nhau $0{,}0003\,R$, còn chữ số cuối của bảng đáng $0{,}0005\,R$. Chúng hoàn toàn khớp nhau.
 
-*(c)* Chưa, khi bạn chưa biết giá trị ấy từ đâu ra. Nếu nó được tính từ phổ bằng cùng một công thức thì ta đang so công thức với chính nó, và tất nhiên phải khớp. Bạn phải tra xem các bảng được lập thế nào, và tìm một phép đo bằng dây đốt. Trong @lab:prt-oxygen-starts-to-shake, ta biết người ta đã dùng dây đốt, nên ở đó mới là một phép thử. Chúng tôi không tra nguồn gốc của giá trị trong bảng.
+*(c)* Chưa, chừng nào bạn còn chưa biết giá trị ấy từ đâu ra. Nếu nó được tính từ phổ bằng cùng một công thức thì ta đang so công thức với chính nó, và tất nhiên phải khớp. Bạn phải tra xem các bảng được lập thế nào, và tìm một phép đo bằng dây đốt. Trong @lab:prt-oxygen-starts-to-shake, ta biết người ta đã dùng dây đốt, nên ở đó mới là một phép thử. Chúng tôi không tra nguồn gốc của giá trị trong bảng.
 :::
 
 ::: solution exr:prt-two-shapes

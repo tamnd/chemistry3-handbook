@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-11-three-views-scissors from figs/B3/b3-11-three-views-scissors.py, function three_views; fig:gtl-three-views -->
-<metadata id="m3-figure">{"name": "b3-11-three-views-scissors", "source": "figs/B3/b3-11-three-views-scissors.py", "function": "three_views", "labels": ["fig:gtl-three-views"], "sha256": "c94916dc3971c3a3ca57655816e0108dec589433dc9e2ae57751ea0a4ec8ead2", "kind": "three-views", "alt": "Three panels. For the eye: a pale gel with six stripes in one lane, the longest pieces at the top. The molecule: a green protein of two equal halves that holds a blue double strand from both sides. On paper: the number 1 over 4096, and above it a long row of small squares with one red one."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-three-views-scissors", "source": "figs/B3/b3-11-three-views-scissors.py", "function": "three_views", "labels": ["fig:gtl-three-views"], "sha256": "b510e4eb44bcb4e279922ccf111d8c409c93a01215ef78b2292c3e2638f7d82c", "kind": "three-views", "alt": "Three panels. For the eye: a pale gel with five stripes in one lane, the longest piece at the top; one stripe is broader, for two pieces are nearly equally long. The molecule: a green protein of two equal halves that holds a blue double strand from both sides. On paper: the number 1 over 4096, and above it a long row of small squares with one red one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

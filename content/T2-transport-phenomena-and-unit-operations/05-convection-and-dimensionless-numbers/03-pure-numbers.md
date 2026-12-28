@@ -72,7 +72,7 @@ The layer in which the speed changes, and the layer in which the temperature cha
 
 People have measured $h$ in many pipes and with many fluids. For turbulent flow in a smooth pipe the points lie near this line:
 
-$$ \mathrm{Nu} = 0.023\,\mathrm{Re}^{0.8}\,\mathrm{Pr}^{1/3} \qquad \text{for } \mathrm{Re} > 10{,}000 . $$ {#eq:cnv-pipe}
+$$ \mathrm{Nu} = \qty{0.023}{}\,\mathrm{Re}^{\qty{0.8}{}}\,\mathrm{Pr}^{1/3} \qquad \text{for } \mathrm{Re} > 10^4 . $$ {#eq:cnv-pipe}
 
 This is a *correlation*. It is a line through measured points, with a range and a spread. No theory gives 0.023. The textbook that we use says that formulas of this old kind can miss a measured value by 25 percent on one side and 40 percent on the other, and that they are most often much better than this [@lienhard2024]. So print $h$ with two good digits and believe the first one.
 
@@ -84,7 +84,7 @@ The correlation of this section for water, with a band of a quarter up and down.
 Water of 20 °C runs with 0.80 m/s through a smooth pipe of 25 mm. How well does the wall give off heat?
 
 First the kind of flow: $\mathrm{Re} = 998\times0.80\times0.025/0.00100$ = 20,000. It is turbulent. Then the curve:
-$$ \mathrm{Nu} = 0.023\times20000^{0.8}\times7.0^{1/3} = 121 , $$
+$$ \mathrm{Nu} = \qty{0.023}{}\times20000^{\qty{0.8}{}}\times\qty{7.0}{}^{1/3} = 121 , $$
 $$ h = \frac{\mathrm{Nu}\,\lambda}{d} = \frac{121\times\qty{0.60}{W/(m.K)}}{\qty{0.025}{m}} = \qty{2900}{W/(m^2 K)} . $$
 The film is 25 mm divided by 121, or 0.21 mm.
 
@@ -93,7 +93,7 @@ The film is 25 mm divided by 121, or 0.21 mm.
 
 ::: example ex:cnv-water-and-air (The same number, another fluid)
 Now blow air through the same pipe with the same $\mathrm{Re}$ = 20,000. For this the air needs 12 m/s. The flow has the same eddies in the same places. Only $\mathrm{Pr}$ is another, 0.71:
-$$ \mathrm{Nu} = 0.023\times20000^{0.8}\times0.71^{1/3} = 57 , \qquad h = \frac{57\times0.0257}{0.025} = \qty{58}{W/(m^2 K)} . $$
+$$ \mathrm{Nu} = \qty{0.023}{}\times20000^{\qty{0.8}{}}\times\qty{0.71}{}^{1/3} = 57 , \qquad h = \frac{57\times\qty{0.0257}{}}{\qty{0.025}{}} = \qty{58}{W/(m^2 K)} . $$
 
 *Look back.* The film in air is 0.44 mm, only twice as thick as in water. But $h$ is 50 times smaller. Most of this comes from the conductivity, which is 23 times smaller in air. This is why a car radiator has thin fins on the side of the air and none on the side of the water.
 :::
@@ -109,6 +109,6 @@ Two pipes and one curve. Pipe P has water and pipe Q has air.
 ::: check chk:pure-numbers
 1. The two pipes in @fig:cnv-check-same-number lie on the same point of the curve for $f$. Do they have the same friction in Pa? Do they have the same $h$?
 2. Somebody writes $\mathrm{Nu} = 121$ W. What is wrong?
-3. The time in which a drop falls through a liquid depends on five quantities with the basic units kg, m and s. With how many pure numbers can you write the rule?
+3. A drop falls through a liquid. The time it needs and the things on which the time depends are five quantities in all, with the basic units kg, m and s. With how many pure numbers can you write the rule?
 4. In still water around a warm ball $\mathrm{Nu}$ is 2, with the diameter as length. How thick is the film, compared with the ball?
 :::

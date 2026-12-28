@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m2-09-calcium-brings-a-gap from figs/M2/m2-09-calcium-brings-a-gap.py, function calcium; fig:vac-calcium -->
-<metadata id="m3-figure">{"name": "m2-09-calcium-brings-a-gap", "source": "figs/M2/m2-09-calcium-brings-a-gap.py", "function": "calcium", "labels": ["fig:vac-calcium"], "sha256": "5493a2d2ab43fc72c82202e38dc991fb7fb518eceec3aa78c76024825b8f7497", "kind": "drawing", "alt": "Left: a perfect layer of salt in which two sodium ions have a ring. In the middle: one calcium ion goes in, two sodium ions go out. Right: a calcium ion sits on one of the two places, and the other place is empty. The calcium counts as plus one and the empty place as minus one."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-calcium-brings-a-gap", "source": "figs/M2/m2-09-calcium-brings-a-gap.py", "function": "calcium", "labels": ["fig:vac-calcium"], "sha256": "c1b9c66514f3744695815aec44065664388a82dd16f2280834ec36cb6f10f601", "kind": "drawing", "alt": "Left: a perfect layer of salt in which two sodium ions have a ring. In the middle: one calcium ion goes in, two sodium ions go out. Right: a calcium ion sits on one of the two places, and the other place is empty. The calcium counts as plus one and the empty place as minus one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -196,8 +196,8 @@
 <path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(0.998, 0, 0, -0.998, 214.348, 49.132)"/>
 <path fill="#e4aa92" stroke-width="0.897" stroke="#c2410c" stroke-miterlimit="10" d="M 217.42 -92.13 C 217.42 -87.07 213.18 -82.97 207.95 -82.97 C 202.72 -82.97 198.49 -87.07 198.49 -92.13 C 198.49 -97.18 202.72 -101.28 207.95 -101.28 C 213.18 -101.28 217.42 -97.18 217.42 -92.13 Z M 217.42 -92.13 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.669)"/>
 <path fill="#e4aa92" stroke-width="0.897" stroke="#c2410c" stroke-miterlimit="10" d="M 236.81 -92.13 C 236.81 -87.07 232.57 -82.97 227.34 -82.97 C 222.11 -82.97 217.87 -87.07 217.87 -92.13 C 217.87 -97.18 222.11 -101.28 227.34 -101.28 C 232.57 -101.28 236.81 -97.18 236.81 -92.13 Z M 236.81 -92.13 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.669)"/>
-<path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 195.48 -92.13 L 155.13 -92.13 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.669)"/>
-<path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.95 0 L 1.84 1.14 L 2.89 0 L 1.84 -1.14 Z M 4.95 0 " transform="matrix(-0.998, 0, 0, 0.998, 155.621, 94.577)"/>
+<path fill="none" stroke-width="1.793" stroke="#1f2328" stroke-miterlimit="10" d="M 151.15 -92.13 L 191.5 -92.13 " transform="matrix(0.998, 0, 0, -0.998, -1.745, 2.669)"/>
+<path fill="#1f2328" stroke-width="1.113" stroke="#1f2328" stroke-miterlimit="10" d="M 4.95 0 L 1.85 1.14 L 2.89 0 L 1.85 -1.14 Z M 4.95 0 " transform="matrix(0.998, 0, 0, -0.998, 186.69, 94.577)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="39.19" y="121.247"/>
 </g>
