@@ -1,0 +1,13 @@
+key: coreydahlbeck1963
+type: article
+authors: [Eugene R. Corey, Lawrence F. Dahl, Wolfgang Beck]
+title: "Rh6(CO)16 and its identity with previously reported Rh4(CO)11"
+journal: Journal of the American Chemical Society
+year: 1963
+volume: "85"
+pages: "1202-1203"
+doi: 10.1021/ja00891a040
+open: false
+note: "Only the entry of the paper at CrossRef was read. The title says what is used here."
+uses:
+  I3/02: "The formula with four rhodium atoms was wrong, and a crystal showed six."

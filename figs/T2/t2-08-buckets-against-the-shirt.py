@@ -26,6 +26,6 @@ def views(c):
         if i < 2:
             c.arrow((x + 3.35, 2.1), (x + 2.0, 2.1), color=WATER, width=2.0)
     c.arrow((12.5, 2.1), (11.3, 2.1), color=WATER, width=2.0)
-    words(c, 12.3, 1.3, ["clean", "water"], colour=WATER)
+    words(c, 12.1, 1.3, "clean water", colour=WATER)
     c.arrow((2.5, 2.1), (1.2, 2.1), color=WATER, width=2.0)
-    words(c, 1.0, 1.3, ["dirty", "water"], colour=WATER)
+    words(c, 1.2, 1.3, "dirty water", colour=WATER)

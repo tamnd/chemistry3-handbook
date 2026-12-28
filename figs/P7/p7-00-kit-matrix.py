@@ -5,12 +5,12 @@ from _p7_00 import materials
 from chb.figlib import FULL, figure, tint
 
 STUFF = materials()
-PLAIN = {"water"}
+PLAIN = {"water", "meter"}                           # "meter" stands for the electric kit, and the row counts the word "multimeter" of the labs
 GROUPS = [("from the kitchen and the desk", [
               ("table salt", ("salt",), "1.5 g; 1.5 g; 14 g"), ("vinegar, 5 percent", ("vinegar",), "220 mL; 200 mL"), ("coffee filter", ("coffee-filter",), "2"),
               ("measuring jug", ("measuring-jug",), "1"), ("paper clips", ("paper-clips",), "10")]),
           ("from the shop for tools", [
-              ("meter for volts, with clips", ("meter",), "1"), ("copper strip", ("copper-strip",), "3; 4; 1; 1"), ("zinc strip", ("zinc-strip",), "1; 4; 1; 1"),
+              ("meter for volts, with clips", ("multimeter",), "1"), ("copper strip", ("copper-strip",), "3; 4; 1; 1"), ("zinc strip", ("zinc-strip",), "1; 4; 1; 1"),
               ("resistor", ("resistor",), "1; 1; 5; 5"), ("alkaline battery, 1.5 V", ("battery-1-5-v",), "2")]),
           ("from the pharmacy and other shops", [
               ("safety glasses", ("safety-glasses",), "a pair each"), ("gloves", ("gloves",), "a pair each"), ("washing soda, pure", ("washing-soda",), "5 g"),
@@ -18,7 +18,7 @@ GROUPS = [("from the kitchen and the desk", [
 SHOWN = {name for _, rows in GROUPS for _, names, _ in rows for name in names}
 assert SHOWN | PLAIN == set(STUFF), (SHOWN | PLAIN) ^ set(STUFF)
 LABS = {1, 2, 7, 12, 13}
-assert STUFF["safety-glasses"] == LABS == STUFF["meter"] and STUFF["gloves"] == LABS - {13} == STUFF["copper-strip"] == STUFF["zinc-strip"] == STUFF["measuring-jug"]
+assert STUFF["safety-glasses"] == LABS == STUFF["multimeter"] == STUFF["meter"] and STUFF["gloves"] == LABS - {13} == STUFF["copper-strip"] == STUFF["zinc-strip"] == STUFF["measuring-jug"]
 assert STUFF["salt"] == {1, 2, 12} and STUFF["vinegar"] == {1, 7} and STUFF["resistor"] == {1, 2, 7, 13} and STUFF["battery-1-5-v"] == {13}
 assert STUFF["coffee-filter"] == {2} and STUFF["paper-clips"] == STUFF["washing-soda"] == STUFF["ph-paper"] == {12} and set().union(*STUFF.values()) == LABS
 DX, DY = 0.44, 0.42

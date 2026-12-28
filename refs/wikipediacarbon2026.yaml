@@ -1,0 +1,11 @@
+key: wikipediacarbon2026
+type: web
+title: "Carbon"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Carbon
+accessed: 2026-12-28
+open: true
+note: "The table of properties was read. The works that the page cites were not opened."
+uses:
+  M2/12: "The temperature at which solid carbon becomes a gas."

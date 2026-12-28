@@ -57,7 +57,7 @@ The grid of the lab with the first throw of three: the boxes 41, 07 and 70.
 ## Now count it {#sec:mon-lab-count}
 
 The first bead goes anywhere. The second one misses it in 99 of 100 cases. The third one misses both in 98 of 100. So the share of throws in which nobody shares is
-$$ \frac{100\times99\times98}{100^3} = 0.970. $$
+$$ \frac{100\times99\times98}{100^3} = \qty{0.970}{}. $$
 In 3.0 % of the throws two share a box. For 50 throws this means 1.5 on average. With ten beads the product has ten factors, from 100 down to 91. It is 0.628. So 37 % of the throws have a shared box, and of 15 throws you expect 5.6.
 
 What does our table give? Four of the 50 throws, and 6 of the 15 lines. (Did you find them all? The throws are in the columns 1, 3, 7 and 9, and the lines are 2, 3, 8, 10, 12 and 15.) Six is what you expect. Four is more than 1.5. Is the table bad? Four or more come by chance about once in 16 times. We took the first table that the program made, and we did not look for a nicer one. *If we had, the table would no longer be random.*

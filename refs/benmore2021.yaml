@@ -1,0 +1,16 @@
+key: benmore2021
+type: article
+authors: [C. J. Benmore, G. B. González, O. L. G. Alderman, S. K. Wilke, J. L. Yarger, K. Leinenweber, J. K. R. Weber]
+title: Hard x-ray methods for studying the structure of amorphous thin films and bulk glassy oxides
+journal: "Journal of Physics: Condensed Matter"
+volume: 33
+number: 19
+pages: "194001"
+year: 2021
+doi: 10.1088/1361-648X/abe352
+url: https://par.nsf.gov/servlets/purl/10281302
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the abstract and the section on water in silica glass, which gives the first peak of dry silica glass at 1.53 per angstrom, with an uncertainty of 0.01. The free copy is on the server of the National Science Foundation of the United States."
+uses:
+  M2/05: "Where the hump of silica glass has its top."

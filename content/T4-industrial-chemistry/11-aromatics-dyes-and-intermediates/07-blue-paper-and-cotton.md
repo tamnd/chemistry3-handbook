@@ -25,7 +25,7 @@ You need about 45 minutes. Before the lab an adult cuts two squares of about 15 
 - **Cutting:** the adult cuts the squares before you start and puts the scissors away.
 - **The floor:** wipe up water at once, because people slip on it. The phone stands on something firm, away from the bowls.
 - **Afterwards:** the blue water goes into the sink with more water. The paper and the cloth go into the waste bin. The bottle of food colour goes back to its closed place, where no small child can reach it. Wash your hands with soap.
-- **If something goes wrong:** if somebody has swallowed something or feels ill, call for help at once. Emergency number: ______ Poison centre: ______
+- **If something goes wrong:** call the emergency number at once when somebody chokes, cannot breathe, has a seizure or cannot be awakened. Call the poison centre when somebody has swallowed something or has it in an eye, and do not make the person vomit [@poisoncontrolfirstaid2026]. Emergency number: ______ Poison centre: ______
 
 :::
 

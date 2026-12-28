@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.84pt" height="212.47pt" viewBox="0 0 354.84 212.47">
 <!-- figure b3-13-rain-on-a-line from figs/B3/b3-13-rain-on-a-line.py, function rain_on_a_line; fig:sqc-rain -->
-<metadata id="m3-figure">{"name": "b3-13-rain-on-a-line", "source": "figs/B3/b3-13-rain-on-a-line.py", "function": "rain_on_a_line", "labels": ["fig:sqc-rain"], "sha256": "54855dfcaa603b9a23fecd5193026fbeae43ab41109417b2c1e2eb10bca186fb", "kind": "particles", "alt": "Two pictures of a long line with short blue bars above it. Above, 25 bars at chance places leave many red gaps in the line, together 356 of 1000 letters. Below, 75 bars lie up to twenty rows high, and still a few red gaps are left, together 61 letters."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-rain-on-a-line", "source": "figs/B3/b3-13-rain-on-a-line.py", "function": "rain_on_a_line", "labels": ["fig:sqc-rain"], "sha256": "0c1aae999f7dae7a96b395e25d4c103ff56e0711c5721097c30d7149a44c0d9c", "kind": "particles", "alt": "Two pictures of a long line with short blue bars above it. Above, 25 bars at chance places leave many red gaps in the line, together 356 of 1000 letters. Below, 75 bars lie up to twenty rows high, and still a few red gaps are left, together 61 letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-13-same-letter-ten-times from figs/B3/b3-13-same-letter-ten-times.py, function same_letter; fig:sqc-same-letter -->
-<metadata id="m3-figure">{"name": "b3-13-same-letter-ten-times", "source": "figs/B3/b3-13-same-letter-ten-times.py", "function": "same_letter", "labels": ["fig:sqc-same-letter"], "sha256": "4abeb570ab3d12b51dadca2ecb89abfe7643f74d316173d5574d1609e07cdf72", "kind": "graph", "alt": "A current against time. It steps three times, then stays flat for a long stretch, then steps again. Above the flat stretch stand a double arrow and a question mark with the words: AAAAA, how many times?"}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-same-letter-ten-times", "source": "figs/B3/b3-13-same-letter-ten-times.py", "function": "same_letter", "labels": ["fig:sqc-same-letter"], "sha256": "65b49bcef63273f17d6ca1c32e9252376e83d83010a6b07cf0938910cff23740", "kind": "graph", "alt": "A current against time. It steps three times, then stays flat for a long stretch, then steps again. Above the flat stretch stand a double arrow and a question mark with the words: AAAAA, how many times?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

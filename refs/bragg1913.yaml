@@ -9,4 +9,6 @@ year: 1913
 pages: 248-277
 doi: 10.1098/rspa.1913.0083
 open: false
-note: The abstract was read at Crossref. The paper itself was not read; its story is in bragg1922.
+note: The abstract was read at Crossref. The paper itself was not read; its story is in Bragg 1922.
+uses:
+  M2/05: "The paper on the structure of salt and its relatives, named in the history."

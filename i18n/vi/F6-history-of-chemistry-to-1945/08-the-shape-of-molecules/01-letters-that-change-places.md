@@ -16,7 +16,7 @@ Có một lối ra khỏi khu rừng rậm này mà không cần đến phân t�
 Một khuôn, bốn chất. Chữ O và dấu ngoặc đứng yên, còn các chữ cái bên cạnh thì đổi. Chúng tôi viết công thức với các trọng lượng ngày nay, trong đó nguyên tử oxygen có trọng lượng 16.
 :::
 
-Đây không chỉ là một trò chơi. Rượu nhả *một* hydrogen của nó cho natri, như nước vẫn làm, và năm hydrogen kia ở lại. Công thức nói vì sao: một hydrogen ngồi đúng chỗ của nó trong nước. Ether không có hydrogen nào như thế, và sodium không làm gì được nó. Cái khuôn này xếp các chất thành từng họ, nó cho bạn biết chất nào sẽ phản ứng giống chất nào, và nó còn báo trước những thành viên mới. Nếu gắn được một $\ce{C2H5}$ và gắn được hai $\ce{C2H5}$, thì phải có một chất mang một $\ce{C2H5}$ và một $\ce{CH3}$. Có thật.
+Đây không chỉ là một trò chơi. Rượu nhả *một* hydrogen của nó cho natri, như nước vẫn làm, và năm hydrogen kia ở lại. Công thức nói vì sao: một hydrogen ngồi đúng chỗ của nó trong nước. Ether không có hydrogen nào như thế, và natri không làm gì được nó. Cái khuôn này xếp các chất thành từng họ, nó cho bạn biết chất nào sẽ phản ứng giống chất nào, và nó còn báo trước những thành viên mới. Nếu gắn được một $\ce{C2H5}$ và gắn được hai $\ce{C2H5}$, thì phải có một chất mang một $\ce{C2H5}$ và một $\ce{CH3}$. Có thật.
 
 ::: definition def:smo-type-theory (Thuyết kiểu)
 Trong **thuyết kiểu** (theory of types), người ta viết một chất như một trong vài chất đơn giản, chẳng hạn nước, hydrogen chloride hay ammonia, trong đó một số chữ cái hoặc nhóm chữ cái đã được thay. Công thức cho biết chất ấy phản ứng thế nào. Nó không cho biết các nguyên tử của chất giữ nhau ra sao.

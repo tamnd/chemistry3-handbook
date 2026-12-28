@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p7-08-zero-total-current from figs/P7/p7-08-zero-total-current.py, function total; fig:wal-zero-total-current -->
-<metadata id="m3-figure">{"name": "p7-08-zero-total-current", "source": "figs/P7/p7-08-zero-total-current.py", "function": "total", "labels": ["fig:wal-zero-total-current"], "sha256": "93b6315b8fc2ab2aa6d2872d9302873b8316cbdab4319cbd3f741e4081789d5f", "kind": "drawing", "sidecar": "d9020239b1d1493f921e7a437fabcf0cd911c374a6b7f3799b917ee2d658496a", "alt": "A map. Three boxes on the left: potassium goes out, sodium comes in, chloride follows its own balance. Arrows lead to a box in the middle: the sum of the charges that cross is zero. An arrow leads on to the box one voltage. A bent arrow goes back from it to the three flows: the voltage changes each flow."}</metadata>
+<metadata id="m3-figure">{"name": "p7-08-zero-total-current", "source": "figs/P7/p7-08-zero-total-current.py", "function": "total", "labels": ["fig:wal-zero-total-current"], "sha256": "93b6315b8fc2ab2aa6d2872d9302873b8316cbdab4319cbd3f741e4081789d5f", "kind": "drawing", "sidecar": "d42acdec798f727a6f696be8ede020c05bacd32d49c489202ccaff50bb0f8fe0", "alt": "A map. Three boxes on the left: potassium goes out, sodium comes in, chloride follows its own balance. Arrows lead to a box in the middle: the sum of the charges that cross is zero. An arrow leads on to the box one voltage. A bent arrow goes back from it to the three flows: the voltage changes each flow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

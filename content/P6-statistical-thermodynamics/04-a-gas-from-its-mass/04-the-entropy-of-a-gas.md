@@ -29,7 +29,7 @@ It holds when the atoms feel each other little, when $q/N$ is large, and when ea
 
 ::: example ex:mon-argon (Argon with a pencil)
 A mole of argon at 25 °C and 1 bar. @ex:mon-chairs has $q/N = 1.0056\times10^7$. The logarithm is 16.124. Then
-$$ S_\mathrm{m} = \qty{8.3145}{J/(mol.K)}\times(16.124 + 2.5) = \qty{154.85}{J/(mol.K)}. $$
+$$ S_\mathrm{m} = \qty{8.3145}{J/(mol.K)}\times(\qty{16.124}{} + \qty{2.5}{}) = \qty{154.85}{J/(mol.K)}. $$
 For the litre you need the number of moles: $1.6116/39.95 = 0.04034$. So its entropy is $0.04034\times154.85 = 6.25$ J/K. With one digit more in each step it is 6.246 J/K.
 
 *Look back.* The mass went in, with the temperature, the pressure and three constants of nature. No heat was measured. And an error of one percent in the mass hardly matters. It changes the entropy by $\tfrac32R\times0.01 = 0.12$ J/(K mol).

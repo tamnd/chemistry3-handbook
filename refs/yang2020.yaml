@@ -1,0 +1,15 @@
+key: yang2020
+type: article
+authors: [Qian Yang, P. Z. Sun, L. Fumagalli, Y. V. Stebunov, S. J. Haigh, Z. W. Zhou, I. V. Grigorieva, F. C. Wang, A. K. Geim]
+title: "Capillary condensation under atomic-scale confinement"
+journal: Nature
+volume: 588
+pages: "250-253"
+year: 2020
+doi: 10.1038/s41586-020-2978-1
+url: https://arxiv.org/abs/2009.11238
+accessed: 2026-12-28
+open: true
+note: "Read in the version of arXiv. Slits of mica and of graphite down to one layer of water; the Kelvin equation with the data of bulk water describes mica well, and the authors call this partly fortuitous."
+uses:
+  P8/02: "How far down the Kelvin equation holds in narrow slits."

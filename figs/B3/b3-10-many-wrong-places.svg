@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="201.67pt" viewBox="0 0 378.1 201.67">
 <!-- figure b3-10-many-wrong-places from figs/B3/b3-10-many-wrong-places.py, function wrong_places; fig:swi-many-wrong-places -->
-<metadata id="m3-figure">{"name": "b3-10-many-wrong-places", "source": "figs/B3/b3-10-many-wrong-places.py", "function": "wrong_places", "labels": ["fig:swi-many-wrong-places"], "sha256": "bcc65df228d53a941cc2925d95b24d4d30a96d5ab72d2af978d96119b1b55efc", "kind": "drawing", "alt": "Four lines of DNA. On the first is one coloured place with a strong repressor on it and the number 3.3 million. On the three others pale repressors sit here and there, with the number 1 for each place and 4.6 million for all together."}</metadata>
+<metadata id="m3-figure">{"name": "b3-10-many-wrong-places", "source": "figs/B3/b3-10-many-wrong-places.py", "function": "wrong_places", "labels": ["fig:swi-many-wrong-places"], "sha256": "4cdf8948d9796eb98d2d491d3cfac501bfa30474f5feb6c22cbb08faa02b53c4", "kind": "drawing", "alt": "Four lines of DNA. On the first is one coloured place with a strong repressor on it and the number 3.3 million. On the three others pale repressors sit here and there, with the number 1 for each place and 4.6 million for all together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure e3-10-opening-yolk-and-cup from figs/E3/e3-10-drops.py, function opening; fig:yol-opening -->
-<metadata id="m3-figure">{"name": "e3-10-opening-yolk-and-cup", "source": "figs/E3/e3-10-drops.py", "function": "opening", "labels": ["fig:yol-opening"], "sha256": "3f9da3ffdc2b8b12da0c0f5030560c86636ef823d151298f17c0d6b39104b3dc", "kind": "drawing", "alt": "Left, a glass with two layers, vinegar below and yellow oil on top. In the middle an arrow with the words: one yolk goes in, whisked slowly. Right, a glass full of a pale mass with peaks, and a spoon stands upright in it."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-opening-yolk-and-cup", "source": "figs/E3/e3-10-drops.py", "function": "opening", "labels": ["fig:yol-opening"], "sha256": "62d4eafb947211e9dbc6e812d003d4ebd6e690dbb836ebf7f37518b972ad641d", "kind": "drawing", "alt": "Left, a glass with two layers, vinegar below and yellow oil on top. In the middle an arrow with the words: one yolk goes in, whisked slowly. Right, a glass full of a pale mass with peaks, and a spoon stands upright in it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

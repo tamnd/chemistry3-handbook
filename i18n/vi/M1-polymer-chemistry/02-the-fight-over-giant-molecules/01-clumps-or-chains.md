@@ -85,5 +85,5 @@ Người bạn sai về cao su và đúng về gần như toàn bộ phần còn
 :::
 
 ::: figure fig:gnt-check-clump {fig=m1-02-check-clump-or-chain width=1}
-Cho @chk:gnt-clump-or-chain. Bốn kết quả, bịa ra cho bài tự kiểm tra này.
+Cho @chk:gnt-clump-or-chain. Bốn kết quả do chúng tôi đặt ra cho bài tự kiểm tra này.
 :::

@@ -1,0 +1,5 @@
+"A chain of 24 squares. One square, the ninth from the left, is marked. An arrow goes from it to the right end over 16 units, and another one to the left end over 9 units, each with the marked one. Below stands 9 plus 16 minus 1 is 24.": "Một mạch 24 ô vuông. Một ô, ô thứ chín từ bên trái, được đánh dấu. Một mũi tên đi từ nó đến đầu bên phải qua 16 đơn vị, và một mũi tên khác đến đầu bên trái qua 9 đơn vị, lần nào cũng kể cả ô được đánh dấu. Ở dưới ghi 9 cộng 16 trừ 1 là 24."
+"to the right end: 16 units": "đến đầu bên phải: 16 đơn vị"
+"to the left end: 9 units": "đến đầu bên trái: 9 đơn vị"
+"marked": "đánh dấu"
+"the marked one is counted twice: $9+16-1=24$": "đơn vị đánh dấu được đếm hai lần: $9+16-1=24$"

@@ -14,7 +14,7 @@ title: Answers and Solutions
 ::: answer chk:pkg-count-lk
 1. A: one +1 and one −1, so 0. The rings only lie on each other. B: two times +1, so 1. C: four times +1, so 2.
 2. $300 - 304 = -4$.
-3. $Lk$ stays 300, and $Wr$ becomes −3. The coil opens a little.
+3. $\mathrm{Lk}$ stays 300, and $\mathrm{Wr}$ becomes −3. The coil opens a little.
 4. Type II, for the step is two. An enzyme of type I could do it too, in two rounds.
 :::
 
@@ -42,23 +42,23 @@ title: Answers and Solutions
 ## First steps
 
 ::: answer exr:pkg-three-rings
-A: 200, 12 missing, −6 percent, $Wr = -12$. B: 300, none. C: 400, 4 too many, +1 percent, $Wr = +4$. Ring A then has $Lk = 190$.
+A: 200, 12 missing, −6 percent, $\mathrm{Wr} = -12$. B: 300, none. C: 400, 4 too many, +1 percent, $\mathrm{Wr} = +4$. Ring A then has $\mathrm{Lk} = 190$.
 :::
 
 ::: solution exr:pkg-three-rings
 1. $2100/10.5 = 200$, $3150/10.5 = 300$ and $4200/10.5 = 400$.
 2. $188 - 200 = -12$, a share of $-0.06$. $300 - 300 = 0$. $404 - 400 = +4$, a share of $+0.01$.
-3. $Wr = Lk - Tw$, and the twist is the one at rest. So −12, 0 and +4.
-4. Type II works in steps of two. To take strain away it must bring $Lk$ closer to 200, so 190.
+3. $\mathrm{Wr} = \mathrm{Lk} - \mathrm{Tw}$, and the twist is the one at rest. So −12, 0 and +4.
+4. Type II works in steps of two. To take strain away it must bring $\mathrm{Lk}$ closer to 200, so 190.
 :::
 
 ::: answer exr:pkg-draw-crossings
-$Lk$ is +1 or −1, depending on the arrows. Turning one arrow changes both signs. A loop that is pulled over brings one +1 and one −1. We follow both strands in the same direction along the helix.
+$\mathrm{Lk}$ is +1 or −1, depending on the arrows. Turning one arrow changes both signs. A loop that is pulled over brings one +1 and one −1. We follow both strands in the same direction along the helix.
 :::
 
 ::: solution exr:pkg-draw-crossings
 1. The two rings cross at two places with the *same* sign. Half the sum is +1 or −1.
-2. Each crossing changes its sign, so $Lk$ changes its sign too. The size stays 1. The rings are linked as before, and only our way to follow them is different.
+2. Each crossing changes its sign, so $\mathrm{Lk}$ changes its sign too. The size stays 1. The rings are linked as before, and only our way to follow them is different.
 3. One +1 and one −1. The edge of the loop goes over the other ring one way and comes back the other way.
 4. Follow both strands in the *same* direction along the axis, and do not look at 5′ and 3′. If you followed each strand from its 5′ to its 3′ end, a right-handed helix would count negative.
 :::
@@ -111,18 +111,18 @@ Five percent in the first case. In the tissue about 0.08 percent, or one cell in
 :::
 
 ::: answer exr:pkg-one-cut
-$Lk = 297$, $Tw = 300$, $Wr = -3$. After the cut the ring lies open. When it is closed again, $Lk$ is about 300. When it is held, only the part with the cut becomes calm.
+$\mathrm{Lk} = 297$, $\mathrm{Tw} = 300$, $\mathrm{Wr} = -3$. After the cut the ring lies open. When it is closed again, $\mathrm{Lk}$ is about 300. When it is held, only the part with the cut becomes calm.
 :::
 
 ::: solution exr:pkg-one-cut
-1. $3150/10.5 = 300$. Three are missing, so $Lk = 297$. The twist is at rest with 300, and $Wr = -3$. The drawing passes over itself three times.
+1. $3150/10.5 = 300$. Three are missing, so $\mathrm{Lk} = 297$. The twist is at rest with 300, and $\mathrm{Wr} = -3$. The drawing passes over itself three times.
 2. The ring opens to a loose circle. At the cut the whole strand can turn round the bonds of the other one. Three times it goes round, until the strain is gone.
 3. 300, or 299 or 301 in some rings, for a ring in warm water shakes, and the cut closes at some moment of the shaking.
 4. The part between the two held places that has the cut becomes calm. In the other part the turns cannot pass the held places, and it stays under strain. This is how a loop of a chromosome keeps its own turns.
 :::
 
 ::: answer exr:pkg-warm-ring
-The twist at rest falls by 2.6 turns. $Lk$ stays. The ring now has too many turns and makes a positive coil, to the left. The enzymes must take out turns.
+The twist at rest falls by 2.6 turns. $\mathrm{Lk}$ stays. The ring now has too many turns and makes a positive coil, to the left. The enzymes must take out turns.
 :::
 
 ::: solution exr:pkg-warm-ring
@@ -134,12 +134,12 @@ The twist at rest falls by 2.6 turns. $Lk$ stays. The ring now has too many turn
 :::
 
 ::: answer exr:pkg-a-ring-in-a-gel
-400 turns. Sample 2 shows eight bands, one turn apart. Between them is nothing, for $Lk$ is whole. The enzyme of type II gives 394, 396, 398 and 400.
+400 turns. Sample 2 shows eight bands, one turn apart. Between them is nothing, for $\mathrm{Lk}$ is whole. The enzyme of type II gives 394, 396, 398 and 400.
 :::
 
 ::: solution exr:pkg-a-ring-in-a-gel
 1. $4200/10.5 = 400$.
-2. Eight. They have $Lk$ from 400 down to 393, one step each. Enzymes of type I change it by one.
+2. Eight. They have $\mathrm{Lk}$ from 400 down to 393, one step each. Enzymes of type I change it by one.
 3. A ring with 398.5 turns does not exist. Each strand must meet itself again.
 4. Above some eight or ten coils one more makes nearly no difference to the shape. The bands stand so close that they flow into one.
 5. 394, 396, 398 and 400. The bands with odd numbers stay empty. In this way one can tell the two types apart.
@@ -222,7 +222,7 @@ Call the edges red and blue. One half turn exchanges them. What do two do?
 :::
 
 ::: answer exr:pkg-odd-half-turns
-For odd $h$ you arrive on the other edge, so both are one line. Then a 3′ end would meet a 3′ end. DNA can only have even $h$, and $Lk = h/2$ is whole.
+For odd $h$ you arrive on the other edge, so both are one line. Then a 3′ end would meet a 3′ end. DNA can only have even $h$, and $\mathrm{Lk} = h/2$ is whole.
 :::
 
 ::: solution exr:pkg-odd-half-turns
@@ -230,5 +230,5 @@ For odd $h$ you arrive on the other edge, so both are one line. Then a 3′ end 
 2. Each half turn exchanges the two edges. An even number of exchanges brings each edge back to itself, so each one closes after one round. An odd number brings red to blue. Then you need two rounds to come back, and you have walked along both edges. So they are one line.
 3. At one end of the strip red has its 3′ end and blue its 5′ end. At the other end it is the reverse: red 5′ and blue 3′. For odd $h$ red meets blue at the tape. So 3′ meets 3′, and 5′ meets 5′. The bond of a strand goes from a 3′ oxygen over one phosphate to a 5′ oxygen, so it cannot form here.
 4. So a closed ring has an even $h$, with two closed strands. Each full turn is two half turns, and the number of full turns is whole.
-5. $Lk = h/2$, with a plus for turns to the right. How the closed ring lies in space does not matter.
+5. $\mathrm{Lk} = h/2$, with a plus for turns to the right. How the closed ring lies in space does not matter.
 :::

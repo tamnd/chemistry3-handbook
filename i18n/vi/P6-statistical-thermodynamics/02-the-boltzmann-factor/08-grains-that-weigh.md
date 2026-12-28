@@ -29,7 +29,7 @@ Một xentimét khối nhựa này nặng hơn một xentimét khối nước 0,
 
 1. *Các bậc bằng nhau, một tỉ lệ.* Với mỗi loạt, hãy chia mỗi con số cho con số đứng trước nó. Lần nào bạn cũng được cùng một tỉ lệ chứ?
 2. *Tỉ lệ cho mỗi micrômét.* Từ con số đầu và con số cuối, hãy tìm $a$ trong $n = n_0\,\mathrm{e}^{-ay}$ cho cả hai loạt.
-3. *Cái giá đi theo khối lượng.* Mỗi hạt là một quả cầu, nên khối lượng của nó tỉ lệ với lập phương của bán kính. Bạn chờ đợi thương của hai $a$ là bao nhiêu? Bạn tìm được bao nhiêu?
+3. *Cái giá đi theo khối lượng.* Mỗi hạt là một quả cầu, nên khối lượng của nó tỉ lệ với lập phương của bán kính. Bạn dự đoán thương của hai $a$ là bao nhiêu? Bạn tìm được bao nhiêu?
 4. *Bây giờ với $k$ của ngày nay.* Hãy tính $mg/(kT)$ cho cả hai cỡ hạt. So sánh với hai $a$ của bạn.
 5. *Tìm thủ phạm.* Ở bước 4 có điều gì đó sai, trong cả hai loạt. Hãy nghĩ đến bốn thứ đã đưa vào: bán kính, hiệu của các khối lượng riêng, nhiệt độ, việc đếm. Thứ nào trong số đó làm hỏng được cả hai loạt theo gần cùng một thừa số, mà vẫn để bước 3 tốt như thế?
 

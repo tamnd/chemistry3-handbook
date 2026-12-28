@@ -62,7 +62,7 @@ Each end costs something: 4.05 for an end with G or C, and 4.31 for an end with 
 | Who | How often | Where you meet it |
 | ------------------------------ | -------------------- | -------------- |
 | the pocket of a DNA polymerase | about one letter in 100,000 | @sec:rpl-shape |
-| the second look | lets about one error in 100 pass | @sec:rpl-back-to-the-end |
+| the second look | lets about one error in 100 pass | @sec:rpl-product |
 | mismatch repair | lets about one error in 1000 pass | @sec:rpl-product |
 | all three, measured in *E. coli* | $2.1 \times 10^{-10}$, one letter in five billion | @sec:rpl-take-away |
 | RNA polymerase of *E. coli* | $4.6 \times 10^{-5}$, one letter in 22,000 | @sec:trx-mistakes |
@@ -70,7 +70,7 @@ Each end costs something: 4.05 for an end with G or C, and 4.31 for an end with 
 | loading a transfer RNA | about one in 10,000 | @sec:cdn-two-looks |
 | ribosome | one word in 1000 to one in 10,000 | @sec:rbs-how-often-wrong |
 | the polymerase of a PCR | one letter in 9000, by the first measurement | @sec:pcr-copies-with-mistakes |
-| one read of a pore | some letters in a hundred | @sec:sqc-pore |
+| one read of a pore | some letters in a hundred | @sec:sqc-three-ways |
 
 ## How fast {#sec:b3-table-speeds}
 
@@ -112,21 +112,21 @@ The table itself is @fig:cdn-two-forms. These are its counts.
 
 | Year | What happened | Where you meet it |
 | -----: | -------------------------------------------------- | -------------- |
-| 1869 | Friedrich Miescher takes a new substance out of the nuclei of cells | @sec:tfp-two-candidates |
+| 1869 | Friedrich Miescher takes a new substance out of the nuclei of cells | @sec:tfp-word |
 | 1944 | the substance that changes a bacterium is DNA | @sec:tfp-four-glasses |
 | 1952 | the thread of a phage goes in, most of the coat stays outside | @sec:tfp-blender |
 | 1953 | the double helix | @sec:tfp-equal-pairs |
 | 1958 | each new helix has one old strand | @sec:rpl-two-pictures |
 | 1961 | words of three letters, and the idea of the repressor | @sec:cdn-one-two-three, @sec:swi-idea |
-| 1966 | nearly the whole table of words is read | @sec:cdn-repeats |
-| 1970 | an enzyme that cuts exactly at its word | @sec:gtl-how-often |
+| 1966 | nearly the whole table of words is read | @sec:cdn-triplets |
+| 1970 | an enzyme that cuts exactly at its word | @sec:gtl-same-twice |
 | 1972 | DNA from two places in one ring | @sec:gtl-one-ring |
 | 1974 | the bead of eight histones, foretold from weights | @sec:pkg-eight |
 | 1977 | loops in the electron microscope: genes in pieces | @sec:rnp-picture-1977 |
-| 1977 | a way to read the letters | @sec:sqc-one-oh-less |
+| 1977 | a way to read the letters | @sec:sqc-ladder |
 | 1978 | bacteria make the two chains of human insulin | @sec:gtl-two-short-genes |
 | 1982 | an RNA that cuts itself without protein | @sec:rnp-tube-1982 |
-| 1985 | the first paper on PCR | @sec:pcr-hot-spring |
+| 1985 | the first paper on PCR | @sec:pcr-thirty |
 | 1997 | the bead with its atoms | @sec:pkg-eight |
 | 2000 | the large half of the ribosome with its atoms | @sec:rbs-old-enzyme |
 | 2001 | the draft of the human text | @sec:sqc-last-eight |

@@ -1,0 +1,16 @@
+key: casas2026
+type: article
+authors: [Lluís Casas]
+title: "Common misconceptions in crystallography and crystal optics"
+journal: "Journal of Applied Crystallography"
+volume: 59
+number: 1
+year: 2026
+pages: "239-247"
+doi: 10.1107/S1600576725010635
+open: true
+note: "CC BY. Read in Europe PMC (PMC12871485): the sections on the shape of the cell, on trigonal and rhombohedral, and the end. CC BY 4.0. Read in parts through Europe PMC: the abstract, the section on X-ray diffraction as a spectroscopic technique, and the table of misconceptions. In 2024, 17,723 papers had the words XRD spectrum or spectra, about 19 percent of the papers that name a spectrum or a pattern."
+uses:
+  M2/01: "The mistake that a lattice point is an atom, and the mistake that the cell is the smallest unit."
+  M2/02: "The wrong idea that the shape of the cell decides the system, and the phosphate whose cell has only right angles and is monoclinic."
+  M2/05: "How many papers call a pattern a spectrum, and why it is none."

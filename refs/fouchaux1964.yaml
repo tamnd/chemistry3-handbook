@@ -1,0 +1,12 @@
+key: fouchaux1964
+type: article
+authors: ["Robert D. Fouchaux", "R. O. Simmons"]
+title: "Measurements of thermal expansion and thermal equilibrium defects in silver chloride"
+journal: "Physical Review"
+volume: "136"
+year: 1964
+pages: "A1664-A1674"
+doi: "10.1103/PhysRev.136.A1664"
+note: "The abstract was read."
+uses:
+  M2/09: "The length of a crystal and the edge of its cell grow alike, so the defects are Frenkel defects."

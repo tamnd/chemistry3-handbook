@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e3-10-ice-cream-four-phases from figs/E3/e3-10-foams.py, function four_phases; fig:yol-phases -->
-<metadata id="m3-figure">{"name": "e3-10-ice-cream-four-phases", "source": "figs/E3/e3-10-foams.py", "function": "four_phases", "labels": ["fig:yol-phases"], "sha256": "ef7d395d804e7d5b509be81bef4adee2be114b649dd3668c1f52ff7e9678f489", "kind": "particles", "alt": "A box 200 micrometres wide. Blue many-sided crystals of ice of about 40 micrometres, each with the letter I. One large white bubble with the letter A. Chains of small yellow drops of fat on its border and beside it, letter F. The ochre syrup, letter S, fills all the gaps. A bar shows 40 micrometres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-ice-cream-four-phases", "source": "figs/E3/e3-10-foams.py", "function": "four_phases", "labels": ["fig:yol-phases"], "sha256": "5a33fde658483488ebc835881bd0bd6e2507c6186b14b64329939ece9dd8090c", "kind": "particles", "alt": "A box 200 micrometres wide. Blue many-sided crystals of ice of about 40 micrometres, each with the letter I. One large white bubble with the letter A. Chains of small yellow drops of fat on its border and beside it, letter F. The ochre syrup, letter S, fills all the gaps. A bar shows 40 micrometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

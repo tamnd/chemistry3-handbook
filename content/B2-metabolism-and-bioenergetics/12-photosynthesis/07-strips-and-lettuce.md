@@ -15,10 +15,10 @@ Take thirty minutes. You need one sheet of paper of the size A4, a ruler, a penc
 ::: safety
 
 - **Scissors:** sit down while you cut, and keep the points away from you and from others. A child cuts only beside an adult. Put the scissors away after step 1.
-- **Who is there:** no child under six years and no animal is in the room, from the first step until all is put away.
+- **Who is there:** no child under six years and no animal is in the room, from the first step until all is put away. A small child can choke on a piece of paper.
 - **Eyes:** paper needs no safety glasses. They are for every lab in which something can splash, spring or break.
 - **Throw it away:** count 15 squares at the end. They go to the paper recycling.
-- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call the emergency number of your country. Write the number here before you start: ______.
+- **If something goes wrong:** press a clean cloth on a cut. If it does not stop bleeding, call the emergency number of your country. Call it at once if somebody chokes or cannot breathe (@sec:b2-first-aid). Write the numbers here before you start. Emergency: ______. Poison centre: ______.
 
 :::
 

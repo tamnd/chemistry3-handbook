@@ -1,0 +1,16 @@
+key: tian2024
+type: article
+authors: [Hanqin Tian, Naiqing Pan, Rona L. Thompson, Josep G. Canadell, Parvadha Suntharalingam, Pierre Regnier, and others]
+title: "Global nitrous oxide budget (1980 to 2020)"
+journal: "Earth System Science Data"
+volume: 16
+number: "6"
+pages: "2543-2604"
+year: 2024
+doi: 10.5194/essd-16-2543-2024
+url: "https://essd.copernicus.org/articles/16/2543/2024/"
+accessed: 2026-12-28
+open: true
+note: "Read in parts. 270 ppb in 1750, 301 in 1980 and 336 in 2022. By people, 4.8 million tonnes of nitrogen a year in 1980 and 6.7 in 2020, of which 3.9 came straight from farms. The first default value of the IPCC for a field is one percent of its nitrogen, and models find about 1.9."
+uses:
+  T4/05: "How much nitrous oxide is in the air, where it comes from, and the share of the nitrogen of a field."

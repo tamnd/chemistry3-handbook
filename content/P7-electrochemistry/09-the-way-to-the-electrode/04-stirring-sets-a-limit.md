@@ -65,7 +65,7 @@ The equation of the flow can be solved for this case. We do not do it here; we t
 
 ::: law law:way-rotating-disc (Limiting current of a turning disc) {lean="none: a law from the theory of flow, taken from a source"}
 A smooth disc that turns with $\omega$ radians in a second has
-$$ j_\mathrm{lim} = 0.620\,zF\,D^{2/3}\,\nu_\mathrm{k}^{-1/6}\,\omega^{1/2}\,c^*. $$ {#eq:way-levich}
+$$ j_\mathrm{lim} = \qty{0.620}{}\,zF\,D^{2/3}\,\nu_\mathrm{k}^{-1/6}\,\omega^{1/2}\,c^*. $$ {#eq:way-levich}
 Here $\nu_\mathrm{k}$ is the viscosity divided by the density, in m²/s [@wikipedialevich2026]. It holds as long as the water flows smoothly, without eddies.
 :::
 

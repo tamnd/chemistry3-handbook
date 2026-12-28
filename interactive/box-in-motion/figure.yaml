@@ -1,0 +1,53 @@
+# Q2, chapter 9. The 108 balls of the first run at seven moments (data/Q2/argon-108: places.csv and first-run.csv). The still picture
+# is figs/Q2/q2-09-box-in-motion.py.
+inputs:
+  - key: k
+    label: {en: "Moment, 0 to 6", vi: "Thời điểm, từ 0 đến 6"}
+    min: 0
+    max: 6
+    step: 1
+    start: 0
+  - key: turn
+    label: {en: "Turn the box, degrees", vi: "Xoay hộp, độ"}
+    min: -90
+    max: 90
+    step: 2
+    start: -28
+readout:
+  - key: time
+    label: {en: "Time", vi: "Thời gian"}
+    unit: "ps"
+    digits: 1
+  - key: temp
+    label: {en: "Temperature", vi: "Nhiệt độ"}
+    unit: "K"
+    digits: 0
+  - key: order
+    label: {en: "Order", vi: "Độ trật tự"}
+    unit: ""
+    digits: 2
+say:
+  rows:
+    en: "Good order. Turn the box to 0 degrees, and you look along the rows."
+    vi: "Trật tự đầy đủ. Hãy xoay hộp về 0 độ để nhìn dọc theo các hàng."
+  blur:
+    en: "The balls have left their places, but the rows can still be found. The box got colder, because the pairs took energy from the motion."
+    vi: "Các quả cầu đã rời chỗ, nhưng vẫn tìm thấy các hàng. Hộp nguội đi, vì các cặp đã lấy năng lượng của chuyển động."
+  gone:
+    en: "The rows are gone or nearly gone, from each side. The balls still touch their neighbours, and they still move."
+    vi: "Các hàng đã mất hoặc gần như mất, dù nhìn từ phía nào. Các quả cầu vẫn sát bên nhau và vẫn chuyển động."
+checks:
+  - in: {k: 0, turn: -28}
+    out: {time: 0, temp: 400.0, order: 1.0, say: rows}
+  - in: {k: 1, turn: -28}
+    out: {time: 0.5, temp: 215.6, order: 0.396, say: blur}
+  - in: {k: 2, turn: -28}
+    out: {time: 1, temp: 198.9, order: 0.234, say: blur}
+  - in: {k: 3, turn: -28}
+    out: {time: 2, temp: 201.4, order: 0.152, say: gone}
+  - in: {k: 4, turn: -28}
+    out: {time: 3, temp: 212.7, order: 0.041, say: gone}
+  - in: {k: 5, turn: -28}
+    out: {time: 5, temp: 203.4, order: -0.036, say: gone}
+  - in: {k: 6, turn: -28}
+    out: {time: 10, temp: 216.7, order: 0.008, say: gone}

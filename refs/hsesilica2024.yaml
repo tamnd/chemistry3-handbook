@@ -1,6 +1,7 @@
 key: hsesilica2024
 type: report
 authors: [Health and Safety Executive]
+last_names: [Health and Safety Executive]
 title: "Control of exposure to silica dust: a guide for employees"
 publisher: Health and Safety Executive
 number: Leaflet INDG463
@@ -8,3 +9,5 @@ year: 2024
 url: https://www.hse.gov.uk/pubns/indg463.pdf
 open: true
 note: Which work makes fine dust of silica, the diseases that follow, among them silicosis, and what an employer and a worker must do.
+uses:
+  M2/02: "The dust of quartz and the lungs."

@@ -30,7 +30,7 @@ The height of the peak has to be computed step by step, and @exr:duk-pencil does
 
 ::: law law:duk-peak-current (Height of the first peak) {lean="none: follows from Fick's laws and the balance at the metal; the factor comes from adding up in small steps"}
 For a fast couple with two dissolved forms, at a flat electrode in still liquid with much extra salt, the first peak has the current density
-$$ j_\mathrm{p} = 0.4463\,zFc^*\sqrt{\frac{zFvD}{RT}}. $$ {#eq:duk-peak}
+$$ j_\mathrm{p} = \qty{0.4463}{}\,zFc^*\sqrt{\frac{zFvD}{RT}}. $$ {#eq:duk-peak}
 We print the size. For a reduction it is negative.
 :::
 
@@ -40,7 +40,7 @@ It is called the equation of Randles and Ševčík. Concentration goes in as it 
 How high is the peak of our partner at 0.1 V/s and at 5 V/s?
 
 *The root.* In SI units
-$$ \sqrt{\frac{zFvD}{RT}} = \sqrt{\frac{96{,}485\times0.1\times7\times10^{-10}}{8.314\times298.15}} = \qty{5.22e-5}{m/s}. $$
+$$ \sqrt{\frac{zFvD}{RT}} = \sqrt{\frac{\qty{96485}{}\times\qty{0.1}{}\times7\times10^{-10}}{\qty{8.314}{}\times\qty{298.15}{}}} = \qty{5.22e-5}{m/s}. $$
 
 *The peak.* $0.4463\times96{,}485\times1\times5.22\times10^{-5} = \qty{2.25}{A/m^2}$, or 0.225 mA/cm².
 
@@ -61,7 +61,7 @@ The way back has the same shape, turned over. So its peak lies about as far on t
 
 ::: law law:duk-two-marks (The two marks of a fast couple) {lean="none: read from the computed curve"}
 For a fast couple with two dissolved forms at 25 °C the peaks lie at
-$$ E_\mathrm{p} \approx E_{1/2} \pm \frac{28.5\ \text{mV}}{z}. $$ {#eq:duk-two-marks}
+$$ E_\mathrm{p} \approx E_{1/2} \pm \frac{\qty{28.5}{}\ \text{mV}}{z}. $$ {#eq:duk-two-marks}
 Their distance is about $57\ \text{mV}/z$. The middle between them is $E_{1/2}$. Neither depends on the scan speed, on the concentration or on the area.
 :::
 
