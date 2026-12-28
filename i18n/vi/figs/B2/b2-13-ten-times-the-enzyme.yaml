@@ -1,0 +1,8 @@
+"gate 1": "cổng 1"
+"gate 2": "cổng 2"
+"now": "bây giờ"
+"flux": "thông lượng"
+"amount of the enzyme, times the start": "lượng enzyme, gấp mấy lần lúc đầu"
+"in proportion": "tỉ lệ thuận"
+"flat end 30": "đoạn cuối nằm ngang 30"
+"The flux against the amount of one enzyme from 0 to 10. The curve of gate 1 rises steeply through 10 at the amount 1, reaches 25 at 10 and runs towards a dashed line at 30. The curve of gate 2 is nearly flat between 10 and 12. A dashed straight line rises out of the frame.": "Thông lượng theo lượng của một enzyme, từ 0 đến 10. Đường cong của cổng 1 lên dốc qua 10 ở lượng 1, đạt 25 ở 10 và chạy về phía một đường nét đứt ở 30. Đường cong của cổng 2 gần như nằm ngang giữa 10 và 12. Một đường thẳng nét đứt đi lên và ra khỏi khung."
