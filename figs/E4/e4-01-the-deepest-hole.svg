@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="226.87pt" viewBox="0 0 378.1 226.87">
 <!-- figure e4-01-the-deepest-hole from figs/E4/e4-01-earth.py, function hole; fig:wtc-deepest-hole -->
-<metadata id="m3-figure">{"name": "e4-01-the-deepest-hole", "source": "figs/E4/e4-01-earth.py", "function": "hole", "labels": ["fig:wtc-deepest-hole"], "sha256": "5dee54d4dbcac8e8625f6f56f9d832e5f842dfc821f3132341c396f1d60db2ac", "kind": "drawing", "alt": "Left, a tall narrow column from the surface to the centre of the Earth, 6371 kilometres, with a green mantle and a violet core. The hole is a tiny scratch at its top. Right, the uppermost 50 kilometres one hundred times larger, with the hole as a thin line that ends at 12.3 kilometres and a dashed line at 7 kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "e4-01-the-deepest-hole", "source": "figs/E4/e4-01-earth.py", "function": "hole", "labels": ["fig:wtc-deepest-hole"], "sha256": "e3c1842d445e477f9922e3359568b4a2854de7d5c4406c3b65cc393cedd7ba56", "kind": "drawing", "alt": "Left, a tall narrow column from the surface to the centre of the Earth, 6371 kilometres, with a green mantle and a violet core. The hole is a tiny scratch at its top. Right, the uppermost 50 kilometres one hundred times larger, with the hole as a thin line that ends at 12.3 kilometres and a dashed line at 7 kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

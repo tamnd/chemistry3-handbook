@@ -11735,6 +11735,21 @@ entries:
     home: E4
     source: choice of this project
     note: "the mantle and the crust taken together; no textbook was opened for this term yet"
+  - en: mantle of the Earth
+    vi: lớp manti
+    home: E4
+    source: choice of this project
+    note: "the rock between crust and core; lớp phủ is also seen, and this project keeps one word; no textbook was opened for this term yet"
+  - en: turning number
+    vi: số quay
+    home: E4
+    source: choice of this project
+    note: "the moment of inertia divided by the mass and the square of the radius; the notes of E4 Chapter 1 name the usual term, hệ số moment quán tính; no textbook was opened for this term yet"
+  - en: chondrule
+    vi: giọt tròn
+    home: E4
+    source: choice of this project
+    note: "the round drop in a chondrite; the English word stands once beside it; no textbook was opened for this term yet"
   - en: enrichment factor
     vi: hệ số làm giàu
     home: E4

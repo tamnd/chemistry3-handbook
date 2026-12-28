@@ -18,13 +18,13 @@ readout:
     unit: "kg/m³"
     digits: 0
   - key: mantle
-    label: {en: "Density of the mantle", vi: "Khối lượng riêng của lớp phủ"}
+    label: {en: "Density of the mantle", vi: "Khối lượng riêng của lớp manti"}
     unit: "kg/m³"
     digits: 0
 say:
   even:
     en: "Core and mantle are nearly equally dense, and the number is near 0.4. Move mass into the core. Guess first: does the number rise or fall?"
-    vi: "Lõi và lớp phủ gần như đặc bằng nhau, và con số ở gần 0,4. Hãy chuyển khối lượng vào lõi. Hãy đoán trước: con số tăng hay giảm?"
+    vi: "Lõi và lớp manti gần như đặc bằng nhau, và con số ở gần 0,4. Hãy chuyển khối lượng vào lõi. Hãy đoán trước: con số tăng hay giảm?"
   more:
     en: "The number falls. The Earth has 0.3307, so still more of its mass must sit in the middle."
     vi: "Con số giảm. Trái Đất có 0,3307, vậy phải có thêm khối lượng nằm ở giữa."
