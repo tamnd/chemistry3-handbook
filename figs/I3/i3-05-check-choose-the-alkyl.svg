@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-05-check-choose-the-alkyl from figs/I3/i3-05-stay.py, function choose; fig:mca-check-choose -->
-<metadata id="m3-figure">{"name": "i3-05-check-choose-the-alkyl", "source": "figs/I3/i3-05-stay.py", "function": "choose", "labels": ["fig:mca-check-choose"], "sha256": "582ebb81b1a1d92aedc6a198ff78e957021f5eab19ba74f28d29643c8d3b3877", "kind": "structure", "alt": "Four metals M. 1: an ethyl group and one dashed square. 2: four methyl groups and two dashed squares. 3: an ethyl group and five neighbours that stay. 4: a benzyl group and five neighbours that stay."}</metadata>
+<metadata id="m3-figure">{"name": "i3-05-check-choose-the-alkyl", "source": "figs/I3/i3-05-stay.py", "function": "choose", "labels": ["fig:mca-check-choose"], "sha256": "c1aeb3b188d1b461b5b868b0c636900fd08ceac33bb26dc899708a54cd41ebc5", "kind": "structure", "alt": "Four metals M. 1: an ethyl group and one dashed square. 2: four methyl groups and two dashed squares. 3: an ethyl group and five neighbours that stay. 4: a benzyl group and five neighbours that stay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
