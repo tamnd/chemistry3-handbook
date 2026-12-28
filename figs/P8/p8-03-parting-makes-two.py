@@ -1,4 +1,4 @@
-from _p8_03 import EDGE, GLASS, GREY, METAL, PULL, STRUT, WATER, box, page
+from _p8_03 import GLASS, GREY, PULL, STRUT, WATER, box, page
 
 from chb.figlib import FULL, figure
 

@@ -1,0 +1,51 @@
+# P8, chapter 3. The law of Washburn for water at 20 °C in straight channels with the radius r, against heights in a strip of filter paper 20 mm wide, read from a graph
+# in patari2020 (data/P8/water-in-paper). Still: figs/P8/p8-03-front-in-paper.py.
+inputs:
+  - key: r
+    label: {en: "Radius of the channels (µm)", vi: "Bán kính các kênh nhỏ (µm)"}
+    min: 0.2
+    max: 0.8
+    step: 0.01
+    start: 0.53
+  - key: t
+    label: {en: "Time (min)", vi: "Thời gian (phút)"}
+    min: 0.5
+    max: 10
+    step: 0.5
+    start: 1
+readout:
+  - key: way
+    label: {en: "Way by the law", vi: "Quãng đường theo định luật"}
+    unit: "mm"
+    digits: 1
+  - key: speed
+    label: {en: "Speed of the front", vi: "Tốc độ của vệt nước"}
+    unit: {en: "mm/min", vi: "mm/phút"}
+    digits: 1
+say:
+  low:
+    en: "Narrower channels are slower. The line lies below the points of the first minutes."
+    vi: "Kênh hẹp hơn thì chậm hơn. Đường lí thuyết nằm dưới các điểm đo của những phút đầu."
+  high:
+    en: "Wider channels are faster. The line runs ahead of the paper from the start."
+    vi: "Kênh rộng hơn thì nhanh hơn. Đường lí thuyết chạy trước tờ giấy ngay từ đầu."
+  early:
+    en: "In the first minutes law and paper agree. Half a micrometre is a number for the whole strip, and no gap has this width."
+    vi: "Trong những phút đầu định luật và tờ giấy khớp nhau. Nửa micrômét là con số của cả dải giấy, không phải bề rộng của một khe nào."
+  late:
+    en: "Later the paper stays behind the law. The suspects: water evaporates, the column has weight, the fibres swell."
+    vi: "Về sau tờ giấy tụt lại so với định luật. Các lí do có thể: nước bay hơi, cột nước có trọng lượng, sợi giấy trương lên."
+# computed again in Python
+checks:
+  - in: {r: 0.53, t: 1}
+    out: {way: 33.974365115921444, speed: 16.987182557960722, say: early}
+  - in: {r: 0.53, t: 4}
+    out: {way: 67.94873023184289, speed: 8.493591278980361, say: late}
+  - in: {r: 0.53, t: 10}
+    out: {way: 107.43637582448227, speed: 5.371818791224113, say: late}
+  - in: {r: 0.2, t: 10}
+    out: {way: 65.99764103931663, speed: 3.299882051965832, say: low}
+  - in: {r: 0.8, t: 10}
+    out: {way: 131.99528207863327, speed: 6.599764103931664, say: high}
+  - in: {r: 0.8, t: 0.5}
+    out: {way: 29.51504234370837, speed: 29.51504234370837, say: high}
