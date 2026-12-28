@@ -1,0 +1,2 @@
+- Added: M2, Solid State Chemistry, has its front pages (preface, how to use the book, the kit and its rules, four ideas from other volumes, a test with twelve questions) and its back pages (answers, all structures side by side, tables of cells, radii, gaps and hills, how to read a record, symbols, words, ten open questions, credits).
+- Fixed: Chapter 14 of M2 names the right record for white tin and for grey tin, and says how wide the changed zone beside a crack is.
