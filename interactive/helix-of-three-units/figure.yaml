@@ -1,0 +1,38 @@
+# I3, chapter 12. The screw of isotactic polypropylene in space (sec:zng-three-units). A model: C-C 154 pm, 114 degrees in the chain, no hydrogen atoms.
+# The still picture is figs/I3/i3-12-screw.py, the places of the atoms come from screw(6) in figs/I3/_i3_12.py.
+inputs:
+  - key: turn
+    label: {en: "Turn about the axis", vi: "Quay quanh trục"}
+    unit: "°"
+    min: 0
+    max: 360
+    step: 10
+    start: 0
+  - key: tilt
+    label: {en: "Tilt toward you", vi: "Nghiêng về phía bạn"}
+    unit: "°"
+    min: 0
+    max: 90
+    step: 10
+    start: 0
+readout:
+  - key: long
+    label: {en: "Seen length of three units, pm", vi: "Độ dài nhìn thấy của ba đơn vị, pm"}
+    digits: 0
+say:
+  side:
+    en: "You look from the side. After three units the picture is the same again."
+    vi: "Bạn nhìn từ bên cạnh. Sau ba đơn vị, hình lại giống như trước."
+  between:
+    en: "The axis leans toward you, and the chain looks shorter than it is."
+    vi: "Trục nghiêng về phía bạn, và mạch trông ngắn hơn thật."
+  end:
+    en: "You look along the axis. The methyl groups stand at the corners of a triangle, and each fourth one hides behind the first."
+    vi: "Bạn nhìn dọc theo trục. Các nhóm methyl đứng ở các đỉnh của một tam giác, và nhóm thứ tư nấp sau nhóm thứ nhất."
+checks:
+  - in: {turn: 0, tilt: 0}
+    out: {long: 649.912329101, say: side}
+  - in: {turn: 120, tilt: 30}
+    out: {long: 562.840587234, say: between}
+  - in: {turn: 240, tilt: 60}
+    out: {long: 324.956164551, say: between}
