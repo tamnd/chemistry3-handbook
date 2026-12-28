@@ -25,7 +25,7 @@ chbFigure("same-shape-other-height", (function () {
         var bad = p[1] * v.s > 1;
         out += '<circle cx="' + px(p[0]).toFixed(1) + '" cy="' + py(p[1] * v.s).toFixed(1) + '" r="5" ' + ink("fill", bad ? WRONG : LIGHT) + "/>";
       });
-      out += text(X0, 14, vi ? "số gốc axetyl nguyên vẹn trên mỗi photon" : "whole acetyl radicals for each photon", "start");
+      out += text(X0, 14, vi ? "số gốc acetyl nguyên vẹn trên mỗi photon" : "whole acetyl radicals for each photon", "start");
       out += text((X0 + X1) / 2, H - 8, vi ? "bước sóng, nm" : "wavelength in nm");
       return out;
     },
