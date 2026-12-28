@@ -16,7 +16,7 @@ You know the haem from haemoglobin (@sec:hbn-haem). Four nitrogen atoms of the r
 Myoglobin with oxygen, one ball for each building block of the chain. The places are those of a crystal, entry 1MBO of the Protein Data Bank [@phillips1980]. The ring sits in a pocket, and only one edge of it looks out.
 :::
 
-The chain has about 154 amino acids, and it was the first protein whose shape anybody saw. John Kendrew and his group reported it in 1958, from X-rays that a crystal had scattered [@wikipediamyoglobin2026]. One chain has one seat. So myoglobin does not have the sudden switch of haemoglobin, where four seats help each other (@sec:hbn-half-full). It simply holds on well. Half of its seats are taken at an oxygen pressure of 0.31 kPa [@seiyama2006]. The air has 21 kPa of oxygen, about 70 times as much.
+The chain has about 154 amino acids, and it was the first protein whose shape anybody saw. John Kendrew and his group reported it in 1958, from X-rays that a crystal had scattered [@kendrew1958]. One chain has one seat. So myoglobin does not have the sudden switch of haemoglobin, where four seats help each other (@sec:hbn-half-full). It simply holds on well. Half of its seats are taken at an oxygen pressure of 0.31 kPa [@seiyama2006]. The air has 21 kPa of oxygen, about 70 times as much.
 
 ::: example ex:rgo-iron (How much iron is in the red?)
 **One gram of beef.** *Take 8 mg of myoglobin in 1 g of meat, a made-up but usual amount for beef, and a molar mass of 17000 g/mol. How much iron is that in 100 g of meat? What volume of oxygen can the myoglobin of 1 g hold at 25 °C and 1 bar?*
