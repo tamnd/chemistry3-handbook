@@ -1,0 +1,12 @@
+key: invernon2017
+type: thesis
+authors: [Aitor Invernón De Campos]
+title: "Automation of the germanium conductivity measurement"
+publisher: "Facultat de Física, Universitat de Barcelona"
+year: 2017
+url: http://hdl.handle.net/2445/117435
+accessed: 2026-12-28
+open: true
+note: "A bachelor thesis. Figure 3a has 72 points of the conductivity of a germanium crystal between 30 and 172 °C. Fifteen of them are in data/M2/carriers, read from the drawing. Licence CC BY-NC-ND."
+uses:
+  M2/08: "The conductivity of germanium against the temperature, for the data lab."

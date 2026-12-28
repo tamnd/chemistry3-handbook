@@ -181,6 +181,6 @@ def small_coins(c):
     m = at + d * shift("B")
     c.circle(tuple(m), 0.5 * d * q, n=60, fill=SECOND, color="ink", width=0.9)
     c.segment(tuple(at), tuple(m), color=WRONG, width=1.3)
-    c.label(tuple(at + 0.27 * d * np.array([math.cos(math.radians(30)), math.sin(math.radians(30))]) + (0.05, -0.27)), "R", pos="center")
+    c.label(tuple(at + 0.27 * d * np.array([math.cos(math.radians(30)), math.sin(math.radians(30))]) + (-0.13, 0.24)), "R", pos="center")
     c.label((m[0] + 0.42, m[1] + 0.05), "r", pos="center")
     assert abs(np.linalg.norm(shift("B")) - 0.5 * (1 + q)) < 1e-9

@@ -43,7 +43,7 @@ This is a number that you can carry to the metals. Nothing in it can be adjusted
 The ratio $c/a$ of eight hexagonal metals at 25 to 27 °C, computed from the cells in an old collection of powder patterns [@swanson1953a; @swanson1953; @swanson1954; @swanson1955]. The line is the ratio of hard balls, 1.633.
 :::
 
-Magnesium comes closest, and it misses by half a percent (@fig:ccp-axis-ratio-of-metals). Most of the others are a little flat: the layers lie closer than balls would allow. Zinc and cadmium are far too tall. There the six neighbours in the layer are near, and the six in the layers above and below are much farther away.
+Magnesium comes closest, and it misses by 0.6 percent (@fig:ccp-axis-ratio-of-metals). Most of the others are a little flat: the layers lie closer than balls would allow. Zinc and cadmium are far too tall. There the six neighbours in the layer are near, and the six in the layers above and below are much farther away.
 
 No one of the eight hits the line. So in a hexagonal metal the twelve neighbours are only nearly equal. The cubic stack is different. There the symmetry forces all twelve to one distance, because the axes of order 3 turn one neighbour into another. A ratio of its own is not possible.
 
