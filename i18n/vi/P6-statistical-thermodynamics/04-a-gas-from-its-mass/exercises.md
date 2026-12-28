@@ -25,7 +25,7 @@ Một phân tử $\ce{N2}$ có 28,01 u.
 
 *(a)* Bắt đầu từ argon, tìm bước sóng nhiệt của phân tử này ở 25 °C.
 
-*(b)* Bước sóng ấy là bao nhiêu ở điểm sôi của nitrogen, 77,36 K?
+*(b)* Bước sóng ấy là bao nhiêu ở điểm sôi của nitơ, 77,36 K?
 
 *(c)* Ở 25 °C, một phân tử trong một lít có bao nhiêu trạng thái?
 
@@ -93,7 +93,7 @@ Hai bình đứng cạnh nhau, mỗi bình có $N$ nguyên tử, cùng nhiệt �
 :::
 
 ::: exercise exr:mon-air-of-a-room {level=2 kind=estimation}
-Một căn phòng có 50 m³ không khí ở 25 °C và 1 bar. Hãy coi không khí là nitrogen.
+Một căn phòng có 50 m³ không khí ở 25 °C và 1 bar. Hãy coi không khí là nitơ.
 
 *(a)* Ước lượng số phân tử, và số trạng thái bay của một phân tử.
 
@@ -151,7 +151,7 @@ Một cột khí cao đứng trong trọng trường của Trái Đất. Nó có
 
 *(a)* Chứng tỏ rằng cái tổng của một nguyên tử là $q = A z_0/\Lambda^3$ với $z_0 = kT/(mg)$. Chiều dài $z_0$ có nghĩa là gì?
 
-*(b)* Tính $z_0$ cho argon và cho nitrogen ở 25 °C.
+*(b)* Tính $z_0$ cho argon và cho nitơ ở 25 °C.
 
 *(c)* Tìm năng lượng của một nguyên tử từ độ dốc của $\ln q$. Nhiệt dung của cột khí lớn bao nhiêu?
 
