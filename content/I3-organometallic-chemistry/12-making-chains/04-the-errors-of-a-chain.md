@@ -10,7 +10,7 @@ A perfect chain tells nothing about its maker. Whether the rings chose or the la
 The answer to the prediction on the first page. The fourth unit goes in with the wrong face. Above, the rings decide, and the fifth goes back to the old side. Below, the last unit decides, and all that follow stay on the new side.
 :::
 
-Take out your two drawings. When the *rings* decide, the metal does not know that something went wrong. The next propene meets the same rings as always and goes in with the right face. One group stands alone on the wrong side, and in the letters there are two *r* side by side: *mmrrmm*.
+Take out your two drawings. When the *rings* decide, the metal does not know that something went wrong. The next propene meets the same rings as always and goes in with the right face. One single group stands on the wrong side, and in the letters there are two *r* side by side: *mmrrmm*.
 
 When the *last unit* decides, the wrong unit is now the last one. The next follows it. From there on all groups stand on the new side, and in the letters there is one single *r*: *mmrmm*.
 

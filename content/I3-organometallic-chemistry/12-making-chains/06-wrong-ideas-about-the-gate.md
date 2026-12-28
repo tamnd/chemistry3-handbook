@@ -31,7 +31,7 @@ With radicals each starter is used up. Here the metal lets go and begins again (
 ::: misconception mis:zng-better-longer (A faster catalyst makes longer chains)
 "This metal puts in units ten times faster, so its chains are ten times longer."
 
-Only if it lets go as seldom as before. The length is a *ratio* of two speeds (@eq:zng-race). A metal that does everything ten times faster makes ten times more chains of the same length.
+Only if it lets go as seldom as before. The length is a *ratio* of two speeds (@sec:zng-race). A metal that does everything ten times faster makes ten times more chains of the same length.
 
 *A test.* In @fig:zng-check-shorter the metal with the most units in a second does not have the longest chains.
 :::

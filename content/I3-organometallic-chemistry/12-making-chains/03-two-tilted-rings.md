@@ -10,7 +10,7 @@ The catalyst of 1954 is a solid. Its working titanium atoms sit at the edges of 
 Zirconocene dichloride, $\ce{Cp2ZrCl2}$, from a crystal at 298 K [@cod2003328]. On the left from the side: the two rings are tilted. On the right from the front, looking into the wedge, where the two chlorine atoms sit.
 :::
 
-In ferrocene the rings lie parallel, and the metal has no room for anybody else. In zirconocene dichloride there are two more neighbours, and they need a place. So the rings lean back, like a book that opens. The lines from the zirconium to the middles of the two rings make an angle of 129° and not 180°. In the opening of the wedge sit the two chlorine atoms, 245 pm away, with 97° between them [@cod2003328].
+In ferrocene the rings lie parallel, and the metal has no room for anybody else. In zirconocene dichloride there are two more neighbours, and they need a place. So the rings lean back, like a book that opens. The lines from the zirconium to the middles of the two rings make an angle of 129.5° and not 180°. In the opening of the wedge sit the two chlorine atoms, 245 pm away, with 97° between them [@cod2003328].
 
 ::: figure fig:zng-parallel {fig=i3-12-parallel-and-tilted width=1}
 Iron and zirconium between two rings. A full count of 18 closes the sandwich. With 14 electrons from the metal and the rings, the wedge has room for two more neighbours.
@@ -24,7 +24,7 @@ Now you know what the wedge has: a flat field with places side by side, *all in 
 
 Zirconocene dichloride by itself makes no plastic. Both places are taken, and no chain is there. It needs a helper that does two things. It brings an alkyl group in the place of one chloride, and it takes the other neighbour away together with its pair of electrons.
 
-::: warning
+::: remark rem:zng-helpers-burn (The helpers catch fire)
 The helpers of these catalysts are compounds of aluminium with carbon. One of the simplest, triethylaluminium, catches fire in air by itself, burns skin and eyes badly, and gives a gas that burns when it meets water [@noaachristal2026]. Do not look for one. This is all that this book says about handling them.
 :::
 

@@ -20,8 +20,8 @@ has $K = \qty{7.0}{L/mol}$ there for ethene. For *trans*-2-butene, with a methyl
 *The question.* How much energy does the zirconium gain when it holds an ethene, at 1 mol/L and −89 °C?
 
 *The sum.* The temperature is $273.15 - 89 = 184.15$ K, and
-$$ \Delta G^\circ = -RT\ln K = -8.314 \times 184.15 \times \ln 7.0 = \qty{-2980}{J/mol} . $$
-So about 3 kJ/mol. At 1 mol/L of ethene, $7.0/(1 + 7.0) = 0.875$ of the zirconium atoms hold one.
+$$ RT\ln K = 8.314 \times 184.15 \times \ln 7.0 = \qty{2980}{J/mol} . $$
+The free energy falls by this much, about 3 kJ/mol. At 1 mol/L of ethene, $7.0/(1 + 7.0) = 0.875$ of the zirconium atoms hold one.
 
 *In the warm.* When two molecules become one, disorder is lost, and this counts more in the warm. So near room temperature only a small part of the metal atoms has an alkene at any moment. We found no measured number for it.
 :::
@@ -35,7 +35,7 @@ The complexes with the measured $K$ have an oxygen atom beside the alkene and no
 ## Weak is good {#sec:zng-weak-is-good}
 
 ::: figure fig:zng-weak {fig=i3-12-weak-is-good width=1}
-A picture of the thought, without numbers. When the metal holds the alkene hardly at all, few units go in. When it holds it very strongly, the held alkene lies in a deep valley, and the step has to climb out of it.
+A picture of the thought, without numbers. When the metal holds the alkene hardly at all, few units go in. When it holds it too strongly, the held alkene lies in a deep valley, and the step has to climb out of it.
 :::
 
 Think of a gate that people walk through. If nobody stops at it, nobody gets in. If everybody falls asleep in front of it, nobody gets in either. The best gate holds a guest for a moment.

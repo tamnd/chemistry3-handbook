@@ -18,7 +18,7 @@ Three ways in which a chain leaves zirconium. Each time a hydrogen atom changes 
 
 *Somebody brings hydrogen from outside.* A hydrogen molecule comes to the empty place. A metal with d electrons could break it by giving electrons. Zirconium(IV) has none. The path that fits is an exchange in a ring of four: metal, chain, hydrogen, hydrogen. One hydrogen atom goes to the chain, the other to the metal. Such exchanges are known above all from metals without d electrons [@wikipediasigmabond2026]. This chain leaves *without* a double bond.
 
-::: warning
+::: remark rem:zng-gases-burn (The gases burn)
 Hydrogen, ethene and propene are gases that catch fire extremely easily [@pubchem2026]. This section speaks of what happens in closed plants. It has nothing for a kitchen or a school.
 :::
 
@@ -55,7 +55,7 @@ It is the same thought as with radicals, where the length is a ratio too (@sec:c
 
 *The length, if* the same metal also has the highest speed of the review, 5800 units in a second: $5800 \times 0.24 = 1390$ units. That is $1390 \times 42 = 58{,}000$ g/mol, a middling length for a plastic.
 
-*Take care.* The review does not say that the two numbers belong to the same experiment. So this is an estimate of the size and not a measured length. But it shows that a metal can be very fast and make chains of a normal length, because it also lets go four times in each second.
+*Take care.* The review does not say that the two numbers belong to the same experiment. So this is an estimate of the size and not a measured length. But it shows that a metal can put in thousands of units in a second and still make chains of a normal length, because it also lets go four times in each second.
 :::
 
 *And in the warm?* Growing and leaving both become faster. When the pass for leaving is the higher one, leaving gains more, and the chains get shorter. In the paper of 2017 the chains of one catalyst had 2530 units in the mean at 30 °C and 1310 at 70 °C, computed from the measured masses [@boggioni2017]. The pressure was not the same in all runs, so the warmth is perhaps not the only cause.
