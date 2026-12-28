@@ -1,0 +1,11 @@
+key: wikipediacavendish2026
+type: web
+title: "Cavendish experiment"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Cavendish_experiment
+accessed: 2026-12-28
+open: true
+note: "How Henry Cavendish measured the pull between balls of lead in 1798, and what density he found for the Earth."
+uses:
+  E4/01: "The mean density of the Earth in 1798, 5.448 times that of water."

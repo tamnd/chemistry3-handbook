@@ -1,0 +1,11 @@
+key: wikipediamars2026
+type: web
+title: "Mars"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Mars
+accessed: 2026-12-28
+open: true
+note: "The planet Mars, its rocks and its inside."
+uses:
+  E4/01: "The radius of the core of Mars."

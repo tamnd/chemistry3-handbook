@@ -1,0 +1,14 @@
+key: sossi2025
+type: article
+authors: ["Paolo A. Sossi", "Remco C. Hin", "Thorsten Kleine", "Alessandro Morbidelli", "Francis Nimmo"]
+title: "Physicochemical Controls on the Compositions of the Earth and Planets"
+journal: "Space Science Reviews"
+volume: "221"
+number: "118"
+year: 2025
+doi: "10.1007/s11214-025-01243-w"
+url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12647311/"
+open: true
+note: "The shares of the cores of the planets, the iron of the planets and a recipe for the whole Earth. The article has the licence CC BY."
+uses:
+  E4/01: "The share of the core and the iron of six bodies, the recipe of the whole Earth, and the turning number 0.3307."

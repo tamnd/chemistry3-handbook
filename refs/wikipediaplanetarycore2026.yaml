@@ -1,0 +1,11 @@
+key: wikipediaplanetarycore2026
+type: web
+title: "Planetary core"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Planetary_core
+accessed: 2026-12-28
+open: true
+note: "The cores of planets and small bodies, and the history of the idea."
+uses:
+  E4/01: "Emil Wiechert and his core of iron."

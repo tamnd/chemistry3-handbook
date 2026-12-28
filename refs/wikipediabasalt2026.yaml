@@ -1,0 +1,11 @@
+key: wikipediabasalt2026
+type: web
+title: "Basalt"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Basalt
+accessed: 2026-12-28
+open: true
+note: "The density of basalt, a dark lava of plagioclase and pyroxene."
+uses:
+  E4/01: "The density of basalt, 2.9 g/cm³."

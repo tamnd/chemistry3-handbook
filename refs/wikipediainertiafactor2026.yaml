@@ -1,0 +1,11 @@
+key: wikipediainertiafactor2026
+type: web
+title: "Moment of inertia factor"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Moment_of_inertia_factor
+accessed: 2026-12-28
+open: true
+note: "How the mass inside a planet is spread, as one number for each body, and how it is measured."
+uses:
+  E4/01: "The turning numbers of an even ball, of a thin shell and of five bodies."
