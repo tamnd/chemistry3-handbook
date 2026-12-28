@@ -43,7 +43,7 @@ Caught again. Above, rock that has lost its copper and is brown with rust. In th
 
 The upper part gives $0.9 \times 0.3 = 0.27$ percent. Spread over a quarter of the thickness, this adds four times as much:
 
-$$ 0.3 + 0.27 \times \frac{200}{50} = 1.4 \text{ percent of copper.} $$
+$$ \qty{0.3}{} + \qty{0.27}{} \times \frac{200}{50} = \qty{1.4}{} \text{ percent of copper.} $$
 
 *What does this mean?* The first ore was collected from the crust by hot water. The rain has collected it a second time, nearly five times. For old deposits 0.4 to 1.7 percent are reported in such layers, and always more than in the ore below [@john2010].
 

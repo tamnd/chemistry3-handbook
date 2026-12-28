@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure e4-12-problem-a-slice-of-a-chimney from figs/E4/e4-12-problems.py, function slice_figure; fig:vei-problem-slice -->
-<metadata id="m3-figure">{"name": "e4-12-problem-a-slice-of-a-chimney", "source": "figs/E4/e4-12-problems.py", "function": "slice_figure", "labels": ["fig:vei-problem-slice"], "sha256": "8f3fe56548039f7e16af0a5c4553158616fb5bed8669d1917c432d92e62e3ba3", "kind": "drawing", "alt": "A round slice with a scale from its middle outwards. The channel has a radius of 2.0 cm. A golden ring goes to 2.6 cm, a dark brown ring to 3.5 cm, and a white ring to 4.0 cm. Outside is sea water."}</metadata>
+<metadata id="m3-figure">{"name": "e4-12-problem-a-slice-of-a-chimney", "source": "figs/E4/e4-12-problems.py", "function": "slice_figure", "labels": ["fig:vei-problem-slice"], "sha256": "cb807973501f2da487c2c50153cd59250dc4a32f0755a94eb09f6a2b511df45a", "kind": "drawing", "alt": "A round slice with a scale from its middle outwards. The channel has a radius of 2.0 cm. A golden ring goes to 2.6 cm, a dark brown ring to 3.5 cm, and a white ring to 4.0 cm. Outside is sea water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
