@@ -1,0 +1,45 @@
+# T2, chapter 7. Four streams: 180 to 60 °C with 3 kW/K, 150 to 30 °C with 1.5, 20 to 135 °C with 2 and 80 to 140 °C with 4.
+# The curves come from composite() and the least heating from cascade() in figs/T2/_t2_07.py. The still picture is figs/T2/t2-07-hxr-slide-to-the-pinch.py.
+inputs:
+  - key: step
+    label: {en: "Smallest step that is allowed, in kelvin", vi: "Độ chênh nhỏ nhất được phép, tính bằng kelvin"}
+    min: 5
+    max: 40
+    step: 1
+    start: 20
+readout:
+  - key: heating
+    label: {en: "Least heat to buy, in kilowatts", vi: "Lượng nhiệt ít nhất phải mua, tính bằng kilôoát"}
+    digits: 3
+  - key: cooling
+    label: {en: "Least cooling, in kilowatts", vi: "Lượng làm mát ít nhất, tính bằng kilôoát"}
+    digits: 3
+  - key: passed
+    label: {en: "Heat from stream to stream, in kilowatts", vi: "Nhiệt truyền từ dòng sang dòng, tính bằng kilôoát"}
+    digits: 3
+  - key: closest
+    label: {en: "The two curves come as close as, in kelvin", vi: "Hai đường cong gần nhau nhất, tính bằng kelvin"}
+    digits: 3
+say:
+  free:
+    en: "The hot streams can give all the heat that the cold ones need. The limit stops nobody here."
+    vi: "Các dòng nóng đủ sức cấp toàn bộ nhiệt mà các dòng lạnh cần. Ở đây giới hạn chưa chặn điều gì."
+  limit:
+    en: "The curves touch the limit at one place. This place is the pinch."
+    vi: "Hai đường cong chạm giới hạn ở một chỗ. Chỗ đó là điểm thắt."
+  wide:
+    en: "A wide step needs less wall, but the plant must buy much heat."
+    vi: "Độ chênh lớn cần ít vách hơn, nhưng nhà máy phải mua nhiều nhiệt."
+checks:
+  - in: {step: 20}
+    out: {heating: 35, cooling: 105, passed: 435, closest: 20, say: limit}
+  - in: {step: 5}
+    out: {heating: 0, cooling: 70, passed: 470, closest: 12.2222222222, say: free}
+  - in: {step: 12}
+    out: {heating: 0, cooling: 70, passed: 470, closest: 12.2222222222, say: free}
+  - in: {step: 13}
+    out: {heating: 3.5, cooling: 73.5, passed: 466.5, closest: 13, say: limit}
+  - in: {step: 30}
+    out: {heating: 80, cooling: 150, passed: 390, closest: 30, say: limit}
+  - in: {step: 40}
+    out: {heating: 125, cooling: 195, passed: 345, closest: 40, say: wide}

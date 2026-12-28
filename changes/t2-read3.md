@@ -1,0 +1,1 @@
+- Fixed: T2 Chapters 4, 6, 9 and 11 after the second reading: a drop of 0.01 mm dries within minutes also in full air, the fall of a drop at Re 2, where the energy of the farm pump goes, the numbers of the second paper column for the nine printed rows, and table salt that dissolves in moist air and does not melt.

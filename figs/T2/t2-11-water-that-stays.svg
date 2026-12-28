@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t2-11-water-that-stays from figs/T2/t2-11-water-that-stays.py, function views; fig:scd-water-that-stays -->
-<metadata id="m3-figure">{"name": "t2-11-water-that-stays", "source": "figs/T2/t2-11-water-that-stays.py", "function": "views", "labels": ["fig:scd-water-that-stays"], "sha256": "d8fc89f165214bd3b19ce72e58e621c67885597b5e14b902e8fa6b3a34e8e9e8", "kind": "graph", "alt": "Three rows that climb from the left to the right, slowly at first and steeply near 100 percent: a line for wood, dots for corn and dots for wheat. The line for table salt lies on zero and jumps up at 75 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t2-11-water-that-stays", "source": "figs/T2/t2-11-water-that-stays.py", "function": "views", "labels": ["fig:scd-water-that-stays"], "sha256": "241c1e079f70c2cebafd25930c5ff3473641c6fffe274e50dcf28e7bf47de3fd", "kind": "graph", "alt": "Three rows that climb from the left to the right, slowly at first and steeply near 100 percent: a line for wood, dots for corn and dots for wheat. The line for table salt lies on zero and jumps up at 75 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -337,17 +337,22 @@
 <use xlink:href="#glyph-1-4" x="202.914" y="58.206"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-9" x="164.359" y="69.104"/>
-<use xlink:href="#glyph-1-1" x="171.414" y="69.104"/>
-<use xlink:href="#glyph-1-2" x="175.406" y="69.104"/>
-<use xlink:href="#glyph-1-4" x="177.764" y="69.104"/>
-<use xlink:href="#glyph-1-16" x="180.586" y="69.104"/>
+<use xlink:href="#glyph-1-4" x="155.758" y="69.104"/>
+<use xlink:href="#glyph-1-8" x="158.581" y="69.104"/>
+<use xlink:href="#glyph-1-0" x="163.323" y="69.104"/>
+<use xlink:href="#glyph-1-12" x="166.645" y="69.104"/>
+<use xlink:href="#glyph-1-16" x="171.486" y="69.104"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-1-3" x="186.302" y="69.104"/>
-<use xlink:href="#glyph-1-15" x="190.384" y="69.104"/>
-<use xlink:href="#glyph-1-3" x="197.055" y="69.104"/>
-<use xlink:href="#glyph-1-11" x="201.136" y="69.104"/>
+<use xlink:href="#glyph-1-4" x="177.201" y="69.104"/>
+<use xlink:href="#glyph-1-18" x="180.024" y="69.104"/>
+</g>
+<g fill="#4b5563">
+<use xlink:href="#glyph-1-20" x="186.758" y="69.104"/>
+<use xlink:href="#glyph-1-0" x="191.16" y="69.104"/>
+<use xlink:href="#glyph-1-5" x="194.483" y="69.104"/>
+<use xlink:href="#glyph-1-12" x="196.903" y="69.104"/>
+<use xlink:href="#glyph-1-1" x="201.744" y="69.104"/>
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-4" x="99.673" y="187.379"/>

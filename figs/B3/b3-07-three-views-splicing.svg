@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-07-three-views-splicing from figs/B3/b3-07-three-views-splicing.py, function three_views; fig:rnp-three-views -->
-<metadata id="m3-figure">{"name": "b3-07-three-views-splicing", "source": "figs/B3/b3-07-three-views-splicing.py", "function": "three_views", "labels": ["fig:rnp-three-views"], "sha256": "5ba4c3cef7de94d0b628bc6f27fd3f088385f7a673e809a3388420c79f72c33d", "kind": "three-views", "alt": "Three panels. Under a microscope a thread with two loops lies in a round field. In the molecule two phosphates between boxes are attacked by OH groups along bent arrows. On paper a strip of 1431 letters stands above one of 465."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-three-views-splicing", "source": "figs/B3/b3-07-three-views-splicing.py", "function": "three_views", "labels": ["fig:rnp-three-views"], "sha256": "c4169d47f6c94f0e6a07046439b3825a488c8c242cb02f1fc0b13356e59f652e", "kind": "three-views", "alt": "Three panels. Under a microscope a thread with two loops lies in a round field. In the molecule two phosphates between boxes are attacked by OH groups along bent arrows. On paper a strip of 1431 letters stands above one of 465."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

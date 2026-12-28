@@ -1082,6 +1082,7 @@ plastic-dish:
   words: {en: ["plastic dish", "plastic dishes", "wide dish", "wide dishes"], vi: ["đĩa nhựa"]}
   kit: kitchen
   limits:
+    high: {amount: 1 piece}
     undergraduate: {amount: 4 pieces}
   buy: {en: "a food shop", vi: "cửa hàng thực phẩm"}
   disposal: {en: "wash it and keep it for the next lab, or the collection of plastic", vi: "rửa sạch rồi giữ lại cho lần sau, hoặc bỏ vào thùng gom nhựa tái chế"}

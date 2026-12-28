@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
-<!-- figure b3-07-summary-splicing from figs/B3/b3-07-summary-splicing.py, function summary_splicing; no label -->
-<metadata id="m3-figure">{"name": "b3-07-summary-splicing", "source": "figs/B3/b3-07-summary-splicing.py", "function": "summary_splicing", "labels": [], "sha256": "1d9848c7852d4af81f9283f12cc23ae4097ac084b1175ac8fa6f9e1959337a82", "kind": "drawing", "alt": "Four frames. Mark: a strip with GU and AG at the ends of the intron and an A inside. Cut: the first exon is free and the intron is a noose. Join: both exons are one chain and the noose is loose. Choose: three exons give a message with the middle one and a message without it."}</metadata>
+<!-- figure b3-07-summary-splicing from figs/B3/b3-07-summary-splicing.py, function summary_splicing; fig:rnp-summary -->
+<metadata id="m3-figure">{"name": "b3-07-summary-splicing", "source": "figs/B3/b3-07-summary-splicing.py", "function": "summary_splicing", "labels": ["fig:rnp-summary"], "sha256": "5a306f461577d0fdd8a2fd8349824d0f346592e50b8f1d47c28cf8fe30eb599f", "kind": "drawing", "alt": "Four frames. Mark: a strip with GU and AG at the ends of the intron and an A inside. Cut: the first exon is free and the intron is a noose. Join: both exons are one chain and the noose is loose. Choose: three exons give a message with the middle one and a message without it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

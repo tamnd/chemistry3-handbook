@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.48pt" height="255.67pt" viewBox="0 0 359.48 255.67">
 <!-- figure b3-07-heart-of-the-machine from figs/B3/b3-07-heart-of-the-machine.py, function heart_of_the_machine; fig:rnp-heart -->
-<metadata id="m3-figure">{"name": "b3-07-heart-of-the-machine", "source": "figs/B3/b3-07-heart-of-the-machine.py", "function": "heart_of_the_machine", "labels": ["fig:rnp-heart"], "sha256": "77c7a28b34b5a4a2039d4964c75ac023c9271bba7e16943d9882bf8c74bd23ab", "kind": "molecule-3d", "alt": "Bands of five RNAs cross in the middle of the picture around two yellow-green balls. Hundreds of pale grey dots lie around them and leave the middle free."}</metadata>
+<metadata id="m3-figure">{"name": "b3-07-heart-of-the-machine", "source": "figs/B3/b3-07-heart-of-the-machine.py", "function": "heart_of_the_machine", "labels": ["fig:rnp-heart"], "sha256": "01d10c04fd1bd7c4755934a9b95a5e0fdc87381d9bc39b413d4bf0829fb76f30", "kind": "molecule-3d", "alt": "Bands of five RNAs cross in the middle of the picture around two yellow-green balls. Hundreds of pale grey dots lie around them and leave the middle free."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

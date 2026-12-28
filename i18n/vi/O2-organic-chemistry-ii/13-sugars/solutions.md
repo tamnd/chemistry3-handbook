@@ -165,7 +165,7 @@ $$ [\alpha]_\beta = \frac{[\alpha] - x\,[\alpha]_\alpha}{1 - x}. $$
 ::: solution exr:sug-soft-cake
 1. Mật ong mang đến fructose và glucose. Fructose lấy nước từ không khí và giữ nó lại.
 2. Tinh thể là một bức tường xây bằng những viên gạch như nhau. Trong một hỗn hợp, phần lớn các phân tử đến bức tường thì không khớp, và chúng cản đường những phân tử khớp.
-3. Glucose là 40% và nước là 20%, nên tỉ số là 2,0. Những loại mật ong có tỉ số này sau nửa năm có tinh thể lên đến nửa chiều sâu. Các con số ấy là của mật ong chứ không phải của thứ siro này, nên hãy nói "có lẽ". Thêm nước thì nó vẫn trong, nhưng khi ấy nấm mốc và nấm men có thể mọc trong đó.
+3. Glucose là 40% và nước là 20%, nên tỉ số là 2,0. Những loại mật ong có tỉ số này sau nửa năm có tinh thể lên đến nửa chiều sâu. Các con số ấy là của mật ong chứ không phải của thứ si-rô này, nên hãy nói "có lẽ". Thêm nước thì nó vẫn trong, nhưng khi ấy nấm mốc và nấm men có thể mọc trong đó.
 4. $36{,}0/16{,}5 = 2{,}18$ và $28{,}0/18{,}0 = 1{,}56$. Loại thứ nhất cứng lại nhanh, và không ai lấy nó ra khỏi một cổ lọ hẹp được. Loại thứ hai vẫn lỏng.
 :::
 
