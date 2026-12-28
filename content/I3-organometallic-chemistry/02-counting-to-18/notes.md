@@ -40,7 +40,7 @@ The substances of this chapter are formulas and drawings. You need none of them,
 
 | Substance | Lines |
 | --- | --- |
-| nickel tetracarbonyl | a liquid whose vapour burns easily (H225); fatal if breathed in (H330) [@pubchem2026] |
+| nickel tetracarbonyl | a liquid whose vapour burns easily (H225); fatal if breathed in (H330); may harm an unborn child (H360); suspected of causing cancer (H351) [@pubchem2026] |
 | iron pentacarbonyl | burns easily (H225); fatal if swallowed, on the skin or breathed in (H300, H310, H330) [@pubchem2026] |
 | vanadium hexacarbonyl | toxic if swallowed (H301), fatal if breathed in (H330) [@pubchem2026] |
 | dimanganese decacarbonyl | toxic if swallowed, on the skin or breathed in (H301, H311, H331) [@pubchem2026] |
