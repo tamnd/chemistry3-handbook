@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure f7-10-two-true-pictures from figs/F7/f7-10-two-true-pictures.py, function pictures; fig:cmb-two-true-pictures -->
-<metadata id="m3-figure">{"name": "f7-10-two-true-pictures", "source": "figs/F7/f7-10-two-true-pictures.py", "function": "pictures", "labels": ["fig:cmb-two-true-pictures"], "sha256": "7f9562548e326d6852bce4132936569a6c943bfd4d4f7f16aabcefeb29864b03", "kind": "drawing", "alt": "Two boxes. The left one shows methane with four bonds and has three questions: how long is a bond, which angle do two bonds make, which bond breaks in a reaction. The right one shows a level with two electrons under a level with six, and has three questions: what does one electron cost, how many signals does a lamp show, how many electrons share a level. Between them stands: the same eight electrons."}</metadata>
+<metadata id="m3-figure">{"name": "f7-10-two-true-pictures", "source": "figs/F7/f7-10-two-true-pictures.py", "function": "pictures", "labels": ["fig:cmb-two-true-pictures"], "sha256": "12412afa72273a402a241915b839aa51b12978b137f99adc6be038a99f820939", "kind": "drawing", "alt": "Two boxes. The left one shows methane with four bonds and has three questions: how long is a bond, which angle do two bonds make, which bond breaks in a reaction. The right one shows a level with two electrons under a level with six, and has three questions: what does one electron cost, how many signals does a lamp show, how many electrons share a level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
