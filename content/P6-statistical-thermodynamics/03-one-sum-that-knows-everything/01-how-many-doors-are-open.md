@@ -35,7 +35,7 @@ The factor of Chapter 2 told you how two states compare. It could not say how ma
 
 ::: example ex:prt-two-states (Two states, 1 kJ/mol apart)
 At $T = \qty{100}{K}$ the factor of a gap $\Delta E = \qty{1.0}{kJ/mol}$ is
-$$ \mathrm{e}^{-\Delta E/(RT)} = \qty{0.300}{}, \qquad\text{so}\qquad q = 1 + 0.300 = \qty{1.300}{}. $$
+$$ \mathrm{e}^{-\Delta E/(RT)} = \qty{0.300}{}, \qquad\text{so}\qquad q = 1 + \qty{0.300}{} = \qty{1.300}{}. $$
 The share of the upper state is $0.300/1.300 = \qty{0.231}{}$. The same for five temperatures:
 
 | Temperature in K | 50 | 100 | 200 | 300 | 1000 |
@@ -73,7 +73,7 @@ One state below and five states above. Left: the ladder. Right: the bars of the 
 
 ::: example ex:prt-many-doors (Five to one)
 Let $kT$ be equal to the gap. Each upper state has the factor $\mathrm{e}^{-1} = \qty{0.368}{}$. The sum is
-$$ q = 1 + 5\times0.368 = \qty{2.84}{}, $$
+$$ q = 1 + 5\times\qty{0.368}{} = \qty{2.84}{}, $$
 and the share of the upper *level* is $5\times0.368/2.84 = \qty{0.648}{}$. Two of three molecules are up, although going up costs energy.
 
 When are both levels equally full? Then $5\,\mathrm{e}^{-\varepsilon/(kT)} = 1$, so $kT = \varepsilon/\ln5 = 0.62\,\varepsilon$. Above this temperature the upper level has more molecules. In the great heat it has five of six.
@@ -109,7 +109,7 @@ $$ q = \frac{1}{1 - \mathrm{e}^{-\varepsilon/(kT)}}. $$ {#eq:prt-ladder}
 
 ::: example ex:prt-ladder-sum (Iodine again)
 The step of $\ce{I2}$ is $\varepsilon/k = \qty{306.9}{K}$ (@ex:bol-iodine). At $T = \qty{298.15}{K}$ the factor is $a = \qty{0.357}{}$, and
-$$ q = \frac{1}{1-0.357} = \qty{1.556}{}. $$
+$$ q = \frac{1}{1-\qty{0.357}{}} = \qty{1.556}{}. $$
 One and a half states of the shaking are open. The lowest one holds $1/1.556 = 64$ %. This is the 643 of a thousand from Chapter 2, without a list.
 
 *Look back.* For nitrogen with 3352 K the same formula gives $1 + 1.3\times10^{-5}$. At room temperature its bond has one open door.
