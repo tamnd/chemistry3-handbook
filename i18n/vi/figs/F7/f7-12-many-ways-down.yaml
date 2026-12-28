@@ -1,0 +1,3 @@
+"Five octahedra with some ligands of another colour. One ligand: 8 moves, 6 ways. Two opposite ones: 16 moves, 3 ways. Two neighbours: 4 moves, 12 ways. Three at one face: 6 moves, 8 ways. Three in a row: 4 moves, 12 ways.": "Năm hình bát diện, mỗi hình có vài phối tử màu khác. Một phối tử: 8 phép, 6 cách. Hai phối tử đối nhau: 16 phép, 3 cách. Hai phối tử cạnh nhau: 4 phép, 12 cách. Ba phối tử ở một mặt: 6 phép, 8 cách. Ba phối tử thành một dãy: 4 phép, 12 cách."
+"moves": "phép"
+"ways": "cách"
