@@ -31,7 +31,7 @@ Gan xây từ cái gì? Từ lactate, thứ trở về hết lần này đến l
 ## Trong các kho có gì {#sec:bdy-stores}
 
 ::: figure fig:bdy-stores {fig=b2-14-stores-in-megajoules width=1}
-Bốn cái kho của người làm ví dụ, tính bằng mêgajun. Thanh của glucose trong máu mảnh quá nên không in ra được. Tính từ các khối lượng trong bài.
+Bốn cái kho của người làm ví dụ, tính bằng megajun. Thanh của glucose trong máu mảnh quá nên không in ra được. Tính từ các khối lượng trong bài.
 :::
 
 | Kho của người làm ví dụ | Khối lượng | Năng lượng |

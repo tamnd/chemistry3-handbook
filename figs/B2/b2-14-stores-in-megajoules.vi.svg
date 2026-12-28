@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure b2-14-stores-in-megajoules from figs/B2/b2-14-stores-in-megajoules.py, function f; fig:bdy-stores -->
-<metadata id="m3-figure">{"name": "b2-14-stores-in-megajoules", "source": "figs/B2/b2-14-stores-in-megajoules.py", "function": "f", "labels": ["fig:bdy-stores"], "sha256": "9fc2983966c423b521df51e77627bf63d2ac7ae76b4d1e66d480e568bfed7a55", "kind": "graph", "sidecar": "c121b982c9685c8b653958f274cafdb17d96f3b063fe8ae34351e522162dd993", "alt": "Four lines of bars. Glucose in the blood 0.07 MJ, no bar to be seen. Glycogen 8.8 MJ, a short bar. Protein 170 MJ, pale and hatched. Fat 444 MJ, the longest bar."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-stores-in-megajoules", "source": "figs/B2/b2-14-stores-in-megajoules.py", "function": "f", "labels": ["fig:bdy-stores"], "sha256": "9fc2983966c423b521df51e77627bf63d2ac7ae76b4d1e66d480e568bfed7a55", "kind": "graph", "sidecar": "2121240c8c76b6f1909efc4c9c28fed27001579572129b681975c3f5022e222d", "alt": "Four lines of bars. Glucose in the blood 0.07 MJ, no bar to be seen. Glycogen 8.8 MJ, a short bar. Protein 170 MJ, pale and hatched. Fat 444 MJ, the longest bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
