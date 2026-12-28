@@ -37,7 +37,7 @@ $$ \text{3-phosphoglycerate} + \mathrm{P_i} \to \text{1,3-bisphosphoglycerate} +
 Cả bước 6 có +6,3 kJ/mol. Vậy phần kia, aldehyde với NAD⁺ và nước thành acid bình thường, có
 $$ \qty{6.3}{} - \qty{49.4}{} = \qty{-43.1}{kJ/mol}. $$
 
-*Kiểm tra.* Một trang khác cho −50 và +50 cho hai phần [@wikipediagapdh2026]. Độ lớn thì khớp. Chênh lệch 7 kJ/mol cũng cỡ bằng độ nghi ngờ của những bảng như thế, và bạn sẽ còn gặp lại những độ nghi ngờ ấy.
+*Kiểm tra.* Một trang khác cho −50 và +50 cho hai phần [@wikipediagapdh2026]. Độ lớn thì khớp. Chênh lệch 7 kJ/mol cũng cỡ bằng độ không đảm bảo của những bảng như thế, và bạn sẽ còn gặp lại chuyện này.
 :::
 
 Nếu một enzyme để aldehyde chạy tuột xuống acid bình thường trước, 43 kJ/mol sẽ vào nước dưới dạng nhiệt. Không phân tử nào khác lấy lại được chúng. Lưu huỳnh chặn cú rơi ở nửa đường (@fig:gly-split-fall). Thioester nằm cao hơn acid nhiều. Từ trên ấy, bước sang phosphate chỉ là một bước nhỏ.
