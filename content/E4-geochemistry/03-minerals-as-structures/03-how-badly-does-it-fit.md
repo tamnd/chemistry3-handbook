@@ -84,7 +84,7 @@ A model with three chosen numbers is no measurement. In 2000 Purton, Blundy and 
 Measured coefficients of ten ions with charge 2+ between olivine and melt [@purton2000], with the curve that the authors laid through some of them. The curve is @eq:gst-fit with a top at 63 pm and a stiffness of 143 GPa. The points of copper, zinc, nickel and barium do not lie on it.
 :::
 
-The large shape is right. From magnesium to barium the radius does not even double, and the coefficient falls by a factor of a million. Divided by the value of magnesium, calcium has 0.015. Our model with its chosen top gave 0.046 at 1300 °C, so it was right about the size of the effect and wrong by a factor of three.
+The large shape is right. From magnesium to barium the radius does not even double, and the coefficient falls by a factor of a million. Divided by the value of magnesium, calcium has 0.015 at 1590 °C. At the same temperature our model with its chosen top gives 0.074. So the model is right that calcium hardly gets in, and wrong by a factor of about five.
 
 And look at the top. The authors find the best radius at 63 pm, and not at 72. An ion a little smaller than magnesium would sit in olivine even better than magnesium does. The host need not be the ideal guest. It only has to be there in large numbers.
 

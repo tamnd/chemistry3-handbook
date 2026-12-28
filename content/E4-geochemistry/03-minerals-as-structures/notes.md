@@ -52,6 +52,6 @@ Chapter 4 melts a rock and asks which minerals go first. Chapter 5 turns the cur
 
 1. Which is the better name for a crystal of Fo50: magnesium olivine, iron olivine, or neither? Who needs such a name, and for what?
 2. A museum writes "This crystal grew for one million years" on a label. What would you ask the museum?
-3. The model for the misfit has the wrong value for calcium by a factor of three. When is such a model good, and when is it useless?
+3. At 1590 °C the model for the misfit gives a value for calcium that is wrong by a factor of about five. When is such a model good, and when is it useless?
 
 And one thing to show: let a class sit on chairs in rows and give each person a card with an ion, its radius and its charge. Two rows are the larger seats of an olivine, and one row in front are the small ones. Who may sit where? Who needs a partner? After ten minutes let somebody write the formula of the class.
