@@ -85,7 +85,7 @@ The largest crack that stays, from @eq:tou-k. On these axes each material is a s
 
 Is this the surface energy? The two new faces of glass cost about 2 J/m² together. So glass already pays a little more than its bill for surface. In the metal the surface is a thousandth of the bill, and nearly all the energy goes elsewhere. Where? At the end of the crack the stress is far above the yield strength. The metal there does what a metal does. It flows. Rows of atoms glide, the sharp end becomes round, and each step of the crack has to pull a piece of metal along until it tears. Irwin and his colleagues saw this in the time of the Second World War and put it into the balance [@wikipediafracturemechanics2026].
 
-So a crack is stopped in a metal because the metal is *not too strong*. If you harden a steel, its yield strength goes up, the flow at the end of the crack gets smaller, and very often the toughness goes down. A file is hard, and it snaps.
+So a crack is stopped in a metal because the metal is *not too strong*. If you harden a steel, its yield strength goes up, the flow at the end of the crack gets smaller, and the toughness often goes down. A file is hard, and it snaps.
 
 ::: remark rem:tou-yield-or-crack (Which comes first?)
 A bar without cracks yields at $\sigma_\mathrm{y}$. A crack runs at $K_\mathrm{Ic}$. Both happen at the same stress when
@@ -120,7 +120,7 @@ A rod and a thread, and the crack that each strength tells of. The two pictures 
 Test the idea on the whole row. If the worst crack always took the same share of the thickness $d$, then $\sigma\propto1/\sqrt d$, and the points would lie on a line with the slope $-\tfrac12$. The best line through all twenty has the slope $-0.59$, and without the rod it is $-0.73$. So the threads gain a little more than the idea says. @lab:tou-griffith-fibres lets you find this out yourself.
 
 ::: note {for=history}
-Griffith worked with short pieces of glass in the air of the room, and he saw that threads get weaker when they lie about. A later reader of his table finds it surprising that the strength climbs so smoothly. Threads of glass made with care have either no damage, and then they are strong whatever their thickness, or they have been touched and are weak. Perhaps the old threads had aged [@katz2000]. The rule "thin is strong" is about how much damage there is, and not about a magic of small things.
+Griffith worked with short pieces of glass in the air of the room, and he saw that threads get weaker when they lie about. A later reader of his table finds it surprising that the strength climbs so smoothly. Threads of glass made with care have either no damage, and then they are strong whatever their thickness, or they have been touched and are weak. Perhaps the old threads had aged [@katz2000]. The rule "thin is strong" is about how much damage there is, and not about a power of small things.
 :::
 
 ## A look ahead {#sec:tou-look-ahead}

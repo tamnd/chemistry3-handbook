@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
-<!-- figure m3-04-summary-tou from figs/M3/m3-04-summary-tou.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m3-04-summary-tou", "source": "figs/M3/m3-04-summary-tou.py", "function": "summary", "labels": [], "sha256": "d45e60354e84b5e22c143e4df3f9b18cd4e353065b1704dacddfdcd76d76b6e8", "kind": "drawing", "alt": "Left, a curve of stress against strain with four marks: the slope at the start is stiff, the end of the spring is the yield strength, the highest point is strong, the area below is tough. A small sign beside it says that hard is another test. Right, a plate that is pulled up and down, with a crack of the length two a in its middle, and the equation K equals sigma times the root of pi a below it."}</metadata>
+<!-- figure m3-04-summary-tou from figs/M3/m3-04-summary-tou.py, function summary; fig:tou-summary -->
+<metadata id="m3-figure">{"name": "m3-04-summary-tou", "source": "figs/M3/m3-04-summary-tou.py", "function": "summary", "labels": ["fig:tou-summary"], "sha256": "d45e60354e84b5e22c143e4df3f9b18cd4e353065b1704dacddfdcd76d76b6e8", "kind": "drawing", "alt": "Left, a curve of stress against strain with four marks: the slope at the start is stiff, the end of the spring is the yield strength, the highest point is strong, the area below is tough. A small sign beside it says that hard is another test. Right, a plate that is pulled up and down, with a crack of the length two a in its middle, and the equation K equals sigma times the root of pi a below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

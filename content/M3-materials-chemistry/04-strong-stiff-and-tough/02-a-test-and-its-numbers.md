@@ -48,7 +48,7 @@ For our bar it is 486 MPa. After the top the curve falls, although the machine s
 
 It does not. Look at how we compute the stress: we go on dividing by 43.2 mm², the area before the test. But the neck is thinner. After the test the class measured 29.7 mm² there. The last force was 15,600 N, so the steel in the neck held $15\,600/29.7 = \qty{525}{MPa}$ in its last moment. That is *more* than at the top. The metal got stronger to the end, and the bar got weaker because there was less and less of it.
 
-This is also the reason for the neck. As long as the metal gains strength faster than the bar loses area, each weak place is healed: it stretches a little, becomes stronger, and hands the stretch to its neighbours. At the top the two are equal. After it the thinnest place loses more than it gains, and it has to do all the rest alone.
+This is also the reason for the neck. As long as the metal gains strength faster than the bar loses area, each weak place is healed: it stretches a little, becomes stronger, and hands the stretch to its neighbours. At the top the two are equal. After it the thinnest place loses more than it gains, and all the rest is left to it.
 
 One more number belongs to the test. Put the two halves together again and measure the distance of the marks. It was 50 mm and now it is 66.0 mm. The *elongation* is 32 percent. It tells how much a metal lets itself be stretched before it breaks. Be careful with it, for the neck counts in it. On a longer piece the same neck is a smaller share (@exr:tou-neck-and-length).
 
@@ -95,7 +95,7 @@ Which of them was it? The sheets do not tell, and we do not know. For a good mod
 Compare the two kinds of numbers. The strength needs a force and an area. The force is thousands of newtons, and an error of 10 N does not matter. The modulus needs a stretch of a few hundredths of a millimetre, and an error of a few *thousandths* does. The same class with the same machine gave one number that holds to a few percent and another that is off by half.
 
 ::: remark rem:tou-number-and-material (The number of a test)
-A test gives the number of a bar, on a day, with a gauge and a rule. To make it a number of the *material*, look for three things: several bars, their scatter, and what the error of the smallest measured thing does to the result.
+A test gives what one bar gave, on a day, with a gauge and a rule. To make it something about the *material*, look for three things: several bars, their scatter, and what the error of the smallest measured thing does to the result.
 :::
 
 Even the good number wants some care. The gauge on the bars of steel 1018 stopped near 3 percent, while the marks moved apart by 13 and 14 percent. We think that the necks formed outside the gauge, so it did not see them. If you had only its curve, you would call this steel brittle.

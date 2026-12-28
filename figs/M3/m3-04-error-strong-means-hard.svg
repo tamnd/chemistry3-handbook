@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
-<!-- figure m3-04-error-strong-means-hard from figs/M3/m3-04-error-strong-means-hard.py, function contests; no label -->
-<metadata id="m3-figure">{"name": "m3-04-error-strong-means-hard", "source": "figs/M3/m3-04-error-strong-means-hard.py", "function": "contests", "labels": [], "sha256": "803973177027d3334efe02aae859d948493a776d1cdb5331c083d750884c6472", "kind": "story", "alt": "Two contests between a copper plate and a glass plate. Left, the scratch: a corner of glass draws a groove into the copper, and the glass has no mark. Glass wins. Right, the fall: the copper plate lies on the floor with a dent, and the glass plate lies in pieces. Copper wins."}</metadata>
+<!-- figure m3-04-error-strong-means-hard from figs/M3/m3-04-error-strong-means-hard.py, function contests; fig:tou-error-strong-means-hard -->
+<metadata id="m3-figure">{"name": "m3-04-error-strong-means-hard", "source": "figs/M3/m3-04-error-strong-means-hard.py", "function": "contests", "labels": ["fig:tou-error-strong-means-hard"], "sha256": "803973177027d3334efe02aae859d948493a776d1cdb5331c083d750884c6472", "kind": "story", "alt": "Two contests between a copper plate and a glass plate. Left, the scratch: a corner of glass draws a groove into the copper, and the glass has no mark. Glass wins. Right, the fall: the copper plate lies on the floor with a dent, and the glass plate lies in pieces. Copper wins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

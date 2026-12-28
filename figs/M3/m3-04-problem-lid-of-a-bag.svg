@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure m3-04-problem-lid-of-a-bag from figs/M3/m3-04-problem-lid-of-a-bag.py, function bag; no label -->
-<metadata id="m3-figure">{"name": "m3-04-problem-lid-of-a-bag", "source": "figs/M3/m3-04-problem-lid-of-a-bag.py", "function": "bag", "labels": [], "sha256": "d8f8f516d39ed5322b7ab2221c9308ae818989a5713116e28b89f14e545f834d", "kind": "drawing", "alt": "Left, a closed bag of plastic film with a sealed strip along its top. In the edge of the strip is one small cut, two millimetres deep. Two arrows pull the film apart on both sides of the cut. Right, the cut is shown larger, with its sharp end, and a dashed line shows the way of the tear down through the film."}</metadata>
+<!-- figure m3-04-problem-lid-of-a-bag from figs/M3/m3-04-problem-lid-of-a-bag.py, function bag; fig:tou-problem-lid-of-a-bag -->
+<metadata id="m3-figure">{"name": "m3-04-problem-lid-of-a-bag", "source": "figs/M3/m3-04-problem-lid-of-a-bag.py", "function": "bag", "labels": ["fig:tou-problem-lid-of-a-bag"], "sha256": "d8f8f516d39ed5322b7ab2221c9308ae818989a5713116e28b89f14e545f834d", "kind": "drawing", "alt": "Left, a closed bag of plastic film with a sealed strip along its top. In the edge of the strip is one small cut, two millimetres deep. Two arrows pull the film apart on both sides of the cut. Right, the cut is shown larger, with its sharp end, and a dashed line shows the way of the tear down through the film."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
