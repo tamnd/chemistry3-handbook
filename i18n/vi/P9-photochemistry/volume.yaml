@@ -1,0 +1,35 @@
+code: P9
+title: Quang hoá học
+description: >-
+  Chiếc lá, trang báo cũ và con mắt của bạn có một điều chung. Mỗi thứ nhận một photon, và một phản ứng bắt đầu. Một photon của ánh sáng xanh lam mang năng lượng lớn gấp khoảng một trăm lần một cú đẩy của hơi ấm, và nó trao tất cả cho một phân tử. Trong tập này bạn đi theo năng lượng ấy. Nó trở lại thành ánh sáng, biến thành nhiệt, nhảy sang phân tử bên cạnh, hoặc cắt đứt và tạo ra các liên kết, và các lối ra ấy chạy đua với nhau. Bạn vẽ tấm bản đồ của chúng một lần và dùng nó trong mười bốn chương. Bạn học vì sao phần lớn sự phát sáng tắt sau vài phần tỉ giây mà có những sự phát sáng kéo dài nhiều phút, một đường thẳng đo được phân biệt một va chạm với một cặp như thế nào, và vì sao một phân tử kích thích là một phân tử mới, có độ mạnh acid của riêng nó. Bạn đếm photon, và bạn thấy một con số nổi tiếng thay đổi một phần mười vì chất chuẩn của nó đã dịch đi. Rồi bạn ra ngoài trời, đến với ozone trong không khí, với phim ảnh và các chất xúc tác, và với chiếc lá xanh đã mở đầu tất cả. Một câu hỏi trở lại trong mỗi chương: trong một trăm photon, bao nhiêu photon đã làm được việc? Tập này đếm và giải thích. Nó không đưa ra công thức pha chế nào và không cho lời khuyên nào về da, nắng hay thuốc.
+slug: photochemistry
+level: undergraduate
+year: 4
+budget: 645                      # đếm trong bản nháp của cả tập; các phần nằm trong kế hoạch, Mục 2.3
+prerequisites: [P4, P5]
+math3: []
+phys3: []
+cas: [74]
+units: SI
+lean_lib: P9
+thermo: codata
+status: draft                    # chưa có người nào đọc tập này
+chapters:
+  - 01-the-meal-of-light
+  - 02-a-map-after-the-flash
+  - 03-the-glow
+  - 04-forbidden-afterglow
+  - 05-counting-the-photons
+  - 06-putting-out-the-light
+  - 07-energy-that-jumps
+  - 08-excited-molecules-are-new-molecules
+  - 09-bonds-that-turn
+  - 10-bonds-that-break
+  - 11-rings-from-light
+  - 12-air-in-the-sun
+  - 13-light-as-a-tool
+  - 14-the-green-machine
+source: content/P9-photochemistry/volume.yaml
+source_hash: dc59fd79
+translator: agent:vi-2026-12
+reviewed_by: ""
