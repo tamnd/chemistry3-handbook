@@ -12,7 +12,7 @@ $$ \ce{C8H10 + 3 O2 -> C8H6O4 + 2 H2O} $$ {#eq:btx-acid}
 
 This acid joins with ethylene glycol, which comes from ethene (@sec:fed-seven-names). Acid group and alcohol group give an ester and one molecule of water. Both molecules have two hands, and so the chain goes on and on. The chain is *PET*, a polyester. The arrows of this step are in Volume O2 (@sec:acy-bottle), and the chains in the bottle were counted in Volume M1 (@ex:btl-chains-in-a-bottle).
 
-$$ \ce{$n$ C8H6O4 + $n$ C2H6O2 -> (C10H8O4)_{$n$} + $2n$ H2O} $$ {#eq:btx-pet}
+$$ n\,\ce{C8H6O4} + n\,\ce{C2H6O2} \longrightarrow (\ce{C10H8O4})_n + 2n\,\ce{H2O} $$ {#eq:btx-pet}
 
 ::: figure fig:btx-acid-and-glycol {fig=t4-11-acid-and-glycol width=1}
 One unit of the chain. The acid is in green, the glycol in blue. Two molecules of water leave for each unit.

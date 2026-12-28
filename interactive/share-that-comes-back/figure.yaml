@@ -50,6 +50,6 @@ checks:
   - in: {loss: 30, rounds: 3}
     out: {still: 34.3, fresh: 30, times: 3.3333333333333335, say: some}
   - in: {loss: 90, rounds: 10}
-    out: {still: 1e-08, fresh: 90, times: 1.1111111111111112, say: little}
+    out: {still: 0.00000001, fresh: 90, times: 1.1111111111111112, say: little}
   - in: {loss: 5, rounds: 1}
     out: {still: 95.0, fresh: 5, times: 20.0, say: much}

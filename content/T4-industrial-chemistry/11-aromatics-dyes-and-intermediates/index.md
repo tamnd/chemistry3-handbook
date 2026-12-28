@@ -12,7 +12,7 @@ Now look one step deeper (@fig:btx-opening-shirt-bottle-pill). The shirt is a po
 
 Volume O2 showed how a chemist puts a group on such a ring, in a flask, in grams. A year has 52 weeks, and the world wears out shirts in every one of them. So here is the question of this chapter: **how is a molecule built by the thousand tonnes?**
 
-You may expect an answer like this: as in the flask, with larger flasks. That is not how it goes. A large plant builds very little. It takes a mixture that a furnace gives, sorts it, and turns the wrong molecules into the right ones, round after round.
+You may expect an answer like this: as in the flask, with larger flasks. That is not how it goes. A large plant builds little. It takes a mixture that a furnace gives, sorts it, and turns the wrong molecules into the right ones, round after round.
 
 ::: figure fig:btx-three-views-para-xylene {fig=t4-11-three-views-para-xylene width=1}
 Para-xylene in three views: a tank at a plant, slim molecules side by side in a crystal, and the formula.

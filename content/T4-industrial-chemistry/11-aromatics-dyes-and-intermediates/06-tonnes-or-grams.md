@@ -32,9 +32,7 @@ Then ask the other question: waste for each *use*. A bottle weighs 25 g. With an
 
 So a large E factor does not say that a chemist was careless. It says that there is room. Sheldon's own table made the medicine firms count, and some have cut their waste a great deal since (@fig:cta-ladder-of-e).
 
-::: note {for=everybody}
-A kilogram of waste is not the same as another kilogram of waste. Salt water is not a solvent, and a solvent is not a poison. The E factor counts them all alike. It is a first question and not the last one.
-:::
+> **Not all waste is alike.** A kilogram of waste is not the same as another kilogram of waste. Salt water is not a solvent, and a solvent is not a poison. The E factor counts them all alike. It is a first question and not the last one.
 
 ## Where a product goes when it grows old {#sec:btx-grow-old}
 

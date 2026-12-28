@@ -54,7 +54,7 @@ Now the para is out. What is left is mostly meta-xylene, which hardly anybody wa
 
 No. The rest goes over a catalyst that lets methyl groups move round the ring. The three isomers turn into each other until they are at equilibrium. And at equilibrium there is para again.
 
-How much? You can almost see it. Hold the first methyl group still. Then there are two places for ortho, two for meta and one for para. If all places were equally good, para would hold one part in five, or 20 percent. They are not quite equal. In ortho the two groups press on each other, so ortho loses a little. We computed the shares from the measured heats and entropies of the three gases [@linstrom2026]. Para gets 23 to 24 percent, anywhere between room temperature and 800 K. Hot or cold hardly matters, because the three energies lie so close together.
+How much? You can almost see it. Hold the first methyl group still. Then there are two places for ortho, two for meta and one for para. If all places were equally good, para would hold one part in five, or 20 percent. They are not equal. In ortho the two groups press on each other, so ortho loses a little. We computed the shares from the measured heats and entropies of the three gases [@linstrom2026]. Para gets 23 to 24 percent, anywhere between room temperature and 800 K. Hot or cold hardly matters, because the three energies lie so close together.
 
 ::: figure fig:btx-three-xylenes-in-a-circle {fig=t4-11-three-xylenes-in-a-circle width=1}
 Sort, take out, turn, and sort again. Fresh feed comes in on the left, and only para-xylene leaves.

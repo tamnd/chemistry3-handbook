@@ -19,7 +19,7 @@ A plant makes 300,000 t of phenol a year by the cumene process.
 
 - *(a)* How much propanone comes with it?
 - *(b)* A tank truck takes 25 t. How many trucks of propanone leave on each day of the year?
-- *(c)* Half of the propanone goes to a neighbour who makes bisphenol A. Each tonne of it takes 0.82 t of phenol and 0.25 t of propanone. How much bisphenol A can the neighbour make, and how much phenol does that take? What do you notice?
+- *(c)* Half of the propanone goes to a neighbour who makes bisphenol A. Each tonne of it takes 0.825 t of phenol and 0.254 t of propanone. How much bisphenol A can the neighbour make, and how much phenol does that take? What do you notice?
 :::
 
 ::: exercise exr:btx-million-bottles {level=1 kind=computation}

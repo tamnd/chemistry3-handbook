@@ -18,9 +18,7 @@ A dye as two halves and a bridge. The halves here have no other groups. A real d
 
 How the halves are made and joined we do not tell in this volume, for two reasons. Volume O2 has shown the arrows of the last step (@fig:dzn-coupling), and that is all you need to understand it. And some of the halves are poisons. Congo red can cause cancer, and so the makers of cloth gave it up long ago [@wikipediacongored2026].
 
-::: note {for=everybody}
-Some azo dyes can break at the bridge and give back a half. Since 2003 the European Union forbids goods for the shops that contain one of the listed halves, and only a few dyes were hit by this [@wikipediaazodye2026]. A dye is not harmful because it is an azo dye. It depends on the halves. You eat some azo dyes in sweets.
-:::
+> **What the law asks.** Some azo dyes can break at the bridge and give back a half. Since 2003 the European Union forbids goods for the shops that contain one of the listed halves, and only a few dyes were hit by this [@wikipediaazodye2026]. A dye is not harmful because it is an azo dye. It depends on the halves. You eat some azo dyes in sweets.
 
 ## A longer row takes a longer wave {#sec:btx-longer}
 
@@ -63,9 +61,7 @@ Now fit the keys. @fig:btx-how-a-dye-holds shows four.
 
 The fourth key has a price. Water has OH groups too. So a part of the reactive dye grips the water instead of the cloth, is no use to anybody, and has to be washed out [@wikipediareactivedye2026]. This is why colouring cotton takes so much clean water and gives back so much coloured water. It is a true reaction with a true side reaction, and you can write its selectivity (@def:rxb-selectivity).
 
-::: note {for=everybody}
-In Volume F6 you dyed cloth with tea, and a mordant helped it to hold (@def:dye-mordant, @fig:dye-why-holds). A mordant is a fifth key: a metal ion that holds the fibre with one hand and the dye with the other.
-:::
+> **A fifth key.** In Volume F6 you dyed cloth with tea, and a mordant helped it to hold (@def:dye-mordant, @fig:dye-why-holds). A mordant is a fifth key: a metal ion that holds the fibre with one hand and the dye with the other.
 
 ::: figure fig:btx-check-which-fibre {fig=t4-11-check-which-fibre width=1}
 Three dyes without names. Look at the charge, the length and the hook.

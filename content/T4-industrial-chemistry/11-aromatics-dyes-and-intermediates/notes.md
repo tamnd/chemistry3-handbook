@@ -8,13 +8,13 @@ Three kinds of numbers stand in this chapter.
 
 *Computed.* All masses for one tonne and for one bottle come from the equations and the atomic weights, as if nothing were lost. The shares of the xylenes at equilibrium come from measured heats and entropies [@linstrom2026]. The tree of benzene is computed from a report on the products [@doebtx2000].
 
-*Invented.* All prices are ours, and so are the cost of 95 for a tonne of cumene, the saving of 10 percent for each doubling, the two E factors of the bottle and the tablet, the weight of the old bottle, the solvent for one tonne of acid, and the two curves of the problem on dyes. The six dots in @fig:btx-waste-and-tonnes were placed by us.
+*Invented.* All prices are ours, and so is the cost of 95 for a tonne of cumene. The saving of 10 percent for each doubling is ours too, and the two E factors of the bottle and the tablet. We also chose the weight of the old bottle, the solvent for one tonne of acid, and the two curves of the problem on dyes. The six dots in @fig:btx-waste-and-tonnes were placed by us.
 
 *From others.* Boiling and melting points come from one table [@linstrom2026]. How plants part the xylenes comes from three articles [@roos2024; @perezbotella2022; @li2026xylene]. The boxes for tonnes and waste are those of Sheldon [@sheldon2018].
 
 ## What we did not open
 
-The histories of the cumene process and of Congo red, the four kinds of dyes, the tonnes of PET and of nylon and the count of the bottles rest on pages of an encyclopedia. We did not open the papers behind them. The page on recycling gives numbers for 2018, and the shares have changed since.
+Some parts rest on pages of an encyclopedia: the histories of the cumene process and of Congo red, the four kinds of dyes, the tonnes of PET and nylon, and the count of the bottles. We did not open the papers behind them. The page on recycling gives numbers for 2018, and the shares have changed since.
 
 A good open source for the E factor of one particular plant for terephthalic acid or phenol was not found.
 
@@ -22,7 +22,7 @@ For the three wrong ideas we found no study.
 
 ## What we left out
 
-How the halves of an azo dye are made is not in this chapter, and neither are the temperatures, the pressures and the catalysts of the plants for cumene, phenol and the acid. Some of the halves cause cancer, and the way to phenol passes a dangerous peroxide. You can follow the balance, the price and the colour without these numbers.
+How the halves of an azo dye are made is not in this chapter. The temperatures, the pressures and the catalysts of the plants for cumene, phenol and the acid are not in it either. Some of the halves cause cancer, and the way to phenol passes a dangerous peroxide. You can follow the balance, the price and the colour without these numbers.
 
 Dyes that are made insoluble in the fibre, such as indigo, are in Volume F6 and in Chapter 1. Pigments are left out.
 
@@ -48,8 +48,8 @@ Old books on dyes sort them by the way they hold, and new ones sort them by the 
 
 ## Talk about it
 
-1. A deposit of 25 cents brings back more bottles than any machine. Why do some countries have none? Who would be against it, and with which reasons?
-2. Congo red was sold for decades before it was known what it does. Whose task is it to ask, before a new dye is sold?
+1. A deposit on the bottle brings back more bottles than any machine. Why do some countries have none? Who would be against it, and with which reasons?
+2. Some dyes were sold first, and their harm was learned later. Whose task is it to ask, before a new dye is sold?
 3. A firm can sell propanone for a new use, cheap and in large amounts. Is it good to look for uses because something is left over?
 
 And one thing to show. Hang three small pieces of old cloth at the board: wool, cotton, polyester. Ask the class which key of @fig:btx-how-a-dye-holds fits each of them.
