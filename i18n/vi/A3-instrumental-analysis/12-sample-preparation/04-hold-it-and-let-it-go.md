@@ -1,7 +1,7 @@
 ---
 title: Giữ lại rồi thả ra
 source: content/A3-instrumental-analysis/12-sample-preparation/04-hold-it-and-let-it-go.md
-source_hash: 0b8ff48d
+source_hash: 53a45e7e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ Cái ống nhận X vào, được rửa, rồi trả X ra. Mỗi việc trong b
 95 phần trăm X được giữ lại. Bước rửa để lại 90 phần trăm của chỗ ấy. Chất lỏng cuối cùng lấy ra 98 phần trăm của chỗ vẫn còn. Độ thu hồi của cả chuỗi là bao nhiêu?
 
 Mỗi bước chỉ nhận được cái mà bước trước để lại. Vậy các độ thu hồi nhân với nhau:
-$$ R = R_1 R_2 R_3 = 0.95 \times 0.90 \times 0.98 = 0.838 . $$ {#eq:pre-chain}
+$$ R = R_1 R_2 R_3 = \qty{0.95}{} \times \qty{0.90}{} \times \qty{0.98}{} = \qty{0.838}{} . $$ {#eq:pre-chain}
 
 Nếu báo cáo tìm thấy 4,2 µg/L và không ai hiệu chỉnh thì thật ra đã có $4{,}2/0{,}838 = 5{,}0$ µg/L.
 

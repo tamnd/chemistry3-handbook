@@ -1,7 +1,7 @@
 ---
 title: Đường dài đến lọ nhỏ
 source: content/A3-instrumental-analysis/12-sample-preparation/01-the-long-way-to-the-vial.md
-source_hash: cbe8faa7
+source_hash: 1b9524cc
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Trở lại với bao trà. Phòng thí nghiệm đã tìm độ phân tán củ
 ::: example ex:pre-which-step (Bước nào quyết định?)
 Bốn phần không biết gì về nhau, nên các bình phương của chúng cộng lại (@eq:sca-squares-add):
 
-$$ s = \sqrt{5^2 + 2^2 + \qty{0.5}{}^2 + \qty{0.2}{}^2} = \sqrt{\qty{29.29}{}} = 5.41 \text{ phần trăm.} $$
+$$ s = \sqrt{5^2 + 2^2 + \qty{0.5}{}^2 + \qty{0.2}{}^2} = \sqrt{\qty{29.29}{}} = \qty{5.41}{} \text{ phần trăm.} $$
 
 Bây giờ trên bàn có ba lời chào hàng, giá như nhau.
 

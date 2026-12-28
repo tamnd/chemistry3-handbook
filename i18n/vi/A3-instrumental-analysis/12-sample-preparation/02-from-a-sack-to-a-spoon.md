@@ -1,7 +1,7 @@
 ---
 title: Từ cái bao đến cái thìa
 source: content/A3-instrumental-analysis/12-sample-preparation/02-from-a-sack-to-a-spoon.md
-source_hash: 507b1177
+source_hash: 70843007
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Ba thìa ở @fig:pre-three-spoons không khớp nhau, mà không ai làm sai g�
 Trong một trăm hạt có một hạt sẫm. Độ phân tán của một thìa 1000 hạt là bao nhiêu, và của một thìa 10 000 hạt?
 
 Ở thìa thứ nhất ta dự đoán có mười hạt sẫm, và
-$$ \sqrt{\frac{0.99}{10}} = 0.31 . $$
+$$ \sqrt{\frac{\qty{0.99}{}}{10}} = \qty{0.31}{} . $$
 Ở thìa thứ hai ta dự đoán có một trăm, và $\sqrt{0{,}99/100} = 0{,}10$. Vậy thìa thứ nhất có sai số 31 phần trăm, thìa thứ hai 10 phần trăm.
 
 *Có hợp lí không?* Số hạt gấp mười thì sai số nhỏ đi $\sqrt{10} = 3{,}2$ lần. Hãy so với những giọt mưa trên hai mái nhà, hay với các photon của một ngọn đèn yếu. Thứ gì đến thành từng cái một cũng phân tán theo căn bậc hai của số lượng.
