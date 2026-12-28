@@ -1,0 +1,1 @@
+- Changed: T3 Chapter 11 says how sure its own count for two dryers with nothing in common is (21 of 100 from smooth hills, 26 from the inputs of the report), and that the counts of the report were found again.
