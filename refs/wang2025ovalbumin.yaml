@@ -1,0 +1,14 @@
+key: wang2025ovalbumin
+type: article
+authors: ["Lifeng Wang", "Rongcheng Li", "Siyi Lv", "Yulin Liu", "Shuaifu Fang", "Jingnan Zang", "Mingmin Qing", "Yujie Chi"]
+title: "The Thermodynamic and Gelation Properties of Ovalbumin and Lysozyme"
+journal: "Gels"
+volume: "11"
+year: 2025
+pages: "470"
+doi: 10.3390/gels11060470
+accessed: 2026-12-27
+open: true
+note: "Open, CC BY. Read in part: the heating of the two proteins, once and a second time, and with salt."
+uses:
+  E3/04: "Lysozyme folds back after heating and ovalbumin does not."

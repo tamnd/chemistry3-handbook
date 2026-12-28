@@ -206,13 +206,13 @@ $$ \frac{a}{w(1-a)} = \frac{1 - a + Ca}{w_0C} = \frac{1}{w_0C} + \frac{C-1}{w_0C
 :::
 
 ::: answer exr:jam-bag-of-crisps
-1. 96 g, with 2.9 g per 100 g. 2. About 0.06. 3. About 8.5 g. 4. About 410 g. 5. No.
+1. 96 g, with 3.0 g per 100 g. 2. About 0.06. 3. About 8.5 g. 4. About 410 g. 5. No.
 :::
 
 ::: solution exr:jam-bag-of-crisps
-1. $100 - 34 - 1.9 = 64$ g in 100 g, so 96 g in the bag. The water is $1.5 \times 1.9 = 2.8$ g, and this is 2.9 g per 100 g of this matter.
-2. The curve gives 2.9 g at an activity of about 0.06.
-3. At 0.60 the curve gives 11.8 g per 100 g, so $0.96 \times 11.8 = 11.3$ g. Of these 2.8 are there already. The bag takes up about 8.5 g.
+1. $100 - 34 - 1.9 = 64$ g in 100 g, so 96 g in the bag. The water is $1.5 \times 1.9 = 2.9$ g, and this is 3.0 g per 100 g of this matter.
+2. The curve gives 3.0 g at an activity of about 0.06.
+3. At 0.60 the curve gives 11.8 g per 100 g, so $0.96 \times 11.8 = 11.3$ g. Of these 2.9 are there already. The bag takes up about 8.5 g.
 4. $30 \times 23.0 \times 0.60 = 414$ g.
 5. No. The bag takes 2 percent of it, and the humidity falls from 60 to about 59 percent. In a closed tin of 5 L the air has only $0.005 \times 23.0 \times 0.60 = 0.07$ g of vapour. The crisps take nearly all of it and do not notice. This is why a closed tin helps, and why it does not help to close it with a slice of bread inside.
 

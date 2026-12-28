@@ -1,0 +1,11 @@
+key: bionumberstf2026
+type: web
+title: "Cell Biology by the Numbers: What are the copy numbers of transcription factors?"
+publisher: "BioNumbers"
+year: 2026
+url: https://book.bionumbers.org/what-are-the-copy-numbers-of-transcription-factors/
+accessed: 2026-12-27
+open: true
+note: "About ten whole repressors in a cell, about 10 nmol/L, and about 90 percent of them on other places of the DNA."
+uses:
+  B3/10: "The number of repressors in a common cell."

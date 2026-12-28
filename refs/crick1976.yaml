@@ -1,0 +1,14 @@
+key: crick1976
+type: article
+authors: ["F H Crick"]
+title: "Linking numbers and nucleosomes"
+journal: "Proceedings of the National Academy of Sciences"
+volume: "73"
+issue: "8"
+year: 1976
+pages: "2639-2643"
+doi: 10.1073/pnas.73.8.2639
+open: true
+note: "Only the summary was read, not the article."
+uses:
+  B3/03: "Linking number, twist and writhe explained for DNA."

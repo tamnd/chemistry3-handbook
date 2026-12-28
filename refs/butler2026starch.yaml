@@ -1,0 +1,16 @@
+key: butler2026starch
+type: article
+authors: [Victoria Butler, Saheda Tamanna, Ian J. Tetlow]
+title: "Solving the Insoluble: Regulation of α-Polyglucan Solubility and Functionality in Nature"
+journal: Molecules
+volume: 31
+number: 19
+pages: "3453"
+year: 2026
+doi: 10.3390/molecules31193453
+url: https://doi.org/10.3390/molecules31193453
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read in the open text for one sentence: chains of amylopectin of 10 to 12 units form left-handed double helices without free water."
+uses:
+  E3/02: "The way in which the double helix of starch turns."

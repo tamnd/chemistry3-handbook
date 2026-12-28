@@ -1,0 +1,13 @@
+key: freeland1998
+type: article
+authors: ["Stephen J. Freeland", "Laurence D. Hurst"]
+title: "The Genetic Code Is One in a Million"
+journal: "Journal of Molecular Evolution"
+volume: "47"
+year: 1998
+pages: "238-248"
+doi: 10.1007/PL00006381
+open: false
+note: "The abstract was read."
+uses:
+  B3/08: "One table of chance in a million does better, with weights for the kinds of errors."

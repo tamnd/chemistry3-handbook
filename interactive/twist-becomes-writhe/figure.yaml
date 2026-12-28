@@ -1,0 +1,64 @@
+# B3, chapter 3. A ring of 5250 pairs has 5250/10.5 = 500 turns at rest. Of its missing turns, c sit in the coil: Wr = -c, one for each crossing of a slim coil, and the
+# twist is Tw = Lk + c. When one strand is cut, the turns come back and the ring is at rest. The colour says how far the twist is from 500.
+inputs:
+  - key: m
+    label: {en: "Missing turns", vi: "Số vòng còn thiếu"}
+    min: 0
+    max: 4
+    step: 1
+    start: 3
+  - key: c
+    label: {en: "Crossings of the coil", vi: "Số chỗ vòng tự bắt chéo"}
+    min: 0
+    max: 4
+    step: 1
+    start: 0
+  - key: cut
+    label: {en: "Strands: 0 both whole, 1 one is cut", vi: "Hai mạch: 0 còn nguyên, 1 một mạch bị cắt"}
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: lk
+    label: {en: "Linking number Lk", vi: "Số liên kết vòng Lk"}
+    digits: 0
+  - key: tw
+    label: {en: "Twist Tw", vi: "Số vòng xoắn Tw"}
+    digits: 0
+  - key: wr
+    label: {en: "Writhe Wr", vi: "Số vòng siêu xoắn Wr"}
+    digits: 0
+say:
+  rest:
+    en: "The ring is at rest: 500 turns, and it lies open."
+    vi: "Vòng đang nghỉ: có 500 vòng xoắn và nằm mở."
+  twist:
+    en: "All missing turns sit in the twist. The helix is strained. Now give the ring some crossings."
+    vi: "Mọi vòng còn thiếu đều nằm trong phần xoắn. Chuỗi xoắn bị căng. Giờ hãy cho vòng tự bắt chéo vài chỗ."
+  shared:
+    en: "Part of the missing turns has gone to the coil. Lk is the same as before."
+    vi: "Một phần số vòng thiếu đã chuyển sang phần siêu xoắn. Lk vẫn như trước."
+  coil:
+    en: "All missing turns are in the coil. The helix has its 500 turns again, and Lk has not moved."
+    vi: "Mọi vòng thiếu đều nằm trong phần siêu xoắn. Chuỗi xoắn lại có đủ 500 vòng, còn Lk không đổi."
+  tight:
+    en: "Now the coil has taken more than was missing. The helix is wound too tight, and this costs energy too."
+    vi: "Giờ phần siêu xoắn đã lấy nhiều hơn số vòng thiếu. Chuỗi xoắn bị vặn quá chặt, và việc này cũng tốn năng lượng."
+  cut:
+    en: "One strand is cut, and its end can turn round the other strand. The missing turns come back, and the coil opens."
+    vi: "Một mạch bị cắt nên đầu của nó quay được quanh mạch kia. Những vòng thiếu trở lại, và phần siêu xoắn mở ra."
+# Done again by hand: Lk = Tw + Wr in every line.
+checks:
+  - in: {m: 3, c: 0, cut: 0}
+    out: {lk: 497.0, tw: 497.0, wr: 0.0, say: twist}
+  - in: {m: 3, c: 1, cut: 0}
+    out: {lk: 497.0, tw: 498.0, wr: -1.0, say: shared}
+  - in: {m: 3, c: 3, cut: 0}
+    out: {lk: 497.0, tw: 500.0, wr: -3.0, say: coil}
+  - in: {m: 0, c: 0, cut: 0}
+    out: {lk: 500.0, tw: 500.0, wr: 0.0, say: rest}
+  - in: {m: 1, c: 4, cut: 0}
+    out: {lk: 499.0, tw: 503.0, wr: -4.0, say: tight}
+  - in: {m: 4, c: 2, cut: 1}
+    out: {lk: 500.0, tw: 500.0, wr: 0.0, say: cut}

@@ -1,0 +1,13 @@
+key: bell2000
+type: article
+authors: ["Charles E. Bell", "Mitchell Lewis"]
+title: "A closer view of the conformation of the Lac repressor bound to operator"
+journal: "Nature Structural Biology"
+volume: "7"
+year: 2000
+pages: "209-214"
+doi: 10.1038/73317
+open: false
+note: "Only the abstract was read."
+uses:
+  B3/10: "What is in the crystal: a protein with two chains, a symmetric piece of DNA and a small molecule that makes it hold."

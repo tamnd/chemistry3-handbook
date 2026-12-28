@@ -1,0 +1,51 @@
+# B3, chapter 8. The first 24 letters of the message of insulin (data/B3/insulin-gene), with new letters that are invented. The still picture is figs/B3/b3-08-one-two-three-in.py.
+inputs:
+  - key: letters
+    label: {en: "Letters put in", vi: "Số chữ chèn vào"}
+    min: 0
+    max: 4
+    step: 1
+    start: 1
+  - key: gap
+    label: {en: "Old letters between two new ones", vi: "Số chữ cũ giữa hai chữ mới"}
+    min: 1
+    max: 5
+    step: 1
+    start: 4
+readout:
+  - key: read
+    label: {en: "Words that are read", vi: "Số từ được đọc"}
+    digits: 0
+  - key: old
+    label: {en: "Words that say what they said before", vi: "Số từ vẫn nói như cũ"}
+    digits: 0
+say:
+  none:
+    en: "This is the message as it was. Put one letter in."
+    vi: "Đây là bản tin ban đầu. Hãy chèn vào một chữ."
+  one:
+    en: "One letter came in. Only the first word stays. How many letters do you need until the old words come back?"
+    vi: "Một chữ đã chèn vào. Chỉ từ đầu tiên còn như cũ. Cần bao nhiêu chữ để các từ cũ trở lại?"
+  two:
+    en: "Two letters are in. The text behind them is cut in the third way, and it says something new again."
+    vi: "Đã có hai chữ chèn vào. Phần văn bản phía sau bị cắt theo cách thứ ba, và lại nói điều khác."
+  three:
+    en: "Three letters are in, and behind the third one all words are the old ones. Move the gap: what happens to the part in between?"
+    vi: "Đã có ba chữ chèn vào, và sau chữ thứ ba mọi từ đều là từ cũ. Hãy đổi khoảng cách: đoạn ở giữa ra sao?"
+  four:
+    en: "Four letters do the same as one. The old words are gone again."
+    vi: "Bốn chữ cho kết quả như một chữ. Các từ cũ lại mất."
+# By hand: 24 + 3 = 27 letters are nine words; with a gap of 4 the third new letter is letter 15, so the words 6 to 9 are old ones, and the first word too.
+checks:
+  - in: {letters: 0, gap: 4}
+    out: {read: 8, old: 8, say: none}
+  - in: {letters: 1, gap: 4}
+    out: {read: 8, old: 1, say: one}
+  - in: {letters: 2, gap: 2}
+    out: {read: 8, old: 1, say: two}
+  - in: {letters: 3, gap: 4}
+    out: {read: 9, old: 5, say: three}
+  - in: {letters: 3, gap: 1}
+    out: {read: 9, old: 7, say: three}
+  - in: {letters: 4, gap: 1}
+    out: {read: 9, old: 1, say: four}

@@ -662,7 +662,7 @@
   term:
     en: supercoiling
     vi: sự siêu xoắn
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/01-a-ring-that-cannot-lie-flat
   prerequisites: [double-helix]
 - id: linking-number
   term:
@@ -670,7 +670,7 @@
     vi: số liên kết vòng
   forms:
     en: [linking numbers]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/02-a-number-that-stays
   prerequisites: [dna-supercoiling]
 - id: topoisomerase
   term:
@@ -678,7 +678,7 @@
     vi: topoisomerase
   forms:
     en: [topoisomerases]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/02-a-number-that-stays
   prerequisites: [linking-number, enzyme]
 - id: histone
   term:
@@ -686,7 +686,7 @@
     vi: histone
   forms:
     en: [histones]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/03-a-bead-of-protein
   prerequisites: [protein]
 - id: nucleosome
   term:
@@ -694,19 +694,19 @@
     vi: nucleosome
   forms:
     en: [nucleosomes]
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/03-a-bead-of-protein
   prerequisites: [histone, double-helix]
 - id: chromatin
   term:
     en: chromatin
     vi: chất nhiễm sắc
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/04-beads-loops-and-a-crowd
   prerequisites: [nucleosome]
 - id: dna-methylation
   term:
     en: DNA methylation
     vi: sự methyl hoá DNA
-  home: B3/03-packing-two-metres
+  home: B3/03-packing-two-metres/05-small-marks
   prerequisites: [double-helix]
 - id: dna-replication
   term:
@@ -870,7 +870,7 @@
   term:
     en: genetic code
     vi: mã di truyền
-  home: B3/08-the-genetic-code
+  home: B3/08-the-genetic-code/01-sixteen-is-too-few
   prerequisites: [messenger-rna, amino-acid]
 - id: codon
   term:
@@ -878,7 +878,7 @@
     vi: codon
   forms:
     en: [codons]
-  home: B3/08-the-genetic-code
+  home: B3/08-the-genetic-code/01-sixteen-is-too-few
   prerequisites: [genetic-code]
 - id: reading-frame
   term:
@@ -886,7 +886,7 @@
     vi: khung đọc
   forms:
     en: [reading frames]
-  home: B3/08-the-genetic-code
+  home: B3/08-the-genetic-code/02-no-commas
   prerequisites: [codon]
 - id: transfer-rna
   term:
@@ -894,7 +894,7 @@
     vi: RNA vận chuyển
   forms:
     en: [transfer RNAs]
-  home: B3/08-the-genetic-code
+  home: B3/08-the-genetic-code/04-the-molecule-with-two-names
   prerequisites: [codon]
 - id: translation-biology
   term:
@@ -926,7 +926,7 @@
   term:
     en: gene regulation
     vi: sự điều hoà gen
-  home: B3/10-switches
+  home: B3/10-switches/01-who-noticed
   prerequisites: [transcription]
 - id: repressor
   term:
@@ -934,7 +934,7 @@
     vi: protein ức chế phiên mã
   forms:
     en: [repressors]
-  home: B3/10-switches
+  home: B3/10-switches/01-who-noticed
   prerequisites: [gene-regulation, promoter]
 - id: operon
   term:
@@ -942,7 +942,7 @@
     vi: operon
   forms:
     en: [operons]
-  home: B3/10-switches
+  home: B3/10-switches/01-who-noticed
   prerequisites: [gene-regulation]
 - id: restriction-enzyme
   term:

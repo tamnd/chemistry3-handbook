@@ -1,0 +1,13 @@
+key: razomejia2018
+type: article
+authors: ["Manuel Razo-Mejia", "Stephanie L. Barnes", "Nathan M. Belliveau", "Griffin Chure", "Tal Einav", "Mitchell Lewis", "Rob Phillips"]
+title: "Tuning Transcriptional Regulation through Signaling: A Predictive Theory of Allosteric Induction"
+journal: "Cell Systems"
+volume: "6"
+year: 2018
+pages: "456-469.e10"
+doi: 10.1016/j.cels.2018.02.004
+open: true
+note: "Read in parts: the model, the counts of repressors with their scatter, the energies, the 4.6 million places and the two constants of the sugar. CC BY 4.0. The data are in the repository of the authors under the MIT licence."
+uses:
+  B3/10: "The measured shares, the energies and the model with two shapes."

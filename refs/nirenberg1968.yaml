@@ -1,0 +1,12 @@
+key: nirenberg1968
+type: web
+authors: ["Marshall Nirenberg"]
+title: "The Genetic Code. Nobel Lecture, December 12, 1968"
+publisher: "The Nobel Foundation"
+year: 1968
+url: "https://www.nobelprize.org/uploads/2018/06/nirenberg-lecture.pdf"
+accessed: 2026-12-28
+open: true
+note: "Read in parts: the message of U, the mixtures, the triplets on a filter, and the part on reliability."
+uses:
+  B3/08: "How the words were found, told by one of those who found them."

@@ -1,0 +1,57 @@
+# T3, chapter 2. The air of a room of 50 m3 with a leak, from clean air, during a shift of eight hours.
+# c(t) = G / (n V) (1 - exp(-n t)). The limit is 25 mg/m3. The still picture is figs/T3/t3-02-hzx-room-fills.py.
+inputs:
+  - key: leak
+    label: {en: "Leak: grams of vapour in one hour", vi: "Rò rỉ: số gam hơi trong một giờ"}
+    min: 0.2
+    max: 5
+    step: 0.2
+    start: 1
+  - key: change
+    label: {en: "Changes of air in one hour", vi: "Số lần thay không khí trong một giờ"}
+    min: 0.5
+    max: 6
+    step: 0.5
+    start: 2
+readout:
+  - key: steady
+    label: {en: "Where the air stands still", vi: "Mức mà không khí dừng lại"}
+    unit: "mg/m³"
+    digits: 1
+  - key: quotient
+    label: {en: "Hazard quotient there", vi: "Thương số nguy hại ở mức đó"}
+    unit: ""
+    digits: 2
+  - key: ninety
+    label: {en: "Time to 90 percent of it", vi: "Thời gian để đạt 90 phần trăm"}
+    unit: "hours"
+    digits: 1
+  - key: end
+    label: {en: "In the air after eight hours", vi: "Trong không khí sau tám giờ"}
+    unit: "mg/m³"
+    digits: 1
+say:
+  below:
+    en: "The mean of the room stays below half of the limit. Beside the leak there is more."
+    vi: "Trung bình của cả phòng dưới một nửa giới hạn. Ngay cạnh chỗ rò thì cao hơn."
+  near:
+    en: "The mean of the room is below the limit, but close. Beside the leak it can be above."
+    vi: "Trung bình của cả phòng dưới giới hạn nhưng đã gần. Ngay cạnh chỗ rò có thể vượt."
+  over:
+    en: "The room goes to a value above the limit. A smaller leak helps as much as more air."
+    vi: "Phòng tiến tới mức vượt giới hạn. Giảm rò rỉ cũng có ích như thêm không khí."
+checks:
+  - in: {leak: 1, change: 2}
+    out: {steady: 10, quotient: 0.4, ninety: 1.151292546, end: 9.999998875, say: below}
+  - in: {leak: 1, change: 1}
+    out: {steady: 20, quotient: 0.8, ninety: 2.302585093, end: 19.99329075, say: near}
+  - in: {leak: 1, change: 0.5}
+    out: {steady: 40, quotient: 1.6, ninety: 4.605170186, end: 39.26737444, say: over}
+  - in: {leak: 5, change: 0.5}
+    out: {steady: 200, quotient: 8, ninety: 4.605170186, end: 196.3368722, say: over}
+  - in: {leak: 0.2, change: 6}
+    out: {steady: 0.6666666667, quotient: 0.02666666667, ninety: 0.3837641822, end: 0.6666666667, say: below}
+  - in: {leak: 5, change: 6}
+    out: {steady: 16.66666667, quotient: 0.6666666667, ninety: 0.3837641822, end: 16.66666667, say: near}
+  - in: {leak: 2, change: 3}
+    out: {steady: 13.33333333, quotient: 0.5333333333, ninety: 0.7675283643, end: 13.33333333, say: near}

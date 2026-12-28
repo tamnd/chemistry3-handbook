@@ -1,0 +1,11 @@
+key: wikipediacpgsite2026
+type: web
+title: "CpG site"
+publisher: "Wikipedia"
+year: 2026
+url: https://en.wikipedia.org/wiki/CpG_site
+accessed: 2026-12-27
+open: true
+note: "Read in parts: the pair of letters, how often it occurs, and how many carry a methyl group."
+uses:
+  B3/03: "How often C stands before G, and how many of these C carry a methyl group."

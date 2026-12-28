@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure a2-07-error-shielding-reversed from figs/A2/a2-07-error-shielding-reversed.py, function reversed_picture; fig:shi-error-reversed -->
-<metadata id="m3-figure">{"name": "a2-07-error-shielding-reversed", "source": "figs/A2/a2-07-error-shielding-reversed.py", "function": "reversed_picture", "labels": ["fig:shi-error-reversed"], "sha256": "25577acc3ab99e53c4478d3781036d41ed40f95e4c5e045448154f93233db34a", "kind": "drawing", "sidecar": "8f400c8db4f38c413124a3079085e18a9ad3dfee5d3c837fa3078c24d0409e7b", "alt": "A blackboard frame with an axis from 10 to 0 ppm. A thick dark cloud with a proton stands over the large shifts on the left, and a thin pale cloud over the small shifts on the right. A red cross lies over the picture."}</metadata>
+<metadata id="m3-figure">{"name": "a2-07-error-shielding-reversed", "source": "figs/A2/a2-07-error-shielding-reversed.py", "function": "reversed_picture", "labels": ["fig:shi-error-reversed"], "sha256": "37bc11dee868d06e3cbb191be93f8aaf982a163f40dd121d827298b5e0fd72b8", "kind": "drawing", "sidecar": "8f400c8db4f38c413124a3079085e18a9ad3dfee5d3c837fa3078c24d0409e7b", "alt": "A blackboard frame with an axis from 10 to 0 ppm. A thick dark cloud with a proton stands over the large shifts on the left, and a thin pale cloud over the small shifts on the right. A red cross lies over the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
