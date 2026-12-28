@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
-<!-- figure e3-03-count-the-places from figs/E3/e3-03-molecules.py, function places; no label -->
-<metadata id="m3-figure">{"name": "e3-03-count-the-places", "source": "figs/E3/e3-03-molecules.py", "function": "places", "labels": [], "sha256": "1f3fa6571a13dc203dc58a59d94423ea81eb64b6399a2a23a5771c7584323ac3", "kind": "drawing", "alt": "Six small combs with three teeth each, for two acids S and O. SSS, SSO, SOS, OSO, OOS and OOO. The second place is the middle one."}</metadata>
+<!-- figure e3-03-count-the-places from figs/E3/e3-03-molecules.py, function places; fig:snp-places -->
+<metadata id="m3-figure">{"name": "e3-03-count-the-places", "source": "figs/E3/e3-03-molecules.py", "function": "places", "labels": ["fig:snp-places"], "sha256": "b4dabf8948f942b097bda4b1828cd859193c0382c14c2381d54c06cd671dc272", "kind": "drawing", "alt": "Six small combs with three teeth each, for two acids S and O. SSS, SSO, SOS, OSO, OOS and OOO. The second place is the middle one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -53,7 +53,7 @@ The eight heats as bars, with one standard deviation up and down. Data: Declerck
 
 *The law.* The quotient of the heats is $129.5/140.3 = 0.92$. So about 8 percent was still liquid at 25 °C. At 0 °C it had crystals of β all around it. The X-rays found only β there, although the melt with no seeds made α at this temperature. The authors, too, speak of a memory of the crystals [@declerck2021].
 
-**What the data say.** The same cocoa butter at the same temperature, 0 °C, is α or β. The history decides, and not the thermometer alone.
+**What the data say.** The same cocoa butter at the same temperature, 0 °C, is α or β. The thermometer says 0 °C for both. The history makes the difference.
 
 **What the data do not say.** They test the law only for the last 8 percent. They also do not say what a stirred melt does in ten minutes. This study waited 40 hours, and a maker of chocolate cannot.
 

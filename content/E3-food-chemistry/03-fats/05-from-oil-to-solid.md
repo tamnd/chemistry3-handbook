@@ -73,7 +73,7 @@ Look at the last line with the eyes of @sec:snp-how-many. If you move the acids 
 
 ::: check chk:from-oil-to-solid
 1. Why does a chain that has taken up *one* hydrogen atom lead to *trans* fat, and a chain that has taken up two does not?
-2. An oil is hardened to the very end. Does it have trans fat?
+2. An oil is hardened to the end. Does it have trans fat?
 3. In @fig:snp-fits both middle chains have one double bond. A test with iodine counts double bonds. Can it tell the two chains apart?
 4. You mix 30 g of a hard fat with 70 g of oil. Which molecules are in the mixture that were not there before?
 :::

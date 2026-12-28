@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
-<!-- figure e3-03-check-which-form from figs/E3/e3-03-tempering.py, function which; no label -->
-<metadata id="m3-figure">{"name": "e3-03-check-which-form", "source": "figs/E3/e3-03-tempering.py", "function": "which", "labels": [], "sha256": "a2df70f71940d10b376a3ab5fa8fabf5f839b2094eecad1707d319b98dd9f158", "kind": "graph", "alt": "Three paths of temperature against time. All begin at 50 degrees. A falls straight to 18 degrees. B falls to 27 degrees, goes up to 31.5 and falls to 18. C falls to 27 degrees, goes up to 37 and falls to 18. Dotted lines mark 27.5 degrees, where form IV melts, and 33.8 degrees, where form V melts."}</metadata>
+<!-- figure e3-03-check-which-form from figs/E3/e3-03-tempering.py, function which; fig:snp-check-form -->
+<metadata id="m3-figure">{"name": "e3-03-check-which-form", "source": "figs/E3/e3-03-tempering.py", "function": "which", "labels": ["fig:snp-check-form"], "sha256": "80c293f80adf57fdff60522538adb80265c913ac6d39db2226a494c4a1e3a30b", "kind": "graph", "alt": "Three paths of temperature against time. All begin at 50 degrees. A falls straight to 18 degrees. B falls to 27 degrees, goes up to 31.5 and falls to 18. C falls to 27 degrees, goes up to 37 and falls to 18. Dotted lines mark 27.5 degrees, where form IV melts, and 33.8 degrees, where form V melts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -159,17 +159,17 @@
 <use xlink:href="#glyph-1-11" x="100.595" y="17.357"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-1-17" x="316.205" y="124.722"/>
+<use xlink:href="#glyph-1-17" x="316.205" y="123.761"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-1-18" x="319.073" y="124.722"/>
+<use xlink:href="#glyph-1-18" x="319.073" y="123.761"/>
 </g>
 <g fill="#7c3aed">
-<use xlink:href="#glyph-1-2" x="327.132" y="124.722"/>
-<use xlink:href="#glyph-1-3" x="334.19" y="124.722"/>
-<use xlink:href="#glyph-1-10" x="338.184" y="124.722"/>
-<use xlink:href="#glyph-1-0" x="340.543" y="124.722"/>
-<use xlink:href="#glyph-1-7" x="343.366" y="124.722"/>
+<use xlink:href="#glyph-1-2" x="327.132" y="123.761"/>
+<use xlink:href="#glyph-1-3" x="334.19" y="123.761"/>
+<use xlink:href="#glyph-1-10" x="338.184" y="123.761"/>
+<use xlink:href="#glyph-1-0" x="340.543" y="123.761"/>
+<use xlink:href="#glyph-1-7" x="343.366" y="123.761"/>
 </g>
 <g fill="#b45309">
 <use xlink:href="#glyph-1-18" x="316.205" y="102.718"/>

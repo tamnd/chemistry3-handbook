@@ -61,7 +61,7 @@ Three things come together in a tempered bar. In a room it has a high solid shar
 
 In the bar from the hot car the melt cooled without seeds. Forms with a low melting point came first, and near its melting point a solid is soft. There is a second fault. When crystals of several forms grow anyhow, the solid tears itself. A group that looked into chocolate with X-rays found cracks in 7.9 percent of the volume of an untempered piece, and no large ones in a well tempered bar [@stobbs2025]. A piece full of cracks does not snap. It crumbles. School students have measured the difference. They warmed tempered chocolate and the same kind without tempering, and the tempered one stopped near 34 °C for a while, as form V must. The other one had no such stop [@nuneschocolate2026].
 
-But be careful with the sentence "form V makes good chocolate". A recent study found form V in bars that were not tempered, too, beside form IV. In the good bars the crystals were smaller, about 89 nm against 147 nm, and the bars were stiffer. The authors conclude that the form does not decide alone, and that the net counts as well [@stobbs2025]. The right molecule, the right crystal and the right net: a bar needs all three.
+But be careful with the sentence "form V makes good chocolate". A recent study found form V in bars that were not tempered, too, beside form IV. In the good bars the crystals were smaller, about 89 nm against 147 nm, and the bars were stiffer. The authors conclude that the form is not the whole answer, and that the net counts as well [@stobbs2025]. The right molecule, the right crystal and the right net: a bar needs all three.
 
 ## The grey film {#sec:snp-bloom}
 

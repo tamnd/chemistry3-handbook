@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
-<!-- figure e3-03-trans-fits-in from figs/E3/e3-03-hardening.py, function fits; no label -->
-<metadata id="m3-figure">{"name": "e3-03-trans-fits-in", "source": "figs/E3/e3-03-hardening.py", "function": "fits", "labels": [], "sha256": "ae1c618a20c27a9bd629dad19e216f06e9b7120f085b5973c5f618b0c3431f84", "kind": "structure", "alt": "Two groups of five upright chains. On the left the middle chain has a trans double bond. It is straight, and all chains lie side by side at the same distance. On the right the middle chain has a cis double bond. It bends away and pushes the chains on one side off, so that an empty place is left."}</metadata>
+<!-- figure e3-03-trans-fits-in from figs/E3/e3-03-hardening.py, function fits; fig:snp-fits -->
+<metadata id="m3-figure">{"name": "e3-03-trans-fits-in", "source": "figs/E3/e3-03-hardening.py", "function": "fits", "labels": ["fig:snp-fits"], "sha256": "ae1c618a20c27a9bd629dad19e216f06e9b7120f085b5973c5f618b0c3431f84", "kind": "structure", "alt": "Two groups of five upright chains. On the left the middle chain has a trans double bond. It is straight, and all chains lie side by side at the same distance. On the right the middle chain has a cis double bond. It bends away and pushes the chains on one side off, so that an empty place is left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

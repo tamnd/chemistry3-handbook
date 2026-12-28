@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
-<!-- figure e3-03-oil-splits-in-water from figs/E3/e3-03-hot-oil.py, function splits; no label -->
-<metadata id="m3-figure">{"name": "e3-03-oil-splits-in-water", "source": "figs/E3/e3-03-hot-oil.py", "function": "splits", "labels": [], "sha256": "756cc800e7dcab0a7b920b4eaa4a96b6f6066495db915c7155acc2e8a48724e8", "kind": "mechanism", "alt": "A fat molecule drawn as an upright bar with three long chains, plus a water molecule. An arrow leads to the same bar with only two chains and an OH group, plus one free chain with the letters COOH at its end."}</metadata>
+<!-- figure e3-03-oil-splits-in-water from figs/E3/e3-03-hot-oil.py, function splits; fig:snp-splits -->
+<metadata id="m3-figure">{"name": "e3-03-oil-splits-in-water", "source": "figs/E3/e3-03-hot-oil.py", "function": "splits", "labels": ["fig:snp-splits"], "sha256": "756cc800e7dcab0a7b920b4eaa4a96b6f6066495db915c7155acc2e8a48724e8", "kind": "mechanism", "alt": "A fat molecule drawn as an upright bar with three long chains, plus a water molecule. An arrow leads to the same bar with only two chains and an OH group, plus one free chain with the letters COOH at its end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

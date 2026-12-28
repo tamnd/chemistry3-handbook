@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.46pt" height="187.27pt" viewBox="0 0 369.46 187.27">
-<!-- figure e3-03-straight-and-bent from figs/E3/e3-03-molecules.py, function bent; no label -->
-<metadata id="m3-figure">{"name": "e3-03-straight-and-bent", "source": "figs/E3/e3-03-molecules.py", "function": "bent", "labels": [], "sha256": "b4dabf8948f942b097bda4b1828cd859193c0382c14c2381d54c06cd671dc272", "kind": "structure", "alt": "Three acids with 18 carbon atoms. Stearic acid has no double bond and is a straight zigzag, melting point 69 degrees Celsius. Elaidic acid has a trans double bond in the middle and is as good as straight, 45 degrees. Oleic acid has a cis double bond at the same place and a bend, 13 to 14 degrees."}</metadata>
+<!-- figure e3-03-straight-and-bent from figs/E3/e3-03-molecules.py, function bent; fig:snp-bent -->
+<metadata id="m3-figure">{"name": "e3-03-straight-and-bent", "source": "figs/E3/e3-03-molecules.py", "function": "bent", "labels": ["fig:snp-bent"], "sha256": "b4dabf8948f942b097bda4b1828cd859193c0382c14c2381d54c06cd671dc272", "kind": "structure", "alt": "Three acids with 18 carbon atoms. Stearic acid has no double bond and is a straight zigzag, melting point 69 degrees Celsius. Elaidic acid has a trans double bond in the middle and is as good as straight, 45 degrees. Oleic acid has a cis double bond at the same place and a bend, 13 to 14 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

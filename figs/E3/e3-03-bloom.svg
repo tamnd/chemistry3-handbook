@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e3-03-bloom from figs/E3/e3-03-tempering.py, function bloom; no label -->
-<metadata id="m3-figure">{"name": "e3-03-bloom", "source": "figs/E3/e3-03-tempering.py", "function": "bloom", "labels": [], "sha256": "a2df70f71940d10b376a3ab5fa8fabf5f839b2094eecad1707d319b98dd9f158", "kind": "drawing", "alt": "Two cuts through the skin of a bar. Left, the surface is flat, and three rays of light that come from the left leave side by side to the right. Right, pale crystals of fat have grown out of the surface, and the three rays leave in many directions."}</metadata>
+<!-- figure e3-03-bloom from figs/E3/e3-03-tempering.py, function bloom; fig:snp-bloom -->
+<metadata id="m3-figure">{"name": "e3-03-bloom", "source": "figs/E3/e3-03-tempering.py", "function": "bloom", "labels": ["fig:snp-bloom"], "sha256": "80c293f80adf57fdff60522538adb80265c913ac6d39db2226a494c4a1e3a30b", "kind": "drawing", "alt": "Two cuts through the skin of a bar. Left, the surface is flat, and three rays of light that come from the left leave side by side to the right. Right, pale crystals of fat have grown out of the surface, and the three rays leave in many directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

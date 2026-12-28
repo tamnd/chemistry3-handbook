@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e3-03-three-views-chocolate from figs/E3/e3-03-scenes.py, function views; no label -->
-<metadata id="m3-figure">{"name": "e3-03-three-views-chocolate", "source": "figs/E3/e3-03-scenes.py", "function": "views", "labels": [], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "three-views", "alt": "Chocolate in three views. Left, what you see: a finger with a melting piece. In the middle, what the particles do: fat molecules stand packed in rows like tuning forks, and some have come loose. Right, what you write: the solid share of the fat falls from 100 percent to zero between 28 and 36 degrees."}</metadata>
+<!-- figure e3-03-three-views-chocolate from figs/E3/e3-03-scenes.py, function views; fig:snp-three-views -->
+<metadata id="m3-figure">{"name": "e3-03-three-views-chocolate", "source": "figs/E3/e3-03-scenes.py", "function": "views", "labels": ["fig:snp-three-views"], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "three-views", "alt": "Chocolate in three views. Left, what you see: a finger with a melting piece. In the middle, what the particles do: fat molecules stand packed in rows like tuning forks, and some have come loose. Right, what you write: the solid share of the fat falls from 100 percent to zero between 28 and 36 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

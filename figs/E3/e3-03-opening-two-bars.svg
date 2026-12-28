@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
-<!-- figure e3-03-opening-two-bars from figs/E3/e3-03-scenes.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "e3-03-opening-two-bars", "source": "figs/E3/e3-03-scenes.py", "function": "opening", "labels": [], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "drawing", "alt": "Two bars of chocolate. The left one is dark brown and shines, and it is broken in two along a straight clean edge. The right one is grey and dull. Its broken edge is rough, and crumbs lie beside it."}</metadata>
+<!-- figure e3-03-opening-two-bars from figs/E3/e3-03-scenes.py, function opening; fig:snp-opening -->
+<metadata id="m3-figure">{"name": "e3-03-opening-two-bars", "source": "figs/E3/e3-03-scenes.py", "function": "opening", "labels": ["fig:snp-opening"], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "drawing", "alt": "Two bars of chocolate. The left one is dark brown and shines, and it is broken in two along a straight clean edge. The right one is grey and dull. Its broken edge is rough, and crumbs lie beside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

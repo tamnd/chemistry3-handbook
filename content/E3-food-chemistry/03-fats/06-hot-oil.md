@@ -2,7 +2,7 @@
 title: Hot Oil
 ---
 
-::: safety
+::: note
 **This section is for reading, not for trying.** Hot oil burns the skin badly and can catch fire. Nothing in this chapter asks you to heat oil. When a pan burns: do not move it, *never* pour water on it, turn off the heat only if you can do it safely, leave the room, close the door and call the fire service [@lfbpanfires2026]. Fire service: ______
 :::
 

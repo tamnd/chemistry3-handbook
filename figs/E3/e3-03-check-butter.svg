@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure e3-03-check-butter from figs/E3/e3-03-melting.py, function check; no label -->
-<metadata id="m3-figure">{"name": "e3-03-check-butter", "source": "figs/E3/e3-03-melting.py", "function": "check", "labels": [], "sha256": "9b98c84793687f82be5d1a282a4900f56976372fbcc9e8e38310119b94385493", "kind": "graph", "alt": "The solid share of three fats at 20, 25, 30 and 35 degrees. A falls from 65 percent over 39 and 5 to 0. B falls from 25 percent over 17 and 7 to 3. C is at 37, 36, 28 and 6 percent."}</metadata>
+<!-- figure e3-03-check-butter from figs/E3/e3-03-melting.py, function check; fig:snp-check-butter -->
+<metadata id="m3-figure">{"name": "e3-03-check-butter", "source": "figs/E3/e3-03-melting.py", "function": "check", "labels": ["fig:snp-check-butter"], "sha256": "3fea983e3746398c4afd88d714284872115e116bbf9c9a0775288d9a8f5e523e", "kind": "graph", "alt": "The solid share of three fats at 20, 25, 30 and 35 degrees. A falls from 65 percent over 39 and 5 to 0. B falls from 25 percent over 17 and 7 to 3. C is at 37, 36, 28 and 6 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
-<!-- figure e3-03-hydrogen-on-nickel from figs/E3/e3-03-hardening.py, function nickel; no label -->
-<metadata id="m3-figure">{"name": "e3-03-hydrogen-on-nickel", "source": "figs/E3/e3-03-hardening.py", "function": "nickel", "labels": [], "sha256": "ae1c618a20c27a9bd629dad19e216f06e9b7120f085b5973c5f618b0c3431f84", "kind": "drawing", "alt": "Left, a bent chain with a double bond lies on a row of nickel atoms, and hydrogen atoms sit on the metal beside it. In the middle, one hydrogen atom has joined the chain, and the bond in the middle can turn. From here three arrows go to the right: a second hydrogen joins and the chain is straight with no double bond; or a hydrogen leaves and the chain has a trans double bond; or a hydrogen leaves and it has the cis double bond again."}</metadata>
+<!-- figure e3-03-hydrogen-on-nickel from figs/E3/e3-03-hardening.py, function nickel; fig:snp-nickel -->
+<metadata id="m3-figure">{"name": "e3-03-hydrogen-on-nickel", "source": "figs/E3/e3-03-hardening.py", "function": "nickel", "labels": ["fig:snp-nickel"], "sha256": "ae1c618a20c27a9bd629dad19e216f06e9b7120f085b5973c5f618b0c3431f84", "kind": "drawing", "alt": "Left, a bent chain with a double bond lies on a row of nickel atoms, and hydrogen atoms sit on the metal beside it. In the middle, one hydrogen atom has joined the chain, and the bond in the middle can turn. From here three arrows go to the right: a second hydrogen joins and the chain is straight with no double bond; or a hydrogen leaves and the chain has a trans double bond; or a hydrogen leaves and it has the cis double bond again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

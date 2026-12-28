@@ -112,7 +112,7 @@ The path of temperature in a small workshop, for @exr:snp-old-crystals. The time
 
 - *(a)* Sort them into three groups: all acids equal, two equal, all different. Find a formula for each group, and show that the sum is $n^2(n+1)/2$.
 - *(b)* From which $n$ on are the molecules with three different acids more than one half?
-- *(c)* In cocoa butter about two of three acids are saturated (P or S), and one of three is oleic acid. Suppose that chance alone put them on their places. Which part of the molecules would have O in the middle and saturated acids outside? Which part would have no double bond at all?
+- *(c)* In cocoa butter about two of three acids are saturated (P or S), and one of three is oleic acid. Suppose that only chance put them on their places. Which part of the molecules would have O in the middle and saturated acids outside? Which part would have no double bond at all?
 - *(d)* In real cocoa butter POP, POS and SOS are more than 80 percent [@stobbs2025]. What does the comparison tell you about the plant? And what would happen to a bar if a factory moved all acids of cocoa butter at random?
 :::
 

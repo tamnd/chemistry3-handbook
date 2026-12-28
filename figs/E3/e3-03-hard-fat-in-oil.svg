@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
-<!-- figure e3-03-hard-fat-in-oil from figs/E3/e3-03-melting.py, function hard; no label -->
-<metadata id="m3-figure">{"name": "e3-03-hard-fat-in-oil", "source": "figs/E3/e3-03-melting.py", "function": "hard", "labels": [], "sha256": "9b98c84793687f82be5d1a282a4900f56976372fbcc9e8e38310119b94385493", "kind": "graph", "alt": "The solid share against the temperature for a hard fat that melts at 40 degrees, as a pure fat and with oil. The pure fat stays at 100 percent and falls to zero at 40 degrees in one step. With 60 percent of hard fat the last crystal goes near 37 degrees, with 30 percent near 32 degrees, and with 10 percent near 25 degrees."}</metadata>
+<!-- figure e3-03-hard-fat-in-oil from figs/E3/e3-03-melting.py, function hard; fig:snp-hard -->
+<metadata id="m3-figure">{"name": "e3-03-hard-fat-in-oil", "source": "figs/E3/e3-03-melting.py", "function": "hard", "labels": ["fig:snp-hard"], "sha256": "3fea983e3746398c4afd88d714284872115e116bbf9c9a0775288d9a8f5e523e", "kind": "graph", "alt": "The solid share against the temperature for a hard fat that melts at 40 degrees, as a pure fat and with oil. The pure fat stays at 100 percent and falls to zero at 40 degrees in one step. With 60 percent of hard fat the last crystal goes near 37 degrees, with 30 percent near 32 degrees, and with 10 percent near 25 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

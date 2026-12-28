@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.64pt" height="217.15pt" viewBox="0 0 367.64 217.15">
-<!-- figure e3-03-six-fats-as-bars from figs/E3/e3-03-scenes.py, function bars; no label -->
-<metadata id="m3-figure">{"name": "e3-03-six-fats-as-bars", "source": "figs/E3/e3-03-scenes.py", "function": "bars", "labels": [], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "graph", "alt": "Six bars of 100 percent for butter, beef tallow, lard, coconut fat, olive oil and sunflower oil, each split into fatty acids with no, one and more double bonds. Coconut fat has the most acids without a double bond, 91 percent. Olive oil has 75 percent with one, and sunflower oil 69 percent with more."}</metadata>
+<!-- figure e3-03-six-fats-as-bars from figs/E3/e3-03-scenes.py, function bars; fig:snp-six -->
+<metadata id="m3-figure">{"name": "e3-03-six-fats-as-bars", "source": "figs/E3/e3-03-scenes.py", "function": "bars", "labels": ["fig:snp-six"], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "graph", "alt": "Six bars of 100 percent for butter, beef tallow, lard, coconut fat, olive oil and sunflower oil, each split into fatty acids with no, one and more double bonds. Coconut fat has the most acids without a double bond, 91 percent. Olive oil has 75 percent with one, and sunflower oil 69 percent with more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

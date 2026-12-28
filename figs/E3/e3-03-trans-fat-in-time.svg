@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
-<!-- figure e3-03-trans-fat-in-time from figs/E3/e3-03-hardening.py, function years; no label -->
-<metadata id="m3-figure">{"name": "e3-03-trans-fat-in-time", "source": "figs/E3/e3-03-hardening.py", "function": "years", "labels": [], "sha256": "4679f27f30551443d1ecfb520660f5ec430fcb5525c6aa491d9a6a079cf1a6c4", "kind": "story", "alt": "A line of years from 1900 to 2025 with seven marks. 1901, a liquid oil is made solid with hydrogen. 1911, a baking fat from this oil is sold. 1956, a first doubt. 1990, a test with people shows a worse cholesterol. 2004, Denmark sets the first national limit. 2021, the last date in the United States."}</metadata>
+<!-- figure e3-03-trans-fat-in-time from figs/E3/e3-03-hardening.py, function years; fig:snp-years -->
+<metadata id="m3-figure">{"name": "e3-03-trans-fat-in-time", "source": "figs/E3/e3-03-hardening.py", "function": "years", "labels": ["fig:snp-years"], "sha256": "ae1c618a20c27a9bd629dad19e216f06e9b7120f085b5973c5f618b0c3431f84", "kind": "story", "alt": "A line of years from 1900 to 2025 with seven marks. 1901, a liquid oil is made solid with hydrogen. 1911, a baking fat from this oil is sold. 1956, a first doubt. 1990, a test with people shows a worse cholesterol. 2004, Denmark sets the first national limit. 2021, the last date in the United States."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

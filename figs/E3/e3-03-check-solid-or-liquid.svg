@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.79pt" height="118.87pt" viewBox="0 0 359.79 118.87">
-<!-- figure e3-03-check-solid-or-liquid from figs/E3/e3-03-scenes.py, function check; no label -->
-<metadata id="m3-figure">{"name": "e3-03-check-solid-or-liquid", "source": "figs/E3/e3-03-scenes.py", "function": "check", "labels": [], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "graph", "alt": "For the check question. Three bars of 100 percent for the fats A, B and C. A has 62 percent without a double bond, 34 with one and 4 with more. B has 8 percent without, 62 with one and 30 with more. C has 45 without, 46 with one and 9 with more."}</metadata>
+<!-- figure e3-03-check-solid-or-liquid from figs/E3/e3-03-scenes.py, function check; fig:snp-check-liquid -->
+<metadata id="m3-figure">{"name": "e3-03-check-solid-or-liquid", "source": "figs/E3/e3-03-scenes.py", "function": "check", "labels": ["fig:snp-check-liquid"], "sha256": "88e7123083a95e18b94ec535fe9ca02f75e485d65a79b66e9c91c3ff2dee21e0", "kind": "graph", "alt": "For the check question. Three bars of 100 percent for the fats A, B and C. A has 62 percent without a double bond, 34 with one and 4 with more. B has 8 percent without, 62 with one and 30 with more. C has 45 without, 46 with one and 9 with more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

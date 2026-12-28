@@ -10,7 +10,7 @@ Can one bar have two faces? Two pieces of the same chocolate get soft in the sam
 
 Write down your guess before you start: which piece shines more, and which one snaps?
 
-::: lab lab:snp-two-coolings (One bar with two faces) {kind=home kit=kitchen,measuring adult=true materials="chocolate 20 g, warm-water 500 mL, plastic-cup 2 pieces, toothpicks 2 pieces, thermometer 1 piece, pocket-scale 1 piece"}
+::: lab lab:snp-two-coolings (One bar with two faces) {kind=home kit=kitchen,measuring,models adult=true materials="chocolate 20 g, warm-water 500 mL, plastic-cup 2 pieces, toothpicks 2 pieces, thermometer 1 piece, pocket-scale 1 piece, water"}
 
 You need about two hours on the first day, most of it to wait, and 20 minutes on the next day.
 
@@ -20,7 +20,7 @@ You need about two hours on the first day, most of it to wait, and 20 minutes on
 - **No animal is in the room,** from the first minute until all is thrown away. Chocolate is a poison for dogs and cats [@wikipediatheobrominepoisoning2026].
 - **An adult** is there the whole time. The adult fills the bowl with warm water from the tap and measures it before anybody touches it. It is at most 50 °C, because hotter water burns the skin. No stove, no flame, no kettle and no microwave oven.
 - **Nothing of it is eaten.** Nobody tastes it. Write LAB, DO NOT EAT, DO NOT DRINK and the date on the box, the cups and the bags. The cups are never used for food again.
-- **No child under six** is in the room. The bags are kept away from small children, because a bag over the face stops the breath.
+- **No child under six is in the room.** The bags are kept away from small children, because a bag over the face stops the breath.
 - **No safety glasses are needed,** because nothing here splashes or breaks into sharp pieces. You bend the pieces only inside a closed bag.
 - **The scale and the thermometer** may have a button battery. If a child has swallowed one, or you think so, call the poison centre or the emergency number at once and do not wait for a sign [@poisoncontrolbattery2026].
 - **Throw away:** all chocolate, the cups, the toothpicks and the bags go into a waste bin with a lid that no animal can open. Never put chocolate into the sink, because it gets firm in the pipe. Wipe up spilled water, so that nobody slips. Wash the table and your hands, before the lab and after it.
@@ -28,7 +28,7 @@ You need about two hours on the first day, most of it to wait, and 20 minutes on
 
 :::
 
-**What you need.** 20 g of plain chocolate from one bar that snaps and shines. Two dry clear plastic cups. A wide bowl and 500 mL of warm water of at most 50 °C. A thermometer without mercury, a scale, two toothpicks and a clock. Three small clear bags that close. A box with a lid that closes tightly, a pen and labels.
+**What you need.** 20 g of plain chocolate from one bar that snaps and shines. Two dry clear plastic cups. A wide bowl and 500 mL of warm water of at most 50 °C. A digital kitchen thermometer, a scale, two toothpicks and a clock. Three small clear bags that close. A box with a lid that closes tightly, a pen and labels.
 
 ::: figure fig:snp-lab {fig=e3-03-lab-two-coolings width=1}
 The plan of the lab. The two cups differ after the first step only. The grain in the second picture is a crumb of the old bar, crushed to powder.
@@ -76,7 +76,7 @@ The plan of the lab. The two cups differ after the first step only. The grain in
 3. **Your own fingers.** Your fingers have about 30 to 33 °C, and cold hands have less. Forms up to IV melt there. Form V gets soft only slowly. So the seconds of A against C are the test for the form, as far as a hand can do it.
 4. **Compare with your guess,** and write one sentence for each of the three columns.
 
-**What your data rule out.** If A and C differ clearly, one sentence is wrong: "melted and cooled, so the same as before". The two pieces come from one bar, and nothing was added to A.
+**What your data rule out.** If A and C differ, one sentence is wrong: "melted and cooled, so the same as before". The two pieces come from one bar, and nothing was added to A.
 
 **What they do not show.** They do not show *which* crystals you have. That takes X-rays. They also do not show that the *grain* did it. B had the grain, and B also cooled more slowly. Two things were different, so either could be the reason. The last section has the way out.
 

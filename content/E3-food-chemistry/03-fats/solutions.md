@@ -5,7 +5,7 @@ title: Solutions
 ## Check yourself
 
 ::: answer chk:three-acids-on-one-back
-1. B. Only 8 percent of its acids have no double bond. All chains have nearly the same length here, so the bends decide alone.
+1. B. Only 8 percent of its acids have no double bond. All chains have nearly the same length here, so only the bends decide.
 2. Stearic acid, 69 °C against 45 °C. A *trans* chain is straight, but around the double bond it has a small step and two H atoms fewer. So its neighbours do not lie as well.
 3. $4^2 \times 5/2 = 40$.
 4. The length. About half of the chains in coconut fat have only 12 carbon atoms.
@@ -66,17 +66,17 @@ title: Solutions
 *(a)* 40. *(b)* 12. *(c)* 35.
 :::
 
-::: solution exr:snp-four-acids
+:::: solution exr:snp-four-acids
 *(a)* $N = 16 \times 5/2 = 40$.
 
 *(b)* Choose the middle in 4 ways. For the outer places two different acids are chosen from the other three, in 3 ways, and their order does not count. So $4 \times 3 = 12$. For three acids the same count gives 3, and you can find them in @fig:snp-count-all.
 
 *(c)* Five acids give 75, so $75 - 40 = 35$ molecules have the new acid in them.
-:::
 
 ::: figure fig:snp-count-all {fig=e3-03-answer-count width=1}
 All 18 fats that three acids can make. Three of them have three different letters: SPO, PSO and POS.
 :::
+::::
 
 ::: answer exr:snp-solid-at-thirty
 *(a)* C. *(b)* 3.9 g solid and 6.1 g liquid. *(c)* Near 26 °C. *(d)* 97 percent of it is liquid.
@@ -274,5 +274,5 @@ The iodine number counts *cis* and *trans* together. For *(d)* the ratio of two 
 
 *(d)* The quotients are 0.39, 0.89, 1.4, 2.1 and 3.0. They rise towards about 3 or a little more. At 180 °C, $RT = 8.314 \times 453 = 3.77$ kJ/mol, and $3.77 \times \ln 3 = 4.1$ kJ/mol. This is near the 3.1 kJ/mol of but-2-ene. On the metal the chains turn to and fro until the two forms stand in the ratio that their energies ask for.
 
-*(e)* Take 72 parts of the oil from hour 0 and 28 parts of the fat from hour 10, and mix. The iodine number is $0.72 \times 86 = 62$. The mixture has no *trans* chain, because one part was never on the metal and the other one went to the end. But it is not the same fat. Its molecules are OOO and SSS and nothing in between, so it will be a liquid with very hard crystals in it. That is why makers also move the acids (@sec:snp-mix-or-move).
+*(e)* Take 72 parts of the oil from hour 0 and 28 parts of the fat from hour 10, and mix. The iodine number is $0.72 \times 86 = 62$. The mixture has no *trans* chain, because one part was never on the metal and the other one went to the end. But it is not the same fat. Its molecules are OOO and SSS and nothing in between, so it will be a liquid with hard crystals in it that a warm hand does not melt. That is why makers also move the acids (@sec:snp-mix-or-move).
 :::

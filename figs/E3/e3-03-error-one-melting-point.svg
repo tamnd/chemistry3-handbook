@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure e3-03-error-one-melting-point from figs/E3/e3-03-tempering.py, function error; no label -->
-<metadata id="m3-figure">{"name": "e3-03-error-one-melting-point", "source": "figs/E3/e3-03-tempering.py", "function": "error", "labels": [], "sha256": "80c293f80adf57fdff60522538adb80265c913ac6d39db2226a494c4a1e3a30b", "kind": "graph", "alt": "Two graphs of the solid share against the temperature. Left, what many people expect: 100 percent up to 34 degrees and then a fall to zero in one step. Right, what a mixture with several crystal forms does: a slope that begins near 15 degrees and ends near 36 degrees."}</metadata>
+<!-- figure e3-03-error-one-melting-point from figs/E3/e3-03-tempering.py, function error; fig:snp-error -->
+<metadata id="m3-figure">{"name": "e3-03-error-one-melting-point", "source": "figs/E3/e3-03-tempering.py", "function": "error", "labels": ["fig:snp-error"], "sha256": "80c293f80adf57fdff60522538adb80265c913ac6d39db2226a494c4a1e3a30b", "kind": "graph", "alt": "Two graphs of the solid share against the temperature. Left, what many people expect: 100 percent up to 34 degrees and then a fall to zero in one step. Right, what a mixture with several crystal forms does: a slope that begins near 15 degrees and ends near 36 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

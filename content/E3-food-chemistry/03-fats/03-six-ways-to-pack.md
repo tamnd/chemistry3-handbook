@@ -26,9 +26,9 @@ A **crystal form of a fat** is one of several ways in which the same fat molecul
 
 Chemists call this *polymorphism*, "many shapes". Fats have three kinds, with Greek letters.
 
-- **α**, alpha. The chains stand upright and in a loose order, and each one still turns around its own axis like a pencil between your palms.
-- **β′**, beta prime. The chains stand closer and have stopped turning, and they lean.
-- **β**, beta. The closest packing. All chains lean the same way.
+- α, alpha. The chains stand upright and in a loose order, and each one still turns around its own axis like a pencil between your palms.
+- β′, beta prime. The chains stand closer and have stopped turning, and they lean.
+- β, beta. The closest packing. All chains lean the same way.
 
 ::: figure fig:snp-six-ways {fig=e3-03-six-ways-to-pack width=1 interactive=turn-the-fat-stack}
 The six forms of cocoa butter with the melting points of Wille and Lutton [@wikipediacocoabutter2026]. The molecules are drawn as an idea. What differs between V and VI is too fine for such a drawing.

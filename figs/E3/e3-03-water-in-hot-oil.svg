@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
-<!-- figure e3-03-water-in-hot-oil from figs/E3/e3-03-hot-oil.py, function water; no label -->
-<metadata id="m3-figure">{"name": "e3-03-water-in-hot-oil", "source": "figs/E3/e3-03-hot-oil.py", "function": "water", "labels": [], "sha256": "756cc800e7dcab0a7b920b4eaa4a96b6f6066495db915c7155acc2e8a48724e8", "kind": "drawing", "alt": "Three cuts through a pan of hot oil. In the first a blue drop of water sinks below the surface of the oil. In the second the drop has become a large bubble of steam inside the oil. In the third the bubble breaks through and throws drops of oil out of the pan."}</metadata>
+<!-- figure e3-03-water-in-hot-oil from figs/E3/e3-03-hot-oil.py, function water; fig:snp-drop -->
+<metadata id="m3-figure">{"name": "e3-03-water-in-hot-oil", "source": "figs/E3/e3-03-hot-oil.py", "function": "water", "labels": ["fig:snp-drop"], "sha256": "756cc800e7dcab0a7b920b4eaa4a96b6f6066495db915c7155acc2e8a48724e8", "kind": "drawing", "alt": "Three cuts through a pan of hot oil. In the first a blue drop of water sinks below the surface of the oil. In the second the drop has become a large bubble of steam inside the oil. In the third the bubble breaks through and throws drops of oil out of the pan."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
