@@ -6,10 +6,10 @@ from chb.figlib import figure
 
 
 @figure("t3-10-four-choices", size=(5.3, 3.5), kind="drawing",
-        alt="Four doors side by side. Over them: for what service, where is the line, which data, which factor. Under each door two answers that are both possible: one shirt or fifty days; to the shop or to the bin; this mill or an average mill; this year or the year before last.")
+        alt="Four doors side by side. Over them: for what service, where is the line, which data, which factor. Under each door two answers that are both possible: one shirt or a hundred days; to the shop or to the bin; this mill or an average mill; this year or the year before last.")
 def fig(c):
     page(c, 5.3, 3.5)
-    rows = (("For what", "service?", "one shirt", "50 days"), ("Where is", "the line?", "to the shop", "to the bin"), ("Which", "data?", "this mill", "a mean mill"), ("Which", "factor?", "of this year", "of 2023"))
+    rows = (("For what", "service?", "one shirt", "100 days"), ("Where is", "the line?", "to the shop", "to the bin"), ("Which", "data?", "this mill", "a mean mill"), ("Which", "factor?", "of this year", "of 2023"))
     for k, (a, b, p, q) in enumerate(rows):
         x = 1.75 + 3.32 * k
         words(c, x, 8.2, [a, b])

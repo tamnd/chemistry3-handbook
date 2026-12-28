@@ -6,7 +6,7 @@ from chb.figlib import figure
 
 
 @figure("t3-10-summary-service-line-table-factor", size=(5.3, 3.5), kind="drawing",
-        alt="Four rows. Service: one unit for both things, 50 days with a shirt. Line: say what stays outside, to the shop 3.35 or to the end 4.26. Table: each process a column, loops go round until they stand still. Factor: name the table and the year. Below them: the sentence begins with the words with this unit, this line and these factors.")
+        alt="Four rows. Service: one unit for both things, 100 days with a shirt. Line: say what stays outside, to the shop 3.35 or to the end 4.26. Table: each process a column, loops go round until they stand still. Factor: name the table and the year. Below them: the sentence begins with the words with this unit, this line and these factors.")
 def fig(c):
     page(c, 5.3, 3.5)
     rows = (("1. service", "one unit for all things that you compare"), ("2. line", "say what is inside and what you left out"), ("3. table", "a column for each process, round and round"), ("4. factor", "kg CO$_2$e for one unit, with source and year"), ("5. lever", "which input could turn the answer over?"))

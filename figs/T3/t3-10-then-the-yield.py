@@ -7,7 +7,7 @@ from chb.figlib import figure
 
 
 @figure("t3-10-then-the-yield", size=(5.3, 2.8), kind="graph", aspect="auto",
-        alt="Two stacked bars of what goes in for one kilogram. Older road 4.70 kilograms: 1.00 product, 1.50 left over on paper, 2.21 more because of the yield of 53.1 percent. Road of 1992 1.77 kilograms: 1.00, 0.29 and 0.48, yield 72.9 percent.")
+        alt="Two stacked bars of what goes in for one kilogram. Older road 4.70 kilograms: 1.00 product, 1.50 left over on paper, 2.20 more because of the yield of 53.1 percent. Road of 1992 1.77 kilograms: 1.00, 0.29 and 0.48, yield 72.9 percent.")
 def fig(c):
     page(c, 5.3, 2.8)
     k = 2.3

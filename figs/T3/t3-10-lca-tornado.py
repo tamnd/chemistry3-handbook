@@ -7,7 +7,7 @@ from chb.figlib import figure
 
 
 @figure("t3-10-lca-tornado", size=(5.3, 3.1), kind="graph", aspect="auto",
-        alt="Bars to both sides of 4.26 kilograms, the longest on top. Factor of new cloth: from 3.42 to 5.10. Factor of the grid: 4.06 to 4.47. Energy of the dryer: 4.09 to 4.43. Energy of the washing: 4.22 to 4.30. The landfill and the lorry can hardly be seen.")
+        alt="Bars to both sides of 4.26 kilograms, the longest on top. Factor of new cloth: from 3.42 to 5.10. Factor of the grid: 4.05 to 4.47. Energy of the dryer: 4.09 to 4.43. Energy of the washing: 4.22 to 4.30. The landfill and the lorry can hardly be seen.")
 def fig(c):
     page(c, 5.3, 3.1)
     base, part, k, x0 = sum(SHIRT), 0.25, 3.0, 8.5
