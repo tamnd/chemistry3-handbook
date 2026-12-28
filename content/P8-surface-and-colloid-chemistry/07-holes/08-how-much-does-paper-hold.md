@@ -14,7 +14,7 @@ $$ v_\mathrm{p} = \frac{a\,h}{m} - \qty{0.67}{mL/g}. $$ {#eq:por-paper}
 
 Before you start, write down your guess for the three papers, in millilitres for each gram. My guess: ______
 
-::: lab lab:por-how-much-does-paper-hold (How much water does a gram of paper hold?) {kind=home kit=kitchen,measuring adult=true level=undergraduate materials="water 200 mL, paper 8 pieces, coffee-filter 2 pieces, plastic-dish 1 piece, plastic-cup 2 pieces, tray 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:por-how-much-does-paper-hold (How much water does a gram of paper hold?) {kind=home kit=kitchen,pharmacy,measuring adult=true level=undergraduate materials="water 200 mL, paper 8 pieces, coffee-filter 2 pieces, plastic-dish 1 piece, plastic-cup 2 pieces, tray 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 Two people take about 40 minutes. One works with the water. The other keeps dry hands, reads the scale and writes.
 

@@ -2245,7 +2245,7 @@
     vi: vi mao quản
   forms:
     en: [micropores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: mesopore
   term:
@@ -2253,19 +2253,19 @@
     vi: mao quản trung bình
   forms:
     en: [mesopores]
-  home: P8/07-holes
+  home: P8/07-holes/01-three-sizes
   prerequisites: [adsorption]
 - id: capillary-condensation
   term:
     en: capillary condensation
     vi: ngưng tụ mao quản
-  home: P8/07-holes
+  home: P8/07-holes/03-liquid-before-its-time
   prerequisites: [kelvin-equation, mesopore]
 - id: adsorption-hysteresis
   term:
     en: adsorption hysteresis
     vi: trễ hấp phụ
-  home: P8/07-holes
+  home: P8/07-holes/04-late-to-leave
   prerequisites: [capillary-condensation]
 - id: pore-size-distribution
   term:
@@ -2273,13 +2273,13 @@
     vi: phân bố kích thước mao quản
   forms:
     en: [pore size distributions]
-  home: P8/07-holes
+  home: P8/07-holes/05-a-census-of-holes
   prerequisites: [capillary-condensation]
 - id: mercury-porosimetry
   term:
     en: mercury porosimetry
     vi: phép đo mao quản bằng thuỷ ngân
-  home: P8/07-holes
+  home: P8/07-holes/06-mercury-pushed-in
   prerequisites: [laplace-pressure, pore-size-distribution]
 - id: micelle
   term:

@@ -43,7 +43,7 @@ Three computed curves for @exr:por-which-is-the-powder.
 - *(a)* One curve belongs to a powder of full balls without holes. Which one?
 - *(b)* One solid has holes of one width only. Read the step and give the width.
 - *(c)* What is the third solid? Which volume do its holes have? (1 mmol/g is 0.0346 mL/g.)
-- *(d)* Which of the three would you take to hold a gas at very low pressure?
+- *(d)* Which of the three would you take to hold a gas at a pressure far below that of the air?
 :::
 
 ## Two ideas together

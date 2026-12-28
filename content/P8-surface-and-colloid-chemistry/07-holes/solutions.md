@@ -211,7 +211,7 @@ Turn each job into a width first. Two of them ask for a pressure, one for the si
 :::
 
 ::: solution exr:por-four-solids-four-jobs
-*(a)* The museum: B, because 3 nm is the width that fills at 50 percent. The dry gas: A, because the walls hold the water from all sides at a very low pressure. The enzyme: C, because it needs a door of more than 5 nm, and a wide one so that the next guest can pass. The spilled water: D, because the speed goes with the root of the width. *(b)* $4\times0.40\times10^{-6}/(3\times10^{-9}) = \qty{530}{m^2/g}$, and so on. *(c)* Holes of 20 µm keep their water only in air that is nearly full, above 99.9 percent. So D dries, and only the speed of the air decides how long it takes. *(d)* A solid with wide streets and narrow flats can do two jobs at once. But for each job it is worse than its specialist, since a gram has only so much room.
+*(a)* The museum: B, because 3 nm is the width that fills at 50 percent. The dry gas: A, because the walls hold the water from all sides, also at a tiny pressure. The enzyme: C, because it needs a door of more than 5 nm, and a wide one so that the next guest can pass. The spilled water: D, because the speed goes with the root of the width. *(b)* $4\times0.40\times10^{-6}/(3\times10^{-9}) = \qty{530}{m^2/g}$, and so on. *(c)* Holes of 20 µm keep their water only in air that is nearly full, above 99.9 percent. So D dries, and only the speed of the air decides how long it takes. *(d)* A solid with wide streets and narrow flats can do two jobs at once. But for each job it is worse than its specialist, since a gram has only so much room.
 :::
 
 ::: hint exr:por-stone-81

@@ -41,9 +41,9 @@ For mercury this is true, because the wall does not want it. For a gas that sett
 ::: misconception mis:por-dense-brick (Dense means no holes)
 *"This brick is dense and heavy, so it has no holes."*
 
-The eye sees a tenth of a millimetre, and a hole of 1 µm is a hundred times finer. A brick that feels solid can drink water, and you can hear it: hold a dry brick in water, and small bubbles come out. The air was in the holes.
+The eye sees a tenth of a millimetre, and a hole of 1 µm is a hundred times finer. A brick that feels solid can drink water, and small bubbles come out of a dry brick that lies in water. The air was in the holes.
 
-*A test.* Weigh a dry brick, leave it in water for a day, and weigh it again. The gain is the volume of the open holes. Closed holes stay unseen, by water and by gas.
+*A test.* It is the one of @lab:por-how-much-does-paper-hold: weigh the thing dry, let it drink, and weigh it again. The gain is the volume of the open holes. Closed holes stay unseen, by water and by gas.
 
 *A better sentence.* This brick has few holes that I can see.
 :::
