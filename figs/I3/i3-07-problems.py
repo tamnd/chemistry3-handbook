@@ -31,9 +31,9 @@ def summary(c):
     draw(c, (2.0, 3.9), built("M", ("P", LEFT), ("P", RIGHTWARD), ("P", FRONT), ("P", BACK)), 33, 24, 0.55, ("M",))
     draw(c, (11.45, 3.9), built("M", ("P", LEFT), ("P", DOWN), ("P", FRONT), ("P", BACK), ("Cl", UP), ("Cl", RIGHTWARD)), 33, 24, 0.55, ("M",))
     c.arrow((4.3, 5.2), (9.2, 5.2), color=GIFT, width=1.8)
-    say(c, 6.75, 5.65, bold("oxidative addition") + " of X–Y")
+    say(c, 6.75, 5.65, bold("oxidative addition") + " of X\u2013Y")
     c.arrow((9.2, 2.6), (4.3, 2.6), color=NEW, width=1.8)
-    say(c, 6.75, 2.15, bold("reductive elimination") + " of X–Y")
+    say(c, 6.75, 2.15, bold("reductive elimination") + " of X\u2013Y")
     for k, (w, a, b) in enumerate((("neighbours", "+2", "-2"), ("total", "+2", "-2"), ("number", "+2", "-2"))):
         x = 5.05 + 1.75 * k
         say(c, x, 3.9, w)
