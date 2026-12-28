@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.86pt" height="198.5pt" viewBox="0 0 354.86 198.5">
-<!-- figure t4-13-lab-two-lines from figs/T4/t4-13-lab-two-lines.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-13-lab-two-lines", "source": "figs/T4/t4-13-lab-two-lines.py", "function": "f", "labels": [], "sha256": "9325a6ecbf6bbd93c8541f8b23b0ed9ed1828031bf06813ac7510e549f5d2c5a", "kind": "graph", "alt": "Temperature against time, invented numbers. In bowl A the cup falls from 50 to 35 °C and the water of the bowl rises from 20 to 35. After ten minutes the cup goes to bowl B. There it falls from 35 to 27.5, and the water rises from 20 to 27.5."}</metadata>
+<!-- figure t4-13-lab-two-lines from figs/T4/t4-13-lab-two-lines.py, function f; fig:twn-lab-two-lines -->
+<metadata id="m3-figure">{"name": "t4-13-lab-two-lines", "source": "figs/T4/t4-13-lab-two-lines.py", "function": "f", "labels": ["fig:twn-lab-two-lines"], "sha256": "9325a6ecbf6bbd93c8541f8b23b0ed9ed1828031bf06813ac7510e549f5d2c5a", "kind": "graph", "alt": "Temperature against time, invented numbers. In bowl A the cup falls from 50 to 35 °C and the water of the bowl rises from 20 to 35. After ten minutes the cup goes to bowl B. There it falls from 35 to 27.5, and the water rises from 20 to 27.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

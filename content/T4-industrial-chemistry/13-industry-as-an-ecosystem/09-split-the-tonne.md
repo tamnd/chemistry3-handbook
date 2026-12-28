@@ -55,7 +55,7 @@ With the current of the world the ammonia from water is the worst of the five, b
 
 Your last digit can differ by one, because the first table is rounded.
 
-*The limits.* The coil saves 0.21 t and takes 0.88 MWh. So it wins below $206/0.883 = 233$ g. The ammonia plant changes sides at 173 g (@eq:twn-even). In the table Denmark is below the first limit from 2019 on, and below the second from 2023 on. The full data set agrees: 2018 was the last year above 233 g, and 2022 the last one above 173.
+*The limits.* The coil saves 0.21 t and takes 0.88 MWh. So it wins below $206/0.883 = 233$ g. The ammonia plant changes sides at 173 g, by @eq:twn-even. In the table Denmark is below the first limit from 2019 on, and below the second from 2023 on. The full data set agrees: 2018 was the last year above 233 g, and 2022 the last one above 173.
 
 Look at the coil in Norway once more. With the cleanest current of the table the lime still sends out 0.81 t, and 0.78 of them are stone. That line can never come near zero without the third way of @sec:twn-three-ways.
 

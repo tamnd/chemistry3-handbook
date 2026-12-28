@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure t4-13-error-only-the-fire from figs/T4/t4-13-error-only-the-fire.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-13-error-only-the-fire", "source": "figs/T4/t4-13-error-only-the-fire.py", "function": "f", "labels": [], "sha256": "efc1271c48b5179c915cd0a78fc347252ff6d3ba580754a2819f4295aa720d2b", "kind": "graph", "alt": "Left, the idea: one orange bar of fire, and with an electric coil nothing is left. Right, the sum: a bar with 0.78 tonnes from the stone and 0.21 from the fire. With the coil the 0.78 tonnes from the stone stay."}</metadata>
+<!-- figure t4-13-error-only-the-fire from figs/T4/t4-13-error-only-the-fire.py, function f; fig:twn-error-fire -->
+<metadata id="m3-figure">{"name": "t4-13-error-only-the-fire", "source": "figs/T4/t4-13-error-only-the-fire.py", "function": "f", "labels": ["fig:twn-error-fire"], "sha256": "efc1271c48b5179c915cd0a78fc347252ff6d3ba580754a2819f4295aa720d2b", "kind": "graph", "alt": "Left, the idea: one orange bar of fire, and with an electric coil nothing is left. Right, the sum: a bar with 0.78 tonnes from the stone and 0.21 from the fire. With the coil the 0.78 tonnes from the stone stay."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

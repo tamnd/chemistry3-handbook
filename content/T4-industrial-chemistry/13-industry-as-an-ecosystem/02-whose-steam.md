@@ -16,7 +16,7 @@ Take the gas that leaves the furnace of a reformer at about 850 °C. It can make
 
 So the *height* on the ladder is worth something, and not only the amount. Volume P3 found how much. Of heat at the temperature $T_\mathrm{h}$ at most the share
 $$ \eta_\mathrm{max} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} $$ {#eq:twn-share}
-can become work, when a river of temperature $T_\mathrm{c}$ takes the rest (@eq:one-carnot). Temperatures are in kelvin. Beside a river of 25 °C this gives:
+can become work, when a river of temperature $T_\mathrm{c}$ takes the rest, by @eq:one-carnot. Temperatures are in kelvin. Beside a river of 25 °C this gives:
 
 | Heat at | Share that can become work, at most | An example |
 | --- | --- | --- |

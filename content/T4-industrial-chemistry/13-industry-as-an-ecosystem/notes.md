@@ -10,7 +10,7 @@ The electricity for a tonne is a least value. It has the hydrogen at 50 MWh for 
 
 The two accounts are not cut in the same way, and we say it again here. The numbers for electricity count the building of the power stations and the way of the fuel [@owidcarbonintensity2026]. The numbers for the gas plant stop at its fence. With methane that leaks on its way to the plant, the gas route is worse than our line shows.
 
-All money in @sec:twn-price and @sec:twn-forty-years is invented, except the prices of the European permits. The 40 years of a plant and the 30 kg of nitrogen for a tonne of wheat are round numbers of our own. The towns with numbers on their firms, the cards and the three links of the harbour are invented too.
+All money in @sec:twn-price is invented, except the prices of the European permits. The 40 years of a plant and the 30 kg of nitrogen for a tonne of wheat are round numbers of our own. The towns with numbers on their firms, the cards and the three links of the harbour are invented too.
 
 ## What we did not open
 

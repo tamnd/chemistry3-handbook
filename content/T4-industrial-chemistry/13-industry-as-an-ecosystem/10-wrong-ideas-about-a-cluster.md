@@ -23,7 +23,7 @@ A tonne of quicklime. On the left stands the idea, on the right the sum.
 
 **Why it feels right.** A joule is a joule, and nobody pays for the river.
 
-**What is wrong.** Heat has a height as well as an amount. Water of 35 °C can warm nothing to 60 °C, and of its heat at most 3 percent could become work (@eq:twn-share). And the way costs: a pipe, a pump, a wall for the heat to cross, and a boiler for the day on which the works rests (@sec:twn-net).
+**What is wrong.** Heat has a height as well as an amount. Water of 35 °C can warm nothing to 60 °C, and of its heat at most 3 percent could become work, by @eq:twn-share. And the way costs: a pipe, a pump, a wall for the heat to cross, and a boiler for the day on which the works rests (@sec:twn-net).
 
 **A test.** One works offers 100 MW at 35 °C, and another one 10 MW at 150 °C. Which offer does a brewery take that must boil?
 :::

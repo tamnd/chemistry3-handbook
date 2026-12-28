@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t4-13-lab-two-customers from figs/T4/t4-13-lab-two-customers.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-13-lab-two-customers", "source": "figs/T4/t4-13-lab-two-customers.py", "function": "f", "labels": [], "sha256": "8f7e5bc9fe3d6e9e6a3e3c3a4cf2dc0acfcf602827cebed42d138ce08466e4c8", "kind": "apparatus", "alt": "On the left a thin cup of warm water stands in bowl A with 200 mL of cold water. An arrow shows that the same cup then goes to bowl B with 200 mL of fresh cold water. On the right a cup of warm water stands in bowl C with 400 mL of cold water."}</metadata>
+<!-- figure t4-13-lab-two-customers from figs/T4/t4-13-lab-two-customers.py, function f; fig:twn-lab-two-customers -->
+<metadata id="m3-figure">{"name": "t4-13-lab-two-customers", "source": "figs/T4/t4-13-lab-two-customers.py", "function": "f", "labels": ["fig:twn-lab-two-customers"], "sha256": "8f7e5bc9fe3d6e9e6a3e3c3a4cf2dc0acfcf602827cebed42d138ce08466e4c8", "kind": "apparatus", "alt": "On the left a thin cup of warm water stands in bowl A with 200 mL of cold water. An arrow shows that the same cup then goes to bowl B with 200 mL of fresh cold water. On the right a cup of warm water stands in bowl C with 400 mL of cold water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

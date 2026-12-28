@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
-<!-- figure t4-13-summary-give-and-take from figs/T4/t4-13-summary-give-and-take.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-13-summary-give-and-take", "source": "figs/T4/t4-13-summary-give-and-take.py", "function": "f", "labels": [], "sha256": "f94c88126cbdc1f5ec22f5ab8e90b31acdea6f51fe585e01a5824c8a25c52adb", "kind": "drawing", "alt": "Four panels. Matter: the waste of a maker goes to a neighbour. Heat: three steps from 500 over 150 to 60 °C. Carbon: a bar with a large part from the equation and a small part from the fire. Risk: one firm rests and its neighbour stops."}</metadata>
+<!-- figure t4-13-summary-give-and-take from figs/T4/t4-13-summary-give-and-take.py, function f; fig:twn-summary -->
+<metadata id="m3-figure">{"name": "t4-13-summary-give-and-take", "source": "figs/T4/t4-13-summary-give-and-take.py", "function": "f", "labels": ["fig:twn-summary"], "sha256": "f94c88126cbdc1f5ec22f5ab8e90b31acdea6f51fe585e01a5824c8a25c52adb", "kind": "drawing", "alt": "Four panels. Matter: the waste of a maker goes to a neighbour. Heat: three steps from 500 over 150 to 60 °C. Carbon: a bar with a large part from the equation and a small part from the fire. Risk: one firm rests and its neighbour stops."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

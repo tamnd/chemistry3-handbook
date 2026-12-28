@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
-<!-- figure t4-13-problem-three-plants from figs/T4/t4-13-problem-three-plants.py, function f; no label -->
-<metadata id="m3-figure">{"name": "t4-13-problem-three-plants", "source": "figs/T4/t4-13-problem-three-plants.py", "function": "f", "labels": [], "sha256": "dfe2e64315c23cc26fbfab64419a634de5f941a1f19b586c4a01760773066cb8", "kind": "drawing", "alt": "A steam net, all numbers in tonnes of steam in an hour. The acid plant gives 120, and a boiler that burns natural gas gives an unknown amount. The paper mill takes 90, the urea works 60 and the ammonia plant 40. The ammonia plant also gives ammonia to the urea works."}</metadata>
+<!-- figure t4-13-problem-three-plants from figs/T4/t4-13-problem-three-plants.py, function f; fig:twn-problem-net -->
+<metadata id="m3-figure">{"name": "t4-13-problem-three-plants", "source": "figs/T4/t4-13-problem-three-plants.py", "function": "f", "labels": ["fig:twn-problem-net"], "sha256": "dfe2e64315c23cc26fbfab64419a634de5f941a1f19b586c4a01760773066cb8", "kind": "drawing", "alt": "A steam net, all numbers in tonnes of steam in an hour. The acid plant gives 120, and a boiler that burns natural gas gives an unknown amount. The paper mill takes 90, the urea works 60 and the ammonia plant 40. The ammonia plant also gives ammonia to the urea works."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
