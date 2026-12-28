@@ -2,7 +2,7 @@
 
 import math
 
-from _i3 import CHLORINE, EDGE, GIFT, OTHER, PHOSPHINE, SHORE, bold, page, say
+from _i3 import EDGE, GIFT, OTHER, PHOSPHINE, SHORE, bold, page, say
 from _i3_complex import Mol, draw, laid
 from _i3_phosphines import CONE, name, record
 from chb.figlib import FULL, figure, tint

@@ -3,8 +3,21 @@ fig:tol-check-leaves."""
 
 import math
 
-from _i3 import CARBON, CHLORINE, EDGE, EMPTY, GIFT, NITROGEN, OTHER, PHOSPHINE, SHORE, bold, page, say
-from _i3_complex import Mol, draw, laid
+from _i3 import (
+    CARBON,
+    CHLORINE,
+    EDGE,
+    EMPTY,
+    GIFT,
+    NITROGEN,
+    OTHER,
+    PHOSPHINE,
+    SHORE,
+    bold,
+    page,
+    say,
+)
+from _i3_complex import draw, laid
 from _i3_phosphines import cone, drop, on_metal, record
 from chb.figlib import FULL, figure, tint
 
@@ -144,7 +157,7 @@ def umbrella(c):
             "chlorine atoms lie left and right.")
 def both(c):
     page(c, FULL, 2.9)
-    mol, labels = record(4114645, hydrogen=False)
+    mol, _ = record(4114645, hydrogen=False)
     kinds = [kind for kind, _ in mol.atoms]
     p = mol.atoms[kinds.index("P")][1]
     a, b = (mol.atoms[k][1] for k, kind in enumerate(kinds) if kind == "Cl")
