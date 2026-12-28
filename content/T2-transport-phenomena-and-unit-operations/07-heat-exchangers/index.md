@@ -8,7 +8,7 @@ A stack of thin steel plates in a dairy, cut open. Hot milk runs down in every s
 
 Cold milk with 4 °C comes into a dairy. It must be 74 °C hot for some seconds, and then it must be cold again. To warm one kilogram by 70 degrees takes 273 kJ. A dairy that treats one kilogram in each second would need a heater of 273 kW, and after it a cooler of the same size. But this dairy pays for 27 kW (@fig:hxr-opening-milk-plates). Who gives the rest?
 
-The milk does. The milk that was hot a moment ago flows on one side of a thin plate. On the other side comes the milk that is still cold. One wants to lose heat, and the other one needs it. In a good plant 94 or 95 % of the heat goes back in this way [@tetrapakheat2026].
+The milk does. The milk that was hot a moment ago flows on one side of a thin plate. On the other side comes the milk that is still cold. The first must be cooled, and the second must be warmed. In a good plant 94 or 95 % of the heat goes back in this way [@tetrapakheat2026].
 
 This is stranger than it sounds. Mix equal amounts of cold and hot milk, and you get the middle, 39 °C. Here the cold milk leaves with 67 °C, and it has never touched anything hotter than 74 °C. In this chapter you find out how a stream gets past the middle, how large the plates must be for it, and what stops you from getting back the last tenth.
 

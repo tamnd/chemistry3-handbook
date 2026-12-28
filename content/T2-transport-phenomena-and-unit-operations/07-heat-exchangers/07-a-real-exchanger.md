@@ -47,7 +47,7 @@ Cover this part until you have your own table.
 | 150 | 4 °C | 2.51 | 0.868 | 5.9 | 710 | 282 |
 | 150 | −4 °C | 3.82 | 0.853 | 5.6 | 1054 | 276 |
 
-*A cold day gives more heat but not a better exchanger.* From 12 to −4 °C the heat grows nearly three times. The share stays where it was, and it even falls by one percent. The step between the streams grows with the weather, and the heat grows with the step. The box is the same box.
+*A cold day gives more heat but not a better exchanger.* From 12 to −4 °C the heat grows nearly three times. The share stays nearly where it was, and it even falls by one or two percent. The step between the streams grows with the weather, and the heat grows with the step. The box is the same box.
 
 *More flow makes the wall better and the result worse.* From 80 to 150 m³/h the air runs faster, its film gets thinner, and $UA$ grows by a quarter. But there is nearly twice as much air to be warmed. So the units fall from 8.9 to 6.1, and the share falls with them.
 
