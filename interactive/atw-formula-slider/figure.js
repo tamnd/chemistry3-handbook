@@ -25,7 +25,7 @@ chbFigure("atw-formula-slider", (function () {
         words(x, 62, a === "O" ? t.num(m.weight, 2) : t.num(1, 0), 'text-anchor="middle"');
       });
       line(12, 100, W - 12, 100, 'stroke="' + GREY + '" stroke-width="0.8" stroke-dasharray="5 4"');
-      words(12, 122, vi ? "cân cho biết" : "the balance says", 'font-weight="bold" ' + ink("fill", BLUE));
+      words(12, 122, vi ? "cái cân nói" : "the balance says", 'font-weight="bold" ' + ink("fill", BLUE));
       [["hydrogen", 1, GREY], ["oxygen", v.ratio, RED]].forEach(function (b, k) {
         var y = 138 + 32 * k;
         words(X0 - 8, y + 15, b[0], 'text-anchor="end"');
