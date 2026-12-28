@@ -2,7 +2,7 @@
 title: A warm surface is cheaper
 ---
 
-Heat a pot of water and measure its tension on the way. It falls. At 25 °C a square metre costs 72 mJ, and at 100 °C it costs 59. Why should an edge get cheaper when it gets warmer? The answer brings in the heat that we have left out since the first section.
+When a pot of water gets hot, its tension falls on the way. At 25 °C a square metre costs 72 mJ, and at 100 °C it costs 59. Why should an edge get cheaper when it gets warmer? The answer brings in the heat that we have left out since the first section.
 
 ## The line falls {#sec:dro-the-line-falls}
 
