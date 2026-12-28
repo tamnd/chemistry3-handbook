@@ -35,14 +35,14 @@ Hãy chia cho $4\pi r^2\,\mathrm{d}r$. Phần còn lại thật ngắn.
 ::: theorem thm:crv-laplace (Áp suất trong một quả cầu) {lean="none: một cân bằng công trong vật lí; bước từ thể tích và diện tích đến bán kính là một dòng giải tích"}
 Bên trong một quả cầu chất lỏng bán kính $r$, áp suất cao hơn bên ngoài
 $$ \Delta p = p_\text{in} - p_\text{out} = \frac{2\gamma}{r}. $$ {#eq:crv-laplace}
-Nó được gọi là **áp suất Laplace**. Trong tập này, $\Delta p$ luôn là bên trong trừ bên ngoài, và bên trong là phía mà mặt cong lõm về phía ấy.
+Nó được gọi là **áp suất Laplace**. Trong tập này, $\Delta p$ luôn là bên trong trừ bên ngoài, và bên trong là phía lõm của mặt cong.
 :::
 
 Thomas Young đưa ra các lí lẽ năm 1804, không dùng kí hiệu toán học, và Pierre-Simon Laplace đưa ra phép tính năm 1806 [@maxwell1911]. Cả hai đều hỏi vì sao nước leo lên trong ống mảnh. Chúng ta sẽ đến với những cái ống của họ ở Chương 3.
 
 *Cách thứ hai.* Hãy cắt quả cầu làm đôi trong đầu, và hỏi cái gì giữ nửa trên với nửa dưới. Áp suất thêm đẩy hai nửa rời nhau. Nó tác dụng lên mặt cắt, một hình tròn có diện tích $\pi r^2$, nên lực đẩy là $\Delta p\,\pi r^2$. Bề mặt giữ hai nửa lại. Nó bị cắt dọc theo một đường dài $2\pi r$, nên lực kéo của nó là $2\pi r\gamma$. Khi cân bằng, $\Delta p\,\pi r^2 = 2\pi r\gamma$, và ta lại được $\Delta p = 2\gamma/r$. Cách thứ nhất dùng năng lượng, cách thứ hai dùng lực. Chúng phải khớp nhau, vì $\gamma$ là cả hai.
 
-Hãy nhìn lại cách thứ hai một lần nữa. Lực đẩy tỉ lệ với $r^2$, còn lực kéo tỉ lệ với $r$. Một quả cầu nhỏ có nhiều đường viền quanh một mặt cắt nhỏ. Vì thế nó cần áp suất cao để giữ hai nửa cách nhau. Độ cong không có sức mạnh nào của riêng nó. Nó chỉ định tỉ số giữa đường viền và mặt cắt.
+Hãy nhìn lại cách thứ hai một lần nữa. Lực đẩy tỉ lệ với $r^2$, còn lực kéo tỉ lệ với $r$. Một quả cầu nhỏ có nhiều đường viền quanh một mặt cắt nhỏ. Vì thế nó cần áp suất cao để giữ hai nửa cách nhau. Độ cong không có sức mạnh nào của riêng nó. Nó chỉ quyết định tỉ số giữa đường viền và mặt cắt.
 
 ## Hãy đếm các mặt {#sec:crv-count-the-faces}
 

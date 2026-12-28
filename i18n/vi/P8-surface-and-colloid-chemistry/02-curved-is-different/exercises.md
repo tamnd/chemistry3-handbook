@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P8-surface-and-colloid-chemistry/02-curved-is-different/exercises.md
-source_hash: 60149ff1
+source_hash: 39dd3c4e
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Giá của mọi bề mặt của nó, đã trừ phần mặt sàn tiết kiệ
 :::
 
 ::: exercise exr:crv-cluster-water {level=3 kind=context}
-**Nước đóng thành gói nhỏ.** Một quảng cáo, do chúng tôi đặt ra cho bài này, nói: "Nước của chúng tôi gồm những cụm tí hon rộng 1 nm. Chúng giữ nguyên hàng tuần." Chỉ hãy thử phần vật lí. (a) Coi mỗi cụm là một quả cầu có bề mặt. Các cụm trong một lít có bao nhiêu diện tích, và nó tốn bao nhiêu? So sánh với nhiệt làm một lít nóng lên từ 0 đến 100 °C. (b) Nước như thế có áp suất hơi bao nhiêu? (c) Hình ảnh nào về nước lỏng đã sai ở đây, ngay từ trước khi tính?
+**Nước đóng thành gói nhỏ.** Một quảng cáo, do chúng tôi đặt ra cho bài này, nói: "Nước của chúng tôi gồm những cụm tí hon rộng 1 nm. Chúng giữ nguyên suốt nhiều tuần." Hãy chỉ xét phần vật lí. (a) Coi mỗi cụm là một quả cầu có bề mặt. Các cụm trong một lít có bao nhiêu diện tích, và nó tốn bao nhiêu? So sánh với nhiệt làm một lít nóng lên từ 0 đến 100 °C. (b) Nước như thế có áp suất hơi bao nhiêu? (c) Hình ảnh nào về nước lỏng đã sai ở đây, ngay từ trước khi tính?
 :::
 
 ::: exercise exr:crv-melting-data {level=3 kind=data views=true}

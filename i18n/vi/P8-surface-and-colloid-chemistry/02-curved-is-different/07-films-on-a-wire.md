@@ -52,7 +52,7 @@ Nếu trên khung có bọt, hãy chạm nó vào thành trong của cốc trư�
 Bài thực hành. Ba cái khung vẽ bên cạnh cái cốc, mỗi khung nhìn từ bên cạnh, phía sau là tờ giấy có vạch. Mỗi người có một cái kính bảo hộ, đeo từ lần uốn dây đầu tiên. Đây là hình vẽ, vì chưa có ai làm bài này.
 :::
 
-## Bạn có thể nghĩ sẽ thấy gì
+## Bạn có thể sẽ thấy gì
 
 | khung | chỗ thấp nhất và cao nhất của dây, mm | điểm chính giữa của màng, mm |
 | ---------------- | ---------------- | ---------------- |
