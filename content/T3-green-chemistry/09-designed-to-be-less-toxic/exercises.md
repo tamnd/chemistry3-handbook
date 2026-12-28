@@ -25,9 +25,9 @@ Use @fig:dlt-window-of-uptake, the window where a molecule is taken up.
 ::: exercise exr:dlt-alert-or-not {level=1 kind=context}
 Use @fig:dlt-alerts-on-a-card and @fig:dlt-alert-that-was-wrong.
 
-- *(a)* A new molecule carries one of the reactive corners on the card. Write the one sentence that may stand on its report, and the one that may not.
-- *(b)* A second molecule carries the same corner but is sent out of the body in minutes. Is the alert more or less likely to be borne out? Name the gate.
-- *(c)* A third carries no known corner at all. May its report say "safe"? Say why in one line.
+- *(a)* A new molecule carries the shape on one of the cards. Write the one sentence that may stand on its report, and the one that may not.
+- *(b)* A second molecule carries the same shape but is sent out of the body in minutes. Is the alert more or less likely to be borne out? Name the gate.
+- *(c)* A third carries no known shape at all. May its report say "safe"? Say why in one line.
 :::
 
 ::: exercise exr:dlt-three-rates {level=1 kind=computation}
@@ -77,7 +77,7 @@ For @exr:dlt-three-tests-one-budget. Three screens, each with its finds, its cle
 :::
 
 ::: exercise exr:dlt-family-of-six {level=2 kind=context}
-Use @fig:dlt-price-in-function and @fig:dlt-check-what-was-lost, a family of six molecules that each trade function for safety.
+Six molecules of one invented family lie on the curve of @fig:dlt-price-in-function, from left to right. The two dots are the second and the fifth of them. @fig:dlt-check-what-was-lost helps with *(c)*.
 
 - *(a)* Which member buys the most safety for the least lost function?
 - *(b)* A member is pushed so far toward safety that it barely works. What has the design forgotten?
@@ -88,7 +88,7 @@ Use @fig:dlt-price-in-function and @fig:dlt-check-what-was-lost, a family of six
 A laboratory tests substances for harm one at a time.
 
 - *(a)* Estimate how many substances one such laboratory could test in full in a year. State every number you assume.
-- *(b)* There are of order a hundred thousand substances in trade with little or no data (@fig:dlt-known-and-not-known). Roughly how many laboratory-years would it take to test them all once?
+- *(b)* Suppose that a hundred thousand substances wait for such a test. Roughly how many laboratory-years would it take to test them all once?
 - *(c)* In one line, say what this tells you about why design (the three gates) and not only testing has to carry some of the weight.
 :::
 
@@ -114,7 +114,7 @@ Use @eq:dlt-value-of-a-yes.
 Use @fig:dlt-problem-three-tests: three screens A, B and C, each with a finds, a clears and a price in runs, and a budget of six runs. Harm is one molecule in twenty.
 
 - *(a)* For each screen on its own, what is a yes worth at this base rate?
-- *(b)* You may spend the budget on one screen run several times, or on two screens in a row. Which plan gives the surest yes, and which catches the most harm? They need not be the same plan.
+- *(b)* You may spend the budget on one screen, or on several screens in a row, where a molecule counts only when every screen flags it. Which plan gives the surest yes, and which catches the most harm? They need not be the same plan.
 - *(c)* State the one assumption about the screens that your "in a row" numbers lean on, and what happens to them if it fails.
 :::
 

@@ -20,17 +20,17 @@ The gate of reach is the one the rest of this volume is mostly about, so here we
 
 ## The second gate: uptake {#sec:dlt-uptake}
 
-To act, a molecule must first get into the body, and the body is well walled. The wall of a cell, and the wall of the gut, is a sheet of fat. A molecule crosses it best when two things are true at once.
+To act inside, a molecule must first get into the body and stay there long enough. In this chapter *uptake* means both. The body is well walled. The wall of a cell, and the wall of the gut, is a sheet of fat. A molecule crosses it best when two things are true at once.
 
-First, it must be small. A large molecule does not slip between the packed tails of the fat. The skin is the strictest wall of all: by one well-known rule of thumb, a molecule much heavier than about 500 daltons hardly passes healthy skin [@bosmeinardi2000]. Regulators use the same idea the other way round. When a substance is a long chain heavier than about 1000 daltons, several programmes treat it as of lower concern, exactly because so little of it can be taken up [@epapolymerguidance1997; @epancpcategories2024]. That rule is the drink colour of the opening, written into a guidance.
+First, it must be small. A large molecule does not slip between the packed tails of the fat. The skin is the strictest wall of all: by one well-known rule of thumb, a molecule much heavier than about 500 daltons hardly passes healthy skin [@bosmeinardi2000]. Regulators use the same idea the other way round. When a substance is a long chain heavier than about 1000 daltons, several programmes treat it as of lower concern, because so little of it can be taken up. They ask at the same time that it has few small pieces, for those could pass [@epapolymerguidance1997; @epancpcategories2024]. That rule is the drink colour of the opening, written into a guidance.
 
-Second, it must be oily enough to enter the fat, but not so oily that it never leaves again. You met the octanol-water ratio for a fish (@def:mvl-octanol-water-ratio). Here it decides uptake. A molecule that loves water (a low ratio) stays in the watery blood and never enters the fatty wall. A molecule that loves fat far too much (a high ratio) dives into the wall and stays stuck there. Uptake is high only in a band in the middle.
+Second, it must be oily enough to enter the fat, but not so oily that it never leaves again. You met the octanol-water ratio for a fish (@def:mvl-octanol-water-ratio). Here it decides uptake. A molecule that loves water (a low ratio) stays in the watery side and hardly enters the fatty wall. A molecule that loves fat far too much (a high ratio) hardly dissolves in the water in front of the wall, or it stays stuck in the fat. So uptake through the fat is high only in a band in the middle. There are other ways in: sugar loves water, and the gut has special carriers for it.
 
 ::: figure fig:dlt-window-of-uptake {fig=t3-09-window-of-uptake width=1}
 A window of uptake, drawn, not measured. Across: how fat-loving the molecule is, as the octanol-water ratio on a scale of powers of ten. Up: the size of the molecule. Uptake is good only inside the pale window: a molecule that is too large, too fond of water, or too fond of fat falls outside it. The exact edges differ by wall and by person; the shape is the point.
 :::
 
-So a second way to shut a gate appears, and it is the heart of designing a milder molecule. Take a molecule that works and nudge its shape *out of the window* without spoiling its job: make it a little larger, or give it a water-loving group so that it leaves the body in the water instead of soaking into the fat. Chapter 9.3 does exactly this, with the price each change asks of the molecule's own work.
+So a second way to shut a gate appears, and it is the heart of designing a milder molecule. Take a molecule that works and nudge its shape *out of the window* without spoiling its job: make it a little larger, or give it a water-loving group so that it leaves the body in the water instead of soaking into the fat. The other side of the window is a bad way out, because molecules that love fat too much collect in the fat of fish and of people. Section 9.3 makes such changes, with the price each change asks of the molecule's own work.
 
 ## The third gate: act {#sec:dlt-act}
 
@@ -39,6 +39,8 @@ Suppose a molecule has reached a person and has been taken up. It still does not
 This is the gate that the warnings of the next section are about. Chemists have long lists of small groupings in a formula that, in the past, often went with a molecule that acts. Change such a grouping, and you may close the third gate. But "often went with" is doing a lot of work in that sentence, and the whole of 9.2 and 9.4 is about how much, and how to keep from fooling yourself.
 
 A warning before the warnings: this book does not run the chain the other way. It does not tell you which change *opens* a gate or makes a molecule act more strongly. That knowledge exists, and it is kept where it belongs, with the people who need it to keep others safe. Here we only ever close gates.
+
+*One limit of the picture.* Some substances harm the wall itself. A strong acid or a strong base burns the skin, the eye and the gut, and it does not have to be taken up for this. For such a substance only the first gate helps. So "it is not taken up" never means "you may touch it or swallow it".
 
 ## Which gate did you close? {#sec:dlt-which-gate}
 

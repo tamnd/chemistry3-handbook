@@ -8,15 +8,15 @@ from chb.figlib import FILL, figure
 
 @figure("t3-09-known-and-not-known", size=(5.3, 2.6), kind="drawing",
         alt="A single wide bar standing for 9912 environmental chemicals. About a quarter on the left has high-quality studies of its "
-            "harm, a middle part has some information, and about a third on the right has little or none in any public source. Most "
+            "harm, a middle part has some information, and about a third on the right has none in any public source. Most "
             "substances have no full account of their harm.")
 def known(c):
     page(c, 5.3, 2.6)
     x0, x1, y0, y1 = 1.5, 12.4, 2.6, 3.8
     w = x1 - x0
-    cuts = [x0, x0 + 0.279 * w, x0 + 0.660 * w, x1]              # high-quality, some, little or none
+    cuts = [x0, x0 + 0.279 * w, x0 + 0.660 * w, x1]              # high-quality, some, none
     fills = [RIGHT, tint(RIGHT, 0.55), tint(GREY, 0.7)]
-    labs = [["high-quality", "studies"], ["some", "information"], ["little or none"]]
+    labs = [["high-quality", "studies"], ["some", "information"], ["none"]]
     cols = [RIGHT, GREY, GREY]
     words(c, (x0 + x1) / 2, y1 + 0.5, "of 9912 chemicals in the environment", colour="ink")
     for a, b, f in zip(cuts[:-1], cuts[1:], fills):

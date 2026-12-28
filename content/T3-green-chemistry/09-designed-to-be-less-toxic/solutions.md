@@ -6,7 +6,7 @@ title: Answers
 
 ::: answer chk:dlt-three-gates
 1. The reach gate. The solvent is the same liquid, but it no longer leaves the paint for the room air, so less of it reaches a person.
-2. The uptake gate. If the heavier molecule truly crosses neither skin nor gut, then swallowing a large amount still does little, because almost none is taken up. The one caveat: it must not break in the gut into small pieces that *can* be taken up.
+2. The uptake gate. If the heavier molecule truly crosses neither skin nor gut, then almost none of it acts inside the body. But this is no permission to swallow it. It may break in the gut into small pieces that *can* be taken up, and it may harm the wall of the gut itself.
 3. None of them. "Natural" is a story about where a thing comes from, not a property of reach, uptake or act (@sec:hzx-property-or-story, @mis:dlt-natural-mild). A natural molecule can be small, well taken up and strongly acting.
 :::
 
@@ -55,21 +55,21 @@ Both moves work on the uptake gate; the first may cost penetration, the second w
 ::: solution exr:dlt-gate-to-share
 *(a)* Straight up out of the top of the window makes the molecule too large to be taken up: the uptake gate.
 
-*(b)* Out of the right edge makes it too fat-loving. It is now in the region where a molecule is held in fat and membranes rather than crossing freely: again the uptake gate.
+*(b)* Out of the right edge makes it too fat-loving. It is now in the region where a molecule is held in fat and membranes rather than crossing freely: again the uptake gate. It is a bad way out. Such a molecule collects in the fat of fish and of people, and stays there.
 
 *(c)* The much larger molecule can lose the power to get in that its job may need, as a dye needs to enter a fibre. The far more fat-loving one can lose the water-solubility that lets it be mixed, spread or washed.
 :::
 
 ::: answer exr:dlt-alert-or-not
-A line of warning may stand, a verdict may not; sent out fast, the alert is less likely borne out (uptake); no known corner is not "safe".
+A line of warning may stand, a verdict may not; sent out fast, the alert is less likely borne out (uptake); no known shape is not "safe".
 :::
 
 ::: solution exr:dlt-alert-or-not
-*(a)* May stand: "this molecule carries a reactive corner; ask further before use." May not: "this molecule is harmful," which is a verdict the shape by itself cannot give.
+*(a)* May stand: "this molecule carries a flagged shape; ask further before use." May not: "this molecule is harmful," which is a verdict the shape by itself cannot give.
 
-*(b)* Less likely to be borne out. A molecule sent out of the body in minutes has little chance to act, whatever its corner. The uptake gate (whether it stays long enough to act) explains the difference.
+*(b)* Less likely to be borne out. A molecule sent out of the body in minutes has less chance to act, whatever its shape. The uptake gate (whether it stays long enough to act) explains the difference.
 
-*(c)* No. "No known corner" means only that no listed flag was found, not that none exists. A molecule can act through a way no card yet holds.
+*(c)* No. "No known shape" means only that no listed flag was found, not that none exists. A molecule can act through a way no card yet holds.
 :::
 
 ::: answer exr:dlt-three-rates
@@ -133,11 +133,11 @@ Cap about 6 percent by the rule of three; the exact cap is about 5.8 percent; ro
 :::
 
 ::: answer exr:dlt-family-of-six
-The member at the knee of the curve; a design that forgot the molecule must still work; the penetrating end is closed to a deep wood stain.
+The second one, the left dot; a design that forgot the molecule must still work; the penetrating end is closed to a deep wood stain.
 :::
 
 ::: solution exr:dlt-family-of-six
-*(a)* The one at the knee of the price-in-function curve, where safety still rises steeply for only a little lost function.
+*(a)* The second one, the left dot. Up to there the push costs nearly nothing of the job. From there on each further step costs more.
 
 *(b)* That a molecule has to do its job. A member pushed so far toward safety that it barely works has traded away the thing it was made for.
 
@@ -189,7 +189,7 @@ $s^\star=(1-c)/(f+1-c)$; below $s=0.2$ for the 80/80 test; need $c\approx0.99$, 
 :::
 
 ::: hint exr:dlt-three-tests-one-budget
-For each yes worth, use @eq:dlt-value-of-a-yes at $s=0.05$. For a chain of screens that must all flag, multiply the finds together and multiply the miss-rates $(1-c)$ together. For the most harm caught, look only at finds, and remember a chain can only lower it.
+For each yes worth, use @eq:dlt-value-of-a-yes at $s=0.05$. For a chain of screens that must all flag, multiply the finds together, and multiply the shares of false alarms $(1-c)$ together. For the most harm caught, look only at finds, and remember a chain can only lower it.
 :::
 
 ::: answer exr:dlt-three-tests-one-budget
@@ -201,7 +201,7 @@ A about 14, B about 42, C about 31 percent; all three in a row give the surest y
 
 *(b)* Surest yes: run all three in a row, keeping only what every screen flags. That costs $1+2+3=6$ runs, the whole budget. Its combined clears are $1-(0.3)(0.05)(0.10)\approx0.9985$, so a yes is worth about 95 percent, but it catches only $0.9\times0.7\times0.85\approx0.54$ of the harm. Most harm caught: run A on its own (1 run), which finds 0.90; no "in a row" plan catches more, because each extra screen in a chain only drops the share caught. So the surest yes and the most harm caught are not the same plan.
 
-*(c)* The "in a row" numbers lean on the screens erring independently. If they share blind spots, a chain catches less than the product says and its clearances gain less, so the surest-yes worth is lower than computed.
+*(c)* The "in a row" numbers lean on the screens erring independently. If they make the same mistakes, the chain catches more than the product says, at most the 0.7 of screen B. But the same harmless molecules then fool all three, so there are more false alarms than computed. A yes is worth less than 95 percent.
 :::
 
 ::: hint exr:dlt-read-the-claim

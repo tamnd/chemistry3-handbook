@@ -20,7 +20,7 @@ The price is real. A larger molecule is harder and costlier to make, and every a
 
 ## Make it leave
 
-The second move also shuts the uptake gate, but through the octanol-water ratio rather than through size. Recall the window of uptake (@fig:dlt-window-of-uptake): a molecule is taken up well only when it is oily enough to enter the fatty wall but not so oily that it stays stuck. Add a water-loving group, and you drag the molecule toward the water-loving edge of the window and out of it. It now stays in the watery blood and is carried out of the body in the water, often before it can reach a target.
+The second move also shuts the uptake gate, but through the octanol-water ratio rather than through size. Recall the window of uptake (@fig:dlt-window-of-uptake): a molecule is taken up well only when it is oily enough to enter the fatty wall but not so oily that it stays stuck. Add a water-loving group, and you drag the molecule toward the water-loving edge of the window and out of it. This works twice. Less of it crosses the fatty wall, and what does get into the blood stays in the water and is carried out by the kidneys, often before it can reach a target.
 
 The price here is the mirror of the last one. A molecule made strongly water-loving may wash away from where it is meant to work. A coating that should cling to a surface, or an oil that should stay in a material, will not stay if it would rather be in water. You have bought a molecule that leaves the *body* easily, and the same wish to leave can make it leave the *product* too.
 

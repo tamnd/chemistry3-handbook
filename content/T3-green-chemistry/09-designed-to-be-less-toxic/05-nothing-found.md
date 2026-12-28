@@ -28,12 +28,12 @@ The largest share of harm that still fits zero signs, against how many tests fou
 
 So the honest shape of a *no* is a bound, not a zero. "We ran twenty tests and found nothing" is a true sentence and a weak one; "we ran a thousand and found nothing" is the same sentence carrying far more weight. A reader who meets a clean report should ask not only what was found but how many substances were looked at, and how hard.
 
-## And most substances are never tested
+## And for many substances nobody looked
 
 There is a last, larger silence. For a yes or a no to mean anything, a test had to be run, and for a great many substances none has been. When Judson and others gathered what the public record held on 9912 chemicals in the environment, drawing on more than two hundred sources, about a third had nothing at all, and only about a quarter had high-quality studies of their harm [@judson2009].
 
 ::: figure fig:dlt-known-and-not-known {fig=t3-09-known-and-not-known width=1}
-Of 9912 chemicals in the environment, about a quarter had high-quality studies of their harm, a middle part had some information, and about a third had little or none in any public source. Counted by Judson and others 2009. A drawing.
+Of 9912 chemicals in the environment, about a quarter had high-quality studies of their harm, a middle part had some information, and about a third had none in any of the public sources. Counted by Judson and others 2009. A drawing.
 :::
 
 For many substances, then, "nothing found" is not even "we looked and nothing turned up". It is "nobody looked". That is the weakest report of all, and the easiest to mistake for safety. The three gates of @sec:dlt-reach and the small changes that close them are a way to lean less on a test that may never be run. Build the molecule so that a harm cannot pass a gate, and part of the safety sits in the design, not only in the record of testing.
