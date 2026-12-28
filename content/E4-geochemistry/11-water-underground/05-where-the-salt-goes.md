@@ -34,7 +34,7 @@ So the question turns round. Why is there so *little* calcium in the sea, and so
 How long does an ion stay before something takes it out? Volume E2 has the rule for a store with a flow through it: what is in it, divided by what comes in a year (@def:wdg-residence-time, @eq:wdg-residence).
 
 Both have the volume of the sea and the flow of the rivers in them, for each substance the same. The sea holds $1.335 \times 10^{21}$ L. Rivers bring back what the sea loses to the land as vapour: 434,000 km³ evaporate from it in a year, 398,000 km³ rain back on it, and 36,000 are left [@wikipediawatercycle2026]. The sea is $37{,}000$ years of river water. So
-$$ \tau = \frac{c_\text{sea}}{c_\text{river}} \times 37{,}000\ \text{years} . $$ {#eq:gwt-time}
+$$ \tau = \frac{c_\text{sea}}{c_\text{river}} \times \qty{37000}{}\ \text{years} . $$ {#eq:gwt-time}
 The last column of the table above, times 37,000 years, is a column of times.
 
 ::: example ex:gwt-sodium-in-the-sea (How long does sodium stay?)

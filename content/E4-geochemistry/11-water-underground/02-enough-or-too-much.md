@@ -18,7 +18,7 @@ $$ \mathrm{SI} = \log \frac{a_{\ce{Ca^2+}}\, a_{\ce{CO3^2-}}}{K_\mathrm{sp}} . $
 One step on this scale is a factor of ten in the product. An index of −0.3 means half of what a full water has, and +0.3 means twice as much.
 
 There is a small trap. No laboratory writes the carbonate ion on the sheet. At the pH of a spring there is too little of it. You get it from the hydrogencarbonate and the pH, with $K_2 = 10^{-10.33}$. For a thin water at 25 °C, with concentrations in mol/L in the place of activities, @eq:gwt-si then becomes
-$$ \mathrm{SI} = \log\,([\ce{Ca^2+}][\ce{HCO3-}]) + \mathrm{pH} - 10.33 + 8.48 . $$ {#eq:gwt-si-short}
+$$ \mathrm{SI} = \log\,([\ce{Ca^2+}][\ce{HCO3-}]) + \mathrm{pH} - \qty{10.33}{} + \qty{8.48}{} . $$ {#eq:gwt-si-short}
 Look at the pH in it. It stands there by itself, with the factor 1. One unit of pH moves the index by one whole step. Remember that for @sec:gwt-weak-inputs.
 
 ## Three signs {#sec:gwt-three-signs}
