@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.87pt" viewBox="0 0 378.1 165.87">
-<!-- figure i3-07-opening-yellow-comes-back from figs/I3/i3-07-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "i3-07-opening-yellow-comes-back", "source": "figs/I3/i3-07-opening.py", "function": "opening", "labels": [], "sha256": "94372ad37a674069cd22eb7baa4585de5e2e33cf46187956578bf536dca242da", "kind": "drawing", "alt": "Three closed flasks in a row. A yellow solution, an arrow with the word oxygen, an orange solution, an arrow with the words an inert gas, and a yellow solution again."}</metadata>
+<!-- figure i3-07-opening-yellow-comes-back from figs/I3/i3-07-opening.py, function opening; fig:oxa-opening -->
+<metadata id="m3-figure">{"name": "i3-07-opening-yellow-comes-back", "source": "figs/I3/i3-07-opening.py", "function": "opening", "labels": ["fig:oxa-opening"], "sha256": "94372ad37a674069cd22eb7baa4585de5e2e33cf46187956578bf536dca242da", "kind": "drawing", "alt": "Three closed flasks in a row. A yellow solution, an arrow with the word oxygen, an orange solution, an arrow with the words an inert gas, and a yellow solution again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure i3-07-vaska-in-space from figs/I3/i3-07-squares.py, function vaska; no label -->
-<metadata id="m3-figure">{"name": "i3-07-vaska-in-space", "source": "figs/I3/i3-07-squares.py", "function": "vaska", "labels": [], "sha256": "9f24f1603b800be3cc6172950903700e9404c0c731d4c5d8cf493f8bd66b36f9", "kind": "structure", "alt": "Vaska's complex from a crystal. Iridium in the middle of a square. Carbon monoxide on the left, chlorine on the right, a phosphorus atom with three rings of carbon in front and one behind. Above and below the square nothing stands near the metal."}</metadata>
+<!-- figure i3-07-vaska-in-space from figs/I3/i3-07-squares.py, function vaska; fig:oxa-vaska -->
+<metadata id="m3-figure">{"name": "i3-07-vaska-in-space", "source": "figs/I3/i3-07-squares.py", "function": "vaska", "labels": ["fig:oxa-vaska"], "sha256": "9f24f1603b800be3cc6172950903700e9404c0c731d4c5d8cf493f8bd66b36f9", "kind": "structure", "alt": "Vaska's complex from a crystal. Iridium in the middle of a square. Carbon monoxide on the left, chlorine on the right, a phosphorus atom with three rings of carbon in front and one behind. Above and below the square nothing stands near the metal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

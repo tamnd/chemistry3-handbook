@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
-<!-- figure i3-07-card-before-and-after from figs/I3/i3-07-squares.py, function cards; no label -->
-<metadata id="m3-figure">{"name": "i3-07-card-before-and-after", "source": "figs/I3/i3-07-squares.py", "function": "cards", "labels": [], "sha256": "9f24f1603b800be3cc6172950903700e9404c0c731d4c5d8cf493f8bd66b36f9", "kind": "drawing", "alt": "Two cards of a count. Before: iridium 9, chlorine 1, carbon monoxide 2, two phosphines 4, total 16, and with ions iridium one with eight d electrons. After: the same and two hydrogen 2, total 18, and iridium three with six d electrons."}</metadata>
+<!-- figure i3-07-card-before-and-after from figs/I3/i3-07-squares.py, function cards; fig:oxa-cards -->
+<metadata id="m3-figure">{"name": "i3-07-card-before-and-after", "source": "figs/I3/i3-07-squares.py", "function": "cards", "labels": ["fig:oxa-cards"], "sha256": "9f24f1603b800be3cc6172950903700e9404c0c731d4c5d8cf493f8bd66b36f9", "kind": "drawing", "alt": "Two cards of a count. Before: iridium 9, chlorine 1, carbon monoxide 2, two phosphines 4, total 16, and with ions iridium one with eight d electrons. After: the same and two hydrogen 2, total 18, and iridium three with six d electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
