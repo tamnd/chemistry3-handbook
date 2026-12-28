@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Trước khi bắt đầu {#sec:lca-before-you-start}
 
-Có một loại thuốc giảm đau đã được làm ra theo hai con đường, một con đường có sáu bước và một, từ năm 1992, có ba bước. Tên của nó là ibuprofen. Bạn đã gặp các nguyên tử và hiệu suất của cả hai con đường ở @ex:cta-two-routes. Lần này dung môi, nhiệt và khí hậu cũng vào.
+Có một loại thuốc giảm đau đã được làm ra theo hai con đường, một con đường có sáu bước và một, từ năm 1992, có ba bước. Tên của nó là ibuprofen. Bạn đã gặp các nguyên tử và hiệu suất của cả hai con đường ở @ex:cta-two-routes. Lần này dung môi, nhiệt và khí hậu cũng được tính vào.
 
 ::: figure fig:lca-two-roads {fig=t3-10-two-roads-as-boxes width=1}
 Hai con đường thành hai hàng ô. Không ô nào mang tên, vì bảng cân đối không cần tên. Các khối lượng ở bên trái là tổng các công thức cho một mol.
@@ -111,9 +111,9 @@ Trong 30 kg dung môi, 20 phần trăm không quay lại, và đó là 6,0 kg. T
 Lượt thứ ba. E với phần dung môi bị mất. Bây giờ hơn nửa thanh là dung môi, trên cả hai con đường.
 :::
 
-Bây giờ hãy nhân. Chất phản ứng: $4{,}70 \times 2{,}0 = 9{,}4$ kg. Dung môi tính hai lần, một lần để làm ra nó và một lần để đốt nó: $6{,}0 \times (2{,}0 + 2{,}4) = 26{,}4$ kg. Nhiệt: $90 \times 0{,}07 = 6{,}3$ kg. Tổng là 42,1 kg CO₂e cho một kilôgam thuốc. Trên con đường mới là $3{,}5 + 10{,}6 + 3{,}2 = 17{,}3$ kg.
+Bây giờ hãy nhân. Chất phản ứng: $4{,}70 \times 2{,}0 = 9{,}4$ kg. Dung môi được tính hai lần, một lần để làm ra nó và một lần để đốt nó: $6{,}0 \times (2{,}0 + 2{,}4) = 26{,}4$ kg. Nhiệt: $90 \times 0{,}07 = 6{,}3$ kg. Tổng là 42,1 kg CO₂e cho một kilôgam thuốc. Trên con đường mới là $3{,}5 + 10{,}6 + 3{,}2 = 17{,}3$ kg.
 
-Hãy nhìn xem điều gì đã xảy ra với thứ tự quan trọng. Với các nguyên tử thì dung môi không tồn tại. Với khí hậu, nó là 60 phần trăm của tất cả.
+Hãy nhìn xem điều gì đã xảy ra với thứ tự quan trọng. Với các nguyên tử thì dung môi không tồn tại. Với khí hậu, nó là 60 phần trăm của tổng số.
 
 ## Đòn bẩy nào, và khi nào thì lật ngược? {#sec:lca-levers}
 
@@ -139,7 +139,7 @@ Bức hình này thiếu một điều. Muốn đưa trở lại nhiều dung m�
 
 > Với đường ranh giới này, đơn vị này và những con số này, con đường năm 1992 cần ít hơn con đường cũ, và con số có thể thay đổi điều đó là phần dung môi quay lại.
 
-Còn đây là một câu mà nó *không* cho phép: "Ngoài đời, con đường năm 1992 xanh hơn." Muốn nói câu này, người ta phải cân dung môi, nhiệt và hiệu suất ở cả hai nhà máy. Chúng ta không có con số nào trong đó, chỉ có lời của hãng rằng gần như toàn bộ dung môi của họ quay lại, và lời ấy nói thêm cho con đường mới. Người ta cũng phải nhìn vào những cột không có trong bảng của chúng ta, như nước, chất độc và kim loại.
+Còn đây là một câu mà nó *không* cho phép: "Ngoài đời, con đường năm 1992 xanh hơn." Muốn nói câu này, người ta phải cân dung môi, nhiệt và hiệu suất ở cả hai nhà máy. Chúng ta không có con số nào trong đó, chỉ có lời của hãng rằng gần như toàn bộ dung môi của họ quay lại, và lời ấy có lợi cho con đường mới. Người ta cũng phải nhìn vào những cột không có trong bảng của chúng ta, như nước, chất độc và kim loại.
 
 Câu thứ nhất có yếu hơn không? Nó dài hơn, và không tấm áp phích nào in nó. Nhưng nó đúng, và nó nói cho người sau biết phải nhìn vào đâu. Như thế đã nhiều hơn những gì câu thứ hai làm.
 
@@ -147,14 +147,14 @@ Câu thứ nhất có yếu hơn không? Nó dài hơn, và không tấm áp ph�
 
 Hãy lấy cùng cái bảng ấy và đổi một dòng. Con đường cũ bây giờ chỉ cần 5 kg dung môi, vì có người đã tìm ra một mẹo, còn con đường mới vẫn cần 12. Ở hàng dung môi, con đường cũ thắng, 4,4 so với 10,6 kg. Ở nguyên tử và ở nhiệt, nó thua. Các tổng là 20,1 và 17,3 kg.
 
-Bây giờ hai bên gần nhau. Với hiệu suất nào ở mỗi bước thì con đường cũ đuổi kịp, nếu không có gì khác thay đổi? Các chất phản ứng của nó chỉ được tính nhiều nhất $17{,}3 - 4{,}4 - 6{,}3 = 6{,}6$ kg, mà chúng tính 9,4. Vậy hiệu suất của cả sáu bước phải tăng $9{,}4/6{,}6 = 1{,}42$ lần, từ 53,1 lên 75,7 phần trăm. Căn bậc sáu của 0,757 là 0,955. Nếu giữ đủ mọi chữ số thì là 0,956. Vậy câu trả lời là "khoảng 95,5 phần trăm ở mỗi bước". Một nhà máy mà cả sáu bước đều tốt hơn năm hay sáu điểm thì có thể bù cho một phương trình tệ hơn. Trong trường hợp này, hiệu suất quyết định, không phải dung môi.
+Bây giờ hai bên gần nhau. Với hiệu suất nào ở mỗi bước thì con đường cũ đuổi kịp, nếu không có gì khác thay đổi? Các chất phản ứng của nó chỉ được phép chiếm nhiều nhất $17{,}3 - 4{,}4 - 6{,}3 = 6{,}6$ kg, mà chúng đang là 9,4. Vậy hiệu suất của cả sáu bước phải tăng $9{,}4/6{,}6 = 1{,}42$ lần, từ 53,1 lên 75,7 phần trăm. Căn bậc sáu của 0,757 là 0,955. Nếu giữ đủ mọi chữ số thì là 0,956. Vậy câu trả lời là "khoảng 95,5 phần trăm ở mỗi bước". Một nhà máy mà cả sáu bước đều tốt hơn năm hay sáu điểm thì có thể bù cho một phương trình tệ hơn. Trong trường hợp này, hiệu suất quyết định, không phải dung môi.
 
 ## Điểm của bạn {#sec:lca-points}
 
 Có tất cả hai mươi điểm. Một dòng được tính khi cả hai con số đúng trong khoảng một đơn vị của chữ số cuối. Với dòng 8, bạn cần đòn bẩy đúng và con số của nó; với dòng 9, một phần nằm giữa 32 và 34 phần trăm. Với dòng 10, câu thứ nhất của bạn phải nêu đơn vị hoặc đường ranh giới, và một con số có thể thay đổi kết quả.
 
 - *20 điểm:* hãy đọc tiếp sang Chương 11, nơi một phép so sánh lật ngược ngay trước mắt bạn.
-- *Khoảng 15:* hãy xem những dòng nào làm bạn mất điểm. Dòng 1 đến 4 sống ở Chương 3, dòng 5 đến 7 ở Mục 10.4, và ba dòng cuối ở Mục 10.5.
+- *Khoảng 15:* hãy xem những dòng nào làm bạn mất điểm. Dòng 1 đến 4 thuộc về Chương 3, dòng 5 đến 7 ở Mục 10.4, và ba dòng cuối ở Mục 10.5.
 - *Khoảng 10:* hãy làm lại vòng kín của @ex:lca-loop và chiếc áo của @ex:lca-shirt một lần nữa bằng bút chì, rồi quay lại với một cái bảng trống. Lần này sẽ nhanh hơn.
 
 ## Một nghiên cứu thật có thêm gì? {#sec:lca-real-study}
@@ -162,7 +162,7 @@ Có tất cả hai mươi điểm. Một dòng được tính khi cả hai con s
 Hãy đặt một bảng cân đối đã công bố bên cạnh bảng của chúng ta. Chúng tôi lấy chiếc áo năm 2021, vì ai cũng đọc được nó [@schmutz2021]. Nó có những hàng mà bảng của chúng ta không có. Nó tính bột giặt, nó nói quần áo được giặt thế nào và ở nhiệt độ nào, và nó hỏi điều gì xảy ra khi người chủ bỏ chiếc áo sớm. Với hai con đường của chúng ta, những hàng như thế sẽ có tên là "nước và việc rửa", "nhà máy chạy thế nào vào một ngày xấu" và "mẻ hỏng đi đâu". Không cái bảng nào đầy cả. Điều tốt nhất có thể làm là nói ra những hàng nào còn trống.
 
 ::: check chk:lca-milestone (Tự kiểm tra)
-1. Vì sao mỗi kilôgam dung môi tính 4,4 kg chứ không phải 2,0?
+1. Vì sao mỗi kilôgam dung môi được tính 4,4 kg chứ không phải 2,0?
 2. Có người tìm ra cách chạy mọi bước của con đường cũ mà không cần dung môi nào. Khi ấy tổng là bao nhiêu? Con đường nào thắng?
 3. Nếu cả hai nhà máy cho bạn vào, bạn sẽ đi *đo* hàng nào của cái bảng trước tiên?
 :::

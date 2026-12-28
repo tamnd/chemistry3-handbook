@@ -2,7 +2,7 @@
 # the next, in degrees. The still picture is figs/M2/m2-07-waves-on-a-chain.py with 0, 90 and 180 degrees.
 inputs:
   - key: turn
-    label: {en: "Turn from one atom to the next, <var>ka</var>, in degrees", vi: "Góc quay từ một nguyên tử đến nguyên tử kế tiếp, <var>ka</var>, tính bằng độ"}
+    label: {en: "Turn from one atom to the next, <var>ka</var>, in degrees", vi: "Góc quay từ nguyên tử này sang nguyên tử kia, <var>ka</var>, tính bằng độ"}
     min: 0
     max: 180
     step: 5
@@ -12,24 +12,24 @@ readout:
     label: {en: "Height above α, in |β|", vi: "Độ cao so với α, theo |β|"}
     digits: 2
   - key: atoms
-    label: {en: "Atoms in one full wave", vi: "Số nguyên tử trong một sóng trọn"}
+    label: {en: "Atoms in one full wave", vi: "Số nguyên tử trong một sóng trọn vẹn"}
     digits: 1
 say:
   bottom:
     en: "All signs are equal, and each link binds. This is the bottom of the band."
-    vi: "Mọi dấu đều giống nhau, và liên kết nào cũng giữ. Đây là đáy của vùng."
+    vi: "Mọi dấu đều giống nhau, và mối nối nào cũng giữ. Đây là đáy của vùng."
   binds:
     en: "The wave turns slowly. More links bind than push."
-    vi: "Sóng quay chậm. Số liên kết giữ nhiều hơn số liên kết đẩy."
+    vi: "Làn sóng quay chậm. Mối nối giữ nhiều hơn mối nối đẩy."
   middle:
     en: "Every second atom is empty, so no link does anything. This is the middle."
-    vi: "Cứ hai nguyên tử thì một nguyên tử trống, nên không liên kết nào có tác dụng. Đây là chính giữa."
+    vi: "Cứ hai nguyên tử thì một nguyên tử trống, nên không mối nối nào có tác dụng. Đây là chính giữa vùng."
   pushes:
     en: "The wave turns fast. More links push than bind."
-    vi: "Sóng quay nhanh. Số liên kết đẩy nhiều hơn số liên kết giữ."
+    vi: "Làn sóng quay nhanh. Mối nối đẩy nhiều hơn mối nối giữ."
   top:
     en: "Each neighbour is turned over, and each link pushes. This is the top of the band."
-    vi: "Hai nguyên tử cạnh nhau luôn trái dấu, và liên kết nào cũng đẩy. Đây là đỉnh của vùng."
+    vi: "Hàng xóm nào cũng lộn ngược, và mối nối nào cũng đẩy. Đây là đỉnh của vùng."
 # From -2 cos(ka) in Python.
 checks:
   - in: {turn: 0}

@@ -1,0 +1,11 @@
+key: wikipediapyrite2026
+type: web
+title: "Pyrite"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Pyrite"
+accessed: 2026-12-28
+open: true
+note: "The papers that the page cites were not opened."
+uses:
+  E4/10: "That it is the most common sulfide mineral."

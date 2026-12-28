@@ -14,7 +14,7 @@ readout:
 say:
   gap:
     en: "The s band is full, and there is a gap above it. No current."
-    vi: "Vùng s đã đầy, và phía trên nó có một vùng cấm. Không có dòng điện."
+    vi: "Vùng s đã đầy, và phía trên nó là một vùng cấm. Không có dòng điện."
   overlap:
     en: "The bands overlap. Some electrons run over into the p band, and both bands have free seats."
     vi: "Hai vùng chồng lên nhau. Một số electron tràn sang vùng p, và cả hai vùng đều còn chỗ trống."

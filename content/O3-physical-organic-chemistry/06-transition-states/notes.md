@@ -22,7 +22,7 @@ Learners find the double face of the pass hard, as a peak and a valley at once. 
 
 ## Where it goes
 
-The next chapter changes a group far away from the bond that breaks, and gets a number for it. The map comes back when we ask which model holds best for S~N~1 and S~N~2 (Chapter 12), and the ellipse comes back in the court of Chapter 14. What a single molecule does on the pass, when nothing is in balance, is told in Chapter 13. The Eyring equation itself is in Volume P4.
+The next chapter changes a group far away from the bond that breaks, and gets a number for it. The map comes back in Chapter 12, where a proton comes while another bond breaks. The question if something sits in a valley or on a pass comes back in the court of Chapter 14. What a single molecule does on the pass, when nothing is in balance, is told in Chapter 13. The Eyring equation itself is in Volume P4.
 
 ## Other books
 

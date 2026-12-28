@@ -20,7 +20,7 @@ Cả chương trong một hình: sáu câu hỏi cho một dòng tít, và bên 
 - *Beta-carotene* dạng viên, người ta từng hi vọng, sẽ bảo vệ người hút thuốc. Trong một thử nghiệm với 18 314 người, ung thư phổi xuất hiện nhiều gấp 1,28 lần (@sec:trl-beta-carotene).
 - *Thêm 18 phần trăm* của 5 trong 100 là 5,9 trong 100, tức là thêm một người mắc bệnh trong 111 người (@ex:trl-eighteen-percent).
 - *Nhóm 1* cho biết các chuyên gia chắc đến đâu, chứ không cho biết một nguy cơ lớn đến đâu (@sec:trl-how-sure).
-- *Hai mươi phép thử* với những thứ chẳng gây ra gì cho ít nhất một lần trúng giả trong 64 của 100 lượt (@ex:trl-twenty-tests).
+- *Hai mươi phép thử* với những thứ chẳng gây ra gì cho ít nhất một lần trúng giả ở 64 trong 100 lượt (@ex:trl-twenty-tests).
 - *Một nghiên cứu* là một gợi ý. Ở @lab:trl-twenty-foods, thức ăn đã bảo vệ thì gây hại trong nghiên cứu thứ hai, và cả hai lần nó đều chẳng gây ra gì.
 - *Nhà hoá học* nói được trong một thức ăn có gì và điều gì xảy ra với nó. Bước đi đến "tốt cho sức khoẻ" cần người, lá thăm và nhiều năm (@sec:trl-where-it-ends).
 

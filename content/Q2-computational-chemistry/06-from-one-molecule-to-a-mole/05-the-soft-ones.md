@@ -100,10 +100,21 @@ Go back to the first picture. The odd row is ethane: our sum gives 228.41, and t
 *The shaking* gives 8.93, and 6.19 of this come from one single wave. It is the lowest, at 289 cm⁻¹. It is the twist, and you know that a twist is no spring. Put 6.92 in the place of 6.19, and the sum is 229.14. The misfit has gone from 0.75 to 0.02.
 
 ::: figure fig:ens-the-row-explained {fig=q2-06-the-row-explained width=1}
-Our sum for ethane minus the table [@cccbdb2022], with three ways to treat one wave. The constants of turning and the bands are measured, and the levels come from the measured barrier [@cccbdbrotation2022].
+Our sum for ethane minus the table [@cccbdb2022], with three ways to treat one wave. The bands are measured, the constants of turning come from a structure, and the levels come from the measured barrier [@cccbdbrotation2022].
 :::
 
-The last bar is a better hit than we have earned. The table gives its own value with an uncertainty of 0.10. And our 6.92 needs one more number: the constant for two ends that turn against each other. We took 10.7 cm⁻¹, from the places of the hydrogen atoms. There is a second way to it. Each end has half of the moment of inertia of the whole, and two ends that turn against each other count as half of one end. So the constant is four times the 2.5197 cm⁻¹ of the long axis, and that is 10.08. With 10.08 the levels give 7.14, and the misfit is $+0.20$. *Believe that the twist takes away most of the 0.75. Do not believe the 0.02.*
+The last bar is a better hit than we have earned. The table gives its own value with an uncertainty of 0.10. And our 6.92 needs one more number: the constant for two ends that turn against each other. Each end has half of the moment of inertia of the whole, and two ends that turn against each other count as half of one end. So this constant is four times the constant of the long axis.
+
+And here the page does not agree with itself. It prints 2.5197 cm⁻¹ for the long axis, from a collection of structures of 1998. It also prints the places of all atoms, from a book of 1966 [@cccbdb2022]. Do the sum over these places, and the three constants are 2.684, 0.664 and 0.664 cm⁻¹.
+
+| Structure | hydrogen from the long axis, pm | twist constant, cm⁻¹ | turning | twist | misfit |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| the three constants | 105.2 | 10.08 | 68.18 | 7.14 | $+0.20$ |
+| the places of the atoms | 101.9 | 10.73 | 68.16 | 6.92 | $-0.04$ |
+
+Table: Ethane with two structures from one page. The last three columns are in J/(mol K). Computed here.
+
+We took 10.7 cm⁻¹, from the places. They are the better choice. A bond of 109 pm between carbon and hydrogen, as in methane, brings the hydrogen atoms to 102 pm from the axis. For 105 pm the bond would have to be 113 pm long, at the same angles. The turning hardly notices the change, because the long axis gets a larger constant and the two others smaller ones. *Believe that the twist takes away nearly all of the 0.75. Do not believe the 0.02.*
 
 Look at the bar in the middle. The mixing rule hardly helps. At 289 cm⁻¹ the spring has the weight 0.986, so the rule leaves the wave as it is. It was made against waves that are too soft to believe. It knows nothing of hills. *What repaired ethane was a better question about the molecule, and not a rule.*
 
