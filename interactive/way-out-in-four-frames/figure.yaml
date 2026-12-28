@@ -1,0 +1,40 @@
+# I3, chapter 5. An ethyl group leaves a metal with 16 electrons and an empty place. The still picture is figs/I3/i3-05-exit.py, i3-05-exit-in-four-frames.
+# By hand: the chain brings 1. When it leans, its C-H bond brings 2 more. Then hydrogen brings 1 and ethene 2. When ethene goes, 2 are missing.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 1
+    max: 4
+    step: 1
+    start: 1
+readout:
+  - key: count
+    label: {en: "Electrons in the count of the metal", vi: "Số electron trong phép đếm của kim loại"}
+    unit: ""
+    digits: 0
+  - key: places
+    label: {en: "Empty places", vi: "Số chỗ trống"}
+    unit: ""
+    digits: 0
+say:
+  wait:
+    en: "The chain waits. Beside it is an empty place, and a hydrogen atom sits on the second carbon."
+    vi: "Mạch đang chờ. Bên cạnh nó có một chỗ trống, và một nguyên tử hydrogen nằm trên carbon thứ hai."
+  lean:
+    en: "The chain leans. The bond from carbon to hydrogen gives the metal a share of its pair. All four atoms lie in one plane."
+    vi: "Mạch nghiêng sang. Liên kết carbon với hydrogen chia cho kim loại một phần cặp electron của nó. Cả bốn nguyên tử nằm trong một mặt phẳng."
+  over:
+    en: "The hydrogen atom has gone over. The two carbon atoms now have a double bond, and the metal holds them by it."
+    vi: "Nguyên tử hydrogen đã chuyển sang. Hai nguyên tử carbon giờ có liên kết đôi, và kim loại giữ chúng bằng liên kết đó."
+  gone:
+    en: "Ethene leaves. The metal has a hydrogen atom where it had a chain, and an empty place is there again. Go back with the slider: the way runs in both directions."
+    vi: "Ethene rời đi. Kim loại có một nguyên tử hydrogen ở nơi trước đây là mạch, và lại có một chỗ trống. Hãy kéo ngược con trượt: con đường này đi được cả hai chiều."
+checks:
+  - in: {step: 1}
+    out: {count: 16, places: 1, say: wait}
+  - in: {step: 2}
+    out: {count: 18, places: 0, say: lean}
+  - in: {step: 3}
+    out: {count: 18, places: 0, say: over}
+  - in: {step: 4}
+    out: {count: 16, places: 1, say: gone}
