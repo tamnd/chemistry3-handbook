@@ -37,7 +37,7 @@ Now to the illness. In a town beside a plant nine people fall ill with the same 
 
 *The plan.* Add up the law for rare events with the mean 5 from 0 to 8 cases, and take the rest (@eq:cha-poisson).
 
-$$ P(9 \text{ or more}) = 1 - \sum_{k=0}^{8} \frac{5^k}{k!}\,\mathrm{e}^{-5} = 1 - 0.932 = 0.068 . $$
+$$ P(9 \text{ or more}) = 1 - \sum_{k=0}^{8} \frac{5^k}{k!}\,\mathrm{e}^{-5} = 1 - \qty{0.932}{} = \qty{0.068}{} . $$
 
 Of a hundred towns about seven have nine or more.
 

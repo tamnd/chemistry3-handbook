@@ -12,7 +12,7 @@ The plant makes ammonia, $\ce{1/2 N2 + 3/2 H2 <=> NH3}$. Everything here is a ca
 
 **Part 1. How much ammonia is there at equilibrium,** at 400 °C and 100 atm (101.3 bar)? The gas starts with one part of nitrogen and three of hydrogen. In the end the share $y$ of its molecules is ammonia. Then
 
-$$ \frac{y}{(1-y)^2} = k , \qquad k = K\,\frac{p}{p^\circ}\cdot0.25^{0.5}\cdot0.75^{1.5} . $$ {#eq:rtk-share}
+$$ \frac{y}{(1-y)^2} = k , \qquad k = K\,\frac{p}{p^\circ}\cdot{\qty{0.25}{}}^{\qty{0.5}{}}\cdot{\qty{0.75}{}}^{\qty{1.5}{}} . $$ {#eq:rtk-share}
 
 1. *Guess first.* I expect ______ percent of the molecules.
 2. For one mole of ammonia the heat of the reaction at 25 °C is $-46.1$ kJ, the entropy is $-99.4$ J/K, and the change of the heat capacity is $-22.7$ J/K. Bring heat and entropy to 673 K. Take the heat capacity as fixed.
