@@ -1,0 +1,15 @@
+key: jorgensen1996
+type: article
+authors: [William L. Jorgensen, David S. Maxwell, Julian Tirado-Rives]
+title: Development and Testing of the OPLS All-Atom Force Field on Conformational Energetics and Properties of Organic Liquids
+journal: Journal of the American Chemical Society
+volume: 118
+issue: 45
+year: 1996
+pages: "11225-11236"
+doi: 10.1021/ja9621760
+accessed: 2026-12-28
+open: false
+note: We read only the abstract, in OpenAlex. The twists were fitted to RHF/6-31G* for more than 50 molecules and ions, and the far pairs to 34 pure liquids. The mean error is 2 percent for heats of vaporization and densities.
+uses:
+  Q2/09: "Which numbers a force field was fitted to: twists to HF/6-31G* for more than 50 molecules, far pairs to 34 liquids."
