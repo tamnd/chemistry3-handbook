@@ -2,7 +2,7 @@
 # The bands are those of data/I3/carbonyl-bands. By hand: line = 1981.8 + 115.2 x charge, share = band^2 / 2143^2.
 inputs:
   - key: charge
-    label: {en: "Charge of the complex", vi: "Điện tích của phức chất"}
+    label: {en: "Charge of the complex", vi: "Điện tích của phức"}
     min: -2
     max: 2
     step: 1
@@ -29,7 +29,7 @@ say:
     vi: "Vanadium với một electron thừa. Đám mây có dấu sao vẫn giữ nhiều electron, và dải nằm thấp."
   middle:
     en: "Chromium without a charge. The metal shares some of its electrons, and the spring is softer than in the free molecule."
-    vi: "Chromium không mang điện. Kim loại chia sẻ một phần electron, và lò xo mềm hơn so với phân tử tự do."
+    vi: "Chromium không có điện tích. Kim loại chia sẻ một phần electron, và lò xo mềm hơn so với phân tử tự do."
   plus:
     en: "Manganese holds its electrons more tightly. Less goes into the cloud with the star, and the band is near the free molecule."
     vi: "Manganese giữ electron chặt hơn. Ít electron đi vào đám mây có dấu sao hơn, và dải nằm gần phân tử tự do."
