@@ -40,7 +40,7 @@ A ring behaves in another way. Cut a ring once, and it is still in one piece. Un
 | hydrogen | 9 | 2 | 2 | 1 |
 | the rest, most of it liquid | 4 | 7 | 25 | 42 |
 
-The numbers come from a report on the plants of the United States [@doeethylene2000]. For the rest we took 100 minus the others. Ethane that did not react has gone round again before anybody counted.
+The numbers come from a report on the plants of the United States [@doeethylene2000]. For the rest we took 100 minus the others. Ethane that did not react has gone round again before anybody counted. We print the numbers as they stand there. But one number in the first column cannot be right, and @exr:crk-one-number-is-wrong lets you find it with an account of the atoms.
 
 ::: figure fig:crk-feeds-and-yields {fig=t4-09-feeds-and-yields width=1}
 What 100 kg of each feed give. Data: [@doeethylene2000].
@@ -55,7 +55,7 @@ Now read the row of propene. Ethane gives next to none. Propane and naphtha give
 
 *Naphtha.* 31 percent is ethene, so $1/0.31 = 3.2$ t of naphtha go in. With the ethene come 0.52 t of propene, 0.29 t of molecules with four carbon atoms, 0.55 t of methane, 0.06 t of hydrogen and 0.81 t of the rest.
 
-*Ethane.* $1/0.76 = 1.3$ t of ethane go in. With the ethene come 0.12 t of hydrogen, 0.08 t of methane, 0.04 t of propene and 0.08 t of all others.
+*Ethane.* $1/0.76 = 1.3$ t of ethane go in. With the ethene come its hydrogen, 0.07 t by the equation, then 0.08 t of methane, 0.04 t of propene and 0.03 t of molecules with four carbon atoms.
 
 *Look back.* A naphtha cracker makes 2.2 t of company for each tonne of ethene. If nobody buys the company, the ethene gets dear. So such a plant stands in the middle of its customers, and an ethane cracker can stand nearly alone.
 :::

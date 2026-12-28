@@ -1116,13 +1116,13 @@
   term:
     en: steam cracking
     vi: cracking hơi nước
-  home: T4/09-cracking
+  home: T4/09-cracking/01-a-chain-in-a-tube
   prerequisites: [radical, chain-reaction, feedstock]
 - id: quench
   term:
     en: quench
     vi: làm lạnh đột ngột
-  home: T4/09-cracking
+  home: T4/09-cracking/03-a-quarter-of-a-second
   prerequisites: [steam-cracking]
 - id: cracking-severity
   term:
@@ -1130,7 +1130,7 @@
     vi: độ khắc nghiệt của cracking
   forms:
     en: [cracking severity]
-  home: T4/09-cracking
+  home: T4/09-cracking/04-what-naphtha-gives
   prerequisites: [steam-cracking, selectivity]
 - id: wacker-process
   term:
