@@ -28,6 +28,35 @@ def coil(k, long=2.0, high=0.42, n=480, turn=0.12):
     return np.stack([long * np.cos(t), high * np.sin(m * t) * (1 + turn * np.cos(t) ** 2), 0.4 * np.sin(t) * np.cos(m * t)], axis=1)
 
 
+def ring_of(k, length=9.0, high=0.42):
+    """coil(k) with a given length of its line, so that rings with more crossings are slimmer and not longer."""
+    a, b = 0.3, length
+    for _ in range(40):
+        m = (a + b) / 2
+        p = coil(k, m, high)[:, :2]
+        if np.linalg.norm(np.roll(p, -1, axis=0) - p, axis=1).sum() > length:
+            b = m
+        else:
+            a = m
+    return coil(k, a, high)
+
+
+def way(c, p, k, at, ink=DNA, size=0.16):
+    """A head of an arrow on a line at its point k, in the direction of the points."""
+    a, b = np.array(at(p[k % len(p)][:2])), np.array(at(p[(k + 3) % len(p)][:2]))
+    u = (b - a) / np.linalg.norm(b - a)
+    n = np.array([-u[1], u[0]])
+    c.polygon([a + 1.5 * size * u, a - 0.6 * size * u + size * n, a - 0.6 * size * u - size * n], fill=ink, color="white", width=0.6)
+
+
+def signs(c, marks, far=0.36, ways=None):
+    """+1 or -1 beside each crossing. ways gives for a crossing the direction in which its sign stands, in degrees."""
+    for k, (*_, spot, s) in enumerate(marks):
+        t = math.radians((ways or {}).get(k, 90))
+        x, y = spot[0] + far * math.cos(t), spot[1] + far * math.sin(t)
+        c.text((x, y), "$+1$" if s > 0 else "$-1$", color=PLUS if s > 0 else MINUS, gap=0)
+
+
 def crossings(curves):
     """The places where the lines cross in the picture: (i, a, j, b, point, sign), with i over j; a and b are the numbers of the pieces."""
     out = []
@@ -95,7 +124,8 @@ def band(c, pts, at, wide=0.42, edges=(RED, BLUE), pale=PAPER, closed=True):
     m = np.roll(n, -1, axis=0) if closed else n[1:]
     for k in sorted(range(len(q)), key=lambda k: p[k][2]):
         a, b, e, f = p[k][:2] + n[k], q[k][:2] + m[k], q[k][:2] - m[k], p[k][:2] - n[k]
-        c.polygon([a, b, e, f], fill=pale, color=pale, width=0.5)
+        s = 0.94                                 # the paper ends under its edges and does not hide them
+        c.polygon([p[k][:2] + s * n[k], q[k][:2] + s * m[k], q[k][:2] - s * m[k], p[k][:2] - s * n[k]], fill=pale, color=pale, width=0.3)
         c.segment(a, b, color=edges[0], width=1.4)
         c.segment(f, e, color=edges[1], width=1.4)
 
@@ -154,4 +184,4 @@ def path():
     return out
 
 
-__all__ = ["BEND", "BLUE", "EDGE", "MINUS", "PAPER", "PLUS", "RED", "band", "bead", "coil", "crossings", "path", "tangle", "turned_strip"]
+__all__ = ["BEND", "BLUE", "EDGE", "MINUS", "PAPER", "PLUS", "RED", "band", "bead", "coil", "crossings", "path", "ring_of", "signs", "tangle", "turned_strip", "way"]
