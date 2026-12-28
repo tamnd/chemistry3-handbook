@@ -1,0 +1,15 @@
+key: takata2020
+type: article
+title: "Photocatalytic water splitting with a quantum efficiency of almost unity"
+authors: [Tsuyoshi Takata, Junzhe Jiang, Yoshihisa Sakata, Mamiko Nakabayashi, Naoya Shibata, Vikas Nandal, Kazuhiko Seki, Takashi Hisatomi, Kazunari Domen]
+journal: "Nature"
+year: 2020
+volume: "581"
+issue: "7809"
+pages: "411-414"
+doi: 10.1038/s41586-020-2278-9
+accessed: 2026-12-28
+open: false
+note: "We read the abstract: aluminium-doped strontium titanate with two helpers on its faces, and an external quantum efficiency of up to 96 percent between 350 and 360 nm."
+uses:
+  P9/13: "The share 96 percent of the photons of one colour."

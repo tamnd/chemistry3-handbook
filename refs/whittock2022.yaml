@@ -1,0 +1,15 @@
+key: whittock2022
+type: article
+title: "A Perspective on Femtosecond Pump-Probe Spectroscopy in the Development of Future Sunscreens"
+authors: [Abigail L. Whittock, Temitope T. Abiola, Vasilios G. Stavros]
+journal: "The Journal of Physical Chemistry A"
+year: 2022
+volume: "126"
+issue: "15"
+pages: "2299-2308"
+doi: 10.1021/acs.jpca.2c01000
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. Read in Europe PMC for the way in which a filter gives its energy away as heat."
+uses:
+  P9/13: "How a filter molecule comes back to its ground state."

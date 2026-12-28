@@ -1,0 +1,15 @@
+key: bock1979
+type: article
+title: "Estimation of excited-state redox potentials by electron-transfer quenching. Application of electron-transfer theory to excited-state redox processes"
+authors: [C. R. Bock, J. A. Connor, A. R. Gutierrez, T. J. Meyer, D. G. Whitten, B. P. Sullivan, J. K. Nagle]
+journal: "Journal of the American Chemical Society"
+year: 1979
+volume: "101"
+issue: "17"
+pages: "4815-4824"
+doi: 10.1021/ja00511a007
+accessed: 2026-12-28
+open: false
+note: "Read in a copy that a college puts on its own web page. No open licence: single numbers with this citation only."
+uses:
+  P9/13: "The potentials of the ruthenium complex in the cycle."
