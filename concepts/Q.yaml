@@ -373,7 +373,7 @@
     vi: hàm phân cực
   forms:
     en: [polarization functions]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/04-leaning-and-loose-clouds
   prerequisites: [basis-set]
 - id: diffuse-function
   term:
@@ -381,7 +381,7 @@
     vi: hàm khuếch tán
   forms:
     en: [diffuse functions]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/04-leaning-and-loose-clouds
   prerequisites: [basis-set]
 - id: basis-set-limit
   term:
@@ -389,13 +389,13 @@
     vi: giới hạn bộ hàm cơ sở
   forms:
     en: [basis set limits]
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/06-to-the-end-of-the-ladder
   prerequisites: [basis-set]
 - id: basis-set-superposition-error
   term:
     en: basis set superposition error
     vi: sai số chồng chập bộ hàm cơ sở
-  home: Q2/03-how-many-functions
+  home: Q2/03-how-many-functions/05-borrowed-functions
   prerequisites: [basis-set-limit, intermolecular-force]
 - id: geometry-optimization
   term:

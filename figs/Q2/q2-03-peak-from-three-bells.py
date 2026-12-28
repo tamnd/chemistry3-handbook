@@ -1,5 +1,5 @@
 """Q2, Chapter 3, fig:bas-peak. The function of the hydrogen atom and its best copies from one, two and three bells. The bells are our own search (greatest overlap)."""
-from _q2_03 import FORCE, FULL, GOOD, HF, INK, PM, STRUT, WAVE, copy_of, figure, frame, lines, np, page
+from _q2_03 import FORCE, FULL, HF, INK, PM, STRUT, WAVE, copy_of, figure, frame, lines, np, page
 
 
 @figure("q2-03-peak-from-three-bells", size=(FULL, 2.75), aspect="auto", kind="graph",

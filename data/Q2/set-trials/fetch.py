@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """What different basis sets can do and cannot do: shape and waves of water, the angle of ammonia, the outer cloud of the chloride ion, water in a field,
-the cloud of a bond with and without a star, and MP2 on the ladder. For Chapter 3 of volume Q2.
+the cloud of a bond with and without a star, MP2 on the ladder, and the exponents of nine sets. For Chapter 3 of volume Q2.
 
 usage:
   python fetch.py --check     check the tables. Only the standard library, no network
@@ -20,6 +20,7 @@ SHAPES = ("sto-3g", "3-21g", "6-31g", "6-31g*", "cc-pvdz", "aug-cc-pvdz", "def2-
 AMMONIA = ("sto-3g", "6-31g", "6-31g*", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz")
 CHLORIDE = ("cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "aug-cc-pvtz", "cc-pvqz", "aug-cc-pvqz")
 PULLED = ("sto-3g", "6-31g", "6-31g*", "cc-pvdz", "cc-pvtz", "cc-pvqz", "aug-cc-pvdz", "aug-cc-pvtz", "aug-cc-pvqz")
+PRINTED = ("sto-3g", "3-21g", "6-31g", "6-31g*", "cc-pvdz", "aug-cc-pvdz", "cc-pvtz", "def2-tzvp", "aug-cc-pvtz")
 RUNGS = ("cc-pvdz", "cc-pvtz", "cc-pvqz", "cc-pv5z")
 FIELD = 0.002                                     # a weak field in atomic units
 
@@ -75,6 +76,17 @@ def make():
         r = minimize(lambda p: one(shape(p[0], 100 * p[1]), basis).e_tot, start, method="Nelder-Mead",
                      options={"xatol": 2e-5, "fatol": 1e-10, "initial_simplex": [start, [start[0] + 0.02, start[1]], [start[0], start[1] + 0.03]]})
         return r.x[0], 100 * r.x[1]
+
+    if not os.path.exists(path("exponents")):
+        rows = []
+        for basis in PRINTED:
+            for atom in "HO":
+                count = {}
+                for kind, *lines in gto.basis.load(basis, atom):
+                    for k in range(1, len(lines[0])):                        # one column of weights is one function of this kind
+                        count[kind] = count.get(kind, 0) + 1
+                        rows += [[basis, atom, "spdfgh"[kind], count[kind], line[0], line[k]] for line in lines if line[k]]
+        write("exponents", ["set", "atom", "kind", "function", "exponent", "weight"], rows)
 
     if not os.path.exists(path("shapes")):
         rows = []
@@ -150,7 +162,12 @@ def check():
     for b in CHLORIDE:                                                       # the cloud of the ion adds up to 18 electrons
         n = sum(float(r[b]) for r in table("chloride-cloud")) * 0.05 / BOHR
         assert abs(n - 18) < 0.6, (b, n)
-    print("set-trials: seven tables, all right")
+    exponents = table("exponents")
+    assert len(exponents) == 221 and all(float(r["exponent"]) > 0 for r in exponents)
+    shells = {(r["set"], r["atom"], r["kind"], r["function"]) for r in exponents}
+    for basis, functions in (("sto-3g", 7), ("6-31g", 13), ("cc-pvdz", 24), ("cc-pvtz", 58), ("aug-cc-pvtz", 92), ("def2-tzvp", 43)):
+        assert functions == sum((2 * "spdf".index(k) + 1) * (2 if a == "H" else 1) for b, a, k, _ in shells if b == basis), basis
+    print("set-trials: eight tables, all right")
 
 
 if __name__ == "__main__":

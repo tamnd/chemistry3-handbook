@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The pull between two water molecules in seven basis sets, with and without borrowed functions. For Chapter 3 of volume Q2.
+"""The pull between two water molecules in eight basis sets, with and without borrowed functions. For Chapter 3 of volume Q2.
 
 usage:
   python fetch.py --check        check the tables. Only the standard library, no network
