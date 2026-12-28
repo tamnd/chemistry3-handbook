@@ -48,10 +48,10 @@ How much higher than in the gas is the pass, in a smooth liquid? The line belong
 *In our units.* $26.6 \times 4.184 = \qty{111.3}{kJ/mol}$.
 
 *The formula of Eyring* (@law:pas-eyring): $k_\mathrm{B}T/h = \qty{6.21e12}{s^{-1}}$, and
-$$ k = 6.21\times10^{12} \times \mathrm{e}^{-111.3/2.479} = 2.0\times10^{-7}\ \text{L/(mol s)}. $$
+$$ k = \qty{6.21e12}{} \times \mathrm{e}^{-\qty{111.3}{}/\qty{2.479}{}} = \qty{2.0e-7}{}\ \text{L/(mol s)}. $$
 
 *The half-life.* With much chloride the molecules disappear by $k \times \qty{1}{mol/L}$, so
-$$ t_{1/2} = \frac{0.693}{2.0\times10^{-7}\ \mathrm{s^{-1}}} = \qty{3.5e6}{s}, $$
+$$ t_{1/2} = \frac{\qty{0.693}{}}{\qty{2.0e-7}{s^{-1}}} = \qty{3.5e6}{s}, $$
 which is 40 days. And at the end you find what you had at the start. Only a marked atom shows it.
 :::
 

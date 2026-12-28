@@ -1,0 +1,6 @@
+"A square graph with the measured Gibbs energy of hydration across and the computed one up, both from −50 to 15 kJ/mol, and a diagonal line. Ten triangles for the full box. Methane, butane, benzene, toluene, ethanal and acetone lie close to the line. Dimethyl ether and acetamide lie a little above it, and methanol and ethanol lie 6.7 above it.": "Một đồ thị vuông, trục ngang là năng lượng Gibbs hydrat hoá đo được, trục đứng là giá trị tính được, cả hai từ −50 đến 15 kJ/mol, cùng một đường chéo. Mười tam giác cho cái hộp đầy. Methane, butane, benzene, toluene, ethanal và acetone nằm sát đường chéo. Dimethyl ether và acetamide nằm cao hơn đường ấy một chút, còn methanol và ethanol nằm cao hơn 6,7."
+"measured, kJ/mol": "đo được, kJ/mol"
+"computed, kJ/mol": "tính được, kJ/mol"
+"full box, fixed charges": "hộp đầy, điện tích cố định"
+"above the line:": "phía trên đường chéo:"
+"computed too weak": "tính ra quá yếu"

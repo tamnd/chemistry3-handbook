@@ -34,7 +34,7 @@ Test the half without calculus. Bring the charge in ten equal portions, each a t
 *In a crystal a chloride ion with six neighbours has a radius of 181 pm [@shannon1976; @shannonpymatgen2023]. What does a ball of this size with one charge gain in water, in a liquid with $\varepsilon_\mathrm{r} = 10$, and in one with $\varepsilon_\mathrm{r} = 2$?*
 
 *Before the bracket.* You know one number by heart: two single charges 100 pm apart have 1389.4 kJ/mol. The ball has half of that, and 181 pm in place of 100:
-$$ \frac{1389.4}{2} \times \frac{100}{181} = \qty{383.8}{kJ/mol}. $$
+$$ \frac{\qty{1389.4}{}}{2} \times \frac{100}{181} = \qty{383.8}{kJ/mol}. $$
 This is the work to charge the ball in empty space, and no liquid can give back more.
 
 *The bracket.* For water it is $1 - 1/78.4 = 0.987$, for 10 it is 0.900, and for 2 it is 0.500.

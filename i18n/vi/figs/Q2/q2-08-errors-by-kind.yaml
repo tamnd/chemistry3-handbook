@@ -1,0 +1,5 @@
+"A graph of errors, computed minus measured, in three columns, from −5 to 10 kJ/mol. All ten points are above zero. No partner: benzene 0.4, toluene 0.5, methane 1.9, butane 2.1. One side only: ethanal 0.5, acetone 1.2, dimethyl ether 4.4. Both sides: acetamide 3.7, methanol and ethanol 6.7.": "Một đồ thị của các sai số, tính được trừ đo được, chia ba cột, từ −5 đến 10 kJ/mol. Cả mười điểm đều nằm trên số không. Không có đối tác: benzene 0,4, toluene 0,5, methane 1,9, butane 2,1. Chỉ một phía: ethanal 0,5, acetone 1,2, dimethyl ether 4,4. Cả hai phía: acetamide 3,7, methanol và ethanol 6,7."
+"no partner": "không có đối tác"
+"one side only": "chỉ một phía"
+"both sides": "cả hai phía"
+"computed minus measured, kJ/mol": "tính được trừ đo được, kJ/mol"

@@ -90,7 +90,7 @@ title: Solutions
 *(c)* The space beyond $R$ gives $(1 - 1/\varepsilon_2)/R$, by (b). The layer gives what a body with $\varepsilon_1$ would give from $r$ on, less what it would give from $R$ on: $(1 - 1/\varepsilon_1)(1/r - 1/R)$. Both have the same factor in front.
 
 *(d)* With $694.7 \times 100$ in front:
-$$ 694.7 \times \left[0.80 \times (0.5525 - 0.2762) + 0.987 \times 0.2762\right] = \qty{343}{kJ/mol}. $$
+$$ \qty{694.7}{} \times \left[\qty{0.80}{} \times (\qty{0.5525}{} - \qty{0.2762}{}) + \qty{0.987}{} \times \qty{0.2762}{}\right] = \qty{343}{kJ/mol}. $$
 The gain is −343 kJ/mol, in the range of the published values, and the plain ball has −379.
 
 *(e)* The radius. With two free numbers you can hit any target, so the agreement in (d) shows only that a stiffer first layer moves the result in the right direction.

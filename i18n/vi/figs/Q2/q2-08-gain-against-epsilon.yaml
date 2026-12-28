@@ -1,0 +1,4 @@
+"Gain in kJ/mol against the relative permittivity from 1 to 80. The curve climbs steeply from 0 and then lies almost flat. Points: 191.9 at 2, 307.0 at 5, 345.4 at 10, 364.6 at 20 and 378.9 at 78.4. A dashed line at 383.8 is the largest possible gain.": "Phần lợi tính bằng kJ/mol theo hằng số điện môi tương đối từ 1 đến 80. Đường cong lên rất dốc từ 0 rồi nằm gần như ngang. Các điểm: 191,9 ở 2, 307,0 ở 5, 345,4 ở 10, 364,6 ở 20 và 378,9 ở 78,4. Một vạch nét đứt ở 383,8 là phần lợi lớn nhất có thể."
+"the largest gain: 383.8": "phần lợi lớn nhất: 383.8"
+"relative permittivity of the liquid": "hằng số điện môi tương đối của chất lỏng"
+"gain, kJ/mol": "phần lợi, kJ/mol"

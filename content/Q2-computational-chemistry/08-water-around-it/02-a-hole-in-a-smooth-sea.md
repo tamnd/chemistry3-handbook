@@ -44,7 +44,7 @@ So the program covers the wall with points and gives each point a charge. PySCF 
 *The charge.* Far outside, a charge in water acts 78.4 times weaker than in empty space. So the ion and the wall together must look like $-1/78.4$. The wall has the rest, $+(1 - 1/78.4) = +0.987$ elementary charges, spread evenly.
 
 *The pull.* The ion in the middle and the charge on the wall are 181 pm apart. That gives
-$$ -1389.4 \times 0.987 \times \frac{100}{181} = \qty{-757.8}{kJ/mol}. $$
+$$ \qty{-1389.4}{} \times \qty{0.987}{} \times \frac{100}{181} = \qty{-757.8}{kJ/mol}. $$
 
 *The bill.* This is twice what @ex:sur-chloride gave. The wall got its charge only because the water molecules turned, and to turn them costs energy too. The bill is half of the pull. What is left is −378.9 kJ/mol, as before.
 :::
