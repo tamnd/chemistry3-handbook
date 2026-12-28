@@ -26,7 +26,7 @@ say:
     vi: "Phép quét đầy dần từng hàng. Bóng không lớn thêm, nó rõ hơn với mỗi electron."
   done:
     en: "Both are done. On the left grains and their borders on a surface. On the right rows of ions, seen from their ends."
-    vi: "Cả hai đã xong. Bên trái là các hạt và ranh giới của chúng trên một bề mặt. Bên phải là các hàng ion, nhìn từ đầu hàng."
+    vi: "Cả hai đã xong. Bên trái là các hạt và biên giới của chúng trên một bề mặt. Bên phải là các hàng ion, nhìn từ đầu hàng."
 checks:
   - in: {step: 0}
     out: {left: 0, right: 0, say: nothing}

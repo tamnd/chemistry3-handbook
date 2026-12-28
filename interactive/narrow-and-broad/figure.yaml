@@ -14,12 +14,12 @@ readout:
     unit: "°"
     digits: 3
   - key: planes
-    label: {en: "Planes 1 0 4 behind each other", vi: "Số mặt 1 0 4 nằm sau nhau"}
+    label: {en: "Planes 1 0 4 behind each other", vi: "Số mặt phẳng 1 0 4 nằm sau nhau"}
     digits: 0
 say:
   hill:
     en: "Few planes answer together, and the line is a low hill. Beside a stronger neighbour you would miss it."
-    vi: "Chỉ có ít mặt cùng trả lời, và vạch là một ngọn đồi thấp. Bên cạnh một vạch mạnh hơn, bạn sẽ không nhận ra nó."
+    vi: "Chỉ có ít mặt phẳng cùng trả lời, và vạch là một ngọn đồi thấp. Bên cạnh một vạch mạnh hơn, bạn sẽ không nhận ra nó."
   peak:
     en: "Here the width tells the size. Double the size, and the line is half as wide."
     vi: "Ở đây bề rộng cho biết kích thước. Kích thước gấp đôi thì vạch hẹp còn một nửa."

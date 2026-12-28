@@ -72,7 +72,7 @@ A second laboratory sends a pattern of another white powder. The lines stand at 
 
 Perhaps, but there is a better reason. In M2 you saw that a line is sharp because many planes agree (@sec:pdr-few-planes). A small crystal has few planes, so its line is broad. The width of a line at half of its height, with the instrument's own part taken away, is about
 
-$$\beta = \frac{0.9\,\lambda}{L\cos\theta}$$ {#eq:lok-line-width}
+$$\beta = \frac{\qty{0.9}{}\,\lambda}{L\cos\theta}$$ {#eq:lok-line-width}
 
 where $L$ is the size of the crystals and $\beta$ is an angle in *radians* (@law:pdr-width). It is the same law as there. We write it down again because you will need it three times.
 
@@ -85,7 +85,7 @@ One line of alumina, at 35.15°, for crystals of 10, 40 and 200 nm. This is a mo
 
 *Work it out.* First turn degrees into radians: $\beta = 0.2 \times \pi/180 = 0.003491$. Then take half of 35.15° for $\theta$: $\cos 17.575° = 0.9533$. So
 
-$$L = \frac{0.9 \times 154.06}{0.003491 \times 0.9533} = \qty{4.17e4}{pm} = \qty{42}{nm}.$$
+$$L = \frac{\qty{0.9}{} \times \qty{154.06}{}}{\qty{0.003491}{} \times \qty{0.9533}{}} = \qty{4.17e4}{pm} = \qty{42}{nm}.$$
 
 *Look back.* Two traps are in this sum. The angle must be in radians, or you get 0.7 nm, a crystal of a few atoms. And it is $\theta$, half of what stands on the axis. A last doubt: "small" means the size of one crystal and not of a grain of the powder. A grain that you can see may be a heap of a million small crystals.
 :::
