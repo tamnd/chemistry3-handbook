@@ -81,7 +81,7 @@ Lí do thứ hai là hoá học. *Lưỡi của bạn sẽ cho bạn biết đi�
 Trang nào của bài thực hành cũng nói các thứ của nó đi đâu. Tóm lại thì như sau.
 
 - **Vào bồn rửa, cùng với thật nhiều nước:** nước muối, và nước màu của bắp cải. Trước hết là các cốc có giấm, rồi các cốc để nguyên, rồi mới đến các cốc có soda.
-- **Không bao giờ vào bồn rửa:** tinh bột và bột làm tắc ống, còn sô-cô-la và gelatin đông cứng trong ống. Dầu cũng không thuộc về chỗ ấy.
+- **Không bao giờ vào bồn rửa:** tinh bột và bột mì làm tắc ống, còn sô-cô-la và gelatin đông cứng trong ống. Dầu cũng không thuộc về chỗ ấy.
 - **Vào một thùng rác có nắp mà không con vật nào mở được:** bánh mì trong những cái túi vẫn đóng kín, sô-cô-la cùng với tăm, bột nhào và tinh bột gói trong giấy, gelatin, và tất cả các lát.
 - **Giấy dính dầu** thì trước hết làm ướt bằng nước. Rồi cho vào một cái túi buộc kín và bỏ vào thùng rác, ở xa mọi thứ nóng. Giấy dính dầu để thành đống có thể tự nóng lên (@sec:air-heap).
 - **Các cốc** bỏ vào thùng rác. Không dùng lại chúng cho thức ăn.

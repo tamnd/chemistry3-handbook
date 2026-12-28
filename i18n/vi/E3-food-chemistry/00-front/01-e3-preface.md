@@ -21,7 +21,7 @@ Một đĩa thức ăn, và những gì có trong 100 g của mỗi thứ trên 
 ## Cuốn sách này nói về điều gì
 
 - **Thức ăn làm bằng gì.** Các Chương 1 đến 4 nói về nước, về đường và tinh bột, về chất béo và về protein. Ở đây bạn tìm ra vì sao mật ong để được lâu, và vì sao bánh mì cứng lại trong tủ lạnh.
-- **Chuyện gì xảy ra trong chảo.** Các Chương 5 đến 7 nói về sự hoá nâu, về enzyme, và về dầu gặp không khí.
+- **Trong chảo xảy ra gì.** Các Chương 5 đến 7 nói về sự hoá nâu, về enzyme, và về dầu gặp không khí.
 - **Bạn nhìn, ngửi và cảm thấy gì.** Các Chương 8 đến 10 hỏi vì sao thịt đỏ, vì sao thức ăn nhạt thếch khi bạn bị cảm lạnh, và vì sao mayonnaise đứng được.
 - **Giữ và làm ra thức ăn.** Các Chương 11 đến 14 nói về vi sinh vật làm hỏng thức ăn và vi sinh vật làm ra thức ăn, về các con số trên nhãn, và về tin tức.
 

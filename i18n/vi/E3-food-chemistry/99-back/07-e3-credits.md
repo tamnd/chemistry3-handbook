@@ -28,7 +28,7 @@ Mỗi bộ nằm trong thư mục `data/E3` cùng với nguồn, giấy phép v�
 | `alcohol-in-dishes` | lượng cồn còn lại trong một món ăn, cho Chương 12 [@wikipediacookingalcohol2026; @augustin1992] |
 | `cocoa-butter-cooling` | bơ ca cao nguội đi theo một kế hoạch định trước, cho Chương 3 [@declerck2021] |
 | `cooking-loss` | khối lượng mà thịt bò mất đi, cho Chương 4 [@vaskoska2020] |
-| `cottonseed-45-days` | các loại dầu trong một cái tủ ấm, cho Chương 7 [@canoochoa2022; @he2026oil] |
+| `cottonseed-45-days` | các loại dầu trong lò sấy, cho Chương 7 [@canoochoa2022; @he2026oil] |
 | `curd-survivors` | hai loài vi khuẩn trong sữa đông ấm, cho Chương 11 [@marquezgonzalez2022] |
 | `foods-composition` | nước, protein, chất béo và carbohydrate của các thực phẩm, cho Chương 1 và lời nói đầu [@usdafdc2025] |
 | `gluten-of-wheat` | gluten của các loại bột mì, cho Chương 4 [@fiore2019] |
