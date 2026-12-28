@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure p8-11-two-clouds-overlap from figs/P8/p8-11-two-clouds-overlap.py, function two_clouds_overlap; fig:dlv-two-clouds-overlap -->
-<metadata id="m3-figure">{"name": "p8-11-two-clouds-overlap", "source": "figs/P8/p8-11-two-clouds-overlap.py", "function": "two_clouds_overlap", "labels": ["fig:dlv-two-clouds-overlap"], "sha256": "118f75fb2ea514a1b2511ac14a0a1d6706ddd3e63976f10acf02703d69fd30cb", "kind": "particles", "alt": "Two grey grains with minus charges stand near each other in salt water. Plus ions are dense around both grains and most dense in the gap between them. Blue arrows show water that streams into the gap from above and below. Red arrows push the grains apart."}</metadata>
+<metadata id="m3-figure">{"name": "p8-11-two-clouds-overlap", "source": "figs/P8/p8-11-two-clouds-overlap.py", "function": "two_clouds_overlap", "labels": ["fig:dlv-two-clouds-overlap"], "sha256": "45bda8d1d0870283de342a68302741f6569ebde75600b89e8694be750cf43126", "kind": "particles", "alt": "Two grey grains with minus charges stand near each other in salt water. Plus ions are dense around both grains and most dense in the gap between them. Blue arrows show water that streams into the gap from above and below. Red arrows push the grains apart."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 339 135 L 364.65 135 L 364.65 161 L 339 161 Z M 339 135 "/>

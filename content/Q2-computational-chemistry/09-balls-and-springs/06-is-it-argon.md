@@ -100,7 +100,7 @@ shell/nm      pairs   chance  ratio
 
 Read the third shell. Between 0.36 and 0.39 nm there are 185 pairs in the mean, and chance would give 61. The ratio is 3.0.
 
-This program gives a mean of 83 K. Our longer study, from which the figures come, was written in another language. It had the same start and the same rule, and it gave 86 K. The two programs round their last digits in different ways. After ten or more picoseconds of collisions this small difference has grown, and the two boxes have nothing in common but their means. Now we lay the shells of the quiet run over the measured ones (@fig:spr-beside).
+This program gives a mean of 83 K. Our longer study, from which the figures come, was written in another language. It had the same start and the same rule, and it gave 86 K. The two programs round their last digits in different ways. After ten or more picoseconds of collisions this small difference has grown, and no ball is where its partner is. Only the means are near each other. The 3 K between them are about the size of the spread between two runs. Now we lay the shells of the quiet run over the measured ones (@fig:spr-beside).
 
 ::: figure fig:spr-beside {fig=q2-09-box-beside-the-liquid width=1}
 Black: $g(r)$ of liquid argon at 85 K, measured with neutrons (P6, Chapter 11). Open circles: the quiet run, computed with 108 balls.

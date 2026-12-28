@@ -22,7 +22,7 @@ def three_genes(c):
     place(c, 3.12, y, 0.4, WORKER, 0.22)
     place(c, 3.45, y, 0.16, BRAKE, 0.22)
     x = 3.6
-    start = x
+    start = 3.36                                                          # the copy begins just before the place of the repressor
     for name, n in LETTERS:
         gene(c, x, y, n * CM, name)
         words(c, x + n * CM / 2, y - 0.55, str(n), colour="mutedtext")

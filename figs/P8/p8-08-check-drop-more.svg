@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.98pt" height="198.07pt" viewBox="0 0 346.98 198.07">
 <!-- figure p8-08-check-drop-more from figs/P8/p8-08-check-drop-more.py, function drop; fig:mcl-check-drop -->
-<metadata id="m3-figure">{"name": "p8-08-check-drop-more", "source": "figs/P8/p8-08-check-drop-more.py", "function": "drop", "labels": ["fig:mcl-check-drop"], "sha256": "ced1d66f80a156f97abafbbdd3ad1c122c78cbbb97c9ea3de22ebba5fdaf15ad", "kind": "particles", "alt": "Two glasses of water, each with a spoon of soap held over it. The left glass has 5 millimoles per litre: a loose row at the surface and five single molecules. The right one has 20 millimoles per litre: a full row at the surface, five single molecules and two balls. A question mark stands beside each."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-check-drop-more", "source": "figs/P8/p8-08-check-drop-more.py", "function": "drop", "labels": ["fig:mcl-check-drop"], "sha256": "a23c68fe934c34cc95c547cfa8c4b94aa896728284cf20d8f64aea4867231701", "kind": "particles", "alt": "Two glasses of water, each with a spoon of soap held over it. The left glass has 5 millimoles per litre: a loose row at the surface and five single molecules. The right one has 20 millimoles per litre: a full row at the surface, five single molecules and two balls. A question mark stands beside each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t2-06-error-pump-sucks from figs/T2/t2-06-rest.py, function sucks; fig:pum-error-pump-sucks -->
-<metadata id="m3-figure">{"name": "t2-06-error-pump-sucks", "source": "figs/T2/t2-06-rest.py", "function": "sucks", "labels": ["fig:pum-error-pump-sucks"], "sha256": "0752c0fed4e5637158140ed6df9956bd00d3504a2e61f3c79345104b6b54601c", "kind": "drawing", "sidecar": "88c30675e276f58ad042557ab1074df4a2d15df71502a40776d567b9d555be05", "alt": "Two wells with a pump above. On the left arrows pull the water up from the pump, and a cross marks it. On the right the air presses on the open water, and arrows go up from below, and a hook marks it."}</metadata>
+<metadata id="m3-figure">{"name": "t2-06-error-pump-sucks", "source": "figs/T2/t2-06-rest.py", "function": "sucks", "labels": ["fig:pum-error-pump-sucks"], "sha256": "0752c0fed4e5637158140ed6df9956bd00d3504a2e61f3c79345104b6b54601c", "kind": "drawing", "sidecar": "07ed8b39661accf2dab2d457735d0877213c0028f82c0de2c0adc63b31131280", "alt": "Two wells with a pump above. On the left arrows pull the water up from the pump, and a cross marks it. On the right the air presses on the open water, and arrows go up from below, and a hook marks it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

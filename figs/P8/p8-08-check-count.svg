@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.79pt" height="183.67pt" viewBox="0 0 345.79 183.67">
 <!-- figure p8-08-check-count from figs/P8/p8-08-check-count.py, function count; fig:mcl-check-count -->
-<metadata id="m3-figure">{"name": "p8-08-check-count", "source": "figs/P8/p8-08-check-count.py", "function": "count", "labels": ["fig:mcl-check-count"], "sha256": "570154491a78514b640ad35112b1f26d5ab467f07d7df5a4a1f7e28341fb2c66", "kind": "particles", "alt": "A cup of soap water with a full surface, single molecules and two balls. Words beside it: 16 millimoles in one litre, 8 of them single, 8 of them in balls, sixty members in each ball. How many singles for one ball?"}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-check-count", "source": "figs/P8/p8-08-check-count.py", "function": "count", "labels": ["fig:mcl-check-count"], "sha256": "ad3638bd6210bf0ef3d2842b231c623d94ccaf27c2437e0088d45d7294b4945e", "kind": "particles", "alt": "A cup of soap water with a full surface, single molecules and two balls. Words beside it: 16 millimoles in one litre, 8 of them single, 8 of them in balls, sixty members in each ball. How many singles for one ball?"}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

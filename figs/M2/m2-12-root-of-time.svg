@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure m2-12-root-of-time from figs/M2/m2-12-root-of-time.py, function root; fig:mks-root -->
-<metadata id="m3-figure">{"name": "m2-12-root-of-time", "source": "figs/M2/m2-12-root-of-time.py", "function": "root", "labels": ["fig:mks-root"], "sha256": "17ed21262a3b0c4e9579a993280537e543ab44ff2f86e272f6056c8e7941389d", "kind": "graph", "alt": "Two graphs of the same six points, up to 27 micrometres at 100 hours. On the left the thickness stands against the time: the curve is steep at the start and gets flatter. On the right it stands against the root of the time: all points lie on a straight line through zero."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-root-of-time", "source": "figs/M2/m2-12-root-of-time.py", "function": "root", "labels": ["fig:mks-root"], "sha256": "6482a8a5a01dad78ef91ee40668408f9be7f3f984471ecfad6edd14524283b40", "kind": "graph", "alt": "Two graphs of the same six points, up to 27 micrometres at 100 hours. On the left the thickness stands against the time: the curve is steep at the start and gets flatter. On the right it stands against the root of the time: all points lie on a straight line through zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.75pt" height="180.07pt" viewBox="0 0 368.75 180.07">
 <!-- figure m2-01-caesium-chloride-cell from figs/M2/m2-01-caesium-chloride-cell.py, function f; fig:cub-caesium -->
-<metadata id="m3-figure">{"name": "m2-01-caesium-chloride-cell", "source": "figs/M2/m2-01-caesium-chloride-cell.py", "function": "f", "labels": ["fig:cub-caesium"], "sha256": "d02128e9ed8f3fb0c0464f74c7511af2f1523c622059522f148f9797913a2811", "kind": "crystal", "alt": "Left: a cube with chloride ions on the eight corners and a caesium ion in the centre; a line from a corner to the centre has the length 357 pm, and the edge is 412 pm. Right: the same cube with an arrow from a chloride ion on a corner to the caesium ion in the centre, and a cross: the step leads to another ion."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-caesium-chloride-cell", "source": "figs/M2/m2-01-caesium-chloride-cell.py", "function": "f", "labels": ["fig:cub-caesium"], "sha256": "d520f97544eb66383557410a61ca9c783c0be62db41b39de09112dfa3f3d010b", "kind": "crystal", "alt": "Left: a cube with chloride ions on the eight corners and a caesium ion in the centre; a line from a corner to the centre has the length 357 pm, and the edge is 412 pm. Right: the same cube with an arrow from a chloride ion on a corner to the caesium ion in the centre, and a cross: the step leads to another ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

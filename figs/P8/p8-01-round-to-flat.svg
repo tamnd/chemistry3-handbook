@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure p8-01-round-to-flat from figs/P8/p8-01-round-to-flat.py, function round_to_flat; fig:dro-round-to-flat -->
-<metadata id="m3-figure">{"name": "p8-01-round-to-flat", "source": "figs/P8/p8-01-round-to-flat.py", "function": "round_to_flat", "labels": ["fig:dro-round-to-flat"], "sha256": "f926f4705aeb9c9a4ca100d0a5abbf7197caffdb6180c0dc4d1258ad5071b50a", "kind": "drawing", "alt": "Six drops on a flat table from the side, on one scale. Those of 1, 2 and 3 millimetres are nearly balls. The one of 5 is flatter. Those of 10 and 20 millimetres are wide puddles of nearly the same height, 5.3 and 5.7 millimetres."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-round-to-flat", "source": "figs/P8/p8-01-round-to-flat.py", "function": "round_to_flat", "labels": ["fig:dro-round-to-flat"], "sha256": "164f4b03b20c6f5a5e00fdccff8b4f8b43ce21fb600464e0d60e63a8639cbc14", "kind": "drawing", "alt": "Six drops on a flat table from the side, on one scale. Those of 1, 2 and 3 millimetres are nearly balls. The one of 5 is flatter. Those of 10 and 20 millimetres are wide puddles of nearly the same height, 5.3 and 5.7 millimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

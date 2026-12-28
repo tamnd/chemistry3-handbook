@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure p8-08-cmc-with-salt from figs/P8/p8-08-cmc-with-salt.py, function salt; fig:mcl-cmc-with-salt -->
-<metadata id="m3-figure">{"name": "p8-08-cmc-with-salt", "source": "figs/P8/p8-08-cmc-with-salt.py", "function": "salt", "labels": ["fig:mcl-cmc-with-salt"], "sha256": "425cb6b2a337ff6987073ba49936494a11c38f207872dd3b2a03d0d9a1bfcf32", "kind": "graph", "alt": "The cmc in millimoles per litre against the added salt from 0 to 400 millimoles per litre. It starts at 8.2 without salt, falls steeply to about 3.1 at 30 and 1.4 at 100, and then slowly to 0.7 at 400. Nine measured points lie on or close to the line of the fixed product."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-cmc-with-salt", "source": "figs/P8/p8-08-cmc-with-salt.py", "function": "salt", "labels": ["fig:mcl-cmc-with-salt"], "sha256": "1787b63fa504f7bce9282e37577e77289b54530749fc3a88a9c50abde8ff7797", "kind": "graph", "alt": "The cmc in millimoles per litre against the added salt from 0 to 400 millimoles per litre. It starts at 8.2 without salt, falls steeply to about 3.1 at 30 and 1.4 at 100, and then slowly to 0.7 at 400. Nine measured points lie on or close to the line of the fixed product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

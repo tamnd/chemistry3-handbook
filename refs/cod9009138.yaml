@@ -1,0 +1,11 @@
+key: cod9009138
+type: web
+title: "Crystallography Open Database, entry 9009138: cadmium iodide, CdI2"
+publisher: Crystallography Open Database
+year: 1963
+url: https://www.crystallography.net/cod/9009138.html
+accessed: 2026-12-28
+open: true
+note: "From R. W. G. Wyckoff, Crystal Structures, volume 1, 1963, pages 239 to 444. Hexagonal, 424 and 1367 pm, two formula units. The iodide layers of this cell repeat after four."
+uses:
+  M2/04: "The cell and the places, from which 298.5 pm between unlike ions and 420.4 pm over the empty floor were computed."

@@ -25,7 +25,7 @@ It is the same story as with diamond and graphite, or with paper in air. Downhil
 ## How a unit leaves {#sec:cei-how-a-unit-leaves}
 
 ::: figure fig:cei-zip {fig=m1-08-zip-of-an-acrylic width=1}
-One unit leaves a living chain of acrylic glass. The bond after the end atom opens. One of its electrons makes the new pi bond together with the single electron of the end, and the other one stays with the chain, which is living again. Each half arrow moves one electron. The methyl group at the far left stands for the rest of the chain.
+One unit leaves a living chain of acrylic glass. The second bond from the end opens. One of its electrons makes the new pi bond together with the single electron of the end, and the other one stays with the chain, which is living again. Each half arrow moves one electron. The methyl group at the far left stands for the rest of the chain.
 :::
 
 Read @fig:cei-zip from right to left, and you have a step of growth from Chapter 7. It is the same step. The end that is left looks just like the one before, only one unit shorter, so it can happen again and again. In acrylic glass the zip length is long, often as long as the chain itself, and the whole chain becomes monomer.

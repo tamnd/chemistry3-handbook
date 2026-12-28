@@ -27,7 +27,7 @@ An adult mixes and pours, or stands beside you all the time. Plan half an hour. 
 - **If something goes wrong,** call the poison centre of your country. If somebody collapses, has a seizure, cannot breathe or cannot be woken, call the emergency number at once [@poisoncontrolfirstaid2026]. Write both numbers here before you start: ______ and ______
 :::
 
-**On the table.** @fig:rtd-lab-one-cup shows it. You need four clear plastic cups of one kind for the colour and two more as small measures, a plastic measuring jug, a tray, a spoon, white paper, sticky tape and a pencil. Pour 50 mL of water from the jug into each of the two measures and mark the level with a strip of tape. Write *clear* on one and *out* on the other. Then empty them.
+**On the table.** @fig:rtd-lab-one-cup shows it. You need four clear plastic cups of one kind for the colour, which hold 300 mL or more so that you can stir, and two more as small measures, a plastic measuring jug, a tray, a spoon, white paper, sticky tape and a pencil. Pour 50 mL of water from the jug into each of the two measures and mark the level with a strip of tape. Write *clear* on one and *out* on the other. Then empty them.
 
 ::: figure fig:rtd-lab-one-cup {fig=t6-07-lab-one-cup width=1}
 The tray of the first lab. Three cups hold a half, a quarter and an eighth of the colour, all with the same depth of water. You look for the one that is equal to the working cup.
@@ -126,7 +126,7 @@ Cover this part too.
 | :-- | --: | --: | --: | --: | --: | --: | --: | --: | --: |
 | Cup 3 | 0.20 | 0.16 | 0.13 | 0.10 | 0.08 | 0.06 | 0.05 | 0.03 | 0.03 |
 
-*Look back.* The hill has its top after five and six rounds, with one third of the colour of the start. Did you guess that it gets that pale? Add the whole row and take a third of it, because a third of cup 3 leaves in each round. You find 0.98. So 98 percent of the colour has gone into the sink, and the rest is still in the cup.
+*Look back.* The hill has its top after five and six rounds, with one third of the colour of the start. Did you guess that it gets that pale? Add the whole row and take a third of it, because a third of cup 3 leaves in each round. You find 0.98. So 98 percent of the colour is in the sink after one more round, and the rest is still in the cups.
 :::
 
 ::: figure fig:rtd-lab-model-lines {fig=t6-07-lab-model-lines width=1}

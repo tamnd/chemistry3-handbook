@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.24pt" height="165.67pt" viewBox="0 0 367.24 165.67">
 <!-- figure p8-03-wet-sticks-dry-does-not from figs/P8/p8-03-wet-sticks-dry-does-not.py, function wet_sticks; fig:wtn-wet-sticks-dry-does-not -->
-<metadata id="m3-figure">{"name": "p8-03-wet-sticks-dry-does-not", "source": "figs/P8/p8-03-wet-sticks-dry-does-not.py", "function": "wet_sticks", "labels": ["fig:wtn-wet-sticks-dry-does-not"], "sha256": "ee0b9ace8dc8972e1392ce08c64a28bb2ac09bd30663d3561a1064255c9be6aa", "kind": "drawing", "alt": "Left, a dry glass a little above a table, with a long arrow up. Middle, a glass with a thin film of water between its bottom and the table. Right, the edge of this film from near: water between two plates at a distance d, with a surface that is hollow, and arrows of the air that press the plates together."}</metadata>
+<metadata id="m3-figure">{"name": "p8-03-wet-sticks-dry-does-not", "source": "figs/P8/p8-03-wet-sticks-dry-does-not.py", "function": "wet_sticks", "labels": ["fig:wtn-wet-sticks-dry-does-not"], "sha256": "9a897cdfd5d3a976926e375a78ec3ea21af7f2a8dac7df574461a3316466694a", "kind": "drawing", "alt": "Left, a dry glass a little above a table, with a long arrow up. Middle, a glass with a thin film of water between its bottom and the table. Right, the edge of this film from near: water between two plates at a distance d, with a surface that is hollow, and arrows of the air that press the plates together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -25,7 +25,7 @@ Nhiều chất dẻo bạn chạm vào trong một ngày đến từ cơ chế n
 - *Thiol trong các nhà máy cao su.* Chúng ta nói rằng sự chuyển mạch để nguyên tốc độ. Bách khoa thư kể rằng thiol của các nhà máy cao su còn làm phản ứng nhanh hơn. Quy trình ấy chạy trong những giọt monomer nhỏ xíu ở trong nước, và ở đó có những quy tắc khác.
 - *Hiệu suất khơi mào.* Số 0,64 dùng cho AIBN ở 60 °C trong phép tính của bài báo. Trong một chất lỏng đặc, cái lồng giữ lâu hơn, và $e$ nhỏ đi.
 - *Sự chuyển sang monomer và dung môi.* Chúng ta đã bỏ nó ra. Với các mạch ngắn của bài báo thì điều này không hại gì. Với những mạch dài nhất thì nó đặt ra giới hạn.
-- *Các con số bịa ra.* Hai đồ thị kiểm tra ở @sec:rdc-how-soon và @sec:rdc-two-histories, các đường thẳng Mayo, khoảng lặng và các đường cong ở @sec:rdc-sleep được tính với những con số do chúng tôi chọn. Lời chú của mỗi hình đều nói thế.
+- *Các con số do chúng tôi đặt ra.* Hai đồ thị kiểm tra ở @sec:rdc-how-soon và @sec:rdc-two-histories, các đường thẳng Mayo, khoảng lặng và các đường cong ở @sec:rdc-sleep được tính với những con số do chúng tôi chọn. Lời chú của mỗi hình đều nói thế.
 - *Câu chuyện về gạch* và đất nước có một cái máy là những hình ảnh. Chúng không có nguồn.
 
 ## Bài thực hành

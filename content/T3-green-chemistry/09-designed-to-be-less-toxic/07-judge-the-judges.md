@@ -4,6 +4,8 @@ title: Data lab, judge the judges
 
 A test can be judged only against a truth you already hold. For harm there is no such public truth to hand a class, and this book keeps no table of poisons. So we judge the judges on a different property, one that is public, measured the same way for every substance, and squarely a green-chemistry question: does a molecule break down? A flask test asks whether microbes take a substance apart within 28 days. "Ready" means they did; "not ready" means they did not in the flask, which is not the same as "never". The question is degradation, not poison, and everything you learn about finds, clears and the worth of a yes carries straight back to a test for harm.
 
+**Not yet tested by a person.** This lab needs paper and a pencil. A program has done the counts, and no class has tried it.
+
 ::: lab lab:dlt-judge-the-judges (A rule, a second rule, and both in a row) {kind=data data=T3/ready-in-28-days}
 **Question.** Can a short rule, read off a formula, tell which substances break down? And does a rule that scores well on the substances you built it from still score well on substances it has never seen?
 

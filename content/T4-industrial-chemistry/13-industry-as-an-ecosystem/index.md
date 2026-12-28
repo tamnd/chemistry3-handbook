@@ -45,7 +45,7 @@ The answers are these. In question 1 the steam gives 2257 MJ and the water about
 
 > **Charge counts.** In a cell the mass that forms goes with the charge that has passed, and the voltage decides how much energy each piece of this charge costs. So a cell is a machine that turns kilowatt hours into tonnes.
 
-> **The box of one tonne.** Since Chapter 3 most chapters have counted what one tonne of their product takes and what comes out with it: raw materials, heat and carbon dioxide. @sec:t4-boxes puts them side by side. Have it at hand. The third section and the last lab put them side by side.
+> **The box of one tonne.** Since Chapter 3 most chapters have counted what one tonne of their product takes and what comes out with it: raw materials, heat and carbon dioxide. @sec:t4-boxes puts them side by side. Have it at hand. The third section and the last lab use it.
 
 ## Where this chapter stands
 

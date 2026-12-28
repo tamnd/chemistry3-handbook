@@ -63,7 +63,7 @@ $\ce{AgCl}$ và $\ce{MgO}$ có hai nguyên tử, nên sáu dao động và 49,9 
 
 *(b)* Ở cùng $T/\theta_\mathrm{E}$: $200\times408/289 = 282$ K.
 
-*(c)* Nhôm. Những chất rắn nằm dưới vạch của quy tắc là những chất cứng, và silicon là một trong số đó. Đây là một lập luận chứ không phải một chứng minh: lò xo của một dao động nhỏ không phải là lực làm rách một tinh thể.
+*(c)* Nhôm. Những chất rắn nằm dưới vạch của quy tắc là những chất cứng, và silicon là một trong số đó. Đây là một lập luận chứ không phải một chứng minh: lò xo của một dao động nhỏ không phải là lực làm vỡ một tinh thể.
 :::
 
 ## Tự mình làm

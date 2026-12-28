@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
 <!-- figure m2-12-ions-pass-each-other from figs/M2/m2-12-ions-pass-each-other.py, function passing; fig:mks-pass -->
-<metadata id="m3-figure">{"name": "m2-12-ions-pass-each-other", "source": "figs/M2/m2-12-ions-pass-each-other.py", "function": "passing", "labels": ["fig:mks-pass"], "sha256": "61f4ff208a71def4efbbcb94f04e8db538afc4b8167c476aba0ded0e323f08a2", "kind": "drawing", "alt": "A layer of spinel between magnesium oxide on the left and aluminium oxide on the right. Three magnesium ions with two charges each walk to the right. Two aluminium ions with three charges each walk to the left. Below: three times two is six charges to the right, two times three is six charges to the left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-ions-pass-each-other", "source": "figs/M2/m2-12-ions-pass-each-other.py", "function": "passing", "labels": ["fig:mks-pass"], "sha256": "f8a88a2141e3a8b0e46c0528fc617453c13ae5f8f03d56a507bdc0bd57940d1e", "kind": "drawing", "alt": "A layer of spinel between magnesium oxide on the left and aluminium oxide on the right. Three magnesium ions with two charges each walk to the right. Two aluminium ions with three charges each walk to the left. Below: three times two is six charges to the right, two times three is six charges to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

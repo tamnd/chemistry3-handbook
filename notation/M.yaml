@@ -734,3 +734,39 @@ symbols:
     concept: polymorph
     volume: M2/14-solids-that-change
     local: true
+  - latex: 'b'
+    macro: ""
+    meaning: "count of the second unit in a formula"
+    concept: ""
+    volume: M1/01-the-bottle-the-bag-and-the-jacket
+    local: true
+  - latex: 'q'
+    macro: ""
+    meaning: "chance that a group has joined, in other books"
+    concept: ""
+    volume: M1/05-the-flory-distribution
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: "pre-exponential factor"
+    concept: ""
+    volume: M1/07-joining-by-chains
+    local: true
+  - latex: '\lambda'
+    macro: ""
+    meaning: "share of the deaths in which a hydrogen atom is handed over"
+    concept: ""
+    volume: M1/10-control
+    local: true
+  - latex: '\chi'
+    macro: ""
+    meaning: "degree of crystallinity, in other books"
+    concept: ""
+    volume: M1/13-hard-soft-and-stretchy
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: "factor in front, in the law of Arrhenius"
+    concept: ""
+    volume: M1/08-heat-and-the-ceiling
+    local: true

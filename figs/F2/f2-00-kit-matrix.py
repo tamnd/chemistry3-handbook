@@ -16,7 +16,7 @@ ROWS = [("salt", "table salt"), ("sugar", "sugar"), ("epsom-salt", "Epsom salt")
         ("paper-clips", "steel paper clips"), ("magnet", "large weak magnet"), ("coin", "coin"), ("syringe", "syringe, no needle"),
         ("measuring-jug", "measuring jug"), ("pocket-scale", "pocket scale, 0.01 g"), ("kitchen-scale", "kitchen scale, 1 g"), ("thermometer", "thermometer")]
 AGAIN = {"paper-clips", "magnet", "coin", "syringe", "measuring-jug", "pocket-scale", "kitchen-scale", "thermometer"}
-REST = {"warm-water", "safety-glasses"}
+REST = {"warm-water", "safety-glasses", "plastic-dish"}
 STUFF = materials()
 # Things that a lab lists under "You need" and not in the head of its block: {name: {chapter: a phrase of the chapter that shows it}}.
 MORE = {"kitchen-scale": {5: "| Kitchen scale | steps of 1 g", 6: "| Measuring jug, or a kitchen scale |", 8: "A kitchen scale or a jug with marks",

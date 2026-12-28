@@ -1,0 +1,1 @@
+- Fixed: the Vietnamese P7 Chapter 11, "Listening to an Electrode": the words in three moving figures and three pictures are the words of the text.

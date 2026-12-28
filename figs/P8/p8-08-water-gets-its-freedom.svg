@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure p8-08-water-gets-its-freedom from figs/P8/p8-08-water-gets-its-freedom.py, function freedom; fig:mcl-water-gets-its-freedom -->
-<metadata id="m3-figure">{"name": "p8-08-water-gets-its-freedom", "source": "figs/P8/p8-08-water-gets-its-freedom.py", "function": "freedom", "labels": ["fig:mcl-water-gets-its-freedom"], "sha256": "b81c7756fe9c7a228578ae9aa6835c973711ef7a53fa76307f5af0828f28100d", "kind": "particles", "alt": "Two fields of water molecules on a flat grid. Left, two yellow tails stand apart, and 28 dark molecules of water stand beside them. Right, the tails lie side by side, and only 16 dark molecules stand beside them. The other molecules are pale."}</metadata>
+<metadata id="m3-figure">{"name": "p8-08-water-gets-its-freedom", "source": "figs/P8/p8-08-water-gets-its-freedom.py", "function": "freedom", "labels": ["fig:mcl-water-gets-its-freedom"], "sha256": "be6f98e3ef0a0f14a2204d6aead8ef4f78ce0c31199769f6837255942c2f606b", "kind": "particles", "alt": "Two fields of water molecules on a flat grid. Left, two yellow tails stand apart, and 28 dark molecules of water stand beside them. Right, the tails lie side by side, and only 16 dark molecules stand beside them. The other molecules are pale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
