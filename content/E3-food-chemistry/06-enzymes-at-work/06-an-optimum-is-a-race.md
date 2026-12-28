@@ -20,7 +20,7 @@ The first factor rises with $T$ and the second one falls. Their product is a hil
 :::
 
 ::: figure fig:cut-hill {fig=e3-06-hill-of-two-curves width=0.95 interactive=hill-of-two-curves}
-Two curves and their product. Ochre: the rate of a whole enzyme. Blue: the share that is left. Red: the activity, the product of the two. Slide the time of the test and see where the hill goes. Model with 50 and 155 kJ/mol, and a half-life of 85.6 min at 60 °C.
+Two curves and their product. Ochre: the rate of a whole enzyme, 1 at 90 °C. Blue: the share that is left. Red: the activity, the product of the two, drawn so that its top is at 1. Slide the time of the test and see where the hill goes. Model with 50 and 155 kJ/mol, and a half-life of 85.6 min at 60 °C.
 :::
 
 *Where is the top?* One line of algebra gives a result that is worth keeping.
@@ -53,14 +53,14 @@ and $T_\mathrm{opt} = 341.6$ K = 68 °C. In a test of 1 h it is $k_\mathrm{d} = 
 :::
 
 ::: figure fig:cut-optimum-moves {fig=e3-06-optimum-moves width=0.95}
-The same enzyme in four tests: one minute, ten minutes, an hour and a day. Each curve is drawn with its own top at the height 1. The top goes from 84 °C down to 40 °C. A model: the loss was measured only between 60 and 75 °C, and the curve for a day lies far outside of this range.
+The same enzyme in four tests: one minute, ten minutes, an hour and a day. Each curve is drawn with its own top at the height 1. The top goes from 83 °C down to 40 °C. A model: the loss was measured only between 60 and 75 °C, and the curve for a day lies far outside of this range.
 :::
 
 Take this back to the kitchen. In a pan you ask for minutes, so an enzyme can work at 60 °C for a while and do much. On a shelf you ask for weeks. A cheese at 8 °C has enzymes that last for half a year. Nobody would call 8 °C their best temperature in a test tube, but for this *time* it may be a good one.
 
 ## Where the model breaks {#sec:cut-model-breaks}
 
-Now put the model on trial. The same paper that gave the half-life also gave a best temperature for the PPO of the banana: 30 °C [@unal2007]. Our model says 84 °C for a test of one minute and 68 °C for ten. No time that one would take for such a test brings it to 30 °C. At 30 °C nearly nothing of the enzyme is lost in an hour.
+Now put the model on trial. The same paper that gave the half-life also gave a best temperature for the PPO of the banana: 30 °C [@unal2007]. Our model says 83 °C for a test of one minute and 68 °C for ten. No time that one would take for such a test brings it to 30 °C. At 30 °C nearly nothing of the enzyme is lost in an hour.
 
 The enzyme of the jackfruit says it even louder. It is stable below 40 °C, and its best temperature is 8 °C [@tao2013jackfruit]. So between 8 and 40 °C it gets slower with each degree *although it is not lost*.
 

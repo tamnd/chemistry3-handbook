@@ -14,7 +14,7 @@ title: Notes
 
 *Invented.* The record of the lab and the numbers in the problems, and each place says so.
 
-*Our mistake to watch for.* The model of the race would put the best temperature of the PPO of a banana near 70 °C. The paper that gave us its half-life found 30 °C. We say this in the text and do not hide it. The model is there to teach why the time counts.
+*Where our model fails.* The model of the race would put the best temperature of the PPO of a banana near 70 °C. The paper that gave us its half-life found 30 °C. We say this in the text and do not hide it. The model is there to teach why the time counts.
 
 *Not found.* An activation energy for the browning of slices of apple, in a paper that anybody can open. A study on what learners believe about brown apples or about enzymes that "die". The three wrong ideas in the chapter are our guess.
 

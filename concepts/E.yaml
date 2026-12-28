@@ -607,13 +607,13 @@
   term:
     en: enzymatic browning
     vi: sự hoá nâu do enzyme
-  home: E3/06-enzymes-at-work
+  home: E3/06-enzymes-at-work/01-the-knife-opens-the-doors
   prerequisites: [enzyme]
 - id: blanching
   term:
     en: blanching
     vi: sự chần
-  home: E3/06-enzymes-at-work
+  home: E3/06-enzymes-at-work/03-four-ways-to-stop-it
   prerequisites: [enzyme, denaturation]
 - id: autoxidation
   term:
