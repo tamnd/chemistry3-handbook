@@ -39,7 +39,7 @@ The three times are 4.0 days, 1.6 hours and 26 seconds. For real balls these are
 
 And the 0.88? $W$ compares with the *fastest* clumping that the authors measured, and this has an error like all the others. Ten percent up or down is noise.
 
-We have kept one thing back. The same file holds a second kind of balls. They wait for you at the end of Chapter 12. Do not look yet.
+We have kept one thing back. The same file holds a second kind of balls. They wait for you at the end of Chapter 13. Do not look yet.
 
 ::: check chk:dlv-corner (Check yourself)
 1. Someone measures only at 0.35, 0.60 and 1.0 mol/L. What can he say about the corner?

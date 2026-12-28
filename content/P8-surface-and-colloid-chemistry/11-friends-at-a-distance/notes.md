@@ -40,7 +40,7 @@ What happens in the last nanometre? The theory takes the water between two grain
 
 ## Where it goes
 
-Chapter 12 asks what still guards a grain when the salt is high, and it builds foams, gels and creams. The pull between molecules as a piece of quantum theory is in Q7. The clouds at a metal in an electric cell are in P7. The jars of a waterworks are in E2.
+Chapter 12 asks what still guards a grain when the salt is high, and it goes on to films and foams. Chapter 13 builds creams and gels. The pull between molecules as a piece of quantum theory is in Q7. The clouds at a metal in an electric cell are in P7. The jars of a waterworks are in E2.
 
 ## Other books
 
