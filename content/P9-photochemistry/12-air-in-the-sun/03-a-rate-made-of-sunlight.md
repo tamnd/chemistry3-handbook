@@ -100,7 +100,7 @@ Three rate constants against the height, on a scale by powers of ten: ozone brea
 
 *Three lines, three tempers.* Oxygen falls by a factor of 250 between 50 and 20 km, and then into nothing. Its light is used up on the high floors. The atoms with extra energy fall by a factor of nearly 200 and then get steady, because the light near 305 nm comes through in part. And ozone itself falls by only 17. Below 25 km its line hardly moves any more. Why?
 
-Because visible light breaks it, too. Ozone has a weak shadow in the orange part of the spectrum, around 600 nm, 2300 times smaller than at 255 nm. But there are so many visible photons, and nobody takes them away on their road. They give $3.4\times 10^{-4}$ s⁻¹ on every floor. At the ground four of five ozone molecules that break do so by *visible* light. They give an ordinary oxygen atom. It meets an $\ce{O2}$ in ten millionths of a second, and the ozone is back.
+Because visible light breaks it, too. Ozone has a weak shadow in the orange part of the spectrum, around 600 nm, 2300 times smaller than at 255 nm. But there are so many visible photons, and nobody takes them away on their road. They give $3.4\times 10^{-4}$ s⁻¹ on every floor. At the ground four of five ozone molecules that break do so by *visible* light. They give an ordinary oxygen atom. It joins an $\ce{O2}$ after about a hundred thousandth of a second, and the ozone is back.
 
 *So what is worth counting?* An event that undoes itself at once changes nothing but the warmth. Of a hundred ozone molecules that break at the ground, only eight give an atom with extra energy. These eight can begin something new.
 

@@ -2624,7 +2624,7 @@
   term:
     en: Förster energy transfer
     vi: sự truyền năng lượng Förster
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/02-the-sixth-power
   prerequisites: [quenching, excited-state-lifetime]
 - id: forster-radius
   term:
@@ -2632,13 +2632,13 @@
     vi: khoảng cách Förster
   forms:
     en: [Förster distances]
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/02-the-sixth-power
   prerequisites: [forster-transfer]
 - id: dexter-exchange
   term:
     en: Dexter exchange
     vi: sự trao đổi Dexter
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
   prerequisites: [forster-transfer, singlet-and-triplet]
 - id: photosensitizer
   term:
@@ -2646,7 +2646,7 @@
     vi: chất nhạy quang
   forms:
     en: [photosensitizers]
-  home: P9/07-energy-that-jumps
+  home: P9/07-energy-that-jumps/06-when-they-must-touch
   prerequisites: [intersystem-crossing, dexter-exchange]
 - id: photoacid
   term:
@@ -2654,19 +2654,19 @@
     vi: axit quang
   forms:
     en: [photoacids]
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/01-an-acid-for-nanoseconds
   prerequisites: [acid, jablonski-diagram]
 - id: forster-cycle
   term:
     en: Förster cycle
     vi: chu trình Förster
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/02-around-a-square
   prerequisites: [photoacid]
 - id: excited-state-redox
   term:
     en: redox of an excited state
     vi: tính oxi hoá khử của trạng thái kích thích
-  home: P9/08-excited-molecules-are-new-molecules
+  home: P9/08-excited-molecules-are-new-molecules/04-giver-and-taker-at-once
   prerequisites: [electrode-potential, jablonski-diagram]
 - id: photoisomerization
   term:
@@ -2704,7 +2704,7 @@
     vi: phản ứng Norrish
   forms:
     en: [Norrish type I, Norrish type II]
-  home: P9/10-bonds-that-break
+  home: P9/10-bonds-that-break/02-two-roads-of-a-ketone
   prerequisites: [photochemical-reaction, radical]
 - id: photodegradation
   term:
@@ -2712,7 +2712,7 @@
     vi: sự lão hoá do ánh sáng
   forms:
     en: [ageing in light]
-  home: P9/10-bonds-that-break
+  home: P9/10-bonds-that-break/05-a-chair-and-a-newspaper
   prerequisites: [autoxidation, chain-scission]
 - id: electrocyclic-reaction
   term:
@@ -2778,3 +2778,316 @@
     en: [quantum requirements]
   home: P9/14-the-green-machine
   prerequisites: [quantum-yield, photosystem]
+# P10 Nuclear and Radiochemistry
+- id: ionizing-radiation
+  term:
+    en: ionizing radiation
+    vi: bức xạ ion hoá
+  home: P10/01-the-fogged-plate
+  prerequisites: [radioactive-decay, photon]
+- id: nuclide
+  term:
+    en: nuclide
+    vi: nuclit
+  forms:
+    en: [nuclides]
+  home: P10/02-which-nuclei-last
+  prerequisites: [isotope, proton, neutron]
+- id: valley-of-stability
+  term:
+    en: valley of stability
+    vi: thung lũng bền
+  home: P10/02-which-nuclei-last
+  prerequisites: [nuclide]
+- id: nuclear-binding-energy
+  term:
+    en: nuclear binding energy
+    vi: năng lượng liên kết hạt nhân
+  forms:
+    en: [nuclear binding energies]
+  home: P10/02-which-nuclei-last
+  prerequisites: [nuclide]
+- id: mass-defect
+  term:
+    en: mass defect
+    vi: độ hụt khối
+  forms:
+    en: [mass defects]
+  home: P10/02-which-nuclei-last
+  prerequisites: [nuclear-binding-energy]
+- id: beta-decay
+  term:
+    en: beta decay
+    vi: phân rã beta
+  forms:
+    en: [beta decays]
+  home: P10/02-which-nuclei-last
+  prerequisites: [radioactive-decay, nuclide]
+- id: electron-capture
+  term:
+    en: electron capture
+    vi: sự bắt electron
+  forms:
+    en: [electron captures]
+  home: P10/02-which-nuclei-last
+  prerequisites: [beta-decay]
+- id: alpha-decay
+  term:
+    en: alpha decay
+    vi: phân rã alpha
+  forms:
+    en: [alpha decays]
+  home: P10/02-which-nuclei-last
+  prerequisites: [radioactive-decay, alpha-particle]
+- id: magic-number
+  term:
+    en: magic number
+    vi: số magic
+  forms:
+    en: [magic numbers]
+  home: P10/02-which-nuclei-last
+  prerequisites: [nuclide]
+- id: decay-constant
+  term:
+    en: decay constant
+    vi: hằng số phân rã
+  forms:
+    en: [decay constants]
+  home: P10/03-a-clock-with-no-winding
+  prerequisites: [radioactive-decay, rate-constant, half-life]
+- id: radioactivity-activity
+  term:
+    en: activity of a sample
+    vi: độ phóng xạ
+  forms:
+    en: [activities of samples]
+  home: P10/03-a-clock-with-no-winding
+  prerequisites: [decay-constant]
+- id: branching-ratio
+  term:
+    en: branching ratio
+    vi: tỉ số phân nhánh
+  forms:
+    en: [branching ratios]
+  home: P10/03-a-clock-with-no-winding
+  prerequisites: [decay-constant]
+- id: decay-chain
+  term:
+    en: decay chain
+    vi: chuỗi phân rã
+  forms:
+    en: [decay chains]
+  home: P10/03-a-clock-with-no-winding
+  prerequisites: [decay-constant, consecutive-reactions]
+- id: secular-equilibrium
+  term:
+    en: secular equilibrium
+    vi: cân bằng phóng xạ lâu dài
+  forms:
+    en: [secular equilibria]
+  home: P10/03-a-clock-with-no-winding
+  prerequisites: [decay-chain, radioactivity-activity]
+- id: counting-statistics
+  term:
+    en: counting statistics
+    vi: thống kê đếm
+  home: P10/04-how-sure-is-a-count
+  prerequisites: [radioactive-decay, standard-uncertainty]
+- id: background-count
+  term:
+    en: background count
+    vi: số đếm nền
+  forms:
+    en: [background counts]
+  home: P10/04-how-sure-is-a-count
+  prerequisites: [counting-statistics]
+- id: counting-efficiency
+  term:
+    en: counting efficiency
+    vi: hiệu suất đếm
+  forms:
+    en: [counting efficiencies]
+  home: P10/04-how-sure-is-a-count
+  prerequisites: [radioactivity-activity, counting-statistics]
+- id: dead-time
+  term:
+    en: dead time of a counter
+    vi: thời gian chết của máy đếm
+  forms:
+    en: [dead times of counters]
+  home: P10/04-how-sure-is-a-count
+  prerequisites: [counting-efficiency]
+- id: gamma-spectrum
+  term:
+    en: gamma spectrum
+    vi: phổ gamma
+  forms:
+    en: [gamma spectra]
+  home: P10/04-how-sure-is-a-count
+  prerequisites: [ionizing-radiation, background-count]
+- id: radiation-range
+  term:
+    en: range of a charged particle
+    vi: quãng chạy
+  forms:
+    en: [ranges of charged particles]
+  home: P10/05-rays-meet-matter
+  prerequisites: [ionizing-radiation]
+- id: half-value-layer
+  term:
+    en: half-value layer
+    vi: bề dày giảm một nửa
+  forms:
+    en: [half-value layers]
+  home: P10/05-rays-meet-matter
+  prerequisites: [ionizing-radiation]
+- id: photoelectric-effect
+  term:
+    en: photoelectric effect
+    vi: hiệu ứng quang điện
+  home: P10/05-rays-meet-matter
+  prerequisites: [photon, ionizing-radiation]
+- id: compton-scattering
+  term:
+    en: Compton scattering
+    vi: tán xạ Compton
+  home: P10/05-rays-meet-matter
+  prerequisites: [photon, ionizing-radiation]
+- id: absorbed-dose
+  term:
+    en: absorbed dose
+    vi: liều hấp thụ
+  forms:
+    en: [absorbed doses]
+  home: P10/06-what-a-dose-means
+  prerequisites: [ionizing-radiation]
+- id: effective-dose
+  term:
+    en: effective dose
+    vi: liều hiệu dụng
+  forms:
+    en: [effective doses]
+  home: P10/06-what-a-dose-means
+  prerequisites: [absorbed-dose]
+- id: linear-no-threshold
+  term:
+    en: linear no-threshold model
+    vi: mô hình tuyến tính không ngưỡng
+  forms:
+    en: [linear no-threshold models]
+  home: P10/06-what-a-dose-means
+  prerequisites: [effective-dose]
+- id: radiometric-dating
+  term:
+    en: radiometric dating
+    vi: định tuổi bằng phóng xạ
+  home: P10/07-reading-old-things
+  prerequisites: [decay-constant]
+- id: radiocarbon-age
+  term:
+    en: radiocarbon age
+    vi: tuổi carbon phóng xạ
+  forms:
+    en: [radiocarbon ages]
+  home: P10/07-reading-old-things
+  prerequisites: [radiometric-dating]
+- id: radiocarbon-calibration
+  term:
+    en: radiocarbon calibration
+    vi: hiệu chỉnh carbon phóng xạ
+  forms:
+    en: [radiocarbon calibrations]
+  home: P10/07-reading-old-things
+  prerequisites: [radiocarbon-age, counting-statistics]
+- id: carrier
+  term:
+    en: carrier of a trace
+    vi: chất mang
+  forms:
+    en: [carriers of traces]
+  home: P10/08-chemistry-with-invisible-amounts
+  prerequisites: [radioactivity-activity]
+- id: radiochemical-separation
+  term:
+    en: radiochemical separation
+    vi: sự tách hoá phóng xạ
+  forms:
+    en: [radiochemical separations]
+  home: P10/08-chemistry-with-invisible-amounts
+  prerequisites: [carrier]
+- id: radioactive-tracer
+  term:
+    en: radioactive tracer
+    vi: chất đánh dấu phóng xạ
+  forms:
+    en: [radioactive tracers]
+  home: P10/09-follow-the-atom
+  prerequisites: [tracer-experiment, radioactivity-activity]
+- id: nuclear-reaction
+  term:
+    en: nuclear reaction
+    vi: phản ứng hạt nhân
+  forms:
+    en: [nuclear reactions]
+  home: P10/10-making-nuclei
+  prerequisites: [nuclide, nuclear-binding-energy]
+- id: nuclear-cross-section
+  term:
+    en: nuclear cross-section
+    vi: tiết diện hạt nhân
+  forms:
+    en: [nuclear cross-sections]
+  home: P10/10-making-nuclei
+  prerequisites: [nuclear-reaction]
+- id: nuclear-isomer
+  term:
+    en: nuclear isomer
+    vi: đồng phân hạt nhân
+  forms:
+    en: [nuclear isomers]
+  home: P10/10-making-nuclei
+  prerequisites: [nuclide]
+- id: radionuclide-generator
+  term:
+    en: radionuclide generator
+    vi: máy phát nuclit phóng xạ
+  forms:
+    en: [radionuclide generators]
+  home: P10/10-making-nuclei
+  prerequisites: [decay-chain, nuclear-isomer]
+- id: nuclear-fission
+  term:
+    en: nuclear fission
+    vi: sự phân hạch
+  home: P10/11-splitting
+  prerequisites: [nuclear-reaction, nuclear-binding-energy]
+- id: fission-yield
+  term:
+    en: fission yield
+    vi: hiệu suất phân hạch
+  forms:
+    en: [fission yields]
+  home: P10/11-splitting
+  prerequisites: [nuclear-fission]
+- id: superheavy-element
+  term:
+    en: superheavy element
+    vi: nguyên tố siêu nặng
+  forms:
+    en: [superheavy elements]
+  home: P10/12-the-edge-of-the-table
+  prerequisites: [element, nuclear-reaction]
+- id: radiopharmaceutical
+  term:
+    en: radiopharmaceutical
+    vi: dược chất phóng xạ
+  forms:
+    en: [radiopharmaceuticals]
+  home: P10/13-seeing-and-healing
+  prerequisites: [radioactive-tracer]
+- id: positron-emission-tomography
+  term:
+    en: positron emission tomography
+    vi: chụp cắt lớp phát xạ positron
+  home: P10/13-seeing-and-healing
+  prerequisites: [beta-decay, radiopharmaceutical]

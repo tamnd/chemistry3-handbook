@@ -34,7 +34,7 @@ Divide by $A\varepsilon$, and you have $E_\parallel$.
 
 The book with this law in it says "upper and lower bound" for the two [@wikipediaruleofmixtures2026]. Our sketches do not prove that nothing lies outside. But look at what they say. No arrangement can do better than let the stiff partner reach straight through, and none can do worse than put the soft one across the whole way.
 
-A small thing is left out. When a bar is pulled, it also gets thinner, and two partners do not agree on how much. This changes the results by a few percent at most, and we leave it.
+One thing is left out. When a bar is pulled, it also gets thinner, and two partners do not agree on how much. Side by side this changes the result by a few percent at most. In a row it can do more: the stiff partner does not let the soft one get thinner, and this makes the pair stiffer than the sketch says. So measured values often lie a little above the lower limit.
 
 ## Threads all in one direction {#sec:ply-one-direction}
 

@@ -20,7 +20,7 @@ Một mẩu của một đám mây lạnh, trong hình vẽ thì đông hơn th�
 
 ## Những vạch xưng ra nhiệt độ {#sec:sky-lines-call}
 
-Các mức của một cây que đang quay nằm ở $hc\tilde BJ(J+1)$, và mỗi mức có $2J+1$ trạng thái (Chương 3). Với carbon monoxide các bậc rất nhỏ. Nếu chia chúng cho $k$, bạn được một nhiệt độ, và đó là một cách tốt để thấy một đám mây lạnh làm được gì. Mức $J$ = 1 nằm 5,5 K phía trên sàn, $J$ = 2 nằm ở 16,6, $J$ = 3 ở 33,2, và $J$ = 6 ở 116 K.
+Các mức của một cây gậy đang quay nằm ở $hc\tilde BJ(J+1)$, và mỗi mức có $2J+1$ trạng thái (Chương 3). Với carbon monoxide các bậc rất nhỏ. Nếu chia chúng cho $k$, bạn được một nhiệt độ, và đó là một cách tốt để thấy một đám mây lạnh làm được gì. Mức $J$ = 1 nằm 5,5 K phía trên sàn, $J$ = 2 nằm ở 16,6, $J$ = 3 ở 33,2, và $J$ = 6 ở 116 K.
 
 ::: example ex:sky-cold-cloud (Hai tầng trong một đám mây lạnh)
 Cứ mỗi phân tử ở $J$ = 0 thì có bao nhiêu phân tử ở $J$ = 1, ở 10 K và ở 20 K?
@@ -45,7 +45,7 @@ phân tử ở $J$ = 6. Ở 10 K đó là 0,00007; ở 20 K là 0,02; và ở 50
 *Điều này nghĩa là:* từ 10 đến 50 K, đám đông ở $J$ = 1 giảm từ 43 xuống 15 trong một trăm phân tử, còn đám đông ở $J$ = 6 tăng từ gần như không có gì lên 7. Chỉ cần kính thiên văn nhìn thấy được vạch từ $J$ = 6 xuống 5 thì chất khí không lạnh.
 :::
 
-Muốn có một con số, bạn cần hai vạch và độ mạnh của từng vạch. Một vạch bắt đầu ở $J$ mang càng nhiều ánh sáng khi có càng nhiều phân tử ở $J$, khi chúng rơi càng nhanh, và khi gói càng lớn. Với một cây que đang quay, những điều này gộp lại thành một quy tắc đơn giản. Ánh sáng $F_J$ của vạch từ $J$ xuống $J-1$ đi theo
+Muốn có một con số, bạn cần hai vạch và độ mạnh của từng vạch. Một vạch bắt đầu ở $J$ mang càng nhiều ánh sáng khi có càng nhiều phân tử ở $J$, khi chúng rơi càng nhanh, và khi gói càng lớn. Với một cây gậy đang quay, những điều này gộp lại thành một quy tắc đơn giản. Ánh sáng $F_J$ của vạch từ $J$ xuống $J-1$ đi theo
 $$ F_J \;\propto\; \nu_J^4\;J\;\mathrm{e}^{-E_J/kT} . $$ {#eq:sky-line-light}
 Tốc độ rơi đi theo $\nu^3$ và theo $J/(2J+1)$ (Chương 2), gói mang thêm một $\nu$ nữa, và số $2J+1$ của đám đông triệt tiêu với số ở dưới vạch phân số. Với hai vạch đầu tiên, các thừa số đứng trước là $2^4\times2 = 32$, và
 $$ \frac{F_2}{F_1} = 32\;\mathrm{e}^{-\qty{11.06}{}\ \mathrm{K}/T} . $$ {#eq:sky-ratio-to-temperature}

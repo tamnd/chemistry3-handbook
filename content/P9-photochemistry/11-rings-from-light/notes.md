@@ -12,7 +12,9 @@ title: Notes
 
 *From an encyclopedia.* The result of 1965 on the two warm rings, the two yields for DNA, the rule of the crystals, the animals without the enzyme, and the map of the vitamin. We did not open the papers behind them.
 
-*Where we differ from our source.* Two pages of the encyclopedia say that the previtamin closes to lumisterol with a turn against each other. The shape of lumisterol on the same pages asks for a turn the same way, and so do the rule and a third page (@sec:rcl-a-slip). We followed the shape. A reader who knows the first papers can tell us whether we are right.
+*Where we differ from our source.* Two pages of the encyclopedia say that the previtamin closes to lumisterol with a turn against each other. The shape of lumisterol on the same pages asks for a turn the same way, and so do the rule and a third page (@sec:rcl-a-slip). A review of 2026 calls the opening of the provitamin a turn the same way [@abraham2026]. We followed the shape. A reader who knows the first papers can tell us whether we are right.
+
+*Read in part.* The paper on what light does to rings of four [@fuss2026] and the review on vitamin D [@abraham2026]. We read the pages on the turns.
 
 *Not found.* A study on one of the three sentences to mend. A number for the height of the mountain between two ethene and cyclobutane. A measured yield for the enzyme, in a text that is open to us.
 

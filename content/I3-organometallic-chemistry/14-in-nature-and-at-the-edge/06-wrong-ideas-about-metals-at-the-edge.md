@@ -23,7 +23,7 @@ At 37 °C this strength means years for one half of the molecules (@sec:cbl-heat
 ::: misconception mis:cbl-photon-must-break (Enough energy, so it breaks)
 "A photon with more energy than the bond has breaks the bond."
 
-It *may*. The energy must be taken up, and it must end in this bond. Green light has nearly twice the energy that the bond in methylcobalamin needs, and no halves were found after the flash (@sec:cbl-light).
+It *may*. The energy must be taken up, and it must end in this bond. Green light has nearly twice the energy that the bond in methylcobalamin needs, and yet the flash first makes a state in which the bond still holds (@sec:cbl-light).
 
 *A test.* The water round the molecule is hit by the same photons. Nothing happens to it, for it does not take them up.
 :::

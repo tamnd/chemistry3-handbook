@@ -33,7 +33,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:from-the-cell-to-the-scale
-1. Không phải phép đếm, vì nó sẽ gây lệch cả một lần chứ không phải 4 phần trăm. Cạnh thì phải ngắn hơn 1,4 phần trăm, và một tệp tia X thứ hai sẽ nhanh chóng cho biết có đúng thế không. Mẩu vật trên cân có thể có lỗ rỗng, nên một phòng thí nghiệm sẽ nghiền nó ra và đo phần bột. Nếu cả hai phép thử không làm gì thay đổi, tức là thiếu ion.
+1. Không phải phép đếm, vì đếm sai thì khối lượng riêng lệch hẳn theo một tỉ lệ lớn, chứ không phải 4 phần trăm. Cạnh thì phải ngắn hơn 1,4 phần trăm, và một tệp tia X thứ hai sẽ nhanh chóng cho biết có đúng thế không. Mẩu vật trên cân có thể có lỗ rỗng, nên một phòng thí nghiệm sẽ nghiền nó ra và đo phần bột. Nếu cả hai phép thử không làm gì thay đổi, tức là thiếu ion.
 2. Nó nhỏ hơn 0,3 phần trăm.
 3. Bạn ấy đã đặt hai đơn vị công thức vào khối lập phương thay vì bốn. 1,08 là một nửa của 2,16.
 :::
@@ -104,7 +104,7 @@ Trên mặt này, cả hai chất rắn có cùng hình mẫu. Vậy chỉ còn 
 :::
 
 ::: answer exr:cub-another-box
-Các cạnh là 398,8; 398,8 và 564,0 pm, và mọi góc là 90°. Cái hộp có thể tích bằng một nửa khối lập phương và chứa hai đơn vị công thức. Nó giấu đi rằng ba hướng của khối lập phương là như nhau.
+Các cạnh là 398,8; 398,8 và 564,0 pm, và mọi góc là 90°. Cái hộp có thể tích bằng một nửa khối lập phương và chứa hai đơn vị công thức. Nó che mất việc ba hướng của khối lập phương là như nhau.
 :::
 
 ::: solution exr:cub-another-box
@@ -189,7 +189,7 @@ Với muối, $e = 0{,}05/564{,}01 = 8{,}9 \times 10^{-5}$, và gấp ba lần s
 
 Với sodium fluoride, cạnh cũ dài hơn một phần $e = 0{,}0315$. Quy tắc tính nhanh cho 9,5 phần trăm. Tỉ số chính xác là $1/1{,}0315^3 = 0{,}911$, vậy ít hơn 8,9 phần trăm so với cạnh mới. Với sai số vài phần trăm, quy tắc đã bắt đầu lệch.
 
-2,55 so với 2,79 là quá xa đối với một cái cân. Ai biết @eq:cub-density thì trong một phút đã thấy rằng một trong hai tệp không dùng được. Năm tháng thì không cho biết điều đó: nhiều cạnh cũ rất tốt.
+2,55 so với 2,79 là quá xa đối với một cái cân. Ai biết @eq:cub-density thì trong một phút đã thấy rằng một trong hai tệp không dùng được. Chỉ nhìn năm của tệp thì không biết được điều đó: nhiều cạnh cũ rất tốt.
 :::
 
 ::: answer exr:cub-a-quarter
@@ -212,7 +212,7 @@ $$ V_\mathrm{p} = \frac{\sqrt3}{4}a^2 \times \frac{a}{\sqrt3} = \frac{a^3}{4}. $
 :::
 
 ::: answer exr:cub-missing-lattice
-Đó là bốn phương I với đáy $a/\sqrt2$, xoay đi 45°, cùng chiều cao $c$ và một nửa thể tích. Với khối lập phương, hộp nhỏ hơn sẽ giấu đi rằng cả ba hướng là như nhau.
+Đó là tứ phương I với đáy $a/\sqrt2$, xoay đi 45°, cùng chiều cao $c$ và một nửa thể tích. Với khối lập phương, hộp nhỏ hơn sẽ che mất việc cả ba hướng là như nhau.
 :::
 
 ::: hint exr:cub-missing-lattice
@@ -222,7 +222,7 @@ Hãy vẽ bốn cái hộp nhìn từ trên xuống. Đánh dấu các điểm �
 ::: solution exr:cub-missing-lattice
 Ở độ cao 0 có các điểm ở các góc và ở giữa đáy. Cùng nhau, chúng làm thành một lưới gồm những hình vuông nhỏ hơn, xoay đi 45°, có cạnh $a/\sqrt2$. Ở độ cao $\tfrac12c$ là các điểm giữa của bốn mặt đứng, nhìn từ trên xuống thì ở $(\tfrac12, 0)$ và $(0, \tfrac12)$. Mỗi điểm ấy nằm ngay trên tâm của một hình vuông nhỏ.
 
-Vậy hình vuông nhỏ với chiều cao $c$ có điểm ở các đỉnh và một điểm ở tâm. Đó là bốn phương I. Thể tích của nó là $\tfrac{a}{\sqrt2} \times \tfrac{a}{\sqrt2} \times c = \tfrac12a^2c$. Nó có hai điểm, còn hộp lớn có bốn. Quy tắc của @sec:cub-small-box nói: hãy lấy hộp nhỏ nhất mà vẫn cho thấy tính đối xứng. Cả hai hộp đều cho thấy một hướng đặc biệt với một hình vuông quanh nó. Vậy hộp nhỏ hơn thắng, và hộp lớn không có trong danh sách.
+Vậy hình vuông nhỏ với chiều cao $c$ có điểm ở các đỉnh và một điểm ở tâm. Đó là tứ phương I. Thể tích của nó là $\tfrac{a}{\sqrt2} \times \tfrac{a}{\sqrt2} \times c = \tfrac12a^2c$. Nó có hai điểm, còn hộp lớn có bốn. Quy tắc của @sec:cub-small-box nói: hãy lấy hộp nhỏ nhất mà vẫn cho thấy tính đối xứng. Cả hai hộp đều cho thấy một hướng đặc biệt với một hình vuông quanh nó. Vậy hộp nhỏ hơn thắng, và hộp lớn không có trong danh sách.
 
 Bây giờ cho $c = a$. Hộp nhỏ có đáy $a/\sqrt2$ và chiều cao $a$. Nó không phải là khối lập phương, và nó trông như có một hướng đặc biệt, dù cả ba hướng là như nhau. Nó phạm quy tắc, và khối lập phương tâm mặt ở lại trong danh sách.
 

@@ -1,0 +1,58 @@
+# P9, chapter 7. The share that jumps, from eq:rul-share, and the lifetime of a giver that lives 4.0 ns without a taker. A model.
+# The still picture is p9-07-sixth-power-curve in figs/P9/p9-07-models.py.
+inputs:
+  - key: r
+    label: {en: "Distance of the taker", vi: "Khoảng cách tới chất nhận"}
+    unit: "nm"
+    min: 1
+    max: 14
+    step: 0.05
+    start: 5.85
+  - key: r0
+    label: {en: "Förster distance", vi: "Khoảng cách Förster"}
+    unit: "nm"
+    min: 3
+    max: 9
+    step: 0.05
+    start: 5.85
+readout:
+  - key: share
+    label: {en: "Share that jumps", vi: "Phần năng lượng nhảy sang"}
+    unit: "%"
+    digits: 1
+  - key: life
+    label: {en: "Lifetime of the giver, 4.00 without a taker", vi: "Thời gian sống của chất cho, 4,00 khi không có chất nhận"}
+    unit: "ns"
+    digits: 2
+say:
+  near:
+    en: "Nearly all of the energy jumps. A small step nearer changes hardly anything, so here the share tells little about the distance."
+    vi: "Gần như toàn bộ năng lượng nhảy sang. Lại gần thêm một chút hầu như không đổi gì, nên ở đây phần này cho biết rất ít về khoảng cách."
+  reads:
+    en: "Here the curve is steep, and the share tells you the distance."
+    vi: "Ở đây đường cong dốc, và phần năng lượng cho biết khoảng cách."
+  far:
+    en: "Hardly anything jumps. A share near zero says only that the taker is far away, or not there."
+    vi: "Hầu như không có gì nhảy sang. Phần gần bằng không chỉ cho biết chất nhận ở xa, hoặc không có."
+# From the same formulas in Python.
+checks:
+  - in: {r: 5.85, r0: 5.85}
+    out: {share: 50.0, life: 2.0, say: reads}
+  - in: {r: 1, r0: 5.85}
+    out: {share: 99.9975050953, life: 9.97961896037e-05, say: near}
+  - in: {r: 14, r0: 5.85}
+    out: {share: 0.529494323037, life: 3.97882022708, say: far}
+  - in: {r: 2.95, r0: 5.85}
+    out: {share: 98.3822417854, life: 0.0647103285855, say: near}
+  - in: {r: 11.7, r0: 5.85}
+    out: {share: 1.53846153846, life: 3.93846153846, say: far}
+  - in: {r: 5, r0: 3}
+    out: {share: 4.45762504586, life: 3.82169499817, say: far}
+  - in: {r: 5, r0: 9}
+    out: {share: 97.143854672, life: 0.114245813119, say: near}
+  - in: {r: 14, r0: 3}
+    out: {share: 0.00968093420351, life: 3.99961276263, say: far}
+  - in: {r: 1, r0: 9}
+    out: {share: 99.9998118327, life: 7.52669152959e-06, say: near}
+  - in: {r: 6.3, r0: 6}
+    out: {share: 42.7332961371, life: 2.29066815452, say: reads}

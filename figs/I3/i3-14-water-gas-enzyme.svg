@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-14-water-gas-enzyme from figs/I3/i3-14-ways-to-break.py, function places; fig:cbl-water-gas -->
-<metadata id="m3-figure">{"name": "i3-14-water-gas-enzyme", "source": "figs/I3/i3-14-ways-to-break.py", "function": "places", "labels": ["fig:cbl-water-gas"], "sha256": "34d45e3f8f215293094e0009ffdd8f70ced39aa09fc959bc64c634e872f91842", "kind": "graph", "alt": "Three bars for the energy to break the bond. In the gas, without the base, 172 kilojoules for each mole. In water 131. In the enzyme less than 67, with a thin mark at 17 for a computed value."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-water-gas-enzyme", "source": "figs/I3/i3-14-ways-to-break.py", "function": "places", "labels": ["fig:cbl-water-gas"], "sha256": "97a04b7721a6b644c739a903a79aa93144f70e18c1d548385858f4ba05cc03ad", "kind": "graph", "alt": "Three bars for the energy to break the bond. In the gas, without the base, 172 kilojoules for each mole. In water 131. In the enzyme less than 67, with a thin mark at 17 for a computed value."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
