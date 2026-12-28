@@ -38,7 +38,7 @@ Here are the two primers of this book.
 | Primer | Text, 5′ to 3′ | Place in the gene | Melts at |
 | --- | --- | --- | ---: |
 | to the right | AGCCTTTGTGAACCAACACC | 307 to 326, in exon 2 | 57.2 °C |
-| to the left | AGGGAGCAGATGCTGGTAC | 1330 down to 1312, in exon 3 | 57.3 °C |
+| to the left | AGGGAGCAGATGCTGGTAC | 1330 down to 1312, in exon 3 | 57.4 °C |
 
 The melting temperatures are computed as in @sec:dna-melt, for 1 µmol/L of strands and 0.05 mol/L of salt. Look at three things.
 
