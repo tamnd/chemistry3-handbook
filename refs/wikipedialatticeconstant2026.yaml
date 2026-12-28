@@ -9,3 +9,4 @@ open: true
 note: "A table of the edges of the cells of simple crystals at room temperature. The papers behind the table were not opened."
 uses:
   M2/08: "The edges of the cells of the solids with the net of diamond."
+  M3/06: "The cells of the crystals of groups 13 and 15."
