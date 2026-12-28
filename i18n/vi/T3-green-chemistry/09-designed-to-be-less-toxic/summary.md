@@ -16,13 +16,13 @@ Bên trái, thiết kế: ba cái cổng, tiếp cận, hấp thu và tác độ
 - *Đóng một cổng là đủ.* Bạn không cần đóng cả ba; cổng rẻ nhất hoặc chắc nhất là được.
 - *"Tự nhiên" không gọi tên cổng nào.* Một phân tử đến từ đâu không cho bạn biết gì về tiếp cận, hấp thu hay tác động (@mis:dlt-natural-mild).
 - *Một hình có cờ là một câu hỏi, không phải một phán quyết.* Dấu hiệu cảnh báo trong cấu trúc nói "hãy hỏi", không bao giờ nói "có hại" (@def:dlt-structural-alert).
-- *Một tờ giấy sạch không phải là sự an toàn.* Không có cờ nào đã biết chỉ nghĩa là không tìm thấy cách nào có trong danh sách (@def:dlt-structural-alert).
+- *Không bị cắm cờ chưa phải là an toàn.* Không có cờ nào đã biết chỉ nghĩa là không tìm thấy cách nào có trong danh sách (@def:dlt-structural-alert).
 - *Một thay đổi nhỏ có thể đóng một cái cổng, nhưng cũng có thể chấm dứt công việc.* Làm cho phân tử lớn hơn hay ưa nước hơn có thể lấy mất chính công việc mà người ta làm ra nó để làm (@fig:dlt-price-in-function).
 - *Một phép thử là bốn ô.* Báo động đúng, bỏ sót, báo động giả và cho qua đúng; hai con số trung thực của nó là nó tìm ra bao nhiêu cái hại và cho qua bao nhiêu chất an toàn (@fig:dlt-check-four-fields).
 - *Khi cái hại hiếm, một câu có đáng giá ít.* Ngay cả một phép thử tốt cũng có thể cho một câu có đáng giá kém một lần tung đồng xu, vì các báo động giả được rút từ một đám đông an toàn khổng lồ (@thm:dlt-value-of-a-yes).
 - *Câu "an toàn" đáng giá hơn câu có, nhưng nó không phải là lời hứa.* Phần lớn các phân tử đã an toàn từ trước phép thử, và vài phân tử có hại lọt qua.
 - *Hai phép thử nối tiếp cho một câu có chắc hơn và bắt được ít hơn.* Điều này chỉ đúng khi chúng sai theo những cách khác nhau (@fig:dlt-two-in-a-row).
-- *Không tìm thấy gì không phải là không có gì ở đó.* Không dấu hiệu nào trong $n$ phép thử vẫn để lại một cái trần khoảng $3/n$ (@rem:dlt-rule-of-three).
+- *Không tìm thấy gì không phải là không có gì ở đó.* Không thấy dấu hiệu nào trong $n$ phép thử thì vẫn còn một cái trần khoảng $3/n$ (@rem:dlt-rule-of-three).
 - *Với nhiều chất thì chưa ai nhìn.* Trong 9912 hoá chất, khoảng một phần ba không có dữ liệu công khai nào. Việc thử nghiệm không theo kịp; thiết kế phải gánh một phần sức nặng (@fig:dlt-known-and-not-known).
 
 ## Các công thức

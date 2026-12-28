@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: answer chk:dlt-three-gates
 1. Cổng tiếp cận. Dung môi vẫn là chất lỏng ấy, nhưng nó không còn rời lớp sơn để vào không khí trong phòng, nên ít dung môi đến với người hơn.
 2. Cổng hấp thu. Nếu phân tử nặng hơn thật sự không qua da cũng không qua ruột, thì hầu như không có chút nào của nó tác động bên trong cơ thể. Nhưng đó không phải là giấy phép để nuốt nó. Trong ruột nó có thể vỡ thành những mảnh nhỏ hấp thu *được*, và nó có thể gây hại cho chính thành ruột.
-3. Không cổng nào. "Tự nhiên" là câu chuyện về nơi một thứ đến từ đó, không phải là tính chất của sự tiếp cận, hấp thu hay tác động (@sec:hzx-property-or-story, @mis:dlt-natural-mild). Một phân tử tự nhiên có thể nhỏ, được hấp thu tốt và tác động mạnh.
+3. Không cổng nào. "Tự nhiên" là câu chuyện về nguồn gốc của một thứ, không phải là tính chất của sự tiếp cận, hấp thu hay tác động (@sec:hzx-property-or-story, @mis:dlt-natural-mild). Một phân tử tự nhiên có thể nhỏ, được hấp thu tốt và tác động mạnh.
 :::
 
 ::: answer chk:dlt-question-or-verdict
 1. Một câu hỏi. Bước trung thực tiếp theo là nhìn kĩ hơn, bằng phép thử hoặc bằng cách đọc về cơ chế, chứ không kết tội phân tử chỉ vì cái hình.
-2. Không. Một tờ giấy sạch chỉ nghĩa là không tìm thấy lá cờ nào *đã biết*; một phân tử có thể tác động theo một cách mà chưa danh sách nào có.
-3. Lá cờ dễ đúng hơn với phân tử được hấp thu và ở lại, vì lá cờ nói về điều một phân tử *có thể làm*, mà muốn làm thì phân tử phải có mặt. Cổng hấp thu (@sec:dlt-uptake) để phân tử thứ hai vào và cổng tác động (@sec:dlt-act) để nó làm việc; phân tử thứ nhất bị đưa ra trước khi cổng nào kịp quan trọng.
+2. Không. Không bị cắm cờ chỉ nghĩa là không tìm thấy lá cờ nào *đã biết*; một phân tử có thể tác động theo một cách mà chưa danh sách nào có.
+3. Lá cờ dễ đúng hơn với phân tử được hấp thu và ở lại, vì lá cờ nói về điều một phân tử *có thể làm*, mà muốn làm thì phân tử phải có mặt. Cổng hấp thu (@sec:dlt-uptake) để phân tử thứ hai vào và cổng tác động (@sec:dlt-act) để nó làm việc; phân tử thứ nhất bị đưa ra trước khi hai cổng ấy có vai trò gì.
 :::
 
 ::: answer chk:dlt-what-was-lost
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:dlt-four-fields
 1. Với $f=0{,}9$; $c=0{,}9$; $s=0{,}05$, một câu có đáng giá $\dfrac{0{,}9\times0{,}05}{0{,}9\times0{,}05+0{,}1\times0{,}95}=\dfrac{0{,}045}{0{,}140}\approx 0{,}32$, khoảng 32 phần trăm, dưới một nửa.
 2. Một câu "an toàn" đáng giá hơn nhiều, khoảng $\dfrac{0{,}9\times0{,}95}{0{,}9\times0{,}95+0{,}1\times0{,}05}\approx 0{,}994$, tức là 99 phần trăm. Hai câu khác nhau vì cái hại hiếm: phần lớn các phân tử thật sự an toàn, nên một lần cho qua hầu như luôn đúng, còn một báo động thì chìm trong các báo động giả rút từ đám đông an toàn rất lớn.
-3. Mỗi phép sàng lọc cho qua 70 trong 100 phân tử thật sự an toàn, nên qua được cả hai là $0{,}70\times0{,}70=0{,}49$: khoảng 49 trong 100 phân tử thật sự an toàn sống sót. Phòng thí nghiệm đã trả giá bằng cách loại bỏ 51 trong 100 phân tử tốt của mình.
+3. Mỗi phép sàng lọc cho qua 70 trong 100 phân tử thật sự an toàn, nên qua được cả hai là $0{,}70\times0{,}70=0{,}49$: khoảng 49 trong 100 phân tử thật sự an toàn còn lại. Phòng thí nghiệm đã trả giá bằng cách loại bỏ 51 trong 100 phân tử tốt của mình.
 :::
 
 ::: answer chk:dlt-nothing-found
@@ -45,7 +45,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:dlt-fill-four-fields
-*(a)* Cứ mười trong 1000 phân tử có một phân tử có hại: 100 thật sự có hại, 900 thật sự vô hại.
+*(a)* Trong 1000 phân tử, cứ mười phân tử có một phân tử có hại: 100 thật sự có hại, 900 thật sự vô hại.
 
 *(b)* Phép sàng lọc tìm ra 80 trong 100 phân tử có hại: 80 báo động đúng và 20 lần bỏ sót. Nó gọi $(1-0{,}9)\times900=90$ phân tử vô hại là có hại: 90 báo động giả và 810 lần cho qua đúng. Vậy nó gọi $80+90=170$ phân tử là có hại và gọi $20+810=830$ phân tử là an toàn.
 

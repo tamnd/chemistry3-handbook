@@ -18,7 +18,7 @@ Chúng tôi không biết ngày nay có thức uống nào mang chất màu như
 
 Vậy câu hỏi là thế này. Cái hại cần ba điều xảy ra: phân tử phải *tiếp cận* một người, nó phải được *hấp thu* vào cơ thể, và nó phải *tác động* lên một thứ gì đó ở đấy. Bỏ đi một điều bất kì trong ba điều, thì cái hại ấy không còn, dù phân tử vẫn là phân tử cũ. (Vết bỏng trên da là chuyện khác, vì nó không cần sự hấp thu. Mục sau sẽ quay lại điều này.) Một người thiết kế có thể cố ý bỏ đi một điều không? Và khi một phân tử đã được vẽ trên giấy, trước khi có ai làm ra một gam nào, một phép thử có nói được nó sẽ có hại hay sẽ im lặng không?
 
-Chương này nói về hai câu hỏi ấy, và về việc câu hỏi thứ hai có thể đánh lạc bạn tệ đến đâu. Sự tổng hợp ở đây là một bảng cân đối của những gì đi vào và những gì đi ra. Chúng ta đếm, chúng ta vẽ và chúng ta thử. Chúng ta không bao giờ đưa công thức cho một cái hại, và chúng ta không gọi tên chất nào là chất mạnh.
+Chương này nói về hai câu hỏi ấy, và về việc câu hỏi thứ hai có thể làm bạn hiểu lầm nhiều đến đâu. Sự tổng hợp ở đây là một bảng cân đối của những gì đi vào và những gì đi ra. Chúng ta đếm, chúng ta vẽ và chúng ta thử. Chúng ta không bao giờ đưa công thức cho một cái hại, và chúng ta không gọi tên chất nào là chất mạnh.
 
 ::: figure fig:dlt-three-views {fig=t3-09-three-views-uptake width=1}
 Ba cái cổng trong ba cách nhìn. Những gì bạn gặp: cái cốc, bàn tay, lá phổi. Những gì các hạt làm: một bức tường có cổng, và một phân tử đủ nhỏ và đủ giống dầu để đi qua, bên cạnh một mạch dài không qua được. Cách chúng ta vẽ: ba ô trên một hàng, tiếp cận, hấp thu, tác động, mỗi ô có một dấu có thể gạch bỏ.

@@ -40,9 +40,9 @@ Một phân tử có thể mang hình có cờ mà vẫn không làm gì. Phần
 Một câu chuyện tự nghĩ ra về một báo động giả. Một phân tử mang cái hình mà tấm thẻ cắm cờ, nên tấm thẻ kêu *hãy hỏi*. Khi nhìn kĩ thật sự thì phân tử im lặng: nó không tác động. Lá cờ đúng khi nói rằng cái hình có ở đó, và sai khi coi điều ấy là có hại. Một câu chuyện.
 :::
 
-Và một phân tử có thể không mang lá cờ nào đã biết mà vẫn tác động. Các danh sách chỉ giữ những hình mà công việc *trước đây* tình cờ bắt được. Một phân tử tác động nhờ một hình chưa ai cắm cờ sẽ lướt qua mọi tấm thẻ với một tờ giấy sạch. Dấu hiệu đã im lặng, và đó là một lần bỏ sót.
+Và một phân tử có thể không mang lá cờ nào đã biết mà vẫn tác động. Các danh sách chỉ giữ những hình mà công việc *trước đây* tình cờ bắt được. Một phân tử tác động nhờ một hình chưa ai cắm cờ sẽ lọt qua mọi tấm thẻ mà không bị cắm cờ nào. Dấu hiệu đã im lặng, và đó là một lần bỏ sót.
 
-Vậy dấu hiệu cảnh báo là một câu hỏi có hai cách làm bạn lạc lối: nó kêu có sói ở những phân tử im lặng, và nó im lặng trước vài phân tử ồn ào. Bạn đã gặp hai cái sai này với tên báo động giả và bỏ sót (@sec:det-little, @fig:det-four-fields), và ở đây đúng là hai cái sai ấy. Toàn bộ các mục tiếp theo nói về việc đặt một con số lên chuyện mỗi cái sai xảy ra thường xuyên đến đâu, vì thiếu con số ấy thì câu *có* của một lá cờ hầu như không cho bạn biết gì.
+Vậy dấu hiệu cảnh báo là một câu hỏi có hai cách làm bạn lạc lối: nó báo động nhầm ở những phân tử im lặng, và nó im lặng trước vài phân tử ồn ào. Bạn đã gặp hai cái sai này với tên báo động giả và bỏ sót (@sec:det-little, @fig:det-four-fields), và ở đây đúng là hai cái sai ấy. Toàn bộ các mục tiếp theo nói về việc đặt một con số lên chuyện mỗi cái sai xảy ra thường xuyên đến đâu, vì thiếu con số ấy thì câu *có* của một lá cờ hầu như không cho bạn biết gì.
 
 ## Đọc một câu có
 
@@ -52,7 +52,7 @@ Vậy khi một lá cờ giơ lên thì nên làm gì?
 - Hãy nhìn. Gửi phân tử ấy đến một người biết cái hại có thể đi cùng với hình đó, và có thể phán đoán xem *phân tử này* thuộc loại có tác động hay loại không.
 - Nếu chuyện quan trọng, hãy thử. Lá cờ là một cái lọc để quyết định làm ra và đo cái gì trước, không phải một phán quyết khép lại câu hỏi.
 
-Điều bạn không được làm là đọc lá cờ như một phán quyết, kết tội phân tử rồi đi tiếp, và cũng không được đọc một tờ giấy sạch như một lời hứa an toàn. Một phán quyết cần con số đứng sau chữ "thường", và con số ấy là đề tài của @sec:dlt-worth.
+Điều bạn không được làm là đọc lá cờ như một phán quyết, kết tội phân tử rồi đi tiếp, và cũng không được coi việc không có cờ nào là một lời hứa an toàn. Một phán quyết cần con số đứng sau chữ "thường", và con số ấy là đề tài của @sec:dlt-worth.
 
 ::: figure fig:dlt-check-question-or-verdict {fig=t3-09-check-question-or-verdict width=1}
 Dành cho các câu hỏi bên dưới. Bốn câu ngắn về điều một công cụ đã nói, mỗi câu có hai ô, để bạn đánh dấu xem đó là một câu hỏi còn mở hay một phán quyết đã xong. Hình vẽ.
