@@ -22,7 +22,7 @@ Compute it for $u_\mathrm{g}$ = 0.010 m/s. The last two columns are for an empty
 | ---: | ---: | ---: | ---: |
 | 1000 | 0.041 | 1230 | 1.2 kg |
 | 4000 | 0.072 | 2140 | 0.54 kg |
-| 9000 | 0.099 | 2970 | 0.33 kg |
+| 9000 | 0.099 | 2960 | 0.33 kg |
 
 Four times the power brings 1.7 times the oxygen. For *twice* the oxygen you need $2^{1/0.4}$ = 5.7 times the power. The stirrer is the wrong tool for the last step, and it is a dear one. The exponent of the gas speed is 0.5, so four times the gas brings twice the oxygen. But then most of the oxygen leaves at the top again.
 
