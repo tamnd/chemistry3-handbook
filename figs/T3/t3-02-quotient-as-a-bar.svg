@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-02-quotient-as-a-bar from figs/T3/t3-02-quotient-as-a-bar.py, function views; fig:hzx-quotient-as-a-bar -->
-<metadata id="m3-figure">{"name": "t3-02-quotient-as-a-bar", "source": "figs/T3/t3-02-quotient-as-a-bar.py", "function": "views", "labels": ["fig:hzx-quotient-as-a-bar"], "sha256": "fe66864326282afe0c95afecb011604d0beb74ab209deec879216bc1e07e656e", "kind": "graph", "alt": "Three pairs of bars on one scale from 0 to 450 milligrams in a cubic metre. Room 1: 10 of 25, quotient 0.4. Room 2: 6 of 5, quotient 1.2. Room 3: 90 of 450, quotient 0.2. The third room has the longest bars and the lowest quotient."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-quotient-as-a-bar", "source": "figs/T3/t3-02-quotient-as-a-bar.py", "function": "views", "labels": ["fig:hzx-quotient-as-a-bar"], "sha256": "0de51c33e62dc7e2e754402eb01cb417a178f4da42858a0772ae9315bbb36515", "kind": "graph", "alt": "Three pairs of bars on one scale from 0 to 450 milligrams in a cubic metre. Room 1: 10 of 25, quotient 0.4. Room 2: 6 of 5, quotient 1.2. Room 3: 90 of 450, quotient 0.2. The third room has the longest bars and the lowest quotient."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

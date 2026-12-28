@@ -50,7 +50,7 @@ Bốn cốc trên khay, để hở và có nhãn. Cùng lượng nước, cùng 
 Hãy tự làm phần của mình trước. Vẽ các chiều cao vào một đồ thị có bốn đường, giống đồ thị ở @fig:fer-lab-foam.
 
 ::: figure fig:fer-lab-foam {fig=b2-06-lab-foam-curves width=1}
-*Bên trái:* đồ thị trống cho bọt của bạn. *Bên phải:* cái cân có một đầu trên. 10 g đường cho được 5,1 g CO₂, không hơn. Các cột của chính bạn nằm bên cạnh.
+*Bên trái:* đồ thị trống cho bọt của bạn. *Bên phải:* thang đo có một đầu trên. 10 g đường cho được 5,1 g CO₂, không hơn. Các cột của chính bạn nằm bên cạnh.
 :::
 
 *Chúng tôi đoán sẽ thấy gì?*

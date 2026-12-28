@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.23pt" height="241.27pt" viewBox="0 0 373.23 241.27">
 <!-- figure t3-02-three-liquids from figs/T3/t3-02-three-liquids.py, function views; fig:hzx-three-liquids -->
-<metadata id="m3-figure">{"name": "t3-02-three-liquids", "source": "figs/T3/t3-02-three-liquids.py", "function": "views", "labels": ["fig:hzx-three-liquids"], "sha256": "79d356673351f9a2bd473e655f8fabb10628774c1dd60cd82f3178ebf7d6e863", "kind": "graph", "alt": "The same map with three points. C lies at 1 part in a million and 0.02 millibars, on the line with the quotient 20. B lies at 10 and 2, on the line 200. A lies at 500 and 200, on the line 400. The lines are thin, and the point A lies farthest to the upper left of them."}</metadata>
+<metadata id="m3-figure">{"name": "t3-02-three-liquids", "source": "figs/T3/t3-02-three-liquids.py", "function": "views", "labels": ["fig:hzx-three-liquids"], "sha256": "7883ce13284ae2218fec81df3f9978cc73aeb1c17ba8bfeb7fba23c800b5156d", "kind": "graph", "alt": "The same map with three points. C lies at 1 part in a million and 0.02 millibars, on the line with the quotient 20. B lies at 10 and 2, on the line 200. A lies at 500 and 200, on the line 400. The lines are thin, and the point A lies farthest to the upper left of them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,14 +151,12 @@
 <use xlink:href="#glyph-0-1" x="229.972" y="208.948"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="275.503" y="208.948"/>
-<use xlink:href="#glyph-0-1" x="279.198" y="208.948"/>
-<use xlink:href="#glyph-0-2" x="282.892" y="208.948"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="285.96" y="208.948"/>
-<use xlink:href="#glyph-0-1" x="289.655" y="208.948"/>
-<use xlink:href="#glyph-0-1" x="293.349" y="208.948"/>
+<use xlink:href="#glyph-0-0" x="276.165" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="279.86" y="208.948"/>
+<use xlink:href="#glyph-0-2" x="283.555" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="285.303" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="288.998" y="208.948"/>
+<use xlink:href="#glyph-0-1" x="292.693" y="208.948"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="29.245" y="202.196"/>
