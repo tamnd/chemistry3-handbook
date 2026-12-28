@@ -1,0 +1,16 @@
+# Stretch is the length over the length at the start, stress is the pull over the area at the start, in MPa.
+stretch,stress_mpa
+1.0,0.0
+1.13,0.136
+1.41,0.334
+1.89,0.519
+2.45,0.68
+3.06,0.866
+3.62,1.06
+4.06,1.24
+4.82,1.6
+5.41,1.95
+5.79,2.3
+6.23,2.68
+6.96,3.78
+7.25,4.49
