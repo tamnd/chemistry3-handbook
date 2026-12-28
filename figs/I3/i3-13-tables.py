@@ -77,7 +77,7 @@ def nobel(c):
     for (t, who), h in zip(ABOVE, up, strict=True):
         c.segment((X(t), y), (X(t), y + h - 0.25), color=GIFT, width=1.0)
         c.circle((X(t), y), 0.09, fill=GIFT, color=GIFT, width=1.0)
-        say(c, X(t) - 0.08 if t > 1957 else 0.2, y + h, f"{who} {t}", pos="right", color=GIFT)
+        say(c, X(t) - {1957: 0.7, 1980: 0.45}.get(t, 0.08), y + h, f"{who} {t}", pos="right", color=GIFT)
     for k, (t, who) in enumerate(BELOW):
         low = y - 0.95 - 0.5 * k
         c.segment((X(t), y - (0.55 if t == 1968 else 0.1)), (X(t), low + 0.02), color=HUE["B"], width=1.0)
@@ -102,7 +102,7 @@ MAP = (("hydrogenation", "101010"), ("Heck reaction", "101100"), ("cross-couplin
             "oxidative addition, transmetalation, reductive elimination. Olefin metathesis: closing and opening a square, and nothing else.")
 def named(c):
     page(c, FULL, 2.1)
-    X = lambda k: 3.75 + 1.76 * k
+    X = lambda k: 3.65 + 1.76 * k
     for k, (a, b) in enumerate(COLUMNS):
         say(c, X(k), 5.0 if b else 4.8, a, size="small")
         if b:
