@@ -53,27 +53,27 @@ def one(c):
 
 
 @figure("e4-05-enrichment-against-share", size=(FULL, 2.8), aspect="auto", kind="graph",
-        alt="How many times richer than the rock a batch is, on a scale of powers of ten, against the melted share from 0 to 50 percent. The line for D = 0.01 starts at 100 and falls to 2. The line for D = 0.1 starts at 10. The line for D = 1 is flat at 1. A line for D = 10 starts at 0.1 and rises.")
+        alt="How many times richer than the rock a batch is, on a scale of powers of ten, against the melted share from 0 to 100 percent. The line for D = 0.01 starts at 100 and falls. The line for D = 0.1 starts at 10. The line for D = 1 is flat at 1. The line for D = 10 starts at 0.1 and rises. At the right end all lines meet at 1.")
 def enrich(c):
     page(c, FULL, 2.8)
-    x0, y0, x1, y1 = 1.5, 1.35, 10.4, 6.0
+    x0, y0, x1, y1 = 1.5, 1.35, 12.2, 6.0
 
     def at(u, v):
-        return x0 + (x1 - x0) * u / 50, y0 + (y1 - y0) * (math.log10(v) + 1) / 3
+        return x0 + (x1 - x0) * u / 100, y0 + (y1 - y0) * (math.log10(v) + 1) / 3
 
     for v in (0.1, 1, 10, 100):
         c.segment((x0, at(0, v)[1]), (x1, at(0, v)[1]), color="light", width=0.8, layer=BACK)
         words(c, x0 - 0.1, at(0, v)[1], f"{v:g}", pos="left", gap=1.5)
-    for u in (0, 10, 20, 30, 40, 50):
+    for u in (0, 20, 40, 60, 80, 100):
         c.segment((at(u, 1)[0], y0 - 0.08), (at(u, 1)[0], y0), width=0.8)
         words(c, at(u, 1)[0], y0 - 0.32, str(u))
     c.path([(x0, y0), (x1 + 0.2, y0)], width=1.0)
     c.path([(x0, y0), (x0, y1 + 0.3)], arrow="->", width=1.0)
     words(c, x0 - 0.3, y1 + 0.6, "times richer than the rock", pos="right", colour="mutedtext")
     words(c, (x0 + x1) / 2, 0.55, "melted share in percent", colour="mutedtext")
-    for D, colour, dy in ((0.01, ONE, 0.17), (0.1, TWO, -0.08), (1, GREY, -0.08), (10, THREE, 0)):
-        curve(c, at, lambda u: rich(u / 100, D), 0, 50, colour=colour, width=2.2, n=200)
-        words(c, x1 + 0.15, at(50, rich(0.5, D))[1] + dy * 1.8, f"$D = {D:g}$", pos="right", colour=colour)
+    for D, colour, u, v in ((0.01, ONE, 4.5, 30), (0.1, TWO, 5, 3.3), (1, GREY, 50, 0.72), (10, THREE, 50, 0.29)):
+        curve(c, at, lambda u: rich(u / 100, D), 0, 100, colour=colour, width=2.2, n=400)
+        words(c, *at(u, v), f"$D = {D:g}$", pos="right", colour=colour)
         mark(c, *at(0, 1 / D), colour)
     says(c, W - 0.2, 0.55, "computed")
 

@@ -1,0 +1,56 @@
+# E4, chapter 5. A batch of melt from mantle rock with some garnet: 57 percent olivine, 28 orthopyroxene, 15 diopside, scaled down to make room
+# for the garnet, and 2.7 times the chondrite at the start (eq:ppm-bulk, eq:ppm-batch). Coefficients: data/E4/partition-arth. A model.
+# The still picture is figs/E4/e4-05-patterns.py, garnet-holds-the-small-ones.
+inputs:
+  - key: garnet
+    label: {en: "Garnet in the rock, percent", vi: "Granat trong đá, phần trăm"}
+    min: 0
+    max: 10
+    step: 0.5
+    start: 4
+  - key: share
+    label: {en: "Melted share of the rock, percent", vi: "Phần đá đã nóng chảy, phần trăm"}
+    min: 1
+    max: 20
+    step: 1
+    start: 7
+readout:
+  - key: ce
+    label: {en: "Cerium of the melt, over the chondrite", vi: "Ceri của phần chảy, so với chondrite"}
+    digits: 1
+  - key: yb
+    label: {en: "Ytterbium of the melt, over the chondrite", vi: "Ytterbi của phần chảy, so với chondrite"}
+    digits: 1
+  - key: slope
+    label: {en: "Slope, cerium over ytterbium", vi: "Độ dốc, ceri trên ytterbi"}
+    digits: 1
+say:
+  start:
+    en: "The state of the text: 4 percent of garnet, 7 percent melted. Take the garnet away and watch both ends."
+    vi: "Trạng thái của bài: 4 phần trăm granat, 7 phần trăm nóng chảy. Hãy bỏ granat đi và xem cả hai đầu."
+  no-garnet:
+    en: "No garnet: the slope comes from the small share. Melt more, and the line becomes flatter."
+    vi: "Không có granat: độ dốc đến từ phần chảy nhỏ. Cho chảy nhiều hơn thì đường bằng hơn."
+  steeper:
+    en: "Steeper than in the text. Look which end has moved."
+    vi: "Dốc hơn trong bài. Hãy xem đầu nào đã đổi."
+  gentler:
+    en: "Gentler than in the text. Less garnet does it, and a larger share as well."
+    vi: "Thoải hơn trong bài. Ít granat hơn làm được điều đó, và phần chảy lớn hơn cũng vậy."
+  as-steep:
+    en: "The same slope as in the text, from another rock and another share. The slope cannot tell the two apart."
+    vi: "Cùng độ dốc như trong bài, từ một đá khác và một phần chảy khác. Độ dốc không phân biệt được hai trường hợp."
+# The numbers come from a second program, which solves the balance of masses by halving an interval and does not use the formula of the figure.
+checks:
+  - in: {garnet: 4, share: 7}
+    out: {ce: 30.024353620592, yb: 4.416482086068, slope: 6.798250968866, say: start}
+  - in: {garnet: 0, share: 7}
+    out: {ce: 30.109635875252, yb: 14.340542199967, slope: 2.099616280570, say: no-garnet}
+  - in: {garnet: 8, share: 3}
+    out: {ce: 52.889596462017, yb: 2.606440685608, slope: 20.291885694565, say: steeper}
+  - in: {garnet: 1, share: 15}
+    out: {ce: 16.067770332254, yb: 7.610522330724, slope: 2.111257234919, say: gentler}
+  - in: {garnet: 4.5, share: 8}
+    out: {ce: 27.069236122138, yb: 4.042882416562, slope: 6.695528915519, say: gentler}
+  - in: {garnet: 10, share: 20}
+    out: {ce: 12.415496452479, yb: 2.228514152220, slope: 5.571199285456, say: gentler}
