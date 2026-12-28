@@ -20,7 +20,7 @@ Năm 1913, chính câu đố ấy nằm trên bàn của William Lawrence Bragg,
 Một giản đồ qua ba cách nhìn. Bên trái, những gì bạn thấy trên bàn. Ở giữa, các hạt bột làm gì. Bên phải, kí hiệu nói gì.
 :::
 
-Chương này không cần ai có dụng cụ. Các vạch nằm trong những bảng ai cũng mở được, và bạn đọc chúng bằng bút chì và máy tính bỏ túi. Từ *mạng* chỉ hình mẫu gồm các điểm lặp lại, không bao giờ chỉ chính tinh thể. Các cạnh được ghi bằng picômét, pm. Các bài báo cũ dùng ångström, và 1 Å là 100 pm.
+Đọc chương này, không ai cần có dụng cụ. Các vạch nằm trong những bảng ai cũng mở được, và bạn đọc chúng bằng bút chì và máy tính bỏ túi. Từ *mạng* chỉ hình mẫu gồm các điểm lặp lại, không bao giờ chỉ chính tinh thể. Các cạnh được ghi bằng picômét, pm. Các bài báo cũ dùng ångström, và 1 Å là 100 pm.
 
 ## Mục tiêu
 
