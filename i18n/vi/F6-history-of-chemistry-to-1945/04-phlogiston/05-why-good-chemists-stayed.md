@@ -39,7 +39,7 @@ Proteus là một vị thần biển trong các truyện Hi Lạp cổ. Ai muố
 
 Nói thế có công bằng không? Bạn phán xét được, vì bạn đã gặp các nhân chứng. Macquer ở Paris cho rằng phlogiston *thêm* trọng lượng cho một vật [@macquer1777, article *Phlogiston*]. Guyton ở Dijon cho rằng nó làm một vật *nhẹ đi* trong không khí. Với người giảng của chúng ta, than gần như là phlogiston nguyên chất. Ở London, Kirwan cho rằng nó là không khí cháy được, tức là hydrogen của chúng ta [@kirwan1787, pages 4 and 5]. Mỗi người có một lí thuyết hay. Gộp lại, họ có bốn lí thuyết với một cái tên chung.
 
-Lavoisier biết mình đòi hỏi mọi người điều gì. Cuối bài, ông nói rằng ông không chờ các ý của mình được chấp nhận ngay. Trí óc con người quen với một cách nhìn, và ai đã nhìn thiên nhiên từ một phía trong một phần đời mình thì phải gắng sức mới đến được với ý mới. Ông để việc ấy cho thời gian [@lavoisier1862, page 655].
+Lavoisier biết mình đòi hỏi mọi người điều gì. Cuối bài, ông nói rằng ông không nghĩ các ý của mình sẽ được chấp nhận ngay. Trí óc con người quen với một cách nhìn, và ai đã nhìn thiên nhiên từ một phía trong một phần đời mình thì phải gắng sức mới đến được với ý mới. Ông để việc ấy cho thời gian [@lavoisier1862, page 655].
 
 ## Người dịch {#sec:phg-translator}
 
