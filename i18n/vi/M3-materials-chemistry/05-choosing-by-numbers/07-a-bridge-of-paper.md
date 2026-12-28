@@ -24,7 +24,7 @@ Bạn cần một người giúp và khoảng 40 phút. Thời gian là do chún
 - **Cắt.** Một người lớn cắt các dải giấy trước khi bài thực hành bắt đầu. Trong bài thực hành không ai cắt gì cả.
 - **Thấp và nhẹ.** Cầu cao hơn mặt bàn nhiều nhất 5 cm, và nó chỉ mang đồng xu, nhiều nhất 20 đồng. Không ai đặt bàn tay, cái cốc hay vật nặng nào lên đó, và không ai đứng hay ngồi lên một cây cầu kiểu này, dù làm to đến đâu.
 - **Đeo gì:** không cần kính bảo hộ, vì không có gì bắn hay bay ra. Cuối buổi hãy rửa tay, vì đồng xu đi qua tay nhiều người.
-- **Bỏ đi:** giấy bỏ vào chỗ thu giấy vụn. Đồng xu trở về ví.
+- **Bỏ đi:** giấy vứt vào chỗ thu giấy vụn. Đồng xu trở về ví.
 - **Nếu có chuyện không hay:** khi có người không thở được hoặc bị hóc, hãy gọi số cấp cứu ngay lập tức. Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113. Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Ghi số vào đây trước khi bắt đầu: ______
 
 :::
