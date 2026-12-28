@@ -31,7 +31,7 @@ From the question to the answer, and to what stays open.
 | the loss gives 2.4 water | a mixture, or a wet powder | look at the first 150 °C, and take the lines |
 | an element that nobody expected | the film, the holder, the glue | measure the empty holder |
 | a bright rim, "so a layer" | the edge effect | use the counter for fast electrons |
-| "the picture is typical" | the most beautiful place was kept | choose the places before you look |
+| "the picture is typical" | the finest place was kept | choose the places before you look |
 
 ## Five questions for tomorrow
 

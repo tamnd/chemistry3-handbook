@@ -20,7 +20,7 @@ Table: Seven candidates and what each answer does with them.
 
 One row has no "no". The plate is alumina, and its grains are some micrometres large.
 
-Look at the columns. Which letter alone would have done it, *in this list*? The row of lines. Then why pay for the others? Because the list was made by us. In the large file there are other solids with the lines of @fig:lok-lines shifted by less than a tenth of a degree, for instance alumina in which a few percent of the aluminium ions are chromium ions. It is pink or red, and a clear crystal of it is a ruby (@fig:bor-sapphire). The lines say "nearly alumina", the elements say "and a little chromium".
+Look at the columns. Which one letter would have been enough, *in this list*? The row of lines. Then why pay for the others? Because the list was made by us. In the large file there are other solids with the lines of @fig:lok-lines shifted by less than a tenth of a degree, for instance alumina in which a few percent of the aluminium ions are chromium ions. It is pink or red, and a clear crystal of it is a ruby (@fig:bor-sapphire). The lines say "nearly alumina", the elements say "and a little chromium".
 
 Two answers of *different kinds* are worth more than two of the same kind. If two methods fail, they should not fail for the same reason.
 
@@ -54,7 +54,7 @@ One gram holds $1/(4.0 \times 10^{-13}) = 2.5 \times 10^{12}$ such pieces. If yo
 One gram, and what each instrument looks at, in factors of ten. The masses for the powder and for the oven are chosen as usual sizes, and the others are computed: a scan over 0.1 mm by 0.1 mm to the depth of 1 µm, and the thin piece of @ex:lok-how-little.
 :::
 
-So how do honest people work with so little? They look at many places, and they choose them *before* they look, for instance every fifth square of a grid. They begin with a picture that shows a lot at once and go closer afterwards. They write down how many places they saw. And when the picture shows something beautiful, they ask whether it was typical, or whether they stopped there because it was beautiful.
+So how do honest people work with so little? They look at many places, and they choose them *before* they look, for instance every fifth square of a grid. They begin with a picture that shows a lot at once and go closer afterwards. They write down how many places they saw. And when the picture shows a perfect grain, they ask whether it was typical, or whether they stopped there because it was perfect.
 
 ## Writing the answer {#sec:lok-writing}
 

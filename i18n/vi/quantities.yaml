@@ -1435,6 +1435,17 @@ wavenumber of a band: số sóng của một dải hấp thụ
 
 mechanical stress: ứng suất
 mechanical strain: biến dạng tương đối
+distance of neighbouring planes in a crystal: khoảng cách giữa hai mặt phẳng kề nhau trong tinh thể
+edge of the cell that stands upright: cạnh đứng của ô mạng
+angle between the beam and the planes: góc giữa chùm tia và mặt phẳng
+width of a line at half of its height: độ rộng của vạch ở nửa chiều cao
+size of one crystal: kích thước của một tinh thể
+smallest distance that can be told apart: khoảng cách nhỏ nhất còn phân biệt được
+half the angle of the cone that a lens takes in: nửa góc của chùm nón mà thấu kính nhận
+momentum of an electron: động lượng của electron
+first number of a set of planes: chỉ số thứ nhất của họ mặt phẳng
+second number of a set of planes: chỉ số thứ hai của họ mặt phẳng
+third number of a set of planes: chỉ số thứ ba của họ mặt phẳng
 stress intensity at a crack: cường độ ứng suất tại vết nứt
 energy for each area of a crack: năng lượng tính cho mỗi đơn vị diện tích vết nứt
 length of a crack: chiều dài vết nứt

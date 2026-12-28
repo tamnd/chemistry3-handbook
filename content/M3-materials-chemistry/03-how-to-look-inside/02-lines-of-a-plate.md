@@ -10,7 +10,7 @@ Here is the first letter. A little of the plate was ground to a powder and lay i
 The pattern of alumina. The places are computed from the cell, and the heights were measured [@swanson1960]. As in M2, the height is drawn as the root of the strength, so that weak lines can be seen. The first four strong lines carry their angle.
 :::
 
-The four marked lines stand at 25.58°, 35.15°, 37.78° and 43.36°. If you have a card with these numbers on it, you can compare them, and you are done in a minute. That is what laboratories do. They have a file with a very long row of cards, and a program looks through it. But where do the four numbers come from? If you know that, you can also say how far off a line may be.
+The four marked lines stand at 25.58°, 35.15°, 37.78° and 43.36°. If you have a card with these numbers on it, you can compare them, and you are done in a minute. That is what laboratories do. They have a file with a long row of cards, and a program looks through it. But where do the four numbers come from? If you know that, you can also say how far off a line may be.
 
 ## From the cell to the angle {#sec:lok-cell-to-angle}
 

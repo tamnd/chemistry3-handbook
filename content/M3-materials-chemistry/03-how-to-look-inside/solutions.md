@@ -62,7 +62,7 @@ title: Answers and Solutions
 1. $44.01/100.09 = 0.4397$, so 44.0 percent.
 2. $250 \times 0.5603 = \qty{140}{mg}$.
 3. $39.6/43.97 = 0.90$. Nine tenths are calcium carbonate, *if* nothing else in the stone gives off a gas.
-4. The balance alone cannot decide, for the other story needs $39.6/52.2 = 76$ percent magnesium carbonate, and that is possible. The X-ray lines show calcium at 3692 eV or magnesium at 1254 eV. And the step comes at another temperature, but that is only a hint.
+4. The balance cannot decide, for the other story needs $39.6/52.2 = 76$ percent magnesium carbonate, and that is possible. The X-ray lines show calcium at 3692 eV or magnesium at 1254 eV. And the step comes at another temperature, but that is only a hint.
 :::
 
 ::: answer exr:lok-four-samples
@@ -182,7 +182,7 @@ A mixture of two solids loses the mean of the two losses, weighed with their sha
 1. $x = (25.0 - 15.02)/(34.64 - 15.02) = 0.509$. So 51 percent $\ce{Al(OH)3}$ and 49 percent $\ce{AlO(OH)}$.
 2. $25.0/34.64 = 0.722$. So 72 percent $\ce{Al(OH)3}$ and 28 percent $\ce{Al2O3}$.
 3. For a loss $w$ the first story needs $x = (w - 15.02)/19.62$, which lies between 0 and 1 in this range. The second needs $w/34.64$, which lies between 0.43 and 1. Both are shares that can exist, so one number cannot choose.
-4. In the first story the first step belongs to 51 percent of the powder: $0.509 \times 23.10 = 11.8$ percent. In the second it is $0.722 \times 23.10 = 16.7$ percent. The curve shows 11.7, so the first story fits and the second does not. But look at what this rests on: that both steps can be told apart, and that the hydroxide really stops at $\ce{AlO(OH)}$ on its way.
+4. In the first story the first step belongs to 51 percent of the powder: $0.509 \times 23.10 = 11.8$ percent. In the second it is $0.722 \times 23.10 = 16.7$ percent. The curve shows 11.7, so the first story fits and the second does not. But look at what this rests on: that both steps can be told apart, and that the hydroxide stops at $\ce{AlO(OH)}$ on its way.
 5. Diffraction. In the first case it shows the lines of the two hydroxides, and in the second those of $\ce{Al(OH)3}$ and of alumina. If neither row is there, one of the parts has no order.
 :::
 
@@ -208,12 +208,12 @@ For each peak, ask not only "which element?" but "from where?". The beam does no
 2. "Perhaps. What is the holder made of?" Fast electrons that turn round in the powder hit the holder, and it answers with its own lines.
 3. The rule gives $10.2 \times 29^2 = \qty{8578}{eV}$, and the table has 8639. There is no peak. Brass would show both, so the copper is not from brass. It may be from another part of copper, from a grid for example, or indeed from the stone.
 4. Carbon, if the film was carbon. A film of gold would have shown gold.
-5. First: the empty holder with its film. Second: the same powder on a holder of another material, for instance carbon. Third: a very pure quartz that went through the same mill. If aluminium shows up in the third, it is from the mill. If it is only in the first, it is from the holder. If it is in none of them, it is from the stone.
+5. First: the empty holder with its film. Second: the same powder on a holder of another material, for instance carbon. Third: a pure quartz that went through the same mill. If aluminium shows up in the third, it is from the mill. If it is only in the first, it is from the holder. If it is in none of them, it is from the stone.
 6. "Measure the nothing first." Or longer: no peak belongs to the sample before you have seen the holder without it.
 :::
 
 ::: hint exr:lok-one-in-a-million
-For one grain the chance to be right is $1 - 10^{-6}$. For $N$ grains, multiply. And $\ln(1 - 10^{-6})$ is very nearly $-10^{-6}$.
+For one grain the chance to be right is $1 - 10^{-6}$. For $N$ grains, multiply. And $\ln(1 - 10^{-6})$ is nearly $-10^{-6}$.
 :::
 
 ::: solution exr:lok-one-in-a-million

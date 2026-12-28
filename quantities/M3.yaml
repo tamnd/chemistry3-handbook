@@ -27,6 +27,72 @@
   dim: M L^-1 T^-2
   unit: Pa
   home: M3
+- symbol: a
+  name: edge of the cell
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+  chapters: [M3/02-structure-at-six-scales, M3/07-materials-that-answer-to-a-field]
+- symbol: d
+  name: distance of neighbouring planes in a crystal
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: c
+  name: edge of the cell that stands upright
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: \theta
+  name: angle between the beam and the planes
+  dim: 1
+  unit: rad
+  home: M3/03-how-to-look-inside
+- symbol: \beta
+  name: width of a line at half of its height
+  dim: 1
+  unit: rad
+  home: M3/03-how-to-look-inside
+- symbol: L
+  name: size of one crystal
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: d_\mathrm{min}
+  name: smallest distance that can be told apart
+  dim: L
+  unit: m
+  home: M3/03-how-to-look-inside
+- symbol: \alpha
+  name: half the angle of the cone that a lens takes in
+  dim: 1
+  unit: rad
+  home: M3/03-how-to-look-inside
+- symbol: p
+  name: momentum of an electron
+  dim: M L T^-1
+  unit: kg m/s
+  home: M3/03-how-to-look-inside
+- symbol: Z
+  name: proton number
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
+- symbol: h
+  name: first number of a set of planes
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
+- symbol: k
+  name: second number of a set of planes
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
+- symbol: l
+  name: third number of a set of planes
+  dim: 1
+  unit: 1
+  home: M3/03-how-to-look-inside
 - symbol: K
   name: stress intensity at a crack
   dim: M L^-1/2 T^-2

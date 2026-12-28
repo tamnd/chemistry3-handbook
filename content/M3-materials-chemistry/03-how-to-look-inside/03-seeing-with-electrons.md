@@ -16,7 +16,7 @@ Here $\alpha$ is half the angle of the cone of light that the lens takes in, and
 Two bright points through one lens. Above, they stand twice as far apart as @eq:lok-smallest-distance asks. In the middle they stand at the limit, and below at half of it. The curves are a model with the spot of a round lens.
 :::
 
-Take green light, 550 nm. Take a very good lens with oil in front of it, and say that $n\sin\alpha$ is 1.4. Then $d_\mathrm{min} = 0.61 \times 550/1.4 = \qty{240}{nm}$, about a quarter of a micrometre.
+Take green light, 550 nm. Take the best lens with oil in front of it, and say that $n\sin\alpha$ is 1.4. Then $d_\mathrm{min} = 0.61 \times 550/1.4 = \qty{240}{nm}$, about a quarter of a micrometre.
 
 You can enlarge the picture as much as you like. You get a larger blur.
 
@@ -58,12 +58,12 @@ For 200 000 V: $1226.4/\sqrt{200\,000} = \qty{2.742}{pm}$. The bracket is 1.1957
 *Look back.* An aluminium ion and its oxygen neighbour are about 190 pm apart. The wave of the second machine is 75 times shorter. If the rule for the smallest distance were all, we could look *into* an atom with it.
 :::
 
-We cannot, and the reason is the lens. Lenses for electrons are magnets with a hole, and they bend the outer rays too much. So one uses only a thin cone round the middle, with an angle of about a hundredth in place of 1.4. Put this into the rule: $0.61 \times 2.51/0.01 = \qty{153}{pm}$. That is about the size of an atom. So an electron microscope is a very poor lens with an extremely short wave, and together they still beat light by a factor of a thousand. Machines that correct the error of the lens have reached less than 50 pm [@jiang2018].
+We cannot, and the reason is the lens. Lenses for electrons are magnets with a hole, and they bend the outer rays too much. So one uses only a thin cone round the middle, with an angle of about a hundredth in place of 1.4. Put this into the rule: $0.61 \times 2.51/0.01 = \qty{153}{pm}$. That is about the size of an atom. So an electron microscope is a poor lens with an extremely short wave, and together they still beat light by a factor of a thousand. Machines that correct the error of the lens have reached less than 50 pm [@jiang2018].
 
 ## To scan or to shine through {#sec:lok-two-ways}
 
 ::: definition def:lok-electron-microscope (Electron microscope) {concept=electron-microscope lean="none: a name for an instrument, with nothing to prove"}
-An **electron microscope** makes a picture with a beam of fast electrons in place of light. A **scanning** electron microscope moves a fine beam over a surface, row by row, and counts what comes back from each point. A **transmission** electron microscope sends a beam through a very thin piece, and lenses make a picture from what comes out on the other side.
+An **electron microscope** makes a picture with a beam of fast electrons in place of light. A **scanning** electron microscope moves a fine beam over a surface, row by row, and counts what comes back from each point. A **transmission** electron microscope sends a beam through a thin piece, less than a tenth of a micrometre, and lenses make a picture from what comes out on the other side.
 :::
 
 ::: figure fig:lok-two-ways {fig=m3-03-scan-or-shine-through width=1 interactive=scan-or-shine-through}
@@ -92,7 +92,7 @@ The beam enters a flat place and a rim. The dots are slow electrons; those that 
 One field, two counters. On the left the slow electrons show borders and holes. On the right the fast ones show a second solid with heavier atoms. The field is invented.
 :::
 
-One more thing happens with the plate. It is an insulator, and the electrons of the beam stay on it. After a moment it is charged, and it pushes the beam away. So the people in the laboratory cover such a sample with a very thin film of metal or carbon before they look. It works, and it has a price that you will pay in the next section but one: whatever is in the film will turn up in the X-ray lines.
+One more thing happens with the plate. It is an insulator, and the electrons of the beam stay on it. After a moment it is charged, and it pushes the beam away. So the people in the laboratory cover such a sample with a film of metal or carbon before they look. It works, and it has a price that you will pay in the next section but one: whatever is in the film will turn up in the X-ray lines.
 
 Now read the second letter. It shows grains of a few micrometres with straight borders, packed closely, and small dark holes here and there. No fibres, no layers. It is a solid that was a powder once and has grown together. In Chapter 2 you can read how people measure such grains. What the grains are made of, the picture does not say. The same picture could be of magnesium oxide, or of a good porcelain.
 

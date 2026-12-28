@@ -741,13 +741,13 @@
     vi: kính hiển vi điện tử
   forms:
     en: [electron microscopes]
-  home: M3/03-how-to-look-inside
+  home: M3/03-how-to-look-inside/03-seeing-with-electrons
   prerequisites: [microstructure]
 - id: thermogravimetry
   term:
     en: thermogravimetry
     vi: phân tích nhiệt trọng lượng
-  home: M3/03-how-to-look-inside
+  home: M3/03-how-to-look-inside/04-a-balance-in-an-oven
   prerequisites: [solid-state-reaction]
 - id: mechanical-stress
   term:
