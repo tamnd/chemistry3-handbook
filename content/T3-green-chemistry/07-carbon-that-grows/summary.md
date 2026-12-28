@@ -9,7 +9,7 @@ Three questions, three numbers. None of them follows from another one.
 :::
 
 - *Two circles.* Young carbon goes round in years, old carbon in many millions of years (@sec:cgr-two-circles).
-- *A counter for the first question.* Carbon-14 tells the share of young carbon. A value in the middle is a mixture and no age (@eq:cgr-young-share).
+- *A counter for the first question.* Carbon-14 tells the share of young carbon. A value in the middle is a mixture and no age, by @eq:cgr-young-share.
 - *The same chain.* The molecule does not know its past. So "from plants" says nothing about how long it lasts (@sec:cgr-same-chain).
 - *Carbon or mass.* A share needs this word. The same bottle has 20 percent and 31 percent (@ex:cgr-a-fifth-of-the-carbon).
 - *A loan.* Biogenic carbon is taken, kept and given back. Ask for the sign, and ask where the story ends (@def:cgr-biogenic-carbon, @sec:cgr-two-books).

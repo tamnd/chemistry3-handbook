@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-One star is one idea in a new case. Two stars need two ideas, or an idea and data. For three stars you find the way yourself, and there is a hint in the solutions. Write down a guess before you compute. All bottles, plants and firms here are invented, unless a source stands beside them. Molar masses in g/mol: H 1.008, C 12.011, N 14.007, O 15.999. A best yield from sugar to ethene is 0.328, and from starch 0.346.
+One star is one idea in a new case. Two stars need two ideas, or an idea and data. For three stars you find the way yourself, and there is a hint in the solutions. Write down a guess before you compute. A number without the words "of what" is only half right here. If you find another number than we do, look first at what you counted: carbon or mass, sugar or cane. All bottles, plants and firms here are invented, unless a source stands beside them. Molar masses in g/mol: H 1.008, C 12.011, N 14.007, O 15.999. A best yield from sugar to ethene is 0.328, and from starch 0.346.
 
 ## First steps
 

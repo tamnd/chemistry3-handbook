@@ -26,7 +26,7 @@ The second sentence has a condition inside. It holds if the carbon comes back as
 How much carbon dioxide had to be in the air, so that 1 kg of polyethylene from sugar can stand on the table?
 
 *What the plastic holds.* Each CH₂ has one carbon atom, and this was one molecule of CO₂.
-$$ \frac{44.01}{14.03} = 3.14\ \text{kg of CO₂ for each kilogram.} $$
+$$ \frac{44.01}{14.03} = 3.14\ \text{kg of}\ \mathrm{CO_2}\ \text{for each kilogram.} $$
 The plastic is lighter than what it was made from, because the oxygen is gone.
 
 *What went back on the way.* One molecule of sugar gives two molecules of ethanol and two of CO₂ (you see the equation in @sec:cgr-too-much). The two of ethanol become two of ethene. So for each ethene one CO₂ left:
@@ -58,7 +58,7 @@ Three bags of 1 kg, all from cane, ten years after they were made. Only the carb
 
 So the rule for you as a reader is short. *Ask for the sign, and ask where the story ends.* In Chapter 10 you will see how a line round a whole life makes the two books agree.
 
-::: check chk:cgr-sign (Check yourself)
+::: check chk:cgr-sign
 1. Which numbers does bookkeeper A write for the three bags of @fig:cgr-sign? And which numbers does B write?
 2. Do the same for three bags of 1 kg from oil. Use plus if carbon comes into the air that was not there before.
 3. A leaflet says: "Our bag has a footprint of −2 kg CO₂ for each kilogram." What is the first question?

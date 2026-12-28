@@ -92,7 +92,7 @@ And for polyethylene? Two researchers in Sweden compared the plastic from cane w
 Two invented projects on one hectare each. The curves show the sum of what was lost and won.
 :::
 
-::: check chk:cgr-field (Check yourself)
+::: check chk:cgr-field
 1. In which year has project A of @fig:cgr-check-field paid its loan? And project B?
 2. From which year on has B won more than A?
 3. A firm promises to be "better for the climate from the first day". Which of the two may say so?

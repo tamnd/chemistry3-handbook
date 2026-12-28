@@ -14,7 +14,7 @@ A shop has sent eight empty bottles to a laboratory. The laboratory gives you th
 | B | PET | 25 | 0.20 | 30 percent from plants |
 | C | PET | 25 | 0.04 | with glycol from plants |
 | D | polylactide | 22 | 1.00 | from plants, so it is gone in a year |
-| E | polyethylene | 20 | 0.00 | the bio-bottle, made from sugar |
+| E | polyethylene | 20 | 0.00 | the bio-bottle, made from cane |
 | F | polyethylene | 30 | 0.50 | half from plants |
 | G | polyethylene | 14 | 0.00 | our light bottle: 30 percent less plastic |
 | H | PET | 25 | 0.20 | 100 percent recycled |

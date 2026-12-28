@@ -55,7 +55,7 @@ A residue has three costs that its price does not show.
 
 If you write these three into the account, a residue can still be the best raw material of all. No field was taken for it, and no forest. But the word "waste" does not show it. You have to ask what would have happened to it otherwise.
 
-::: check chk:cgr-residue (Check yourself)
+::: check chk:cgr-residue
 1. Why does a plant for straw often stand between the fields and a refinery at a harbour?
 2. A lorry of straw and a lorry of plant oil both drive 100 km. Which one uses more fuel for each tonne of carbon, and by which factor, if both use the same fuel for the way?
 3. "The straw rots anyway, so we may take all of it." What is missing?

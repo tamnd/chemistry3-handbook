@@ -2,8 +2,6 @@
 title: Solutions
 ---
 
-A number without the words "of what" is only half right here. If you have another number, look first at what you counted: carbon or mass, sugar or cane, the plastic or the whole way to it.
-
 ## Check yourself
 
 ::: answer chk:cgr-which-bottle

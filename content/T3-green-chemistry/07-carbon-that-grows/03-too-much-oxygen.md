@@ -28,7 +28,7 @@ kilograms of P. The rest leaves, however good the plant is. If S is the only rea
 :::
 
 ::: proof
-One kilogram of S is $1/M_\mathrm{S}$ moles. The equation gives $n_\mathrm{P}/n_\mathrm{S}$ moles of P for each mole of S, and not more, or its two sides would not have the same atoms. So at most $n_\mathrm{P}/(n_\mathrm{S} M_\mathrm{S})$ moles of P can come out, with the mass $w$. If S stands on the left side with no other formula, then $n_\mathrm{S} M_\mathrm{S}$ is the mass of all reagents. This is the formula of the atom economy (@eq:cta-atom-economy).
+One kilogram of S is $1/M_\mathrm{S}$ moles. The equation gives $n_\mathrm{P}/n_\mathrm{S}$ moles of P for each mole of S, and not more, or its two sides would not have the same atoms. So at most $n_\mathrm{P}/(n_\mathrm{S} M_\mathrm{S})$ moles of P can come out, with the mass $w$. If S stands on the left side with no other formula, then $n_\mathrm{S} M_\mathrm{S}$ is the mass of all reagents. This is the formula of the atom economy, @eq:cta-atom-economy.
 :::
 
 It is an old friend in new clothes. In Chapter 3 the atom economy told how much of a *bottle of reagents* becomes product. Here it tells how much of a *harvest* does.
@@ -83,7 +83,7 @@ In 2004 the energy department of the United States made a list of twelve such mo
 Three products that one could make from glucose, with their formulas. Only carbon dioxide and water leave.
 :::
 
-::: check chk:cgr-yield (Check yourself)
+::: check chk:cgr-yield
 1. Order the three products of @fig:cgr-check-yield by the best yield from one kilogram of glucose. The numbers of molecules stand in the figure.
 2. In which of the three is no atom of carbon lost?
 3. A plant reaches 90 percent of the best yield for ethene. How much glucose does it take for one tonne?
