@@ -6,7 +6,7 @@ The rules are those of examples/Q2/pass. The surface itself is the one of Chapte
 
 import functools
 
-from _q2_04 import (AMMONIA, BACK, BAD, BOHR, FORCE, FULL, GOOD, HF, HYBRID, INK, KJ, LEFT, MB, MEASURED, MIDDLE, RIGHT, SLOPE, STRUT, WAVE, Camera, ball, bar,
+from _q2_04 import (AMMONIA, BACK, BAD, BOHR, DATA, FORCE, FULL, GOOD, HF, HYBRID, INK, KJ, LEFT, MB, MEASURED, MIDDLE, RIGHT, SLOPE, STRUT, WAVE, Camera, ball, bar,
                     box, by_others, card, computed, figure, frame, height, inside, land, lines, math, measured, np, num, page, pl, rows, table, tint, track)
 
 from chb.figlib import MAIN, MARK
@@ -145,6 +145,139 @@ def patch(c, camera, f, at, k=1.25, n=18, color="#3B82F6", light=lambda z: 0.62 
     return place
 
 
+def ammonia(name):
+    """A table of data/Q2/ammonia-turn."""
+    return rows("Q2", "ammonia-turn", "extract", name + ".csv")
+
+
+def ring(name):
+    """A table of data/Q2/ring-flip."""
+    return rows("Q2", "ring-flip", "extract", name + ".csv")
+
+
+def atoms(folder, name):
+    """The symbols and the places in pm of a stored shape."""
+    with open(DATA / "Q2" / folder / "extract" / f"{name}.xyz", encoding="utf-8") as f:
+        body = [line.split() for line in f.read().splitlines()[2:]]
+    return [r[0] for r in body], 100 * np.array([[float(v) for v in r[1:4]] for r in body])
+
+
+def waves_of(table, column, name):
+    return [float(r["wavenumber"]) for r in table("waves") if r[column] == name]
+
+
+@functools.lru_cache(maxsize=None)
+def umbrella_curve(method):
+    """The curve of ammonia by one method: heights in pm and energies in kJ/mol over the valley (the computed points), a smooth function through them,
+    the height of the valley and the barrier. The function is a sum of even powers, so both sides are the same."""
+    r = [q for q in ammonia("curve") if q["method"] == method]
+    h, e, d = (np.array([float(q[k]) for q in r]) for k in ("height_pm", "energy_Eh", "bond_pm"))
+    u, y = (h / 50) ** 2, (e - e[0]) * KJ
+    n = min(6, len(h) - 1)
+    a = np.polyfit(u, y, n)
+    assert np.abs(np.polyval(a, u) - y).max() < 0.1, np.abs(np.polyval(a, u) - y).max()
+    fine = np.linspace(0, 70, 7001)
+    v = np.polyval(a, (fine / 50) ** 2)
+    low = v.min()
+    return h, y - low, (lambda x: np.polyval(a, (np.asarray(x, float) / 50) ** 2) - low), float(fine[v.argmin()]), float(-low), np.polyfit(u, d, n)
+
+
+def umbrella_levels(method, heavy=1.00782503, most=4):
+    """The lowest levels in 1/cm of the motion along the curve, with the bottom of the valley as zero. One coordinate only: the length of the way,
+    in which every atom counts with its mass. All other motions are left out."""
+    _, _, f, _, _, bond = umbrella_curve(method)
+    h = np.linspace(-70, 70, 2801)
+    d = np.polyval(bond, (h / 50) ** 2)
+    out = np.sqrt(d ** 2 - h ** 2)
+    mass = 3 * heavy * 14.003074 / (3 * heavy + 14.003074) + 3 * heavy * np.gradient(out, h) ** 2
+    way = np.concatenate([[0], np.cumsum(np.sqrt((mass[1:] + mass[:-1]) / 2) * np.diff(h))]) / BOHR       # bohr times the root of a mass in u
+    way -= way[-1] / 2
+    s = np.linspace(way[0], way[-1], 1201)
+    v = f(np.interp(s, way, h)) / KJ
+    k = 1 / (2 * 1822.888486 * (s[1] - s[0]) ** 2)
+    m = np.diag(2 * k + v) - np.diag(np.full(1200, k), 1) - np.diag(np.full(1200, k), -1)
+    return np.linalg.eigvalsh(m)[:most] * 219474.63
+
+
+def arrow_rows(place, wave):
+    """The arrows of one motion: a row for each atom, and the longest arrow is 1 long."""
+    return [[float(r[k]) for k in "xyz"] for r in ammonia("arrows") if r["place"] == place and int(r["wave"]) == wave]
+
+
+def motion(c, spots, vectors, scale, color=BAD, r=0.3, width=2.0):
+    """Arrows of one motion at the places of the atoms on the page."""
+    for p, v, r in zip(spots, vectors, r if hasattr(r, "__len__") else [r] * len(spots), strict=True):
+        q = scale * np.asarray(v, float)
+        n = np.linalg.norm(q)
+        if n > 0.06:
+            c.arrow(p + r * q / n, p + r * q / n + q, color=color, width=width)
+
+
+RING = {"chair": LEFT, "half-chair": PASS, "twist": GOOD, "boat": "#B45309"}
+
+
+def ring_heights():
+    """The energies of the four shapes over the chair in kJ/mol: B3LYP-D4/def2-TZVP at the shapes of B3LYP-D4/def2-SVP."""
+    e = {r["shape"]: float(r["energy_large_set_Eh"]) for r in ring("shapes")}
+    return {k: (v - e["chair"]) * KJ for k, v in e.items()}
+
+
+def pucker(xyz):
+    """The numbers of Cremer and Pople for a ring of six: how far it is from flat (in the unit of the places), and two angles in degrees.
+    The first angle is 0 or 180 for a chair and 90 for a boat or a twist. The second one is a multiple of 60 for a boat and lies halfway for a twist."""
+    r = np.asarray(xyz, float)[:6]
+    r = r - r.mean(axis=0)
+    a = 2 * np.pi * np.arange(6) / 6
+    n = np.cross((r * np.sin(a)[:, None]).sum(axis=0), (r * np.cos(a)[:, None]).sum(axis=0))
+    z = r @ (n / np.linalg.norm(n))
+    x, y = np.sqrt(1 / 3) * (z * np.cos(2 * a)).sum(), -np.sqrt(1 / 3) * (z * np.sin(2 * a)).sum()
+    q = np.sqrt(1 / 6) * (z * np.array([1, -1, 1, -1, 1, -1])).sum()
+    return float(np.sqrt((z ** 2).sum())), math.degrees(math.atan2(math.hypot(x, y), q)), math.degrees(math.atan2(y, x)) % 360
+
+
+def ring_place(xyz, turn=0.0, tilt=18.0, flip=1):
+    """The ring laid down: its mean plane is horizontal, then a turn about the upright axis and a look from a little above. Three numbers for each atom,
+    to the right, up on the page and toward the eye. `flip` = -1 gives the mirror image."""
+    r = np.asarray(xyz, float)
+    r = r - r[:6].mean(axis=0)
+    _, _, axes = np.linalg.svd(r[:6])
+    if np.linalg.det(axes) < 0:
+        axes[2] = -axes[2]
+    r = r @ axes.T
+    r[:, 2] *= flip
+    a, b = math.radians(turn), math.radians(tilt)
+    x, y = r[:, 0] * math.cos(a) - r[:, 1] * math.sin(a), r[:, 0] * math.sin(a) + r[:, 1] * math.cos(a)
+    z = r[:, 2]
+    return np.stack([x, z * math.cos(b) + y * math.sin(b), z * math.sin(b) - y * math.cos(b)], axis=1), axes
+
+
+def ring_draw(c, at, xyz, scale=0.0085, turn=0.0, tilt=18.0, flip=1, h=True, rc=0.15, rh=0.085, color="#334155", arrows=None, k=0.6, pale=False):
+    """A ring of six carbon atoms, drawn as sticks and small balls. The hydrogen atoms are thin and light. Gives the places of the atoms on the page."""
+    q, axes = ring_place(xyz, turn, tilt, flip)
+    p = np.asarray(at, float) + scale * q[:, :2]
+    n = len(p)
+    bonds = [(i, (i + 1) % 6) for i in range(6)]
+    if h and n > 6:
+        bonds += [(int(np.argmin(np.linalg.norm(q[:6] - q[i], axis=1))), i) for i in range(6, n)]
+    deep = (q[:6, 2].min(), q[:6, 2].max())
+    for i, j in sorted(bonds, key=lambda b: q[b[0], 2] + q[b[1], 2]):
+        near = ((q[i, 2] + q[j, 2]) / 2 - deep[0]) / (deep[1] - deep[0])
+        if j < 6:
+            c.segment(p[i], p[j], color=tint(color, 0.5 * (1 - min(1, max(0, near))) + (0.35 if pale else 0)), width=4.4)
+        else:
+            c.segment(p[i], p[j], color="#94A3B8", width=1.1)
+            c.circle(p[j], rh, color="#94A3B8", fill="white", width=0.7)
+    if arrows is not None:
+        v = np.asarray(arrows, float) @ axes.T
+        a, b = math.radians(turn), math.radians(tilt)
+        vx, vy, vz = v[:, 0] * math.cos(a) - v[:, 1] * math.sin(a), v[:, 0] * math.sin(a) + v[:, 1] * math.cos(a), flip * v[:, 2]
+        for i in range(6):
+            u = k * np.array([vx[i], vz[i] * math.cos(b) + vy[i] * math.sin(b)])
+            if np.linalg.norm(u) > 0.1:
+                c.arrow(p[i], p[i] + u, color=BAD, width=1.7)
+    return p
+
+
 # The invented land of the paper lab: a bowl with three hollows and a hill in the middle. Units: one field, one metre
 HOLLOWS = ((-64, 2.0, 6.7, 3.2), (-56, 6.9, 6.4, 3.8), (-50, 5.0, 1.8, 3.8), (26, 4.1, 5.0, 1.6), (9, 2.3, 3.7, 2.0))
 SHEET = {"P": (2.12, 6.61), "Q": (6.73, 6.26), "R": (4.97, 2.02)}
@@ -161,7 +294,8 @@ def sheet(x, y):
 
 
 __all__ = ["AMMONIA", "BACK", "BAD", "BOHR", "Camera", "FORCE", "FULL", "GOOD", "HF", "HIGH", "HYBRID", "INK", "KJ", "LEFT", "LOW", "MAIN", "MARK",
-           "MB", "MEASURED", "MIDDLE", "PASS", "RIGHT", "SHEET", "SHEET_PASSES", "SHEET_PEAK", "SLOPE", "STRUT", "VALLEYS", "VALLEY_COLOR", "WAVE",
-           "ball", "bar", "bead", "box", "by_others", "card", "climb", "computed", "down", "end_of", "figure", "frame", "functools", "height",
-           "hessian", "inside", "land", "lines", "math", "measured", "np", "num", "page", "patch", "pl", "roll", "rows", "sheet", "slope", "split",
-           "table", "tint", "track", "umbrella", "uphill"]
+           "MB", "MEASURED", "MIDDLE", "PASS", "RIGHT", "RING", "SHEET", "SHEET_PASSES", "SHEET_PEAK", "SLOPE", "STRUT", "VALLEYS", "VALLEY_COLOR",
+           "WAVE", "ammonia", "arrow_rows", "atoms", "ball", "bar", "bead", "box", "by_others", "card", "climb", "computed", "down", "end_of",
+           "figure", "frame", "functools", "height", "hessian", "inside", "land", "lines", "math", "measured", "motion", "np", "num", "page",
+           "patch", "pl", "pucker", "ring", "ring_draw", "ring_heights", "ring_place", "roll", "rows", "sheet", "slope", "split", "table", "tint",
+           "track", "umbrella", "umbrella_curve", "umbrella_levels", "uphill", "waves_of"]

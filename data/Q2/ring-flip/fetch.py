@@ -54,6 +54,7 @@ def first():
     from rdkit import Chem
     from rdkit.Chem import AllChem
     from rdkit.Chem import rdForceFieldHelpers as F
+    from rdkit.Chem import rdMolTransforms
     q = Chem.AddHs(Chem.MolFromSmiles("C1CCCCC1"))
     ids = list(AllChem.EmbedMultipleConfs(q, 60, randomSeed=5))
     e = [x[1] for x in F.MMFFOptimizeMoleculeConfs(q, maxIters=5000)]
@@ -61,12 +62,18 @@ def first():
     twist = min((i for i in ids if e[i] - e[chair] > 3), key=lambda i: e[i])
     names = [a.GetSymbol() for a in q.GetAtoms()]
     out = {"chair": q.GetConformer(chair).GetPositions(), "twist": q.GetConformer(twist).GetPositions()}
-    for name, start, flat in (("half-chair", chair, [(0, 1, 2, 3)]), ("boat", twist, [(0, 1, 2, 3), (3, 4, 5, 0)])):
+    # The chair is turned about one bond in pieces of 5 degrees. The hill of the force field ends just behind the flat angle:
+    # at -5 the ring is still on the side of the chair, and one piece more lets it fall into a boat
+    # The boat has two opposite flat angles
+    turned = [[((0, 1, 2, 3), float(d))] for d in range(50, -6, -5)]
+    for name, start, steps in (("half-chair", chair, turned), ("boat", twist, [[((0, 1, 2, 3), 0.0), ((3, 4, 5, 0), 0.0)]])):
         m = Chem.Mol(q)
-        ff = F.MMFFGetMoleculeForceField(m, F.MMFFGetMoleculeProperties(m), confId=start)
-        for four in flat:
-            ff.MMFFAddTorsionConstraint(*four, False, 0.0, 0.0, 500.0)
-        ff.Minimize(maxIts=5000)
+        sign = math.copysign(1, rdMolTransforms.GetDihedralDeg(m.GetConformer(start), 0, 1, 2, 3))
+        for step in steps:
+            ff = F.MMFFGetMoleculeForceField(m, F.MMFFGetMoleculeProperties(m), confId=start)
+            for four, d in step:
+                ff.MMFFAddTorsionConstraint(*four, False, sign * d, sign * d, 500.0)
+            ff.Minimize(maxIts=5000)
         out[name] = m.GetConformer(start).GetPositions()
     return {k: [(s, tuple(float(c) for c in p)) for s, p in zip(names, v)] for k, v in out.items()}
 
