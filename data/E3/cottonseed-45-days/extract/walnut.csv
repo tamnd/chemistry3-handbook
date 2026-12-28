@@ -1,0 +1,13 @@
+temperature,oil,group,first_from,first_to,first_rate,second_from,second_to,second_rate
+40,W,linoleic,0,45,2.98,45,59,82.98
+40,W02,linoleic,0,30,8.93,30,45,64.97
+40,W2,linoleic,0,45,17.93,45,59,43.92
+40,W,linolenic,0,45,0.78,45,59,18.34
+40,W02,linolenic,0,30,3.34,30,45,14.74
+40,W2,linolenic,0,59,4.94,,,
+70,W,linoleic,0,4,42.91,4,8,264.21
+70,W02,linoleic,0,4,57.15,4,8,247.96
+70,W2,linoleic,0,8,66.61,8,12,187.23
+70,W,linolenic,0,4,3.93,4,7,77.46
+70,W02,linolenic,0,4,12.03,4,8,58.90
+70,W2,linolenic,0,12,21.11,,,

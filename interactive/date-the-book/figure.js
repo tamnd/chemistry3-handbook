@@ -4,7 +4,7 @@ chbFigure("date-the-book", (function () {
   var CLUES = [[LOW, 1250], [860, HIGH], [LOW, 987], [LOW, 925], [LOW, 815]];
   var NAMES = {
     en: ["the copy is dated 1250", "it quotes a translation of 860", "a list of 987 names it", "a writer who died in 925 quotes it", "title page: a man who died in 815"],
-    vi: ["bản chép ghi năm 1250", "trích một bản dịch năm 860", "có tên trong danh mục năm 987", "người mất năm 925 trích sách này", "trang bìa: một người mất năm 815"],
+    vi: ["bản chép ghi năm 1250", "trích một bản dịch năm 860", "có tên trong bản kê năm 987", "người mất năm 925 trích sách này", "trang bìa: một người mất năm 815"],
   };
 
   function px(y) { return LEFT + (RIGHT - LEFT) * (y - LOW) / (HIGH - LOW); }

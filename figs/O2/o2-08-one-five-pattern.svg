@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure o2-08-one-five-pattern from figs/O2/o2-08-one-five-pattern.py, function pattern; fig:mic-one-five -->
-<metadata id="m3-figure">{"name": "o2-08-one-five-pattern", "source": "figs/O2/o2-08-one-five-pattern.py", "function": "pattern", "labels": ["fig:mic-one-five"], "sha256": "aa029b5431bba44dbf5157bc7f615371f6bba9e41d62eb99b0858960a3379d39", "kind": "structure", "alt": "Three molecules side by side. In each the carbon atoms from one C=O to another C=O have the numbers 1 to 5. The part from the enone, 1 to 3, is blue, and the part of the giver with 4 and 5 is orange. A thick bond joins 3 and 4. The givers are diethyl propanedioate, pentane-2,4-dione and cyclohexanone."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-one-five-pattern", "source": "figs/O2/o2-08-one-five-pattern.py", "function": "pattern", "labels": ["fig:mic-one-five"], "sha256": "60b8b8f25636268af1f1d36738ad8a84d7a61b33c70ee6b55385e3a1fa11dd58", "kind": "structure", "alt": "Three molecules side by side. In each the carbon atoms from one C=O to another C=O have the numbers 1 to 5. The part from the enone, 1 to 3, is blue, and the part of the giver with 4 and 5 is orange. A thick bond joins 3 and 4. The givers are diethyl propanedioate, pentane-2,4-dione and cyclohexanone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

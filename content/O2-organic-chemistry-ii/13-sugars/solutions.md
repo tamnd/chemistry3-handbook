@@ -254,6 +254,6 @@ Count doors and not grams. In question 3, take 1 g of the sample and count the c
 1. One gram of glucose has $1/180.2$ mol of doors. One gram of the chain has $1/(162.1\,n)$, if you leave out the one water at the end. The ratio is $162.1\,n/180.2 = 0.90\,n$.
 2. $n = 900/0.90 = 1000$.
 3. Half a gram of short chains has $0.5/(162.1 \times 300)$ mol of doors, and half a gram of long ones $0.5/(162.1 \times 3000)$. The test sees the sum. The length that fits is
-$$ n = \frac{1}{0.5/300 + 0.5/3000} = 545. $$
+$$ n = \frac{1}{\qty{0.5}{}/300 + \qty{0.5}{}/3000} = 545. $$
 4. If you pick a *chain* by chance, it is most likely a short one, and the average over the chains is 545. If you pick a *unit* by chance, it sits with equal chance in a short or in a long chain, and the average over the units is 1650. Both are right. They answer two different questions. M1 has both of them for all long chains.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="228.32pt" viewBox="0 0 386.72 228.32">
 <!-- figure o2-08-glutathione-catches from figs/O2/o2-08-glutathione-catches.py, function catches; fig:mic-glutathione -->
-<metadata id="m3-figure">{"name": "o2-08-glutathione-catches", "source": "figs/O2/o2-08-glutathione-catches.py", "function": "catches", "labels": ["fig:mic-glutathione"], "sha256": "e0e38d4c969686ddfdb728fb51386e1ff8306cfd072f31215931059c4d5acfbd", "kind": "mechanism", "alt": "Four fields. First, glutathione as three beads in a row, Glu, Cys and Gly, with an SH group on the bead in the middle and the letter G for the whole. 1: a curved arrow from the sulfur of GS minus to the far carbon of propenal, and two more that move the pair to oxygen. 2: sulfur is bound with a thick line, and the enolate takes a proton from water. 3: GS-CH2-CH2-CHO."}</metadata>
+<metadata id="m3-figure">{"name": "o2-08-glutathione-catches", "source": "figs/O2/o2-08-glutathione-catches.py", "function": "catches", "labels": ["fig:mic-glutathione"], "sha256": "1f2a910f974be3279ca67fa1be906d56021709c35ed1be51e715e214a50347ef", "kind": "mechanism", "alt": "Four fields. First, glutathione as three beads in a row, Glu, Cys and Gly, with an SH group on the bead in the middle and the letter G for the whole. 1: a curved arrow from the sulfur of GS minus to the far carbon of propenal, and two more that move the pair to oxygen. 2: sulfur is bound with a thick line, and the enolate takes a proton from water. 3: GS-CH2-CH2-CHO."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

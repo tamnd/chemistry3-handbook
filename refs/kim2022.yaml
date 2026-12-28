@@ -1,0 +1,13 @@
+key: kim2022
+type: article
+authors: ["Seon Hee Kim", "Geun Hoe Kim", "Michael G. Kemp", "Jun-Hyuk Choi"]
+title: "TREX1 degrades the 3′ end of the small DNA oligonucleotide products of nucleotide excision repair in human cells"
+journal: "Nucleic Acids Research"
+volume: "50"
+year: 2022
+pages: "3974-3984"
+doi: 10.1093/nar/gkac214
+open: true
+note: "Under CC BY. Only the abstract and the introduction were read."
+uses:
+  B3/05: "How long the piece is that goes out with a block of two T."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.33pt" height="219.02pt" viewBox="0 0 356.33 219.02">
 <!-- figure a3-13-two-bottles-one-chart from figs/A3/a3-13-groups.py, function two; fig:vad-two-bottles -->
-<metadata id="m3-figure">{"name": "a3-13-two-bottles-one-chart", "source": "figs/A3/a3-13-groups.py", "function": "two", "labels": ["fig:vad-two-bottles"], "sha256": "676f642f3693429fda3bcd35acc0e1acad39a59bb78f2cf83e80cf02f9168270", "kind": "graph", "alt": "A square chart. To the right goes the answer for drink A and upwards the answer for drink B, both from 58 to 72 milligrams in a litre. Two lines mark the means. Groups 4 and 5 lie at the top right and group 1 at the bottom left, near a slanted line. Group 2 lies at the left above the mean, far from the slanted line. Group 3 is near the middle."}</metadata>
+<metadata id="m3-figure">{"name": "a3-13-two-bottles-one-chart", "source": "figs/A3/a3-13-groups.py", "function": "two", "labels": ["fig:vad-two-bottles"], "sha256": "e830858eaaa313087d4d3cd259070137ab4cf7471daddfcb2fb3308134c14bdf", "kind": "graph", "alt": "A square chart. To the right goes the answer for drink A and upwards the answer for drink B, both from 58 to 72 milligrams in a litre. Two lines mark the means. Groups 4 and 5 lie at the top right and group 1 at the bottom left, near a slanted line. Group 2 lies at the left above the mean, far from the slanted line. Group 3 is near the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

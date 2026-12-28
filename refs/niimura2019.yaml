@@ -1,0 +1,16 @@
+key: niimura2019
+type: article
+authors: [Yuki Niimura, Koji Hasegawa]
+title: "Evaporation of droplet in mid-air: Pure and binary droplets in single-axis acoustic levitator"
+journal: PLoS ONE
+volume: 14
+number: 2
+year: 2019
+pages: e0212074
+doi: 10.1371/journal.pone.0212074
+url: https://doi.org/10.1371/journal.pone.0212074
+accessed: 2026-12-26
+open: true
+note: "The paper was read. We took the size of drops of water, ethanol and hexane against the time from its Figures 3 and 5."
+uses:
+  T2/04: "The data lab with drops that hang in the air."

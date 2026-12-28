@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.12pt" height="183.67pt" viewBox="0 0 369.12 183.67">
 <!-- figure o3-04-check-gas-or-water from figs/O3/o3-04-check-gas-or-water.py, function three; fig:sup-check-gas -->
-<metadata id="m3-figure">{"name": "o3-04-check-gas-or-water", "source": "figs/O3/o3-04-check-gas-or-water.py", "function": "three", "labels": ["fig:sup-check-gas"], "sha256": "8fd88c8ab7c34765f422b2434bb92564daad56119f921b766b6432dbfbec553e", "kind": "graph", "alt": "Three ladders with six rungs in equal steps, the best acid at the bottom. Ladder 1: acetic acid, phenol, trifluoroethanol, tert-butanol, methanol, water. Ladder 2: acetic acid, phenol, trifluoroethanol, water, methanol, tert-butanol. Ladder 3: acetic acid, phenol, trifluoroethanol, methanol, water, tert-butanol."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-check-gas-or-water", "source": "figs/O3/o3-04-check-gas-or-water.py", "function": "three", "labels": ["fig:sup-check-gas"], "sha256": "9c3e333ff5e2d47204686a3226d5489d342c23479b68e60cde6d552dd49fb572", "kind": "graph", "alt": "Three ladders with six rungs in equal steps, the best acid at the bottom. Ladder 1: acetic acid, phenol, trifluoroethanol, tert-butanol, methanol, water. Ladder 2: acetic acid, phenol, trifluoroethanol, water, methanol, tert-butanol. Ladder 3: acetic acid, phenol, trifluoroethanol, methanol, water, tert-butanol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

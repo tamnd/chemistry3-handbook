@@ -1,0 +1,1 @@
+- Fixed: Back pages of volume A3: one number in the table of the box, five more jobs of letters, the place of the word "shot noise", and the sentence on studies of learners.

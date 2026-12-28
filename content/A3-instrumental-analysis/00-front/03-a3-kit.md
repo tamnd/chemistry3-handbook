@@ -4,7 +4,7 @@ title: The kit and the rules
 
 **No lab of this volume was done by a person yet.** We planned all of them on paper, and each lab page says so until somebody has done it. The kit is small: a phone, some clear cups, food colour and paper. For one lab you also need a box with a piece of film in it.
 
-**No child under six years and no animal is in the room during a home lab,** from the first step until all things are put away. A small child can choke on a coin or on a counter of card, and a cup with coloured water looks like a drink.
+**No child under six years and no animal is in the room during a home lab,** from the first step until all things are put away. A small child can choke on a counter of card, and a cup with coloured water looks like a drink.
 
 ## What to buy, and what is there {#sec:a3-what-to-buy}
 
@@ -17,7 +17,7 @@ Six chapters have a home lab with things on the table, and Chapter 9 has a game 
 | 3 | How many drops in a litre can your phone tell from water? | a phone, clear plastic cups, food colour, a window |
 | 4 | Which wavelength does a food colour take out of white light? | the box and the film of @lab:lin-spectroscope, a phone, clear plastic cups, food colour |
 | 8 | Does the liquid or the paper decide where a colour stops? | coffee filters, food colour, salt, sugar, clear plastic cups |
-| 9 | How does a hill form that walks and gets wide? | counters of thick card or at most 20 coins, two dice, paper |
+| 9 | How does a hill form that walks and gets wide? | 40 counters of thick card, paper, scissors, sticky tape |
 | 12 | Do three small rinses beat a large one? | a phone, clear plastic cups, food colour |
 
 - **The cups** are of clear plastic and not of glass. All cups of one lab are equal. A cup that stands for more than an hour has a label with the words "LAB, do not drink".
@@ -37,7 +37,7 @@ The rules in eight pictures.
 2. **Glasses on** in each lab with food colour, for everybody at the table, from the first drop to the last rinse.
 3. **Nobody eats or drinks at the table,** and nothing from a lab is eaten or drunk later. Cups and spoons go through a normal wash before anybody uses them for food again.
 4. **Cups stand on a tray.** No lamp, no plug and no cable stands on the tray or lies where water can run. Wipe up each spill at once, for a wet floor is slippery.
-5. **Count the small things** before and after: counters, coins and dice.
+5. **Count the small things** before and after: the counters and the bits of card.
 
 **The number on the wall.** Find the number of the poison centre of your country before the first lab, and write it here: ______. Write the emergency number beside it: ______.
 
@@ -77,7 +77,7 @@ The phone runs on its battery, and no cable is on it while water stands on the t
 
 - **Into the sink, with water:** all coloured, salted and sugared water of the labs.
 - **Into the waste bin:** strips of coffee filter, when they are dry or in a closed bag.
-- **Back into its box, out of the reach of small children:** the food colour, the film, the coins, the counters and the dice.
+- **Back into its box, out of the reach of small children:** the food colour, the film, the counters and the scissors.
 
 ## The pages that are only for reading {#sec:a3-supervised-pages}
 

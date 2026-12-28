@@ -1,0 +1,15 @@
+key: fenske1932
+type: article
+authors: [Merrell R. Fenske]
+title: "Fractionation of Straight-Run Pennsylvania Gasoline"
+journal: Industrial and Engineering Chemistry
+volume: 24
+issue: 5
+year: 1932
+pages: 482-485
+doi: 10.1021/ie50269a003
+url: https://doi.org/10.1021/ie50269a003
+open: false
+note: "Not opened. The title, the year and the pages come from the record of the open index OpenAlex. That the formula for the fewest stages goes back to this paper stands in the article Fenske equation of the English Wikipedia. The formula itself is derived in our chapter."
+uses:
+  T2/09: "The name and the year of the formula for the fewest stages."

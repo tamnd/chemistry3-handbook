@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.77pt" height="225.63pt" viewBox="0 0 374.77 225.63">
 <!-- figure p5-08-iodine-in-gas-and-liquid from figs/P5/p5-08-iodine-in-gas-and-liquid.py, function draw; fig:fcp-gas-liquid -->
-<metadata id="m3-figure">{"name": "p5-08-iodine-in-gas-and-liquid", "source": "figs/P5/p5-08-iodine-in-gas-and-liquid.py", "function": "draw", "labels": ["fig:fcp-gas-liquid"], "sha256": "0a0d36da465c966dc2871cdd8897b3f1e011bd37fd9b8bd833b05c017243ff1a", "kind": "spectrum", "alt": "The measured absorption of iodine vapour from 640 to 440 nanometres, a hill with many teeth, and over it a computed smooth hill without teeth, dashed. Both have their top near 530 nanometres. The smooth curve goes through the middle of the teeth, and to the right of 490 nanometres the measured curve lies higher."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-iodine-in-gas-and-liquid", "source": "figs/P5/p5-08-iodine-in-gas-and-liquid.py", "function": "draw", "labels": ["fig:fcp-gas-liquid"], "sha256": "972bd6df13a14da574728dfad458f5a5bb22c75770defa1f7a3b9b73541d8a9f", "kind": "spectrum", "alt": "The measured absorption of iodine vapour from 640 to 440 nanometres, a hill with many teeth, and over it a computed smooth hill without teeth, dashed. Both have their top near 530 nanometres. The smooth curve goes through the middle of the teeth, and to the right of 490 nanometres the measured curve lies higher."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

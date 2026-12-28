@@ -11,3 +11,4 @@ open: true
 note: "Read in part: the seven points of Table 2, the two ratios with their errors and Figure 4. CC BY 4.0."
 uses:
   M1/09: "The seven points of the data lab, and a ratio with an error as large as itself."
+  M1/99: "A number in the tables at the end of the volume."

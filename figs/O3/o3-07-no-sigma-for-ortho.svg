@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure o3-07-no-sigma-for-ortho from figs/O3/o3-07-no-sigma-for-ortho.py, function no_ortho; fig:ham-no-ortho -->
-<metadata id="m3-figure">{"name": "o3-07-no-sigma-for-ortho", "source": "figs/O3/o3-07-no-sigma-for-ortho.py", "function": "no_ortho", "labels": ["fig:ham-no-ortho"], "sha256": "2cc428d18f3976e4e0e67728f8c814ae75b8ad42e16927f32d147f203bbe978a", "kind": "structure", "alt": "Three flat nitrobenzoic acids with the atoms drawn in their real sizes. In para and in meta there is free room between the nitro group and the acid group. In ortho the circles of the two groups overlap, and the shared part is dark red."}</metadata>
+<metadata id="m3-figure">{"name": "o3-07-no-sigma-for-ortho", "source": "figs/O3/o3-07-no-sigma-for-ortho.py", "function": "no_ortho", "labels": ["fig:ham-no-ortho"], "sha256": "2761a534d98add4e35410269da771c5b5c1fd7565a1b4ba279858347adbd9b31", "kind": "structure", "alt": "Three flat nitrobenzoic acids with the atoms drawn in their real sizes. In para and in meta there is free room between the nitro group and the acid group. In ortho the circles of the two groups overlap, and the shared part is dark red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

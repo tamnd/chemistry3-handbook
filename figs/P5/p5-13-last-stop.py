@@ -33,7 +33,7 @@ def draw(c):
     say(c, 0.2, 6.95, "height, km")
     say(c, 8.5, 0.55, "what each layer adds", pos="left", size="footnotesize", color="mutedtext")
     say(c, 8.7, f(0, 15.5)[1], "few molecules, little light")
-    say(c, 8.7, f(0, best)[1], "the last stop: 7.3 km", color=BITE)
+    say(c, 8.7, f(0, best)[1], "most light: 7.3 km", color=BITE)
     say(c, 8.7, f(0, 10.4)[1], "about 9 km thick", color=COOL)
     say(c, 8.7, f(0, 1.2)[1], "little gets out from here")
     says(c, 13.2, 6.95, "calculated with the small model")

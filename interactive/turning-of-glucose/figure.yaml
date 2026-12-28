@@ -16,7 +16,7 @@ inputs:
     start: 0
 readout:
   - key: dial
-    label: {en: "The dial (specific rotation)", vi: "Số đọc trên mặt chia độ (độ quay cực riêng)"}
+    label: {en: "The dial (specific rotation)", vi: "Vòng chia độ (độ quay cực riêng)"}
     digits: 1
   - key: alpha
     label: {en: "α now", vi: "α lúc này"}
@@ -29,16 +29,16 @@ readout:
 say:
   still:
     en: "Computed for glucose in water at 20 °C. This mixture is already the one at the end, so the dial does not move. The molecules go on opening and closing."
-    vi: "Tính cho glucose trong nước ở 20 °C. Hỗn hợp này đã giống hỗn hợp lúc cuối, nên mặt chia độ đứng yên. Các phân tử vẫn tiếp tục mở và đóng vòng."
+    vi: "Tính cho glucose trong nước ở 20 °C. Hỗn hợp này đã giống hỗn hợp lúc cuối, nên vòng chia độ đứng yên. Các phân tử vẫn tiếp tục mở ra rồi khép lại."
   falls:
     en: "Computed for glucose in water at 20 °C. There is more α than at the end, so α turns into β faster than β into α, and the dial runs back."
-    vi: "Tính cho glucose trong nước ở 20 °C. Có nhiều α hơn lúc cuối, nên α chuyển thành β nhanh hơn chiều ngược lại, và số đọc giảm dần."
+    vi: "Tính cho glucose trong nước ở 20 °C. Có nhiều α hơn lúc cuối, nên α thành β nhanh hơn β thành α, và vòng chia độ chạy ngược."
   climbs:
     en: "Computed for glucose in water at 20 °C. There is less α than at the end, so β turns into α faster than α into β, and the dial climbs."
-    vi: "Tính cho glucose trong nước ở 20 °C. Có ít α hơn lúc cuối, nên β chuyển thành α nhanh hơn chiều ngược lại, và số đọc tăng dần."
+    vi: "Tính cho glucose trong nước ở 20 °C. Có ít α hơn lúc cuối, nên β thành α nhanh hơn α thành β, và vòng chia độ leo lên."
   end:
     en: "Computed for glucose in water at 20 °C. The dial is within half a degree of its end, and nobody can tell any more what went into the glass."
-    vi: "Tính cho glucose trong nước ở 20 °C. Số đọc chỉ còn cách giá trị cuối chưa đến nửa độ, và không ai biết được nữa lúc đầu đã cho dạng nào vào cốc."
+    vi: "Tính cho glucose trong nước ở 20 °C. Vòng chia độ còn cách điểm cuối chưa đến nửa độ, và không ai nói được nữa lúc đầu đã cho dạng nào vào cốc."
 # By hand: x = 34.0/93.5 + (x0 - 34.0/93.5) e^(-0.0146 t), and the dial is 18.7 + 93.5 x.
 checks:
   - in: {start: 100, time: 0}

@@ -1,0 +1,13 @@
+key: lienhard2024
+type: book
+authors: [John H. Lienhard IV, John H. Lienhard V]
+title: "A Heat Transfer Textbook"
+edition: 6
+publisher: Phlogiston Press
+year: 2024
+url: https://ahtt.mit.edu
+accessed: 2026-12-25
+open: true
+note: "Free to read, with copyright, so only facts are taken. Table 1.1 with values of the heat transfer coefficient, the correlations for a pipe with their errors, the thin layer at a wall, the theory of the wet cloth, and the limits of the analogy."
+uses:
+  T2/05: "Values of the heat transfer coefficient for one water and for air, the correlation for a smooth pipe and its spread, and the limits of the analogy of the three fluxes."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e2-11-chain-ladder from figs/E2/e2-11-graphs.py, function chain; fig:pop-chain-ladder -->
-<metadata id="m3-figure">{"name": "e2-11-chain-ladder", "source": "figs/E2/e2-11-graphs.py", "function": "chain", "labels": ["fig:pop-chain-ladder"], "sha256": "75b62d8257c4836437c8d84b5da823f46b6f71679e4449d523af1b1bc5f95619", "kind": "graph", "alt": "A scale of powers of ten from 0.01 to 100 parts in a million. A filled dot for the plankton at 0.04 and one for the gull at 75. A line rises between them by four equal steps, with three open rings at 0.26, 1.7 and 11. Each step is marked times 6.6."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-chain-ladder", "source": "figs/E2/e2-11-graphs.py", "function": "chain", "labels": ["fig:pop-chain-ladder"], "sha256": "b4e9efc6d941993a90b5f07f7642b3a4967cad3a85b82fb23575d7a3ced48141", "kind": "graph", "alt": "A scale of powers of ten from 0.01 to 100 parts in a million. A filled dot for the plankton at 0.04 and one for the gull at 75. A line rises between them by four equal steps, with three open rings at 0.26, 1.7 and 11. Each step is marked times 6.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

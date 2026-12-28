@@ -1,0 +1,13 @@
+key: untergasser2023
+type: article
+authors: ["Andreas Untergasser", "Jan Hellemans", "Michael W. Pfaffl", "Jan M. Ruijter", "Maurice J. B. van den Hoff", "and others"]
+title: "Disclosing quantitative RT-PCR raw data during manuscript submission: a call for action"
+journal: "Molecular Oncology"
+volume: "17"
+year: 2023
+pages: "713-717"
+doi: 10.1002/1878-0261.13418
+open: true
+note: "Only the abstract was read. CC BY 4.0."
+uses:
+  B3/12: "The call to publish the curves and not only the crossing points."

@@ -24,7 +24,7 @@ For the box of Chapter 4 with 500 slits in a millimetre and 300 mm from the film
 | --- | --: | --: | --: |
 | mercury, blue | 435.83 | 67.0 | 6.2 |
 | mercury, green | 546.07 | 85.2 | 5.9 |
-| mercury, yellow | 576.96 | 90.4 | 5.8 |
+| mercury, yellow | 576.96 | 90.4 | 5.9 |
 | mercury, yellow | 579.07 | 90.8 | 5.8 |
 | sodium, yellow | 589.3 | 92.5 | 5.8 |
 
@@ -79,7 +79,7 @@ Atoms in the upper level for one atom in the lower level, computed from the rule
 
 ## Four standards on one column {#sec:a3-table-furan}
 
-Four solutions of one furan, each injected once. We read the numbers from the open files of a group in Aachen [@fischer2023]. The plates are computed from the time and the width (@sec:clm-ten).
+Four solutions of one furan, each injected once. (Why nobody takes such a substance lightly stands in @sec:clm-when.) We read the numbers from the open files of a group in Aachen [@fischer2023]. The plates are computed from the time and the width (@sec:clm-ten).
 
 | Concentration in mg/mL | 0.10 | 0.25 | 0.50 | 1.00 |
 | --- | --: | --: | --: | --: |

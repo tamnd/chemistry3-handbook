@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure a3-03-summary-two-lines from figs/A3/a3-03-mistakes.py, function two; fig:det-summary -->
-<metadata id="m3-figure">{"name": "a3-03-summary-two-lines", "source": "figs/A3/a3-03-mistakes.py", "function": "two", "labels": ["fig:det-summary"], "sha256": "c8179fe6e38c521ae965be62068aa3c735aa839e515c9fd846c57c4dac0e1a5a", "kind": "graph", "alt": "Two bell curves of the same width, a grey one for the blanks at 40 counts and a blue one for a sample at the detection limit at 46.6 counts. The critical level stands at 43.3 between them. A hatched tail of the grey one lies above it, a dotted tail of the blue one below it, 5 percent each."}</metadata>
+<metadata id="m3-figure">{"name": "a3-03-summary-two-lines", "source": "figs/A3/a3-03-mistakes.py", "function": "two", "labels": ["fig:det-summary"], "sha256": "28b6c72df4d4a4aa300497082d76bad170cada15a6470e628b61e2aed0498e09", "kind": "graph", "alt": "Two bell curves of the same width, a grey one for the blanks at 40 counts and a blue one for a sample at the detection limit at 46.6 counts. The critical level stands at 43.3 between them. A hatched tail of the grey one lies above it, a dotted tail of the blue one below it, 5 percent each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

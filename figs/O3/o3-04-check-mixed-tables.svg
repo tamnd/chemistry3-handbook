@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure o3-04-check-mixed-tables from figs/O3/o3-04-check-mixed-tables.py, function notes; fig:sup-check-mixed -->
-<metadata id="m3-figure">{"name": "o3-04-check-mixed-tables", "source": "figs/O3/o3-04-check-mixed-tables.py", "function": "notes", "labels": ["fig:sup-check-mixed"], "sha256": "0fb5f306abe62f25d535676715c13693e35c7fd1d5cb6ed3204d8a11fba50c38", "kind": "graph", "alt": "Four notes. A: phenol with acetate in DMSO, lg K = 12.6 - 18.0. B: phenol with methoxide in DMSO, lg K = 29.0 - 10.0. C: acetic acid with phenoxide in water, lg K = 10.0 - 4.8. D: benzenethiol with acetate in DMSO, lg K = 4.8 - 10.3."}</metadata>
+<metadata id="m3-figure">{"name": "o3-04-check-mixed-tables", "source": "figs/O3/o3-04-check-mixed-tables.py", "function": "notes", "labels": ["fig:sup-check-mixed"], "sha256": "3116dd18d674eea722d69cb8fc985e05030a016e9a8901c8cee171fdeeb03b22", "kind": "graph", "alt": "Four notes. A: phenol with acetate in DMSO, lg K = 12.6 - 18.0. B: phenol with methoxide in DMSO, lg K = 29.0 - 10.0. C: acetic acid with phenoxide in water, lg K = 10.0 - 4.8. D: benzenethiol with acetate in DMSO, lg K = 4.8 - 10.3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

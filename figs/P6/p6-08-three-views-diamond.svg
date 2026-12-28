@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure p6-08-three-views-diamond from figs/P6/p6-08-three-views-diamond.py, function f; fig:qui-three-views -->
-<metadata id="m3-figure">{"name": "p6-08-three-views-diamond", "source": "figs/P6/p6-08-three-views-diamond.py", "function": "f", "labels": ["fig:qui-three-views"], "sha256": "4706a06f41d9348f1e2da283798d28d3df81798c49beece1af5a6666864e7829", "kind": "three-views", "alt": "Left: a cut stone from the side. Middle: rows of carbon atoms joined by short springs, each to its neighbours. Right: a ladder with four wide steps, and the energy kT, which is less than a quarter of the first step."}</metadata>
+<metadata id="m3-figure">{"name": "p6-08-three-views-diamond", "source": "figs/P6/p6-08-three-views-diamond.py", "function": "f", "labels": ["fig:qui-three-views"], "sha256": "4e37e373c993f638e22bd6a1682b5492b91a31639527bdfdd4831c17947d617e", "kind": "three-views", "alt": "Left: a cut stone from the side. Middle: rows of carbon atoms joined by short springs, each to its neighbours. Right: a ladder with four wide steps, and the energy kT, which is less than a quarter of the first step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

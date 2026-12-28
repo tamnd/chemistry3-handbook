@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure a3-02-electrons-in-a-warm-wire from figs/A3/a3-02-things.py, function wire; fig:noi-warm-wire -->
-<metadata id="m3-figure">{"name": "a3-02-electrons-in-a-warm-wire", "source": "figs/A3/a3-02-things.py", "function": "wire", "labels": ["fig:noi-warm-wire"], "sha256": "bc835000e248fa4a6a8fd7782e52c4ae43d25169c81f4381b29b698282937d24", "kind": "particles", "alt": "The same bar twice, each divided by a thin line in its middle, with 24 small dots in it at places of chance. At the first moment 14 are in the left half and 10 in the right half, and the left end is marked minus and the right end plus. At the second moment 9 are left and 15 right, and the signs are the other way round."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-electrons-in-a-warm-wire", "source": "figs/A3/a3-02-things.py", "function": "wire", "labels": ["fig:noi-warm-wire"], "sha256": "d29792cac40d09e7310cc24c90cf7f0dc4ee6a6c1e1d455939daa6cd6916092b", "kind": "particles", "alt": "The same bar twice, each divided by a thin line in its middle, with 24 small dots in it at places of chance. At the first moment 14 are in the left half and 10 in the right half, and the left end is marked minus and the right end plus. At the second moment 9 are left and 15 right, and the signs are the other way round."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
