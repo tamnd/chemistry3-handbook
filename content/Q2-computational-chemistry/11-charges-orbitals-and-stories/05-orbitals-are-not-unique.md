@@ -58,27 +58,17 @@ Look at what has happened. When you turn, you do not lose the difference of the 
 
 ## The highest level and the first electron {#sec:chg-highest}
 
-Hartree-Fock has a bridge from the levels to a measurement: the highest filled level, with the sign turned, is about the price of the first electron (Q1, @law:scf-koopmans). Does the bridge hold for B3LYP too? @fig:chg-highest tests both with ten molecules. (We have them in a file, and this volume gives no way to make or use them. As gases, carbon monoxide kills and has no smell, ammonia burns the eyes and the lungs, and hydrogen, methane, ethyne and ethene catch fire easily [@epaco2026; @njammonia2016; @pubchem2026].)
+Hartree-Fock has a bridge from the levels to a measurement: the highest filled level, with the sign turned, is about the price of the first electron (Q1, @law:scf-koopmans). For water in the set STO-3G the level is at −10.64 eV, and the measured price is 12.62 eV [@linstrom2026]. The sign and the order of size are right, and 2 eV are missing. B3LYP prints levels as well. But the law was worked out for Hartree-Fock, so for B3LYP the bridge needs a test of its own.
 
-::: figure fig:chg-highest {fig=q2-11-highest-level-and-electron-out width=1}
-The highest filled level with its sign turned, against the measured price of the first electron [@linstrom2026], for ten molecules in the set def2-TZVP. Grey: Hartree-Fock. Blue: B3LYP. On the line the two are equal.
+::: remark rem:chg-levels-to-come (Numbers that are still to come)
+Our runs for the levels of ten small molecules, by Hartree-Fock and by B3LYP in one good set, have not ended yet. The same is true for the first excited states of water, ethene and formaldehyde. When they have ended, this section will test the bridge for both methods, and it will put the gap beside the light. Until then you find no number of ours for them. We leave the places open and put nothing into them.
 :::
 
-@@highesttext@@
-
-For formaldehyde we took 10.88 eV. The tables also have a "vertical" value of 10.1 eV, which is lower than the first line. A vertical price cannot be lower than that, so we left it out and say so here.
-
-So "the HOMO of this molecule lies at −7 eV" is a sentence that needs a method next to it. With another method it is some eV away, and nothing in the molecule has changed.
+So "the HOMO of this molecule lies at −7 eV" is a sentence that needs a method next to it. Another method prints another number, and nothing in the molecule has changed.
 
 ## The gap is not a colour {#sec:chg-gap}
 
-Often you read that a molecule absorbs light of the energy of its gap, the distance from the highest filled level to the lowest empty one. @fig:chg-gap puts the two side by side.
-
-::: figure fig:chg-gap {fig=q2-11-gap-is-no-colour width=1}
-The gap of the levels by Hartree-Fock and by B3LYP, and the first excited state by the response of the B3LYP cloud. All in def2-TZVP. For ethene also the strongest band of the measured spectrum [@clark2023].
-:::
-
-@@gaptext@@
+Often you read that a molecule absorbs light of the energy of its gap, the distance from the highest filled level to the lowest empty one. The light is a measured thing. Ethene has its strongest band at 171 nm [@clark2023], and one photon of this light has 7.25 eV. The gap comes from two levels of a program, and it moves when you change the method.
 
 Why can the gap not be the colour? Light does not take an electron away and give the molecule another one. It lifts one, and the hole that this electron leaves pulls on it. A gap of Hartree-Fock knows nothing about the hole. You have met this warning in Q1 (@sec:scf-levels-do-not-add-up). How to compute light correctly is a chapter of its own in Volume Q3.
 
@@ -98,18 +88,16 @@ You need not give up the words. Charges and orbitals are short ways to say long 
 Poor sentences, and what to write in their place.
 :::
 
-The recipe is always the same. Say what was computed, by which rule, with which method and set. Compare only what was made by one rule. And if there is a measurable number behind the story, give this number too. "The oxygen atom of methanol is negative" is a story. "The dipole moment points from the oxygen atom to the side of the hydrogen atoms, and it is 1.67 D" is a fact.
+The recipe is always the same. Say what was computed, by which rule, with which method and set. Compare only what was made by one rule. And if there is a measurable number behind the story, give this number too. "The oxygen atom of water is negative" is a story. "The dipole moment points from the oxygen atom to the side of the hydrogen atoms, and it is 1.86 D" is a fact.
 
 ## How far to trust it {#sec:chg-trust}
 
-@fig:chg-trust sorts the numbers of this chapter.
+Sort the numbers of this chapter into two heaps.
 
-::: figure fig:chg-trust {fig=q2-11-how-far-to-trust width=1}
-What can be measured, and how well our runs get it. The lower part has no column for the error, because there is nothing to compare with.
-:::
+*What a measurement can judge.* The dipole moment of water is 0.19 D too small in STO-3G and 0.23 D too large in 6-31G*. Both sets are too small for this number. The levels of water in Hartree-Fock/STO-3G lie 2 to 2.5 eV away from the measured lines. And the maps of the cloud and of the orbitals come from this smallest set. They show the idea, and no more.
 
-@@trusttext@@
+*What nothing can judge.* The charge of the oxygen atom in water went from −0.23 to −0.79 with five rules and two sets.
 
 For the charges there is no error to print, since there is no reference. A paper that calls one rule "more accurate" than another must mean something else: a better potential, less change with the set, or a better fit to some trend. Ask which.
 
-What have others found with more molecules? Jorge Vega Martín and co-authors compared six rules for 37 molecules in 2026 [@vegamartin2026]. We read the paper in part. They call their test illustrative, and they used one functional of the simple kind. In their tables the charges from a fit give good dipole moments, but the carbon atoms get charges over a wide range. In propane the middle carbon atom comes out at +0.20 and the outer ones at −0.40 $e$. Between two sets of functions Löwdin's rule moved most, then the fit and Mulliken's rule. This agrees with our small table in some points and not in others. @@agreetext@@
+What have others found with more molecules? Jorge Vega Martín and co-authors compared six rules for 37 molecules in 2026 [@vegamartin2026]. We read the paper in part. They call their test illustrative, and they used one functional of the simple kind. In their tables the charges from a fit give good dipole moments, but the carbon atoms get charges over a wide range. In propane the middle carbon atom comes out at +0.20 and the outer ones at −0.40 $e$. Between two sets of functions Löwdin's rule moved most, then the fit and Mulliken's rule. Our two runs for water agree in one point: Löwdin's rule moves a lot. In our runs Mulliken's rule moves even more. But our smaller set is smaller than any that you would use for work, and one molecule is not 37.

@@ -8,4 +8,4 @@ accessed: 2026-12-28
 open: true
 note: "The measured dipole moments of our molecules: CO 0.112, water 1.857, ammonia 1.476, formaldehyde 2.332, methanol 1.672, dimethyl ether 1.302, acetone 2.880, propane 0.084 D, butane 0 for the anti and 0.090 D for the gauche shape."
 uses:
-  Q2/11: "The measured dipole moments of ten small molecules, 0 to 2.88 D."
+  Q2/11: "The measured dipole moments of water, methanol, formaldehyde and propane."

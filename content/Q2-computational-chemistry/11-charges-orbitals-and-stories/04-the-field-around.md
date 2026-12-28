@@ -29,39 +29,29 @@ $$ V = 1389.4\left(\frac{-0.658}{3.00} + \frac{2\cdot0.329}{3.67}\right) = -55.6
 *Check.* The two sides are nearly mirror images, as for one arrow. And the numbers are small beside a single charge of $1\,e$, which gives 463 kJ/mol at this distance. The plus and the minus of a neutral molecule nearly cancel, and only the rest is felt outside.
 :::
 
-A picture on paper needs a surface on which the colour can be painted. Usually it is the place where the density has a small value, such as 0.001 electrons per cubic bohr. We call it a *wall*. For a molecule in a gas it lies about where a neighbour is held up.
+A picture on paper needs a surface on which the colour can be painted. Usually it is the place where the density has a small value, such as 0.001 electrons per cubic bohr. We call it a *wall*. For a molecule in a gas it lies about where a neighbour is held up. Red is a low potential on most pictures, and blue is a high one.
 
-::: figure fig:chg-wall {fig=q2-11-colour-on-the-wall width=1}
-The potential on the wall of water, methanol and formaldehyde, B3LYP/def2-TZVP. The wall is where the density is 0.001 atomic units. All three have the same scale, in kJ/mol for a charge of $+1\,e$.
+::: remark rem:chg-walls-to-come (Numbers that are still to come)
+Our runs for the potential on the walls of water, methanol and formaldehyde have not ended yet. When they have, this section will show the three walls with one scale, and the wall of water at two densities. Until then you find no number of ours for them. We leave the places open and put nothing into them. The picture that follows comes from the three points of water, by the formula of the last example.
 :::
-
-@fig:chg-wall has three molecules with one scale. @@walltext@@
 
 ## Two choices behind each picture {#sec:chg-two-choices}
 
-The potential belongs to nature. The picture has two choices in it. The first is the scale. @fig:chg-scale has the same molecule three times, with the same data. On the left nothing seems to happen. On the right the molecule looks like a battery.
+The potential belongs to nature. The picture has two choices in it. The first is the scale. @fig:chg-scale has the same three points three times, with the same numbers. On the left hardly anything seems to happen. On the right the molecule looks like a battery.
 
-::: figure fig:chg-scale {fig=q2-11-scale-changes-the-story width=1}
-One molecule, one calculation, three scales. Only the numbers beside the colours tell you that the pictures agree.
+::: figure fig:chg-scale {fig=q2-11-one-potential-three-scales width=1}
+The potential around water from the three point charges of @ex:chg-water-from-three, in the plane of the atoms, with three scales. The white balls have the sizes of the atoms, and we left out what is inside them. Only the numbers under the colours tell you that the pictures agree.
 :::
 
 Many pictures in papers have no scale at all, or each molecule has a scale of its own. Then a red place in one picture and a red place in the other say nothing about each other.
 
-The second choice is the wall. Further out all potentials get weaker. Go in, and they grow (@fig:chg-two-walls). @@twowalls@@
-
-::: figure fig:chg-two-walls {fig=q2-11-wall-changes-the-colour width=1}
-Water with the same scale on two walls, at densities of 0.002 and 0.001 atomic units.
-:::
+The second choice is the wall. Further out all potentials get weaker. Go in, and they grow. For the three points of water you had −56 kJ/mol at 300 pm on the side of the lone pairs. At 400 pm the same formula gives −32 kJ/mol. So a picture on a wide wall looks paler than one on a narrow wall, and the molecule is the same.
 
 So a picture needs four names: the method, the set, the wall and the scale. If one is missing, look at the shape and do not read the colours.
 
 ## What a red place tells {#sec:chg-red-place}
 
-@fig:chg-partner shows two water molecules that meet. The hydrogen atom of one, a blue place, turns to the red side of the other. Here the picture works well. From far away the potential is nearly all that a neighbour feels, so it tells how the two turn to each other when they come.
-
-::: figure fig:chg-partner {fig=q2-11-where-a-partner-comes width=1}
-Two water molecules. Left: far apart, the colours show how they turn. Right: near each other, where the two walls touch. There the push of the clouds sets the distance, and no colour shows it.
-:::
+Let two water molecules meet. The hydrogen atom of one, a blue place, turns to the red side of the other. Here the picture works well. From far away the potential is nearly all that a neighbour feels, so it tells how the two turn to each other when they come.
 
 And here is what the colours leave out.
 
@@ -71,14 +61,3 @@ And here is what the colours leave out.
 
 So the honest sentence is: "A positive partner will first be drawn to this side." The sentence "it reacts here" needs a calculation of the way, or an experiment.
 
-::: check chk:chg-read-colours
-@fig:chg-check-colours has two molecules, each with its own scale.
-
-1. Which molecule has the place with the lowest potential?
-2. A sodium ion comes near each of them. To which place does it turn?
-3. What does the picture say about the speed of a reaction at these places?
-:::
-
-::: figure fig:chg-check-colours {fig=q2-11-check-read-the-colours width=1}
-Two molecules and two scales. B3LYP/def2-TZVP, wall at 0.001 atomic units.
-:::

@@ -4,11 +4,7 @@ title: Five ways to cut
 
 Two people share a flat, and one bill comes for the light. Who pays how much? They can split it in halves. They can count the lamps in each room. Or somebody sits outside and watches the windows. All three ways add up to the bill. A cloud of electrons can be shared in the same three ways: by the functions that built it, by the room, or by what an outsider feels.
 
-::: figure fig:chg-five-cuts {fig=q2-11-one-cloud-five-cuts width=1}
-One cloud and five cuts, drawn for methanol. The first three rules count functions, the fourth cuts the room, and the fifth looks from outside. The numbers are the charges of the oxygen atom, B3LYP/def2-TZVP.
-:::
-
-@fig:chg-five-cuts shows the five rules of this chapter. In each of them the electrons of the atom are counted and taken from the charge of its nucleus. What is left is an **atomic charge**. The rules differ only in how they count.
+This chapter has five rules. The first three count functions, the fourth cuts the room, and the fifth looks from outside. In each of them the electrons of the atom are counted and taken from the charge of its nucleus. What is left is an **atomic charge**. The rules differ only in how they count.
 
 ## Halves of the overlap {#sec:chg-halves}
 
@@ -39,11 +35,7 @@ $$ q_\mathrm A = Z_\mathrm A - \sum_{\mu\,\text{at A}}(\mathsf{PS})_{\mu\mu}. $$
 
 Why halves? Look at the coefficients. Atom 2 has nearly twice as much of the orbital as atom 1, and it still gets only half of the overlap. Nothing in nature says that this is right or wrong. It is a rule.
 
-The rule has a weak place, and @fig:chg-wide shows it. It asks where the *centre* of a function is, and not where the function is large. A set with wide functions has some on carbon that reach far over the oxygen atom. If the program uses one of them to describe the cloud *at oxygen*, the electrons are booked on carbon.
-
-::: figure fig:chg-wide {fig=q2-11-wide-function-reaches-over width=1}
-A wide function whose centre is the carbon atom, and the density of the free oxygen atom at its own place. Where the two lie over each other, the first rule books the electrons on carbon.
-:::
+The rule has a weak place. It asks where the *centre* of a function is, and not where the function is large. A set with wide functions has some on carbon that reach far over the oxygen atom. If the program uses one of them to describe the cloud *at oxygen*, the electrons are booked on carbon.
 
 Drive this to the end. Take water, and put *all* functions on the oxygen atom, a large number of them. With enough functions you can describe any cloud from one centre. The energy is fine, the density is fine, the dipole moment is fine. And the rule gives each hydrogen atom the charge +1, for there is no function on it that could hold an electron.
 
@@ -65,25 +57,17 @@ The rule needs an answer to one question that the others do not have: what does 
 
 Forget the functions now, and look at the cloud. At some place near the bond the density is 0.30 electrons per unit of volume. Whom does it belong to? Fred Hirshfeld asked in 1977 what the *free* atoms would have there [@hirshfeld1977]. If the free carbon atom would have 0.05 at this place and the free oxygen atom 0.15, then oxygen gets three quarters of what is there in the molecule, and carbon one quarter. It is the way in which a firm pays its owners: by the shares that they brought in. Later papers call rules of this kind the rules of the stockholders [@manz2020].
 
-::: figure fig:chg-weights {fig=q2-11-cut-by-free-atoms width=1}
-The part of the density that each atom gets, along the line through carbon and oxygen of methanol. The free atoms are round and come from Hartree-Fock/def2-TZVP.
-:::
-
-@fig:chg-weights shows that the border is soft. Near a nucleus everything belongs to it. In the middle both have a part. The rule does not care which functions made the cloud. This is a good thing when you change the set. But it starts from free, neutral atoms, so its charges come out small. Another study counted about 2000 molecules with 26 rules. This rule gave the smallest charges of all, and the largest came from a rule that cuts through the low places of the density. Between the two lay a factor of nearly five [@manz2020].
+So the border is soft. Near a nucleus nearly everything belongs to it. In the middle both have a part. The rule does not care which functions made the cloud. This is a good thing when you change the set. But it starts from free, neutral atoms, so its charges come out small. Another study counted about 2000 molecules with 26 rules. This rule gave the smallest charges of all, and the largest came from a rule that cuts through the low places of the density. Between the two lay a factor of nearly five [@manz2020].
 
 ## Ask from outside {#sec:chg-field}
 
 The last rule does not look at the electrons at all. Suppose you want to know what a neighbour feels. A neighbour is outside, and there the molecule makes an electric potential. So take some hundred points around the molecule, compute the true potential of nuclei and cloud at each of them, and then look for point charges on the atoms that make nearly the same potential (@fig:chg-fit). U. Chandra Singh and Peter Kollman published such a rule in 1984 [@singhkollman1984].
 
 ::: figure fig:chg-fit {fig=q2-11-fit-from-outside width=1}
-The points around methanol at which the potential is matched. They lie on four walls, from 1.4 to 2.0 times the size of the atoms. The points in front are left out in the drawing.
+The points around water at which the potential is matched. They lie on four walls, from 1.4 to 2.0 times the size of the atoms. The points in front are left out in the drawing.
 :::
 
-This rule answers a clear question, and one can say how good the answer is: how far is the potential of the charges from the true one? But it has a blind spot. An atom deep inside the molecule is far from every point, and its neighbours lie in between (@fig:chg-buried). You can add charge to it and take the same amount from the atoms around it, and outside nearly nothing changes. The fit still gives a number for it, with four digits. @@buriedtext@@
-
-::: figure fig:chg-buried {fig=q2-11-buried-atom-is-blind width=1}
-Propane, computed with B3LYP/def2-TZVP. The bars show by how much the misfit of the potential grows when the charge of one atom is moved by 0.1 $e$ and all others may follow. A short bar means that the fit hardly sees the atom.
-:::
+This rule answers a clear question, and one can say how good the answer is: how far is the potential of the charges from the true one? But it has a blind spot. An atom deep inside the molecule is far from every point, and its neighbours lie in between. You can add charge to it and take the same amount from the atoms around it, and outside nearly nothing changes. The fit still gives a number for it, with four digits. In @exr:chg-blind-fit you work out how blind it is, for the carbon atom of methane. For water the fit sees well: move the charge of oxygen by 0.1 $e$, let the hydrogen atoms follow, and the misfit grows from 6.1 to 9.8 kJ/mol (B3LYP/6-31G*).
 
 For water you need no program for such a fit. Three atoms, two of them alike, and the sum is zero: one number is free, and the dipole moment fixes it.
 

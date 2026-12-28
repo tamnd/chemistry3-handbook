@@ -2,67 +2,53 @@
 title: What happens when the set grows
 ---
 
-Chapter 3 taught you a good habit: when you doubt a number, take a larger set and look whether it moves. For an energy this works. The numbers climb down a ladder, and the steps get smaller. Let us do the same with the charge of the oxygen atom in methanol.
+Chapter 3 taught you a good habit: when you doubt a number, take a larger set and look whether it moves. For an energy this works. The numbers climb down a ladder, and the steps get smaller. Let us begin the same with the charge of the oxygen atom in water.
 
-## Four sets, five lines {#sec:chg-four-sets}
+## Two sets, five lines {#sec:chg-two-sets}
 
-@fig:chg-set has four sets in a row, from STO-3G with @@nsto@@ functions to aug-cc-pVTZ with @@naug@@. The shape of the molecule is the same in all runs.
+@fig:chg-set has two sets, STO-3G with 7 functions and 6-31G* with 18. The shape of the molecule is the same in both runs.
 
 ::: figure fig:chg-set {fig=q2-11-charges-against-the-set width=1}
-The charge of the oxygen atom in methanol by five rules and four sets, all with B3LYP at the minimum of B3LYP/6-31G*. A line that is flat on the right has a limit.
+The charge of the oxygen atom in water by five rules and two sets, both with B3LYP at the minimum of B3LYP/6-31G*. Two points are a beginning. They do not show whether a line has a limit.
 :::
 
-@@settext@@
+All five lines go down, but not side by side. The two rules that count every function of the set, Mulliken's and Löwdin's, fall most. Hirshfeld's rule, which looks only at the cloud, falls least. The lines even cross: in the small set the fit to the field gives the most negative oxygen atom, and in the larger one Mulliken's rule does.
 
-::: example ex:chg-five-rules (One atom in twenty numbers)
-*Methanol, the charge of oxygen in units of $e$, B3LYP.*
+::: example ex:chg-five-rules (One atom in ten numbers)
+*Water, the charge of oxygen in units of $e$, B3LYP.*
 
-@@tablefive@@
+| Rule | STO-3G | 6-31G* | change |
+| ------------ | ---: | ---: | ---: |
+| Mulliken | −0.36 | −0.79 | −0.44 |
+| Löwdin | −0.25 | −0.62 | −0.37 |
+| intrinsic | −0.46 | −0.68 | −0.21 |
+| Hirshfeld | −0.23 | −0.34 | −0.12 |
+| field | −0.58 | −0.75 | −0.17 |
 
-*Read a column.* @@colread@@
+*Read a column.* With one cloud the answers lie 0.36 apart in STO-3G and 0.45 apart in 6-31G*. This is what the rule does.
 
-*Read a line.* @@lineread@@
+*Read a line.* With one rule the answer moves by 0.12 to 0.44. This is what the set does. The changes were worked out before rounding.
 :::
 
-What goes on in the restless lines? Think of the last step. The set aug-cc-pVTZ adds wide functions to each atom. Their centres are at the nuclei, but most of their volume is over the neighbours (@fig:chg-wide). The energy hardly changes, because the cloud was good before. But now there are many ways to write *the same cloud*, some with more functions of carbon and some with more functions of oxygen. The program takes the one that has the lowest energy by a hair. Mulliken's rule reads this hair as if it were chemistry.
+So the prediction from the start has a first answer. From 7 to 18 functions the five rules did not come closer. A larger set makes the *cloud* better. It does not make the *rules* agree, for they answer different questions.
 
-So the prediction from the start has its answer. A larger set makes the *cloud* better. It does not make every *rule* better. A rule that counts functions gets worse when the functions no longer belong to one atom.
-
-## The dipole moment stands still {#sec:chg-dipole-still}
-
-@fig:chg-dipole-set has the dipole moment of the cloud for the same four runs.
-
-::: figure fig:chg-dipole-set {fig=q2-11-dipole-hardly-moves width=1}
-The dipole moment of methanol, water and formaldehyde from the cloud (@eq:chg-dipole), over the same four sets. Open circles: computed with B3LYP. Filled circles: measured [@cccbdbdipoles2022].
+::: remark rem:chg-sets-to-come (Numbers that are still to come)
+Our runs for water in the larger sets def2-TZVP and aug-cc-pVTZ have not ended yet, and neither have those for methanol and formaldehyde. When they have, this section will show which of the five lines become flat. Until then you find no number of ours for them. We leave the places open and put nothing into them.
 :::
 
-@@dipsettext@@
+You can still think ahead. The set aug-cc-pVTZ adds wide functions to each atom. Their centres are at the nuclei, but most of their volume is over the neighbours. Now there are many ways to write nearly *the same cloud*, some with more functions of hydrogen and some with more functions of oxygen. The program takes the one with the lowest energy, by a hair. A rule that counts functions reads this hair as if it were chemistry. The end of this road is the case of Section 2, with all functions on one atom.
 
-In @fig:chg-watch you can go up the ladder yourself and look at both things at once. Watch the molecule, not the numbers. The atoms do not move, and the cloud does not change in a way that you could see. Only the labels jump.
+## The dipole moment has a judge {#sec:chg-dipole-judge}
 
-::: figure fig:chg-watch {fig=q2-11-add-functions-watch-charges width=1 interactive=add-functions-watch-charges}
-Step up the sets and choose a rule. The numbers at the atoms of methanol are the charges, and the arrow is the dipole moment of the cloud. B3LYP, the shape is the same in all steps.
-:::
+The dipole moment of the same two clouds moves too, from 1.66 to 2.09 D. So a part of what the charges did is no trick of the counting. In the larger set the cloud leans further to oxygen.
 
-::: check chk:chg-which-line
-@fig:chg-check-lines has the carbon atom of formaldehyde in the same four sets, for three rules, without names. Which line is the rule of Mulliken? What did you look for?
-:::
-
-::: figure fig:chg-check-lines {fig=q2-11-check-which-line-is-mulliken width=1}
-Three rules for one atom, B3LYP. The names are missing.
-:::
+But for the dipole moment you know where the road has to end. The measured value is 1.86 D [@cccbdbdipoles2022]. The small set stands 0.19 D below it, and the larger one 0.23 D above it. You can say of each run how wrong it is. For the charge of the oxygen atom you have −0.36 and −0.79 by one rule, and no instrument that tells which of them is nearer to anything. This is the difference between the two boxes of @fig:chg-boxes.
 
 ## A test for charges {#sec:chg-test}
 
-For a charge there is no measured value. But there is one for the dipole moment, and charges make one too. You put them at the places of the nuclei and add up. In @fig:chg-from-charges you see how near each rule comes to the dipole moment of its own cloud.
+For a charge there is no measured value. But charges make a dipole moment too. You put them at the places of the nuclei and add up. Then you can compare the result with the dipole moment of the cloud from which the charges were cut. In @lab:chg-dipole-by-three you do this for water. With Hirshfeld's rule and 6-31G* the charges make 0.99 D, and the cloud has 2.09 D.
 
-::: figure fig:chg-from-charges {fig=q2-11-dipole-from-charges width=1}
-The dipole moment from the charges of each rule against the one of the cloud, for six molecules, B3LYP/def2-TZVP. On the line the two agree.
-:::
-
-@@fromcharges@@
-
-Is a rule bad, if its charges miss the dipole moment? Not by this test. Charges on the nuclei are one part of the story. The cloud around a single atom can also lean to one side, as it does at the lone pairs of oxygen. The atom then has a small arrow of its own. The rules that cut the room can compute these arrows. Thomas Manz did so for water [@manz2020]. With the charges of Hirshfeld's rule the dipole moment comes out 56 % too small. Add the small arrows of the three atoms, and the error is zero, as it must be: then nothing of the cloud is left out.
+Is a rule bad, if its charges miss the dipole moment? Not by this test. Charges on the nuclei are one part of the story. The cloud around a single atom can also lean to one side, as it does at the lone pairs of oxygen. The atom then has a small arrow of its own. The rules that cut the room can compute these arrows. Thomas Manz did so for water [@manz2020]. With the charges of Hirshfeld's rule the dipole moment comes out 56 % too small, near to the 53 % of our run. Add the small arrows of the three atoms, and the error is zero, as it must be: then nothing of the cloud is left out.
 
 So choose by the use. A force field has no arrows on its atoms, only charges. For it the charges must do all the work by themselves, and a rule that fits the potential is the natural one. A chemist who wants to compare two carbon atoms needs a rule that stays calm, and may forget the dipole moment.
 

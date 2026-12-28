@@ -6,15 +6,51 @@ All numbers of the chapter are computed here or in the figure, and an `assert` c
 
 from functools import lru_cache
 
-from _q2_09 import (BACK, FIELD, FILL, FULL, GRADIENT, GREY, HF, HYBRID, MARK, MEASURED, SMALL, WARN, arrow, bonds_of, card, computed, cos,
-                    dist, elements, exp, graph, grid_table, hypot, log10, measured, models, np, page, pi, radians, rect, rows, sin, sqrt,
-                    table, through, tint, words)
-
+from _q2_09 import (
+    BACK,
+    FIELD,
+    FILL,
+    FULL,
+    GRADIENT,
+    GREY,
+    HF,
+    HYBRID,
+    MARK,
+    MEASURED,
+    SMALL,
+    WARN,
+    arrow,
+    bonds_of,
+    card,
+    computed,
+    cos,
+    dist,
+    elements,
+    exp,
+    graph,
+    grid_table,
+    hypot,
+    log10,
+    measured,
+    models,
+    np,
+    page,
+    pi,
+    radians,
+    rect,
+    rows,
+    sin,
+    sqrt,
+    table,
+    through,
+    tint,
+    words,
+)
 from chb.figlib import physics as pl
 
 SETS = ("sto-3g", "6-31g*", "def2-tzvp", "aug-cc-pvtz")
 SET_NAME = {"sto-3g": "STO-3G", "6-31g*": "6-31G*", "def2-tzvp": "def2-TZVP", "aug-cc-pvtz": "aug-cc-pVTZ"}
-MAIN = "def2-tzvp"
+MAIN = "6-31g*"                                                                          # def2-tzvp, when these runs have ended
 RULES = ("Mulliken", "Loewdin", "intrinsic", "Hirshfeld", "field")
 RULE_NAME = {"Mulliken": "Mulliken", "Loewdin": "Löwdin", "intrinsic": "intrinsic", "Hirshfeld": "Hirshfeld", "field": "field"}
 RULE_HUE = {"Mulliken": "#BE123C", "Loewdin": "#86198F", "intrinsic": "#1D4ED8", "Hirshfeld": "#0D9488", "field": "#B45309"}
@@ -26,6 +62,7 @@ PRICE = {"hydrogen": 15.43, "nitrogen": 15.58, "carbon-monoxide": 14.01, "carbon
          "methane": 13.6, "ethyne": 11.49, "ethene": 10.68, "formaldehyde": 10.88}       # eV, measured, linstrom2026
 FORMULA = {"hydrogen": "H_2", "nitrogen": "N_2", "carbon-monoxide": "CO", "carbon-dioxide": "CO_2", "water": "H_2O", "ammonia": "NH_3",
            "methane": "CH_4", "ethyne": "C_2H_2", "ethene": "C_2H_4", "formaldehyde": "CH_2O"}
+FLAT = ((0, 1, 0), (0, 0, -1), (-1, 0, 0))                                              # water in the plane of the page, hydrogen below
 DEBYE = 4.80320                                                                          # D for one e over one angstrom
 
 
@@ -187,9 +224,29 @@ def spots(c, x, y, f, color, at=(0.0, 0.0), scale=1.0, back="white", edge=None, 
         c.path([(at[0] + scale * u, at[1] + scale * v) for u, v in thin(r, step)], closed=True, color=edge, fill=color if full else back, width=width, **kw)
 
 
-def cloud(c, at, scale, height=0, window=(-2.3, 3.4, -2.3, 2.3), top=0, low=-10, color=HYBRID, k=(0.93, 0.35), lines=True):
-    """The density of methanol in a plane: each line is half of the one before. The box starts at `at`, the lower left corner."""
-    x, y, f = plane(height)
+@lru_cache
+def water_density():
+    """The density of water in the plane of its atoms, from the five filled orbitals of Hartree-Fock/STO-3G. x is the direction from hydrogen to
+    hydrogen, y points away from the hydrogen side, both in angstroms from oxygen; the table is [y][x]."""
+    x, y = np.arange(-26, 27) / 10, np.arange(-27, 24) / 10
+    u, v = np.meshgrid(x, y)
+    return x, y, density_of_water(np.stack([0 * u, u, -v], axis=-1))
+
+
+def density_of_water(points):
+    """The same density at points in space (angstroms, the axes of places.csv), in atomic units."""
+    return sum(2 * value(orbital("levels", i), points) ** 2 for i in range(1, 6))
+
+
+def in_plane(place):
+    """A place of the molecule in the plane of water_density."""
+    return place[1], -place[2]
+
+
+def cloud(c, at, scale, window=(-2.3, 2.3, -2.5, 2.0), top=0, low=-10, color=HYBRID, k=(0.93, 0.35), lines=True, table=None):
+    """A density in a plane, the one of water if no table (x, y, f[y][x]) is given: each line is half of the one before. The box starts at `at`, the
+    lower left corner."""
+    x, y, f = table or water_density()
     x, y, g = finer(x, y, np.log2(f))
     a, b = (x >= window[0] - 1e-9) & (x <= window[1] + 1e-9), (y >= window[2] - 1e-9) & (y <= window[3] + 1e-9)
     x, y, g = x[a], y[b], g[np.ix_(b, a)]
@@ -307,6 +364,27 @@ def colour_bar(c, x, y, w, top, steps=8, h=0.26, ticks=None, name="kJ/mol"):
         words(c, a, y - 0.27, (rf"$-{abs(t):g}$" if t < 0 else f"{t:g}") + (f" {name}" if name and t == top and False else ""), size=SMALL)
 
 
+def points_potential(charges, places, at):
+    """The potential of point charges in kJ/mol for one e; places and at in angstroms."""
+    return sum(1389.4 * q / np.maximum(np.linalg.norm(at - np.array(p, float), axis=-1), 0.05) for q, p in zip(charges, places))
+
+
+def map_of_points(c, charges, places, balls, at, scale, top, window, steps=8):
+    """The potential of point charges in their plane with the colours of a scale. balls: the radius of each atom, white and without colours."""
+    x, y = np.linspace(window[0], window[1], 121), np.linspace(window[2], window[3], 121)
+    v = points_potential(charges, places, np.stack(np.meshgrid(x, y), axis=-1))
+    box = [at[0] + scale * window[0], at[1] + scale * window[2], at[0] + scale * window[1], at[1] + scale * window[3]]
+    rect(c, *box, color=None, fill=hue_of(0, top), k=0, layer=BACK)
+    for sign in (1, -1):
+        for i in range(steps):
+            f = np.clip((sign * v - (i + 0.25 * (i == 0)) * top / steps) / top, -1, 1)
+            if f.max() > 0:
+                spots(c, x, y, f, hue_of(sign * (i + 0.5) * top / steps, top), at, scale, layer=BACK, back=hue_of(sign * (i - 0.5) * top / steps, top) if i else hue_of(0, top))
+    rect(c, *box, color=GREY, width=0.6)
+    for (px, py), r in zip(places, balls):
+        c.circle((at[0] + scale * px, at[1] + scale * py), scale * r, color=None, fill="white", layer=FILL)
+
+
 # ---------------------------------------------------------------------------------------------- the orbitals of water, HF/STO-3G
 @lru_cache
 def _built():
@@ -401,10 +479,97 @@ def true_minus(v, digits=2, plus=False):
     return s if float(s) == 0 else rf"$-{s}$" if v < 0 else f"$+{s}$" if plus else s
 
 
-__all__ = ["BACK", "DEBYE", "FIELD", "FILL", "FORMULA", "FULL", "GRADIENT", "GREY", "HF", "HIGH", "HYBRID", "LOW", "MAIN", "MARK",
-           "MEASURED", "MINUS", "MU", "PLUS", "PRICE", "RULES", "RULE_HUE", "RULE_NAME", "SETS", "SET_NAME", "SMALL", "WARN",
-           "arrow", "atoms", "bond", "bonds_of", "card", "cast", "charges", "cloud", "colour_bar", "computed", "cos", "dipole",
-           "dipole_of", "dist", "exp", "finer", "free", "free_atom", "functions", "graph", "grid_table", "heading", "hue_of",
-           "hypot", "level", "levels", "lobes", "log10", "look", "measured", "np", "on_wall", "orbital", "our", "oxygen", "page",
-           "pi", "pl", "plane", "radians", "reach", "rect", "rings", "round_atoms", "rows", "sin", "spots", "spread", "sqrt", "steps", "sticks", "table",
-           "thin", "through", "tint", "true_minus", "value", "wall_at", "wall_table", "words"]
+__all__ = [
+    "BACK",
+    "DEBYE",
+    "FIELD",
+    "FILL",
+    "FLAT",
+    "FORMULA",
+    "FULL",
+    "GRADIENT",
+    "GREY",
+    "HF",
+    "HIGH",
+    "HYBRID",
+    "LOW",
+    "MAIN",
+    "MARK",
+    "MEASURED",
+    "MINUS",
+    "MU",
+    "PLUS",
+    "PRICE",
+    "RULES",
+    "RULE_HUE",
+    "RULE_NAME",
+    "SETS",
+    "SET_NAME",
+    "SMALL",
+    "WARN",
+    "arrow",
+    "atoms",
+    "bond",
+    "bonds_of",
+    "card",
+    "cast",
+    "charges",
+    "cloud",
+    "colour_bar",
+    "computed",
+    "cos",
+    "density_of_water",
+    "dipole",
+    "dipole_of",
+    "dist",
+    "exp",
+    "finer",
+    "free",
+    "free_atom",
+    "functions",
+    "graph",
+    "grid_table",
+    "heading",
+    "hue_of",
+    "hypot",
+    "in_plane",
+    "level",
+    "levels",
+    "lobes",
+    "log10",
+    "look",
+    "map_of_points",
+    "measured",
+    "np",
+    "on_wall",
+    "orbital",
+    "our",
+    "oxygen",
+    "page",
+    "pi",
+    "pl",
+    "plane",
+    "points_potential",
+    "radians",
+    "reach",
+    "rect",
+    "rings",
+    "round_atoms",
+    "rows",
+    "sin",
+    "spots",
+    "spread",
+    "sqrt",
+    "steps",
+    "sticks",
+    "table",
+    "thin",
+    "through",
+    "tint",
+    "true_minus",
+    "value",
+    "wall_at",
+    "wall_table",
+    "water_density",
+    "words",
+]

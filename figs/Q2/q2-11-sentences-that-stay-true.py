@@ -1,6 +1,6 @@
 """Q2, Chapter 11, fig:chg-sentences. Four poor sentences and better ones, with our own numbers."""
 
-from _q2_11 import FULL, GRADIENT, WARN, arrow, level, levels, oxygen, page, rect, true_minus, words
+from _q2_11 import FULL, GRADIENT, WARN, arrow, level, oxygen, page, rect, true_minus, words
 
 from chb.figlib import figure
 
@@ -10,9 +10,9 @@ from chb.figlib import figure
             "the set or gives a measured number.")
 def fig(c):
     page(c, FULL, 2.75)
-    q, up = oxygen("methanol", "field"), levels("water", "B3LYP")[0]
-    four = ((["The oxygen atom of methanol", f"has a charge of {true_minus(q, 1)}."], ["The fit to the field gives oxygen", f"{true_minus(q)} $e$ (B3LYP/def2-TZVP)."]),
-            (["The HOMO of water lies", f"at {true_minus(up, 1)} eV."], ["The first electron costs 12.62 eV.", f"The level of B3LYP is at {true_minus(up, 1)} eV."]),
+    q, up = oxygen("water", "field"), level(5)
+    four = ((["The oxygen atom of water", f"has a charge of {true_minus(q, 1)}."], ["The fit to the field gives oxygen", f"{true_minus(q)} $e$ (B3LYP/6-31G*)."]),
+            (["The HOMO of water lies", f"at {true_minus(up, 1)} eV."], ["The first electron costs 12.62 eV. The level", f"of HF/STO-3G is at {true_minus(up, 1)} eV."]),
             (["Red is where it reacts."], ["From far away, a positive partner", "is drawn to this side."]),
             (["The lone pair points to the left."], ["One way to write the filled orbitals", "has a lobe on the left."]))
     words(c, 2.95, 6.65, "poor", color=WARN)

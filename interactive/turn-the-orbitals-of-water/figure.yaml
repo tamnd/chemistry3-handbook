@@ -1,0 +1,45 @@
+# Q2, chapter 11. The two highest filled orbitals of water, Hartree-Fock/STO-3G (data/Q2/charges-3), in the plane that stands across the three atoms and
+# goes through oxygen. The angle turns them into each other. The third map is the sum of the two squares, worked out anew for each angle, and it
+# does not change. The still picture is figs/Q2/q2-11-turn-the-orbitals.py. The boxes stand for the lines at 0.06, 0.15 and 0.30 atomic units.
+inputs:
+  - key: angle
+    label: {en: "Angle of the turn, degrees", vi: "Góc xoay, độ"}
+    min: 0
+    max: 90
+    step: 5
+    start: 0
+readout:
+  - key: one
+    label: {en: "Mean energy of an electron in the first orbital", vi: "Năng lượng trung bình của một electron trong orbital thứ nhất"}
+    unit: "eV"
+    digits: 2
+  - key: two
+    label: {en: "The same for the second orbital", vi: "Cũng số đó cho orbital thứ hai"}
+    unit: "eV"
+    digits: 2
+  - key: coupling
+    label: {en: "Coupling between the two", vi: "Độ ghép giữa hai orbital"}
+    unit: "eV"
+    digits: 2
+say:
+  rows:
+    en: "These are the two levels as the program prints them. There is no coupling between them."
+    vi: "Đây là hai mức đúng như chương trình in ra. Giữa chúng không có độ ghép."
+  ears:
+    en: "Two equal ears. Both have the same energy now, and the coupling is as large as it can be. The third map is the old one."
+    vi: "Hai chiếc tai giống nhau. Giờ cả hai có cùng năng lượng, và độ ghép lớn nhất có thể. Bản đồ thứ ba vẫn như cũ."
+  between:
+    en: "The two pictures on the left change with the angle. The third one does not."
+    vi: "Hai hình bên trái thay đổi theo góc. Hình thứ ba thì không."
+# The checks: the 2 by 2 table with the two levels on its diagonal, turned by the angle, in Python.
+checks:
+  - in: {angle: 0}
+    out: {one: -12.332, two: -10.64, coupling: 0.0, say: rows}
+  - in: {angle: 15}
+    out: {one: -12.2186574916, two: -10.7533425084, coupling: 0.423, say: between}
+  - in: {angle: 45}
+    out: {one: -11.486, two: -11.486, coupling: 0.846, say: ears}
+  - in: {angle: 60}
+    out: {one: -11.063, two: -11.909, coupling: 0.732657491602, say: between}
+  - in: {angle: 90}
+    out: {one: -10.64, two: -12.332, coupling: 1.03605119208e-16, say: rows}

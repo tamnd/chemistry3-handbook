@@ -1,20 +1,20 @@
-"""Q2, Chapter 11, fig:chg-fit. Points on four walls round methanol."""
+"""Q2, Chapter 11, fig:chg-fit. Points on four walls round water."""
 
-from _q2_11 import BACK, FIELD, FULL, HYBRID, atoms, card, look, np, page, pi, sqrt, sticks, tint, words
+from _q2_11 import BACK, FIELD, FLAT, FULL, HYBRID, atoms, card, look, np, page, pi, sqrt, sticks, tint, words
 
 from chb.figlib import figure
 
 
 @figure("q2-11-fit-from-outside", size=(FULL, 2.6), kind="molecule-3d",
-        alt="Left methanol with many small dots all round it on several shells. The dots touch no atom. Right two short columns: the true potential of nuclei and cloud at each dot, and "
+        alt="Left water with many small dots all round it on several shells. The dots touch no atom. Right two short columns: the true potential of nuclei and cloud at each dot, and "
             "the potential of charges on the atoms, with the words as equal as possible.")
 def fig(c):
     page(c, FULL, 2.6)
-    size = {"H": 1.2, "C": 1.5, "O": 1.4}
-    a = atoms("methanol")
+    size = {"H": 1.2, "O": 1.52}
+    a = atoms("water")
     places = np.array([p for _, p in a])
-    middle, frame = np.array([0.7, 0, 0]), look(12, 14)
-    n = 70
+    middle, frame = np.array([0, 0, 0.2]), look(12, 10, FLAT)
+    n = 90
     k = np.arange(n) + 0.5
     t, f = np.arccos(1 - 2 * k / n), pi * (1 + sqrt(5)) * k
     ball = np.stack([np.cos(f) * np.sin(t), np.sin(f) * np.sin(t), np.cos(t)], axis=-1)
@@ -26,8 +26,8 @@ def fig(c):
             for u in (v[free_] - middle) @ frame.T:
                 if u[2] < 0.3:
                     c.circle((at[0] + scale * u[0], at[1] + scale * u[1]), 0.035, color=None, fill=tint(FIELD, 0.1 + 0.18 * j), layer=BACK)
-    sticks(c, "methanol", at, scale, frame, middle, r=0.3, names=True, width=2.0)
-    assert len(places) == 6
+    sticks(c, "water", at, scale, frame, middle, r=0.3, names=True, width=2.0)
+    assert len(places) == 3
     card(c, 7.7, 4.4, 13.3, 5.9, ["true: nuclei and cloud", "potential at each point"], color=HYBRID)
     card(c, 7.7, 0.7, 13.3, 2.2, ["rule: one charge on each atom", "potential at the same points"], color=FIELD)
     c.arrow((10.5, 3.75), (10.5, 4.3), width=1.1)

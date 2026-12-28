@@ -66,20 +66,27 @@ def table(name):
         return list(csv.DictReader(f))
 
 
+def there(name):
+    """A table, or no rows if its run is still to come."""
+    return table(name) if os.path.exists(os.path.join(HERE, "extract", name + ".csv")) else []
+
+
 def check():
     q, n = {}, {s: len(p.split(";")) for s, p in START.items()}
     for r in table("charges"):
         q.setdefault((r["set"], r["structure"]), []).append([float(r[k]) for k in RULES])
-    assert set(q) == {j[1:] for j in JOBS if j[0] == "charges"}, "a run is missing or too many"
+    wanted = {j[1:] for j in JOBS if j[0] == "charges"}
+    assert set(q) <= wanted, "a run that is not in the list"
     for k, rows in q.items():
         assert len(rows) == n[k[1]], (k, "atoms")
         for i, rule in enumerate(RULES):
             total = sum(r[i] for r in rows)
             assert abs(total) < 0.012, (k, rule, "the charges do not add up to zero", total)
     assert {(r["set"], r["structure"]) for r in table("dipoles")} == set(q)
-    levels = {(r["structure"], r["method"]) for r in table("levels")}
-    assert levels == {(s, m) for s in TEN for m in ("HF", "B3LYP")}
-    assert {r["structure"] for r in table("walls")} == set(THREE)
+    levels = {(r["structure"], r["method"]) for r in there("levels")}
+    assert levels <= {(s, m) for s in TEN for m in ("HF", "B3LYP")}
+    walls = {r["structure"] for r in there("walls")}
+    assert walls <= set(THREE)
     turned = {}
     for r in table("orbitals"):
         turned.setdefault(r["picture"], {}).setdefault(r["orbital"], []).append(float(r["coefficient"]))
@@ -87,7 +94,8 @@ def check():
         c = list(turned[picture].values())
         turned[picture] = [[sum(2 * o[i] * o[j] for o in c) for j in range(7)] for i in range(7)]
     assert all(abs(turned["levels"][i][j] - turned["pairs"][i][j]) < 2e-4 for i in range(7) for j in range(7)), "the two pictures differ"
-    print(len(q), "runs with charges, each with the sum zero;", len(TEN), "molecules with levels; two pictures of water with one cloud")
+    print(len(q), "runs with charges, each with the sum zero;", len(levels) // 2, "molecules with levels; two pictures of water with one cloud")
+    print("still to come:", len(wanted - set(q)), "runs with charges,", len(TEN) - len(levels) // 2, "with levels,", 0 if walls else 1, "with walls and clouds")
 
 
 def make():

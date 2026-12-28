@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Use 1 D for 20.82 $e$ pm, so one elementary charge over 100 pm makes 4.803 D. If a problem does not say it, a charge is in units of $e$, and our own numbers are from B3LYP/def2-TZVP. Problems 2, 4 and 11 have invented numbers, and say so.
+Use 1 D for 20.82 $e$ pm, so one elementary charge over 100 pm makes 4.803 D. If a problem does not say it, a charge is in units of $e$, and our own numbers are from B3LYP at the minimum of B3LYP/6-31G*. Problems 2, 4, 7 and 10 have invented numbers, and say so.
 
 ::: exercise exr:chg-share-by-halves {level=1 kind=computation}
 Two atoms bring one electron each. The two electrons are in the orbital $0.50\,\phi_1 + 0.70\,\phi_2$, and the overlap is $S = 0.40$.
@@ -17,7 +17,7 @@ Two atoms bring one electron each. The two electrons are in the orbital $0.50\,\
 :::
 
 ::: exercise exr:chg-two-sets-one-arrow {level=1 kind=computation}
-In formaldehyde all atoms lie in a plane. Along the middle line carbon is at 0, oxygen at 120.6 pm and both hydrogen atoms at −59 pm. Two *invented* rules give these charges:
+Formaldehyde is a gas that is poisonous and can cause cancer [@nciformaldehyde2024]. We need it on paper only. All its atoms lie in a plane. Along the middle line carbon is at 0, oxygen at 120.6 pm and both hydrogen atoms at −59 pm. Two *invented* rules give these charges:
 
 | Rule | C | O | each H |
 | --- | ---: | ---: | ---: |
@@ -34,7 +34,7 @@ In formaldehyde all atoms lie in a plane. Along the middle line carbon is at 0, 
 :::
 
 ::: exercise exr:chg-methods-paragraph {level=1 kind=context}
-**Read the methods paragraph.** We invented this one: "The geometry was optimized with B3LYP/6-31G*. Charges were computed with the aug-cc-pVTZ basis set. The oxygen atom has a charge of −0.52, in good agreement with experiment. The dipole moment is 1.71 D. The HOMO is a lone pair on oxygen, which shows that the molecule reacts there."
+**Read the methods paragraph.** We invented this one: "The geometry of methanol was optimized with B3LYP/6-31G*. Charges were computed with the aug-cc-pVTZ basis set. The oxygen atom has a charge of −0.52, in good agreement with experiment. The dipole moment is 1.71 D. The HOMO is a lone pair on oxygen, which shows that the molecule reacts there."
 
 *(a)* What is missing beside the charge?
 
@@ -64,13 +64,13 @@ Three *invented* rules X, Y and Z were tried on one oxygen atom with four sets t
 :::
 
 ::: exercise exr:chg-guess-the-dipole {level=1 kind=estimation}
-**Guess the error first.** How far are our computed dipole moments from the measured ones, for water, methanol and formaldehyde? Write down three guesses in D. Then look at @ex:chg-measured-dipoles.
+**Guess the error first.** The measured dipole moment of water is 1.86 D. How far from it is the one of our cloud in STO-3G, and how far the one in 6-31G*? Write down two guesses in D, with their signs. Then look at @ex:chg-measured-dipoles.
 
 *(a)* Were your guesses too large or too small?
 
-*(b)* Turn an error of 0.10 D into $e$ pm. How many electrons would have to move from carbon to oxygen, over 142 pm, to make it?
+*(b)* Turn an error of 0.20 D into $e$ pm. How many electrons would have to move from the hydrogen atoms to oxygen, over 59.7 pm along the middle line, to make it?
 
-*(c)* Methanol has 18 electrons. Which part of them is this?
+*(c)* Water has 10 electrons. Which part of them is this?
 
 *(d)* By how much do the five charges of @fig:chg-opening differ? Compare this with (b).
 :::
@@ -88,9 +88,9 @@ A molecule has the nuclei $Z_\mathrm A$ and $N$ electrons.
 :::
 
 ::: exercise exr:chg-two-scales {level=2 kind=data views=true}
-@fig:chg-problem-scales has two molecules from a talk. The speaker said: "The left one has a far stronger negative side."
+@fig:chg-problem-scales has two molecules from a talk. Both are *invented*, and each has two atoms. The speaker said: "The left one has a far stronger negative side."
 
-*(a)* Read the two scales. How low is the lowest potential on each wall, by the colours?
+*(a)* Read the two scales. How low is the lowest potential at the edge of each molecule, by the colours?
 
 *(b)* Is the speaker right?
 
@@ -100,7 +100,7 @@ A molecule has the nuclei $Z_\mathrm A$ and $N$ electrons.
 :::
 
 ::: figure fig:chg-problem-scales {fig=q2-11-problem-red-place width=1}
-Two walls from a talk, each with a scale of its own.
+Two invented molecules from a talk, each with a scale of its own, in kJ/mol for a charge of $+1\,e$. The white balls are the atoms.
 :::
 
 ::: exercise exr:chg-ion-needs-a-zero {level=2 kind=derivation}
@@ -116,7 +116,17 @@ A molecule has the total charge $Q$ and the dipole moment $\boldsymbol\mu$. You 
 :::
 
 ::: exercise exr:chg-propane {level=2 kind=data}
-@fig:chg-problem-propane has the charges of propane by our five rules, and the ones of a paper with another method [@vegamartin2026].
+Six rules cut the cloud of propane, C₃H₈. The numbers were computed by others [@vegamartin2026].
+
+| Atom | Löwdin | weighted Löwdin | Mulliken | MD | DPOD | field |
+| ------------ | ---: | ---: | ---: | ---: | ---: | ---: |
+| C in the middle | −0.90 | −0.34 | −0.31 | 0.09 | 0.00 | 0.20 |
+| each outer C | −0.76 | −0.55 | −0.89 | 0.11 | 0.10 | −0.40 |
+| each H of CH₂ | 0.32 | 0.18 | 0.25 | −0.03 | −0.02 | 0.00 |
+| one H of each CH₃ | 0.29 | 0.18 | 0.27 | −0.03 | −0.01 | 0.09 |
+| each other H of CH₃ | 0.30 | 0.18 | 0.26 | −0.05 | −0.03 | 0.10 |
+
+MD and DPOD are two rules that are built with dipole moments. The paper explains them.
 
 *(a)* Which atom gets the most different answers?
 
@@ -124,25 +134,7 @@ A molecule has the total charge $Q$ and the dipole moment $\boldsymbol\mu$. You 
 
 *(c)* The measured dipole moment is 0.084 D [@cccbdbdipoles2022]. Why is it so small, whatever the charges are?
 
-*(d)* Add up the charges of each CH₃ and CH₂ group. Are the rules nearer to each other now? Why?
-:::
-
-::: figure fig:chg-problem-propane {fig=q2-11-problem-hydrocarbon width=1}
-Propane and its charges. Our five rows: B3LYP/def2-TZVP. The last row: computed by others [@vegamartin2026].
-:::
-
-::: exercise exr:chg-first-electron {level=2 kind=data}
-The table has the highest filled level with its sign turned, by both methods in def2-TZVP, and the measured price of the first electron [@linstrom2026], all in eV.
-
-@@leveltable@@
-
-*(a)* Work out the mean of the misses for each method. Which method is nearer?
-
-*(b)* Order the molecules by the price. Does the order from Hartree-Fock agree with the measured one? Does the one from B3LYP?
-
-*(c)* Take the mean miss of B3LYP off every value. How large are the misses that are left? What are they good for?
-
-*(d)* A paper says: "The HOMO lies at −8 eV, so the first electron costs 8 eV." The method was B3LYP. What do you expect?
+*(d)* Add up the charges of the CH₂ group and of one CH₃ group for each rule. Are the rules nearer to each other now? Why?
 :::
 
 ::: exercise exr:chg-story-with-charges {level=2 kind=context}
@@ -183,20 +175,6 @@ Methane has carbon in the middle and four hydrogen atoms at 109 pm. Put $+1\,e$ 
 *(d)* What would $+1\,e$ by itself give at this distance? Compare.
 
 *(e)* A fit cannot see a potential below 1 kJ/mol. How uncertain is the charge of carbon then?
-:::
-
-::: exercise exr:chg-butane-for-a-field {level=3 kind=data}
-You need charges for butane in a force field. These are the charges of the anti shape by the fit from outside and by the shares of the free atoms:
-
-@@butanetable@@
-
-*(a)* By symmetry the dipole moment of this shape is zero for every rule. Is it a good test, then?
-
-*(b)* In a warm gas each CH₃ group turns. What must be true for the charges of its three hydrogen atoms? Make them so.
-
-*(c)* The force field shall also be used for pentane and hexane. How can you cut the charges into blocks CH₃ and CH₂ that fit together in every chain?
-
-*(d)* With your blocks from the fit, how large are the charges? Would you expect a large error if you put all of them to zero? Name a measured number that could decide.
 :::
 
 ::: exercise exr:chg-a-rule-of-your-own {level=3 kind=context}

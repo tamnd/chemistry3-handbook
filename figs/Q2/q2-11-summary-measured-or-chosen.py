@@ -1,19 +1,16 @@
 """Q2, Chapter 11, fig:chg-summary. The chapter on one page: what the cloud gives without a rule, and what needs one."""
 
-from _q2_11 import BACK, FIELD, FULL, GREY, HYBRID, SMALL, arrow, finer, np, page, plane, rect, spots, tint, words
+from _q2_11 import FIELD, FULL, GREY, HYBRID, SMALL, arrow, cloud, page, rect, words
 
 from chb.figlib import figure
 
 
 @figure("q2-11-summary-measured-or-chosen", size=(FULL, 2.9), kind="drawing",
-        alt="In the middle a cloud with two nuclei. To the left three cards, dipole moment, potential and density, under the words no rule needed. To the right three cards, "
+        alt="In the middle the cloud of water. To the left three cards, dipole moment, potential and density, under the words no rule needed. To the right three cards, "
             "charge with rule, method and set, colour with wall and scale, and orbital with the turn.")
 def fig(c):
     page(c, FULL, 2.9)
-    x, y, g = plane()
-    x, y, g = finer(x, y, np.log2(g))
-    for n, k in ((-10, 0.93), (-8, 0.84), (-6, 0.74), (-4, 0.62), (-2, 0.5), (0, 0.35)):
-        spots(c, x, y, g - n, tint(HYBRID, k), (6.25, 3.5), 0.52, layer=BACK)
+    cloud(c, (5.22, 2.2), 0.62, window=(-2.3, 2.3, -2.6, 2.2), lines=False)
     words(c, 6.7, 1.75, "one cloud")
     words(c, 2.15, 6.75, "no rule needed", color=HYBRID)
     words(c, 11.2, 6.75, "a rule, and its name", color=FIELD)

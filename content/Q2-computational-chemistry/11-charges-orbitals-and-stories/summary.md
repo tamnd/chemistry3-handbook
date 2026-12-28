@@ -11,7 +11,7 @@ Left, what the cloud gives without any rule. Right, what needs a rule, and the w
 - *One cloud.* The program gives a density. It has no borders between atoms (@sec:chg-what-is-computed).
 - *Numbers that nature has too.* The dipole moment, the potential at a place, the density. They can be compared with a measurement (@law:chg-dipole, @law:chg-potential).
 - *Five rules.* Halves of the overlap, functions made square first, a small set of atoms, shares of the free atoms, and a fit from outside. Each answers another question (@sec:chg-which-rule).
-- *The set.* The cloud gets better with more functions. A rule that counts functions does not (@sec:chg-four-sets).
+- *The set.* The cloud gets better with more functions. The five rules do not come together, and one that counts functions can go anywhere (@sec:chg-two-sets).
 - *Colours.* A picture of the potential needs its scale and its wall. It says how a partner turns, and not how fast it reacts (@sec:chg-red-place).
 - *Orbitals.* The filled orbitals can be turned into each other, and all numbers of the whole determinant stay (@law:chg-turn).
 - *Levels.* They are worth something when an electron leaves. They depend on the method, and their gap is not a colour (@sec:chg-highest, @sec:chg-gap).

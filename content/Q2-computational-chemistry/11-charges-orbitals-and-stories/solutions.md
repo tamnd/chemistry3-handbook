@@ -20,14 +20,6 @@ The other four need a name beside the number. For the charge (2) and for the ele
 *D* takes the rule of the old paper, sharing by halves, and also its set and its functional. Otherwise the two tables cannot be compared.
 :::
 
-::: answer chk:chg-which-line
-@@lineanswer@@
-:::
-
-::: answer chk:chg-read-colours
-@@coloursanswer@@
-:::
-
 ::: answer chk:chg-which-survives
 Sentences 1, 4 and 5 survive. The dipole moment and the cloud belong to all electrons together, and the first electron has a measured price.
 
@@ -95,17 +87,17 @@ Sentence 2 speaks of a lobe, and a turn gives other lobes. Sentence 3 is true fo
 :::
 
 ::: answer exr:chg-guess-the-dipole
-*(a)* @@guesserr@@ *(b)* 2.08 $e$ pm, 0.015 electrons. *(c)* 0.08 %. *(d)* @@guessspread@@
+*(a)* The errors are −0.19 and +0.23 D. *(b)* 4.16 $e$ pm, 0.070 electrons. *(c)* 0.7 %. *(d)* By 0.45, more than six times as much.
 :::
 
 ::: solution exr:chg-guess-the-dipole
-*(a)* @@guesserrlong@@
+*(a)* The errors are −0.19 D in STO-3G and +0.23 D in 6-31G*. Many people guess two errors with the same sign, and a smaller one for the larger set. Here the sign turns, and the size stays about the same.
 
-*(b)* $0.10\cdot20.82 = 2.08$ $e$ pm. Over 142 pm this takes $2.08/142 = 0.015$ electrons.
+*(b)* $0.20\cdot20.82 = 4.16$ $e$ pm. Over 59.7 pm this takes $4.16/59.7 = 0.070$ electrons.
 
-*(c)* $0.015/18 = 0.0008$, or 0.08 %. A dipole moment is a sharp test, for a shift of 0.015 electrons is enough to change it by 0.10 D.
+*(c)* $0.070/10 = 0.007$, or 0.7 %. A dipole moment is a sharp test, for a small shift of the cloud is enough to change it by 0.20 D.
 
-*(d)* @@guessspreadlong@@ The cloud is known to a hundredth of an electron in this sense, and the charges differ by some tenths. So the difference between the rules does not come from an uncertain cloud.
+*(d)* The five charges go from −0.34 to −0.79, so they differ by 0.45. This is more than six times the 0.070 electrons of (b). An error of the cloud of this kind cannot explain the difference between the rules. All five have cut the same cloud.
 :::
 
 ## Two ideas at once
@@ -127,11 +119,19 @@ This is the charge of the molecule.
 :::
 
 ::: answer exr:chg-two-scales
-@@scalesshort@@
+*(a)* About −60 kJ/mol on the left and about −200 kJ/mol on the right. *(b)* No, it is the other way round. *(c)* Where the edge of the atoms was drawn, and by which method and set the potential was computed. *(d)* See the full solution.
 :::
 
 ::: solution exr:chg-two-scales
-@@scaleslong@@
+*(a)* On the left the edge of the negative atom has the full red, and the scale ends at −60 kJ/mol. So the potential there is −60 or lower. On the right it has about half of the full red, and the scale ends at −400 kJ/mol. This makes about −200 kJ/mol.
+
+*Check.* We made the pictures from two point charges, 130 pm apart, of 0.15 $e$ on the left and 0.45 $e$ on the right. The edge is 150 pm from the negative atom, so the other atom is 280 pm away. The formula of @ex:chg-both-sides gives $1389.4\cdot0.15\,(1/2.80 - 1/1.50) = -64.5$ and three times as much, −193.5 kJ/mol.
+
+*(b)* No. The right molecule has the lower potential, by a factor of three. The left one only has the stronger paint.
+
+*(c)* Where is the edge? Nearer to the nuclei each potential is stronger, so both pictures must stop at the same kind of place. And which method and which set gave the potential? A picture that does not say this cannot be compared with another one.
+
+*(d)* *Glass.* If the molecules are alike in all other things, they hold each other more firmly in the right liquid, and it boils at a higher temperature. *Balls.* A single neighbour with a positive end is drawn to the red side of the right molecule about three times as strongly. *Cloud.* In the right molecule the cloud is shifted further to one atom.
 :::
 
 ::: answer exr:chg-ion-needs-a-zero
@@ -150,19 +150,24 @@ $$ \boldsymbol\mu' = \sum_\mathrm A Z_\mathrm A(\mathbf R_\mathrm A - \mathbf d)
 :::
 
 ::: answer exr:chg-propane
-@@propaneshort@@
+*(a)* The carbon atom in the middle, from −0.90 to +0.20. *(b)* MD and the field. Not without the name of the rule. *(c)* Carbon and hydrogen share nearly evenly, and what is left cancels in part. *(d)* Yes: the CH₂ groups differ by 0.46 and not by 1.10.
 :::
 
 ::: solution exr:chg-propane
-@@propanelong@@
-:::
+*(a)* The middle carbon atom goes from −0.90 to +0.20, which is 1.10. The outer ones follow closely, from −0.89 to +0.11, which is 1.00. The hydrogen atoms differ by 0.35 at most.
 
-::: answer exr:chg-first-electron
-@@firstshort@@
-:::
+*(b)* The rule MD with +0.09 and the field with +0.20. Three rules make it negative by 0.3 or more, and one says zero. The fit from outside is weak here, because this atom is buried under its neighbours (@sec:chg-field). An honest sentence is: "The fit to the field gives the middle carbon atom +0.20, and other rules give it a negative charge."
 
-::: solution exr:chg-first-electron
-@@firstlong@@
+*(c)* The molecule has a plane and a line of symmetry, so only the direction along the middle line can have an arrow. The bonds have small arrows, since carbon and hydrogen pull at electrons with nearly the same strength. And in a chain of CH₂ and CH₃ groups these small arrows point to several sides and cancel in part.
+
+*(d)* Add up:
+
+| Group | Löwdin | weighted Löwdin | Mulliken | MD | DPOD | field |
+| -------- | ---: | ---: | ---: | ---: | ---: | ---: |
+| CH₂ | −0.26 | 0.02 | 0.19 | 0.03 | −0.04 | 0.20 |
+| CH₃ | 0.13 | −0.01 | −0.10 | −0.02 | 0.03 | −0.11 |
+
+One CH₂ and two CH₃ groups make zero, up to 0.02 from the rounding. The CH₂ group now differs by 0.46 and the CH₃ group by 0.24. Most of the quarrel was about the question how a carbon atom shares with *its own* hydrogen atoms. Inside a group this does not matter. A force field that keeps such groups together uses the part on which the rules agree better.
 :::
 
 ::: answer exr:chg-story-with-charges
@@ -222,18 +227,6 @@ The charge that you can add without being seen grows in the same ratio as the po
 *(d)* $1389.4/3.00 = 463$ kJ/mol. The four hydrogen atoms hide at least 97 % of it.
 
 *(e)* The largest potential for $1\,e$ is 15.0 kJ/mol. For 1 kJ/mol it is $1/15 = 0.07\,e$. So the charge of carbon could be −0.40 or −0.47, and nobody outside would notice. At 400 pm the same shift makes only 4.5 kJ/mol, and the uncertainty is 0.22 $e$. Points far away tell little about a hidden atom.
-:::
-
-::: answer exr:chg-butane-for-a-field
-@@butaneshort@@
-:::
-
-::: hint exr:chg-butane-for-a-field
-A block fits in every chain if its charges add up to zero.
-:::
-
-::: solution exr:chg-butane-for-a-field
-@@butanelong@@
 :::
 
 ::: answer exr:chg-a-rule-of-your-own

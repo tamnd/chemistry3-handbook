@@ -1,5 +1,6 @@
 // Command 11-water-from-three finds the charges that three points need for the dipole
-// moment of water. With the folder of the data it also compares five rules for charges.
+// moment of water. With the folder of the data it also compares five rules for charges,
+// for all runs that the folder holds.
 //
 //	go run ./Q2/cmd/11-water-from-three
 //	go run ./Q2/cmd/11-water-from-three ../data/Q2
@@ -15,9 +16,8 @@ import (
 	"github.com/tamnd/chemistry3-handbook/examples/Q2/poles"
 )
 
-const set = "def2-tzvp"
-
 var (
+	sets      = []string{"sto-3g", "6-31g*", "def2-tzvp", "aug-cc-pvtz"}
 	rules     = []string{"Mulliken", "Loewdin", "intrinsic", "Hirshfeld", "field"}
 	molecules = []string{"water", "formaldehyde", "methanol", "ammonia", "dimethyl-ether", "acetone"}
 )
@@ -41,41 +41,44 @@ func main() {
 func compare(folder string) {
 	places := read(folder, "places.csv")
 	charges := read(folder, "charges.csv")
-	fmt.Printf("\n%-15s %5s", "dipole/D", "cloud")
+	dipoles := read(folder, "dipoles.csv")
+	fmt.Printf("\n%-15s %-12s %5s", "dipole/D", "set", "cloud")
 	for _, rule := range rules {
 		fmt.Printf(" %9s", rule)
 	}
 	fmt.Println()
 	for _, name := range molecules {
 		at := [][3]float64{}
-		for _, r := range pick(places, name) {
+		for _, r := range pick(places, name, "") {
 			at = append(at, [3]float64{number(r["x_pm"]), number(r["y_pm"]), number(r["z_pm"])})
 		}
-		cloud := pick(read(folder, "dipoles.csv"), name)[0]
-		fmt.Printf("%-15s %5.2f", name, poles.Long([3]float64{
-			number(cloud["x_D"]), number(cloud["y_D"]), number(cloud["z_D"])}))
-		for _, rule := range rules {
-			q := []float64{}
-			for _, r := range pick(charges, name) {
-				q = append(q, number(r[rule]))
+		for _, set := range sets {
+			cloud := pick(dipoles, name, set)
+			if len(cloud) == 0 {
+				continue // this run is still to come
 			}
-			fmt.Printf(" %9.2f", poles.Long(poles.Dipole(q, at)))
+			fmt.Printf("%-15s %-12s %5.2f", name, set, poles.Long([3]float64{
+				number(cloud[0]["x_D"]), number(cloud[0]["y_D"]), number(cloud[0]["z_D"])}))
+			for _, rule := range rules {
+				q := []float64{}
+				for _, r := range pick(charges, name, set) {
+					q = append(q, number(r[rule]))
+				}
+				fmt.Printf(" %9.2f", poles.Long(poles.Dipole(q, at)))
+			}
+			fmt.Println()
 		}
-		fmt.Println()
 	}
 }
 
 // endregion
 
-// pick gives the rows of one molecule. A table with several sets gives those of set.
-func pick(rows []map[string]string, name string) (out []map[string]string) {
+// pick gives the rows of one molecule, and of one set if the table has several.
+func pick(rows []map[string]string, name, set string) (out []map[string]string) {
 	for _, r := range rows {
-		if s, ok := r["set"]; r["structure"] == name && (!ok || s == set) {
+		if r["structure"] == name && r["set"] == set {
 			out = append(out, r)
 		}
-	}
-	if len(out) == 0 {
-		stop("found no row for " + name)
 	}
 	return out
 }
