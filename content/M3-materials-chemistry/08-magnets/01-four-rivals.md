@@ -31,7 +31,7 @@ Iron was measured with care, since other instruments are set with it. A small sp
 $$ n = \frac{2}{(\qty{286.64e-12}{m})^3} = \qty{8.49e28}{m^{-3}}. $$
 
 *Share the magnetization.* With $\mu_0M_\mathrm{s} = 2.1465$ T,
-$$ M_\mathrm{s} = \frac{2.1465}{1.2566\times10^{-6}} = \qty{1.708e6}{A/m}, \qquad \frac{M_\mathrm{s}}{n} = \qty{2.01e-23}{J/T} = 2.17\,\mu_\mathrm{B}. $$
+$$ M_\mathrm{s} = \frac{\qty{2.1465}{}}{\qty{1.2566e-6}{}} = \qty{1.708e6}{A/m}, \qquad \frac{M_\mathrm{s}}{n} = \qty{2.01e-23}{J/T} = \qty{2.17}{}\,\mu_\mathrm{B}. $$
 
 *Look back.* Another laboratory weighs instead of measuring a cell. It finds 218.0 units (A m²) for a kilogram at 21 °C, and this gives 2.18 [@jones2022]. The two ways agree within half a percent. And the answer is no whole number.
 :::

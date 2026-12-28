@@ -20,7 +20,7 @@ One walk round the loop turns its area into heat. Fifty walks in a second turn f
 *Question.* A core of 10 kg has a loop with 100 J/m³ and works at 50 Hz. How much heat does it give? What would a core of a hard magnet give?
 
 *The soft core.* The steel has 7650 kg/m³ [@wikipediaelectricalsteel2026]. So the core has $10/7650 = \qty{1.31e-3}{m^3}$, and
-$$ P = 100 \times 1.31\times10^{-3} \times 50 = 6.5 \ \text{W}. $$
+$$ P = 100 \times \qty{1.31e-3}{} \times 50 = \qty{6.5}{} \ \text{W}. $$
 
 *A hard core.* Take a loop like a rectangle with 1.2 T and 900 kA/m to both sides. Its area is $4 \times 1.2 \times 900{,}000 = \qty{4.3e6}{J/m^3}$, or 43,000 times more.
 

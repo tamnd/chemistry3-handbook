@@ -18,28 +18,28 @@ readout:
     unit: "T"
     digits: 2
   - key: up
-    label: {en: "Domains that point up", vi: "Phần các đômen hướng lên"}
+    label: {en: "Domains that point up", vi: "Phần các đômen chỉ lên"}
     unit: "%"
     digits: 1
 say:
   full:
     en: "A field to the right: nearly all domains point up."
-    vi: "Từ trường sang phải: gần như mọi đômen hướng lên."
+    vi: "Từ trường sang phải: gần như mọi đômen chỉ lên."
   keeps:
     en: "The field is gone or points to the left, and the domains still point up. The magnet remembers."
-    vi: "Từ trường đã mất hoặc hướng sang trái, mà các đômen vẫn hướng lên. Nam châm còn nhớ."
+    vi: "Từ trường đã mất hoặc hướng sang trái, mà các đômen vẫn chỉ lên. Nam châm còn nhớ."
   turns:
     en: "The field is near the coercivity. Here the domains turn, and at zero answer as many point up as down."
-    vi: "Từ trường gần bằng lực kháng từ. Các đômen đang lật, và khi đáp ứng bằng không, số lên bằng số xuống."
+    vi: "Từ trường gần bằng lực kháng từ. Các đômen đang lật, và khi đáp ứng bằng 0, số lên bằng số xuống."
   other:
     en: "Nearly all domains point down now."
-    vi: "Bây giờ gần như mọi đômen hướng xuống."
+    vi: "Bây giờ gần như mọi đômen chỉ xuống."
   keepsdown:
     en: "The field points to the right again, and the domains still point down. The memory works in this direction, too."
-    vi: "Từ trường lại hướng sang phải, mà các đômen vẫn hướng xuống. Theo chiều này nam châm cũng nhớ."
+    vi: "Từ trường lại hướng sang phải, mà các đômen vẫn chỉ xuống. Theo chiều này nam châm cũng nhớ."
   back:
     en: "At the coercivity on this side the domains turn back up."
-    vi: "Ở lực kháng từ phía bên này, các đômen lật trở lại hướng lên."
+    vi: "Ở lực kháng từ phía bên này, các đômen lật trở lại chỉ lên."
 # Two ways of writing the hyperbolic tangent, compared in Python.
 checks:
   - in: {way: 0}

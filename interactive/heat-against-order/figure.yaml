@@ -2,7 +2,7 @@
 # figs/M3/m3-08-atoms.py, m3-08-heat-against-order.
 inputs:
   - key: share
-    label: {en: "Temperature, as a share of the Curie temperature", vi: "Nhiệt độ, tính theo nhiệt độ Curie"}
+    label: {en: "Temperature, as a share of the Curie temperature", vi: "Nhiệt độ, so với nhiệt độ Curie"}
     unit: "%"
     min: 0
     max: 120
@@ -14,7 +14,7 @@ readout:
     unit: "%"
     digits: 1
   - key: up
-    label: {en: "Moments that point up", vi: "Mômen từ hướng lên"}
+    label: {en: "Moments that point up", vi: "Số moment chỉ lên"}
     unit: "%"
     digits: 1
   - key: iron
@@ -24,16 +24,16 @@ readout:
 say:
   nearly:
     en: "Nearly all moments agree. Heat turns one here and there."
-    vi: "Gần như mọi mômen từ cùng hướng. Nhiệt chỉ lật vài cái."
+    vi: "Gần như mọi moment cùng hướng. Nhiệt chỉ lật vài moment ở đây đó."
   falls:
     en: "The order falls faster now. Each moment that turns makes the hold on the others weaker."
-    vi: "Trật tự giảm nhanh dần. Mỗi mômen từ bị lật làm lực giữ các mômen khác yếu đi."
+    vi: "Bây giờ trật tự giảm nhanh hơn. Mỗi moment bị lật làm lực giữ các moment khác yếu đi."
   last:
     en: "Close to the Curie temperature a few more degrees take away the rest."
     vi: "Gần nhiệt độ Curie, chỉ thêm ít độ nữa là mất hết phần trật tự còn lại."
   none:
     en: "No order is left. As many moments point up as down, and the piece is no magnet."
-    vi: "Không còn trật tự. Số mômen từ hướng lên bằng số hướng xuống, và mẫu không còn là nam châm."
+    vi: "Không còn trật tự. Số moment chỉ lên bằng số chỉ xuống, và mẩu này không còn là nam châm."
 # The equation solved with the method of Newton in Python; the figure halves an interval.
 checks:
   - in: {share: 0}

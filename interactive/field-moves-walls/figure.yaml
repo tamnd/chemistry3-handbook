@@ -2,7 +2,7 @@
 # counted in shares of the one that fills the piece. The still picture is figs/M3/m3-08-blocks.py, m3-08-field-moves-walls.
 inputs:
   - key: field
-    label: {en: "Field, as a share of the one that fills the piece", vi: "Từ trường, so với mức làm đầy cả mẫu"}
+    label: {en: "Field, as a share of the one that fills the piece", vi: "Từ trường, so với mức làm đầy cả mẩu"}
     unit: "%"
     min: -100
     max: 100
@@ -10,17 +10,17 @@ inputs:
     start: 44
 readout:
   - key: up
-    label: {en: "Blocks that point up", vi: "Phần các khối hướng lên"}
+    label: {en: "Blocks that point up", vi: "Phần các khối chỉ lên"}
     unit: "%"
     digits: 1
   - key: answer
-    label: {en: "Answer of the whole piece, as a share of the largest", vi: "Đáp ứng của cả mẫu, so với mức lớn nhất"}
+    label: {en: "Answer of the whole piece, as a share of the largest", vi: "Đáp ứng của cả mẩu, so với mức lớn nhất"}
     unit: "%"
     digits: 0
 say:
   equal:
     en: "No field: up and down are equal, and the piece shows nothing outside."
-    vi: "Không có từ trường: phần lên bằng phần xuống, và bên ngoài mẫu không thấy gì."
+    vi: "Không có từ trường: phần lên bằng phần xuống, và ở bên ngoài mẩu không thấy gì."
   grow:
     en: "The blocks along the field have grown. Only the walls moved, no atom changed its place."
     vi: "Các khối cùng hướng với từ trường đã rộng ra. Chỉ có vách dịch chuyển, không nguyên tử nào đổi chỗ."
@@ -29,7 +29,7 @@ say:
     vi: "Các khối còn lại đã mỏng. Trong mô hình mềm này, chúng trở lại khi từ trường mất."
   full:
     en: "One block fills the piece. A stronger field brings no more."
-    vi: "Một khối chiếm cả mẫu. Từ trường mạnh hơn cũng không thêm được gì."
+    vi: "Một khối chiếm cả mẩu. Từ trường mạnh hơn cũng không thêm được gì."
 # 50 + field / 2, by hand.
 checks:
   - in: {field: 0}
