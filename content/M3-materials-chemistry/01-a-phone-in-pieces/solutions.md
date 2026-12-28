@@ -16,7 +16,7 @@ title: Answers
 3. The motor shakes the phone less, because a light weight that turns pulls less at its axis. He hurts the aim, "as heavy as possible in this room". If there is a limit for the shaking, "can be felt in a coat", he may hurt that, too.
 :::
 
-::: answer chk:four-corners
+::: answer chk:corners-of-a-solid
 1. *A* process: the fire has heated the knife a second time. *B* structure: the chain of holes. *C* property: the number in the table was measured in a cool room. *D* performance: copper carries heat as well as the table says, but the handle had the opposite job.
 2. Process, structure and property can be the same, and one spoon is only thinner. Then the difference is in the part and not at one of the corners. If the spoons have the same shape, too, then the property differs, and so does the structure, and behind it the process.
 3. "In which state?" One can also ask "Which brass?", since the name covers many alloys. Both questions are right.

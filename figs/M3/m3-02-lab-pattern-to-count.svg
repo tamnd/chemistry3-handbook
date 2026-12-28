@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.67pt" height="201.67pt" viewBox="0 0 370.67 201.67">
 <!-- figure m3-02-lab-pattern-to-count from figs/M3/m3-02-lab-pattern-to-count.py, function draw; fig:spo-lab-pattern -->
-<metadata id="m3-figure">{"name": "m3-02-lab-pattern-to-count", "source": "figs/M3/m3-02-lab-pattern-to-count.py", "function": "draw", "labels": ["fig:spo-lab-pattern"], "sha256": "fdc52d52900402bb84059441f55c1dc34a1c8513b7ad6b7bf28056eb99949b6c", "kind": "drawing", "alt": "On the left a square pattern of sixty patches, light and dark. On the right an empty square of the same size with ten rows of ten small crosses."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-lab-pattern-to-count", "source": "figs/M3/m3-02-lab-pattern-to-count.py", "function": "draw", "labels": ["fig:spo-lab-pattern"], "sha256": "4485807a1f86969f2aeb3b5d2edacf6c826de439e9fbf99d47e7ee9ab0628775", "kind": "drawing", "alt": "On the left a square pattern of sixty patches, light and dark. On the right an empty square of the same size with ten rows of ten small crosses."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -36,7 +36,7 @@ One tonne of old phones lies in a hall. Each has 190 g, and the frame has 13.5 g
 
 - *(a)* About how many phones are these?
 - *(b)* How much of the alloy do they hold?
-- *(c)* The frames would be easy to melt again if they lay there alone. What makes it hard? Think of the four families. (How metals are won back is a story of volume I1.)
+- *(c)* The frames would be easy to melt again if they lay there without the rest. What makes it hard? Think of the four families. (How metals are won back is a story of volume I1.)
 :::
 
 ## Two ideas at once
@@ -141,7 +141,7 @@ Density, strength, colour, modulus, price, melting point, mass, resistance to we
 - *(b)* Two others belong to the material and to something outside it. Which ones, and to what?
 - *(c)* Divide the rest: which ones hang almost only on atoms and bonds, and which ones on the history as well?
 - *(d)* Use sapphire and the white body of @sec:phn-alumina to show that *clearness* is in the second group.
-- *(e)* Find a pair of properties that come from one and the same structure, so that you cannot change one alone.
+- *(e)* Find a pair of properties that come from one and the same structure, so that you cannot change one without the other.
 :::
 
 ::: exercise exr:phn-mass-and-harm {level=3 kind=computation}

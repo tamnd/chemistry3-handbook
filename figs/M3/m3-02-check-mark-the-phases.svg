@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m3-02-check-mark-the-phases from figs/M3/m3-02-check-mark-the-phases.py, function draw; fig:spo-check-mark-the-phases -->
-<metadata id="m3-figure">{"name": "m3-02-check-mark-the-phases", "source": "figs/M3/m3-02-check-mark-the-phases.py", "function": "draw", "labels": ["fig:spo-check-mark-the-phases"], "sha256": "15d0230f302c22961003aca92b00de6e7fec235ece56209f649d536f0fe66d87", "kind": "drawing", "alt": "A solid with seven patches and two white holes. Five patches are grey and two are orange. In each patch short lines run in another direction."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-check-mark-the-phases", "source": "figs/M3/m3-02-check-mark-the-phases.py", "function": "draw", "labels": ["fig:spo-check-mark-the-phases"], "sha256": "cd224c2f6570aa476f8a9ed9b35c8107e5b37c8fd533482fef94271aec54dbe5", "kind": "drawing", "alt": "A solid with seven patches and two white holes. Five patches are grey and two are orange. In each patch short lines run in another direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

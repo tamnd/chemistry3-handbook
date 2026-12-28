@@ -49,7 +49,7 @@ For the diode it was the second step. The property was known for thirty years, b
 It also goes the other way. Around 1960 a glass maker looked for ways to make glass stronger. One of them was to put larger ions into its skin, where smaller ones had been. The skin is then pressed, and a crack does not open so easily (Chapter 11 looks into it). The glass was good. But for most of its uses usual glass was good enough, and so it stood on the shelf [@wikipediagorillaglass2026]. Then came a telephone that lived in a pocket with keys.
 
 ::: remark rem:phn-both-ends (Two ends of one road)
-A material can wait for a job, and a job can wait for a material. The four lines of @sec:phn-four-lines help with both. If you write down a job so clearly that the *name* is missing, then somebody who has a forgotten glass can find you.
+A material can wait for a job, and a job can wait for a material. The four lines of @sec:phn-four-lines help with both. If you write down a job without any *name* in it, then somebody who has a forgotten glass can find you.
 :::
 
 So what do you do with the headline? You ask three questions. Which of the five steps has been done? Which job is meant, and which limit of it was measured? And what does the old material do better? Mostly the answers are in the paper, and the headline has left them out.

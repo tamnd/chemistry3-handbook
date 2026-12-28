@@ -9,7 +9,7 @@ The plastic had not got worse overnight. It was as clear and as tough as on the 
 ## Four lines before a name {#sec:phn-four-lines}
 
 ::: definition def:phn-job (The job of a part) {lean="none: a way of asking, with nothing to prove"}
-The **job** of a part is written in four lines.
+The *job* of a part is written in four lines.
 
 *Function.* What does the part do?
 

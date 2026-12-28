@@ -9,7 +9,7 @@ We have not found a study with learners on these four ideas that we could read i
 
 **Why it feels right.** In a shop the dearer thing is often the better one. And in films planes and rockets are made of "the best material".
 
-**What is wrong.** "Better" has no meaning without a job. The cover that saves the phone in a fall has to be soft and to give way. A cover of titanium would be useless.
+**What is wrong.** "Better" has no meaning without a job. The cover that saves the phone in a fall has to be soft and to give way (@sec:phn-four-lines). A cover of titanium would be useless.
 
 **A test.** Name a job for which chewing gum is better than titanium.
 :::
@@ -37,7 +37,7 @@ Neither. The name goes with both, and with 452 as well. Ask for the state.
 
 **Why it feels right.** A new phone comes every year. A new song is everywhere within a day.
 
-**What is wrong.** The song can be copied. A material has to be made again, by other people, in tonnes, for a price, and it has to be safe for ten years. Our three stories took between 3 and about 34 years (@ex:phn-years).
+**What is wrong.** The song can be copied. A material has to be made again, by other people, in tonnes, for a price, and it has to be safe for ten years. Our three stories took between 3 and about 34 years (@sec:phn-slow-step).
 
 **A test.** Which year stands in the oldest part of your phone? For the idea of its cell, count from 1976.
 :::
@@ -49,7 +49,7 @@ The *phone* is new each year. What it is made of is mostly older than its owner.
 
 **Why it feels right.** The two feel different in the hand, and one can often tell which is which.
 
-**What is wrong.** The families are cut in another direction. Wool, silk and nylon are chains, and all three have the same kind of link in them. The words "natural" and "artificial" speak about the process, and about nothing else.
+**What is wrong.** The families are cut in another direction. Wool, silk and nylon are chains, and all three have the same kind of link in them (@sec:phn-sorted). The words "natural" and "artificial" speak about the process, and about nothing else.
 
 **A test.** Asbestos comes out of a mountain. Is it mild?
 :::

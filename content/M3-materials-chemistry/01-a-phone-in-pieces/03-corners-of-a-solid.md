@@ -90,7 +90,7 @@ The four words are also good for finding a fault. A part has failed, or it does 
 
 A rubber ring that closes well in summer may leak in winter. Its process and its structure are as before. The table with its strength was made in a warm room, and nobody had looked at which temperature it was measured. The surprise sits in the third corner.
 
-::: check chk:four-corners
+::: check chk:corners-of-a-solid
 1. @fig:phn-check-corner tells four short stories. Which corner made the surprise in each of them?
 2. Two spoons have the same formula, and one is easier to bend. Which of the four corners can be equal in both, and which one cannot?
 3. Somebody finds a strength for "brass" in a table, with no other word. Which question do you ask first?

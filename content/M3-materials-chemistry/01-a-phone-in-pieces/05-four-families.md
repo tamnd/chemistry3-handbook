@@ -9,13 +9,13 @@ There are far more materials than anybody can remember. Nobody learns them one b
 You could sort by colour, by weight, by price. A shop does this. We sort by what holds the atoms together, for this foretells the most.
 
 ::: definition def:phn-family (The four families) {lean="none: a way of sorting, with nothing to prove"}
-**Metals** are held by electrons that belong to all atoms.
+*Metals* are held by electrons that belong to all atoms.
 
-**Ceramics and glasses** are nets of ionic or covalent bonds, with no free electrons.
+*Ceramics and glasses* are nets of ionic or covalent bonds, with no free electrons.
 
-**Polymers** are long molecules with covalent bonds along the chain and only a weak pull from chain to chain.
+*Polymers* are long molecules with covalent bonds along the chain and only a weak pull from chain to chain.
 
-**Composites** are mixtures of two or more of these, in which each part stays what it is, and you can see the border under a microscope.
+*Composites* are mixtures of two or more of these, in which each part stays what it is, and you can see the border under a microscope.
 :::
 
 ::: figure fig:phn-families {fig=m3-01-four-families width=1}
@@ -30,7 +30,7 @@ Volume S14 asked four questions of a solid (@sec:des-ask-four): when does it mel
 One step to the side in three families. In the metal every atom finds new neighbours. In the ceramic the pattern does not fit after the step, and the solid comes apart. In the polymer the chains uncoil.
 :::
 
-From the bond you can foretell more than you may think. Take the metals. The electrons are free, so a metal carries current and heat. Free electrons throw light back, so a metal shines and is never clear. Rows can glide, so it bends before it breaks. And for the same reason it is not very hard, unless something inside stops the rows.
+From the bond you can foretell more than you may think. Take the metals. The electrons are free, so a metal carries current and heat. Free electrons throw light back, so a metal shines and is never clear. Rows can glide, so it bends before it breaks. And for the same reason it is not among the hardest solids, unless something inside stops the rows.
 
 Now turn it round for a ceramic. No free electrons: it does not conduct, and it *can* be clear. No gliding: it is hard, and it breaks without a warning. All bonds are strong, so it stays solid when metals have long melted. And in an oxide the metal atoms already have their oxygen, so air does nothing to it any more.
 

@@ -703,7 +703,7 @@
     vi: bốn góc của vật liệu
   forms:
     en: [four corners]
-  home: M3/01-a-phone-in-pieces/03-four-corners
+  home: M3/01-a-phone-in-pieces/03-corners-of-a-solid
   prerequisites: [material, structure-property-link]
 - id: microstructure
   term:

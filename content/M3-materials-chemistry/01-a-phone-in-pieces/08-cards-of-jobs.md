@@ -6,9 +6,9 @@ This lab is a game with paper. One person can play it, and two will quarrel more
 
 ::: lab lab:phn-cards-of-jobs (Cards of jobs) {kind=activity kit=kitchen materials="paper 4 pieces"}
 
-**The question.** Can a material that is bad at one job be right for another one?
+Can a material that is bad at one job be right for another one?
 
-**You need** four sheets of paper, a pencil and about half an hour. Fold each sheet twice and tear it along the folds, and you have 16 cards. Nothing else is touched. All parts stay on paper.
+You need four sheets of paper, a pencil and about half an hour. Fold each sheet twice and tear it along the folds, and you have 16 cards. Nothing else is touched. All parts stay on paper.
 
 *Eight cards with parts.* Write on each card the part and its three properties.
 
@@ -19,7 +19,7 @@ This lab is a game with paper. One person can play it, and two will quarrel more
 | foam of plastic | light, soft, holds heat back |
 | cup of porcelain | hard, white, bears heat |
 | sheet of rubber | springs back, soft, does not conduct |
-| foil of aluminium | thin, throws light back, conducts |
+| skin of aluminium | thin, throws light back, conducts |
 | board of wood | light, strong along the grain, burns |
 | weight of tungsten | very dense, hard, bears heat |
 

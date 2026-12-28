@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m3-02-border-as-an-obstacle from figs/M3/m3-02-border-as-an-obstacle.py, function draw; fig:spo-border-as-an-obstacle -->
-<metadata id="m3-figure">{"name": "m3-02-border-as-an-obstacle", "source": "figs/M3/m3-02-border-as-an-obstacle.py", "function": "draw", "labels": ["fig:spo-border-as-an-obstacle"], "sha256": "682fce06e3b45df91150b0cdb979797dec687f2749ab37a2ed7c7bb2ed045677", "kind": "drawing", "alt": "Two grains with a border between them. In the left one the rows rise to the right, and two half arrows show the upper part sliding over the lower part along one red row. The red row ends at the border. In the right grain the rows fall, and no row goes on in the old direction."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-border-as-an-obstacle", "source": "figs/M3/m3-02-border-as-an-obstacle.py", "function": "draw", "labels": ["fig:spo-border-as-an-obstacle"], "sha256": "5ca0e9e05e0ecc3aa828dac31a7405c295730b3174b5c0a13945bccce7a00389", "kind": "drawing", "alt": "Two grains with a border between them. In the left one the rows rise to the right, and two half arrows show the upper part sliding over the lower part along one red row. The red row ends at the border. In the right grain the rows fall, and no row goes on in the old direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
