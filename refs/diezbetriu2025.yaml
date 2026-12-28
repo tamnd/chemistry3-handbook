@@ -1,0 +1,16 @@
+key: diezbetriu2025
+type: article
+authors: [Anna Díez-Betriu, Beatriz Quintanilla-Casas, Josep J. Masdemont, Alba Tres, Stefania Vichi, Francesc Guardiola]
+title: "Deciphering the Complexity of Smoke Point in Virgin Olive Oils to Develop Simple Predictive Models"
+journal: "Foods"
+volume: 14
+number: 23
+pages: "4099"
+year: 2025
+doi: 10.3390/foods14234099
+url: https://doi.org/10.3390/foods14234099
+accessed: 2026-12-28
+open: true
+note: "Read in the open text, CC BY 4.0. In 48 virgin olive oils the free fatty acids were the strongest cause of a low smoke point. The end point is seen by eye and is often hard to repeat. Models with a few numbers miss it by about 7 to 8 °C."
+uses:
+  E3/03: "What moves a smoke point, and how it is measured."

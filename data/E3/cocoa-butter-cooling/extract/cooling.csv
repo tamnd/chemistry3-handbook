@@ -1,0 +1,9 @@
+treatment,hold_C,forms,end_of_melting_C,end_sd,heat_J_per_g,heat_sd
+not tempered,0,alpha,28.1,0.2,89.2,0.9
+not tempered,5,alpha + (beta2 prime),28.8,0.3,96.1,2.3
+not tempered,15,(alpha) + beta2 prime,30.9,0.3,101.8,0.6
+not tempered,25,beta1 prime + beta2,36.4,0.1,54.7,2.6
+tempered,0,beta2,38.4,0.6,140.3,1.7
+tempered,5,beta2,39.1,0.4,147.6,1.2
+tempered,15,beta2,39.1,0.3,134.1,5.3
+tempered,25,beta2,39.9,0.7,129.5,0.9
