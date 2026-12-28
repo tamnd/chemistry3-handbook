@@ -1346,3 +1346,32 @@ computed value minus reference: giá trị tính trừ giá trị tham chiếu
 mean error: sai số trung bình
 mean absolute error: sai số tuyệt đối trung bình
 root of the mean square of the errors: căn của trung bình bình phương sai số
+
+# T6 Chemical Reaction Engineering
+
+volume of the vessel: thể tích thiết bị
+space time: thời gian thể tích
+conversion of A in one pass: độ chuyển hoá của A trong một lượt
+selectivity by moles of A: độ chọn lọc tính theo số mol A
+yield by moles of A: hiệu suất tính theo số mol A
+rate for each kilogram of catalyst: tốc độ phản ứng tính cho mỗi kilôgam xúc tác
+amount concentration in the feed: nồng độ mol trong dòng vào
+Damköhler number: số Damköhler
+reaction enthalpy for one mole of A: enthalpy phản ứng tính cho một mol A
+rise of temperature in steps of the model of Semenov: độ tăng nhiệt độ tính theo bậc của mô hình Semenov
+Semenov number: số Semenov
+residence time distribution: phân bố thời gian lưu
+share of the molecules that have left: phần phân tử đã ra khỏi thiết bị
+mean residence time: thời gian lưu trung bình
+spread of the residence time: độ phân tán của thời gian lưu
+number of equal tanks in a row: số bình bằng nhau mắc nối tiếp
+dispersion coefficient along a vessel: hệ số phân tán dọc thiết bị
+Péclet number of the vessel: số Péclet của thiết bị
+effective diffusivity: hệ số khuếch tán hiệu dụng
+Thiele modulus: môđun Thiele
+effectiveness factor: hệ số hiệu dụng
+empty share of a bed or share of gas in a bubbling liquid: phần rỗng của tầng hạt hoặc phần khí trong chất lỏng sủi bọt
+surface between gas and liquid for each volume of the vessel: diện tích tiếp xúc khí lỏng tính cho mỗi đơn vị thể tích thiết bị
+Hatta number: số Hatta
+activity of a catalyst: hoạt độ của xúc tác
+dilution rate: tốc độ pha loãng
