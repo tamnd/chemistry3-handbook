@@ -2,8 +2,6 @@
 
 from _p9_glo import (
     BACK,
-    BAD,
-    DONE,
     FILL,
     FULL,
     GLOW,
@@ -19,7 +17,6 @@ from _p9_glo import (
     bold,
     card,
     figure,
-    heat,
     hue,
     light,
     math,
