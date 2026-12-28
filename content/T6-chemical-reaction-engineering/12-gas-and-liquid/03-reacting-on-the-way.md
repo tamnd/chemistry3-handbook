@@ -31,7 +31,7 @@ Three films, seen from the side. The bubble is on the left, the bulk on the righ
 Exactly this race ran in a pore (@sec:pel-one-slice). There the number was called after Thiele. Here it carries the name of the Japanese chemical engineer Shirôji Hatta, who worked on it at Sendai around 1930 [@wikipediahattanumber2026].
 
 ::: definition def:bub-hatta-number (Hatta number) {lean="none: a definition"}
-For a reaction of first order with the rate constant $k$ in a film of thickness $\delta$, the *Hatta number* is
+For a reaction of first order with the rate constant $k$ in a film of thickness $\delta$, the **Hatta number** is
 $$ \mathrm{Ha} = \delta\sqrt{\frac kD} = \frac{\sqrt{kD}}{k_\mathrm{m}} . $$ {#eq:bub-hatta}
 :::
 
@@ -61,7 +61,7 @@ The transfer coefficient has dropped out. $\square$
 :::
 
 ::: definition def:bub-enhancement-factor (Enhancement factor) {lean="none: a definition"}
-The *enhancement factor* $f_\mathrm{en}$ is the flux of a gas into a liquid with a reaction, divided by the largest flux without one, $k_\mathrm{m}c_\mathrm{s}$. For a first-order reaction and an empty bulk it is $f_\mathrm{en} = \mathrm{Ha}/\tanh\mathrm{Ha}$.
+The **enhancement factor** $f_\mathrm{en}$ is the flux of a gas into a liquid with a reaction, divided by the largest flux without one, $k_\mathrm{m}c_\mathrm{s}$. For a first-order reaction and an empty bulk it is $f_\mathrm{en} = \mathrm{Ha}/\tanh\mathrm{Ha}$.
 :::
 
 Many books write $E$ for it. In this volume $E$ has enough to do.
@@ -82,7 +82,7 @@ The enhancement factor against the Hatta number, both on scales of factors of te
 
 **Ha above 3: the film.** Here $\tanh\mathrm{Ha}$ is 1 to half a percent. The gas never sees the bulk. The flux is $c_\mathrm{s}\sqrt{kD}$, and only the surface counts, not the volume.
 
-**Between them** both happen. At Ha = 1 about a third reacts in the film, and two thirds arrive in the bulk. (@exr:bub-solve-the-film finds this share.)
+**Between them: both.** At Ha = 1 about a third reacts in the film, and two thirds arrive in the bulk. (@exr:bub-solve-the-film finds this share.)
 
 ::: example ex:bub-hatta (One film, three reactions)
 *The question.* The film is that of @ex:bub-how-thin, with $k_\mathrm{m}$ = 1.0 × 10⁻⁴ m/s and $a$ = 200 m²/m³. Three reactions of first order have $k$ = 0.0050, 0.45 and 500 1/s. Where does each take place, and what does ten times the rate constant bring?
@@ -108,7 +108,7 @@ Note the second row. It has a small Hatta number *and* an empty bulk. So there a
 *The depth.* $\sqrt{D/k} = \sqrt{2.0\times10^{-9}/500}$ m = 2.0 × 10⁻⁶ m. That is 2 µm, the length of a bacterium. After three such ways only 5 percent is left.
 
 *The flux.* With $c_\mathrm{s}$ = 0.26 mol/m³,
-$$ J = c_\mathrm{s}\sqrt{kD} = \qty{0.26}{mol/m^3}\times\qty{1.0e-3}{m/s} = \qty{2.6e-4}{mol/(m^2.s)} . $$
+$$ J = c_\mathrm{s}\sqrt{kD} = \qty{0.26}{mol/m^3}\times\qty{1.0e-3}{m/s} = \qty{2.6e-4}{mol/(m^2 s)} . $$
 Without the reaction, and with an empty bulk, it would be $k_\mathrm{m}c_\mathrm{s}$ = 2.6 × 10⁻⁵, a tenth.
 
 *Look back.* The working layer of all bubbles together is $200\times2\times10^{-6}$ = 0.0004 of the mixture. In a tank with a thousand litres the reaction takes place in less than half a litre.

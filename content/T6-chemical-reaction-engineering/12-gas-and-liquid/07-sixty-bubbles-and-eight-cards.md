@@ -10,7 +10,7 @@ title: Sixty bubbles and eight cards
 
 Guess first. On the picture most bubbles are small, and a few are large. Who has more of the air, the many or the few?
 
-::: lab lab:bub-count-the-bubbles (Sixty bubbles) {kind=activity materials="paper 1 piece"}
+::: lab lab:bub-count-the-bubbles (Sixty bubbles) {kind=activity materials="paper 1 piece" kit=kitchen}
 
 You need the picture, a pencil and a strip of paper. It takes half an hour. The bubbles are on paper, so nothing gets wet, and you do not make any.
 

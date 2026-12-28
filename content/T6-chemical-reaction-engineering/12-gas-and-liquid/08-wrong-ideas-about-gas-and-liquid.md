@@ -37,7 +37,7 @@ At most 0.2 mg/L. Measure first, then turn.
 
 **Why it feels right.** Each molecule that disappears has reacted. So the two numbers must be equal, and they are.
 
-**What is wrong.** They are equal, but the reaction does not decide them. If the gas is the narrow gate, you measure $k_\mathrm{m}a\,c_\mathrm{s}$, and there is no $k$ in it (@eq:bub-in-a-row). On the flat part of @fig:bub-enhancement the rate constant can change by a factor of 10, and the uptake hardly moves. In the film you measure a root of $k$, with half of its activation energy, as in a pore (@prop:pel-half-the-energy).
+**What is wrong.** They are equal, but the reaction does not decide them. If the gas is the narrow gate, you measure $k_\mathrm{m}a\,c_\mathrm{s}$, and there is no $k$ in it (@sec:bub-narrow-gate, @eq:bub-in-a-row). On the flat part of @fig:bub-enhancement the rate constant can change by a factor of 10, and the uptake hardly moves. In the film you measure a root of $k$, with half of its activation energy, as in a pore (@prop:pel-half-the-energy).
 
 **A test.** Change something that the reaction cannot feel, such as the size of the bubbles. If the uptake changes, what have you measured?
 :::

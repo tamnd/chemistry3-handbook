@@ -30,7 +30,7 @@ $$ c_\mathrm{b} = c_\mathrm{s}\left(1 - \mathrm e^{-k_\mathrm{m}a\,t}\right) . $
 Oxygen in water while air bubbles through, for two vessels. Both end at the same height. The time to get there is set by $k_\mathrm{m}a$.
 :::
 
-@fig:bub-filling-up shows two such curves. After the time $3/k_\mathrm{m}a$ the water is 95 percent full. Both curves end at the same level, because the end is a matter of balance and not of speed. A probe has a film of its own and needs some seconds to answer [@kirk2013]. For a very fast vessel you then measure the probe and not the vessel. @exr:bub-slow-probe looks at this.
+@fig:bub-filling-up shows two such curves. After the time $3/k_\mathrm{m}a$ the water is 95 percent full. Both curves end at the same level, because the end is a matter of balance and not of speed. A probe has a film of its own and needs some seconds to answer [@kirk2013]. For a fast vessel you then measure the probe and not the vessel. @exr:bub-slow-probe looks at this.
 
 Typical values, collected in a review [@kirk2013]: shaken flasks have 0.003 to 0.05 1/s. Stirred vessels of 1 to 30 litres have 0.02 to 0.1 1/s. Large tanks for production go up to 0.5 1/s. In the books you will find them for each hour, and then they are 3600 times as large.
 

@@ -203,7 +203,7 @@ For (c) try $m = c_\mathrm{s}(1 - P\,\mathrm e^{-Kt} - Q\,\mathrm e^{-t/\tau})$.
 
 *(d)* The slope at 6 s is $(5.61 - 2.83)/4$ = 0.695 mg/(L s). So $c = 4.41 + 5.0\times0.695$ = 7.89 mg/L. From $7.89 = 8.3\,(1 - \mathrm e^{-6K})$ comes $K$ = 0.50 1/s. The first guess was too low by a factor of 2.5.
 
-*(e)* Those with $k_\mathrm{m}a$ clearly below 0.2 1/s. And the first seconds must be left out, until the exponential of the probe has died away.
+*(e)* Those with $k_\mathrm{m}a$ well below 0.2 1/s. And the first seconds must be left out, until the exponential of the probe has died away.
 :::
 
 ::: hint exr:bub-wash-question
