@@ -22,7 +22,7 @@ Seven field blanks for a pesticide give the signals 0.21, 0.35, 0.18, 0.40, 0.27
 *A guess first.* The blanks jump by about 0.1. This should be a few tenths of a µg/L.
 
 *The sum.* The mean is 0.28. The standard deviation is $s = 0.078$. Three of them are 0.235, and so the line stands at a signal of $0.28 + 0.235 = 0.515$. As a concentration this is
-$$ c_\mathrm{L} = \frac{3s}{\text{slope}} = \frac{0.235}{0.85} = 0.28\ \text{µg/L} . $$ {#eq:trc-limit}
+$$ c_\mathrm{L} = \frac{3s}{\text{slope}} = \frac{\qty{0.235}{}}{\qty{0.85}{}} = \qty{0.28}{}\ \text{µg/L} . $$ {#eq:trc-limit}
 
 *What this means:* the mean of the blanks went into the place of the line, and only their *scatter* went into the limit. A laboratory with a high blank that never changes can still see little amounts. One with a low blank that jumps cannot (@fig:trc-seven-blanks).
 :::
@@ -51,7 +51,7 @@ The United States set 4 ng/L of PFOA as a limit for drinking water in April 2024
 *A guess first.* Millions? Write down your own power of ten.
 
 *The sum.* PFOA has 414 g/mol. So 4 ng are $4\times 10^{-9}/414 = 9.7\times 10^{-12}$ mol. A litre of water has $1000/18.0 = 55.6$ mol. The ratio is
-$$ \frac{55.6}{9.7\times 10^{-12}} = 5.7\times 10^{12} . $$
+$$ \frac{\qty{55.6}{}}{\qty{9.7e-12}{}} = \qty{5.7e12}{} . $$
 
 *What this means:* one molecule in six million millions. If you counted one molecule of water in each second, you would meet the first PFOA after 180,000 years. But the litre has $5.8\times 10^{12}$ molecules of PFOA in it. "Hardly any" and "a great many" are both true (@fig:trc-three-views).
 :::

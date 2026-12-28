@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-11-check-find-the-word from figs/B3/b3-11-check-find-the-word.py, function find; fig:gtl-check-find -->
-<metadata id="m3-figure">{"name": "b3-11-check-find-the-word", "source": "figs/B3/b3-11-check-find-the-word.py", "function": "find", "labels": ["fig:gtl-check-find"], "sha256": "07a54c8c2ba6e6f3920f17e9ce568c0d7ec5d2dc521486060a2abba14e4eb6cf", "kind": "drawing", "alt": "Three double strands of six pairs, each with its upper strand from 5 prime to 3 prime: P is GAATTG, Q is GATATC, R is GATTAG. In the lower strands the letters are empty white fields."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-check-find-the-word", "source": "figs/B3/b3-11-check-find-the-word.py", "function": "find", "labels": ["fig:gtl-check-find"], "sha256": "3ef49c36f55b4eb45d8dbb5dcb46ba0b6ed9d2d95ae7c613a1f184cee06a1b08", "kind": "drawing", "alt": "Three double strands of six pairs, each with its upper strand from 5 prime to 3 prime: P is GAATTG, Q is GATATC, R is GATTAG. In the lower strands the letters are empty white fields."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

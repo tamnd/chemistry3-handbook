@@ -1,0 +1,14 @@
+key: bornmayer1932
+type: article
+authors: [Max Born, Joseph E. Mayer]
+title: "Zur Gittertheorie der Ionenkristalle"
+journal: "Zeitschrift für Physik"
+volume: 75
+number: "1-2"
+year: 1932
+pages: "1-18"
+doi: 10.1007/BF01340511
+open: false
+note: "Only the title was read."
+uses:
+  M2/06: "The exponential push, in the history."

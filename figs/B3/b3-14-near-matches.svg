@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.16pt" height="212.47pt" viewBox="0 0 356.16 212.47">
 <!-- figure b3-14-near-matches from figs/B3/b3-14-near-matches.py, function near_matches; fig:cpr-near-matches -->
-<metadata id="m3-figure">{"name": "b3-14-near-matches", "source": "figs/B3/b3-14-near-matches.py", "function": "near_matches", "labels": ["fig:cpr-near-matches"], "sha256": "8d678a75801da06d2b7c1eb429928d401aafbbb2fd6d39d095ad1f5b29f74caa", "kind": "graph", "alt": "Expected places in our genome on a log scale against the length of the guide, from 10 to 20 letters. Five falling lines for at most 0, 1, 2, 3 and 4 wrong letters. For 20 letters they end at 0.00035, 0.02, 0.6, 11 and 150. A dashed line marks one place."}</metadata>
+<metadata id="m3-figure">{"name": "b3-14-near-matches", "source": "figs/B3/b3-14-near-matches.py", "function": "near_matches", "labels": ["fig:cpr-near-matches"], "sha256": "ea27528708ab4449894dfd7211e27b19281c16981914d697417e553a187e05ff", "kind": "graph", "alt": "Expected places in our genome on a log scale against the length of the guide, from 10 to 20 letters. Five falling lines for at most 0, 1, 2, 3 and 4 wrong letters. For 20 letters they end at 0.00035, 0.02, 0.6, 11 and 150. A dashed line marks one place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

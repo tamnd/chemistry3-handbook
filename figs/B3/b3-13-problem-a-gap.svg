@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure b3-13-problem-a-gap from figs/B3/b3-13-problem-a-gap.py, function a_gap; fig:sqc-problem-gap -->
-<metadata id="m3-figure">{"name": "b3-13-problem-a-gap", "source": "figs/B3/b3-13-problem-a-gap.py", "function": "a_gap", "labels": ["fig:sqc-problem-gap"], "sha256": "90647a879c74e3e17214b337abee5e56bacda62a866f279f1d60d77e64821bc4", "kind": "story", "alt": "Two bars of pieces, A R B R C R D and A R C R B R D. Below the first one lie four blue bars: 150 letters inside the second R, 400 letters from the end of B into the second R, 700 letters from B through the second R into C, and 2000 letters from A through R, B and R into C."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-problem-a-gap", "source": "figs/B3/b3-13-problem-a-gap.py", "function": "a_gap", "labels": ["fig:sqc-problem-gap"], "sha256": "ab428f89637e957ff1492a4e7c65716cde84840befe736f1d841156de75782e0", "kind": "story", "alt": "Two bars of pieces, A R B R C R D and A R C R B R D. Below the first one lie four blue bars: 150 letters inside the second R, 400 letters from the end of B into the second R, 700 letters from B through the second R into C, and 2000 letters from A through R, B and R into C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure e3-10-four-ways-to-fall-apart from figs/E3/e3-10-ways.py, function four_ways; fig:yol-four-ways -->
-<metadata id="m3-figure">{"name": "e3-10-four-ways-to-fall-apart", "source": "figs/E3/e3-10-ways.py", "function": "four_ways", "labels": ["fig:yol-four-ways"], "sha256": "36c8d9936248b7567d909ee6efa4754ecfb634f5ae360db4f609588c99b7b61a", "kind": "particles", "alt": "Four boxes of blue water with yellow drops that have red skins. Rise: all drops are in the upper part, with arrows up. Stick: drops hang together in two clusters, each with its whole skin. Join: two drops run together to one with a waist, and a large drop beside them. Feed: small drops get smaller, arrows go from them to a large one, and no drop touches another."}</metadata>
+<metadata id="m3-figure">{"name": "e3-10-four-ways-to-fall-apart", "source": "figs/E3/e3-10-ways.py", "function": "four_ways", "labels": ["fig:yol-four-ways"], "sha256": "edd7deaeb8f5d6ff864d9da17a391c124c8991b86b60a272ba94f24831cbdcf2", "kind": "particles", "alt": "Four boxes of blue water with yellow drops that have red skins. Rise: all drops are in the upper part, with arrows up. Stick: drops hang together in two clusters, each with its whole skin. Join: two drops run together to one with a waist, and a large drop beside them. Feed: small drops get smaller, arrows go from them to a large one, and no drop touches another."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,8 @@
+"Top: a row of squares; at each square the chain goes on with the chance p, or it stops with the chance one minus p. Bottom left: the share of the chains for 95 percent falls from its top at one unit, with a dashed line at the number average of 20 units. Bottom right: the share of the mass has its top at 20 units, and a dashed line stands at the mass average of 39 units.": "Trên: một hàng ô vuông; ở mỗi ô, mạch đi tiếp với khả năng p, hoặc dừng với khả năng một trừ p. Dưới bên trái: phần của các mạch với 95 phần trăm đi xuống từ đỉnh ở một đơn vị, với một đường nét đứt ở trung bình số 20 đơn vị. Dưới bên phải: phần của khối lượng có đỉnh ở 20 đơn vị, và một đường nét đứt đứng ở trung bình khối 39 đơn vị."
+"at each unit: go on, with the chance $p$": "ở mỗi đơn vị: đi tiếp, với khả năng $p$"
+"or stop, with the chance $1-p$": "hoặc dừng, với khả năng $1-p$"
+"length, units": "độ dài, đơn vị"
+"chains, percent": "mạch, phần trăm"
+"number average 20": "trung bình số 20"
+"mass, percent": "khối lượng, phần trăm"
+"mass average 39": "trung bình khối 39"

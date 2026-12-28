@@ -10,3 +10,6 @@ pages: "2480-2485"
 doi: 10.3382/ps.0602480
 open: false
 note: "Abstract read through Europe PMC, the paper was not opened. Urine of laying hens: uric acid 88 percent of the nitrogen, ammonia 7, urea 3, not identified 2. The table is in data/B2/nitrogen-of-animals."
+uses:
+  B2/00: "The tables of structures and data at the back."
+  B2/09: "The nitrogen of six animals, in the data lab."

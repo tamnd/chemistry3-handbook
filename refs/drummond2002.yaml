@@ -1,0 +1,14 @@
+key: drummond2002
+type: article
+authors: [N. D. Drummond, G. J. Ackland]
+title: "Ab initio quasiharmonic equations of state for dynamically stabilized soft-mode materials"
+journal: "Physical Review B"
+volume: 65
+year: 2002
+pages: "184104"
+doi: 10.1103/PhysRevB.65.184104
+url: https://arxiv.org/abs/cond-mat/0204005
+open: true
+note: "Read in the copy cond-mat/0204005 of arXiv, one paragraph: the measured bulk modulus of MgO is 160.3 GPa, with 0.3 GPa of doubt. The paper takes this number from another work."
+uses:
+  M2/06: "The measured bulk modulus of magnesia."

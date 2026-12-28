@@ -8,4 +8,5 @@ accessed: 2026-12-28
 open: true
 note: "P 42/m n m, a = 4.593 Å, c = 2.959 Å, oxygen at x = y = 0.3051. The entry takes them from E. P. Meagher and G. A. Lager, The Canadian Mineralogist 17, 1979, pages 77 to 85. The file may be used if the paper is named."
 uses:
+  M2/01: "The edges of a box that is no cube, its density and the distances of its planes."
   M2/02: "The cell of rutile, its symbol and its two lines of atoms."

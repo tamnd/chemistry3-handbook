@@ -20,7 +20,7 @@ say:
     vi: "Các mạch nằm theo mọi hướng. Hãy kéo hai đầu: chỉ ít mạch nằm dọc theo lực kéo, nên ít mạch chịu lực."
   turn:
     en: "The chains turn towards the pull. None is cut and none is added. The thread grows longer and thinner."
-    vi: "Các mạch xoay dần theo hướng kéo. Không mạch nào đứt, cũng không có thêm mạch nào. Sợi dài ra và mảnh đi."
+    vi: "Các mạch xoay dần theo hướng kéo. Không mạch nào đứt, cũng không có thêm mạch nào. Sợi dài ra và mỏng đi."
   done:
     en: "Side by side now. Along the thread the strong bonds hold, and across it many weak forces keep the neighbours in place."
     vi: "Giờ các mạch nằm cạnh nhau. Dọc theo sợi có liên kết mạnh, còn theo chiều ngang nhiều lực yếu giữ các mạch cạnh nhau ở đúng chỗ."

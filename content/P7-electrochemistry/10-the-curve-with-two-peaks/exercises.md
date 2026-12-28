@@ -63,7 +63,7 @@ Use @fig:duk-five-points-five-profiles. (a) At which of the five points is the s
 
 ::: exercise exr:duk-pencil {level=3 kind=computation}
 Compute a duck with a pencil. Use the boxes of Chapter 9 (@sec:way-one-rule). One step of time is one step of potential, 25.7 mV. Number the steps by $x = zF(E - E_{1/2})/RT = -4, -3, \ldots, 7$. Box 0 is the metal. The potential sets it to
-$$ c_0 = \frac{1}{1 + \mathrm{e}^{x}}: \quad 0.982,\ 0.953,\ 0.881,\ 0.731,\ 0.500,\ 0.269,\ 0.119,\ 0.047,\ 0.018,\ 0.007,\ 0.002,\ 0.001. $$
+$$ c_0 = \frac{1}{1 + \mathrm{e}^{x}}: \quad \qty{0.982}{};\ \qty{0.953}{};\ \qty{0.881}{};\ \qty{0.731}{};\ \qty{0.500}{};\ \qty{0.269}{};\ \qty{0.119}{};\ \qty{0.047}{};\ \qty{0.018}{};\ \qty{0.007}{};\ \qty{0.002}{};\ \qty{0.001}{}. $$
 All other boxes begin with 1. In each step do three things. Set box 0 to its new value. Write down the current $\chi = (c_1 - c_0)/\sqrt2$. Then replace each box from 1 on by the mean of its two neighbours, all at once. (a) Why $\sqrt2$? (b) Do all twelve steps. Where is the largest $\chi$, and how large is it? (c) Compare with 0.446 at $x = 1.11$. Why is your peak too low? (d) Where in the table do you see the tail?
 :::
 

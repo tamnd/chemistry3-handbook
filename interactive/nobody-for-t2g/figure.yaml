@@ -22,18 +22,18 @@ inputs:
     start: 40
 readout:
   - key: overlap
-    label: {en: "Overlap, percent of the value on a plus lobe", vi: "Độ xen phủ, phần trăm của giá trị trên một thùy dương"}
+    label: {en: "Overlap, percent of the value on a plus lobe", vi: "Độ xen phủ, phần trăm của giá trị trên thuỳ cộng"}
     digits: 0
 say:
   zero:
     en: "The ball stands on an axis. A mirror holds it and exchanges plus and minus, so the overlap is zero."
-    vi: "Quả cầu nằm trên một trục. Có một gương chứa quả cầu và đổi chỗ cộng với trừ, nên độ xen phủ bằng không."
+    vi: "Quả cầu nằm trên một trục. Có một gương chứa quả cầu và đổi chỗ dấu cộng với dấu trừ, nên độ xen phủ bằng 0."
   plus:
     en: "The ball meets more plus than minus. No ligand of an octahedron stands here."
-    vi: "Quả cầu gặp phần dương nhiều hơn phần âm. Không phối tử nào của hình bát diện nằm ở đây."
+    vi: "Quả cầu gặp phần cộng nhiều hơn phần trừ. Hình bát diện không có phối tử nào ở đây."
   minus:
     en: "The ball meets more minus than plus. No ligand of an octahedron stands here."
-    vi: "Quả cầu gặp phần âm nhiều hơn phần dương. Không phối tử nào của hình bát diện nằm ở đây."
+    vi: "Quả cầu gặp phần trừ nhiều hơn phần cộng. Hình bát diện không có phối tử nào ở đây."
 checks:
   - in: {angle: 0, turn: 0, tilt: 0}
     out: {overlap: 0, say: zero}

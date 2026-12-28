@@ -1,0 +1,11 @@
+key: cod9000107
+type: web
+title: "Crystallography Open Database, entry 9000107: zinc sulfide, sphalerite"
+publisher: Crystallography Open Database
+year: 1961
+url: https://www.crystallography.net/cod/9000107.html
+accessed: 2026-12-28
+open: true
+note: "From B. J. Skinner, American Mineralogist 46, 1961, pages 1399 to 1411. A cube of 540.93 pm."
+uses:
+  M2/01: "The edge of the cube and the number of formula units; the density was computed from them."

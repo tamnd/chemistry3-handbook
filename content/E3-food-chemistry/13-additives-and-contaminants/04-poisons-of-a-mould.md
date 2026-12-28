@@ -32,7 +32,7 @@ The numbers are from the text of April 2023 [@euregulation915]. Other countries 
 *Solution.* One gram holds a thousandth of 4 µg, so $4 \times 10^{-9}$ g. This is
 $$ \frac{\qty{4e-9}{g}}{\qty{312}{g/mol}} = \qty{1.28e-11}{mol}, \qquad 1.28 \times 10^{-11} \times 6.02 \times 10^{23} = 7.7 \times 10^{12} \ \text{molecules}. $$
 
-*Check.* One gram of flour has about $10^{22}$ atoms, and nearly $10^{13}$ of these molecules lie among them. So the ratio is about one in a billion, as it must be for 4 µg in a kilogram. *What this means:* "not one molecule" cannot be the rule. Nobody could ever show that it is kept. A limit has to say *how much*, and a laboratory has to be able to see it.
+*Check.* Take the flour as starch. One gram has about $8 \times 10^{22}$ atoms. A molecule of the poison has 35 atoms, so all of them together have $2.7 \times 10^{14}$. The ratio is about 3.4 in a billion, near the 4 in a billion that 4 µg in a kilogram are. *What this means:* "not one molecule" cannot be the rule. Nobody could ever show that it is kept. A limit has to say *how much*, and a laboratory has to be able to see it.
 :::
 
 ## One bad grain {#sec:enm-one-bad-grain}
@@ -45,7 +45,7 @@ Ten thousand grains, drawn as points. One of them holds all of the poison. Can y
 
 If all the poison of a sack is in one grain of ten thousand, this grain holds ten thousand times as much as the mean. The number on the paper of the laboratory is a mean. The sack itself is something else: nearly everywhere nothing, and in one place a lot.
 
-How does a real field look? In 2024 a group tested maize from farmers in the province of Nampula in Mozambique. In the district of Mecuburi 43 percent of the samples were above 15 µg/kg. In the district of Malema, in the same province and the same year, not one sample had anything that the machine could see [@nampulamaize2026]. More than half of all samples were below the limit of the method. So the *median* said "nothing here", while some farms had a serious problem.
+How does a real field look? In 2024 a group tested maize from farmers in the province of Nampula in Mozambique. In the district of Mecuburi 3 of 7 samples were above 15 µg/kg, and the highest one had more than 4,000 µg/kg. In the district of Malema, in the same province and the same year, not one of 10 samples had anything that the machine could see [@nampulamaize2026]. More than half of all samples were below the limit of the method. So the *median* said "nothing here", while some farms had a serious problem. Seven and ten samples are few, so the numbers show that the poison is uneven. They do not show how bad a district is.
 
 ::: figure fig:enm-ten-samples {fig=e3-13-ten-samples width=1}
 Ten samples from one sack, invented. One grain in a hundred is bad, and the mean of the whole sack is 20 µg/kg. Each sample has 20 grains. The dashed line is the mean of the sack, and the dotted one is the limit of 4 µg/kg.

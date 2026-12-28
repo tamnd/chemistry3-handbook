@@ -10,7 +10,7 @@ We ask for the entropy of liquid mercury at −38.88 °C. This is its melting po
 
 *The road up* uses a heater only. Somebody cools solid mercury to 3 K and measures its heat capacity on the way up. The area under $C/T$ gives the entropy of the solid at the melting point. Then the metal melts and takes in the heat of melting. This is the road of P3 (@def:low-standard-entropy).
 
-*The road down* starts in the vapour, above the boiling point. There the formula gives the entropy of the gas. Then the vapour becomes liquid, and the entropy falls by the heat divided by the temperature. Then the liquid cools to the melting point, and the entropy falls once more.
+*The road down* starts in the vapour, at the boiling point. There the formula gives the entropy of the gas. Then the vapour becomes liquid, and the entropy falls by the heat divided by the temperature. Then the liquid cools to the melting point, and the entropy falls once more.
 
 ::: figure fig:mon-two-roads {fig=p6-04-two-roads-to-mercury width=1}
 Two roads to the same liquid. From below: heats of the solid, and the heat of melting. From above: the formula for the vapour, the heat of vaporization, and the cooling of the liquid.

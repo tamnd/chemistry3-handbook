@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure o1-12-light-splits-chlorine from figs/O1/o1-12-light-splits-chlorine.py, function light_splits_chlorine; fig:rad-light -->
-<metadata id="m3-figure">{"name": "o1-12-light-splits-chlorine", "source": "figs/O1/o1-12-light-splits-chlorine.py", "function": "light_splits_chlorine", "labels": ["fig:rad-light"], "sha256": "37e4ea4ba3d9de85eba2da7f4436bb537673ee64cd2398c20ea8e974c4909851", "kind": "drawing", "sidecar": "b2ce04714e50ddd3efdfd4794c6bbefc40c80201bc0f31347f9b24669930f4b7", "alt": "Above, a wave of light comes from the left to a chlorine molecule of two balls, and two chlorine atoms with one dot each fly apart. Below, a strip of the colours from 380 to 700 nanometres. Light left of 493 nanometres, violet and blue, can split chlorine. Light left of 620 nanometres can split bromine."}</metadata>
+<metadata id="m3-figure">{"name": "o1-12-light-splits-chlorine", "source": "figs/O1/o1-12-light-splits-chlorine.py", "function": "light_splits_chlorine", "labels": ["fig:rad-light"], "sha256": "ff6f4e0060c61ae4eb9042741d072c68823b3b0792c3a09715830dbbf3a39c0f", "kind": "drawing", "sidecar": "b2ce04714e50ddd3efdfd4794c6bbefc40c80201bc0f31347f9b24669930f4b7", "alt": "Above, a wave of light comes from the left to a chlorine molecule of two balls, and two chlorine atoms with one dot each fly apart. Below, a strip of the colours from 380 to 700 nanometres. Light left of 493 nanometres, violet and blue, can split chlorine. Light left of 620 nanometres can split bromine."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -204,7 +204,7 @@
 <path fill="#da3825" d="M 278.28 151.55 L 282.04 151.55 L 282.04 138.03 L 278.28 138.03 Z M 278.28 151.55 "/>
 <path fill="#d63125" d="M 282.04 151.55 L 285.83 151.55 L 285.83 138.03 L 282.04 138.03 Z M 282.04 151.55 "/>
 <path fill="#d12f24" d="M 285.83 151.55 L 289.59 151.55 L 289.59 138.03 L 285.83 138.03 Z M 285.83 151.55 "/>
-<path fill="#cb2d23" d="M 289.59 151.55 L 293.35 151.55 L 293.35 138.03 L 289.59 138.03 Z M 289.59 151.55 "/>
+<path fill="#cc2d23" d="M 289.59 151.55 L 293.35 151.55 L 293.35 138.03 L 289.59 138.03 Z M 289.59 151.55 "/>
 <path fill="#c62b22" d="M 293.35 151.55 L 297.14 151.55 L 297.14 138.03 L 293.35 138.03 Z M 293.35 151.55 "/>
 <path fill="#c12920" d="M 297.14 151.55 L 300.9 151.55 L 300.9 138.03 L 297.14 138.03 Z M 297.14 151.55 "/>
 <path fill="#bc271f" d="M 300.9 151.55 L 304.69 151.55 L 304.69 138.03 L 300.9 138.03 Z M 300.9 151.55 "/>
