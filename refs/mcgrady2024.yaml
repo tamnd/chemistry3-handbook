@@ -1,0 +1,12 @@
+key: mcgrady2024
+type: web
+authors: [John McGrady]
+title: "On electron counting rules: doublet, octet and 18-electron"
+publisher: University of Oxford
+year: 2024
+url: https://mcgrady.chem.ox.ac.uk/lectures/electron%20counting.pdf
+accessed: 2026-12-28
+open: true
+note: "Notes of a lecture, a file of 4 June 2024."
+uses:
+  I3/02: "Why nine orbitals are hard to use all at once, and why exceptions to 18 are common."

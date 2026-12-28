@@ -1,0 +1,30 @@
+code: I3
+title: Organometallic Chemistry
+description: >-
+  Six metals stand side by side in the periodic table, and carbon monoxide gives six molecules with them. Every second metal comes in pairs. Why? This volume is about molecules in which a metal holds a carbon atom. You count electrons, and the count tells you a formula before you look it up. You read from one band of light how much the metal gives back to its neighbour. You learn four small steps, and then you lay them in a circle, and a few atoms of a metal change millions of molecules. At the end you look at a drawing of a metal with its neighbours and ask four questions in the same order: how many electrons, where is an empty place, which step can come next, and what was measured that says so? Many molecules of this volume are poisons or burn in air. They are here to be understood, and no page tells how to make one.
+slug: organometallic-chemistry
+level: undergraduate
+year: 4
+budget: 440                      # the plan counts 638; the number changes when the first chapters are built and counted (docs/plan/volumes/I3.md, Section 2.3)
+prerequisites: [I2, O2]
+math3: []
+phys3: []
+cas: [29]
+units: SI
+lean_lib: I3
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-sandwich-that-nobody-ordered
+  - 02-counting-to-18
+  - 03-carbon-monoxide
+  - 04-alkenes-alkynes-and-rings
+  - 05-alkyls-carbenes-and-hydrides
+  - 06-phosphines-and-carbenes
+  - 07-oxidative-addition-and-reductive-elimination
+  - 08-insertion-and-elimination
+  - 09-polar-metals
+  - 10-hydrogenation
+  - 11-carbonylation
+  - 12-making-chains
+  - 13-exchange-of-partners
+  - 14-in-nature-and-at-the-edge
