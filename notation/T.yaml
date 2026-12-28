@@ -1254,6 +1254,90 @@ symbols:
     concept: chemostat
     volume: T6/13-reactors-that-forget
     local: true
+  - latex: k_\mathrm{d}
+    macro: ""
+    meaning: "rate constant of the loss of activity, $\\ln 2$ divided by the half-life of the catalyst"
+    concept: catalyst-deactivation
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \mu
+    macro: ""
+    meaning: "growth rate of cells, in 1/h: new cells in an hour for each cell that is there"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \mu_\mathrm{max}
+    macro: ""
+    meaning: "largest growth rate, with plenty of food"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: K_\mathrm{S}
+    macro: ""
+    meaning: "food at which cells grow at half of their largest rate"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: c_\mathrm{X}
+    macro: ""
+    meaning: "grams of cells in a litre of the tank"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: c_\mathrm{S}
+    macro: ""
+    meaning: "grams of food in a litre of the tank"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: c_\mathrm{F}
+    macro: ""
+    meaning: "grams of food in a litre of the feed"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: Y_\mathrm{X}
+    macro: ""
+    meaning: "grams of cells made from one gram of food"
+    concept: chemostat
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: D_\mathrm{last}
+    macro: ""
+    meaning: "dilution rate above which the tank is washed out"
+    concept: washout
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \nu
+    macro: ""
+    meaning: "number of units in a chain; books write $N$ or $X$"
+    concept: dispersity
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \tau_\mathrm{g}
+    macro: ""
+    meaning: "time in which a chain grows by one unit"
+    concept: ""
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \bar a
+    macro: ""
+    meaning: "mean of the activity over the run of a plant"
+    concept: catalyst-deactivation
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: I_0
+    macro: ""
+    meaning: "mol of light packets that enter one square metre of window in a second"
+    concept: ""
+    volume: T6/13-reactors-that-forget
+    local: true
+  - latex: \varPhi
+    macro: ""
+    meaning: "quantum yield: molecules changed for each packet of light that is absorbed"
+    concept: quantum-yield
+    volume: T6/13-reactors-that-forget
+    local: true
   - latex: 'A'
     macro: ""
     meaning: "area"

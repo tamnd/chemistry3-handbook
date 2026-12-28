@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.75pt" height="140.47pt" viewBox="0 0 292.75 140.47">
 <!-- figure p8-01-check-rain-tear from figs/P8/p8-01-check-rain-tear.py, function rain_tear; fig:dro-check-rain-tear -->
-<metadata id="m3-figure">{"name": "p8-01-check-rain-tear", "source": "figs/P8/p8-01-check-rain-tear.py", "function": "rain_tear", "labels": ["fig:dro-check-rain-tear"], "sha256": "4d6a0160b431d275a88f1ba778e6cb411bdb2ba60027a641e90b0ce53d6e5eef", "kind": "drawing", "alt": "A drop as weather maps draw it: round below, with a long tail that ends in a sharp point above."}</metadata>
+<metadata id="m3-figure">{"name": "p8-01-check-rain-tear", "source": "figs/P8/p8-01-check-rain-tear.py", "function": "rain_tear", "labels": ["fig:dro-check-rain-tear"], "sha256": "96afc593584e2050568045235f5855155e591e9884ac8459f98abfd9309e0ebf", "kind": "drawing", "alt": "A drop as weather maps draw it: round below, with a long tail that ends in a sharp point above."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 90 1.98 L 203 1.98 L 203 137.96 L 90 137.96 Z M 90 1.98 "/>

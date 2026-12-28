@@ -1,0 +1,2 @@
+- Fixed: Chapter 5 of M3 after its second reading: it says now that two extruded foams of polystyrene are 3.8 and 5.6 times stiffer than the simple model of a foam, that even the lightest metal on the map is heavier than each solid plastic, and why a pole of steel that has yielded bends more than computed.
+- Fixed: Two Vietnamese labels of the moving figure of the pole on the map.

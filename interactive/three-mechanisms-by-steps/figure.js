@@ -32,7 +32,7 @@ chbFigure("three-mechanisms-by-steps", (function () {
         say: early < 0.5 ? "late" : early < 0.75 ? "between" : "same" };
     },
     draw: function (v, m, t) {
-      var vi = t.lang === "vi", names = vi ? ["một bước", "cân bằng, rồi bước chậm", "ngõ cụt bên đường"] : ["one step", "a balance, then slow", "a dead end beside it"];
+      var vi = t.lang === "vi", names = vi ? ["một giai đoạn", "cân bằng, rồi giai đoạn chậm", "ngõ cụt bên đường"] : ["one step", "a balance, then slow", "a dead end beside it"];
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'], y0 = 212, high = 160;
       m.runs.forEach(function (run, k) {
         var x0 = 26 + 154 * k, X = function (s) { return x0 + 134 * s / LAST; }, Y = function (q) { return y0 - high * q; };
@@ -45,7 +45,7 @@ chbFigure("three-mechanisms-by-steps", (function () {
         if (k) out.push('<path fill="none" stroke-width="1.8" stroke-dasharray="5 3" d="' + way(2, 10) + '" ' + ink("stroke", HID[k]) + "/>", text(x0 + 60, Y(10 * run[65][2]) - 7, k === 1 ? "I" : "D", HID[k]));
       });
       out.push(text(12, y0 + 4, "0"), text(12, y0 - high + 4, "1"));
-      out.push(text(W / 2, 256, vi ? "nét đứt: chất ẩn, vẽ cao gấp mười lần" : "dashed: the hidden species, drawn ten times too high", "#6B7280"));
+      out.push(text(W / 2, 256, vi ? "nét gạch: chất ẩn, vẽ cao gấp mười lần" : "dashed: the hidden species, drawn ten times too high", "#6B7280"));
       return out.join("");
     },
   };

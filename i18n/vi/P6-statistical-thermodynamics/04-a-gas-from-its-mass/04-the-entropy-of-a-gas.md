@@ -101,9 +101,9 @@ Hãy nhìn xem còn thiếu gì. Trong định luật chất khí không có kh�
 
 ## 154,85 có phải là một phép thử không? {#sec:mon-is-it-a-test}
 
-Bạn mở một bảng số tốt và tìm argon. Bảng ghi 154,845 J/(K mol), với độ không chắc chắn 0,003 [@janaf1998, p. 175]. Công thức của ta cho 154,85. Vậy công thức đã được chứng minh?
+Bạn mở một bảng số tốt và tìm argon. Bảng ghi 154,845 J/(K mol), với độ không đảm bảo 0,003 [@janaf1998, p. 175]. Công thức của ta cho 154,85. Vậy công thức đã được chứng minh?
 
-Không. Hãy đọc trang ấy của bảng. Trang ấy nói con số được làm ra thế nào: từ khối lượng của nguyên tử, từ các hằng số của thiên nhiên, và từ các mức của electron, vốn nằm cao đến nỗi ở 25 °C không đáng kể. *Đó cũng chính là phép tính này.* Ngay cả độ không chắc chắn cũng chỉ là của khối lượng và của các hằng số. Bạn đã so sánh công thức với chính nó.
+Không. Hãy đọc trang ấy của bảng. Trang ấy nói con số được làm ra thế nào: từ khối lượng của nguyên tử, từ các hằng số của thiên nhiên, và từ các mức của electron, vốn nằm cao đến nỗi ở 25 °C không đáng kể. *Đó cũng chính là phép tính này.* Ngay cả độ không đảm bảo cũng chỉ là của khối lượng và của các hằng số. Bạn đã so sánh công thức với chính nó.
 
 ::: figure fig:mon-is-it-a-test {fig=p6-04-is-154-a-test width=1}
 Con số trong bảng từ đâu mà có. Hai con đường bắt đầu ở cùng một khối lượng và đi qua cùng một công thức.

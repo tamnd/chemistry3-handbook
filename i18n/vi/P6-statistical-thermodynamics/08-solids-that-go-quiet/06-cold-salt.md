@@ -68,7 +68,7 @@ Nước lạnh đi 2,0 K. Bây giờ đi ngược lại, với số đọc là 2
 $$ c_\mathrm{s} = \frac{\qty{200}{g}\times\qty{3.27}{J/(g.K)}\times\qty{2.0}{K}}{\qty{100}{g}\times\qty{15.0}{K}} = \qty{0.87}{J/(g.K)}, $$
 và một mol, 58,44 g, cần 51 J/(K mol).
 
-*Nhìn lại.* Nếu nhiệt kế của bạn chia đến 0,1 K, thì độ giảm 2,0 K có độ không chắc chắn 0,15 K, tức 7 %. Bản thân muối có thể ấm hơn hoặc lạnh hơn 1 K so với bạn nghĩ. So với 15 K của nó, đó là thêm 7 % nữa. Nếu cả hai cùng lệch về một phía, 51 có thể thành 44 hay 58. Thế cũng đủ để nói không với $3R$ và với $9R$.
+*Nhìn lại.* Nếu nhiệt kế của bạn chia đến 0,1 K, thì độ giảm 2,0 K có độ không đảm bảo 0,15 K, tức 7 %. Bản thân muối có thể ấm hơn hoặc lạnh hơn 1 K so với bạn nghĩ. So với 15 K của nó, đó là thêm 7 % nữa. Nếu cả hai cùng lệch về một phía, 51 có thể thành 44 hay 58. Thế cũng đủ để nói không với $3R$ và với $9R$.
 :::
 
 @fig:qui-lab-curve cho thấy bạn sẽ nhìn thấy gì với những khối lượng khác. Đó là các đường cong tính ra, và chưa có người nào đo chúng.

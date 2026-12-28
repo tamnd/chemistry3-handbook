@@ -1,7 +1,7 @@
 ---
 title: Bạn còn thấy nó không?
 source: content/E2-environmental-chemistry/13-measuring-a-trace/06-can-you-still-see-it.md
-source_hash: 4db194cc
+source_hash: 0c58e046
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Hãy viết ra ba dự đoán. Cốc cuối cùng mà tôi còn thấy màu là 
 
 ::: lab lab:trc-can-you-still-see-it (Mười một cốc, và bốn cốc trong đó là mẫu trắng) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="red-cabbage 50 g, warm-water 100 mL, water, coffee-filter 1 piece, measuring-jug 1 piece, safety-glasses 2 pieces"}
 
-Lượng vết là một chất màu nhà bếp trong nước máy. Bài mất một giờ, và trước đó một giờ nữa để làm nước màu. Hai người thì tốt hơn một.
+Lượng vết là một chất màu nhà bếp trong nước máy. Bài mất một giờ, và trước đó một giờ nữa để làm nước màu. Hai người cùng làm, và một trong hai là người lớn.
 
 ::: safety {}
 
@@ -58,7 +58,7 @@ Hàng cốc trước khi bị xáo trộn. Mỗi cốc có một phần ba màu 
 10. Bạn ra ngoài. Người giúp xáo trộn lần nữa. Xét lại cả mười một cốc.
 11. Bây giờ mới lật các cốc và đọc số.
 
-Nếu bạn làm một mình, hãy ngồi xuống ghế, nhắm mắt và đếm đến sáu mươi giữa lúc xáo và lúc nhìn. Khi xáo, hãy mở mắt và đẩy các cốc quanh khay một lúc, nhưng đừng nhìn vào màu. Bạn sẽ gian lận một chút mà không biết. Hãy ghi cả điều đó lại.
+Nếu người kia không xáo cốc giúp bạn được, hãy ngồi xuống ghế, nhắm mắt và đếm đến sáu mươi giữa lúc xáo và lúc nhìn. Khi xáo, hãy mở mắt và đẩy các cốc quanh khay một lúc, nhưng đừng nhìn vào màu. Bạn sẽ gian lận một chút mà không biết. Hãy ghi cả điều đó lại.
 
 | Cốc | Phần so với cốc 1 | Câu trả lời thứ nhất | Câu trả lời thứ hai |
 | --- | ---: | --- | --- |

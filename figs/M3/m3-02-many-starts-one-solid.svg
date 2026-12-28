@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.62pt" height="133.27pt" viewBox="0 0 362.62 133.27">
 <!-- figure m3-02-many-starts-one-solid from figs/M3/m3-02-many-starts-one-solid.py, function draw; fig:spo-many-starts -->
-<metadata id="m3-figure">{"name": "m3-02-many-starts-one-solid", "source": "figs/M3/m3-02-many-starts-one-solid.py", "function": "draw", "labels": ["fig:spo-many-starts"], "sha256": "7c109f8137a52179bb9fe966097d239031734d84f7baeb8c5a5c57e2b78cc744", "kind": "drawing", "alt": "Four squares in a row. In the first nine small crystals float in a liquid, each with thin lines in its own direction. In the next two they are larger and some touch. In the last one no liquid is left and nine grains with straight borders fill the square."}</metadata>
+<metadata id="m3-figure">{"name": "m3-02-many-starts-one-solid", "source": "figs/M3/m3-02-many-starts-one-solid.py", "function": "draw", "labels": ["fig:spo-many-starts"], "sha256": "13e7211dd3fb4d025767af7b1ff95b014cdafa03e15adaf151359cb57441f2a3", "kind": "drawing", "alt": "Four squares in a row. In the first nine small crystals float in a liquid, each with thin lines in its own direction. In the next two they are larger and some touch. In the last one no liquid is left and nine grains with straight borders fill the square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

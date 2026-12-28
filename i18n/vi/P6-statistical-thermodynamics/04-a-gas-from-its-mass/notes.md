@@ -26,7 +26,7 @@ Mọi entropy của chất khí trong chương này do một chương trình nh�
 
 ## Một câu hỏi còn bỏ ngỏ
 
-Hai con đường đến thuỷ ngân trượt nhau chừng 1 J/(K mol). Các tác giả năm 1951 nghi ngờ các nhiệt dung của chất rắn ở nhiệt độ thấp. Có ai đo lại chúng chưa, và khoảng hở có khép lại không? Chỗ cần tìm là một bài báo năm 1953 về nhiệt dung của thuỷ ngân từ 15 đến 330 K [@busey1953]. Chúng tôi chỉ đọc được tên bài. Vậy chúng tôi chưa đọc được câu trả lời. Nhưng câu trả lời có tồn tại, vì các bảng về sau ghi 75,90 J/(K mol) cho chất lỏng ở 25 °C, với độ không chắc chắn 0,12 [@cox1989]. Hãy dùng nhiệt dung của chất lỏng đo năm 1951 mà tính lùi về −38,88 °C, và 75,90 thành 69,13. Đó là điểm cuối của con đường đi xuống. Chúng tôi không biết các bảng ấy đã đi con đường nào.
+Hai con đường đến thuỷ ngân trượt nhau chừng 1 J/(K mol). Các tác giả năm 1951 nghi ngờ các nhiệt dung của chất rắn ở nhiệt độ thấp. Có ai đo lại chúng chưa, và khoảng hở có khép lại không? Chỗ cần tìm là một bài báo năm 1953 về nhiệt dung của thuỷ ngân từ 15 đến 330 K [@busey1953]. Chúng tôi chỉ đọc được tên bài. Vậy chúng tôi chưa đọc được câu trả lời. Nhưng câu trả lời có tồn tại, vì các bảng về sau ghi 75,90 J/(K mol) cho chất lỏng ở 25 °C, với độ không đảm bảo 0,12 [@cox1989]. Hãy dùng nhiệt dung của chất lỏng đo năm 1951 mà tính lùi về −38,88 °C, và 75,90 thành 69,13. Đó là điểm cuối của con đường đi xuống. Chúng tôi không biết các bảng ấy đã đi con đường nào.
 
 ## Chương này dẫn đến đâu
 

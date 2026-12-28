@@ -1,0 +1,11 @@
+key: nobelphysics2009background
+type: web
+title: "Scientific Background on the Nobel Prize in Physics 2009: Two revolutionary optical technologies"
+publisher: The Royal Swedish Academy of Sciences
+year: 2009
+url: https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2009.pdf
+accessed: 2026-12-28
+open: true
+note: "The story of the fibre with its losses in dB/km from before 1966 to today, and of the picture sensor. Free to read."
+uses:
+  M3/09: "The losses of glass fibres over the years, and who found out why."

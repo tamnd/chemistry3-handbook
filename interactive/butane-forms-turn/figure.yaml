@@ -3,7 +3,7 @@
 # (1 - cos n(180 - angle)) / 2. The still picture is figs/O3/o3-03-butane-forms-turn.py.
 inputs:
   - key: angle
-    label: {en: "Angle between the methyl groups, degrees", vi: "Góc giữa hai nhóm metyl, độ"}
+    label: {en: "Angle between the methyl groups, degrees", vi: "Góc giữa hai nhóm methyl, độ"}
     min: 0
     max: 360
     step: 2
@@ -20,7 +20,7 @@ readout:
 say:
   anti:
     en: "The anti form, the lowest one: the two methyl groups are as far apart as they can be."
-    vi: "Dạng anti, dạng thấp nhất: hai nhóm metyl ở xa nhau nhất có thể."
+    vi: "Dạng anti, dạng thấp nhất: hai nhóm methyl ở xa nhau nhất có thể."
   gauche:
     en: "A gauche form: a second valley, a little higher. There are two of them, one on each side."
     vi: "Một dạng gauche: thung lũng thứ hai, cao hơn một chút. Có hai dạng như vậy, mỗi bên một dạng."
@@ -29,7 +29,7 @@ say:
     vi: "Trên đỉnh: mỗi liên kết phía sau ở gần ngay sau một liên kết phía trước."
   between:
     en: "On a slope. Molecules pass here, and few of them are here at any moment."
-    vi: "Trên sườn đồi. Các phân tử đi qua đây, và ở mỗi thời điểm chỉ có ít phân tử ở đây."
+    vi: "Trên sườn của ngọn đồi. Các phân tử đi qua đây, và ở mỗi thời điểm chỉ có ít phân tử ở đây."
 # By hand: at 0 degrees the odd terms count in full, (242 + 1146 - 6) x 0.0119627 = 16.53; 298 K: R T = 2.4777 kJ/mol.
 checks:
   - in: {angle: 180}

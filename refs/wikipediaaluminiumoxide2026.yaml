@@ -9,3 +9,4 @@ open: true
 note: "The density of the solid is given as 3.987 g/cm³."
 uses:
   M3/02: "The density of alumina without pores."
+  M3/01: "The white body of a spark plug is aluminium oxide."

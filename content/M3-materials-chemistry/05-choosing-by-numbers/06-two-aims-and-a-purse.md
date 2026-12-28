@@ -40,7 +40,7 @@ Nine poles and three limits. Each limit is a sieve, and what falls through is ou
 
 Here pine leaves the race, and it is the thickness that throws it out. A stick of 15.5 mm does not go through a sleeve of 12 mm. All woods fall at this limit, and so does copper. Then steel falls because of its mass, and titanium because of its price. Three remain.
 
-Did you see what the sleeve has done? It has fixed a size that was free. As long as pine could be as thick as it liked, it won. A limit on the thickness is a limit on the only tool that a light material has. If the sleeve were tight enough to fix the diameter for all, only the modulus would count, and the first friend would have been right with his list.
+Did you see what the sleeve has done? It has fixed a size that was free. As long as pine could be as thick as it liked, it won. A limit on the thickness is a limit on the only tool that a light material has. If the sleeve fixed one diameter for all, only the modulus would decide which pole is stiff enough, and the first friend would have been right to begin with his list.
 
 ## What no map shows {#sec:idx-no-map}
 

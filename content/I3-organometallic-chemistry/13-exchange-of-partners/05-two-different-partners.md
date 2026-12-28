@@ -48,7 +48,7 @@ The metal in the middle is mostly palladium, and in some cases nickel.
 The wheel of palladium. L is a phosphine. At each station stand the count and the oxidation number. What comes in and what goes out stands at the arrows.
 :::
 
-Go round once and count. Palladium is in group 10. With two phosphines it has $10 + 4 = 14$. With R and X it has $10 + 4 + 1 + 1 = 16$, and it is a flat square, as palladium(II) likes to be. When R′ comes in the place of X, one neighbour with 1 replaces another neighbour with 1, and it stays 16. When the two leave together, it is 14 again.
+Go round once and count. Palladium is in group 10. With two phosphines it has $10 + 4 = 14$. With R and X it has $10 + 4 + 1 + 1 = 16$, and it is a flat square, the usual shape of palladium(II). When R′ comes in the place of X, one neighbour with 1 replaces another neighbour with 1, and it stays 16. When the two leave together, it is 14 again.
 
 ::: figure fig:mts-count {fig=i3-13-count-round-palladium width=1}
 The count and the oxidation number round the wheel. In step 2 neither of them moves.
@@ -72,9 +72,9 @@ Each of the three steps was known by itself before anybody saw the wheel.
 Two prizes on one line of years. Above the line the exchange of halves, below it the couplings [@nobelchemistry2005background; @nobelchemistry2010background].
 :::
 
-In 1968 Richard Heck let phenyl groups on palladium go into the double bond of ethene. Styrene came out, and palladium was left behind as the metal. In the same year others saw that palladium(0) opens a bond between a benzene ring and a halogen. In 1972 Heck put the two together, and the wheel closed [@nobelchemistry2010background]. His reaction has the first step of ours, but not the second. The group on palladium goes into an alkene, and a beta hydrogen comes back. Those are the two steps of Chapter 8 (@def:mig-migratory-insertion, @def:mig-beta-elimination).
+In 1968 Richard Heck let phenyl groups on palladium go into the double bond of ethene. Styrene came out, and palladium was left behind as the metal. In the same year others saw that palladium(0) opens a bond between a benzene ring and a halogen. In 1971 T. Mizoroki reported that iodobenzene and alkenes join with a palladium catalyst. In 1972 Heck put the two together, and the wheel closed [@nobelchemistry2010background]. His reaction has the first step of ours, but not the second. The group on palladium goes into an alkene, and a beta hydrogen comes back. Those are the two steps of Chapter 8 (@def:mig-migratory-insertion, @def:mig-beta-elimination).
 
-In 1970 Akio Yamamoto had a nickel atom with two ethyl groups. When he warmed it, or gave it a neighbour that pulls electrons, butane left. That is step 3 by itself, on a complex that one could hold in the hand. In 1972 Makoto Kumada and Kohei Tamao wrote down the wheel with all three steps for nickel and magnesium. Shun-Ichi Murahashi came with palladium in 1975, Ei-ichi Negishi with zinc in 1977, John Stille with tin in 1978, and Akira Suzuki with boron in 1979 [@nobelchemistry2010background].
+In 1970 Akio Yamamoto had a nickel atom with two ethyl groups. When he warmed it, or gave it a neighbour that pulls electrons, butane left. That is step 3 by itself, on a complex that one could hold in the hand. In 1972 Makoto Kumada and Kohei Tamao wrote down the wheel with all three steps for nickel and magnesium. Shun-Ichi Murahashi came with palladium in 1975, Ei-ichi Negishi with zinc in 1977, T. Migita and John Stille with tin in 1977 and 1978, and Akira Suzuki with boron in 1979 [@nobelchemistry2010background].
 
 The prize of 2010 went to Heck, Negishi and Suzuki. Why were zinc and boron worth so much when magnesium had done it before? Because magnesium attacks many other groups in a molecule, and zinc and boron do not touch them. You know the reason from Chapter 9: they are less polar. And Suzuki's boron needs a base. A boron atom with three neighbours holds its carbon group too well. With a fourth neighbour it gets a minus, and then the group goes over to palladium [@suzukilecture2010].
 

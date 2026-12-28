@@ -34,6 +34,7 @@ uses:
   M2/00: "What to do after a swallowed battery, on the kit page."
   M2/03: "No vomiting after salt was swallowed, and when to call the emergency number, in the lab with a cup of salt."
   M2/04: "Whom to call when a child has swallowed clay."
+  M3/09: "When to call the emergency number at once, in the lab with oily paper."
   O3/11: "An eye with paprika is rinsed for 15 to 20 minutes, and when to call the emergency number, in the lab with a drop of colour."
   P4/11: "Nobody is made to throw up after a swallow, in the lab with yeast and peroxide."
   P5/00: "When to call the emergency number at once, and no vomiting after something was swallowed, on the kit page."
@@ -44,6 +45,8 @@ uses:
   P8/05: "No vomiting after something was swallowed, for the coins of the game."
   P8/07: "No vomiting after quicklime was swallowed, and when to call the emergency number."
   P8/09: "When to call the emergency number, for the labs with paper cones and with washing-up liquid."
+  P8/12: "When to call the emergency number, in two home labs."
+  P9/02: "When to call the emergency number at once, and no vomiting, in the lab with one die."
   S1/09: Nobody makes a child vomit after salt, in the lab with closed jars.
   S1/10: A child who chokes needs the emergency number at once, in the lab with clothes.
   S15/05: "What to do when washing soda is swallowed, and when to call the emergency number."

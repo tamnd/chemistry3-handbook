@@ -24,5 +24,5 @@ def marks(c):
         c.segment((x, 1.5), (x, 3.25), color="ink", width=1.4)
         say(c, x, 3.6, name)
     say(c, 6.7, 0.45, "energy of one photon / eV")
-    say(c, f(1.6, 0)[0], 2.0, "infrared", pos="left", color="mutedtext")
+    say(c, f(1.37, 0)[0], 2.85, "infrared", pos="right", color="mutedtext")
     say(c, f(3.5, 0)[0], 2.0, "ultraviolet", pos="right", color="mutedtext")

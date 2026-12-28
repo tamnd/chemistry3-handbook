@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-09-spacing-with-water from figs/P8/p8-09-spacing-with-water.py, function spacing; fig:pck-spacing -->
-<metadata id="m3-figure">{"name": "p8-09-spacing-with-water", "source": "figs/P8/p8-09-spacing-with-water.py", "function": "spacing", "labels": ["fig:pck-spacing"], "sha256": "28d16a48152c09d680b45c9cd3833c9b6c777ecb3ac9f98cd604e1c2695b2125", "kind": "graph", "alt": "Distance against the share of the volume that the soap takes. For sheets the curve goes from 3.75 nanometres at 80 percent over 6 at 50 to 15 at 20 percent. For rods it rises more slowly, from about 4 at 80 percent to 8 at 20."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-spacing-with-water", "source": "figs/P8/p8-09-spacing-with-water.py", "function": "spacing", "labels": ["fig:pck-spacing"], "sha256": "b977856946ebeee24e336c022d45b1d9ee6e2492d6b84e53493e873eefa2a73e", "kind": "graph", "alt": "Distance against the share of the volume that the soap takes. For sheets the curve goes from 3.75 nanometres at 80 percent over 6 at 50 to 15 at 20 percent. For rods it rises more slowly, from about 4 at 80 percent to 8 at 20."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

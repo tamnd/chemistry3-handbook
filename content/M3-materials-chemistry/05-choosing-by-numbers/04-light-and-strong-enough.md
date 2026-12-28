@@ -2,9 +2,9 @@
 title: Light, and strong enough
 ---
 
-The first friend has lost the bet. But he is a careful man, and he has cut his pole of steel all the same, 7.2 mm thick. He lays it on the supports, hangs the bucket in the middle, and it bends by 10 mm, just as computed. He takes the bucket away, and the pole stays bent.
+The first friend has lost the bet. But he is a careful man, and he has cut his pole of steel all the same, 7.2 mm thick. He lays it on the supports, hangs the bucket in the middle, and it bends by a little more than the 10 mm that he computed. He takes the bucket away, and the pole stays bent.
 
-What went wrong? The formula was right. We never asked it whether the steel can *bear* the bending.
+What went wrong? The formula was right, as long as the steel springs back. We never asked it whether the steel can *bear* the bending.
 
 ## Where a pole works {#sec:idx-where}
 

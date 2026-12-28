@@ -2445,13 +2445,13 @@
   term:
     en: steric stabilization
     vi: sự làm bền không gian
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/01-a-coat-of-chains
   prerequisites: [colloid]
 - id: depletion-attraction
   term:
     en: depletion attraction
     vi: lực hút do thiếu hụt
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/02-too-many-guards
   prerequisites: [osmotic-pressure, colloid]
 - id: disjoining-pressure
   term:
@@ -2459,19 +2459,19 @@
     vi: áp suất tách
   forms:
     en: [disjoining pressures]
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/03-a-film-between-two-bubbles
   prerequisites: [dlvo-theory]
 - id: foam-drainage
   term:
     en: foam drainage
     vi: sự rút nước của bọt
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/04-how-a-foam-dies
   prerequisites: [laplace-pressure, viscosity]
 - id: foam-coarsening
   term:
     en: foam coarsening
     vi: sự thô hoá bọt
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/04-how-a-foam-dies
   prerequisites: [laplace-pressure, ostwald-ripening]
 - id: pickering-emulsion
   term:
@@ -2479,7 +2479,7 @@
     vi: nhũ tương Pickering
   forms:
     en: [Pickering emulsions]
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/05-cream-and-dressing
   prerequisites: [young-equation, colloid]
 - id: colloidal-gel
   term:
@@ -2487,13 +2487,13 @@
     vi: gel keo
   forms:
     en: [colloidal gels]
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/06-nets-that-hold-water
   prerequisites: [colloid]
 - id: thixotropy
   term:
     en: thixotropy
     vi: tính xúc biến
-  home: P8/12-foams-gels-and-guards
+  home: P8/12-foams-gels-and-guards/07-solid-until-you-push
   prerequisites: [colloidal-gel]
 # P9 Photochemistry
 - id: photochemical-reaction
@@ -2502,13 +2502,13 @@
     vi: phản ứng quang hoá
   forms:
     en: [photochemical reactions]
-  home: P9/01-the-meal-of-light
+  home: P9/01-the-meal-of-light/01-two-newspapers
   prerequisites: [photon, chemical-reaction]
 - id: laws-of-photochemistry
   term:
     en: laws of photochemistry
     vi: các định luật quang hoá
-  home: P9/01-the-meal-of-light
+  home: P9/01-the-meal-of-light/04-two-laws-and-their-small-print
   prerequisites: [photochemical-reaction, quantum-yield]
 - id: jablonski-diagram
   term:
@@ -2516,13 +2516,13 @@
     vi: giản đồ Jabłoński
   forms:
     en: [Jabłoński diagrams]
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
   prerequisites: [photon, singlet-and-triplet, fluorescence]
 - id: internal-conversion
   term:
     en: internal conversion
     vi: sự chuyển nội
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
   prerequisites: [jablonski-diagram]
 - id: excited-state-lifetime
   term:
@@ -2530,13 +2530,13 @@
     vi: thời gian sống của trạng thái kích thích
   forms:
     en: [lifetimes of excited states]
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/03-a-race-with-shares
   prerequisites: [rate-constant, jablonski-diagram]
 - id: vibrational-relaxation
   term:
     en: vibrational relaxation
     vi: sự hồi phục dao động
-  home: P9/02-a-map-after-the-flash
+  home: P9/02-a-map-after-the-flash/02-the-map-of-jablonski
   prerequisites: [jablonski-diagram]
 - id: stokes-shift
   term:
@@ -2598,7 +2598,7 @@
     vi: quang lượng kế hoá học
   forms:
     en: [actinometers]
-  home: P9/05-counting-photons
+  home: P9/05-counting-the-photons/03-the-ruler-that-moved
   prerequisites: [quantum-yield]
 - id: stern-volmer-law
   term:

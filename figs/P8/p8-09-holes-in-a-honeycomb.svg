@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure p8-09-holes-in-a-honeycomb from figs/P8/p8-09-holes-in-a-honeycomb.py, function holes; fig:pck-honeycomb -->
-<metadata id="m3-figure">{"name": "p8-09-holes-in-a-honeycomb", "source": "figs/P8/p8-09-holes-in-a-honeycomb.py", "function": "holes", "labels": ["fig:pck-honeycomb"], "sha256": "6b9c9ba051758c218a1e2409198f13872e6b426b2843a72e8bca11149e31eab3", "kind": "drawing", "alt": "Round holes in a honeycomb, seen from the end, with thin grey walls that have no pattern. A hole is 4.0 nanometres wide, and from middle to middle it is 4.74. Beside it at the same scale one soap molecule with 16 carbons, whose tail is 2.17 nanometres long, and a bar of 5 nanometres."}</metadata>
+<metadata id="m3-figure">{"name": "p8-09-holes-in-a-honeycomb", "source": "figs/P8/p8-09-holes-in-a-honeycomb.py", "function": "holes", "labels": ["fig:pck-honeycomb"], "sha256": "3d308c25546a5db11e771d8a087f861783a1789bee4df141b74cfb2220f28cfb", "kind": "drawing", "alt": "Round holes in a honeycomb, seen from the end, with thin grey walls that have no pattern. A hole is 4.0 nanometres wide, and from middle to middle it is 4.74. Beside it at the same scale one soap molecule with 16 carbons, whose tail is 2.17 nanometres long, and a bar of 5 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

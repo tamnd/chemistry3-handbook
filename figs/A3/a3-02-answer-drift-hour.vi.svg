@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure a3-02-answer-drift-hour from figs/A3/a3-02-rest.py, function drift_answer; fig:noi-drift-hour-answer -->
-<metadata id="m3-figure">{"name": "a3-02-answer-drift-hour", "source": "figs/A3/a3-02-rest.py", "function": "drift_answer", "labels": ["fig:noi-drift-hour-answer"], "sha256": "609f0b7c306afe04dff301210ddd3e5a84d28fd40cd6e21b43bcc03f1fa93968", "kind": "graph", "sidecar": "adfc97987dc6f02d8f44ac9edde5e7283cd24e4802eb5e65208e2af05851e295", "alt": "The six signals against the time. With the first blank only they climb from 12.5 to 17.4. With the blanks on both sides they lie on one level at 12.0."}</metadata>
+<metadata id="m3-figure">{"name": "a3-02-answer-drift-hour", "source": "figs/A3/a3-02-rest.py", "function": "drift_answer", "labels": ["fig:noi-drift-hour-answer"], "sha256": "609f0b7c306afe04dff301210ddd3e5a84d28fd40cd6e21b43bcc03f1fa93968", "kind": "graph", "sidecar": "c4f35377d1ba7e5d504381a3b6c60728f350dd85eeabe4917cee8e143a7805b2", "alt": "The six signals against the time. With the first blank only they climb from 12.5 to 17.4. With the blanks on both sides they lie on one level at 12.0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

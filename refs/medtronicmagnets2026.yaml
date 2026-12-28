@@ -7,3 +7,5 @@ url: https://www.medtronic.com/en-us/l/patients/electromagnetic-guide/frequently
 accessed: 2026-12-23
 open: true
 note: Anything with a magnet stays at least 15 cm (6 inches) away from a pacemaker or an implanted defibrillator, because a magnet can close a switch in the device. The page has no year of its own, so the year is the year of reading.
+uses:
+  M3/08: "The distance between a magnet and a device in the chest."
