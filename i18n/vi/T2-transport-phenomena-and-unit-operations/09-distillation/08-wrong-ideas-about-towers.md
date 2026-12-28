@@ -47,7 +47,7 @@ Số bậc và nhiệt theo tỉ số hồi lưu cho tháp của chúng ta. Ở 
 :::
 
 ::: figure fig:dst-error-tower-does-the-work {fig=t2-09-error-tower-does-the-work width=1}
-Cùng một cái tháp khi có nhiệt, và một lúc sau khi không còn nhiệt. Màu của mỗi tầng là phần benzene của nó. Bên phải, mọi chất lỏng đã chảy xuống và trộn vào nhau.
+Cùng một cái tháp khi có nhiệt, và chính nó một lúc sau khi tắt nhiệt. Màu của mỗi tầng là phần benzene của nó. Bên phải, mọi chất lỏng đã chảy xuống và trộn vào nhau.
 :::
 
 ::: misconception mis:dst-tray-is-a-stage (Một mâm là một bậc)

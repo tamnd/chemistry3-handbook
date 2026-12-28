@@ -9,21 +9,21 @@ inputs:
     start: 1
 readout:
   - key: carbon
-    label: {en: "Carbon atoms drawn in the chain", vi: "Số nguyên tử cacbon vẽ trong mạch"}
+    label: {en: "Carbon atoms drawn in the chain", vi: "Số nguyên tử carbon vẽ trong mạch"}
     digits: 0
 say:
   comes:
     en: "The metal holds the chain on the left. The place on the right is empty, and a monomer comes."
-    vi: "Kim loại giữ mạch ở bên trái. Chỗ bên phải còn trống, và một monome đi tới."
+    vi: "Kim loại giữ mạch ở bên trái. Chỗ bên phải còn trống, và một monomer đi tới."
   lies:
     en: "The monomer lies in the empty place. The electron pair of its double bond holds it at the metal."
-    vi: "Monome nằm vào chỗ trống. Cặp electron của liên kết đôi giữ nó ở kim loại."
+    vi: "Monomer nằm vào chỗ trống. Cặp electron của liên kết đôi giữ nó ở kim loại."
   goes:
     en: "The bond from the metal to the chain opens. Two new bonds form: metal to monomer, and monomer to chain."
-    vi: "Liên kết giữa kim loại và mạch mở ra. Hai liên kết mới hình thành: kim loại với monome, và monome với mạch."
+    vi: "Liên kết giữa kim loại và mạch mở ra. Hai liên kết mới hình thành: kim loại với monomer, và monomer với mạch."
   free:
     en: "The chain is two carbon atoms longer and hangs on the right. Now the left place is empty, and the next monomer comes there."
-    vi: "Mạch dài thêm hai nguyên tử cacbon và treo ở bên phải. Giờ chỗ bên trái trống, và monome kế tiếp sẽ tới đó."
+    vi: "Mạch dài thêm hai nguyên tử carbon và treo ở bên phải. Giờ chỗ bên trái trống, và monomer kế tiếp sẽ tới đó."
 checks:
   - in: {step: 1}
     out: {carbon: 4, say: comes}

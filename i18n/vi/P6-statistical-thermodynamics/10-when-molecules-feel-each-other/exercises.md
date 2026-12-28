@@ -132,7 +132,7 @@ Argon ở 300 K và 1 bar.
 :::
 
 ::: exercise exr:vir-two-sheets {level=2 kind=data views=true}
-Hai tờ giấy của bài thực hành bị mất nhiệt độ. Cả hai là của argon. Tờ P có 63 ô ở cái hố và 128 ô ở ngọn đồi. Tờ Q có 59 và 60. Cái đuôi đã được đếm vào.
+Hai tờ giấy của bài thực hành bị mất chỗ ghi nhiệt độ. Cả hai là của argon. Tờ P có 63 ô ở cái hố và 128 ô ở ngọn đồi. Tờ Q có 59 và 60. Cái đuôi đã được đếm vào.
 
 *(a)* Tờ nào nóng hơn? Ngọn đồi cho bạn thấy điều đó thế nào?
 

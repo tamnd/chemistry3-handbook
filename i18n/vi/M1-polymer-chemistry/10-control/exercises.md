@@ -33,7 +33,7 @@ Một đơn vị styrene (stiren) có 104,15 g/mol. Nếu đề bài không nói
 :::
 
 ::: figure fig:ctl-problem-hump {fig=m1-10-problem-second-hump width=1}
-Khối lượng theo logarit của khối lượng mạch. Đường cong là bịa ra.
+Khối lượng theo logarit của khối lượng mạch. Đường cong do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:ctl-bent-line {level=2 kind=data}
@@ -41,7 +41,7 @@ Khối lượng theo logarit của khối lượng mạch. Đường cong là b�
 :::
 
 ::: figure fig:ctl-problem-bent {fig=m1-10-problem-bent-line width=1}
-Hai đồ thị của một cái bình. Các điểm là bịa ra.
+Hai đồ thị của một cái bình. Các điểm do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:ctl-share-of-the-dead {level=2 kind=computation}
@@ -53,7 +53,7 @@ Hai đồ thị của một cái bình. Các điểm là bịa ra.
 :::
 
 ::: figure fig:ctl-problem-blocks {fig=m1-10-problem-two-blocks width=1}
-Khối lượng theo logarit của khối lượng mạch, trước và sau monomer thứ hai. Các đường cong là bịa ra.
+Khối lượng theo logarit của khối lượng mạch, trước và sau monomer thứ hai. Các đường cong do chúng tôi đặt ra.
 :::
 
 ::: exercise exr:ctl-star {level=2 kind=context}

@@ -53,7 +53,7 @@ $$ X_\mathrm{n} = \frac{[\mathrm{M}]_0 - [\mathrm{M}]}{[\text{tác nhân}]_0 + \
 Năm 2018, bốn tác giả ở Pháp công bố sáu mẫu của một methacrylate (metacrylat) có nhóm silicon (silic) cồng kềnh mà bạn thấy trong chương này [@nguyen2018]. Bốn mẫu trong đó có cùng monomer và cùng chất khơi mào, và có tác nhân mỗi lúc một nhiều.
 
 ::: example ex:ctl-raft-measured (Bốn mẫu)
-Ứng với mỗi phân tử tác nhân có 150, 100, 50 và 25 phân tử monomer. Từ 96,9 đến 99,3 phần trăm monomer đã dùng hết. Một đơn vị có 200,35 g/mol, và tác nhân có 221,34. Bạn chờ đợi gì, và người ta đã đo được gì?
+Ứng với mỗi phân tử tác nhân có 150, 100, 50 và 25 phân tử monomer. Từ 96,9 đến 99,3 phần trăm monomer đã dùng hết. Một đơn vị có 200,35 g/mol, và tác nhân có 221,34. Bạn dự đoán gì, và người ta đã đo được gì?
 
 *Mẫu đầu tiên.* $150 \times 0{,}971 = 145{,}7$ đơn vị, vậy $145{,}7 \times 200{,}35 + 221 = \qty{29400}{g/mol}$.
 

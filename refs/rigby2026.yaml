@@ -1,0 +1,16 @@
+key: rigby2026
+type: article
+authors: [Sean P. Rigby, Suleiman Mousa]
+title: "Structural Characterisation of Disordered Porous Materials Using Gas Sorption and Complementary Techniques"
+journal: Surfaces
+volume: 9
+number: 1
+pages: "20"
+year: 2026
+doi: 10.3390/surfaces9010020
+url: https://www.mdpi.com/2571-9637/9/1/20
+accessed: 2026-12-28
+open: true
+note: "CC BY. Read in parts: how an open tube and a cave behind a neck fill and empty, when a cave empties by a bubble, and what mercury does in such solids."
+uses:
+  P8/07: "The rules for a neck and a cave, and the pressure at which a bubble opens in liquid nitrogen."

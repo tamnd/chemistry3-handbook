@@ -1,0 +1,14 @@
+key: dhada2025
+type: article
+authors: [Indramani Dhada, Poonam, Sudhakar Singha, "Anoop Kumar Shukla"]
+title: "Sustainable application of edible solute to control reservoir evaporation loss"
+journal: Scientific Reports
+volume: 15
+year: 2025
+pages: "44550"
+doi: 10.1038/s41598-025-28224-x
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12738850/
+open: true
+note: "Read for the review of older work: layers of long alcohols save up to about 40 percent of the water under the best conditions, and wind of 9 m/s takes the saving from 60 down to 13 percent and breaks the layer."
+uses:
+  P8/04: "What a layer on a lake saves, and what the wind does to it."

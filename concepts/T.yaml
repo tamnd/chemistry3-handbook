@@ -1382,7 +1382,7 @@
     vi: điểm nóng
   forms:
     en: [hot spots]
-  home: T6/11-packed-fluid-and-trickle-beds
+  home: T6/11-packed-fluid-and-trickle-beds/04-the-hill-in-the-tube
   prerequisites: [packed-bed, adiabatic-line]
 - id: trickle-bed
   term:
@@ -1390,7 +1390,7 @@
     vi: tầng chảy nhỏ giọt
   forms:
     en: [trickle beds]
-  home: T6/11-packed-fluid-and-trickle-beds
+  home: T6/11-packed-fluid-and-trickle-beds/05-liquid-that-trickles
   prerequisites: [packed-bed]
 - id: hatta-number
   term:

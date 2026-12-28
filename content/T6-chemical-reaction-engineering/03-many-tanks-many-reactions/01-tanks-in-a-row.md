@@ -59,7 +59,7 @@ You can see it without a proof. In a row of a thousand tanks each molecule must 
 A tank costs money, and so do its stirrer, its pipes and the person who cleans it. The gain gets smaller with each wall. Where do you stop? This depends on how much A may be left.
 
 ::: figure fig:sel-how-many-tanks {fig=t6-03-how-many-tanks width=1}
-How many chances a row needs in all, for three conversions. The dots at the right are the tube. The axis on the left goes in steps of ten.
+How many chances a row needs in all, for three conversions. The orange squares at the right are the tube. The axis on the left goes in steps of ten.
 :::
 
 | Conversion | 1 tank | 2 tanks | 3 tanks | 5 tanks | 10 tanks | tube |

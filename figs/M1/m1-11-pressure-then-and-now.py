@@ -14,7 +14,7 @@ def pressure_then_and_now(c):
         return 3.9 + 2.2 * math.log10(p)
     for k in range(5):
         c.segment((at(10**k), 1.55), (at(10**k), 4.6), color="light", width=0.8)
-        words(c, at(10**k), 1.15, ("1", "10", "100", "1000", "10,000")[k])
+        words(c, at(10**k), 1.15, ("1", "10", "100", "1000", "10{,}000")[k])
     c.segment((at(1) - 0.2, 1.55), (at(1e4) + 0.2, 1.55), color="ink", width=0.9)
     words(c, at(100), 0.5, "pressure of the ethylene (atm)")
     words(c, 0.2, 3.95, "the plants before", pos="right")
