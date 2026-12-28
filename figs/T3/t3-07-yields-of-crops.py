@@ -2,7 +2,7 @@
 
 from _t3 import GREY, ROUND, page, says, words
 from _t3_03 import Paper
-from _t3_07 import STALK, cane, harvests
+from _t3_07 import STALK, harvests
 
 from chb.figlib import FULL, figure
 

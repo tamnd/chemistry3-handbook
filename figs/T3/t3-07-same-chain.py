@@ -1,7 +1,7 @@
 """T3, Chapter 7, fig:cgr-same-chain. The same piece of chain from oil and from cane."""
 
 from _t3 import MARK, page, tint, words
-from _t3_07 import OLD, YOUNG, atom, cane
+from _t3_07 import OLD, YOUNG
 
 from chb.figlib import FULL, figure
 

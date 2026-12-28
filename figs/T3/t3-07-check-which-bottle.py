@@ -2,7 +2,7 @@
 
 from _t3 import page, says, words
 from _t3_03 import bar, Paper
-from _t3_07 import YOUNG, bottle
+from _t3_07 import YOUNG
 
 from chb.figlib import FULL, figure
 

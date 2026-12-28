@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t3-07-two-bookkeepers from figs/T3/t3-07-two-bookkeepers.py, function views; fig:cgr-two-bookkeepers -->
-<metadata id="m3-figure">{"name": "t3-07-two-bookkeepers", "source": "figs/T3/t3-07-two-bookkeepers.py", "function": "views", "labels": ["fig:cgr-two-bookkeepers"], "sha256": "3d0dc162d836eab5223b7ebb5679836bc2b50386a5c042caf7f45a2c2f8c1e3f", "kind": "drawing", "alt": "A table for 1 kg of polyethylene, in kg of carbon dioxide. Bookkeeper A writes minus 3.14 when the plant grows and has minus 3.14 at the gate; plus 3.14 when the bag burns; the end is 0. Bookkeeper B writes nothing, has 0 at the gate and 0 at the end. For oil both write nothing at the start, 0 at the gate, plus 3.14 for the flame, and 3.14 at the end."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-two-bookkeepers", "source": "figs/T3/t3-07-two-bookkeepers.py", "function": "views", "labels": ["fig:cgr-two-bookkeepers"], "sha256": "28d098effe3b9268ac4421a5d0f139287f449d6ebea299648ab9e66ef6d3fb4f", "kind": "drawing", "alt": "A table for 1 kg of polyethylene, in kg of carbon dioxide. Bookkeeper A writes minus 3.14 when the plant grows and has minus 3.14 at the gate; plus 3.14 when the bag burns; the end is 0. Bookkeeper B writes nothing, has 0 at the gate and 0 at the end. For oil both write nothing at the start, 0 at the gate, plus 3.14 for the flame, and 3.14 at the end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t3-07-two-circles-of-carbon from figs/T3/t3-07-two-circles-of-carbon.py, function views; fig:cgr-two-circles -->
-<metadata id="m3-figure">{"name": "t3-07-two-circles-of-carbon", "source": "figs/T3/t3-07-two-circles-of-carbon.py", "function": "views", "labels": ["fig:cgr-two-circles"], "sha256": "35428b155ebeae5b9b178b59aa1218622e1082b54bc20516e9a7e7abc254e449", "kind": "drawing", "alt": "The air is a bar at the top. On the left carbon goes down into plants and comes back in 1 to 100 years: the fast circle. On the right a small part sinks into mud, turns to coal, oil and gas in the rock, and comes back in many millions of years: the slow circle. A dashed arrow from the rock to the air is the short cut of drills and mines."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-two-circles-of-carbon", "source": "figs/T3/t3-07-two-circles-of-carbon.py", "function": "views", "labels": ["fig:cgr-two-circles"], "sha256": "508e3ccce91ed717f3684559c41f34576b5adfc3682fcf77b8a85194bd043b00", "kind": "drawing", "alt": "The air is a bar at the top. On the left carbon goes down into plants and comes back in 1 to 100 years: the fast circle. On the right a small part sinks into mud, turns to coal, oil and gas in the rock, and comes back in many millions of years: the slow circle. A dashed arrow from the rock to the air is the short cut of drills and mines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

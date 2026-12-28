@@ -2,7 +2,7 @@
 
 from _t3 import WRONG, arrow, page, says, words
 from _t3_03 import Paper
-from _t3_07 import OLD, YOUNG, cane, math
+from _t3_07 import OLD, YOUNG, math
 
 from chb.figlib import FULL, figure
 

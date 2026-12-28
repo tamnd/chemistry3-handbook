@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure t3-07-three-views-young-carbon from figs/T3/t3-07-three-views-young-carbon.py, function views; fig:cgr-three-views -->
-<metadata id="m3-figure">{"name": "t3-07-three-views-young-carbon", "source": "figs/T3/t3-07-three-views-young-carbon.py", "function": "views", "labels": ["fig:cgr-three-views"], "sha256": "bda7405f5ffc4ac36e0e70ec7081f16f4b1355b230e7b71e7e95a5d6ddd1a1c8", "kind": "three-views", "alt": "Three panels. Seen: a stalk of cane and a bottle. Drawn: a chain of twelve carbon atoms, one of them marked as carbon-14. Written: the share of young carbon f is 1.00, for the bottle from oil it is 0."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-three-views-young-carbon", "source": "figs/T3/t3-07-three-views-young-carbon.py", "function": "views", "labels": ["fig:cgr-three-views"], "sha256": "aef2128b026dc22d4a1ee051452989198042bb23dfbca9a2c09b4dbf9ce0318a", "kind": "three-views", "alt": "Three panels. Seen: a stalk of cane and a bottle. Drawn: a chain of twelve carbon atoms, one of them marked as carbon-14. Written: the share of young carbon f is 1.00, for the bottle from oil it is 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

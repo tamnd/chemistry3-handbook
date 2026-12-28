@@ -1,7 +1,7 @@
 """T3, Chapter 7, fig:cgr-two-bookkeepers. Two ways to write the carbon of a plant into an account, and the account of oil beside them."""
 
 from _t3 import BACK, GONE, GREY, page, says, tint, words
-from _t3_07 import HELD, YOUNG, bag, cane
+from _t3_07 import HELD, YOUNG
 
 from chb.figlib import FULL, figure
 

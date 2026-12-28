@@ -1,7 +1,7 @@
 """T3, Chapter 7, fig:cgr-three-questions-one-bottle. Four plastics and three questions in a table."""
 
 from _t3 import BACK, GONE, ROUND, page, says, tint, words
-from _t3_07 import SUGAR, YOUNG, best, cane, molar
+from _t3_07 import SUGAR, YOUNG, molar
 
 from chb.figlib import FULL, figure
 

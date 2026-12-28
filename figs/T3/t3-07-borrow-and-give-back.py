@@ -2,7 +2,7 @@
 
 from _t3 import page, says, words
 from _t3_03 import Paper
-from _t3_07 import YOUNG, math, tree
+from _t3_07 import YOUNG, math
 
 from chb.figlib import FULL, figure
 

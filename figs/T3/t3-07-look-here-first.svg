@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure t3-07-look-here-first from figs/T3/t3-07-look-here-first.py, function views; fig:cgr-look-here -->
-<metadata id="m3-figure">{"name": "t3-07-look-here-first", "source": "figs/T3/t3-07-look-here-first.py", "function": "views", "labels": ["fig:cgr-look-here"], "sha256": "0bf5243ea38b164c05079b4377a3ae942ee658db2d28daf284b471ff4878fd11", "kind": "drawing", "alt": "A bottle in the middle. An arrow from the left asks from where the carbon comes. An arrow from below asks how much sugar, land and fuel it took. An arrow to the right asks where it goes."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-look-here-first", "source": "figs/T3/t3-07-look-here-first.py", "function": "views", "labels": ["fig:cgr-look-here"], "sha256": "d4e0c4d75201f5fa1349c293980283f7983c3bba33b8e5ace6e02260cbc45860", "kind": "drawing", "alt": "A bottle in the middle. An arrow from the left asks from where the carbon comes. An arrow from below asks how much sugar, land and fuel it took. An arrow to the right asks where it goes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

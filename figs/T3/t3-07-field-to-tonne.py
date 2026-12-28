@@ -1,7 +1,7 @@
 """T3, Chapter 7, fig:cgr-field-to-tonne. One hectare in a hundred squares, and the heaps that 34 of them give."""
 
 from _t3 import FILL, GREY, MASS, heap, page, ruler, says, tint, words
-from _t3_07 import STALK, cane, hectares
+from _t3_07 import STALK, hectares
 
 from chb.figlib import FULL, figure
 

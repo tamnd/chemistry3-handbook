@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure t3-07-yields-of-crops from figs/T3/t3-07-yields-of-crops.py, function views; fig:cgr-yields -->
-<metadata id="m3-figure">{"name": "t3-07-yields-of-crops", "source": "figs/T3/t3-07-yields-of-crops.py", "function": "views", "labels": ["fig:cgr-yields"], "sha256": "be364b7c26bd18eddc5988618740abc7511c69dd9b7e88e5a9af2bff2220a501", "kind": "graph", "alt": "Tonnes on a hectare against years, on a log scale from 1 to 100. The world: cane from 50 to 73, beet from 23 to 63, maize from 1.9 to 5.8. A dashed line for beet in Germany climbs from 30 to 84. A dashed line for cane in Thailand goes from 32 to 55 with a deep fall in 2020."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-yields-of-crops", "source": "figs/T3/t3-07-yields-of-crops.py", "function": "views", "labels": ["fig:cgr-yields"], "sha256": "f067c6d44842012416026b361d6d51840bc43da6c8a4ef23b1634f8d3b0685df", "kind": "graph", "alt": "Tonnes on a hectare against years, on a log scale from 1 to 100. The world: cane from 50 to 73, beet from 23 to 63, maize from 1.9 to 5.8. A dashed line for beet in Germany climbs from 30 to 84. A dashed line for cane in Thailand goes from 32 to 55 with a deep fall in 2020."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

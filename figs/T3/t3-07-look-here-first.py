@@ -1,7 +1,7 @@
 """T3, Chapter 7, fig:cgr-look-here-first. Three questions as three arrows on one bottle."""
 
 from _t3 import GONE, ROUND, arrow, page, words
-from _t3_07 import YOUNG, bottle, ground
+from _t3_07 import YOUNG, bottle
 
 from chb.figlib import FULL, figure
 

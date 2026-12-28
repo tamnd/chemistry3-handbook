@@ -13,9 +13,9 @@ from chb.figlib import FULL, figure
 def views(c):
     page(c, FULL, 3.5)
     box(c, 6.7, 8.15, 12.4, 0.8, "carbon dioxide in the air", GREY)
-    pl = box(c, 2.3, 4.6, 2.6, 0.9, "plants", YOUNG, True)
-    mud = box(c, 6.6, 3.0, 1.9, 0.9, "mud", GREY)
-    rock = box(c, 10.6, 1.4, 3.4, 0.9, "coal, oil, gas", OLD, True)
+    box(c, 2.3, 4.6, 2.6, 0.9, "plants", YOUNG, True)
+    box(c, 6.6, 3.0, 1.9, 0.9, "mud", GREY)
+    box(c, 10.6, 1.4, 3.4, 0.9, "coal, oil, gas", OLD, True)
     arrow(c, [(1.7, 7.7), (1.7, 5.1)], colour=YOUNG, width=1.8)
     arrow(c, [(2.9, 5.1), (2.9, 7.7)], colour=YOUNG, width=1.8)
     words(c, 3.1, 6.6, ["the fast circle:", "1 to 100 years"], pos="right", colour=YOUNG)

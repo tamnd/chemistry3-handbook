@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.44pt" height="212.47pt" viewBox="0 0 371.44 212.47">
 <!-- figure t3-07-field-to-tonne from figs/T3/t3-07-field-to-tonne.py, function views; fig:cgr-field-to-tonne -->
-<metadata id="m3-figure">{"name": "t3-07-field-to-tonne", "source": "figs/T3/t3-07-field-to-tonne.py", "function": "views", "labels": ["fig:cgr-field-to-tonne"], "sha256": "ea126e78c8d342fd0266572d73d7102a03898d51600ee400caf12b02e75142ec", "kind": "drawing", "alt": "A field of 10 by 10 squares, 34 of them marked. Beside it three heaps with the same square for 0.25 tonnes: 25.6 tonnes of cane, 3.6 tonnes of sugar and 1 tonne of ethene."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-field-to-tonne", "source": "figs/T3/t3-07-field-to-tonne.py", "function": "views", "labels": ["fig:cgr-field-to-tonne"], "sha256": "b45d644dee1c2ec7deada87a8a68ef119a690146c019c76943b712ea15607c6a", "kind": "drawing", "alt": "A field of 10 by 10 squares, 34 of them marked. Beside it three heaps with the same square for 0.25 tonnes: 25.6 tonnes of cane, 3.6 tonnes of sugar and 1 tonne of ethene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

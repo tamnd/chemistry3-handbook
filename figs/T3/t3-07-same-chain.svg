@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.96pt" height="189.46pt" viewBox="0 0 366.96 189.46">
 <!-- figure t3-07-same-chain from figs/T3/t3-07-same-chain.py, function views; fig:cgr-same-chain -->
-<metadata id="m3-figure">{"name": "t3-07-same-chain", "source": "figs/T3/t3-07-same-chain.py", "function": "views", "labels": ["fig:cgr-same-chain"], "sha256": "eaaea7467b61ed73523d9cee4b84ea37b867ec850fe50960a4ef548f80880bde", "kind": "structure", "alt": "Two chains of ten carbon atoms with two hydrogen atoms at each. The upper one is from oil and the lower one from cane. Angles, bonds and lengths are the same. Only the drawn colour of the carbon atoms differs."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-same-chain", "source": "figs/T3/t3-07-same-chain.py", "function": "views", "labels": ["fig:cgr-same-chain"], "sha256": "bf4435d78d2c4f2c11c756badd6868f2366a8908d0aba60ac0a7da9a80541f0f", "kind": "structure", "alt": "Two chains of ten carbon atoms with two hydrogen atoms at each. The upper one is from oil and the lower one from cane. Angles, bonds and lengths are the same. Only the drawn colour of the carbon atoms differs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

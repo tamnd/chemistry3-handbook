@@ -12,7 +12,6 @@ from chb.figlib import FULL, figure
             "one.")
 def views(c):
     page(c, FULL, 3.5)
-    W = 13.46
     bottle(c, 2.6, 2.0, 5.6, GREY, ["made", "from", "plants"])
     bottle(c, 6.4, 2.0, 5.6, GREY, ["", "", ""])
     c.segment((0.5, 1.95), (12.9, 1.95), width=1.6)

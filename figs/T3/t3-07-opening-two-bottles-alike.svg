@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t3-07-opening-two-bottles-alike from figs/T3/t3-07-opening-two-bottles-alike.py, function views; fig:cgr-opening -->
-<metadata id="m3-figure">{"name": "t3-07-opening-two-bottles-alike", "source": "figs/T3/t3-07-opening-two-bottles-alike.py", "function": "views", "labels": ["fig:cgr-opening"], "sha256": "85bab6a58d6882700579bd6cc0a92452db426f840d72441897f7da1e8d5db6bc", "kind": "drawing", "alt": "Two bottles of the same shape stand on a shelf. The left one has a label that says made from plants, the right one has no words. Behind them a counter for young carbon shows 100 of 100 atoms for the left bottle and 0 of 100 for the right one."}</metadata>
+<metadata id="m3-figure">{"name": "t3-07-opening-two-bottles-alike", "source": "figs/T3/t3-07-opening-two-bottles-alike.py", "function": "views", "labels": ["fig:cgr-opening"], "sha256": "7b6e48fb5865036f63f464323904973337078b57832c2fb126cdf64795b5bdf5", "kind": "drawing", "alt": "Two bottles of the same shape stand on a shelf. The left one has a label that says made from plants, the right one has no words. Behind them a counter for young carbon shows 100 of 100 atoms for the left bottle and 0 of 100 for the right one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

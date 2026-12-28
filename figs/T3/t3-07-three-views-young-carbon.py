@@ -1,7 +1,7 @@
 """T3, Chapter 7, fig:cgr-three-views-young-carbon. Seen, drawn, written: a cane, a chain with one marked atom, a number."""
 
 from _t3 import MARK, page, tint, words
-from _t3_07 import YOUNG, atom, bottle, cane, ground
+from _t3_07 import YOUNG, bottle, cane, ground
 
 from chb.figlib import FULL, figure
 

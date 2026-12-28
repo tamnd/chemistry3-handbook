@@ -7,7 +7,7 @@ A number without the words "of what" is only half right here. If you have anothe
 ## Check yourself
 
 ::: answer chk:cgr-which-bottle
-1. The first bottle with 0.20 is PET with a glycol from plants, the second one with 1.00 is polyethylene from cane, and the third one with 0 is polyethylene from oil.
+1. P with 0.20 is PET with a glycol from plants, Q with 1.00 is polyethylene from cane, and R with 0 is polyethylene from oil.
 2. The counter confirms that half of the carbon is young. It cannot say that the plant was cane; straw or old frying oil would give the same number. About land it says nothing.
 3. Zero, because the carbon in the old bottles was old. Recycled is no question of age, and the counter cannot see it.
 :::
