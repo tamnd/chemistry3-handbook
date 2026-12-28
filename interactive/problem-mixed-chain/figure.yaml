@@ -9,7 +9,7 @@ inputs:
     step: 1
     start: 9
   - key: r
-    label: {en: "Rounds done", vi: "Số vòng đã làm"}
+    label: {en: "Rounds done", vi: "Số lượt đã làm"}
     min: 0
     max: 8
     step: 1
@@ -27,13 +27,13 @@ readout:
 say:
   way:
     en: "The double bond is not in the way yet. Each round brings it two carbon atoms nearer to the handle."
-    vi: "Liên kết đôi chưa gây cản trở. Mỗi vòng đưa nó đến gần tay cầm thêm hai nguyên tử carbon."
+    vi: "Liên kết đôi chưa gây cản trở. Mỗi lượt đưa nó đến gần tay cầm thêm hai nguyên tử carbon."
   odd:
     en: "It stands at C3. One enzyme moves it to C2, and act 1 is left out. One square tray less, 1.5 ATP."
-    vi: "Nó đang ở C3. Một enzyme dời nó đến C2, và bước 1 được bỏ qua. Ít đi một khay vuông, tức 1,5 ATP."
+    vi: "Nó đang ở C3. Một enzyme dời nó đến C2, và động tác 1 được bỏ qua. Ít đi một khay vuông, tức 1,5 ATP."
   even:
     en: "It stands at C4. Act 1 works, but then a second enzyme must spend two electrons of NADPH: 2.5 ATP."
-    vi: "Nó đang ở C4. Bước 1 vẫn chạy, nhưng sau đó một enzyme thứ hai phải tiêu hai electron của NADPH: 2,5 ATP."
+    vi: "Nó đang ở C4. Động tác 1 vẫn chạy, nhưng sau đó một enzyme thứ hai phải tiêu hai electron của NADPH: 2,5 ATP."
   gone:
     en: "The double bond is gone. The rest of the chain is a straight one."
     vi: "Liên kết đôi đã hết. Phần còn lại của mạch là mạch thẳng."
