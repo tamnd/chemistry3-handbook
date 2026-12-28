@@ -1,5 +1,5 @@
 ---
-title: Cây cối, vi sinh vật và chữ "sạch
+title: Cây cối, vi sinh vật và chữ "sạch"
 source: content/E2-environmental-chemistry/12-waste-and-repair/05-plants-microbes-and-the-word-clean.md
 source_hash: 7299e298
 translator: agent:vi-2026-12
