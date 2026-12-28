@@ -10,9 +10,9 @@ title: A Newspaper in the Window
 
 Does a newspaper get yellow because it gets *old*, or because light falls on it? Three strips of one page wait for four weeks: one in the window, one in the open room and one in the dark. If you began this lab with Chapter 1, you can look at your result now.
 
-Write your forecast before you start. After four weeks the lit half in the window is (as before, a little yellow, clearly yellow). The covered half beside it is (as before, half as yellow, as yellow). The strip in the drawer is (as before, a little yellow, as yellow as the one in the window).
+Write your forecast before you start. After four weeks the lit half in the window is (as before, a little yellow, as yellow as straw). The covered half beside it is (as before, half as yellow, as yellow). The strip in the drawer is (as before, a little yellow, as yellow as the one in the window).
 
-::: lab lab:ktn-newspaper-in-the-window (A newspaper in the window) {kind=home kit=kitchen,models adult=true materials="paper 5 pieces, sticky-tape 1 piece, scissors 1 piece"}
+::: lab lab:ktn-newspaper-in-the-window (A newspaper in the window) {kind=home kit=kitchen,models adult=true materials="paper 5 pieces, sticky-tape 1 piece, scissors 1 piece, paper-bag 1 piece"}
 
 The work takes half an hour at the beginning and five minutes on each of three later days.
 
@@ -23,6 +23,7 @@ The work takes half an hour at the beginning and five minutes on each of three l
 - **The window stays closed, and nobody climbs.** The strip is taped at the height of your chest, while you stand on the floor. Nobody stands on a chair, a sill or a ladder.
 - **Warmth:** no heater, no lamp and no flame is near the paper. If a radiator stands under this window, take another window.
 - **Small children and animals:** the strip hangs for four weeks. So the strip and its tape hang where a small child and an animal cannot reach them. If you have no such window, take the paper form at the end of this page. No child under six and no pet is in the room while somebody cuts and tapes.
+- **Eyes:** safety glasses are not needed, for only paper is cut and nothing flies.
 - **An adult cuts.** The scissors have blunt ends, and they lie closed when nobody cuts.
 - **Nothing is eaten or tasted.** Write LAB, DO NOT EAT on the box, on the bag and on the cover.
 - **Hands:** the ink of a newspaper comes off. Wash your hands with soap each time you have touched it.

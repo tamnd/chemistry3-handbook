@@ -55,7 +55,7 @@ title: Answers and Solutions
 ::: solution exr:ktn-longest-wave
 1. $119{,}627/285 = 420$ nm. This is violet light at the edge of what the eye sees.
 2. $119{,}627/365 = 327.7$, and $327.7 - 285 = 43$ kJ/mol.
-3. $119{,}627/450 = 265.8$. So 19.2 kJ/mol are missing, and $19.2/2.45 = 7.8$. Very few molecules have so much to spare.
+3. $119{,}627/450 = 265.8$. So 19.2 kJ/mol are missing, and $19.2/2.45 = 7.8$. At room temperature hardly any molecule has so much to spare.
 4. No. A photon with enough energy *may* break the bond. In 96 of 100 cases the molecule went another way (@sec:ktn-why-not).
 :::
 

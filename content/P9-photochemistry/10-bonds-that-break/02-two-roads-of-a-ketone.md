@@ -15,7 +15,7 @@ The C=O group before and after it takes a photon. One electron leaves the lone p
 Count what is left at the oxygen. In the lone pair there is now *one* electron. So an excited ketone behaves in some ways like an alkoxyl radical, RO•. It looks for a partner for its single electron. There are two such partners close by. One is the bond next to the C=O group. The other is a hydrogen atom that swings within reach. This makes two roads, and they carry the name of a man who studied them in Cambridge in the 1930s, Ronald Norrish [@wikipedianorrish2026].
 
 ::: definition def:ktn-norrish (Norrish reactions) {lean="none: a definition, with nothing to prove"}
-The **Norrish reactions** are two reactions of an excited ketone or aldehyde. In **type I** a bond beside the C=O group opens, and two radicals are born. In **type II** the oxygen takes a hydrogen atom from the third carbon atom of the chain, counted from the C=O group. Then the chain breaks between the first and the second one, or it closes into a ring of four.
+The **Norrish reactions** are two reactions of an excited ketone or aldehyde. In *type I* a bond beside the C=O group opens, and two radicals are born. In *type II* the oxygen takes a hydrogen atom from the third carbon atom of the chain, counted from the C=O group. Then the chain breaks between the first and the second one, or it closes into a ring of four.
 :::
 
 We say *road one* and *road two* in this chapter.
@@ -44,7 +44,7 @@ Now take a ketone with a longer chain, pentan-2-one. Name the carbon atoms of th
 Road two for pentan-2-one. The oxygen takes a hydrogen atom from the third carbon atom. Now two single electrons sit in one molecule. The bond in the middle opens, and two whole molecules come out: ethene and an enol, which turns into acetone. In the reader you go step by step.
 :::
 
-The oxygen takes the hydrogen atom, with its electron. Now the oxygen is content. But the third carbon atom has a single electron, and so has the carbon atom that was the C=O group. Two radicals in *one* molecule: this is a **biradical**. It has three ways out.
+The oxygen takes the hydrogen atom, with its electron. Now the oxygen is content. But the third carbon atom has a single electron, and so has the carbon atom that was the C=O group. Two radicals in *one* molecule: this is a *biradical*. It has three ways out.
 
 - *The bond between α and β opens.* The two single electrons and the two of this bond make two new double bonds. One is an alkene. The other is an *enol*, C=C-OH, and it soon turns into a ketone or an aldehyde (@def:alp-tautomers).
 - *The two ends join.* A ring of four carbon atoms with an OH group appears.
