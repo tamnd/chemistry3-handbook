@@ -87,7 +87,7 @@ Vậy oxygen có 15 chứ không phải 7, và trong một hạt nước có hai
 Avogadro nắm ngay lấy nó. Ông nói rằng các hạt của một chất khí đơn giản "không làm từ một phân tử nguyên tố đơn độc, mà gồm một số nhất định những phân tử ấy, hợp lại nhờ lực hút để thành một". Vậy cái hạt bay lượn trong khí oxygen không phải là nguyên tử. Nó là một nhóm nhỏ những nguyên tử giống nhau. Khi gặp hydrogen, nhóm ấy "tự tách thành hai hay nhiều phần". Cái bị cắt là nhóm, không bao giờ là nguyên tử.
 
 ::: figure fig:atw-check-volumes {fig=f6-06-check-volumes width=0.85}
-Dành cho @chk:atw-volumes. Hai thể tích carbonic oxide và một thể tích oxygen cho hai thể tích acid carbonic.
+Dành cho @chk:atw-volumes. Hai thể tích oxide của carbon và một thể tích oxygen cho hai thể tích acid carbonic.
 :::
 
 ::: check chk:atw-volumes
