@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-05-straight-line-guess from figs/Q2/q2-05-straight-line-guess.py, function chart; fig:sad-straight -->
-<metadata id="m3-figure">{"name": "q2-05-straight-line-guess", "source": "figs/Q2/q2-05-straight-line-guess.py", "function": "chart", "labels": ["fig:sad-straight"], "sha256": "7323471318f588811187a972e4f8e276f900ef16da88f8a489966f17b26f86f7", "kind": "graph", "alt": "Left, a map with a dashed line from the left valley to the middle one. From its highest point a violet walk of nine steps leads down and to the left to the high pass. Right, the heights along the dashed line: from −146.7 up to +3.4 and down to −80.8, with a violet line at −40.7 for the pass."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-straight-line-guess", "source": "figs/Q2/q2-05-straight-line-guess.py", "function": "chart", "labels": ["fig:sad-straight"], "sha256": "095d4bdec23bee581da22c15db573f43a8b59eddb11d798edb246891e08e3e44", "kind": "graph", "alt": "Left, a map with a dashed line from the left valley to the middle one. From its highest point a violet walk of nine steps leads down and to the left to the high pass. Right, the heights along the dashed line: from −146.7 up to +3.4 and down to −80.8, with a violet line at −40.7 for the pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

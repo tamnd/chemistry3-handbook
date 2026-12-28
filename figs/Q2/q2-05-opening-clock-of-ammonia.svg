@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure q2-05-opening-clock-of-ammonia from figs/Q2/q2-05-opening-clock-of-ammonia.py, function drawing; fig:sad-opening -->
-<metadata id="m3-figure">{"name": "q2-05-opening-clock-of-ammonia", "source": "figs/Q2/q2-05-opening-clock-of-ammonia.py", "function": "drawing", "labels": ["fig:sad-opening"], "sha256": "a63e9f31471f9bd5f9eef40bf806fa128c8e042b3f1be6af249e35ba61347447", "kind": "drawing", "alt": "A long closed glass tube that lies across the page. In it float seven ammonia molecules, each a blue ball with three small white balls. Some have the blue ball above the white ones and some below, and a double arrow beside each one shows that it turns inside out. An orange wave enters the tube from a horn at the left and leaves it at the right."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-opening-clock-of-ammonia", "source": "figs/Q2/q2-05-opening-clock-of-ammonia.py", "function": "drawing", "labels": ["fig:sad-opening"], "sha256": "3462f102679733b4509b7301b0225c6c4c282c5d0858a6b2a56f45871c901c5f", "kind": "drawing", "alt": "A long closed glass tube that lies across the page. In it float seven ammonia molecules, each a blue ball with three small white balls. Some have the blue ball above the white ones and some below, and a double arrow beside each one shows that it turns inside out. An orange wave enters the tube from a horn at the left and leaves it at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

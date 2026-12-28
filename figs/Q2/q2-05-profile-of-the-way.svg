@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="190.87pt" viewBox="0 0 369.74 190.87">
 <!-- figure q2-05-profile-of-the-way from figs/Q2/q2-05-profile-of-the-way.py, function chart; fig:sad-profile -->
-<metadata id="m3-figure">{"name": "q2-05-profile-of-the-way", "source": "figs/Q2/q2-05-profile-of-the-way.py", "function": "chart", "labels": ["fig:sad-profile"], "sha256": "a98168dd0960b6296ae4b03ff555267ec6423b17adb48455cb354f7813907ce0", "kind": "energy-profile", "alt": "The height against the length of the way. From the left valley at −146.7 the line climbs to the high pass at −40.7, falls to the middle valley at −80.8, climbs a little to the low pass at −72.2 and falls to the right valley at −108.2."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-profile-of-the-way", "source": "figs/Q2/q2-05-profile-of-the-way.py", "function": "chart", "labels": ["fig:sad-profile"], "sha256": "e9db39353f38818e480fabd3769b60af61e7200af0c1b28a7b19751f8db44479", "kind": "energy-profile", "alt": "The height against the length of the way. From the left valley at −146.7 the line climbs to the high pass at −40.7, falls to the middle valley at −80.8, climbs a little to the low pass at −72.2 and falls to the right valley at −108.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

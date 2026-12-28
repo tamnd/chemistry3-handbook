@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.62pt" viewBox="0 0 371.47 212.62">
-<!-- figure q2-05-summary-pass from figs/Q2/q2-05-summary-pass.py, function chart; no label -->
-<metadata id="m3-figure">{"name": "q2-05-summary-pass", "source": "figs/Q2/q2-05-summary-pass.py", "function": "chart", "labels": [], "sha256": "a1dd055960c38d25aa6a2ba1f04611b63974d0490d4f74fef2897af7f7bfa35b", "kind": "graph", "alt": "A pass in space in the middle, with a ball on it. An orange arrow climbs to the ball along the ridge line from a guess. Two blue arrows leave it, to the start and to the product. Four cards around: walk, up along one direction and down along all others; list, one number with an i; arrows, the right atoms move; ends, start and product."}</metadata>
+<!-- figure q2-05-summary-pass from figs/Q2/q2-05-summary-pass.py, function chart; fig:sad-summary -->
+<metadata id="m3-figure">{"name": "q2-05-summary-pass", "source": "figs/Q2/q2-05-summary-pass.py", "function": "chart", "labels": ["fig:sad-summary"], "sha256": "eccfcb5634459b8a5371f187ffb3945184a306d9886e73bbfbc47d676335f0b2", "kind": "graph", "alt": "A pass in space in the middle, with a ball on it. An orange arrow climbs to the ball along the ridge line from a guess. Two blue arrows leave it, to the start and to the product. Four cards around: walk, up along one direction and down along all others; list, one number with an i; arrows, the right atoms move; ends, start and product."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

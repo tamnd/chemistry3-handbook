@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.82pt" height="253.52pt" viewBox="0 0 370.82 253.52">
 <!-- figure q2-05-walk-uphill from figs/Q2/q2-05-walk-uphill.py, function chart; fig:sad-walk -->
-<metadata id="m3-figure">{"name": "q2-05-walk-uphill", "source": "figs/Q2/q2-05-walk-uphill.py", "function": "chart", "labels": ["fig:sad-walk"], "sha256": "a632a3e42973ce947d3f319405b891a790d22f784b0e45340d40e783eb3ac89f", "kind": "graph", "alt": "The map of the test surface with three walks. A violet walk of 13 steps begins at (−0.70, 1.20), goes round and ends on the high pass. An orange walk of 11 steps begins at (0.50, 0.00) and ends on the low pass. A grey walk begins at (−0.50, 1.50), goes to the outer wall at the left and steps to and fro there."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-walk-uphill", "source": "figs/Q2/q2-05-walk-uphill.py", "function": "chart", "labels": ["fig:sad-walk"], "sha256": "ddcac9acde130d43d6c3a7bc68c1e876d91cf1213f8dcb7c1b3d2ad97dc51821", "kind": "graph", "alt": "The map of the test surface with three walks. A violet walk of 13 steps begins at (−0.70, 1.20), goes round and ends on the high pass. An orange walk of 11 steps begins at (0.50, 0.00) and ends on the low pass. A grey walk begins at (−0.50, 1.50), goes to the outer wall at the left and steps to and fro there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

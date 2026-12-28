@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="192.32pt" viewBox="0 0 386.72 192.32">
 <!-- figure q2-05-three-proofs from figs/Q2/q2-05-three-proofs.py, function views; fig:sad-proofs -->
-<metadata id="m3-figure">{"name": "q2-05-three-proofs", "source": "figs/Q2/q2-05-three-proofs.py", "function": "views", "labels": ["fig:sad-proofs"], "sha256": "4ad2a1040de2d6e5eda0668461a97ce27ca23da79a07c1606c7ebb4fa37e95c7", "kind": "drawing", "alt": "Three cards. The first shows a list of waves with one number in red that has the letter i. The second shows flat ammonia with an arrow on each atom, up at the nitrogen and down at the hydrogens. The third shows a hill with a way down to both sides, and an umbrella and its mirror image in the two valleys."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-three-proofs", "source": "figs/Q2/q2-05-three-proofs.py", "function": "views", "labels": ["fig:sad-proofs"], "sha256": "8954fe11082a03a8285d919dcead1207f11fd62a53a56538b9f6b4b4bde16ae2", "kind": "drawing", "alt": "Three cards. The first shows a list of waves with one number in red that has the letter i. The second shows flat ammonia with an arrow on each atom, up at the nitrogen and down at the hydrogens. The third shows a hill with a way down to both sides, and an umbrella and its mirror image in the two valleys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

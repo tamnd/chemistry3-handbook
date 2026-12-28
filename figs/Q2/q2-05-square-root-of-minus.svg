@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-05-square-root-of-minus from figs/Q2/q2-05-square-root-of-minus.py, function chart; fig:sad-root -->
-<metadata id="m3-figure">{"name": "q2-05-square-root-of-minus", "source": "figs/Q2/q2-05-square-root-of-minus.py", "function": "chart", "labels": ["fig:sad-root"], "sha256": "ad945c47755425ef2344f1ccf926f1403b87701a9d07c1b7a45cf2a3e1b975d9", "kind": "graph", "alt": "The printed wavenumber against the curvature. Right of zero a blue line rises like a square root, with a point at 750. Left of zero its mirror image is drawn red and dashed, with a point at 750i. A small curve shows a ball in a hollow on the right and a ball on a hill on the left."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-square-root-of-minus", "source": "figs/Q2/q2-05-square-root-of-minus.py", "function": "chart", "labels": ["fig:sad-root"], "sha256": "9c23b9244fd8b697a0d58ef21bf4b064942a04800294b925ad2abb42aa195bb9", "kind": "graph", "alt": "The printed wavenumber against the curvature. Right of zero a blue line rises like a square root, with a point at 750. Left of zero its mirror image is drawn red and dashed, with a point at 750i. A small curve shows a ball in a hollow on the right and a ball on a hill on the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

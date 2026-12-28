@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure q2-05-valley-pass-peak from figs/Q2/q2-05-valley-pass-peak.py, function chart; fig:sad-three-places -->
-<metadata id="m3-figure">{"name": "q2-05-valley-pass-peak", "source": "figs/Q2/q2-05-valley-pass-peak.py", "function": "chart", "labels": ["fig:sad-three-places"], "sha256": "9ce3ddc09079dcde2c364d275d5784c9c467a7f21f9fa49c9f9f01303b8db47d", "kind": "graph", "alt": "Three small curved lands in space, each with a ball in the middle. In the valley both arrows on the ball point back to the middle, green. On the pass the arrows along the ridge point back, green, and the arrows across it point away, red. On the peak all arrows point away, red."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-valley-pass-peak", "source": "figs/Q2/q2-05-valley-pass-peak.py", "function": "chart", "labels": ["fig:sad-three-places"], "sha256": "205375b5aed02d9715339c333abca5b02bf8c75f80e99483ef2ac4b4b676897a", "kind": "graph", "alt": "Three small curved lands in space, each with a ball in the middle. In the valley both arrows on the ball point back to the middle, green. On the pass the arrows along the ridge point back, green, and the arrows across it point away, red. On the peak all arrows point away, red."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

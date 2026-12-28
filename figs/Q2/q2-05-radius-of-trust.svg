@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.48pt" height="180.44pt" viewBox="0 0 362.48 180.44">
 <!-- figure q2-05-radius-of-trust from figs/Q2/q2-05-radius-of-trust.py, function chart; fig:sad-trust -->
-<metadata id="m3-figure">{"name": "q2-05-radius-of-trust", "source": "figs/Q2/q2-05-radius-of-trust.py", "function": "chart", "labels": ["fig:sad-trust"], "sha256": "381c665c913da23155002053d717ada4a075b704aaa82f875e38c35af4932ebb", "kind": "graph", "alt": "The height against the distance from the high pass along the soft direction. The ground, a black line, falls to both sides, steeply to one and gently to the other. The parabola, dashed red, falls the same on both sides. Inside a grey band from −0.1 to 0.1 the two lines are close, and outside they part."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-radius-of-trust", "source": "figs/Q2/q2-05-radius-of-trust.py", "function": "chart", "labels": ["fig:sad-trust"], "sha256": "19132c071687f1e0f74af775f2ede2ad8f1bd3079ec09e2d9b058c38875b6716", "kind": "graph", "alt": "The height against the distance from the high pass along the soft direction. The ground, a black line, falls to both sides, steeply to one and gently to the other. The parabola, dashed red, falls the same on both sides. Inside a grey band from −0.1 to 0.1 the two lines are close, and outside they part."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

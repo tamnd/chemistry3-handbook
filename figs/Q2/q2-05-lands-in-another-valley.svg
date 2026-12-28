@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure q2-05-lands-in-another-valley from figs/Q2/q2-05-lands-in-another-valley.py, function chart; fig:sad-another -->
-<metadata id="m3-figure">{"name": "q2-05-lands-in-another-valley", "source": "figs/Q2/q2-05-lands-in-another-valley.py", "function": "chart", "labels": ["fig:sad-another"], "sha256": "54379cfff1132c896d3dc904619e073a6438e014cddef08a97e53a004f4aa051", "kind": "energy-profile", "alt": "Two profiles, one above the other. Above, a dashed grey line with a single hill from left to right and the words, left to right in one jump. Below, the computed line with two hills, and between them a third valley, marked middle, at −80.8."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-lands-in-another-valley", "source": "figs/Q2/q2-05-lands-in-another-valley.py", "function": "chart", "labels": ["fig:sad-another"], "sha256": "0af7d4c7fc0dddc718f1af87c0722a1e00a00cbc8d52fafcbdccc51652e74c8e", "kind": "energy-profile", "alt": "Two profiles, one above the other. Above, a dashed grey line with a single hill from left to right and the words, left to right in one jump. Below, the computed line with two hills, and between them a third valley, marked middle, at −80.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

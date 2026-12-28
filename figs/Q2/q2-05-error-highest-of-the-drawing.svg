@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure q2-05-error-highest-of-the-drawing from figs/Q2/q2-05-error-highest-of-the-drawing.py, function chart; fig:sad-error-top -->
-<metadata id="m3-figure">{"name": "q2-05-error-highest-of-the-drawing", "source": "figs/Q2/q2-05-error-highest-of-the-drawing.py", "function": "chart", "labels": ["fig:sad-error-top"], "sha256": "8d1a9750e5ead358be49a43cb31314b74a5d31dca0d1e34ffa0f47fc4046aa0a", "kind": "energy-profile", "alt": "The same line twice, with two tops and a hollow between them. Above, both tops and the hollow carry a name tag like three things: X, Y and Z. Below, a ball lies on the first top and in the hollow. Red arrows lead from the top down to both sides: it is lost. Green arrows lead back into the hollow: it comes back."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-error-highest-of-the-drawing", "source": "figs/Q2/q2-05-error-highest-of-the-drawing.py", "function": "chart", "labels": ["fig:sad-error-top"], "sha256": "e67c1dae8c7a0557dcaa8fd22aabfedf1f78dacbf2ae2945898cba2bd8953377", "kind": "energy-profile", "alt": "The same line twice, with two tops and a hollow between them. Above, both tops and the hollow carry a name tag like three things: X, Y and Z. Below, a ball lies on the first top and in the hollow. Red arrows lead from the top down to both sides: it is lost. Green arrows lead back into the hollow: it comes back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

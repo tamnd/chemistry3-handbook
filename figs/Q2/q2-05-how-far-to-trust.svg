@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure q2-05-how-far-to-trust from figs/Q2/q2-05-how-far-to-trust.py, function chart; fig:sad-how-far -->
-<metadata id="m3-figure">{"name": "q2-05-how-far-to-trust", "source": "figs/Q2/q2-05-how-far-to-trust.py", "function": "chart", "labels": ["fig:sad-how-far"], "sha256": "e9186c89503f13e2f90f49e8d9e19f633c0d0c53f110610f4e31a1824abc2063", "kind": "graph", "alt": "Three bars to the left of a line at zero. Local density approximation, 33 barriers with a large push of the electron on itself: −84 kJ/mol. Local density, 33 other barriers: −49. The hybrid KS-omega-B97X-D4, 76 barriers: −5. A second scale below gives the factor by which the rate at 25 °C comes out too large: ten to the fifth at −28.5, ten to the tenth at −57, ten to the fifteenth at −86."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-how-far-to-trust", "source": "figs/Q2/q2-05-how-far-to-trust.py", "function": "chart", "labels": ["fig:sad-how-far"], "sha256": "8836cbf5abe2495bd18829eb43527924c8977971c8608c03c91c2965ec96dceb", "kind": "graph", "alt": "Three bars to the left of a line at zero. Local density approximation, 33 barriers with a large push of the electron on itself: −84 kJ/mol. Local density, 33 other barriers: −49. The hybrid KS-omega-B97X-D4, 76 barriers: −5. A second scale below gives the factor by which the rate at 25 °C comes out too large: ten to the fifth at −28.5, ten to the tenth at −57, ten to the fifteenth at −86."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

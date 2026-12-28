@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure q2-05-check-read-the-list from figs/Q2/q2-05-check-read-the-list.py, function chart; fig:sad-check-lists -->
-<metadata id="m3-figure">{"name": "q2-05-check-read-the-list", "source": "figs/Q2/q2-05-check-read-the-list.py", "function": "chart", "labels": ["fig:sad-check-lists"], "sha256": "7b8a826f6db0df39ad659b059d31871f3332e36671d1374a1fabbd525bac2ed3", "kind": "drawing", "alt": "Four cards with lists of wavenumbers. A: 612, 830, 1190, 1455, 3010, 3105. B: −1310, −420, 1060, 1385, 2990, 3040. C: −940, 705, 1120, 1480, 2975, 3090. D: 540, 980, 1390, 1720, 3050."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-check-read-the-list", "source": "figs/Q2/q2-05-check-read-the-list.py", "function": "chart", "labels": ["fig:sad-check-lists"], "sha256": "e4ee052dd01f7975b25bd0039e5dd258f9c589cb04fccb507d25eb982ac1ccdb", "kind": "drawing", "alt": "Four cards with lists of wavenumbers. A: 612, 830, 1190, 1455, 3010, 3105. B: −1310, −420, 1060, 1385, 2990, 3040. C: −940, 705, 1120, 1480, 2975, 3090. D: 540, 980, 1390, 1720, 3050."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

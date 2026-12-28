@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-05-check-next-step from figs/Q2/q2-05-check-next-step.py, function chart; fig:sad-check-step -->
-<metadata id="m3-figure">{"name": "q2-05-check-next-step", "source": "figs/Q2/q2-05-check-next-step.py", "function": "chart", "labels": ["fig:sad-check-step"], "sha256": "16f0d53af71c20181ad5a0cc1c32cccbed7002f6c8bddd5913a707b0e00b11e2", "kind": "graph", "alt": "A small piece of the map with a black point. A dashed line marked soft goes from the upper left to the lower right, and one marked stiff goes from the lower left to the upper right. Arrow A points to the upper right, B to the lower left, C to the lower right, and D to the left. Lines with their heights show that the ground rises to the upper right."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-check-next-step", "source": "figs/Q2/q2-05-check-next-step.py", "function": "chart", "labels": ["fig:sad-check-step"], "sha256": "7c9d7b0802d0620e722251775ad26d4a18429802291dad2a586c8547f8a90f87", "kind": "graph", "alt": "A small piece of the map with a black point. A dashed line marked soft goes from the upper left to the lower right, and one marked stiff goes from the lower left to the upper right. Arrow A points to the upper right, B to the lower left, C to the lower right, and D to the left. Lines with their heights show that the ground rises to the upper right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

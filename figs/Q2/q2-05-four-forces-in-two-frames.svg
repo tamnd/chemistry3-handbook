@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure q2-05-four-forces-in-two-frames from figs/Q2/q2-05-four-forces-in-two-frames.py, function chart; fig:sad-two-frames -->
-<metadata id="m3-figure">{"name": "q2-05-four-forces-in-two-frames", "source": "figs/Q2/q2-05-four-forces-in-two-frames.py", "function": "chart", "labels": ["fig:sad-two-frames"], "sha256": "a99adf18046d8152f888f822eae0f2c9d256951b350b1d3c878d3aa986d875f4", "kind": "graph", "alt": "The same small piece of the map twice, with a black arrow for the slope that points down and a little to the right. Left, it is split into a part of 46 along x and a part of −149 along y. Right, it is split along two slanted lines: 134 along the soft direction, red, and 80 along the stiff one, green."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-four-forces-in-two-frames", "source": "figs/Q2/q2-05-four-forces-in-two-frames.py", "function": "chart", "labels": ["fig:sad-two-frames"], "sha256": "3ee84a15f679b3825b9dad5b01926f198f3e680021254c7e8227175959c4fb63", "kind": "graph", "alt": "The same small piece of the map twice, with a black arrow for the slope that points down and a little to the right. Left, it is split into a part of 46 along x and a part of −149 along y. Right, it is split along two slanted lines: 134 along the soft direction, red, and 80 along the stiff one, green."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

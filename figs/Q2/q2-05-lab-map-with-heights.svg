@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.74pt" height="245.95pt" viewBox="0 0 356.74 245.95">
 <!-- figure q2-05-lab-map-with-heights from figs/Q2/q2-05-lab-map-with-heights.py, function chart; fig:sad-lab-sheet -->
-<metadata id="m3-figure">{"name": "q2-05-lab-map-with-heights", "source": "figs/Q2/q2-05-lab-map-with-heights.py", "function": "chart", "labels": ["fig:sad-lab-sheet"], "sha256": "bd2402ebd68dce0117d1331be451608c38e7882d133cf5a7a1f64d55c76f8b97", "kind": "graph", "alt": "A sheet of 10 by 10 small dots with the letters A to J along the top and the numbers 1 to 10 at the side. At each dot stands a height in metres, from 14 to 109. The numbers at the edge are the largest, and there are three groups of small numbers inside."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-lab-map-with-heights", "source": "figs/Q2/q2-05-lab-map-with-heights.py", "function": "chart", "labels": ["fig:sad-lab-sheet"], "sha256": "128c5c71b73b7ff4013cb20241c12f12a5dc107be43bdd993d27ec203e046402", "kind": "graph", "alt": "A sheet of 10 by 10 small dots with the letters A to J along the top and the numbers 1 to 10 at the side. At each dot stands a height in metres, from 14 to 109. The numbers at the edge are the largest, and there are three groups of small numbers inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

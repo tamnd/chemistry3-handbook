@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="253.97pt" viewBox="0 0 371.47 253.97">
 <!-- figure q2-05-side-of-the-way from figs/Q2/q2-05-side-of-the-way.py, function chart; fig:sad-beside -->
-<metadata id="m3-figure">{"name": "q2-05-side-of-the-way", "source": "figs/Q2/q2-05-side-of-the-way.py", "function": "chart", "labels": ["fig:sad-beside"], "sha256": "a30a5015f7c205676a0d0c59c2aea5818ed276ae4dc3e5eeeea9229ffc8bc396", "kind": "graph", "alt": "The map of the test surface with the thin black steepest way. A blue path starts to the left, leaves the line where it bends and swings from wall to wall of the left valley. An orange path starts to the right, runs through the middle valley and past the low pass into the right valley."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-side-of-the-way", "source": "figs/Q2/q2-05-side-of-the-way.py", "function": "chart", "labels": ["fig:sad-beside"], "sha256": "14a0dd5afffb7d93272455bfe993a130513158ba460c2b1b45a5c40eafff0aba", "kind": "graph", "alt": "The map of the test surface with the thin black steepest way. A blue path starts to the left, leaves the line where it bends and swings from wall to wall of the left valley. An orange path starts to the right, runs through the middle valley and past the low pass into the right valley."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

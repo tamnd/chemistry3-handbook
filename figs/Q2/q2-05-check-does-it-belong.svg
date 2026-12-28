@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure q2-05-check-does-it-belong from figs/Q2/q2-05-check-does-it-belong.py, function chart; fig:sad-check-belongs -->
-<metadata id="m3-figure">{"name": "q2-05-check-does-it-belong", "source": "figs/Q2/q2-05-check-does-it-belong.py", "function": "chart", "labels": ["fig:sad-check-belongs"], "sha256": "4d723dc773baef5b22746d521d95112f5df437941bc8fa849c5feab16ff82c6b", "kind": "graph", "alt": "An invented map with three valleys: P at the left, Q at the right and R above between them. The pass Y stands higher up at the left, and its ways down lead to P and to R. The pass X stands far down at the lower edge, and its ways down lead to P and to Q."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-check-does-it-belong", "source": "figs/Q2/q2-05-check-does-it-belong.py", "function": "chart", "labels": ["fig:sad-check-belongs"], "sha256": "4bfa7c5d072522144ed65c449cb8f4d55538c2ca1c7eda50ce8f804ab5fd689f", "kind": "graph", "alt": "An invented map with three valleys: P at the left, Q at the right and R above between them. The pass Y stands higher up at the left, and its ways down lead to P and to R. The pass X stands far down at the lower edge, and its ways down lead to P and to Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

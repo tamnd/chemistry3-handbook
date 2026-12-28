@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure q2-05-error-any-imaginary-wave from figs/Q2/q2-05-error-any-imaginary-wave.py, function chart; fig:sad-error-noise -->
-<metadata id="m3-figure">{"name": "q2-05-error-any-imaginary-wave", "source": "figs/Q2/q2-05-error-any-imaginary-wave.py", "function": "chart", "labels": ["fig:sad-error-noise"], "sha256": "30629ed3a3a17e8316bb08bdc2ec8152cec6e9ab861257f79020ee4b95c696c4", "kind": "graph", "alt": "Two cards with a curve of energy over a way from −50 to 50 pm. In the left card the hill of 750i falls by 25 kJ/mol on both sides. In the right card the hill of 20i is a flat line: it falls by 0.02 kJ/mol."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-error-any-imaginary-wave", "source": "figs/Q2/q2-05-error-any-imaginary-wave.py", "function": "chart", "labels": ["fig:sad-error-noise"], "sha256": "fa395f973a28a2f22a220af0dd75b1446f562b695b445072a2ac3598a27bf880", "kind": "graph", "alt": "Two cards with a curve of energy over a way from −50 to 50 pm. In the left card the hill of 750i falls by 25 kJ/mol on both sides. In the right card the hill of 20i is a flat line: it falls by 0.02 kJ/mol."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

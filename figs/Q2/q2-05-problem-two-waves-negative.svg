@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="157.76pt" viewBox="0 0 386.72 157.76">
 <!-- figure q2-05-problem-two-waves-negative from figs/Q2/q2-05-problem-two-waves-negative.py, function chart; fig:sad-problem-lists -->
-<metadata id="m3-figure">{"name": "q2-05-problem-two-waves-negative", "source": "figs/Q2/q2-05-problem-two-waves-negative.py", "function": "chart", "labels": ["fig:sad-problem-lists"], "sha256": "9cd40ee6add86fd25cf44e982995ce2749f1088269870ebb962c4e5fa82728fd", "kind": "drawing", "alt": "Three cards, each with a molecule and a list. Bent water: 1776, 4113, 4212. Straight water: −1769, −1769, 4285, 4702. Flat ammonia, seen a little from above: −972, 1668, 1668, 3801, 4036, 4036."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-problem-two-waves-negative", "source": "figs/Q2/q2-05-problem-two-waves-negative.py", "function": "chart", "labels": ["fig:sad-problem-lists"], "sha256": "5b63cd288afacafeec8c664488ac0e1df002fc1978dac296fb9326c16e4b0bb9", "kind": "drawing", "alt": "Three cards, each with a molecule and a list. Bent water: 1776, 4113, 4212. Straight water: −1769, −1769, 4285, 4702. Flat ammonia, seen a little from above: −972, 1668, 1668, 3801, 4036, 4036."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

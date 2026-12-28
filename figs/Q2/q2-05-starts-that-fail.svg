@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure q2-05-starts-that-fail from figs/Q2/q2-05-starts-that-fail.py, function chart; fig:sad-starts -->
-<metadata id="m3-figure">{"name": "q2-05-starts-that-fail", "source": "figs/Q2/q2-05-starts-that-fail.py", "function": "chart", "labels": ["fig:sad-starts"], "sha256": "27289ff06c76266119d9745408a34ff8e4e39608d83db6023c31cac47c9f3286", "kind": "map", "alt": "A map made of 2475 small squares. Violet squares, 1200 of them, end on the high pass, and orange ones, 330, on the low pass. White ones, 945, never settle: a broad band around the left valley, and patches at the edges. Three black points are the valleys, and two crosses the passes."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-starts-that-fail", "source": "figs/Q2/q2-05-starts-that-fail.py", "function": "chart", "labels": ["fig:sad-starts"], "sha256": "8b5ecd90b85eec75f82ce440866651347f7a073441cd3a28e90c9261ef770afe", "kind": "map", "alt": "A map made of 2475 small squares. Violet squares, 1200 of them, end on the high pass, and orange ones, 330, on the low pass. White ones, 945, never settle: a broad band around the left valley, and patches at the edges. Three black points are the valleys, and two crosses the passes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

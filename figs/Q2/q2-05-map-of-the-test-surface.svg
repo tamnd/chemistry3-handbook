@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q2-05-map-of-the-test-surface from figs/Q2/q2-05-map-of-the-test-surface.py, function chart; fig:sad-map -->
-<metadata id="m3-figure">{"name": "q2-05-map-of-the-test-surface", "source": "figs/Q2/q2-05-map-of-the-test-surface.py", "function": "chart", "labels": ["fig:sad-map"], "sha256": "46ff5738b7ca15e131d8b8a5170ef378bd5ef4afdba8a16037d0ad3985f91827", "kind": "graph", "alt": "A map with lines of equal height. Three valleys: left −146.7, middle −80.8, right −108.2. Between them two passes, the high one −40.7 and the low one −72.2. At each pass a solid red line lies along the direction in which the ground falls, and a dashed green one across it."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-map-of-the-test-surface", "source": "figs/Q2/q2-05-map-of-the-test-surface.py", "function": "chart", "labels": ["fig:sad-map"], "sha256": "a1802e13fa04ff23fa8dd2f9e2e456625a74edcd7bb26794beb4c9b484b3d500", "kind": "graph", "alt": "A map with lines of equal height. Three valleys: left −146.7, middle −80.8, right −108.2. Between them two passes, the high one −40.7 and the low one −72.2. At each pass a solid red line lies along the direction in which the ground falls, and a dashed green one across it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

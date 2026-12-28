@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure q2-05-signs-of-curvature from figs/Q2/q2-05-signs-of-curvature.py, function chart; fig:sad-signs -->
-<metadata id="m3-figure">{"name": "q2-05-signs-of-curvature", "source": "figs/Q2/q2-05-signs-of-curvature.py", "function": "chart", "labels": ["fig:sad-signs"], "sha256": "a426caf7ebba662df742fe4777cfc6cc6e0f3d1a0493a27154294f1083f29460", "kind": "drawing", "alt": "A table with four places. Left valley: curvatures 410.5 and 4068.2, none below zero, a valley. High pass: −750.9 and 490.2, one below zero, a pass. Low pass: −735.2 and 510.9, one below zero, a pass. An invented peak: −300 and −100, two below zero, a peak. Small curves show the bend, green up and red down."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-signs-of-curvature", "source": "figs/Q2/q2-05-signs-of-curvature.py", "function": "chart", "labels": ["fig:sad-signs"], "sha256": "37ec696ee103461e3df29da786fe68b599a2b164dbe4f13a94ded6e303c0fac1", "kind": "drawing", "alt": "A table with four places. Left valley: curvatures 410.5 and 4068.2, none below zero, a valley. High pass: −750.9 and 490.2, one below zero, a pass. Low pass: −735.2 and 510.9, one below zero, a pass. An invented peak: −300 and −100, two below zero, a peak. Small curves show the bend, green up and red down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

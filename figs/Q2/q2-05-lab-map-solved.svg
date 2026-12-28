@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.02pt" height="255.67pt" viewBox="0 0 374.02 255.67">
 <!-- figure q2-05-lab-map-solved from figs/Q2/q2-05-lab-map-solved.py, function chart; fig:sad-lab-solved -->
-<metadata id="m3-figure">{"name": "q2-05-lab-map-solved", "source": "figs/Q2/q2-05-lab-map-solved.py", "function": "chart", "labels": ["fig:sad-lab-solved"], "sha256": "c3f00540d7e91d4c8be588540e47d3220292583c95ddaef227ef947834242640", "kind": "graph", "alt": "The land of the lab as a map with lines, one for each ten metres. Three circles mark valleys of 11, 16 and 20 metres, three crosses mark passes of 50, 46 and 68 metres, and a triangle in the middle marks a peak of 76 metres. From each cross a thick line runs down on both sides into two different valleys."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-lab-map-solved", "source": "figs/Q2/q2-05-lab-map-solved.py", "function": "chart", "labels": ["fig:sad-lab-solved"], "sha256": "01d3c800786eb17df4d44938175167f7356afe8b84311129cb7e3454faf815a1", "kind": "graph", "alt": "The land of the lab as a map with lines, one for each ten metres. Three circles mark valleys of 11, 16 and 20 metres, three crosses mark passes of 50, 46 and 68 metres, and a triangle in the middle marks a peak of 76 metres. From each cross a thick line runs down on both sides into two different valleys."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

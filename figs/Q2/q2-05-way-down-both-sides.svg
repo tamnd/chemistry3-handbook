@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.83pt" height="234.07pt" viewBox="0 0 372.83 234.07">
 <!-- figure q2-05-way-down-both-sides from figs/Q2/q2-05-way-down-both-sides.py, function chart; fig:sad-both-sides -->
-<metadata id="m3-figure">{"name": "q2-05-way-down-both-sides", "source": "figs/Q2/q2-05-way-down-both-sides.py", "function": "chart", "labels": ["fig:sad-both-sides"], "sha256": "9e3011dd7c4da82597573ca5caa9ebb7ee7e35f845b06584e7ce8e6ba2a5e091", "kind": "graph", "alt": "The map around the high pass. From the pass a blue line bends up into the left valley, with ten dots at equal distances, and an orange line goes to the right into the middle valley, with seven dots."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-way-down-both-sides", "source": "figs/Q2/q2-05-way-down-both-sides.py", "function": "chart", "labels": ["fig:sad-both-sides"], "sha256": "2f10e8a83a2968cf3ebe24622df6b1dabf4c0376b474bcbb4dfb55e73811892f", "kind": "graph", "alt": "The map around the high pass. From the pass a blue line bends up into the left valley, with ten dots at equal distances, and an orange line goes to the right into the middle valley, with seven dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

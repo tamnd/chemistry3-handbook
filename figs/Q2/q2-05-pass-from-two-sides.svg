@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure q2-05-pass-from-two-sides from figs/Q2/q2-05-pass-from-two-sides.py, function drawing; fig:sad-two-sides -->
-<metadata id="m3-figure">{"name": "q2-05-pass-from-two-sides", "source": "figs/Q2/q2-05-pass-from-two-sides.py", "function": "drawing", "labels": ["fig:sad-two-sides"], "sha256": "0b6d9492c3306bbbb8d01fcdb6e070b49362b041c6dfe8854a37c927015f0387", "kind": "drawing", "alt": "The same saddle of land twice. Left, seen from the front: a red road goes up from the left to the pass and down to the right, so the pass is the top. Right, seen from the side: a green line along the ridge comes down to the pass and goes up again, so the pass is the bottom. The other line is seen almost from its end."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-pass-from-two-sides", "source": "figs/Q2/q2-05-pass-from-two-sides.py", "function": "drawing", "labels": ["fig:sad-two-sides"], "sha256": "fca923efdb563f5a2cccd5c39b2414c3369da7dc230d866fea46fa514cd427ec", "kind": "drawing", "alt": "The same saddle of land twice. Left, seen from the front: a red road goes up from the left to the pass and down to the right, so the pass is the top. Right, seen from the side: a green line along the ridge comes down to the pass and goes up again, so the pass is the bottom. The other line is seen almost from its end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-05-turn-the-push-around from figs/Q2/q2-05-turn-the-push-around.py, function chart; fig:sad-turned -->
-<metadata id="m3-figure">{"name": "q2-05-turn-the-push-around", "source": "figs/Q2/q2-05-turn-the-push-around.py", "function": "chart", "labels": ["fig:sad-turned"], "sha256": "abfdd556807ba1621abd043d443488d1e4c189ee835af96e5732323d64f0140c", "kind": "graph", "alt": "Two copies of the map around the high pass with arrows on a ring of points. Left, blue arrows: they point to the pass along one direction and away from it along the other. Right, red arrows: all of them point towards the pass."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-turn-the-push-around", "source": "figs/Q2/q2-05-turn-the-push-around.py", "function": "chart", "labels": ["fig:sad-turned"], "sha256": "42cceb07adac12edd7e0c2ff1e5cfe51ff9454d48ef535e13b7c31c22625f671", "kind": "graph", "alt": "Two copies of the map around the high pass with arrows on a ring of points. Left, blue arrows: they point to the pass along one direction and away from it along the other. Right, red arrows: all of them point towards the pass."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

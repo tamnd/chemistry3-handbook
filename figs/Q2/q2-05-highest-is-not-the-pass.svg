@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.7pt" height="247.2pt" viewBox="0 0 371.7 247.2">
 <!-- figure q2-05-highest-is-not-the-pass from figs/Q2/q2-05-highest-is-not-the-pass.py, function chart; fig:sad-highest -->
-<metadata id="m3-figure">{"name": "q2-05-highest-is-not-the-pass", "source": "figs/Q2/q2-05-highest-is-not-the-pass.py", "function": "chart", "labels": ["fig:sad-highest"], "sha256": "1e6dd03a2529d608ec7d7fd50183f002905d2550728fcf36027a9e8489feaf77", "kind": "graph", "alt": "A map of the ground around the high pass. Places higher than the pass are red, lower ones blue. The blue parts form two bays, one with the left valley and one with the middle valley, and they touch only at the pass. A black line goes from valley to valley through the pass. A dashed straight line goes over red ground, and its highest point is marked +3.4."}</metadata>
+<metadata id="m3-figure">{"name": "q2-05-highest-is-not-the-pass", "source": "figs/Q2/q2-05-highest-is-not-the-pass.py", "function": "chart", "labels": ["fig:sad-highest"], "sha256": "842dc435bfa0cf969e0d601a125d1bb2e4513a29ec29cc0e78bcaaf7dcd57d74", "kind": "graph", "alt": "A map of the ground around the high pass. Places higher than the pass are red, lower ones blue. The blue parts form two bays, one with the left valley and one with the middle valley, and they touch only at the pass. A black line goes from valley to valley through the pass. A dashed straight line goes over red ground, and its highest point is marked +3.4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
