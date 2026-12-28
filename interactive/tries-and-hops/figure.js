@@ -21,8 +21,8 @@ chbFigure("tries-and-hops", (function () {
       y = UP * KB * v.t;
       out += '<rect x="214" y="' + (FOOT - y).toFixed(1) + '" width="26" height="' + y.toFixed(1) + '" fill-opacity="0.75" ' + mix("fill", "#BE123C") + "/>";
       out += word(227, FOOT - y - 10, "<tspan font-style=\"italic\">kT</tspan>", "middle") + word(227, FOOT + 20, t.num(v.t, 0) + " K", "middle");
-      out += word(X0 + 22, FOOT + 20, vi ? "nút" : "place", "middle") + word(X0 + 22 + WIDE, FOOT + 20, vi ? "nút" : "place", "middle");
-      out += '<line x1="' + AXIS + '" y1="' + TOP + '" x2="' + AXIS + '" y2="' + LOW + '" stroke="#6B7280" stroke-width="1.2"/>' + word(W - 10, 16, vi ? "số bước nhảy trong một giây" : "hops in one second", "end");
+      out += word(X0 + 22, FOOT + 20, vi ? "chỗ" : "place", "middle") + word(X0 + 22 + WIDE, FOOT + 20, vi ? "chỗ" : "place", "middle");
+      out += '<line x1="' + AXIS + '" y1="' + TOP + '" x2="' + AXIS + '" y2="' + LOW + '" stroke="#6B7280" stroke-width="1.2"/>' + word(W - 10, 16, vi ? "số cú nhảy trong một giây" : "hops in one second", "end");
       for (k = -12; k <= 12; k += 4) {
         out += '<line x1="' + (AXIS - 4) + '" y1="' + rung(k).toFixed(1) + '" x2="' + (AXIS + 4) + '" y2="' + rung(k).toFixed(1) + '" stroke="#6B7280" stroke-width="1"/>';
         out += word(AXIS + 12, rung(k) + 5, k === 0 ? "1" : '10<tspan font-size="75%" dy="-5">' + (k < 0 ? "\u2212" : "") + Math.abs(k) + "</tspan>");

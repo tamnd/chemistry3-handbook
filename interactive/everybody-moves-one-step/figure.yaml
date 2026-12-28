@@ -1,28 +1,28 @@
 # M2, chapter 11. Eight ions with the charge +1 and one empty place at the right end. One hop in each step. The still picture is m2-11-everybody-moves-one-step in figs/M2/m2-11-steps.py.
 inputs:
   - key: n
-    label: {en: "Hops", vi: "Số bước nhảy"}
+    label: {en: "Hops", vi: "Số cú nhảy"}
     min: 0
     max: 8
     step: 1
     start: 0
 readout:
   - key: ions
-    label: {en: "Ions that have moved one place to the right", vi: "Số ion đã đi một nút sang phải"}
+    label: {en: "Ions that have moved one place to the right", vi: "Số ion đã sang phải một chỗ"}
     digits: 0
   - key: gap
-    label: {en: "The empty place, in places (to the left is minus)", vi: "Nút trống đã đi, tính bằng nút (sang trái là âm)"}
+    label: {en: "The empty place, in places (to the left is minus)", vi: "Chỗ trống đã đi mấy chỗ (sang trái là âm)"}
     digits: 0
   - key: charge
-    label: {en: "Charge times way, in charges of one ion times one place", vi: "Điện tích nhân quãng đường, tính bằng điện tích một ion nhân một nút"}
+    label: {en: "Charge times way, in charges of one ion times one place", vi: "Điện tích nhân với quãng đi, tính theo điện tích của một ion nhân với một chỗ"}
     digits: 0
 say:
   start:
     en: "The empty place is at the right end. Only the ion beside it can move. Go one hop forward."
-    vi: "Nút trống ở đầu bên phải. Chỉ ion bên cạnh nó đi được. Hãy cho nhảy một bước."
+    vi: "Chỗ trống ở đầu bên phải. Chỉ ion bên cạnh nó đi được. Hãy tiến một cú nhảy."
   middle:
     en: "Each hop fills the empty place and leaves a new one behind. The empty place runs to the left, and the ions go to the right, one step each."
-    vi: "Mỗi bước nhảy lấp nút trống và để lại một nút trống mới. Nút trống chạy sang trái, còn các ion đi sang phải, mỗi ion một bước."
+    vi: "Mỗi cú nhảy lấp chỗ trống và để lại một chỗ trống mới ở phía sau. Chỗ trống chạy sang trái, còn các ion đi sang phải, mỗi ion một bước."
   end:
     en: "Every ion has made one step, and none has gone further. Together they did the same as one ion that goes from end to end."
     vi: "Ion nào cũng đã đi một bước và không ion nào đi xa hơn. Gộp lại, chúng làm được đúng như một ion đi từ đầu này đến đầu kia."

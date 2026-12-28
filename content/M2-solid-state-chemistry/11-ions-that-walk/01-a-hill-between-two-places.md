@@ -38,7 +38,7 @@ where $\nu_0$ is the number of tries in one second. You know this form. It is th
 *The exponent.* $0.80/0.02585 = 30.95$, and $0.80/0.08617 = 9.284$.
 
 *The hops.*
-$$ \begin{aligned} \Gamma(\qty{300}{K}) &= 10^{13} \times \mathrm{e}^{-30.95} = \qty{0.36}{s^{-1}} , \\ \Gamma(\qty{1000}{K}) &= 10^{13} \times \mathrm{e}^{-9.284} = \qty{9.3e8}{s^{-1}} . \end{aligned} $$
+$$ \begin{aligned} \Gamma(\qty{300}{K}) &= 10^{13} \times \mathrm{e}^{-\qty{30.95}{}} = \qty{0.36}{s^{-1}} , \\ \Gamma(\qty{1000}{K}) &= 10^{13} \times \mathrm{e}^{-\qty{9.284}{}} = \qty{9.3e8}{s^{-1}} . \end{aligned} $$
 
 So there is one hop in about three seconds in the cold, and nearly a thousand million hops in one second in the heat.
 

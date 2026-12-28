@@ -43,7 +43,7 @@ There is no sharp border. A common range is 0.01 to 10 S/m at room temperature, 
 $$ n = \frac{2}{(\qty{5.106e-10}{m})^3} = \qty{1.50e28}{m^{-3}} . $$
 
 *Diffusion coefficient.* Turn the law of Nernst and Einstein around:
-$$ D = \frac{\kappa k_\mathrm{B}T}{nq^2} = \frac{100 \times 1.381 \times 10^{-23} \times 420}{1.50 \times 10^{28} \times (1.602 \times 10^{-19})^2} = \qty{1.5e-9}{m^2/s} . $$
+$$ D = \frac{\kappa k_\mathrm{B}T}{nq^2} = \frac{100 \times \qty{1.381e-23}{} \times 420}{\qty{1.50e28}{} \times (\qty{1.602e-19}{})^2} = \qty{1.5e-9}{m^2/s} . $$
 
 *Hops.* $\Gamma = 6D/s^2 = \qty{2.8e11}{s^{-1}}$, or one hop in 3.6 ps.
 
@@ -67,7 +67,7 @@ Many empty places are not enough. In fluorite each second cube of fluoride ions 
 ::: example ex:hop-low-hill (0.10 or 0.60 eV)
 *Two solids have $10^{13}$ tries in a second at 300 K, one with a hill of 0.10 eV and the other with 0.60 eV. How often does an ion hop?*
 
-$$ \begin{aligned} \Gamma_1 &= 10^{13}\,\mathrm{e}^{-0.10/0.02585} = \qty{2.1e11}{s^{-1}} , \\ \Gamma_2 &= 10^{13}\,\mathrm{e}^{-0.60/0.02585} = \qty{830}{s^{-1}} . \end{aligned} $$
+$$ \begin{aligned} \Gamma_1 &= 10^{13}\,\mathrm{e}^{-\qty{0.10}{}/\qty{0.02585}{}} = \qty{2.1e11}{s^{-1}} , \\ \Gamma_2 &= 10^{13}\,\mathrm{e}^{-\qty{0.60}{}/\qty{0.02585}{}} = \qty{830}{s^{-1}} . \end{aligned} $$
 
 *Look back.* The ratio is 250 million. Five tenths of an electronvolt lie between a solid that conducts like a solution and one that blocks.
 :::
