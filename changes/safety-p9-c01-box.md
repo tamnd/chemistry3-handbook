@@ -1,0 +1,1 @@
+- Safety: Chapter 1 of P9 no longer tells the reader to put a cardboard box with newspaper on a radiator, which can start a fire. The sentence is now a thought about a box in a warmer room.

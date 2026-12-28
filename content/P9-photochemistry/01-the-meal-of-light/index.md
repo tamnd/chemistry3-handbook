@@ -10,7 +10,7 @@ In September the page at the window is yellow. The page in the box looks almost 
 Two pages of one newspaper after one summer on one shelf. The colours are a sketch. We made up this story, but you can find such a page behind many a window.
 :::
 
-"The Sun warmed it" is the first answer of most people. So put the box on a warm radiator for a summer. The page in it does not become the page at the window. Light does something that warmth does not do in years. It brings one large packet of energy to one small place in one molecule, and it leaves all the neighbours cold. That is the subject of this whole volume, and in this chapter we weigh the packet.
+"The Sun warmed it" is the first answer of most people. So think of a second box, in a room that is ten degrees warmer all summer. The page in it does not become the page at the window. Light does something that warmth does not do in years. It brings one large packet of energy to one small place in one molecule, and it leaves all the neighbours cold. That is the subject of this whole volume, and in this chapter we weigh the packet.
 
 ::: figure fig:mea-three-views {fig=p9-01-three-views-first-photon width=1}
 Three views of one event. Left, the paper. In the middle, a piece of lignin, the brown glue of wood, as a sketch. Right, one straight arrow between two levels: a molecule takes a photon.
