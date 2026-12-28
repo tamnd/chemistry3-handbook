@@ -22,7 +22,7 @@ Samuel Ruben had found ¹⁴C together with Martin Kamen in 1940. He died in 194
 
 ## Where it is used today
 
-Fields and greenhouses count photons and not watts, and lamps for plants are sold by the micromole. People try to give rice the two rooms of maize, and to shorten the long way of the piece with two carbon atoms. Chemists try to copy the cluster, to split water with sunlight. Volume T7 is about such machines. The sentence on lamps is general knowledge, and we have no source for it.
+Fields and greenhouses count photons and not watts, and lamps for plants are sold by the micromole. People try to give rice the two rooms of maize, and to shorten the long way of the piece with two carbon atoms. Chemists try to copy the cluster, to split water with sunlight. Volume T22 is about such machines. The sentence on lamps is general knowledge, and we have no source for it.
 
 ## Hazards that we looked up
 

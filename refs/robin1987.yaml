@@ -10,3 +10,6 @@ pages: "491-499"
 doi: 10.1007/bf00691834
 open: false
 note: "Abstract read through Europe PMC, the paper was not opened. Fed geese: uric acid 51 percent, ammonia 15, urea 5, other 29. The table is in data/B2/nitrogen-of-animals."
+uses:
+  B2/00: "The tables of structures and data at the back."
+  B2/09: "The nitrogen of six animals, in the data lab."
