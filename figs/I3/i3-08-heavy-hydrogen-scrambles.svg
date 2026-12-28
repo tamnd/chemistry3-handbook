@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
-<!-- figure i3-08-heavy-hydrogen-scrambles from figs/I3/i3-08-back.py, function scrambles; no label -->
-<metadata id="m3-figure">{"name": "i3-08-heavy-hydrogen-scrambles", "source": "figs/I3/i3-08-back.py", "function": "scrambles", "labels": [], "sha256": "cbca6395e96676a0a95359e6c6eb548c3e68f2ef59b56d5010c11acf1475c8fb", "kind": "mechanism", "alt": "Two chains of six carbon atoms. In the upper one a heavy hydrogen atom sits on the second carbon atom only. In the lower one heavy hydrogen is found on each carbon atom of the chain, a little on each."}</metadata>
+<!-- figure i3-08-heavy-hydrogen-scrambles from figs/I3/i3-08-back.py, function scrambles; fig:mig-scrambles -->
+<metadata id="m3-figure">{"name": "i3-08-heavy-hydrogen-scrambles", "source": "figs/I3/i3-08-back.py", "function": "scrambles", "labels": ["fig:mig-scrambles"], "sha256": "cbca6395e96676a0a95359e6c6eb548c3e68f2ef59b56d5010c11acf1475c8fb", "kind": "mechanism", "alt": "Two chains of six carbon atoms. In the upper one a heavy hydrogen atom sits on the second carbon atom only. In the lower one heavy hydrogen is found on each carbon atom of the chain, a little on each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

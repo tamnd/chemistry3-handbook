@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.46pt" height="176.67pt" viewBox="0 0 368.46 176.67">
-<!-- figure i3-08-cis-and-trans-bands from figs/I3/i3-08-label.py, function bands; no label -->
-<metadata id="m3-figure">{"name": "i3-08-cis-and-trans-bands", "source": "figs/I3/i3-08-label.py", "function": "bands", "labels": [], "sha256": "3043ef04372a33a416a6f45f42aca184c53a0da6d6406dc6e3da1a37922f3564", "kind": "spectrum", "alt": "Four rows with lines at wavenumbers. The carbonyl of the acetyl group lies at 1664 and with heavy carbon at 1625. The carbon monoxide opposite the acetyl group lies at 2003 and with heavy carbon at 1963. Opposite a methyl group it is 1991 and 1949."}</metadata>
+<!-- figure i3-08-cis-and-trans-bands from figs/I3/i3-08-label.py, function bands; fig:mig-bands -->
+<metadata id="m3-figure">{"name": "i3-08-cis-and-trans-bands", "source": "figs/I3/i3-08-label.py", "function": "bands", "labels": ["fig:mig-bands"], "sha256": "3043ef04372a33a416a6f45f42aca184c53a0da6d6406dc6e3da1a37922f3564", "kind": "spectrum", "alt": "Four rows with lines at wavenumbers. The carbonyl of the acetyl group lies at 1664 and with heavy carbon at 1625. The carbon monoxide opposite the acetyl group lies at 2003 and with heavy carbon at 1963. Opposite a methyl group it is 1991 and 1949."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

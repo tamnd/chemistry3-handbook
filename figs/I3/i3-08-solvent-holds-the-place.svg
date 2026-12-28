@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="151.27pt" viewBox="0 0 378.1 151.27">
-<!-- figure i3-08-solvent-holds-the-place from figs/I3/i3-08-rate.py, function solvent; no label -->
-<metadata id="m3-figure">{"name": "i3-08-solvent-holds-the-place", "source": "figs/I3/i3-08-rate.py", "function": "solvent", "labels": [], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "mechanism", "alt": "Three complexes. The first has the methyl group. In the second the acetyl group stands at the side, and a molecule of the solvent holds the upper place. In the third a new partner L stands there."}</metadata>
+<!-- figure i3-08-solvent-holds-the-place from figs/I3/i3-08-rate.py, function solvent; fig:mig-solvent -->
+<metadata id="m3-figure">{"name": "i3-08-solvent-holds-the-place", "source": "figs/I3/i3-08-rate.py", "function": "solvent", "labels": ["fig:mig-solvent"], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "mechanism", "alt": "Three complexes. The first has the methyl group. In the second the acetyl group stands at the side, and a molecule of the solvent holds the upper place. In the third a new partner L stands there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

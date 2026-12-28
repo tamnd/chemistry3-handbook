@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
-<!-- figure i3-08-summary-four-steps from figs/I3/i3-08-labs.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "i3-08-summary-four-steps", "source": "figs/I3/i3-08-labs.py", "function": "summary", "labels": [], "sha256": "6e82e5f4d3b298716d673ff2e7a983cb47a2688d2d01401ca0457b9e9ab8fac4", "kind": "drawing", "alt": "A table of four steps with small drawings: oxidative addition, reductive elimination, migratory insertion and beta elimination, with the change of the count, of the oxidation number and of the number of neighbours."}</metadata>
+<!-- figure i3-08-summary-four-steps from figs/I3/i3-08-labs.py, function summary; fig:mig-summary -->
+<metadata id="m3-figure">{"name": "i3-08-summary-four-steps", "source": "figs/I3/i3-08-labs.py", "function": "summary", "labels": ["fig:mig-summary"], "sha256": "6e82e5f4d3b298716d673ff2e7a983cb47a2688d2d01401ca0457b9e9ab8fac4", "kind": "drawing", "alt": "A table of four steps with small drawings: oxidative addition, reductive elimination, migratory insertion and beta elimination, with the change of the count, of the oxidation number and of the number of neighbours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

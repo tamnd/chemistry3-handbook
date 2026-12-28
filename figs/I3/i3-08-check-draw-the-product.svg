@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
-<!-- figure i3-08-check-draw-the-product from figs/I3/i3-08-alkene.py, function product; no label -->
-<metadata id="m3-figure">{"name": "i3-08-check-draw-the-product", "source": "figs/I3/i3-08-alkene.py", "function": "product", "labels": [], "sha256": "03d9470820f419596d2916e90378c0bf7f48eee8c6884c450ede86763dbc8ac9", "kind": "mechanism", "alt": "A ring of five carbon atoms with one double line and a metal with heavy hydrogen. Two products: in A the metal and the heavy hydrogen stand on one side of the ring, in B on two sides."}</metadata>
+<!-- figure i3-08-check-draw-the-product from figs/I3/i3-08-alkene.py, function product; fig:mig-check-product -->
+<metadata id="m3-figure">{"name": "i3-08-check-draw-the-product", "source": "figs/I3/i3-08-alkene.py", "function": "product", "labels": ["fig:mig-check-product"], "sha256": "03d9470820f419596d2916e90378c0bf7f48eee8c6884c450ede86763dbc8ac9", "kind": "mechanism", "alt": "A ring of five carbon atoms with one double line and a metal with heavy hydrogen. Two products: in A the metal and the heavy hydrogen stand on one side of the ring, in B on two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

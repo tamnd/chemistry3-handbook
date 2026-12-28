@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.72pt" height="136.87pt" viewBox="0 0 366.72 136.87">
-<!-- figure i3-08-clouds-of-the-step from figs/I3/i3-08-alkene.py, function clouds; no label -->
-<metadata id="m3-figure">{"name": "i3-08-clouds-of-the-step", "source": "figs/I3/i3-08-alkene.py", "function": "clouds", "labels": [], "sha256": "03d9470820f419596d2916e90378c0bf7f48eee8c6884c450ede86763dbc8ac9", "kind": "orbital", "alt": "Three frames. A filled cloud lies between the metal and the methyl group, and an empty cloud stands on the carbon atom of the neighbour. The filled cloud leans over to the empty one. At the end the pair joins the two carbon atoms and the first place at the metal is empty."}</metadata>
+<!-- figure i3-08-clouds-of-the-step from figs/I3/i3-08-alkene.py, function clouds; fig:mig-clouds -->
+<metadata id="m3-figure">{"name": "i3-08-clouds-of-the-step", "source": "figs/I3/i3-08-alkene.py", "function": "clouds", "labels": ["fig:mig-clouds"], "sha256": "03d9470820f419596d2916e90378c0bf7f48eee8c6884c450ede86763dbc8ac9", "kind": "orbital", "alt": "Three frames. A filled cloud lies between the metal and the methyl group, and an empty cloud stands on the carbon atom of the neighbour. The filled cloud leans over to the empty one. At the end the pair joins the two carbon atoms and the first place at the metal is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

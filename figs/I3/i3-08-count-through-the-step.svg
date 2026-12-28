@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
-<!-- figure i3-08-count-through-the-step from figs/I3/i3-08-stories.py, function count; no label -->
-<metadata id="m3-figure">{"name": "i3-08-count-through-the-step", "source": "figs/I3/i3-08-stories.py", "function": "count", "labels": [], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "drawing", "alt": "Three complexes in a row with their sums. With the methyl group seven plus one plus ten is eighteen. With the acetyl group and an empty place seven plus one plus eight is sixteen. With a new carbon monoxide it is eighteen again."}</metadata>
+<!-- figure i3-08-count-through-the-step from figs/I3/i3-08-stories.py, function count; fig:mig-count -->
+<metadata id="m3-figure">{"name": "i3-08-count-through-the-step", "source": "figs/I3/i3-08-stories.py", "function": "count", "labels": ["fig:mig-count"], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "drawing", "alt": "Three complexes in a row with their sums. With the methyl group seven plus one plus ten is eighteen. With the acetyl group and an empty place seven plus one plus eight is sixteen. With a new carbon monoxide it is eighteen again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

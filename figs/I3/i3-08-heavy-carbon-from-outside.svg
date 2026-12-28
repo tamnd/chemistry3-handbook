@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.57pt" height="140.47pt" viewBox="0 0 372.57 140.47">
-<!-- figure i3-08-heavy-carbon-from-outside from figs/I3/i3-08-stories.py, function heavy; no label -->
-<metadata id="m3-figure">{"name": "i3-08-heavy-carbon-from-outside", "source": "figs/I3/i3-08-stories.py", "function": "heavy", "labels": [], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "mechanism", "alt": "The methyl complex and a carbon monoxide with heavy carbon. Two products are drawn. The one with the heavy carbon beside the acetyl group is found, the one with the heavy carbon in the acetyl group is not."}</metadata>
+<!-- figure i3-08-heavy-carbon-from-outside from figs/I3/i3-08-stories.py, function heavy; fig:mig-heavy-carbon -->
+<metadata id="m3-figure">{"name": "i3-08-heavy-carbon-from-outside", "source": "figs/I3/i3-08-stories.py", "function": "heavy", "labels": ["fig:mig-heavy-carbon"], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "mechanism", "alt": "The methyl complex and a carbon monoxide with heavy carbon. Two products are drawn. The one with the heavy carbon beside the acetyl group is found, the one with the heavy carbon in the acetyl group is not."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

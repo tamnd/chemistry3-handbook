@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
-<!-- figure i3-08-check-where-it-stops from figs/I3/i3-08-back.py, function stops; no label -->
-<metadata id="m3-figure">{"name": "i3-08-check-where-it-stops", "source": "figs/I3/i3-08-back.py", "function": "stops", "labels": [], "sha256": "cbca6395e96676a0a95359e6c6eb548c3e68f2ef59b56d5010c11acf1475c8fb", "kind": "structure", "alt": "Four metal alkyls. A has a methyl group, B a propyl group, C a carbon atom with three methyl groups behind the first one, D a propyl group and no empty place."}</metadata>
+<!-- figure i3-08-check-where-it-stops from figs/I3/i3-08-back.py, function stops; fig:mig-check-stops -->
+<metadata id="m3-figure">{"name": "i3-08-check-where-it-stops", "source": "figs/I3/i3-08-back.py", "function": "stops", "labels": ["fig:mig-check-stops"], "sha256": "cbca6395e96676a0a95359e6c6eb548c3e68f2ef59b56d5010c11acf1475c8fb", "kind": "structure", "alt": "Four metal alkyls. A has a methyl group, B a propyl group, C a carbon atom with three methyl groups behind the first one, D a propyl group and no empty place."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

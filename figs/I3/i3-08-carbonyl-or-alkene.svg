@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
-<!-- figure i3-08-carbonyl-or-alkene from figs/I3/i3-08-alkene.py, function kinds; no label -->
-<metadata id="m3-figure">{"name": "i3-08-carbonyl-or-alkene", "source": "figs/I3/i3-08-alkene.py", "function": "kinds", "labels": [], "sha256": "03d9470820f419596d2916e90378c0bf7f48eee8c6884c450ede86763dbc8ac9", "kind": "drawing", "alt": "A table that compares carbon monoxide and ethene as partners. With carbon monoxide the metal and the group end on one carbon atom, with ethene on two neighbours. The count falls by two in both."}</metadata>
+<!-- figure i3-08-carbonyl-or-alkene from figs/I3/i3-08-alkene.py, function kinds; fig:mig-two-kinds -->
+<metadata id="m3-figure">{"name": "i3-08-carbonyl-or-alkene", "source": "figs/I3/i3-08-alkene.py", "function": "kinds", "labels": ["fig:mig-two-kinds"], "sha256": "03d9470820f419596d2916e90378c0bf7f48eee8c6884c450ede86763dbc8ac9", "kind": "drawing", "alt": "A table that compares carbon monoxide and ethene as partners. With carbon monoxide the metal and the group end on one carbon atom, with ethene on two neighbours. The count falls by two in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

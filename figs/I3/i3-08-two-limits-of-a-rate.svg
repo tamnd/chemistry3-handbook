@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.57pt" height="176.47pt" viewBox="0 0 360.57 176.47">
-<!-- figure i3-08-two-limits-of-a-rate from figs/I3/i3-08-rate.py, function limits; no label -->
-<metadata id="m3-figure">{"name": "i3-08-two-limits-of-a-rate", "source": "figs/I3/i3-08-rate.py", "function": "limits", "labels": [], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "graph", "alt": "A curve of the observed rate constant against the concentration of the partner. It starts as a slope and bends towards a ceiling at ten. At 0.2 moles per litre it has half of the ceiling."}</metadata>
+<!-- figure i3-08-two-limits-of-a-rate from figs/I3/i3-08-rate.py, function limits; fig:mig-two-limits -->
+<metadata id="m3-figure">{"name": "i3-08-two-limits-of-a-rate", "source": "figs/I3/i3-08-rate.py", "function": "limits", "labels": ["fig:mig-two-limits"], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "graph", "alt": "A curve of the observed rate constant against the concentration of the partner. It starts as a slope and bends towards a ceiling at ten. At 0.2 moles per litre it has half of the ceiling."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

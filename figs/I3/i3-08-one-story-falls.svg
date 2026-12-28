@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="115.27pt" viewBox="0 0 378.1 115.27">
-<!-- figure i3-08-one-story-falls from figs/I3/i3-08-stories.py, function falls; no label -->
-<metadata id="m3-figure">{"name": "i3-08-one-story-falls", "source": "figs/I3/i3-08-stories.py", "function": "falls", "labels": [], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "drawing", "alt": "A table with three stories. The first and the second foretell the heavy carbon beside the acetyl group, and that was found. The third foretells it in the acetyl group, and that was not found."}</metadata>
+<!-- figure i3-08-one-story-falls from figs/I3/i3-08-stories.py, function falls; fig:mig-one-falls -->
+<metadata id="m3-figure">{"name": "i3-08-one-story-falls", "source": "figs/I3/i3-08-stories.py", "function": "falls", "labels": ["fig:mig-one-falls"], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "drawing", "alt": "A table with three stories. The first and the second foretell the heavy carbon beside the acetyl group, and that was found. The third foretells it in the acetyl group, and that was not found."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

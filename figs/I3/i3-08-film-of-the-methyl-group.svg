@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
-<!-- figure i3-08-film-of-the-methyl-group from figs/I3/i3-08-label.py, function film; no label -->
-<metadata id="m3-figure">{"name": "i3-08-film-of-the-methyl-group", "source": "figs/I3/i3-08-label.py", "function": "film", "labels": [], "sha256": "3043ef04372a33a416a6f45f42aca184c53a0da6d6406dc6e3da1a37922f3564", "kind": "mechanism", "alt": "Four frames seen from above. The acetyl group in the middle with one marked neighbour, then a side place is empty, then the methyl group goes there, then it stands opposite the mark."}</metadata>
+<!-- figure i3-08-film-of-the-methyl-group from figs/I3/i3-08-label.py, function film; fig:mig-film -->
+<metadata id="m3-figure">{"name": "i3-08-film-of-the-methyl-group", "source": "figs/I3/i3-08-label.py", "function": "film", "labels": ["fig:mig-film"], "sha256": "3043ef04372a33a416a6f45f42aca184c53a0da6d6406dc6e3da1a37922f3564", "kind": "mechanism", "alt": "Four frames seen from above. The acetyl group in the middle with one marked neighbour, then a side place is empty, then the methyl group goes there, then it stands opposite the mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

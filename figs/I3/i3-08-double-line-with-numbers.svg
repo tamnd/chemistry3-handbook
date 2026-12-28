@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="169.27pt" viewBox="0 0 378.1 169.27">
-<!-- figure i3-08-double-line-with-numbers from figs/I3/i3-08-rate.py, function double; no label -->
-<metadata id="m3-figure">{"name": "i3-08-double-line-with-numbers", "source": "figs/I3/i3-08-rate.py", "function": "double", "labels": [], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "graph", "alt": "Six points of one over the rate constant against one over the concentration lie near a straight line. It cuts the vertical axis at 0.1."}</metadata>
+<!-- figure i3-08-double-line-with-numbers from figs/I3/i3-08-rate.py, function double; fig:mig-double-line -->
+<metadata id="m3-figure">{"name": "i3-08-double-line-with-numbers", "source": "figs/I3/i3-08-rate.py", "function": "double", "labels": ["fig:mig-double-line"], "sha256": "56663ecd411bf66ce1572b19c37d748e7f5b3af04c96ca611b51e260a89df44e", "kind": "graph", "alt": "Six points of one over the rate constant against one over the concentration lie near a straight line. It cuts the vertical axis at 0.1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

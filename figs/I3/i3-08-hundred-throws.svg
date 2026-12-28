@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.96pt" height="194.47pt" viewBox="0 0 377.96 194.47">
-<!-- figure i3-08-hundred-throws from figs/I3/i3-08-labs.py, function hundred; no label -->
-<metadata id="m3-figure">{"name": "i3-08-hundred-throws", "source": "figs/I3/i3-08-labs.py", "function": "hundred", "labels": [], "sha256": "6e82e5f4d3b298716d673ff2e7a983cb47a2688d2d01401ca0457b9e9ab8fac4", "kind": "graph", "alt": "Six groups of three bars. If the methyl group walks, the shares after 20, 100 and 1000 throws come nearer and nearer to 25, 50 and 25 percent. If carbon monoxide moves, trans never comes."}</metadata>
+<!-- figure i3-08-hundred-throws from figs/I3/i3-08-labs.py, function hundred; fig:mig-throws -->
+<metadata id="m3-figure">{"name": "i3-08-hundred-throws", "source": "figs/I3/i3-08-labs.py", "function": "hundred", "labels": ["fig:mig-throws"], "sha256": "6e82e5f4d3b298716d673ff2e7a983cb47a2688d2d01401ca0457b9e9ab8fac4", "kind": "graph", "alt": "Six groups of three bars. If the methyl group walks, the shares after 20, 100 and 1000 throws come nearer and nearer to 25, 50 and 25 percent. If carbon monoxide moves, trans never comes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

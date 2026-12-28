@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="97.27pt" viewBox="0 0 378.1 97.27">
-<!-- figure i3-08-check-what-is-empty from figs/I3/i3-08-stories.py, function check_empty; no label -->
-<metadata id="m3-figure">{"name": "i3-08-check-what-is-empty", "source": "figs/I3/i3-08-stories.py", "function": "check_empty", "labels": [], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "mechanism", "alt": "Three complexes A, B and C. A has a methyl group, four carbon monoxide and a free corner. B has an acetyl group and five carbon monoxide. C has an acetyl group, four carbon monoxide and a free corner."}</metadata>
+<!-- figure i3-08-check-what-is-empty from figs/I3/i3-08-stories.py, function check_empty; fig:mig-check-empty -->
+<metadata id="m3-figure">{"name": "i3-08-check-what-is-empty", "source": "figs/I3/i3-08-stories.py", "function": "check_empty", "labels": ["fig:mig-check-empty"], "sha256": "a50d9affe01701d8bd6d4f418e50571c8cbc1f7c0cdd9eb08a73ef4382fe0e96", "kind": "mechanism", "alt": "Three complexes A, B and C. A has a methyl group, four carbon monoxide and a free corner. B has an acetyl group and five carbon monoxide. C has an acetyl group, four carbon monoxide and a free corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
