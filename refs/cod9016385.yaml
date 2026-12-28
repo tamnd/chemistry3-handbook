@@ -1,0 +1,11 @@
+key: cod9016385
+type: web
+title: "Crystallography Open Database, entry 9016385: forsterite, Mg2SiO4"
+publisher: Crystallography Open Database
+year: 1981
+url: https://www.crystallography.net/cod/9016385.html
+accessed: 2026-12-28
+open: true
+note: "From K. Fujino and co-workers, Acta Crystallographica B 37, 1981, pages 513 to 518. A synthetic crystal. The record was read, and not the paper."
+uses:
+  E4/03: "The seats and the cell of the olivine without iron."

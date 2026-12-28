@@ -1,0 +1,13 @@
+# Partition coefficients between forsterite and melt at about 1600 degrees Celsius, typed from Table 2 of Purton, Blundy and Allan 2000.
+# method: SIMS is an ion probe, EMP an electron microprobe. u is one standard deviation, as printed. radius_pm has six neighbours.
+ion,charge,radius_pm,coefficient,u,method
+Ni,2,69,2.65,0.18,SIMS
+Mg,2,72,1.550,0.011,EMP
+Cu,2,73,0.17,0.06,SIMS
+Zn,2,74,0.36,0.06,SIMS
+Co,2,74.5,1.09,0.05,SIMS
+Mn,2,83,0.41,0.05,SIMS
+Cd,2,95,0.082,0.015,SIMS
+Ca,2,100,0.024,0.005,EMP
+Sr,2,118,1.04e-4,0.07e-4,SIMS
+Ba,2,135,1.3e-6,0.7e-6,SIMS

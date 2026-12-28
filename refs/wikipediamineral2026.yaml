@@ -1,0 +1,11 @@
+key: wikipediamineral2026
+type: web
+title: "Mineral"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Mineral
+accessed: 2026-12-28
+open: true
+note: "In August 2026 the official list had 6,228 kinds of minerals."
+uses:
+  E4/03: "How many minerals there are."

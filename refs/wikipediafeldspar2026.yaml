@@ -1,0 +1,11 @@
+key: wikipediafeldspar2026
+type: web
+title: "Feldspar"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Feldspar
+accessed: 2026-12-28
+open: true
+note: "The article says 60 percent of the crust in one place and 41 percent of the continental crust in another one."
+uses:
+  E4/03: "How common feldspar is, with two numbers that do not agree."

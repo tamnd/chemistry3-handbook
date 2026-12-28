@@ -1,0 +1,11 @@
+key: cod9000315
+type: web
+title: "Crystallography Open Database, entry 9000315: olivine with 29 percent iron"
+publisher: Crystallography Open Database
+year: 1973
+url: https://www.crystallography.net/cod/9000315.html
+accessed: 2026-12-28
+open: true
+note: "From G. E. Brown and C. T. Prewitt, American Mineralogist 58, 1973, pages 577 to 587. The record was read, and not the paper."
+uses:
+  E4/03: "The seats and the cell of an olivine with 29 percent iron."

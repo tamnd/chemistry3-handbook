@@ -1,0 +1,14 @@
+key: purton2000
+type: article
+authors: [J. A. Purton, J. D. Blundy, N. L. Allan]
+title: "Computer simulation of high-temperature, forsterite-melt partitioning"
+journal: American Mineralogist
+volume: 85
+year: 2000
+pages: "1087-1091"
+url: https://www.chm.bris.ac.uk/pt/allan/Research/papers/partition-ammin-2000.pdf
+accessed: 2026-12-28
+open: true
+note: "Read as the PDF of the group at Bristol. Table 2 has the measured coefficients of ten ions between forsterite and a melt at about 1600 degrees Celsius."
+uses:
+  E4/03: "The measured coefficients of ten ions between olivine and melt, the curve of the authors, and their reasons for nickel, copper, zinc and barium."

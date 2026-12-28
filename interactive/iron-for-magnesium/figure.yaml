@@ -1,0 +1,45 @@
+# E4, chapter 3. Forty large seats of olivine between Fo100 and Fo0. The iron ions are placed by chance (one fixed order, simulated). The mean
+# distance from metal to oxygen was measured on five crystals (data/E4/olivine-and-garnet): 211.2, 211.9, 213.0, 214.1 and 216.9 pm with 0, 10,
+# 29, 46 and 100 percent iron. Between them the figure reads off a straight line. The still picture is figs/E4/e4-03-seats.py.
+inputs:
+  - key: iron
+    label: {en: "Seats with iron, percent", vi: "Số chỗ có sắt, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 10
+readout:
+  - key: fo
+    label: {en: "Fo, share of magnesium", vi: "Fo, phần magnesi"}
+    digits: 0
+  - key: seats
+    label: {en: "Iron ions in the forty seats", vi: "Số ion sắt trong bốn mươi chỗ"}
+    digits: 0
+  - key: distance
+    label: {en: "Mean distance from metal to oxygen, pm", vi: "Khoảng cách trung bình từ kim loại tới oxygen, pm"}
+    digits: 1
+say:
+  pure:
+    en: "Every large seat holds magnesium. This is forsterite, and it has no colour."
+    vi: "Mọi chỗ lớn đều có magnesi. Đây là forsterit, và nó không có màu."
+  common:
+    en: "Some seats hold iron. Most olivine of the mantle has about one iron in ten seats, and it is green."
+    vi: "Một số chỗ có sắt. Phần lớn olivin của lớp phủ có khoảng một ion sắt trong mười chỗ, và nó màu lục."
+  middle:
+    en: "Both ions are common, and the skeleton is still the same. Only the distances have grown a little."
+    vi: "Cả hai ion đều nhiều, và bộ khung vẫn như cũ. Chỉ có các khoảng cách lớn lên một chút."
+  iron:
+    en: "Every large seat holds iron. This is fayalite. The distance is 5.7 pm longer than in forsterite."
+    vi: "Mọi chỗ lớn đều có sắt. Đây là fayalit. Khoảng cách dài hơn 5,7 pm so với trong forsterit."
+# By hand: 20 lies 10/19 of the way from 10 to 29, so 211.9 + 1.1 x 10/19 = 212.48. 75 lies 29/54 of the way from 46 to 100: 214.1 + 2.8 x 29/54 = 215.60.
+checks:
+  - in: {iron: 0}
+    out: {fo: 100, seats: 0, distance: 211.2, say: pure}
+  - in: {iron: 10}
+    out: {fo: 90, seats: 4, distance: 211.9, say: common}
+  - in: {iron: 20}
+    out: {fo: 80, seats: 8, distance: 212.478947368421, say: common}
+  - in: {iron: 75}
+    out: {fo: 25, seats: 30, distance: 215.603703703704, say: middle}
+  - in: {iron: 100}
+    out: {fo: 0, seats: 40, distance: 216.9, say: iron}

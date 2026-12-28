@@ -1,0 +1,52 @@
+# E4, chapter 3. The share of a guest that enters the seat of magnesium in olivine, from the misfit of its radius (eq:gst-fit), with the top at
+# 72 pm. E is the stiffness, T the temperature. A model: no point is a measured share. The still picture is figs/E4/e4-03-fit.py, curve-of-fit.
+inputs:
+  - key: stiff
+    label: {en: "Stiffness of the seat E, GPa", vi: "Độ cứng của chỗ E, GPa"}
+    min: 50
+    max: 300
+    step: 10
+    start: 150
+  - key: celsius
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 900
+    max: 1700
+    step: 50
+    start: 1300
+readout:
+  - key: fe
+    label: {en: "Iron, 78 pm: percent that enters", vi: "Sắt, 78 pm: phần trăm đi vào"}
+    digits: 0
+  - key: ca
+    label: {en: "Calcium, 100 pm: percent that enters", vi: "Calci, 100 pm: phần trăm đi vào"}
+    digits: 1
+  - key: sr
+    label: {en: "Strontium, 118 pm: power of ten of its share", vi: "Stronti, 118 pm: số mũ của mười trong phần đi vào"}
+    digits: 1
+say:
+  start:
+    en: "The curve of the text: 150 GPa and 1300 °C. Now change one of the two and watch the width."
+    vi: "Đường cong của bài: 150 GPa và 1300 °C. Bây giờ hãy đổi một trong hai và xem bề rộng."
+  strict:
+    en: "The curve is narrower than the grey one of the text. This seat chooses more strictly."
+    vi: "Đường cong hẹp hơn đường màu xám của bài. Chỗ này chọn chặt hơn."
+  loose:
+    en: "The curve is wider than the grey one of the text. Misfits cost less, measured against the heat."
+    vi: "Đường cong rộng hơn đường màu xám của bài. Sự không vừa tốn ít hơn, so với nhiệt."
+  same:
+    en: "Only E divided by the temperature in kelvin counts, and here it is nearly the same as in the text."
+    vi: "Chỉ có E chia cho nhiệt độ tính bằng kelvin là quan trọng, và ở đây nó gần bằng như trong bài."
+# The numbers come from the second program, share() in figs/E4/_e4_gst.py.
+checks:
+  - in: {stiff: 150, celsius: 1300}
+    out: {fe: 88.805401468706, ca: 4.575399402979, sr: -4.093993478974, say: start}
+  - in: {stiff: 300, celsius: 1300}
+    out: {fe: 78.863993300180, ca: 0.209342796968, sr: -8.187986957949, say: strict}
+  - in: {stiff: 50, celsius: 1300}
+    out: {fe: 96.119859500534, ca: 35.766491233803, sr: -1.364664492991, say: loose}
+  - in: {stiff: 150, celsius: 900}
+    out: {fe: 85.282348539616, ca: 1.598400905929, sr: -5.489891183096, say: strict}
+  - in: {stiff: 150, celsius: 1700}
+    out: {fe: 90.968666750519, ca: 8.550448596695, sr: -3.264052829967, say: loose}
+  - in: {stiff: 160, celsius: 1400}
+    out: {fe: 88.774676868529, ca: 4.534449970124, sr: -4.105926086052, say: same}

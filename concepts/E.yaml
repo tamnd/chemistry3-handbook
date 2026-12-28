@@ -858,7 +858,7 @@
     vi: khoáng vật tạo đá
   forms:
     en: [rock-forming minerals]
-  home: E4/03-minerals-as-structures
+  home: E4/03-minerals-as-structures/01-nine-minerals
   prerequisites: [silicate]
 - id: ionic-substitution
   term:
@@ -866,7 +866,7 @@
     vi: sự thay thế ion
   forms:
     en: [ionic substitutions]
-  home: E4/03-minerals-as-structures
+  home: E4/03-minerals-as-structures/02-seats-for-guests
   prerequisites: [rock-forming-mineral, solid-solution]
 - id: coupled-substitution
   term:
@@ -874,7 +874,7 @@
     vi: sự thay thế cặp đôi
   forms:
     en: [coupled substitutions]
-  home: E4/03-minerals-as-structures
+  home: E4/03-minerals-as-structures/04-two-guests-together
   prerequisites: [ionic-substitution]
 - id: solidus-and-liquidus
   term:
