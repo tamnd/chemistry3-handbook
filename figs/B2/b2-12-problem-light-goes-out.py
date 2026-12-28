@@ -10,7 +10,7 @@ H = 2.4
 
 
 @figure("b2-12-problem-light-goes-out", size=(FULL, H), aspect="auto", kind="graph",
-        alt="Levels of two substances against the time in seconds. Until time zero both are level. Then line A rises from 4 to nearly 7, and line B falls from 4.6 toward 1. "
+        alt="Levels of two substances against the time in seconds. Until time zero both are level. Then line 1 rises from 4 to nearly 7, and line 2 falls from 4.8 toward 1. "
             "A bar above the graph shows light until zero and dark after it.")
 def dark(c):
     page(c, FULL, H)
