@@ -22,7 +22,7 @@ Nhà hoá học nào muốn tạo một anion cũng nhìn vào bảng của DMSO
 
 Ion trong pha khí là việc hằng ngày của máy đo phổ khối lượng (Tập A2). Một phân tử ra khỏi máy với một proton hay không có proton, điều đó được quyết định bằng một cái thang như của @fig:sup-gas-ladder.
 
-Một enzyme có thể dùng dung môi như một công cụ. Một nhóm bên trong một cái hốc khô của protein có p$K_\mathrm{a}$ khác với chính nhóm ấy ở trong nước. Sau chương này, bạn đoán được chiều cho một acid: không có nước thì anion của nó khó chịu hơn, nên con số tăng lên.
+Một enzyme có thể dùng dung môi như một công cụ. Một mạch bên nằm trong một cái hốc khô của protein có p$K_\mathrm{a}$ khác với chính mạch bên ấy khi ở trong nước. Sau chương này, bạn đoán được chiều cho một acid: không có nước thì anion của nó khó chịu hơn, nên con số tăng lên.
 
 ## Chương này dẫn đến đâu
 
@@ -34,9 +34,9 @@ Các bảng của Hans Reich ai cũng đọc được, có ghi những bài báo
 
 ## Các con số của chúng tôi
 
-Các con số của chương nằm trong thư mục `three-scales`, kèm các trang của chúng. Các giá trị trong nước từ 0 đến 14 lấy từ bộ sưu tập của IUPAC [@iupac2026]. Bộ ấy gọi các giá trị của methanol, ethanol và *tert*-butanol là *uncertain*, nghĩa là không chắc, và hai giá trị sau lấy từ một bài báo. Mọi con số dưới 0 và trên 16 trong nước được tìm ra bằng một đường dài hơn, và các bảng khác lệch với bảng của chúng tôi một đơn vị hoặc hơn. Với HI, HBr và HCl, chúng tôi không đi tìm các giá trị mới nhất.
+Các con số của chương nằm trong thư mục `three-scales`, kèm các trang của chúng. Các giá trị trong nước từ 0 đến 14 lấy từ bộ sưu tập của IUPAC [@iupac2026]. Bộ ấy gọi các giá trị của methanol, ethanol và *tert*-butanol là *uncertain*, nghĩa là không chắc, và hai giá trị sau lấy từ một bài báo. Mọi con số nhỏ hơn 0 và lớn hơn 16 trong nước được tìm ra bằng một đường dài hơn, và các bảng khác lệch với bảng của chúng tôi một đơn vị hoặc hơn. Với HI, HBr và HCl, chúng tôi không đi tìm các giá trị mới nhất.
 
-Các giá trị trong DMSO được một tác nhân AI gõ hai lần từ ảnh của các trang, và hai lần gõ khớp nhau. Chưa có người nào so chúng. Trong pha khí, sai số là 4 đến 10 kJ/mol, còn sai số của nước thì nguồn của chúng tôi không cho. Trong @ex:sup-alcohols-turn, một nhiệt đứng cạnh các năng lượng Gibbs, và chúng tôi đã nói rõ điều đó ở chỗ ấy.
+Các giá trị trong DMSO được một tác nhân AI gõ hai lần từ ảnh của các trang, và hai lần gõ khớp nhau. Chưa có người nào so chúng. Trong pha khí, sai số là 4 đến 10 kJ/mol, còn sai số của nước thì nguồn của chúng tôi không cho. Trong @ex:sup-alcohols-turn, một giá trị nhiệt đứng cạnh các năng lượng Gibbs, và chúng tôi đã nói rõ điều đó ở chỗ ấy.
 
 Đầu cuối của thang $H_0$ còn để ngỏ: hai nguồn của chúng tôi hơn kém nhau hai đơn vị.
 
@@ -44,4 +44,4 @@ Các giá trị trong DMSO được một tác nhân AI gõ hai lần từ ảnh
 
 1. Trong nhiều thập niên, thứ tự của các alcohol trong nước có một lời giải thích hay, và nhiều thầy cô đã kể nó. Rồi người ta đo pha khí. Có lời giải thích nào khác mà bạn thích cũng mới chỉ được thử ở một nơi?
 2. Một bảng in p$K_\mathrm{a}$ bằng −10 cho nước, mà ở đó không ai đo được nó. Một con số như thế có nên nằm trong bảng không? Bên cạnh nó nên ghi gì?
-3. Olah làm cho các cation của mình ở lại bằng cách bỏ đi mọi thứ có thể tấn công chúng. Một ion trong chất lỏng như thế có còn "vẫn là" ion trong một bình alcohol không? Bạn sẽ chấp nhận điều gì làm câu trả lời?
+3. Olah làm cho các cation của mình ở lại bằng cách bỏ đi mọi thứ có thể tấn công chúng. Ion trong một chất lỏng như thế có còn là "chính" ion ở trong một bình alcohol không? Bạn sẽ chấp nhận điều gì làm câu trả lời?

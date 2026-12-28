@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Một chỗ cong và một cái phanh là những dấu vết. Một thám tử chỉ có dấu chân thì muốn được thấy con người. Làm sao bắt được một thứ chỉ sống hai phần triệu giây?
 
-Tập P4 có danh sách những cách nhìn (@sec:nev-catch, @sec:nev-mark, @sec:nev-light, @sec:nev-other-side). Ở đây ta dùng chúng cho một cation, và với mỗi cách ta hỏi thêm một câu nữa: nó *không* nói điều gì?
+Tập P4 có danh sách những cách nhìn (@sec:nev-catch, @sec:nev-mark, @sec:nev-light, @sec:nev-other-side). Ở đây ta dùng chúng cho một cation, và với mỗi cách ta hỏi thêm một câu nữa: nó *không* cho biết điều gì?
 
 ## Cho nó về nhà với một dấu {#sec:hid-mark}
 
@@ -33,7 +33,7 @@ Một *cái bẫy* là một chất tham gia thứ hai, nó bắt lấy chất �
 Trước khi làm thí nghiệm, hãy viết ra điều mỗi mô hình dự đoán.
 
 - *Mô hình A, một cation tự do.* Cái bẫy đến sau khi liên kết mở ra. Hợp chất bromide biến mất nhanh như trước, và có một sản phẩm mới.
-- *Mô hình B, tấn công trực tiếp.* Cái bẫy góp sức đẩy. Có một sản phẩm mới, và hợp chất bromide biến mất nhanh hơn, tỉ lệ với cái bẫy.
+- *Mô hình B, tấn công trực tiếp.* Cái bẫy góp sức đẩy. Có một sản phẩm mới, và hợp chất bromide biến mất nhanh hơn, càng nhiều bẫy thì càng nhanh.
 
 ::: figure fig:hid-rate-same-product-new {fig=o3-05-rate-same-product-new width=1 interactive=trap-share}
 Điều mô hình A dự đoán cho hợp chất bromide trong ethanol 80 %, với chloride làm cái bẫy. Tốc độ giữ nguyên, còn phần sản phẩm mang chloride thì tăng lên. Tính ra từ các con số của @ex:hid-chloride.
@@ -43,7 +43,7 @@ Cuộc chạy đua chính là cái ngã ba lúc trước. Phần cation mà cái
 $$ \text{phần} = \frac{k_\mathrm{T}[\mathrm{T}]}{k_2 + k_\mathrm{T}[\mathrm{T}]}, $$ {#eq:hid-trap-share}
 với $k_\mathrm{T}$ là hằng số của cái bẫy T. Với chloride, phần ấy bằng một phần hai ở 0,0076 mol/L. Hai đường trong @fig:hid-rate-same-product-new là toàn bộ lời nhắn: *tốc độ giữ nguyên mà sản phẩm thay đổi*. Vậy có một thứ gì đó không phải là hợp chất bromide mà cũng không phải là sản phẩm, và cái bẫy đã gặp nó sau cuộc leo dốc. Không có cặp con số nào khác trong chương này nói được nhiều đến thế với ít đến thế.
 
-Và nó không nói điều gì? Thứ nhất, một cái bẫy chỉ vô can khi nó không đụng đến chính hợp chất bromide, vậy nên đường nằm ngang phải được *đo*, và phải có muối Z làm đối chứng. Thứ hai, chloride không phải là một cái bẫy hoàn hảo. Thứ nó làm ra lại mở ra, như bạn biết từ @ex:hid-chloride. Vì thế người ta đếm các sản phẩm từ sớm, trước khi nhiều hợp chất chloride mới kịp phản ứng. Thứ ba, một cái bẫy không bắt được gì thì không nói gì. Có lẽ chẳng có ai ở đó, hoặc cái bẫy quá chậm. Ở 0,0001 mol/L, chloride của ta chỉ bắt được 1 % và bạn sẽ bỏ sót.
+Và nó không cho biết điều gì? Thứ nhất, một cái bẫy chỉ vô can khi nó không đụng đến chính hợp chất bromide, vậy nên đường nằm ngang phải được *đo*, và phải có muối Z làm đối chứng. Thứ hai, chloride không phải là một cái bẫy hoàn hảo. Thứ nó làm ra lại mở ra, như bạn biết từ @ex:hid-chloride. Vì thế người ta đếm các sản phẩm từ sớm, trước khi nhiều hợp chất chloride mới kịp phản ứng. Thứ ba, một cái bẫy không bắt được gì thì không nói gì. Có lẽ chẳng có ai ở đó, hoặc cái bẫy quá chậm. Ở 0,0001 mol/L, chloride của ta chỉ bắt được 1 % và bạn sẽ bỏ sót.
 
 ## Nhìn thấy nó {#sec:hid-see}
 
@@ -52,14 +52,14 @@ Trong một mô hình, hợp chất bromide có 0,010 mol/L và mở ra với 0,
 
 *Lời giải.* Lượng có sẵn = dòng × thời gian ở lại trung bình (@eq:nev-stock). Dòng là $0{,}10 \times 0{,}010 = 1{,}0\times 10^{-3}$ mol/(L s). Thời gian ở lại trung bình là $1/(4{,}8\times 10^5) = 2{,}1\times 10^{-6}$ s. Vậy lượng có sẵn là $2{,}1\times 10^{-9}$ mol/L.
 
-*Kiểm tra.* Cứ một cation thì có khoảng năm triệu phân tử bromide. Giả sử cation có màu đậm như một trong những phẩm màu tốt nhất, $10^5$ L/(mol cm). Khi ấy $10^{-7}$ mol/L cho độ hấp thụ 0,01 trong một cuvet 1 cm, và đó là khoảng nhỏ nhất bạn còn tin được. Bạn cần nhiều hơn năm mươi lần so với lượng bạn có.
+*Kiểm tra.* Cứ một cation thì có khoảng năm triệu phân tử bromide. Giả sử cation có màu đậm như một trong những phẩm màu tốt nhất, $10^5$ L/(mol cm). Khi ấy $10^{-7}$ mol/L cho độ hấp thụ 0,01 trong một cuvette 1 cm, và đó là khoảng nhỏ nhất bạn còn tin được. Bạn cần gấp năm mươi lần lượng bạn có.
 :::
 
 Vậy một phổ trống không phải là bằng chứng chống lại cation. Nó nói "ít hơn $10^{-7}$ mol/L", còn mô hình thì đã nói $10^{-9}$.
 
 Muốn thấy nó, bạn phải tạo ra nó nhanh hơn lúc nó ra đi. Một chớp sáng làm được việc ấy: trong vài phần tỉ giây, nó làm đứt nhiều liên kết cùng một lúc. Trong một lúc ngắn, lượng có sẵn cao hơn một nghìn lần, và một màu hiện ra rồi mất đi. Một cation điềm tĩnh trong một chất lỏng điềm tĩnh thậm chí có thể đựng vào chai dưới dạng muối. Khi ấy bạn cứ thong thả ghi phổ của nó rồi so sánh.
 
-Một màu không nói điều gì? Nó nói rằng có *cái gì đó*. Cái ấy có thể là người đi đường, mà cũng có thể là một người hàng xóm trong bãi đỗ xe. Muốn thuộc về đường đi, nó phải nhạt dần với tốc độ mà các dấu vết dự đoán. Nếu cái phanh và cái bẫy nói rằng cation ra đi với $4{,}8\times 10^5$ mỗi giây thì màu ấy phải nhạt đi với đúng con số này, và nhanh hơn khi có chloride. Một màu khớp với một con số từ một thí nghiệm khác thì đáng giá bằng mười màu chỉ biết có mặt.
+Một màu không cho biết điều gì? Nó nói rằng có *cái gì đó*. Cái ấy có thể là người đi đường, mà cũng có thể là một người hàng xóm trong bãi đỗ xe. Muốn thuộc về đường đi, nó phải nhạt dần với tốc độ mà các dấu vết dự đoán. Nếu cái phanh và cái bẫy nói rằng cation ra đi với $4{,}8\times 10^5$ mỗi giây thì màu ấy phải nhạt đi với đúng con số này, và nhanh hơn khi có chloride. Một màu khớp với một con số từ một thí nghiệm khác thì đáng giá bằng mười màu chỉ biết có mặt.
 
 ## Bắt đầu từ giữa đường {#sec:hid-start-in-the-middle}
 
@@ -85,7 +85,7 @@ Thứ tự của các dòng có phải là một định luật không? Không. 
 Phần lớn các chất ẩn trong cuốn sách này được tìm ra theo cách ấy, từng dấu vết một. Trong Chương 11, chất ẩn có bạn đồng hành: chất tham gia của nó ngồi ngay bên cạnh và không chịu buông. Trong Chương 14, người ta cãi nhau hàng chục năm về hình dạng của một cation, với cả bốn dòng trên bàn.
 
 ::: check chk:catching-the-hidden-one
-1. Một cái bẫy ở 0,020 mol/L bắt được 40 % của một cation. Ở 0,060 mol/L nó bắt được phần nào?
+1. Một cái bẫy ở 0,020 mol/L bắt được 40 % của một cation. Ở 0,060 mol/L nó bắt được bao nhiêu phần trăm?
 2. @fig:hid-check-trap có ba thí nghiệm với một cái bẫy. Thí nghiệm nào phù hợp với một chất ẩn tự do, thí nghiệm nào phù hợp với sự tấn công trực tiếp, và thí nghiệm nào không nói gì?
 3. Một dụng cụ thấy được ít nhất là $10^{-7}$ mol/L của một cation. Dòng đi vào cation là $10^{-4}$ mol/(L s). Một cation phải ở lại bao lâu để được nhìn thấy?
 4. Một cation làm từ muối của nó cho đúng hai sản phẩm mà bromide cho, nhưng với các phần 80 và 20 chứ không phải 50 và 50. Điều này nói gì?

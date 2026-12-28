@@ -43,7 +43,7 @@ Trong vai một acid, DMSO yếu hơn nước khoảng hai mươi luỹ thừa c
 Mọi acid để lại một dấu trừ đều yếu hơn trong DMSO. Nhưng chúng không dời đi như nhau. Methanol mất 13,5 đơn vị, phenol mất 8, cyclopentadiene mất 3, còn hai cation ở cuối bảng đứng yên chỗ cũ.
 
 ::: figure fig:sup-water-dmso {fig=o3-04-water-against-dmso width=1}
-Vẫn các acid ấy, vẽ thành điểm. Nếu hai chất lỏng cho cùng một con số thì mọi điểm nằm trên đường mảnh. Điểm càng cao trên đường này thì anion càng mất nhiều khi rời nước.
+Vẫn các acid ấy, vẽ thành điểm. Nếu hai chất lỏng cho cùng một con số thì mọi điểm nằm trên đường mảnh. Điểm nằm càng cao so với đường này thì anion càng mất nhiều khi rời nước.
 :::
 
 Nếu phải chia nhóm thì bạn xếp những dòng nào của bảng vào với nhau? Hãy thử bằng bút chì trước khi đọc tiếp.
@@ -52,7 +52,7 @@ Nếu phải chia nhóm thì bạn xếp những dòng nào của bảng vào v�
 
 Vì sao một anion ở trong nước lại dễ chịu hơn? Có hai câu trả lời tự đến. Trước hết hãy nói điều gì sẽ chứng tỏ mỗi câu là sai, rồi mới nhìn.
 
-- *Mô hình A: nước là tấm đệm êm hơn.* Nước là một chất lỏng gồm các lưỡng cực nhỏ, và nó làm yếu trường của một điện tích nhiều hơn DMSO. Hằng số điện môi là 78 và 47 [@wikipediapka2026]. Trong mô hình này chỉ độ lớn của ion là đáng kể, ngoài ra không có gì. Mô hình dự đoán rằng mọi anion có độ lớn gần nhau thì dời đi như nhau. Và ta tính được độ dời ấy: một quả cầu tích điện bán kính 2,0 Å được lợi 343 kJ/mol trong nước và 340 kJ/mol trong DMSO. Hơn kém nhau 3 kJ/mol, nửa đơn vị.
+- *Mô hình A: nước là tấm đệm êm hơn.* Nước là một chất lỏng gồm các lưỡng cực nhỏ, và nó làm yếu trường của một điện tích nhiều hơn DMSO. Hằng số điện môi là 78 và 47 [@wikipediapka2026]. Trong mô hình này chỉ kích thước của ion là quan trọng, ngoài ra không có gì khác. Mô hình dự đoán rằng mọi anion có kích thước gần nhau thì dời đi như nhau. Và ta tính được độ dời ấy: một quả cầu tích điện bán kính 2,0 Å được lợi 343 kJ/mol trong nước và 340 kJ/mol trong DMSO. Hơn kém nhau 3 kJ/mol, nửa đơn vị.
 - *Mô hình B: nước cầm tay anion.* Nước đưa liên kết hydrogen cho nguyên tử mang dấu trừ. Mô hình dự đoán độ dời lớn ở nơi cả dấu trừ nằm trên một nguyên tử oxygen nhỏ, độ dời nhỏ hơn ở nơi dấu trừ được trải ra, và gần như không dời ở nơi không sinh ra anion nào. Với lưu huỳnh và carbon, nó dự đoán ít, vì hai nguyên tố này là bạn kém của liên kết hydrogen.
 
 Hãy quay lại bảng. Methanol dời 13,5 đơn vị, tức là 77 kJ/mol. Mô hình A chỉ có 3 để đưa ra. Các nhóm trong bảng đúng là các nhóm của mô hình B, đến tận hai cation ở cuối. Vậy số liệu loại bỏ A trong vai lí do chính, và phù hợp với B.
@@ -90,7 +90,7 @@ Hãy lấy acetone. Nó có một liên kết C−H bên cạnh nhóm C=O, và C
 - *Trong nước,* acetone có 19,3 và methanol 15,5. Vậy $K = 10^{15{,}5-19{,}3} = 10^{-3{,}8}$. Một phân tử trong 6300: một vụ đổi chác tồi.
 - *Trong DMSO,* acetone có 26,5 và methanol 29,0. Vậy $K = 10^{29{,}0-26{,}5} = 10^{2{,}5}$, tức là 320. Gần như toàn bộ acetone cho proton đi.
 
-Base vẫn thế và acid vẫn thế. Chiều thì đã đảo lại. Methoxide mà không có tấm áo nước thì là một con thú khác hẳn. Vì vậy nhiều phản ứng của anion được làm trong các chất lỏng không có OH, và vì vậy cùng một công thức có thể hỏng khi dung môi bị ẩm.
+Base vẫn thế và acid vẫn thế. Chiều thì đã đảo lại. Methoxide mà không có tấm áo nước thì là một thứ khác hẳn. Vì vậy nhiều phản ứng của anion được làm trong các chất lỏng không có OH, và vì vậy cùng một công thức có thể hỏng khi dung môi bị ẩm.
 
 ::: figure fig:sup-which-base {fig=o3-04-which-base-is-enough width=1}
 Các base trên cái thước của DMSO, mỗi base đứng ở con số của acid của nó. Một base lấy được proton của mọi acid đứng thấp hơn nó. Thấp hơn bao nhiêu cho biết lấy được trọn vẹn đến đâu.
@@ -104,7 +104,7 @@ Số thứ nhất là của DMSO, còn số thứ hai là của nước. Phép t
 
 ## Đầu bên trái của cửa sổ DMSO {#sec:sup-left-end}
 
-DMSO nhận một proton cũng dễ gần như nước, nên bức tường đứng ở gần đúng chỗ cũ. Nhưng các acid thì đã dời đi. Anion của chúng mất các liên kết hydrogen với nước, nên ở đây các acid yếu hơn, và ba acid trông như nhau trong nước giờ đứng ở phía bên này bức tường: hydrogen bromide có 0,9, methanesulfonic acid 1,6 và hydrogen chloride 1,8 [@reich2024]. (Methanesulfonic acid gây bỏng nặng da và mắt [@pubchem2026].) Vậy đây là một giá trị của HCl đã được *đo* chứ không phải ước đoán. Nhưng đó là giá trị trong DMSO. Trong nước thì sẽ không bao giờ có ai thấy nó.
+DMSO nhận một proton dễ gần bằng nước, nên bức tường đứng ở gần đúng chỗ cũ. Nhưng các acid thì đã dời đi. Anion của chúng mất các liên kết hydrogen với nước, nên ở đây các acid yếu hơn, và ba acid trông như nhau trong nước giờ đứng ở phía bên này bức tường: hydrogen bromide có 0,9, methanesulfonic acid 1,6 và hydrogen chloride 1,8 [@reich2024]. (Methanesulfonic acid gây bỏng nặng da và mắt [@pubchem2026].) Vậy đây là một giá trị của HCl đã được *đo* chứ không phải ước đoán. Nhưng đó là giá trị trong DMSO. Trong nước thì sẽ không bao giờ có ai thấy nó.
 
 ::: figure fig:sup-check-mixed {fig=o3-04-check-mixed-tables width=1}
 Bốn phép tính trong bốn cuốn vở, cho @chk:sup-dmso. Phép nào được giữ lại?

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Trong những năm đầu của thập niên 1930, đoán rằng hai nửa của ethane xoay tự do là điều hợp lí. Một danh sách năm 1973 mở đầu bằng Henry Eyring năm 1932, người đặt ngọn đồi ở 0,36 kcal/mol [@chao1973]. Đó là 1,5 kJ/mol, ít hơn năng lượng nhiệt ở nhiệt độ phòng. Rồi nhiệt đo được của các chất khí cứ ra quá nhỏ, hết lần này đến lần khác, và năm 1937 J. D. Kemp và Kenneth Pitzer báo cáo 3,15 kcal/mol. Một bài viết tiểu sử nói rằng Pitzer tìm ra điều này khi còn là nghiên cứu sinh, và nó làm đảo lộn điều người ta vẫn coi là hiển nhiên [@wikipediapitzer2026].
+Trong những năm đầu của thập niên 1930, đoán rằng hai nửa của ethane xoay tự do là điều hợp lí. Một danh sách năm 1973 mở đầu bằng Henry Eyring năm 1932, người đặt ngọn đồi ở 0,36 kcal/mol [@chao1973]. Đó là 1,5 kJ/mol, ít hơn năng lượng nhiệt ở nhiệt độ phòng. Rồi hết lần này đến lần khác, nhiệt đo được ở các chất khí đều nhỏ hơn dự đoán, và năm 1937 J. D. Kemp và Kenneth Pitzer báo cáo 3,15 kcal/mol. Một bài viết tiểu sử nói rằng Pitzer tìm ra điều này khi còn là nghiên cứu sinh, và nó làm đảo lộn điều người ta vẫn coi là hiển nhiên [@wikipediapitzer2026].
 
 E. Bright Wilson đưa ra khoảng 3 kcal/mol năm 1938. Lí do thường được nêu là sự chen chúc của các nguyên tử hydrogen [@wikipediahyperconjugation2026]. Lí do ấy đứng trong sách hơn sáu mươi năm. Năm 2001, bài báo trên *Nature* biến nó trở lại thành một câu hỏi.
 
@@ -26,7 +26,7 @@ Câu hỏi về sự cho mượn còn sống ở mọi nơi có một nguyên t�
 
 ## Chương này dẫn đến đâu
 
-Trong Chương 8, một nguyên tử hydrogen ở đúng một chỗ như thế được thay bằng người anh em nặng của nó, và một phản ứng chậm đi vài phần trăm. Sự cho mượn đã làm liên kết yếu đi, và nguyên tử nặng ít cảm thấy điều đó hơn. Trong Chương 14, cũng sự cho mượn ấy giữ cho một cation khỏi tan ra, và ở đó nó lớn. Một chương trình chia năng lượng ra sao, và người ta đã viết ra những quy tắc nào cho việc ấy, là chuyện của tập về hoá học tính toán.
+Trong Chương 8, một nguyên tử hydrogen ở đúng một chỗ như thế được thay bằng người anh em nặng của nó, và một phản ứng chậm đi vài phần trăm. Sự cho mượn đã làm liên kết yếu đi, và nguyên tử nặng ít cảm thấy điều đó hơn. Trong Chương 14, chính sự cho mượn ấy giữ cho một cation không vỡ ra, và ở đó nó lớn. Một chương trình chia năng lượng ra sao, và người ta đã viết ra những quy tắc nào cho việc ấy, là chuyện của tập về hoá học tính toán.
 
 ## Các sách khác
 

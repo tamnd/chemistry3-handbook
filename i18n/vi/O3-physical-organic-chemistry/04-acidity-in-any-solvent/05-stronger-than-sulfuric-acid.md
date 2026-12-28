@@ -82,7 +82,7 @@ Nếu −12 là một pH thì trong một lít phải có $10^{12}$ mol $\ce{H3O
 ## Dưới âm mười hai {#sec:sup-superacids}
 
 ::: definition def:sup-superacid (Siêu acid) {lean="none: một định nghĩa, không có gì để chứng minh"}
-**Siêu acid** là acid có $H_0$ thấp hơn sulfuric acid tinh khiết.
+**Siêu acid** là acid có $H_0$ thấp hơn $H_0$ của sulfuric acid tinh khiết.
 :::
 
 Chữ này là của James Conant, người dùng nó năm 1927, còn ranh giới ở sulfuric acid là của Ronald Gillespie, năm 1971 [@wikipediasuperacid2026]. Những acid như thế phá huỷ ngay da và nhiều vật liệu, hơi của chúng hại phổi, và chỉ phòng thí nghiệm có người được đào tạo mới có chúng. Những acid mạnh nhất có giá trị dưới −20. Hai nguồn của chúng tôi không thống nhất về việc thang đi xuống đến đâu. Một danh sách các giá trị dừng ở khoảng −28 [@wikipediahammettacidity2026], còn thông cáo báo chí của một giải Nobel nói đến những acid mạnh gấp $10^{18}$ lần sulfuric acid tinh khiết [@nobelchemistry1994]. Như thế là khoảng −30. Ở nơi khó tìm được nhân chứng cuối cùng thì cái thang nhoè đi.
@@ -105,7 +105,7 @@ Với các nhà hoá học hữu cơ, câu chuyện về những acid này có m
 Một cation, hai môi trường. Bên trái, nó sống nhiều nhất một phần triệu giây. Bên phải, nơi chẳng ai có cặp electron để cho, nó ở lại, và một cỗ máy nhìn được nó.
 :::
 
-Một cuộc cãi nhau kết thúc nhờ thế. Suốt ba mươi năm, các nhà hoá học tranh luận về hình dạng của một cation nhỏ: đó là một ion có cầu nối, hay hai ion đổi sang nhau nhanh đến mức không thấy được? Khoảng năm 1980, trong cái lạnh, các phổ phù hợp với cầu nối [@nobelchemistry1994]. Chương 14 kể câu chuyện này như một vụ án, với đủ các nhân chứng.
+Một cuộc cãi nhau kết thúc nhờ thế. Suốt ba mươi năm, các nhà hoá học tranh luận về hình dạng của một cation nhỏ: đó là một ion có cầu nối, hay hai ion đổi sang nhau nhanh đến mức không thấy được? Khoảng năm 1980, ở nhiệt độ rất thấp, các phổ phù hợp với cầu nối [@nobelchemistry1994]. Chương 14 kể câu chuyện này như một vụ án, với đủ các nhân chứng.
 
 Cation trong acid mạnh *không* nói điều gì? Nó nói rằng một ion như thế có thể tồn tại, và có hình dạng nào. Nó không nói rằng một phản ứng nào đó trong alcohol hay trong nước đi qua ion ấy. Để biết điều đó, bạn cần các công cụ của những chương khác.
 
@@ -116,6 +116,6 @@ Bốn chất lỏng, cho @chk:sup-h0. Chất nào có pH?
 ::: check chk:sup-h0
 1. Với những chất lỏng nào trong @fig:sup-check-h0 thì pH là đủ, và những chất nào cần $H_0$?
 2. Trong một acid mạnh, một phẩm màu có $\mathrm{p}K_{\ce{BH+}} = -4$ mang proton ở mọi phân tử mà bạn nhìn thấy, còn một phẩm màu có −9 thì không phân tử nào mang. Bạn biết gì về $H_0$?
-3. Vì sao hai phẩm màu cạnh nhau trong chuỗi phải cùng hiện màu lẫn trong *cùng* một chất lỏng?
+3. Vì sao hai phẩm màu cạnh nhau trong chuỗi đều phải hiện cả hai màu của mình trong *cùng* một chất lỏng?
 4. Hai họ base cho −11,9 và −12,6 với một chất lỏng. Có phải một trong hai phòng thí nghiệm đã làm sai không?
 :::

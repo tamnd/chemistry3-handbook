@@ -12,7 +12,7 @@ Hãy đặt hai câu trả lời cạnh nhau, và cho cả hai cùng một phân
 Hai câu hỏi cho cùng các orbital mô hình. Phía trên: các đám mây đầy xen phủ với các đám mây đầy bao nhiêu. Phía dưới: các đám mây đầy xen phủ với các chỗ trống bao nhiêu. Các thanh là bình phương của độ xen phủ, cộng trên cả chín cặp liên kết, lấy dạng xen kẽ là 100.
 :::
 
-Câu trả lời của @fig:eth-both-answers thật bực mình. Trên đỉnh, các đám mây đầy xen phủ nhau nhiều hơn: 109 thay vì 100. Vậy chúng đẩy nhau nhiều hơn. Và cũng trên đỉnh, các đám mây đầy xen phủ với các chỗ trống ít hơn: 85 thay vì 100. Vậy chúng cho mượn ít hơn. *Cả hai* hiệu ứng đều có trong cùng những orbital ấy, và cả hai đều bênh vực khoảng trống.
+Câu trả lời của @fig:eth-both-answers thật bực mình. Trên đỉnh, các đám mây đầy xen phủ nhau nhiều hơn: 109 thay vì 100. Vậy chúng đẩy nhau nhiều hơn. Và cũng trên đỉnh, các đám mây đầy xen phủ với các chỗ trống ít hơn: 85 thay vì 100. Vậy chúng cho mượn ít hơn. *Cả hai* hiệu ứng đều có trong cùng những orbital ấy, và cả hai đều bênh vực dạng xen kẽ.
 
 Thế thì không ai buộc phải sai. Nhưng còn một câu hỏi bỏ ngỏ, và nghe nó thật vô hại: trong 12,5 kJ/mol, *bao nhiêu* là phần đẩy và bao nhiêu là phần cho mượn?
 
@@ -72,7 +72,7 @@ $$ p' = p + (d_1 - d_0), \qquad l' = l - (d_1 - d_0). $$
 :::
 
 ::: figure fig:eth-chooser {fig=o3-03-middle-step-chooser width=1 interactive=middle-step-chooser}
-Mô hình của @ex:eth-two-splits. Hai mức vẽ đậm là có thật. Các mức nét gạch là phân tử ethane không cho mượn, theo hai quy tắc. Trên màn hình, bạn kéo các mức nét gạch và thấy hai phần thay đổi, còn tổng của chúng đứng yên.
+Mô hình của @ex:eth-two-splits. Hai mức vẽ đậm là có thật. Các mức nét đứt là phân tử ethane không cho mượn, theo hai quy tắc. Trên màn hình, bạn kéo các mức nét đứt và thấy hai phần thay đổi, còn tổng của chúng đứng yên.
 :::
 
 Bây giờ bạn hiểu vì sao các bài báo có thể rất cẩn thận mà vẫn bất đồng. Nếu chúng đồng ý với nhau thì mới lạ.
@@ -81,7 +81,7 @@ Bây giờ bạn hiểu vì sao các bài báo có thể rất cẩn thận mà 
 
 Các con số của mô hình là bịa ra, và có thể bạn nghĩ rằng chúng tôi đã tự làm cho mình quá dễ. Vậy chúng tôi hỏi chính ethane. Năng lượng tính ra của một phân tử có bốn phần mà chương trình nào cũng in ra được. Các electron chuyển động. Các hạt nhân hút electron. Các electron đẩy nhau, và các hạt nhân cũng đẩy nhau.
 
-Hai đầu mút thì như nhau đối với mọi người: dạng xen kẽ và đỉnh, mỗi dạng ở hình dạng tốt nhất của nó. Trên đỉnh, liên kết C−C dài hơn một chút, thêm 1,4 pm, khoảng một phần trăm. Một thay đổi như thế thì chẳng đáng gì, bạn có thể nghĩ vậy.
+Điểm đầu và điểm cuối thì như nhau đối với mọi người: dạng xen kẽ và đỉnh, mỗi dạng ở hình dạng tốt nhất của nó. Trên đỉnh, liên kết C−C dài hơn một chút, thêm 1,4 pm, khoảng một phần trăm. Một thay đổi như thế thì chẳng đáng gì, bạn có thể nghĩ vậy.
 
 ::: figure fig:eth-real-splits {fig=o3-03-one-total-two-splits width=1}
 Bốn phần của ngọn đồi ethane, do một chương trình của cuốn sách này tính. Bên trái, một đầu được xoay đi và không gì khác thay đổi. Bên phải, phân tử còn được tìm hình dạng tốt nhất của nó trên đỉnh. Hai thang đo khác nhau. Thanh nhỏ ở cuối mỗi hàng là tổng.

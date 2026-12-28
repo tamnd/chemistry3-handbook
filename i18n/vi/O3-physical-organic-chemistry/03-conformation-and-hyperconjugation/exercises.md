@@ -70,7 +70,7 @@ Một phân tử có một dạng anti và hai dạng gauche. Trong một phổ,
 1. Hãy đọc giá trị trung bình ở 300 K. Phần của anti là bao nhiêu?
 2. Phần ấy ứng với độ lệch nào giữa gauche và anti? Hãy tính cả hai dạng gauche.
 3. Hãy dự đoán giá trị trung bình ở 200 K, rồi so với hình.
-4. Đường cong đi đến giá trị nào khi trời càng lúc càng nóng?
+4. Đường cong tiến đến giá trị nào khi nhiệt độ cứ tăng mãi?
 :::
 
 ::: figure fig:eth-problem-spectrum {fig=o3-03-problem-shares-from-a-spectrum width=1}
@@ -95,7 +95,7 @@ Dành cho @exr:eth-third-rule.
 
 > "Chúng tôi đã tính ethane ở dạng xen kẽ và ở trên đỉnh. Khi chúng tôi cấm mọi sự cho mượn, ngọn đồi giảm từ 12 xuống 0,4 kJ/mol. Điều này chứng tỏ các nguyên tử hydrogen ở hai nguyên tử carbon cạnh nhau không đẩy nhau, và sự chen chúc trong butane cũng chỉ là chuyện truyền miệng."
 
-1. Câu nào là một báo cáo sạch sẽ?
+1. Câu nào chỉ báo cáo đúng những gì đã tính?
 2. Hãy nêu hai bước trong câu cuối mà phép tính không gánh nổi.
 3. Hãy vẽ các mức của bài viết: ethane thật và ethane không cho mượn, mỗi loại ở cả hai dạng. Sau đó vẽ cả hai dạng của butane nhìn từ một đầu, và ghi khoảng cách giữa các nguyên tử hydrogen gần nhất của chúng, lấy từ @sec:trn-steric. Góc nhìn nào trong ba góc nhìn lên tiếng chống lại câu cuối?
 4. Hãy viết một câu mà các tác giả có thể bảo vệ được.

@@ -10,7 +10,7 @@ reviewed_by: ""
 Ba alcohol trên hai cái thang. Ở mỗi thang, acid tốt nhất đứng dưới cùng. Cái thang nào nói thật về các phân tử?
 :::
 
-Hãy lấy ba alcohol trên kệ xuống: methanol, ethanol và *tert*-butanol. Chất nào cũng có một nhóm OH ở đầu. Sau nhóm ấy, chất thứ nhất có một nguyên tử carbon, chất thứ hai có hai, còn chất thứ ba có bốn, cuộn lại thành một quả bóng. (Cả ba đều dễ bắt cháy, và methanol là chất độc khi nuốt phải, hít phải hay để dính trên da [@pubchem2026]. Chúng ta chỉ cần các con số của chúng.)
+Hãy lấy ba alcohol trên kệ xuống: methanol, ethanol và *tert*-butanol. Chất nào cũng có một nhóm OH ở đầu. Sau nhóm ấy, chất thứ nhất có một nguyên tử carbon, chất thứ hai có hai, còn chất thứ ba có bốn, chụm lại thành một khối tròn. (Cả ba đều dễ bắt cháy, và methanol là chất độc khi nuốt phải, hít phải hay để dính trên da [@pubchem2026]. Chúng ta chỉ cần các con số của chúng.)
 
 Mỗi chất là một acid, dù là acid kém. Một thứ đủ mạnh có thể giật proton khỏi nguyên tử oxygen. Hãy hỏi một bảng số xem chất nào nhả proton dễ nhất, và bạn nhận được 15,5; 15,9 và 19,2 [@iupac2026]. Vậy methanol là acid tốt nhất và *tert*-butanol là acid kém nhất, kém hơn ba luỹ thừa của mười. Nhiều cuốn sách có sẵn một lí do: ba nhóm methyl đẩy electron về phía nguyên tử oxygen, và ở đó chúng gây khó cho một dấu trừ.
 
@@ -35,7 +35,7 @@ Học xong chương này, bạn có thể:
 1. Một acid có p$K_\mathrm{a} = 5$ và ở trong nước có pH 7. Bao nhiêu phần của nó đã mất proton?
 2. Phân tử nước quay phần nào về phía ion chloride, và phần nào về phía ion sodium?
 3. Acetic acid có 4,76 và ethanol có 15,93. Acid nào mạnh hơn, và khi proton đã đi thì dấu trừ nằm ở đâu?
-4. Một phản ứng đi từ A đến C theo hai đường. Đường qua B tốn 30 rồi toả ra 50 kJ/mol. Đường thẳng thì tốn bao nhiêu?
+4. Một phản ứng đi từ A đến C theo hai đường. Đường qua B tốn 30 rồi toả ra 50 kJ/mol. Đi trực tiếp thì tốn bao nhiêu?
 
 Đáp án là thế này. Câu 1 là 99 phần trăm: pH cao hơn con số ấy hai đơn vị thì tỉ số là 100 trên 1 (@eq:pro-share). Câu 2: các nguyên tử hydrogen quay về ion chloride, còn nguyên tử oxygen quay về ion sodium. Câu 3 là acetic acid, và dấu trừ của nó có hai chỗ ở (@sec:whe-homes). Câu 4: toả ra 20 kJ/mol, theo đường nào cũng vậy. Nếu câu cuối chưa hiển nhiên với bạn, hãy đọc về định luật Hess trong P2 trước ([[hess-law]]). Mục 4.4 dựng trên định luật này.
 

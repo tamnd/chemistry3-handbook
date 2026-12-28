@@ -26,7 +26,7 @@ Bốn acid, ba nơi, mười hai con số. Đọc một dòng thì bạn thấy 
 
 | Phát biểu | Số | Đúng khi |
 | ------------------------------ | ------------ | ------------------------------ |
-| mọi acid mạnh hơn trông như nhau | @def:sup-leveling | acid mạnh hơn dung môi có thêm một proton từ hai đơn vị trở lên |
+| mọi acid mạnh hơn trông như nhau | @def:sup-leveling | acid mạnh hơn dạng đã nhận proton của dung môi, từ hai đơn vị trở lên |
 | $K = 10^{\Delta \mathrm{p}K_\mathrm{a}}$ | @eq:whe-k | cả hai con số lấy từ chất lỏng ở trong bình, và dung dịch loãng |
 | chu trình của một acid | @eq:sup-cycle | luôn luôn. Nó cho các tổng và các hiệu, không bao giờ cho phần của một ion |
 | hai acid trong một chất lỏng | @eq:sup-difference | cũng thế. Bước từ nhiệt sang năng lượng Gibbs cần các entropy giống nhau |

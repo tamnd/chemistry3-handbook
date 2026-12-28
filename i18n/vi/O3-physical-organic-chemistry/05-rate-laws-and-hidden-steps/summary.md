@@ -30,7 +30,7 @@ Hai quan sát của chương này làm được gì, nói bằng những chữ m
 | Quan sát | Loại bỏ | Không cho biết |
 | --- | --- | --- |
 | bậc phản ứng | mọi cơ chế mà giai đoạn chậm cùng những gì đứng trước nó có thành phần khác | mọi việc trước giai đoạn chậm xảy ra theo thứ tự nào |
-| ion chung làm phản ứng chậm lại | một đường không có cation tự do | rằng không có cặp nào khi chẳng có gì chậm lại |
+| ion chung làm phản ứng chậm lại | một đường không có cation tự do | khi không có gì chậm lại thì có cặp nào hay không |
 
 ## Các kí hiệu và công thức
 

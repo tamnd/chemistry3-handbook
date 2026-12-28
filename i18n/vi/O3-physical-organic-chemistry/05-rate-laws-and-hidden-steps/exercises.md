@@ -80,7 +80,7 @@ Một chloride RCl, 0,010 mol/L, phản ứng với dung môi và làm thoát ra
 :::
 
 ::: exercise exr:hid-what-it-does-not-say {level=2 kind=context views=true}
-**Nó không nói điều gì?** Một hợp chất bromide mất bromide của nó với 1,0 × 10⁻³ mỗi giây. Khi có 0,020 mol/L của một cái bẫy, con số ấy vẫn như cũ trong phạm vi 3 %, và 40 % sản phẩm mang cái bẫy.
+**Nó không cho biết điều gì?** Một hợp chất bromide mất bromide của nó với 1,0 × 10⁻³ mỗi giây. Khi có 0,020 mol/L của một cái bẫy, con số ấy vẫn như cũ trong phạm vi 3 %, và 40 % sản phẩm mang cái bẫy.
 
 - *Các kí hiệu:* cơ chế nào bị loại? Tính $k_\mathrm{T}/k_2$.
 - *Các hạt:* trong mười phân tử mở ra, có bao nhiêu gặp cái bẫy trước?
@@ -115,7 +115,7 @@ Trong ethanol 80 % ở 20 °C, các con số của cơ sở dữ liệu về kh�
 Một cation từ RX có *ba* lối ra: quay về với $k_{-1}[\ce{X-}]$, đi tiếp đến dung môi với $k_2$, và đi tiếp đến một cái bẫy với $k_\mathrm{T}[\ce{T}]$.
 
 - *(a)* Hãy tìm $k_\mathrm{obs}$ cho sự mất đi của RX.
-- *(b)* Khi có rất nhiều chất bẫy thì nó thành gì?
+- *(b)* Khi có rất nhiều chất bẫy thì biểu thức ấy thành gì?
 - *(c)* Một lần chạy bị ion chung làm chậm lại còn một phần ba. Cần bao nhiêu chất bẫy để đưa nó trở lại hai phần ba của $k_1$? Hãy cho $k_\mathrm{T}[\ce{T}]$ theo đơn vị $k_2$.
 - *(d)* Vậy một cái bẫy có thể làm phản ứng *nhanh hơn* mà không đụng đến RX. Làm sao phân biệt điều này với một cái bẫy tấn công trực tiếp RX?
 :::
