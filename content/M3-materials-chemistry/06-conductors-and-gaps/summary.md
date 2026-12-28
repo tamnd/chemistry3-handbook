@@ -18,7 +18,7 @@ The chapter on one page: foreign atoms, border, voltage, colour, and the count a
 - *Two ways to the gap.* The colour gives it, and the voltage of the first glow gives it minus about 0.2 eV, the same for each colour (@eq:jnc-shift).
 - *Mixtures.* Indium in gallium nitride moves the gap from 3.4 down towards 0.7 eV, on a line that bends. The estimate is good to 0.1 or 0.2 eV.
 - *Counting.* One electron gives at best one photon. Then light must get out, and through a flat face only one photon in twenty-two does.
-- *Backwards* the same border is a solar cell.
+- *The other way round.* Light in, current out: the same border is a solar cell.
 
 ## What goes wrong, and what helps
 
