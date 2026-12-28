@@ -1,0 +1,54 @@
+# P9, chapter 1. A photon of the wavelength nm brings N_A h c / nm for each mole, here in units of RT at 25 degrees (2.47896 kJ/mol). In the last step a thousand molecules share it evenly.
+# The still picture is figs/P9/p9-01-pictures.py (crowd). By hand for 450 nm: 265.8 / 2.479 = 107.2, and a thousandth of it is 0.107. A sketch: the steps have no clock.
+inputs:
+  - key: step
+    label: {en: "Step", vi: "Bước"}
+    min: 0
+    max: 3
+    step: 1
+    start: 1
+  - key: nm
+    label: {en: "Wavelength in nm", vi: "Bước sóng, tính bằng nm"}
+    min: 400
+    max: 700
+    step: 10
+    start: 450
+readout:
+  - key: one
+    label: {en: "Extra energy of the one molecule, in <var>RT</var>", vi: "Năng lượng thêm của phân tử này, tính bằng <var>RT</var>"}
+    digits: 2
+  - key: others
+    label: {en: "Extra energy of each of the others, in <var>RT</var>", vi: "Năng lượng thêm của mỗi phân tử khác, tính bằng <var>RT</var>"}
+    digits: 2
+say:
+  cold:
+    en: "The crowd is cold. Each molecule has a few RT."
+    vi: "Đám đông lạnh. Mỗi phân tử có vài RT."
+  star:
+    en: "One molecule took the photon. It is excited, and the others are as cold as before."
+    vi: "Một phân tử đã nhận photon. Nó bị kích thích, còn các phân tử khác vẫn lạnh như trước."
+  inside:
+    en: "The star is gone. The energy shakes the molecule from inside."
+    vi: "Ngôi sao đã tắt. Năng lượng làm phân tử rung từ bên trong."
+  shared:
+    en: "The neighbours took it with their pushes. Shared by a thousand, it is hardly anything."
+    vi: "Các phân tử bên cạnh đã lấy nó qua va chạm. Chia cho một nghìn phân tử, nó gần như không còn gì."
+checks:
+  - in: {step: 0, nm: 400}
+    out: {one: 0.000000000000, others: 0.000000000000, all: 0.000000000000, say: cold}
+  - in: {step: 0, nm: 700}
+    out: {one: 0.000000000000, others: 0.000000000000, all: 0.000000000000, say: cold}
+  - in: {step: 1, nm: 400}
+    out: {one: 120.642032324663, others: 0.000000000000, all: 120.642032324663, say: star}
+  - in: {step: 1, nm: 450}
+    out: {one: 107.237362066367, others: 0.000000000000, all: 107.237362066367, say: star}
+  - in: {step: 1, nm: 700}
+    out: {one: 68.938304185522, others: 0.000000000000, all: 68.938304185522, say: star}
+  - in: {step: 2, nm: 450}
+    out: {one: 107.237362066367, others: 0.000000000000, all: 107.237362066367, say: inside}
+  - in: {step: 3, nm: 400}
+    out: {one: 0.120642032325, others: 0.120642032325, all: 120.642032324663, say: shared}
+  - in: {step: 3, nm: 450}
+    out: {one: 0.107237362066, others: 0.107237362066, all: 107.237362066367, say: shared}
+  - in: {step: 3, nm: 700}
+    out: {one: 0.068938304186, others: 0.068938304186, all: 68.938304185522, say: shared}

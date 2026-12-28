@@ -40,7 +40,7 @@ say:
     vi: "Phần lớn A còn tự do và đang chờ B. Tăng B gấp đôi thì tốc độ tăng gần gấp đôi."
   between:
     en: "Part of A sits in pairs. The order lies between one and zero, and it changes with the concentration of B."
-    vi: "Một phần A đang ở trong cặp. Bậc nằm giữa một và không, và thay đổi theo nồng độ của B."
+    vi: "Một phần A đang ở trong cặp. Bậc nằm giữa 0 và 1, và thay đổi theo nồng độ của B."
   zero:
     en: "Nearly every A sits in a pair. More B hardly helps, and the rate is near its ceiling."
     vi: "Gần như mọi A đều đã ở trong cặp. Thêm B hầu như không giúp gì, và tốc độ đã gần mức trần."

@@ -11,3 +11,4 @@ open: true
 note: "The English version of the same year. The French paper is in the Annales de chimie et de physique 10, pages 395 to 413. We read the English text on the page of C. Giunta, and the French table of page 403 as machine text."
 uses:
   F6/06: "The thirteen specific heats and products, and the words of the law."
+  M3/10: "The rule that an atom of each solid element takes up the same heat."

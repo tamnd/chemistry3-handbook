@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-07-check-oxidation-number from figs/I3/i3-07-number.py, function number; fig:oxa-check-number -->
-<metadata id="m3-figure">{"name": "i3-07-check-oxidation-number", "source": "figs/I3/i3-07-number.py", "function": "number", "labels": ["fig:oxa-check-number"], "sha256": "7d310fc6591ff0b86b8e35b134050cff18524d52fd769cec591ecf492279b2dd", "kind": "drawing", "alt": "A table to fill. Iridium with two chlorine, one hydrogen, carbon monoxide and two phosphines. Rhodium with methyl, two carbon monoxide and three iodide, charge one minus. Platinum with two methyl and two phosphines. Rhodium with two hydrogen, chlorine and three phosphines. Three empty columns."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-check-oxidation-number", "source": "figs/I3/i3-07-number.py", "function": "number", "labels": ["fig:oxa-check-number"], "sha256": "f937001fdfccba7ae8bf0f3213601ca266cf5051be769069376436574b786768", "kind": "drawing", "alt": "A table to fill. Iridium with two chlorine, one hydrogen, carbon monoxide and two phosphines. Rhodium with methyl, two carbon monoxide and three iodide, charge one minus. Platinum with two methyl and two phosphines. Rhodium with two hydrogen, chlorine and three phosphines. Three empty columns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -2,7 +2,7 @@
 # and wrong ones pass on the other. The still picture is figs/F5/f5-02-near.py (f5-02-set-the-tolerance).
 inputs:
   - key: e
-    label: {en: "Tolerance, as a power of ten", vi: "Dung sai, theo lũy thừa của mười"}
+    label: {en: "Tolerance, as a power of ten", vi: "Dung sai, theo luỹ thừa của mười"}
     min: -16
     max: -1
     step: 1

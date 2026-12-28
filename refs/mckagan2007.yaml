@@ -1,0 +1,12 @@
+key: mckagan2007
+type: web
+authors: [S. B. McKagan, W. Handley, K. K. Perkins, C. E. Wieman]
+title: "A Research-Based Curriculum for Teaching the Photoelectric Effect"
+publisher: "arXiv, 0706.2165"
+year: 2007
+url: https://arxiv.org/abs/0706.2165
+accessed: 2026-12-28
+open: true
+note: "Classes in which many students mixed up the intensity of light and its frequency."
+uses:
+  P9/01: "More light and more energy for each photon are two things."

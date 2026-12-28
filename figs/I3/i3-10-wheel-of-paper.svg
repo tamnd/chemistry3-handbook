@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i3-10-wheel-of-paper from figs/I3/i3-10-tables.py, function paper; fig:hyg-paper -->
-<metadata id="m3-figure">{"name": "i3-10-wheel-of-paper", "source": "figs/I3/i3-10-tables.py", "function": "paper", "labels": ["fig:hyg-paper"], "sha256": "eb9ea59302cfb0a2be7b9ed273c8ba19c841eeb7c4617b0e152894ee2c510dd1", "kind": "drawing", "alt": "On the left a circle in four quarters with room for formula, count and oxidation number. Beside it a second circle with one quarter cut out as a window and a rim left. On the right a sheet with three pockets that hold ten, six and four small squares."}</metadata>
+<metadata id="m3-figure">{"name": "i3-10-wheel-of-paper", "source": "figs/I3/i3-10-tables.py", "function": "paper", "labels": ["fig:hyg-paper"], "sha256": "b96b46391ff2cfd827238e5075afd15db3b8fa67bc835a3b8b5d59609faf0b57", "kind": "drawing", "alt": "On the left a circle in four quarters with room for formula, count and oxidation number. Beside it a second circle with one quarter cut out as a window and a rim left. On the right a sheet with three pockets that hold ten, six and four small squares."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,7 +8,7 @@ inputs:
     start: 1
 readout:
   - key: hydrogens
-    label: {en: "Hydrogen atoms on the chain", vi: "Số nguyên tử hydro trên mạch"}
+    label: {en: "Hydrogen atoms on the chain", vi: "Số nguyên tử hydrogen trên mạch"}
     digits: 0
   - key: change
     label: {en: "Change of the count at the metal since step 1", vi: "Số electron ở kim loại thay đổi so với bước 1"}
@@ -16,10 +16,10 @@ readout:
 say:
   first:
     en: "Hex-1-ene lies at the metal. The hydrogen atom of the metal can go to the chain."
-    vi: "Hex-1-ene nằm ở kim loại. Nguyên tử hydro của kim loại có thể sang mạch."
+    vi: "Hex-1-ene nằm ở kim loại. Nguyên tử hydrogen của kim loại có thể sang mạch."
   sits:
     en: "The metal sits on one carbon atom, and it has an empty place. It can take a hydrogen atom from the left neighbour or from the right one."
-    vi: "Kim loại đứng trên một nguyên tử cacbon và có một vị trí trống. Nó có thể lấy một hydro từ cacbon bên trái hoặc bên phải."
+    vi: "Kim loại đứng trên một nguyên tử carbon và có một vị trí trống. Nó có thể lấy một hydrogen từ carbon bên trái hoặc bên phải."
   second:
     en: "Now the double bond lies one place farther: this is hex-2-ene."
     vi: "Giờ liên kết đôi nằm xa hơn một chỗ: đây là hex-2-ene."

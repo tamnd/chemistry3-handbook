@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="90.07pt" viewBox="0 0 378.1 90.07">
 <!-- figure i3-12-problem-strip-of-twelve from figs/I3/i3-12-errors.py, function twelve; fig:zng-strip-of-twelve -->
-<metadata id="m3-figure">{"name": "i3-12-problem-strip-of-twelve", "source": "figs/I3/i3-12-errors.py", "function": "twelve", "labels": ["fig:zng-strip-of-twelve"], "sha256": "c78160fbabfae225bda85fcfab6f331f1964107458b6cd4a3743cce9bec1ffef", "kind": "drawing", "alt": "A chain of twelve numbered units. Units 4, 9, 10, 11 and 12 point down, the others up."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-problem-strip-of-twelve", "source": "figs/I3/i3-12-errors.py", "function": "twelve", "labels": ["fig:zng-strip-of-twelve"], "sha256": "6cb1449e713da7367a7c445e04c0aa1dd0d4521cefd4b045719be1d739f0c8d2", "kind": "drawing", "alt": "A chain of twelve numbered units. Units 4, 9, 10, 11 and 12 point down, the others up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

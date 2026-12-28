@@ -35,7 +35,7 @@ say:
     vi: "Vài tinh thể nổi trong dầu. Chúng không còn giữ nhau nữa."
   clear:
     en: "No crystal is left. The oil has dissolved the hard fat, and it did so below 40 °C."
-    vi: "Không còn tinh thể nào. Dầu đã hòa tan chất béo cứng, và việc đó xong trước khi tới 40 °C."
+    vi: "Không còn tinh thể nào. Dầu đã hoà tan chất béo cứng, và việc đó xong trước khi tới 40 °C."
 # From a second program (Python).
 checks:
   - in: {temp: 5, hard: 30}
