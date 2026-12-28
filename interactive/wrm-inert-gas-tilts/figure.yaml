@@ -1,0 +1,40 @@
+# T6, chapter 4. The adiabatic line of a gas with 1 part of carbon monoxide, 6 parts that take no part, and s parts of steam.
+# 10 parts (s = 3) have a rise of 120 K, so the rise is 1200/(7 + s). u is the temperature at the inlet. The dashed line is that of s = 3.
+# The still picture is figs/T6/t6-04-inert-gas-tilts.
+inputs:
+  - key: s
+    label: {en: "Parts of steam for one part of CO", vi: "Số phần hơi nước cho một phần CO"}
+    min: 1
+    max: 12
+    step: 1
+    start: 6
+  - key: u
+    label: {en: "At the inlet, °C", vi: "Ở cửa vào, °C"}
+    min: 260
+    max: 340
+    step: 10
+    start: 300
+readout:
+  - key: rise
+    label: {en: "Rise when all CO reacts, K", vi: "Mức tăng khi CO phản ứng hết, K"}
+    digits: 1
+  - key: half
+    label: {en: "Temperature when half has reacted, °C", vi: "Nhiệt độ khi một nửa đã phản ứng, °C"}
+    digits: 1
+say:
+  few:
+    en: "Few companions share the heat. The line lies flat, and the gas gets hot."
+    vi: "Ít phân tử đi kèm chia nhau nhiệt. Đường nằm thoải và khí nóng lên nhiều."
+  some:
+    en: "The other slider moves the whole line. Only the companions change its slope."
+    vi: "Thanh trượt kia dời cả đường. Chỉ các phân tử đi kèm mới đổi độ dốc."
+  many:
+    en: "Many companions share the heat. The line stands steep, and the gas warms little."
+    vi: "Nhiều phân tử đi kèm chia nhau nhiệt. Đường dựng đứng và khí chỉ ấm lên ít."
+checks:
+  - in: {s: 6, u: 300}
+    out: {rise: 92.3076923076923, half: 346.15384615384613, say: some}
+  - in: {s: 1, u: 340}
+    out: {rise: 150, half: 415, say: few}
+  - in: {s: 12, u: 260}
+    out: {rise: 63.1578947368421, half: 291.57894736842104, say: many}

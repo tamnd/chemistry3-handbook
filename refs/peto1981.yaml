@@ -1,0 +1,15 @@
+key: peto1981
+type: article
+authors: [R. Peto, R. Doll, J. D. Buckley, M. B. Sporn]
+title: "Can dietary beta-carotene materially reduce human cancer rates?"
+journal: "Nature"
+volume: 290
+number: 5803
+year: 1981
+pages: "201-208"
+doi: 10.1038/290201a0
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, at Europe PMC. Cancer goes down where the beta-carotene in the food goes up; controlled trials could test whether it protects."
+uses:
+  E3/14: "The cohorts and counts that came before the trials with beta-carotene."

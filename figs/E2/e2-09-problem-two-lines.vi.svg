@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.18pt" height="208.87pt" viewBox="0 0 371.18 208.87">
 <!-- figure e2-09-problem-two-lines from figs/E2/e2-09-graphs.py, function two; fig:tap-problem-two-lines -->
-<metadata id="m3-figure">{"name": "e2-09-problem-two-lines", "source": "figs/E2/e2-09-graphs.py", "function": "two", "labels": ["fig:tap-problem-two-lines"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "a568938203ead1c2b0b15abe870a96784b7960b6b100b68505be40d94083bf92", "alt": "Deaths from typhoid for 100,000 people in each year from 1889 to 1931 in Chicago, filled dots, and Cleveland, open dots. Chicago has a peak of about 130 in 1891, and Cleveland one of about 90 in 1903. Both lines are low after about 1915."}</metadata>
+<metadata id="m3-figure">{"name": "e2-09-problem-two-lines", "source": "figs/E2/e2-09-graphs.py", "function": "two", "labels": ["fig:tap-problem-two-lines"], "sha256": "2333458e05648490b296764342d8e449ae8e221dc75984c9953d06f2cb5adccc", "kind": "graph", "sidecar": "c7ae66a76a137cbff721ade26739bf92dc043b827942944d3678a0780aa83031", "alt": "Deaths from typhoid for 100,000 people in each year from 1889 to 1931 in Chicago, filled dots, and Cleveland, open dots. Chicago has a peak of about 130 in 1891, and Cleveland one of about 90 in 1903. Both lines are low after about 1915."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

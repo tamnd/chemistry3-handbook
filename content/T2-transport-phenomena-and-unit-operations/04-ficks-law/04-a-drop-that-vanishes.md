@@ -102,7 +102,7 @@ Now the opening question has an answer. The two drops on the leaf are 1 mm and 2
 Drops of 0.1 mm and of 10 µm leave a mouth or a spray bottle 2 m above the floor, at 20 °C and 50 percent. Which of them arrives?
 
 *The fall.* A small ball in air falls with a steady speed, $v = \rho g d^2/18\eta$ (@law:vsc-stokes) [@wikipediastokeslaw2026]. Air has the viscosity $\eta$ = 1.8 × 10⁻⁵ Pa s [@wikipediaviscosity2026]. For 0.1 mm
-$$ v = \frac{998\times9.81\times(10^{-4})^2}{18\times1.8\times10^{-5}} = \qty{0.30}{m/s} , $$
+$$ v = \frac{998\times\qty{9.81}{}\times(10^{-4})^2}{18\times\qty{1.8e-5}{}} = \qty{0.30}{m/s} , $$
 and 2 m take about 7 s. In truth it is 8 s: Re is 2 here, and at Re = 2 Stokes' law is about a fifth too fast (@sec:vsc-stokes-stops). The cold drop lives 18 s. So it arrives, smaller than it was.
 
 *The small one.* A tenth of the size means a hundredth of the speed: 3 mm/s, or 11 minutes for 2 m. It lives 0.2 s. In this time it falls by less than a millimetre.

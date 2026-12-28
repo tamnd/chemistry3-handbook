@@ -57,7 +57,7 @@ The first two make the power smaller in size than 0.5, the third one makes it la
 The law was made for a liquid without an end. A foil has a back side. As long as the hollow has not reached it, the atoms near the open face know nothing of it. Then the store runs empty, and the current falls faster than the root.
 
 When does this happen? In the time that a walk needs for the thickness $L$. The exact solution for a foil with a closed back says that the current is 1 percent below the root after
-$$ t = \frac{L^2}{5.3\,D}. $$ {#eq:way-back-side}
+$$ t = \frac{L^2}{\qty{5.3}{}\,D}. $$ {#eq:way-back-side}
 @exr:way-foil-with-two-sides derives it with a mirror.
 
 ::: example ex:way-foil-of-55 (The walk of hydrogen in palladium)

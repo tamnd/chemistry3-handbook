@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure b3-13-dots-in-four-frames from figs/B3/b3-13-dots-in-four-frames.py, function four_frames; fig:sqc-dots -->
-<metadata id="m3-figure">{"name": "b3-13-dots-in-four-frames", "source": "figs/B3/b3-13-dots-in-four-frames.py", "function": "four_frames", "labels": ["fig:sqc-dots"], "sha256": "143a1db1f23ec7b144b7f3cc1748de7972d8452696c79c28add873c8bfc69caf", "kind": "particles", "alt": "Four dark squares side by side, for the rounds 1 to 4. Each has the same 46 dots in the same places, but the colours change from square to square. One dot has a white ring in all four squares. Its colour is yellow, green, red and blue, and under the squares stand G, A, T and C."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-dots-in-four-frames", "source": "figs/B3/b3-13-dots-in-four-frames.py", "function": "four_frames", "labels": ["fig:sqc-dots"], "sha256": "c750ca9d614d474d22474673ee14271d8cf463122ec2b739e974d8b3d0920536", "kind": "particles", "alt": "Four dark squares side by side, for the rounds 1 to 4. Each has the same 46 dots in the same places, but the colours change from square to square. One dot has a white ring in all four squares. Its colour is yellow, green, red and blue, and under the squares stand G, A, T and C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

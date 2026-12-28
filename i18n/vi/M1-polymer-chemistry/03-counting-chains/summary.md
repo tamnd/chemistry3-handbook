@@ -11,7 +11,7 @@ Một tờ nhãn có hai khối lượng mol, và cả hai đều đúng. Một 
 - *Một mạch có một độ dài, một mẫu có các trung bình.* Vì thế luôn hãy hỏi: trung bình nào?
 - *Trung bình số.* Toàn bộ khối lượng chia cho toàn bộ số mạch. Mỗi mạch có một tiếng nói.
 - *Trung bình khối.* Mỗi gam có một tiếng nói, nên mạch dài được tính nhiều hơn. Nó không bao giờ là con số nhỏ hơn.
-- *Độ đa phân tán.* Tỉ số của hai trung bình. Trừ đi 1, bạn được bình phương của độ phân tán chia cho trung bình. Không bao giờ dưới 1.
+- *Độ đa phân tán.* Tỉ số của hai trung bình. Trừ đi 1, bạn được bình phương của tỉ số giữa độ phân tán và trung bình. Không bao giờ dưới 1.
 - *Trộn.* Các trung bình khối cộng lại theo khối lượng. Với trung bình số thì các nghịch đảo cộng lại.
 - *Ai đếm, ai cân?* Áp suất thẩm thấu và nhóm cuối mạch thì đếm. Ánh sáng và máy li tâm thì cân. Độ nhớt nằm ở giữa.
 - *Kẻ lớn ra trước.* Trong một cột hạt có lỗ, cuộn nhỏ có nhiều chỗ nghỉ hơn. Phép hiệu chuẩn biến thể tích thành khối lượng mol.

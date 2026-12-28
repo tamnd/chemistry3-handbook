@@ -9,3 +9,4 @@ open: true
 note: "Lead sulfide, the most important ore mineral of lead."
 uses:
   I2/09: "The main ore of lead."
+  M2/01: "The measured density of galena."

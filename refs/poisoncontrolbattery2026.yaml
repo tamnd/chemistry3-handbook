@@ -26,7 +26,9 @@ uses:
   E2/09: "The button battery of the scale, in the lab with milk."
   E3/01: "The button battery of the scale, in the lab with the salted cucumber."
   E3/02: "The button battery of a scale, in the home lab with bread."
+  E3/03: "The button battery of the scale and of the thermometer, in the lab with two pieces of chocolate."
   E3/04: "Why the lid of a battery stays closed, in the lab with a dough."
+  E3/06: "The button battery of the scale and of the thermometer, in the two labs."
   E3/08: "The button battery of the scale and of the thermometer, in the lab with cabbage water."
   F5/00: "The button battery of a thermometer, on the page with the rules."
   F5/05: "The button battery of the kitchen scale, in the lab with a cup that cools."
@@ -36,6 +38,7 @@ uses:
   I1/06: The button battery of the scale, in the lab with an eggshell.
   M1/00: "A battery that somebody has swallowed, on the page with the kit and the rules."
   M1/01: "The button battery of the kitchen scale, in the lab with two bowls."
+  M2/03: "The button battery of the scale, in the lab with a cup of salt."
   P3/02: "The button battery of the scale and of the thermometer, in the lab with sand."
   P3/05: "The two hours after which a swallowed button battery has done severe damage."
   P3/09: The warning about button batteries in the lab with warm water.
@@ -44,6 +47,8 @@ uses:
   P6/08: "The button battery of the scale and of the thermometer, in the lab with cold salt."
   P7/00: "A battery that somebody has swallowed, on the page with the kit and the rules."
   P7/13: "What to do when a battery is swallowed."
+  P8/01: "The button battery of the scale and of the thermometer, in the lab with fifty drops."
+  P8/10: "The button battery of a lamp or a scale, in the lab with starch and milk."
   Q1/04: "The button battery of the scale, in the lab with a bag on rubber bands."
   S15/01: "The button battery of the scale, in the lab with coins and beans."
   S15/02: "The button battery of the pocket scale, in the lab with foil."
@@ -71,6 +76,3 @@ uses:
   T3/03: "The button battery of the scale, in the lab with salt and sand."
   T3/04: "The button battery of the scale, in the lab with three jars."
   T3/10: "The button battery of the scale, in the lab with the packs of a week."
-  E3/03: "The button battery of the scale and of the thermometer, in the lab with two pieces of chocolate."
-  E3/06: "The button battery of the scale and of the thermometer, in the two labs."
-  M2/03: "The button battery of the scale, in the lab with a cup of salt."

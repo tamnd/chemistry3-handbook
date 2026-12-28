@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure b3-11-problem-which-end from figs/B3/b3-11-problem-which-end.py, function ends; fig:gtl-problem-end -->
-<metadata id="m3-figure">{"name": "b3-11-problem-which-end", "source": "figs/B3/b3-11-problem-which-end.py", "function": "ends", "labels": ["fig:gtl-problem-end"], "sha256": "010f7ce3cea87a943997a9c8c2a1572163af0fa95df1007ef1d6919c1a90b127", "kind": "drawing", "alt": "Four drawings of GAATTC after a cut. 1: GAATT and C above, C and TTAAG below. 2: G and AATTC above, CTTAA and G below, open rings at the 3 prime ends and filled ones at the 5 prime ends. 3: the same letters with the rings changed. 4: both strands cut in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "b3-11-problem-which-end", "source": "figs/B3/b3-11-problem-which-end.py", "function": "ends", "labels": ["fig:gtl-problem-end"], "sha256": "63d09d073d1c330d32b318b2a367ccdded18f48bba6d35e04111b40d65fd0d21", "kind": "drawing", "alt": "Four drawings of GAATTC after a cut. 1: GAATT and C above, C and TTAAG below. 2: G and AATTC above, CTTAA and G below, open rings at the 3 prime ends and filled ones at the 5 prime ends. 3: the same letters with the rings changed. 4: both strands cut in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

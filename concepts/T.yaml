@@ -824,7 +824,7 @@
     vi: dấu hiệu cảnh báo trong cấu trúc
   forms:
     en: [structural alerts]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/02-warnings-in-a-formula
   prerequisites: [functional-group, hazard]
 - id: predictive-value
   term:
@@ -832,7 +832,7 @@
     vi: giá trị dự báo của phép thử
   forms:
     en: [predictive value, predictive values]
-  home: T3/09-designed-to-be-less-toxic
+  home: T3/09-designed-to-be-less-toxic/04-what-a-test-is-worth
   prerequisites: []
 - id: functional-unit
   term:
@@ -1220,7 +1220,7 @@
     vi: thiết bị phản ứng gián đoạn
   forms:
     en: [batch reactors]
-  home: T6/01-tank-or-tube
+  home: T6/01-tank-or-tube/01-three-vessels
   prerequisites: [rate-law, conversion]
 - id: stirred-tank-reactor
   term:
@@ -1228,7 +1228,7 @@
     vi: thiết bị phản ứng khuấy trộn liên tục
   forms:
     en: [stirred tank reactors]
-  home: T6/01-tank-or-tube
+  home: T6/01-tank-or-tube/01-three-vessels
   prerequisites: [mean-time-in-a-tank, rate-law]
 - id: plug-flow-reactor
   term:
@@ -1236,7 +1236,7 @@
     vi: thiết bị phản ứng dòng đẩy lý tưởng
   forms:
     en: [plug flow reactors]
-  home: T6/01-tank-or-tube
+  home: T6/01-tank-or-tube/01-three-vessels
   prerequisites: [batch-reactor]
 - id: space-time
   term:
@@ -1244,7 +1244,7 @@
     vi: thời gian thể tích
   forms:
     en: [space times]
-  home: T6/01-tank-or-tube
+  home: T6/01-tank-or-tube/02-the-balance-of-a
   prerequisites: [mean-time-in-a-tank]
 - id: damkohler-number
   term:
@@ -1252,7 +1252,7 @@
     vi: số Damköhler
   forms:
     en: [Damköhler numbers]
-  home: T6/01-tank-or-tube
+  home: T6/01-tank-or-tube/02-the-balance-of-a
   prerequisites: [space-time, rate-constant]
 - id: differential-reactor
   term:
@@ -1280,7 +1280,7 @@
     vi: đường đoạn nhiệt
   forms:
     en: [adiabatic lines]
-  home: T6/04-reactors-with-heat
+  home: T6/04-reactors-with-heat/02-the-adiabatic-line
   prerequisites: [energy-balance, conversion]
 - id: steady-state-multiplicity
   term:

@@ -38,5 +38,6 @@ uses:
   S14/01: The heat of formation of methane, for the price of the bond C-H.
   S14/11: "The heat of formation of carbon atoms, 716.68 kJ/mol, and of diamond, 1.895 kJ/mol."
   T4/03: "The heats, entropies and heat capacities of five gases, graphite and methanol at 25 °C."
-  T4/07: "The Gibbs energies and heats of water, chloride and hydroxide, for the least voltage of the cell, and those behind the wish of Solvay."
   T4/04: "The heat, the entropy and the heat capacities of the reaction at 25 °C."
+  T4/07: "The Gibbs energies and heats of water, chloride and hydroxide, for the least voltage of the cell, and those behind the wish of Solvay."
+  T6/04: "The heats and entropies behind the equilibrium of the shift."

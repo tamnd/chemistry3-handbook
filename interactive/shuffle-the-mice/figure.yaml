@@ -18,18 +18,18 @@ readout:
     label: {en: "Perfect results so far", vi: "Số kết quả hoàn hảo"}
     digits: 0
   - key: hope
-    label: {en: "To be expected by chance", vi: "Ngẫu nhiên cho trung bình"}
+    label: {en: "To be expected by chance", vi: "Số lần ngẫu nhiên đem lại, tính trung bình"}
     digits: 1
 say:
   start:
     en: "Write down first at how many tough mice you would cheer. Then deal."
-    vi: "Trước hết hãy ghi: có bao nhiêu con khỏe nhận bột thì bạn sẽ reo lên? Rồi hãy chia."
+    vi: "Trước hết hãy ghi: có bao nhiêu con khoẻ sẵn được bột thì bạn sẽ reo lên? Rồi hãy chia."
   none:
     en: "No perfect result so far. Go on, or try another evening."
     vi: "Chưa có kết quả hoàn hảo nào. Hãy chia tiếp, hoặc thử một buổi tối khác."
   hit:
     en: "All four treated mice live, and all four others die. It looks like the night in Oxford, and the powder did nothing."
-    vi: "Cả bốn con được nhận bột đều sống, cả bốn con kia đều chết. Trông giống hệt đêm ở Oxford, vậy mà bột không có tác dụng gì."
+    vi: "Cả bốn con được bột đều sống, cả bốn con kia đều chết. Trông giống hệt đêm ở Oxford, vậy mà bột không có tác dụng gì."
   some:
     en: "Chance has given the perfect picture at least once this evening. Who saw only that one deal would cheer."
     vi: "Tối nay ngẫu nhiên đã ít nhất một lần cho kết quả hoàn hảo. Ai chỉ thấy đúng lần chia đó sẽ reo lên."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.92pt" height="219.67pt" viewBox="0 0 371.92 219.67">
 <!-- figure e2-04-sun-stronger-air-thinner from figs/E2/e2-04-layer.py, function slide; fig:ozn-slide -->
-<metadata id="m3-figure">{"name": "e2-04-sun-stronger-air-thinner", "source": "figs/E2/e2-04-layer.py", "function": "slide", "labels": ["fig:ozn-slide"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "a289d234b48a3c4d0cf5c120167a0c94549bffe24b8fa95d36015da40848cff7", "alt": "Two layers against the height from 10 to 50 km. With the sun overhead the hill has 10 million million molecules in a cubic centimetre at 24 km, 771 DU in all. With the sun 30 degrees over the horizon it is half as large and higher up, at 29 km, 343 DU in all."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-sun-stronger-air-thinner", "source": "figs/E2/e2-04-layer.py", "function": "slide", "labels": ["fig:ozn-slide"], "sha256": "8a1cbba7c2794e0574af4b216fc3bb4253d3512d0e75e0a4759e3c7081d166f3", "kind": "graph", "sidecar": "00531d2d74a0bdb0d79bea333a6237a421e4c7427291e5d4939b5ec074380846", "alt": "Two layers against the height from 10 to 50 km. With the sun overhead the hill has 10 million million molecules in a cubic centimetre at 24 km, 771 DU in all. With the sun 30 degrees over the horizon it is half as large and higher up, at 29 km, 343 DU in all."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

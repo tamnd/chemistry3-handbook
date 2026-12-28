@@ -128,7 +128,7 @@ Nếu mọi mạch dài như nhau, các mạch và các gam sẽ trả lời gi�
 $$ \text{Đ} = \frac{M_\mathrm{w}}{M_\mathrm{n}} . $$ {#eq:avg-dispersity}
 :::
 
-Kí hiệu ấy chính là chữ Đ của tiếng Việt. Trong tiếng Anh bạn sẽ gặp cả tên cũ "polydispersity index", viết tắt là PDI. Năm 2009 hiệp hội của các nhà hoá học đề nghị bỏ nó và chỉ nói "dispersity", vì một từ vừa nói "nhiều" vừa nói "phân tán" thì nói một điều hai lần [@wikipediadispersity2026]. Một mẫu có mọi mạch bằng nhau thì có $\text{Đ} = 1$ và được gọi là *đồng đều*. Các protein trong tế bào của bạn thuộc loại này: tế bào dựng mọi bản của một protein với cùng số mắt xích. Không chất dẻo nào như thế. Cái chai lúc đầu có $\text{Đ} = 53\,070/18\,310 = 2{,}90$.
+Kí hiệu ấy chính là chữ Đ của tiếng Việt. Trong tiếng Anh bạn sẽ gặp cả tên cũ "polydispersity index", viết tắt là PDI. Năm 2009 hiệp hội của các nhà hoá học đề nghị bỏ nó và chỉ nói "dispersity", vì một từ vừa nói "nhiều" vừa nói "phân tán" thì nói một điều hai lần [@wikipediadispersity2026]. Một mẫu có mọi mạch bằng nhau thì có $\text{Đ} = 1$ và được gọi là *đồng đều*. Các protein trong tế bào của bạn thuộc loại này: tế bào dựng mọi bản sao của một protein với cùng số mắt xích. Không chất dẻo nào như thế. Cái chai lúc đầu có $\text{Đ} = 53\,070/18\,310 = 2{,}90$.
 
 2,90 nghĩa là gì? Một tỉ số thì khó cảm nhận. Một độ phân tán thì dễ hơn, và hai thứ là một, chỉ khác áo.
 
