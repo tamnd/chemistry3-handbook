@@ -1,0 +1,12 @@
+key: rapp2015
+type: inproceedings
+authors: ["J. F. Rapp", "T. J. Lapen", "D. S. Draper"]
+title: "REE Partitioning in Lunar Minerals"
+booktitle: "Lunar and Planetary Science Conference"
+year: 2015
+url: "https://ntrs.nasa.gov/citations/20150001914"
+accessed: 2026-12-28
+open: true
+note: "The abstract was read on 2026-12-28."
+uses:
+  E4/05: "Rocks of the lunar highlands have too much europium and most basalts of the Moon too little, and this is read as the trace of an ocean of melt."

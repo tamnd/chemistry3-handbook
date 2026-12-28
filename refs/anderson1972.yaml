@@ -1,0 +1,13 @@
+key: anderson1972
+type: report
+authors: ["Don L. Anderson"]
+title: "The composition and origin of the Moon"
+publisher: "National Aeronautics and Space Administration"
+number: "Contractor report 19720025156, Contribution No. 2193 of the Division of Geological and Planetary Sciences, California Institute of Technology"
+year: 1972
+url: "https://ntrs.nasa.gov/api/citations/19720025156/downloads/19720025156.pdf"
+accessed: 2026-12-28
+open: true
+note: "Read in parts on 2026-12-28, with Table 3 on the image of the page. The table collects analyses of others."
+uses:
+  E4/05: "Nine rare earths in a mean basalt of Apollo 11 and in the anorthosite 15415, in data/E4/rare-earths."
