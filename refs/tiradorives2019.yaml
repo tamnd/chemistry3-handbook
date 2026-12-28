@@ -1,0 +1,16 @@
+key: tiradorives2019
+type: article
+authors: [Julian Tirado-Rives, William L. Jorgensen]
+title: "QM/MM Calculations for the Cl- + CH3Cl SN2 Reaction in Water Using CM5 Charges and Density Functional Theory"
+journal: The Journal of Physical Chemistry A
+volume: 123
+number: "27"
+year: 2019
+pages: "5713-5717"
+doi: 10.1021/acs.jpca.9b04121
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6625882/
+accessed: 2026-12-28
+open: true
+note: "Read as the open copy in PMC. The barrier in a box of 740 water molecules is 26.3 kcal/mol with the first way of 1984 and 38.3 with a hybrid functional; the value from experiment is 26.6. The charges on the chlorine atoms, the count of hydrogen bonds, and the time of the calculation stand there too."
+uses:
+  Q2/08: "The barrier of the exchange in water by several ways, the measured value, the charges, the hydrogen bonds and the price."

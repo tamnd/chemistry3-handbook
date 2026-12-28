@@ -1,0 +1,16 @@
+key: mobley2014
+type: article
+authors: [David L. Mobley, J. Peter Guthrie]
+title: "FreeSolv: a database of experimental and calculated hydration free energies, with input files"
+journal: Journal of Computer-Aided Molecular Design
+volume: 28
+number: "7"
+year: 2014
+pages: "711-720"
+doi: 10.1007/s10822-014-9747-x
+url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4113415/
+accessed: 2026-12-28
+open: true
+note: "Read in part. 643 neutral molecules with a measured and a computed energy of hydration, built on an older set of 504. The paper lists the errors that were found: a value that belonged to another molecule, molecules that stood twice under two forms of a name, and a wrong name."
+uses:
+  Q2/08: "What the table holds and how its numbers were collected."

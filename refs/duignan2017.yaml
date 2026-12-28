@@ -1,0 +1,16 @@
+key: duignan2017
+type: article
+authors: [Timothy T. Duignan, Marcel D. Baer, Gregory K. Schenter, Christopher J. Mundy]
+title: "Real single ion solvation free energies with quantum mechanical simulation"
+journal: Chemical Science
+volume: 8
+number: "9"
+year: 2017
+pages: "6131-6140"
+doi: 10.1039/c7sc02138k
+url: https://pubs.rsc.org/en/content/articlelanding/2017/sc/c7sc02138k
+accessed: 2026-12-28
+open: true
+note: "Read in part. The value for the pair of lithium and fluoride ions is known well, and its division into two ions is not. The authors compare their simulation with a charged ball in a smooth body."
+uses:
+  Q2/08: "The sum for a pair of ions is safe, and its division is not."
