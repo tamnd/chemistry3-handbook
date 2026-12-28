@@ -77,7 +77,7 @@ For the warm half the temperature does not change, and the distance does the tal
 
 *Work.* The atoms came 8 counters far in 2 s, so 4 in a second. The gas is 20 times as fast. The brake is 20, and $\tau_\mathrm{w} = 19\,\tau_\mathrm{g} = 19 \times 1.4 \times 10^{-5} = 2.7 \times 10^{-4}$ s. Then
 
-$$ -\Delta_\mathrm{ads}H = RT \ln\frac{\tau_\mathrm{w}}{\tau_0} = 2.446 \times \ln\frac{2.7 \times 10^{-4}}{10^{-13}} = 2.446 \times 21.7 = 53\ \mathrm{kJ/mol}. $$
+$$ -\Delta_\mathrm{ads}H = RT \ln\frac{\tau_\mathrm{w}}{\tau_0} = \qty{2.446}{} \times \ln\frac{\qty{2.7}{} \times 10^{-4}}{10^{-13}} = \qty{2.446}{} \times \qty{21.7}{} = 53\ \mathrm{kJ/mol}. $$
 
 *How sure is it?* If our time for the gas is wrong by a factor of 3, the hold moves by $2.446 \times \ln 3 = 2.7$ kJ/mol. This is the kindness of a logarithm. A rough time gives a fair energy.
 
