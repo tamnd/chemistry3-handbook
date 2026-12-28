@@ -13,7 +13,7 @@ Câu hỏi của một hãng bán đồ uống. Các năm ở dưới đây lấ
 :::
 
 ::: note {for=history}
-Các năm trên trang này lấy từ một báo cáo [@epalca2006]. Năm 1963, Harold Smith nói ở một hội nghị rằng làm ra một số hoá chất thì cần bao nhiêu năng lượng. Năm 1969, người ta bắt đầu một nghiên cứu cho The Coca-Cola Company. Họ so sánh các loại chai lọ khác nhau cho đồ uống, theo nguyên liệu thô và nhiên liệu mà mỗi loại cần, và theo những gì nó để lại trong không khí, trong nước và trong thùng rác. Câu hỏi ấy là câu hỏi của chương này, và khi đó chưa ai có tên cho nó.
+Các năm trên trang này lấy từ một báo cáo [@epalca2006]. Năm 1963, Harold Smith nói ở một hội nghị rằng làm ra một số hoá chất thì cần bao nhiêu năng lượng. Năm 1969, người ta bắt đầu một nghiên cứu cho The Coca-Cola Company. Họ so sánh các loại vỏ đựng đồ uống khác nhau, theo nguyên liệu thô và nhiên liệu mà mỗi loại cần, và theo những gì nó để lại trong không khí, trong nước và trong thùng rác. Câu hỏi ấy là câu hỏi của chương này, và khi đó chưa ai có tên cho nó.
 :::
 
 ::: note {for=history}
@@ -46,10 +46,10 @@ Chương 4 nhìn vào dung môi đã quyết định trang về hai con đườn
 
 ## Các sách khác
 
-Báo cáo *Life Cycle Assessment: Principles and Practice* năm 2006 đọc được miễn phí [@epalca2006]. Nó đã cũ, và thứ tự của nó vẫn là thứ tự của công việc này. Hãy tìm trang nói về các giới hạn của phương pháp, và so với một lời quảng cáo của năm nay. Nghiên cứu về chiếc áo ở Thuỵ Sĩ cũng mở cho mọi người, với tất cả các bảng [@schmutz2021]. Hãy tìm chỗ các tác giả nói họ đã bỏ ra ngoài những gì.
+Báo cáo *Life Cycle Assessment: Principles and Practice* năm 2006 đọc được miễn phí [@epalca2006]. Nó đã cũ, nhưng công việc này vẫn đi theo thứ tự của nó. Hãy tìm trang nói về các giới hạn của phương pháp, và so với một lời quảng cáo của năm nay. Nghiên cứu về chiếc áo ở Thuỵ Sĩ cũng mở cho mọi người, với tất cả các bảng [@schmutz2021]. Hãy tìm chỗ các tác giả nói họ đã bỏ ra ngoài những gì.
 
 ## Hãy trò chuyện
 
-1. Một hãng được tự chọn đường ranh giới, miễn là nói ra. Quốc gia có nên định sẵn đường ấy cho mỗi loại sản phẩm không? Điều gì sẽ tốt lên, và điều gì sẽ mất đi?
-2. Một gia đình có ít tiền và sấy quần áo bằng máy, vì căn hộ ẩm. Dấu chân mà chúng ta tính có ích gì cho họ, và không có ích gì?
+1. Một hãng được tự chọn đường ranh giới, miễn là nói ra. Nhà nước có nên định sẵn đường ấy cho mỗi loại sản phẩm không? Điều gì sẽ tốt lên, và điều gì sẽ mất đi?
+2. Một gia đình có ít tiền và sấy quần áo bằng máy, vì căn hộ ẩm. Dấu chân mà chúng ta tính giúp được họ điều gì, và không giúp được điều gì?
 3. Hai nghiên cứu về cùng một sản phẩm cho hai câu trả lời trái ngược, và mỗi nghiên cứu do hãng thắng cuộc trả tiền. Bạn sẽ tìm cách nào để biết nên tin bên nào, mà không gọi ai là kẻ nói dối?

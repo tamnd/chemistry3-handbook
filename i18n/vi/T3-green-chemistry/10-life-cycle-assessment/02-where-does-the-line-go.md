@@ -45,13 +45,13 @@ Máy giặt làm bằng thép. Nhà máy thép có một văn phòng, văn phòn
 Một quy tắc thường gặp là cắt theo khối lượng: cái gì chiếm chưa đến một phần trăm của tất cả những thứ đi vào thì bỏ ra.
 
 ::: figure fig:lca-cut-off {fig=t3-10-what-is-cut-off width=1}
-Bốn mươi thứ đi vào do chúng tôi đặt ra, xếp theo độ lớn, trên một thang mà mỗi bậc lên là mười lần nhiều hơn. Nhát cắt ở một phần trăm bỏ ra 26 thứ. Cộng lại chúng là 4,4 phần trăm khối lượng. Một thứ trong đó đáng ra phải ở lại.
+Bốn mươi thứ đi vào do chúng tôi đặt ra, xếp theo độ lớn, trên một thang mà mỗi bậc cao hơn là gấp mười lần. Nhát cắt ở một phần trăm bỏ ra 26 thứ. Cộng lại chúng là 4,4 phần trăm khối lượng. Một thứ trong đó đáng ra phải ở lại.
 :::
 
-::: example ex:lca-the-small-one (Thứ quá nhỏ để tính)
-Một quy trình nhận vào 100 kg vật liệu. Mỗi kilôgam trong đó tính 2 kg carbon dioxide, vậy là 200 kg. Một thứ nhỏ đi vào là một khí làm lạnh tên là HFC-134a. Chỉ 20 g của nó rò ra, tức 0,02 phần trăm khối lượng. Nhát cắt ở một phần trăm bỏ nó ra ngoài. Như vậy có công bằng không?
+::: example ex:lca-the-small-one (Nhỏ quá, khỏi tính)
+Một quy trình nhận vào 100 kg vật liệu. Mỗi kilôgam trong đó được tính 2 kg carbon dioxide, vậy là 200 kg. Trong những thứ đi vào có một thứ rất ít, một khí làm lạnh tên là HFC-134a. Chỉ 20 g của nó rò ra, tức 0,02 phần trăm khối lượng. Nhát cắt ở một phần trăm bỏ nó ra ngoài. Như vậy có công bằng không?
 
-*Phép tính.* Một kilôgam khí này làm mặt đất ấm lên bằng 1300 kg carbon dioxide, tính trên một trăm năm [@ukfactors2025]. Vậy chỗ rò tính là $0{,}020 \times 1300 = 26$ kg.
+*Phép tính.* Một kilôgam khí này làm mặt đất ấm lên bằng 1300 kg carbon dioxide, tính trên một trăm năm [@ukfactors2025]. Vậy chỗ rò được tính là $0{,}020 \times 1300 = 26$ kg.
 
 *Phần của nó.* $26/(200 + 26) = 12$ phần trăm.
 
@@ -79,7 +79,7 @@ Bốn phần. Các mũi tên tím đi ngược lại. Không ai đi qua bức h�
 3. *Tác động.* Các dòng ấy làm gì với khí hậu, với nước và với đất? Đây là Mục 10.4.
 4. *Đọc kết quả.* Con số nào quyết định? Chỗ nào yếu? Rồi bạn quay lại và sửa. Đây là Mục 10.5.
 
-Hai tiêu chuẩn quốc tế mô tả các phần này, ISO 14040 và ISO 14044. Chúng phải mua, và chúng tôi chưa đọc. Chúng tôi đi theo một bản báo cáo của cơ quan môi trường của Hoa Kỳ, có cùng bốn phần ấy [@epalca2006]. Bản báo cáo ấy cũng nói một bảng cân đối như thế không làm được gì. Nó không cho bạn biết sản phẩm nào rẻ nhất, và cũng không cho biết cái nào dùng tốt nhất.
+Hai tiêu chuẩn quốc tế mô tả các phần này, ISO 14040 và ISO 14044. Phải trả tiền mới có chúng, và chúng tôi chưa đọc. Chúng tôi đi theo một bản báo cáo của cơ quan môi trường của Hoa Kỳ, có cùng bốn phần ấy [@epalca2006]. Bản báo cáo ấy cũng nói một bảng cân đối như thế không làm được gì. Nó không cho bạn biết sản phẩm nào rẻ nhất, và cũng không cho biết cái nào dùng tốt nhất.
 
 ::: figure fig:lca-check-inside {fig=t3-10-check-inside-or-outside width=1}
 Một lò bánh mì. Công việc là một nghìn ổ bánh ở cửa. Thứ nào trong sáu thứ nằm bên trong đường ranh giới?
@@ -88,5 +88,5 @@ Một lò bánh mì. Công việc là một nghìn ổ bánh ở cửa. Thứ n�
 ::: check chk:lca-inside (Tự kiểm tra)
 1. Hãy nhìn @fig:lca-check-inside. Với mỗi chữ cái, hãy nói trong hay ngoài, và cho lí do bằng một câu.
 2. Ở chữ cái nào thì hai người cẩn thận trả lời khác nhau? Họ nên làm gì?
-3. Một hãng bán ô tô điện in rằng: "không có carbon dioxide trên đường". Đường ranh giới của họ đi qua đâu? Bạn sẽ đòi đường nào?
+3. Một hãng bán ô tô điện in rằng: "không có carbon dioxide trên đường". Đường ranh giới của họ đi qua đâu? Bạn sẽ yêu cầu họ vẽ đường nào?
 :::

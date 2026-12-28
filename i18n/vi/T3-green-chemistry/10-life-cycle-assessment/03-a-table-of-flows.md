@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Chiếc áo như một cái cây {#sec:lca-tree}
 
-Hãy bắt đầu ở công việc và hỏi: "Tôi cần gì cho việc này?" Với mỗi câu trả lời, hãy hỏi lại lần nữa.
+Hãy bắt đầu từ công việc cần làm và hỏi: "Tôi cần gì cho việc này?" Với mỗi câu trả lời, hãy hỏi lại lần nữa.
 
 ::: figure fig:lca-tree {fig=t3-10-tree-of-a-shirt width=1}
 Những gì đứng sau 100 ngày với một chiếc áo cứ hai ngày mặc lại giặt một lần. Ba tầng, rồi một nhát cắt.
@@ -18,7 +18,7 @@ Những gì đứng sau 100 ngày với một chiếc áo cứ hai ngày mặc l
 
 Cái cây là một hình tốt cho giờ đầu tiên. Nhưng nó có một lỗi. Hãy nhìn nhà máy điện. Nó hiện ra dưới việc giặt và dưới máy sấy, và nếu bạn đi tiếp xuống dưới nhát cắt, nó lại hiện ra mãi: dưới nhà máy sợi, dưới nhà máy nước, và dưới chính nó. Ở một cái cây thật, không cành nào mọc ngược vào thân của mình. Ở đây thì chuyện ấy xảy ra suốt.
 
-Vì vậy chúng ta cần một dạng mà trong đó mỗi quá trình chỉ hiện ra *một lần*, dù nó được cần đến bao nhiêu lần. Dạng ấy là một cái bảng.
+Vì vậy chúng ta cần một cách viết mà trong đó mỗi quá trình chỉ hiện ra *một lần*, dù người ta cần đến nó bao nhiêu lần. Cách viết ấy là một cái bảng.
 
 ## Mỗi quá trình là một cột {#sec:lca-columns}
 
@@ -49,11 +49,11 @@ Xưởng cần thép, nhà máy thép cần điện, và nhà máy điện cần
 ::: example ex:lca-loop (Một vòng kín với bút chì)
 Phải làm ra bao nhiêu điện và bao nhiêu thép cho một sản phẩm?
 
-*Bắt đầu.* Xưởng đòi 4,0 kWh và 0,50 kg.
+*Bắt đầu.* Xưởng cần 4,0 kWh và 0,50 kg.
 
 *Vòng thứ nhất.* Để làm ra 4,0 kWh, nhà máy điện cần 0,40 kWh cho chính nó và 0,040 kg thép. Để làm ra 0,50 kg, nhà máy thép cần 1,0 kWh. Vậy thêm vào 1,40 kWh và 0,040 kg. Các tổng là 5,40 kWh và 0,540 kg.
 
-*Vòng thứ hai.* Bây giờ phải làm ra 1,40 kWh mới và 0,040 kg mới. Việc này đòi $0{,}14 + 0{,}08 = 0{,}22$ kWh và 0,014 kg. Các tổng là 5,62 kWh và 0,554 kg.
+*Vòng thứ hai.* Bây giờ phải làm ra 1,40 kWh mới và 0,040 kg mới. Việc này cần $0{,}14 + 0{,}08 = 0{,}22$ kWh và 0,014 kg. Các tổng là 5,62 kWh và 0,554 kg.
 
 *Vòng thứ ba.* Thêm $0{,}022 + 0{,}028 = 0{,}05$ kWh: 5,67 kWh.
 
@@ -61,7 +61,7 @@ Phải làm ra bao nhiêu điện và bao nhiêu thép cho một sản phẩm?
 
 *Cách thứ hai.* Gọi $x$ là tất cả số kilôoát giờ và $y$ là tất cả số kilôgam thép. Hai hàng của cái bảng nói rằng
 $$ \qty{0.90}{}\,x - \qty{2.0}{}\,y = \qty{4.0}{}, \qquad y = \qty{0.50}{} + \qty{0.010}{}\,x. $$ {#eq:lca-loop}
-Đặt phương trình thứ hai vào phương trình thứ nhất: $0{,}90\,x - 1{,}0 - 0{,}020\,x = 4{,}0$, vậy $x = 5{,}0/0{,}88 = 5{,}68$ và $y = 0{,}557$.
+Thay phương trình thứ hai vào phương trình thứ nhất: $0{,}90\,x - 1{,}0 - 0{,}020\,x = 4{,}0$, vậy $x = 5{,}0/0{,}88 = 5{,}68$ và $y = 0{,}557$.
 
 *Nhìn lại.* Hai cách cho cùng những con số. Cách thứ nhất cho thấy chuyện gì xảy ra, cách thứ hai ngắn hơn. Chỉ một dòng đã nhảy qua vô số vòng.
 :::
@@ -71,12 +71,12 @@ Vòng kín sau hai vòng đi. Trên màn hình, mỗi bước là một vòng. H
 :::
 
 ::: figure fig:lca-rounds {fig=t3-10-rounds-stand-still width=1}
-Tất cả số điện đã được đòi sau mỗi vòng. Các bậc màu tím là 1,40; 0,22 và 0,05 kWh.
+Tổng lượng điện đã cần đến sau mỗi vòng. Các bậc màu tím là 1,40; 0,22 và 0,05 kWh.
 :::
 
-Vậy câu trả lời cho câu hỏi ở đầu chương là có. Bảng cân đối ấy không bao giờ *dừng hẳn*, nhưng nó *đứng yên*. Vì sao? Vì một kilôoát giờ chỉ đòi lại ít hơn nhiều so với một kilôoát giờ: 0,10 cho các bơm, và 0,010 kg thép nhân với 2,0, tức 0,020. Cộng lại là 0,12, và phần đi qua nhà máy thép cần hai vòng mới trở về. Vì thế mỗi vòng chỉ bằng khoảng một phần năm vòng trước, và những bậc như vậy thì có hồi kết (@exr:lca-when-does-it-end).
+Vậy câu trả lời cho câu hỏi ở đầu chương là có. Bảng cân đối ấy không bao giờ *dừng hẳn*, nhưng nó *đứng yên*. Vì sao? Vì để làm ra một kilôoát giờ, người ta chỉ cần thêm một lượng ít hơn nhiều so với một kilôoát giờ: 0,10 cho các bơm, và 0,010 kg thép nhân với 2,0, tức 0,020. Cộng lại là 0,12, và phần đi qua nhà máy thép cần hai vòng mới trở về. Vì thế mỗi vòng chỉ bằng khoảng một phần năm vòng trước, và những bậc như vậy thì có hồi kết (@exr:lca-when-does-it-end).
 
-Cũng có thể khác. Giả sử để làm ra một kilôoát giờ lại đòi *nhiều hơn* một kilôoát giờ. Khi ấy mỗi vòng sẽ lớn hơn vòng trước, và tổng tăng mãi không thôi. Cái bảng nói điều đó theo cách của nó: nó cho $x$ một con số âm, hoặc không cho con số nào. Đó không phải là trò đùa của phép tính. Một nhà máy điện ăn nhiều hơn phần nó làm ra thì không nuôi được cái xưởng nào.
+Cũng có thể khác. Giả sử để làm ra một kilôoát giờ lại cần *nhiều hơn* một kilôoát giờ. Khi ấy mỗi vòng sẽ lớn hơn vòng trước, và tổng tăng mãi không thôi. Cái bảng nói điều đó theo cách của nó: nó cho $x$ một con số âm, hoặc không cho con số nào. Đó không phải là một mẹo của phép tính. Một nhà máy điện ăn nhiều hơn phần nó làm ra thì không nuôi được cái xưởng nào.
 
 Có một từ mà bạn đã biết cho trạng thái mà các hàng cho ra số 0. Đó là trạng thái dừng của T1 (@def:mbl-steady-state): không đống thép nào lớn lên trong sân, và cũng không đống nào nhỏ đi.
 
@@ -85,10 +85,10 @@ Có một từ mà bạn đã biết cho trạng thái mà các hàng cho ra s�
 Có phải tất cả những điều này chỉ dành cho người thích ngăn nắp? Hãy tính carbon dioxide một lần không đi vòng quanh, và một lần có đi. Thế giới nhỏ của chúng ta có 0,4 kg cho một kilôoát giờ, 1,6 kg cho một kilôgam thép và 0,1 kg cho chính cái xưởng.
 
 ::: figure fig:lca-forgotten {fig=t3-10-loop-forgotten width=1}
-Cùng một sản phẩm. Ở trên, có người chỉ tính những gì cái xưởng đòi. Ở dưới, vòng kín đã vào.
+Cùng một sản phẩm. Ở trên, có người chỉ tính những gì cái xưởng cần. Ở dưới, vòng kín đã được tính vào.
 :::
 
-Không có vòng kín thì là $0{,}4 \times 4{,}0 + 1{,}6 \times 0{,}50 + 0{,}1 = 2{,}50$ kg. Có nó thì là $0{,}4 \times 5{,}68 + 1{,}6 \times 0{,}557 + 0{,}1 = 3{,}26$ kg. Ai quên vòng kín thì mất gần một phần tư của tất cả. Con số ra trông vẫn gọn gàng như thế, và không có gì trong nó nói rằng còn thiếu một thứ.
+Không có vòng kín thì là $0{,}4 \times 4{,}0 + 1{,}6 \times 0{,}50 + 0{,}1 = 2{,}50$ kg. Có nó thì là $0{,}4 \times 5{,}68 + 1{,}6 \times 0{,}557 + 0{,}1 = 3{,}26$ kg. Ai quên vòng kín thì bỏ sót gần một phần tư tổng số. Con số thu được trông vẫn gọn gàng như thế, và không có gì trong nó nói rằng còn thiếu một thứ.
 
 Ngoài đời, khoảng thiếu ấy lớn đến đâu? Nó phụ thuộc vào những gì người ta để lại dưới nhát cắt của cái cây. Một bảng cân đối dựng lên từng quá trình một thì luôn có một nhát cắt, và những gì nằm dưới nhát cắt luôn là *thêm vào*, không bao giờ là bớt đi. Vậy sai số của một nhát cắt có một chiều, và điều đó hiếm gặp. Hãy hỏi về nó khi có hai bảng cân đối đem ra so sánh: cả hai có cắt ở cùng một độ sâu không?
 
@@ -99,5 +99,5 @@ Một nhà máy điện và một nhà máy nước nuôi lẫn nhau, và một 
 ::: check chk:lca-loop (Tự kiểm tra)
 1. Hãy đi ba vòng trong @fig:lca-check-loop. Bao nhiêu điện và bao nhiêu nước được làm ra?
 2. Bây giờ hãy viết hai hàng, và tìm câu trả lời chính xác.
-3. Tổng của điện sẽ nhỏ quá bao nhiêu phần trăm nếu quên vòng kín?
+3. Tổng lượng điện sẽ thiếu bao nhiêu phần trăm nếu quên vòng kín?
 :::

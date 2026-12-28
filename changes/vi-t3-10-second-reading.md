@@ -1,0 +1,1 @@
+- Changed: the Vietnamese of T3 Chapter 10 after its second reading: some hundred and forty-five places that sounded translated or could be misread ("tính 1,35 kg" is now "được tính 1,35 kg", "đòi" is now "cần", "biết đến 5 phần trăm" is now "sai số 5 phần trăm", and the two roads to ibuprofen are "con đường" in Section 8 too), and labels in five figures.

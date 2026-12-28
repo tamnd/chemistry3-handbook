@@ -31,13 +31,13 @@ Bên trái, kết quả được kể ra như thế nào. Bên phải, cũng lo�
 ::: misconception mis:lca-measured (Đánh giá vòng đời là đo dấu chân)
 Người ta đọc thấy: "Dấu chân đã được đo, và nó là 4,26 kg." Con số có hai chữ số sau dấu phẩy, như màn hình của một cái cân.
 
-Nhưng chưa từng có cây kim của dụng cụ nào đứng ở đó. Con số đi ra từ một đơn vị, một đường ranh giới, một cái bảng và một bộ hệ số, và với những lựa chọn thành thật khác thì nó là một con số khác (@sec:lca-no-meter, @sec:lca-no-instrument). Vài con số đầu vào đã được đo, như 150 gam. Kết quả thì không.
+Nhưng chưa từng có cây kim của dụng cụ nào đứng ở đó. Con số có được từ một đơn vị, một đường ranh giới, một cái bảng và một bộ hệ số, và với những lựa chọn thành thật khác thì nó là một con số khác (@sec:lca-no-meter, @sec:lca-no-instrument). Vài con số đầu vào đã được đo, như 150 gam. Kết quả thì không.
 
 *Một câu tốt hơn:* dấu chân ấy được *dựng bằng mô hình*, với đơn vị này, đường ranh giới này và những hệ số này.
 :::
 
 ::: misconception mis:lca-paper (Giấy bao giờ cũng tốt hơn nhựa)
-Giấy đến từ một cái cây, và nó cho cảm giác của khu rừng. Nhựa cho cảm giác của dầu mỏ.
+Giấy đến từ một cái cây, và nó gợi nhớ đến rừng. Nhựa gợi nhớ đến dầu mỏ.
 
 *Với một kilôgam*, cái bảng năm 2025 cho giấy mới con số nhỏ hơn, 1,35 so với 3,17 kg [@ukfactors2025]. Nhưng không ai cần một kilôgam bao bì. Người ta cần một cái túi đựng được bánh mì của mình. Nếu cái túi giấy nặng gấp 2,4 lần cái túi nhựa thì hai bên hoà nhau. Nếu nó nặng hơn thế, nhựa có con số nhỏ hơn cho khí hậu (@sec:lca-three-heaps). Và khí hậu không phải là tất cả. Một cái túi bay ra biển thì không có trong hàng nào của cái bảng này.
 

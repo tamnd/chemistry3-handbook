@@ -9,31 +9,31 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:lca-unit
-1. Ví dụ. A: 800 lumen ánh sáng ở một cái bàn trong 1000 giờ. B: một đồ uống nóng 0,2 L, đựng trong một cái cốc sạch, 500 lần. C: đưa một người đi 10 km, vào một ngày làm việc, trong nửa giờ. D: một lít sữa giữ được tươi trong một tuần, mang đến tận bếp. Ở C không cần tuổi thọ, nhưng số người trên xe buýt và trong ô tô phải có ở đó.
+1. Ví dụ. A: 800 lumen ánh sáng ở một cái bàn trong 1000 giờ. B: một đồ uống nóng 0,2 L, đựng trong một cái cốc sạch, 500 lần. C: đưa một người đi 10 km, vào một ngày làm việc, trong nửa giờ. D: một lít sữa giữ được tươi trong một tuần, mang đến tận bếp. Ở C không cần tuổi thọ, nhưng phải ghi rõ số người trên xe buýt và trong ô tô.
 2. Ở A, B và D. Một cái đèn, một cái cốc và một cái chai quay lại đều sống qua nhiều lần dùng, còn bên kia chỉ vài lần hoặc một lần. "Một cái" sẽ đặt cả một đời dài bên cạnh một đời ngắn. Ở C, "một xe buýt và một ô tô" là một cái bẫy cùng loại, vì một xe buýt chở nhiều người.
 3. "Bức tường này, với một màu mà anh ấy thích, trong ba năm." Mỗi loại sơn chỉ cần một lần, nên là 6,0 so với 6,0 kg, hoà nhau. Tuổi thọ dài của B không đáng gì với anh ấy, vì anh ấy không bao giờ dùng đến nó. Vậy cùng hai loại sơn ấy có câu trả lời thứ ba.
 :::
 
 ::: answer chk:lca-inside
-1. A ở trong: không có bột thì không có bánh mì. B ở trong: lò chạy vì bánh mì. D ở trong: không có nó thì không có bột. F ở trong: các ổ bánh ra khỏi cửa trong nó. C ở ngoài: người thợ làm bánh cũng ăn vào ngày nghỉ. E ở ngoài trong phần lớn các bảng: con đường có đó cho mọi người, và một ổ bánh chỉ chiếm một phần rất nhỏ của nó.
+1. A ở trong: không có bột thì không có bánh mì. B ở trong: lò chạy vì bánh mì. D ở trong: không có nó thì không có bột. F ở trong: các ổ bánh nằm trong nó khi ra khỏi cửa. C ở ngoài: người thợ làm bánh cũng ăn vào ngày nghỉ. E ở ngoài trong phần lớn các bảng: con đường có đó cho mọi người, và một ổ bánh chỉ chiếm một phần rất nhỏ của nó.
 2. Về E, và có lẽ về C. Họ không nên cãi nhau lâu. Họ tính phần ấy một lần, tính thô thôi. Nếu nó nhỏ, họ bỏ nó ra ngoài và viết điều đó xuống.
 3. Đường ấy đi quanh chiếc ô tô trên mặt đường, từ pin đến bánh xe. Nên hỏi về điện, và về việc làm ra chiếc ô tô cùng pin của nó, cho cùng một số kilômét như chiếc ô tô kia.
 :::
 
 ::: answer chk:lca-loop
-1. Bắt đầu: 9 kWh. Lượng này đòi 1,8 m³ nước, và nước đòi 0,9 kWh. Vòng tiếp theo thêm 0,18 m³ và 0,09 kWh, vòng thứ ba thêm 0,018 m³ và 0,009 kWh. Các tổng là 9,999 kWh và 1,998 m³.
+1. Bắt đầu: 9 kWh. Lượng này cần 1,8 m³ nước, và nước lại cần 0,9 kWh. Vòng tiếp theo thêm 0,18 m³ và 0,09 kWh, vòng thứ ba thêm 0,018 m³ và 0,009 kWh. Các tổng là 9,999 kWh và 1,998 m³.
 2. $x = 9 + 0{,}5\,y$ và $y = 0{,}2\,x$. Vậy $0{,}9\,x = 9$, và $x = 10$ kWh, $y = 2$ m³.
 3. Ai quên vòng kín thì nói 9 thay cho 10, tức là thiếu 10 phần trăm.
 :::
 
 ::: answer chk:lca-factor
-1. a: $3 \times 0{,}177 = 0{,}53$ kg. b: $200 \times 0{,}167 = 33$ kg. c: $0{,}5 \times 1{,}35 = 0{,}67$ kg. d: $0{,}002 \times 1300 = 2{,}6$ kg, và đây là khối lượng nhỏ nhất trong năm cái. e không có bạn ở bên phải. Nó cần chiếc xe tải của mục này: $40 \times 0{,}1016 = 4{,}1$ kg.
+1. a: $3 \times 0{,}177 = 0{,}53$ kg. b: $200 \times 0{,}167 = 33$ kg. c: $0{,}5 \times 1{,}35 = 0{,}67$ kg. d: $0{,}002 \times 1300 = 2{,}6$ kg, và đây là khối lượng nhỏ nhất trong năm cái. Ở bên phải không có hệ số nào cho e. Nó cần chiếc xe tải của mục này: $40 \times 0{,}1016 = 4{,}1$ kg.
 2. Hai kilôgam của *cái gì*? Đường ranh giới của nó đi từ đâu đến đâu? Trong đó có những khí nào, và tính trên bao nhiêu năm? Cơ quan nào đã in nó, và cho năm nào?
 3. P có 11,26 kg và R có $5{,}0 + 0{,}82 + 0{,}03 = 5{,}85$ kg. P tệ hơn, và hơn nhiều. Tính trên một trăm năm thì P cũng tệ hơn, nhưng khi ấy mức hơn chỉ là một phần mười. P thải ra nhiều hơn thứ khí mạnh trong một thời gian ngắn.
 :::
 
 ::: answer chk:lca-lever
-1. Q. Nó có 2,0 kg, và nó có thể sai 60 phần trăm, tức 1,2 kg. P lớn hơn, nhưng đã biết đến 5 phần trăm, và đó chỉ là 0,3 kg.
+1. Q. Nó có 2,0 kg, và nó có thể sai 60 phần trăm, tức 1,2 kg. P lớn hơn, nhưng nó chỉ có thể sai 5 phần trăm, tức 0,3 kg.
 2. Tổng là 10,0 kg. Trong trường hợp xấu nhất, cả bốn sai số cùng về một phía: $1{,}2 + 0{,}3 + 0{,}15 + 0{,}25 = 1{,}9$. Vậy từ 8,1 đến 11,9 kg.
 3. Có, nó có thể tốt hơn, và cũng có thể tệ hơn. 9,0 nằm trong khoảng của chúng ta. Trước hết hãy đo Q. Rồi làm cả hai bảng cân đối với cùng một bảng hệ số, để các sai số chung triệt tiêu nhau, và tính *hiệu* chứ không phải hai tổng.
 :::
@@ -66,9 +66,9 @@ reviewed_by: ""
 
 ::: solution exr:lca-cell-by-cell
 - *(a)* Pin dùng một lần: 1,0 kg và 10 kg. Pin sạc: $0{,}60 + 1{,}40 + 0{,}02 = 2{,}02$ kg và 2,2 kg.
-- *(b)* $2{,}00 + 0{,}002\,n = 0{,}10\,n$ cho $n = 20{,}4$, vậy từ lần đầy thứ 21 trở đi. Khi ở nhà đã có bộ sạc, chỉ 0,60 được tính, nên $n = 6{,}1$, từ lần thứ 7 trở đi.
+- *(b)* $2{,}00 + 0{,}002\,n = 0{,}10\,n$ cho $n = 20{,}4$, vậy từ lần nạp đầy thứ 21 trở đi. Khi ở nhà đã có bộ sạc, chỉ 0,60 được tính, nên $n = 6{,}1$, từ lần thứ 7 trở đi.
 - *(c)* $2{,}01/5 = 0{,}40$ kg so với 0,10 kg. Viên pin tốt hơn lại tệ gấp bốn lần, vì không ai dùng nó.
-- *(d)* Công việc ở đây là năng lượng cho một cái đèn hay một món đồ chơi. "Một lần đầy" chỉ là một đơn vị công bằng khi mỗi lần đầy làm cái đèn sáng trong cùng một thời gian.
+- *(d)* Công việc ở đây là năng lượng cho một cái đèn hay một món đồ chơi. "Một lần nạp đầy" chỉ là một đơn vị công bằng khi mỗi lần nạp đầy làm cái đèn sáng trong cùng một thời gian.
 :::
 
 ## Thêm một chút
@@ -76,7 +76,7 @@ reviewed_by: ""
 ::: solution exr:lca-mine-and-station
 - *(a)* Bắt đầu: 5000 kWh và 1,0 t. Vòng 1 thêm $0{,}06 \times 5000 + 20 \times 1{,}0 = 320$ kWh và $0{,}40 \times 5 = 2{,}0$ t. Vòng 2 thêm $19{,}2 + 40 = 59{,}2$ kWh và 0,128 t. Vòng 3 thêm 6,1 kWh và 0,024 t. Các tổng là 5320; 5379 và 5385 kWh, cùng 3,0; 3,13 và 3,15 t.
 - *(b)* $0{,}94\,x - 20\,y = 5000$ và $y = 1{,}0 + 0{,}00040\,x$, với $y$ tính bằng tấn. Vậy $0{,}932\,x = 5020$, $x = 5386$ kWh và $y = 3{,}15$ t.
-- *(c)* Bây giờ một kilôoát giờ đòi $0{,}06 + 0{,}00040 \times 2600 = 1{,}10$ kWh. Phương trình cho $-0{,}10\,x = 7600$, một số âm: không nhà máy nào như thế chạy được. Ở trong làng, người ta sẽ thấy đèn tắt. Đào lượng than cho một kilôoát giờ thì tốn hơn một kilôoát giờ.
+- *(c)* Bây giờ một kilôoát giờ cần $0{,}06 + 0{,}00040 \times 2600 = 1{,}10$ kWh. Phương trình cho $-0{,}10\,x = 7600$, một số âm: không nhà máy nào như thế chạy được. Ở trong làng, người ta sẽ thấy đèn tắt. Đào lượng than cho một kilôoát giờ thì tốn hơn một kilôoát giờ.
 :::
 
 ::: solution exr:lca-three-firms-one-jar
@@ -87,7 +87,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lca-apple-from-far-away
-- *(a)* Cửa hàng: $0{,}001 \times 12\,000 \times 0{,}0161 = 0{,}19$ kg bằng tàu và $0{,}001 \times 300 \times 0{,}1016 = 0{,}03$ kg bằng xe tải, cộng lại 0,22 kg. Nông trại: $10 \times 0{,}167 = 1{,}67$ kg cho 2 kg táo, vậy 0,84 kg cho mỗi kilôgam. Quãng đường ngắn tính nhiều gần gấp bốn lần.
+- *(a)* Cửa hàng: $0{,}001 \times 12\,000 \times 0{,}0161 = 0{,}19$ kg bằng tàu và $0{,}001 \times 300 \times 0{,}1016 = 0{,}03$ kg bằng xe tải, cộng lại 0,22 kg. Nông trại: $10 \times 0{,}167 = 1{,}67$ kg cho 2 kg táo, vậy 0,84 kg cho mỗi kilôgam. Quãng đường ngắn lại thải nhiều gần gấp bốn lần.
 - *(b)* $1{,}67/0{,}224 = 7{,}5$ kg. Hoặc hãy đi xe đạp.
 - *(c)* $0{,}001 \times 12\,000 \times 0{,}899 = 10{,}8$ kg cho một kilôgam. Khi ấy nông trại thắng rất xa, kể cả khi đi ô tô.
 - *(d)* Ví dụ một kho lạnh giữ táo qua mùa đông, phân bón, hoặc những quả táo hỏng dọc đường.
@@ -101,21 +101,21 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lca-gas-or-wire
-- *(a)* Khí: $0{,}183/0{,}90 = 0{,}203$ kg. Dây đốt có 0,233 với bản năm 2020 và thua. Nó có 0,177 với bản năm 2025 và thắng. Không ai đã chạm vào máy sưởi.
-- *(b)* $0{,}177/3 = 0{,}059$ kg. Nó ở dưới lò hơi đốt khí chừng nào hệ số còn dưới $3 \times 0{,}203 = 0{,}61$ kg.
-- *(c)* Không: $0{,}702/3 = 0{,}234$ kg, nhiều hơn khí một chút. Ở đó lưới điện bẩn nhiều hơn mức máy bơm nhiệt tốt.
+- *(a)* Khí: $0{,}183/0{,}90 = 0{,}203$ kg. Dây đốt có 0,233 với bản năm 2020 và thua. Nó có 0,177 với bản năm 2025 và thắng. Chẳng ai đụng đến cái máy sưởi.
+- *(b)* $0{,}177/3 = 0{,}059$ kg. Nó vẫn thấp hơn lò hơi đốt khí chừng nào hệ số còn dưới $3 \times 0{,}203 = 0{,}61$ kg.
+- *(c)* Không: $0{,}702/3 = 0{,}234$ kg, nhiều hơn khí một chút. Ở đó, lưới điện bẩn đến mức máy bơm nhiệt có tốt cũng không bù nổi.
 - *(d)* Những gì cần để lấy được nhiên liệu và mang nó đến, cho lò hơi đốt khí và cho các nhà máy điện, cùng với những gì lưới điện làm mất. Ở @sec:lca-kilowatt-hour, phần này biến 0,177 thành 0,245. Nếu con số ấy *chỉ* đứng ở một bên, dây đốt sẽ lại thua, và như vậy không công bằng. Khí cũng cần đường ranh giới dài hơn của mình, với phần khí rò ra từ đường ống. Cuối cùng, chính các máy sưởi cũng phải có người làm ra.
 :::
 
 ::: solution exr:lca-bread-in-a-table
-- *(a)* Cái cây: ổ bánh cần bột và điện, còn bột cần lúa mì và điện. Điện đứng ở hai cành. Cái bảng có ba cột: nhà máy điện cho 1 kWh; cối xay cho 1 kg bột và lấy 0,10 kWh; lò bánh cho 1 ổ bánh và lấy 0,50 kg cùng 1,2 kWh.
-- *(b)* Lò bánh 1, cối xay 0,50, nhà máy điện $1{,}2 + 0{,}05 = 1{,}25$. Không quá trình nào quay lại một quá trình đứng ở trên nó, vì nhà máy điện không lấy bột hay bánh mì. Vậy đi xuống cái cây một lần là đủ.
+- *(a)* Cái cây: ổ bánh cần bột và điện, còn bột cần lúa mì và điện. Điện đứng ở hai cành. Cái bảng có ba cột: nhà máy điện cho 1 kWh; nhà máy xay cho 1 kg bột và lấy 0,10 kWh; lò bánh cho 1 ổ bánh và lấy 0,50 kg cùng 1,2 kWh.
+- *(b)* Lò bánh 1, nhà máy xay 0,50, nhà máy điện $1{,}2 + 0{,}05 = 1{,}25$. Không quá trình nào quay lại một quá trình đứng ở trên nó, vì nhà máy điện không lấy bột hay bánh mì. Vậy đi xuống cái cây một lần là đủ.
 - *(c)* $1{,}25 \times 0{,}177 = 0{,}22$ kg từ điện và $0{,}625 \times 0{,}40 = 0{,}25$ kg từ lúa mì. Cộng lại 0,47 kg. Lúa mì chiếm hơn một nửa một chút.
-- *(d)* Ở lò bánh, người ta thấy một cái lò và bánh mì ấm, và không thấy gì của 0,47 kg. Các phân tử ấy đã đi vào không khí ở các nhà máy điện, và ở cánh đồng với phân bón và máy kéo của nó. Kí hiệu $m_i$ trong @eq:lca-footprint đếm chúng, và $F_i$ nói mỗi loại mạnh đến đâu.
+- *(d)* Ở lò bánh, người ta thấy một cái lò và bánh mì ấm, và chẳng thấy gì của 0,47 kg ấy. Các phân tử ấy đã đi vào không khí ở các nhà máy điện, và ở cánh đồng với phân bón và máy kéo của nó. Kí hiệu $m_i$ trong @eq:lca-footprint đếm chúng, và $F_i$ nói mỗi loại mạnh đến đâu.
 :::
 
 ::: solution exr:lca-tomato-two-columns
-- *(a)* Cánh đồng thắng về khí hậu, với một thừa số bằng năm. Nhà kính thắng về nước, với một thừa số bằng tám.
+- *(a)* Về khí hậu thì cánh đồng thắng, hai bên chênh nhau năm lần. Về nước thì nhà kính thắng, chênh nhau tám lần.
 - *(b)* $(2{,}0 - 0{,}40)/(80 - 10) = 0{,}023$ kg CO₂e cho mỗi lít. Với trọng số lớn hơn, nhà kính thắng. Không ai tra được trọng số này ở đâu cả.
 - *(c)* Không. Ở phương bắc, tuần sau lít nước ấy lại từ trên trời rơi xuống. Ở vùng khô hạn, nó có thể thiếu trong giếng của một người nào đó. Một hệ số tốt sẽ biết nơi chốn, và có lẽ cả tháng.
 - *(d)* Ví dụ: "Trồng ngoài trời, vùng khô: 0,4 kg CO₂e và 80 lít nước giếng cho 1 kg."
@@ -128,10 +128,10 @@ Gọi $s_n$ là phần thép mà vòng thứ $n$ thêm vào. Mỗi kilôgam củ
 
 *Đường đi và kết quả.*
 
-- *(a)* Vòng $n + 1$ phải làm ra những gì vòng $n$ đã đòi: $e_{n+1} = a\,e_n + b\,s_n$. Phần thép của vòng $n$ do phần điện của vòng trước đó đòi, $s_n = c\,e_{n-1}$. Hãy thay vào.
-- *(b)* Gọi $M$ là số lớn hơn trong hai số $e_n$ và $e_{n-1}$. Khi ấy $e_{n+1} \leq (a + bc)\,M$, và số tiếp theo cũng không lớn hơn thế. Vậy sau hai vòng, số lớn hơn đã co lại ít nhất theo thừa số $a + bc = 0{,}12$, và sau nhiều vòng thì không còn lại gì. Chiều ngược lại: gọi $M$ là số nhỏ hơn trong hai số. Khi ấy $e_{n+1} \geq (a + bc)\,M \geq M$, nên không vòng nào về sau nhỏ hơn số $M$ đầu tiên này, và tổng lớn lên mãi không dừng.
+- *(a)* Vòng $n + 1$ phải làm ra những gì vòng $n$ đã cần đến: $e_{n+1} = a\,e_n + b\,s_n$. Phần thép của vòng $n$ là do phần điện của vòng trước đó cần, $s_n = c\,e_{n-1}$. Hãy thay vào.
+- *(b)* Gọi $M$ là số lớn hơn trong hai số $e_n$ và $e_{n-1}$. Khi ấy $e_{n+1} \leq (a + bc)\,M$, và số tiếp theo cũng không lớn hơn thế. Vậy sau hai vòng, số lớn hơn chỉ còn lại nhiều nhất $a + bc = 0{,}12$ lần lúc đầu, và sau nhiều vòng thì không còn lại gì. Chiều ngược lại: gọi $M$ là số nhỏ hơn trong hai số. Khi ấy $e_{n+1} \geq (a + bc)\,M \geq M$, nên không vòng nào về sau nhỏ hơn số $M$ đầu tiên này, và tổng lớn lên mãi không dừng.
 - *(c)* $r^2 = 0{,}10\,r + 0{,}020$, nên $(r - 0{,}20)(r + 0{,}10) = 0$, và $r = 0{,}20$. Hãy nhìn các vòng: 0,22; 0,050; 0,0094; 0,0019. Mỗi vòng bằng khoảng một phần năm vòng trước.
-- *(d)* Một kilôoát giờ, trên tất cả các lối quay về của nó cộng lại, phải đòi ít hơn một kilôoát giờ.
+- *(d)* Một kilôoát giờ, trên tất cả các lối quay về của nó cộng lại, phải cần ít hơn một kilôoát giờ.
 :::
 
 ::: hint exr:lca-loop-in-letters
@@ -142,7 +142,7 @@ Hãy viết một hàng cho mỗi thứ, như ở @eq:lca-loop. Đừng đi vòn
 - *(a)* $x = D + p\,y$ và $y = q\,x$. Vậy $x = D/(1 - pq)$.
 - *(b)* Ai quên nó thì nói $D$. Phần thiếu là $(x - D)/x = 1 - (1 - pq) = pq$.
 - *(c)* Sau $k$ vòng trọn, tổng là $D\,(1 + pq + \ldots + (pq)^k)$, và số này bằng $x\,(1 - (pq)^{k+1})$. Vậy còn thiếu phần $(pq)^{k+1}$. Với nhà máy điện và nhà máy nước, $pq = 0{,}5 \times 0{,}2 = 0{,}1$. Sau hai vòng trọn, phần thiếu đúng bằng một phần nghìn, và sau ba vòng thì ít hơn.
-- *(d)* $x$ sẽ phải lớn vô hạn. Mỗi đơn vị ăn hết một đơn vị trên đường đi vòng của nó, và không còn lại gì cho người đã hỏi.
+- *(d)* $x$ sẽ phải lớn vô hạn. Mỗi đơn vị ăn hết một đơn vị trên đường đi vòng của nó, và không còn lại gì cho người đang cần nó.
 :::
 
 ::: hint exr:lca-what-did-they-count
