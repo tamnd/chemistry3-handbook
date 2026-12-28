@@ -20,7 +20,7 @@ A still does not see this. Para-xylene boils at 138.3 °C, meta-xylene at 139.2 
 Melting points and boiling points of the three xylenes. The bar between them is the range in which each is a liquid.
 :::
 
-The five degrees up to ortho-xylene are enough for a very tall column, and plants do take it out in this way. The one degree between meta and para is not enough [@perezbotella2022]. The market wants para, and the still cannot give it.
+The five degrees up to ortho-xylene are enough for a tall column, and plants do take it out in this way. The one degree between meta and para is not enough [@perezbotella2022]. The market wants para, and the still cannot give it.
 
 ## Unalike in the crystal {#sec:btx-crystal}
 
@@ -40,7 +40,7 @@ The heat of para is 1.50 times that of meta. Its gain in disorder is 1.15 times 
 
 *By crystal.* So cool the mixture. The first crystals are crystals of para-xylene, and they are almost pure, because a bent molecule finds no place in them. But there is an end to this. As para leaves, the liquid holds more and more of the others, and at some point the next isomer begins to freeze out as well. This point is called the *eutectic*. In our own estimate, one cooling of a mixture with 24 percent para can give at most about 79 percent of the para in it. The rest stays in the liquid.
 
-*By pore.* Another way needs no cold. Some solids are full of pores that are hardly wider than a molecule. Para-xylene is 6.6 ångström wide, and its two sisters are 7.3 [@li2026xylene]. (One ångström is a tenth of a nanometre.) A pore between the two sizes lets one in and keeps the others out. The solids that plants use today, the *zeolites*, are not so strict. All of the xylenes get in, but para is held more tightly and stays longer [@perezbotella2022].
+*By pore.* Another way needs no cold. Some solids are full of pores that are hardly wider than a molecule. Para-xylene is 6.6 ångström wide, and its two sisters are 7.3 [@li2026xylene]. (One ångström is a tenth of a nanometre.) A pore between the two sizes lets one in and keeps the others out. The *zeolites*, the solids in use, are not so strict. All of the xylenes get in, but para is held more tightly and stays longer [@perezbotella2022].
 
 ::: figure fig:btx-pore-that-chooses {fig=t4-11-pore-that-chooses width=1}
 Two ways in which a pore can choose. On the left only the slim molecule gets in. On the right all get in, and the slim one is held longer. The molecules are drawn, not computed.

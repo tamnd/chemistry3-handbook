@@ -1,0 +1,55 @@
+# T4, chapter 11. Each round loses the same part of the bottle material, and new material fills the gap.
+# The still picture is figs/T4/t4-11-share-that-comes-back.py.
+inputs:
+  - key: loss
+    label: {en: "Lost in each round", vi: "Mất trong mỗi vòng"}
+    unit: "%"
+    min: 5
+    max: 90
+    step: 1
+    start: 60
+  - key: rounds
+    label: {en: "Rounds", vi: "Số vòng"}
+    min: 0
+    max: 10
+    step: 1
+    start: 3
+readout:
+  - key: still
+    label: {en: "First material still there, in percent", vi: "Vật liệu đầu còn lại, phần trăm"}
+    digits: 1
+  - key: fresh
+    label: {en: "New bottles from oil, of 100 in each round", vi: "Số chai làm mới từ dầu, trong 100 chai mỗi vòng"}
+    digits: 0
+  - key: times
+    label: {en: "Bottles that one bit of material serves in, on average", vi: "Số chai mà một phần vật liệu đi qua, tính trung bình"}
+    digits: 1
+say:
+  start:
+    en: "The first round has not ended. All of the first material is there."
+    vi: "Vòng đầu chưa xong. Vật liệu đầu còn nguyên."
+  much:
+    en: "Half of the first material or more is still in the bottles."
+    vi: "Một nửa vật liệu đầu hoặc hơn vẫn còn trong chai."
+  some:
+    en: "Less than half of the first material is still in the bottles."
+    vi: "Chưa đến một nửa vật liệu đầu còn trong chai."
+  little:
+    en: "Less than a tenth of the first material is left. The rest is lost, and new material came in."
+    vi: "Chưa đến một phần mười vật liệu đầu còn lại. Phần kia đã mất, và vật liệu mới đã vào thay."
+# By another way: multiplied once for each round in Python.
+checks:
+  - in: {loss: 60, rounds: 3}
+    out: {still: 6.4, fresh: 60, times: 1.6666666666666667, say: little}
+  - in: {loss: 14, rounds: 8}
+    out: {still: 29.92179271065856, fresh: 14, times: 7.142857142857143, say: some}
+  - in: {loss: 20, rounds: 10}
+    out: {still: 10.73741824, fresh: 20, times: 5.0, say: some}
+  - in: {loss: 60, rounds: 0}
+    out: {still: 100.0, fresh: 60, times: 1.6666666666666667, say: start}
+  - in: {loss: 30, rounds: 3}
+    out: {still: 34.3, fresh: 30, times: 3.3333333333333335, say: some}
+  - in: {loss: 90, rounds: 10}
+    out: {still: 1e-08, fresh: 90, times: 1.1111111111111112, say: little}
+  - in: {loss: 5, rounds: 1}
+    out: {still: 95.0, fresh: 5, times: 20.0, say: much}
