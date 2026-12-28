@@ -18,7 +18,7 @@ Write down your guess first: of ten crystals, ______ will fit into a corner of 9
 The dish under its roof of paper, and three paper corners beside a crystal, seen from above. A drawing. Your crystals will be smaller and less even.
 :::
 
-::: lab lab:cyc-salt-cubes (Ten crystals and three corners) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="salt 40 g, warm-water 100 mL, water 1 L, paper 2 pieces, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:cyc-salt-cubes (Ten crystals and three corners) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="salt 40 g, warm-water 100 mL, water 1 L, paper 2 pieces, plastic-dish 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 You need 40 g of table salt, 100 mL of warm water from the tap, two cups and a spoon, and a wide flat dish of plastic, best a dark one. You also need two sheets of paper, a ruler and a pencil. A pocket scale weighs the salt. A phone that takes pictures is a good help. Work for half an hour, wait for some days, and look for another half an hour.
 
