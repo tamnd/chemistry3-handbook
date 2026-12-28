@@ -8,7 +8,7 @@ A book has to stop on a day, and this one stopped in December 2026. These questi
 
 2. **How many records in the databases are wrong?** *We know* one that does not fit its density, the silver chloride of @lab:cub-ten-densities. *We do not know* how many there are, because for most solids nobody has written down a measured density. *What would close it:* a program can compute every density and every shortest distance. The rest is patience, and a scale.
 
-3. **What is a "random" pile?** *We know* that shaken balls fill about 0.64 of the room, and that the best pile fills 0.7405, which is proved. *We do not know* what the first number means, since each step to more filling can be paid with a bit of order (@sec:ccp-no-sharp). *What would close it:* a definition of order on which people agree. No measurement can do it alone.
+3. **What is a "random" pile?** *We know* that shaken balls fill about 0.64 of the room, and that the best pile fills 0.7405, which is proved. *We do not know* what the first number means, since each step to more filling can be paid with a bit of order (@sec:ccp-no-sharp). *What would close it:* a definition of order on which people agree. A measurement by itself cannot do it.
 
 4. **Which formula gets which structure?** *We know* how good two simple rules are. The ratio of the radii is right for 66 percent of the oxides in a large test, and the tolerance factor for 74 percent of 576 solids (@sec:hol-five-thousand, @sec:pvk-how-good). *We do not know* a rule that is short, that one can understand, and that is right for 95 percent. *What would close it:* perhaps nothing. A long computation can do better, but it does not say why.
 

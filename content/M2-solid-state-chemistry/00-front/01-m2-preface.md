@@ -7,7 +7,7 @@ A plate comes out of the kiln with a crack, and nobody has touched it. A black s
 These four have little to do with each other, or so it looks. But ask one question of each of them: **where do the atoms sit, and what follows from it?** That is the whole book. In a solid the atoms stay where they are, and so their places matter more than in any gas or liquid. A few numbers say how one small box is filled. The rest is copies of the box.
 
 ::: figure fig:m2-one-cell-five-numbers {fig=m2-00-one-cell-five-numbers width=1}
-One number from X-rays and five that follow from it. The edge is from a record of 25 °C [@cod9003308]. The angle is that of the line 200 for rays of 154.06 pm, and the pull is that of the charges alone.
+One number from X-rays and five that follow from it. The edge is from a record of 25 °C [@cod9003308]. The angle is that of the line 200 for rays of 154.06 pm, and the pull is that of the charges only.
 :::
 
 Salt shows how far this goes (@fig:m2-one-cell-five-numbers). The edge of its cell is 564.01 pm. You compute the density and get 2.164 g/cm³. Then you go to a scale, and it says 2.168. No atom was ever put on that scale.
