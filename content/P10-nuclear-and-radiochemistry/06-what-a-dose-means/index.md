@@ -18,7 +18,7 @@ A dose in three views. You see a person near a source. In the model a few bonds 
 
 A length has many units, and one of them is as good as another. An inch and a centimetre measure the same thing. Becquerel, gray and sievert are no such family. They answer three questions, and only the last one asks about you. That is this chapter.
 
-**This chapter speaks about groups and about planning.** It cannot tell you what an examination, a house or a journey means for you. Those who treat you can say it, and for food, houses and accidents the radiation authority of your country can. The number of the poison centre belongs beside your telephone in any case.
+**This chapter speaks about groups and about planning.** It cannot tell you what an examination, a house or a flight means for you. Those who treat you can say it, and for food, houses and accidents the radiation authority of your country can. The number of the poison centre belongs beside your telephone in any case.
 
 ## Goals
 
@@ -42,7 +42,7 @@ Compare your answers. In question 1 it is about 4180 J. In question 2 it is 264,
 
 > **Heat capacity.** It says how many joules make a body one degree warmer (@def:acc-heat-capacity).
 
-> **Becquerel.** One becquerel is one decay in each second. How a count becomes a number of decays is the subject of Chapters 3 and 4 of this volume.
+> **Becquerel.** One becquerel is one decay in each second. How one gets from counts to decays is the subject of Chapters 3 and 4 of this volume.
 
 > **Half and half again.** Gamma rays have no fixed range. Each layer of the same thickness takes the same share of them, as each half-life takes the same share of the nuclei (@law:dec-half). Alpha and beta particles do have a range.
 
@@ -56,4 +56,4 @@ You know what alpha, beta and gamma rays are, and you know how to count decays. 
 
 A kilogram of water takes up one joule from rays. How much warmer does it get: about one degree, a hundredth of a degree, or less than a thousandth? And if you know that this is a *large* dose, is the harm of rays a kind of burning?
 
-Write down your answer and one reason. Then guess a second thing. Which of the two is larger: the dose of one flight from Tokyo to Frankfurt, or the dose that the potassium of your own body gives you in a year? You find the numbers in @ex:dse-warming, @ex:dse-own-potassium and @tbl:dse-ladder.
+Write down your answer and one reason. Then guess a second thing. Which of the two is larger: the dose of one flight from Tokyo to Frankfurt, or the dose that the potassium of your own body gives you in a year? You find the numbers in @ex:dse-warming, @ex:dse-own-potassium and @sec:dse-rungs.

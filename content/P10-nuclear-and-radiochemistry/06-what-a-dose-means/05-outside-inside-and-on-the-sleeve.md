@@ -40,7 +40,7 @@ where $t_\mathrm{b}$ is the time in which the body loses half of a stable substa
 An invented substance. Half of it decays in 10 days, and the body loses half of it in 5 days. Together half is gone after 3.3 days. Model.
 :::
 
-*The faster way wins.* The common time is always shorter than both. If one way is much faster than the other, it decides nearly everything. A nuclide that lives for billions of years, as potassium-40 does, leaves the body as fast as ordinary potassium does. A nuclide that lives for two hours is gone before the kidneys have begun.
+*The faster way wins.* The common time is always shorter than both. If one way is much faster than the other, it decides nearly everything. A nuclide with a half-life of a billion years, such as potassium-40, leaves the body as fast as ordinary potassium does. A nuclide with a half-life of two hours is nearly all gone on the next day, whatever the body does.
 
 A dose from inside is counted at once for all the years in which the substance will stay. So "0.0001 mSv for a banana" is a sum over a future, and for potassium this future never comes.
 

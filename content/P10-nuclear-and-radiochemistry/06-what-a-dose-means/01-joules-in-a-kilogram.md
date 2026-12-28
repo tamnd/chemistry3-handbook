@@ -44,11 +44,11 @@ A ray does not share. The mean electron from potassium-40 carries 0.56 MeV [@iae
 The same energy in two forms. Left: each molecule shakes a little more. Right: one path with a few broken places, and one of them lies on the long molecule. Drawn, not to scale.
 :::
 
-A cell has very much water and only two copies of most of its plans. If a water molecule breaks, others are there. A break in the DNA is another thing, because the plan is damaged. Cells are good at repairing this. But when a repair goes wrong, the cell can die, or after years it can become a cancer [@epafacts2026].
+A cell has a lot of water and only two copies of most of its plans. If a water molecule breaks, others are there. A break in the DNA is another thing, because the plan is damaged. Cells are good at repairing this. But when a repair goes wrong, the cell can die, or after years it can become a cancer [@epafacts2026].
 
 So harm by rays is no burning by heat. It is damage to information, and it has two forms. When a large dose comes in a short time, so many cells die that organs fail. Doctors know much about this, and this book leaves it to them. When the dose is small, nearly always nothing follows, and once in a while a cancer. This second form is a matter of *chance*, and the rest of the chapter is about it.
 
-::: idea (Energy sets the scale, and the packet does the harm)
+::: remark (Energy sets the scale, and the packet does the harm)
 A dose counts joules in a kilogram. It is a good measure because each joule brings a certain number of blows. It is no measure of warmth.
 :::
 

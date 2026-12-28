@@ -16,7 +16,7 @@ An invented headline, and three questions on its margin.
 
 *Which dose, for whom, in what time?* A becquerel is not yet a dose. The way goes through @eq:dse-from-activity and the weights, and it needs the energy of the decay, the time in the body and an amount that somebody eats.
 
-*Compared with what?* A dose means something beside another dose with its time. The year from natural sources, 3.0 mSv in the mean, is a good neighbour (@tbl:dse-ladder).
+*Compared with what?* A dose means something beside another dose with its time. The year from natural sources, 3.0 mSv in the mean, is a good neighbour (@sec:dse-rungs).
 
 If a text answers all three, you can judge it. If it answers none, you have learned only that somebody found a big number.
 

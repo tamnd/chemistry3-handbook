@@ -22,7 +22,7 @@ Two of these four ideas were found in studies of students. The other two we know
 
 **What is wrong.** A gamma ray has an energy, and it has no memory of where it came from. A gray from the ground and a gray from a machine break the same bonds. The largest natural part, radon, is no friend: the authority of the United States calls it the first cause of lung cancer among people who never smoked [@eparadonrisk2026]. That is why @fig:dse-ladder has one colour.
 
-**A test.** Cover the words in @tbl:dse-ladder and look only at the numbers. Can you tell which rungs are natural?
+**A test.** Cover the words in the table of @sec:dse-rungs and look only at the numbers. Can you tell which rungs are natural?
 
 ## "The becquerels say how dangerous it is" {#sec:dse-idea-becquerel}
 

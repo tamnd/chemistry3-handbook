@@ -8,7 +8,7 @@ How large is your own year, and which part of it is the largest? You can answer 
 
 ::: lab lab:dse-my-own-year (Add up a year of radiation) {kind=home kit=kitchen materials="paper 1 piece"}
 
-You need one sheet of paper, a pencil and @tbl:dse-year-lines. We guess that it takes half an hour. Nothing is measured, and no instrument and no object is needed.
+You need one sheet of paper, a pencil and the table below. We guess that it takes half an hour. Nothing is measured, and no instrument and no object is needed.
 
 ::: safety {ghs=none}
 
@@ -16,10 +16,10 @@ No radioactive material, no chemical, no heat and no sharp tool is used, so ther
 
 - **It is private.** The sheet is yours. You show it to nobody, and nobody may ask for it. In a class all work with the invented person Mira of the text below, and nobody speaks about own examinations.
 - **Examinations are your choice.** The form works without this line. Write something there only if you want to.
-- **A sum is no advice.** Nobody leaves out an examination, a treatment, a medicine, a journey or a repair of the house because of this sum, and nobody asks for one because of it. A scan that a doctor has ordered has a reason, and the reason is not on this sheet.
-- **Questions** about an examination go to the people who treat you. Questions about radon, food or an accident go to the radiation authority of your country. Write its telephone number or page here: ______
+- **A sum is no advice.** Nobody leaves out an examination, a treatment, a medicine, a flight or a repair of the house because of this sum, and nobody asks for one because of it. A scan that a doctor has ordered has a reason, and the reason is not on this sheet.
+- Questions about an examination go to the people who treat you. Questions about radon, food or an accident go to the radiation authority of your country. Write its telephone number or page here: ______
 - **Do not go and look for sources.** The lab uses numbers from tables, and nothing else.
-- **The pencil** is out of the reach of children under six.
+- **For the hands and the room.** No glasses and no gloves are needed, and nothing has to be aired. The pencil is out of the reach of children under six. The sheet goes into a private drawer or, torn up, into the paper bin.
 - **If something goes wrong:** if somebody chokes or cannot breathe, call the emergency number at once. If somebody has swallowed something that could be a poison, call the poison centre. Write both numbers here before you start: ______ and ______
 
 :::
@@ -41,7 +41,7 @@ The empty form. Copy it onto your sheet.
 | scan of the head by computed tomography | 2 each | [@epadose2026] |
 | scan of the whole body by computed tomography | 10 each | [@epadose2026] |
 
-Table: Numbers for the form. If your country has its own table, use that one and write its name down. {#tbl:dse-year-lines}
+Table: Numbers for the form. If your country has its own table, use that one and write its name down.
 
 **Before you start.** My largest line will be ______. My sum will be about ______ mSv.
 
@@ -56,7 +56,7 @@ Table: Numbers for the form. If your country has its own table, use that one and
 
 ## What does the sheet say? {#sec:dse-own-year-read}
 
-Take Mira, a person whom we invented. She lives near the sea, she made one journey with two flights of 12 hours, and she had one picture of the chest.
+Take Mira, a person whom we invented. She lives near the sea, she made two flights of 12 hours, and she had one picture of the chest.
 
 | Line | mSv | Letter |
 | :------------ | ------: | :---: |

@@ -7,7 +7,7 @@ Is one millisievert much? A single number has no size. It gets one when others s
 ## The rungs {#sec:dse-rungs}
 
 ::: figure fig:dse-ladder {fig=p10-06-dose-ladder interactive=dse-dose-ladder width=1}
-A ladder of effective doses on powers of ten. Natural and artificial sources have the same colour, on purpose. For sources see @tbl:dse-ladder.
+A ladder of effective doses on powers of ten. Natural and artificial sources have the same colour, on purpose. The next table has the sources.
 :::
 
 | What | Dose, mSv | Time | Source |
@@ -25,7 +25,7 @@ A ladder of effective doses on powers of ten. Natural and artificial sources hav
 | 115,000 people who had to leave in 1986, mean | 30 | 1986 | [@unscearchernobyl2026] |
 | 530,000 recovery workers, mean | 120 | 1986 to 1990 | [@unscearchernobyl2026] |
 
-Table: Effective doses with their times. Means of groups. The dose of a single person can be ten times higher. {#tbl:dse-ladder}
+Table: Effective doses with their times. Means of groups. The dose of a single person can be ten times higher.
 
 Go up step by step. From the banana to the workers the ladder spans a factor of a million. And you now have the second answer to "Predict". The flight from Tokyo gives 0.05 mSv. Your own potassium gives 0.17 in a year, more than three such flights.
 
@@ -83,7 +83,7 @@ Two invented people get a dose. The curves show how much comes in each hour. Whi
 
 ::: check chk:a-ladder-of-doses
 1. Look at @fig:dse-check-two-doses. What in the picture is the dose? Which person has more?
-2. Two flights from Tokyo to Frankfurt and back in a year: about how many millisievert, if the way back takes the same route? To which rung is this near?
+2. Somebody flies from Tokyo to Frankfurt and back, once in a year. About how many millisievert is that, if both flights take the same route? To which rung is this near?
 3. A headline says "Natural radiation up by a quarter!" It shows 2.4 and 3.0. What do you write to the newspaper?
 4. Why do both kinds of sources have the same colour in @fig:dse-ladder?
 :::
