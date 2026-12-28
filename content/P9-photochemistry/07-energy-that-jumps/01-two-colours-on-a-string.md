@@ -81,7 +81,7 @@ Two stories about one pair. Above, a photon leaves the giver and is caught later
 *The question.* The protein mVenus has the coefficient $\epsilon = 104{,}000\ \mathrm{L/(mol\,cm)}$ at the top of its band [@fpbasemvenus2026]. It stands 5.85 nm from a giver that sends photons into all directions. Which share of them does it catch?
 
 *The target.* The coefficient belongs to a cross-section (@def:wlt-cross-section), the area with which one molecule catches light:
-$$ \sigma = \frac{2303\,\epsilon}{N_\mathrm{A}} = \frac{2303 \times 104{,}000}{6.022 \times 10^{23}}\ \mathrm{cm^2} = 4.0 \times 10^{-16}\ \mathrm{cm^2} = 0.040\ \mathrm{nm^2} . $$
+$$ \sigma = \frac{2303\,\epsilon}{N_\mathrm{A}} = \frac{2303 \times \qty{104000}{}}{\qty{6.022}{} \times 10^{23}}\ \mathrm{cm^2} = \qty{4.0}{} \times 10^{-16}\ \mathrm{cm^2} = \qty{0.040}{}\ \mathrm{nm^2} . $$
 
 *The sphere.* The photons spread over a sphere with the area $4\pi r^2 = 4\pi \times (5.85\ \mathrm{nm})^2 = 430\ \mathrm{nm^2}$.
 

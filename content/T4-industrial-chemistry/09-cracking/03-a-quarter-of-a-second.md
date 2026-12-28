@@ -15,7 +15,7 @@ $$ \frac{n}{n_0} = \mathrm{e}^{-kt}, \qquad\text{and the half-life is}\qquad t_{
 
 For $k$ we need a number, and we have to be honest about it. We found no open table with measured constants that we could print. So we use a *model* of our own:
 
-$$ k = 4.5\times10^{13}\ \text{s}^{-1}\cdot \mathrm{e}^{-272{,}000/(RT)}, $$ {#eq:crk-model-rate}
+$$ k = 4.5\times10^{13}\ \text{s}^{-1}\cdot \mathrm{e}^{-\qty{272000}{}/(RT)}, $$ {#eq:crk-model-rate}
 
 with $RT$ in J/mol. It is chosen so that it gives the right size: seconds at 700 °C and hundredths of a second at 850. Do not take it for a measured law.
 

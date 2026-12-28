@@ -1,0 +1,6 @@
+"model": "mô hình"
+"time in s": "thời gian, s"
+"colour that is left, in percent": "phần màu còn lại, phần trăm"
+"run 1": "lần 1"
+"run 2": "lần 2"
+"Two falling curves of the colour against the time. A grey line marks 50 percent. Run 1 crosses it at 0.5 s, run 2 at 0.2 s.": "Hai đường cong đi xuống của màu theo thời gian. Một đường xám đánh dấu 50 phần trăm. Lần 1 cắt nó ở 0,5 s, lần 2 ở 0,2 s."

@@ -1,0 +1,34 @@
+code: M3
+title: Hoá học vật liệu
+description: >-
+  Điện thoại của bạn là một loạt câu trả lời cho những câu hỏi mà bạn chưa từng hỏi. Mặt trước phải trong suốt, phải cứng và cảm nhận được ngón tay. Loa cần một nam châm nhỏ mà mạnh, còn khung không được gãy khi điện thoại rơi. Trong tập này, bạn tháo rời một chiếc điện thoại trên giấy, và với mỗi chi tiết bạn hỏi vì sao nó làm bằng thứ này mà không bằng thứ khác. Trước tiên bạn nhìn vào những gì mắt không thấy: hạt tinh thể, biên giới hạt và lỗ rỗng. Rồi bạn học vì sao bền, cứng vững và dai là ba từ khác nhau, và chọn một cây cọc lều bằng một vạch trên bản đồ. Bạn đi theo một electron qua một ranh giới cho đến khi nó phát ra ánh sáng đỏ hoặc xanh lam. Bạn thấy vì sao nam châm nhớ được, làm sao một màng mỏng trong suốt dẫn được dòng điện, và vì sao có những cái cán không nóng lên. Bạn hỏi một vật đã tốn những gì trước khi bạn mua nó, và nó ra sao khi không còn ở với bạn. Có một quy tắc trở lại trong mọi chương: mỗi chi tiết có một việc, và việc ấy quyết định. Tập này giải thích và lựa chọn. Nó không dạy cách chế tạo, mở ra hay phá hỏng một vật ở nhà.
+slug: materials-chemistry
+level: undergraduate
+year: 4
+budget: 734
+prerequisites: [M1, M2]
+math3: []
+phys3: []
+cas: [57, 66, 76]
+units: SI
+lean_lib: M3
+status: draft                    # bản tiếng Việt đang được viết; các chương được thêm lần lượt
+chapters:
+  - 01-a-phone-in-pieces
+  - 02-structure-at-six-scales
+  - 03-how-to-look-inside
+  - 04-strong-stiff-and-tough
+  - 05-choosing-by-numbers
+  - 06-conductors-and-gaps
+  - 07-materials-that-answer-to-a-field
+  - 08-magnets
+  - 09-light-in-solids
+  - 10-heat
+  - 11-making-it
+  - 12-joining-unlike-things
+  - 13-how-things-fail
+  - 14-the-whole-life
+source: content/M3-materials-chemistry/volume.yaml
+source_hash: 8c416a5b
+translator: agent:vi-2026-12
+reviewed_by: ""
