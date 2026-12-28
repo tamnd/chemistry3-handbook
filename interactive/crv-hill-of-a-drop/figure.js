@@ -22,7 +22,7 @@ chbFigure("crv-hill-of-a-drop", (function () {
       out += '<line class="axis" x1="44" y1="208" x2="440" y2="208"/><line class="axis" x1="44" y1="208" x2="44" y2="28"/>' + run(function (r) { return A * r * r; }, EDGE, 1.6) + run(function (r) { return -B * l * r * r * r; }, INSIDE, 1.6) + run(function (r) { return A * r * r - B * l * r * r * r; }, SUM, 3.2) +
         path([[X(m.r), Y(m.g)], [X(m.r), 208]], GREY, 1.1, 'stroke-dasharray="4 3"') + dot(X(m.r), Y(m.g), INK) +
         text(440, 40, (vi ? "đỉnh đồi: " : "top: ") + t.num(m.r, 2) + " nm, " + t.num(m.g, 0) + " kT, " + t.num(m.n, 0) + (vi ? " phân tử" : " molecules"), END) +
-        text(44, 243, vi ? "giá của bề mặt" : "price of the edge", "", EDGE) + text(160, 243, vi ? "phần lợi bên trong" : "gain of the inside", "", INSIDE) + text(290, 243, vi ? "tổng" : "the sum", "", SUM);
+        text(44, 243, vi ? "giá của bề mặt" : "price of the edge", "", EDGE) + text(160, 243, vi ? "phần được bên trong" : "gain of the inside", "", INSIDE) + text(290, 243, vi ? "tổng" : "the sum", "", SUM);
       return out + text(8, 15, vi ? "năng lượng Gibbs của giọt nước, kT, 20 °C" : "Gibbs energy of the drop, kT, 20 °C") + text(440, 243, vi ? "bán kính, nm" : "radius, nm", END);
     }
   };
