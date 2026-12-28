@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
-<!-- figure p8-06-sum-of-the-row from figs/P8/p8-06-stairs.py, function wall; no label -->
-<metadata id="m3-figure">{"name": "p8-06-sum-of-the-row", "source": "figs/P8/p8-06-stairs.py", "function": "wall", "labels": [], "sha256": "d7d7851181ba5938e2b3d7a339d5cf48cd7cbb3ee2a1eed582932e727d156259", "kind": "drawing", "alt": "A wall of bars. The lowest bar has the length theta 1, and each bar above it is half as long as the one below. The bars together are as long as theta 1 divided by one minus x."}</metadata>
+<!-- figure p8-06-sum-of-the-row from figs/P8/p8-06-stairs.py, function wall; fig:bet-wall -->
+<metadata id="m3-figure">{"name": "p8-06-sum-of-the-row", "source": "figs/P8/p8-06-stairs.py", "function": "wall", "labels": ["fig:bet-wall"], "sha256": "5cd33b61b075ec7c414f625551b72631ed187ef6aeaa48d19e072cdd2115dfbe", "kind": "drawing", "alt": "A wall of bars. The lowest bar has the length theta 1, and each bar above it is half as long as the one below. The bars together are as long as theta 1 divided by one minus x."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

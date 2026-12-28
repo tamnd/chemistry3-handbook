@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure p8-06-balance-of-each-layer from figs/P8/p8-06-stairs.py, function balance; no label -->
-<metadata id="m3-figure">{"name": "p8-06-balance-of-each-layer", "source": "figs/P8/p8-06-stairs.py", "function": "balance", "labels": [], "sha256": "d7d7851181ba5938e2b3d7a339d5cf48cd7cbb3ee2a1eed582932e727d156259", "kind": "mechanism", "alt": "A seat with no, one, two and three molecules. Between two neighbours one arrow points right for landing and one points left for leaving. Under the first pair stands s1 is C x times s0, under the later pairs s2 is x times s1 and s3 is x times s2."}</metadata>
+<!-- figure p8-06-balance-of-each-layer from figs/P8/p8-06-stairs.py, function balance; fig:bet-balance -->
+<metadata id="m3-figure">{"name": "p8-06-balance-of-each-layer", "source": "figs/P8/p8-06-stairs.py", "function": "balance", "labels": ["fig:bet-balance"], "sha256": "5cd33b61b075ec7c414f625551b72631ed187ef6aeaa48d19e072cdd2115dfbe", "kind": "mechanism", "alt": "A seat with no, one, two and three molecules. Between two neighbours one arrow points right for landing and one points left for leaving. Under the first pair stands s1 is C x times s0, under the later pairs s2 is x times s1 and s3 is x times s2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

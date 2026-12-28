@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
-<!-- figure p8-06-strong-floor-weak-stairs from figs/P8/p8-06-stairs.py, function floor; no label -->
-<metadata id="m3-figure">{"name": "p8-06-strong-floor-weak-stairs", "source": "figs/P8/p8-06-stairs.py", "function": "floor", "labels": [], "sha256": "d7d7851181ba5938e2b3d7a339d5cf48cd7cbb3ee2a1eed582932e727d156259", "kind": "energy-profile", "alt": "Steps of energy. The gas is at zero. The first layer lies at about minus 7.5 kilojoules per mole. The second, the third and the fourth layer all lie at minus 5.6, the value of the liquid."}</metadata>
+<!-- figure p8-06-strong-floor-weak-stairs from figs/P8/p8-06-stairs.py, function floor; fig:bet-strong-floor -->
+<metadata id="m3-figure">{"name": "p8-06-strong-floor-weak-stairs", "source": "figs/P8/p8-06-stairs.py", "function": "floor", "labels": ["fig:bet-strong-floor"], "sha256": "5cd33b61b075ec7c414f625551b72631ed187ef6aeaa48d19e072cdd2115dfbe", "kind": "energy-profile", "alt": "Steps of energy. The gas is at zero. The first layer lies at about minus 7.5 kilojoules per mole. The second, the third and the fourth layer all lie at minus 5.6, the value of the liquid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

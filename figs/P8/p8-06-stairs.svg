@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.27pt" viewBox="0 0 378.1 180.27">
-<!-- figure p8-06-stairs from figs/P8/p8-06-stairs.py, function stairs; no label -->
-<metadata id="m3-figure">{"name": "p8-06-stairs", "source": "figs/P8/p8-06-stairs.py", "function": "stairs", "labels": [], "sha256": "d7d7851181ba5938e2b3d7a339d5cf48cd7cbb3ee2a1eed582932e727d156259", "kind": "particles", "alt": "Two rows of eight seats, each with eight molecules on it. In the upper row every seat has one molecule. In the lower row three seats are empty, three have one molecule, one has two and one has three."}</metadata>
+<!-- figure p8-06-stairs from figs/P8/p8-06-stairs.py, function stairs; fig:bet-stairs -->
+<metadata id="m3-figure">{"name": "p8-06-stairs", "source": "figs/P8/p8-06-stairs.py", "function": "stairs", "labels": ["fig:bet-stairs"], "sha256": "5cd33b61b075ec7c414f625551b72631ed187ef6aeaa48d19e072cdd2115dfbe", "kind": "particles", "alt": "Two rows of eight seats, each with eight molecules on it. In the upper row every seat has one molecule. In the lower row three seats are empty, three have one molecule, one has two and one has three."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

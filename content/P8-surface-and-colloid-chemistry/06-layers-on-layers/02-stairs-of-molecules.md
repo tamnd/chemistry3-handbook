@@ -90,7 +90,7 @@ This is a pretty result. *At the knee the gauge for the relative pressure also s
 The same solid with five floors of different strength. All five curves use the same $n_\mathrm{m}$. A dot marks the place where the amount of one full layer is held. Computed from @eq:bet-equation.
 :::
 
-Follow the curves in @fig:bet-what-c from below. With $C = 1$ the solid is no better than a molecule. The gas does not care where it lands, and the curve has no knee at all. A knee comes when $C$ is larger than 2. With $C = 500$ the first layer is nearly full at 4 percent of the vapour pressure. Then there is a long, calm stretch, and only then do the towers grow. So **a large *C* makes a sharp knee, and a sharp knee is a good place to count.**
+Follow the curves in @fig:bet-what-c from below. With $C = 1$ the solid is no better than a molecule. The gas does not care where it lands, and the curve has no knee at all. A knee comes when $C$ is larger than 2. With $C = 500$ the first layer is nearly full at 4 percent of the vapour pressure. Then there is a long, calm stretch, and only then do the towers grow. *So a large $C$ makes a sharp knee, and a sharp knee is a good place to count.*
 
 What makes $C$ large? A deep valley. If the first layer and the liquid differ in nothing but their heat, then roughly
 
