@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.91pt" height="240.59pt" viewBox="0 0 361.91 240.59">
 <!-- figure b2-14-after-a-meal-map from figs/B2/b2-14-after-a-meal-map.py, function f; fig:bdy-after-a-meal -->
-<metadata id="m3-figure">{"name": "b2-14-after-a-meal-map", "source": "figs/B2/b2-14-after-a-meal-map.py", "function": "f", "labels": ["fig:bdy-after-a-meal"], "sha256": "333ff17b06200757b61362e6380f1b7d5779cb974650bdc08e5f891693e1678c", "kind": "map", "alt": "The map of metabolism of this volume. Wide are the way from sugar to glucose 6-phosphate and into glycogen, glycolysis, the way to the acetyl group, the citric acid cycle, the respiratory chain and the synthase, and the street from fat to its store."}</metadata>
+<metadata id="m3-figure">{"name": "b2-14-after-a-meal-map", "source": "figs/B2/b2-14-after-a-meal-map.py", "function": "f", "labels": ["fig:bdy-after-a-meal"], "sha256": "79aab0667b28bc77771239cea4a7e4b5d1a5f7da37125689693f9bbccaef28c5", "kind": "map", "alt": "The map of metabolism of this volume. Wide are the way from sugar to glucose 6-phosphate and into glycogen, glycolysis, the way to the acetyl group, the citric acid cycle, the respiratory chain and the synthase, and the street from fatty acids back up to fat, which goes to its store."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -258,8 +258,8 @@
 <path fill="#1f2937" stroke-width="1.369" stroke="#1f2937" stroke-miterlimit="10" d="M 6.09 0 L 2.27 1.4 L 3.56 0 L 2.27 -1.4 Z M 6.09 0 " transform="matrix(0, 0.998, 0.998, 0, 190.551, 26.716)"/>
 <path fill="none" stroke-width="2.59" stroke="#1f2937" stroke-miterlimit="10" d="M 148.71 -37.87 L 139.77 -37.87 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
 <path fill="#1f2937" stroke-width="1.369" stroke="#1f2937" stroke-miterlimit="10" d="M 6.09 0 L 2.27 1.4 L 3.56 0 L 2.27 -1.4 Z M 6.09 0 " transform="matrix(-0.998, 0, 0, 0.998, 141.314, 40.359)"/>
-<path fill="none" stroke-width="2.59" stroke="#1f2937" stroke-miterlimit="10" d="M 311.5 -24.63 L 311.5 -34.05 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
-<path fill="#1f2937" stroke-width="1.369" stroke="#1f2937" stroke-miterlimit="10" d="M 6.09 0 L 2.27 1.4 L 3.56 0 L 2.27 -1.4 Z M 6.09 0 " transform="matrix(0, 0.998, 0.998, 0, 309.546, 33.339)"/>
+<path fill="none" stroke-width="2.59" stroke="#1f2937" stroke-miterlimit="10" d="M 304.33 -38.67 L 304.33 -29.27 " transform="matrix(0.998, 0, 0, -0.998, -1.427, 2.552)"/>
+<path fill="#1f2937" stroke-width="1.369" stroke="#1f2937" stroke-miterlimit="10" d="M 6.09 0 L 2.27 1.4 L 3.56 0 L 2.27 -1.4 Z M 6.09 0 " transform="matrix(0, -0.998, -0.998, 0, 302.387, 34.985)"/>
 <g fill="#b45309">
 <use xlink:href="#glyph-0-0" x="151.265" y="223.432"/>
 <use xlink:href="#glyph-0-1" x="158.337" y="223.432"/>
