@@ -88,6 +88,6 @@ Now the good news, and it is the reason why calculations are useful. Many errors
 4. A friend says, "I used the best method there is, so I need no error bar." Which question do you ask him?
 :::
 
-::: figure fig:pln-is-it-enough {fig=q2-01-check-is-it-enough width=0.95}
+::: figure fig:pln-is-it-enough {fig=q2-01-check-is-it-enough width=1}
 For question 1 of @chk:pln-is-it-enough.
 :::

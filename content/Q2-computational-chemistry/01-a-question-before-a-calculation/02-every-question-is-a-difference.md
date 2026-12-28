@@ -54,7 +54,7 @@ Two numbers from two lines of the table. Nothing cancels, and the difference is 
 
 Your friend writes again. "I have also computed ethanol. It has {{ETOH}} $E_\mathrm{h}$, and water has only −76.03. So ethanol is twice as stable as water?"
 
-::: figure fig:pln-which-is-lower {fig=q2-01-check-which-is-lower width=0.95}
+::: figure fig:pln-which-is-lower {fig=q2-01-check-which-is-lower width=1}
 Two molecules and two energies. Before you read on: which one is "more stable", and compared with what?
 :::
 
@@ -99,6 +99,6 @@ You do not need to know yet how the second and the third line are made. That is 
 4. Your friend asks, "Is oxygen or nitrogen more stable?" Give her two complete questions that she could mean.
 :::
 
-::: figure fig:pln-find-runs {fig=q2-01-check-find-the-two-runs width=0.95}
+::: figure fig:pln-find-runs {fig=q2-01-check-find-the-two-runs width=1}
 For question 1 of @chk:pln-differences. Three questions, each with two empty places for the runs.
 :::

@@ -94,7 +94,7 @@ From a question to a number that you can defend. Beside each step stands its mos
 4. Why does the measured value of the test have to stand on the page *before* the test is run?
 :::
 
-::: figure fig:pln-hole {fig=q2-01-check-find-the-hole width=0.95}
+::: figure fig:pln-hole {fig=q2-01-check-find-the-hole width=1}
 For question 1 of @chk:pln-find-the-hole. The question is whether propane is harder to turn about a $\ce{C-C}$ bond than ethane.
 :::
 
