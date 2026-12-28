@@ -10197,6 +10197,26 @@ entries:
     home: T4
     source: choice of this project
     note: "the tower in which strong acid takes up sulfur trioxide. No textbook was opened for this term yet"
+  - en: caustic soda
+    vi: xút
+    home: T4
+    source: choice of this project
+    note: "sodium hydroxide as a ware of the trade. No textbook was opened for this term yet"
+  - en: soda ash
+    vi: soda
+    home: T4
+    source: choice of this project
+    note: "sodium carbonate without water; soda khan at the first use. No textbook was opened for this term yet"
+  - en: diaphragm cell
+    vi: bình dùng màng ngăn
+    home: T4
+    source: choice of this project
+    note: "a chlor-alkali cell with a mat of fibres as its wall. No textbook was opened for this term yet"
+  - en: mercury cell
+    vi: bình dùng thuỷ ngân
+    home: T4
+    source: choice of this project
+    note: "a chlor-alkali cell in which a stream of mercury carries the sodium away. No textbook was opened for this term yet"
   - en: basis of a crystal
     vi: gốc của tinh thể
     home: M2
