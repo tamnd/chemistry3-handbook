@@ -12,7 +12,7 @@ Make three forecasts before you begin. Of the hydrogen that comes out, the part 
 
 ::: lab lab:rfm-balance-a-reformer (Twenty-four cards) {kind=activity kit=kitchen adult=true materials="paper 2 pieces"}
 
-You need two sheets of paper, a pencil and half an hour. You can play alone.
+You need two sheets of paper, a pencil and half an hour. One person is enough.
 
 ::: safety {}
 
