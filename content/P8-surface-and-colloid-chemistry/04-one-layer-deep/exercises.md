@@ -101,7 +101,7 @@ A layer of oil that is pressed together. Left: the layer is full. Middle: the pr
 :::
 
 ::: exercise exr:lyr-crumple {level=3 kind=context}
-A drop of olive oil on water sends out molecules until the tension beside it has gone from 74 to 41 mN/m. (a) Which film pressure has a layer that is at rest beside a drop? (b) A layer without a drop is pressed up to 40 mN/m. One molecule of 1.2 nm² leaves it and goes into a drop. How much energy is won, in units of $kT$? (c) So the layer should break at once. Why can it stand for a while (@fig:lyr-problem-crumple)? Think of the drops that must begin small in Chapter 2. (d) Where in the layer would you look for the first drop? (e) Langmuir's layer of palmitic acid breaks at about 50 to 55 mN/m, and one of stearic acid measured in our time breaks at 53. Why should you not call this number a property of the acid?
+A drop of olive oil on water sends out molecules until the tension beside it has gone from 74 to 41 mN/m. (a) Which film pressure has a layer that is at rest beside a drop? (b) A layer without a drop is pressed up to 40 mN/m. One molecule of 1.2 nm² leaves it and goes into a drop. How much energy is won, in units of $kT$? (c) So the layer should break at once. Why can it stand for a while (@fig:lyr-problem-crumple)? Think of the drops that must begin small in Chapter 2. (d) Where in the layer would you look for the first drop? (e) Langmuir's layer of palmitic acid breaks at about 60 mN/m, and one of stearic acid measured in our time breaks at 53. Why should you not call this number a property of the acid?
 :::
 
 ::: figure fig:lyr-problem-bump {fig=p8-04-problem-bump width=0.8}

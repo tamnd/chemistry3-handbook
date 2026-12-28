@@ -25,7 +25,7 @@ Of Gorter and Grendel's paper we have read the abstract, and the story of its er
 
 @lab:lyr-slope-of-sds uses a table that a national institute put together from the best measurements up to 1971. Several laboratories stand behind it, and yet the points lie within 0.3 mN/m of one line. This is rare.
 
-The points in @fig:lyr-push-the-barrier were read by a program from the printed graphs of 1917. No second person has read them again. We expect an error of about 0.5 mN/m and 0.003 nm².
+The points in @fig:lyr-push-the-barrier were read by a program from the printed graphs of 1917. A second AI agent compared about ten of them by eye with the scan, and they agreed. No person has read them again. We expect an error of about 0.5 mN/m and 0.003 nm².
 
 ## For teachers
 
@@ -45,7 +45,7 @@ The film pressure is also called *surface pressure* and is often written $\pi$. 
 
 ## Where it goes on
 
-Chapter 5 asks how much a solid surface takes from a gas, one layer deep and again with a price for each seat. Chapter 8 starts where our straight line ends, at the kink. In Chapter 13 a layer that pulls back keeps the wall of a foam from breaking. Two layers with their tails together are the wall of a cell in B1, Chapter 11. The layer that spreads at a rim is also at work in washing (@sec:wtn-washing).
+Chapter 5 asks how much a solid surface takes from a gas, one layer deep and again with a price for each seat. Chapter 8 starts where our straight line ends, at the kink. In Chapter 12 a layer that pulls back keeps the wall of a foam from breaking. Two layers with their tails together are the wall of a cell in B1, Chapter 11. The layer that spreads at a rim is also at work in washing (@sec:wtn-washing).
 
 ## Talk about it
 

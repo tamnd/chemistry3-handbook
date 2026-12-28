@@ -76,13 +76,13 @@ Read the curve of 16 °C in @fig:lyr-push-the-barrier from the right to the left
 
 *At 0.21 nm²* the wall meets resistance. The molecules touch.
 
-*From 0.20 to 0.15 nm²* the pressure climbs along a steep line, from 6 to 49 mN/m. A quarter of the area is gone, and the push has grown by a factor of eight. A layer that behaves like this has nothing in common with a gas.
+*From 0.20 to 0.15 nm²* the pressure climbs along a steep line, from 8 to 53 mN/m. A quarter of the area is gone, and the push has grown more than six times. A layer that behaves like this has nothing in common with a gas.
 
 *At about 0.14 nm²* the line bends over. The wall moves on, and the pressure hardly grows. Something gives way.
 
 What gives way? Ask the volume. One molecule of palmitic acid fills 0.45 nm³. On 0.14 nm² it would have to be 3.2 nm high. But a stretched molecule of this acid is only a little over 2 nm long. No molecule can grow. So some of them must have left the row and climbed on top of the others. Langmuir called this point H, and he wrote that the film crumples there. We say that the layer *breaks*.
 
-The same sum gives a warning for the steep part. The area $a$ is counted with all the molecules that were put on the water. If a few have left, or have slipped past the strip, the true area is larger than the number on the axis. A layer of stearic acid that was measured in our time has 0.255 nm² where the push begins and 0.21 nm² at 25 mN/m, and it breaks at 53 mN/m [@islam2008]. Langmuir's layer of palmitic acid has 0.18 nm² at 25 mN/m. The shape of the curve is the same, and the old areas are about a tenth smaller.
+The same sum gives a warning for the steep part. The area $a$ is counted with all the molecules that were put on the water. If a few have left, or have slipped past the strip, the true area is larger than the number on the axis. A layer of stearic acid that was measured in our time has 0.255 nm² where the push begins and 0.21 nm² at 25 mN/m, and it breaks at 53 mN/m [@islam2008]. Langmuir's layer of palmitic acid has 0.18 nm² at 25 mN/m. The shape of the curve is the same, and the old areas are about 15 percent smaller.
 
 ::: pitfall pit:lyr-two-pressures (The pressure and the tension go opposite ways)
 A large film pressure means a *small* tension. When the wall pushes the layer together, $\Pi_\mathrm{f}$ grows and $\gamma$ falls, and the sum of the two is always $\gamma_0$. The layer does not break when $\Pi_\mathrm{f}$ is zero. That is where it begins.
