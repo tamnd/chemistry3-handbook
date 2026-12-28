@@ -1,7 +1,7 @@
 ---
 title: Hai monomer cùng một lúc
 source: content/M1-polymer-chemistry/09-two-monomers-at-once/index.md
-source_hash: bb70b119
+source_hash: bc93e2d3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một chất dẻo từ styrene (stiren) và methyl methacrylate (metyl metacryl
 
 Trộn hai monomer để làm gì? Vì một chất dẻo hiếm khi giỏi mọi thứ. Loại này trong suốt nhưng giòn. Loại kia dai nhưng mềm ra dưới nắng. Với hai loại đơn vị trong *một* mạch, thường ta đi được vào khoảng giữa chúng. Loại cao su làm lốp xe đầu tiên đến từ hai monomer có từ năm 1929 [@wikipediasbr2026], và chiếc chai trong suốt trên bàn của bạn cũng có một monomer thứ hai trong đó. Chúng ta sẽ thấy vì sao.
 
-Quy tắc của cả tập sách vẫn đi cùng ta. **Hãy hỏi có bao nhiêu mạch, và cái gì làm ra, cái gì kết thúc một mạch.** Trong chương này, số mạch không phải là câu đố. Trong sự lớn lên bằng gốc tự do, một mạch chỉ sống chừng một giây (Chương 7 đếm điều này), còn cả phản ứng thì kéo dài hàng giờ. Vì vậy mỗi cột của @fig:cop-opening là một tấm ảnh chụp *một khoảnh khắc* trong bình. Mạch đã xong trước khi bình kịp thay đổi.
+Quy tắc của cả tập sách vẫn đi cùng ta. **Hãy hỏi có bao nhiêu mạch, và cái gì làm ra, cái gì kết thúc một mạch.** Trong chương này, số mạch không phải là câu đố. Trong sự lớn lên bằng gốc tự do, một mạch chỉ sống một phần nhỏ của một giây (Chương 7 đếm điều này), còn cả phản ứng thì kéo dài hàng giờ. Vì vậy mỗi cột của @fig:cop-opening là một tấm ảnh chụp *một khoảnh khắc* trong bình. Mạch đã xong trước khi bình kịp thay đổi.
 
 Và một lời trước khi bắt đầu. Các monomer của chương này là những chất lỏng, chất rắn và chất khí có hại cho người, và mỗi monomer có thật được nêu một lần cùng các mối nguy hiểm của nó. Chất dẻo đã làm xong là một chất khác. Không trang nào nói cách làm ra một polymer. Chúng ta vẽ, đếm và tính.
 

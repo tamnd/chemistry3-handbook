@@ -41,8 +41,8 @@ Bạn cần khoảng 40 phút, một cái bàn và một máy tính bỏ túi.
 **Dải giấy.**
 
 1. Từ cạnh dài của tờ giấy thứ nhất, xé một dải rộng khoảng 5 cm. Dọc theo dải, kẻ một vạch dài 28 cm.
-2. Chia vạch ấy thành bảy phần, mỗi phần 4 cm. Dưới tám dấu chia, viết: 0,1, 1, 10, 100, 1000, 10⁴, 10⁵, 10⁶. Đơn vị là cm⁻¹. Mỗi phần là một hệ số mười.
-3. Trong phần thứ nhất, đánh những dấu nhỏ cách đầu phần 1,2 cm, 1,9 cm và 2,8 cm. Chúng ứng với 0,2, 0,3 và 0,5. Làm như thế trong các phần khác.
+2. Chia vạch ấy thành bảy phần, mỗi phần 4 cm. Dưới tám dấu chia, viết: 0,1; 1; 10; 100; 1000; 10⁴; 10⁵; 10⁶. Đơn vị là cm⁻¹. Mỗi phần là một hệ số mười.
+3. Trong phần thứ nhất, đánh những dấu nhỏ cách đầu phần 1,2 cm, 1,9 cm và 2,8 cm. Chúng ứng với 0,2; 0,3 và 0,5. Làm như thế trong các phần khác.
 
 ::: figure fig:wlt-lab-stick-of-energies {fig=p5-01-lab-stick-of-energies width=1}
 Dải giấy với bảy phần của nó, và một phần được phóng to với các dấu nhỏ. Một hệ số hai dài 1,2 cm, dù bạn ở đâu trên dải.
@@ -53,7 +53,7 @@ Dải giấy với bảy phần của nó, và một phần được phóng to v
 4. Xé tờ giấy thứ hai thành mười sáu mảnh: gấp đôi bốn lần, mở ra, rồi xé theo các nếp gấp. Bỏ hai mảnh vào chỗ giấy vụn. Trên mỗi mảnh còn lại, chép một dòng của @fig:wlt-lab-cards-on-the-stick.
 
 ::: figure fig:wlt-lab-cards-on-the-stick {fig=p5-01-lab-cards-on-the-stick width=1}
-Mười bốn tấm thẻ. Các năng lượng của phân tử là những năng lượng trong chương này, còn dao động kéo dãn O-H là giá trị của H₂O [@nistwatervib2026]. Ba nhiệt là $kT$: tính cho một mol ở nhiệt độ phòng và trong ngọn lửa, và tính cho một phân tử ở 10 K.
+Mười bốn tấm thẻ. Các năng lượng của phân tử là những năng lượng trong chương này, còn dao động kéo dãn O-H là giá trị của H₂O [@nistwatervib2026]. Ba thẻ nhiệt là $kT$: tính cho một mol ở nhiệt độ phòng và trong ngọn lửa, và tính cho một phân tử ở 10 K.
 :::
 
 5. Tính số sóng của mỗi thẻ và viết nó lên mặt sau. @eq:wlt-ten-thousand lo cho các micrômét, còn một nanômét là một phần nghìn micrômét. Với gigahéc, hãy chia cho 29,98. Với các thẻ khác, dùng 8066 cm⁻¹ cho mỗi electronvolt và 83,59 cm⁻¹ cho mỗi kJ/mol.

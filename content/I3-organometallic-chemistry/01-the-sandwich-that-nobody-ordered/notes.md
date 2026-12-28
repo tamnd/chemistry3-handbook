@@ -44,8 +44,8 @@ The substances of this chapter are drawings and numbers. You need none of them, 
 
 | Substance | Lines |
 | --- | --- |
-| ferrocene | burns easily (H228), harmful if swallowed (H302); some reports add damage to organs after long contact (H373) and to life in water (H410) [@pubchem2026] |
-| cobaltocene | burns easily (H228); some reports add allergy (H317, H334) and suspect it of causing cancer (H351) [@pubchem2026] |
+| ferrocene | burns easily (H228), harmful if swallowed (H302); some reports add harm to fertility or to an unborn child (H360), damage to organs after long contact (H373) and to life in water (H410) [@pubchem2026] |
+| cobaltocene | burns easily (H228); some reports add allergy (H317, H334) and suspect it of causing cancer (H351) and genetic defects (H341) [@pubchem2026; @wikipediacobaltocene2026] |
 | nickelocene | burns easily (H228), harmful if swallowed (H302), may cause an allergy of the skin (H317), may cause cancer (H350) [@pubchem2026] |
 | ruthenocene | irritates the skin (H315), the eyes (H319) and the airways (H335) [@pubchem2026] |
 | vanadocene, dibenzenechromium | we found no official lines, which does not make them harmless |

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m1-10-the-extra-radical-wins from figs/M1/m1-10-the-extra-radical-wins.py, function persistent; fig:ctl-extra -->
-<metadata id="m3-figure">{"name": "m1-10-the-extra-radical-wins", "source": "figs/M1/m1-10-the-extra-radical-wins.py", "function": "persistent", "labels": ["fig:ctl-extra"], "sha256": "5c8128ba3b1058aea3e41dfeb07ad00d3f3260ede0d63019ea5c7ccb3b454f82", "kind": "graph", "alt": "Concentrations against the time, both in steps of ten. The free caps rise from 0.000007 mol/L after one second to 0.00025 after ten hours. The dead chains rise in the same way at half the height. The awake chains fall from 0.00000005 to below 0.000000002."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-the-extra-radical-wins", "source": "figs/M1/m1-10-the-extra-radical-wins.py", "function": "persistent", "labels": ["fig:ctl-extra"], "sha256": "7a237d3148c70c50707d1046ace9c9d90e8540de1d21d159ea4e9605415ad958", "kind": "graph", "alt": "Concentrations against the time, both in steps of ten. The free caps rise from 0.000007 mol/L after one second to 0.00025 after ten hours. The dead chains rise in the same way at half the height. The awake chains fall from 0.00000005 to below 0.000000002."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -158,25 +158,21 @@
 <use xlink:href="#glyph-0-1" x="183.139" y="164.733"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="210.147" y="164.733"/>
-<use xlink:href="#glyph-0-1" x="213.844" y="164.733"/>
-<use xlink:href="#glyph-0-2" x="217.541" y="164.733"/>
+<use xlink:href="#glyph-0-0" x="210.809" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="214.507" y="164.733"/>
+<use xlink:href="#glyph-0-2" x="218.204" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="219.953" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="223.651" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="227.348" y="164.733"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="220.61" y="164.733"/>
-<use xlink:href="#glyph-0-1" x="224.308" y="164.733"/>
-<use xlink:href="#glyph-0-1" x="228.005" y="164.733"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="249.756" y="164.733"/>
-<use xlink:href="#glyph-0-1" x="253.453" y="164.733"/>
-<use xlink:href="#glyph-0-1" x="257.15" y="164.733"/>
-<use xlink:href="#glyph-0-2" x="260.848" y="164.733"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="263.917" y="164.733"/>
-<use xlink:href="#glyph-0-1" x="267.614" y="164.733"/>
-<use xlink:href="#glyph-0-1" x="271.312" y="164.733"/>
+<use xlink:href="#glyph-0-0" x="250.419" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="254.116" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="257.813" y="164.733"/>
+<use xlink:href="#glyph-0-2" x="261.51" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="263.26" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="266.957" y="164.733"/>
+<use xlink:href="#glyph-0-1" x="270.654" y="164.733"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="36.276" y="158.861"/>
