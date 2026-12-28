@@ -23,7 +23,7 @@ The wrong idea and a better one. Iron has the higher loop, and Nd₂Fe₁₄B th
 
 **Why it feels right.** Two magnets on a table do just this. And many drawings show the atoms as small bars with an N and an S.
 
-**What is wrong.** The size. As small magnets, two atoms of iron hold each other in line with the energy of 0.4 K (@ex:dom-not-by-magnetism). Iron keeps its order up to 1043 K. The order comes from the electric forces between electrons and from the rule of Pauli. The magnetic pull has its say later. Over many atoms it adds up, and then it breaks the order into blocks.
+**What is wrong.** The size. As small magnets, two atoms of iron hold each other in line with the energy of 0.4 K (@ex:dom-not-by-magnetism). Iron keeps its order up to 1043 K. The order comes from the electric forces between electrons and from the rule of Pauli (@sec:dom-push-of-charges). The magnetic pull has its say later. Over many atoms it adds up, and then it breaks the order into blocks.
 
 **A test.** If the idea were right, at which temperature would iron stop being a magnet? Could anybody on Earth own a compass?
 :::
@@ -33,7 +33,7 @@ The wrong idea and a better one. Iron has the higher loop, and Nd₂Fe₁₄B th
 
 **Why it feels right.** Most of the metal that we touch is steel.
 
-**What is wrong.** Being a metal means that electrons run free. Being a ferromagnet means that the moments of neighbours agree. The two have little to do with each other. Copper, aluminium, silver, gold, tin and zinc are good metals, and a magnet does not hold them. Of the pure elements only iron, cobalt and nickel do it in a warm room, and gadolinium in a cool one. And a ferrite is no metal at all, and still it is a magnet.
+**What is wrong.** Being a metal means that electrons run free. Being a ferromagnet means that the moments of neighbours agree (@sec:dom-agree-or-disagree). The two have little to do with each other. Copper, aluminium, silver, gold, tin and zinc are good metals, and a magnet does not hold them. Of the pure elements only iron, cobalt and nickel do it in a warm room, and gadolinium in a cool one. And a ferrite is no metal at all, and still it is a magnet.
 
 **A test.** A can for food and a can for a drink look alike. In many places a magnet picks out only one of them. What does this say about the two sheets?
 :::

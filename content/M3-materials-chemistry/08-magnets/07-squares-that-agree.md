@@ -6,7 +6,7 @@ title: Paper lab, squares that agree
 
 This is a game with the logic of a magnet and no magnet in it. Each square of a net is a small moment, and it has two directions: a cross is up, an empty square is down. A square knows only its near neighbours. Can order come from this?
 
-::: lab lab:dom-squares-that-agree (Squares that agree) {kind=paper materials="paper, pencil, eraser"}
+::: lab lab:dom-squares-that-agree (Squares that agree) {kind=activity materials="paper, pencil, eraser"}
 **Guess first.** At the start 28 of the 60 pairs of neighbours agree. After 60 tries with the cold rule there are ______ pairs. With the hot rule there are ______ pairs.
 
 You need paper, a pencil and an eraser. Draw two nets of 6 by 6 squares and copy the crosses of @fig:dom-lab-squares-that-agree into both.
@@ -29,7 +29,7 @@ The net at the start, with the numbers of its rows and columns. On the right an 
 1. *Look at the square.* It has two, three or four neighbours: above, below, left and right. Count those that are not like it.
 2. *More than half are not like it.* The square turns: a cross is rubbed out, or an empty square gets a cross.
 3. *Exactly half are not like it.* It turns if the digit of chance is 0, 1, 2, 3 or 4.
-4. *Less than half are not like it.* In the **cold game** it stays. In the **hot game** it turns all the same if the digit is 0 to 6.
+4. *Less than half are not like it.* In the *cold game* it stays. In the *hot game* it turns all the same if the digit is 0 to 6.
 5. Play all 60 tries in the first net with the cold rule. Then play them in the second net with the hot rule.
 6. Count the pairs of neighbours that agree in each net: 30 pairs side by side and 30 pairs one above the other.
 

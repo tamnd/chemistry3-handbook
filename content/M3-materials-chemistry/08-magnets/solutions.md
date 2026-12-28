@@ -208,23 +208,23 @@ The ball has the volume $\frac{4}{3}\pi R^3$, and the wall is a circle with the 
 *Numbers:* 109 nm and 6.4 nm. *Curve:* $R^3$ against $R^2$, they cross at 109 nm. *Particles:* in iron.
 :::
 
-::: solution exr:dom-one-block-only
+:::: solution exr:dom-one-block-only
 *Symbols.* The wall saves $\frac12\cdot\frac{\mu_0M_\mathrm{s}^2}{6}\cdot\frac43\pi R^3 = \frac{\pi}{9}\mu_0M_\mathrm{s}^2R^3$. It costs $\gamma\pi R^2$. It pays when $\mu_0M_\mathrm{s}^2R/9 > \gamma$, and that is $R > 9\gamma/(\mu_0M_\mathrm{s}^2)$.
 
 *Numbers.* $\mu_0M_\mathrm{s}^2$ is $1.61^2/\mu_0 = \qty{2.06e6}{J/m^3}$ for Nd₂Fe₁₄B, so $R = 9 \times 0.025/2.06\times10^6 = 109$ nm. For iron it is $\qty{3.68e6}{J/m^3}$ and 6.4 nm.
 
 *Curve.* The saving goes with $R^3$ and the cost with $R^2$. @fig:dom-answer-one-block-only has both. For small balls the square is always above the cube.
 
+::: figure fig:dom-answer-one-block-only {fig=m3-08-answer-one-block-only width=1}
+What a wall saves and what it costs in a ball of Nd₂Fe₁₄B, against the radius of the ball. Computed.
+:::
+
 *Particles.* In iron the wall would be six times as wide as the radius of the ball. So "a thin wall through the middle" is no picture for iron, and 6.4 nm is only a sign that the ball is one block. Better computations find a larger ball. For Nd₂Fe₁₄B the wall is thin beside the ball, and the picture holds.
 
 *What you see.* A ball with one block has no wall that could move. To turn it, all of its moments must go over the dear direction together, and this takes a strong field.
 
 *Compare.* No. A grain of 3 µm has a radius of 1500 nm, about fourteen times the limit. A new grain has several blocks. A strong field makes one block of it, and then a wall must be started anew before it can turn back. This is where the borders help.
-:::
-
-::: figure fig:dom-answer-one-block-only {fig=m3-08-answer-one-block-only width=1}
-What a wall saves and what it costs in a ball of Nd₂Fe₁₄B, against the radius of the ball. Computed.
-:::
+::::
 
 ::: hint exr:dom-half-the-neodymium
 The volume of the magnet goes with one over its energy product, and at the same density the mass does, too. For the second plan use @eq:dom-gap with half the volume on the left.
