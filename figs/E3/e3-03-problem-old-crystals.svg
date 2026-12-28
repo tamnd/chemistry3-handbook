@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure e3-03-problem-old-crystals from figs/E3/e3-03-endings.py, function old; no label -->
-<metadata id="m3-figure">{"name": "e3-03-problem-old-crystals", "source": "figs/E3/e3-03-endings.py", "function": "old", "labels": [], "sha256": "e49bd6d8504aee878cc9d4ebc0fa5d25d0850868def419e5d5b4d22ded30bf32", "kind": "graph", "alt": "A path of temperature against time. It begins with a solid bar at 20 degrees, goes up to 35 degrees and waits, falls to 27 degrees, goes up to 31.5 degrees and falls slowly to 18 degrees. Dotted lines mark the melting points of form IV, 27.5 degrees, form V, 33.8 degrees, and form VI, 36.3 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-problem-old-crystals", "source": "figs/E3/e3-03-endings.py", "function": "old", "labels": [], "sha256": "555df3b0a5403d774a64f48b80b8d9cd4e34d9478a68cd8e7056db92adf2d854", "kind": "graph", "alt": "A path of temperature against time. It begins with a solid bar at 20 degrees, goes up to 35 degrees and waits, falls to 27 degrees, goes up to 31.5 degrees and falls slowly to 18 degrees. Dotted lines mark the melting points of form IV, 27.5 degrees, form V, 33.8 degrees, and form VI, 36.3 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

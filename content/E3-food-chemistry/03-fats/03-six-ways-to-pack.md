@@ -30,7 +30,7 @@ Chemists call this *polymorphism*, "many shapes". Fats have three kinds, with Gr
 - **β′**, beta prime. The chains stand closer and have stopped turning, and they lean.
 - **β**, beta. The closest packing. All chains lean the same way.
 
-::: figure fig:snp-six-ways {fig=e3-03-six-ways-to-pack width=1 interactive=turn-the-stack}
+::: figure fig:snp-six-ways {fig=e3-03-six-ways-to-pack width=1 interactive=turn-the-fat-stack}
 The six forms of cocoa butter with the melting points of Wille and Lutton [@wikipediacocoabutter2026]. The molecules are drawn as an idea. What differs between V and VI is too fine for such a drawing.
 :::
 
@@ -44,9 +44,9 @@ Not all chemists count six. In 1928 there were three forms, in 1951 four, in 196
 
 ## What a better packing is worth {#sec:snp-worth}
 
-Look at real numbers. A group in Belgium melted cocoa butter and cooled it in two ways. One part went straight to 0 °C. The other part rested for 40 hours at 26 °C before it went to 0 °C. Later both stood at 5 °C for an hour, and then the group measured how much heat it takes to melt them [@declerck2021].
+Look at real numbers. A group in Belgium melted cocoa butter and cooled it in two ways. Both parts went from 65 °C to 0 °C. One of them was then warmed to 26 °C, rested there for 40 hours and went back to 0 °C. Later both stood at 5 °C for an hour, and then the group measured how much heat it takes to melt them [@declerck2021].
 
-| | cooled at once | with 40 hours at 26 °C |
+| | no rest | with 40 hours at 26 °C |
 | ------------------- | -----: | ------: |
 | kind of crystal | α, a little β′ | β |
 | heat to melt 1 g, in J | 96.1 | 147.6 |

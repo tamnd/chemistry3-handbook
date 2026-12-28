@@ -1,0 +1,50 @@
+# E3, chapter 3, section 2. A model for an ideal solution: one hard fat that melts at 40 degrees Celsius with 120 kJ/mol (both invented) in a liquid oil.
+# x = exp(-120000/8.314 (1/T - 1/313.15)) is the share of the hard fat that the liquid can hold, and solid = (h - x)/(1 - x) with h the share of the hard fat in all.
+# Shares by number and by mass are taken as equal. The still picture is e3-03-hard-fat-in-oil in figs/E3/e3-03-melting.py.
+# The borders of the sentences, 10 and 35 percent, are chosen by us. They are no measured borders of softness.
+inputs:
+  - key: temp
+    label: {en: "Temperature, °C", vi: "Nhiệt độ, °C"}
+    min: 0
+    max: 50
+    step: 1
+    start: 5
+  - key: hard
+    label: {en: "Hard fat in the mixture, percent", vi: "Phần chất béo cứng trong hỗn hợp, phần trăm"}
+    min: 5
+    max: 90
+    step: 5
+    start: 30
+readout:
+  - key: solid
+    label: {en: "Solid now, percent of the whole", vi: "Phần đang rắn, phần trăm của cả khối"}
+    digits: 1
+  - key: last
+    label: {en: "The last crystal is gone at", vi: "Tinh thể cuối cùng tan hết ở"}
+    unit: "°C"
+    digits: 1
+say:
+  dense:
+    en: "Many crystals touch each other. The net is close, and the oil sits in small holes."
+    vi: "Nhiều tinh thể chạm vào nhau. Mạng lưới dày, và dầu nằm trong những lỗ nhỏ."
+  net:
+    en: "The crystals still form a net, but there is more oil than solid. It gives way when you push."
+    vi: "Các tinh thể vẫn tạo thành mạng lưới, nhưng dầu nhiều hơn chất rắn. Khối này nhường chỗ khi bạn đẩy."
+  few:
+    en: "A few crystals swim in the oil. They do not hold each other any more."
+    vi: "Vài tinh thể nổi trong dầu. Chúng không còn giữ nhau nữa."
+  clear:
+    en: "No crystal is left. The oil has dissolved the hard fat, and it did so below 40 °C."
+    vi: "Không còn tinh thể nào. Dầu đã hòa tan chất béo cứng, và việc đó xong trước khi tới 40 °C."
+# From a second program (Python).
+checks:
+  - in: {temp: 5, hard: 30}
+    out: {solid: 29.78737006, last: 32.0282898, say: net}
+  - in: {temp: 20, hard: 30}
+    out: {solid: 26.84816672, last: 32.0282898, say: net}
+  - in: {temp: 30, hard: 30}
+    out: {solid: 10.41469651, last: 32.0282898, say: net}
+  - in: {temp: 35, hard: 60}
+    out: {solid: 24.04486408, last: 36.56742915, say: net}
+  - in: {temp: 40, hard: 60}
+    out: {solid: 0, last: 36.56742915, say: clear}

@@ -1,5 +1,8 @@
 """E3, Chapter 3: the home lab, five figures for problems and answers, and the summary."""
 
+import csv
+from pathlib import Path
+
 from _e3_03 import (BAR, BAR_LIGHT, BENT, DULL, FAT, FAT_LIGHT, FULL, GREY, HOT, INK, STRAIGHT, TRANS, WATER, Plot, card, figure, fork, head, np, page, rect, tint, words)
 
 OCHRE, VIOLET = "#B45309", "#7C3AED"
@@ -46,6 +49,30 @@ def lab(c):
         words(c, x, 2.95, "?", color="white")
         words(c, x, 4.95, name)
     words(c, 11.22, 0.95, "shine, snap, melting", color=GREY)
+
+
+@figure("e3-03-data-two-histories", size=(FULL, 2.9), kind="graph",
+        alt="Four pairs of bars, the heat in joules that melts one gram of cocoa butter. With no rest, held at 0, 5, 15 and 25 degrees: 89, 96, 102 and 55. Rested for 40 hours at 26 degrees: 140, 148, 134 and 130. "
+            "Below the bars stand the crystals: alpha, then beta prime, then beta for the first, and beta each time for the second.")
+def histories(c):
+    page(c, FULL, 2.9)
+    with open(Path(__file__).resolve().parents[2] / "data/E3/cocoa-butter-cooling/extract/cooling.csv", newline="") as f:
+        rows = list(csv.DictReader(f))
+    p = Plot(c, (1.4, 1.75, 13.0, 6.1), (0, 4), (0, 165))
+    p.axes((), (0, 50, 100, 150), "", "heat to melt (J/g)")
+    short = {"alpha": "α", "alpha + (beta2 prime)": "α, β′", "(alpha) + beta2 prime": "β′, α", "beta1 prime + beta2": "β′, β", "beta2": "β"}
+    for j, (kind, ink) in enumerate((("not tempered", VIOLET), ("tempered", OCHRE))):
+        for k, r in enumerate(r for r in rows if r["treatment"] == kind):
+            y, s, x = float(r["heat_J_per_g"]), float(r["heat_sd"]), k + 0.14 + 0.37 * j
+            rect(c, p.u(x), p.v(0), p.u(x + 0.34), p.v(y), tint(ink, 0.55), ink, 1.0)
+            c.segment((p.u(x + 0.17), p.v(y - s)), (p.u(x + 0.17), p.v(y + s)), color=INK, width=1.0)
+            for e in (y - s, y + s):
+                c.segment((p.u(x + 0.13), p.v(e)), (p.u(x + 0.21), p.v(e)), color=INK, width=1.0)
+            words(c, p.u(x + 0.17), 1.3, short[r["forms"]], color=ink)
+            if j == 0:
+                words(c, p.u(k + 0.5), 0.55, f"{r['hold_C']} °C")
+    words(c, 5.6, 6.85, "no rest", color=VIOLET)
+    words(c, 10.2, 6.85, "rested for 40 hours at 26 °C", color=OCHRE)
 
 
 @figure("e3-03-problem-two-fats", size=(FULL, 2.7), kind="graph",

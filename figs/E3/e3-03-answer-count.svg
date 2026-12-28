@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.77pt" height="165.96pt" viewBox="0 0 365.77 165.96">
 <!-- figure e3-03-answer-count from figs/E3/e3-03-endings.py, function answer; no label -->
-<metadata id="m3-figure">{"name": "e3-03-answer-count", "source": "figs/E3/e3-03-endings.py", "function": "answer", "labels": [], "sha256": "e49bd6d8504aee878cc9d4ebc0fa5d25d0850868def419e5d5b4d22ded30bf32", "kind": "drawing", "alt": "Three rows with six fats each. Each fat is written with three letters. The middle letter is P in the first row, S in the second and O in the third. The outer pairs in the six columns are P P, S S, O O, P S, P O and S O."}</metadata>
+<metadata id="m3-figure">{"name": "e3-03-answer-count", "source": "figs/E3/e3-03-endings.py", "function": "answer", "labels": [], "sha256": "555df3b0a5403d774a64f48b80b8d9cd4e34d9478a68cd8e7056db92adf2d854", "kind": "drawing", "alt": "Three rows with six fats each. Each fat is written with three letters. The middle letter is P in the first row, S in the second and O in the third. The outer pairs in the six columns are P P, S S, O O, P S, P O and S O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

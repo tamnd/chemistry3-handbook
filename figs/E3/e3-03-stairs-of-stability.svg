@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.39pt" height="198.07pt" viewBox="0 0 370.39 198.07">
-<!-- figure e3-03-stairs-of-stability from figs/E3/e3-03-packing.py, function stairs; no label -->
-<metadata id="m3-figure">{"name": "e3-03-stairs-of-stability", "source": "figs/E3/e3-03-packing.py", "function": "stairs", "labels": [], "sha256": "eb72b04d0f127608822e3172ddb63cd8f3a65838e8d9da409516fd7fc4b033de", "kind": "energy-profile", "alt": "An energy line from left to right. The melt stands highest. A low hill leads to form alpha, a higher hill to beta prime, and the highest hill to beta, which lies lowest. A dashed line shows the direct way from the melt to beta over one high hill."}</metadata>
+<!-- figure e3-03-stairs-of-stability from figs/E3/e3-03-packing.py, function stairs; fig:snp-stairs -->
+<metadata id="m3-figure">{"name": "e3-03-stairs-of-stability", "source": "figs/E3/e3-03-packing.py", "function": "stairs", "labels": ["fig:snp-stairs"], "sha256": "75dc61702bbd322f918ac8fe3995e2cb288dc937411c54166ad47db7e34eafc2", "kind": "energy-profile", "alt": "An energy line from left to right. The melt stands highest. A low hill leads to form alpha, a higher hill to beta prime, and the highest hill to beta, which lies lowest. A dashed line shows the direct way from the melt to beta over one high hill."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

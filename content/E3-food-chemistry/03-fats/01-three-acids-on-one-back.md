@@ -59,7 +59,7 @@ For three acids $N = 9 \times 4/2 = 18$. For five acids $N = 25 \times 6/2 = 75$
 
 *Check.* Two acids must give the six of @fig:snp-places, and $4 \times 3/2 = 6$.
 
-*What it means.* The number grows almost as the cube of $n$. A fat with a handful of acids is a mixture of dozens of substances. We counted a molecule and its mirror image as one. If you count them as two, the number is $n^3$, so 27 and 125.
+*What it means.* The number grows almost as the cube of $n$. A fat with a handful of acids is a mixture of dozens of substances. We counted a molecule and its mirror image as one. They are not the same thing: a fat with two different acids outside is chiral [@wikipediatriglyceride2026]. If you count them as two, the number is $n^3$, so 27 and 125.
 :::
 
 Butter is the extreme case. More than 400 fatty acids have been found in milk fat, most of them in tiny amounts, and more than 200 triglycerides [@zampouni2026]. It melts over a range from about −40 °C to 40 °C. Cocoa butter is the other extreme. Three acids make up 95 percent of it, and three molecules make up most of the fat: POP, POS and SOS, where P stands for palmitic acid [@wikipediacocoabutter2026; @stobbs2025]. A plant in the tropics makes a fat that is nearly pure, and this is why it melts so sharply.
