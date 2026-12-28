@@ -29,7 +29,7 @@ A moving electron has a wavelength, $\lambda = h/p$. A voltage makes it fast, an
 ::: derivation (The wavelength behind a voltage) {lean="none: a step with a law of physics, and nothing to prove in chemistry"}
 An electron that has run through the voltage $U$ has gained the energy $eU$. For a slow electron this energy is $p^2/2m_\mathrm{e}$, so $p = \sqrt{2m_\mathrm{e}eU}$.
 
-Electrons in a microscope are not slow. At 200 000 volts they run at 70 percent of the speed of light, and there the simple rule for the energy fails. The theory of relativity has the right one: the momentum obeys $p^2c^2 = (eU)^2 + 2eU\,m_\mathrm{e}c^2$. Divide by $c^2$ and take out the old term:
+Electrons in a microscope are not slow. At 200,000 volts they run at 70 percent of the speed of light, and there the simple rule for the energy fails. The theory of relativity has the right one: the momentum obeys $p^2c^2 = (eU)^2 + 2eU\,m_\mathrm{e}c^2$. Divide by $c^2$ and take out the old term:
 
 $$p^2 = 2m_\mathrm{e}eU\left(1 + \frac{eU}{2m_\mathrm{e}c^2}\right).$$
 
@@ -42,7 +42,7 @@ $$\lambda = \frac{h}{\sqrt{2m_\mathrm{e}eU\left(1 + \dfrac{eU}{2m_\mathrm{e}c^2}
 
 With the constants put in, and the voltage in volts, the formula is short enough for a pocket:
 
-$$\lambda = \frac{\qty{1226.4}{pm}}{\sqrt{U\,(1 + U/1\,022\,000)}}$$ {#eq:lok-pocket}
+$$\lambda = \frac{\qty{1226.4}{pm}}{\sqrt{U\,(1 + U/1{,}022{,}000)}}$$ {#eq:lok-pocket}
 
 ::: figure fig:lok-wave {fig=m3-03-wave-of-an-electron width=1}
 The wavelength of an electron against the voltage, computed. The broken line leaves out the bracket. Up to some ten thousand volts nobody sees a difference. Both axes go in factors of ten.
@@ -51,9 +51,9 @@ The wavelength of an electron against the voltage, computed. The broken line lea
 ::: example ex:lok-electron-wave (Two machines)
 *What is the wavelength of the electrons at 15 kV, as in many pictures by scan, and at 200 kV, as in pictures through a thin piece?*
 
-*Work it out.* For 15 000 V: $1226.4/\sqrt{15\,000} = \qty{10.01}{pm}$. The bracket is $1 + 15/1022 = 1.0147$, and its root is 1.0073. So $\lambda = \qty{9.94}{pm}$.
+*Work it out.* For 15,000 V: $1226.4/\sqrt{15{,}000} = \qty{10.01}{pm}$. The bracket is $1 + 15/1022 = 1.0147$, and its root is 1.0073. So $\lambda = \qty{9.94}{pm}$.
 
-For 200 000 V: $1226.4/\sqrt{200\,000} = \qty{2.742}{pm}$. The bracket is 1.1957, its root 1.0935, and $\lambda = \qty{2.51}{pm}$.
+For 200,000 V: $1226.4/\sqrt{200{,}000} = \qty{2.742}{pm}$. The bracket is 1.1957, its root 1.0935, and $\lambda = \qty{2.51}{pm}$.
 
 *Look back.* An aluminium ion and its oxygen neighbour are about 190 pm apart. The wave of the second machine is 75 times shorter. If the rule for the smallest distance were all, we could look *into* an atom with it.
 :::

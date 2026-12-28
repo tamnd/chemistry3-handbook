@@ -74,7 +74,7 @@ It also works the other way. A small notch at the edge of a bag of crisps tells 
 ## Something does not fit {#sec:tou-riddle}
 
 Go on with the rule. A real crack in glass is as sharp as glass can be: at its end there is one bond, and the next one is broken. So take the distance of two atoms for the radius, 0.25 nm. For a crack of 20 mm the factor is
-$$ 1 + 2\sqrt{\frac{\qty{10}{mm}}{\qty{0.25}{nm}}} = 12\,650 . $$
+$$ 1 + 2\sqrt{\frac{\qty{10}{mm}}{\qty{0.25}{nm}}} = 12{,}650 . $$
 
 A window with a long crack often stays in its frame for weeks. Its own weight and the wind pull with a stress of, say, 1 MPa. At the end of the crack this makes 12,650 MPa. No glass bears that much. The window should have fallen on the first day.
 

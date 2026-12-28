@@ -56,6 +56,6 @@ For @chk:lok-sort. Five questions and four empty columns.
 2. Is there iron in the grey specks?
 3. Are the grains larger at the edge of the plate than in the middle?
 4. How much water does this clay give off before it is fired?
-5. Will the plate hold 20 000 volts?
+5. Will the plate hold 20,000 volts?
 6. One of the five has no instrument among the four. What do you do with it?
 :::

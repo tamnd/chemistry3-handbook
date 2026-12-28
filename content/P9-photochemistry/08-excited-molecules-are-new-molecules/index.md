@@ -6,7 +6,7 @@ title: Excited Molecules Are New Molecules
 One molecule and its three moments. In the dark it holds its proton. After a flash it lets the proton go within a tenth of a nanosecond. Some nanoseconds later it is dark again, and the proton comes back.
 :::
 
-The yellow of many marker pens is a dye called pyranine [@hurley2021]. It is an acid, and a weak one. In a glass of water of pH 5 some 99 of its 100 molecules hold on to their proton. They would hold it for hours, for years, for as long as the glass stands.
+The yellow of many marker pens is a dye called pyranine [@hurley2021]. It is an acid, and a weak one. In water of pH 5 some 99 of 100 molecules hold on to their proton. They would hold it for hours, for years, for as long as the glass stands.
 
 Now a photon comes, and one of these molecules takes it. Before a tenth of a nanosecond is over, the proton is gone and sits on the water next to it [@sulzner2025]. Nobody has added a base. Nobody has warmed the glass. The molecule gave away the thing that it held so well, as if it were a strong acid from a bottle with a warning on it.
 
@@ -42,7 +42,7 @@ The answers are: one part in eleven, 9 %. It is 0.75. The half with +0.80 V.
 
 ## Predict
 
-Pyranine has p$K_\mathrm{a}$ = 7.2 in the dark. For the excited molecule the books give 0.4. The acid form and the base form glow in different colours. You have a dilute solution in water of pH 5 and send light into it.
+Pyranine has p$K_\mathrm{a}$ = 7.2 in the dark. For the excited molecule the books give 0.4. The acid form and the base form glow in different colours. In a laboratory stands a dilute solution in water of pH 5, and light falls into it.
 
 Which form takes the photons? And which form shines: the acid, its base, or both?
 

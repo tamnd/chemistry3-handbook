@@ -79,7 +79,7 @@ def three(c):
         say(c, x + 3.85, 0.65, ce(metal), size="footnotesize")
 
 
-STEPS = (("a neighbour", "leaves or", "comes"), ("two come in:", "oxidative", "addition"), ("two go out:", "reductive", "elimination"), ("into a bond:", "insertion", "or back"), ("from metal", "to metal", ""), ("a ring", "of four", ""))
+STEPS = (("a neighbour", "leaves or", "comes"), ("two in:", "oxidative", "addition"), ("two out:", "reductive", "elimination"), ("into a bond:", "insertion", "or back"), ("from metal", "to metal", ""), ("a ring", "of four", ""))
 WHEELS = (("hydrogen", "Chapter 10", (1, 1, 1, 1, 0, 0)), ("carbon monoxide", "Chapter 11", (1, 1, 1, 1, 0, 0)), ("chains", "Chapter 12", (1, 0, 0, 1, 0, 0)), ("coupling", "Chapter 13", (1, 1, 1, 0, 1, 0)), ("exchange", "Chapter 13", (1, 0, 0, 0, 0, 1)))
 
 

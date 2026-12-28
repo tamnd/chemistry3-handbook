@@ -51,7 +51,7 @@ def rivals(c):
 
     def need(b):
         return b / 2 / MU0 / 1e3
-    for p, w in zip(range(-1, 5), ("0.1", "1", "10", "100", "1000", r"10\,000")):
+    for p, w in zip(range(-1, 5), ("0.1", "1", "10", "100", "1000", "10,000")):
         c.segment(at(0, 10**p), at(2.5, 10**p), color="light", width=0.7, layer=BACK)
         words(c, x0 - 0.1, at(0, 10**p)[1], w, pos="left", gap=1.5)
     for b in (0, 0.5, 1, 1.5, 2, 2.5):

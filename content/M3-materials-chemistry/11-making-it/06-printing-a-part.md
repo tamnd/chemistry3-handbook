@@ -23,7 +23,7 @@ A patent of 1971 already describes a machine that builds with drops of liquid me
 
 *The layers.* $50/0.05 = 1000$.
 
-*The thread.* Its cut has the area $0.1 \times 0.05 = \qty{0.005}{mm^2}$. The volume is $\qty{10000}{mm^3}$. So the length is $10\,000/0.005 = \qty{2e6}{mm}$, or 2 km.
+*The thread.* Its cut has the area $0.1 \times 0.05 = \qty{0.005}{mm^2}$. The volume is $\qty{10000}{mm^3}$. So the length is $10{,}000/0.005 = \qty{2e6}{mm}$, or 2 km.
 
 *Look back.* Now you see why printing is slow, and why nobody prints a million bottle tops. And you see something more important. Two kilometres of thread have two kilometres of seams, and 1000 layers have 999 faces between them. A flaw needs only one bad spot in all this.
 :::

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.27pt" viewBox="0 0 378.1 234.27">
 <!-- figure m3-12-energy-of-a-long-way from figs/M3/m3-12-energy-of-a-long-way.py, function long_way; fig:ply-long-way -->
-<metadata id="m3-figure">{"name": "m3-12-energy-of-a-long-way", "source": "figs/M3/m3-12-energy-of-a-long-way.py", "function": "long_way", "labels": ["fig:ply-long-way"], "sha256": "dd8e33a21d49d22fc6db6afe988c8203b3e9e32415edbd769bee9dca61651434", "kind": "graph", "alt": "Seven rows on an axis of the fracture toughness with powers of ten, in megapascal times root metre. Mineral of a shell 0.25. Window glass 0.75. Bone with the crack along the threads up to 2.5. Common alumina 3.5. Shell 3.7 to 7. Alumina built like a shell from 6 to 22. Bone with the crack across the threads up to 25."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-energy-of-a-long-way", "source": "figs/M3/m3-12-energy-of-a-long-way.py", "function": "long_way", "labels": ["fig:ply-long-way"], "sha256": "4cbf1f54f08d77ae32ea841e2acbfd6956a786b85856b92f95220e8994b1a913", "kind": "graph", "alt": "Seven rows on an axis of the fracture toughness with powers of ten, in megapascal times root metre. Mineral of a shell 0.25. Window glass 0.75. Bone with the crack along the threads up to 2.5. Common alumina 3.5. Shell 3.7 to 7. Alumina built like a shell from 6 to 22. Bone with the crack across the threads up to 25."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

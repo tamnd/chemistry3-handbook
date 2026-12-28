@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Nấm men có pyruvate và các khay đầy, mỗi thứ hai. Nó có thể đặt ngay các electron lên pyruvate. Nhưng nó làm một việc khác trước: nó thả một nguyên tử carbon đi.
+Nấm men có pyruvate và các khay đầy, mỗi loại hai cái. Nó có thể đặt ngay các electron lên pyruvate. Nhưng nó làm một việc khác trước: nó thả một nguyên tử carbon đi.
 
 ## Trước hết khí rời đi {#sec:fer-gas-leaves}
 
@@ -38,7 +38,7 @@ Hydride đi từ NADH đến carbon của ethanal, cùng với cặp electron c�
 
 Bạn đã biết động tác này từ các chương trước. Đó là bước 6 của đường phân, đọc từ phải sang trái. Ở đó, một aldehyde *mất* hydride và khay được làm đầy. Ở đây, một aldehyde *nhận* hydride. Hai khay mà bước 6 đã làm đầy nay lại rỗng. Và bước cuối chỉ dùng để làm việc ấy. *Nó không làm ra ATP.*
 
-Trong khí có những nguyên tử carbon nào của đường? Bạn đi theo chúng được (@fig:fer-which-carbon). Trong đường phân, chuỗi sáu bị cắt ở giữa, giữa C3 và C4. Hai nguyên tử ở chỗ cắt trở thành hai đầu mang điện tích, $\ce{COO-}$, của hai ion pyruvate. Và chính đầu này rời đi.
+Trong khí có những nguyên tử carbon nào của đường? Bạn đi theo chúng được (@fig:fer-which-carbon). Trong đường phân, chuỗi sáu carbon bị cắt ở giữa, giữa C3 và C4. Hai nguyên tử ở chỗ cắt trở thành hai đầu mang điện tích, $\ce{COO-}$, của hai ion pyruvate. Và chính đầu này rời đi.
 
 ::: figure fig:fer-which-carbon {fig=b2-06-which-carbon-is-gas width=1}
 C3 và C4 của glucose đi vào các bọt khí. Bốn nguyên tử carbon kia ở lại trong hai phân tử ethanol. Các số là số của glucose.

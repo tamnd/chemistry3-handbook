@@ -1,0 +1,15 @@
+key: zaks2013
+type: article
+authors: [Julia Zaks, Kapil Amarnath, Emily J. Sylak-Glassman, Graham R. Fleming]
+title: "Models and measurements of energy-dependent quenching"
+journal: "Photosynthesis Research"
+volume: 116
+year: 2013
+pages: "389-409"
+doi: 10.1007/s11120-013-9857-7
+url: https://doi.org/10.1007/s11120-013-9857-7
+accessed: 2026-12-28
+open: true
+note: "Read in part in the archive Europe PMC: the definition of the quenching without chemistry, and the lifetimes. Licence CC BY."
+uses:
+  P9/14: "How the glow of a leaf measures the valve for heat."

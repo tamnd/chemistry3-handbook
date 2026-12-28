@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.1pt" height="219.67pt" viewBox="0 0 375.1 219.67">
 <!-- figure i3-14-common-and-rare-metals from figs/I3/i3-14-open.py, function crust; fig:cbl-abundance -->
-<metadata id="m3-figure">{"name": "i3-14-common-and-rare-metals", "source": "figs/I3/i3-14-open.py", "function": "crust", "labels": ["fig:cbl-abundance"], "sha256": "1ca99650a504f0f51563f264f0f028fc43812b84ee332f8750a6d2b1129107a2", "kind": "graph", "alt": "Metals in the order of their groups, with the mass in one kilogram of the crust on a scale of powers of ten. Iron has 56 grams, manganese one gram, cobalt 25 milligrams, molybdenum and tungsten one milligram, and ruthenium, rhodium, rhenium, osmium, iridium and platinum about a microgram."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-common-and-rare-metals", "source": "figs/I3/i3-14-open.py", "function": "crust", "labels": ["fig:cbl-abundance"], "sha256": "e1a57dc87fda6a0dfa706466926910ac590b27b8cdce93d9e356d2fb959e62f1", "kind": "graph", "alt": "Metals in the order of their groups, with the mass in one kilogram of the crust on a scale of powers of ten. Iron has 56 grams, manganese one gram, cobalt 25 milligrams, molybdenum and tungsten one milligram, and ruthenium, rhodium, rhenium, osmium, iridium and platinum about a microgram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

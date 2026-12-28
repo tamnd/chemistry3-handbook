@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure m3-12-check-who-is-the-matrix from figs/M3/m3-12-check-who-is-the-matrix.py, function cuts; fig:ply-check-matrix -->
-<metadata id="m3-figure">{"name": "m3-12-check-who-is-the-matrix", "source": "figs/M3/m3-12-check-who-is-the-matrix.py", "function": "cuts", "labels": ["fig:ply-check-matrix"], "sha256": "de23b3ffd5744c7dd5b4ce36e5ae93fe190c9b18b39c6986b1f3dff25059b51e", "kind": "drawing", "alt": "Three square cuts with two shades. Cut 1: separate dark grains with corners in a pale ground. Cut 2: separate pale round threads in a dark ground. Cut 3: pale and dark bands that wind through the whole picture, and both reach from edge to edge."}</metadata>
+<metadata id="m3-figure">{"name": "m3-12-check-who-is-the-matrix", "source": "figs/M3/m3-12-check-who-is-the-matrix.py", "function": "cuts", "labels": ["fig:ply-check-matrix"], "sha256": "86f776061906de9ca817b04a74e0e75c44eb1aee12ba392c2fd098e9672bbf79", "kind": "drawing", "alt": "Three square cuts with two shades. Cut 1: separate dark grains with corners in a pale ground. Cut 2: separate pale round threads in a dark ground. Cut 3: pale and dark bands that wind through the whole picture, and both reach from edge to edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

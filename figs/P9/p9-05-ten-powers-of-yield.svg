@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.1pt" height="194.67pt" viewBox="0 0 371.1 194.67">
 <!-- figure p9-05-ten-powers-of-yield from figs/P9/p9-05-lost-light.py, function powers; fig:qyd-ten-powers -->
-<metadata id="m3-figure">{"name": "p9-05-ten-powers-of-yield", "source": "figs/P9/p9-05-lost-light.py", "function": "powers", "labels": ["fig:qyd-ten-powers"], "sha256": "e021b1279bb94beebbe8301820021a201f8448ae1bca89810257a9dbb3fd33bf", "kind": "graph", "alt": "An axis from a hundred thousandth to a million. From below: a brown droplet bleaches 0.000096, acetyl from acetone at 327.5 nm 0.05, the glow of quinine 0.546, the glow of fluorescein 0.90, halves of hydrogen peroxide 1.11, iron 1.39, methyl from acetone 1.42, hydrogen with chlorine a million."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-ten-powers-of-yield", "source": "figs/P9/p9-05-lost-light.py", "function": "powers", "labels": ["fig:qyd-ten-powers"], "sha256": "b2e700fdd6f58520b3c92786a9dd8771d9a4a52d72b7584624a4d7fb3c97cb9f", "kind": "graph", "alt": "An axis from a hundred thousandth to a million. From below: a brown droplet bleaches 0.000096, acetyl from acetone at 327.5 nm 0.05, the glow of quinine 0.546, the glow of fluorescein 0.90, halves of hydrogen peroxide 1.11, iron 1.39, methyl from acetone 1.42, hydrogen with chlorine a million."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

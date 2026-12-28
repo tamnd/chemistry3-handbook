@@ -43,7 +43,7 @@ title: Answers
 ## The problems
 
 ::: solution exr:tou-lamp
-*(a)* The force is 49 N, the area 0.196 mm². The stress is 250 MPa, the strain $250/200\,000 = 0.125$ percent, the stretch 1.9 mm.
+*(a)* The force is 49 N, the area 0.196 mm². The stress is 250 MPa, the strain $250/200{,}000 = 0.125$ percent, the stretch 1.9 mm.
 
 *(b)* The stress stays, for it only asks for force and area. The strain becomes 0.37 percent and the stretch 5.5 mm. And one should look first whether this aluminium bears 250 MPa. The second bar of the class would have begun to flow at 223.
 
@@ -121,7 +121,7 @@ title: Answers
 ::: solution exr:tou-warm-rail
 *(a)* It wants $30\times12\times10^{-6} = 0.036$ percent, and it gets none.
 
-*(b)* The rail is held shorter than it would like to be, so it is a pressure: $200\,000\times0.00036 = \qty{72}{MPa}$. On 75 cm² that is 540 kN, the weight of 55 tonnes.
+*(b)* The rail is held shorter than it would like to be, so it is a pressure: $200{,}000\times0.00036 = \qty{72}{MPa}$. On 75 cm² that is 540 kN, the weight of 55 tonnes.
 
 *(c)* Now it is a pull of 72 MPa. $K = 72\sqrt{\pi\times0.005} = \qty{9.0}{MPa.m^{1/2}}$, less than a fifth of 50. The crack stays. But each train adds its own load, again and again, and Chapter 13 tells what that does.
 
@@ -159,9 +159,9 @@ Compare each length that you find with the size of an atom. A crack shorter than
 ::: solution exr:tou-strength-without-a-crack
 *(a)* 8.6 GPa for 1 µm and 46 GPa for 0.1 µm.
 
-*(b)* $a = (0.75/14\,000)^2/\pi = \qty{0.9}{nm}$, about four atoms. That is hardly a crack any more. At this length the picture of a smooth body with a slit stops to make sense.
+*(b)* $a = (0.75/14{,}000)^2/\pi = \qty{0.9}{nm}$, about four atoms. That is hardly a crack any more. At this length the picture of a smooth body with a slit stops to make sense.
 
-*(c)* At $(8600/14\,000)^{1/0.73} = \qty{0.51}{µm}$. The 46 GPa for a thinner thread are not to be believed. It is more than three times what perfect fibres bear.
+*(c)* At $(8600/14{,}000)^{1/0.73} = \qty{0.51}{µm}$. The 46 GPa for a thinner thread are not to be believed. It is more than three times what perfect fibres bear.
 
 *(d)* A line on such axes knows no end, but the thing does. Here the bonds themselves are the end: when there is no crack longer than a few atoms, a thinner thread cannot get any better.
 :::

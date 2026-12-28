@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure p9-02-opening-a-clock-with-powers from figs/P9/p9-02-times.py, function clock; fig:jab-opening -->
-<metadata id="m3-figure">{"name": "p9-02-opening-a-clock-with-powers", "source": "figs/P9/p9-02-times.py", "function": "clock", "labels": ["fig:jab-opening"], "sha256": "93d31c633bbf378f30e7af986f859e1d248b9ba3f54e4c57c851aa5ea083d93c", "kind": "drawing", "alt": "A clock face with fifteen marks, each one ten times later than the one before. The top is one femtosecond, and once round it is one second. Clockwise stand: the photon is taken at 1 femtosecond, the molecule falls to its lowest excited state before 10 picoseconds, the green protein glows at 2.6 nanoseconds, a complex of ruthenium glows at 650 nanoseconds, you blink after some tenths of a second."}</metadata>
+<metadata id="m3-figure">{"name": "p9-02-opening-a-clock-with-powers", "source": "figs/P9/p9-02-times.py", "function": "clock", "labels": ["fig:jab-opening"], "sha256": "88535dee187a8b1a88ade8a27b53b4da1ed2498e88ab9dede2d271afbed18fd2", "kind": "drawing", "alt": "A clock face with fifteen marks, each one ten times later than the one before. The top is one femtosecond, and once round it is one second. Clockwise stand: the photon is taken at 1 femtosecond, the molecule falls to its lowest excited state before 10 picoseconds, the green protein glows at 2.6 nanoseconds, a complex of ruthenium glows at 650 nanoseconds, you blink after some tenths of a second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

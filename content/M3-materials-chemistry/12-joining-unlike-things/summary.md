@@ -12,7 +12,7 @@ The chapter on one page.
 
 - *A composite* is a body of two or more solids that stay apart and are joined at their faces (@def:ply-composite). One partner carries, the other one holds.
 - *Shares are shares of the volume.* A bone has 70 percent of its mass as mineral, and 40 percent of its room (@ex:ply-share).
-- *Two limits.* Side by side both partners stretch alike, and the stiff one decides (@eq:ply-along). In a row they feel the same stress, and the soft one decides (@eq:ply-across). Each measured value lies near one of them or between them, and its place tells how the partners lie.
+- *Two limits.* Side by side both partners stretch alike, and the stiff one decides @eq:ply-along. In a row they feel the same stress, and the soft one decides @eq:ply-across. Each measured value lies near one of them or between them, and its place tells how the partners lie.
 - *Direction.* A layer of threads loses half of its modulus when the pull turns by 9 degrees (@fig:ply-turn). Sheets that cross give a stack that is good in all directions of its plane, and never through its thickness.
 - *Warmth.* Joined partners that want to grow differently press and pull each other (@ex:ply-warm-pair).
 - *The face* brings the load into a thread through its side. The thread needs the critical length (@def:ply-critical-length, @eq:ply-critical).

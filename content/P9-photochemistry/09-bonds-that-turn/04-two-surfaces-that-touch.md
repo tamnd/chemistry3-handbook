@@ -37,7 +37,7 @@ For @chk:ret-touch. Three cuts through pairs of surfaces.
 
 ## Through the funnel {#sec:ret-funnel}
 
-Let the ball roll. On the upper surface all slopes near the point lead to it, as the walls of a funnel lead to its hole. The molecule needs no luck to find it. Through the hole it comes out on the lower surface, and there everything falls away on all sides.
+Let the ball roll. In an upright pair of cones like ours, all slopes of the upper surface near the point lead to it, as the walls of a funnel lead to its hole. The molecule need not hit the point itself. Close beside it the gap is small, and it falls there too. It comes out on the lower surface, and there everything falls away on all sides. (Real cones can lean to one side. Then some of the slopes lead past the point.)
 
 ::: figure fig:ret-ball {fig=p9-09-ball-through-the-funnel width=1}
 A molecule on its way, from left to right, in four pictures: light, slope, funnel, and two valleys. A sketch. The shares are those of the eye, 65 and 35 of a hundred.

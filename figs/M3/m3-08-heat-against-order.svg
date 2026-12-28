@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-08-heat-against-order from figs/M3/m3-08-atoms.py, function heat; fig:dom-heat-against-order -->
-<metadata id="m3-figure">{"name": "m3-08-heat-against-order", "source": "figs/M3/m3-08-atoms.py", "function": "heat", "labels": ["fig:dom-heat-against-order"], "sha256": "3f240fd0257e74da6bf02ebef0b7a2304d9a2a6b737adf0fb8f1581d516b771f", "kind": "graph", "alt": "A curve of the share of order against the temperature as a share of the Curie temperature. It starts at one, stays high, is 0.9 at 0.61 and one half at 0.91, and falls to zero at one. Two measured points, for iron and nickel at room temperature, lie a little below the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-heat-against-order", "source": "figs/M3/m3-08-atoms.py", "function": "heat", "labels": ["fig:dom-heat-against-order"], "sha256": "47f44137840e180a32dc35c682811250bac10c075b0e61d8fb75048bd97d7104", "kind": "graph", "alt": "A curve of the share of order against the temperature as a share of the Curie temperature. It starts at one, stays high, is 0.9 at 0.61 and one half at 0.91, and falls to zero at one. Two measured points, for iron and nickel at room temperature, lie a little below the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

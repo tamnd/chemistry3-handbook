@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="196.14pt" viewBox="0 0 370.05 196.14">
 <!-- figure m3-08-how-a-speaker-moves from figs/M3/m3-08-atoms.py, function how; fig:dom-how-a-speaker-moves -->
-<metadata id="m3-figure">{"name": "m3-08-how-a-speaker-moves", "source": "figs/M3/m3-08-atoms.py", "function": "how", "labels": ["fig:dom-how-a-speaker-moves"], "sha256": "3f240fd0257e74da6bf02ebef0b7a2304d9a2a6b737adf0fb8f1581d516b771f", "kind": "apparatus", "alt": "A small speaker, cut in the middle. A magnet stands between two pieces of iron. The field goes from the magnet through the iron, across a narrow gap and back through the iron cup. A coil hangs in the gap on a membrane, and an arrow shows that it moves up and down."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-how-a-speaker-moves", "source": "figs/M3/m3-08-atoms.py", "function": "how", "labels": ["fig:dom-how-a-speaker-moves"], "sha256": "47f44137840e180a32dc35c682811250bac10c075b0e61d8fb75048bd97d7104", "kind": "apparatus", "alt": "A small speaker, cut in the middle. A magnet stands between two pieces of iron. The field goes from the magnet through the iron, across a narrow gap and back through the iron cup. A coil hangs in the gap on a membrane, and an arrow shows that it moves up and down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

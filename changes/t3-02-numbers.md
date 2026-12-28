@@ -1,0 +1,2 @@
+- Changed: Two equations of Chapter 2 of T3 write their numbers and words so that each language can print them its own way.
+- Fixed: The axis of two maps in Chapter 2 of T3 prints 10,000 without a space after the comma.

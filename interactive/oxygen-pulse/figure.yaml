@@ -17,19 +17,19 @@ inputs:
     start: 3
 readout:
   - key: nad
-    label: {en: "NAD, loaded", vi: "NAD, đã nạp"}
+    label: {en: "NAD, loaded", vi: "NAD, phần đã đầy"}
     unit: "%"
     digits: 0
   - key: q
-    label: {en: "Q, loaded", vi: "Q, đã nạp"}
+    label: {en: "Q, loaded", vi: "Q, phần đã đầy"}
     unit: "%"
     digits: 0
   - key: cyt
-    label: {en: "Cytochrome <i>c</i>, loaded", vi: "Cytochrome <i>c</i>, đã nạp"}
+    label: {en: "Cytochrome <i>c</i>, loaded", vi: "Cytochrome <i>c</i>, phần đã đầy"}
     unit: "%"
     digits: 0
   - key: haem
-    label: {en: "Last haem, loaded", vi: "Haem cuối, đã nạp"}
+    label: {en: "Last haem, loaded", vi: "Haem cuối cùng, phần đã đầy"}
     unit: "%"
     digits: 0
   - key: left
@@ -38,16 +38,16 @@ readout:
 say:
   still:
     en: "No oxygen has done anything yet. All four carriers are loaded, and nothing moves."
-    vi: "Oxygen chưa làm gì cả. Cả bốn chất mang đều đã nạp, và không có gì chuyển động."
+    vi: "Oxygen chưa làm gì cả. Cả bốn chất mang đều đầy, và không có gì chuyển động."
   runs:
     en: "Electrons run to oxygen. The last haem is the emptiest, for it stands next to oxygen."
-    vi: "Electron chạy đến oxygen. Haem cuối rỗng nhất, vì nó đứng ngay cạnh oxygen."
+    vi: "Electron chạy đến oxygen. Haem cuối cùng rỗng nhất, vì nó đứng ngay cạnh oxygen."
   fills:
     en: "The oxygen is used up. Food goes on giving electrons, and the row fills again."
-    vi: "Oxygen đã hết. Thức ăn vẫn trao electron, và cả hàng được nạp lại."
+    vi: "Oxygen đã hết. Nhiên liệu vẫn trao electron, và cả hàng đầy trở lại."
   full:
     en: "The row is loaded again and waits."
-    vi: "Cả hàng đã được nạp lại và đang chờ."
+    vi: "Cả hàng đã đầy trở lại và đang chờ."
 # Computed a second time in Python with small straight steps of 0.001 and 0.0005 and the difference between the two.
 checks:
   - in: {gas: 4, time: 3}

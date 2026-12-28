@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i3-14-check-ask-the-four from figs/I3/i3-14-open.py, function ask; fig:cbl-check-four -->
-<metadata id="m3-figure">{"name": "i3-14-check-ask-the-four", "source": "figs/I3/i3-14-open.py", "function": "ask", "labels": ["fig:cbl-check-four"], "sha256": "1ca99650a504f0f51563f264f0f028fc43812b84ee332f8750a6d2b1129107a2", "kind": "story", "alt": "A made-up abstract on a rhodium complex with a methyl group, two carbon monoxide and two phosphines, with the four questions beside it: how many electrons, where is an empty place, which step can come next, what was measured."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-check-ask-the-four", "source": "figs/I3/i3-14-open.py", "function": "ask", "labels": ["fig:cbl-check-four"], "sha256": "e1a57dc87fda6a0dfa706466926910ac590b27b8cdce93d9e356d2fb959e62f1", "kind": "story", "alt": "A made-up abstract on a rhodium complex with a methyl group, two carbon monoxide and two phosphines, with the four questions beside it: how many electrons, where is an empty place, which step can come next, what was measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

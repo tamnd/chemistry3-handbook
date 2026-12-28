@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.35pt" height="183.67pt" viewBox="0 0 361.35 183.67">
 <!-- figure p9-05-three-fractions from figs/P9/p9-05-fraction.py, function fractions; fig:qyd-three-fractions -->
-<metadata id="m3-figure">{"name": "p9-05-three-fractions", "source": "figs/P9/p9-05-fraction.py", "function": "fractions", "labels": ["fig:qyd-three-fractions"], "sha256": "890faf453faf93e02648fd0ec2e4d49221faa403ffa6746ef3b1abc7f1b3c9cc", "kind": "particles", "alt": "A violet stream of 2.0 mmol of photons comes from the left. In the flask 1.37 mmol are taken and 0.63 mmol pass. Of the stream that was taken 0.40 mmol lead to product and 0.97 mmol to heat. Beside it stand three numbers: 0.29 for the photons that were taken, 0.20 for those that were sent, 0.13 for the energy."}</metadata>
+<metadata id="m3-figure">{"name": "p9-05-three-fractions", "source": "figs/P9/p9-05-fraction.py", "function": "fractions", "labels": ["fig:qyd-three-fractions"], "sha256": "30206998c194b42ad03726b7b756d129eb0421e3dc9ad0d1f7efb0f7807fc1da", "kind": "particles", "alt": "A violet stream of 2.0 mmol of photons comes from the left. In the flask 1.37 mmol are taken and 0.63 mmol pass. Of the stream that was taken 0.40 mmol lead to product and 0.97 mmol to heat. Beside it stand three numbers: 0.29 for the photons that were taken, 0.20 for those that were sent, 0.13 for the energy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

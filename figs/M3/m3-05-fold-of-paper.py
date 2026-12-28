@@ -4,7 +4,7 @@ from _propmap import FULL, LOAD, MARK, figure, note, page, paper, say
 
 
 @figure("m3-05-fold-of-paper", size=(FULL, 3.2), kind="graph",
-        alt="The factor by which a strip gets stiffer against the height of its waves, both with powers of ten. The line has the slope 2. A wave of 1 millimetre gives 100 times, 3 millimetres 900 times, 10 millimetres 10 000 times. Beside each point a small wave of its height.")
+        alt="The factor by which a strip gets stiffer against the height of its waves, both with powers of ten. The line has the slope 2. A wave of 1 millimetre gives 100 times, 3 millimetres 900 times, 10 millimetres 10,000 times. Beside each point a small wave of its height.")
 def fold(c):
     page(c, FULL, 3.2)
     at = paper(c, (1.9, 1.3, 12.4, 7.0), (0.5, 20), (20, 50000), "height of the wave in mm", "times as stiff as the flat strip")

@@ -13,3 +13,4 @@ open: true
 note: "Research Paper RP669. Read as a whole."
 uses:
   M3/10: "The conductivity of a steel with 0.83 percent of carbon and of 18-8 stainless steel at 100 degrees Celsius."
+  M3/99: "Solids and heat, Table G."

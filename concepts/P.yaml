@@ -2604,13 +2604,13 @@
   term:
     en: Stern-Volmer law
     vi: định luật Stern-Volmer
-  home: P9/06-putting-out-the-light
+  home: P9/06-putting-out-the-light/02-a-straight-line
   prerequisites: [quenching, excited-state-lifetime]
 - id: static-quenching
   term:
     en: static quenching
     vi: sự dập tắt tĩnh
-  home: P9/06-putting-out-the-light
+  home: P9/06-putting-out-the-light/04-a-collision-or-a-pair
   prerequisites: [stern-volmer-law, equilibrium-constant]
 - id: excimer
   term:
@@ -2618,7 +2618,7 @@
     vi: excime
   forms:
     en: [excimers, exciplex, exciplexes]
-  home: P9/06-putting-out-the-light
+  home: P9/06-putting-out-the-light/05-partners-of-their-own-kind
   prerequisites: [fluorescence, quenching]
 - id: forster-transfer
   term:
@@ -2744,7 +2744,7 @@
     vi: ảnh ẩn
   forms:
     en: [latent images]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/01-four-atoms-of-silver
   prerequisites: [photochemical-reaction, band-gap]
 - id: photoresist
   term:
@@ -2752,7 +2752,7 @@
     vi: chất cản quang
   forms:
     en: [photoresists]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/02-lines-thinner-than-a-virus
   prerequisites: [photochemical-reaction, polymer]
 - id: photoredox-catalyst
   term:
@@ -2760,7 +2760,7 @@
     vi: xúc tác quang oxi hoá khử
   forms:
     en: [photoredox catalysts]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/04-a-catalyst-that-runs-on-light
   prerequisites: [excited-state-redox, catalyst]
 - id: solar-fuel
   term:
@@ -2768,7 +2768,7 @@
     vi: nhiên liệu mặt trời
   forms:
     en: [solar fuels]
-  home: P9/13-light-as-a-tool
+  home: P9/13-light-as-a-tool/06-fuel-from-water
   prerequisites: [photochemical-reaction, band-gap]
 - id: quantum-requirement
   term:
@@ -2776,8 +2776,14 @@
     vi: số photon cần cho một biến cố
   forms:
     en: [quantum requirements]
-  home: P9/14-the-green-machine
+  home: P9/14-the-green-machine/02-eight-or-nine-and-a-half
   prerequisites: [quantum-yield, photosystem]
+- id: non-photochemical-quenching
+  term:
+    en: non-photochemical quenching
+    vi: sự dập tắt phi quang hoá
+  home: P9/14-the-green-machine/04-too-much-of-a-good-thing
+  prerequisites: [quenching, photosystem]
 # P10 Nuclear and Radiochemistry
 - id: ionizing-radiation
   term:
@@ -2853,7 +2859,7 @@
     vi: hằng số phân rã
   forms:
     en: [decay constants]
-  home: P10/03-a-clock-with-no-winding
+  home: P10/03-a-clock-with-no-winding/02-a-law-for-many
   prerequisites: [radioactive-decay, rate-constant, half-life]
 - id: radioactivity-activity
   term:
@@ -2861,7 +2867,7 @@
     vi: độ phóng xạ
   forms:
     en: [activities of samples]
-  home: P10/03-a-clock-with-no-winding
+  home: P10/03-a-clock-with-no-winding/03-grams-becquerels-atoms
   prerequisites: [decay-constant]
 - id: branching-ratio
   term:
@@ -2869,7 +2875,7 @@
     vi: tỉ số phân nhánh
   forms:
     en: [branching ratios]
-  home: P10/03-a-clock-with-no-winding
+  home: P10/03-a-clock-with-no-winding/04-two-ways-out
   prerequisites: [decay-constant]
 - id: decay-chain
   term:
@@ -2877,7 +2883,7 @@
     vi: chuỗi phân rã
   forms:
     en: [decay chains]
-  home: P10/03-a-clock-with-no-winding
+  home: P10/03-a-clock-with-no-winding/06-daughters-that-keep-step
   prerequisites: [decay-constant, consecutive-reactions]
 - id: secular-equilibrium
   term:
@@ -2885,7 +2891,7 @@
     vi: cân bằng phóng xạ lâu dài
   forms:
     en: [secular equilibria]
-  home: P10/03-a-clock-with-no-winding
+  home: P10/03-a-clock-with-no-winding/06-daughters-that-keep-step
   prerequisites: [decay-chain, radioactivity-activity]
 - id: counting-statistics
   term:
