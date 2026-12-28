@@ -42,7 +42,7 @@ Bạn làm gì với một mẫu không có mẫu trắng? Vỏ một quả cam,
 
 ## Chương này dẫn đến đâu
 
-Máy quang phổ của Chương 4 có giới hạn nhờ bài thực hành của chương này. Trong Chương 12 bạn tìm ra mẫu trắng lấy sắt của nó từ đâu, và trong Chương 13 một bảng so sánh các máy, trong đó giới hạn là một trong nhiều cột. Cách lấy giới hạn từ độ phân tán của một đường chuẩn thuộc về A1 (@eq:cal-limit). Những lượng vết quan trọng cho sức khoẻ là chủ đề của E2 và E3, còn chứng cứ trước toà là chuyện của A10.
+Máy đo phổ của Chương 4 có giới hạn nhờ bài thực hành của chương này. Trong Chương 12 bạn tìm ra mẫu trắng lấy sắt của nó từ đâu, và trong Chương 13 một bảng so sánh các máy, trong đó giới hạn là một trong nhiều cột. Cách lấy giới hạn từ độ phân tán của một đường chuẩn thuộc về A1 (@eq:cal-limit). Những lượng vết quan trọng cho sức khoẻ là chủ đề của E2 và E3, còn chứng cứ trước toà là chuyện của A10.
 
 ## Hãy trò chuyện
 

@@ -83,7 +83,7 @@ Bạn có thấy cây cầu không? Chương 10 có $f(r) = \mathrm{e}^{-u(r)/(k
 
 ## Đường cong không phải của cặp {#sec:rdf-mean-force}
 
-Bây giờ đi ngược lại. Trong chất khí loãng, bạn lấy lôgarit của $g(r)$ là có năng lượng của cặp, $u(r) = -kT\ln g(r)$. Sao không làm thế với chất lỏng?
+Bây giờ đi ngược lại. Trong chất khí loãng, bạn lấy logarit của $g(r)$ là có năng lượng của cặp, $u(r) = -kT\ln g(r)$. Sao không làm thế với chất lỏng?
 
 Bạn cứ việc làm. Nhưng cái thu được là một thứ khác, và nó có tên riêng.
 

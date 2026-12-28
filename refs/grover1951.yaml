@@ -1,0 +1,14 @@
+key: grover1951
+type: report
+authors: [H. J. Grover, S. M. Bishop, L. R. Jackson]
+last_names: [Grover, Bishop, Jackson]
+title: "Fatigue strengths of aircraft materials: axial-load fatigue tests on unnotched sheet specimens of 24S-T3 and 75S-T6 aluminum alloys and of SAE 4130 steel"
+publisher: "National Advisory Committee for Aeronautics"
+number: "NACA TN 2324"
+year: 1951
+url: "https://ntrs.nasa.gov/citations/19930083007"
+accessed: 2026-12-28
+open: true
+note: "The table of the static tests was read: a sheet of steel 4130 has 117 000 psi along the direction of rolling and 120 000 psi across it."
+uses:
+  M3/01: "The strength of one sheet of steel 4130 in two directions."

@@ -1,0 +1,16 @@
+key: petrovich2025
+type: article
+authors: [Marco Petrovich, Eric Numkam Fokoua, Yong Chen, Hesham Sakr, Abubakar Isa Adamu, Rosdi Hassan, Dong Wu, Ron Fatobene Ando, Athanasios Papadimopoulos, Seyed Reza Sandoghchi, Gregory Jasion, Francesco Poletti]
+title: "Broadband optical fibre with an attenuation lower than 0.1 decibel per kilometre"
+journal: Nature Photonics
+volume: 19
+number: 11
+year: 2025
+pages: 1203-1208
+doi: 10.1038/s41566-025-01747-5
+url: https://doi.org/10.1038/s41566-025-01747-5
+accessed: 2026-12-28
+open: true
+note: "CC BY 4.0. A fibre with a hollow core loses 0.091 dB/km at 1550 nm. The best fibres with a solid core had 0.154 dB/km in 1985 and have about 0.14 today."
+uses:
+  M3/09: "The loss of the best fibres with a solid and with a hollow core."

@@ -26,6 +26,6 @@ def views(c):
     m = root(lambda t: fast(t) * BAR / t ** 2 - SMALL, 300, 340)
     hoop(c, at(m, fast(m)))
     words(c, 9.7, 5.5, ["P: wall at 300 K,", "two crossings"], pos="right", gap=0)
-    words(c, 9.7, 4.2, ["Q: wall at 308 K,", "it just touches"], pos="right", gap=0)
+    words(c, 9.7, 4.2, ["Q: wall at 307.8 K,", "it just touches"], pos="right", gap=0)
     words(c, 9.7, 2.9, ["R: wall at 315 K,", "no crossing"], pos="right", gap=0)
     says(c, 13.2, 0.35, "computed, the invented cube of 10 cm")

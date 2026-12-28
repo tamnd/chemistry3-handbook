@@ -1,0 +1,51 @@
+# T6, chapter 13. Light enters a layer of 10 mm from the left. The substance has 1000 L/(mol cm), so that a concentration of c mmol/L lets the part
+# 10^(-c d / 10) through a depth of d mm. The still picture is figs/T6/t6-13-depth-slide.py.
+inputs:
+  - key: amount
+    label: {en: "Concentration, mmol/L", vi: "Nồng độ, mmol/L"}
+    min: 0.5
+    max: 20
+    step: 0.5
+    start: 3
+readout:
+  - key: half
+    label: {en: "Half of the light is gone after", vi: "Một nửa ánh sáng đã bị hấp thụ sau"}
+    unit: "mm"
+    digits: 2
+  - key: depth
+    label: {en: "Nine tenths are gone after", vi: "Chín phần mười đã bị hấp thụ sau"}
+    unit: "mm"
+    digits: 2
+  - key: share
+    label: {en: "Light that the layer of 10 mm absorbs", vi: "Phần ánh sáng mà lớp dày 10 mm hấp thụ"}
+    unit: "%"
+    digits: 1
+say:
+  through:
+    en: "Some of the light goes through the whole layer and is lost behind it. The reaction takes place everywhere."
+    vi: "Một phần ánh sáng đi xuyên qua cả lớp và mất đi phía sau. Phản ứng xảy ra ở mọi nơi."
+  deep:
+    en: "Nearly all the light is caught, and a good part of the layer still gets some of it."
+    vi: "Gần như toàn bộ ánh sáng được giữ lại, và một phần lớn của lớp vẫn còn được chiếu sáng."
+  skin:
+    en: "The light is used up in the front. The back of the layer is dark, and the substance there waits."
+    vi: "Ánh sáng đã hết ngay ở phần trước. Phía sau tối, và chất ở đó phải chờ."
+  thin:
+    en: "The reaction takes place in a skin at the window. More substance makes the skin thinner, and it gives nothing more."
+    vi: "Phản ứng chỉ xảy ra trong một lớp mỏng sát cửa sổ. Thêm chất chỉ làm lớp ấy mỏng đi, chứ không tạo thêm sản phẩm."
+# A second calculation: natural logarithms, half of the light first, and nine tenths as a multiple of it.
+checks:
+  - in: {amount: 0.5}
+    out: {depth: 20, half: 6.02059991328, share: 68.37722339832, say: through}
+  - in: {amount: 1}
+    out: {depth: 10, half: 3.01029995664, share: 90, say: deep}
+  - in: {amount: 2}
+    out: {depth: 5, half: 1.50514997832, share: 99, say: deep}
+  - in: {amount: 3}
+    out: {depth: 3.333333333333, half: 1.00343331888, share: 99.9, say: skin}
+  - in: {amount: 5}
+    out: {depth: 2, half: 0.602059991328, share: 99.999, say: skin}
+  - in: {amount: 10}
+    out: {depth: 1, half: 0.301029995664, share: 99.99999999, say: thin}
+  - in: {amount: 20}
+    out: {depth: 0.5, half: 0.150514997832, share: 100, say: thin}

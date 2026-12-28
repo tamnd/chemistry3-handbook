@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure i3-07-cis-first from figs/I3/i3-07-hydrogen.py, function six_ways; fig:oxa-six-ways -->
-<metadata id="m3-figure">{"name": "i3-07-cis-first", "source": "figs/I3/i3-07-hydrogen.py", "function": "six_ways", "labels": ["fig:oxa-six-ways"], "sha256": "ffe2ed14a5d09bd70610a3493dac61db670bf397c8964048cb52e2ff5c911c80", "kind": "structure", "alt": "Six octahedra with two hydrogen, two phosphorus, one carbon monoxide and one iodide. In the first two the hydrogen atoms are opposite. The third, marked with a hook, has them side by side and the phosphorus atoms opposite. In the last three hydrogen atoms and phosphorus atoms are both side by side."}</metadata>
+<metadata id="m3-figure">{"name": "i3-07-cis-first", "source": "figs/I3/i3-07-hydrogen.py", "function": "six_ways", "labels": ["fig:oxa-six-ways"], "sha256": "fb500bb19d758f139357342832037b8efcc58faa5c2d94d5f06dc03fae7712d2", "kind": "structure", "alt": "Six octahedra with two hydrogen, two phosphorus, one carbon monoxide and one iodide. In the first two the hydrogen atoms are opposite. The third, marked with a hook, has them side by side and the phosphorus atoms opposite. In the last three hydrogen atoms and phosphorus atoms are both side by side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

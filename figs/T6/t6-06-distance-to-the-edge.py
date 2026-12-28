@@ -22,5 +22,5 @@ def views(c):
         mark(c, *at(v, low(v)))
         words(c, at(v, 0)[0] - 0.14, at(0, low(v))[1] + 0.24, f"{r}", pos="left")
     words(c, at(0.409, 0)[0], at(0, 0.6)[1], "no state", colour="mutedtext")
-    words(c, 9.7, 5.0, ["Equal steps to", "the right, and", "larger and larger", "steps upwards."], pos="right", gap=0)
+    words(c, 9.7, 5.0, ["The last step to", "the right is the", "smallest, and it", "brings the most."], pos="right", gap=0)
     says(c, 13.2, 0.35, "computed, one step is 9.4 K for the mixture of the chapter")

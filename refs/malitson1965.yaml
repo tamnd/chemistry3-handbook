@@ -1,0 +1,16 @@
+key: malitson1965
+type: article
+authors: [I. H. Malitson]
+title: "Interspecimen Comparison of the Refractive Index of Fused Silica"
+journal: Journal of the Optical Society of America
+volume: 55
+number: 10
+year: 1965
+pages: 1205-1208
+doi: 10.1364/JOSA.55.001205
+url: https://doi.org/10.1364/JOSA.55.001205
+accessed: 2026-12-28
+open: false
+note: "Not opened. Only its citation and its six constants were read, in the file main/SiO2/nk/Malitson.yml of polyanskiy2024. Fused silica at 20 °C, 0.21 to 3.71 µm."
+uses:
+  M3/09: "The six constants of the index of fused silica, for the prism and the lab with a table."

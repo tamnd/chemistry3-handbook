@@ -1,0 +1,1 @@
+- Changed: I3 Chapter 13 says beside the door heights and the factor 640 that they are quoted from older papers, and names Mizoroki and Migita beside Heck and Stille.

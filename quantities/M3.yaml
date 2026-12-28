@@ -209,6 +209,76 @@
   dim: L
   unit: m
   home: M3/06-conductors-and-gaps
+- symbol: \kappa
+  name: electric conductivity of a solid
+  dim: M^-1 L^-3 T^3 I^2
+  unit: S/m
+  home: M3
+- symbol: N_\mathrm{D}
+  name: donors for each volume
+  dim: L^-3
+  unit: 1/m^3
+  home: M3/06-conductors-and-gaps
+- symbol: N_\mathrm{A}
+  name: acceptors for each volume
+  dim: L^-3
+  unit: 1/m^3
+  home: M3/06-conductors-and-gaps
+- symbol: N
+  name: foreign atoms for each volume
+  dim: L^-3
+  unit: 1/m^3
+  home: M3/06-conductors-and-gaps
+- symbol: n_\mathrm{i}
+  name: carriers for each volume in a pure crystal
+  dim: L^-3
+  unit: 1/m^3
+  home: M3/06-conductors-and-gaps
+- symbol: \mu_\mathrm{e}
+  name: mobility of the electrons in a solid
+  dim: M^-1 T^2 I
+  unit: m^2/(V s)
+  home: M3/06-conductors-and-gaps
+- symbol: I
+  name: electric current through a junction
+  dim: I
+  unit: A
+  home: M3/06-conductors-and-gaps
+- symbol: A
+  name: factor in front of the current of a junction
+  dim: I
+  unit: A
+  home: M3/06-conductors-and-gaps
+- symbol: x
+  name: share of one element among the seats of a mixed crystal
+  dim: 1
+  unit: 1
+  home: M3/06-conductors-and-gaps
+- symbol: b
+  name: bend of the gap of a mixed crystal
+  dim: M L^2 T^-2
+  unit: J
+  home: M3/06-conductors-and-gaps
+- symbol: E_\mathrm{A}
+  name: band gap of the first crystal of a mixture
+  dim: M L^2 T^-2
+  unit: J
+  home: M3/06-conductors-and-gaps
+- symbol: E_\mathrm{B}
+  name: band gap of the second crystal of a mixture
+  dim: M L^2 T^-2
+  unit: J
+  home: M3/06-conductors-and-gaps
+- symbol: \eta
+  name: external quantum efficiency
+  dim: 1
+  unit: 1
+  home: M3/06-conductors-and-gaps
+- symbol: \theta
+  name: angle to the upright of a face
+  dim: 1
+  unit: rad
+  home: M3/06-conductors-and-gaps
 - symbol: \varepsilon_\mathrm{r}
   name: relative permittivity
   dim: 1
@@ -280,6 +350,31 @@
   unit: 1
   home: M3/09-light-in-solids
   chapters: [M3/10-heat]
+- symbol: R_\square
+  name: resistance of a square of film
+  dim: M L^2 T^-3 I^-2
+  unit: ohm
+  home: M3/09-light-in-solids
+- symbol: \lambda_\mathrm{m}
+  name: wavelength at which a clear conductor turns into a mirror
+  dim: L
+  unit: m
+  home: M3/09-light-in-solids
+- symbol: h_\mathrm{r}
+  name: heat carried by radiation for each area and kelvin
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: M3/09-light-in-solids
+- symbol: U_\mathrm{w}
+  name: loss of heat of a window for each area and kelvin
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: M3/09-light-in-solids
+- symbol: \bar T
+  name: mean temperature of two faces
+  dim: Θ
+  unit: K
+  home: M3/09-light-in-solids
 - symbol: \lambda_\mathrm{th}
   name: thermal conductivity
   dim: M L T^-3 Θ^-1

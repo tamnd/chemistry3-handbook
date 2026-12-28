@@ -141,13 +141,13 @@ Bên trong một cái lò nóng đầy ánh sáng. Mỗi màu của ánh sáng �
 :::
 
 ::: exercise exr:stp-find-the-bend {level=2 kind=data}
-**Đây có phải là một phép thử không?** Hãy làm ngược phép tính ở @ex:stp-carbon-dioxide. Nhiệt dung ở 273,15 K là 4,324 $R$, với độ không chắc chắn 0,15 %. Giả sử bạn biết hai dao động kéo dãn mà không biết dao động uốn.
+**Đây có phải là một phép thử không?** Hãy làm ngược phép tính ở @ex:stp-carbon-dioxide. Nhiệt dung ở 273,15 K là 4,324 $R$, với độ không đảm bảo 0,15 %. Giả sử bạn biết hai dao động kéo dãn mà không biết dao động uốn.
 
 *(a)* Một dao động uốn phải nhận bao nhiêu nhiệt?
 
 *(b)* Dao động uốn ở 660 cm⁻¹ cho $C_p = 4{,}340\,R$, còn ở 680 cm⁻¹ thì cho $4{,}300\,R$. Tìm dao động uốn khớp với số đo.
 
-*(c)* Độ không chắc chắn của kết quả là bao nhiêu cm⁻¹? Ánh sáng nói là 667.
+*(c)* Độ không đảm bảo của kết quả là bao nhiêu cm⁻¹? Ánh sáng nói là 667.
 
 *(d)* Bạn vừa dùng nhiệt để *tìm* dao động uốn. Bạn có dùng cũng lượng nhiệt ấy để *thử* phép đếm được không? Những con số nào khác của bài báo làm được việc đó?
 :::

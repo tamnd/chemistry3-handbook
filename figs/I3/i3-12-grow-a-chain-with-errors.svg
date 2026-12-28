@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.47pt" viewBox="0 0 378.1 176.47">
 <!-- figure i3-12-grow-a-chain-with-errors from figs/I3/i3-12-errors.py, function grow; fig:zng-grow -->
-<metadata id="m3-figure">{"name": "i3-12-grow-a-chain-with-errors", "source": "figs/I3/i3-12-errors.py", "function": "grow", "labels": ["fig:zng-grow"], "sha256": "c78160fbabfae225bda85fcfab6f331f1964107458b6cd4a3743cce9bec1ffef", "kind": "drawing", "alt": "Two chains of 24 units with an error at units 6 and 19. Above, where the rings decide, two single strokes point down. Below, where the last unit decides, units 6 to 18 point down and from 19 on they point up again."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-grow-a-chain-with-errors", "source": "figs/I3/i3-12-errors.py", "function": "grow", "labels": ["fig:zng-grow"], "sha256": "6cb1449e713da7367a7c445e04c0aa1dd0d4521cefd4b045719be1d739f0c8d2", "kind": "drawing", "alt": "Two chains of 24 units with an error at units 6 and 19. Above, where the rings decide, two single strokes point down. Below, where the last unit decides, units 6 to 18 point down and from 19 on they point up again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

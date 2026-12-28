@@ -78,7 +78,7 @@ reviewed_by: ""
 *(d)* $2{,}479\,\ln4 = 3{,}4$ kJ/mol.
 :::
 
-## Tự mình làm
+## Hai ý cùng một lúc
 
 ::: solution exr:nei-open-row
 *(a)* Ô đầu tiên có 2 màu. Mỗi cặp trong $N-1$ cặp là bằng nhau, với thừa số $\mathrm{e}^{K}$, hoặc là chỗ đứt, với $\mathrm{e}^{-K}$. Các cặp không ràng buộc nhau, nên tổng là tích của $N-1$ dấu ngoặc giống nhau: $2(\mathrm{e}^{K}+\mathrm{e}^{-K})^{N-1}$.
@@ -157,7 +157,7 @@ reviewed_by: ""
 
 *(c)* "Không phải 1/2" là chắc. Qua cả bảng, hiệu ấy nhỏ đi 8 lần, còn một căn bậc hai cần 20 lần. Không lỗi nhỏ nào của một phương trình gây ra được điều đó. Các chữ số của 0,350 thì phụ thuộc vào dạng của phương trình.
 
-*(d)* Ví dụ: đo cả hai khối lượng riêng ở mười nhiệt độ trong khoảng một phần mười độ dưới đỉnh, tìm đỉnh từ chính các điểm ấy, và khớp số mũ mà không đặt sẵn con số nào. Nếu ra 0,40 với độ không chắc chắn 0,01 thì 0,325 sai với chất lưu này.
+*(d)* Ví dụ: đo cả hai khối lượng riêng ở mười nhiệt độ trong khoảng một phần mười độ dưới đỉnh, tìm đỉnh từ chính các điểm ấy, và khớp số mũ mà không đặt sẵn con số nào. Nếu ra 0,40 với độ không đảm bảo 0,01 thì 0,325 sai với chất lưu này.
 :::
 
 ## Cho một buổi tối dài
@@ -209,7 +209,7 @@ Khi ấy $K = \tfrac12\ln(1+\sqrt2) = 0{,}4407$ và $kT_\mathrm{c} = 2{,}269\,\v
 :::
 
 ::: hint exr:nei-island
-Trọng số của mọi bờ có $L$ bước vào khoảng (số hình dạng) × (thừa số). Hãy viết nó thành một số mũ $L$. Khi nào nó lớn lên theo $L$?
+Trọng số của mọi bờ có $L$ bước vào khoảng (số hình dạng) × (thừa số). Hãy viết nó thành một con số nâng lên luỹ thừa $L$. Khi nào nó lớn lên theo $L$?
 :::
 
 ::: solution exr:nei-island

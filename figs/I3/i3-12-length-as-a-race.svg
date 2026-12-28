@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure i3-12-length-as-a-race from figs/I3/i3-12-chance.py, function race; fig:zng-race -->
-<metadata id="m3-figure">{"name": "i3-12-length-as-a-race", "source": "figs/I3/i3-12-chance.py", "function": "race", "labels": ["fig:zng-race"], "sha256": "d7c9c85effc8258673a5424087cf9ee2aac52d48c5d2a0184078e64322b80e7b", "kind": "drawing", "alt": "A metal with a chain stands at a fork. The wide road leads to one unit more, a thousand times in a second, and back to the same fork. The narrow road leads to an end, once in a second. The mean length is 1000 divided by 1, that is 1000 units."}</metadata>
+<metadata id="m3-figure">{"name": "i3-12-length-as-a-race", "source": "figs/I3/i3-12-chance.py", "function": "race", "labels": ["fig:zng-race"], "sha256": "91560550d75c47e76399b0d7ca028e50606252a7353dd807ce12710418753a44", "kind": "drawing", "alt": "A metal with a chain stands at a fork. The wide road leads to one unit more, a thousand times in a second, and back to the same fork. The narrow road leads to an end, once in a second. The mean length is 1000 divided by 1, that is 1000 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

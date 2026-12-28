@@ -1,0 +1,16 @@
+key: asakura1954
+type: article
+authors: [Sho Asakura, Fumio Oosawa]
+title: "On Interaction between Two Bodies Immersed in a Solution of Macromolecules"
+journal: "The Journal of Chemical Physics"
+volume: 22
+number: 7
+year: 1954
+pages: "1255-1256"
+doi: 10.1063/1.1740347
+url: "https://doi.org/10.1063/1.1740347"
+accessed: 2026-12-28
+open: false
+note: "Not read. We know it from a later thesis and an encyclopedia page."
+uses:
+  P8/12: "The first paper on the pull by coils that are left out."

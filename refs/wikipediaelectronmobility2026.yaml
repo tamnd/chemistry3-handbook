@@ -1,0 +1,11 @@
+key: wikipediaelectronmobility2026
+type: web
+title: "Electron mobility"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Electron_mobility
+accessed: 2026-12-28
+open: true
+note: "Read for the mobility of electrons in clean silicon, 1400 cm²/(V s), and for the formula of the mobility against the number of foreign atoms."
+uses:
+  M3/06: "The mobility of electrons in silicon with one phosphorus atom in a million."

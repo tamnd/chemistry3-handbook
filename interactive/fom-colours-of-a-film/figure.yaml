@@ -1,0 +1,53 @@
+# P8, chapter 12. The colour of a soap film in white light, for the thickness that the reader sets. Light comes straight at a film of water; the
+# part that comes back is 4 R sin²(2 pi n h / wavelength) with R = 0.0204 and n = 1.333. The still picture is p8-12-colours-of-a-film.
+inputs:
+  - key: thick
+    label: {en: "Thickness of the film", vi: "Độ dày của màng"}
+    unit: "nm"
+    min: 0
+    max: 600
+    step: 2
+    start: 330
+readout:
+  - key: blue
+    label: {en: "Blue light, 450 nm, that comes back", vi: "Ánh sáng xanh lam, 450 nm, quay lại"}
+    unit: "%"
+    digits: 1
+  - key: green
+    label: {en: "Green light, 550 nm, that comes back", vi: "Ánh sáng xanh lục, 550 nm, quay lại"}
+    unit: "%"
+    digits: 1
+  - key: red
+    label: {en: "Red light, 650 nm, that comes back", vi: "Ánh sáng đỏ, 650 nm, quay lại"}
+    unit: "%"
+    digits: 1
+say:
+  black:
+    en: "Nearly nothing comes back. The film looks black, and it is not a hole."
+    vi: "Gần như không có gì quay lại. Màng trông đen, và đó không phải là một cái lỗ."
+  grey:
+    en: "All colours come back alike, but weakly. The film is grey."
+    vi: "Mọi màu quay lại như nhau, nhưng yếu. Màng có màu xám."
+  white:
+    en: "All three colours are near their first top together. The film is white, the last sign before black."
+    vi: "Cả ba màu cùng ở gần đỉnh đầu tiên. Màng có màu trắng, dấu hiệu cuối cùng trước khi đen."
+  first:
+    en: "The first colours. Blue has passed its top, green follows, then red. What is missing makes the colour."
+    vi: "Những màu đầu tiên. Xanh lam đã qua đỉnh, rồi đến xanh lục, rồi đỏ. Phần bị thiếu tạo ra màu."
+  later:
+    en: "Yellow, pink and green come in turn, and each round is paler."
+    vi: "Vàng, hồng và xanh lục lần lượt đến, và mỗi vòng lại nhạt hơn."
+# Computed again in Python (_p8_12_colour.py). By hand: a quarter of a wave in water is 550/(4 x 1.333) = 103 nm, and there 4 x 0.0204 = 8.16 %.
+checks:
+  - in: {thick: 0}
+    out: {blue: 0, green: 0, red: 0, say: black}
+  - in: {thick: 4}
+    out: {blue: 0.04514426897951, green: 0.03023901243807, red: 0.02165802540255, say: black}
+  - in: {thick: 84}
+    out: {blue: 8.159556508965, green: 7.485454984869, red: 6.363308661208, say: white}
+  - in: {thick: 122}
+    out: {blue: 4.774342483786, green: 7.505950009776, red: 8.159987895021, say: first}
+  - in: {thick: 206}
+    out: {blue: 3.326454950682, green: 0.0001720971068852, red: 1.788461572338, say: first}
+  - in: {thick: 600}
+    out: {blue: 7.921679676052, green: 0.6578010527669, red: 8.037637656977, say: later}

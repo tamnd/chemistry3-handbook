@@ -1,0 +1,14 @@
+key: khamaganov2013
+type: article
+authors: [V. G. Khamaganov, J. N. Crowley]
+title: "Pressure dependent photolysis quantum yields for CH3C(O)CH3 at 300 and 308 nm and at 298 and 228 K"
+journal: "Physical Chemistry Chemical Physics"
+year: 2013
+volume: "15"
+number: "25"
+pages: "10500"
+doi: "10.1039/c3cp50291k"
+open: false
+note: "Read as an abstract only."
+uses:
+  P9/05: "Yields at 300 and 308 nm with chlorine as the counter, which agree with an older formula."

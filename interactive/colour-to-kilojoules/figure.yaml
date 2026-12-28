@@ -1,0 +1,53 @@
+# P9, chapter 1. The energy of a mole of photons is N_A h c / wavelength, with 119,626.5656 kJ nm/mol. RT is 2.47896 kJ/mol at 25 degrees, and 1 eV is 96.4853 kJ/mol.
+# The still picture is figs/P9/p9-01-plots.py (slide). By hand for 450 nm: 119,627 / 450 = 265.8.
+inputs:
+  - key: nm
+    label: {en: "Wavelength in nm", vi: "Bước sóng, tính bằng nm"}
+    min: 250
+    max: 750
+    step: 2
+    start: 450
+readout:
+  - key: kj
+    label: {en: "A mole of photons", vi: "Một mol photon"}
+    unit: "kJ"
+    digits: 0
+  - key: ev
+    label: {en: "One photon", vi: "Một photon"}
+    unit: "eV"
+    digits: 2
+  - key: rt
+    label: {en: "In units of <var>RT</var> at 25 °C", vi: "Tính bằng <var>RT</var> ở 25 °C"}
+    digits: 0
+say:
+  none:
+    en: "This photon is too small for all three bonds."
+    vi: "Photon này quá nhỏ cho cả ba liên kết."
+  one:
+    en: "It is large enough for Cl-Cl. Whether the bond breaks is another question."
+    vi: "Nó đủ lớn cho Cl-Cl. Liên kết có đứt không lại là câu hỏi khác."
+  two:
+    en: "It is large enough for Cl-Cl and for C-C, if a molecule takes it."
+    vi: "Nó đủ lớn cho Cl-Cl và C-C, nếu có phân tử nhận nó."
+  three:
+    en: "It is large enough for all three bonds. Sunlight on the ground has no such light."
+    vi: "Nó đủ lớn cho cả ba liên kết. Ánh nắng ở mặt đất không có ánh sáng này."
+checks:
+  - in: {nm: 250}
+    out: {kj: 478.506262554788, ev: 4.959367937328, rt: 193.027251719461, bonds: 3, say: three}
+  - in: {nm: 258}
+    out: {kj: 463.668859064717, ev: 4.805589086558, rt: 187.041910580873, bonds: 3, say: three}
+  - in: {nm: 260}
+    out: {kj: 460.102175533450, ev: 4.768623016662, rt: 185.603126653328, bonds: 2, say: two}
+  - in: {nm: 360}
+    out: {kj: 332.296015663047, ev: 3.444005512033, rt: 134.046702582959, bonds: 2, say: two}
+  - in: {nm: 362}
+    out: {kj: 330.460126073749, ev: 3.424977857271, rt: 133.306113065926, bonds: 1, say: one}
+  - in: {nm: 450}
+    out: {kj: 265.836812530438, ev: 2.755204409627, rt: 107.237362066367, bonds: 1, say: one}
+  - in: {nm: 492}
+    out: {kj: 243.143426094913, ev: 2.520004033195, rt: 98.082953109482, bonds: 1, say: one}
+  - in: {nm: 494}
+    out: {kj: 242.159039754447, ev: 2.509801587717, rt: 97.685856133331, bonds: 0, say: none}
+  - in: {nm: 750}
+    out: {kj: 159.502087518263, ev: 1.653122645776, rt: 64.342417239820, bonds: 0, say: none}

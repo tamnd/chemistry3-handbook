@@ -29,7 +29,7 @@ say:
     vi: "Giảm 0,3 thì số ion tăng gấp đôi. Giảm 1 thì số ion tăng gấp mười."
   full:
     en: "A small step of the slider now brings hundreds of new ions. The scale hides that, because it counts powers of ten."
-    vi: "Một bước nhỏ của thanh trượt giờ thêm hàng trăm ion mới. Thang pH che đi điều đó, vì nó đếm lũy thừa của mười."
+    vi: "Một bước nhỏ của thanh trượt giờ thêm hàng trăm ion mới. Thang pH che đi điều đó, vì nó đếm luỹ thừa của mười."
 checks:
   - in: {ph: 5}
     out: {ions: 1, conc: 0.01, say: few}
