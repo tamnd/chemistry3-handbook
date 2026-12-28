@@ -29,7 +29,7 @@ Nó có đơn vị của một thể tích chia cho một khối lượng, và c
 :::
 
 ::: figure fig:gnt-viscosity-number {fig=m1-02-viscosity-number width=1}
-Cách tìm giới hạn: bốn dung dịch, và một đường thẳng kéo về không. Mẫu là bịa ra.
+Cách tìm giới hạn: bốn dung dịch, và một đường thẳng kéo về không. Mẫu do chúng tôi đặt ra.
 :::
 
 Một con số như thế cho cảm giác gì? Mẫu dài nhất của bài giảng có $[\eta] = \qty{521}{mL/g}$. Một gam trong một lít làm dung dịch nhớt thêm $0{,}521$, tức là thêm một nửa. Nếu cũng một gam ấy được vo thành những viên bi nhỏ và cứng, một định luật của Einstein sẽ đúng, $[\eta] = 2{,}5\,V$, trong đó $V$ là thể tích của một gam [@wikipediaintrinsicviscosity2026]. Với một chất có 1,3 g/mL thì đó là 1,9 mL/g, và một gam trong một lít chỉ làm nó nhớt thêm hai phần nghìn. Mạch làm được gấp 270 lần. Nó không thể là một viên bi nhỏ và cứng. Nó phải vươn ra rất xa trong chất lỏng.

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F6-history-of-chemistry-to-1945/04-phlogiston/exercises.md
-source_hash: 2f9751aa
+source_hash: 25dd4e22
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Theo lời Rey, Cardan nói rằng khi nung thành calx, chì nặng thêm một
 4. @fig:phg-lead cho thấy ba con số. Giả sử con số của ông là do đo mà có. Bao nhiêu phần của chì đã biến đổi nếu calx màu vàng, và bao nhiêu phần nếu nó màu đỏ?
 :::
 
-::: figure fig:phg-lead {fig=f6-04-problem-lead-of-cardan width=0.9}
+::: figure fig:phg-lead {fig=f6-04-problem-lead-of-cardan width=0.95}
 Dành cho @exr:phg-cardan. 6,50 kg chì nặng thêm bao nhiêu: con số của Cardan, và hai oxide.
 :::
 

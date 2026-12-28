@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure p7-08-path-to-arsinh from figs/P7/p7-08-path-to-arsinh.py, function path; fig:wal-path-to-arsinh -->
-<metadata id="m3-figure">{"name": "p7-08-path-to-arsinh", "source": "figs/P7/p7-08-path-to-arsinh.py", "function": "path", "labels": ["fig:wal-path-to-arsinh"], "sha256": "63288ba49f743f9d11d6e803bf8a66a1aeeb88c00449e7df022d01ae10bf53f0", "kind": "drawing", "sidecar": "74d93158d145a9510e648381842cce567aa7996134020441741f7c0453b3be2f", "alt": "A map. Three boxes on the left: potassium at rest, chloride at rest, all charges add to zero. Arrows go from them to one box in the middle: one equation for u. From there arrows go to two boxes on the right: the voltage, and the two concentrations inside."}</metadata>
+<metadata id="m3-figure">{"name": "p7-08-path-to-arsinh", "source": "figs/P7/p7-08-path-to-arsinh.py", "function": "path", "labels": ["fig:wal-path-to-arsinh"], "sha256": "63288ba49f743f9d11d6e803bf8a66a1aeeb88c00449e7df022d01ae10bf53f0", "kind": "drawing", "sidecar": "be8d526d26a4b4991f7cc112fc022ab2ce0be5b78fccf2b301c4daa6ca2d4511", "alt": "A map. Three boxes on the left: potassium at rest, chloride at rest, all charges add to zero. Arrows go from them to one box in the middle: one equation for u. From there arrows go to two boxes on the right: the voltage, and the two concentrations inside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

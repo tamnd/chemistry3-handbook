@@ -1,0 +1,6 @@
+"Four squares with patterns. The pattern x is plus on the right and minus on the left, and the mirror between left and right exchanges them. The pattern x y has plus in two opposite corners, and the same mirror exchanges plus and minus. The pattern x squared minus y squared has plus at the left and the right and minus above and below, and a turn by 90 degrees exchanges them. The pattern x squared is plus at the left and the right and nowhere minus. No move helps.": "Bốn hình vuông với các kiểu. Kiểu x là cộng ở bên phải và trừ ở bên trái, và gương giữa trái và phải đổi chỗ chúng. Kiểu x y có cộng ở hai góc đối diện, và cũng gương ấy đổi chỗ cộng với trừ. Kiểu x bình phương trừ y bình phương có cộng ở bên trái và bên phải, trừ ở trên và dưới, và phép quay 90 độ đổi chỗ chúng. Kiểu x bình phương có cộng ở bên trái và bên phải và không có trừ ở đâu. Không phép nào giúp được."
+"mirror": "gương"
+"sum: 0": "tổng: 0"
+"turn by 90°": "quay 90°"
+"no move helps": "không phép nào giúp"
+"sum: open": "tổng: để ngỏ"

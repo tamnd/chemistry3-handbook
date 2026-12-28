@@ -1,0 +1,47 @@
+# M2, chapter 2. The cell of sucrose at 293 K, entry 3500015 of the Crystallography Open Database, without the hydrogen atoms. The slider does the
+# move of the 2_1 axis through the middle of the cell little by little. The still picture is figs/M2/m2-02-sugar.py (m2-02-one-molecule-two-places).
+uses: space
+inputs:
+  - key: part
+    label: {en: "Part of the move that is done, percent", vi: "Phần của phép đã làm, phần trăm"}
+    min: 0
+    max: 100
+    step: 5
+    start: 100
+  - key: turn
+    label: {en: "Look from the side, degrees", vi: "Nhìn từ bên, độ"}
+    min: -180
+    max: 180
+    step: 5
+    start: -20
+  - key: tilt
+    label: {en: "Look from above, degrees", vi: "Nhìn từ trên, độ"}
+    min: -90
+    max: 90
+    step: 5
+    start: 10
+readout:
+  - key: up
+    label: {en: "Height that the copy has climbed, pm", vi: "Độ cao mà bản sao đã lên, pm"}
+    digits: 1
+  - key: atoms
+    label: {en: "Atoms in their places in the cell, with hydrogen", vi: "Số nguyên tử đã ở đúng chỗ trong ô, kể cả hiđro"}
+    digits: 0
+say:
+  list:
+    en: "This is the molecule of the list, 45 atoms. The copy still lies on it."
+    vi: "Đây là phân tử trong danh sách, 45 nguyên tử. Bản sao còn nằm trùng lên nó."
+  way:
+    en: "The copy is on its way. Here it does not belong to the crystal. No molecule stands at this place."
+    vi: "Bản sao đang trên đường. Ở đây nó không thuộc về tinh thể. Không có phân tử nào đứng ở chỗ này."
+  there:
+    en: "Half a turn and half an edge: this is the second molecule of the cell. Nobody had to measure it."
+    vi: "Nửa vòng và nửa cạnh: đây là phân tử thứ hai của ô. Không ai phải đo nó nữa."
+# By hand: 874.3 / 2 = 437.15 pm, and 40 percent of it is 174.86 pm.
+checks:
+  - in: {part: 0, turn: 0, tilt: 0}
+    out: {up: 0, atoms: 45, say: list}
+  - in: {part: 40, turn: 60, tilt: 20}
+    out: {up: 174.86, atoms: 45, say: way}
+  - in: {part: 100, turn: -20, tilt: 10}
+    out: {up: 437.15, atoms: 90, say: there}

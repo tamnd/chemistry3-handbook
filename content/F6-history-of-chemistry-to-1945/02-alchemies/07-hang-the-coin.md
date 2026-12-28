@@ -55,7 +55,7 @@ The coin hangs from the pencil, and the pencil lies on the books. The cup stands
 
 ## Compare {#sec:alc-coin-compare}
 
-::: figure fig:alc-lab-spread {fig=f6-02-lab-spread-of-coins width=0.9}
+::: figure fig:alc-lab-spread {fig=f6-02-lab-spread-of-coins width=0.95}
 Ten coins of one kind. The numbers are invented. The bars show what one step of the scale, 0.01 g, does to the result. The open point is coin 7 at its first trial, with a bubble. Draw your own points beside them.
 :::
 

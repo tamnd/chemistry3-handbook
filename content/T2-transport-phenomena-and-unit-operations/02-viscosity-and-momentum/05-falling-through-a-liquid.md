@@ -31,7 +31,7 @@ The pull goes with $d^3$ and the drag with $d$, so $d^2$ is left. *A grain of a 
 
 ::: example ex:vsc-stokes (Sand, fog and milk)
 *Sand in water.* A grain of 50 µm has the density 2650 kg/m³. In water with 998 kg/m³ and 1.0 mPa s it gets
-$$ u = \frac{(2650-998)\times9.81\times(50\times10^{-6})^2}{18\times0.0010}\ \text{m/s} = \qty{2.3e-3}{m/s} . $$
+$$ u = \frac{(2650-998)\times\qty{9.81}{}\times(50\times10^{-6})^2}{18\times\qty{0.0010}{}}\ \text{m/s} = \qty{2.3e-3}{m/s} . $$
 It needs 44 s for 10 cm. A grain of 10 µm has a fifth of the size, so it is 25 times as slow: 0.09 mm/s, and 18 minutes. A grain of 100 µm gets 9.0 mm/s. This is at the edge of the law, since $\mathrm{Re} = 0.9$.
 
 *A drop of fog in air.* It has 10 µm, and the air has 1.2 kg/m³ and 0.018 mPa s. The same formula gives 3.0 mm/s. In a minute it falls 18 cm.
@@ -79,7 +79,7 @@ The true drag divided by the drag of Stokes, against the Reynolds number. Up to 
 :::
 
 For balls between $\mathrm{Re} = 0.1$ and 1000 a common fit is
-$$ \frac{F}{F_\mathrm{Stokes}} = 1 + 0.15\,\mathrm{Re}^{0.687} , $$ {#eq:vsc-schiller}
+$$ \frac{F}{F_\mathrm{Stokes}} = 1 + \qty{0.15}{}\,\mathrm{Re}^{\qty{0.687}{}} , $$ {#eq:vsc-schiller}
 from Schiller and Naumann [@argatov2023]. It is a *correlation*, a line laid through measurements, and not a law. With it the grain of 1 mm sinks with 0.16 m/s, six times slower than Stokes would say. The grain of 0.1 mm has 8.0 in place of 9.0 mm/s.
 
 So the way to work is this. Compute the speed with Stokes. Then compute Re with this speed. If it is below 0.1, you are done. If it is about 1, your speed is some 10 % too high. If it is far above 1, the number is worth nothing, and you begin again with the fit.

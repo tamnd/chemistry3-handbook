@@ -1,0 +1,11 @@
+key: euregulation1935
+type: web
+title: "Regulation (EC) No 1935/2004 on materials and articles intended to come into contact with food"
+publisher: "European Union"
+year: 2004
+url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R1935"
+accessed: 2026-12-28
+open: true
+note: "The first text. Only the principle at the start was read: a pack must not give so much to the food that it could endanger health or change the food in a way that is not acceptable. Later changes were not read."
+uses:
+  E3/13: "What a pack must not do to the food."

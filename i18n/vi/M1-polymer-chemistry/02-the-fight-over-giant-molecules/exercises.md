@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là một bước đầu tiên. Hai sao cần hai ý, hoặc có một hình mà bạn phải đọc cẩn thận. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao có một gợi ý trong phần lời giải. Bạn cần một cây bút chì và một máy tính bỏ túi. Mọi mẫu đều là bịa ra, trừ khi có nêu nguồn. Lấy 298 K, và 98 Pa cho mỗi xentimét của cột nước.
+Một sao là một bước đầu tiên. Hai sao cần hai ý, hoặc có một hình mà bạn phải đọc cẩn thận. Ba sao có thể mất cả một buổi tối, và mỗi bài ba sao có một gợi ý trong phần lời giải. Bạn cần một cây bút chì và một máy tính bỏ túi. Mọi mẫu đều do chúng tôi đặt ra, trừ khi có nêu nguồn. Lấy 298 K, và 98 Pa cho mỗi xentimét của cột nước.
 
 ## Những bước đầu tiên
 

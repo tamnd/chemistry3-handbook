@@ -3,7 +3,7 @@
 uses: space
 inputs:
   - key: pattern
-    label: {en: "Pattern (1 both bonds together, 2 one longer and one shorter, 3 the bend)", vi: "Kiểu (1 hai liên kết cùng nhau, 2 một dài một ngắn, 3 uốn)"}
+    label: {en: "Pattern (1 both bonds together, 2 one longer and one shorter, 3 the bend)", vi: "Kiểu (1 hai liên kết cùng nhau, 2 một dài ra và một ngắn lại, 3 uốn)"}
     min: 1
     max: 3
     step: 1
@@ -33,13 +33,13 @@ readout:
 say:
   rest:
     en: "The molecule at rest. The ring says that it has no dipole moment. This holds for all three patterns."
-    vi: "Phân tử đứng yên. Vòng tròn cho biết nó không có moment lưỡng cực. Điều này đúng cho cả ba kiểu."
+    vi: "Phân tử lúc nghỉ. Vòng tròn cho biết nó không có moment lưỡng cực. Điều này đúng cho cả ba kiểu."
   dark:
     en: "Both bonds have the same length at each moment. The arrow stays zero, so infrared light finds nothing to pull."
-    vi: "Hai liên kết dài như nhau ở mọi lúc. Mũi tên vẫn bằng không, nên ánh sáng hồng ngoại không có gì để kéo."
+    vi: "Hai liên kết dài như nhau ở mọi lúc. Mũi tên vẫn bằng 0, nên ánh sáng hồng ngoại không có gì để kéo."
   band:
     en: "The two oxygen atoms and the carbon atom do not cancel any more. The arrow changes during the swing, and infrared light can drive it."
-    vi: "Hai nguyên tử oxygen và nguyên tử carbon không còn triệt tiêu nhau. Mũi tên đổi trong lúc dao động, và ánh sáng hồng ngoại có thể đẩy nó."
+    vi: "Hai nguyên tử oxygen và nguyên tử carbon không còn triệt tiêu nhau. Mũi tên thay đổi trong lúc dao động, và ánh sáng hồng ngoại có thể thúc dao động này."
 checks:
   - in: {pattern: 1, swing: 0}
     out: {left: 1.16, right: 1.16, bend: 180, along: 0, up: 0, say: rest}
