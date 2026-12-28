@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một định luật tốt giúp bạn hai lần. Khi nó khớp, bạn biết điều gì đã xảy ra. Khi nó không khớp, bạn biết rằng đã xảy ra một điều khác. Phần này nói về cách dùng thứ hai.
+Một định luật tốt giúp bạn hai lần. Khi nó khớp, bạn biết điều gì đã xảy ra. Khi nó không khớp, bạn biết rằng đã xảy ra một điều khác. Mục này nói về cách dùng thứ hai.
 
 ## Một đường cong từ cái cột {#sec:flr-like-a-column}
 

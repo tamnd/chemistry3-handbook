@@ -13,7 +13,7 @@ Từ một khả năng đến một đám đông: câu hỏi ở mỗi đơn v�
 :::
 
 1. Một hàng chữ số được cắt sau mỗi số 9 là một mẫu các mạch có $p = 0{,}9$ (@sec:flr-chain-from-digits).
-2. Một mạch $x$ đơn vị cần $x - 1$ liên kết nối và một điểm kết thúc. Nhân các khả năng của chúng, và bạn có phần của nó (@der:flr-chance-of-x).
+2. Một mạch $x$ đơn vị cần $x - 1$ liên kết nối và một điểm kết thúc. Nhân các khả năng của chúng là có phần của nó (@der:flr-chance-of-x).
 3. Phần của các mạch giảm ngay từ đơn vị đầu tiên. Độ dài hay gặp nhất là một đơn vị, ở mọi độ chuyển hoá.
 4. Trên một thang logarit, các phần nằm trên một đường thẳng, và độ dốc của nó cho $p$, @eq:flr-log-line.
 5. Phần của khối lượng là phần của các mạch nhân với độ dài, chia cho trung bình (@der:flr-mass-share).

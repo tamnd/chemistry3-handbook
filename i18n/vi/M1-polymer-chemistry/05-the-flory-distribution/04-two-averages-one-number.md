@@ -26,7 +26,7 @@ $$ S = \frac{1}{1-p}. $$ {#eq:flr-side}
 $$ 1 + 2p + 3p^2 + \dots = S^2 = \frac{1}{(1-p)^2}. $$ {#eq:flr-square}
 :::
 
-Nhân @eq:flr-square với $(1-p)^2$, và các phần khối lượng cộng lại thành 1. Chỉ nhân nó với $1-p$ thôi thì bạn có số đơn vị trung bình của một mạch, tức mỗi độ dài nhân với phần của nó: $X_\mathrm{n} = 1/(1-p)$. Đó là phương trình Carothers, @eq:stg-carothers. Trong Chương 4 nó đến từ việc đếm các liên kết nối. Bây giờ nó đến từ sự ngẫu nhiên, và hai bên khớp nhau.
+Nhân @eq:flr-square với $(1-p)^2$ thì các phần khối lượng cộng lại thành 1. Chỉ nhân nó với $1-p$ thôi thì bạn có số đơn vị trung bình của một mạch, tức mỗi độ dài nhân với phần của nó: $X_\mathrm{n} = 1/(1-p)$. Đó là phương trình Carothers, @eq:stg-carothers. Trong Chương 4 nó đến từ việc đếm các liên kết nối. Bây giờ nó đến từ sự ngẫu nhiên, và hai bên khớp nhau.
 
 ## Đứng trên một đơn vị {#sec:flr-stand-on-a-unit}
 
