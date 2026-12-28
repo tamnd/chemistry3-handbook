@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure p8-10-spin-it from figs/P8/p8-10-spin-it.py, function spin_it; fig:stl-spin -->
-<metadata id="m3-figure">{"name": "p8-10-spin-it", "source": "figs/P8/p8-10-spin-it.py", "function": "spin_it", "labels": ["fig:stl-spin"], "sha256": "de289aeab0f48ce465789c077adb429569467811a19df64eb682dfdc77fae3ad", "kind": "drawing", "alt": "Left a tube stands upright, and a short arrow on a grain points down: 114 days for 10 cm. Right a tube lies flat at the end of an arm that turns about an axis, and a long broken arrow on the grain points outward: 2.7 hours for 10 cm."}</metadata>
+<metadata id="m3-figure">{"name": "p8-10-spin-it", "source": "figs/P8/p8-10-spin-it.py", "function": "spin_it", "labels": ["fig:stl-spin"], "sha256": "a99b21151956320dcfb2937800ce9321b6b55fd6b9536136f454a419b6cbcc21", "kind": "drawing", "alt": "Left a tube stands upright, and a short arrow on a grain points down: 114 days for 10 cm. Right a tube lies flat at the end of an arm that turns about an axis, and a long broken arrow on the grain points outward: 2.7 hours for 10 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -72,8 +72,8 @@
 </g>
 </g>
 </defs>
-<path fill="#e0ebf5" d="M 37.75 144.87 L 64.83 144.87 L 64.83 47.43 L 37.75 47.43 Z M 37.75 144.87 "/>
-<path fill="#e0ebf5" d="M 200.18 104.28 L 316.58 104.28 L 316.58 77.2 L 200.18 77.2 Z M 200.18 104.28 "/>
+<path fill="#e0ebf5" d="M 37.75 136.74 L 43.16 144.87 L 59.42 144.87 L 64.83 136.74 L 64.83 47.43 L 37.75 47.43 Z M 37.75 136.74 "/>
+<path fill="#e0ebf5" d="M 200.18 104.28 L 308.45 104.28 L 316.58 98.87 L 316.58 82.61 L 308.45 77.2 L 200.18 77.2 Z M 200.18 104.28 "/>
 <path fill="none" stroke-width="1.395" stroke="#1f2328" stroke-miterlimit="10" d="M 43.68 -34.07 L 43.68 -134.28 L 49.09 -142.41 L 65.37 -142.41 L 70.78 -134.28 L 70.78 -34.07 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="#aeb1b9" stroke-width="0.697" stroke="#6b7280" stroke-miterlimit="10" d="M 61.57 -72 C 61.57 -69.61 59.63 -67.66 57.23 -67.66 C 54.84 -67.66 52.89 -69.61 52.89 -72 C 52.89 -74.39 54.84 -76.34 57.23 -76.34 C 59.63 -76.34 61.57 -74.39 61.57 -72 Z M 61.57 -72 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
 <path fill="none" stroke-width="1.993" stroke="#b91c1c" stroke-miterlimit="10" d="M 57.23 -77.42 L 57.23 -86.75 " transform="matrix(0.999, 0, 0, -0.999, -5.901, 2.555)"/>
