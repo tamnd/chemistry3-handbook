@@ -1,0 +1,66 @@
+# Q2, chapter 7. Butane is turned about its middle bond. The black line is the curve that was fitted to measurements in the gas (six cosines, in cm⁻¹: 242, 43, 1146, 40, −6, −36,
+# from the CCCBDB; data/O1/turning-curves). The circles are GFN2-xTB, computed for this book, with the angle held and everything else free. The distance is that of a model
+# with bonds of 153 pm and corners of 109.5 degrees. The numbers of the checks come from a second calculation. The still picture is figs/Q2/q2-07-butane-turns.py.
+inputs:
+  - key: angle
+    label: {en: "Angle of the middle bond", vi: "Góc của liên kết giữa"}
+    unit: "°"
+    min: -180
+    max: 180
+    step: 15
+    start: 60
+readout:
+  - key: line
+    label: {en: "Energy, fitted to measurements", vi: "Năng lượng, khớp với phép đo"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: fast
+    label: {en: "Energy by GFN2-xTB", vi: "Năng lượng theo GFN2-xTB"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: apart
+    label: {en: "Distance of the two end carbons", vi: "Khoảng cách giữa hai cacbon ở hai đầu"}
+    unit: "pm"
+    digits: 0
+say:
+  anti:
+    en: "Anti: the two ends are as far apart as they can be. This is the deepest valley."
+    vi: "Dạng anti: hai đầu xa nhau nhất có thể. Đây là thung lũng sâu nhất."
+  gauche:
+    en: "Gauche: a second valley, near 65 degrees. Its mirror image has the same energy."
+    vi: "Dạng gauche: thung lũng thứ hai, gần 65 độ. Ảnh gương của nó có cùng năng lượng."
+  top:
+    en: "The highest point. The two ends stand one behind the other. No molecule rests at this angle."
+    vi: "Điểm cao nhất. Hai đầu nằm che nhau. Không phân tử nào dừng ở góc này."
+  pass:
+    en: "The pass between anti and gauche. A small push to either side decides where it goes."
+    vi: "Đèo giữa anti và gauche. Một cái đẩy nhẹ về phía nào sẽ quyết định nó đi về phía đó."
+  to-gauche:
+    en: "Not a shape at rest. If you let go, the molecule slides down to gauche."
+    vi: "Không phải dạng đứng yên. Nếu bạn thả ra, phân tử trượt xuống dạng gauche."
+  to-anti:
+    en: "Not a shape at rest. If you let go, the molecule slides down to anti."
+    vi: "Không phải dạng đứng yên. Nếu bạn thả ra, phân tử trượt xuống dạng anti."
+checks:
+  - in: {angle: 180}
+    out: {line: 0, fast: 0, apart: 385.099128889, say: anti}
+  - in: {angle: -180}
+    out: {line: 0, fast: 0, apart: 385.099128889, say: anti}
+  - in: {angle: 0}
+    out: {line: 16.53239612, fast: 20.691, apart: 255.144898926, say: top}
+  - in: {angle: 60}
+    out: {line: 2.862066405, fast: 2.872, apart: 293.086206352, say: gauche}
+  - in: {angle: -75}
+    out: {line: 4.14346691837, fast: 2.837, apart: 309.730437414, say: gauche}
+  - in: {angle: 120}
+    out: {line: 15.159680885, fast: 10.741, apart: 357.072449463, say: pass}
+  - in: {angle: -120}
+    out: {line: 15.159680885, fast: 10.741, apart: 357.072449463, say: pass}
+  - in: {angle: 30}
+    out: {line: 9.60765665965, fast: 12.014, apart: 265.842857219, say: to-gauche}
+  - in: {angle: -105}
+    out: {line: 13.1573996223, fast: 9.014, apart: 342.735050233, say: to-gauche}
+  - in: {angle: 135}
+    out: {line: 12.5846099952, fast: 9.14, apart: 368.939868844, say: to-anti}
+  - in: {angle: -165}
+    out: {line: 1.96914595271, fast: 1.513, apart: 383.254239665, say: to-anti}

@@ -135,7 +135,7 @@ How many water molecules touch a chloride ion? Take the layer from the wall of t
 
 - *(a)* Compute the volume of the layer and the number of molecules.
 - *(b)* By @ex:sur-where this layer gives 189 kJ/mol. How much is that for each molecule?
-- *(c)* The first water molecule at a chloride ion in the gas is held with 59 kJ/mol (@ex:sti-ion-in-water). Give two reasons why (b) is smaller.
+- *(c)* By the estimate of P1 the first water molecule at an ion in the gas is held with 59 kJ/mol, when the two middles are 300 pm apart (@ex:sti-ion-in-water). Give two reasons why (b) is smaller.
 - *(d)* Do (a) again with a layer that ends 30 pm earlier, and with one that ends 30 pm later. What does this say about "the number of molecules in the first layer"?
 - *(e)* Say in one sentence why the smooth body is a poor picture of this layer, with a number from (a).
 :::

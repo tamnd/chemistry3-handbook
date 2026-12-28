@@ -1,0 +1,11 @@
+key: wikipediagoodturing2026
+type: web
+title: "Good-Turing frequency estimation"
+publisher: Wikipedia
+year: 2026
+url: "https://en.wikipedia.org/wiki/Good%E2%80%93Turing_frequency_estimation"
+accessed: 2026-12-28
+open: true
+note: "The share of the things that were not seen yet is about the number of those seen once, divided by the number of tries."
+uses:
+  Q2/07: "The rule for the share of shapes that a search has not met yet."

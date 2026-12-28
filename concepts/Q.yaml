@@ -461,13 +461,13 @@
     vi: tìm kiếm cấu dạng
   forms:
     en: [conformer searches]
-  home: Q2/07-too-many-shapes
+  home: Q2/07-too-many-shapes/03-search-by-rule-and-by-chance
   prerequisites: [conformer, geometry-optimization]
 - id: conformational-entropy
   term:
     en: conformational entropy
     vi: entropy cấu dạng
-  home: Q2/07-too-many-shapes
+  home: Q2/07-too-many-shapes/04-shares-and-means
   prerequisites: [conformer, entropy, boltzmann-distribution]
 - id: continuum-solvation
   term:

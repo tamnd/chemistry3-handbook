@@ -13,4 +13,5 @@ open: false
 note: We read only the abstract, in OpenAlex. It names shapes and weak pulls as the target of the method, molecules of about 1000 atoms, and elements up to radon.
 uses:
   Q2/02: "What GFN2-xTB was made for, and up to which element its constants reach."
+  Q2/07: "The fast method GFN2-xTB of our searches and curves."
   Q2/09: "What the method GFN2-xTB is made for: shapes and weak pulls in molecules of up to about 1000 atoms."

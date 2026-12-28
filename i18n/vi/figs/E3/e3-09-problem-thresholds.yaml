@@ -1,0 +1,8 @@
+"A scale of powers of ten in milligrams per litre with two rows. In water the threshold is 0.010, and a broth has 0.050. In oil the threshold is 0.80, and a salad oil has 0.20. All points are open rings.": "Một thang luỹ thừa của mười, tính bằng miligam trong một lít, có hai hàng. Trong nước, ngưỡng là 0,010, và một thứ nước dùng có 0,050. Trong dầu, ngưỡng là 0,80, và một thứ dầu trộn salad có 0,20. Mọi điểm đều là vòng tròn rỗng."
+"concentration in mg/L (invented)": "nồng độ, mg/L (tự nghĩ ra)"
+"in water": "trong nước"
+"in oil": "trong dầu"
+"threshold 0.01": "ngưỡng 0,01"
+"threshold 0.80": "ngưỡng 0,80"
+"broth, 0.05": "nước dùng, 0,05"
+"salad oil, 0.20": "dầu trộn salad, 0,20"

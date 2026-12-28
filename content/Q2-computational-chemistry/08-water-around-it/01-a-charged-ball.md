@@ -71,7 +71,7 @@ The gain of a ball with one charge and a radius of 181 pm against the relative p
 :::
 
 ::: misconception mis:sur-proportional (Twice the permittivity gives twice the gain)
-"Water has 78 and ethanol 24, so water holds an ion three times as strongly." The step from empty space to ethanol gives 95.9 percent of the whole, and the step from ethanol to water another 2.9 percent. We found no study that asks how many learners think so. The word *strength* invites it. @sec:sur-half has the bracket that decides. In @fig:sur-error-epsilon both ideas are drawn on the same axes.
+"Water has 78 and ethanol 24, so water holds an ion three times as strongly." The step from empty space to ethanol gives 95.9 percent of the largest possible gain, and the step from ethanol to water another 2.8 percent. We found no study that asks how many learners think so. The word *strength* invites it. @sec:sur-half has the bracket that decides. In @fig:sur-error-epsilon both ideas are drawn on the same axes.
 :::
 
 ::: figure fig:sur-error-epsilon {fig=q2-08-error-epsilon-proportional width=1}

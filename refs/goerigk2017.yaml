@@ -13,4 +13,5 @@ note: "Only the abstract was read: 1505 relative energies, 217 variations of fun
 uses:
   Q2/02: "A large test of functionals, and the collection from which our structures and reference energies come."
   Q2/03: "The collection from which the shape of the pair of water molecules comes."
+  Q2/07: "The collection from which fifteen energies of alkane shapes and their places come."
   Q2/12: "How large the collections of test energies are, and how many functionals ran on them."
