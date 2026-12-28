@@ -68,7 +68,7 @@ With the processed food people ate 508 kcal a day more, with an uncertainty of 1
 *What it means.* The sum does not say that all of the gain was fat. In two weeks the water in the body changes as well. It says that the two results do not contradict each other. This is a question about twenty people in a study. It is no rule for a person who wants to count.
 :::
 
-Why did they eat more? The trial cannot tell. The processed food may have been softer and faster to eat, or it had more energy in each gram, or it was something else. And two weeks in a clinic are not forty years at home. A trial gives a sure answer to a small question. A cohort gives an unsure answer to a large one. You need both.
+Why did they eat more? The trial cannot tell. The processed food may have been softer and faster to eat, or it was something else. The energy in each gram is one suspect. It was nearly the same for both diets when the drinks were counted in. Without the drinks, a gram of the processed food had about 85 percent more [@godsey2025]. And two weeks in a clinic are not forty years at home. A trial gives a sure answer to a small question. A cohort gives an unsure answer to a large one. You need both.
 
 ## What a lot may not decide {#sec:trl-not-by-lot}
 
