@@ -100,7 +100,7 @@ Then there is a wide gap, and far to the right stands mercury with 485. A metal 
 
 What do you gain from the number 72? Compare it with things you know. One square metre of water surface costs 72 mJ. With this energy you can lift an apple of 100 g by 7 cm. That is not much. A surface becomes important only when there is a great deal of it, or when the thing beside it is small. How small? The next section asks a drop.
 
-::: check chk:one-number
+::: check chk:dro-number-two-units
 1. A soap film is twice as long as another one in the same frame. Which of the two pulls the wire harder?
 2. A ring of thin wire lies on water, and you lift it. A skin of water comes up with it, on the inside and on the outside of the wire. How many times $\gamma$ times the length of the ring do you have to pull?
 3. Is a tension of 25 dyn/cm in an old book large or small? (1 dyn is $10^{-5}$ N.)

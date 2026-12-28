@@ -41,7 +41,7 @@ Two pairs help to break the link between heavy and strong. Carbon disulfide is h
 ## The water strider and the ship {#sec:dro-wrong-ship}
 
 ::: misconception mis:dro-strider-ship (An insect and a ship float for the same reason)
-*"A water strider stands on the water, and a ship floats on the water. So the surface carries both."* A ship is carried by the water that it pushes aside. The edge carries only what is small and has a long line on the water.
+*"A water strider stands on the water, and a ship floats on the water. So the surface carries both."* The edge can hold a drop of a few millimetres (@sec:dro-weight-wants-it-flat), and not much more. A ship is carried by the water that it pushes aside. The edge carries only what is small and has a long line on the water.
 :::
 
 Here a sum helps. Water can pull at most with $\gamma$ on each side of a thin line, so 1 cm of line carries at most $2\times0.072\times0.01 = \qty{1.4}{mN}$. That is the weight of 0.15 g. An insect of a few hundredths of a gram needs a few millimetres of line, and a water strider has six long legs. A ship of 10,000 t has a weight of $10^{8}$ N. It would need a line of seven hundred thousand kilometres. That is almost twice the way to the Moon.

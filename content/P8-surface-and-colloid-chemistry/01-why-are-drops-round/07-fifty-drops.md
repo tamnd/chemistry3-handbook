@@ -12,7 +12,7 @@ The change is small. From 10 °C to 45 °C the tension of water falls by 7 %. On
 
 Write down your guess before you start: fifty warm drops weigh ______ % less than fifty cold ones.
 
-::: lab lab:dro-fifty-drops (Fifty cold drops and fifty warm drops) {kind=home kit=kitchen,measuring adult=true materials="water 500 mL, warm-water 200 mL, syringe 1 piece, plastic-cup 3 pieces, thermometer 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
+::: lab lab:dro-fifty-drops (Fifty cold drops and fifty warm drops) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water 500 mL, warm-water 200 mL, syringe 1 piece, plastic-cup 3 pieces, thermometer 1 piece, pocket-scale 1 piece, safety-glasses 2 pieces"}
 
 Two people take about 45 minutes. One pushes the syringe. The other counts aloud and writes.
 

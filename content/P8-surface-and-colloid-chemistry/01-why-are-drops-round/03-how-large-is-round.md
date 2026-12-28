@@ -44,7 +44,7 @@ How large is the surface of 1.00 L of water in drops of 1 mm, of 10 µm and of 1
 *Compare.* The litre as one ball has only $\qty{0.048}{m^2}$. That costs 3.5 mJ, and we may forget it.
 :::
 
-One litre of water weighs 9.8 N. With 430 J you could lift it by 44 m. The right letter is **D**. If you took a smaller one, you are in good company, because one square metre costs so little. The point is the 6000 square metres.
+One litre of water weighs 9.8 N. With 430 J you could lift it by 44 m. The right letter is D. If you took a smaller one, you are in good company, because one square metre costs so little. The point is the 6000 square metres.
 
 Keep a second comparison beside it. The same 430 J would warm the litre by only 0.10 °C. Against the heat of a kettle even this fog is cheap. A surface is a large matter in mechanics and a small one in heat. Both sentences are true, and we need both of them in this volume.
 

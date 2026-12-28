@@ -65,9 +65,9 @@ Work and heat both go into the new edge. $\gamma$ is the part that somebody has 
 ::: example ex:dro-cooling (A new surface is cold)
 How much heat does one square metre of new water surface take in at 25 °C? What does this do to the litre of water that becomes a fog of 1 µm?
 
-*Slope.* From the table, $S_A = \qty{0.154}{mJ/(m^2.K)}$.
+*Slope.* From the table, $S_A = \qty{0.154}{mJ/(m^2 K)}$.
 
-*Heat.* $TS_A = \qty{298}{K}\times\qty{0.154}{mJ/(m^2.K)} = \qty{46}{mJ/m^2}$.
+*Heat.* $TS_A = \qty{298}{K}\times\qty{0.154}{mJ/(m^2 K)} = \qty{46}{mJ/m^2}$.
 
 *Energy.* $U_A = 72+46 = \qty{118}{mJ/m^2}$. More than a third of the energy of the edge comes in as heat.
 

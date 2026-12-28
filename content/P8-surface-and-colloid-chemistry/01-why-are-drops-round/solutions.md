@@ -11,7 +11,7 @@ title: Solutions
 4. For the work against the air. A mole of vapour needs room, and this costs $RT$, about 2.5 kJ. It has nothing to do with neighbours.
 :::
 
-::: answer chk:one-number
+::: answer chk:dro-number-two-units
 1. Neither. The pull depends on the width of the wire and not on the length of the film.
 2. Two times, because the film has an inner and an outer face.
 3. $25\times10^{-5}\ \text{N}/10^{-2}\ \text{m} = \qty{25}{mN/m}$. That is a usual value for a liquid of small molecules, and a third of that of water. One dyn/cm is one mN/m.
@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:warm-surfaces
 1. Colder. The new surface takes in heat, and it can take it only from the film.
-2. $S_A = 2.0/20 = \qty{0.10}{mJ/(m^2.K)}$. At 300 K the tension is 29.0, so $U_A = 29.0+300\times0.10 = \qty{59}{mJ/m^2}$.
+2. $S_A = 2.0/20 = \qty{0.10}{mJ/(m^2 K)}$. At 300 K the tension is 29.0, so $U_A = 29.0+300\times0.10 = \qty{59}{mJ/m^2}$.
 3. The energy. The entropy gives a discount of $TS_A$, and the lost neighbours cost $U_A$. The cost is larger at every temperature below the critical point.
 4. There the liquid and the vapour have become the same. A molecule at the edge has the same neighbours on both sides, so it lacks none.
 :::
@@ -115,6 +115,10 @@ The line through 0 and 100 °C falls by 0.1674 for each degree and meets zero at
 
 ## Think longer
 
+::: hint exr:dro-puddle-angle
+Count the pressure from the surface down: at the depth $z$ it is $\rho g z$. Add it up over the height of the slice. Then use $1-\cos\theta = 2\sin^2(\theta/2)$.
+:::
+
 ::: solution exr:dro-puddle-angle
 The pressure of water at the depth $z$ is $\rho g z$. On a slice of 1 m this gives the push $\int_0^h\rho g z\,\mathrm{d}z = \frac12\rho g h^2$ outwards. The edge on top pulls inwards with $\gamma$. The edge at the foot leaves the table with the angle $\theta$. Its part along the table is $\gamma\cos\theta$, and it points outwards when $\theta$ is less than 90°. The slice is at rest:
 $$ \tfrac12\rho g h^2 + \gamma\cos\theta = \gamma. $$
@@ -125,12 +129,20 @@ With $1-\cos\theta = 2\sin^2(\theta/2)$ this is $h^2 = 4\,l_\mathrm{c}^2\sin^2(\
 *The kitchen table.* $\sin(\theta/2) = 2.0/5.42 = 0.369$, so $\theta/2 = 21.7°$ and $\theta = 43°$. You have measured an angle with a ruler. In Chapter 3 this angle gets its own law.
 :::
 
+::: hint exr:dro-why-mercury
+First take $RT$ off the heat. Then find the volume of one atom from the density. For the comparison divide the two estimates, and divide the two measured tensions.
+:::
+
 ::: solution exr:dro-why-mercury
 Take off $RT = \qty{2.5}{kJ/mol}$: 58.9 kJ/mol, or $9.78\times10^{-20}$ J for one atom. One atom has $200.6/13.53 = \qty{14.83}{cm^3/mol}$, that is $2.46\times10^{-29}$ m³, and a face of $8.46\times10^{-20}$ m². A sixth gives 193 mJ/m². Measured are 485. So here the estimate is too *low* by a factor of 2.5. For water it was too *high* by 1.7.
 
 The estimates are 193 and 119, and their ratio is 1.6. The measured tensions have the ratio 6.7. So the energy that holds an atom explains a factor of 1.6, and a factor of four is left over.
 
 *A reason.* It comes from both sides. Water molecules turn at the edge and keep most of their hydrogen bonds, so water is cheaper than the rule says. Mercury atoms cannot turn. And in a metal the electrons belong to all atoms together. The metal is not held by pairs that one can count, so an atom at the edge loses more than a sixth. The rule of missing neighbours is a rule for molecules. It has reached its limit here.
+:::
+
+::: hint exr:dro-cheap-fog
+How many square metres does a litre have in drops of 2 µm? The surface by itself sets a lower limit, and no machine can go below it.
 :::
 
 ::: solution exr:dro-cheap-fog
@@ -141,6 +153,10 @@ $A = 6V/d = 6\times10^{-3}/(2\times10^{-6}) = \qty{3000}{m^2}$, and this costs a
 *The question.* "How did you measure the width of the drops, and is it a mean?" A few fine drops among many thick ones could look good in a picture. Another good question asks for the pressure of the water or of the air at the nozzle, because this energy also has to be counted.
 :::
 
+::: hint exr:dro-missing-bonds
+Do not count bonds, count free ends. In (c) draw four steps of the staircase from the side, and mark the area that belongs to one ball.
+:::
+
 ::: solution exr:dro-missing-bonds
 (a) Each of the six faces has $n^2$ balls, and each of them has one free bond end that points out of this face. So there are $6n^2$. For $n = 3$ that is 54. Counting: 8 corners with 3, 12 balls on edges with 2 and 6 in the middle of faces with 1, so $24+24+6 = 54$.
 
@@ -149,10 +165,18 @@ $A = 6V/d = 6\times10^{-3}/(2\times10^{-6}) = \qty{3000}{m^2}$, and this costs a
 (c) Each ball on the staircase lacks two bonds, one forward and one up. The area for one ball is larger, $a\times\sqrt2\,a$. The price is $2\times\frac\varepsilon2/(\sqrt2\,a^2) = \sqrt2\cdot\varepsilon/(2a^2)$. So this face costs 1.41 times as much as the flat one.
 :::
 
+::: hint exr:dro-crystal-with-corners
+Price is area times price for each area. For the ball use the mean of 1.5, and for the cube use the flat face everywhere. @fig:dro-cube-costs-24-percent has the areas.
+:::
+
 ::: solution exr:dro-crystal-with-corners
 Let the flat face cost 1 for each unit of area, and let the ball have the area 1. The ball has all directions, so it costs $1\times1.5 = 1.5$. The cube has 1.24 times the area (@fig:dro-cube-costs-24-percent), and all of it is flat: $1.24\times1 = 1.24$. The cube wins.
 
 A liquid has no rows. A cut in any direction meets the same disorder, so each direction costs the same. Then only the area counts, and the ball wins. So "the smallest *area*" is the rule for a liquid, and "the smallest *price*" is the rule for both. A real crystal of salt has a second reason: how fast each face grows.
+:::
+
+::: hint exr:dro-drop-on-the-moon
+The table ends at 2.58, so you have to guess $f$ and say so. For the scale ask which force the tube can hold, and whether the Moon is in it.
 :::
 
 ::: solution exr:dro-drop-on-the-moon

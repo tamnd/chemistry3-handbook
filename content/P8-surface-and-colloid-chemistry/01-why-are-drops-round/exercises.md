@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-If nothing else is said, use water at 25 °C: $\gamma = \qty{72.0}{mN/m}$, density 997 kg/m³, capillary length 2.71 mm, heat capacity 4181 J/(kg K). The slope of its tension is −0.154 mN/(m K), so $S_A = \qty{0.154}{mJ/(m^2.K)}$. Take $g = \qty{9.81}{m/s^2}$. All drops, films and machines here are drops, films and machines on paper.
+If nothing else is said, use water at 25 °C: $\gamma = \qty{72.0}{mN/m}$, density 997 kg/m³, capillary length 2.71 mm, heat capacity 4181 J/(kg K). The slope of its tension is −0.154 mN/(m K), so $S_A = \qty{0.154}{mJ/(m^2 K)}$. Take $g = \qty{9.81}{m/s^2}$. All drops, films and machines here are drops, films and machines on paper.
 
 ## First steps {#sec:dro-first-steps}
 
