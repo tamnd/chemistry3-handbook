@@ -51,7 +51,7 @@ The summary says "0.62, with a 95 percent interval from 0.52 to 0.74". Could the
 
 *Could it be much better than 0.62?* Down to 0.52 the data allow it. Beyond that they do not.
 
-*Look back.* The width tells how much was seen. A trial with a quarter of the people would have a range about twice as wide. It would go from 0.43 to 0.88 (Chapter 4 has the square root behind it, and here it works on the logarithm of the ratio).
+*Look back.* The width tells how much was seen. A trial with a quarter of the people would have a range about twice as wide. It would go from 0.44 to 0.88 (Chapter 4 has the square root behind it, and here it works on the logarithm of the ratio).
 :::
 
 ## What it does not say {#sec:pet-does-not-say}

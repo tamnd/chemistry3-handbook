@@ -21,7 +21,7 @@ Left the wrong picture, a camera that photographs an organ. Right a better one: 
 ::: misconception mis:pet-bright-is-tumour (A bright spot is a tumour)
 *"Something lit up, so it is cancer."*
 
-A busy brain, a heart, a muscle after a run and an inflammation are bright as well. In the numbers of @fig:pet-who-else the inflammations and the cancers overlap over almost their whole length. And a dark place proves nothing either, since small lumps do not show (@sec:pet-soft).
+A busy brain, a heart, a muscle after a run and an inflammation are bright as well. In the numbers of @fig:pet-who-else the whole line of the inflammations lies inside the line of the cancers. And a dark place proves nothing either, since small lumps do not show (@sec:pet-soft).
 
 *A test.* Cover the names in @fig:pet-who-else and try to guess from the bars which one is the cancer.
 

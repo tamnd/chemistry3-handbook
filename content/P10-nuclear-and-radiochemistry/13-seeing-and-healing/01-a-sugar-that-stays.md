@@ -24,7 +24,7 @@ Glucose is the food that all cells know. It has a ring of six, and five OH group
 Glucose and its double. Only the group at carbon 2 is another one. The hydrogen atoms at the ring are not drawn.
 :::
 
-The full name is *fluorodeoxyglucose*, and hospitals say FDG. We call it the double. A fluorine atom is a little smaller than an OH group, and it pulls on electrons as strongly as oxygen does. So the door of the cell takes the double for glucose. But the two differ in what comes later, and there lies the whole trick.
+The full name is *fluorodeoxyglucose*, and hospitals say FDG. We call it the double. A fluorine atom is a little smaller than an OH group, and it pulls on electrons even more strongly than oxygen. So the door of the cell takes the double for glucose. But the two differ in what comes later, and there lies the whole trick.
 
 ## It goes in and cannot go on {#sec:pet-stays}
 
@@ -79,12 +79,12 @@ That is why the mark does not disturb what it shows. The body goes on as it did 
 A tumour often eats more sugar than the tissue around it. So doctors look for bright spots. But a spot is an address, and it is not a diagnosis. @fig:pet-who-else shows measured numbers from 126 people [@dias2022].
 
 ::: figure fig:pet-who-else {fig=p10-13-who-else-shines width=1}
-Uptake about an hour after the injection. The bar ends at the median of the group, and the thin line goes from the lowest to the highest person. Upper seven: healthy places. Lower two: 13 people with an inflammation and 14 people with one kind of cancer of the lung. Data from Dias and others, 2022.
+Uptake about an hour after the injection. The bar ends at the median of the group, and the thin line goes from the lowest to the highest person. Upper seven: healthy places of people without diabetes. Lower two: 13 people with an inflammation and 14 people with one kind of cancer of the lung. Data from Dias and others, 2022.
 :::
 
 The number on the axis is an uptake. It is 1 if the marked sugar had spread evenly over the whole body. Muscle at rest stays below 1. The grey matter of the brain stands at 8, although nothing is wrong with it. The heart goes from below 1 to above 14, from person to person.
 
-Now compare the two lowest bars. In the middle the cancer is brighter than the inflammation. But the two lines overlap over almost their whole length. White blood cells that fight an infection need much sugar, too [@rahman2019]. So nobody can read "cancer" off the brightness of a spot. The kidneys and the bladder shine for one more reason. About a fifth of the portion leaves with the urine [@wikipediafludeoxyglucose2026].
+Now compare the two lowest bars. In the middle the cancer is brighter than the inflammation. But the whole line of the inflammation lies inside the line of the cancer, and a spot of 5 can be either. White blood cells that fight an infection need much sugar, too [@rahman2019]. So nobody can read "cancer" off the brightness of a spot. The kidneys and the bladder shine for one more reason. About a fifth of the portion leaves with the urine [@wikipediafludeoxyglucose2026].
 
 What helps is more knowledge: the place and the form of the spot, other pictures, and what the person tells. Often a small piece of tissue is taken and looked at. The picture says *where to look*.
 
