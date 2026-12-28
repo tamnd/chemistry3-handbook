@@ -1,0 +1,16 @@
+key: anastas2010
+type: article
+authors:
+  - "Paul Anastas"
+  - "Nicolas Eghbali"
+title: "Green Chemistry: Principles and Practice"
+journal: "Chemical Society Reviews"
+volume: 39
+number: 1
+pages: "301-312"
+year: 2010
+doi: 10.1039/b918763b
+open: false
+note: "The abstract was read, and not the paper."
+uses:
+  T3/01: "Two authors look back on the principles after twelve years."
