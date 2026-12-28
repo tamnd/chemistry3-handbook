@@ -21,7 +21,7 @@ A hammer breaks a nut because the hammer is heavy and fast. Look at @fig:spt-slo
 ::: misconception mis:spt-equal-halves (It parts into two equal halves)
 "The nucleus is cut in half, so there are two equal pieces."
 
-*Two* does not mean *equal*. In @fig:spt-yields the place for equal halves is the lowest point between the humps. Ten thousand splits give about one atom with the mass number 117 (@sec:spt-two-humps).
+*Two* does not mean *equal*. In @fig:spt-yields the place for equal halves lies on the floor of the valley between the humps. Ten thousand splits give about one atom with the mass number 117 (@sec:spt-two-humps).
 
 *A test.* Barium was found. Which element would they have found if equal halves were the rule? (Half of 92 is 46.)
 
