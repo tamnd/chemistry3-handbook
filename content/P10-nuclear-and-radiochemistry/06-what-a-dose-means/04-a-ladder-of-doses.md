@@ -34,7 +34,7 @@ Go up step by step. From the banana to the workers the ladder spans a factor of 
 
 *Compute.* $6.2/0.1 = 62$.
 
-*Look back.* The authority itself uses this comparison [@epacalculator2026]. For the sievert it is fair, for the sievert was made for it. But look at what it hides. The pictures reach the chest and the year reaches the whole body. The picture is over in an instant. And the mean hides most: many people had no examination in that year, and a few had many. Hardly anybody has 6.2.
+*Look back.* The authority itself uses this comparison [@epacalculator2026]. For the sievert it is fair, for the sievert was made for it. But look at what it hides. The pictures reach the chest and the year reaches all of the body, the lungs most of all. The picture is over in an instant. And the mean hides most: many people had no examination in that year, and a few had many. Hardly anybody has 6.2.
 :::
 
 ## Where a year comes from {#sec:dse-where-a-year}

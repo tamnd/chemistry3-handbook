@@ -64,6 +64,6 @@ The sum is 407 min, 6.8 hours. More than three hours are left.
 
 **The dearest card is a bad buy here.** CCSD(T)/cc-pVTZ would cost 12 hours for order 1, more than you have. By our fifteen reactions it is no better than MP2.
 
-**Order 4 has two cards that fit.** MP2 also has the far pull. But with the power 5 it costs $3 \times 3 \times 2.5^5 = 879$ min, nearly 15 hours.
+**Order 4 has two cards that fit.** MP2 also has the far pull. But with the power 5 it costs $3 \times 3 \times 2.5^5 = 879$ min, nearly 15 hours. The two cards of CCSD(T) know the far pull as well, and with the power 7 they are dearer still.
 
 **Order 5 is a trap.** No card is good for a bond that is pulled far apart, because all nine begin with one determinant (@law:lev-one-determinant). The right answer is to keep the money.

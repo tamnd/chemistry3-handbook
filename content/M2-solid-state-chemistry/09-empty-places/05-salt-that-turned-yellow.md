@@ -24,7 +24,7 @@ It is a strange picture: an electron without an atom. But an electron that is lo
 *A box in the form of a cube has hard walls and the edge L. The first jump of an electron in it takes $\Delta E = 3h^2/8m_\mathrm{e}L^2$. Which edge belongs to 2.75 eV?*
 
 With L in nanometres the number $h^2/8m_\mathrm{e}$ is 0.376 eV nm². So
-$$ L = \sqrt{\frac{3 \times 0.376}{2.75}} = \qty{0.64}{nm} = \qty{640}{pm} . $$
+$$ L = \sqrt{\frac{3 \times \qty{0.376}{}}{\qty{2.75}{}}} = \qty{0.64}{nm} = \qty{640}{pm} . $$
 
 *Look back.* From a sodium ion through the empty place to the next sodium ion it is $2 \times 282 = \qty{564}{pm}$. The electron has a little more room than this. That makes sense, for the walls are ions, and they are not hard.
 :::

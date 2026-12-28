@@ -6,7 +6,7 @@ A small speed number needs a meaning before it is of use. Take $k_\mathrm{f} = 2
 
 It says how large the chance is. In a time that is short enough, the chance to glow is the speed times the time. In a tenth of a nanosecond it is
 
-$$ (2 \times 10^{8}\ \mathrm{s^{-1}})(1 \times 10^{-10}\ \mathrm{s}) = 0.02 . $$
+$$ (2 \times 10^{8}\ \mathrm{s^{-1}})(1 \times 10^{-10}\ \mathrm{s}) = \qty{0.02}{} . $$
 
 Two molecules of a hundred glow in the next tenth of a nanosecond. The others wait, and in the tenth after that the chance is again two of a hundred. A molecule does not get tired, and it does not remember how long it has waited. You know this rule. It is the rule of the first-order reaction (@eq:fas-first-order).
 
@@ -58,7 +58,7 @@ The lifetime is not the [[half-life]]. After one half-life 0.5 are left, after o
 
 *Work.* The sum is $(2 + 0.1 + 3) \times 10^{8} = 5.1 \times 10^{8}\ \mathrm{s^{-1}}$. The shares are
 
-$$ \Phi_\mathrm{f} = \frac{2}{5.1} = 0.39, \qquad \Phi_\mathrm{isc} = \frac{0.1}{5.1} = 0.02, \qquad \Phi_\mathrm{ic} = \frac{3}{5.1} = 0.59 . $$
+$$ \Phi_\mathrm{f} = \frac{2}{\qty{5.1}{}} = \qty{0.39}{}, \qquad \Phi_\mathrm{isc} = \frac{\qty{0.1}{}}{\qty{5.1}{}} = \qty{0.02}{}, \qquad \Phi_\mathrm{ic} = \frac{3}{\qty{5.1}{}} = \qty{0.59}{} . $$
 
 The lifetime is $1/(5.1 \times 10^{8}\ \mathrm{s^{-1}}) = 1.96 \times 10^{-9}$ s, about 2 ns.
 

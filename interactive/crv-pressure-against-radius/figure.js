@@ -21,7 +21,7 @@ chbFigure("crv-pressure-against-radius", (function () {
       out += '<line class="axis" x1="62" y1="208" x2="440" y2="208"/><line class="axis" x1="62" y1="208" x2="62" y2="28"/>' + path([[62, air], [440, air]], GREY, 1.1, 'stroke-dasharray="5 4"') + text(440, air - 5, vi ? "áp suất không khí" : "pressure of the air", END) +
         path([[X(-8), Y(k + 8)], [X(-1), Y(k + 1)]], WATER, 2.4) + path([[X(-6), Y(q + 6)], [X(-1), Y(q + 1)]], SOAP, 2.4) + dot(X(v.e), Y(k - v.e), WATER) + (v.e > -6.001 ? dot(X(v.e), Y(q - v.e), SOAP) : "") +
         text(440, 40, (vi ? "bán kính " : "radius ") + size(v.e, t), END) + text(440, 56, (vi ? "giọt nước: " : "drop of water: ") + press(m.p, t), END, WATER) + (v.e > -6.001 ? text(440, 72, (vi ? "bong bóng xà phòng: " : "soap bubble: ") + press(s, t), END, SOAP) : "");
-      return out + text(8, 15, vi ? "áp suất dư bên trong" : "extra pressure inside") + text(440, 243, vi ? "bán kính" : "radius", END);
+      return out + text(8, 15, vi ? "áp suất thêm bên trong" : "extra pressure inside") + text(440, 243, vi ? "bán kính" : "radius", END);
     }
   };
 })());

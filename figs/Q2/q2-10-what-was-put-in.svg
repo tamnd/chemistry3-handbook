@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.22pt" height="165.67pt" viewBox="0 0 367.22 165.67">
 <!-- figure q2-10-what-was-put-in from figs/Q2/q2-10-what-was-put-in.py, function fig; fig:irn-put-in -->
-<metadata id="m3-figure">{"name": "q2-10-what-was-put-in", "source": "figs/Q2/q2-10-what-was-put-in.py", "function": "fig", "labels": ["fig:irn-put-in"], "sha256": "49097c044ff040450ba8cb8c7bb8441ea428193cef4df46982e26b84627a6b22", "kind": "drawing", "alt": "Three columns. Computed: place, strength and motion of each line. Chosen by you: method and set, width and form of a band, scale factor, the shapes that count. Missing: overtones and sums, Fermi pairs, the neighbours, the turning of the molecule, a sloping base line, traces of water."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-what-was-put-in", "source": "figs/Q2/q2-10-what-was-put-in.py", "function": "fig", "labels": ["fig:irn-put-in"], "sha256": "fd7fa5a6995e8212b3e1bc6a46252a4aa17fc3f3a21a640cc439affcedf7841f", "kind": "drawing", "alt": "Three columns. Computed: place, strength and motion of each line. Chosen by you: method and set, width and form of a band, scale factor, the shapes that count. Missing: overtones and sums, Fermi pairs, the neighbours, the turning of the molecule, a sloping base line, traces of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,31 @@
+code: E4
+title: Geochemistry
+description: >-
+  A stone in your hand is a record. It keeps something of the melt it came from, of the water that passed through it and of the years since it became solid. This volume reads that record with the chemistry you already know, and it asks each stone three questions: what does it keep, what did it lose, and when did it close? You weigh a core that nobody has touched, and you see why gold is rare at the surface and aluminium is not. You follow a rock that melts only a little, and you read from a few parts per million how much of it did. A line through old meteorites gives an age with its uncertainty, a shell keeps a temperature, and a spring tells which minerals the rain has met. Then the questions get larger: how iron rusted before there was much oxygen in the air, how water gathers a metal in a vein, and how rock slowly holds the climate. The data are published analyses. Nobody collects or breaks a stone for this volume, and it gives no advice on what water to drink.
+slug: geochemistry
+level: undergraduate
+year: 4
+budget: 420                      # the number of the catalogue; the plan guesses 634 and gets a new number from the built Chapters 3 and 9 (plan, Section 2.3)
+prerequisites: [I1, P3]
+math3: []
+phys3: []
+cas: [53]
+units: SI
+lean_lib: E4
+thermo: usgs                     # Robie and Hemingway 1995, the table of the plan
+status: draft                    # the frame of the volume; the chapters come one by one
+chapters:
+  - 01-the-recipe-of-the-earth
+  - 02-goldschmidts-rules
+  - 03-minerals-as-structures
+  - 04-melting
+  - 05-trace-elements
+  - 06-thermobarometers
+  - 07-radioactive-clocks
+  - 08-stable-isotopes
+  - 09-weathering
+  - 10-redox-in-the-earth
+  - 11-water-underground
+  - 12-ores
+  - 13-the-long-cycles
+  - 14-the-earth-and-its-neighbours

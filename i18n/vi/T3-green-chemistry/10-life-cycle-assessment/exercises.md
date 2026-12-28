@@ -6,12 +6,12 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Một sao là một ý trong một trường hợp mới. Hai sao cần hai ý, hoặc một ý và dữ liệu. Ở ba sao, bạn tự tìm đường, và có một gợi ý trong phần lời giải. Hãy viết ra một lời đoán trước khi tính. Mọi hãng, sản phẩm và nhà máy ở đây đều do chúng tôi đặt ra, trừ khi có một nguồn đứng bên cạnh. Các hệ số tính bằng kg CO₂e, cho Vương quốc Anh năm 2025 [@ukfactors2025]: 1 kWh điện 0,177; 1 kWh khí tự nhiên 0,183; 1 km trong một ô tô trung bình 0,167; 1 m³ nước máy 0,191 và việc xử lí nó khi thành nước thải 0,171. Một tấn đi một kilômét tính 0,1016 bằng xe tải; 0,0161 bằng tàu chở công-ten-nơ và 0,899 bằng máy bay trên một chặng dài.
+Một sao là một ý trong một trường hợp mới. Hai sao cần hai ý, hoặc một ý và dữ liệu. Ở ba sao, bạn tự tìm đường, và có một gợi ý trong phần lời giải. Hãy viết ra một lời đoán trước khi tính. Mọi hãng, sản phẩm và nhà máy ở đây đều do chúng tôi đặt ra, trừ khi có một nguồn đứng bên cạnh. Các hệ số tính bằng kg CO₂e, cho Vương quốc Anh năm 2025 [@ukfactors2025]: 1 kWh điện 0,177; 1 kWh khí tự nhiên 0,183; 1 km trong một ô tô trung bình 0,167; 1 m³ nước máy 0,191 và việc xử lí nó khi thành nước thải 0,171. Một tấn đi một kilômét được tính 0,1016 bằng xe tải; 0,0161 bằng tàu chở công-ten-nơ và 0,899 bằng máy bay trên một chặng dài.
 
 ## Những bước đầu tiên
 
 ::: exercise exr:lca-write-a-unit {level=1 kind=context}
-Ba cặp muốn được so sánh: một cuốn tiểu thuyết in và một máy đọc có màn hình; một bãi cỏ cắt mỗi tuần và một đồng cỏ cắt hai lần một năm; một lá thư trên giấy và một thư điện tử.
+Có ba cặp cần so sánh: một cuốn tiểu thuyết in và một máy đọc có màn hình; một bãi cỏ cắt mỗi tuần và một đồng cỏ cắt hai lần một năm; một lá thư trên giấy và một thư điện tử.
 
 - *(a)* Hãy viết một đơn vị chức năng cho mỗi cặp, với một con số, một chất lượng và một thời gian ở chỗ nào cần.
 - *(b)* Với cặp nào thì bạn thấy khó nói nhất rằng *công việc* là gì? Hai thứ ấy làm được gì mà thứ kia không làm được?
@@ -31,15 +31,15 @@ Một nhà máy vải nhuộm và may. Bản báo cáo của nó nói: "Trong m�
 
 - *(a)* Con số từ cổng đến cổng đã ra sao, và con số từ nôi đến cổng đã ra sao?
 - *(b)* Con số thứ hai có thể đã lớn lên không? Bằng cách nào?
-- *(c)* Hãy viết một câu hỏi cho hãng, làm cho sự thật lộ ra.
+- *(c)* Hãy viết cho hãng một câu hỏi khiến họ phải nói rõ sự thật.
 :::
 
 ::: exercise exr:lca-cell-by-cell {level=1 kind=computation}
-Một viên pin dùng một lần tính 0,10 kg CO₂e. Một viên pin sạc lại được tính 0,60 kg, bộ sạc của nó 1,40 kg, và mỗi lần sạc 0,002 kg. Cả hai chứa cùng một lượng năng lượng. (Các con số do chúng tôi đặt ra.)
+Một viên pin dùng một lần được tính 0,10 kg CO₂e. Một viên pin sạc lại được tính 0,60 kg, bộ sạc của nó 1,40 kg, và mỗi lần sạc 0,002 kg. Cả hai chứa cùng một lượng năng lượng. (Các con số do chúng tôi đặt ra.)
 
-- *(a)* Tìm hai tổng cho 10 lần đầy, và cho 100 lần.
-- *(b)* Từ lần đầy thứ mấy trở đi thì pin sạc có tổng nhỏ hơn? Còn nếu ở nhà đã có sẵn một bộ sạc?
-- *(c)* Có người sạc viên pin năm lần rồi để lạc nó trong ngăn kéo. Với mỗi loại, một lần đầy tính bao nhiêu?
+- *(a)* Tìm hai tổng cho 10 lần nạp đầy, và cho 100 lần.
+- *(b)* Từ lần nạp đầy thứ mấy trở đi thì pin sạc có tổng nhỏ hơn? Còn nếu ở nhà đã có sẵn một bộ sạc?
+- *(c)* Có người sạc viên pin năm lần rồi để lạc nó trong ngăn kéo. Với mỗi loại, một lần nạp đầy được tính bao nhiêu?
 - *(d)* Hai viên pin "chứa cùng một lượng năng lượng". Vì sao đơn vị cần điều này?
 :::
 
@@ -48,7 +48,7 @@ Một viên pin dùng một lần tính 0,10 kg CO₂e. Một viên pin sạc l�
 ::: exercise exr:lca-mine-and-station {level=2 kind=computation}
 Với mỗi kilôoát giờ làm ra, một nhà máy điện dùng 0,06 kWh điện của chính nó và đốt 0,40 kg than. Một mỏ than cần 20 kWh cho mỗi tấn than. Một ngôi làng lấy 5000 kWh và 1,0 t than cho các bếp lò của mình. Bức hình giống @fig:lca-check-loop, thêm một mũi tên.
 
-- *(a)* Hãy đi ba vòng. Sau mỗi vòng, bao nhiêu điện và bao nhiêu than đã được đòi?
+- *(a)* Hãy đi ba vòng. Sau mỗi vòng, đã cần đến tất cả bao nhiêu điện và bao nhiêu than?
 - *(b)* Viết hai hàng, và tìm các con số chính xác.
 - *(c)* Than nằm sâu hơn qua từng năm. Điều gì xảy ra khi mỏ cần 2600 kWh cho một tấn? Phương trình của bạn nói gì, và người trong làng sẽ thấy gì?
 :::
@@ -76,7 +76,7 @@ Một cửa hàng bán táo đã đi 12 000 km bằng tàu và 300 km bằng xe 
 :::
 
 ::: exercise exr:lca-size-or-doubt {level=2 kind=computation}
-Một bảng cân đối có bốn con số đầu vào, tính bằng kg CO₂e: nhiệt 4,0, biết đến 5 phần trăm; điện 2,0, biết đến 20 phần trăm; bao bì 1,5, biết đến 10 phần trăm; một khí làm lạnh rò ra 0,8, và con số này có thể là gấp bốn lần hoặc một phần tư.
+Một bảng cân đối có bốn con số đầu vào, tính bằng kg CO₂e: nhiệt 4,0, sai số 5 phần trăm; điện 2,0, sai số 20 phần trăm; bao bì 1,5, sai số 10 phần trăm; một khí làm lạnh rò ra 0,8, và con số này có thể lớn gấp bốn lần hoặc chỉ bằng một phần tư.
 
 - *(a)* Vẽ bốn thanh như ở @fig:lca-tornado, mỗi thanh với khoảng *riêng* của nó.
 - *(b)* Bạn sẽ *đo* con số nào trước?
@@ -85,7 +85,7 @@ Một bảng cân đối có bốn con số đầu vào, tính bằng kg CO₂e:
 :::
 
 ::: exercise exr:lca-gas-or-wire {level=2 kind=computation}
-**Lật ngược lại.** Một căn phòng cần 1,0 kWh nhiệt. Một lò hơi đốt khí đưa vào phòng chín phần mười nhiệt của khí. Một máy sưởi dây đốt đưa vào phòng toàn bộ điện của nó. (Chín phần mười là số tròn của chúng tôi.) Một kilôoát giờ điện tính 0,233 kg ở bản năm 2020 và 0,177 ở bản năm 2025. Khí thì đứng yên ở 0,183.
+**Lật ngược lại.** Một căn phòng cần 1,0 kWh nhiệt. Một lò hơi đốt khí đưa vào phòng chín phần mười nhiệt của khí. Một máy sưởi dây đốt đưa vào phòng toàn bộ điện của nó. (Chín phần mười là số tròn của chúng tôi.) Một kilôoát giờ điện được tính 0,233 kg ở bản năm 2020 và 0,177 ở bản năm 2025. Hệ số của khí thì vẫn là 0,183.
 
 - *(a)* Trong mỗi năm ấy, máy sưởi nào có con số nhỏ hơn?
 - *(b)* Một máy bơm nhiệt lấy 1 kWh điện và cho 3 kWh nhiệt. Hãy tìm con số của nó cho năm 2025. Đến hệ số lưới điện nào thì nó vẫn ở dưới lò hơi đốt khí?
@@ -94,9 +94,9 @@ Một bảng cân đối có bốn con số đầu vào, tính bằng kg CO₂e:
 :::
 
 ::: exercise exr:lca-bread-in-a-table {level=2 kind=computation views=true}
-**Nhìn, vẽ, viết.** Một ổ bánh mì cần 0,50 kg bột và 1,2 kWh ở lò bánh. Một cối xay làm ra 1 kg bột từ 1,25 kg lúa mì với 0,10 kWh. Một kilôoát giờ tính 0,177 kg CO₂e, và một kilôgam lúa mì 0,40 kg. (Tất cả, trừ 0,177, do chúng tôi đặt ra.)
+**Nhìn, vẽ, viết.** Một ổ bánh mì cần 0,50 kg bột và 1,2 kWh ở lò bánh. Một nhà máy xay làm ra 1 kg bột từ 1,25 kg lúa mì với 0,10 kWh. Một kilôoát giờ được tính 0,177 kg CO₂e, và một kilôgam lúa mì 0,40 kg. (Tất cả, trừ 0,177, do chúng tôi đặt ra.)
 
-- *(a)* Vẽ cái cây, như @fig:lca-tree. Rồi viết cái bảng với một cột cho nhà máy điện, một cho cối xay và một cho lò bánh, như @fig:lca-machine.
+- *(a)* Vẽ cái cây, như @fig:lca-tree. Rồi viết cái bảng với một cột cho nhà máy điện, một cho nhà máy xay và một cho lò bánh, như @fig:lca-machine.
 - *(b)* Mỗi quá trình chạy bao nhiêu lần cho một ổ bánh? Vì sao ở đây bạn không cần đi vòng quanh?
 - *(c)* Tìm dấu chân của ổ bánh. Phần lớn hơn của nó là gì?
 - *(d)* Ở lò bánh, người ta *thấy* được gì của dấu chân này? Các *hạt* mà nó nói đến ở đâu? *Kí hiệu* nào của bạn nói có bao nhiêu hạt?
@@ -108,13 +108,13 @@ Một kilôgam cà chua đến từ một nhà kính có sưởi ở phương b�
 - *(a)* Ở mỗi cột, bên nào thắng?
 - *(b)* Có người muốn một con số duy nhất và cho mỗi lít nước một trọng số, tính bằng kg CO₂e. Ở trọng số nào thì hai bên hoà nhau?
 - *(c)* Một lít nước ở phương bắc nhiều mưa có gây cùng tác hại như một lít ở vùng khô hạn không? Một hệ số tốt cho nước phải biết điều gì?
-- *(d)* Viết một cái nhãn cho một trong hai, không nói dối và không giấu gì, với nhiều nhất 20 từ.
+- *(d)* Với nhiều nhất 20 từ, hãy viết một cái nhãn cho một trong hai loại, không nói dối và không giấu gì.
 :::
 
 ## Những bài dài hơn
 
 ::: exercise exr:lca-when-does-it-end {level=3 kind=derivation}
-Trong @ex:lca-loop, một kilôoát giờ đòi $a = 0{,}10$ kWh và $c = 0{,}010$ kg thép. Một kilôgam thép đòi $b = 2{,}0$ kWh. Gọi $e_n$ là phần điện mà vòng thứ $n$ thêm vào.
+Trong @ex:lca-loop, một kilôoát giờ cần $a = 0{,}10$ kWh và $c = 0{,}010$ kg thép. Một kilôgam thép cần $b = 2{,}0$ kWh. Gọi $e_n$ là phần điện mà vòng thứ $n$ thêm vào.
 
 - *(a)* Hãy chứng tỏ rằng $e_{n+1} = a\,e_n + bc\,e_{n-1}$ từ vòng thứ hai trở đi.
 - *(b)* Hãy chứng tỏ rằng các vòng tắt dần khi $a + bc < 1$, và không tắt khi $a + bc \geq 1$.
@@ -127,7 +127,7 @@ Hai quá trình nuôi lẫn nhau. Một đơn vị của quá trình thứ nhấ
 
 - *(a)* Tìm xem phải làm ra bao nhiêu của quá trình thứ nhất.
 - *(b)* Hãy chứng tỏ rằng ai quên vòng kín thì thiếu đúng phần $pq$ của con số đúng.
-- *(c)* Có người đi hết cả vòng $k$ lần rồi dừng. Còn thiếu phần nào? Với vòng kín của @fig:lca-check-loop, phải đi quanh bao nhiêu lần để phần thiếu nhỏ hơn một phần nghìn?
+- *(c)* Có người đi hết $k$ vòng trọn rồi dừng. Còn thiếu phần nào? Với vòng kín của @fig:lca-check-loop, phải đi quanh bao nhiêu lần để phần thiếu nhỏ hơn một phần nghìn?
 - *(d)* Các công thức của bạn nói gì khi $pq = 1$?
 :::
 
@@ -136,7 +136,7 @@ Hệ số của chúng tôi cho 3,35 kg cho một chiếc áo 150 g từ cánh �
 
 - *(a)* Chiếc áo phải nặng bao nhiêu để hệ số của chúng tôi cho 5,5 và 7,1 kg? Có những chiếc áo như thế không?
 - *(b)* Giả sử việc làm ra một chiếc áo dùng 4 kWh. (Đây là số tròn của chúng tôi.) Dấu chân tăng bao nhiêu nếu các nhà máy chạy trên một lưới điện với 0,80 kg cho một kilôoát giờ thay cho 0,35? Điều đó có lấp được khoảng cách không?
-- *(c)* Hai khoảng của nghiên cứu ấy khác nhau nhiều hơn khoảng cách giữa chúng tôi và họ. Điều này nói gì về câu hỏi "Một chiếc áo tính bao nhiêu?"?
+- *(c)* Hai khoảng của nghiên cứu ấy khác nhau nhiều hơn khoảng cách giữa chúng tôi và họ. Điều này nói gì về câu hỏi "Một chiếc áo được tính bao nhiêu?"?
 - *(d)* Bạn được viết *một* thư điện tử cho các tác giả. Hãy đặt vào đó bốn câu hỏi, xếp theo mức quan trọng.
 :::
 
@@ -161,8 +161,8 @@ Hãy trở lại với hai con đường của @lab:lca-two-routes và với @fi
 ::: exercise exr:lca-sixty-percent-less {level=3 kind=context}
 **Đọc lời quảng cáo.** Trên một chai nước có ghi: "Ít hơn 60 phần trăm CO₂!"
 
-- *(a)* Cả đời của cái chai cũ tính 0,50 kg: 0,10 cho cái chai, 0,15 cho xe tải và 0,25 cho việc làm lạnh trong cửa hàng. Chỉ chính cái chai đã tốt hơn, 60 phần trăm. Mức lợi cho cả cuộc đời là bao nhiêu?
-- *(b)* Cái chai mới chứa một nửa cái chai cũ. Lời quảng cáo ấy ra sao nếu tính cho một lít? (Hãy giữ xe tải và việc làm lạnh cho mỗi lít như cũ.)
+- *(a)* Cả đời của cái chai cũ được tính 0,50 kg: 0,10 cho cái chai, 0,15 cho xe tải và 0,25 cho việc làm lạnh trong cửa hàng. Chỉ chính cái chai đã tốt hơn, 60 phần trăm. Mức lợi cho cả cuộc đời là bao nhiêu?
+- *(b)* Cái chai mới chỉ chứa bằng một nửa cái chai cũ. Lời quảng cáo ấy ra sao nếu tính cho một lít? (Hãy giữ xe tải và việc làm lạnh cho mỗi lít như cũ.)
 - *(c)* Tìm thêm hai cách nữa mà những chữ trên chai có thể đúng, còn khí hậu gần như chẳng được lợi gì.
 - *(d)* Bạn sẽ thêm ba cụm từ nào vào lời ấy để người ta thử được nó?
 :::
@@ -173,5 +173,5 @@ Hãy chọn một công việc trong ngày của chính bạn: một bữa trưa
 - *(a)* Đơn vị, đường ranh giới với ba thứ ở bên ngoài, một cái bảng có nhiều nhất sáu dòng, và các hệ số kèm nguồn và năm.
 - *(b)* Kết quả với một chữ số tin được, và đòn bẩy.
 - *(c)* Câu mà cái bảng của bạn cho phép. Rồi giá trị của một con số đầu vào mà ở đó câu trả lời lật ngược.
-- *(d)* Đưa trang ấy cho một người đáng ra đã chọn cách kia. Người ấy muốn mở lại cánh cửa nào trong bốn cánh cửa của bạn?
+- *(d)* Đưa trang ấy cho một người vốn sẽ chọn cách kia. Người ấy muốn mở lại cánh cửa nào trong bốn cánh cửa của bạn?
 :::

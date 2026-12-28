@@ -10,7 +10,7 @@ COLOURS = "real"
 
 @figure("i2-04-problem-passport", size=(FULL, 1.95), aspect="auto", kind="structure",
         alt="Left an iron with six water round it. Right its passport: the formula; six neighbours, octahedron; the lines for the oxidation number, the d electrons and the energy of the gap are for "
-            "the reader; the gap is 10,400 per centimetre; the other lines say: not in this chapter.")
+            "the reader; the gap is 10,400 per centimetre; the other lines say: a later chapter.")
 def problem_passport(c):
     page(c, FULL, 1.95)
     octahedron(c, 2.5, 2.7, "Fe", ["H2O"] * 6, s=1.35, r=0.38, m=0.34)

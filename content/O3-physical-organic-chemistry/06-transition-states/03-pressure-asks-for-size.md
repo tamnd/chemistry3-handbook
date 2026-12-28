@@ -65,7 +65,7 @@ Maleic anhydride joins 9,10-dimethylanthracene in toluene, and two molecules bec
 *The reaction is ten times faster.* The law says "smaller at the pass", and it says how much.
 
 Did you choose "many times faster" on the first page? Then you may also know why. The two molecules move together, and the pass is smaller. With only these two points
-$$ \Delta V^\ddagger \approx -2479 \times \frac{\ln(0.199/0.0192)}{260} = \qty{-22.3}{cm^3/mol}. $$
+$$ \Delta V^\ddagger \approx -2479 \times \frac{\ln(\qty{0.199}{}/\qty{0.0192}{})}{260} = \qty{-22.3}{cm^3/mol}. $$
 The paper takes the slope at the start of the curve and gives $-23.9 \pm 1.0$ cm³/mol.
 
 Now the assumption about the concentrations. Under pressure the toluene itself shrinks, and there is more of each reactant in a litre. This makes the reaction faster too, and it has nothing to do with the pass. With that share taken off, the paper gives $-21.7 \pm 1.0$ cm³/mol.

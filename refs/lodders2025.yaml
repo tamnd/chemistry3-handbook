@@ -1,0 +1,15 @@
+key: lodders2025
+type: article
+authors: ["Katharina Lodders", "Maria Bergemann", "Herbert Palme"]
+title: "Solar System Elemental Abundances from the Solar Photosphere and CI-Chondrites"
+journal: "Space Science Reviews"
+volume: "221"
+number: "23"
+year: 2025
+doi: "10.1007/s11214-025-01146-w"
+url: "https://ntrs.nasa.gov/citations/20250008646"
+open: true
+note: "We read parts of the accepted manuscript on the server of NASA on 2026-12-28. It may hold protected material, so single numbers are cited as facts and no table is copied."
+uses:
+  E4/01: "The CI chondrite element by element, and the same elements in the Sun."
+  E4/09: "Six rare earths in the oldest stone material, for the milestone page."

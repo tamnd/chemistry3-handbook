@@ -1,0 +1,14 @@
+key: aulbach2019
+type: article
+authors: [Sonja Aulbach, Alan B. Woodland, Richard A. Stern, Prokopiy Vasilyev, Larry M. Heaman, K. S. Viljoen]
+title: "Evidence for a dominantly reducing Archaean ambient mantle from two redox proxies, and low oxygen fugacity of deeply subducted oceanic crust"
+journal: "Scientific Reports"
+year: 2019
+volume: "9"
+number: "1"
+pages: "20190"
+doi: "10.1038/s41598-019-55743-1"
+open: true
+note: "Read in part. CC BY 4.0."
+uses:
+  E4/10: "The oxygen fugacity of the mantle at the time of the core and today."

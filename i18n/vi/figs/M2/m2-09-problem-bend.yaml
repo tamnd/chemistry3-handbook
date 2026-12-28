@@ -1,0 +1,4 @@
+"1000/$T$, with $T$ in K": "1000/$T$, với $T$ tính bằng K"
+"$\\log_{10}(\\kappa T)$, 0 at 1000 K": "$\\log_{10}(\\kappa T)$, ở 1000 K là 0"
+"invented": "bịa ra"
+"The logarithm of the conductivity times the temperature against 1000 divided by the temperature. From 0 at 1.0 the line falls steeply to minus 2.14 at 1.25. There it has a bend, and then it falls more slowly to minus 4.79 at 2.0. Points stand at 1.0, 1.25 and 2.0.": "Logarit của độ dẫn điện nhân nhiệt độ, theo 1000 chia cho nhiệt độ. Từ 0 ở 1,0, đường đi xuống dốc đến âm 2,14 ở 1,25. Ở đó nó có một chỗ gãy, rồi đi xuống thoải hơn đến âm 4,79 ở 2,0. Có các điểm ở 1,0; 1,25 và 2,0."

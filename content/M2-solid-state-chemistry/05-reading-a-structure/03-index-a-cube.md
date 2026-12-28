@@ -39,7 +39,7 @@ A red metal has its first lines at 43.3°, 50.4° and 74.1°, for rays of 154.06
 | 74.1° | 0.6025 | 0.3630 | 2.67 | 8.0 |
 
 The fourth column is not made of whole numbers. Times 3 it is: 3, 4, 8. This is the row of a face-centred cube, and the lines are 111, 200 and 220. The edge comes from the last one, where $d = 154.06/(2 \times 0.6025) = \qty{127.8}{pm}$:
-$$ a = d\sqrt{N} = 127.8 \times \sqrt{8} = \qty{361.6}{pm}. $$
+$$ a = d\sqrt{N} = \qty{127.8}{} \times \sqrt{8} = \qty{361.6}{pm}. $$
 The table of 1953 has 361.50 pm at 26 °C [@swanson1953a].
 :::
 

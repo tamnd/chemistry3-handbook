@@ -1,0 +1,11 @@
+key: bsesadlej2019
+type: web
+title: "Basis Set Exchange, data file of the set Sadlej pVTZ, version 1, from Molcas and Dalton"
+publisher: Molecular Sciences Software Institute
+year: 2019
+url: https://raw.githubusercontent.com/MolSSI-BSE/basis_set_exchange/master/basis_set_exchange/data/sadlej/SADLEJ.1.json
+accessed: 2026-12-28
+open: true
+note: The exponents of the set for 25 elements. The revision is of 3 July 2019. The widest s and p functions of hydrogen have the exponent 0.0324, and those of oxygen 0.090 and 0.064.
+uses:
+  Q2/11: "The exponents of the widest functions of hydrogen and oxygen in the set of Sadlej."

@@ -11,4 +11,5 @@ accessed: 2026-12-28
 open: true
 note: "CC BY. The page of the paper and Table S1 of its supplement were read. One column is in the data folder bomb-carbon."
 uses:
+  P10/99: "A line in the list of the data, on the page of credits."
   P10/14: "Yearly means of carbon-14 in the air of the northern band from 1950 to 2015."

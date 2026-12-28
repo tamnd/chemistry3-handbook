@@ -14,9 +14,9 @@ In 2010 S. G. Smith and J. M. Goodman gave a way to turn misfits of shifts into 
 
 ## Our numbers
 
-*The computed ones.* The waves and strengths of formaldehyde with B3LYP/6-31G* are our own run. They are in `data/Q2/spectra-5`, with the program that made them. The other 27 runs have not ended yet, and @rem:irn-to-come, @rem:irn-pair-to-come and @rem:irn-shifts-to-come say what will come from them.
+*The computed ones.* The waves and strengths of formaldehyde with B3LYP/6-31G* are our own run. They are in `data/Q2/spectra-5`, with the program that made them. All other computed waves come from the data base of NIST [@cccbdbwaves2022], and we copied them into `data/Q2/waves-6-31gs`. For formaldehyde we have both, and they differ by 2.3 cm⁻¹ at most. Three more runs for waves and those for shieldings are still to come. @rem:irn-pair-to-come and @rem:irn-shifts-to-come say what will come from them.
 
-*The set.* 6-31G* is a small set. For strengths and for shieldings many people would take a larger one. We stay with one method and one set, because the factor and the line repair a part of its error, and because you can repeat the runs on a small computer.
+*The set.* 6-31G* is a small set. For strengths and for shieldings many people would take a larger one. We stay with this one set, and mostly with one method, because the factor and the line repair a part of its error, and because you can repeat the runs on a small computer.
 
 *The measured curves.* The films are at about 10 K, and some of them are glasses. The curves of ethanol, methanol, propene and acetic acid contain a little light that was thrown back at the surfaces. So do not compare heights closer than to ten or twenty per cent.
 

@@ -16,7 +16,7 @@ Ai đúng? Bạn có thể nhìn một chiếc áo bao lâu tuỳ ý. Bạn sẽ
 
 Hãy nhìn năm cái ô. Ô nào nhận con số lớn nhất? Hãy đoán trước khi lật trang: cánh đồng cùng nhà máy sợi, quãng đường, năm mươi lần giặt, hay năm mươi lượt máy sấy.
 
-Chương này cho thấy người ta điền những ô ấy như thế nào. Đó không phải là một phép đo. Đó là một bảng cân đối, với một danh sách thành thật các lựa chọn đứng ở phía trước. Ai biết điều này thì dùng được những bảng như thế rất tốt. Ai quên nó thì có thể chứng minh bất cứ điều gì bằng chúng. Ở cuối chương, bạn sẽ gặp lại hai con đường đến ibuprofen của Chương 3. Lần này mọi thứ đều vào bảng: nguyên tử, hiệu suất, dung môi và nhiệt.
+Chương này cho thấy người ta điền những ô ấy như thế nào. Đó không phải là một phép đo. Đó là một bảng cân đối, và đứng trước nó là một danh sách trung thực các lựa chọn. Ai biết điều này thì dùng được những bảng như thế rất tốt. Ai quên nó thì có thể chứng minh bất cứ điều gì bằng chúng. Ở cuối chương, bạn sẽ gặp lại hai con đường đến ibuprofen của Chương 3. Lần này mọi thứ đều vào bảng: nguyên tử, hiệu suất, dung môi và nhiệt.
 
 ## Mục tiêu
 
@@ -38,7 +38,7 @@ Bạn cần đường chấm quanh một mảnh của thế giới (@def:pla-con
 3. Để có một kilôgam sản phẩm, 4,70 kg chất phản ứng đi vào. E bằng bao nhiêu, và PMI bằng bao nhiêu, nếu không tính dung môi và nước?
 4. Methane biến mất sau vài chục năm, còn một phần carbon dioxide ở lại nhiều thế kỉ. Bạn phải định trước điều gì thì mới nói được kilôgam nào làm ấm nhiều hơn?
 
-Các câu trả lời: cái gì đi vào thì đi ra, trong canh, vỏ và hơi nước, nếu không có gì ở lại trong bếp. 1,0 kWh. $E = 3{,}70$ và PMI = 4,70. Số năm mà bạn tính trên đó.
+Các câu trả lời: cái gì đi vào thì đi ra, trong canh, vỏ và hơi nước, nếu không có gì ở lại trong bếp. 1,0 kWh. $E = 3{,}70$ và PMI = 4,70. Số năm mà bạn lấy để tính.
 
 ## Dự đoán
 

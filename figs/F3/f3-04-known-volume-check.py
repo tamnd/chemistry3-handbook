@@ -8,7 +8,7 @@ from _f3_04 import MEAN, READ, SPREAD
 from chb.figlib import WIDE, figure
 from chb.figlib import physics as ph
 
-FILL, FACTOR, HAND = 9.97, 1.015, 0.10        # the display of a good scale for 10 mL, the wrong factor, scatter of one fill in g
+FILL, FACTOR, HAND = 9.972, 1.015, 0.10       # the display of a good scale for 10 mL, the wrong factor, scatter of one fill in g
 _g = random.Random(4)
 SHOWN, _m = {}, 0.0
 for _n in range(1, 6):
@@ -20,7 +20,7 @@ assert [SHOWN[n] for n in (1, 2, 5)] == [10.1, 20.3, 50.7]
 
 @figure("f3-04-known-volume-check", size=(WIDE, 2.2), aspect="auto", kind="graph",
         alt="Three points with bars on a graph of display minus expected display against the expected display. At 9.97 grams the "
-            "deviation is 0.13, at 19.94 grams 0.36, and at 49.85 grams 0.85. A line through zero with a slope of 1.5 "
+            "deviation is 0.13, at 19.94 grams 0.36, and at 49.86 grams 0.84. A line through zero with a slope of 1.5 "
             "percent passes near all three.")
 def known_volume_check(c):
     f = ph.Frame(c, (0, 55), (-0.1, 1.25))

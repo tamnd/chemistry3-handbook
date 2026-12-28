@@ -20,7 +20,7 @@ Bạn thấy một cái lồng ấm và không khí ẩm. Các hạt làm một 
 
 Vậy ô thứ ba có bản chất khác với hai ô đầu. Bạn có thể nhìn vào trong lồng. Bạn có thể nhìn các sợi vải bằng một dụng cụ tốt. Nhưng 0,013 kg là tích của ba con số, và con số nào cũng do ai đó đưa ra. 0,15 kg là từ một cái cân nhà bếp. 0,5 kWh cho một kilôgam quần áo là số tròn của chúng tôi. 0,177 kg cho một kilôoát giờ là con số mà một chính phủ in ra cho nước mình và cho một năm [@ukfactors2025].
 
-Một bảng cân đối như thế có bốn từ, và chương này đi qua từng từ một.
+Một bảng cân đối như thế xoay quanh bốn từ, và chương này đi qua từng từ một.
 
 ::: figure fig:lca-look-here {fig=t3-10-look-here-first width=1}
 Hãy nhìn vào đây trước. Công việc, đường ranh giới, bảng, hệ số, rồi mới đến kết quả. Các con số là của chiếc áo.
@@ -40,7 +40,7 @@ Chúng ta bắt đầu ở cánh cửa thứ nhất.
 
 ## Hai loại sơn {#sec:lca-two-paints}
 
-Hai loại sơn, A và B, đứng trong một cửa hàng. Với một kilôgam A, 2,0 kg carbon dioxide đi vào không khí; với một kilôgam B là 3,0 kg. (Hai loại sơn và các con số của chúng do chúng tôi đặt ra.) Loại nào ít hơn?
+Hai loại sơn, A và B, đứng trong một cửa hàng. Với một kilôgam A, 2,0 kg carbon dioxide đi vào không khí; với một kilôgam B là 3,0 kg. (Hai loại sơn và các con số của chúng do chúng tôi đặt ra.) Loại nào thải ra ít hơn?
 
 ::: example ex:lca-two-paints (Một bức tường trong mười năm)
 Một bức tường cần 3,0 kg sơn A hoặc 2,0 kg sơn B, vì B phủ kín hơn. Sơn A đẹp trong 5 năm, còn sơn B đẹp trong 10 năm. Hãy so sánh chúng theo ba cách.
@@ -72,17 +72,17 @@ Cái gì cho bạn đôi tay khô? Một tờ khăn giấy, một luồng không
 Một công việc và ba cách để làm. Các con số dưới những cái ô phụ thuộc vào thói quen của chúng ta: hai tờ giấy, hai mươi giây, mười đôi tay cho mỗi lần giặt.
 :::
 
-Ba con số ấy từ đâu ra? Hai tờ giấy nặng 4 g, và giấy mới tính 1,35 kg cho một kilôgam, vậy là 5,4 g. Không khí ấm dùng 1,5 kW trong 20 s, tức 0,0083 kWh, vậy là 1,5 g. Chiếc khăn vải mới là thứ đáng chú ý. Nó nặng 100 g, chúng ta giặt nó sau mười đôi tay rồi phơi lên dây, và nó sống qua một nghìn đôi. Vậy mỗi đôi tay mang một phần nghìn của việc *làm ra* khăn và một phần mười của một *lần giặt*. Thành 2,2 g và 0,2 g.
+Ba con số ấy từ đâu ra? Hai tờ giấy nặng 4 g, và giấy mới được tính 1,35 kg cho một kilôgam, vậy là 5,4 g. Không khí ấm dùng 1,5 kW trong 20 s, tức 0,0083 kWh, vậy là 1,5 g. Chiếc khăn vải mới là thứ đáng chú ý. Nó nặng 100 g, chúng ta giặt nó sau mười đôi tay rồi phơi lên dây, và nó dùng được cho một nghìn đôi tay. Vậy mỗi đôi tay gánh một phần nghìn của việc *làm ra* khăn và một phần mười của một *lần giặt*. Thành 2,2 g và 0,2 g.
 
 Không khí thắng chăng? Với thói quen của chúng ta thì đúng. Ai chỉ lấy một tờ giấy thì có 2,7 g cho giấy. Ai đứng dưới luồng khí 40 s thì có gần 3 g. Khi ấy giấy đã thắng không khí, và chiếc khăn vải với 2,4 g đứng trước cả hai. Con số nào cũng nhỏ, và thói quen quyết định.
 
-Còn một điều nữa nấp trong từ "công việc". Có người nói rằng chiếc khăn còn phải không để lại vi trùng, người khác nói nó không được gây ồn. Đó là những phần của chất lượng. Nếu bạn bỏ chúng ra ngoài, hãy viết điều đó ra.
+Còn một điều nữa nấp trong từ "công việc". Có người nói rằng chiếc khăn còn phải không để lại vi trùng, người khác nói nó không được gây ồn. Đó là những phần của chất lượng. Nếu bạn bỏ chúng ra ngoài, hãy ghi rõ điều đó.
 
 ## Lối đi ngắn: hệ số E trong một cái khung {#sec:lca-e-in-a-box}
 
 Bạn chưa đọc Chương 3? Đây là những gì bạn cần từ đó. Hệ số E là khối lượng chất thải cho một kilôgam sản phẩm (@def:cta-e-factor). PMI là toàn bộ khối lượng đi vào cho một kilôgam, và nó bằng $E + 1$ (@thm:cta-pmi-is-e-plus-one). *Mức tiết kiệm nguyên tử* là phần của các chất phản ứng có chỗ trong sản phẩm, trên giấy (@def:cta-atom-economy). Nó được tính ra từ phương trình, còn hiệu suất thì đo.
 
-Những con số này cũng là bảng cân đối. Đơn vị của chúng luôn là "một kilôgam sản phẩm", và đường ranh giới của chúng là hàng rào của nhà máy. Chương này để cả hai điều ấy tự do: một đơn vị khác, một đường ranh giới khác, và không chỉ khối lượng.
+Những con số này cũng là bảng cân đối. Đơn vị của chúng luôn là "một kilôgam sản phẩm", và đường ranh giới của chúng là hàng rào của nhà máy. Chương này cho phép thay đổi cả hai: một đơn vị khác, một đường ranh giới khác, và không chỉ khối lượng.
 
 ::: figure fig:lca-check-unit {fig=t3-10-check-write-the-unit width=1}
 Bốn cặp mà có người muốn so sánh. Cột bên phải là của bạn.

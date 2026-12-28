@@ -1,0 +1,34 @@
+code: I3
+title: Hoá học cơ kim
+description: >-
+  Sáu kim loại đứng cạnh nhau trong bảng tuần hoàn, và carbon monoxide cho sáu phân tử với chúng. Cứ hai kim loại thì một kim loại đi thành đôi. Vì sao? Tập này nói về những phân tử trong đó một kim loại giữ một nguyên tử carbon. Bạn đếm electron, và số đếm cho bạn biết một công thức trước khi bạn tra nó. Từ một dải ánh sáng, bạn đọc ra kim loại cho láng giềng của nó trở lại bao nhiêu. Bạn học bốn bước nhỏ, rồi bạn xếp chúng thành một vòng tròn, và vài nguyên tử của một kim loại làm biến đổi hàng triệu phân tử. Cuối cùng bạn nhìn hình vẽ của một kim loại cùng các láng giềng và hỏi bốn câu theo cùng một thứ tự: có bao nhiêu electron, chỗ trống ở đâu, bước nào có thể đến tiếp theo, và người ta đã đo điều gì để nói được như thế? Nhiều phân tử trong tập này là chất độc hoặc bốc cháy trong không khí. Chúng ở đây để được hiểu, và không trang nào kể cách làm ra chúng.
+slug: organometallic-chemistry
+level: undergraduate
+year: 4
+budget: 729                      # các chương 590, phần đầu 18, phần cuối 44, lời giải 76 và bảng tra cứu 1, tất cả đếm trong một bản nháp đã dựng
+prerequisites: [I2, O2]
+math3: []
+phys3: []
+cas: [29]
+units: SI
+lean_lib: I3
+status: draft                    # mọi chương nay đã có thư mục, nhưng chưa có người nào thử các bài thực hành; hãy xoá dòng này khi phát hành
+chapters:
+  - 01-the-sandwich-that-nobody-ordered
+  - 02-counting-to-18
+  - 03-carbon-monoxide
+  - 04-alkenes-alkynes-and-rings
+  - 05-alkyls-carbenes-and-hydrides
+  - 06-phosphines-and-carbenes
+  - 07-oxidative-addition-and-reductive-elimination
+  - 08-insertion-and-elimination
+  - 09-polar-metals
+  - 10-hydrogenation
+  - 11-carbonylation
+  - 12-making-chains
+  - 13-exchange-of-partners
+  - 14-in-nature-and-at-the-edge
+source: content/I3-organometallic-chemistry/volume.yaml
+source_hash: ed734ecc
+translator: agent:vi-2026-12
+reviewed_by: ""

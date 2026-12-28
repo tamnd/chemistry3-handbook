@@ -53,13 +53,17 @@ Two sentences about the same calculation.
 
 What does the good sentence have, and the poor one does not? It names the method, the set and the way to the shift. It says how wrong this way is on known molecules. It gives the misfit of *each* candidate. And it says against which list the winner has won.
 
-You can do the same for the two bottles of this chapter. Here is our sentence, as far as we can write it today: "In bottle A the three tall bands between 850 and 1200 cm⁻¹ lie within 15 cm⁻¹ of measured bands of single molecules of dimethyl ether, and in bottle B within 22 cm⁻¹ of those of ethanol. The wrong pairs miss by at least 32 at one band. We compared these two candidates and no others." It names no method, because no computed number stands in it yet (@rem:irn-pair-to-come).
+You can do the same for the two bottles of this chapter. Here is our sentence, as far as we can write it today:
+
+> "We compared the films with waves from B3LYP/6-31G*, scaled by 0.960, with lines 40 cm⁻¹ wide, from 700 to 1600 cm⁻¹. Bottle A has a likeness of 0.68 with dimethyl ether and 0.20 with anti ethanol. Bottle B has 0.29 and 0.32. So the calculation names bottle A and leaves bottle B open. We have not compared gauche ethanol with this method, and no other substances. The measured bands of single molecules give bottle B the name ethanol."
+
+Is it a pity that the sentence leaves bottle B open? No. Now you can see which name rests on which number (@sec:irn-score-limits).
 
 ## How far to trust it {#sec:irn-trust}
 
 What was left over in this chapter, after each repair?
 
-- *Waves.* With B3LYP/6-31G* and its own best factor, the six bands of formaldehyde are left with misfits of up to 26 cm⁻¹. With the factor 0.960 from many molecules it is up to 32. This is one small molecule, and the values for others are still to come (@rem:irn-to-come).
+- *Waves.* With B3LYP/6-31G* and its own best factor, the six bands of formaldehyde are left with misfits of up to 26 cm⁻¹. With the factor 0.960 from many molecules it is up to 32. Hartree-Fock and PBE leave up to 37 after their own factors. In @lab:irn-four-unknowns the largest misfit of a strong line is 39 at one film, and the lines of O-H groups are not counted there. All these molecules are small.
 - *Strengths.* Good for strong, middle and weak. Not for amounts.
 - *Carbon shifts.* We cannot give a spread of ours yet (@rem:irn-shifts-to-come). Do not believe a computed shift for which nobody tells you the spread on known molecules.
 - *Protons on oxygen.* Do not compare them.

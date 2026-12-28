@@ -1,0 +1,11 @@
+structure,set,level_HF_eV,level_B3LYP_eV,measured_price_eV,kind
+hydrogen,aug-cc-pVTZ,-16.229,-11.812,15.426,adiabatic
+nitrogen,aug-cc-pVTZ,-17.090,-11.978,15.581,vertical
+carbon-monoxide,aug-cc-pVTZ,-15.020,-10.524,14.014,vertical
+carbon-dioxide,aug-cc-pVTZ,-14.866,-10.463,13.777,vertical
+water,aug-cc-pVTZ,-13.912,-8.820,12.600,vertical
+ammonia,aug-cc-pVTZ,-11.592,-7.464,10.820,vertical
+methane,aug-cc-pVTZ,-14.872,-10.765,13.600,vertical
+ethyne,aug-cc-pVTZ,-11.326,-8.213,11.490,vertical
+ethene,aug-cc-pVTZ,-10.372,-7.681,10.680,vertical
+formaldehyde,aug-cc-pVTZ,-11.983,-7.661,10.885,vertical

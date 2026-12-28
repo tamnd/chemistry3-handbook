@@ -19,7 +19,7 @@ reviewed_by: ""
 1. Glutamate. 2-Oxoglutarate nhận nhóm của leucine trước hết.
 2. Alanine. Pyruvate nhận nhóm từ glutamate và chở nó qua máu.
 3. Pyruvate. Gan có thể dựng glucose từ nó và gửi trở lại.
-4. Không lúc nào. Nhóm ấy luôn luôn bị buộc vào một nguyên tử carbon.
+4. Không có phân tử nào. Nhóm ấy lúc nào cũng bị buộc vào một nguyên tử carbon.
 :::
 
 ::: answer chk:ure-atoms
@@ -84,7 +84,7 @@ Bước từ argininosuccinate đến arginine và fumarate. Các câu trả l�
 :::
 
 ::: solution exr:ure-unknown-fault
-*(1)* Argininosuccinate cao quá nhiều lần, còn arginine thấp. Vậy cánh cửa đóng nằm giữa hai chất ấy. Argininosuccinate đi vào, và lẽ ra arginine và fumarate phải đi ra. *(2)* Khi một sản phẩm dồn lại, bước trước nó đến gần cân bằng hơn, và bước ấy chạy ngược nhiều hơn. Khi đó citrulline cũng có một đám đông ở trước mặt, nhưng nhỏ hơn. *(3)* Đằng sau cánh cửa đóng, không ai làm ra arginine. Nó là một trong các amino acid của protein, và một ít đến cùng mỗi bữa ăn có protein. Đây không phải lời khuyên: với một lỗi như thế, bác sĩ quyết định người ta ăn gì. *(4)* Quy tắc thì ngược lại. Nếu thiếu enzyme cắt arginine thì arginine sẽ đứng trước cánh cửa đóng và sẽ cao. *(5)* Với $f = 0{,}5$ và $j = 0{,}1$, mức ở trước bước này là 0,25 thay vì 0,11, tức là cao gấp 2,25 lần (@der:ure-level). Các mức khác vẫn như cũ.
+*(1)* Argininosuccinate cao gấp nhiều lần mức khoẻ mạnh, còn arginine thấp. Vậy cánh cửa đóng nằm giữa hai chất ấy. Argininosuccinate đi vào, và lẽ ra arginine và fumarate phải đi ra. *(2)* Khi một sản phẩm dồn lại, bước trước nó đến gần cân bằng hơn, và bước ấy chạy ngược nhiều hơn. Khi đó citrulline cũng có một đám đông ở trước mặt, nhưng nhỏ hơn. *(3)* Đằng sau cánh cửa đóng, không ai làm ra arginine. Nó là một trong các amino acid của protein, và một ít đến cùng mỗi bữa ăn có protein. Đây không phải lời khuyên: với một lỗi như thế, bác sĩ quyết định người ta ăn gì. *(4)* Quy tắc thì ngược lại. Nếu thiếu enzyme cắt arginine thì arginine sẽ đứng trước cánh cửa đóng và sẽ cao. *(5)* Với $f = 0{,}5$ và $j = 0{,}1$, mức ở trước bước này là 0,25 thay vì 0,11, tức là cao gấp 2,25 lần (@der:ure-level). Các mức khác vẫn như cũ.
 :::
 
 ::: answer exr:ure-label-in-aspartate

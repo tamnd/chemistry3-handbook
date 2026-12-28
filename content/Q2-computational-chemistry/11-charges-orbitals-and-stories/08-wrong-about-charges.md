@@ -17,7 +17,7 @@ Top: a measured number, with its instrument. Bottom: a charge, with the rule bet
 ::: misconception mis:chg-larger-set (The larger the set, the truer the charge)
 A larger set gives a better energy. So it gives a better charge. We only have to go on until the number stands still.
 
-For a rule that looks only at the cloud the number does come to rest. For a rule that counts functions you have no such promise. With 7 functions Mulliken's rule gives the oxygen atom of water −0.36 $e$, and with 18 it gives −0.79 $e$ (@ex:chg-five-rules). Put a large number of functions on the oxygen atom only, and the answer goes to −2, with a fine cloud (@sec:chg-halves). There is no truth to which these numbers could come closer. We found no study on this one.
+For a rule that looks only at the cloud the number does come to rest. For a rule that counts functions you have no such promise. With 7 functions Mulliken's rule gives the oxygen atom of water −0.36 $e$, and with 18 it gives −0.79 $e$ (@ex:chg-five-rules). In one set whose dipole moment is almost right, it gives *plus* 0.62 $e$ (@sec:chg-better-clouds). Put a large number of functions on the oxygen atom only, and the answer goes to −2, with a fine cloud (@sec:chg-halves). There is no truth to which these numbers could come closer. We found no study on this one.
 :::
 
 ::: misconception mis:chg-orbital-has-a-place (That lobe is the lone pair)

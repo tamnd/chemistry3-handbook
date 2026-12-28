@@ -1,0 +1,2 @@
+- Safety: I1 Chapter 9 in Vietnamese now names 114 for smoke from a store of fertilizer, and 113 if 114 does not answer.
+- Fixed: the figure of the volume check in F3 Chapter 4 now draws and says 49.86 grams and 0.84, the numbers of the lab beside it. The text for listeners of the passport figure in I2 Chapter 4 now says "a later chapter", as the figure does. In English and in Vietnamese.

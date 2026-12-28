@@ -8,10 +8,10 @@ inputs:
     start: 0
 readout:
   - key: na
-    label: {en: "Empty sodium places", vi: "Số nút natri để trống"}
+    label: {en: "Empty sodium places", vi: "Số chỗ trống của sodium"}
     digits: 0
   - key: cl
-    label: {en: "Empty chloride places", vi: "Số nút chloride để trống"}
+    label: {en: "Empty chloride places", vi: "Số chỗ trống của chloride"}
     digits: 0
   - key: inside
     label: {en: "Charge of the inside, against perfect", vi: "Điện tích bên trong, so với tinh thể hoàn hảo"}
@@ -19,19 +19,19 @@ readout:
 say:
   perfect:
     en: "Each place inside has its ion. Two ions have a ring, and they will move."
-    vi: "Nút nào bên trong cũng có ion của nó. Hai ion được khoanh tròn sẽ dời chỗ."
+    vi: "Mỗi chỗ bên trong có đúng ion của nó. Hai ion được khoanh vòng sắp dời đi."
   out:
     en: "A sodium ion is on its way out. Behind it stays a place with a charge of minus one."
-    vi: "Một ion natri đang đi ra. Nó để lại một nút mang điện tích âm một."
+    vi: "Một ion sodium đang đi ra. Sau lưng nó là một chỗ trống có điện tích trừ một."
   alone:
     en: "The sodium ion sits on top. The inside is negative and the surface is positive, and this costs much energy."
-    vi: "Ion natri đã nằm trên mặt. Bên trong âm, bề mặt dương, và điều này tốn nhiều năng lượng."
+    vi: "Ion sodium đã nằm trên bề mặt. Bên trong âm, bề mặt dương, và điều này tốn nhiều năng lượng."
   both:
     en: "A chloride ion follows. The inside has no charge again."
     vi: "Một ion chloride đi theo. Bên trong lại không còn điện tích."
   built:
     en: "Both ions build the top row. The crystal has the same ions as before and two places more. This is a Schottky pair."
-    vi: "Cả hai ion xây tiếp hàng trên cùng. Tinh thể vẫn có từng ấy ion và thêm hai nút. Đây là một cặp Schottky."
+    vi: "Cả hai ion xây tiếp hàng trên cùng. Tinh thể vẫn có từng ấy ion và thêm hai chỗ. Đây là một cặp Schottky."
 # Counted by hand in the drawing.
 checks:
   - in: {step: 0}

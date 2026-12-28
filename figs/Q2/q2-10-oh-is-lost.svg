@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-10-oh-is-lost from figs/Q2/q2-10-oh-is-lost.py, function fig; fig:irn-oh -->
-<metadata id="m3-figure">{"name": "q2-10-oh-is-lost", "source": "figs/Q2/q2-10-oh-is-lost.py", "function": "fig", "labels": ["fig:irn-oh"], "sha256": "f4aa2e3286983eb56c71abb38deddc3ce0e64e83aab35c7c7cbba95c3b982137", "kind": "graph", "alt": "Six rows on a scale of proton shifts from 5 to minus 1. Each row has the measured shift of the OH proton of ethanol in one solvent, from 0.50 in heavy benzene to 4.63 in heavy dimethyl sulfoxide."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-oh-is-lost", "source": "figs/Q2/q2-10-oh-is-lost.py", "function": "fig", "labels": ["fig:irn-oh"], "sha256": "62c2169f5a0662e31341162d0d5c8fe2b748a0f6301fc7b036d6bfe642eabe4a", "kind": "graph", "alt": "Six rows on a scale of proton shifts from 5 to minus 1. Each row has the measured shift of the OH proton of ethanol in one solvent, from 0.50 in heavy benzene to 4.63 in heavy dimethyl sulfoxide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

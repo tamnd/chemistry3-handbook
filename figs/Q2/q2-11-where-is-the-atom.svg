@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="169.27pt" viewBox="0 0 367.61 169.27">
 <!-- figure q2-11-where-is-the-atom from figs/Q2/q2-11-where-is-the-atom.py, function fig; fig:chg-bond -->
-<metadata id="m3-figure">{"name": "q2-11-where-is-the-atom", "source": "figs/Q2/q2-11-where-is-the-atom.py", "function": "fig", "labels": ["fig:chg-bond"], "sha256": "7d27c368a2870a1de80ce4be89b5804fbdb44c57ef8f38c175f21d49e2be71e1", "kind": "graph", "alt": "A curve on a scale of powers of ten. It has a sharp peak at oxygen, falls on both sides, lies nearly flat on the way to hydrogen and falls again behind it. A mark stands at a shallow low place on the flat part. No jump and no edge."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-where-is-the-atom", "source": "figs/Q2/q2-11-where-is-the-atom.py", "function": "fig", "labels": ["fig:chg-bond"], "sha256": "5bef28149aaffe65c89bb6d0cb88fb363dfc244d57b45962ae0d80d3e6117a8e", "kind": "graph", "alt": "A curve on a scale of powers of ten. It has a sharp peak at oxygen, falls on both sides, lies nearly flat on the way to hydrogen and falls again behind it. A mark stands at a shallow low place on the flat part. No jump and no edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

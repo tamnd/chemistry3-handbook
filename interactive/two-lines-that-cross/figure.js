@@ -38,7 +38,7 @@ chbFigure("two-lines-that-cross", (function () {
       });
       out.push(line("axis", 294, py(0), 440, py(0)));
       out.push(text("lab", 326, 14, vi ? "kim loại" : "metal"), text("lab", 406, 14, vi ? "bán dẫn" : "semiconductor"));
-      out.push(text("lab", 366, Y0 + 17, vi ? "đậm: số hạt tải" : "dark: number"), text("lab", 366, Y0 + 36, vi ? "nhạt: quãng đường tự do" : "pale: free path"));
+      out.push(text("lab", 366, Y0 + 17, vi ? "đậm: số hạt tải điện" : "dark: number"), text("lab", 366, Y0 + 36, vi ? "nhạt: quãng đường tự do" : "pale: free path"));
       return out.join("");
     },
   };

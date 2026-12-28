@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure q2-10-opening-two-bottles from figs/Q2/q2-10-opening-two-bottles.py, function fig; fig:irn-opening -->
-<metadata id="m3-figure">{"name": "q2-10-opening-two-bottles", "source": "figs/Q2/q2-10-opening-two-bottles.py", "function": "fig", "labels": ["fig:irn-opening"], "sha256": "86c7bf475d7f28b27a032c9bc53a1b25a2fab1df84f089fce16066f5f69d32a0", "kind": "spectrum", "alt": "Two bottles with the labels A and B, and beside each one an infrared curve from 3500 to 600 wavenumbers. Curve A has two tall narrow bands near 1160 and 1090 and one near 920. Curve B has a broad band near 3300, bands near 2970 and a tall narrow one near 1050."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-opening-two-bottles", "source": "figs/Q2/q2-10-opening-two-bottles.py", "function": "fig", "labels": ["fig:irn-opening"], "sha256": "2236f98a903e757a4cf85436c2ca066b1e78ff8fa6eebca445e78d4cf211aa38", "kind": "spectrum", "alt": "Two bottles with the labels A and B, and beside each one an infrared curve from 3500 to 600 wavenumbers. Curve A has two tall narrow bands near 1160 and 1090 and one near 920. Curve B has a broad band near 3300, bands near 2970 and a tall narrow one near 1050."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

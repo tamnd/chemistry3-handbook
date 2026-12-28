@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.82pt" height="162.07pt" viewBox="0 0 366.82 162.07">
 <!-- figure q2-10-strength-from-a-dipole from figs/Q2/q2-10-strength-from-a-dipole.py, function fig; fig:irn-strength -->
-<metadata id="m3-figure">{"name": "q2-10-strength-from-a-dipole", "source": "figs/Q2/q2-10-strength-from-a-dipole.py", "function": "fig", "labels": ["fig:irn-strength"], "sha256": "9634a2d1b2252ff2608df5a132395a9d0b1fa6b887b02d567e401545a3e9846d", "kind": "molecule-3d", "alt": "Formaldehyde twice, with arrows on the atoms. Left, the carbon and the oxygen atom move toward each other and the hydrogen atoms swing with them: 1852 wavenumbers and a strength of 99. Right, both hydrogen atoms rise out of the plane and the carbon atom sinks: 1198 and 1."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-strength-from-a-dipole", "source": "figs/Q2/q2-10-strength-from-a-dipole.py", "function": "fig", "labels": ["fig:irn-strength"], "sha256": "9ac275f29ef71342040f7c16b7fc44a336cf2706d92301b976dd6c3d953e5dfd", "kind": "molecule-3d", "alt": "Formaldehyde twice, with arrows on the atoms. Left, the carbon and the oxygen atom move toward each other and the hydrogen atoms swing with them: 1852 wavenumbers and a strength of 99. Right, both hydrogen atoms rise out of the plane and the carbon atom sinks: 1198 and 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

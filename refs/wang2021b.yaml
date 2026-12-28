@@ -11,5 +11,6 @@ doi: 10.1088/1674-1137/abddaf
 open: true
 note: "We used the file mass_1.mas20 of the evaluation from the site of the data centre, and the abstract of the paper. License CC BY 3.0."
 uses:
+  P10/99: "Numbers in the tables at the end."
   P10/02: "All masses, binding energies and energies of decay."
   P10/11: "The masses behind the energy of a split and the energy of the joining neutron."

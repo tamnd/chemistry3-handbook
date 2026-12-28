@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.25pt" height="136.87pt" viewBox="0 0 363.25 136.87">
 <!-- figure q2-11-opening-five-answers from figs/Q2/q2-11-opening-five-answers.py, function fig; fig:chg-opening -->
-<metadata id="m3-figure">{"name": "q2-11-opening-five-answers", "source": "figs/Q2/q2-11-opening-five-answers.py", "function": "fig", "labels": ["fig:chg-opening"], "sha256": "c57558bf2fddf15d06403cfcef40b9a274ad3c53bc993f31c3e54394a508b39c", "kind": "graph", "alt": "Left the molecule water with an arrow to its oxygen atom. Right five bars with the names of five rules, Mulliken, Löwdin, intrinsic, Hirshfeld and field, each with another negative charge."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-opening-five-answers", "source": "figs/Q2/q2-11-opening-five-answers.py", "function": "fig", "labels": ["fig:chg-opening"], "sha256": "7c54aa82eaf18eb51fb78e4fc942ee41e6e7d4c5bc686369fbcf9346867ae170", "kind": "graph", "alt": "Left the molecule water with an arrow to its oxygen atom. Right five bars with the names of five rules, Mulliken, Löwdin, intrinsic, Hirshfeld and field, each with another negative charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

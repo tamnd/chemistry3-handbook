@@ -106,7 +106,7 @@ Total: 15 volumes, 9,666 pages.
 | 5 | M3 Materials Chemistry | 734 | 23 | M1, M2 |
 | 6 | I3 Organometallic Chemistry | 729 | 14 | I2, O2 |
 | 7 | T6 Chemical Reaction Engineering | 626 | 11 | T2, P4 |
-| 8 | P10 Nuclear and Radiochemistry | 400 | 10 | P4, A1 |
+| 8 | P10 Nuclear and Radiochemistry | 683 | 10 | P4, A1 |
 | 9 | B4 Chemical Biology | 440 | 10 | B3, O2 |
 | 10 | E4 Geochemistry | 420 | 10 | I1, P3 |
 | 11 | P9 Photochemistry | 645 | 9 | P4, P5 |
@@ -114,7 +114,7 @@ Total: 15 volumes, 9,666 pages.
 | 13 | T5 Catalysis | 420 | 8 | I2, O3 |
 | 14 | O5 Heterocyclic Chemistry | 420 | 6 | O3 |
 
-Total: 14 volumes, 7,574 pages.
+Total: 14 volumes, 7,857 pages.
 
 ### Phase 7: graduate
 

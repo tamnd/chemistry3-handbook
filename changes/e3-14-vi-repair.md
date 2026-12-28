@@ -1,0 +1,1 @@
+- Fixed: Volume E3, Chapter 14 in Vietnamese: repairs of the second reading, with two descriptions of drawings that now say what the drawing shows.

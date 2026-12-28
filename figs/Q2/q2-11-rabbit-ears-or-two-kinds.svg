@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure q2-11-rabbit-ears-or-two-kinds from figs/Q2/q2-11-rabbit-ears-or-two-kinds.py, function fig; fig:chg-ears -->
-<metadata id="m3-figure">{"name": "q2-11-rabbit-ears-or-two-kinds", "source": "figs/Q2/q2-11-rabbit-ears-or-two-kinds.py", "function": "fig", "labels": ["fig:chg-ears"], "sha256": "c038a9e8e59990aef48f3fa1420871f816225efca84fed30d0c4525e5a9ded72", "kind": "energy-profile", "alt": "Three columns of levels. Left two levels at minus 10.64 and minus 12.33 electronvolt. In the middle two equal levels at minus 11.49 with a double arrow between them, 0.85. Right the measured lines at 12.62 and 14.8 electronvolt."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-rabbit-ears-or-two-kinds", "source": "figs/Q2/q2-11-rabbit-ears-or-two-kinds.py", "function": "fig", "labels": ["fig:chg-ears"], "sha256": "043a257485cae7e13140e590f38d6aa338d6673c3e1492f97b6b897a0f745151", "kind": "energy-profile", "alt": "Three columns of levels. Left two levels at minus 10.64 and minus 12.33 electronvolt. In the middle two equal levels at minus 11.49 with a double arrow between them, 0.85. Right the measured lines at 12.62 and 14.8 electronvolt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

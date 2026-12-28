@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure q2-11-fit-from-outside from figs/Q2/q2-11-fit-from-outside.py, function fig; fig:chg-fit -->
-<metadata id="m3-figure">{"name": "q2-11-fit-from-outside", "source": "figs/Q2/q2-11-fit-from-outside.py", "function": "fig", "labels": ["fig:chg-fit"], "sha256": "512477ca5851be4b03c6c93cb34bd266570f7053e9ecea528775db44c6ea60d6", "kind": "molecule-3d", "alt": "Left water with many small dots all round it on several shells. The dots touch no atom. Right two short columns: the true potential of nuclei and cloud at each dot, and the potential of charges on the atoms, with the words as equal as possible."}</metadata>
+<metadata id="m3-figure">{"name": "q2-11-fit-from-outside", "source": "figs/Q2/q2-11-fit-from-outside.py", "function": "fig", "labels": ["fig:chg-fit"], "sha256": "c7e0ab8d879ee3aaf9cdfdcde858f5537065f26adb6396b6552b141e119b19e3", "kind": "molecule-3d", "alt": "Left water with many small dots all round it on several shells. The dots touch no atom. Right two short columns: the true potential of nuclei and cloud at each dot, and the potential of charges on the atoms, with the words as equal as possible."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

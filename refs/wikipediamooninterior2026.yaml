@@ -1,0 +1,11 @@
+key: wikipediamooninterior2026
+type: web
+title: "Internal structure of the Moon"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Internal_structure_of_the_Moon
+accessed: 2026-12-28
+open: true
+note: "The shells of the Moon and its small core."
+uses:
+  E4/01: "The radius of the core of the Moon."

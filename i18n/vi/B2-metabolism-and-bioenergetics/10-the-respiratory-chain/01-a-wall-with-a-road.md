@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Một cái túi trong một cái túi {#sec:rsp-two-membranes}
 
-Các khay đầy của những chương trước đi đâu? Sự đường phân làm đầy các khay của mình trong phần nước ngoài trời của tế bào. Chu trình citric acid và sự phân giải chất béo thì làm đầy khay trong một căn phòng riêng. Căn phòng ấy có tên, và phần lớn các tế bào của bạn có nhiều căn phòng như thế.
+Các khay đầy của những chương trước đi đâu? Sự đường phân làm đầy các khay của mình trong phần nước chung của tế bào. Chu trình citric acid và sự phân giải chất béo thì làm đầy khay trong một căn phòng riêng. Căn phòng ấy có tên, và phần lớn các tế bào của bạn có nhiều căn phòng như thế.
 
 ::: definition def:rsp-mitochondrion (Ti thể) {lean="none: một định nghĩa, không có gì để chứng minh"}
 **Ti thể** là một vật thể nhỏ trong tế bào, có hai lớp màng. Màng ngoài nhẵn và cho các phân tử nhỏ đi qua. Màng trong có nhiều nếp gấp và giữ lại gần như mọi thứ. Căn phòng ở bên trong màng trong là *chất nền*.

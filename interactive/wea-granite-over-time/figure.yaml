@@ -1,0 +1,69 @@
+# E4, Chapter 9. Which share of the volume of a round grain of 1 mm is left in a beaker with water of pH 5.6 at 25 °C, for six minerals of a granite: the third power of the diameter that is left (palandri2004, robie1995).
+# Quartz has the faster of its two sets of experiments. The still picture is figs/E4/e4-09-order.py. The checks were computed in Python from data/E4/rates-of-dissolving.
+inputs:
+  - key: power
+    label: {en: "Time, power of ten in years", vi: "Thời gian, lũy thừa của mười, năm"}
+    min: 0
+    max: 8
+    step: 0.1
+    start: 4
+readout:
+  - key: years
+    label: {en: "Years", vi: "Số năm"}
+    digits: 0
+  - key: andesine
+    label: {en: "Andesine left, percent", vi: "Andesin còn lại, phần trăm"}
+    digits: 0
+  - key: albite
+    label: {en: "Albite left, percent", vi: "Albit còn lại, phần trăm"}
+    digits: 0
+  - key: muscovite
+    label: {en: "Muscovite left, percent", vi: "Muscovit còn lại, phần trăm"}
+    digits: 0
+  - key: quartz
+    label: {en: "Quartz left, percent", vi: "Thạch anh còn lại, phần trăm"}
+    digits: 0
+say:
+  whole:
+    en: "You see no change in any of the six."
+    vi: "Không thấy thay đổi ở khoáng vật nào trong sáu loại."
+  going:
+    en: "The andesine is on its way out. The others have lost little."
+    vi: "Andesin đang mất dần. Các loại khác mới mất ít."
+  feldspar:
+    en: "The andesine is gone, and the feldspars without calcium follow."
+    vi: "Andesin đã hết, các fenspat không có canxi mất tiếp theo."
+  mica:
+    en: "No feldspar is left. There is quartz, and some pale mica."
+    vi: "Không còn fenspat. Chỉ còn thạch anh và một ít mica sáng màu."
+  sand:
+    en: "Only quartz is left. This is a sand."
+    vi: "Chỉ còn thạch anh. Đây là cát."
+  gone:
+    en: "Even the quartz is gone. On a real hill it lasts much longer."
+    vi: "Cả thạch anh cũng hết. Trên đồi thật nó tồn tại lâu hơn nhiều."
+checks:
+  - in: {power: 0}
+    out: {years: 1, andesine: 99.9912177959, albite: 99.9991164276, muscovite: 99.9998929498, quartz: 99.9999803623, say: whole}
+  - in: {power: 2}
+    out: {years: 100, andesine: 99.1243224276, albite: 99.9116685237, muscovite: 99.9892953586, quartz: 99.998036247, say: whole}
+  - in: {power: 3.5}
+    out: {years: 3162.27766017, andesine: 74.7191346888, albite: 97.2318333029, muscovite: 99.6618592853, quartz: 99.9379131235, say: going}
+  - in: {power: 4}
+    out: {years: 10000, andesine: 35.3770204316, albite: 91.4219303298, muscovite: 98.9333130361, quartz: 99.8037519283, say: going}
+  - in: {power: 4.6}
+    out: {years: 39810.7170553, andesine: 0, albite: 68.7874916317, muscovite: 95.7985083638, quartz: 99.220246261, say: feldspar}
+  - in: {power: 5}
+    out: {years: 100000, andesine: 0, albite: 35.1111376631, muscovite: 89.672424784, quartz: 98.0490606449, say: feldspar}
+  - in: {power: 5.5}
+    out: {years: 316227.766017, andesine: 0, albite: 0.032325542008, muscovite: 69.8239803186, quartz: 93.9176859, say: feldspar}
+  - in: {power: 6}
+    out: {years: 1000000, andesine: 0, albite: 0, muscovite: 26.605351802, quartz: 81.6197516536, say: mica}
+  - in: {power: 6.5}
+    out: {years: 3162277.66017, andesine: 0, albite: 0, muscovite: 0, quartz: 49.8678953619, say: sand}
+  - in: {power: 7}
+    out: {years: 10000000, andesine: 0, albite: 0, muscovite: 0, quartz: 4.12106895368, say: sand}
+  - in: {power: 7.5}
+    out: {years: 31622776.6017, andesine: 0, albite: 0, muscovite: 0, quartz: 0, say: gone}
+  - in: {power: 8}
+    out: {years: 100000000, andesine: 0, albite: 0, muscovite: 0, quartz: 0, say: gone}

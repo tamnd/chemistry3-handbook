@@ -1,0 +1,11 @@
+key: cccbdbcharges2022
+type: web
+title: "Computational Chemistry Comparison and Benchmark Database, Release 22, NIST Standard Reference Database 101: calculated atomic charges"
+publisher: National Institute of Standards and Technology
+year: 2022
+url: https://cccbdb.nist.gov/mulliken1x.asp
+accessed: 2026-12-28
+open: true
+note: "Charges by Mulliken's rule and from the electrostatic potential for small molecules by many methods in many basis sets. The dipole moments of the same runs are on the page dipole1x.asp."
+uses:
+  Q2/11: "The charge of oxygen in water by Mulliken's rule and the dipole moment, by HF and B3LYP in nine sets, and the charge from the potential in four sets."

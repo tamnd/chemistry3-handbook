@@ -70,11 +70,11 @@ def year(c):
 
 
 @figure("p10-06-potassium-has-a-level", size=(FULL, 2.5), kind="drawing",
-        alt="Two tubs with an overflow at the same height. Into the left one a thin stream runs, into the right one a thick stream. The water stands at the same level in both. From the right one more water runs out at the overflow.")
+        alt="Two tubs with an overflow at the same height. The stream that runs into the right one is about a quarter wider than the stream into the left one. The water stands at the same level in both. From the right one more water runs out at the overflow.")
 def level(c):
     page(c, FULL, 2.5)
     water = "#6BA3C7"
-    for x, t, w in ((0.6, "usual food", 0.09), (7.4, "two bananas more each day", 0.24)):
+    for x, t, w in ((0.6, "usual food", 0.16), (7.4, "two bananas more each day", 0.20)):
         rect(c, x + 0.6, 1.5, x + 4.0, 3.9, colour=None, width=0, fill=tint(water, 0.6), layer=FILL)
         c.path([(x + 0.6, 5.0), (x + 0.6, 1.5), (x + 4.0, 1.5), (x + 4.0, 3.68)], color=LINE, width=2.0, layer=MAIN)
         c.path([(x + 4.0, 4.4), (x + 4.0, 5.0)], color=LINE, width=2.0, layer=MAIN)

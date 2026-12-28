@@ -78,7 +78,7 @@ In numbers from the model, for an upper edge that is 60 kJ/mol lower:
 | before | 0.48 | 0.48 | 110 |
 | after | 0.23 | 0.60 | 78 |
 
-So a better leaving group gives an E2 pass with less carbanion in it and a bond C-H that is broken less. This is a statement that an experiment can test. Chapter 3 shows how: a heavy hydrogen atom in this bond feels how far the bond has come.
+So a better leaving group gives an E2 pass with less carbanion in it and a bond C-H that is broken less. This is a statement that an experiment can test. Chapter 8 shows how: a heavy hydrogen atom in this bond feels how far the bond has come.
 
 ::: figure fig:tsx-check-place-on-the-map {fig=o3-06-check-place-on-the-map width=1}
 For the questions. Three passes, P, Q and S, on one map without heights.

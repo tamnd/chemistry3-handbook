@@ -2,7 +2,7 @@
 
 Made for Chemistry 3.0, Q2, Chapter 10, in December 2026, with PySCF 2.15.1 and its package pyscf-properties, <https://github.com/pyscf/properties>. RDKit 2026.9.3 gave the first shapes. *Nothing here is measured.*
 
-*The folder holds one run of 28: formaldehyde with B3LYP/6-31G\*.* The others are still to come. Their runs had not ended on 28 December 2026. Two tables, `heavy.csv` and `shieldings.csv`, come with them.
+*The folder holds one run of 18: formaldehyde with B3LYP/6-31G\*.* The others are still to come. Their runs had not ended on 28 December 2026. Two tables, `heavy.csv` and `shieldings.csv`, come with them. The waves of other molecules and other methods are in `data/Q2/waves-6-31gs`. Others computed them.
 
 `fetch.py --make` makes all tables. For each molecule it walks downhill to the nearest lowest point. There it computes the waves, their strengths and their motions, or the shielding of each nucleus.
 

@@ -29,7 +29,7 @@ say:
     vi: "Các điện tích bây giờ triệt tiêu nhau. Không còn gì giữ hai nửa, khi chúng mới lệch khỏi chỗ cũ chừng nửa bước."
   apart:
     en: "Plus stands near plus. The halves push each other away, and the crystal opens along this plane."
-    vi: "Dương đứng gần dương. Hai nửa đẩy nhau ra và tinh thể mở ra theo mặt này."
+    vi: "Dương đứng gần dương. Hai nửa đẩy nhau ra và tinh thể mở ra dọc theo mặt phẳng này."
 # From the Python helper figs/M2/_m2_06.py, which counts more waves.
 checks:
   - in: {shift: 0}

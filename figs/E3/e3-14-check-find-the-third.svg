@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="162.07pt" viewBox="0 0 378.1 162.07">
 <!-- figure e3-14-check-find-the-third from figs/E3/e3-14-people.py, function third; fig:trl-check-third -->
-<metadata id="m3-figure">{"name": "e3-14-check-find-the-third", "source": "figs/E3/e3-14-people.py", "function": "third", "labels": ["fig:trl-check-third"], "sha256": "041ac38cb056c972bb8102408912f3251a0b858ce9a36b1125f0601a23bc609d", "kind": "drawing", "alt": "Three pairs of cards, each joined with a dashed line and with an empty card with a question mark above. Pair 1: more ice cream sold, more people drown. Pair 2: longer shoes, better reading, among the children of a school. Pair 3: vitamin pills, longer life."}</metadata>
+<metadata id="m3-figure">{"name": "e3-14-check-find-the-third", "source": "figs/E3/e3-14-people.py", "function": "third", "labels": ["fig:trl-check-third"], "sha256": "6c986918d42ce68aba0da5866b31d13a8c74040ff30c9061bdd327148d7d9677", "kind": "drawing", "alt": "Three pairs of cards, each joined with a dashed line and with an empty card with a question mark above. Pair 1: more ice cream sold, more people drown. Pair 2: longer shoes, better reading, among the children of a school. Pair 3: vitamin pills, longer life."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -337,21 +337,21 @@
 <use xlink:href="#glyph-2-7" x="301.192" y="128.989"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="334.229" y="117.771"/>
-<use xlink:href="#glyph-2-4" x="336.582" y="117.771"/>
-<use xlink:href="#glyph-2-13" x="338.998" y="117.771"/>
+<use xlink:href="#glyph-2-6" x="327.654" y="117.771"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="343.367" y="117.771"/>
-<use xlink:href="#glyph-2-7" x="347.352" y="117.771"/>
+<use xlink:href="#glyph-2-8" x="333.957" y="117.771"/>
+<use xlink:href="#glyph-2-1" x="336.31" y="117.771"/>
+<use xlink:href="#glyph-2-12" x="340.804" y="117.771"/>
+<use xlink:href="#glyph-2-19" x="345.636" y="117.771"/>
+<use xlink:href="#glyph-2-3" x="350.093" y="117.771"/>
+<use xlink:href="#glyph-2-2" x="354.078" y="117.771"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="330.805" y="128.989"/>
-<use xlink:href="#glyph-2-1" x="333.159" y="128.989"/>
-<use xlink:href="#glyph-2-12" x="337.652" y="128.989"/>
-<use xlink:href="#glyph-2-19" x="342.484" y="128.989"/>
-<use xlink:href="#glyph-2-3" x="346.942" y="128.989"/>
-<use xlink:href="#glyph-2-2" x="350.927" y="128.989"/>
+<use xlink:href="#glyph-2-8" x="336.765" y="128.989"/>
+<use xlink:href="#glyph-2-4" x="339.119" y="128.989"/>
+<use xlink:href="#glyph-2-17" x="341.535" y="128.989"/>
+<use xlink:href="#glyph-2-3" x="344.298" y="128.989"/>
 </g>
 <g fill="#6b7280">
 <use xlink:href="#glyph-2-6" x="273.635" y="152.777"/>

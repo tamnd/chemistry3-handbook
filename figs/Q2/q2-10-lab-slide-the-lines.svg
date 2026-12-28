@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure q2-10-lab-slide-the-lines from figs/Q2/q2-10-lab-slide-the-lines.py, function fig; fig:irn-lab-strip -->
-<metadata id="m3-figure">{"name": "q2-10-lab-slide-the-lines", "source": "figs/Q2/q2-10-lab-slide-the-lines.py", "function": "fig", "labels": ["fig:irn-lab-strip"], "sha256": "b2db5c8d0566473d7c0ff2da84ea0ecbb48a2db321ab279b9129658d5c221fda", "kind": "drawing", "alt": "A ruler line from 0 to 3200 wavenumbers with six short marks for the measured bands of formaldehyde above it. Under it a strip of paper whose left end lies at the same zero, with six computed lines. Each stands to the right of its band, the high ones by more."}</metadata>
+<metadata id="m3-figure">{"name": "q2-10-lab-slide-the-lines", "source": "figs/Q2/q2-10-lab-slide-the-lines.py", "function": "fig", "labels": ["fig:irn-lab-strip"], "sha256": "b32cc368e7729f6290c153ac6ef2fb3e0260aa85d1a94d4a8875fed3fc6939d5", "kind": "drawing", "alt": "A ruler line from 0 to 3200 wavenumbers with six short marks for the measured bands of formaldehyde above it. Under it a strip of paper whose left end lies at the same zero, with six computed lines. Each stands to the right of its band, the high ones by more."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
