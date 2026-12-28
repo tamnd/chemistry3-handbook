@@ -941,19 +941,19 @@
   term:
     en: thermal expansion
     vi: sự nở nhiệt
-  home: M3/10-heat
+  home: M3/10-heat/03-solids-that-grow
   prerequisites: [heat-capacity]
 - id: thermal-shock
   term:
     en: thermal shock
     vi: sốc nhiệt
-  home: M3/10-heat
+  home: M3/10-heat/04-a-jump-of-temperature
   prerequisites: [thermal-expansion, thermal-conductivity, tensile-strength]
 - id: thermoelectric-effect
   term:
     en: thermoelectric effect
     vi: hiệu ứng nhiệt điện
-  home: M3/10-heat
+  home: M3/10-heat/05-voltage-from-warm-and-cold
   prerequisites: [thermal-conductivity, semiconductor]
 - id: thin-film
   term:

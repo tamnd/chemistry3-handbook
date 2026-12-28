@@ -7,3 +7,5 @@ url: https://media.schott.com/api/public/content/d43d3a52c79d4b10a2f358d9c097e77
 accessed: 2026-12-23
 open: true
 note: Data sheet of the borosilicate glass 3.3 that is used for laboratory glass. The thermal conductivity is 1.2 W/(m K) at 90 °C. The sheet has no date, so the year is the year of reading.
+uses:
+  M3/10: "The conductivity, expansion and modulus of borosilicate glass."
