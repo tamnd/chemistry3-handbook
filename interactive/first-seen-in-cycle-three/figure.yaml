@@ -1,7 +1,7 @@
 # B3, chapter 12. Every strand of a PCR from one double strand. The still picture is figs/B3/b3-12-first-seen-in-cycle-three.py.
 inputs:
   - key: cycle
-    label: {en: "Cycles done", vi: "Số chu kỳ đã chạy"}
+    label: {en: "Cycles done", vi: "Số chu kì đã chạy"}
     min: 0
     max: 5
     step: 1
@@ -40,7 +40,7 @@ say:
     vi: "Giờ một mạch ngắn đã làm khuôn. Hai mạch kép có cả hai đầu định sẵn."
   later:
     en: "The long ones grow by two in each cycle. The short ones nearly double."
-    vi: "Mạch dài mỗi chu kỳ chỉ thêm hai. Mạch ngắn tăng gần gấp đôi."
+    vi: "Mạch dài mỗi chu kì chỉ thêm hai. Mạch ngắn tăng gần gấp đôi."
 # Counted by hand: 2, 2n, 2 * 2^n - 2 - 2n and 2^n - 2n.
 checks:
   - in: {cycle: 0, show: 0}

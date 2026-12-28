@@ -62,7 +62,7 @@ Coverage has a second use. A letter that was read once may be wrong. A letter th
 A read is wrong at a given letter with the chance 0.05, and the reads do not know of each other. You have five of them and take the letter that most of them give. How often is the vote wrong?
 
 At least three of the five must be wrong:
-$$ \binom{5}{3}\, 0.05^3 \times 0.95^2 + \binom{5}{4}\, 0.05^4 \times 0.95 + 0.05^5 = 0.0012 . $$
+$$ \binom{5}{3}\, \qty{0.05}{}^3 \times \qty{0.95}{}^2 + \binom{5}{4}\, \qty{0.05}{}^4 \times \qty{0.95}{} + \qty{0.05}{}^5 = \qty{0.0012}{} . $$
 So the vote is wrong in 0.12 percent of the cases, and a single read in 5 percent. With nine reads at least five must be wrong, and the same sum gives $3.3 \times 10^{-5}$.
 :::
 
