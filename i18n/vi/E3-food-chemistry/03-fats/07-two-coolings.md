@@ -35,7 +35,7 @@ Bạn cần khoảng hai giờ trong ngày đầu, phần lớn là để đợi
 **Những thứ cần có.** 20 g sô-cô-la đen từ một thanh kêu tách và có bóng. Hai cốc nhựa trong và khô. Một cái chậu rộng và 500 mL nước ấm, nóng nhất là 50 °C. Một nhiệt kế điện tử nhà bếp, một cái cân, hai cây tăm và một chiếc đồng hồ. Ba túi nhỏ trong đóng kín được. Một cái hộp có nắp đậy chặt, một cây bút và nhãn.
 
 ::: figure fig:snp-lab {fig=e3-03-lab-two-coolings width=1}
-Kế hoạch của bài thực hành. Hai cốc chỉ khác nhau từ sau bước đầu. Hạt trong hình thứ hai là một mẩu của thanh cũ, đã nghiền thành bột.
+Kế hoạch của bài thực hành. Hai cốc chỉ khác nhau từ sau bước đầu. Mẩu trong hình thứ hai lấy từ thanh cũ và đã nghiền thành bột.
 :::
 
 **Vào ngày đầu tiên.**
