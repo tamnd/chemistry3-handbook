@@ -12,7 +12,7 @@ Trước hết là đáp án cho mười hai câu hỏi của @sec:i2-are-you-re
 
 1. Co³⁺ có 24 electron, và sáu trong số đó là electron d. Một ion ở hàng này mất các electron s lớp ngoài trước. Vì vậy hãy đếm từ argon với 18 electron của nó: phần dư ra trên đó là electron d.
 2. Năm orbital, và mười electron. Mỗi orbital chứa hai.
-3. Một cặp. Nitơ góp năm electron, và ba trong số đó đi vào các liên kết với hydrogen. Hai electron cuối là cặp riêng, và trong tập này chính cặp ấy giữ kim loại.
+3. Một cặp. Nitơ góp năm electron, và ba trong số đó đi vào các liên kết với hydrogen. Hai electron cuối là cặp electron riêng, và trong tập này chính cặp ấy giữ kim loại.
 4. 239 kJ/mol. Có một cách tính ngắn: lấy 119 627 chia cho bước sóng tính bằng nanômét. Gần như mục nào của Chương 5 cũng dùng cách này.
 5. Lực lớn lên gấp bốn, vì khoảng cách đứng dưới vạch phân số và có luỹ thừa hai.
 6. Âm, −17,1 kJ/mol. Đó là $-RT \ln K = -8{,}314 \cdot 298 \cdot 6{,}908$ J/mol. Cứ mỗi lần $K$ tăng gấp mười thì thêm 5,7 kJ/mol nữa. Nếu bạn nhớ con số ấy, Chương 10 và Chương 11 sẽ dễ hơn.

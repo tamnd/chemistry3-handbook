@@ -15,7 +15,7 @@ Tập này cần rất ít đồ, vì gần như mọi chất của nó đều k
 | Bài | Đồ dùng | Làm với ai |
 | --- | --- | --- |
 | Chương 3, @lab:cis-clay-and-cord | 100 g đất nặn, 12 cây tăm, 2 sợi dây kẽm nhung, băng dính, hai cái kính bảo hộ | với một người lớn, và người lớn cắt dây |
-| Chương 5, @lab:hue-water-before-screen | một chiếc cốc trong suốt, nước, màu thực phẩm xanh lam, một cái khay, điện thoại, kính bảo hộ | một mình hoặc với một người thứ hai |
+| Chương 5, @lab:hue-water-before-screen | một chiếc cốc trong suốt, nước, phẩm màu thực phẩm xanh lam, một cái khay, điện thoại, kính bảo hộ | một mình hoặc với một người thứ hai |
 | Chương 13, @lab:wrk-read-three-labels | ba gói hàng trong bếp và phòng tắm, tất cả đều đóng kín | một mình hoặc với một người thứ hai |
 
 Vài bài khác làm với xúc xắc, đồng xu hay giấy cắt sẵn: ở các Chương 1, 2, 3, 4, 6, 8, 10, 11 và 12. Các bài thực hành với dữ liệu cần bút chì, thước kẻ và máy tính bỏ túi. Những tờ có thẻ, có góc và có bảng trống là hình ở trang của bài thực hành, và bạn in ra được. Đồng xu và xúc xắc cũng là đồ nhỏ, nên chơi xong thì đếm và cất đi.
@@ -33,7 +33,7 @@ Các quy tắc trong tám hình.
 1. **Trước hết hãy đọc hết trang,** cùng với người sẽ ngồi ở bàn với bạn.
 2. **Người lớn cắt và bẻ dây kẽm.** Đầu bị cắt có thể văng ra. Nó được quấn băng dính trước khi có ai dùng để dựng mô hình.
 3. **Đeo kính bảo hộ,** tất cả mọi người ở bàn, từ cây tăm đầu tiên hay giọt đầu tiên cho đến khi mọi thứ đã cất đi.
-4. **Nhãn có trước, màu có sau.** Hãy viết lên nhãn "THỰC HÀNH, không uống" và dán vào cốc khi trong cốc mới chỉ có nước.
+4. **Nhãn có trước, màu có sau.** Hãy viết lên nhãn "THÍ NGHIỆM, không được uống" và dán vào cốc khi trong cốc mới chỉ có nước.
 5. **Không thứ gì trên bàn được cho vào miệng.** Điều đó đúng cho đất nặn, cho nước có màu và cho món ăn trong gói hàng mà bạn chỉ đọc nhãn.
 6. **Nước và điện ở xa nhau.** Khi chiếc cốc còn ở đó thì điện thoại không cắm dây.
 7. **Thứ gì phải đóng kín thì không mở.** Các gói hàng của Chương 13 chỉ để đọc. Trong đó không có chất tẩy rửa và không có thuốc.
@@ -45,7 +45,7 @@ Các quy tắc trong tám hình.
 
 - **Gọi số cấp cứu ngay** nếu có người bị hóc, khó thở, lên cơn co giật hoặc gọi không tỉnh. Cũng gọi ngay nếu có người có thể đã nuốt một cây tăm hay một mẩu dây kẽm. Đừng chờ dấu hiệu, và đừng gây nôn [@poisoncontrolfirstaid2026].
 - **Có vật nhọn cắm vào mắt:** không rút ra, không dụi và không rửa. Gọi số cấp cứu ngay.
-- **Một giọt màu thực phẩm vào mắt:** rửa ngay bằng nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và vẫn rửa tiếp. Trong lúc bạn rửa, một người khác gọi trung tâm chống độc. Nếu bạn ở một mình, hãy rửa 15 đến 20 phút trước đã, rồi mới gọi [@poisoncontrol2026].
+- **Một giọt phẩm màu vào mắt:** rửa ngay bằng nhiều nước đang chảy. Nếu tháo kính áp tròng được dễ dàng thì tháo ra, và vẫn rửa tiếp. Trong lúc bạn rửa, một người khác gọi trung tâm chống độc. Nếu bạn ở một mình, hãy rửa 15 đến 20 phút trước đã, rồi mới gọi [@poisoncontrol2026].
 - **Có người đã nuốt thứ gì đó của bài thực hành** mà vẫn thấy khoẻ: vẫn gọi ngay trung tâm chống độc.
 - **Vết cắt nhỏ:** rửa sạch, ấn một miếng vải sạch lên và giữ yên. Nếu vết cắt rộng, hoặc sau mười phút máu chưa cầm, hãy đi khám bác sĩ. Khi một vết cắt chảy máu nhiều, hãy gọi số cấp cứu.
 - **Cốc vỡ:** đừng để người khác lại gần. Một người lớn đi giày và đeo găng, gom các mảnh vỡ bằng chổi và đồ hốt rác.
