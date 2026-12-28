@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure e3-04-problem-two-slabs from figs/E3/e3-04-problem-two-slabs.py, function slabs; fig:egg-problem-slabs -->
-<metadata id="m3-figure">{"name": "e3-04-problem-two-slabs", "source": "figs/E3/e3-04-problem-two-slabs.py", "function": "slabs", "labels": ["fig:egg-problem-slabs"], "sha256": "0ba7ba61812a67442d7276cd15cee8b23acd48f4e343e7bb20fa404a0a812342", "kind": "graph", "alt": "Temperature in the middle against time from 0 to 80 minutes for two flat pieces that start at 20 degrees Celsius. A dashed line at 56 degrees marks nine tenths of the way to 60. The curve of P meets it after about 12 minutes, the curve of Q after about 49 minutes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-problem-two-slabs", "source": "figs/E3/e3-04-problem-two-slabs.py", "function": "slabs", "labels": ["fig:egg-problem-slabs"], "sha256": "2027cac9c26b30422c59804ad7a986ed00a6b90ca79912f95d1a7720570f81e7", "kind": "graph", "alt": "Temperature in the middle against time from 0 to 80 minutes for two flat pieces that start at 20 degrees Celsius. A dashed line at 56 degrees marks nine tenths of the way to 60. The curve of P meets it after about 12 minutes, the curve of Q after about 49 minutes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

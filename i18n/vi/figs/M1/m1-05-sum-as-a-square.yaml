@@ -1,0 +1,8 @@
+"A square whose sides are cut into pieces of the lengths 1, p, p squared, p cubed and so on, each shorter than the one before. The field in the corner has the area 1. Two fields next to it have the area p, three the area p squared and four the area p cubed. The fields with the same area lie on a slanting row and have the same colour. To the right stands the list of the sum.": "Một ô vuông có các cạnh được cắt thành những mẩu dài 1, p, p bình phương, p lập phương và cứ thế, mẩu sau ngắn hơn mẩu trước. Ô ở góc có diện tích 1. Hai ô cạnh nó có diện tích p, ba ô có diện tích p bình phương và bốn ô có diện tích p lập phương. Các ô có cùng diện tích nằm trên một hàng chéo và có cùng màu. Bên phải là danh sách của tổng."
+"one field of $1$": "một ô $1$"
+"two fields of $p$": "hai ô $p$"
+"three fields of $p^2$": "ba ô $p^2$"
+"four fields of $p^3$": "bốn ô $p^3$"
+"and so on": "và cứ thế"
+"side: $S$": "cạnh: $S$"
+"area: $S^2$": "diện tích: $S^2$"

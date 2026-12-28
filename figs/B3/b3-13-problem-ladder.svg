@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure b3-13-problem-ladder from figs/B3/b3-13-problem-ladder.py, function problem_ladder; fig:sqc-problem-ladder -->
-<metadata id="m3-figure">{"name": "b3-13-problem-ladder", "source": "figs/B3/b3-13-problem-ladder.py", "function": "problem_ladder", "labels": ["fig:sqc-problem-ladder"], "sha256": "f5820ddccec4344df70b03ed820ea48c7284160da4520a3c8cdfc575251d08a2", "kind": "drawing", "alt": "A film with the four lanes G, A, T and C and ten stripes. From the bottom to the top they lie in the lanes G, C, T, T, A, G, A, C, C and A."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-problem-ladder", "source": "figs/B3/b3-13-problem-ladder.py", "function": "problem_ladder", "labels": ["fig:sqc-problem-ladder"], "sha256": "3ae12d56230451a6bae081de8424c186190e7139b192df88438d5f6afd250992", "kind": "drawing", "alt": "A film with the four lanes G, A, T and C and ten stripes. From the bottom to the top they lie in the lanes G, C, T, T, A, G, A, C, C and A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

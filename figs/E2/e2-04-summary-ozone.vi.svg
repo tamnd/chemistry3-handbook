@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure e2-04-summary-ozone from figs/E2/e2-04-pictures.py, function summary; fig:ozn-summary -->
-<metadata id="m3-figure">{"name": "e2-04-summary-ozone", "source": "figs/E2/e2-04-pictures.py", "function": "summary", "labels": ["fig:ozn-summary"], "sha256": "16e0fe5bb7506711f0460c9c736444a29a56113f83a735b08f0fc813b158204b", "kind": "story", "sidecar": "990d14cee3dd546032d5385887e3554ffd85473cafdc594634c7dd627ceaa321", "alt": "Five panels. Light makes it: a photon splits O2, below 240 nanometres. Single atoms end it: O and O3, once in 290 days at 30 kilometres. A helper ends it faster: a ring of Cl and ClO, 100,000 rounds. Ice wakes the helper: a grain with Cl2, below 195 kelvin. A treaty takes it away: a tub without a tap, CFC-11 lasts 52 years."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-summary-ozone", "source": "figs/E2/e2-04-pictures.py", "function": "summary", "labels": ["fig:ozn-summary"], "sha256": "16e0fe5bb7506711f0460c9c736444a29a56113f83a735b08f0fc813b158204b", "kind": "story", "sidecar": "433d566123d03fe18197d9fd673bc169f7dbbb5d6483f00ab4270b9500ae7147", "alt": "Five panels. Light makes it: a photon splits O2, below 240 nanometres. Single atoms end it: O and O3, once in 290 days at 30 kilometres. A helper ends it faster: a ring of Cl and ClO, 100,000 rounds. Ice wakes the helper: a grain with Cl2, below 195 kelvin. A treaty takes it away: a tub without a tap, CFC-11 lasts 52 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

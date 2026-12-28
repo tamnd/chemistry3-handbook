@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.8pt" height="190.87pt" viewBox="0 0 362.8 190.87">
 <!-- figure b3-13-price-and-years from figs/B3/b3-13-price-and-years.py, function price_and_years; fig:sqc-price-and-years -->
-<metadata id="m3-figure">{"name": "b3-13-price-and-years", "source": "figs/B3/b3-13-price-and-years.py", "function": "price_and_years", "labels": ["fig:sqc-price-and-years"], "sha256": "0ceab479c2bf90ef1c3ebca70f62c1a493ebc94a1d3dca653616acae916d2a87", "kind": "graph", "alt": "Five bars on a log scale from 1000 to ten thousand million letters. 1977 phage phi X 174 with 5375 letters, 1982 phage lambda with 48,502, 1997 Escherichia coli with 4,639,221, 2001 the human text as a draft, drawn pale and with a dashed border, and 2022 the human text without a gap with 3,054,815,472 letters."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-price-and-years", "source": "figs/B3/b3-13-price-and-years.py", "function": "price_and_years", "labels": ["fig:sqc-price-and-years"], "sha256": "ebd1fd165c76d4efd71bc27b5236aee71463c78ee41440b287cdf56536e1c099", "kind": "graph", "alt": "Five bars on a log scale from 1000 to ten thousand million letters. 1977 phage phi X 174 with 5375 letters, 1982 phage lambda with 48,502, 1997 Escherichia coli with 4,639,221, 2001 the human text as a draft, drawn pale and with a dashed border, and 2022 the human text without a gap with 3,054,815,472 letters."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
