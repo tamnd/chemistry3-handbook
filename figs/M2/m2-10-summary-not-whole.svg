@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.67pt" height="255.67pt" viewBox="0 0 371.67 255.67">
 <!-- figure m2-10-summary-not-whole from figs/M2/m2-10-order.py, function summary; no label -->
-<metadata id="m3-figure">{"name": "m2-10-summary-not-whole", "source": "figs/M2/m2-10-order.py", "function": "summary", "labels": [], "sha256": "95766e24ae460673d19ca0e400c1e1509991195938770e164fc445f0f932807e", "kind": "drawing", "alt": "Six panels. A layer with an empty place and the formula with x. The sum of charges, minus two and two times plus one. Two lines of density with points at the lower one. The line of slope one sixth on log paper. A mixed layer with an edge between two others. A layer with empty places in a regular pattern."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-summary-not-whole", "source": "figs/M2/m2-10-order.py", "function": "summary", "labels": [], "sha256": "c6de45f7670c02336933d39185f54360158d9cd20b22b87dac047322466a7572", "kind": "drawing", "alt": "Six panels. A layer with an empty place and the formula with x. The sum of charges, minus two and two times plus one. Two lines of density with points at the lower one. The line of slope one sixth on log paper. A mixed layer with an edge between two others. A layer with empty places in a regular pattern."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

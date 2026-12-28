@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="154.87pt" viewBox="0 0 378.1 154.87">
 <!-- figure m2-10-iron-with-three-charges from figs/M2/m2-10-weigh-it.py, function three_charges; no label -->
-<metadata id="m3-figure">{"name": "m2-10-iron-with-three-charges", "source": "figs/M2/m2-10-weigh-it.py", "function": "three_charges", "labels": [], "sha256": "14a42567ac53e360083bba7395b4a88aaa1a85bb4a312fa672a0727f770ac561", "kind": "drawing", "alt": "A layer of iron and oxide ions with one empty place for iron and two iron ions with three charges near it. At the right the sum: the empty place counts as minus two, each of the two ions counts as plus one, together zero."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-iron-with-three-charges", "source": "figs/M2/m2-10-weigh-it.py", "function": "three_charges", "labels": [], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "drawing", "alt": "A layer of iron and oxide ions with one empty place for iron and two iron ions with three charges near it. At the right the sum: the empty place counts as minus two, each of the two ions counts as plus one, together zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

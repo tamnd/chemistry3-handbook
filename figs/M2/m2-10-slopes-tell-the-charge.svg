@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure m2-10-slopes-tell-the-charge from figs/M2/m2-10-air.py, function slopes; no label -->
-<metadata id="m3-figure">{"name": "m2-10-slopes-tell-the-charge", "source": "figs/M2/m2-10-air.py", "function": "slopes", "labels": [], "sha256": "12f918ba6f9394a3642f430ae67340891faf837b0b56456661c7be5ccc8d68fe", "kind": "graph", "alt": "Three lines of different slope through one point on log paper. The empty place that keeps two charges rises by one step in six steps of pressure, that with one charge by one step in four, that without a charge by one step in two."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-slopes-tell-the-charge", "source": "figs/M2/m2-10-air.py", "function": "slopes", "labels": [], "sha256": "8051df3be500e030acebbc6a9a9e508e1c0f810886376ecec87087baeafd18da", "kind": "graph", "alt": "Three lines of different slope through one point on log paper. The empty place that keeps two charges rises by one step in six steps of pressure, that with one charge by one step in four, that without a charge by one step in two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

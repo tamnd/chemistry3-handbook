@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m2-10-four-gaps-together from figs/M2/m2-10-order.py, function four; no label -->
-<metadata id="m3-figure">{"name": "m2-10-four-gaps-together", "source": "figs/M2/m2-10-order.py", "function": "four", "labels": [], "sha256": "95766e24ae460673d19ca0e400c1e1509991195938770e164fc445f0f932807e", "kind": "structure", "alt": "Left, a small cube out of wüstite with iron and oxide ions in turn on its eight corners and nothing in its middle. Right, the four corners of iron are empty, and an iron ion with three charges sits in the middle of the cube between the four oxide ions."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-four-gaps-together", "source": "figs/M2/m2-10-order.py", "function": "four", "labels": [], "sha256": "c6de45f7670c02336933d39185f54360158d9cd20b22b87dac047322466a7572", "kind": "structure", "alt": "Left, a small cube out of wüstite with iron and oxide ions in turn on its eight corners and nothing in its middle. Right, the four corners of iron are empty, and an iron ion with three charges sits in the middle of the cube between the four oxide ions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

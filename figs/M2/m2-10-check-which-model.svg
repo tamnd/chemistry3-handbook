@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="169.27pt" viewBox="0 0 302.5 169.27">
 <!-- figure m2-10-check-which-model from figs/M2/m2-10-weigh-it.py, function which; no label -->
-<metadata id="m3-figure">{"name": "m2-10-check-which-model", "source": "figs/M2/m2-10-weigh-it.py", "function": "which", "labels": [], "sha256": "14a42567ac53e360083bba7395b4a88aaa1a85bb4a312fa672a0727f770ac561", "kind": "graph", "alt": "Density of an oxide that is short of oxygen, against x from 0 to 0.2. Line A rises from 5.57 to 6.04, line B falls slowly from 5.57 to 5.43. A ring at x equal to 0.12 lies on line B."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-check-which-model", "source": "figs/M2/m2-10-weigh-it.py", "function": "which", "labels": [], "sha256": "23a3cd54b228c30f56eaaaf60a422224155e1168e78957e3a85f25056baea9c6", "kind": "graph", "alt": "Density of an oxide that is short of oxygen, against x from 0 to 0.2. Line A rises from 5.57 to 6.04, line B falls slowly from 5.57 to 5.43. A ring at x equal to 0.12 lies on line B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

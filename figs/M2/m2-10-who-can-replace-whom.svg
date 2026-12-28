@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.37pt" height="216.07pt" viewBox="0 0 376.37 216.07">
 <!-- figure m2-10-who-can-replace-whom from figs/M2/m2-10-exchange.py, function whom; no label -->
-<metadata id="m3-figure">{"name": "m2-10-who-can-replace-whom", "source": "figs/M2/m2-10-exchange.py", "function": "whom", "labels": [], "sha256": "c7535086675d36364ef50482fdcc7c38851e0a10d8b58d772f417d412165bf5f", "kind": "drawing", "alt": "Six pairs of positive ions as circles to scale with radius and charge. Potassium 138 and rubidium 152, magnesium 72 and iron 78: same charge, near in size, they mix. Sodium 102 and potassium 138: same charge, far apart in size, they mix, but the edge leaves the straight line. Sodium and calcium, zirconium and yttrium, nickel and lithium have different charges, and something must make up for it."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-who-can-replace-whom", "source": "figs/M2/m2-10-exchange.py", "function": "whom", "labels": [], "sha256": "a3d1a9b4a882015a80fbb40e35d4f882851dd568b18dd71e2159af5afe55b9d7", "kind": "drawing", "alt": "Six pairs of positive ions as circles to scale with radius and charge. Potassium 138 and rubidium 152, magnesium 72 and iron 78: same charge, near in size, they mix. Sodium 102 and potassium 138: same charge, far apart in size, they mix, but the edge leaves the straight line. Sodium and calcium, zirconium and yttrium, nickel and lithium have different charges, and something must make up for it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

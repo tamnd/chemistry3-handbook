@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m2-10-range-of-one-phase from figs/M2/m2-10-the-formula.py, function ranges; no label -->
-<metadata id="m3-figure">{"name": "m2-10-range-of-one-phase", "source": "figs/M2/m2-10-the-formula.py", "function": "ranges", "labels": [], "sha256": "4deaa0312270b5b8ec61869251ee5a081a400685027b849754679b8e341e9b02", "kind": "graph", "alt": "Six oxides as bars on a line that gives the oxygen atoms for one metal atom. Nickel oxide is a thin line at 1. Manganese oxide goes from 1 to 1.11. Iron oxide goes from 1.04 to 1.18 and does not reach 1. Vanadium and titanium oxide go from 0.8 to 1.3. Cerium oxide goes from 1.72 to 2."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-range-of-one-phase", "source": "figs/M2/m2-10-the-formula.py", "function": "ranges", "labels": [], "sha256": "703ad72bcbfdf94cb3bf1acd0afcdaf751563e0254ec2fd281e915c27aadf017", "kind": "graph", "alt": "Six oxides as bars on a line that gives the oxygen atoms for one metal atom. Nickel oxide is a thin line at 1. Manganese oxide goes from 1 to 1.11. Iron oxide goes from 1.04 to 1.18 and does not reach 1. Vanadium and titanium oxide go from 0.8 to 1.3. Cerium oxide goes from 1.72 to 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

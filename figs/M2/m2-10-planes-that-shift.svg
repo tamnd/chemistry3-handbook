@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m2-10-planes-that-shift from figs/M2/m2-10-order.py, function shift; no label -->
-<metadata id="m3-figure">{"name": "m2-10-planes-that-shift", "source": "figs/M2/m2-10-order.py", "function": "shift", "labels": [], "sha256": "95766e24ae460673d19ca0e400c1e1509991195938770e164fc445f0f932807e", "kind": "drawing", "alt": "Left, a net of squares that share all their corners, five columns and four rows. Right, the same net, but the right block is shifted along a plane by half a square to the left and up. Along the plane squares share an edge, and each row has lost one oxide ion."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-planes-that-shift", "source": "figs/M2/m2-10-order.py", "function": "shift", "labels": [], "sha256": "c6de45f7670c02336933d39185f54360158d9cd20b22b87dac047322466a7572", "kind": "drawing", "alt": "Left, a net of squares that share all their corners, five columns and four rows. Right, the same net, but the right block is shifted along a plane by half a square to the left and up. Along the plane squares share an edge, and each row has lost one oxide ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

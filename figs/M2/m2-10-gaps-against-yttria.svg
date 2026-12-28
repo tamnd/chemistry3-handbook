@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m2-10-gaps-against-yttria from figs/M2/m2-10-order.py, function against; no label -->
-<metadata id="m3-figure">{"name": "m2-10-gaps-against-yttria", "source": "figs/M2/m2-10-order.py", "function": "against", "labels": [], "sha256": "95766e24ae460673d19ca0e400c1e1509991195938770e164fc445f0f932807e", "kind": "graph", "alt": "Share of empty oxygen places in percent against the mole percent of yttrium oxide. The curve rises from 0 to 7.4 at 17.5 mole percent and bends down a little. Marked are 3 mole percent with 1.5, 8 mole percent with 3.7, and the crystal of a database record with 13.8 mole percent and 6.05."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-gaps-against-yttria", "source": "figs/M2/m2-10-order.py", "function": "against", "labels": [], "sha256": "c6de45f7670c02336933d39185f54360158d9cd20b22b87dac047322466a7572", "kind": "graph", "alt": "Share of empty oxygen places in percent against the mole percent of yttrium oxide. The curve rises from 0 to 7.4 at 17.5 mole percent and bends down a little. Marked are 3 mole percent with 1.5, 8 mole percent with 3.7, and the crystal of a database record with 13.8 mole percent and 6.05."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -12,7 +12,6 @@ import csv
 import os
 
 from _m2_vac import *
-from _m2_vac import __all__ as _vac
 
 FE, O, AV = 55.845, 15.999, 0.602214076
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -84,4 +83,4 @@ def card(c, x, y, w, h, rows, ink=GREY, line=0.5):
     lines(c, x, y + line * (len(rows) - 1) / 2, rows, line=line)
 
 
-__all__ = _vac + ["AV", "EDGE0", "EDGE1", "FE", "MIXED", "O", "PALE", "WUESTITE", "added", "card", "dot", "edge", "gaps", "iron", "iron_layer", "line_of", "yttria"]
+__all__ = ["AMBER", "AV", "BLUE", "EDGE", "EDGE0", "EDGE1", "EV", "FE", "FULL", "GREY", "INK2", "IONS", "JUMP", "KB", "MIXED", "NEG", "OTHER", "OTHERNEG", "PAIR", "PALE", "POS", "RIGHT", "ROSE", "SHAKE", "TEAL", "WRONG", "WUESTITE", "O", "R", "added", "arrow", "card", "cost", "cross", "current", "curve", "density", "dot", "edge", "electron", "empty", "figure", "gain", "gaps", "hook", "ion", "iron", "iron_layer", "layer", "line_of", "lines", "math", "note", "page", "plot", "salt_cube", "share", "table", "tens", "tint", "with_dirt", "words", "yttria"]

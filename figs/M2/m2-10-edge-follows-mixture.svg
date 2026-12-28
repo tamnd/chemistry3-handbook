@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure m2-10-edge-follows-mixture from figs/M2/m2-10-exchange.py, function follows; no label -->
-<metadata id="m3-figure">{"name": "m2-10-edge-follows-mixture", "source": "figs/M2/m2-10-exchange.py", "function": "follows", "labels": [], "sha256": "c7535086675d36364ef50482fdcc7c38851e0a10d8b58d772f417d412165bf5f", "kind": "graph", "alt": "Left, edges of mixed crystals against the share of the larger ion. The points of sodium and potassium chloride go from 564 to 629 picometres and lie a little above the straight line. The points of potassium and rubidium chloride go from 629 to 658 and lie on the line. Right, the distance above the line: up to 2.6 picometres for the first row, 0.4 for the second."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-edge-follows-mixture", "source": "figs/M2/m2-10-exchange.py", "function": "follows", "labels": [], "sha256": "a3d1a9b4a882015a80fbb40e35d4f882851dd568b18dd71e2159af5afe55b9d7", "kind": "graph", "alt": "Left, edges of mixed crystals against the share of the larger ion. The points of sodium and potassium chloride go from 564 to 629 picometres and lie a little above the straight line. The points of potassium and rubidium chloride go from 629 to 658 and lie on the line. Right, the distance above the line: up to 2.6 picometres for the first row, 0.4 for the second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
