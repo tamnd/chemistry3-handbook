@@ -27,7 +27,7 @@ Zero signs in twenty tests, drawn as a point at zero with the bar of what could 
 
 **Why it feels right.** The program is fast, it is the same each time, and it puts a number after the comma. That looks like knowledge.
 
-**What is wrong.** A program learned from the molecules it was shown, and it is a structural alert with more arithmetic (@def:dlt-structural-alert): sure-footed on molecules like its examples, and adrift on a molecule unlike any of them. It never measured the new molecule; it compared it to old ones. The data lab showed the plainest form of this: even a fixed rule does a little worse on substances it has never seen (@sec:dlt-lab-judges), and a program with many knobs does much worse.
+**What is wrong.** A program learned from the molecules it was shown, and it is a structural alert with more arithmetic (@def:dlt-structural-alert): sure-footed on molecules like its examples, and adrift on a molecule unlike any of them. It never measured the new molecule; it compared it to old ones. The data lab showed the plainest form of this: even a fixed rule did a little worse on the substances held back (@sec:dlt-lab-judges), and a program with many knobs can do much worse.
 
 **A test.** @fig:dlt-error-computer-knows shows the same program sure inside the family it learned and wild outside it. For a brand-new kind of molecule, which of the two are you about to trust, and what one fact would tell you which case you are in?
 :::
