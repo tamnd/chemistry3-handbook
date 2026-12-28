@@ -28,7 +28,7 @@ is the gap between the curves.
 
 For two *programs* one takes the mean of $\Delta$ over all crystals. The authors of the study brought this number into use in 2014 [@lejaeghere2014]. It is a root mean square, like the one in Chapter 12, but it runs over volumes and not over molecules.
 
-A meV for each atom is small. One mole of atoms makes 0.096 kJ out of it. So a $\Delta$ of 1 meV is a twenty-fifth of the $RT$ of a warm room.
+A meV for each atom is small. One mole of atoms makes 0.096 kJ out of it. So a $\Delta$ of 1 meV is one part in 26 of the $RT$ of a warm room.
 
 ::: example ex:aga-two-curves (Two curves by hand)
 *Two invented programs give, for an invented crystal, $E_1 = 10\,(V - 16.0)^2$ and $E_2 = 10\,(V - 16.2)^2$, with $V$ in Å³ and $E$ in meV. How large is $\Delta$ between 15 and 17 Å³?*

@@ -54,7 +54,7 @@ The lowest row has the right letter and a cheap method. Now shape I has 78, and 
 *So.* With an error of 1 kJ/mol the first digit is already in doubt. "About half" is an honest answer, and "49.7 percent" is not.
 :::
 
-Then what *is* sure? Look for the sentences that survive an error of 1 or 2 kJ/mol. The shapes with the hydrogen atom on the far side and nothing to hold it lie about 20 kJ/mol above shape I. All of them together have 3 in 10,000. If their $G$ is wrong by 2 kJ/mol, they have 7 in 10,000, and nobody will miss them. And no single shape has the gas for itself. Those two sentences go into the report without a "perhaps".
+Then what *is* sure? Look for the sentences that survive an error of 1 or 2 kJ/mol. The shapes with the hydrogen atom on the far side and nothing to hold it lie 20 to 25 kJ/mol above shape I. All of them together have 3 in 10,000. If their $G$ is wrong by 2 kJ/mol, they have 6 in 10,000, and nobody will miss them. And no single shape has the gas for itself. Those two sentences go into the report without a "perhaps".
 
 ## The parts that are open {#sec:aga-alanine-open}
 
