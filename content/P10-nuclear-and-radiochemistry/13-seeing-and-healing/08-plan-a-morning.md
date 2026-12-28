@@ -17,7 +17,9 @@ Paper and a pencil are all that is used: no radioactive material, no chemical, n
 - **Slips:** fold the paper and tear it into five slips, each as large as a playing card or larger. Nobody uses scissors or a knife.
 - **Small children and animals:** paper that is chewed can stick in the throat. No child under six and no animal is at the table.
 - **Adult:** a reader under 14 works with an adult beside.
-- **Afterwards:** count five slips, and put all paper into the waste paper.
+- **Glasses:** nothing can fly or splash, so you need no safety glasses.
+- **Afterwards:** count five slips.
+- **Throw away:** all paper goes into the waste paper.
 - **What the numbers are not:** the parts are invented. They say nothing about a real examination, and no order found here is a reason to move, to ask for or to leave out an appointment. Such questions go to the people who treat you.
 - **If something goes wrong:** if somebody chokes or breathes badly, call the emergency number of your country at once. Write the number here before you start: ______
 

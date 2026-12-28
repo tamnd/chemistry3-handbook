@@ -36,7 +36,7 @@ Such a mean is useful for those who plan. If one hospital uses twice the dose of
 
 ## Who decides, and how {#sec:pet-who-decides}
 
-The rules of protection want two steps [@fdamedicalxray2026]. First somebody with training judges that *this* picture is needed for *this* person. This step is called **justification**. Then the dose is made as small as the answer allows, and this is called **optimisation**. Too small a dose gives a poor picture, and then the whole dose was for nothing.
+The rules of protection want two steps [@fdamedicalxray2026]. First somebody with training judges that *this* picture is needed for *this* person. This step is called *justification*. Then the dose is made as small as the answer allows, and this is called *optimisation*. Too small a dose gives a poor picture, and then the whole dose was for nothing.
 
 And the pictures of the past? Suppose that somebody had three scans last year and needs a fourth. Should the sum count against it? In the straight line of Chapter 6 the fourth scan adds the same small risk, whatever came before it. The doses of the past cannot be taken back. In a survey of European hospitals some of the specialists wrote exactly this: each scan has to be judged by itself, and it can be dangerous to hold one back because of an earlier one [@frija2021].
 

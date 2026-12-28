@@ -14,7 +14,7 @@ One person gets a treatment and lives for two years. Was it the treatment? Nobod
 Two groups of twenty people whom we invented. A step down means that the tumour of somebody has grown. The median is where a curve reaches a half.
 :::
 
-A curve like that in @fig:pet-two-groups goes down by a step whenever it happens to one person. The **median** is the time at which it has happened to half of the group. One takes it and not the mean, because it can be read before the last person has been seen to the end.
+A curve like that in @fig:pet-two-groups goes down by a step whenever it happens to one person. The [[median]] is the time at which it has happened to half of the group. One takes it and not the mean, because it can be read before the last person has been seen to the end.
 
 What a median hides, @fig:pet-what-the-middle-says shows. It has the same forty people.
 
@@ -40,7 +40,7 @@ In 2021 a large trial with lutetium-177 and the address of the last section was 
 
 : Three lines from the summary of the trial [@sartor2021]. The first counts what the pictures showed, or death. Side effects are also those of the disease and of the usual care.
 
-The authors also give the rate of deaths in one group over that in the other, a **hazard ratio**. It was 0.62. In words: take as many men from both groups who are still alive. For 100 deaths among those with the usual care there were 62 among those with the new treatment.
+The authors also give the rate of deaths in one group over that in the other, a *hazard ratio*. It was 0.62. In words: take as many men from both groups who are still alive. For 100 deaths among those with the usual care there were 62 among those with the new treatment.
 
 ::: example ex:pet-range-of-a-ratio (A number and its range)
 The summary says "0.62, with a 95 percent interval from 0.52 to 0.74". Could the treatment have done nothing, and chance have made the difference?
