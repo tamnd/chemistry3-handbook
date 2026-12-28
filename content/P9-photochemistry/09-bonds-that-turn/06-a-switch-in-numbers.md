@@ -35,7 +35,7 @@ title: A Switch in Numbers
 - *(c)* A maker says: "Our switch goes from 0 to 100 percent." With which two of the twelve numbers would that be possible, and what would they have to be?
 - *(d)* With 340 nm the switch comes to rest in ten seconds. How long does the same way back take with 440 nm, for a lamp with equally many photons?
 
-*What we found with a program.* The mixtures are 85.1, 33.3 and 11.8 percent of the bent form. The sums are 3525, 600 and 850. *(a)* At 390 nm the light is shared equally, and so only the yields decide: $0.20/(0.20 + 0.40)$ is one third and not one half. *(b)* From 85.1 to 11.8, so 73 parts in a hundred. *(c)* One needs $\varepsilon_c = 0$ at the first colour and $\varepsilon_t = 0$ at the last one: each form must be blind for the light that made it. *(d)* The sum is $3525/850 = 4.1$ times smaller, so about 41 s.
+*What we found with a program.* The mixtures are 85.1, 33.3 and 11.8 percent of the bent form. The sums are 3525, 600 and 850. *(a)* At 390 nm the light is shared equally, and so only the yields decide: $0.20/(0.20 + 0.40)$ is one third and not one half. *(b)* From 85.1 to 11.8, so 73 parts in a hundred. *(c)* The plain way is $\varepsilon_c = 0$ at the first colour and $\varepsilon_t = 0$ at the last one: each form must be blind for the light that made it. A yield of zero in the same product would do it too. *(d)* The sum is $3525/850 = 4.1$ times smaller, so about 41 s.
 
 *What it does not show.* The table acts as if the solution were so thin that no molecule stands in the shade of another. And it has no way back in the dark. @exr:ret-lamp-strength has one.
 :::

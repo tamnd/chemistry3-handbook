@@ -191,6 +191,7 @@ def error(c):
             photon(c, (x + 0.12, 3.6), p.at(4, 78), 435, 2.0)
             words(c, x + 2.8, 5.75, "\\textbf{Light throws it over}", color=BAD)
             c.segment((x + 0.3, 1.2), (x + 5.4, 5.2), color=BAD, width=1.3)
+            c.segment((x + 0.3, 5.2), (x + 5.4, 1.2), color=BAD, width=1.3)
 
 
 @figure("p9-09-problem-two-curves", size=(FULL, 2.5), aspect="auto", kind="graph",
