@@ -16,7 +16,7 @@ from _propmap import (
 
 
 @figure("m3-05-load-grows-limit-changes", size=(FULL, 3.2), kind="graph",
-        alt="Mass of a pole of aluminium alloy against the load, both with powers of ten, the load from 10 to 10 000 newtons. The line for the stiffness has the slope one half, the line for the strength the slope two thirds. They cross near 670 newtons. The higher line of the two is drawn thick.")
+        alt="Mass of a pole of aluminium alloy against the load, both with powers of ten, the load from 10 to 10,000 newtons. The line for the stiffness has the slope one half, the line for the strength the slope two thirds. They cross near 670 newtons. The higher line of the two is drawn thick.")
 def load(c):
     page(c, FULL, 3.2)
     at = paper(c, (1.7, 1.3, 12.4, 7.0), (10, 10000), (10, 3000), "load in N", "mass in g")

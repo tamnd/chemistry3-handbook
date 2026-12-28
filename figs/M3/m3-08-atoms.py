@@ -181,7 +181,7 @@ def two_forces(c):
     def at(t):
         return x0 + k * (math.log10(t) + 1)
     c.path([(x0, y), (x0 + 5 * k + 0.4, y)], arrow="->", width=1.2)
-    for p, w in zip(range(-1, 5), ("0.1", "1", "10", "100", "1000", r"10\,000")):
+    for p, w in zip(range(-1, 5), ("0.1", "1", "10", "100", "1000", "10,000")):
         c.segment((at(10**p), y - 0.12), (at(10**p), y), width=0.9)
         words(c, at(10**p), y - 0.42, w)
         if p < 4:

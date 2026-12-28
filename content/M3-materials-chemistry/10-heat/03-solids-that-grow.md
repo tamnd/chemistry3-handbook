@@ -52,7 +52,7 @@ Glass and ceramics follow the direction of the rule and not its number. Fused si
 A steel rod lies between two walls that do not move. It gets 40 K warmer. It wants to grow by the part $\alpha_\mathrm{L}\Delta T$, and it may not. So it is as if somebody had let it grow and then pushed it back by the same strain. The stress is the modulus times this strain:
 $$ \sigma = E\,\alpha_\mathrm{L}\,\Delta T . $$ {#eq:xpn-walls}
 
-With 200 GPa this is $200\,000 \times 11.7 \times 10^{-6} \times 40 = \qty{94}{MPa}$. Look at what is missing in the formula. The *length* is not there. A short rod between walls has the same stress as a long one.
+With 200 GPa this is $200{,}000 \times 11.7 \times 10^{-6} \times 40 = \qty{94}{MPa}$. Look at what is missing in the formula. The *length* is not there. A short rod between walls has the same stress as a long one.
 
 The cure is cheap. Give the thing room.
 

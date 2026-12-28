@@ -24,7 +24,7 @@ title: Answers
 
 ::: answer chk:a-loop-that-remembers
 1. The wide one belongs to the lock, the narrow one to the transformer. Look at the scale: on the paper both have nearly the same width.
-2. The area is $4 \times 1.0 \times 200\,000 = \qty{8.0e5}{J/m^3}$. For one cubic centimetre that is 0.8 J.
+2. The area is $4 \times 1.0 \times 200{,}000 = \qty{8.0e5}{J/m^3}$. For one cubic centimetre that is 0.8 J.
 3. The coercivity. The one with the small grains has the larger one. The remanence hardly changes, because the cell and the direction of the grains are the same. The area follows the coercivity.
 :::
 
@@ -73,7 +73,7 @@ title: Answers
 ::: solution exr:dom-one-point-two-tesla
 *(a)* $1.2^2/4\mu_0 = \qty{2.86e5}{J/m^3}$ and $1.2/2\mu_0 = \qty{4.77e5}{A/m}$.
 
-*(b)* The line holds until 400 kA/m. There $B = 1.2 - \mu_0 \times 400\,000 = 0.697$ T, and the box is $0.697 \times 400\,000 = \qty{2.79e5}{J/m^3}$.
+*(b)* The line holds until 400 kA/m. There $B = 1.2 - \mu_0 \times 400{,}000 = 0.697$ T, and the box is $0.697 \times 400{,}000 = \qty{2.79e5}{J/m^3}$.
 
 *(c)* $B = 1.2 - 0.126 = 1.074$ T, and the box is 107 kJ/m³.
 
@@ -167,13 +167,13 @@ The last term takes away something, whatever sign $x$ has. So the largest value 
 :::
 
 ::: answer exr:dom-power-for-ten-years
-*(a)* 0.32 J, 33 cm. *(b)* 30 000 times less than the battery. *(c)* None.
+*(a)* 0.32 J, 33 cm. *(b)* 30,000 times less than the battery. *(c)* None.
 :::
 
 ::: solution exr:dom-power-for-ten-years
-*(a)* $320\,000 \times 10^{-6} = 0.32$ J. It lifts 100 g by $0.32/(0.100 \times 9.8) = 0.33$ m.
+*(a)* $320{,}000 \times 10^{-6} = 0.32$ J. It lifts 100 g by $0.32/(0.100 \times 9.8) = 0.33$ m.
 
-*(b)* $10\,000/0.32$ is about 30 000. If a magnet were a store of energy, it would be a poor one.
+*(b)* $10{,}000/0.32$ is about 30,000. If a magnet were a store of energy, it would be a poor one.
 
 *(c)* None. The picture does not move, so no work is done. The magnet pays nothing for holding.
 
@@ -271,7 +271,7 @@ Divide each energy by $k_\mathrm{B}$. The moment of a ball is the magnetization 
 :::
 
 ::: answer exr:dom-other-distances
-*(a)* 0.05 K. *(b)* About 460 pm. *(c)* About 0.001 K. *(d)* 97 000 magnetons, 12 000 K. *(e)* Wrong for atoms, right for grains and larger pieces.
+*(a)* 0.05 K. *(b)* About 460 pm. *(c)* About 0.001 K. *(d)* 97,000 magnetons, 12,000 K. *(e)* Wrong for atoms, right for grains and larger pieces.
 :::
 
 ::: solution exr:dom-other-distances
@@ -281,7 +281,7 @@ Divide each energy by $k_\mathrm{B}$. The moment of a ball is the magnetization 
 
 *(c)* $U = 2\times10^{-7} \times (9.274\times10^{-24})^2/(10^{-9})^3 = \qty{1.7e-26}{J}$. Divided by $k_\mathrm{B}$ it is 0.0012 K. No common cold reaches this.
 
-*(d)* The volume is $\frac{\pi}{6}(\qty{10}{nm})^3 = \qty{5.24e-25}{m^3}$, so $m = \qty{8.95e-19}{J/T}$, or 97 000 magnetons. $U = 2\times10^{-7} \times (8.95\times10^{-19})^2/(10^{-8})^3 = \qty{1.6e-19}{J}$, and this is 11 600 K.
+*(d)* The volume is $\frac{\pi}{6}(\qty{10}{nm})^3 = \qty{5.24e-25}{m^3}$, so $m = \qty{8.95e-19}{J/T}$, or 97,000 magnetons. $U = 2\times10^{-7} \times (8.95\times10^{-19})^2/(10^{-8})^3 = \qty{1.6e-19}{J}$, and this is 11,600 K.
 
 *(e)* It is wrong between atoms, where exchange is thousands of times stronger. It is right between grains and larger pieces. The moments of a ball add up, and the energy grows with the square of the moment. At room temperature the two sides are equal for balls of about 3 nm. This is why fine iron powder sticks together, and why the blocks in a nail are ruled by the field.
 :::

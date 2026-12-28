@@ -25,7 +25,7 @@ def views(c):
     for k, col in ((0.55, "#9CA3AF"), (-0.55, "#9CA3AF"), (0, METAL)):
         c.path([(x - 0.8 + 1.5 * u, y + k * u * u) for u in (i / 20 for i in range(21))], color=col, width=3.0 if k == 0 else 1.2, dash="solid" if k == 0 else "dashed")
     c.path([(x + 0.95, y - 0.5), (x + 0.95, y + 0.5)], arrow="<->", color=PULL, width=1.6)
-    counter(c, x, 3.2, "419 066")
+    counter(c, x, 3.2, "419,066")
     x = X[1]
     rect(c, x - 1.05, y - 0.35, x - 0.8, y + 0.65, colour=LINE, fill="#9CA3AF")
     c.path([(x - 0.8 + 1.5 * u, y + 0.3 - 0.55 * u * u) for u in (i / 20 for i in range(21))], color=METAL, width=3.0)
