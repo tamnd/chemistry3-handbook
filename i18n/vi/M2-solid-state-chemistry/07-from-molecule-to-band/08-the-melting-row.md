@@ -72,7 +72,7 @@ Hai cặp gần giữa thì sát nhau, hay không lệch quá nhiều. Ở hai �
 | Cu | 551 | +807 |
 | Zn | 0 | +693 |
 
-*Bước 6.* Đây là câu trả lời của chúng tôi, và câu của bạn có thể khác. Hình ảnh này giải thích được rằng *có* một ngọn đồi, rằng đỉnh của nó ở giữa, và rằng kali thấp như vậy. Sườn trái đi theo đường cong, lệch trong khoảng 200 K. Nó không giải thích được chỗ lõm ở manganese, và nó sai ở bên phải. Một vùng đầy không được lợi gì, vậy kẽm phải không giữ nổi mình. Nhưng kẽm là một kim loại rắn mà bạn cầm được trong tay.
+*Bước 6.* Đây là câu trả lời của chúng tôi, và câu của bạn có thể khác. Hình ảnh này giải thích được rằng *có* một ngọn đồi, rằng đỉnh của nó ở giữa, và rằng kali thấp như vậy. Sườn trái đi theo đường cong, lệch trong khoảng 200 K. Nó không giải thích được chỗ lõm ở manganese, và nó sai ở bên phải. Một vùng đầy không được lợi gì, vậy đáng lẽ kẽm không thể là chất rắn chắc. Nhưng kẽm là một kim loại rắn mà bạn cầm được trong tay.
 
 Vì sao nó sai ở đó? Mô hình nói rằng cả mười hai chỗ thuộc về một vùng với một loại mối nối. Trong kim loại thật, các orbital d co lại từ trái sang phải và xuống thấp hơn các orbital kia, nên những electron cuối cùng của đồng và kẽm nằm trong các vùng rộng hơn, gồm những orbital s và p. Các vùng ấy chạy lấn vào nhau. Chương 8 dùng magnesium (magie) để cho thấy điều đó dẫn đến gì.
 

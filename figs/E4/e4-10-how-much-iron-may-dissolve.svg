@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.56pt" height="219.67pt" viewBox="0 0 374.56 219.67">
 <!-- figure e4-10-how-much-iron-may-dissolve from figs/E4/e4-10-maps.py, function how_much; fig:rbd-how-much-iron -->
-<metadata id="m3-figure">{"name": "e4-10-how-much-iron-may-dissolve", "source": "figs/E4/e4-10-maps.py", "function": "how_much", "labels": ["fig:rbd-how-much-iron"], "sha256": "3c495524d84ee491cc83c7fe4853e009f6e104a56c77e1739a21252cf1fef10b", "kind": "graph", "alt": "The iron that water may hold, from a billionth to one mole in a litre in powers of ten, against the potential from -0.5 to 0.3 volts. Three parallel falling lines for pH 5, 6 and 7. The line of pH 5 lies highest. Each begins at the left at a dashed line where water gives hydrogen. On each a ring stands where magnetite takes over; left of it the line climbs more slowly. Two rows are marked: 5 milligrams and 56 micrograms in a litre."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-how-much-iron-may-dissolve", "source": "figs/E4/e4-10-maps.py", "function": "how_much", "labels": ["fig:rbd-how-much-iron"], "sha256": "f05df02449b872c1775b671c81ca1cfcd22aaa59b704b1215f62c28f930ff634", "kind": "graph", "alt": "The iron that water may hold, from a billionth to one mole in a litre in powers of ten, against the potential from -0.5 to 0.3 volts. Three parallel falling lines for pH 5, 6 and 7. The line of pH 5 lies highest. Each begins at the left at a dashed line where water gives hydrogen. On each a ring stands where magnetite takes over; left of it the line climbs more slowly. Two rows are marked: 5 milligrams and 56 micrograms in a litre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

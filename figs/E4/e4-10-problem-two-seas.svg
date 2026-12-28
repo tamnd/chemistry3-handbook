@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.68pt" height="226.87pt" viewBox="0 0 376.68 226.87">
 <!-- figure e4-10-problem-two-seas from figs/E4/e4-10-maps.py, function two_seas; fig:rbd-two-seas -->
-<metadata id="m3-figure">{"name": "e4-10-problem-two-seas", "source": "figs/E4/e4-10-maps.py", "function": "two_seas", "labels": ["fig:rbd-two-seas"], "sha256": "3c495524d84ee491cc83c7fe4853e009f6e104a56c77e1739a21252cf1fef10b", "kind": "phase-map", "alt": "The map of iron for 0.0001 moles of dissolved iron in a litre, with two rings. The old sea at pH 7.0 and -0.35 volts lies on the dashed end of the border of hematite, inside the field of magnetite. The sea of today at pH 8.1 and 0.74 volts lies high in the field of hematite."}</metadata>
+<metadata id="m3-figure">{"name": "e4-10-problem-two-seas", "source": "figs/E4/e4-10-maps.py", "function": "two_seas", "labels": ["fig:rbd-two-seas"], "sha256": "f05df02449b872c1775b671c81ca1cfcd22aaa59b704b1215f62c28f930ff634", "kind": "phase-map", "alt": "The map of iron for 0.0001 moles of dissolved iron in a litre, with two rings. The old sea at pH 7.0 and -0.35 volts lies on the dashed end of the border of hematite, inside the field of magnetite. The sea of today at pH 8.1 and 0.74 volts lies high in the field of hematite."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

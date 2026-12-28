@@ -32,7 +32,7 @@ The number $q_\mathrm{st}$ is the **isosteric heat of adsorption**, that is, the
 *Plan.* Two of the three points first, by hand. Then the line through all three.
 
 *Work.* From 298 to 348 K:
-$$ q_\mathrm{st} = R\,\frac{\ln(p_2/p_1)}{1/T_1 - 1/T_2} = 8.314\times\frac{\ln(0.317/0.0505)}{1/298 - 1/348}\ \mathrm{J/mol} = 31.7\ \mathrm{kJ/mol}. $$
+$$ q_\mathrm{st} = R\,\frac{\ln(p_2/p_1)}{1/T_1 - 1/T_2} = \qty{8.314}{}\times\frac{\ln(\qty{0.317}{}/\qty{0.0505}{})}{1/298 - 1/348}\ \mathrm{J/mol} = \qty{31.7}{}\ \mathrm{kJ/mol}. $$
 The line through all three points gives 31.6 kJ/mol. The same for other uptakes:
 
 | Uptake, mmol/g | 3 | 4 | 5 | 6 | 7 | 8 |

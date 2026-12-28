@@ -24,7 +24,7 @@ The surface multiplies the ratio of the gas by a fixed number, $K_\mathrm{B}/K_\
 *Question.* A mixture has 80 percent A and 20 percent B, and its pressure is 1 bar. $K_\mathrm{A} = 1$ and $K_\mathrm{B} = 5$ per bar. What sits on the seats?
 
 *Work.* $K_\mathrm{A}p_\mathrm{A} = 0.8$ and $K_\mathrm{B}p_\mathrm{B} = 5\times0.2 = 1.0$. So $1 + 0.8 + 1.0 = 2.8$, and
-$$ \theta_\mathrm{A} = 0.8/2.8 = 0.29, \qquad \theta_\mathrm{B} = 1.0/2.8 = 0.36, \qquad \theta_0 = 0.36. $$
+$$ \theta_\mathrm{A} = \qty{0.8}{}/\qty{2.8}{} = \qty{0.29}{}, \qquad \theta_\mathrm{B} = \qty{1.0}{}/\qty{2.8}{} = \qty{0.36}{}, \qquad \theta_0 = \qty{0.36}{}. $$
 
 *Check.* The three shares add up to 1. The ratio on the surface is 1.25 and in the gas it is 0.25, which is a factor of 5, as @eq:sts-selectivity says.
 

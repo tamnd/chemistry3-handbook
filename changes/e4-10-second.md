@@ -1,0 +1,1 @@
+- Fixed: E4 Chapter 10, "Redox in the Earth", after a second reading: the answer on the rotting leaves now names the border of magnetite that the map shows, two rounded numbers and one comparison are right, one question asks what its answer tells, the label of magnetite no longer touches a border, and the oldest red beds rest on an abstract and no longer on a title.

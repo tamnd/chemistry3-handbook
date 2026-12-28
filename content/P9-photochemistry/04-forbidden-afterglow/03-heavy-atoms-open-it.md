@@ -29,7 +29,7 @@ Now the leak. The spin-orbit coupling mixes a part of a singlet into the triplet
 *The question.* How much faster should a change of spin be when the chlorine atoms of a molecule are replaced by bromine, and bromine by iodine, if nothing counts but the coupling of the halogen?
 
 *Work.* Square the ratios of the distances:
-$$ \left(\frac{3685.24}{882.35}\right)^2 = 17.4, \qquad \left(\frac{7603.15}{3685.24}\right)^2 = 4.3, \qquad \left(\frac{7603.15}{882.35}\right)^2 = 74 . $$
+$$ \left(\frac{\qty{3685.24}{}}{\qty{882.35}{}}\right)^2 = \qty{17.4}{}, \qquad \left(\frac{\qty{7603.15}{}}{\qty{3685.24}{}}\right)^2 = \qty{4.3}{}, \qquad \left(\frac{\qty{7603.15}{}}{\qty{882.35}{}}\right)^2 = 74 . $$
 
 *Look back.* From chlorine to iodine the change of spin is 74 times faster, and what takes 74 times less time lasts 74 times shorter. If the copy with chlorine shines for one second, the copy with iodine shines for about a hundredth of a second. Multiply the first two results as a check: $17.4 \times 4.3 = 75$, as it must be, up to rounding.
 :::

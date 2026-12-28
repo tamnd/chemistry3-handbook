@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.36pt" height="203.43pt" viewBox="0 0 294.36 203.43">
 <!-- figure m2-06-three-terms from figs/M2/m2-06-sums-that-arrive.py, function fast; fig:hld-three-terms -->
-<metadata id="m3-figure">{"name": "m2-06-three-terms", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "fast", "labels": ["fig:hld-three-terms"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "graph", "sidecar": "dc615e938e2e3733f59e275c8a52af211fb3dbb094fdcb53237a178c4a5dcad9", "alt": "The error of the sum against the number of different terms, on a log scale. Neutral cubes fall slowly, from 0.3 with 3 terms to about one in ten thousand with 160 terms. The fast sum falls to two in ten thousand with three terms and to one in a million with five."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-three-terms", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "fast", "labels": ["fig:hld-three-terms"], "sha256": "bd0a2157a1288ae19d6711819b11b5ddd7e258d4abe2a5f3acaadfc2ad390601", "kind": "graph", "sidecar": "77cead98472414949558711f769603bcd0b7aa565aab3ad2273a320990f30e9d", "alt": "The error of the sum against the number of different terms, on a log scale. Neutral cubes fall slowly, from 0.3 with 3 terms to about one in a hundred thousand with 160 terms. The fast sum falls to four in a hundred thousand with three terms and to one in ten million with five."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

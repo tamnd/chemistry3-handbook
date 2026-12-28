@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.55pt" height="188.43pt" viewBox="0 0 298.55 188.43">
 <!-- figure m2-06-constants-side-by-side from figs/M2/m2-06-one-number.py, function constants; fig:hld-constants -->
-<metadata id="m3-figure">{"name": "m2-06-constants-side-by-side", "source": "figs/M2/m2-06-one-number.py", "function": "constants", "labels": ["fig:hld-constants"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "graph", "sidecar": "1464567165cba205b9881f4574750fd7e950a734eb4975d4a3beeccd4850b864", "alt": "The Madelung constant against the number of nearest neighbours. A pair has 1 with one neighbour, a chain 1.386 with two, a flat layer 1.616 and the pattern of zinc sulfide 1.638 with four, salt 1.748 with six, caesium chloride 1.763 with eight."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-constants-side-by-side", "source": "figs/M2/m2-06-one-number.py", "function": "constants", "labels": ["fig:hld-constants"], "sha256": "700242ac6a5dea71f10f5d35d3f122a52ad650ef85a240d050522dd5756daa81", "kind": "graph", "sidecar": "d9393ce342f510d9d086bc9886698f966373c915eea973339bfee37b4b09b9d0", "alt": "The Madelung constant against the number of nearest neighbours. A pair has 1 with one neighbour, a chain 1.386 with two, a flat layer 1.616 and the pattern of zinc sulfide 1.638 with four, salt 1.748 with six, caesium chloride 1.763 with eight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

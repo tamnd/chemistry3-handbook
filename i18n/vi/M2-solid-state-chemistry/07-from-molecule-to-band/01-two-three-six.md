@@ -26,7 +26,7 @@ Phía trên cũng vậy. Trường hợp xấu nhất là cả hai hàng xóm ma
 Cộng mọi mức của một vòng lại, và tổng là $N\alpha$. Bạn kiểm tra được điều này với từng cột của @fig:rtb-small-rings. Các mối nối giữa những nguyên tử đẩy các mức ra xa nhau, nhưng không dời trung bình của chúng. Vì vậy một chiếc thang đầy, với hai electron ở mỗi mức, không được lợi gì từ các mối nối.
 :::
 
-Câu cuối đáng để đọc lại. Trong helium (heli) mọi chỗ đều có người ngồi, và hai nguyên tử helium không giữ nhau. Một chuỗi đã hết chỗ cũng ở vào hoàn cảnh ấy. Bạn sẽ cần điều này trong Chương 8.
+Câu cuối đáng để đọc lại. Trong helium (heli) mọi chỗ đều đã kín, và hai nguyên tử helium không giữ nhau. Một chuỗi đã hết chỗ cũng ở vào hoàn cảnh ấy. Bạn sẽ cần điều này trong Chương 8.
 
 ::: check chk:rtb-ring-of-four
 ::: figure fig:rtb-check-four {fig=m2-07-check-ring-of-four width=1}

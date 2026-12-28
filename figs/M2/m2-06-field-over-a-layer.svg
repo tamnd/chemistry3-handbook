@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure m2-06-field-over-a-layer from figs/M2/m2-06-sums-that-arrive.py, function over; fig:hld-field -->
-<metadata id="m3-figure">{"name": "m2-06-field-over-a-layer", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "over", "labels": ["fig:hld-field"], "sha256": "3ab17db0313e6d93e189925ad762a16a43713b6a2bbf42d14b83c5a3aa32dfa2", "kind": "graph", "alt": "Left: a layer of salt from the side and a small plus charge over a minus ion, at the height h. Right: the strength of the pull against the height. At half a step it is 0.65, at one step 0.067, at two steps less than 0.001."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-field-over-a-layer", "source": "figs/M2/m2-06-sums-that-arrive.py", "function": "over", "labels": ["fig:hld-field"], "sha256": "bd0a2157a1288ae19d6711819b11b5ddd7e258d4abe2a5f3acaadfc2ad390601", "kind": "graph", "alt": "Left: a layer of salt from the side and a small plus charge over a minus ion, at the height h. Right: the strength of the pull against the height. At half a step it is 0.65, at one step 0.067, at two steps less than 0.001."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

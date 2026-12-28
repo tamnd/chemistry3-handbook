@@ -31,7 +31,7 @@ So $p/n$ against $p$ is a straight line. Its slope is $1/n_\mathrm{m}$, and the 
 *Plan.* Take all points above 0.05 bar, because the file itself has a remark about errors at low pressure. Put a line through $p/n$ against $p$.
 
 *Work.* At 298 K the slope is 0.0585 g/mmol and the cut is 0.0216 bar g/mmol. So
-$$ n_\mathrm{m} = \frac{1}{0.0585} = 17.1\ \mathrm{mmol/g}, \qquad K = \frac{0.0585}{0.0216} = 2.71\ \text{per bar}. $$
+$$ n_\mathrm{m} = \frac{1}{\qty{0.0585}{}} = \qty{17.1}{}\ \mathrm{mmol/g}, \qquad K = \frac{\qty{0.0585}{}}{\qty{0.0216}{}} = \qty{2.71}{}\ \text{per bar}. $$
 
 | Temperature, K | $n_\mathrm{m}$, mmol/g | $K$, per bar | $R^2$ |
 | ---: | ---: | ---: | ---: |

@@ -24,7 +24,7 @@ $$ y_{\mathrm{N_2}} = \tfrac14 (1-y) , \qquad y_{\mathrm{H_2}} = \tfrac34 (1-y) 
 Put both into @eq:hab-law. The bottom becomes
 $$ \left(\tfrac14\right)^{1/2} \left(\tfrac34\right)^{3/2} (1-y)^2 = \frac{\sqrt{27}}{16}\,(1-y)^2 , $$
 because $\tfrac12 \times \tfrac34 \times \tfrac12\sqrt3 = \tfrac{3}{16}\sqrt 3$. Bring the factors to the other side:
-$$ \frac{y}{(1-y)^2} = c , \qquad c = 0.3248\,K\,\frac{p}{p^\circ} . $$ {#eq:hab-share}
+$$ \frac{y}{(1-y)^2} = c , \qquad c = \qty{0.3248}{}\,K\,\frac{p}{p^\circ} . $$ {#eq:hab-share}
 This is a quadratic equation, and only one of its two solutions lies between 0 and 1:
 $$ y = \frac{2c + 1 - \sqrt{4c + 1}}{2c} . $$ {#eq:hab-share-solved}
 :::
@@ -39,15 +39,15 @@ $$ \ce{1/2 N2(g) + 3/2 H2(g) <=> NH3(g)} $$
 
 *The rough way.* Take $\Delta H^\circ = -46{,}110$ J/mol and $\Delta S^\circ = -99.4$ J/(K mol) as fixed. At $T = 673.15$ K
 <!-- chb:allow N006 the rough way with fixed heat and entropy, the better way follows below -->
-$$ \ln K = \frac{46{,}110}{8.314 \times 673.15} - \frac{99.4}{8.314} = 8.24 - 11.96 = -3.72 , \qquad K = 0.024 . $$
+$$ \ln K = \frac{\qty{46110}{}}{\qty{8.314}{} \times \qty{673.15}{}} - \frac{\qty{99.4}{}}{\qty{8.314}{}} = \qty{8.24}{} - \qty{11.96}{} = -\qty{3.72}{} , \qquad K = \qty{0.024}{} . $$
 
 *A better way.* Ammonia takes up less heat than the gases it is made from: $\Delta C_p^\circ = -22.7$ J/(K mol) [@wagman1968]. The bend of @eq:rfm-bend adds
-$$ \frac{-22.7}{8.314}\left(\ln\frac{673.15}{298.15} - 1 + \frac{298.15}{673.15}\right) = -2.73 \times 0.257 = -0.70 . $$
+$$ \frac{-\qty{22.7}{}}{\qty{8.314}{}}\left(\ln\frac{\qty{673.15}{}}{\qty{298.15}{}} - 1 + \frac{\qty{298.15}{}}{\qty{673.15}{}}\right) = -\qty{2.73}{} \times \qty{0.257}{} = -\qty{0.70}{} . $$
 <!-- chb:allow N006 from the rounded entropy -99.4; the table gives -99.38 -->
 So $\ln K = -4.42$ and $K = 0.0121$. That is *half* of the rough number.
 
 *The share.* 100 atm are 101.3 bar, and $c = 0.3248 \times 0.0121 \times 101.3 = 0.398$. With @eq:hab-share-solved
-$$ y = \frac{1.796 - \sqrt{2.592}}{0.796} = 0.233 . $$
+$$ y = \frac{\qty{1.796}{} - \sqrt{\qty{2.592}{}}}{\qty{0.796}{}} = \qty{0.233}{} . $$
 So 23.3 percent. With the rough $K$ it would be 34.5.
 
 *Look back.* Put 0.233 back into the left side: $0.233/0.767^2 = 0.396$. It fits. In this chapter all curves for the equilibrium use the better way, with a fixed $\Delta C_p^\circ$.

@@ -13,7 +13,7 @@ readout:
 say:
   s1:
     en: "Large potassium ions sit loosely between strong layers of titanium and oxygen."
-    vi: "Các ion kali lớn nằm lỏng lẻo giữa những lớp titanium và oxygen bền chắc."
+    vi: "Các ion potassium lớn ngồi lỏng lẻo giữa những lớp titanium và oxygen bền chắc."
   s2:
     en: "Hydrogen came in as H₃O⁺, one guest for each guest that left. The layers did not change."
     vi: "Hydrogen đi vào dưới dạng H₃O⁺, cứ một ion khách ra thì một ion khách vào. Các lớp không đổi."
@@ -22,7 +22,7 @@ say:
     vi: "Nước đã đi ra, và mỗi lớp liên kết với lớp kế bên. Vẫn những lớp ấy nay chiếm ít chỗ hơn."
   s4:
     en: "The crystal did not shrink. The room that was lost is a void with flat faces inside."
-    vi: "Tinh thể không co lại. Phần thể tích mất đi trở thành một chỗ trống có mặt phẳng ở bên trong."
+    vi: "Tinh thể không co lại. Phần thể tích mất đi trở thành một khoảng rỗng có các mặt phẳng ở bên trong."
 checks:
   - in: {step: 1}
     out: {guests: 15, say: s1}

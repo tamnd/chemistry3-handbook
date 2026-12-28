@@ -78,7 +78,7 @@ The yield at 302 nm on three scales, with the doubt of our line. One photon can 
 *What is allowed.* An excited molecule breaks once in its first step and gives one acetyl radical. For a methyl radical 1.42 was fine, because the second break gives another one. For acetyl there is no second source. So $\Phi \le 1$.
 
 *Turn it round.* We have $\Phi(302) = 2.89 \times \Phi(248)$. If the left side is at most 1, then
-$$ \Phi(248) \le \frac{1}{2.89} = 0.35 . $$
+$$ \Phi(248) \le \frac{1}{\qty{2.89}{}} = \qty{0.35}{} . $$
 All three published values are above this: 0.37 by a little, 0.45 by a third, 0.535 by half.
 
 *Look for a way out.* Three things could be wrong.

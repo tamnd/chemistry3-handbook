@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="121pt" viewBox="0 0 378.07 121">
 <!-- figure m2-06-three-views-holding from figs/M2/m2-06-one-number.py, function views; fig:hld-three-views -->
-<metadata id="m3-figure">{"name": "m2-06-three-views-holding", "source": "figs/M2/m2-06-one-number.py", "function": "views", "labels": ["fig:hld-three-views"], "sha256": "fd658c983c7350945e80952a7197bf5c6b475187f6732ea70c1c6e43da86bf02", "kind": "three-views", "alt": "Three panels. A clear block with a flat step at its side. One plus ion with rings of neighbours, minus on the first ring and plus on the second. A list of the pull, the push, the clouds and the motion, with their signs."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-three-views-holding", "source": "figs/M2/m2-06-one-number.py", "function": "views", "labels": ["fig:hld-three-views"], "sha256": "700242ac6a5dea71f10f5d35d3f122a52ad650ef85a240d050522dd5756daa81", "kind": "three-views", "alt": "Three panels. A clear block with a flat step at its side. One plus ion with rings of neighbours, minus on the first ring and plus on the second. A list of the pull, the push, the clouds and the motion, with their signs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

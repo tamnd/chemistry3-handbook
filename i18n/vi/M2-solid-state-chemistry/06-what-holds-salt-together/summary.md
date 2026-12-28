@@ -20,7 +20,7 @@ Lối đi qua chương. Từ một hình mẫu đến một mặt phẳng trong 
 - *Bốn phần của muối, tính bằng kJ/mol*: lực hút −861, lực đẩy +108, các đám mây −24, chuyển động +6. Tổng là −772, còn nhiệt cho −787 (@sec:hld-balance).
 - *Một phần nhỏ có thể quyết định hình mẫu.* Các đám mây giải thích vì sao $\ce{CsCl}$ có tám hàng xóm (@sec:hld-caesium-chloride).
 - *Muối tách giữa những lớp trung hoà nằm xa nhau* (@law:hld-where-it-splits). Một xentimét vuông tốn ít nhất $\qty{5.7e-5}{J}$.
-- *Ba dấu hiệu cho biết chỗ những ion kết thúc*: lệch nhiều, ít hàng xóm, các lớp cùng loại đối mặt nhau (@sec:hld-warning-signs).
+- *Ba dấu hiệu cho biết hình ảnh những ion không còn đúng*: lệch nhiều, ít hàng xóm, các lớp cùng loại đối mặt nhau (@sec:hld-warning-signs).
 - *Các bài thực hành.* Hai tờ giấy trượt cho đến khi muối buông ra (@lab:hld-slide-the-layers). Một bảng áp suất cho một số mũ (@lab:hld-squeeze).
 
 ## Các công thức

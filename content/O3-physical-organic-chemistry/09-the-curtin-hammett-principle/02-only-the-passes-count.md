@@ -38,7 +38,7 @@ It is named after David Curtin and Louis Hammett [@wikipediacurtinhammett2026]. 
 *Pass B lies 5.7 kJ/mol lower than pass A. What is the ratio of the products at 298.15 K?*
 
 *Solution.* $\Delta\Delta G^\ddagger = -5.7$ kJ/mol, so
-$$ \frac{[\mathrm{P_B}]}{[\mathrm{P_A}]} = \mathrm{e}^{5.7/2.479} = 10.0. $$
+$$ \frac{[\mathrm{P_B}]}{[\mathrm{P_A}]} = \mathrm{e}^{\qty{5.7}{}/\qty{2.479}{}} = \qty{10.0}{}. $$
 
 *Look back.* We did not ask for the shares. If you miss them, read the law again. The shares are in $K$, and the speeds are in $k_\mathrm{B}/k_\mathrm{A}$. Together they give 10, whatever each of them is.
 :::

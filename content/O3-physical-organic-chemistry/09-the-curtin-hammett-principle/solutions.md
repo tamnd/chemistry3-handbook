@@ -122,7 +122,7 @@ Shares and products of the three shapes, side by side. Computed for 25 °C.
 *(b)* It is narrow, and not closed. The ratio falls during each run, and it falls further with more partner. With a wide door neither happens. With a closed door the ratio would fall to 0.20.
 
 *(c)* $k_\mathrm{B} = 30 \times 0.020 = 0.60$ per second. The end of run 1 is $3.1/6.0 = 0.517$ of the wide limit. @eq:cuh-any-door says
-$$ \frac{1.2\,k_\mathrm{d} + 0.020}{1.2\,k_\mathrm{d} + 0.60} = 0.517, $$
+$$ \frac{\qty{1.2}{}\,k_\mathrm{d} + \qty{0.020}{}}{\qty{1.2}{}\,k_\mathrm{d} + \qty{0.60}{}} = \qty{0.517}{}, $$
 and this gives $1.2\,k_\mathrm{d} = 0.60$ and $k_\mathrm{d} = 0.50$ per second.
 
 *(d)* Now the exits have 0.040 and 1.20 per second. The ratio is $6.0 \times 0.64/1.80 = 2.1$. The table has 2.1. One model with one door agrees with both runs.
@@ -154,7 +154,7 @@ X leaves 3.9 times as fast. The shares by themselves foretell 80 to 20.
 *(b)* The values begin near 8.0 and fall below 1. The lower end, 0.20, lies far beyond the pressure 1000. If your sketch ends at zero, you forgot that Y still forms in one of six cases.
 
 *(c)* Y has two ways out: on to R with $8.0\,p$, or apart with 500. The chance to go on is $8.0\,p/(8.0\,p + 500)$. For X it is $0.20\,p/(0.20\,p + 500)$. X forms five times as often, so
-$$ \frac{[\mathrm{R}]}{[\mathrm{S}]} = \frac15 \times \frac{8.0}{0.20} \times \frac{0.20\,p + 500}{8.0\,p + 500}. $$
+$$ \frac{[\mathrm{R}]}{[\mathrm{S}]} = \frac15 \times \frac{\qty{8.0}{}}{\qty{0.20}{}} \times \frac{\qty{0.20}{}\,p + 500}{\qty{8.0}{}\,p + 500}. $$
 
 *(d)* Set this to 4: $8(0.20\,p + 500) = 4(8.0\,p + 500)$, so $2000 = 30.4\,p$ and $p = 66$. There the exit of Y has 530 per second, about as fast as its door.
 

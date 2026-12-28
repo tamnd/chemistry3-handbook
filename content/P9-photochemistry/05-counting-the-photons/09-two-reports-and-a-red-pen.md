@@ -49,7 +49,7 @@ No person has done this lab with the chapter in hand yet. A program has computed
 
 *Report 1.* The reference took $1 - 10^{-2.00} = 0.990$ of the light, and S took only $1 - 10^{-0.25} = 0.438$. So
 
-$$ \Phi = 0.60 \times \frac{0.55/0.438}{3.00/0.990} = 0.25 . $$
+$$ \Phi = \qty{0.60}{} \times \frac{\qty{0.55}{}/\qty{0.438}{}}{\qty{3.00}{}/\qty{0.990}{}} = \qty{0.25}{} . $$
 
 More than half of the light went through S and out at the back, and the report has put it on the bill of S. The doubt is $\sqrt{5^2 + 2^2 + 2^2} = 5.7$ percent, and this is 0.014.
 
