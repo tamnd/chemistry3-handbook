@@ -2,7 +2,7 @@
 # and 263 million acres of land. The still picture is figs/F6/f6-12-move-the-yield.py. All numbers but the yield are those of 1898.
 inputs:
   - key: crop
-    label: {en: "Bushels of wheat from an acre", vi: "Số giạ lúa mì từ một mẫu Anh"}
+    label: {en: "Bushels of wheat from an acre", vi: "Số bushel lúa mì từ một acre"}
     min: 9
     max: 30
     step: 0.1
@@ -13,28 +13,28 @@ readout:
     unit: "million acres"
     digits: 0
   - key: year
-    label: {en: "Year in which the land is used up", vi: "Năm mà đất được dùng hết"}
+    label: {en: "Year in which the land is used up", vi: "Năm dùng hết đất"}
     unit: ""
     digits: 0
 say:
   crookes:
     en: "The sum of Crookes: the land is used up in 1931."
-    vi: "Phép tính của Crookes: đất được dùng hết vào năm 1931."
+    vi: "Phép tính của Crookes: đất dùng hết vào năm 1931."
   bare:
     en: "This is what the strip at Rothamsted gave without manure. If the whole world farmed so, the year would come sooner."
-    vi: "Dải đất ở Rothamsted cho chừng này khi không bón phân. Nếu cả thế giới canh tác như vậy, năm ấy sẽ đến sớm hơn."
+    vi: "Dải ruộng ở Rothamsted cho chừng này khi không được bón gì. Nếu cả thế giới canh tác như vậy, năm ấy sẽ đến sớm hơn."
   less:
     en: "A smaller yield. The line of the need starts higher and meets the land sooner."
-    vi: "Năng suất thấp hơn. Đường nhu cầu bắt đầu cao hơn và gặp đường đất sớm hơn."
+    vi: "Năng suất thấp hơn. Đường nhu cầu bắt đầu cao hơn và gặp đường đất đai sớm hơn."
   more:
     en: "A larger yield. The line of the need starts lower, and the year moves away."
     vi: "Năng suất cao hơn. Đường nhu cầu bắt đầu thấp hơn, và năm ấy lùi xa."
   wanted:
     en: "The 20 bushels that Crookes wanted. They bring forty years, and not an end of the question."
-    vi: "20 giạ mà Crookes mong muốn. Chúng đem lại bốn mươi năm, chứ không chấm dứt câu hỏi."
+    vi: "20 bushel mà Crookes mong muốn. Chúng đem lại bốn mươi năm, chứ không chấm dứt câu hỏi."
   far:
     en: "More than Crookes asked for. Even so the line of the need rises on and meets the land one day, as long as the growth stays."
-    vi: "Nhiều hơn mức Crookes mong muốn. Dù vậy đường nhu cầu vẫn tăng và một ngày sẽ gặp đường đất, chừng nào mức tăng còn giữ nguyên."
+    vi: "Nhiều hơn mức Crookes mong muốn. Dù vậy đường nhu cầu vẫn tăng và một ngày sẽ gặp đường đất đai, chừng nào mức tăng còn giữ nguyên."
 # Computed in Python: 516.5 x 4.5 / crop, and 1898 + ln(263 crop / (516.5 x 4.5)) / ln(1.0112).
 checks:
   - in: {crop: 9}

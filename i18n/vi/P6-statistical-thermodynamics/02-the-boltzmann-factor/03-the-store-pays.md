@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Mẫu trên bàn của bạn không cô lập. Nó trao đổi năng lượng với cái cốc, cốc với bàn, và bàn với căn phòng. Vậy ta không đếm một đám đông nữa. Ta nhìn vào *một* phân tử, và gọi mọi thứ còn lại là cái kho. (Các sách khác gọi nó là "bể nhiệt".)
 
-Phân tử và kho gộp lại thì cô lập. Với cả hai, giả thiết của Chương 1 đúng: mỗi cách của toàn bộ có cùng một xác suất (@law:thr-equal-ways). Bây giờ hãy hỏi phân tử ở một trạng thái cho trước, có năng lượng $\varepsilon$, thường xuyên đến đâu. Khi ấy kho có ít đi một năng lượng $\varepsilon$. Và ứng với mỗi cách của kho có một cách của toàn bộ, vì phân tử ngồi ở đúng một trạng thái và không có gì để sắp xếp.
+Phân tử và kho gộp lại thì cô lập. Với cả hai, giả thiết của Chương 1 đúng: mỗi cách của toàn bộ có cùng một xác suất (@law:thr-equal-ways). Bây giờ hãy hỏi phân tử ở một trạng thái cho trước, có năng lượng $\varepsilon$, thường xuyên đến đâu. Khi ấy năng lượng của kho ít đi $\varepsilon$. Và ứng với mỗi cách của kho có một cách của toàn bộ, vì phân tử ngồi ở đúng một trạng thái và không có gì để sắp xếp.
 
 ::: law law:bol-store (Kho quyết định) {lean="none: suy ra trong một dòng từ giả thiết rằng mọi cách có cùng một xác suất"}
 Một phân tử tiếp xúc với một cái kho, và toàn bộ có năng lượng $E$. Xác suất tìm thấy phân tử ở *một* trạng thái $i$ tỉ lệ với số cách của kho:

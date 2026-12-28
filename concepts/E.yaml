@@ -737,14 +737,14 @@
     vi: phụ gia thực phẩm
   forms:
     en: [food additives]
-  home: E3/13-additives-and-contaminants
+  home: E3/13-additives-and-contaminants/01-a-number-is-not-a-warning
 - id: acceptable-daily-intake
   term:
     en: acceptable daily intake
     vi: lượng ăn vào hằng ngày chấp nhận được
   forms:
     en: [acceptable daily intakes]
-  home: E3/13-additives-and-contaminants
+  home: E3/13-additives-and-contaminants/02-how-a-limit-is-made
   prerequisites: [risk]
 - id: contaminant
   term:
@@ -752,7 +752,7 @@
     vi: chất nhiễm bẩn
   forms:
     en: [contaminants]
-  home: E3/13-additives-and-contaminants
+  home: E3/13-additives-and-contaminants/05-what-gets-in
   prerequisites: [hazard]
 - id: vitamin
   term:
@@ -760,14 +760,14 @@
     vi: vitamin
   forms:
     en: [vitamins]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/01-small-amounts-that-matter
 - id: cohort-study
   term:
     en: cohort study
     vi: nghiên cứu thuần tập
   forms:
     en: [cohort studies]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/02-who-eats-it-and-who-is-ill
   prerequisites: [bias]
 - id: confounder
   term:
@@ -775,7 +775,7 @@
     vi: yếu tố gây nhiễu
   forms:
     en: [confounders]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/02-who-eats-it-and-who-is-ill
   prerequisites: [cohort-study]
 - id: randomised-trial
   term:
@@ -783,7 +783,7 @@
     vi: thử nghiệm ngẫu nhiên có đối chứng
   forms:
     en: [randomised trials]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/03-draw-a-lot
   prerequisites: [confounder]
 - id: relative-risk
   term:
@@ -791,5 +791,5 @@
     vi: nguy cơ tương đối
   forms:
     en: [relative risks]
-  home: E3/14-food-and-health
+  home: E3/14-food-and-health/04-eighteen-percent-of-what
   prerequisites: [risk]

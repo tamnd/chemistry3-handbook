@@ -67,7 +67,7 @@ Hãy nhìn chỗ đường cong dốc. Giữa sức đệm 40 và sức đệm �
 
 ## Lưu huỳnh ra đi {#sec:rvr-sulfur-falls}
 
-Người Hoa Kỳ thải vào không khí 28 triệu tấn sulfur dioxide năm 1970, và 21 triệu tấn năm 1985. Năm 2024 còn 1,4 triệu tấn [@epaemissions2026]. Các đạo luật đã đặt ra giới hạn. Nhà máy điện dùng than ít lưu huỳnh hơn, hoặc dùng khí đốt thay than, hoặc lắp một máy rửa khí vào ống khói. Trong nhiều máy như thế, nước pha bột đá vôi rơi xuống như mưa. Ở đó khói cố ý gặp thứ mà lẽ ra mưa phải gặp trong đất, và thạch cao ra đời.
+Người Hoa Kỳ thải vào không khí 28 triệu tấn sulfur dioxide năm 1970, và 21 triệu tấn năm 1985. Năm 2024 còn 1,4 triệu tấn [@epaemissions2026]. Các đạo luật đã đặt ra giới hạn. Nhà máy điện dùng than ít lưu huỳnh hơn, hoặc dùng khí đốt thay than, hoặc lắp một máy rửa khí vào ống khói. Trong nhiều máy như thế, nước pha bột đá vôi rơi xuống như mưa. Ở đó người ta cố ý cho khói gặp thứ mà lẽ ra mưa phải gặp trong đất, và thạch cao ra đời.
 
 Mưa đã thay đổi thế nào? @fig:rvr-sulfate cho thấy điều đó.
 

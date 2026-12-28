@@ -2017,7 +2017,7 @@
   term:
     en: surface energy
     vi: năng lượng bề mặt
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/01-missing-neighbours
   prerequisites: [surface-tension]
 - id: capillary-length
   term:
@@ -2025,13 +2025,13 @@
     vi: độ dài mao dẫn
   forms:
     en: [capillary lengths]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/03-how-large-is-round
   prerequisites: [surface-tension]
 - id: surface-entropy
   term:
     en: surface entropy
     vi: entropy bề mặt
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/05-warm-surfaces
   prerequisites: [surface-energy, entropy]
 - id: interfacial-tension
   term:
@@ -2039,7 +2039,7 @@
     vi: sức căng liên diện
   forms:
     en: [interfacial tensions]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/06-liquid-on-liquid
   prerequisites: [surface-tension]
 - id: spreading-coefficient
   term:
@@ -2047,7 +2047,7 @@
     vi: hệ số lan
   forms:
     en: [spreading coefficients]
-  home: P8/01-why-are-drops-round
+  home: P8/01-why-are-drops-round/06-liquid-on-liquid
   prerequisites: [interfacial-tension]
 - id: laplace-pressure
   term:
@@ -2361,43 +2361,43 @@
     vi: hệ keo
   forms:
     en: [colloids]
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/01-neither-dissolved-nor-lying
   prerequisites: [surface-energy]
 - id: brownian-motion
   term:
     en: Brownian motion
     vi: chuyển động Brown
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/03-the-dance
   prerequisites: [random-walk, colloid]
 - id: gravitational-length
   term:
     en: gravitational length
     vi: độ dài trọng trường
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/04-a-thin-atmosphere
   prerequisites: [boltzmann-distribution, colloid]
 - id: tyndall-effect
   term:
     en: Tyndall effect
     vi: hiệu ứng Tyndall
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/05-light-that-turns-aside
   prerequisites: [colloid]
 - id: rayleigh-scattering
   term:
     en: Rayleigh scattering
     vi: tán xạ Rayleigh
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/05-light-that-turns-aside
   prerequisites: [tyndall-effect]
 - id: dynamic-light-scattering
   term:
     en: dynamic light scattering
     vi: tán xạ ánh sáng động
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/06-size-from-a-flicker
   prerequisites: [brownian-motion, rayleigh-scattering]
 - id: polydispersity
   term:
     en: polydispersity
     vi: độ đa phân tán
-  home: P8/10-small-things-fall-slowly
+  home: P8/10-small-things-fall-slowly/07-three-tools-three-sizes
   prerequisites: [colloid]
 - id: hamaker-constant
   term:

@@ -1,0 +1,58 @@
+# T4, chapter 11. In each round the sorter takes para-xylene out, and the rest turns back to equilibrium with 24 percent para.
+# The thin line takes all para that is there. The still picture is figs/T4/t4-11-round-after-round.py.
+inputs:
+  - key: catch
+    label: {en: "Part of the para that the sorter catches", vi: "Phần para mà khâu tách giữ được"}
+    unit: "%"
+    min: 50
+    max: 100
+    step: 5
+    start: 70
+  - key: rounds
+    label: {en: "Rounds", vi: "Số vòng"}
+    min: 0
+    max: 12
+    step: 1
+    start: 5
+readout:
+  - key: out
+    label: {en: "Left as para, in percent of the feed", vi: "Đã ra dưới dạng para, phần trăm nguyên liệu"}
+    digits: 1
+  - key: left
+    label: {en: "Still going round, in percent", vi: "Còn đi vòng, phần trăm"}
+    digits: 1
+  - key: need
+    label: {en: "Rounds until 90 percent have left", vi: "Số vòng để 90 phần trăm đã ra"}
+    digits: 0
+  - key: loop
+    label: {en: "Tonnes through the sorter for one tonne of para", vi: "Số tấn qua khâu tách cho một tấn para"}
+    digits: 1
+say:
+  start:
+    en: "Nothing has left yet."
+    vi: "Chưa có gì đi ra."
+  few:
+    en: "Less than half has left as para."
+    vi: "Chưa đến một nửa đã ra dưới dạng para."
+  most:
+    en: "More than half has left. Each new round brings less than the one before."
+    vi: "Hơn một nửa đã ra. Mỗi vòng mới lại được ít hơn vòng trước."
+  done:
+    en: "Nine tenths or more have left as para."
+    vi: "Chín phần mười hoặc hơn đã ra dưới dạng para."
+# By another way: the rest multiplied once for each round in Python, and the rounds counted one by one.
+checks:
+  - in: {catch: 100, rounds: 5}
+    out: {out: 74.64474624, left: 25.35525376, need: 9, loop: 4.166666666666667, say: most}
+  - in: {catch: 100, rounds: 0}
+    out: {out: 0.0, left: 100.0, need: 9, loop: 4.166666666666667, say: start}
+  - in: {catch: 100, rounds: 9}
+    out: {out: 91.54093561534218, left: 8.459064384657818, need: 9, loop: 4.166666666666667, say: done}
+  - in: {catch: 70, rounds: 12}
+    out: {out: 88.99779037025519, left: 11.002209629744817, need: 13, loop: 5.952380952380952, say: most}
+  - in: {catch: 70, rounds: 3}
+    out: {out: 42.4069632, left: 57.5930368, need: 13, loop: 5.952380952380952, say: few}
+  - in: {catch: 50, rounds: 12}
+    out: {out: 78.4328844178319, left: 21.5671155821681, need: 19, loop: 8.333333333333334, say: most}
+  - in: {catch: 85, rounds: 10}
+    out: {out: 89.78753273688804, left: 10.212467263111964, need: 11, loop: 4.901960784313726, say: most}

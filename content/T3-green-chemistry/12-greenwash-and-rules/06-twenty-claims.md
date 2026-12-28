@@ -16,7 +16,7 @@ title: Twenty Claims
 3. Compare the two sheets. Count the claims on which you disagree.
 4. Talk about the three that you disagree on most. Do not vote. Say what you would have to do to show that the claim is wrong.
 5. Now read @sec:gwr-lab-sorted.
-6. If you like, look at the packs in a cupboard at home. Write down five sets of words. Do not write the name of the product or of the firm. Sort these too.
+6. If you like, look at the packs in a cupboard at home. Read only the outside, and open nothing. Write down five sets of words. Do not write the name of the product or of the firm. Sort these too.
 
 **What you write down.** Your three counts, the number of disagreements, and one claim that you have mended.
 :::
@@ -50,7 +50,7 @@ All of them are written for this book. No firm has printed them, as far as we kn
 
 ## How we sorted them {#sec:gwr-lab-sorted}
 
-The last column says which line of the directive we would look at [@eudirective825]. It is our reading, and we have no training in law. A dash means that we found no line for it in the parts that we read.
+The last column says which line of the directive of the European Union from 2024 we would look at (@sec:gwr-law) [@eudirective825]. It is our reading, and we have no training in law. A dash means that we found no line for it in the parts that we read.
 
 | | Pile | Why | Line of the directive |
 | :--: | :--: | ---------------------------------------- | ---------------- |
@@ -73,7 +73,7 @@ The last column says which line of the directive we would look at [@eudirective8
 | 17 | T | a part shown as the whole | a part for the whole |
 | 18 | N | each thing is made of chemicals | - |
 | 19 | C | a number, and a condition | - |
-| 20 | N | no plan, no step, no judge | claims on the future |
+| 20 | N | no plan, no step, no judge | a promise without a plan |
 
 We have 7 in pile C, 4 in pile T and 9 in pile N. You may have others, and that is no mistake. Number 13 is a good one to argue about. The solar cells can be checked with one look at the roof, so it could stand in C. We put it in T, because the question that a buyer has is how much of the current comes from there.
 
@@ -81,7 +81,7 @@ We have 7 in pile C, 4 in pile T and 9 in pile N. You may have others, and that 
 
 *What we expect.* The two readers agree on most of pile C and argue about the border between N and T. We have not tried it, so this is a guess.
 
-*The law and the piles are not the same.* The directive has a line for eight of the nine in N, and for two of the four in T. Claims 6 and 13 are as empty as before, and we found no line for them. A claim that is not on the list of the law still has to answer your five questions.
+*The law and the piles are not the same.* The directive has a line for eight of the nine in N, and for two of the four in T. Claims 6 and 13 are as empty as before, and we found no line for them. Claim 20 is not on the list of what is unfair in all cases, for such a promise is judged case by case. A claim for which the law has no line still has to answer your five questions.
 
 *How sure is it?* A sorting by two people is a weak measurement. If you agree on 15 of 20, some of this is luck. With three piles of these sizes, two readers who guess blindly would agree on about seven of twenty.
 

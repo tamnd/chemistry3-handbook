@@ -42,7 +42,7 @@ chbFigure("warm-the-clump", (function () {
       [[8, 258], [274, 258]].forEach(function (f) {
         out.push('<rect x="' + f[0] + '" y="32" width="' + f[1] + '" height="222" rx="5" fill="' + ORANGE + '" fill-opacity="' + (0.02 + 0.02 * v.warm).toFixed(2) + '" stroke-width="1" ' + ink("stroke", GREY) + "/>");
       });
-      text(137, 21, vi ? "đám phân tử" : "the clump", true); text(403, 21, vi ? "mạch" : "the chain", true);
+      text(137, 21, vi ? "cụm" : "the clump", true); text(403, 21, vi ? "mạch" : "the chain", true);
       for (k = 0; k < 12; k++) { spots.push(place(k, v.warm)); }
       if (m.clump < 12) {
         for (k = 0; k < 12; k++) {
@@ -60,7 +60,7 @@ chbFigure("warm-the-clump", (function () {
       c = chain(v.warm);
       out.push('<path fill="none" stroke-width="2.4" stroke-linejoin="round" ' + ink("stroke", BROWN) + ' d="M' + c.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join("L") + '"/>');
       c.forEach(function (p) { bead(p, 3.4); });
-      text(137, 276, (vi ? "số mảnh: " : "pieces to count: ") + m.clump); text(403, 276, (vi ? "số mảnh: " : "pieces to count: ") + m.chain);
+      text(137, 276, (vi ? "số mẩu: " : "pieces to count: ") + m.clump); text(403, 276, (vi ? "số mẩu: " : "pieces to count: ") + m.chain);
       return out.join("");
     }
   };

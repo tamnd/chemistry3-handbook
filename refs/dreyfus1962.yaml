@@ -1,0 +1,12 @@
+key: dreyfus1962
+type: article
+authors: ["R. W. Dreyfus", "A. S. Nowick"]
+title: "Energy and entropy of formation and motion of vacancies in NaCl and KCl crystals"
+journal: "Journal of Applied Physics"
+volume: "33"
+year: 1962
+pages: "473-477"
+doi: "10.1063/1.1777144"
+note: "The abstract was read."
+uses:
+  M2/09: "2.12 eV and 6.2 k for a Schottky pair in salt, 0.80 eV for the hop of an empty place."

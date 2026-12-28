@@ -22,9 +22,9 @@ For $N$ equal molecules at fixed places, which do not feel each other, $Q = q^N$
 
 ::: example ex:prt-two-molecules (Two and a mole)
 At 300 K and 1 kJ/mol $a = 0.6697$. The four fields add up to
-$$ 1 + 2\times0.6697 + 0.6697^2 = \qty{2.788}{}, $$
+$$ 1 + 2\times\qty{0.6697}{} + \qty{0.6697}{}^2 = \qty{2.788}{}, $$
 and $q^2 = 1.6697^2 = \qty{2.788}{}$. For a mole $\ln Q$ is
-$$ \qty{6.022e23}{} \times \ln1.6697 = \qty{3.087e23}{}. $$
+$$ \qty{6.022e23}{} \times \ln\qty{1.6697}{} = \qty{3.087e23}{}. $$
 $Q$ itself is a number with more than $10^{23}$ digits. Nobody ever writes it down. We need only its logarithm, and this is $N$ times that of one molecule. So $A$, $U$ and $S$ are $N$ times those of one molecule too.
 :::
 
@@ -100,7 +100,7 @@ A box with a wall that moves slowly. The lengths are 1.0, 0.9 and 0.8. The level
 
 ::: example ex:prt-squeeze (Ten percent shorter)
 Make all three sides of a cube shorter by a tenth. Each level goes up by the factor $1/0.9^2 = \qty{1.235}{}$. A gas of single atoms with 300 K gets
-$$ 1.235\times\qty{300}{K} = \qty{370}{K}. $$
+$$ \qty{1.235}{}\times\qty{300}{K} = \qty{370}{K}. $$
 P3 has a rule for this, @eq:acc-adiabat-tv. For single atoms $\gamma - 1 = \tfrac23$. The volume is $0.9^3 = 0.729$ of the old one, and $0.729^{-2/3} = 1.235$. It is the same number.
 
 *Look back.* The pump of a bicycle gets warm. Now you know what happens inside: nobody is hit harder on purpose. The seats go up, and everybody is still sitting on them.

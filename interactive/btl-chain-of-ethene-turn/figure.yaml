@@ -30,10 +30,11 @@ say:
     en: "A few turns make a loop. A real chain has a thousand such bonds."
     vi: "Chỉ vài lần xoay là mạch cuộn lại. Một mạch thật có đến cả nghìn liên kết như thế."
 # 2.94: each of the 23 bonds goes 0.1277 nm forward, and the last atom lies 0.086 nm to the side; the others come from the same turns in figs/M1/_m1_ethene.py.
+# Computed a second time by an own program with thirty digits.
 checks:
   - in: {bends: 0, turn: 0}
-    out: {ends: 2.94, say: straight}
+    out: {ends: 2.937713544908, say: straight}
   - in: {bends: 3, turn: 60}
-    out: {ends: 1.94, say: bent}
+    out: {ends: 1.937358745798, say: bent}
   - in: {bends: 7, turn: 0}
-    out: {ends: 0.67, say: loop}
+    out: {ends: 0.6660075822328, say: loop}

@@ -22,7 +22,7 @@ chbFigure("shuffle-the-mice", (function () {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="540" height="290"/>'], r = deal(v.evening, v.deals), top, k, x, h;
       function text(x, y, words, side, bold) { out.push('<text class="lab" style="font-size:12px' + (bold ? ";font-weight:bold" : "") + '" text-anchor="' + side + '" x="' + x + '" y="' + y + '">' + words + "</text>"); }
       text(14, 24, v.deals ? (vi ? "lần chia thứ " : "deal number ") + v.deals : (vi ? "tám con chuột" : "eight mice"), "start", true);
-      [vi ? "bốn con khỏe: đằng nào cũng sống" : "four tough ones: they live anyhow", vi ? "bốn con còn lại" : "the other four"].forEach(function (words, row) {
+      [vi ? "bốn con khoẻ sẵn: đằng nào cũng sống" : "four tough ones: they live anyhow", vi ? "bốn con còn lại" : "the other four"].forEach(function (words, row) {
         var y = 78 + 84 * row, i, on;
         text(14, y - 30, words, "start");
         for (i = 0; i < 4; i++) {
@@ -31,10 +31,10 @@ chbFigure("shuffle-the-mice", (function () {
           out.push('<circle cx="' + (x + 7) + '" cy="' + (y - 4) + '" r="4.5" fill="' + (on ? VIOLET : "none") + '" fill-opacity="0.45" stroke-width="1.4" ' + ink("stroke", on ? VIOLET : GREY) + "/>");
         }
       });
-      text(14, 212, vi ? "tô màu: được nhận bột" : "filled: gets the powder", "start");
+      text(14, 212, vi ? "tô màu: được bột" : "filled: gets the powder", "start");
       text(14, 230, vi ? "bột không có tác dụng gì" : "the powder does nothing", "start");
       top = Math.max(4, Math.max.apply(null, r.sum), v.deals * 36 / 70);
-      text(236, 24, vi ? "số lần chia, theo số con khỏe nhận bột" : "deals, by the number of tough mice with powder", "start", true);
+      text(236, 24, vi ? "số lần chia, theo số con khoẻ sẵn được bột" : "deals, by the number of tough mice with powder", "start", true);
       for (k = 0; k < 5; k++) {
         x = 246 + 57 * k; h = 180 * r.sum[k] / top;
         out.push('<rect x="' + x + '" y="' + (240 - h).toFixed(1) + '" width="40" height="' + h.toFixed(1) + '" fill="' + (k === 4 ? ORANGE : VIOLET) + '" fill-opacity="0.4" stroke-width="1.2" ' + ink("stroke", k === 4 ? ORANGE : VIOLET) + "/>");
@@ -46,7 +46,7 @@ chbFigure("shuffle-the-mice", (function () {
         text(x + 20, 257, String(k), "middle");
       }
       out.push('<line x1="236" x2="526" y1="240" y2="240" stroke-width="1.4" ' + ink("stroke", GREY) + "/>");
-      text(236, 278, vi ? "nét đứt: điều có thể chờ đợi, 1, 16, 36, 16, 1 trên 70" : "dashed: what one may expect, 1, 16, 36, 16, 1 of 70", "start");
+      text(236, 278, vi ? "nét đứt: số lần dự đoán, theo 1, 16, 36, 16, 1 trên 70" : "dashed: what one may expect, 1, 16, 36, 16, 1 of 70", "start");
       return out.join("");
     }
   };

@@ -4,7 +4,7 @@ title: Words on a Package
 
 You stand in a shop with a pack in your hand. No chemist is near, no life cycle account, and the next customer wants to get past you. What can you find out from twelve words? More than you think, when you know what to ask.
 
-Nobody with training in law has read this section. It tells what we found in the texts of two rules, and we read the texts in parts. It is no advice on what a firm may print.
+Nobody with training in law has read this section. It tells what we found in the texts of a directive of the European Union and of a guide of the United States. We read both in parts, in December 2026. It is no advice on what a firm may print.
 
 ## Five questions for one sentence {#sec:gwr-five}
 
@@ -58,7 +58,7 @@ Some claims are true, and they still say nothing.
 
 "Free of CFCs" stands on a spray can. It is true. No can on the shelf holds any, because the treaty of Section 12.1 took care of it. The claim takes a rule that binds all and sells it as the merit of one.
 
-"Free of" has a second trap, and you know it from Section 12.3. The thing that is not there tells you nothing about the thing that is. The guides of the trade office of the United States describe both cases. A true claim that a product is free of a substance can still deceive when the product holds another substance with the same or a similar risk. It can also deceive when the substance never had anything to do with this kind of product [@ftcfreeof2026].
+"Free of" has a second trap, and you know it from Section 12.3. The thing that is not there tells you nothing about the thing that is. A guide of the Federal Trade Commission, an office of the United States, describes both cases. We read it as it stood in December 2026. A true claim that a product is free of a substance can still deceive when the product holds another substance with the same or a similar risk. It can also deceive when the substance never had anything to do with this kind of product [@ftcfreeof2026].
 
 And there is the claim that buys its content somewhere else. "Climate neutral" may mean that the firm emits as before and pays for trees in another country. Whether the trees grow, and would have grown without the money, stands on no parcel.
 
@@ -72,20 +72,24 @@ Play with @fig:gwr-build-a-claim. At the beginning the claim says "less plastic"
 
 How common are such claims? A page of the Commission of the European Union has two numbers. 53 percent of the claims gave vague, misleading or unfounded information, and 40 percent had no evidence behind them [@eugreenclaims2026]. The page does not name the year, and it counts claims and not bottles sold.
 
-In 2024 the European Union made a rule for claims to consumers. The member states apply it from 27 September 2026 on [@eudirective825]. It does not forbid lies about the environment, for these were forbidden before. It adds some things to the list of what is unfair *in all cases*.
+In February 2024 the European Union made a directive on claims to consumers. Each member state writes it into its own law and applies this from 27 September 2026 on [@eudirective825]. The directive changes an older one, of 2005. By that one, a practice that misleads was unfair already, and this was judged case by case. The new text adds some practices to the list of what is unfair *in all cases* [@eudirective825].
 
 ::: figure fig:gwr-what-the-law-says {fig=t3-12-what-the-law-says width=1}
-Four kinds of claim that the directive puts on the list of unfair practices, and what remains possible. Our short words for the text of the law [@eudirective825].
+Four kinds of claim that the directive puts on the list of unfair practices, and four that are not on it. Other rules can still apply to these. Our short words for the text of the law [@eudirective825].
 :::
 
-- *A general word without a proof.* "Eco-friendly", "green" or "biodegradable" by itself is out, unless the firm can show an excellent performance that is officially recognised.
-- *A seal that somebody gave himself.* A sustainability label must rest on a scheme of certification or come from a public authority.
-- *A part shown as the whole.* "Made with recycled material" is out when only the box is.
-- *Neutral by payment.* No one may say that a *product* has a neutral, reduced or positive effect on the climate because emissions were offset. A firm may still tell that it pays for such projects, if that does not mislead.
+These are the lines 4a, 2a, 4b and 4c of the list, in our words [@eudirective825].
 
-A fifth line is about our spray can: what the law asks of all products of a kind is no special feature of one.
+- *A general word without a proof.* The directive names "eco-friendly", "green" and "biodegradable" as examples. Such a word is on the list when the firm cannot show an excellent performance that is recognised, for example by an official ecolabel.
+- *A seal that somebody gave himself.* On the list is a sustainability label that neither rests on a scheme of certification nor comes from a public authority.
+- *A part shown as the whole.* On the list is a claim about the whole product when it is true for a part only. The example of the directive is "made with recycled material", when only the packaging is.
+- *Neutral by payment.* On the list is the claim that a *product* has a neutral, reduced or positive effect on the climate, when it rests on the offset of emissions. The reasons at the front of the directive add that a firm can still tell of its payments for such projects, if this does not mislead.
 
-The directive also shows how to do better. "Climate-friendly packaging" is a general word. "100 % of the energy used to produce this packaging comes from renewable sources" is a specific claim [@eudirective825]. It has a what, a line and a number. It has no answer to "who says so", and you may ask.
+A fifth line, 10a, is about our spray can. On the list is a firm that shows as its own special feature what the law asks of all products of that kind [@eudirective825].
+
+One more kind of claim is not on this list and is judged case by case. It is a promise for the future, such as "neutral in 2040". By the directive it misleads when there is no clear and public plan with dates that an outside expert checks regularly [@eudirective825].
+
+The directive also shows how to do better. "Climate-friendly packaging" is its example of a general word. "100 % of the energy used to produce this packaging comes from renewable sources" is a specific claim [@eudirective825]. It has a what, a line and a number. It has no answer to "who says so", and you may ask.
 
 ::: remark rem:gwr-forbidden-is-not-proved (Forbidden is not the same as bad)
 A rule on claims judges the sentence and not the thing. When a claim is forbidden, we do not know that the product is bad. When it is allowed, we do not know that the product is good.
@@ -100,5 +104,5 @@ For question 1. Six labels, all invented.
 ::: check chk:gwr-label
 1. Three of the six labels in @fig:gwr-check-label say something that could be shown to be wrong. Which three?
 2. Take one of the other three and write down which of the five parts are missing.
-3. A firm prints: "Our parcel is climate neutral, because we pay for a forest." It sells to consumers in the European Union in the year 2027. What does the directive say, and what may the firm write?
+3. A firm prints: "Our parcel is climate neutral, because we pay for a forest." It sells to consumers in the European Union in the year 2027. What does the directive say about this sentence, and about the payment?
 :::

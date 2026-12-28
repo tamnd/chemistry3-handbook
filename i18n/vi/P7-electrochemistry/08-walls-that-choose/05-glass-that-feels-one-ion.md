@@ -55,7 +55,7 @@ Một dung dịch có pH 13 và 0,1 mol/L $\ce{Na+}$. Máy đo chỉ bao nhiêu 
 
 *Loại thứ hai.* $10^{-13} + 10^{-12} = 1{,}1\times10^{-12}$, và máy đo chỉ 11,96. Nó trượt cả một đơn vị.
 
-*Cũng hai loại ấy ở pH 7.* Ion sodium thêm vào một phần triệu, hoặc một phần trăm nghìn. Không ai thấy được.
+*Chính hai loại ấy ở pH 7.* Ion sodium thêm vào một phần triệu, hoặc một phần trăm nghìn. Không ai thấy được.
 :::
 
 ::: figure fig:wal-error-in-strong-base {fig=p7-08-error-in-strong-base width=1}
