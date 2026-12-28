@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure e2-04-on-the-ice from figs/E2/e2-04-rounds.py, function ice; fig:ozn-on-ice -->
-<metadata id="m3-figure">{"name": "e2-04-on-the-ice", "source": "figs/E2/e2-04-rounds.py", "function": "ice", "labels": ["fig:ozn-on-ice"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "mechanism", "sidecar": "e67ab8e75f90395e3e87fc085afd99d8ab7f95743c489988ecd47138296942f8", "alt": "Three pictures of a grain of ice in the dark. First an HCl sits on the grain and a chlorine nitrate comes down. Then Cl2 leaves, and nitric acid stays on the grain. Last a large grain sinks with several molecules of nitric acid."}</metadata>
+<metadata id="m3-figure">{"name": "e2-04-on-the-ice", "source": "figs/E2/e2-04-rounds.py", "function": "ice", "labels": ["fig:ozn-on-ice"], "sha256": "66bb2eb0d1fe79405c869e01597ab63e137610af46f1401fa6d60ba1387cb7f4", "kind": "mechanism", "sidecar": "2388cc7ecac9ee105a646e1ebb6dce7155a8905c11b2ef00295f9380745b8d16", "alt": "Three pictures of a grain of ice in the dark. First an HCl sits on the grain and a chlorine nitrate comes down. Then Cl2 leaves, and nitric acid stays on the grain. Last a large grain sinks with several molecules of nitric acid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

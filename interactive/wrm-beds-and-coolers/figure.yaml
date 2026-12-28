@@ -1,0 +1,49 @@
+# T6, chapter 4. Beds in a row with coolers between them, for the gas with 10 % of carbon monoxide and 30 % of steam and a rise of 120 K.
+# Each bed goes to the curve of equilibrium. u is the temperature in front of the first bed, w in front of all others. A bed that would start
+# above the curve changes nothing and is left out. The still picture is figs/T6/t6-04-beds-and-coolers.
+inputs:
+  - key: n
+    label: {en: "Number of beds", vi: "Số tầng xúc tác"}
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: u
+    label: {en: "In front of the first bed, °C", vi: "Trước tầng thứ nhất, °C"}
+    min: 250
+    max: 400
+    step: 10
+    start: 300
+  - key: w
+    label: {en: "In front of the other beds, °C", vi: "Trước các tầng còn lại, °C"}
+    min: 200
+    max: 350
+    step: 10
+    start: 200
+readout:
+  - key: left
+    label: {en: "Percent of the CO that is left", vi: "Phần trăm CO còn lại"}
+    digits: 2
+  - key: hot
+    label: {en: "Hottest place, °C", vi: "Chỗ nóng nhất, °C"}
+    digits: 0
+  - key: cooled
+    label: {en: "All coolers together, K", vi: "Tổng mức làm nguội, K"}
+    digits: 0
+say:
+  alone:
+    en: "One bed ends at the curve. Without a cooler there is no way further up."
+    vi: "Một tầng dừng ở đường cong. Không có bộ làm nguội thì không đi lên tiếp được."
+  much:
+    en: "More than 1 percent is left. Cool deeper: that helps more than another bed."
+    vi: "Còn lại hơn 1 phần trăm. Hãy làm nguội sâu hơn, việc đó giúp nhiều hơn là thêm một tầng."
+  little:
+    en: "Less than 1 percent is left. Ask how slow the grains are at this inlet."
+    vi: "Còn lại dưới 1 phần trăm. Hãy hỏi xem ở nhiệt độ vào này hạt xúc tác chậm đến mức nào."
+checks:
+  - in: {n: 2, u: 300, w: 200}
+    out: {left: 0.23335793062764232, hot: 414.8808102407577, cooled: 214.88081024075768, say: little}
+  - in: {n: 1, u: 350, w: 200}
+    out: {left: 6.218495325075568, hot: 462.53780560990936, cooled: 0, say: alone}
+  - in: {n: 3, u: 300, w: 300}
+    out: {left: 1.1936062315227591, hot: 414.8808102407577, cooled: 118.49584235006921, say: much}

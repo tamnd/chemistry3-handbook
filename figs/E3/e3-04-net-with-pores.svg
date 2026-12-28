@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure e3-04-net-with-pores from figs/E3/e3-04-net-with-pores.py, function pores; fig:egg-net-with-pores -->
-<metadata id="m3-figure">{"name": "e3-04-net-with-pores", "source": "figs/E3/e3-04-net-with-pores.py", "function": "pores", "labels": ["fig:egg-net-with-pores"], "sha256": "84722320fc37bcbdb4eb19197e6432891c0d035dbc618eaf534be5fc43d50d8d", "kind": "particles", "alt": "Two square boxes of pale blue water, each with a red net. The left net has many thin threads and narrow gaps. The right net has few thick threads and gaps more than three times as wide. The red covers the same share of both boxes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-net-with-pores", "source": "figs/E3/e3-04-net-with-pores.py", "function": "pores", "labels": ["fig:egg-net-with-pores"], "sha256": "e484cbf8668afc252a9731eb50f0a74b32ec4dd1d5a503661de70e925a6a9df7", "kind": "particles", "alt": "Two square boxes of pale blue water, each with a red net. The left net has many thin threads and narrow gaps. The right net has few thick threads and gaps more than three times as wide. The red covers the same share of both boxes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

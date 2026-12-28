@@ -5,7 +5,7 @@ from chb.figlib import figure
 
 M = cells("measured")
 ROWS = [(n, float(CELL[k]["density"]) / float(M[k]["density"])) for n, k in (("copper", "5000216"), ("rutile", "9004141"))] + [("MO, invented", 6.02 / 5.78)]
-assert [f"{100 * (v - 1):+.1f}" for _, v in ROWS] in (["-0.2", "+0.4", "+4.2"], ["-0.2", "+0.4", "+4.1"])
+assert [f"{100 * (v - 1):+.1f}" for _, v in ROWS] == ["-0.2", "+0.4", "+4.2"]
 
 
 @figure("m2-01-the-solid-that-fails", size=(FULL, 1.55), kind="graph",

@@ -104,29 +104,29 @@ The drop has 4.19 mm³ and weighs $4.18\times10^{-6}$ kg. The energy lifts it by
 ::: solution exr:dro-needle
 The weight is $\frac\pi4d^2L\,\rho_\text{steel}\,g = \qty{1.35}{mN}$. The two sides can pull with $2\gamma L = 2\times0.0720\times0.035 = \qty{5.0}{mN}$. So the needle can lie there.
 
-The limit is $\frac\pi4d^2\rho_\text{steel}\,g = 2\gamma$. The length stands on both sides and drops out, because each millimetre of needle is carried by its own two lines. This gives $d = \sqrt{8\gamma/(\pi\rho_\text{steel}g)} = \qty{1.5}{mm}$. This is smaller than the capillary length of water. The needle that is thicker sinks. (The water that is pushed aside helps, so the true limit is a little higher.)
+The limit is $\frac\pi4d^2\rho_\text{steel}\,g = 2\gamma$. The length stands on both sides and drops out, because each millimetre of needle is carried by its own two lines. This gives $d = \sqrt{8\gamma/(\pi\rho_\text{steel}g)} = \qty{1.5}{mm}$. This is smaller than the capillary length of water. A thicker needle sinks. (The water that is pushed aside helps, so the true limit is a little higher.)
 :::
 
 ::: solution exr:dro-sixty-degrees
 From the first two: the step is −1.66 for 10 °C, so $67.94-1.66 = \qty{66.28}{mN/m}$. From the last two: the middle is $(67.94+64.48)/2 = \qty{66.21}{mN/m}$. Both miss by 0.04 or less. The second is a little better, because 60 °C lies *between* its two points. The first one goes beyond its points, and the line bends downwards.
 
-The line through 0 and 100 °C falls by 0.1674 for each degree and meets zero at 452 °C. The true end is at 374 °C. So the line is good to 0.1 % between its points, and it is wrong by 78 degrees far outside. A straight line is a loan. Do not go far with it.
+The line through 0 and 100 °C falls by 0.1674 for each degree and meets zero at 452 °C. The true end is at 374 °C. Between its points the line is good: at 60 °C it gives 65.6, which is 1 % too low. Far outside it is wrong by 78 degrees. A straight line is a loan. Do not go far with it.
 :::
 
 ## Think longer
 
 ::: hint exr:dro-puddle-angle
-Count the pressure from the surface down: at the depth $z$ it is $\rho g z$. Add it up over the height of the slice. Then use $1-\cos\theta = 2\sin^2(\theta/2)$.
+Count the pressure from the surface down: at the depth $z$ it is $\rho g z$. Add it up over the height of the slice. Then use $1-\cos\theta_\mathrm{c} = 2\sin^2(\theta_\mathrm{c}/2)$.
 :::
 
 ::: solution exr:dro-puddle-angle
-The pressure of water at the depth $z$ is $\rho g z$. On a slice of 1 m this gives the push $\int_0^h\rho g z\,\mathrm{d}z = \frac12\rho g h^2$ outwards. The edge on top pulls inwards with $\gamma$. The edge at the foot leaves the table with the angle $\theta$. Its part along the table is $\gamma\cos\theta$, and it points outwards when $\theta$ is less than 90°. The slice is at rest:
-$$ \tfrac12\rho g h^2 + \gamma\cos\theta = \gamma. $$
-With $1-\cos\theta = 2\sin^2(\theta/2)$ this is $h^2 = 4\,l_\mathrm{c}^2\sin^2(\theta/2)$, and the root is the formula.
+The pressure of water at the depth $z$ is $\rho g z$. On a slice of 1 m this gives the push $\int_0^h\rho g z\,\mathrm{d}z = \frac12\rho g h^2$ outwards. The edge on top pulls inwards with $\gamma$. The edge at the foot leaves the table with the angle $\theta_\mathrm{c}$. Its part along the table is $\gamma\cos\theta_\mathrm{c}$, and it points outwards when $\theta_\mathrm{c}$ is less than 90°. The slice is at rest:
+$$ \tfrac12\rho g h^2 + \gamma\cos\theta_\mathrm{c} = \gamma. $$
+With $1-\cos\theta_\mathrm{c} = 2\sin^2(\theta_\mathrm{c}/2)$ this is $h^2 = 4\,l_\mathrm{c}^2\sin^2(\theta_\mathrm{c}/2)$, and the root is the formula.
 
 *Check.* For 180° the sine is 1 and $h = 2\,l_\mathrm{c} = \qty{5.4}{mm}$, as before. For 0° the height is zero: the water spreads.
 
-*The kitchen table.* $\sin(\theta/2) = 2.0/5.42 = 0.369$, so $\theta/2 = 21.7°$ and $\theta = 43°$. You have measured an angle with a ruler. In Chapter 3 this angle gets its own law.
+*The kitchen table.* $\sin(\theta_\mathrm{c}/2) = 2.0/5.42 = 0.369$, so $\theta_\mathrm{c}/2 = 21.7°$ and $\theta_\mathrm{c} = 43°$. You have measured an angle with a ruler. In Chapter 3 this angle gets its own law.
 :::
 
 ::: hint exr:dro-why-mercury

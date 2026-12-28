@@ -35,7 +35,7 @@ Sau chương này bạn có thể:
 1. Một acid (axit) và một alcohol (ancol) tạo thành một ester (este). Phân tử nhỏ nào rời đi, và liên kết nối trong nylon tên là gì? Xem @sec:acy-nylon.
 2. Một mol acid và một mol alcohol đi đến cân bằng với $K = 4$. Có bao nhiêu ester? Xem @sec:far-two-thirds.
 3. Một chất mất đi theo một phản ứng bậc hai. Đại lượng nào cho một đường thẳng theo thời gian? Xem @der:fas-second-order.
-4. 10 g nước là bao nhiêu mol?
+4. Có bao nhiêu mol trong 10 g nước?
 
 Các câu trả lời là: (1) Nước, và một amide (amit). (2) Hai phần ba mol. (3) Một chia cho nồng độ. (4) 0,56 mol.
 

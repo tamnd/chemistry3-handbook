@@ -1,0 +1,44 @@
+# T6, chapter 4. One bed that keeps its heat, for the gas with 10 % of carbon monoxide and 30 % of steam and a rise of 120 K.
+# The curve is the equilibrium of the water-gas shift. The speed is a model with 80 kJ/mol that belongs to no catalyst; the unit of the amount of
+# catalyst is that of figs/T6/_t6_04.py: 1 part brings a gas of 300 °C to its end. The bed is computed in 3000 small steps (Runge and Kutta).
+# The still picture is figs/T6/t6-04-start-colder.
+inputs:
+  - key: u
+    label: {en: "At the inlet, °C", vi: "Ở cửa vào, °C"}
+    min: 200
+    max: 400
+    step: 10
+    start: 300
+  - key: a
+    label: {en: "Catalyst, parts", vi: "Lượng xúc tác, phần"}
+    min: 1
+    max: 10
+    step: 1
+    start: 1
+readout:
+  - key: x
+    label: {en: "Percent of the CO that has reacted", vi: "Phần trăm CO đã phản ứng"}
+    digits: 1
+  - key: out
+    label: {en: "At the outlet, °C", vi: "Ở cửa ra, °C"}
+    digits: 0
+  - key: end
+    label: {en: "Percent in a bed without end", vi: "Phần trăm nếu tầng dài vô tận"}
+    digits: 1
+say:
+  sleeps:
+    en: "The bed is asleep. So cold, the grains are too slow to warm the gas."
+    vi: "Tầng này đang ngủ. Lạnh như vậy thì hạt xúc tác quá chậm, không làm khí ấm lên được."
+  climbs:
+    en: "The gas is on its way. More catalyst would bring it closer to the curve."
+    vi: "Khí còn đang trên đường. Thêm xúc tác thì nó sẽ tới gần đường cong hơn."
+  ends:
+    en: "The gas stands at the curve. More catalyst changes nothing, a colder inlet does."
+    vi: "Khí đã đứng ở đường cong. Thêm xúc tác không đổi được gì, vào lạnh hơn thì có."
+checks:
+  - in: {u: 300, a: 1}
+    out: {x: 95.70241252561217, out: 414.8428950307346, end: 95.73400853396477, say: ends}
+  - in: {u: 250, a: 1}
+    out: {x: 28.46554313451558, out: 284.1586517614187, end: 97.31285011302464, say: sleeps}
+  - in: {u: 250, a: 3}
+    out: {x: 96.95786143494777, out: 366.3494337219373, end: 97.31285011302464, say: ends}

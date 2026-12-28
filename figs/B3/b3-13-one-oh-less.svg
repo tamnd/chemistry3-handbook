@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="241.27pt" viewBox="0 0 378.1 241.27">
 <!-- figure b3-13-one-oh-less from figs/B3/b3-13-one-oh-less.py, function one_oh_less; fig:sqc-one-oh-less -->
-<metadata id="m3-figure">{"name": "b3-13-one-oh-less", "source": "figs/B3/b3-13-one-oh-less.py", "function": "one_oh_less", "labels": ["fig:sqc-one-oh-less"], "sha256": "d8c9ec0c6704ac25e069b590a314360d017d4a7099a2ccb459166f623adab326", "kind": "structure", "alt": "Two panels. On the left the last sugar of a strand has an OH at carbon 3 prime. An arrow goes from it to the first of three phosphorus atoms of the next letter, with a green hook. On the right the same sugar has an H there. The next letter lies below as before, but there is no arrow, and a red cross stands between them."}</metadata>
+<metadata id="m3-figure">{"name": "b3-13-one-oh-less", "source": "figs/B3/b3-13-one-oh-less.py", "function": "one_oh_less", "labels": ["fig:sqc-one-oh-less"], "sha256": "debdf293d8fcb714735c869fe018124f771aa53070559104259a71bcaca67287", "kind": "structure", "alt": "Two panels. On the left the last sugar of a strand has an OH at carbon 3 prime. An arrow goes from it to the first of three phosphorus atoms of the next letter, with a green hook. On the right the same sugar has an H there. The next letter lies below as before, but there is no arrow, and a red cross stands between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
