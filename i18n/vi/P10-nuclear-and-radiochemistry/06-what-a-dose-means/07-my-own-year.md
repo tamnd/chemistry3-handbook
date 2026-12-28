@@ -21,9 +21,9 @@ Bài này không dùng vật liệu phóng xạ, không hoá chất, không có 
 - **Đây là chuyện riêng.** Tờ giấy là của bạn. Bạn không đưa nó cho ai xem, và không ai được đòi xem. Trong lớp học, mọi người làm với Mira, một người tự nghĩ ra ở phần bên dưới, và không ai nói về những lần chụp chiếu của mình.
 - **Phần chụp chiếu là tuỳ bạn.** Tờ giấy vẫn dùng được khi không có dòng này. Chỉ viết vào đó nếu bạn muốn.
 - **Một phép cộng không phải là lời khuyên.** Không ai bỏ một lần chụp chiếu, một đợt điều trị, một thứ thuốc, một chuyến bay hay một lần sửa nhà vì tổng này, và cũng không ai xin làm những việc ấy vì nó. Một lần chụp mà bác sĩ đã chỉ định thì có lí do, và lí do ấy không nằm trên tờ giấy này.
-- Câu hỏi về một lần chụp chiếu thì hỏi những người chữa bệnh cho bạn. Câu hỏi về radon (rađon), thực phẩm hay một tai nạn thì hỏi cơ quan có thẩm quyền về an toàn bức xạ của nước bạn. Viết số điện thoại hoặc trang của họ vào đây: ______
+- Câu hỏi về một lần chụp chiếu thì hỏi những người chữa bệnh cho bạn. Câu hỏi về radon (rađon), thực phẩm hay một tai nạn thì hỏi cơ quan có thẩm quyền về an toàn bức xạ ở quốc gia bạn. Viết số điện thoại hoặc trang của họ vào đây: ______
 - **Không đi tìm nguồn phóng xạ.** Bài này dùng các con số lấy từ bảng, và không dùng gì khác.
-- **Cho đôi tay và căn phòng.** Không cần kính bảo hộ và găng tay, và không phải mở cửa cho thoáng khí. Để bút chì ngoài tầm với của trẻ dưới sáu tuổi. Cuối cùng, cất tờ giấy vào một ngăn kéo riêng, hoặc xé nó ra và bỏ vào chỗ giấy vụn.
+- **Cho đôi tay và căn phòng.** Không cần kính bảo hộ và găng tay, và không phải mở cửa cho thoáng khí. Để bút chì ngoài tầm với của trẻ dưới sáu tuổi. Cuối cùng, cất tờ giấy vào một ngăn kéo riêng, hoặc xé nó ra và vứt vào chỗ giấy vụn.
 - **Nếu có chuyện không ổn:** nếu có người bị nghẹn hoặc không thở được, hãy gọi ngay số cấp cứu. **Ở Việt Nam, hãy gọi 115, và nếu không gọi được thì gọi 113.** Từ năm 2026, ba số 113, 114 và 115 đang được gộp dần thành một số 113. Nếu có người đã nuốt thứ có thể là chất độc, hãy gọi trung tâm chống độc. Viết cả hai số vào đây trước khi bắt đầu: ______ và ______
 
 :::
@@ -36,16 +36,16 @@ Tờ giấy còn trống. Hãy chép nó sang tờ của bạn.
 | :------------------------- | ----------: | :------------------------------------ |
 | radon và thoron trong không khí | 1,8 trong một năm | trung bình của thế giới [@unscear2024annexb] |
 | tia từ mặt đất | 0,4 trong một năm | trung bình của thế giới [@unscear2024annexb] |
-| tia từ vũ trụ, gần mực nước biển | 0,3 trong một năm | [@epadose2026] |
+| tia từ vũ trụ, gần mặt biển | 0,3 trong một năm | [@epadose2026] |
 | tia từ vũ trụ, ở một thành phố trên cao như Denver | 0,8 trong một năm | [@epadose2026] |
 | thức ăn và chính cơ thể | 0,5 trong một năm | trung bình của thế giới [@unscear2024annexb] |
-| một giờ trên máy bay | 0,004 | những đường bay cao trên phía bắc [@yasuda2026] |
+| một giờ trên máy bay | 0,004 | những chuyến bay cao trên phía bắc [@yasuda2026] |
 | phim X-quang ngực | 0,1 mỗi lần | [@epadose2026] |
 | chụp X-quang tuyến vú | 0,4 mỗi lần | [@epadose2026] |
 | chụp cắt lớp vi tính đầu | 2 mỗi lần | [@epadose2026] |
 | chụp cắt lớp vi tính toàn thân | 10 mỗi lần | [@epadose2026] |
 
-Table: Các con số cho tờ giấy. Nếu nước bạn có bảng riêng, hãy dùng bảng ấy và ghi tên của nó ra.
+Table: Các con số cho tờ giấy. Nếu nơi bạn sống có bảng riêng, hãy dùng bảng ấy và ghi tên của nó ra.
 
 **Trước khi bắt đầu.** Dòng lớn nhất của tôi sẽ là ______. Tổng của tôi sẽ là khoảng ______ mSv.
 
