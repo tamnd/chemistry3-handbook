@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.43pt" height="226.87pt" viewBox="0 0 372.43 226.87">
 <!-- figure m3-08-rivals-in-numbers from figs/M3/m3-08-energy.py, function rivals; fig:dom-rivals-in-numbers -->
-<metadata id="m3-figure">{"name": "m3-08-rivals-in-numbers", "source": "figs/M3/m3-08-energy.py", "function": "rivals", "labels": ["fig:dom-rivals-in-numbers"], "sha256": "96f701b1f77078b089347a0d298c9e09ed0ade2776d8724b85685d5353599554", "kind": "graph", "sidecar": "c755dd757c538e0d2e4a1d2cb023a652ec4d7aac60154f76a8330138eb373317", "alt": "A graph with the saturation from 0 to 2.4 tesla to the right and the coercivity in powers of ten from 0.1 to 10000 kilôampere for each metre upward. Samarium cobalt, neodymium iron boron and the ferrite lie at or above the curve of the coercivity that the full box needs. Iron lies thousands of times below it."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-rivals-in-numbers", "source": "figs/M3/m3-08-energy.py", "function": "rivals", "labels": ["fig:dom-rivals-in-numbers"], "sha256": "96f701b1f77078b089347a0d298c9e09ed0ade2776d8724b85685d5353599554", "kind": "graph", "sidecar": "c755dd757c538e0d2e4a1d2cb023a652ec4d7aac60154f76a8330138eb373317", "alt": "A graph with the saturation from 0 to 2.4 tesla to the right and the coercivity in powers of ten from 0.1 to 10000 kiloampere for each metre upward. Samarium cobalt, neodymium iron boron and the ferrite lie at or above the curve of the coercivity that the full box needs. Iron lies thousands of times below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

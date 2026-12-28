@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m3-08-check-hard-or-soft from figs/M3/m3-08-loops.py, function check; fig:dom-check-hard-or-soft -->
-<metadata id="m3-figure">{"name": "m3-08-check-hard-or-soft", "source": "figs/M3/m3-08-loops.py", "function": "check", "labels": ["fig:dom-check-hard-or-soft"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "sidecar": "2e0b813898bef8ced7ccc931617023fb4fd1fe037589c2522fabfd8bc1a5c7e4", "alt": "Two loops with the same height and nearly the same width on the paper. The axis of loop a goes from minus 1500 to 1500 kilôampere for each metre, the axis of loop b from minus 0.2 to 0.2."}</metadata>
+<metadata id="m3-figure">{"name": "m3-08-check-hard-or-soft", "source": "figs/M3/m3-08-loops.py", "function": "check", "labels": ["fig:dom-check-hard-or-soft"], "sha256": "bd33cd1dd54c560cf9bd89997d502f49373539f2566d35f43ffb57d41722f463", "kind": "graph", "sidecar": "2e0b813898bef8ced7ccc931617023fb4fd1fe037589c2522fabfd8bc1a5c7e4", "alt": "Two loops with the same height and nearly the same width on the paper. The axis of loop a goes from minus 1500 to 1500 kiloampere for each metre, the axis of loop b from minus 0.2 to 0.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
