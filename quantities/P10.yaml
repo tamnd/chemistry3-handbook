@@ -208,3 +208,28 @@
   dim: 1
   unit: 1
   home: P10/09-follow-the-atom
+- symbol: t_\mathrm{d}
+  name: dead time of a counter
+  dim: T
+  unit: s
+  home: P10/04-how-sure-is-a-count
+- symbol: B
+  name: counts that the background gives on the average
+  dim: 1
+  unit: 1
+  home: P10/04-how-sure-is-a-count
+- symbol: \tau_\mathrm{w}
+  name: mean time of an atom on one place of a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table
+- symbol: \tau_0
+  name: time of one swing of an atom on a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table
+- symbol: \tau_\mathrm{g}
+  name: mean time in the gas between two touches of a wall
+  dim: T
+  unit: s
+  home: P10/12-the-edge-of-the-table
