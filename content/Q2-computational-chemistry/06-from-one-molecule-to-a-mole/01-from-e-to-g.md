@@ -1,5 +1,5 @@
 ---
-title: The staircase
+title: The staircase from E to G
 ---
 
 You have an energy with five decimals, from the end of a search. It belongs to *one* molecule with all its nuclei at rest, at the bottom of a valley. No such molecule exists. In your flask there are some $10^{23}$ of them, at 298 K, and each one shakes, turns and flies. How do you get from the one to the other?
@@ -39,7 +39,7 @@ One wavenumber is worth $\qty{0.011963}{kJ/mol}$, and the zero-point energy has 
 
 *A twist at 100 cm⁻¹:* $\tfrac12\times0.011963\times100 = \qty{0.6}{kJ/mol}$.
 
-*Look back.* A reaction that breaks a bond to hydrogen loses a stretch, and this alone moves $\Delta E_0$ by some 18 kJ/mol. The stiff waves rule step one. In step four it is the other way round: there the soft ones rule.
+*Look back.* A reaction that breaks a bond to hydrogen loses a stretch, and that one stretch moves $\Delta E_0$ by some 18 kJ/mol. The stiff waves rule step one. In step four it is the other way round: there the soft ones rule.
 :::
 
 ## Two staircases {#sec:ens-two-staircases}
@@ -59,7 +59,7 @@ Each molecule that flies free has about 150 J/(mol K) from its flight, and as mu
 
 **Why it feels right.** Water runs downhill, and the valley of the products is deeper. For a reaction with equal numbers of molecules on both sides the two signs often agree.
 
-**What is wrong.** $\Delta E$ compares two bottoms of valleys. A flask compares numbers of ways, too. When two molecules become one, the entropy takes some 30 to 50 kJ/mol, and a shallow valley does not pay for that. We found no study of learners about computed energies. P3 has what is known about the Gibbs energy itself.
+**What is wrong.** $\Delta E$ compares two bottoms of valleys. A flask compares numbers of ways, too. When two molecules become one, the entropy takes some 30 to 50 kJ/mol, and a shallow valley does not pay for that. We found no study of learners about computed energies. P3 has what is known about the Gibbs energy itself. @sec:ens-two-staircases has the two cases side by side.
 
 **A test.** Take the pair of two water molecules in @fig:ens-error-e-is-g. Say the sign of $\Delta E$ and of $\Delta G$ before you look at the numbers.
 :::

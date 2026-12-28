@@ -10,4 +10,5 @@ year: 2009
 doi: 10.1021/jp809639s
 open: false
 note: "Only the abstract was read. The gauche form of butane in the gas lies 660 ± 22 cal/mol over the anti form, which is 2.76 ± 0.09 kJ/mol. The form of pentane with one bent bond lies 618 ± 6 cal/mol, or 2.59 kJ/mol, over the straight one."
+uses:
   Q2/06: "The energy of the bent form of butane, for its missing entropy."

@@ -22,7 +22,7 @@ Two lessons are in the square root. First, a curvature that is 4 % too large mak
 Six motions of a water molecule that are no vibrations: three flights and three turns of the whole body. No spring pulls it back, so their curvature is zero. A program must take them out of the table.
 :::
 
-In a real output these six are not quite zero. They may stand there as 0.0 or 7 or even 15 cm⁻¹. This is the noise of the calculation, printed for free. *Look at it.* If the six numbers are small, the noise in your lowest true wave is small, too. If one of them has the size of your lowest wave, you do not know that wave.
+In a real output these six are never exactly zero. They may stand there as 0.0 or 7 or even 15 cm⁻¹. This is the noise of the calculation, printed for free. *Look at it.* If the six numbers are small, the noise in your lowest true wave is small, too. If one of them has the size of your lowest wave, you do not know that wave.
 
 ::: figure fig:ens-check-count-the-modes {fig=q2-06-check-count-the-modes width=1}
 Molecules and the number of their waves, for the first question.
@@ -55,7 +55,7 @@ So a computed harmonic wave that hits the band exactly is no triumph. Two errors
 
 **Why it feels right.** Both are called "frequency", both are in cm⁻¹, and they stand beside each other in many tables.
 
-**What is wrong.** They are two different things. The program gives the curvature at one point, turned into a wave. The spectrum gives the distance of two levels in a curve that is no parabola. We found no study of learners about this.
+**What is wrong.** They are two different things. The program gives the curvature at one point, turned into a wave. The spectrum gives the distance of two levels in a curve that is no parabola. We found no study of learners about this. @sec:ens-two-gaps splits the difference in two.
 
 **A test.** Look at the number of a book for $\ce{N2}$: 2359 and 2330 cm⁻¹ [@huberherzberg2026]. Which is the band and which is the curvature? If you can say why one is higher, you have it.
 :::

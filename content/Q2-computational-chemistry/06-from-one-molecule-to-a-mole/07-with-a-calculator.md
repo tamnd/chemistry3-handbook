@@ -8,7 +8,7 @@ Two gases have almost the same mass and nearly the same bond. Do they have the s
 
 *Your guess.* The entropy of CO is ______ J/(mol K) larger or smaller than that of $\ce{N2}$. The reason is ______
 
-::: lab lab:ens-with-a-calculator (An entropy in seven lines) {kind=paper}
+::: lab lab:ens-with-a-calculator (An entropy in seven lines) {kind=activity kit=kitchen materials="paper 1 piece"}
 
 **The inputs.** They come from measured spectra [@huberherzberg2026].
 
@@ -19,7 +19,7 @@ Two gases have almost the same mass and nearly the same bond. Do they have the s
 | constant of turning $B$ in cm⁻¹ | 1.9896 | 1.9225 |
 | wave in cm⁻¹ | 2330 | 2143 |
 
-**Copy the sheet** of @fig:ens-lab-sheet and fill it for nitrogen, line by line. Write four digits after the point in the lines 1, 3 and 5. For line 6 use @eq:ens-shake, or, because $x$ is large, the short form $R\,(x+1)\,\mathrm e^{-x}$.
+*Copy the sheet* of @fig:ens-lab-sheet and fill it for nitrogen, line by line. Write four digits after the point in the lines 1, 3 and 5. For line 6 use @eq:ens-shake, or, because $x$ is large, the short form $R\,(x+1)\,\mathrm e^{-x}$.
 
 ::: figure fig:ens-lab-sheet {fig=q2-06-lab-sum-sheet width=1}
 The empty sheet for 298.15 K and 1 bar, with entropies in J/(mol K).

@@ -11,7 +11,7 @@ The opening of this chapter showed a table with one bad row, and @sec:ens-the-ro
 @@lab the-odd-row@@
 
 ::: figure fig:ens-lab-measured {fig=q2-06-lab-measured-entropies width=1}
-@@caption lab-measured-entropies@@
+Your graph for the lab. Each gas has the entropy of the tables under its name [@cccbdb2022; @cox1989]. Put in a point for your value minus the table. The heavy line is a perfect hit.
 :::
 :::
 
@@ -28,7 +28,7 @@ The opening of this chapter showed a table with one bad row, and @sec:ens-the-ro
 
 **Why it feels right.** The program prints $E$ with ten digits, and it takes hours for it. The entropy comes in a moment, in a small table at the end. And for reactions with equal numbers of molecules on both sides it *is* often small.
 
-**What is wrong.** $TS$ of nitrogen at room temperature is 57 kJ/mol. When two molecules become one, about half of all this is lost, more than ten times $RT$. We found no study of learners about it.
+**What is wrong.** $TS$ of nitrogen at room temperature is 57 kJ/mol. When two molecules become one, about half of all this is lost, more than ten times $RT$. We found no study of learners about it. @sec:ens-two-staircases has the numbers of two reactions.
 
 **A test.** Cover the numbers of @fig:ens-same-staircase-two and say for each of the two reactions whether $\Delta G$ lies near $\Delta E$. Then say what you would answer for a reaction in which one molecule falls into three.
 :::

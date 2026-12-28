@@ -559,3 +559,81 @@ symbols:
     concept: benchmark-set
     volume: Q2/12-how-wrong-is-it
     local: false
+  - latex: E_\mathrm{zp}
+    macro: ""
+    meaning: zero-point energy of a mole
+    concept: zero-point-energy
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: S_\mathrm{fly}
+    macro: ""
+    meaning: entropy of flight (translation)
+    concept: entropy
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: S_\mathrm{turn}
+    macro: ""
+    meaning: entropy of turning (rotation)
+    concept: entropy
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: S_\mathrm{shake}
+    macro: ""
+    meaning: entropy of the vibrations
+    concept: entropy
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: S_\mathrm{free}
+    macro: ""
+    meaning: entropy of a free turn whose moment belongs to a soft wave
+    concept: quasi-harmonic-correction
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: w
+    macro: ""
+    meaning: weight of the spring in the mixing rule
+    concept: quasi-harmonic-correction
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: true
+  - latex: \tilde\nu_0
+    macro: ""
+    meaning: limit of the mixing rule
+    concept: quasi-harmonic-correction
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: \delta(T)
+    macro: ""
+    meaning: misfit of a Gibbs energy, computed minus table
+    concept: gibbs-energy
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: \Delta n
+    macro: ""
+    meaning: change of the number of molecules in a reaction
+    concept: ""
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: false
+  - latex: s
+    macro: ""
+    meaning: number of equal turns of a molecule
+    concept: ""
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: true
+  - latex: x
+    macro: ""
+    meaning: step of a spring divided by kT
+    concept: ""
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: true
+  - latex: B
+    macro: ""
+    meaning: constant of turning, as a wavenumber
+    concept: rotational-constant
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: true
+  - latex: M
+    macro: ""
+    meaning: mass of a molecule in u
+    concept: ""
+    volume: Q2/06-from-one-molecule-to-a-mole
+    local: true

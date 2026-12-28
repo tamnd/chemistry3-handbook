@@ -11,7 +11,7 @@ def ten(t, e):
 
 
 @figure("q2-06-check-sign-of-the-misfit", size=(FULL, H), kind="graph",
-        alt="A graph of the logarithm of a constant against 1000 divided by the temperature. Filled points and open points lie on two straight lines. At the hot end on the left the lines nearly meet, at the cold end on the right "
+        alt="A graph of the logarithm of a constant against 1000 divided by the temperature. Filled points from a table and open points from a computation lie on two straight lines. At the hot end on the left the lines nearly meet, at the cold end on the right "
             "the open points lie higher.")
 def f(c):
     page(c, H)
@@ -22,6 +22,6 @@ def f(c):
         for x in (1.0, 1.5, 2.0, 2.5, 3.0, 3.35):
             (filled if color == "ink" else ring)(c, g(x, ten(1000 / x, e)))
     words(c, *g(0.3, 6.9), "open: computed", pos="right", size=SMALL, color=HYBRID)
-    words(c, *g(0.3, 5.9), "filled: measured", pos="right", size=SMALL)
+    words(c, *g(0.3, 5.9), "filled: from the table", pos="right", size=SMALL)
     words(c, *g(0.75, -1.5), "hot", pos="right", size=SMALL, color=GREY)
     words(c, *g(3.3, -1.5), "cold", size=SMALL, color=GREY)

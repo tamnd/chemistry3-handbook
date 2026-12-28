@@ -23,7 +23,7 @@ After this chapter you can:
 - name the four steps from $E$ to $G$ and find them in the output of a program;
 - compute the entropy of a small gas from a mass, constants of turning and a list of waves, with a pocket calculator;
 - say why a computed harmonic wave lies above the measured band, and split the gap in two;
-- compute an equilibrium constant, compare it with a measured one, and say how many kJ/mol of the misfit come from $\Delta E$;
+- compute an equilibrium constant, compare it with the one of the tables, and say how many kJ/mol of the misfit come from $\Delta E$;
 - find the wave that spoils a result, repair it, and name the repair in a report;
 - change $\Delta G$ from 1 bar to 1 mol/L with the right sign.
 

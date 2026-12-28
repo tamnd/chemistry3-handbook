@@ -94,7 +94,7 @@ With the mixing rule the wave at 50 cm⁻¹ has $TS$ = 4.51 in place of 6.01 kJ/
 Is the limit at least fixed? No. The program GoodVibes takes 100 cm⁻¹ if you say nothing [@goodvibes2026], and the page of `xtb` shows 50 cm⁻¹ [@xtbhessian2026]. That page prints one soft wave at 40.69 cm⁻¹ with $TS$ = 6.52 kJ/mol as a spring, 4.66 as a free turn and 5.23 mixed. With the limit of 100 cm⁻¹ our program makes 4.72 of it. Half a kilojoule per mole lies between two honest programs, for one wave. So a report names the rule *and* the limit.
 
 ::: definition def:ens-quasi-harmonic (Quasi harmonic correction)
-A *quasi harmonic correction* is a rule that replaces the entropy of a soft wave by the entropy of something with a roof, or lifts the wave to a limit. It belongs in the methods paragraph: the name of the rule, its limit in cm⁻¹, and what was done with the heat of the same waves.
+A **quasi harmonic correction** is a rule that replaces the entropy of a soft wave by the entropy of something with a roof, or lifts the wave to a limit. It belongs in the methods paragraph: the name of the rule, its limit in cm⁻¹, and what was done with the heat of the same waves.
 :::
 
 ## The odd row explained {#sec:ens-the-row}
