@@ -51,11 +51,11 @@ Vải bông có con số lớn nhất trong báo cáo về túi. Đó là vì t�
 | nhựa dệt | 7,66 | 2,8 | 10,3 | 11,5 |
 | vải bông | 8,35 | 32,5 | 131 | 88 |
 
-*Cả hai lí do đều có mặt.* Đống túi vải bông nặng gấp 12,5 lần đống túi mỏng, và mỗi kilôgam của nó tính gấp 10,4 lần. Tích là 131. Vậy con số lớn ấy có cả cha lẫn mẹ, và hai bên mạnh gần như nhau.
+*Cả hai lí do đều có mặt.* Đống túi vải bông nặng gấp 12,5 lần đống túi mỏng, và mỗi kilôgam của nó tính gấp 10,4 lần. Tích là 131. Vậy con số lớn ấy có hai nguyên nhân, và hai nguyên nhân mạnh gần như nhau.
 
 *Các loại nhựa khớp nhau.* Với nhựa mỏng và nhựa dày, báo cáo có 3,1 và 3,3, còn bảng có 3,17. Như thế là trong phạm vi một phần mười. Túi nhựa dệt, với 2,8, thì lệch thêm một chút. Nó làm từ một loại nhựa khác, mà bảng chỉ có một số trung bình. Giấy có 1,5 so với 1,35, nhiều hơn khoảng một phần bảy.
 
-*Vải bông thì không khớp.* 32,5 đứng trước 22,3. Nhưng bảng không có hàng nào cho vải bông. Nó có "quần áo", một hỗn hợp của mọi loại sợi, trong đó nhiều loại là nhựa. Hai cơ quan ấy còn làm việc với những năm khác nhau và những cánh đồng khác nhau. Ở đây không dụng cụ nào sai cả.
+*Vải bông thì không khớp.* Một bên là 32,5, bên kia là 22,3. Nhưng bảng không có hàng nào cho vải bông. Nó có "quần áo", một hỗn hợp của mọi loại sợi, trong đó nhiều loại là nhựa. Hai cơ quan ấy còn làm việc với những năm khác nhau và những cánh đồng khác nhau. Ở đây không dụng cụ nào sai cả.
 
 *Điều gì đứng vững.* Thứ tự của năm loại túi giống nhau ở cả hai cột, từ nhựa mỏng đến vải bông. Câu "một chiếc túi vải bông phải được dùng nhiều lần thì mới hoà" cũng đứng vững. Câu "nó phải được dùng 131 lần" thì không. Với cái bảng kia là 88, mà vẫn là chiếc túi ấy. Hãy coi một con số như thế là "khoảng một trăm", và bạn sẽ hiếm khi sai.
 

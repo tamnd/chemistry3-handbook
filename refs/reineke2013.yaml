@@ -9,4 +9,5 @@ accessed: 2026-12-28
 open: true
 note: "The version on arXiv, number 1310.3072, was read, not the one of the journal. Single values only."
 uses:
+  P9/99: "Numbers in the tables at the end."
   P9/04: "The gaps between singlet and triplet, the rate constants of light and of loss, the lifetimes of NPB in two plastics, the opening of the camera after the flash, tetracene, and the count of three triplets for each singlet."

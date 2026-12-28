@@ -1,0 +1,16 @@
+key: pachucki2016
+type: article
+authors: [Krzysztof Pachucki, Jacek Komasa]
+title: "Schrödinger equation solved for the hydrogen molecule with unprecedented accuracy"
+journal: The Journal of Chemical Physics
+volume: 144
+number: "16"
+year: 2016
+pages: "164306"
+doi: 10.1063/1.4948309
+url: https://arxiv.org/abs/1601.03685
+accessed: 2026-12-28
+open: true
+note: "Only the introduction of the preprint was read. It says that a computed energy above the measured one contradicts the variational principle, and that the new measurement came out 5 per centimetre higher than the old one."
+uses:
+  Q2/12: "Why a computed energy above the measured one put the measurement in doubt."

@@ -9,3 +9,4 @@ open: true
 note: "The measured lengths, angles and dipole moment of ethanal, each with its source."
 uses:
   O2/01: "The C=O bond of ethanal, 1.216 angstrom."
+  Q2/12: "The heat of formation, -170.7 ± 1.5 kJ/mol."

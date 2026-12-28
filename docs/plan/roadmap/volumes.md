@@ -9,16 +9,16 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | elementary | 6 | 1,216 |
 | middle | 6 | 1,390 |
 | high | 13 | 4,833 |
-| undergraduate | 48 | 30,395 |
+| undergraduate | 48 | 30,386 |
 | graduate | 85 | 36,320 |
 | research | 90 | 36,000 |
-| total | 248 | 110,154 |
+| total | 248 | 110,145 |
 
 | Shelf | Volumes | Pages |
 | --- | --- | --- |
 | [S School chemistry](S-school.md) | 25 | 7,439 |
 | [F Foundations and methods](F-foundations.md) | 16 | 8,072 |
-| [P Physical chemistry](P-physical.md) | 26 | 13,502 |
+| [P Physical chemistry](P-physical.md) | 26 | 13,493 |
 | [Q Quantum, theoretical and computational chemistry](Q-quantum-computational.md) | 16 | 6,998 |
 | [A Analytical chemistry and measurement](A-analytical.md) | 18 | 8,070 |
 | [I Inorganic chemistry](I-inorganic.md) | 15 | 6,770 |
@@ -137,12 +137,12 @@ This file is generated from the master catalogue by `python3 tools/regen.py` (RE
 | [T3](T-technology.md#t3-green-chemistry) | Green Chemistry | O2, P3, E2 |  |  | 556 |
 | [T4](T-technology.md#t4-industrial-chemistry) | Industrial Chemistry | T1, I1, O2 |  |  | 706 |
 
-### Year 4 (14 volumes, 7,583 pages)
+### Year 4 (14 volumes, 7,574 pages)
 
 | Code | Title | Prerequisites | Math 3.0 | Physics 3.0 | Pages |
 | --- | --- | --- | --- | --- | --- |
 | [P8](P-physical.md#p8-surface-and-colloid-chemistry) | Surface and Colloid Chemistry | P7 |  |  | 668 |
-| [P9](P-physical.md#p9-photochemistry) | Photochemistry | P4, P5 |  |  | 654 |
+| [P9](P-physical.md#p9-photochemistry) | Photochemistry | P4, P5 |  |  | 645 |
 | [P10](P-physical.md#p10-nuclear-and-radiochemistry) | Nuclear and Radiochemistry | P4, A1 |  | H1 | 400 |
 | [Q2](Q-quantum-computational.md#q2-computational-chemistry) | Computational Chemistry | P6, F5 |  |  | 440 |
 | [I3](I-inorganic.md#i3-organometallic-chemistry) | Organometallic Chemistry | I2, O2 |  |  | 729 |

@@ -25,7 +25,7 @@ Học xong chương này, bạn có thể:
 - nói hai thứ làm công việc gì, và tìm ra một đơn vị thiên vị một trong hai;
 - tính xem sau bao nhiêu lần dùng thì một thứ bền đuổi kịp một thứ dùng một lần, và nói khi nào nó không bao giờ đuổi kịp;
 - chia một gánh nặng cho nhiều sản phẩm theo ba cách, và nói ai thích cách nào;
-- nói kẻ thua trong một cuộc so sánh có thể thật ra là bên thắng thường xuyên đến đâu;
+- nói bên thua trong một cuộc so sánh thật ra thắng thường xuyên đến đâu;
 - lật ngược một cuộc so sánh, và viết sáu dòng về một bản báo cáo mà có người đã trả tiền.
 
 ## Bạn đã sẵn sàng chưa?
@@ -41,4 +41,4 @@ Trả lời: $3n = 10 + n$, vậy sau 5 ngày. Một mét vuông tường phủ 
 
 ## Dự đoán
 
-Làm ra một chiếc cốc sứ tính bằng làm ra mười chiếc cốc giấy. Mỗi lần dùng cốc sứ thì có người rửa nó, và một lần rửa tính bằng hai phần ba chiếc cốc giấy. Sau bao nhiêu lần dùng thì cốc sứ vượt lên trước: 10, 15 hay 30? Hãy viết con số của bạn ra. Bạn sẽ tìm thấy câu trả lời ở @ex:fpr-cup.
+Việc làm ra một chiếc cốc sứ tính bằng việc làm ra mười chiếc cốc giấy. Mỗi lần dùng cốc sứ thì có người rửa nó, và một lần rửa tính bằng hai phần ba chiếc cốc giấy. Sau bao nhiêu lần dùng thì cốc sứ vượt lên trước: 10, 15 hay 30? Hãy viết con số của bạn ra. Bạn sẽ tìm thấy câu trả lời ở @ex:fpr-cup.

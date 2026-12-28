@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-**Chưa có người nào làm thử.** Chúng tôi dự định bài thực hành này trên giấy. Tháng trong hình là tự nghĩ ra.
+**Chưa có người nào làm thử.** Chúng tôi mới soạn bài thực hành này trên giấy. Tháng trong hình do chúng tôi đặt ra.
 
 Báo cáo nói 131 chuyến, hoặc 173, hoặc 393. Như thế có nhiều không? Bạn có thể tìm ra, vì một chiếc túi mà bạn vẫn đang dùng thì đi các chuyến của nó ngay trước mắt bạn.
 
@@ -20,7 +20,7 @@ Bảng đếm của một tháng, như chúng tôi hình dung. Mỗi gạch là 
 
 **Những thứ cần có.** Một tờ giấy, một cây bút chì, và một chiếc túi mà nhà bạn vẫn đang dùng. Đừng mua túi mới cho bài này, và đừng đi thêm chuyến nào. Một chuyến đi chỉ để có thêm một gạch sẽ làm hỏng phép đếm, và có khi còn tốn thêm nhiên liệu.
 
-**An toàn.** Chiếc túi chỉ làm việc nó vẫn làm hằng ngày. Hãy hỏi người đi chợ trong nhà. Túi nhựa loại nào cũng phải để xa trẻ nhỏ, vì một chiếc túi trùm lên mặt làm trẻ ngừng thở. Khi hết tháng, hãy trả túi về chỗ của chúng, ngoài tầm tay trẻ em.
+**An toàn.** Chiếc túi chỉ làm việc nó vẫn làm hằng ngày. Hãy hỏi người đi chợ trong nhà. Túi nhựa loại nào cũng phải để xa trẻ nhỏ, vì một chiếc túi trùm lên mặt làm trẻ ngạt thở. Khi hết tháng, hãy trả túi về chỗ của chúng, ngoài tầm tay trẻ em.
 
 **Cách làm.**
 
@@ -29,7 +29,7 @@ Bảng đếm của một tháng, như chúng tôi hình dung. Mỗi gạch là 
 3. Trong hai chuyến, hãy đếm áng chừng có bao nhiêu món ở trong túi. (Báo cáo có 10,6 món trong một chiếc túi vải bông và 5,9 món trong một chiếc túi mỏng.)
 4. Cuối tháng, hãy đếm số gạch. Gọi số ấy là $p$.
 5. Tính xem 131, 173 và 393 chuyến kéo dài bao nhiêu tháng: $131/p$, $173/p$ và $393/p$. Đổi chúng ra năm.
-6. Hỏi người trong nhà: điều gì đã kết thúc đời của chiếc túi gần đây nhất thuộc loại này? Một lỗ thủng, một vết bẩn, bị mất, hay một cái ngăn kéo?
+6. Hỏi người trong nhà: vì sao chiếc túi gần đây nhất thuộc loại này không còn dùng nữa? Vì một lỗ thủng, vì một vết bẩn, vì bị mất, hay vì nằm quên trong ngăn kéo?
 
 **Bạn ghi lại gì.** Số gạch và số chấm, con số bạn đoán, ba khoảng thời gian tính bằng năm, và một câu: "Với nhịp này, chiếc túi của nhà mình hoà sau ______ năm, nếu ______". Sau chữ "nếu" là điều không được xảy ra trước lúc ấy.
 :::

@@ -19,10 +19,10 @@ Bông mọc trên cánh đồng, còn giấy đến từ cây. Nhựa đến t�
 
 Nhưng chất liệu chỉ là chỗ bắt đầu của bảng cân đối. Trong báo cáo năm 2011, một chiếc túi giấy hoà sau ba chuyến và một chiếc túi vải bông hoà sau 131 chuyến (@sec:fpr-four). Ai lấy một chiếc túi giấy, dùng một lần rồi cho vào thùng rác, thì có con số lớn hơn. Ai xách một chiếc túi vải bông mười năm thì có con số nhỏ hơn. *Cách dùng* quyết định, và nhìn chiếc túi thì không thấy được điều đó.
 
-*Một câu tốt hơn:* chiếc túi bạn đang có đi trước mọi chiếc túi mà bạn sẽ phải mua. Hãy dùng nó thường xuyên.
+*Một câu tốt hơn:* chiếc túi bạn đang có hơn mọi chiếc túi mà bạn sẽ phải mua. Hãy dùng nó thường xuyên.
 :::
 
-## Bên thắng đã mua {#sec:fpr-bought}
+## Do bên thắng mua {#sec:fpr-bought}
 
 ::: figure fig:fpr-wrong-science {fig=t3-11-error-science-is-for-sale width=1}
 Hai bảng cân đối cho cùng một cái chai và cùng một hộp giấy, làm từ một bảng số. Bảng bên trái dừng ở cửa hàng, bảng bên phải đi tiếp đến đoạn kết thúc. Các con số là những số tự đặt ra của @lab:fpr-recount-the-report.

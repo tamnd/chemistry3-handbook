@@ -1,0 +1,47 @@
+# Q2, chapter 12. Drawing again: each step makes one more list of 74 errors, drawn with replacement from the 74 errors of data/Q2/hydration-kinds
+# (kJ/mol, rounded to four decimals), and takes its mean absolute error. The die is the one of the program 12-doubt, state times 16807 modulo
+# 2147483647, with the start 2014. The still picture is figs/Q2/q2-12-draw-again.py.
+inputs:
+  - key: n
+    label: {en: "Lists drawn", vi: "Số danh sách đã rút"}
+    min: 1
+    max: 1000
+    step: 1
+    start: 40
+readout:
+  - key: last
+    label: {en: "Mean absolute error of the newest list, kJ/mol", vi: "Sai số tuyệt đối trung bình của danh sách mới nhất, kJ/mol"}
+    unit: ""
+    digits: 2
+  - key: low
+    label: {en: "The middle 95 percent begin at", vi: "95 phần trăm ở giữa bắt đầu từ"}
+    unit: "kJ/mol"
+    digits: 1
+  - key: high
+    label: {en: "and end at", vi: "và kết thúc ở"}
+    unit: "kJ/mol"
+    digits: 1
+say:
+  one:
+    en: "One list gives one number and no range."
+    vi: "Một danh sách cho một số và không cho khoảng nào."
+  few:
+    en: "The ends of the range still jump, because only a few lists lie outside it."
+    vi: "Hai đầu của khoảng còn nhảy, vì chỉ có vài danh sách nằm ngoài khoảng."
+  many:
+    en: "The range is steady. It belongs to the mean absolute error, not to the error of one new molecule."
+    vi: "Khoảng đã ổn định. Nó thuộc về sai số tuyệt đối trung bình, không thuộc về sai số của một phân tử mới."
+# The numbers of the checks were computed in Python with the same die.
+checks:
+  - in: {n: 1}
+    out: {last: 2.733171621621621, low: 2.733171621621621, high: 2.733171621621621, say: one}
+  - in: {n: 5}
+    out: {last: 2.7699229729729735, low: 2.6771972972972975, high: 3.0797648648648646, say: few}
+  - in: {n: 40}
+    out: {last: 2.8767837837837833, low: 2.5833445945945943, high: 3.3528554054054043, say: few}
+  - in: {n: 200}
+    out: {last: 3.097862162162163, low: 2.465747297297297, high: 3.385083783783783, say: many}
+  - in: {n: 400}
+    out: {last: 2.4340756756756763, low: 2.444252702702703, high: 3.4755472972972954, say: many}
+  - in: {n: 1000}
+    out: {last: 2.992690540540541, low: 2.502485135135136, high: 3.505517567567566, say: many}
