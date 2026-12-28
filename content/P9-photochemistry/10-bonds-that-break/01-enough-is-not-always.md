@@ -81,7 +81,7 @@ The law is simpler than the molecule. Above 300 nm the measured points bend a li
 
 *Check.* The air around you has about 40 mmol/L of molecules. A sixth of this is no thick gas.
 
-*And with weaker tickets?* In the points for 325 nm the yield has fallen to half at about 0.01 bar already. A molecule with little left over waits long, and one that waits long gets hit.
+*And with weaker tickets?* In the points for 325 nm the yield at about 0.01 bar is already half of the yield at the first measured point. A molecule with little left over waits long, and one that waits long gets hit.
 :::
 
 So a yield for a molecule in a gas needs one more word: *in how much of which gas?* High in the air the gas is thin, and acetone breaks more easily there. That is why people measured all this.
