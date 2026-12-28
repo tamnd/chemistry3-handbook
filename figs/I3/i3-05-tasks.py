@@ -47,8 +47,8 @@ def sheet(c):
 
 
 @figure("i3-05-summary-exits", size=(FULL, 2.9), aspect="auto", kind="drawing",
-        alt="A table with three columns: the exit, what closes it, a witness. Beta hydrogen, as an alkene: no beta hydrogen, benzyl; no empty place, titanium with a neighbour with two hands; no "
-            "common plane, a ring of platinum. Alpha hydrogen, as an alkane: only one large group, or none beside it. Breaking in the middle: a stronger bond.")
+        alt="A table with three columns: the exit, what closes it, a witness. Beta hydrogen, as an alkene: no beta hydrogen, six methyl on tungsten; no empty place, titanium with a neighbour with two hands; no "
+            "common plane, a ring of platinum. Alpha hydrogen, as an alkane: no second alkyl close to the first, Schrock's tantalum. Breaking in the middle: a stronger bond, lead in the heat and relatives of vitamin B12.")
 def summary(c):
     page(c, FULL, 2.9)
     xs = (0.2, 4.6, 8.9)
