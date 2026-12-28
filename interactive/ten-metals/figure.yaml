@@ -15,33 +15,33 @@ inputs:
     start: 0
 readout:
   - key: f
-    label: {en: "log K₁ with fluoride", vi: "log K₁ với florua"}
+    label: {en: "log K₁ with fluoride", vi: "log K₁ với fluoride"}
     unit: ""
     digits: 2
   - key: cl
-    label: {en: "log K₁ with chloride", vi: "log K₁ với clorua"}
+    label: {en: "log K₁ with chloride", vi: "log K₁ với chloride"}
     unit: ""
     digits: 2
   - key: s
-    label: {en: "The step from fluoride to chloride", vi: "Bước từ florua đến clorua"}
+    label: {en: "The step from fluoride to chloride", vi: "Bước từ fluoride sang chloride"}
     unit: ""
     digits: 2
 say:
   falls:
     en: "The line falls steeply. This metal holds fluoride more than ten thousand times better than chloride."
-    vi: "Đường đi xuống rất dốc. Kim loại này giữ florua chặt hơn clorua trên mười nghìn lần."
+    vi: "Đường đi xuống rất dốc. Kim loại này giữ fluoride chặt hơn chloride hơn mười nghìn lần."
   little:
     en: "The line falls a little. With numbers this close to each other, do not build a rule on one metal."
-    vi: "Đường đi xuống một chút. Các số gần nhau như vậy thì đừng dựng một quy tắc từ một kim loại."
+    vi: "Đường đi xuống một chút. Khi các số gần nhau như thế, đừng dựng quy tắc từ một kim loại."
   flat:
     en: "Almost flat. Another table can turn this order round."
     vi: "Gần như nằm ngang. Một bảng số liệu khác có thể đảo ngược thứ tự này."
   bit:
     en: "The line rises, and most of it between fluoride and chloride. After that it is nearly flat."
-    vi: "Đường đi lên, phần lớn là ở đoạn từ florua đến clorua. Sau đó nó gần như nằm ngang."
+    vi: "Đường đi lên, nhiều nhất là từ fluoride sang chloride. Sau đó nó gần như nằm ngang."
   rises:
     en: "The line rises all the way. Iodide, the last one for iron(III), is the first one here."
-    vi: "Đường đi lên suốt. Iotua, đứng cuối đối với sắt(III), lại đứng đầu ở đây."
+    vi: "Đường đi lên suốt. Iodide, đứng cuối ở sắt(III), thì đứng đầu ở đây."
 checks:
   - in: {metal: 1, other: 0}
     out: {f: 5.2, cl: 0.11, s: -5.09, say: falls}

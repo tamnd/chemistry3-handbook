@@ -1,7 +1,7 @@
 ---
 title: Vì sao thêm nữa cũng vô ích
 source: content/B1-biochemistry/08-michaelis-menten-kinetics/01-why-more-stops-helping.md
-source_hash: f03d40b2
+source_hash: 3972ba35
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Một enzyme có một túi cho một cơ chất. Ở trạng thái dừng, lúc
 $$ r = r_\mathrm{max}\,\frac{[\mathrm{S}]}{K_\mathrm{M} + [\mathrm{S}]}. $$ {#eq:mmk-law}
 :::
 
-::: derivation der:mmk-law (Định luật từ đâu ra) {lean="none: cùng các bước như trong @der:cat-saturation"}
+::: derivation der:mmk-law (Định luật từ đâu ra)
 Gọi $f$ là phần số túi đang đầy. *Lấp vào:* với mỗi enzyme trống, cơ chất tìm được túi với tốc độ $k_1[\mathrm{S}]$, và phần đang trống là $1 - f$. *Trống ra:* cơ chất đi ra nguyên vẹn với $k_{-1}$, hoặc nó phản ứng với $k_\mathrm{cat}$.
 
 Một khoảnh khắc sau lúc đầu, hai bên bằng nhau. Đó là trạng thái dừng:
@@ -39,6 +39,10 @@ $$ k_1[\mathrm{S}]\,(1 - f) = (k_{-1} + k_\mathrm{cat})\,f. $$
 Hãy chia cho $k_1$ và cho ba hằng số một cái tên chung, $K_\mathrm{M} = (k_{-1} + k_\mathrm{cat})/k_1$. Khi đó $[\mathrm{S}](1 - f) = K_\mathrm{M}f$, và
 $$ f = \frac{[\mathrm{S}]}{K_\mathrm{M} + [\mathrm{S}]}. $$ {#eq:mmk-full-share}
 Mỗi enzyme đầy làm $k_\mathrm{cat}$ lượt trong một giây. Vậy $r = k_\mathrm{cat}[\mathrm{E}]_0\,f$, và giá trị lớn nhất, khi $f = 1$, là $r_\mathrm{max} = k_\mathrm{cat}[\mathrm{E}]_0$.
+:::
+
+::: lean der:mmk-law
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra phần đại số: lấp vào và trống ra bằng nhau khi và chỉ khi phần số túi đang đầy là $[\mathrm{S}]/(K_\mathrm{M} + [\mathrm{S}])$ với $K_\mathrm{M}$ này. Việc hai bên bằng nhau một khoảnh khắc sau lúc đầu thì đưa vào làm giả thiết. Đó là một giả thiết về enzyme.
 :::
 
 Hãy đọc định luật như một câu: *tốc độ bằng tốc độ cao nhất nhân với phần số túi đang đầy.* Mọi chuyện còn lại chỉ là khi nào nó đúng. Ba điều kiện đứng ngay trong định lí, và @sec:when-the-law-fails lần lượt phá từng cái.

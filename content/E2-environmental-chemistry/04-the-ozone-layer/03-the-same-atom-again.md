@@ -30,7 +30,7 @@ The word [[radical>]] fits all these helpers. NO, OH, Cl and Br have an electron
 
 How do you find out what a round does as a whole? You write the steps below each other and add them up. What stands on both sides is crossed out (@fig:ozn-cross-out).
 
-::: derivation der:ozn-catalyst-comes-back (The helper drops out of the sum) {lean="none: the sum of two equations; a Lean box may follow"}
+::: derivation der:ozn-catalyst-comes-back (The helper drops out of the sum)
 1. Write a helper as X. The first step is $\ce{X + O3 -> XO + O2}$, and the second is $\ce{XO + O -> X + O2}$.
 2. Put all the left sides together, and all the right sides:
 $$ \ce{X + O3 + XO + O -> XO + O2 + X + O2}. $$
@@ -38,6 +38,10 @@ $$ \ce{X + O3 + XO + O -> XO + O2 + X + O2}. $$
 4. What is left is
 $$ \ce{O3 + O -> 2 O2}. $$ {#eq:ozn-sum}
 This is Chapman's end, @eq:ozn-end. And no X is in it, whatever X was.
+:::
+
+::: lean der:ozn-catalyst-comes-back
+**A computer checked this.** Lean crossed out for itself. Whatever X and XO are, the two steps have the sum of @eq:ozn-sum. For a round of any length the helper drops out of the sum exactly when the last step gives back its first form. This is bookkeeping. It does not say how fast a step is, or that it happens at all.
 :::
 
 ::: figure fig:ozn-cross-out {fig=e2-04-cross-out width=1}

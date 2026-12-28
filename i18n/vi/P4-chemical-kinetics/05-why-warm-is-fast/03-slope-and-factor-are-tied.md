@@ -1,7 +1,7 @@
 ---
 title: Độ dốc và thừa số buộc vào nhau
 source: content/P4-chemical-kinetics/05-why-warm-is-fast/03-slope-and-factor-are-tied.md
-source_hash: a06cd61b
+source_hash: e4a483f9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Các công thức là của F3 (@eq:fit-slope, @der:fit-slope-error, @eq:fit-con
 - Thừa số: $\ln(A\,\mathrm{s}) = 31{,}5 \pm 0{,}4$. Vậy $A$ là $\qty{4.8e13}{s^{-1}}$, nhưng thay 4,8 bằng số nào từ 3,3 đến 7,2 cũng tốt như thế.
 - Mối buộc: sai số của hai số đi cùng nhau. Con số đo điều này, hệ số tương quan, là $-0{,}999$ giữa độ dốc của đường thẳng và độ cao của nó ở mép. Nếu rào năng lượng thật cao hơn một kilôjun thì $\ln A$ thật cao hơn 0,38, gần như chắc chắn.
 
-Mỗi dấu ± ở đây là một độ không đảm bảo đo chuẩn lấy từ năm điểm. Với ba khoảng cách tự do, một khoảng bắt được giá trị thật 95 lần trong một trăm thì rộng gấp 3,2 lần (F3, @sec:fit-n-minus-two).
+Mỗi dấu ± ở đây là một độ không đảm bảo đo chuẩn lấy từ năm điểm. Với ba khoảng cách tự do, một khoảng bắt được giá trị thật 95 lần trong một trăm thì rộng gấp 3,2 lần (@sec:fit-n-minus-two).
 :::
 
 ::: figure fig:war-tied {fig=p4-05-tied-slope-and-factor width=0.85}

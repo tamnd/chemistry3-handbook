@@ -58,6 +58,6 @@ Lá cỏ $\mathrm{d}_{xy}$ nằm giữa các trục. Một phối tử trên tr�
 
 - nhiều, vì phối tử ở gần
 - ít, vì phối tử chỉ chạm vào mép lá
-- bằng không
+- bằng 0
 
 Hãy viết lựa chọn của bạn ra, kèm một câu nêu lí do. @sec:mlo-nobody có câu trả lời.

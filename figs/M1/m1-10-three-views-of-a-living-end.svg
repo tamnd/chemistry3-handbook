@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="185.12pt" viewBox="0 0 386.72 185.12">
 <!-- figure m1-10-three-views-of-a-living-end from figs/M1/m1-10-three-views-of-a-living-end.py, function three_views; fig:ctl-three-views -->
-<metadata id="m3-figure">{"name": "m1-10-three-views-of-a-living-end", "source": "figs/M1/m1-10-three-views-of-a-living-end.py", "function": "three_views", "labels": ["fig:ctl-three-views"], "sha256": "28ac0ca63becf250185fe6b57609b377b178d899f58fbb5490c5db3ce52c433b", "kind": "three-views", "alt": "Left: a closed vessel with a red liquid. Middle: six chains of blue beads, each with a bright red end. Right: the last unit of polystyrene, a carbon atom beside a benzene ring with a lone pair and a minus charge."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-three-views-of-a-living-end", "source": "figs/M1/m1-10-three-views-of-a-living-end.py", "function": "three_views", "labels": ["fig:ctl-three-views"], "sha256": "3ffff88e889c514de53f16ecd84b19ab45d01e1c00c647e03b6466b60319fb55", "kind": "three-views", "alt": "Left: a closed vessel with a red liquid. Middle: six chains of blue beads, each with a bright red end. Right: the last unit of polystyrene, a carbon atom beside a benzene ring with a lone pair and a minus charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

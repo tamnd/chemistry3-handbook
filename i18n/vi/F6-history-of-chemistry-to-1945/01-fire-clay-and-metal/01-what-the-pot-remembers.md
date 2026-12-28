@@ -1,7 +1,7 @@
 ---
 title: Cái nồi còn nhớ gì
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/01-what-the-pot-remembers.md
-source_hash: 6d5c72ec
+source_hash: c86d31fe
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

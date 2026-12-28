@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="183.67pt" viewBox="0 0 376.2 183.67">
 <!-- figure m1-03-viscosity-lies-between from figs/M1/m1-03-viscosity-lies-between.py, function viscosity; fig:avg-viscosity -->
-<metadata id="m3-figure">{"name": "m1-03-viscosity-lies-between", "source": "figs/M1/m1-03-viscosity-lies-between.py", "function": "viscosity", "labels": ["fig:avg-viscosity"], "sha256": "5ef5815aa0d4cc0174538648b14a56d45c0939fdfe8338ec144abb8106486cef", "kind": "graph", "alt": "A graph of the average against the exponent a from 0.4 to 1.0. Two level lines mark the number average at 16,800 and the mass average at 50,000 grams per mole. The curve between them rises from 35,900 to the mass average, which it reaches at an exponent of 1. The range from 0.5 to 0.8 is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-viscosity-lies-between", "source": "figs/M1/m1-03-viscosity-lies-between.py", "function": "viscosity", "labels": ["fig:avg-viscosity"], "sha256": "5f33247092e35e48b3c163af5744317b051ab69230a03e0ea683a236c6a645bc", "kind": "graph", "alt": "A graph of the average against the exponent a from 0.4 to 1.0. Two level lines mark the number average at 16,800 and the mass average at 50,000 grams per mole. The curve between them rises from 35,900 to the mass average, which it reaches at an exponent of 1. The range from 0.5 to 0.8 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

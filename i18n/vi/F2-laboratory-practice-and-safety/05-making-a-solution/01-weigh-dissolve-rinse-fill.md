@@ -1,7 +1,7 @@
 ---
 title: Cân, hoà tan, tráng, thêm nước
 source: content/F2-laboratory-practice-and-safety/05-making-a-solution/01-weigh-dissolve-rinse-fill.md
-source_hash: 7f269b1f
+source_hash: eb429feb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ m = n\,M = \qty{0.0375}{mol} \times \qty{58.44}{g/mol} = \qty{2.19}{g}. $$
 
 ## Một phần tư của một phần trăm {#sec:mak-fill-not-add}
 
-Từ Tập P2, @sec:sol-do-not-add-a-litre, bạn đã biết vì sao chưa xong. Nồng độ là lượng chất chia cho thể tích của *dung dịch*, và muối cần chỗ trong đó. Với 342 g đường thì sai số là 17 phần trăm.
+Từ @sec:sol-do-not-add-a-litre, bạn đã biết vì sao chưa xong. Nồng độ là lượng chất chia cho thể tích của *dung dịch*, và muối cần chỗ trong đó. Với 342 g đường thì sai số là 17 phần trăm.
 
 Ở đây sai bao nhiêu? Ở 20 °C, 2,19 g muối làm cho 250 mL nước tăng thêm 0,6 mL, tính từ những thể tích nước muối mà người ta đã đo [@rogers1982, Table A-4]. Đó là một phần tư của một phần trăm. Trong cái ca, bạn sẽ không bao giờ thấy được. Trong một chiếc bình có cổ thon thì thấy. @fig:mak-fill-to-not-add vẽ hai chiếc bình: trong bình bên trái, chất lỏng đứng cao hơn vạch 3,5 mm.
 

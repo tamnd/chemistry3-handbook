@@ -1,7 +1,7 @@
 ---
 title: Vì sao ấm thì nhanh?
 source: content/P4-chemical-kinetics/05-why-warm-is-fast/index.md
-source_hash: ba5b8021
+source_hash: ebef430f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Sau chương này bạn có thể:
 2. Một đường thẳng đi qua năm điểm có độ phân tán. Đường ấy chắc chắn nhất ở đâu: ở đầu bên trái, ở giữa, hay ở đầu bên phải?
 3. Trong một chất khí ở 25 °C, vào khoảng phần nào của các lần gặp có ít nhất 50 kJ/mol: một phần trăm, một phần triệu, hay một phần tỉ?
 
-Đây là câu trả lời. Ở câu 1, nó gần với 60 hơn. Với @eq:fas-arrhenius-two-point bạn được 53 kJ/mol. Ở câu 2, đó là ở giữa (F3, Chương 9, @der:fit-constant-error). Ở câu 3, đó là một phần tỉ, hay đúng hơn là gần hai phần tỉ, vì $\mathrm{e}^{-50\,000/(8{,}314 \times 298)}$ bằng $1{,}7 \times 10^{-9}$ (@der:fas-fraction-above). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:the-line-of-arrhenius. Chương này bắt đầu từ chỗ mục ấy dừng lại.
+Đây là câu trả lời. Ở câu 1, nó gần với 60 hơn. Với @eq:fas-arrhenius-two-point bạn được 53 kJ/mol. Ở câu 2, đó là ở giữa (@der:fit-constant-error). Ở câu 3, đó là một phần tỉ, hay đúng hơn là gần hai phần tỉ, vì $\mathrm{e}^{-50\,000/(8{,}314 \times 298)}$ bằng $1{,}7 \times 10^{-9}$ (@der:fas-fraction-above). Nếu câu 1 khó với bạn, trước hết hãy đọc @sec:the-line-of-arrhenius. Chương này bắt đầu từ chỗ mục ấy dừng lại.
 
 ## Dự đoán
 

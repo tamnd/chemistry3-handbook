@@ -6,7 +6,7 @@ A constant is one number, and two different things are hidden in it. It is time 
 
 ## Two shares of one number {#sec:hsb-two-shares}
 
-Measure the heat of the step $\ce{M + X -> MX}$ in water, with a good thermometer. For aluminium(III) with fluoride you find that the water gets *colder*. The step takes in 4.6 kJ/mol. All the same its constant is ten million.
+Chemists have measured the heat of the step $\ce{M + X -> MX}$ in water. With aluminium(III) and fluoride the water gets *colder*. The step takes in 4.6 kJ/mol. All the same its constant is ten million.
 
 ::: derivation der:hsb-from-heat-and-entropy (From a constant and a heat to an entropy) {lean="none: one definition of the Gibbs energy, solved for the entropy"}
 We know $\log K_1$ and the heat $\Delta H^\circ$ of the step at $T = 298.15$ K, both for the same ionic strength.

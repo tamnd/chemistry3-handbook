@@ -295,7 +295,7 @@ def wrong(c):
         drop(c, x + u, v, t, 0.12)
     words(c, x + 3.9, 1.1, "ADP, phosphate, their water")
     c.arrow((x + 2.6, 4.5), (x + 2.6, 3.05), color=GIBBS, width=2.4)
-    for k, (w, ink) in enumerate((("break: P–O and O–H", HEAT), ("make: P–O and O–H", RIGHT), ("then charges, sharing,", INK), ("water, H⁺", INK))):
+    for k, (w, ink) in enumerate((("break: P\u2013O and O\u2013H", HEAT), ("make: P\u2013O and O\u2013H", RIGHT), ("then charges, sharing,", INK), ("water, H⁺", INK))):
         words(c, x + 3.35, 5.75 - 0.5 * k, w, ink, pos="right")
 
 

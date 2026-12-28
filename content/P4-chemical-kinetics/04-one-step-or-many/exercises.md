@@ -74,7 +74,7 @@ A reaction $\ce{A <=> B}$ starts with 1.00 mmol/L of A and no B. At the start B 
 :::
 
 ::: exercise exr:ste-three-lists {level=3 kind=derivation}
-For $\ce{2NO + O2 -> 2NO2}$ the law is $r = k\,[\ce{NO}]^2[\ce{O2}]$ (P2, @sec:fas-two-mechanisms). Here are three lists.
+For $\ce{2NO + O2 -> 2NO2}$ the law is $r = k\,[\ce{NO}]^2[\ce{O2}]$ (@sec:fas-two-mechanisms). Here are three lists.
 
 - *(1)* One step: $\ce{2NO + O2 -> 2NO2}$.
 - *(2)* $\ce{2NO <=> N2O2}$, then $\ce{N2O2 + O2 -> 2NO2}$.

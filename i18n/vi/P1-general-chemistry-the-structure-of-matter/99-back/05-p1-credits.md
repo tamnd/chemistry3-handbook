@@ -58,7 +58,7 @@ Tập kế tiếp là P2, *Phản ứng và năng lượng*. Nó bắt đầu t�
 Bạn cũng có thể từ đây đi theo một câu hỏi. Không phải tập nào kể sau đây cũng đã được viết: kế hoạch của bộ sách nằm ở github.com/tamnd/chemistry3-handbook, và ở đó có ghi tập nào đã xong.
 
 - *Rốt cuộc cái sóng ấy là gì?* Tập Q1, Hoá học lượng tử, tính ra những gì mà Chương 6 và Chương 12 chỉ vẽ. Hãy đọc kèm tập F1 để có phần toán.
-- *Làm sao người ta biết hình dạng của một phân tử?* Tập A2, Xác định cấu tạo bằng phổ, đọc phân tử bằng ánh sáng và bằng nam châm, như Chương 5 và Chương 7 đã bắt đầu làm.
+- *Làm sao người ta biết hình dạng của một phân tử?* Tập A2, Xác định cấu trúc bằng phổ, đọc phân tử bằng ánh sáng và bằng nam châm, như Chương 5 và Chương 7 đã bắt đầu làm.
 - *Các nguyên tố khác làm gì?* Tập I1, Hoá học các nguyên tố nhóm chính, đi qua cái bảng mà Chương 7 đã dựng nên.
 - *Vẽ và gọi tên một phân tử lớn thế nào?* Tập F4 đi tiếp từ các hình vẽ của Chương 10.
 - *Vì sao chất rắn này cứng mà chất rắn kia mềm?* Tập M2, Hoá học chất rắn, đi tiếp từ cái búa của Chương 9.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="159.92pt" viewBox="0 0 386.72 159.92">
 <!-- figure m1-08-three-views-acrylic from figs/M1/m1-08-three-views-acrylic.py, function f; fig:cei-three-views -->
-<metadata id="m3-figure">{"name": "m1-08-three-views-acrylic", "source": "figs/M1/m1-08-three-views-acrylic.py", "function": "f", "labels": ["fig:cei-three-views"], "sha256": "5f1d446747e093a5b468faeeee1450789dffc3da6e991a3fb2efe713da371c08", "kind": "three-views", "alt": "Three panels. Left: a clear block in front of a striped wall. Middle: three bent chains of balls. Right: the repeat unit of acrylic glass between brackets, with a methyl group and an ester group on one carbon atom."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-three-views-acrylic", "source": "figs/M1/m1-08-three-views-acrylic.py", "function": "f", "labels": ["fig:cei-three-views"], "sha256": "802bc3ecde28669ff77c6d5f02ebafedb6a12f5c7daf815a20e7224f91dcb14d", "kind": "three-views", "alt": "Three panels. Left: a clear block in front of a striped wall. Middle: three bent chains of balls. Right: the repeat unit of acrylic glass between brackets, with a methyl group and an ester group on one carbon atom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

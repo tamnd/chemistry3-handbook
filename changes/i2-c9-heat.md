@@ -1,0 +1,1 @@
+- Safety: I2 Chapter 9 tells the measurement of the heat of aluminium with fluoride as work of chemists, and no longer as an order, in English and in Vietnamese.

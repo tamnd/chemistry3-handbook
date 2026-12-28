@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure m1-10-why-below-the-line from figs/M1/m1-10-why-below-the-line.py, function below; fig:ctl-why-below -->
-<metadata id="m3-figure">{"name": "m1-10-why-below-the-line", "source": "figs/M1/m1-10-why-below-the-line.py", "function": "below", "labels": ["fig:ctl-why-below"], "sha256": "cc0cf83cd4a3f77c1fcbca424ffc4fd90620909eb6adde6739488b52ae5370ae", "kind": "graph", "alt": "Measured over expected mass against the monomers for each agent, from 0 to 150. A line for a wrong column stays at 0.9. A line for all chains from the starter falls from 1 to 0.62. The four measured points fall from 1.06 at 25 to 0.83 at 150 and lie between the two at the right."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-why-below-the-line", "source": "figs/M1/m1-10-why-below-the-line.py", "function": "below", "labels": ["fig:ctl-why-below"], "sha256": "cffb86caa351ecba7783090ced9dbb151993520b4b75376ffd05cf3d2a39ba35", "kind": "graph", "alt": "Measured over expected mass against the monomers for each agent, from 0 to 150. A line for a wrong column stays at 0.9. A line for all chains from the starter falls from 1 to 0.62. The four measured points fall from 1.06 at 25 to 0.83 at 150 and lie between the two at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

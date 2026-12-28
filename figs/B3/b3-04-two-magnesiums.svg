@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.69pt" height="183.67pt" viewBox="0 0 361.69 183.67">
 <!-- figure b3-04-two-magnesiums from figs/B3/b3-04-two-magnesiums.py, function two_magnesiums; fig:rpl-two-magnesiums -->
-<metadata id="m3-figure">{"name": "b3-04-two-magnesiums", "source": "figs/B3/b3-04-two-magnesiums.py", "function": "two_magnesiums", "labels": ["fig:rpl-two-magnesiums"], "sha256": "14436d71943fd1d909b87b3409d778d8954872314b532f64040fb159620fe8d5", "kind": "mechanism", "alt": "In one line stand the oxygen at the end of the strand, the first phosphorus of the new letter and the oxygen that leaves with the two other phosphates. A curved arrow goes from a free pair of the first oxygen to phosphorus, another one from the bond that breaks to the oxygen that leaves. Two magnesium ions stand above, and below a base takes a hydrogen ion."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-two-magnesiums", "source": "figs/B3/b3-04-two-magnesiums.py", "function": "two_magnesiums", "labels": ["fig:rpl-two-magnesiums"], "sha256": "60ad97b9e8b7bc6b8f902eb5a1d330026ff63ef94ef0ff47f552259fbfa627f9", "kind": "mechanism", "alt": "In one line stand the oxygen at the end of the strand, the first phosphorus of the new letter and the oxygen that leaves with the two other phosphates. A curved arrow goes from a free pair of the first oxygen to phosphorus, another one from the bond that breaks to the oxygen that leaves. Two magnesium ions stand above, and below a base takes a hydrogen ion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

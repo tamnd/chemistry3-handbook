@@ -1,7 +1,7 @@
 ---
 title: Trung bình của mọi phép
 source: content/F7-symmetry-and-group-theory-in-chemistry/06-the-character-table/02-the-mean-of-all-moves.md
-source_hash: 3f5d23bd
+source_hash: 07e8635c
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hình mẫu (1; 1; 1) vẫn như cũ. Hình mẫu (3; 0; 0) trở thành (1; 1; 
 
 Bạn đã thấy ba trường hợp. Đây là lí do, và nó hoàn toàn không dùng đến ammonia.
 
-::: derivation der:chr-mean-is-fixed (Cái còn lại của trung bình thì không phép nào làm thay đổi) {lean="none: bốn dòng với bảng các phép; phần chứng minh nằm ngay trên trang"}
+::: derivation der:chr-mean-is-fixed (Cái còn lại của trung bình thì không phép nào làm thay đổi)
 Gọi $\mathbf{m}$ là trung bình ở @eq:chr-mean. Hãy làm thêm một phép $Q$ lên nó.
 
 1. $Q$ tác động lên từng ảnh trong tổng: $\displaystyle \mathsf{D}(Q)\,\mathbf{m} = \frac{1}{h}\sum_R \mathsf{D}(Q)\,\mathsf{D}(R)\,\mathbf{v}$.
@@ -55,11 +55,15 @@ Gọi $\mathbf{m}$ là trung bình ở @eq:chr-mean. Hãy làm thêm một phép
 Điều này đúng với mọi $Q$, với mọi $\mathbf{v}$ và với mọi nhóm hữu hạn.
 :::
 
+::: lean der:chr-mean-is-fixed
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra bốn dòng này cho mỗi nhóm hữu hạn và cho mỗi bộ ma trận nhân với nhau như các phép. Nó cũng kiểm tra @prop:chr-mean-is-zero: nếu ngoài số không ra, chẳng có gì được mọi phép để yên, thì trung bình bằng không, dù bạn bắt đầu từ đâu.
+:::
+
 ::: figure fig:chr-order-only {fig=f7-06-order-of-the-sum-only width=1}
 Sáu người nắm tay nhau thành vòng tròn và đổi chỗ. Mỗi phép đưa từng người đến một chỗ mới. Những ai đứng trong vòng thì không thay đổi.
 :::
 
-::: proposition prop:chr-mean-is-zero (Trung bình xoá sạch những gì không đứng yên) {lean="none: hệ quả của bốn dòng ở trên; phần chứng minh nằm ngay trên trang"}
+::: proposition prop:chr-mean-is-zero (Trung bình xoá sạch những gì không đứng yên)
 Trung bình trên mọi phép là một thứ không bị phép nào làm thay đổi. Nếu trong một bộ ma trận, ngoài số không ra, chẳng có gì được mọi phép để yên, thì trung bình bằng không, dù bạn bắt đầu từ đâu.
 :::
 

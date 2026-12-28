@@ -71,7 +71,7 @@ How large is the climb, and how much oxaloacetate stands in balance with malate?
 The two electrons go from −0.17 V up to −0.32 V. With $F$ = 96.485 kJ/(mol V):
 $$ \Delta G^{\circ\prime} = -2 \times 96.485 \times (-0.32 - (-0.17)) = +28.9\ \mathrm{kJ/mol}. $$
 At 25 °C the constant of this balance is $e^{-28.95/2.479} = 8.5 \times 10^{-6}$. Suppose that a mitochondrion holds 1 mmol/L malate and eight NAD⁺ for each NADH. Then
-$$ [\text{oxaloacetate}] = 8.5 \times 10^{-6} \times 8 \times 1\ \mathrm{mmol/L} = 6.8 \times 10^{-5}\ \mathrm{mmol/L} = 0.07\ \mathrm{\mu mol/L}. $$
+$$ [\text{oxaloacetate}] = 8.5 \times 10^{-6} \times 8 \times 1\ \mathrm{mmol/L} = 6.8 \times 10^{-5}\ \mathrm{mmol/L} = 0.07\ \text{µmol/L}. $$
 
 *What this means:* for each oxaloacetate there are about 15,000 molecules of malate. (The table belongs to 25 °C, and a mitochondrion of ours is at 37 °C. That moves the numbers a little. The pH moves them more: the table belongs to pH 7, and step 8 gives off an H⁺. At pH 8 there would be ten times as much oxaloacetate, still less than 1 µmol/L.) If step 1 waited for more, the circle would stand still.
 :::

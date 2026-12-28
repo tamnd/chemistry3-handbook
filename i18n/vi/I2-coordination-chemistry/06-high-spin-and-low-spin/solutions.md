@@ -85,7 +85,7 @@ Hình A đúng. Hình C là của $\ce{[Fe(CN)6]^3-}$.
 1. A: năm electron độc thân có spin giống nhau. Momen chỉ do spin là 5,92, và đo được 5,89.
 2. C. Hình này có hai cặp và một electron độc thân, như khi có sáu cyanide.
 3. Ở B, mỗi electron có riêng một chỗ, nhưng hai mũi tên chỉ xuống. Có năm electron độc thân, nhưng nam châm của bốn electron triệt tiêu nhau từng đôi, nên cả nhóm như chỉ có *một* electron độc thân. Có những trạng thái như thế, nhưng năng lượng của chúng cao hơn, vì có ít electron cùng spin hơn.
-4. Phần do orbital. Các ô có mũi tên chỉ đếm spin, ngoài ra không đếm gì. Ở ion này phần ấy gần bằng không, ở ion khác thì không phải vậy. (Các hình cũng không cho biết khe lớn bao nhiêu.)
+4. Phần do orbital. Các ô có mũi tên chỉ đếm spin, ngoài ra không đếm gì. Ở ion này phần ấy gần bằng 0, ở ion khác thì không phải vậy. (Các hình cũng không cho biết khe lớn bao nhiêu.)
 :::
 
 ::: answer exr:spn-passport
@@ -94,7 +94,7 @@ Sáu, hình bát diện; +2; 6; 10 400 và 124 kJ/mol; 962 nm, trong vùng hồn
 
 ::: solution exr:spn-passport
 1. $10{,}4 \times 11{,}96 = 124$ kJ/mol. $10^7/10400 = 962$ nm. Đó là ánh sáng hồng ngoại, nên ion có màu nhạt. Với sáu electron d và spin cao, dải thứ nhất chính là khe (@law:hue-which-band).
-2. Khe (392 kJ/mol), dải hấp thụ và số electron độc thân, bây giờ bằng không. Hình dạng, số oxi hoá và số electron d giữ nguyên.
+2. Khe (392 kJ/mol), dải hấp thụ và số electron độc thân, bây giờ bằng 0. Hình dạng, số oxi hoá và số electron d giữ nguyên.
 3. Với cả hai. Sáu electron d lúc nào cũng được chọn. Một câu trả lời đã biết nhờ cái cân thì cũng không thay đổi điều đó.
 :::
 
@@ -210,7 +210,7 @@ $T = \Delta H/\Delta S$. Với lưu huỳnh: 0,04; 0,80 và 0,97. Với selenium
 
 ::: solution exr:spn-equal-shares
 1. Từ $-RT\ln K = \Delta H - T\Delta S$ suy ra $K = \exp(-\Delta H/RT + \Delta S/R)$. Từ $K = x/(1-x)$ suy ra $x = K/(1+K) = 1/(1 + 1/K)$. Thay $1/K$ vào.
-2. Khi $K = 1$, tức là khi số mũ bằng không: $T = \Delta H/\Delta S$.
+2. Khi $K = 1$, tức là khi số mũ bằng 0: $T = \Delta H/\Delta S$.
 3. Với chất thứ nhất ở 300 K: $22200/(8{,}314 \times 300) = 8{,}90$, và $85{,}3/8{,}314 = 10{,}26$. Số mũ là −1,36, $e^{-1{,}36} = 0{,}257$ và $x = 0{,}80$. Cũng tính như thế thì được 0,04 ở 200 K và 0,97 ở 400 K. Hợp chất chị em cho 0,01; 0,35 và 0,80.
 4. Entropy của nó nhỏ hơn. Lợi ít hơn thì phải ấm hơn, $T\Delta S$ mới đuổi kịp nhiệt: $20100/61{,}7 = 326$ K. Và ở nhiệt độ mà hai bên bằng nhau, độ dốc là $\Delta H/(4RT^2)$. Nhiệt nhỏ hơn một chút mà nhiệt độ lại cao hơn, nên độ dốc nhỏ hơn.
 5. Không. Từ $x = 0{,}1$ đến $x = 0{,}9$, logarit của $K$ tăng thêm $2\ln 9 = 4{,}4$. Muốn vậy trong vòng 2 K ở 176 K thì nhiệt phải vào khoảng 570 kJ/mol, mà nhiệt đo được thì gần 10. Công thức coi mỗi ion như thể nó không có láng giềng. Trong tinh thể, một ion to ra làm cho các láng giềng dễ to ra hơn, và chúng cùng đi với nhau.

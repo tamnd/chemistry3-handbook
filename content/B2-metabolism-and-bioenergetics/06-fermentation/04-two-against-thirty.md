@@ -21,7 +21,7 @@ A cell needs 60 mmol of ATP. *How much glucose does it need if it burns the suga
 
 *Solution.* With oxygen $60/30 = 2$ mmol of glucose. Without it $60/2 = 30$ mmol. The cell needs 15 times as much sugar for the same work.
 
-*Check.* 28 of the 30 ATP come from the way after pyruvate. A cell that stops there gets 1/15 of the pay, so it needs 15 times as much.
+*Check.* 28 of the 30 ATP need oxygen: those that come after pyruvate, and those of the two trays of step 6. A cell without oxygen gets 1/15 of the pay, so it needs 15 times as much.
 :::
 
 The number 30 is for an animal cell under good conditions, and Chapter 11 counts it. Yeast gets fewer. A study on yeasts speaks of about ten times as much ATP from a glucose with oxygen [@malina2021]. So 15 is no constant of nature, but "about ten to fifteen times" is a safe sentence.

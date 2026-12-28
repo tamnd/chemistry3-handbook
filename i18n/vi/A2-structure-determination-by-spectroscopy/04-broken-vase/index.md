@@ -1,7 +1,7 @@
 ---
 title: Vụ án chiếc lọ vỡ
 source: content/A2-structure-determination-by-spectroscopy/04-broken-vase/index.md
-source_hash: 952aef87
+source_hash: 296e0026
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -48,7 +48,7 @@ Bạn cần bốn điều.
 
 *Các đồng vị* (Chương 3). Một nguyên tử bromine cho hai pic cao gần bằng nhau, cách nhau hai đơn vị. Một nguyên tử chlorine cho hai pic theo tỉ số 3 với 1.
 
-*Một điện tích dương tốn bao nhiêu* (O1 Chương 7, @ex:hil-cation-cost). Nguyên tử carbon có ba láng giềng carbon mang điện tích dương ít tốn hơn nguyên tử có hai láng giềng, và $\ce{CH3+}$ trơ trọi là đắt nhất trong số đó. Điện tích cũng ít tốn trên nguyên tử carbon ở cạnh vòng benzene.
+*Một điện tích dương tốn bao nhiêu* (@ex:hil-cation-cost). Nguyên tử carbon có ba láng giềng carbon mang điện tích dương ít tốn hơn nguyên tử có hai láng giềng, và $\ce{CH3+}$ trơ trọi là đắt nhất trong số đó. Điện tích cũng ít tốn trên nguyên tử carbon ở cạnh vòng benzene.
 
 *Mũi tên nửa đầu* (O1 Chương 12 và @sec:arr-hook). Mũi tên chỉ có nửa đầu nhọn thì chuyển một electron. Khi một liên kết đứt đều, mỗi bên lấy một trong hai electron của nó (@def:rad-homolysis).
 

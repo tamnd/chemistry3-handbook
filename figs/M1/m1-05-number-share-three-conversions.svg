@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-05-number-share-three-conversions from figs/M1/m1-05-number-share-three-conversions.py, function three; fig:flr-number-share-three-conversions -->
-<metadata id="m3-figure">{"name": "m1-05-number-share-three-conversions", "source": "figs/M1/m1-05-number-share-three-conversions.py", "function": "three", "labels": ["fig:flr-number-share-three-conversions"], "sha256": "242c8b99110d2eb9a006308581fb723da76edfaefd219048001469748dd875f5", "kind": "graph", "alt": "The share of the chains in percent against the length from 0 to 150 units, for three conversions. Each curve is highest at one unit and falls from there: from 10 percent for 90 percent conversion, from 2 percent for 98 and from 0.5 percent for 99.5 percent. The curve for 99.5 is nearly flat."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-number-share-three-conversions", "source": "figs/M1/m1-05-number-share-three-conversions.py", "function": "three", "labels": ["fig:flr-number-share-three-conversions"], "sha256": "33bf88f9231e423601477823b3696efb735bba1f01b37cc560799988a637112d", "kind": "graph", "alt": "The share of the chains in percent against the length from 0 to 150 units, for three conversions. Each curve is highest at one unit and falls from there: from 10 percent for 90 percent conversion, from 2 percent for 98 and from 0.5 percent for 99.5 percent. The curve for 99.5 is nearly flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

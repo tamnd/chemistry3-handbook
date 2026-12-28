@@ -1,0 +1,1 @@
+- Fixed: in B3 Chapter 1 the names of maize and wheat stood at each other's points in the graph of equal pairs, and the table of 1944 said more of the extract for DNA than the text does.

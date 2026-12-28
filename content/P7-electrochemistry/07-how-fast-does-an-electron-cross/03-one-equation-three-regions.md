@@ -31,9 +31,13 @@ One curve and its three regions, on an axis with powers of ten. On the left the 
 
 Close to rest the two exponents are small numbers, and for a small $x$ the curve $\mathrm{e}^x$ is almost the line $1 + x$.
 
-::: derivation der:btv-small (The straight part) {lean="none: a series that is cut after its first term"}
+::: derivation der:btv-small (The straight part)
 $$ j \approx j_0\left[1 + \frac{(1-\alpha)F\eta}{RT} - 1 + \frac{\alpha F\eta}{RT}\right] = \frac{j_0F}{RT}\,\eta. $$ {#eq:btv-small}
 The two ones cancel, and so does $\alpha$.
+:::
+
+::: lean der:btv-small
+**A computer checked this.** Lean checked that the curve of Butler and Volmer has the slope $j_0F/RT$ at $\eta = 0$, for each $\alpha$. So the straight line touches the curve at rest. How far from rest the line is good enough is not in this proof. The table shows it.
 :::
 
 Here is the resistance that you were looking for on the first page. The current goes with the voltage, as in a wire. But it is only there while $\eta$ is small.

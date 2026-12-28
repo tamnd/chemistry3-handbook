@@ -111,7 +111,7 @@ Sắt(III) với sáu phân tử nước và với sáu cyanide. Bốn electron 
 Momen đo được trừ đi momen chỉ do spin, của sáu ion ở gần nhiệt độ phòng, tính ra từ bảng năm 1929 [@ict1929].
 :::
 
-Trong @fig:spn-orbit, chromium(III) và manganese(II) nằm sát số không. Nickel(II) và đồng(II) cao hơn một chút. Sắt(II) và nhất là cobalt(II) thì cao hơn hẳn.
+Trong @fig:spn-orbit, chromium(III) và manganese(II) nằm sát số 0. Nickel(II) và đồng(II) cao hơn một chút. Sắt(II) và nhất là cobalt(II) thì cao hơn hẳn.
 
 Electron là một nam châm nhỏ nhờ spin của nó. Nếu nó còn đi vòng quanh hạt nhân được thì nó là một vòng dòng điện nhỏ, và đó cũng là một nam châm. Trong ion tự do, *phần do orbital* này lớn. Ở giữa sáu phối tử, phần lớn nó biến mất, vì các đám mây bị giữ ở những hướng nhất định. Nhưng với vài cách xếp, một phần của nó còn lại. Phần ấy lớn khi kệ dưới không được xếp đều, như ở sắt(II), ở cobalt(II) spin cao và ở sắt(III) spin thấp. Vì sao đúng những ion này, và lớn bao nhiêu, thì Tập I6 sẽ nói. Ở đây bạn chỉ cần nhớ: *số đo hơi cao quá không có nghĩa là có thêm một electron*.
 

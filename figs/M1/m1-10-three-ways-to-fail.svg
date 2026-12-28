@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="244.87pt" viewBox="0 0 378.1 244.87">
 <!-- figure m1-10-three-ways-to-fail from figs/M1/m1-10-three-ways-to-fail.py, function three_ways; fig:ctl-three-ways -->
-<metadata id="m3-figure">{"name": "m1-10-three-ways-to-fail", "source": "figs/M1/m1-10-three-ways-to-fail.py", "function": "three_ways", "labels": ["fig:ctl-three-ways"], "sha256": "ec367384671edb666e3ad89f8070e33fc08fbaa066a99644bd829c9b391d1555", "kind": "graph", "alt": "Three columns with two graphs each. Death: the logarithm bends down below the grey line, the length stays on it. Transfer: the logarithm stays on the line, the length bends down. Slow start: the logarithm begins flat and then runs beside the line, the length lies above the line at first and comes back to it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-three-ways-to-fail", "source": "figs/M1/m1-10-three-ways-to-fail.py", "function": "three_ways", "labels": ["fig:ctl-three-ways"], "sha256": "6c75b672fdf4488436886df5dc02aab23f62a7ae1bbfa4c8d3cc10b23ec73cfe", "kind": "graph", "alt": "Three columns with two graphs each. Death: the logarithm bends down below the grey line, the length stays on it. Transfer: the logarithm stays on the line, the length bends down. Slow start: the logarithm begins flat and then runs beside the line, the length lies above the line at first and comes back to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

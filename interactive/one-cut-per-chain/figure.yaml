@@ -1,0 +1,49 @@
+# M1, chapter 14. Cuts at random places: the number average falls to 1/(1 + q), and the mass average depends on the crowd at the start. The three starts are
+# equal chains (Đ = 1), the crowd of Flory (Đ = 2) and a crowd of the family of Schulz with Đ = 3. The formulas are those of after() in figs/M1/_m1_14.py.
+# The still picture is figs/M1/m1-14-one-cut-per-chain.py.
+inputs:
+  - key: q
+    label: {en: "Cuts for each chain", vi: "Số lần cắt cho mỗi mạch"}
+    min: 0
+    max: 10
+    step: 0.1
+    start: 1
+  - key: d
+    label: {en: "Đ at the start", vi: "Đ lúc đầu"}
+    min: 1
+    max: 3
+    step: 1
+    start: 1
+readout:
+  - key: mn
+    label: {en: "Number average, % of its start", vi: "Trung bình theo số, % so với lúc đầu"}
+    digits: 0
+  - key: mw
+    label: {en: "Mass average, % of the first number average", vi: "Trung bình theo khối lượng, % của trung bình theo số lúc đầu"}
+    digits: 0
+  - key: width
+    label: {en: "Đ", vi: "Đ"}
+    digits: 2
+say:
+  none:
+    en: "No cut yet."
+    vi: "Chưa có lần cắt nào."
+  narrow:
+    en: "Equal chains become a mixed crowd. Đ climbs towards 2."
+    vi: "Các mạch bằng nhau trở thành một đám lẫn lộn. Đ tăng dần tới 2."
+  flory:
+    en: "Both averages fall in step, and Đ stays 2."
+    vi: "Hai trung bình cùng giảm theo một tỉ lệ, và Đ vẫn là 2."
+  wide:
+    en: "The longest chains are hit first. The crowd gets narrower, and Đ falls towards 2."
+    vi: "Mạch dài nhất bị cắt trước. Đám mạch hẹp lại, và Đ giảm dần về 2."
+# From after().
+checks:
+  - in: {q: 0, d: 3}
+    out: {mn: 100, mw: 300, width: 3, say: none}
+  - in: {q: 1, d: 1}
+    out: {mn: 50, mw: 73.5758882343, width: 1.47151776469, say: narrow}
+  - in: {q: 3, d: 2}
+    out: {mn: 25, mw: 50, width: 2, say: flory}
+  - in: {q: 10, d: 3}
+    out: {mn: 9.09090909091, mw: 18.4364357805, width: 2.02800793585, say: wide}

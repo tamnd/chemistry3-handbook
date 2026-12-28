@@ -22,7 +22,7 @@ Bước thứ nhất lớn bao nhiêu? Với các điện tích điểm, ta tín
 
 $$6 \times \qty{1389.35}{kJ/mol} \times \frac{\qty{100}{pm}}{\qty{205}{pm}} = \qty{4066}{kJ/mol}.$$
 
-Còn khoảng cách giữa hai kệ là 102 kJ/mol, với nickel và sáu nước. Tức là một phần bốn mươi. (Hai con số này không hoàn toàn đi với nhau. Số thứ nhất dành cho điện tích 1−, mà cả phân tử nước thì không có điện tích. Ta sẽ trở lại chỗ này.) Từ đây ta chỉ nhìn bước thứ hai, và tính từ độ cao của năm mức bằng nhau khi điện tích còn trải trên mặt cầu. Độ cao ấy là số không của ta.
+Còn khoảng cách giữa hai kệ là 102 kJ/mol, với nickel và sáu nước. Tức là một phần bốn mươi. (Hai con số này không hoàn toàn đi với nhau. Số thứ nhất dành cho điện tích 1−, mà cả phân tử nước thì không có điện tích. Ta sẽ trở lại chỗ này.) Từ đây ta chỉ nhìn bước thứ hai, và tính từ độ cao của năm mức bằng nhau khi điện tích còn trải trên mặt cầu. Độ cao ấy là số 0 của ta.
 
 ## Vì sao trung bình đứng yên {#sec:cfs-mean-stays}
 

@@ -40,10 +40,14 @@ An odd curve and an even one. The mirror at zero carries the areas of the first 
 
 Must you try all moves each time, and look for a good one? No. The table of characters has done it. Take the pattern and ask what it is made of, as you did with the arrows on the atoms. If it changes its sign under some move, or if it is one of a pair that the moves mix, it belongs to a row other than the first one. In the first row all characters are 1. It is the row of things that no move changes.
 
-::: proposition prop:see-zero-unless (The zero integral) {lean="none: it follows from the sum of a row over all moves, Chapter 6; the lean role ties it later"}
+::: proposition prop:see-zero-unless (The zero integral)
 **The integral is zero unless the product under it contains the row that no move changes.** **If it does contain this row, symmetry says nothing on the size.**
 
 The integral must go over a region that every move carries onto itself, as all of space, or the square of this section. This is the **rule of the zero integral**.
+:::
+
+::: lean prop:see-zero-unless
+**A computer checked this.** Lean checked the first sentence for each finite group. Take the product and all its pictures under the moves. If zero is the only function made from them that no move changes, then the integral of the product is zero. That the integral has the same value for a function and for its picture went in as it is. This is why the region must go onto itself.
 :::
 
 Where does it come from? Let $I$ be the integral of a pattern $f$. Do a move with the pattern. The region comes to lie on itself, so nothing is lost and nothing is added, and the integral is still $I$. This is true for each of the $h$ moves. So add up all $h$ moved patterns and divide by $h$. The integral of this *mean pattern* is $I$ as well. But the mean pattern does not change under any move, because a further move only changes the order of the sum. It is the part of $f$ that lies in the first row. If $f$ has no such part, the mean pattern is zero at each point, and with it the integral.

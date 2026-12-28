@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-04-opening-a-hundred-copies from figs/B3/b3-04-opening-a-hundred-copies.py, function opening; fig:rpl-opening -->
-<metadata id="m3-figure">{"name": "b3-04-opening-a-hundred-copies", "source": "figs/B3/b3-04-opening-a-hundred-copies.py", "function": "opening", "labels": ["fig:rpl-opening"], "sha256": "783154d0bd1adf3b42154d8ca6e4ff79c30a28d247ac47dbffb1ca4436943bc4", "kind": "drawing", "alt": "On the left ten piles of ten books. A lens on one book shows five letters, and the middle one is red. On the right a bacterium with its thread of DNA, and below it stands: one wrong letter in five billion."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-opening-a-hundred-copies", "source": "figs/B3/b3-04-opening-a-hundred-copies.py", "function": "opening", "labels": ["fig:rpl-opening"], "sha256": "8535a6b30e037269255c3068591c59389618a02caa1dd4f56d4dac8183204a01", "kind": "drawing", "alt": "On the left ten piles of ten books. A lens on one book shows five letters, and the middle one is red. On the right a bacterium with its thread of DNA, and below it stands: one wrong letter in five billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

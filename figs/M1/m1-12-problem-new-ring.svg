@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.07pt" height="73.52pt" viewBox="0 0 234.07 73.52">
 <!-- figure m1-12-problem-new-ring from figs/M1/m1-12-problem-new-ring.py, function f; fig:rop-problem-new-ring -->
-<metadata id="m3-figure">{"name": "m1-12-problem-new-ring", "source": "figs/M1/m1-12-problem-new-ring.py", "function": "f", "labels": ["fig:rop-problem-new-ring"], "sha256": "a4b26ffaeeb9cfd8c07c9238e44e1465e6a33de2a626ad3577a87ba9506127ff", "kind": "structure", "alt": "A ring of eight carbon atoms with two double bonds on opposite sides."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-problem-new-ring", "source": "figs/M1/m1-12-problem-new-ring.py", "function": "f", "labels": ["fig:rop-problem-new-ring"], "sha256": "18558948f14ffc82254d7bbaa36832b4f6a5f6d2d4947ad7d772cb4fc5ed32f8", "kind": "structure", "alt": "A ring of eight carbon atoms with two double bonds on opposite sides."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 101 1.98 L 145 1.98 L 145 26 L 101 26 Z M 101 1.98 "/>

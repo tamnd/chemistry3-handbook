@@ -21,7 +21,7 @@ Không có gì vỡ cả. Trước có năm orbital và sau cũng có năm, và 
 ::: misconception mis:cfs-gap-holds-the-complex (Sự tách mức giữ cho phức chất khỏi rời ra)
 "Các phối tử ở lại vì electron xuống kệ dưới."
 
-Nếu thế thì kẽm(II) không giữ nổi một phân tử nước nào. Hai kệ của nó đều đầy, và tổng bằng không. Nhưng kẽm giữ được sáu. Với nickel(II), ion được lợi nhiều nhất trong các ion 2+ ở @fig:cfs-holds, kệ dưới cũng chỉ cho 122 trong số 2853 kJ/mol (@sec:cfs-what-holds).
+Nếu thế thì kẽm(II) không giữ nổi một phân tử nước nào. Hai kệ của nó đều đầy, và tổng bằng 0. Nhưng kẽm giữ được sáu. Với nickel(II), ion được lợi nhiều nhất trong các ion 2+ ở @fig:cfs-holds, kệ dưới cũng chỉ cho 122 trong số 2853 kJ/mol (@sec:cfs-what-holds).
 
 Nhầm như vậy cũng có lí do. Trong một chương như chương này, mọi thứ đều xoay quanh khe năng lượng, và điều mà cuốn sách nói mãi thì có vẻ là điều quan trọng nhất. Khe quyết định màu sắc và từ tính. Còn phần lớn lực giữ các phối tử thì đến từ chỗ khác.
 :::

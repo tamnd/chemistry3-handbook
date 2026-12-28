@@ -79,7 +79,7 @@ A guess first. CO₂ does not rain out, and nothing in the air destroys it. So a
 
 The sum. All of it would be $11.2/2.124 = 5.3$ ppm a year. Measured were 2.6 ppm, which is $2.6 \times 2.124 = 5.5$ GtC, or 5.6 with unrounded numbers. So $5.6/11.2 = 50$ percent stayed.
 
-*What this means:* sea and land take up half of what we give out, year after year. The sea does so because more CO₂ in the air pushes more into the water (Chapter 8), and the land because plants grow more. That is a great help, and nobody pays for it. It is also no law of nature that it goes on in the same way.
+*What this means:* sea and land take up half of what we give out, year after year. The sea does so because more CO₂ in the air pushes more into the water (Chapter 2), and the land because plants grow more. That is a great help, and nobody pays for it. It is also no law of nature that it goes on in the same way.
 :::
 
 ::: figure fig:ghg-half-stays {fig=e2-06-half-stays width=1}

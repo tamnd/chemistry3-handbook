@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="141.92pt" viewBox="0 0 386.72 141.92">
 <!-- figure m1-10-halogen-and-metal from figs/M1/m1-10-halogen-and-metal.py, function halogen; fig:ctl-halogen -->
-<metadata id="m3-figure">{"name": "m1-10-halogen-and-metal", "source": "figs/M1/m1-10-halogen-and-metal.py", "function": "halogen", "labels": ["fig:ctl-halogen"], "sha256": "1ac81315cc3bc286f05a7d08aed3bc4f490ede66650a97fa782a47b3c36e8163", "kind": "mechanism", "alt": "Left: the last unit of polystyrene with a bromine atom, and a copper ion with the oxidation number +1. Three half arrows. Right: the chain with one electron at its last carbon atom, and the copper ion with the bromine atom, oxidation number +2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-halogen-and-metal", "source": "figs/M1/m1-10-halogen-and-metal.py", "function": "halogen", "labels": ["fig:ctl-halogen"], "sha256": "b80635b9be8256233ee21649558d1e6a8e49c7eb6d5e819d1c1dceef709d591b", "kind": "mechanism", "alt": "Left: the last unit of polystyrene with a bromine atom, and a copper ion with the oxidation number +1. Three half arrows. Right: the chain with one electron at its last carbon atom, and the copper ion with the bromine atom, oxidation number +2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

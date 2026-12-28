@@ -1,7 +1,7 @@
 ---
 title: Tổng đường chéo
 source: content/F7-symmetry-and-group-theory-in-chemistry/05-moves-as-matrices/04-the-sum-of-the-diagonal.md
-source_hash: cbb72d89
+source_hash: fdc42178
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Cùng một phép gương, viết với các trục khác. Bốn số thì chạ
 
 Một cuốn sách chỉ biết nói "hãy nhìn" thì là sách dở. Chuyện gì xảy ra với một ma trận khi bạn đổi trục? Cho $\mathsf{Q}$ là ma trận tính các số mới của một điểm từ các số cũ của nó. Có người đưa cho bạn một điểm viết bằng số mới. Trước hết hãy trở về số cũ, bằng $\mathsf{Q}^{-1}$. Sau đó làm phép ấy, bằng $\mathsf{D}$. Rồi lại đi đến số mới, bằng $\mathsf{Q}$. Đọc từ phải sang, đó là $\mathsf{Q}\mathsf{D}\mathsf{Q}^{-1}$. Bạn đã biết dạng này: đó là chuyến đi vòng quanh mô hình ở @sec:mtb-walk-round.
 
-::: derivation der:mtx-trace-stays (Tổng đường chéo không đổi) {lean="none: bốn tích của các chữ, và một lần đổi chỗ"}
+::: derivation der:mtx-trace-stays (Tổng đường chéo không đổi)
 *Trước hết là một điều nhỏ về hai ma trận.* Hãy nhân hai ô vuông chứa chữ, và chỉ nhìn đường chéo:
 $$ \begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} p & q \\ r & s \end{pmatrix} = \begin{pmatrix} ap + br & \cdot \\ \cdot & cq + ds \end{pmatrix}, \qquad \begin{pmatrix} p & q \\ r & s \end{pmatrix}\begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{pmatrix} pa + qc & \cdot \\ \cdot & rb + sd \end{pmatrix} . $$
 Cả hai tổng đều gồm cùng bốn tích $ap$, $br$, $cq$ và $ds$. Vậy $\operatorname{tr}(\mathsf{A}\mathsf{B}) = \operatorname{tr}(\mathsf{B}\mathsf{A})$, kể cả khi $\mathsf{A}\mathsf{B}$ và $\mathsf{B}\mathsf{A}$ là hai ma trận khác nhau.
@@ -27,6 +27,10 @@ Cả hai tổng đều gồm cùng bốn tích $ap$, $br$, $cq$ và $ds$. Vậy 
 $$ \operatorname{tr}(\mathsf{Q}\,\mathsf{D}\mathsf{Q}^{-1}) = \operatorname{tr}(\mathsf{D}\mathsf{Q}^{-1}\,\mathsf{Q}) = \operatorname{tr}\mathsf{D} . $$ {#eq:mtx-trace}
 
 Với những ô vuông lớn hơn, bước thứ nhất cũng thế, chỉ nhiều chữ hơn. Bạn sẽ làm nó ở @exr:mtx-trace-product.
+:::
+
+::: lean der:mtx-trace-stays
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho các ma trận vuông cỡ bất kì. Hai ma trận có thể đổi chỗ cho nhau trong tổng đường chéo, và $\mathsf{Q}\mathsf{D}\mathsf{Q}^{-1}$ có cùng tổng với $\mathsf{D}$, với mỗi $\mathsf{Q}$ có đường về.
 :::
 
 ::: definition def:mtx-character (Đặc biểu của một phép) {lean="none: một định nghĩa, không có gì để chứng minh"}

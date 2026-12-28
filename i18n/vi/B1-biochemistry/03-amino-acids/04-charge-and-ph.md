@@ -1,7 +1,7 @@
 ---
 title: Điện tích và pH
 source: content/B1-biochemistry/03-amino-acids/04-charge-and-ph.md
-source_hash: 24be7464
+source_hash: 114f3a9a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -79,6 +79,10 @@ Vậy nhóm nào cũng làm $z$ giảm, và tổng giảm ở mọi bước, mi�
 Một chuỗi có đầu amino và đầu acid. Ở pH thấp điện tích của nó lớn hơn không, ở pH cao thì nhỏ hơn không. Vậy đường cong của nó có cắt, và cắt đúng một lần.
 :::
 
+::: lean der:ami-one-point
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho số nhóm bất kì. Có ít nhất một nhóm thì điện tích giảm ở mỗi bước lên một pH cao hơn, nên nó bằng không ở nhiều nhất một pH. Có ít nhất một nhóm dương và một nhóm âm thì có đúng một pH như thế. Việc mỗi nhóm theo phần riêng của nó và không cảm thấy các nhóm khác thì đưa vào làm giả thiết. Trong một chuỗi thật, các nhóm có cảm thấy nhau một chút.
+:::
+
 Phân tử chỉ có nhóm dương, hoặc chỉ có nhóm âm, thì không có điểm đẳng điện. Đường cong của nó đến gần số không mà không bao giờ tới.
 
 Với một amino acid có hai nhóm, bạn không cần đường cong.
@@ -153,7 +157,7 @@ Với giấm thì hãy đếm điện tích. Tính theo trình tự, hai casein 
 
 Giấm có 50 g acetic acid trong một lít thì có nồng độ 0,83 mol/L, vậy một thìa nhỏ 5 mL chứa 4,2 mmol. Ở pH 4,6 chỉ 41 phần trăm của nó đã nhả proton, tức là 1,7 mmol.
 
-*Kiểm tra.* Vậy casein cần nhiều hơn *một* thìa nhỏ. Sữa còn có phosphate và citrate, chúng cũng nhận proton, nên hãy chờ đợi vài thìa. Bạn có thể tự đếm trong @lab:ami-casein.
+*Kiểm tra.* Vậy casein cần nhiều hơn *một* thìa nhỏ. Sữa còn có phosphate và citrate, chúng cũng nhận proton, nên có lẽ sẽ cần vài thìa. Bạn có thể tự đếm trong @lab:ami-casein.
 :::
 
 ## Trở lại hai danh sách {#sec:ami-two-lists}

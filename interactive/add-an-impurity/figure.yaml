@@ -1,0 +1,43 @@
+# A3, chapter 14. A hill of melting for benzoic acid with a share of strangers that dissolve in the melt. The still picture is figs/A3/a3-14-hill-of-melting.py.
+# The law of the chapter: T0 - T = K x / F, with K = R T0^2 / dH = 72.3 K. The number at the axis is the greatest height, and it changes with the share.
+inputs:
+  - key: share
+    label: {en: "Strangers among 100 molecules", vi: "Số phân tử lạ trong 100 phân tử"}
+    min: 0.1
+    max: 3
+    step: 0.1
+    start: 0.2
+readout:
+  - key: end
+    label: {en: "End of the melting", vi: "Nhiệt độ chảy xong"}
+    unit: "K"
+    digits: 2
+  - key: half
+    label: {en: "Half melted at", vi: "Chảy một nửa ở"}
+    unit: "K"
+    digits: 2
+  - key: before
+    label: {en: "Melted already at 390 K", vi: "Đã chảy ở 390 K"}
+    unit: "%"
+    digits: 0
+say:
+  sharp:
+    en: "The hill is narrow and stands close to the line of the pure solid. An oven with an error of half a degree would hide the difference."
+    vi: "Ngọn đồi hẹp và đứng sát vạch của chất nguyên chất. Một lò sai nửa độ sẽ che mất khác biệt này."
+  leans:
+    en: "The hill leans to the left. The end moved by about a degree or less, and the foot by many degrees."
+    vi: "Ngọn đồi nghiêng về bên trái. Điểm cuối chỉ dời khoảng một độ hoặc ít hơn, còn chân đồi dời nhiều độ."
+  early:
+    en: "A part has melted long before. At the foot the melt is full of strangers, and there the simple law begins to fail."
+    vi: "Một phần đã chảy từ rất sớm. Ở chân đồi, chất lỏng chứa rất nhiều phân tử lạ, và ở đó định luật đơn giản bắt đầu sai."
+checks:
+  - in: {share: 0.2}
+    out: {end: 395.3754797934, half: 395.2309595868, before: 2.6181196849, say: sharp}
+  - in: {share: 1}
+    out: {end: 394.7973989670, half: 394.0747979339, before: 13.0905984244, say: leans}
+  - in: {share: 2}
+    out: {end: 394.0747979339, half: 392.6295958679, before: 26.1811968488, say: early}
+  - in: {share: 3}
+    out: {end: 393.3521969009, half: 391.1843938018, before: 39.2717952732, say: early}
+  - in: {share: 0.1}
+    out: {end: 395.4477398967, half: 395.3754797934, before: 1.3090598424, say: sharp}

@@ -1,7 +1,7 @@
 ---
 title: Kẽm bay mất
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/05-zinc-that-flies-away.md
-source_hash: 96b7de8d
+source_hash: 1e300293
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

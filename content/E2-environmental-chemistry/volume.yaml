@@ -5,7 +5,7 @@ description: >-
 slug: environmental-chemistry
 level: undergraduate
 year: 2
-budget: 440                      # the plan counts 584; Chapters 1 and 4 are built and counted first (docs/plan/volumes/E2.md, Section 2.3)
+budget: 763                      # counted in the draft of the whole volume (plan, Section 2.3): chapters 654, front and back matter 38, index 1, solutions 70
 prerequisites: [P2]
 math3: []
 phys3: []

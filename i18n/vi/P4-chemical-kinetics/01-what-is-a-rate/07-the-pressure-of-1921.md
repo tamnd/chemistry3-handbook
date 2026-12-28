@@ -1,7 +1,7 @@
 ---
 title: Áp suất của năm 1921
 source: content/P4-chemical-kinetics/01-what-is-a-rate/07-the-pressure-of-1921.md
-source_hash: b549a0fa
+source_hash: 45a5b923
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Hãy tự làm trước đã. Đây là các con số của chúng tôi.
 - **Cách nhanh:** nó cho 0,0973 mỗi phút với mười hai điểm, 0,102 với 8 điểm đầu, và 0,0935 với cả 16 điểm. Con số phụ thuộc vào những điểm bạn chọn. Một đường thẳng đúng sẽ không phụ thuộc mạnh đến thế. Đó là lời cảnh báo tốt nhất mà tín hiệu thô cho bạn.
 - **Lúc bắt đầu, có các cặp:** 331,1 mmHg. Các tác giả đọc 331,3 từ một đường cong lớn vẽ tay. Khi đó lúc cuối có 354 mmHg phân tử đứng một mình và 154 mmHg các cặp.
 - **Khi đã trừ các cặp ra:** mười hai điểm cho 0,0917, cả 16 điểm cho 0,0908 và 8 điểm đầu cho 0,0931 mỗi phút. Vậy cách chọn điểm khác chỉ làm con số dời nhiều nhất 3 phần trăm, còn lúc trước là 9. Các tác giả có 0,0909 cho lần chạy này. Đó là trung bình của các hằng số giữa một số đọc và số đọc kế tiếp. Các điểm cuối phụ thuộc vào lúc bắt đầu: với 331,3 thay cho 331,1 mmHg, cả 16 điểm cho 0,0899.
-- **Bảng kia.** Ở đâu bạn cũng khớp trong vòng 0,6 mmHg, trừ phút 9. Ở đó bạn có 183,9 còn bài báo có 182,8. Áp suất in cho thời điểm này không khớp với chính các số bên cạnh nó, còn 539,0 thay cho 539,8 mmHg thì khớp. Đó là một lỗi in, và một phép tính đã tìm ra nó sau một trăm năm (P2, @lab:fas-n2o5).
+- **Bảng kia.** Ở đâu bạn cũng khớp trong vòng 0,6 mmHg, trừ phút 9. Ở đó bạn có 183,9 còn bài báo có 182,8. Áp suất in cho thời điểm này không khớp với chính các số bên cạnh nó, còn 539,0 thay cho 539,8 mmHg thì khớp. Đó là một lỗi in, và một phép tính đã tìm ra nó sau một trăm năm (@lab:fas-n2o5).
 - **Một $K$ khác.** Ở 25 °C, bước $\ce{N2O4 -> 2NO2}$ tốn 4,73 kJ/mol năng lượng Gibbs và 57,20 kJ/mol nhiệt [@wagman1968]. Từ đó $K = 0{,}148$ bar ở 25 °C. Chuyển lên 55 °C với nhiệt không đổi, nó là 1,22 bar hay 917 mmHg. Con số này lớn hơn 813 là 13 phần trăm. Với 917, áp suất đầu dời xuống 327,5 mmHg, và mười hai điểm cho $k$ = 0,0917 mỗi phút, đúng như trước.
 
 Bạn có ngờ điều này không? Lúc bắt đầu và các số đọc cùng đi qua một $K$, và sai số của nó gần như triệt tiêu. Nhưng hãy thử chỉ sửa một nửa. Lấy 917 cho các số đọc và giữ nguyên áp suất đầu cũ 331,1 thì mười hai điểm cho 0,0863. Con số ấy thấp hơn 6 phần trăm, mà bạn đã dùng cái $K$ tốt hơn. 331,1 trông như một con số đo được, nhưng trong nó có cái $K$ cũ.

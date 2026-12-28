@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="147.67pt" viewBox="0 0 378.1 147.67">
 <!-- figure m1-02-x-rays-see-the-unit from figs/M1/m1-02-x-rays-see-the-unit.py, function small_box; fig:gnt-box -->
-<metadata id="m3-figure">{"name": "m1-02-x-rays-see-the-unit", "source": "figs/M1/m1-02-x-rays-see-the-unit.py", "function": "small_box", "labels": ["fig:gnt-box"], "sha256": "6906ad614d08206b91c0fcd49d96b3c48af8c75dbeada8ca26db70a44ddba9fe", "kind": "crystal", "alt": "Four long parallel chains cross a grid of eleven small boxes in a row. One box is outlined in orange. Each chain goes through all boxes and on beyond both sides of the picture."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-x-rays-see-the-unit", "source": "figs/M1/m1-02-x-rays-see-the-unit.py", "function": "small_box", "labels": ["fig:gnt-box"], "sha256": "0f3347191a1fb3fa412256a6450a41228064df42f3f60367a50b462d5f7d2f87", "kind": "crystal", "alt": "Four long parallel chains cross a grid of eleven small boxes in a row. One box is outlined in orange. Each chain goes through all boxes and on beyond both sides of the picture."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

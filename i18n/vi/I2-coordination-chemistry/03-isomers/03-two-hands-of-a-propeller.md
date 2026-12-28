@@ -100,7 +100,7 @@ Hãy nghiêm khắc với thành công như với thất bại. Hai tay của $\
 Từ lăng trụ đến bát diện, nhìn từ trên xuống. Tam giác trên xoay so với tam giác dưới 0°, 30° và 60°. Chỉ hình bên trái là không có tay. Con số trong tinh thể là 53,6°.
 :::
 
-Vậy nó có phải là hình bát diện không? Hãy nhìn @fig:cis-error-prism. Lấy lăng trụ và xoay tam giác trên một chút so với tam giác dưới. Lập tức ion có tay. Vậy hai tay chứng minh rằng góc xoay không bằng không. Chúng không chứng minh rằng góc ấy là 60°, như trong hình bát diện hoàn hảo. Trong tinh thể, hai tam giác xoay so với nhau 53,6° [@cod2200710]. Số ấy gần 60° nhưng không phải 60°, vì en ngắn quá, không để các đỉnh rời xa nhau hơn (@sec:lig-bite).
+Vậy nó có phải là hình bát diện không? Hãy nhìn @fig:cis-error-prism. Lấy lăng trụ và xoay tam giác trên một chút so với tam giác dưới. Lập tức ion có tay. Vậy hai tay chứng minh rằng góc xoay không bằng 0. Chúng không chứng minh rằng góc ấy là 60°, như trong hình bát diện hoàn hảo. Trong tinh thể, hai tam giác xoay so với nhau 53,6° [@cod2200710]. Số ấy gần 60° nhưng không phải 60°, vì en ngắn quá, không để các đỉnh rời xa nhau hơn (@sec:lig-bite).
 
 Điều mà hai tay chứng minh được năm 1911 là: *không phẳng, và không phải lăng trụ thẳng*. Với hình bát diện, thí nghiệm ấy là một thành công, còn với hai đối thủ thì đó là dấu chấm hết. Một hình thứ tư mà chưa ai nghĩ ra thì vẫn còn trong cuộc.
 

@@ -197,6 +197,36 @@
   dim: 1
   unit: 1
   home: T2/11-crystals-filters-and-dryers
+- symbol: R_\mathrm{cl}
+  name: resistance of a filter cloth
+  dim: L^-1
+  unit: 1/m
+  home: T2/11-crystals-filters-and-dryers
+- symbol: c_\mathrm{s}
+  name: solid that each cubic metre of filtrate leaves on the cloth
+  dim: M L^-3
+  unit: kg/m³
+  home: T2/11-crystals-filters-and-dryers
+- symbol: w
+  name: water that leaves one square metre of a drying solid in a time
+  dim: M L^-2 T^-1
+  unit: kg/(m² s)
+  home: T2/11-crystals-filters-and-dryers
+- symbol: w_0
+  name: drying speed while the surface is wet
+  dim: M L^-2 T^-1
+  unit: kg/(m² s)
+  home: T2/11-crystals-filters-and-dryers
+- symbol: X_\mathrm{c}
+  name: water content at which the drying slows down
+  dim: 1
+  unit: 1
+  home: T2/11-crystals-filters-and-dryers
+- symbol: X^*
+  name: water content that a solid keeps in the air
+  dim: 1
+  unit: 1
+  home: T2/11-crystals-filters-and-dryers
 - symbol: \Pi
   name: osmotic pressure
   dim: M L^-1 T^-2

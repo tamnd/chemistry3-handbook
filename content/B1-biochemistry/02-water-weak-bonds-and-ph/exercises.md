@@ -84,7 +84,7 @@ Two foods contain the same amount of acetic acid in each litre. One has pH 4.0, 
 ::: exercise exr:wat-aquarium {level=2 kind=data}
 Fish give off ammonia. In water it stands beside its partner, the ammonium ion:
 
-$$ \ce{NH4+ <=> NH3 + H+} \qquad \mathrm{p}K_\mathrm{a} = 9.25 $$
+$$ \ce{NH4+ <=> NH3 + H+} \qquad \mathrm{p}K_\mathrm{a} = \qty{9.25}{} $$
 
 - *(a)* Read from @fig:wat-problem-aquarium which share is $\ce{NH3}$ at pH 7.0 and at pH 8.5. Then compute both.
 - *(b)* Two tanks have the same amount of both together. How many times more $\ce{NH3}$ is in the tank with pH 8.5?

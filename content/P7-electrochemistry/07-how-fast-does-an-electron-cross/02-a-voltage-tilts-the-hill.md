@@ -75,9 +75,13 @@ $$ j_\text{red} = -j_0\,\mathrm{e}^{-\alpha F\eta/RT}. $$
 **The sum.** The meter shows both together, $j = j_\text{ox} + j_\text{red}$.
 :::
 
-::: law law:btv-butler-volmer (The equation of Butler and Volmer) {lean="none: a law of a model, for one step with one electron"}
+::: law law:btv-butler-volmer (The equation of Butler and Volmer)
 For a step with one electron, as long as the supply at the surface is as good as in the bulk,
 $$ j = j_0\left[\mathrm{e}^{(1-\alpha)F\eta/RT} - \mathrm{e}^{-\alpha F\eta/RT}\right]. $$ {#eq:btv-butler-volmer}
+:::
+
+::: lean law:btv-butler-volmer
+**A computer checked this.** Lean took this equation and asked what it says. The current grows at each step to a higher $\eta$, and it is zero only at $\eta = 0$. For $\alpha$ between 0 and 1 each current, in both directions and as large as you like, belongs to exactly one overpotential. The equation itself went in as it is. It is a model, and only an experiment can test it.
 :::
 
 The **Butler-Volmer equation** has two numbers that belong to the electrode, $j_0$ and $\alpha$. The rest are constants and the temperature. The factor $F/RT$ is 38.9 for each volt at 25 °C, so one volt is a large thing in this exponent. That is the whole secret of the opening. *Heat gives the electron 2.5 kJ/mol to play with, and a tenth of a volt moves the hill by about twice as much.*

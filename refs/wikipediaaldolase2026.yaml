@@ -9,3 +9,4 @@ open: true
 note: "The two classes, one with a lysine and one with a metal ion, where they are found, and that the enzyme works both ways. CC BY-SA 4.0."
 uses:
   O2/07: "Section 7.5 and the notes."
+  B2/05: "The lysine that makes a C=N with the ketone in the cut."

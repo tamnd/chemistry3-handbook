@@ -1,0 +1,1 @@
+- Changed: the Vietnamese text of I2, Chapters 2 to 6, 8 and 9, after its second reading. The number zero is written as 0, eight drawings have better words, and six moving figures use the words of the chapters and a decimal comma.

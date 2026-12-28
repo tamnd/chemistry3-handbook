@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="352.62pt" height="205.27pt" viewBox="0 0 352.62 205.27">
 <!-- figure b1-02-histidine-at-the-edge from figs/B1/b1-02-graphs.py, function histidine; fig:wat-histidine -->
-<metadata id="m3-figure">{"name": "b1-02-histidine-at-the-edge", "source": "figs/B1/b1-02-graphs.py", "function": "histidine", "labels": ["fig:wat-histidine"], "sha256": "e693bf5b0646f38c471c8a0dfbace9ba36309ca4e045ac4aa0cc4af34bcc4b65", "kind": "graph", "alt": "A graph with the mean charge from minus 1 to plus 1 against the pH from 2 to 13. Lysine is at plus 1 until pH 9 and falls to 0 at pH 12. Histidine falls from plus 1 at pH 5 to 0 at pH 8. Glutamic acid falls from 0 at pH 3 to minus 1 at pH 6. A grey band from pH 6.8 to 7.4 meets the slope of histidine and the flat parts of the two others."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-histidine-at-the-edge", "source": "figs/B1/b1-02-graphs.py", "function": "histidine", "labels": ["fig:wat-histidine"], "sha256": "551b0e8fb7c0015545f3bdbe439939203f4d66637a181b639fb093e9362cadce", "kind": "graph", "alt": "A graph with the mean charge from minus 1 to plus 1 against the pH from 2 to 13. Lysine is at plus 1 until pH 9 and falls to 0 at pH 12. Histidine falls from plus 1 at pH 5 to 0 at pH 8. Glutamic acid falls from 0 at pH 3 to minus 1 at pH 6. A grey band from pH 6.8 to 7.4 meets the slope of histidine and the flat parts of the two others."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -75,6 +75,10 @@ So each group lowers $z$, and the sum falls at every step as long as there is at
 A chain has an amino end and an acid end. At a low pH its charge is above zero and at a high pH it is below zero, so its curve does cross, and it crosses once.
 :::
 
+::: lean der:ami-one-point
+**A computer checked this.** Lean checked this for any number of groups. With at least one group the charge falls at each step to a higher pH, so it is zero at one pH at most. With at least one plus group and one minus group there is exactly one such pH. That each group follows its own share, and does not feel the others, went in as it is. In a real chain the groups feel each other a little.
+:::
+
 A molecule with only plus groups, or only minus groups, has no isoelectric point. Its curve comes near zero and never reaches it.
 
 For an amino acid with two groups you do not need the curve.

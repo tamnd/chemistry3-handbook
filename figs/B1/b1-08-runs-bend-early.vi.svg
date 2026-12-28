@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b1-08-runs-bend-early from figs/B1/b1-08-runs-bend-early.py, function draw; fig:mmk-bend-early -->
-<metadata id="m3-figure">{"name": "b1-08-runs-bend-early", "source": "figs/B1/b1-08-runs-bend-early.py", "function": "draw", "labels": ["fig:mmk-bend-early"], "sha256": "9cd17213b7d98c47f49f1862a1b66976bafeee3d7dfd192fcfd015d19f4dcd26", "kind": "graph", "sidecar": "f828fac708f66afd6b705763af83a5df9eaad34501477cb56d9c2d187c2a57d0", "alt": "Five narrow graphs side by side, one for each run, with the misses above and below a zero line. In the runs with 20.8, 41.6 and 83 millimoles per litre the dots begin above the line and end below it. In the two strong runs they stay near the line."}</metadata>
+<metadata id="m3-figure">{"name": "b1-08-runs-bend-early", "source": "figs/B1/b1-08-runs-bend-early.py", "function": "draw", "labels": ["fig:mmk-bend-early"], "sha256": "9cd17213b7d98c47f49f1862a1b66976bafeee3d7dfd192fcfd015d19f4dcd26", "kind": "graph", "sidecar": "38fefc4e3459c9d3bd42ad0f15051e9b83f68a82dd53d08ab7d08d7bd85a06b8", "alt": "Five narrow graphs side by side, one for each run, with the misses above and below a zero line. In the runs with 20.8, 41.6 and 83 millimoles per litre the dots begin above the line and end below it. In the two strong runs they stay near the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

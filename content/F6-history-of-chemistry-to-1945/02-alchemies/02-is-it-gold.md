@@ -158,7 +158,7 @@ He does not think so. Scholars also call the human being perfect, he goes on, an
 So people argued about it, with reasons on both sides. Al-Khazini had no list of elements. He had a balance and a good comparison. Nobody could *prove* in his time that he was right.
 
 ::: remark rem:alc-today-nucleus (What we know today)
-What makes gold gold is the nucleus of its atoms, with 79 protons. Fire, acid and the balance only touch the electrons on the outside. No furnace is hot enough to change a nucleus. It can be done, in reactors and with fast particles, as volumes S13 and I11 tell. The amounts are tiny, and they cost far more than the gold is worth. Nobody in this chapter had any way to find this out.
+What makes gold gold is the nucleus of its atoms, with 79 protons. Fire, acid and the balance only touch the electrons on the outside. No furnace is hot enough to change a nucleus. It can be done, in reactors and with fast particles, as volumes S13 and P10 tell. The amounts are tiny, and they cost far more than the gold is worth. Nobody in this chapter had any way to find this out.
 :::
 
 A buyer can test a ring. But what does he do with a *book* that says it was written by a great master, long dead, who knew how it is done? Is there a balance for books?

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.94pt" height="201.67pt" viewBox="0 0 376.94 201.67">
 <!-- figure b3-04-pieces-and-seams from figs/B3/b3-04-pieces-and-seams.py, function pieces_and_seams; fig:rpl-pieces -->
-<metadata id="m3-figure">{"name": "b3-04-pieces-and-seams", "source": "figs/B3/b3-04-pieces-and-seams.py", "function": "pieces_and_seams", "labels": ["fig:rpl-pieces"], "sha256": "3837d500e300d0cf507b71eb89dd27a327aea2f98ecf3960983a349206306ef2", "kind": "mechanism", "alt": "Four rows with a dark template and two new pieces. First the older piece on the left begins with a purple primer. Then a polymerase comes from the right, cuts the primer out and fills in DNA. Then only a small gap marks one missing bond. In the last row the strand is whole."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-pieces-and-seams", "source": "figs/B3/b3-04-pieces-and-seams.py", "function": "pieces_and_seams", "labels": ["fig:rpl-pieces"], "sha256": "9cf4619bd7e5d9ac7c9eb8d9194537f38b2e35b1883a495144a9de7734d8e13c", "kind": "mechanism", "alt": "Four rows with a dark template and two new pieces. First the older piece on the left begins with a purple primer. Then a polymerase comes from the right, cuts the primer out and fills in DNA. Then only a small gap marks one missing bond. In the last row the strand is whole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

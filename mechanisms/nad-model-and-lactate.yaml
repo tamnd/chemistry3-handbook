@@ -1,0 +1,19 @@
+# The first step of lactate dehydrogenase in the direction from lactate to pyruvate. The nitrogen atom of the amino acid histidine takes
+# the hydrogen of the OH as H+, the pair of the O-H bond becomes the second bond of C=O, and the pair of the C-H bond moves with its
+# hydrogen to carbon 4 of the ring. The methyl group on the nitrogen atom of the first ring stands for the rest of NAD+; the figure
+# writes R at it. The methyl group of the other ring stands for the chain of the enzyme.
+# Evidence: Soderberg, Organic Chemistry with a Biological Emphasis, 15.4 (biological hydride transfer), read.
+id: nad-model-and-lactate
+name: the ring of NAD+ and lactate
+states:
+  - smiles: "[N+:1]1([CH3:7])=[CH:2][C:3]([C:8](=[O:9])[NH2:10])=[C:4]([H:12])[CH:5]=[CH:6]1.[CH3:13][C:14]([H:11])([O:15][H:19])[C:16](=[O:17])[O-:18].[N:20]1=[CH:21][NH:22][C:23]([CH3:24])=[CH:25]1"
+    xy: {4: [-3.4, -0.6], 3: [-3.9, 0.266], 2: [-4.9, 0.266], 1: [-5.4, -0.6], 6: [-4.9, -1.466], 5: [-3.9, -1.466], 7: [-6.4, -0.6], 8: [-3.4, 1.132], 9: [-2.4, 1.132], 10: [-3.9, 1.998], 12: [-2.7, -1.314], 11: [-1, 0], 13: [-0.1, -1], 14: [0, 0], 15: [0, 1], 19: [0.866, 1.5], 16: [0.94, -0.34], 17: [1.7, 0.3], 18: [1.1, -1.33], 20: [2.301, 2.329], 21: [2.576, 3.29], 22: [3.576, 3.325], 23: [3.918, 2.386], 25: [3.13, 1.77], 24: [4.879, 2.11]}
+    arrows:
+      - {from: 20, to: 19-20}
+      - {from: 15-19, to: 14-15}
+      - {from: 11-14, to: 4-11}
+      - {from: 3-4, to: 2-3}
+      - {from: 1-2, to: 1}
+    then: "->"
+  - smiles: "[N:1]1([CH3:7])[CH:2]=[C:3]([C:8](=[O:9])[NH2:10])[C:4]([H:11])([H:12])[CH:5]=[CH:6]1.[CH3:13][C:14](=[O:15])[C:16](=[O:17])[O-:18].[H:19][N+:20]1=[CH:21][NH:22][C:23]([CH3:24])=[CH:25]1"
+    xy: {4: [-3.4, -0.6], 3: [-3.9, 0.266], 2: [-4.9, 0.266], 1: [-5.4, -0.6], 6: [-4.9, -1.466], 5: [-3.9, -1.466], 7: [-6.4, -0.6], 8: [-3.4, 1.132], 9: [-2.4, 1.132], 10: [-3.9, 1.998], 11: [-2.534, -0.1], 12: [-2.757, -1.366], 13: [-0.1, -1], 14: [0, 0], 15: [0, 1], 16: [0.94, -0.34], 17: [1.7, 0.3], 18: [1.1, -1.33], 20: [2.301, 2.329], 21: [2.576, 3.29], 22: [3.576, 3.325], 23: [3.918, 2.386], 25: [3.13, 1.77], 24: [4.879, 2.11], 19: [1.361, 1.987]}

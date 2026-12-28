@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure b2-06-trays-come-round from figs/B2/b2-06-trays.py, function rounds; fig:fer-round -->
-<metadata id="m3-figure">{"name": "b2-06-trays-come-round", "source": "figs/B2/b2-06-trays.py", "function": "rounds", "labels": ["fig:fer-round"], "sha256": "0d0e4c704dc4bbd8c49d9a57f09fa4688ded1f4379b6a134bc0e82942c11a41f", "kind": "drawing", "alt": "A box step 6 above and a box last step below. On the right two full trays, NADH, go down from step 6 to the last step. On the left two empty trays, NAD plus, go back up. Sugar comes to step 6 from the left, and two pyruvate go from it to the last step and become what leaves the cell."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-trays-come-round", "source": "figs/B2/b2-06-trays.py", "function": "rounds", "labels": ["fig:fer-round"], "sha256": "d8b89c84d19fe403a69151c643bfde81629e3f9a887ef2482dc2bacc5af18a09", "kind": "drawing", "alt": "A box step 6 above and a box last step below. On the right two full trays, NADH, go down from step 6 to the last step. On the left two empty trays, NAD plus, go back up. Sugar comes to step 6 from the left, and two pyruvate go from it to the last step and become what leaves the cell."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

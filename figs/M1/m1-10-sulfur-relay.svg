@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="199.52pt" viewBox="0 0 386.72 199.52">
 <!-- figure m1-10-sulfur-relay from figs/M1/m1-10-sulfur-relay.py, function relay; fig:ctl-relay -->
-<metadata id="m3-figure">{"name": "m1-10-sulfur-relay", "source": "figs/M1/m1-10-sulfur-relay.py", "function": "relay", "labels": ["fig:ctl-relay"], "sha256": "29ef0b76a859d01d1654ae57900485e6f128ade863c479185782cd1e245c73f9", "kind": "mechanism", "alt": "First row: a growing chain 1 with one electron adds to the sulfur end of a sleeping chain 2, with three half arrows. Second row: the radical in the middle, with a sulfur atom on each side and the group Z, and three half arrows that let chain 2 go. Then chain 1 sleeps and chain 2 has the electron."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-sulfur-relay", "source": "figs/M1/m1-10-sulfur-relay.py", "function": "relay", "labels": ["fig:ctl-relay"], "sha256": "aedf3ab1beef9cde0880d4c89fc53f5f4fdec4fcabc91af5e7f54aca510e9251", "kind": "mechanism", "alt": "First row: a growing chain 1 with one electron adds to the sulfur end of a sleeping chain 2, with three half arrows. Second row: the radical in the middle, with a sulfur atom on each side and the group Z, and three half arrows that let chain 2 go. Then chain 1 sleeps and chain 2 has the electron."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

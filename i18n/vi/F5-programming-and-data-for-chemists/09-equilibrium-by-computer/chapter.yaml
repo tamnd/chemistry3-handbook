@@ -42,6 +42,6 @@ sims: []
 data: [P2/phosphate-buffers-nbs]
 sources: [ball1991, bates1943, harveyacpka2026, hem1985, parkhurst2013, plummer1982, usgswateq4f2026, white1958]
 source: content/F5-programming-and-data-for-chemists/09-equilibrium-by-computer/chapter.yaml
-source_hash: dbfdca77
+source_hash: 9022975d
 translator: agent:vi-2026-12
 reviewed_by: ""

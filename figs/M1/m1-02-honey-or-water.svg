@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="180.07pt" viewBox="0 0 378.1 180.07">
 <!-- figure m1-02-honey-or-water from figs/M1/m1-02-honey-or-water.py, function honey; fig:gnt-honey -->
-<metadata id="m3-figure">{"name": "m1-02-honey-or-water", "source": "figs/M1/m1-02-honey-or-water.py", "function": "honey", "labels": ["fig:gnt-honey"], "sha256": "b3c82b5ff1faa65d9ea2bd8766f1f65e77e0707a84c76a5490ba7573c478f528", "kind": "drawing", "alt": "Two upright glass plates with a stripe of liquid that runs down. Left: a solution with small molecules has run far down. Right: a solution with long chains has come only a third of the way. A mark shows the front of each."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-honey-or-water", "source": "figs/M1/m1-02-honey-or-water.py", "function": "honey", "labels": ["fig:gnt-honey"], "sha256": "b8f6837f88affcde082c43c60a9fa40a578f40f69cac4a867c6efd2c1938753a", "kind": "drawing", "alt": "Two upright glass plates with a stripe of liquid that runs down. Left: a solution with small molecules has run far down. Right: a solution with long chains has come only a third of the way. A mark shows the front of each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

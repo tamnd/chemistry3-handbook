@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.1pt" height="213.67pt" viewBox="0 0 367.1 213.67">
 <!-- figure m1-08-monomer-left from figs/M1/m1-08-monomer-left.py, function f; fig:cei-monomer-left -->
-<metadata id="m3-figure">{"name": "m1-08-monomer-left", "source": "figs/M1/m1-08-monomer-left.py", "function": "f", "labels": ["fig:cei-monomer-left"], "sha256": "f4eb6e5394959f8f2276495268a831f6abe0dd000b6588d907cf3c01550e78d1", "kind": "graph", "alt": "Free monomer in moles per litre, on a scale in steps of ten, against temperature from 0 to 400 degrees Celsius. The line climbs from about one millionth at 25 degrees over 0.044 at 200 degrees to about 1 at 300 degrees and 8.7 at 400 degrees. It is steep at first and then flatter."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-monomer-left", "source": "figs/M1/m1-08-monomer-left.py", "function": "f", "labels": ["fig:cei-monomer-left"], "sha256": "3a37b063825e3fa3e4996ba608546473b706c3cd51b8f0ba7089484daf4c3d20", "kind": "graph", "alt": "Free monomer in moles per litre, on a scale in steps of ten, against temperature from 0 to 400 degrees Celsius. The line climbs from about one millionth at 25 degrees over 0.044 at 200 degrees to about 1 at 300 degrees and 8.7 at 400 degrees. It is steep at first and then flatter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

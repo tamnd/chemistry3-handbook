@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-05-problem-find-p from figs/M1/m1-05-problem-find-p.py, function line; fig:flr-problem-find-p -->
-<metadata id="m3-figure">{"name": "m1-05-problem-find-p", "source": "figs/M1/m1-05-problem-find-p.py", "function": "line", "labels": ["fig:flr-problem-find-p"], "sha256": "303c46fd98e09f1854fa376e8bffb2130ec420c99de752f63a6d57553771ed18", "kind": "graph", "alt": "The share of the chains from 0.01 to 10 percent, in factors of ten, against the length from 0 to 140 units. A straight line falls from 4 percent at one unit through 0.4 percent at about 57 units to 0.04 percent at about 114 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-problem-find-p", "source": "figs/M1/m1-05-problem-find-p.py", "function": "line", "labels": ["fig:flr-problem-find-p"], "sha256": "a4ec387e1671c8b90ef4d11b38ed2383c953e873309e13cc95efd3b7b9759274", "kind": "graph", "alt": "The share of the chains from 0.01 to 10 percent, in factors of ten, against the length from 0 to 140 units. A straight line falls from 4 percent at one unit through 0.4 percent at about 57 units to 0.04 percent at about 114 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

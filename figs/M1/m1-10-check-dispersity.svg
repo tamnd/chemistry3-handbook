@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="140.47pt" viewBox="0 0 378.1 140.47">
 <!-- figure m1-10-check-dispersity from figs/M1/m1-10-check-dispersity.py, function three_samples; fig:ctl-check-dispersity -->
-<metadata id="m3-figure">{"name": "m1-10-check-dispersity", "source": "figs/M1/m1-10-check-dispersity.py", "function": "three_samples", "labels": ["fig:ctl-check-dispersity"], "sha256": "5ea69c5dbac5661e2d2cfd9b74b8c1feedfde317b8fcf1d8cc3ea4346b687588", "kind": "graph", "alt": "Three graphs of the number of chains against the length from 0 to 150 units. Left: a broad hill with its top near 25. Middle: a slope that falls from the first unit on. Right: a narrow hill round 50."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-check-dispersity", "source": "figs/M1/m1-10-check-dispersity.py", "function": "three_samples", "labels": ["fig:ctl-check-dispersity"], "sha256": "14fc1f8ecbb94c99560e83dac4535cc47b994abd5921133586e11a4a16a2ccbb", "kind": "graph", "alt": "Three graphs of the number of chains against the length from 0 to 150 units. Left: a broad hill with its top near 25. Middle: a slope that falls from the first unit on. Right: a narrow hill round 50."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

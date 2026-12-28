@@ -42,7 +42,7 @@ After this chapter you can:
 1. What do 50.0 mL of water weigh, when its density is 0.998 g/mL?
 2. A round tube is \qty{10}{mm} wide inside. How much water stands in \qty{1}{mm} of its height?
 3. An error of 0.5 g in a mass of 20 g: how many percent is that?
-4. Two readings have errors that know nothing of each other, typically 3 mg and 4 mg. How large is the typical error of their difference? F3, @sec:the-mean-of-many, shows how such errors add.
+4. Two readings have errors that know nothing of each other, typically 3 mg and 4 mg. How large is the typical error of their difference? @sec:the-mean-of-many shows how such errors add.
 
 The answers are 49.9 g; a disc of 78.5 mm² times 1 mm, so 0.079 mL; 2.5 percent; and 5 mg, because the squares add: $\sqrt{3^2 + 4^2} = 5$.
 

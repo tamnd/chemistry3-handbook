@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m1-08-above-the-ceiling-and-stable from figs/M1/m1-08-above-the-ceiling-and-stable.py, function f; fig:cei-stable -->
-<metadata id="m3-figure">{"name": "m1-08-above-the-ceiling-and-stable", "source": "figs/M1/m1-08-above-the-ceiling-and-stable.py", "function": "f", "labels": ["fig:cei-stable"], "sha256": "dd07c13042e63287cd1a778fbf27ff508883de937916e63d2f186df8d5891917", "kind": "particles", "alt": "Three panels. First, a chain with a living end and four free monomers beside it. Second, a longer chain with a closed end on each side and no free monomer. Third, two short pieces, each with one closed and one living end, and free monomers between them."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-above-the-ceiling-and-stable", "source": "figs/M1/m1-08-above-the-ceiling-and-stable.py", "function": "f", "labels": ["fig:cei-stable"], "sha256": "d2709bd73ee6a7e142152bea8853c50e8c92e256181a2fe82fc268f46cd6fcf8", "kind": "particles", "alt": "Three panels. First, a chain with a living end and four free monomers beside it. Second, a longer chain with a closed end on each side and no free monomer. Third, two short pieces, each with one closed and one living end, and free monomers between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

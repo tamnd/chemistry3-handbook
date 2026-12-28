@@ -10,7 +10,7 @@ Cold water can hold more gas than warm water. So something must happen when a cu
 
 Write three predictions before you start. After an hour the cup in the warm bowl has (more, as many, fewer) bubbles on its wall than the cup in the refrigerator. The bubbles sit (at the wall, in the middle, at the surface). From the bubbles I (can, cannot) tell that the gas is oxygen.
 
-::: lab lab:bod-bubbles (Two cups of cold water) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water 1 L, warm-water 500 mL, measuring-jug 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
+::: lab lab:bod-bubbles (Two cups of cold water) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water 1 L, plastic-cup 2 pieces, warm-water 500 mL, measuring-jug 1 piece, thermometer 1 piece, safety-glasses 2 pieces"}
 
 The only substance here is tap water. The lab takes about an hour and a half. The water must stand in the refrigerator for a night before it.
 

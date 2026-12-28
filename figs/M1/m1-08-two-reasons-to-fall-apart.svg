@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.91pt" height="154.87pt" viewBox="0 0 365.91 154.87">
 <!-- figure m1-08-two-reasons-to-fall-apart from figs/M1/m1-08-two-reasons-to-fall-apart.py, function f; fig:cei-two-reasons -->
-<metadata id="m3-figure">{"name": "m1-08-two-reasons-to-fall-apart", "source": "figs/M1/m1-08-two-reasons-to-fall-apart.py", "function": "f", "labels": ["fig:cei-two-reasons"], "sha256": "499e1276d8857973d638c8aa843cb465776948af0f943e100f424f14cae9048d", "kind": "drawing", "alt": "A table with two columns. Unzip: one unit after the other leaves, needs a living end, gives the monomer, and the ceiling temperature tells when. Tear: a bond breaks somewhere, needs much heat or oxygen or light, gives pieces of many sizes, and the energy of the weakest bond tells."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-two-reasons-to-fall-apart", "source": "figs/M1/m1-08-two-reasons-to-fall-apart.py", "function": "f", "labels": ["fig:cei-two-reasons"], "sha256": "ccf7e82192d600a4fa2fc1d32124bcef77a83a7bb3d5324a2129d251030ab5a6", "kind": "drawing", "alt": "A table with two columns. Unzip: one unit after the other leaves, needs a living end, gives the monomer, and the ceiling temperature tells when. Tear: a bond breaks somewhere, needs much heat or oxygen or light, gives pieces of many sizes, and the energy of the weakest bond tells."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Các bảng
 source: content/A1-quantitative-analysis/99-back/02-a1-tables.md
-source_hash: b94c608d
+source_hash: 77ad3d07
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Hãy nhân $K$ với phần ấy, và bạn có hằng số bền điều kiện
 
 ## Các thế {#sec:a1-table-potentials}
 
-Chúng được tính so với điện cực hydrogen, ở 25 °C. Cái thang dài nằm ở Tập P2, trong @sec:ele-ladder-in-numbers.
+Chúng được tính so với điện cực hydrogen, ở 25 °C. Cái thang dài nằm ở @sec:ele-ladder-in-numbers.
 
 | Nhận electron và trở thành | Thế, V | Cho dung dịch nào |
 | --- | --: | --- |

@@ -28,7 +28,7 @@ Do you want to compute the bar from the uncertainties of $A_0$ and $B$, which ev
 
 ## The best place depends on the question {#sec:cal-waist}
 
-The width of the answer is smallest at the mean of the standards and grows to both sides. Volume F3 drew this as a trumpet (F3, @sec:fit-trumpet). With one reading the waist is hardly to be seen: 0.026 mg/L in the middle and 0.030 at the ends. With many readings of the sample the 1 goes away, and the waist comes out (@fig:cal-waist, left).
+The width of the answer is smallest at the mean of the standards and grows to both sides. Volume F3 drew this as a trumpet (@sec:fit-trumpet). With one reading the waist is hardly to be seen: 0.026 mg/L in the middle and 0.030 at the ends. With many readings of the sample the 1 goes away, and the waist comes out (@fig:cal-waist, left).
 
 ::: figure fig:cal-waist {fig=a1-11-bar-with-a-waist width=1}
 The bar of the answer along the range of the example. Left in mg/L, right in percent of the amount. The best place on the left is the middle, and on the right it is the upper end.

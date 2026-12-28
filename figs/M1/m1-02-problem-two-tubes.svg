@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.87pt" viewBox="0 0 378.1 183.87">
 <!-- figure m1-02-problem-two-tubes from figs/M1/m1-02-problem-two-tubes.py, function tubes; fig:gnt-problem-tubes -->
-<metadata id="m3-figure">{"name": "m1-02-problem-two-tubes", "source": "figs/M1/m1-02-problem-two-tubes.py", "function": "tubes", "labels": ["fig:gnt-problem-tubes"], "sha256": "9735e57115006005ad730ba62a0cd935643d7ced681c48672d2799c8f972a534", "kind": "apparatus", "alt": "Two upright tubes on two vessels with a scale between them from 0 to 6 centimetres. In tube A the liquid stands at 5.0 centimetres, in tube B at 2.0 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-problem-two-tubes", "source": "figs/M1/m1-02-problem-two-tubes.py", "function": "tubes", "labels": ["fig:gnt-problem-tubes"], "sha256": "e85ab2083f6111de3801bd00a4789b0fb57f0539e0ad49ff653a1f734888951b", "kind": "apparatus", "alt": "Two upright tubes on two vessels with a scale between them from 0 to 6 centimetres. In tube A the liquid stands at 5.0 centimetres, in tube B at 2.0 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -26,7 +26,7 @@ reviewed_by: ""
 1. P: $2 \times (-0{,}4) = -0{,}8$. Q: $-0{,}4 + 0{,}6 = +0{,}2$. R: $2 \times 0{,}6 = +1{,}2$.
 2. P. Nó có năng lượng thấp nhất.
 3. Một khe: $0{,}2 - (-0{,}8) = 1$.
-4. Tổng của bạn ấy là $2 \times 0{,}5 - 3 \times 0{,}5 = -0{,}5$, không phải số không. Bạn ấy đã đặt trung bình vào chính giữa hai cái kệ. Ở dưới có nhiều chỗ hơn, nên trung bình nằm gần kệ dưới hơn.
+4. Tổng của bạn ấy là $2 \times 0{,}5 - 3 \times 0{,}5 = -0{,}5$, không phải số 0. Bạn ấy đã đặt trung bình vào chính giữa hai cái kệ. Ở dưới có nhiều chỗ hơn, nên trung bình nằm gần kệ dưới hơn.
 :::
 
 ::: answer chk:cfs-levels
@@ -108,7 +108,7 @@ J: $3 \times 2 - 2 \times 3 = 0$. Ba ở trên và hai ở dưới: hình tứ d
 
 K: $2 \times 3 - 3 \times 2 = 0$. Trung bình cũng đúng, nhưng ở trên chỉ có hai. Đây là hình bát diện.
 
-L: $3 \times 2{,}5 - 2 \times 2{,}5 = 2{,}5$. Đó không phải là số không. Đường đứt nét không phải là trung bình của năm mức.
+L: $3 \times 2{,}5 - 2 \times 2{,}5 = 2{,}5$. Đó không phải là số 0. Đường đứt nét không phải là trung bình của năm mức.
 
 Ý kiến nào cũng bênh vực được. Bên trong K không có lỗi nào: mọi con số đều khớp, chỉ có điều nó trả lời một câu hỏi khác. Giá mà người vẽ nhìn các láng giềng lấy một lần thì mọi thứ đã ổn. L có đúng thứ tự của hình tứ diện, vậy người vẽ có nhìn các láng giềng, rồi theo thói quen lại kẻ đường trung bình vào chính giữa. Bạn có nói rõ "đáng khen hơn" với bạn nghĩa là gì không? Câu hỏi này nhắm vào đúng chỗ đó.
 :::
@@ -166,7 +166,7 @@ Ca không có electron d. Mn có $3 \times (-0{,}4) + 2 \times 0{,}6 = 0$. Zn c�
 
 Tính từ khe: sắt $0{,}4 \times 10{,}4 \times 11{,}96 = 50$, nickel $1{,}2 \times 8{,}5 \times 11{,}96 = 122$ kJ/mol. Với một đường thẳng đơn giản như thế thì khớp vậy là tốt.
 
-*Câu 4.* Với $+0{,}5$ và $-0{,}5$, nickel có $6 \times (-0{,}5) + 2 \times 0{,}5 = -2{,}0$ khe. Nhưng bây giờ Mn có $-0{,}5$ và Zn có $-1{,}0$. Đường thẳng từ Mn đến Zn có $-0{,}5 - 0{,}5 \times \tfrac35 = -0{,}8$ ở nickel. Vậy nickel lợi hơn đường thẳng $2{,}0 - 0{,}8 = 1{,}2$ khe, đúng y như trước! Chọn số không ở chỗ khác thì mỗi electron được cộng thêm cùng một phần nhỏ, và phần cộng thêm kiểu ấy nằm trên một đường thẳng. Ta trừ đường thẳng đi, thế là nó biến mất.
+*Câu 4.* Với $+0{,}5$ và $-0{,}5$, nickel có $6 \times (-0{,}5) + 2 \times 0{,}5 = -2{,}0$ khe. Nhưng bây giờ Mn có $-0{,}5$ và Zn có $-1{,}0$. Đường thẳng từ Mn đến Zn có $-0{,}5 - 0{,}5 \times \tfrac35 = -0{,}8$ ở nickel. Vậy nickel lợi hơn đường thẳng $2{,}0 - 0{,}8 = 1{,}2$ khe, đúng y như trước! Chọn số 0 ở chỗ khác thì mỗi electron được cộng thêm cùng một phần nhỏ, và phần cộng thêm kiểu ấy nằm trên một đường thẳng. Ta trừ đường thẳng đi, thế là nó biến mất.
 
 Vậy các nhiệt này xác nhận *khe*. Chúng không nói gì về trung bình. Trung bình đứng yên là điều rút ra từ phần chứng minh, cho những điện tích ở một khoảng cách cố định. Có hai điều được nói ra, thì nên biết con số đã kiểm tra điều nào.
 :::

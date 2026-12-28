@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-05-straight-on-a-log-axis from figs/M1/m1-05-straight-on-a-log-axis.py, function log_lines; fig:flr-straight-on-a-log-axis -->
-<metadata id="m3-figure">{"name": "m1-05-straight-on-a-log-axis", "source": "figs/M1/m1-05-straight-on-a-log-axis.py", "function": "log_lines", "labels": ["fig:flr-straight-on-a-log-axis"], "sha256": "051c29e80dbb4ff6110482a0e63c57b5d80080142e2f1c6f2064ef7ba029d45e", "kind": "graph", "alt": "The share of the chains from 0.001 to 10 percent on a scale of factors of ten, against the length from 0 to 400 units. Three straight lines fall: the one for 90 percent is steep and ends near 90 units, the one for 98 percent is less steep, and the one for 99.5 percent is nearly flat."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-straight-on-a-log-axis", "source": "figs/M1/m1-05-straight-on-a-log-axis.py", "function": "log_lines", "labels": ["fig:flr-straight-on-a-log-axis"], "sha256": "dc7581810853ae455026c311ddc352b9f8655df37eb3cc4785d8e75b6d78a2e2", "kind": "graph", "alt": "The share of the chains from 0.001 to 10 percent on a scale of factors of ten, against the length from 0 to 400 units. Three straight lines fall: the one for 90 percent is steep and ends near 90 units, the one for 98 percent is less steep, and the one for 99.5 percent is nearly flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

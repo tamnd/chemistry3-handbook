@@ -59,7 +59,7 @@ Bây giờ bạn đã đọc được ngôn ngữ này. Những tập dùng nó 
 
 - *Các nhóm chức làm gì?* Tập O1 và Tập O2, Hoá học hữu cơ, bắt đầu từ chỗ Chương 7 và Chương 9 dừng lại.
 - *Vì sao phức chất này màu cam mà phức chất kia màu tím?* Tập I2, Hoá học phức chất, đi tiếp từ Chương 4.
-- *Làm sao ta biết một hình vẽ là đúng?* Tập A2, Xác định cấu tạo bằng phổ, đọc hình dạng của phân tử từ ánh sáng và nam châm.
+- *Làm sao ta biết một hình vẽ là đúng?* Tập A2, Xác định cấu trúc bằng phổ, đọc hình dạng của phân tử từ ánh sáng và nam châm.
 - *Các phân tử của tế bào trông thế nào?* Tập B1, Hoá sinh, trang nào cũng dùng những chữ thập và những dạng ghế của Chương 6.
 - *Tôi có viết được một chương trình đọc công thức không?* Tập F5, Lập trình và dữ liệu cho người học hoá, bắt đầu bằng chính chương trình ấy.
 - *Máy tính tìm một phân tử giữa một trăm triệu phân tử bằng cách nào?* Tập F9, Hoá tin học, mở các chương trình của Chương 12 ra xem.

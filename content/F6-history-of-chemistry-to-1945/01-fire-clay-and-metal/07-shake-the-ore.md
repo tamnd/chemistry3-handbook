@@ -8,7 +8,7 @@ What do you win and what do you lose when you sort? In @sec:fcm-walk-to-river a 
 
 *Your guess.* You shake the cup ten times from side to side. Where will the large beans be: on the top, at the bottom, or everywhere? How many of the 20 large ones will you have when you take off the top layer once? ______
 
-::: lab lab:fcm-shake-the-ore (Shake the ore) {kind=home kit=kitchen adult=true materials="dry-beans 15 g, paper 1 piece"}
+::: lab lab:fcm-shake-the-ore (Shake the ore) {kind=home kit=kitchen adult=true materials="dry-beans 15 g, plastic-cup 1 piece, paper 1 piece"}
 
 You need about 30 minutes. You need 20 dry soybeans, 80 dry mung beans, a narrow clear plastic cup, a tray with a rim, a spoon, two saucers, paper and a pencil. No kidney beans, because raw ones are poisonous. The cup is open at the top and about 3 cm wide inside, with straight walls and a flat, wide foot. An empty and washed box for spices will do. In a wide cup the beans lie so flat that there is no top layer. Never take a glass, because it breaks when it falls.
 

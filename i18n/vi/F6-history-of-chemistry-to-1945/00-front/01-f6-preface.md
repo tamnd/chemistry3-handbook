@@ -1,7 +1,7 @@
 ---
 title: Lời nói đầu
 source: content/F6-history-of-chemistry-to-1945/00-front/01-f6-preface.md
-source_hash: f14699fb
+source_hash: 18390fed
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

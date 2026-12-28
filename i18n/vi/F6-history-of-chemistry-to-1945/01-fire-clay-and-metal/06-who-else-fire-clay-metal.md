@@ -1,7 +1,7 @@
 ---
 title: Còn ai khác trong phòng
 source: content/F6-history-of-chemistry-to-1945/01-fire-clay-and-metal/06-who-else-fire-clay-metal.md
-source_hash: 506df195
+source_hash: 092aa4a2
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---

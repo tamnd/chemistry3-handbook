@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="190.87pt" viewBox="0 0 378.1 190.87">
 <!-- figure b3-04-fork from figs/B3/b3-04-fork.py, function the_fork; fig:rpl-fork -->
-<metadata id="m3-figure">{"name": "b3-04-fork", "source": "figs/B3/b3-04-fork.py", "function": "the_fork", "labels": ["fig:rpl-fork"], "sha256": "65ca8bbf3ba6c2c13a35826f56aa03cb2e3b49399ddfe3ff6120ab68581daa2b", "kind": "mechanism", "alt": "A fork that opens towards the right. On the upper lane one long new strand has its arrow head at the right, close behind the fork. On the lower lane three pieces have their heads at the left, and each has a short purple primer at its right end."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-fork", "source": "figs/B3/b3-04-fork.py", "function": "the_fork", "labels": ["fig:rpl-fork"], "sha256": "f417c95dc431c15a7a6ae6e523da13c2700affbb662f6a9c018aa08263e323f0", "kind": "mechanism", "alt": "A fork that opens towards the right. On the upper lane one long new strand has its arrow head at the right, close behind the fork. On the lower lane three pieces have their heads at the left, and each has a short purple primer at its right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 ---
 title: Từ một ranh giới
 source: content/P7-electrochemistry/05-the-nernst-equation/01-from-one-border.md
-source_hash: e8f622f8
+source_hash: b418bba8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Một cái đồng hồ đi 59 mV chỉ vì một nanôgam thì là một nhân 
 
 ## Một bậc, một định luật {#sec:nst-one-step}
 
-::: derivation der:nst-from-one-border (Định luật Nernst từ một ranh giới) {lean="none: dùng một lần định luật về các giá trị bằng nhau khi nghỉ"}
+::: derivation der:nst-from-one-border (Định luật Nernst từ một ranh giới)
 *Câu hỏi.* Một kim loại M đứng trong dung dịch ion $\ce{M^{z+}}$ của nó, với hoạt độ $a$. Điện thế của nó phụ thuộc vào $a$ thế nào?
 
 *Hạt nào đi qua.* Ion đi qua ranh giới này, electron thì không. Vậy khi nghỉ, ion có cùng thế điện hoá ở hai phía, theo @law:sit-equal-at-rest:
@@ -49,6 +49,10 @@ Phần đầu là con số chưa biết của @sec:sit-not-apart. Phần thứ h
 $$ E = E^\circ + \frac{RT}{zF}\ln a. $$ {#eq:nst-metal}
 
 *Đọc kết quả.* $E^\circ$ là thế ở $a = 1$, vì ở đó logarit bằng 0. Ta không tính được nó, vì trong nó có những phần mà không ai tách ra được. Ta đo được nó, và @sec:nst-line-to-zero sẽ làm việc ấy.
+:::
+
+::: lean der:nst-from-one-border
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng thế điện hoá bằng nhau ở hai phía và công thức của cái bậc nói cùng một điều, với mỗi số điện tích khác không. Nó cũng kiểm tra rằng chỉ thương của hai hoạt độ là quan trọng: từ $a_1$ đến $a_2$, điện thế thay đổi một lượng $(RT/zF)\ln(a_2/a_1)$. Việc hai phía bằng nhau khi nghỉ thì đưa vào làm giả thiết, và các bậc không đổi nằm trong $E^\circ$ cũng vậy.
 :::
 
 Trong dòng qua lại ở trên, mười ion phải mất chín thì thế mới đi được 59 mV. Ở đây bạn thấy vì sao cái đáng kể là một *hệ số* chứ không phải một lượng. Phần hoá học của một ion là $RT\ln a$. Số ion còn một phần mười thì lần nào cũng mất chừng ấy, $RT\ln10 = \qty{5.7}{kJ/mol}$. Phần điện phải bù lại, và việc đó cần một số vôn cố định.

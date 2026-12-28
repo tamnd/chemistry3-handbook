@@ -5,7 +5,7 @@ title: Answers to the test
 These are the answers to the twelve questions of @sec:p6-are-you-ready. The answers to the questions inside a chapter stand at the end of that chapter, and the solutions of the problems have an appendix of their own.
 
 1. In 10 orders. Choose the two places of the tails among five: $5\cdot4/2 = 10$.
-2. About 5 for 100 throws, and about 50 for 10,000. The number of throws grew by 100 and the scatter only by 10. Beside the whole it *fell*, from 5 % to half a percent. This one fact carries the volume.
+2. About 5 for 100 throws, and about 50 for 10,000. The number of throws grew by a factor of 100 and the scatter only by a factor of 10. Beside the whole it *fell*, from 5 % to half a percent. This one fact carries the volume.
 3. It is $3\ln a + \ln b$. The factor $\mathrm{e}^{-x}$ falls by $\mathrm{e} = 2.72$, and it does so for each step of one, wherever you begin.
 4. The slope is $1/T$. You will need it in nearly each chapter from the third on.
 5. By $600/300 = 2.0$ J/K.

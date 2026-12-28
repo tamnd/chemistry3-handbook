@@ -42,8 +42,12 @@ Look at the lowest row again. The lost gas costs 2.0 there, and the pumping 5.8.
 
 Take a small step to the right, from 25 to 33 percent. You save 0.97 of gas and pay 0.68 more for pumping. The step was worth it. Take the next one, from 33 to 41 percent. You save only 0.59 and pay 0.83. This step was one too many. Between them lies the place where one more small step saves as much as it costs. There you stop.
 
-::: theorem thm:cos-best (The best point) {lean="none: the text gives the argument with a small step, and a problem of this chapter derives it with slopes"}
+::: theorem thm:cos-best (The best point)
 Two costs depend on the same choice. One of them grows with it and the other one falls, both without jumps and corners. If their sum has its lowest value at a point that is not at an end, then at this point the last bit that the one saves is as large as the last bit that the other one costs. The slopes of the two curves are equal in size and opposite in sign.
+:::
+
+::: lean thm:cos-best
+**A computer checked this.** Lean checked that at a lowest point of the sum, with a slope for each curve, the two slopes are equal in size and opposite in sign. It did not check the other way round. Slopes that balance can also belong to a highest point.
 :::
 
 *Why it must be so.* Suppose that a small step to the right saves more than it costs. Then take it, and you are cheaper. So the place where you stood was not the best one. If it saves less than it costs, take a step to the left instead. Only where both are equal can no step help.

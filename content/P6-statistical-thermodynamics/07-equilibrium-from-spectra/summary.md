@@ -25,7 +25,7 @@ From masses and spectra to an equilibrium constant: mass, turning, shaking and f
 | $\prod_i m_i^{3\nu_i/2}$ | @eq:keq-mass-factor | the number of molecules stays the same |
 | $K = \prod_i s_i^{-\nu_i}$ | @eq:keq-hot-limit | exchange of isotopes, $kT$ large against all steps |
 | $\Delta H^\circ = \Delta E_0 + \sum_i\nu_i(U_i + RT)$ | @eq:keq-vant-hoff | ideal gases |
-| $x = \sqrt{K/(K + 4p/p^\circ)}$ | @eq:keq-share-split | one molecule breaks into two parts, at the pressure $p$ |
+| $x = \sqrt{K/(K + 4p/p^\circ)}$ | @eq:keq-share-split | one molecule breaks into two equal parts, and no other gas is there: $p$ is the whole pressure |
 
 Numbers worth knowing by heart. $K$ of the cards is 4, and HD has 3.26 at room temperature. A bond gives way at 1 bar when $D_0$ is 12 to 16 times $RT$.
 

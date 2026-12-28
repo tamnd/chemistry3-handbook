@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-02-summary-four-ways-to-count from figs/M1/m1-02-summary-four-ways-to-count.py, function four; fig:gnt-summary -->
-<metadata id="m3-figure">{"name": "m1-02-summary-four-ways-to-count", "source": "figs/M1/m1-02-summary-four-ways-to-count.py", "function": "four", "labels": ["fig:gnt-summary"], "sha256": "e16109735aa008e188c7a25565f99a995d7132b506344a9f791ee733dc1fb68a", "kind": "story", "alt": "A table with four rows: ends, pressure, viscosity and spinning. For each way it says what it asks, what it needs and where it ends. The ends stop near 20,000 grams per mole, the pressure at a millimetre of water, the viscosity at another polymer, the spinning at small molecules."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-summary-four-ways-to-count", "source": "figs/M1/m1-02-summary-four-ways-to-count.py", "function": "four", "labels": ["fig:gnt-summary"], "sha256": "b348857a9ebf8e8ca2a1c560015be046bf1c2595b323ecef0597fdeafc1112d8", "kind": "story", "alt": "A table with four rows: ends, pressure, viscosity and spinning. For each way it says what it asks, what it needs and where it ends. The ends stop near 20,000 grams per mole, the pressure at a millimetre of water, the viscosity at another polymer, the spinning at small molecules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

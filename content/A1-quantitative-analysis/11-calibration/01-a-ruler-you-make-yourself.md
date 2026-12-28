@@ -69,7 +69,7 @@ One error is the same in both ways, and it is the worst one. If the stock itself
 
 ## Where to put the glasses {#sec:cal-where}
 
-Volume F3 gave the uncertainty of a value read back (F3, @sec:fit-read-back). With the letters of this chapter it is
+Volume F3 gave the uncertainty of a value read back (@sec:fit-read-back). With the letters of this chapter it is
 $$ u(c) = \frac{s}{B}\sqrt{\frac{1}{M} + \frac{1}{N} + \frac{(c - \bar{c})^2}{S_{cc}}} . $$ {#eq:cal-read-back}
 Here $N$ is the number of points on the line, $M$ is the number of readings of the sample, $\bar{c}$ is the mean concentration of the standards and $S_{cc} = \sum_i (c_i - \bar{c})^2$ says how far they are spread. You choose three of these before you make the first glass, and @fig:cal-place shows what your choice does.
 
@@ -89,7 +89,7 @@ Two samples on one line. The one between the glasses is safe. For the other one 
 
 What do you do with a sample that is too strong? You thin it, with a factor that you know, until it lies between the glasses. Then you multiply the result by the factor.
 
-How many glasses? For a new method the guide for medicines asks for at least five concentrations across the range [@fdaq2r22024]. If the line is straight, two would do for the slope, but two points always lie on a line. All glasses beyond two have one job: they give the line a chance to fail. So spread them evenly while you still ask whether it is a line. When you know that it is one, put more of them at the ends (F3, @sec:fit-ends-hide).
+How many glasses? For a new method the guide for medicines asks for at least five concentrations across the range [@fdaq2r22024]. If the line is straight, two would do for the slope, but two points always lie on a line. All glasses beyond two have one job: they give the line a chance to fail. So spread them evenly while you still ask whether it is a line. When you know that it is one, put more of them at the ends (@sec:fit-ends-hide).
 
 ::: check chk:cal-plans
 @fig:cal-check-plans shows three plans for the same work. The sample will have about 6 mg/L, and nobody knows yet whether the line is straight.

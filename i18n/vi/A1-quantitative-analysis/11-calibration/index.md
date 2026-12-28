@@ -1,7 +1,7 @@
 ---
 title: Hiệu chuẩn
 source: content/A1-quantitative-analysis/11-calibration/index.md
-source_hash: 4e584175
+source_hash: f2adb111
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Bạn cần *đường thẳng tốt nhất* của Tập F3. Đó là đường làm cho tổng các bình phương của các khoảng cách thẳng đứng nhỏ hết mức. Phần còn lại của mỗi điểm là *phần dư* của nó, tức là độ cao đo được trừ đi độ cao của đường thẳng (F3, @sec:fit-votes). Hai công thức ở đó trở lại ở đây: độ phân tán $s$ của các điểm quanh đường thẳng (@eq:fit-scatter) và độ không đảm bảo đo của một giá trị đọc ngược (@eq:fit-read-back).
+Bạn cần *đường thẳng tốt nhất* của Tập F3. Đó là đường làm cho tổng các bình phương của các khoảng cách thẳng đứng nhỏ hết mức. Phần còn lại của mỗi điểm là *phần dư* của nó, tức là độ cao đo được trừ đi độ cao của đường thẳng (@sec:fit-votes). Hai công thức ở đó trở lại ở đây: độ phân tán $s$ của các điểm quanh đường thẳng (@eq:fit-scatter) và độ không đảm bảo đo của một giá trị đọc ngược (@eq:fit-read-back).
 
 Từ Tập P2 bạn cần *độ hấp thụ* $A$ của một dung dịch có màu. Nó tỉ lệ với nồng độ và với quãng đường đi qua chất lỏng: $A = \varepsilon c l$ (@def:sol-absorbance, @eq:sol-beer-lambert). Chương 10 của tập này nói nhiều hơn về nó, nhưng ở đây thế là đủ.
 

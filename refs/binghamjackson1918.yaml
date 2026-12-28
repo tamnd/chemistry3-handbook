@@ -1,0 +1,13 @@
+key: binghamjackson1918
+type: article
+authors: [Eugene C. Bingham, Richard F. Jackson]
+title: "Standard Substances for the Calibration of Viscometers"
+journal: Bulletin of the Bureau of Standards
+volume: 14
+year: 1918
+pages: "59-86"
+url: https://nvlpubs.nist.gov/nistpubs/bulletin/14/nbsbulletinv14n1p59_A2b.pdf
+open: true
+note: "Table 15 on page 83 has the viscosity of sugar water; read in the text layer of the scan."
+uses:
+  T2/02: "An older value for syrup with 60 percent of sugar at 20 °C, and the density."

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="149.12pt" viewBox="0 0 386.72 149.12">
 <!-- figure m1-08-torn-polyethylene from figs/M1/m1-08-torn-polyethylene.py, function f; fig:cei-torn -->
-<metadata id="m3-figure">{"name": "m1-08-torn-polyethylene", "source": "figs/M1/m1-08-torn-polyethylene.py", "function": "f", "labels": ["fig:cei-torn"], "sha256": "edc4f69e9d8ecf463845e0afaa16f10d50e1db155146ad1ab1e31754e786278f", "kind": "mechanism", "alt": "Three states. First, a piece of a chain above a second chain; two half arrows open a bond in the middle of the upper chain. Second, two pieces with a single electron each; the left end takes a hydrogen atom from the chain below, with three half arrows. Third, the left piece is closed, and the lower chain has a single electron in its middle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-torn-polyethylene", "source": "figs/M1/m1-08-torn-polyethylene.py", "function": "f", "labels": ["fig:cei-torn"], "sha256": "faad0cc04895d572f83ed9b59ba58a1b3b51dad35a5ddbcd93bedae20bc7e800", "kind": "mechanism", "alt": "Three states. First, a piece of a chain above a second chain; two half arrows open a bond in the middle of the upper chain. Second, two pieces with a single electron each; the left end takes a hydrogen atom from the chain below, with three half arrows. Third, the left piece is closed, and the lower chain has a single electron in its middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

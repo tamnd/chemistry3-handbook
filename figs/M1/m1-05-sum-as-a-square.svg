@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.26pt" height="237.67pt" viewBox="0 0 336.26 237.67">
 <!-- figure m1-05-sum-as-a-square from figs/M1/m1-05-sum-as-a-square.py, function square; fig:flr-sum-as-a-square -->
-<metadata id="m3-figure">{"name": "m1-05-sum-as-a-square", "source": "figs/M1/m1-05-sum-as-a-square.py", "function": "square", "labels": ["fig:flr-sum-as-a-square"], "sha256": "d266cc700a8f094768f9f3e72adc1a5240973c37d7ad8538cb9be42b7fd97c79", "kind": "drawing", "alt": "A square whose sides are cut into pieces of the lengths 1, p, p squared, p cubed and so on, each shorter than the one before. The field in the corner has the area 1. Two fields next to it have the area p, three the area p squared and four the area p cubed. The fields with the same area lie on a slanting row and have the same colour. To the right stands the list of the sum."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-sum-as-a-square", "source": "figs/M1/m1-05-sum-as-a-square.py", "function": "square", "labels": ["fig:flr-sum-as-a-square"], "sha256": "e73b7b92b73ae4885a8302b5beed0f7661f6ec1ee0b76b37f4e5f3b8d0e70295", "kind": "drawing", "alt": "A square whose sides are cut into pieces of the lengths 1, p, p squared, p cubed and so on, each shorter than the one before. The field in the corner has the area 1. Two fields next to it have the area p, three the area p squared and four the area p cubed. The fields with the same area lie on a slanting row and have the same colour. To the right stands the list of the sum."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

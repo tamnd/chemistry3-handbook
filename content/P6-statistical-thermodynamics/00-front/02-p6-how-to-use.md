@@ -24,7 +24,7 @@ If you passed an examination in this subject and kept only a formula, begin with
 One question comes back in each chapter: is a step of energy large or small? "Large" says nothing until you name the measure. Here it always means large beside $kT$, the energy that a warm body can spare for one molecule. At 25 °C this is $4.12\times10^{-21}$ J, or 2.48 kJ/mol. @fig:p6-kt-ruler puts the steps of the volume beside it.
 
 ::: figure fig:p6-kt-ruler {fig=p6-00-kt-ruler width=1}
-The step to the next level, divided by $kT$ at 25 °C. Each mark on the ruler is ten times the one before. Left of the line at 1 the steps are small, and many levels are in use. Right of it nearly all molecules are in the lowest state.
+The step to the next level, divided by $kT$ at 25 °C. Each mark on the ruler is ten times the one before. Left of the line at 1 the steps are small, and many levels are in use. Far to the right of it nearly all molecules are in the lowest state.
 :::
 
 Look at the left end first. The steps of a flying atom are so small that nobody will ever see one in a cup of air. The turning of nitrogen comes next, then the shaking of its bond, and far on the right the light that you see. When you do not know how to begin a problem, put its step on this ruler. Half of the answer is where it lands.

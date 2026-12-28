@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.09pt" height="183.67pt" viewBox="0 0 369.09 183.67">
 <!-- figure e2-11-three-views-strong-bond from figs/E2/e2-11-story.py, function views; fig:pop-pan -->
-<metadata id="m3-figure">{"name": "e2-11-three-views-strong-bond", "source": "figs/E2/e2-11-story.py", "function": "views", "labels": ["fig:pop-pan"], "sha256": "2db0ffb4456a44e14ca09f13fa76da6a8b607a956d9baa179fbd06d00d58bc92", "kind": "three-views", "alt": "Three views. What you see: a round drop of water on a dark pan. The particles: a zigzag of carbon atoms with fluorine atoms above and below all along. The symbols: C with F, 485 kilojoules per mole, and C with C, 347 kilojoules per mole."}</metadata>
+<metadata id="m3-figure">{"name": "e2-11-three-views-strong-bond", "source": "figs/E2/e2-11-story.py", "function": "views", "labels": ["fig:pop-pan"], "sha256": "50f90bfcff2b4177325402a0cd8ac367443a6d1038356f5260b2e1ccdcbd2bc4", "kind": "three-views", "alt": "Three views. What you see: a round drop of water on a dark pan. The particles: a zigzag of carbon atoms with fluorine atoms above and below all along. The symbols: C with F, 485 kilojoules per mole, and C with C, 347 kilojoules per mole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

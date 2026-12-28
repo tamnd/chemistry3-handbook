@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.8pt" height="212.47pt" viewBox="0 0 369.8 212.47">
 <!-- figure m1-03-calibration-curve from figs/M1/m1-03-calibration-curve.py, function calibration; fig:avg-calibration -->
-<metadata id="m3-figure">{"name": "m1-03-calibration-curve", "source": "figs/M1/m1-03-calibration-curve.py", "function": "calibration", "labels": ["fig:avg-calibration"], "sha256": "1ddb67f47271463553133302c0146b3b52470f7228126a367d0aef0019b48b75", "kind": "graph", "alt": "A graph of the molar mass on a logarithmic axis against the count, from 30 to 43. The line falls and gets steeper, from about 900,000 grams per mole at count 30 to 500 at count 42.5. On it stand eleven marks: two squares for pure hydrocarbons at the lower end and nine for fractions of polyethylene."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-calibration-curve", "source": "figs/M1/m1-03-calibration-curve.py", "function": "calibration", "labels": ["fig:avg-calibration"], "sha256": "b06aa3f96fb894f88e4f2ce2bc7bf411621d821b25bca7051424b9f66fca3585", "kind": "graph", "alt": "A graph of the molar mass on a logarithmic axis against the count, from 30 to 43. The line falls and gets steeper, from about 900,000 grams per mole at count 30 to 500 at count 42.5. On it stand eleven marks: two squares for pure hydrocarbons at the lower end and nine for fractions of polyethylene."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

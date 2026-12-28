@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.41pt" height="156.32pt" viewBox="0 0 310.41 156.32">
 <!-- figure m1-12-ring-of-lactide from figs/M1/m1-12-ring-of-lactide.py, function f; fig:rop-ring-of-lactide -->
-<metadata id="m3-figure">{"name": "m1-12-ring-of-lactide", "source": "figs/M1/m1-12-ring-of-lactide.py", "function": "f", "labels": ["fig:rop-ring-of-lactide"], "sha256": "04c7b88f7d99981539e1fc7653115a8c09cfb6ff320706541a497b5c662d259a", "kind": "molecule-3d", "alt": "A ball and stick model of L-lactide, seen from the side. The ring of six atoms is a boat. The two CH groups stand up at its ends, and the two flat ester groups are its sides."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-ring-of-lactide", "source": "figs/M1/m1-12-ring-of-lactide.py", "function": "f", "labels": ["fig:rop-ring-of-lactide"], "sha256": "b5ea9735307690f2e60c797ee63b395ec563f5f739265ce5b04a65a4195e2a00", "kind": "molecule-3d", "alt": "A ball and stick model of L-lactide, seen from the side. The ring of six atoms is a boat. The two CH groups stand up at its ends, and the two flat ester groups are its sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

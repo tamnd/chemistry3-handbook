@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-02-rod-or-coil from figs/M1/m1-02-rod-or-coil.py, function rods; fig:gnt-rod-or-coil -->
-<metadata id="m3-figure">{"name": "m1-02-rod-or-coil", "source": "figs/M1/m1-02-rod-or-coil.py", "function": "rods", "labels": ["fig:gnt-rod-or-coil"], "sha256": "ec7021c4b6850756fe8f0d9e4370411b5fff75d872718767860c986fcff1420f", "kind": "particles", "alt": "Two panels. Left: a rod in a dashed circle and a rod of twice the length in a circle twice as wide; the viscosity number for each gram grows four times. Right: a coil in a circle and a coil of twice the length in a circle only half as wide again; the number grows 1.4 to 1.7 times."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-rod-or-coil", "source": "figs/M1/m1-02-rod-or-coil.py", "function": "rods", "labels": ["fig:gnt-rod-or-coil"], "sha256": "62c493e1041db21dd0bd31e53b241ab8fdd7036ef7ed49373fe8cb259232d304", "kind": "particles", "alt": "Two panels. Left: a rod in a dashed circle and a rod of twice the length in a circle twice as wide; the viscosity number for each gram grows four times. Right: a coil in a circle and a coil of twice the length in a circle only half as wide again; the number grows 1.4 to 1.7 times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

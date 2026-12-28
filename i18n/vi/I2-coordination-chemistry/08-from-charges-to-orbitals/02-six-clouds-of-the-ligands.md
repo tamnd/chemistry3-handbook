@@ -28,27 +28,27 @@ Có ba trường hợp, và @fig:mlo-fit có đủ cả ba.
 
 *Khớp.* Quả cầu gặp một thuỳ có một dấu.
 
-*Không khớp.* Quả cầu nằm đúng giữa một thuỳ cộng và một thuỳ trừ. Bên này thêm vào bao nhiêu thì bên kia bớt đi bấy nhiêu. Tổng bằng không. Không phải là nhỏ, mà là *bằng không*, và có đẩy phối tử lại gần hơn thì nó vẫn bằng không.
+*Không khớp.* Quả cầu nằm đúng giữa một thuỳ cộng và một thuỳ trừ. Bên này thêm vào bao nhiêu thì bên kia bớt đi bấy nhiêu. Tổng bằng 0. Không phải là nhỏ, mà là *bằng 0*, và có đẩy phối tử lại gần hơn thì nó vẫn bằng 0.
 
 *Khớp, nhưng yếu.* Từ bên cạnh, phối tử gặp cái vòng của $\mathrm{d}_{z^2}$. Cái vòng có dấu kia, nên ta đổi dấu của phối tử. Và cái vòng mỏng hơn: sóng ở đó chỉ cao bằng nửa sóng ở thuỳ dài.
 
 ::: law law:mlo-same-symmetry-or-nothing (Cùng đối xứng, hoặc không có gì) {lean="none: lí do được kể bằng lời, Chương 10 của Tập F7 nói chính xác"}
-Hai đám mây chỉ tạo được một orbital liên kết và một orbital phản liên kết khi chúng có cùng đối xứng. Nếu một phép quay hay một cái gương của phức giữ nguyên đám mây này mà đổi dấu đám mây kia thì độ xen phủ của chúng bằng không, ở mọi khoảng cách.
+Hai đám mây chỉ tạo được một orbital liên kết và một orbital phản liên kết khi chúng có cùng đối xứng. Nếu một phép quay hay một cái gương của phức giữ nguyên đám mây này mà đổi dấu đám mây kia thì độ xen phủ của chúng bằng 0, ở mọi khoảng cách.
 :::
 
-Bạn thử được điều này với hình ở giữa. Một cái gương chứa liên kết và cắt giữa hai thuỳ thì giữ nguyên quả cầu, nhưng đổi chỗ cộng và trừ của lá cỏ. Vậy độ xen phủ phải bằng chính số đối của nó. Chỉ có số không làm được như thế.
+Bạn thử được điều này với hình ở giữa. Một cái gương chứa liên kết và cắt giữa hai thuỳ thì giữ nguyên quả cầu, nhưng đổi chỗ cộng và trừ của lá cỏ. Vậy độ xen phủ phải bằng chính số đối của nó. Chỉ có số 0 làm được như thế.
 
 ## Lá cỏ nằm trên các trục {#sec:mlo-x2y2}
 
 ::: figure fig:mlo-x2y2 {fig=i2-08-x2y2-and-four-ligands width=1}
-Lá cỏ $\mathrm{d}_{x^2-y^2}$ nhìn từ trên xuống, cùng bốn phối tử. Bên trái là các dấu khớp với nó. Bên phải là bốn đám mây dấu cộng: hai đám thêm vào, hai đám bớt đi, và tổng bằng không.
+Lá cỏ $\mathrm{d}_{x^2-y^2}$ nhìn từ trên xuống, cùng bốn phối tử. Bên trái là các dấu khớp với nó. Bên phải là bốn đám mây dấu cộng: hai đám thêm vào, hai đám bớt đi, và tổng bằng 0.
 :::
 
 Bây giờ bốn phối tử đứng trên hai trục *x* và *y*, còn ở giữa là lá cỏ $\mathrm{d}_{x^2-y^2}$. Các thuỳ trên *x* có dấu cộng, các thuỳ trên *y* có dấu trừ. Tổ hợp nào của bốn quả cầu khớp với nó? Nhìn là thấy: cộng trên *x* và trừ trên *y*. Phối tử nào cũng lấy dấu của thuỳ trước mặt mình.
 
-Hãy xem cả nửa bên phải của @fig:mlo-x2y2. Bốn lần cộng cũng là một tổ hợp của bốn quả cầu. Với lá cỏ này thì độ xen phủ của nó bằng không. Nhưng nó không bị bỏ đi, nó sẽ tìm được bạn ghép khác.
+Hãy xem cả nửa bên phải của @fig:mlo-x2y2. Bốn lần cộng cũng là một tổ hợp của bốn quả cầu. Với lá cỏ này thì độ xen phủ của nó bằng 0. Nhưng nó không bị bỏ đi, nó sẽ tìm được bạn ghép khác.
 
-Còn hai phối tử trên trục *z*? Chúng nằm trên và dưới tâm của lá, nơi cộng và trừ gặp nhau. Chúng không tham gia được. Trong tổ hợp này, trọng số của chúng bằng không.
+Còn hai phối tử trên trục *z*? Chúng nằm trên và dưới tâm của lá, nơi cộng và trừ gặp nhau. Chúng không tham gia được. Trong tổ hợp này, trọng số của chúng bằng 0.
 
 ## Lại là đám mây lạ {#sec:mlo-z2}
 
@@ -66,9 +66,9 @@ Với $\mathrm{d}_{z^2}$, cũng quy tắc ấy cho hai đám mây cộng lớn �
 Lá cỏ $\mathrm{d}_{xy}$ nhìn từ trên xuống và một đám mây tròn nằm trên một trục. Thuỳ cộng thêm vào bao nhiêu thì thuỳ trừ lấy đi bấy nhiêu.
 :::
 
-Hãy lấy lời dự đoán của bạn ra. Phối tử trên trục *x* đứng trước lá cỏ $\mathrm{d}_{xy}$, và nó nằm đúng giữa hai thuỳ. Độ xen phủ bằng không. Nếu bạn chọn "ít" thì bạn đã nghĩ đến khoảng cách. Nghĩ thế là hay, nhưng ở đây khoảng cách không đáng kể.
+Hãy lấy lời dự đoán của bạn ra. Phối tử trên trục *x* đứng trước lá cỏ $\mathrm{d}_{xy}$, và nó nằm đúng giữa hai thuỳ. Độ xen phủ bằng 0. Nếu bạn chọn "ít" thì bạn đã nghĩ đến khoảng cách. Nghĩ thế là hay, nhưng ở đây khoảng cách không đáng kể.
 
-Hãy thử phối tử trên *y*: cũng vậy. Phối tử trên *z* thì nhìn vào giữa lá, nơi bốn thuỳ gặp nhau, hai cộng và hai trừ: lại bằng không. Không có cách nào chọn sáu dấu để đám mây này được một phần. Điều đúng với $\mathrm{d}_{xy}$ cũng đúng với $\mathrm{d}_{xz}$ và $\mathrm{d}_{yz}$, vì trong hình bát diện ba trục như nhau.
+Hãy thử phối tử trên *y*: cũng vậy. Phối tử trên *z* thì nhìn vào giữa lá, nơi bốn thuỳ gặp nhau, hai cộng và hai trừ: lại bằng 0. Không có cách nào chọn sáu dấu để đám mây này được một phần. Điều đúng với $\mathrm{d}_{xy}$ cũng đúng với $\mathrm{d}_{xz}$ và $\mathrm{d}_{yz}$, vì trong hình bát diện ba trục như nhau.
 
 Vậy ba trong năm đám mây d không tìm được bạn ghép nào trong các đám mây tròn. Bạn biết tên chúng rồi. Đó là $\mathrm{t_{2g}}$, kệ dưới.
 
@@ -111,8 +111,8 @@ Bốn trường hợp. Đám mây của kim loại ở giữa, một phối tử
 ::: check chk:mlo-fit
 Hãy xem @fig:mlo-check-fit.
 
-1. Trong những hình nào từ A đến D, độ xen phủ của các phối tử *gộp lại* với đám mây của kim loại bằng không?
+1. Trong những hình nào từ A đến D, độ xen phủ của các phối tử *gộp lại* với đám mây của kim loại bằng 0?
 2. Ở C, mọi dấu của phối tử đều ngược với @fig:mlo-z2. Trường hợp này có khớp không? Hình cho thấy orbital nào trong hai orbital của @fig:mlo-one-sigma?
 3. Ở B, từng phối tử riêng lẻ có xen phủ với đám mây p. Vì sao cuối cùng không còn gì?
-4. Một phối tử trên trục *z* bị kéo lệch sang một bên, theo hướng *x*. Độ xen phủ của nó với $\mathrm{d}_{xz}$ có còn bằng không không?
+4. Một phối tử trên trục *z* bị kéo lệch sang một bên, theo hướng *x*. Độ xen phủ của nó với $\mathrm{d}_{xz}$ có còn bằng 0 không?
 :::

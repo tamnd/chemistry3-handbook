@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.5pt" viewBox="0 0 378.1 194.5">
 <!-- figure m1-02-what-splits-a-clump from figs/M1/m1-02-what-splits-a-clump.py, function splits; fig:gnt-splits -->
-<metadata id="m3-figure">{"name": "m1-02-what-splits-a-clump", "source": "figs/M1/m1-02-what-splits-a-clump.py", "function": "splits", "labels": ["fig:gnt-splits"], "sha256": "2577a1dc20cc2a9d8d165a8233d468619cec18ca4113b2ea889ae05c286446b1", "kind": "particles", "alt": "Four boxes in two rows. Upper row, small molecules: in the first solvent nineteen rings hold together, in the second they are scattered one by one. Lower row, a chain of nineteen units: it is one chain in both solvents."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-what-splits-a-clump", "source": "figs/M1/m1-02-what-splits-a-clump.py", "function": "splits", "labels": ["fig:gnt-splits"], "sha256": "d1bb31232ef930b94c84fb5923de0f703aa6b234a10d26ff3004731bf02890ca", "kind": "particles", "alt": "Four boxes in two rows. Upper row, small molecules: in the first solvent nineteen rings hold together, in the second they are scattered one by one. Lower row, a chain of nineteen units: it is one chain in both solvents."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

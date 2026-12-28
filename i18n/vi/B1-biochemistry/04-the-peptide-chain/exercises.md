@@ -53,7 +53,7 @@ Phần giữa như dầu của màng tế bào dày khoảng 30 Å (Chương 11)
 
 - *(a)* Một xoắn α cần bao nhiêu gốc để băng qua? Một dải duỗi đứng riêng cần bao nhiêu gốc?
 - *(b)* Nhiều protein băng qua màng bằng một xoắn, và chưa ai biết protein nào làm việc ấy bằng một dải đơn độc. Hãy nói vì sao, dùng các N-H và C=O của mạch chính.
-- *(c)* Bạn chờ đợi những mạch bên nào trên xoắn ấy?
+- *(c)* Theo bạn, trên xoắn ấy có những mạch bên nào?
 :::
 
 ::: exercise exr:pep-end-of-helix {level=2 kind=context}
@@ -61,7 +61,7 @@ Trong ubiquitin, các gốc từ 23 đến 38 là Ile-Glu-Asn-Val-Lys-Ala-Lys-Il
 
 - *(a)* Nếu xoắn đi tiếp thì N-H của gốc 37 sẽ liên kết với O nào? Vì sao không được?
 - *(b)* Gốc 35 có $\varphi = +81°$ và $\psi = +5°$. Điều này làm gì với xoắn, và vì sao không lạ khi gốc 35 lại đúng là loại gốc ấy?
-- *(c)* Một người đặt proline vào chỗ của Glu24, một người khác đặt proline vào chỗ của Ile30. Bạn chờ đợi thay đổi nào gây hại nhiều hơn?
+- *(c)* Một người đặt proline vào chỗ của Glu24, một người khác đặt proline vào chỗ của Ile30. Theo bạn, thay đổi nào gây hại nhiều hơn?
 :::
 
 ::: exercise exr:pep-strange-window {level=2 kind=data}
@@ -84,7 +84,7 @@ Cho @exr:pep-strange-window. Ba gốc trên bản đồ dành cho gốc có mạ
 
 - *(a)* *Các electron.* Bạn còn vẽ được hình thứ hai như trong @fig:pep-two-drawings không? Độ dài của liên kết, chuyện xoay của nó, và nitơ ở pH 7 sẽ ra sao?
 - *(b)* *Xoắn.* Liên kết hydrogen nào mất đi? Hãy gọi tên cả hai gốc, nếu C đã đổi thuộc về gốc 10.
-- *(c)* Nước cắt một mối nối bình thường trong vài trăm năm. Bạn có chờ đợi nó cắt mối này theo cùng cách không?
+- *(c)* Nước cắt một mối nối bình thường trong vài trăm năm. Theo bạn, nó có cắt mối này theo cùng cách không?
 :::
 
 ## Những câu hỏi dài hơn

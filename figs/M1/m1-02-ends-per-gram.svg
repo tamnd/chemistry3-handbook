@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="187.27pt" viewBox="0 0 378.1 187.27">
 <!-- figure m1-02-ends-per-gram from figs/M1/m1-02-ends-per-gram.py, function ends; fig:gnt-ends-per-gram -->
-<metadata id="m3-figure">{"name": "m1-02-ends-per-gram", "source": "figs/M1/m1-02-ends-per-gram.py", "function": "ends", "labels": ["fig:gnt-ends-per-gram"], "sha256": "b7f7e398bf69bacfc47a838f1fb8a94eea823d21275445b8222d48e5a0dc4452", "kind": "graph", "alt": "A graph of the ends in one gram, in millimoles, against the molar mass from 0 to 240,000 grams per mole. The curve falls steeply: 0.175 at 5700, five points above 0.06 on the left, and 0.0044 at 225,000, close to zero."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-ends-per-gram", "source": "figs/M1/m1-02-ends-per-gram.py", "function": "ends", "labels": ["fig:gnt-ends-per-gram"], "sha256": "55eb33105378c81b48381300e765ad91bc3159d01bb4d6c0d12de187cf14a3f0", "kind": "graph", "alt": "A graph of the ends in one gram, in millimoles, against the molar mass from 0 to 240,000 grams per mole. The curve falls steeply: 0.175 at 5700, five points above 0.06 on the left, and 0.0044 at 225,000, close to zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

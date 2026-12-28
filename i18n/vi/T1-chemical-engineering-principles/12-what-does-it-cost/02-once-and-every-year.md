@@ -1,7 +1,7 @@
 ---
 title: Một lần, và mỗi năm
 source: content/T1-chemical-engineering-principles/12-what-does-it-cost/02-once-and-every-year.md
-source_hash: 66c6f5b1
+source_hash: 4610214f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -44,10 +44,14 @@ Bao nhiêu? "100 triệu trong mười năm, vậy là 10 triệu một năm." N
 
 Sau lần trả thứ ba thì hết nợ. Vậy tìm 40,21 bằng cách nào?
 
-::: theorem thm:cos-yearly-share (Phần trả hằng năm) {lean="none: bài cho ý tưởng, và một bài tập của chương tìm ra công thức bằng tổng của một cấp số nhân"}
+::: theorem thm:cos-yearly-share (Phần trả hằng năm)
 Một số tiền $C$ được vay với lãi suất năm $i$ và trả lại bằng $N$ lần trả như nhau, mỗi lần vào cuối một năm. Mỗi lần trả là
 $$ C \cdot \frac{i}{1 - (1+i)^{-N}} . $$ {#eq:cos-yearly-share}
 Với $i = 0$ thì nó là $C/N$.
+:::
+
+::: lean thm:cos-yearly-share
+**Máy tính đã kiểm tra điều này.** Lean theo dõi món nợ từ năm này sang năm khác. Sau $N$ lần trả như nhau, món nợ bằng không khi và chỉ khi mỗi lần trả là số ở @eq:cos-yearly-share. Với $i = 0$ thì nó là $C/N$. Việc lãi suất năm và khoản trả giữ nguyên trong mọi năm thì đưa vào làm giả thiết.
 :::
 
 *Công thức từ đâu ra.* Khoản tiền đến sau một năm nữa thì hôm nay đáng giá ít hơn, vì tiền của hôm nay đến lúc ấy có thể lớn lên theo hệ số $1+i$. Vậy một lần trả $P$ sau một năm tính là $P/(1+i)$ hôm nay, sau hai năm là $P/(1+i)^2$, và cứ thế. Cả $N$ lần trả cộng lại phải đáng giá $C$ hôm nay. Đó là một tổng mà số hạng nào cũng bằng số hạng trước nhân $1/(1+i)$, và @exr:cos-derive-share cộng nó lại.

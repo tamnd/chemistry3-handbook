@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure m1-05-flory-under-1475 from figs/M1/m1-05-flory-under-1475.py, function under; fig:flr-flory-under-1475 -->
-<metadata id="m3-figure">{"name": "m1-05-flory-under-1475", "source": "figs/M1/m1-05-flory-under-1475.py", "function": "under", "labels": ["fig:flr-flory-under-1475"], "sha256": "83a7a11f0cb98d8e9c955457cd70bd7746797aa1856a99d1bfee5f644b9f7a3c", "kind": "graph", "alt": "The mass for each factor of ten in percent against the molar mass from 1000 to 1,000,000 grams per mole, in factors of ten. The measured curve is a wide hill of 94 percent with its top near 27,000 grams per mole. The curve of the law is higher, 125 percent, with its top near 37,000, and it is narrower on both sides."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-flory-under-1475", "source": "figs/M1/m1-05-flory-under-1475.py", "function": "under", "labels": ["fig:flr-flory-under-1475"], "sha256": "38a1dbb5fba0a39a220fbad01f85ea399a7314984bb7eadb626f21bfe9ff7ecd", "kind": "graph", "alt": "The mass for each factor of ten in percent against the molar mass from 1000 to 1,000,000 grams per mole, in factors of ten. The measured curve is a wide hill of 94 percent with its top near 27,000 grams per mole. The curve of the law is higher, 125 percent, with its top near 37,000, and it is narrower on both sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

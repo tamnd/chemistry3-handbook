@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="165.67pt" viewBox="0 0 378.1 165.67">
 <!-- figure m1-02-ends-on-a-chain from figs/M1/m1-02-ends-on-a-chain.py, function ends; fig:gnt-ends -->
-<metadata id="m3-figure">{"name": "m1-02-ends-on-a-chain", "source": "figs/M1/m1-02-ends-on-a-chain.py", "function": "ends", "labels": ["fig:gnt-ends"], "sha256": "c13aa50bcf0f8e4451ec9bc2e89437d44354d12bcdadd84ea91801008ffccb83", "kind": "particles", "alt": "Left: ten rows of twenty beads, each row a chain with two red ends, twenty red ends in all. Right: the same two hundred beads in one chain that goes to and fro, with two red ends."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-ends-on-a-chain", "source": "figs/M1/m1-02-ends-on-a-chain.py", "function": "ends", "labels": ["fig:gnt-ends"], "sha256": "2471f8283812c4518aa9e16166b2f57e474e0d31415de006d868083cf0d8a2da", "kind": "particles", "alt": "Left: ten rows of twenty beads, each row a chain with two red ends, twenty red ends in all. Right: the same two hundred beads in one chain that goes to and fro, with two red ends."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

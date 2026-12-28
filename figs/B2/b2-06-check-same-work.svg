@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure b2-06-check-same-work from figs/B2/b2-06-price.py, function cells; fig:fer-check-work -->
-<metadata id="m3-figure">{"name": "b2-06-check-same-work", "source": "figs/B2/b2-06-price.py", "function": "cells", "labels": ["fig:fer-check-work"], "sha256": "59dca5bcc677dc28402e2176e59749ffba91a296bf72846284e0158948f77702", "kind": "graph", "alt": "Bars of the glucose that three cells use for 60 millimoles of ATP. A: 2 burned. B: 30 fermented. C: 1 burned and 15 fermented."}</metadata>
+<metadata id="m3-figure">{"name": "b2-06-check-same-work", "source": "figs/B2/b2-06-price.py", "function": "cells", "labels": ["fig:fer-check-work"], "sha256": "8210da55e9447c80bb00eab75e877ec795ad61bde8307303b58703c5662fee72", "kind": "graph", "alt": "Bars of the glucose that three cells use for 60 millimoles of ATP. A: 2 burned. B: 30 fermented. C: 1 burned and 15 fermented."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

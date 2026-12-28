@@ -1,7 +1,7 @@
 ---
 title: Một lượt và cả nhà máy
 source: content/T1-chemical-engineering-principles/05-recycle-bypass-and-purge/02-one-pass-and-the-whole-plant.md
-source_hash: 8fca338d
+source_hash: b3702912
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -56,10 +56,14 @@ Một bài trên Wikipedia cho biết trong các nhà máy ammonia, mỗi lượ
 
 Từ đầu đến giờ, mọi thứ đều quay lại. Bây giờ hãy để mỗi vòng thất thoát một ít. Trong phần khí chưa phản ứng, phần $r$ quay lại, còn thì mất hẳn. Chẳng hạn $r = 0{,}975$ nghĩa là cứ 40 phần thì 1 phần đi mất.
 
-::: theorem thm:rec-rounds (Cả nhà máy dùng được bao nhiêu) {lean="none: bài đã giải một phương trình ngắn, và một bài tập của chương tìm lại cùng kết quả bằng tổng của các vòng"}
+::: theorem thm:rec-rounds (Cả nhà máy dùng được bao nhiêu)
 Một nhà máy ở trạng thái dừng. Mỗi lượt, phần $X$ của lượng đi vào thiết bị phản ứng sẽ phản ứng, với $0 < X \leq 1$, và phần $r$ của lượng còn lại quay về, với $0 \leq r \leq 1$. Khi đó nhà máy dùng được
 $$ X_\mathrm{plant} = \frac{X}{1 - (1 - X)\,r} $$ {#eq:rec-rounds}
 của nguyên liệu mới.
+:::
+
+::: lean thm:rec-rounds
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng vòng ở trạng thái dừng có đúng một dòng đi vào thiết bị phản ứng, và khi đó nhà máy dùng được phần ở @eq:rec-rounds. Tổng của lượng phản ứng trong tất cả các vòng, vòng này sau vòng kia, cho cùng con số ấy. Việc các phần $X$ và $r$ như nhau ở mỗi vòng thì đưa vào làm giả thiết.
 :::
 
 Công thức này từ đâu ra? Cho một mol nguyên liệu mới đi vào, và gọi $n$ là lượng vào thiết bị phản ứng. Đó là một mol mới cộng với phần quay lại: $n = 1 + r\,(1 - X)\,n$. Vậy $n = 1/(1 - (1 - X)\,r)$. Thiết bị phản ứng dùng $Xn$, và đó chính là @eq:rec-rounds.

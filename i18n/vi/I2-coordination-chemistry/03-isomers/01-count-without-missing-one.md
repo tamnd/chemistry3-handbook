@@ -1,7 +1,7 @@
 ---
 title: Đếm mà không bỏ sót
 source: content/I2-coordination-chemistry/03-isomers/01-count-without-missing-one.md
-source_hash: b5d80c9e
+source_hash: affb94fe
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -104,6 +104,10 @@ Tổng là $15 + 6 + 9 + 0 + 18 = 48$, và $48/24 = 2$.
 *Sáu phối tử khác nhau.* Có $6 \times 5 \times 4 \times 3 \times 2 \times 1 = 720$ kiểu xếp. Phép xoay nào dời một đỉnh thì đặt một phối tử khác vào đó. Vậy chỉ phép xoay "không làm gì" mới để nguyên một kiểu xếp, và tổng là 720. Hình bát diện có $720/24 = 30$ dạng.
 
 *Hình lục giác.* Nó có 12 phép xoay: sáu phép trong mặt phẳng của nó và sáu phép lật nó lại. Với bốn A và hai B, tổng là 36, và $36/12 = 3$. Tất cả đều khớp với danh sách.
+:::
+
+::: lean der:cis-count-of-forms
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra quy tắc đếm cho mỗi tập hữu hạn các phép xoay tạo thành một nhóm, và cho mỗi danh sách hữu hạn các kiểu xếp. Rồi nó tự đếm. Hình bát diện có 24 phép xoay, và hình lục giác phẳng có 12. Bốn A và hai B có 2 dạng trên hình bát diện và 3 dạng trên hình lục giác. Sáu phối tử khác nhau có 30 dạng trên hình bát diện.
 :::
 
 Trong các con số này, một dạng và ảnh trong gương của nó là hai, vì không phép xoay nào biến dạng này thành dạng kia. Nếu muốn tính chúng là một, hãy cho các ảnh trong gương tham gia, như 24 phép dời nữa, rồi chia cho 48.

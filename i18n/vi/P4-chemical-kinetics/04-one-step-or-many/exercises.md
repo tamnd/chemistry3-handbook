@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P4-chemical-kinetics/04-one-step-or-many/exercises.md
-source_hash: a59a6292
+source_hash: 82e3b2fb
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -78,7 +78,7 @@ Một phản ứng $\ce{A <=> B}$ bắt đầu với 1,00 mmol/L A và không c�
 :::
 
 ::: exercise exr:ste-three-lists {level=3 kind=derivation}
-Với $\ce{2NO + O2 -> 2NO2}$, định luật là $r = k\,[\ce{NO}]^2[\ce{O2}]$ (P2, @sec:fas-two-mechanisms). Đây là ba danh sách.
+Với $\ce{2NO + O2 -> 2NO2}$, định luật là $r = k\,[\ce{NO}]^2[\ce{O2}]$ (@sec:fas-two-mechanisms). Đây là ba danh sách.
 
 - *(1)* Một giai đoạn: $\ce{2NO + O2 -> 2NO2}$.
 - *(2)* $\ce{2NO <=> N2O2}$, rồi $\ce{N2O2 + O2 -> 2NO2}$.

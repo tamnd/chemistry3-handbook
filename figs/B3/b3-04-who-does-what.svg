@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.88pt" height="180.07pt" viewBox="0 0 366.88 180.07">
 <!-- figure b3-04-who-does-what from figs/B3/b3-04-who-does-what.py, function who; fig:rpl-who -->
-<metadata id="m3-figure">{"name": "b3-04-who-does-what", "source": "figs/B3/b3-04-who-does-what.py", "function": "who", "labels": ["fig:rpl-who"], "sha256": "15fd1727b8ff65a018ff2d32ae565fd2c7c98546a93fde9bce1944b7cd16071d", "kind": "drawing", "alt": "A table with six rows. Helicase opens hydrogen bonds at the fork. Primase makes bonds from phosphorus to oxygen in RNA, the polymerase in DNA. The ring makes no bond and holds. The second polymerase cuts and makes in the primers. DNA ligase makes the last bond in the seams."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-who-does-what", "source": "figs/B3/b3-04-who-does-what.py", "function": "who", "labels": ["fig:rpl-who"], "sha256": "67bd3b2e4accd5a064db0ef9f550954b91180b59efa6abeb2acd6e64c24dec79", "kind": "drawing", "alt": "A table with six rows. Helicase opens hydrogen bonds at the fork. Primase makes bonds from phosphorus to oxygen in RNA, the polymerase in DNA. The ring makes no bond and holds. The second polymerase cuts and makes in the primers. DNA ligase makes the last bond in the seams."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

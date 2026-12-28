@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.56pt" height="154.87pt" viewBox="0 0 371.56 154.87">
 <!-- figure m1-03-middle-or-edge from figs/M1/m1-03-middle-or-edge.py, function edges; fig:avg-middle-edge -->
-<metadata id="m3-figure">{"name": "m1-03-middle-or-edge", "source": "figs/M1/m1-03-middle-or-edge.py", "function": "edges", "labels": ["fig:avg-middle-edge"], "sha256": "04e3465795e48ecafeaf02400cc14afd1b175a3f04c2b5e55455ba07a15df49a", "kind": "graph", "alt": "Two small graphs with three rows each: lower edge, middle, upper edge. The number average goes from 15,700 to 16,800 to 17,900, and the certificate is at 18,310. The mass average goes from 47,100 to 50,000 to 53,000, and the certificate is at 53,070."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-middle-or-edge", "source": "figs/M1/m1-03-middle-or-edge.py", "function": "edges", "labels": ["fig:avg-middle-edge"], "sha256": "e1771361faa42f94de8f24eb96fe07c99674c35e21090e28d6789ea92e260f55", "kind": "graph", "alt": "Two small graphs with three rows each: lower edge, middle, upper edge. The number average goes from 15,700 to 16,800 to 17,900, and the certificate is at 18,310. The mass average goes from 47,100 to 50,000 to 53,000, and the certificate is at 53,070."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

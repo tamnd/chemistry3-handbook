@@ -9,7 +9,7 @@ reviewed_by: ""
 Harle và Towns đã hỏi sinh viên hoá sinh về các hình vẽ cấu trúc protein. Họ thấy kiến thức của sinh viên nằm thành từng mảnh không khớp với nhau [@harle2013]. Chúng tôi chỉ đọc phần tóm tắt của nghiên cứu này, và nó không cho con số nào về hai ý nghĩ dưới đây. Ở mỗi khung, hãy dừng lại sau câu hỏi và trả lời trước đã.
 
 ::: misconception mis:pep-side-chain-bonds (Các liên kết hydrogen của xoắn nối các mạch bên)
-Xoắn α được giữ bằng các liên kết hydrogen. Mạch bên là phần khác nhau giữa các protein, và nhiều mạch bên tạo được liên kết hydrogen. Vậy các mạch bên giữ xoắn. Nếu thế thì bạn chờ đợi điều gì ở một chuỗi chỉ có alanine?
+Xoắn α được giữ bằng các liên kết hydrogen. Mạch bên là phần khác nhau giữa các protein, và nhiều mạch bên tạo được liên kết hydrogen. Vậy các mạch bên giữ xoắn. Nếu thế thì theo bạn, một chuỗi chỉ có alanine sẽ ra sao?
 
 Mạch bên của alanine là $\ce{CH3}$, và nó không tạo được liên kết hydrogen nào cả. Nếu ý nghĩ trên đúng thì alanine không thể nằm trong xoắn. Nhưng trong cả hai mươi loại, alanine lại là loại dễ vào xoắn nhất [@wikipediaalphahelix2026]. Các liên kết của xoắn đi từ C=O của gốc $i$ đến N-H của gốc $i + 4$, và cả hai đều thuộc về *mạch chính* (@sec:pep-helix, @fig:pep-error). Các mạch bên đứng ở bên ngoài.
 

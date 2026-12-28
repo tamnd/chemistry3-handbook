@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.27pt" viewBox="0 0 378.1 133.27">
 <!-- figure p6-00-kt-ruler from figs/P6/p6-00-kt-ruler.py, function ruler; fig:p6-kt-ruler -->
-<metadata id="m3-figure">{"name": "p6-00-kt-ruler", "source": "figs/P6/p6-00-kt-ruler.py", "function": "ruler", "labels": ["fig:p6-kt-ruler"], "sha256": "8eef049ae2a6ab8d6a3c0be011b02e2fe650c8f8986426c3bb033f11e861832d", "kind": "graph", "alt": "A long ruler with powers of ten from ten to the minus 20 to 1000. A red line stands at 1, where a step is as large as kT. A flying argon atom has a step near ten to the minus 19, far on the left. The turning of nitrogen is at 0.02, the shaking of iodine at 1, the shaking of nitrogen at 11 and green light at 97."}</metadata>
+<metadata id="m3-figure">{"name": "p6-00-kt-ruler", "source": "figs/P6/p6-00-kt-ruler.py", "function": "ruler", "labels": ["fig:p6-kt-ruler"], "sha256": "1a95140a7e091c55eec6c226ae104aea2b1cfc479567a27cc6f947c02e642d5b", "kind": "graph", "alt": "A long ruler with powers of ten from ten to the minus 20 to 1000. A red line stands at 1, where a step is as large as kT. A flying argon atom has a step near ten to the minus 19, far on the left. The turning of nitrogen is at 0.02, the shaking of iodine at 1, the shaking of nitrogen at 11 and green light at 97."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,14 @@
+key: wilson2021homeostasis
+type: article
+authors: [David F. Wilson, Franz M. Matschinsky]
+title: "Metabolic homeostasis in life as we know it: its origin and thermodynamic basis"
+journal: Frontiers in Physiology
+volume: 12
+pages: 658997
+year: 2021
+doi: 10.3389/fphys.2021.658997
+accessed: 2026-12-25
+open: true
+note: "The legend of Table 1 gives the equilibrium constant of lactate dehydrogenase, 0.000185 at 37 °C and pH 7.2, and names a paper of 1967 for it, which was not opened. CC BY."
+uses:
+  B2/04: "A measured equilibrium constant that tests the step from lactate to NADH on the ladder."

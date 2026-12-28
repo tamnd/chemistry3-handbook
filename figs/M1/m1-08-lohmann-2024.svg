@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-08-lohmann-2024 from figs/M1/m1-08-lohmann-2024.py, function f; fig:cei-lohmann -->
-<metadata id="m3-figure">{"name": "m1-08-lohmann-2024", "source": "figs/M1/m1-08-lohmann-2024.py", "function": "f", "labels": ["fig:cei-lohmann"], "sha256": "16d211b3e8b7e456e150e1dbee472fa7bf563e68dd47bcbeb8e8b0bdc7c88540", "kind": "drawing", "alt": "Four fields. Columns: much free monomer, little free monomer. Rows: closed end, end that opens easily. Only in the field with little free monomer and an end that opens easily does the chain unzip."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-lohmann-2024", "source": "figs/M1/m1-08-lohmann-2024.py", "function": "f", "labels": ["fig:cei-lohmann"], "sha256": "1a4a11f06d033c4e66df9214036626a05addf9879a153500cc42bc852fb62e9f", "kind": "drawing", "alt": "Four fields. Columns: much free monomer, little free monomer. Rows: closed end, end that opens easily. Only in the field with little free monomer and an end that opens easily does the chain unzip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

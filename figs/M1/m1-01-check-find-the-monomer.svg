@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="210.32pt" viewBox="0 0 386.72 210.32">
 <!-- figure m1-01-check-find-the-monomer from figs/M1/m1-01-check-find-the-monomer.py, function four; fig:btl-check-find-the-monomer -->
-<metadata id="m3-figure">{"name": "m1-01-check-find-the-monomer", "source": "figs/M1/m1-01-check-find-the-monomer.py", "function": "four", "labels": ["fig:btl-check-find-the-monomer"], "sha256": "223a2a042743f94ebb3514a166914bd6f394ed621769773f421bef525e882763", "kind": "structure", "alt": "Four units between brackets. 1: two carbon atoms, each with two fluorine atoms. 2: a CH2 group and a carbon atom with two methyl groups. 3: a long unit with two carbonyl groups with four CH2 groups between them, and two NH groups with six CH2 groups between them. 4: an oxygen atom, a CH with a methyl group, and a carbonyl group."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-check-find-the-monomer", "source": "figs/M1/m1-01-check-find-the-monomer.py", "function": "four", "labels": ["fig:btl-check-find-the-monomer"], "sha256": "9210dadc344900900f63feccfe9766baa1aa40fa55a22197e926e3ad29821e3d", "kind": "structure", "alt": "Four units between brackets. 1: two carbon atoms, each with two fluorine atoms. 2: a CH2 group and a carbon atom with two methyl groups. 3: a long unit with two carbonyl groups with four CH2 groups between them, and two NH groups with six CH2 groups between them. 4: an oxygen atom, a CH with a methyl group, and a carbonyl group."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

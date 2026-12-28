@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure m1-03-methods-and-averages from figs/M1/m1-03-methods-and-averages.py, function methods; fig:avg-methods -->
-<metadata id="m3-figure">{"name": "m1-03-methods-and-averages", "source": "figs/M1/m1-03-methods-and-averages.py", "function": "methods", "labels": ["fig:avg-methods"], "sha256": "fb0d1589ffd670e05ccb8eedb84d4046425032ab3a1776f9c10e4bdc5788751f", "kind": "drawing", "alt": "A table of six methods. Osmotic pressure and the count of the ends give the number average. Scattered light and the balance in the centrifuge give the mass average. The viscosity gives an average between the two. The gel column gives the whole crowd. The last column has the molar masses that were measured in the works that the chapter cites."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-methods-and-averages", "source": "figs/M1/m1-03-methods-and-averages.py", "function": "methods", "labels": ["fig:avg-methods"], "sha256": "aa47a6e5a9b6946985274fe56a262e7f2357e5fded8fdf1e1c9afb262b498c0b", "kind": "drawing", "alt": "A table of six methods. Osmotic pressure and the count of the ends give the number average. Scattered light and the balance in the centrifuge give the mass average. The viscosity gives an average between the two. The gel column gives the whole crowd. The last column has the molar masses that were measured in the works that the chapter cites."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

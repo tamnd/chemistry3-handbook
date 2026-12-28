@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="129.67pt" viewBox="0 0 378.1 129.67">
 <!-- figure m1-02-hydrogenate-the-rubber from figs/M1/m1-02-hydrogenate-the-rubber.py, function hydrogen; fig:gnt-hydrogen -->
-<metadata id="m3-figure">{"name": "m1-02-hydrogenate-the-rubber", "source": "figs/M1/m1-02-hydrogenate-the-rubber.py", "function": "hydrogen", "labels": ["fig:gnt-hydrogen"], "sha256": "a54bc37c322d18ec2a347c5c55922f882d347afa1b210a4004241e8b05c30664", "kind": "structure", "alt": "Two skeletal formulas. Left: a unit of rubber, a chain of four carbon atoms with a double bond in the middle and a methyl group. Right: the same unit with a single bond, and two new hydrogen atoms in green. The two bonds to the next pieces are the same in both."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-hydrogenate-the-rubber", "source": "figs/M1/m1-02-hydrogenate-the-rubber.py", "function": "hydrogen", "labels": ["fig:gnt-hydrogen"], "sha256": "4b35add63d37c76ee236113a02a71de3df619ce2cd5176739311d96e8c94e558", "kind": "structure", "alt": "Two skeletal formulas. Left: a unit of rubber, a chain of four carbon atoms with a double bond in the middle and a methyl group. Right: the same unit with a single bond, and two new hydrogen atoms in green. The two bonds to the next pieces are the same in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

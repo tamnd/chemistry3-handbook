@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure m1-03-light-sees-the-heavy-ones from figs/M1/m1-03-light-sees-the-heavy-ones.py, function light; fig:avg-light -->
-<metadata id="m3-figure">{"name": "m1-03-light-sees-the-heavy-ones", "source": "figs/M1/m1-03-light-sees-the-heavy-ones.py", "function": "light", "labels": ["fig:avg-light"], "sha256": "618b4d52d8f13574e8a61c11be7e92d3b14658e150d3db8136896a00d3bb69e7", "kind": "story", "alt": "Upper part, a row for a chain of mass 1 and a row for a chain of mass 2. The wave of the second is twice as high, and its light is four small squares against one. Lower part: nine small coils send 9 squares of light, and one coil of the same mass as all nine together sends 81."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-light-sees-the-heavy-ones", "source": "figs/M1/m1-03-light-sees-the-heavy-ones.py", "function": "light", "labels": ["fig:avg-light"], "sha256": "603df137635835360d8ca1589331a998156727a6623893a6b7be61fec45c7dca", "kind": "story", "alt": "Upper part, a row for a chain of mass 1 and a row for a chain of mass 2. The wave of the second is twice as high, and its light is four small squares against one. Lower part: nine small coils send 9 squares of light, and one coil of the same mass as all nine together sends 81."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

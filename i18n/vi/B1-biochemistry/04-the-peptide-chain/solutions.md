@@ -112,7 +112,7 @@ Hình thứ nhất cho thấy liên kết nào xoay. Hình nhìn dọc theo liê
 
 (b) Trong lớp như dầu không có nước, nên không có bạn. Xoắn mang bạn theo mình: trong 20 gốc, 16 gốc có liên kết hydrogen từ O của chúng và 16 gốc có liên kết hydrogen từ N-H, còn hai đầu thì với tới nước. Một dải đơn độc chín gốc sẽ mất đến 18 liên kết hydrogen. Mỗi liên kết 6 đến 30 kJ/mol, như vậy là nhiều hơn mức các mạch bên như dầu trả nổi. Cũng có protein băng qua bằng các dải, nhưng khi đó nhiều dải đứng thành một vòng tròn, và dải nào cũng có hai láng giềng.
 
-(c) Mọi mạch bên của xoắn đều chĩa ra ngoài, vào lớp dầu. Vậy bạn chờ đợi Leu, Ile, Val, Phe và Ala. Một đoạn khoảng 20 chữ cái như dầu trong một trình tự là dấu hiệu mà người ta đi tìm.
+(c) Mọi mạch bên của xoắn đều chĩa ra ngoài, vào lớp dầu. Vậy ta đoán đó là Leu, Ile, Val, Phe và Ala. Một đoạn khoảng 20 chữ cái như dầu trong một trình tự là dấu hiệu mà người ta đi tìm.
 :::
 
 ::: answer exr:pep-end-of-helix

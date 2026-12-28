@@ -66,7 +66,7 @@ $$ r = \frac{30\,n}{8 + n}\ \text{miếng trong 30 s}. $$
 
 - *Gấp tám lần số miếng* trên khay, từ 5 lên 40, cho số miếng trong bát gấp 2,2 lần. Tay bạn không hề lười đi. Nó tìm ít hơn, còn mỗi lượt vẫn mất một giây như cũ.
 - *Phần nào của bàn tay là phần nào của định luật?* Cái khay là giọt nước. Ngón tay đang tìm là cái túi trống. Bàn tay đang mang một miếng là cái túi đầy, và đoạn đi đến bát rồi trở về là $1/k_\mathrm{cat}$.
-- *Chỗ bàn tay không phải là enzyme.* Bạn dần biết các mép khay ở đâu, và bạn mỏi tay. Với 40 miếng, có thể bạn chạm hai miếng một lúc. Tay bạn không bao giờ thả một miếng ra khi chưa dùng, nên với bàn tay thì $k_{-1}$ bằng không. Và người phụ chậm hơn bạn nghĩ. Khi chỉ có 2 miếng thì nhiều lúc một miếng đang ở trong bát, và trên khay chỉ còn một.
+- *Chỗ bàn tay không phải là enzyme.* Bạn dần biết các mép khay ở đâu, và bạn mỏi tay. Với 40 miếng, có thể bạn chạm hai miếng một lúc. Tay bạn không bao giờ thả một miếng ra khi chưa dùng, nên với bàn tay thì $k_{-1}$ bằng 0. Và người phụ chậm hơn bạn nghĩ. Khi chỉ có 2 miếng thì nhiều lúc một miếng đang ở trong bát, và trên khay chỉ còn một.
 
 Nếu đường cong của bạn chẳng cong chút nào thì lượt làm của bạn ngắn hơn lượt tìm rất nhiều. Khi đó hãy dùng một cái bát đặt xa hơn.
 

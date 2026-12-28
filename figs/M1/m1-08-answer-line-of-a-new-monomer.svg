@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.76pt" height="190.95pt" viewBox="0 0 330.76 190.95">
 <!-- figure m1-08-answer-line-of-a-new-monomer from figs/M1/m1-08-answer-line-of-a-new-monomer.py, function f; fig:cei-answer-line -->
-<metadata id="m3-figure">{"name": "m1-08-answer-line-of-a-new-monomer", "source": "figs/M1/m1-08-answer-line-of-a-new-monomer.py", "function": "f", "labels": ["fig:cei-answer-line"], "sha256": "27b41fa2f978499737e195bc42382f4c44e2963b0ea2507c4803e429bbe7dbb9", "kind": "graph", "alt": "The five points with a straight line through them. The line goes on, dashed, to the left and up to the height of the pure liquid, 2.2, and meets it at 2.34, which is 155 degrees Celsius."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-answer-line-of-a-new-monomer", "source": "figs/M1/m1-08-answer-line-of-a-new-monomer.py", "function": "f", "labels": ["fig:cei-answer-line"], "sha256": "bc45f19a45a9bc5a882b552c05068ce875ce515922557406e8a2134a973d9b32", "kind": "graph", "alt": "The five points with a straight line through them. The line goes on, dashed, to the left and up to the height of the pure liquid, 2.2, and meets it at 2.34, which is 155 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

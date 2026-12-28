@@ -1,7 +1,7 @@
 ---
 title: Đọc ngược lại
 source: content/A1-quantitative-analysis/11-calibration/03-read-back.md
-source_hash: b23fe214
+source_hash: c8f2d5c5
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Bạn có muốn tính thanh từ độ không đảm bảo đo của $A_0$ và 
 
 ## Chỗ tốt nhất tuỳ vào câu hỏi {#sec:cal-waist}
 
-Bề rộng của câu trả lời nhỏ nhất ở nồng độ trung bình của các mẫu chuẩn và tăng lên về hai phía. Tập F3 đã vẽ nó như một cái kèn loe (F3, @sec:fit-trumpet). Khi đo một lần, hầu như không thấy được cái eo: 0,026 mg/L ở giữa và 0,030 ở hai đầu. Khi đo mẫu nhiều lần thì số 1 biến mất, và cái eo hiện ra (@fig:cal-waist, bên trái).
+Bề rộng của câu trả lời nhỏ nhất ở nồng độ trung bình của các mẫu chuẩn và tăng lên về hai phía. Tập F3 đã vẽ nó như một cái kèn loe (@sec:fit-trumpet). Khi đo một lần, hầu như không thấy được cái eo: 0,026 mg/L ở giữa và 0,030 ở hai đầu. Khi đo mẫu nhiều lần thì số 1 biến mất, và cái eo hiện ra (@fig:cal-waist, bên trái).
 
 ::: figure fig:cal-waist {fig=a1-11-bar-with-a-waist width=1}
 Thanh của câu trả lời dọc theo khoảng đo của ví dụ. Bên trái tính bằng mg/L, bên phải tính bằng phần trăm của lượng chất. Chỗ tốt nhất ở hình bên trái là chính giữa, còn ở hình bên phải là đầu trên.

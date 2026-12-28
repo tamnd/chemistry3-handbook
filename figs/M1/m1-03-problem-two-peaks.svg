@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure m1-03-problem-two-peaks from figs/M1/m1-03-problem-two-peaks.py, function two; fig:avg-problem-two-peaks -->
-<metadata id="m3-figure">{"name": "m1-03-problem-two-peaks", "source": "figs/M1/m1-03-problem-two-peaks.py", "function": "two", "labels": ["fig:avg-problem-two-peaks"], "sha256": "d4d73ecc94e99e36654a5df177bfd7dfa268761a0f133448c16d925d2db339c4", "kind": "graph", "alt": "A recorder trace against the counts from 29 to 43. It has two hills: a lower one with its top at 33, marked 30 percent, and a higher one with its top at 38, marked 70 percent. Between them the trace comes down to the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-problem-two-peaks", "source": "figs/M1/m1-03-problem-two-peaks.py", "function": "two", "labels": ["fig:avg-problem-two-peaks"], "sha256": "605592bf9442495864a0231036e6ae17daa667e7ac494e749de1519b2b73492a", "kind": "graph", "alt": "A recorder trace against the counts from 29 to 43. It has two hills: a lower one with its top at 33, marked 30 percent, and a higher one with its top at 38, marked 70 percent. Between them the trace comes down to the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

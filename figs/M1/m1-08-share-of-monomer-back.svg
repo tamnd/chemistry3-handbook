@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.94pt" height="129.67pt" viewBox="0 0 361.94 129.67">
 <!-- figure m1-08-share-of-monomer-back from figs/M1/m1-08-share-of-monomer-back.py, function f; fig:cei-share-back -->
-<metadata id="m3-figure">{"name": "m1-08-share-of-monomer-back", "source": "figs/M1/m1-08-share-of-monomer-back.py", "function": "f", "labels": ["fig:cei-share-back"], "sha256": "81a34d9bab4a7f8587b33687547ca90978479cfc2eed4ca5330db8fca8d589d1", "kind": "drawing", "alt": "A table. Acrylic glass has 2 hydrogen atoms on the two chain atoms of a unit and gives nearly only the monomer. Polystyrene has 3 and gives monomer and short pieces. Polyethylene has 4 and gives pieces and hardly any monomer. Polytetrafluoroethene has none and gives the monomer."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-share-of-monomer-back", "source": "figs/M1/m1-08-share-of-monomer-back.py", "function": "f", "labels": ["fig:cei-share-back"], "sha256": "22c6de7f48f1d27b827f4d0067b4e4656bdba926b3ff6cdebb1b4bff3323fff0", "kind": "drawing", "alt": "A table. Acrylic glass has 2 hydrogen atoms on the two chain atoms of a unit and gives nearly only the monomer. Polystyrene has 3 and gives monomer and short pieces. Polyethylene has 4 and gives pieces and hardly any monomer. Polytetrafluoroethene has none and gives the monomer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

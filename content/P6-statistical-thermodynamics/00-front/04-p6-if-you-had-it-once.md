@@ -8,11 +8,11 @@ These two pages are for you. Nothing was wrong with you. The course began with t
 
 ## Where people get lost {#sec:p6-where-lost}
 
-- **"All ways are equally likely, so all molecules have equal energy."** The first half is the assumption of the subject. The second half is false, and you can see it with three players and four squares (@sec:the-fair-game, @mis:bol-equal-share).
+- **"All ways are equally likely, so all molecules have equal energy."** The first half is the assumption of the subject. The second half is false, and you can see it with three players and three squares (@sec:the-fair-game, @mis:bol-equal-share).
 - **"Entropy is disorder."** It is a word that explains nothing, because nobody can count disorder. You can count ways (@mis:thr-disorder).
-- **"A small sample behaves like a large one."** Professional psychologists believed this, too, when two colleagues asked them about their own research [@tversky1971]. @sec:the-crowd-gets-narrow shows how the scatter goes down, and how slowly.
+- **"A small sample behaves like a large one."** The mistake is so common that it has a name with a joke in it: a belief in the "law of small numbers" [@tversky1971]. @sec:the-crowd-gets-narrow shows how the scatter goes down, and how slowly.
 - **"The partition function is a letter that one differentiates."** It is a number, and it has a meaning: about how many states are within reach (@sec:how-many-doors-are-open).
-- **"The factorial is a correction that one has to remember."** It counts something: atoms have no names, so an exchange of two of them is no new way. Ten beads in some boxes are enough to see the difference (@sec:atoms-have-no-names).
+- **"The factorial is a correction that one has to remember."** It counts something: atoms have no names, so an exchange of two of them is no new way. Three beads in ten boxes are enough to see the difference (@sec:atoms-have-no-names).
 - **"My entropy agrees with the table, so the theory is right."** The table was often computed with the same formula. @sec:mercury-tells-the-truth has a real test.
 
 Do you see what the six have in common? In none of them is the arithmetic wrong. In each a symbol came before the thing that it counts.

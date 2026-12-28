@@ -48,7 +48,7 @@ Bạn cần bốn điều.
 1. Trong một gói, ánh sáng nào có nhiều năng lượng hơn, xanh lam hay đỏ?
 2. Ánh sáng 500 nm có số sóng bao nhiêu?
 3. Titanium(III) có bao nhiêu electron d?
-4. Độ hấp thụ bằng không. Bao nhiêu ánh sáng đi qua được?
+4. Độ hấp thụ bằng 0. Bao nhiêu ánh sáng đi qua được?
 
 Câu trả lời là: xanh lam; $\qty{20000}{cm^-1}$; một; tất cả.
 

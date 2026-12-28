@@ -1,7 +1,7 @@
 ---
 title: Một ion, nhiều khoảnh khắc
 source: content/P7-electrochemistry/03-ions-are-never-alone/01-one-ion-many-moments.md
-source_hash: 729b2add
+source_hash: bdf75782
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Có hai thứ tác động lên một ion chloride ở gần ion sodium của b�
 Ba thứ nước quanh một ion dương. Bên trái: chỉ có lực kéo. Bên phải: chỉ có nhiệt. Ở giữa: cả hai. Phần âm dư ra thì nhỏ, và nó lớn nhất ở gần ion. Hình vẽ với các vị trí tự nghĩ ra.
 :::
 
-Ai mạnh hơn? P4 có một cái thước cho việc này. Đó là khoảng cách mà ở đó năng lượng của hai điện tích đơn trong nước lớn bằng $RT$ (@eq:cro-reach). Chúng ta giữ kí hiệu $r_\mathrm{c}$ của nó, và lấy thêm một chữ số:
+Ai mạnh hơn? P4 có một cái thước cho việc này. Đó là khoảng cách mà ở đó năng lượng của hai điện tích đơn trong nước lớn bằng $RT$ @eq:cro-reach. Chúng ta giữ kí hiệu $r_\mathrm{c}$ của nó, và lấy thêm một chữ số:
 $$ r_\mathrm{c} = \frac{e^2}{4\pi\varepsilon_\mathrm{r}\varepsilon_0k_\mathrm{B}T} = \qty{0.715}{nm}. $$ {#eq:com-reach}
 Nhiều cuốn sách viết $l_\mathrm{B}$ cho nó. Ở khoảng cách $r$, năng lượng của cặp điện tích là $r_\mathrm{c}/r$, tính theo đơn vị $k_\mathrm{B}T$.
 
 Lấy muối ăn 0,010 mol/L. Trong một mét khối có $1{,}2\times10^{25}$ ion, nên mỗi ion có riêng một khối lập phương cạnh 4,4 nm. Ở khoảng cách này lực kéo đáng giá $0{,}715/4{,}4 = 0{,}16$ của $k_\mathrm{B}T$. Theo quy tắc của xác suất, một ion âm có mặt ở đó thường gấp $\mathrm{e}^{0{,}16} = 1{,}18$ lần so với khi không có lực kéo. Một ion dương thì có mặt $\mathrm{e}^{-0{,}16} = 0{,}85$ lần. Nhiệt thắng, và lực kéo chỉ làm con xúc xắc lệch đi một chút.
 
-Đó cũng là quy tắc giữ không khí ở trên một ngọn đồi. Trọng lực kéo mỗi phân tử xuống, nhiệt làm chúng tản ra, và càng lên cao không khí càng loãng (@eq:pot-barometric). Quanh một ion, "độ cao" là khoảng cách, và có hai thứ không khí. Một thứ đặc dần khi lại gần ion, thứ kia loãng dần.
+Đó cũng là quy tắc giữ không khí ở trên một ngọn đồi. Trọng lực kéo mỗi phân tử xuống, nhiệt làm chúng tản ra, và càng lên cao không khí càng loãng @eq:pot-barometric. Quanh một ion, "độ cao" là khoảng cách, và có hai thứ không khí. Một thứ đặc dần khi lại gần ion, thứ kia loãng dần.
 
 ## Đếm xem có gì ở đó {#sec:com-count}
 

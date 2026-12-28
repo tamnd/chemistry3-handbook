@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="205.27pt" viewBox="0 0 370.9 205.27">
 <!-- figure m1-05-calm-crowd from figs/M1/m1-05-calm-crowd.py, function calm; fig:flr-calm-crowd -->
-<metadata id="m3-figure">{"name": "m1-05-calm-crowd", "source": "figs/M1/m1-05-calm-crowd.py", "function": "calm", "labels": ["fig:flr-calm-crowd"], "sha256": "86d90d094272d7365648c12b53902ae2c39e2708d6ad32e0c8841e2a232201e6", "kind": "graph", "alt": "The mean length after each new chain against the number of chains, from 1 to 10,000 in factors of ten. Three lines begin at different heights and jump between about 3 and 20 units. After a hundred chains they are near 10, and after ten thousand chains they lie on the line at 10."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-calm-crowd", "source": "figs/M1/m1-05-calm-crowd.py", "function": "calm", "labels": ["fig:flr-calm-crowd"], "sha256": "e11bd47a187e6a82fbdf50c7790266024262fe7d3584bec4822aaad769c9cad9", "kind": "graph", "alt": "The mean length after each new chain against the number of chains, from 1 to 10,000 in factors of ten. Three lines begin at different heights and jump between about 3 and 20 units. After a hundred chains they are near 10, and after ten thousand chains they lie on the line at 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

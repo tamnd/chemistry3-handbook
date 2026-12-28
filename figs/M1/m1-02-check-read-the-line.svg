@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="183.67pt" viewBox="0 0 376.2 183.67">
 <!-- figure m1-02-check-read-the-line from figs/M1/m1-02-check-read-the-line.py, function line; fig:gnt-check-line -->
-<metadata id="m3-figure">{"name": "m1-02-check-read-the-line", "source": "figs/M1/m1-02-check-read-the-line.py", "function": "line", "labels": ["fig:gnt-check-line"], "sha256": "6c11aa4b43928615aac12df7639de5a543783e5a9af5d49ba0bc3b4535a6f86c", "kind": "graph", "alt": "A graph of the limiting viscosity number, up to 400 millilitres per gram, against the number of units, up to 600. A straight line starts at zero and reaches 396 at 600 units."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-check-read-the-line", "source": "figs/M1/m1-02-check-read-the-line.py", "function": "line", "labels": ["fig:gnt-check-line"], "sha256": "f6c95f07e3944249817a735f56c46c8e46d502e1ddf49663b8ace92c57eef554", "kind": "graph", "alt": "A graph of the limiting viscosity number, up to 400 millilitres per gram, against the number of units, up to 600. A straight line starts at zero and reaches 396 at 600 units."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

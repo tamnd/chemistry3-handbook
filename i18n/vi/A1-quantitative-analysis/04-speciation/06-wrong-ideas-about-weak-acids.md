@@ -1,12 +1,12 @@
 ---
 title: Hai ý sai về acid yếu
 source: content/A1-quantitative-analysis/04-speciation/06-wrong-ideas-about-weak-acids.md
-source_hash: a8161182
+source_hash: f49b57b3
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Hai ý sai đã có chỗ trong các mục trước: rằng cái tên trên nhãn chính là hạt có trong nước (@sec:spc-crowd), và rằng một acid loãng có thể có pH 8 (@sec:spc-short-fails). Tập P2 đã gom những ý khác, chẳng hạn rằng acid mạnh là acid giữ mình rất chặt (P2, @sec:pro-two-questions). Đây là hai ý nữa. Chúng tôi không tìm thấy nghiên cứu nào đếm xem chúng phổ biến đến đâu. Chúng tôi đặt chúng ở đây vì mỗi ý cho ra một con số sai.
+Hai ý sai đã có chỗ trong các mục trước: rằng cái tên trên nhãn chính là hạt có trong nước (@sec:spc-crowd), và rằng một acid loãng có thể có pH 8 (@sec:spc-short-fails). Tập P2 đã gom những ý khác, chẳng hạn rằng acid mạnh là acid giữ mình rất chặt (@sec:pro-two-questions). Đây là hai ý nữa. Chúng tôi không tìm thấy nghiên cứu nào đếm xem chúng phổ biến đến đâu. Chúng tôi đặt chúng ở đây vì mỗi ý cho ra một con số sai.
 
 ::: misconception mis:spc-weak-is-whole (Acid yếu là một dung dịch gồm những phân tử còn nguyên)
 Trong giấm, hơn 99 trong 100 phân tử acetic acid còn nguyên. Nhiều cuốn sách nói thế, và điều đó đúng. Vậy trong máu bạn, acetic acid có còn nguyên không?

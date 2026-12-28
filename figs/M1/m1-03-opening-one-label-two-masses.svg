@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure m1-03-opening-one-label-two-masses from figs/M1/m1-03-opening-one-label-two-masses.py, function opening; fig:avg-opening -->
-<metadata id="m3-figure">{"name": "m1-03-opening-one-label-two-masses", "source": "figs/M1/m1-03-opening-one-label-two-masses.py", "function": "opening", "labels": ["fig:avg-opening"], "sha256": "9e738eae5954f542c770417fbce1092cf0cf19b06c35528928cecc52c685cf98", "kind": "story", "alt": "A bottle with white pellets. Its label says polyethylene, 18,310 grams per mole and 53,070 grams per mole. From the first number a blue line goes to the words: asked was each chain. From the second an orange line goes to the words: asked was each gram."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-opening-one-label-two-masses", "source": "figs/M1/m1-03-opening-one-label-two-masses.py", "function": "opening", "labels": ["fig:avg-opening"], "sha256": "f0648d388869b93eff6ab4cd490d75b7ce1b58301e77232fa67172006db8a95e", "kind": "story", "alt": "A bottle with white pellets. Its label says polyethylene, 18,310 grams per mole and 53,070 grams per mole. From the first number a blue line goes to the words: asked was each chain. From the second an orange line goes to the words: asked was each gram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

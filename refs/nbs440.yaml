@@ -1,0 +1,13 @@
+key: nbs440
+type: report
+authors: [Frederick J. Bates]
+title: "Polarimetry, Saccharimetry and the Sugars"
+publisher: National Bureau of Standards
+number: Circular 440
+year: 1942
+pages: "671-674"
+url: https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular440.pdf
+open: true
+note: "By Bates and others. Tables 130 to 133 give the viscosity of sugar water. We read them in the text layer of the scan, with OCR; only these pages were read."
+uses:
+  T2/02: "The viscosity of sugar water with 20 to 60 percent of sugar from 0 to 40 °C."

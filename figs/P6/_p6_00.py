@@ -16,8 +16,8 @@ for _n, _title in TITLES.items():
     _text = next(CONTENT.glob(f"{_n:02d}-*/index.md")).read_text(encoding="utf-8")
     assert f"title: {_title}\n" in _text, (_n, _title)
 
-# docs/plan/volumes/P6.md, Section 3.1: what a chapter uses, and the ways through the volume.
-USES = {2: (1,), 3: (2,), 4: (3,), 5: (4,), 6: (5,), 7: (5, 6), 8: (5,), 9: (8,), 10: (4,), 11: (10,), 12: (3,), 13: (3,), 14: (7,)}
+# docs/plan/volumes/P6.md, Section 3.1: what a chapter uses, and the ways through the volume. Chapter 9 points back to 5 and not to 8.
+USES = {2: (1,), 3: (2,), 4: (3,), 5: (4,), 6: (5,), 7: (5, 6), 8: (5,), 9: (5,), 10: (4,), 11: (10,), 12: (3,), 13: (3,), 14: (7,)}
 PATHS = [("all", set(range(1, 15))), ("program", {1, 2, 3, 4, 5, 7, 14}), ("cold", {1, 2, 3, 4, 5, 8, 9, 13}), ("liquid", {1, 2, 3, 4, 10, 11, 12, 13})]
 LENT = {"program": {6}}                                                         # the text of the front matter names it
 for _name, _path in PATHS:

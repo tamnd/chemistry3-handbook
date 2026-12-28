@@ -24,7 +24,7 @@ title: Notes
 
 The move of this chapter is used wherever somebody has a large table with holes. Computers foretell the density or the melting point of a compound that nobody has made from its neighbours, and the sellers of such forecasts like to tell of the hits. Ask them the question of @sec:crd-score-compare: how often would dice be right?
 
-In the row of the heaviest elements the game still goes on. People foretell what an element will be like of which a few atoms have been made, or none. There the simple mean of the neighbours begins to fail, and volume F11 tells why.
+In the row of the heaviest elements the game still goes on. People foretell what an element will be like of which a few atoms have been made, or none. There the simple mean of the neighbours begins to fail, and volume I12 tells why.
 
 ## Where it goes
 

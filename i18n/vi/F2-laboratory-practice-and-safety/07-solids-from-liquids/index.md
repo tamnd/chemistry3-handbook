@@ -1,7 +1,7 @@
 ---
 title: Chất rắn từ chất lỏng
 source: content/F2-laboratory-practice-and-safety/07-solids-from-liquids/index.md
-source_hash: 83ab56d5
+source_hash: f62003d8
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Sau chương này, bạn có thể:
 
 1. Bạn hoà tan 10 g muối trong 50 g nước. Dung dịch nặng bao nhiêu, và muối chiếm bao nhiêu phần?
 2. Một cái đĩa nặng 312,4 g khi không có gì và 322,1 g khi có chất rắn khô ở trên. Có bao nhiêu chất rắn, và cách cân này gọi là gì? Xem @def:wei-by-difference.
-3. Một phản ứng có thể cho nhiều nhất 2,50 g chất rắn, và bạn có 2,00 g. Hiệu suất là bao nhiêu phần trăm? Tập P1, @sec:yield, giải thích từ này.
+3. Một phản ứng có thể cho nhiều nhất 2,50 g chất rắn, và bạn có 2,00 g. Hiệu suất là bao nhiêu phần trăm? @sec:yield giải thích từ này.
 4. Một cái bình giữ lại 8 mL dung dịch. Bạn tráng nó bằng 15 mL nước, nước trộn đều với tất cả, rồi rót ra như trước. Còn lại bao nhiêu phần muối? Định luật cần dùng là @law:mak-rinse.
 
 Các câu trả lời là 60 g và một phần sáu, tức 17 phần trăm; 9,7 g, cân theo hiệu; 80 phần trăm; và $8/(8 + 15) = 0{,}35$, tức 35 phần trăm.

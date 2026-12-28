@@ -52,9 +52,13 @@ $$ \lambda_\mathrm{D} = \sqrt{\frac{\varepsilon_\mathrm{r}\varepsilon_0RT}{2F^2\
 with the density $\rho$ of the water. It belongs to the solution and not to one ion.
 :::
 
-::: law law:com-cloud (An ion in its cloud) {lean="none: a law of a model, for thin solutions"}
+::: law law:com-cloud (An ion in its cloud)
 In a thin solution the mean potential around an ion with the charge number $z_\mathrm{B}$ is
 $$ \varphi(r) = \frac{z_\mathrm{B}e}{4\pi\varepsilon_\mathrm{r}\varepsilon_0\,r}\;\mathrm{e}^{-r/\lambda_\mathrm{D}}. $$ {#eq:com-cloud}
+:::
+
+::: lean law:com-cloud
+**A computer checked this.** Lean checked the mathematics after the four steps. Take step 4 for thin shells, with a charge that is proportional to the potential. The curve of @eq:com-cloud obeys it. If the potential also dies away far from the ion, and close to the ion it is the potential of the bare point charge, then no other curve does. The four steps themselves went in as they are. They are assumptions on nature, and they are good for thin solutions only.
 :::
 
 The first factor is the bare ion. The second is the cloud, and it says how much of the ion you still see. At one Debye length 37 percent are left, at three lengths 5 percent (@fig:com-screened-potential).

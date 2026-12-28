@@ -48,6 +48,10 @@ A tank is stirred well and keeps its volume. Clean water flows in. At the start 
 $$ c = c_0\,\mathrm{e}^{-t/\tau} , \qquad \tau = \frac{V}{\dot V} . $$ {#eq:tim-washout}
 :::
 
+::: lean thm:tim-washout
+**A computer checked this.** Lean checked that the account of the salt and the curve of @eq:tim-washout say the same at each time from the start on. So no other curve does it. That the tank is stirred well and keeps its volume went in as it is.
+:::
+
 *Why is this so?* Divide @eq:tim-wash by $V$. You get $\mathrm{d}c/\mathrm{d}t = -c/\tau$. This is the rule of a first-order reaction with $k = 1/\tau$, and Volume F1 has solved it in five steps (@der:req-first). You can also check it by putting it back. The slope of $c_0\,\mathrm{e}^{-t/\tau}$ is $-\frac{1}{\tau}\,c_0\,\mathrm{e}^{-t/\tau}$, so it is $-c/\tau$, just as the account wants it. And at $t = 0$ it gives $c_0$. No other curve does both (@der:req-one-solution).
 
 ::: figure fig:tim-washout-curve {fig=t1-10-washout-curve width=1}

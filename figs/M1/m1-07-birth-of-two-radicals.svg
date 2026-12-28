@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="131.12pt" viewBox="0 0 386.72 131.12">
 <!-- figure m1-07-birth-of-two-radicals from figs/M1/m1-07-birth-of-two-radicals.py, function birth; fig:rdc-birth -->
-<metadata id="m3-figure">{"name": "m1-07-birth-of-two-radicals", "source": "figs/M1/m1-07-birth-of-two-radicals.py", "function": "birth", "labels": ["fig:rdc-birth"], "sha256": "b7647292a1676ecfd1baac4693e42ad58b6f78702956b240a80e4c3758a48e46", "kind": "mechanism", "alt": "Left: AIBN, two carbon atoms with two methyl groups and one nitrile group each, joined by two nitrogen atoms with a double bond. Four half arrows start at the two bonds between carbon and nitrogen: one goes to each carbon atom, and two go between the nitrogen atoms. Right: a molecule of nitrogen between two radicals with one dot each, all three inside a dashed ring, the cage."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-birth-of-two-radicals", "source": "figs/M1/m1-07-birth-of-two-radicals.py", "function": "birth", "labels": ["fig:rdc-birth"], "sha256": "8d041a64b373c70306b7071cbbbf90648049319ecdc435f739a4a55167ee6bb9", "kind": "mechanism", "alt": "Left: AIBN, two carbon atoms with two methyl groups and one nitrile group each, joined by two nitrogen atoms with a double bond. Four half arrows start at the two bonds between carbon and nitrogen: one goes to each carbon atom, and two go between the nitrogen atoms. Right: a molecule of nitrogen between two radicals with one dot each, all three inside a dashed ring, the cage."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

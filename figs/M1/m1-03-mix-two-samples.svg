@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.2pt" height="201.67pt" viewBox="0 0 376.2 201.67">
 <!-- figure m1-03-mix-two-samples from figs/M1/m1-03-mix-two-samples.py, function mixing; fig:avg-mix-moves -->
-<metadata id="m3-figure">{"name": "m1-03-mix-two-samples", "source": "figs/M1/m1-03-mix-two-samples.py", "function": "mixing", "labels": ["fig:avg-mix-moves"], "sha256": "d1ca813e57986fc12b39f057d509e0d236b19de5a60b631eb2b75a4c92532806", "kind": "graph", "alt": "A graph of the two averages against the share of the short chains in percent of the mass. The mass average falls on a straight line from 100,000 to 10,000 grams per mole. The number average falls steeply at the beginning, to 52,600 at 10 percent, and ends at 10,000 too."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-mix-two-samples", "source": "figs/M1/m1-03-mix-two-samples.py", "function": "mixing", "labels": ["fig:avg-mix-moves"], "sha256": "ca9cb77fed956703898c7183b28f38f87148369f1a058efa2c44e81bd788c4b6", "kind": "graph", "alt": "A graph of the two averages against the share of the short chains in percent of the mass. The mass average falls on a straight line from 100,000 to 10,000 grams per mole. The number average falls steeply at the beginning, to 52,600 at 10 percent, and ends at 10,000 too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

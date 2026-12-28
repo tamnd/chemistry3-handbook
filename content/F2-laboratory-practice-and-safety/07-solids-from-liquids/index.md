@@ -41,7 +41,7 @@ After this chapter you can:
 
 1. You dissolve 10 g of salt in 50 g of water. What does the solution weigh, and what share of it is salt?
 2. A plate weighs 312.4 g empty and 322.1 g with a dry solid on it. How much solid is there, and what is this way of weighing called? See @def:wei-by-difference.
-3. A reaction could give 2.50 g of a solid at most, and you have 2.00 g. What is the yield, in percent? P1, @sec:yield, explains the word.
+3. A reaction could give 2.50 g of a solid at most, and you have 2.00 g. What is the yield, in percent? @sec:yield explains the word.
 4. A vessel holds back 8 mL of a solution. You rinse it with 15 mL of water that mixes with all of it, and pour out as before. What share of the salt is still there? The law is @law:mak-rinse.
 
 The answers are 60 g and one sixth, so 17 percent; 9.7 g, by difference; 80 percent; and $8/(8 + 15) = 0.35$, so 35 percent.

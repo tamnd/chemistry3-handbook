@@ -76,7 +76,7 @@ A few kilojoules here and a few there: how can this hold a ball of thousands of 
 
 Take a hook that you invent for the purpose. It is worth 6 kJ/mol when it is closed. At 25 °C the ratio of closed to open is $e^{6/2.48} = 11$, so one time in 12 you find it open. It is a poor hook. Now put a hundred of them in a row, like the small hooks of a tape. At any moment about eight are open somewhere. But the two sides part only when *all* are open at once.
 
-$$ 0.082^{100} = 10^{-109} $$
+$$ \qty{0.082}{}^{100} = 10^{-109} $$
 
 Compare this with one strong bond of 350 kJ/mol. The same sum gives $e^{-350/2.48} = 10^{-61}$. By this count the row of poor hooks is the safer one, by far.
 

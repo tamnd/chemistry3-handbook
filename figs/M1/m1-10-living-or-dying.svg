@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure m1-10-living-or-dying from figs/M1/m1-10-living-or-dying.py, function living_or_dying; fig:ctl-living-or-dying -->
-<metadata id="m3-figure">{"name": "m1-10-living-or-dying", "source": "figs/M1/m1-10-living-or-dying.py", "function": "living_or_dying", "labels": ["fig:ctl-living-or-dying"], "sha256": "32f1609ad58058ef7d02eefc59ac5a8a0dd717505adc313a2756d7652410eae4", "kind": "particles", "alt": "Two flasks after step 1 and step 10, each chain a bar. Left: forty bars, tiny after step 1 and all near ten units after step 10. Right: four finished bars after step 1 and forty after step 10, from one unit to more than thirty."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-living-or-dying", "source": "figs/M1/m1-10-living-or-dying.py", "function": "living_or_dying", "labels": ["fig:ctl-living-or-dying"], "sha256": "02dfc98dea4866069252164b4311bb9ca3eaeb5aaa19c8ac5746969f6826a7ba", "kind": "particles", "alt": "Two flasks after step 1 and step 10, each chain a bar. Left: forty bars, tiny after step 1 and all near ten units after step 10. Right: four finished bars after step 1 and forty after step 10, from one unit to more than thirty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

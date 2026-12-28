@@ -53,7 +53,7 @@ After lemon juice, the cola is the sourest thing on the list, and still most of 
 
 **The shares.** Lemon juice at pH 2.3 has 87 and 13 percent, and a rest of 0.04. Sherry has 30, 64 and 6 percent. The cola has 37 and 63 percent.
 
-**The vinegar.** The concentration is $50/60.05 = 0.83$ mol/L, and the line gives pH 2.42. This is the sour end of the list. At pH 3.40, 4.2 percent of the acid is split, so it carries $0.042 \times 0.83 = 0.035$ mol/L of minus charge. The $\ce{H3O+}$ gives only 0.0004 mol/L of plus. So about 0.035 mol/L of plus charge must come from another ion. The balance of charge knows that it is there, and it does not know its name. Volume F1 met the same riddle with a lemon and found potassium in the tables (F1, @sec:num-potassium). Or the vinegar is much thinner than you thought? For pH 3.40 without another ion it would need to have less than 0.01 mol/L, and nobody would sell this as vinegar.
+**The vinegar.** The concentration is $50/60.05 = 0.83$ mol/L, and the line gives pH 2.42. This is the sour end of the list. At pH 3.40, 4.2 percent of the acid is split, so it carries $0.042 \times 0.83 = 0.035$ mol/L of minus charge. The $\ce{H3O+}$ gives only 0.0004 mol/L of plus. So about 0.035 mol/L of plus charge must come from another ion. The balance of charge knows that it is there, and it does not know its name. Volume F1 met the same riddle with a lemon and found potassium in the tables (@sec:num-potassium). Or the vinegar is much thinner than you thought? For pH 3.40 without another ion it would need to have less than 0.01 mol/L, and nobody would sell this as vinegar.
 
 ## Change one thing {#sec:spc-shelf-change}
 

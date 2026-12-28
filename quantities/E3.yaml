@@ -1,0 +1,109 @@
+# E3 Food Chemistry (quantities/README.md)
+#
+# E3 takes the letters of P1, P2 and B1. The entries here are the signs that are new in E3 or that have another meaning than in those volumes (docs/plan/volumes/E3.md, Section 1).
+
+- symbol: a_\mathrm{w}
+  name: water activity
+  dim: 1
+  unit: 1
+  home: E3/01-water
+- symbol: p_0
+  name: vapour pressure of pure water
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: E3/01-water
+- symbol: x_\mathrm{w}
+  name: mole fraction of water
+  dim: 1
+  unit: 1
+  home: E3/01-water
+- symbol: k_\mathrm{N}
+  name: constant of Norrish
+  dim: 1
+  unit: 1
+  home: E3/01-water
+- symbol: w_0
+  name: water in the first layer
+  dim: 1
+  unit: 1
+  home: E3/01-water
+- symbol: C_\mathrm{G}
+  name: first constant of the GAB curve
+  dim: 1
+  unit: 1
+  home: E3/01-water
+- symbol: K_\mathrm{G}
+  name: second constant of the GAB curve
+  dim: 1
+  unit: 1
+  home: E3/01-water
+- symbol: T_\mathrm{g}
+  name: glass transition temperature
+  dim: Θ
+  unit: K
+  home: E3/01-water
+- symbol: E_\mathrm{a}
+  name: activation energy
+  dim: M L^2 T^-2 N^-1
+  unit: J/mol
+  home: E3/05-browning
+- symbol: Q_{10}
+  name: factor for 10 °C
+  dim: 1
+  unit: 1
+  home: E3/05-browning
+- symbol: t_\mathrm{lag}
+  name: lag time
+  dim: T
+  unit: s
+  home: E3/07-oil-and-air
+- symbol: R_\mathrm{i}
+  name: rate of the start of radicals
+  dim: N L^-3 T^-1
+  unit: mol/(m^3 s)
+  home: E3/07-oil-and-air
+- symbol: c_\mathrm{T}
+  name: odour threshold
+  dim: M L^-3
+  unit: kg/m^3
+  home: E3/09-flavour
+- symbol: \gamma
+  name: interface tension
+  dim: M T^-2
+  unit: N/m
+  home: E3/10-foams-emulsions-and-gels
+- symbol: \varphi
+  name: volume share of the drops
+  dim: 1
+  unit: 1
+  home: E3/10-foams-emulsions-and-gels
+- symbol: \eta
+  name: viscosity
+  dim: M L^-1 T^-1
+  unit: Pa s
+  home: E3/10-foams-emulsions-and-gels
+- symbol: N
+  name: number of living microbes
+  dim: 1
+  unit: 1
+  home: E3/11-preserving
+- symbol: D
+  name: decimal reduction time
+  dim: T
+  unit: s
+  home: E3/11-preserving
+- symbol: z
+  name: z value
+  dim: Θ
+  unit: K
+  home: E3/11-preserving
+- symbol: F
+  name: F value
+  dim: T
+  unit: s
+  home: E3/11-preserving
+- symbol: \mathrm{RR}
+  name: relative risk
+  dim: 1
+  unit: 1
+  home: E3/14-food-and-health

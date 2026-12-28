@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.99pt" height="122.67pt" viewBox="0 0 355.99 122.67">
 <!-- figure b1-02-opening-drops-join from figs/B1/b1-02-oil.py, function opening; fig:wat-opening -->
-<metadata id="m3-figure">{"name": "b1-02-opening-drops-join", "source": "figs/B1/b1-02-oil.py", "function": "opening", "labels": ["fig:wat-opening"], "sha256": "a344b01dbfc207c8f60448d73582273e8be229ff959cde462728f185eac60cf8", "kind": "drawing", "alt": "Four square pictures of water from above with yellow drops of oil. From left to right there are 16, 7, 3 and 1 drops. The drops get larger, and the length of all edges together falls from 100 to 27 percent."}</metadata>
+<metadata id="m3-figure">{"name": "b1-02-opening-drops-join", "source": "figs/B1/b1-02-oil.py", "function": "opening", "labels": ["fig:wat-opening"], "sha256": "2763a4f2ad42787b7981f9874b4f2b9aa89ef9d462556de062ef47fe934b38ab", "kind": "drawing", "alt": "Four square pictures of water from above with yellow drops of oil. From left to right there are 16, 7, 3 and 1 drops. The drops get larger, and the length of all edges together falls from 100 to 25 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

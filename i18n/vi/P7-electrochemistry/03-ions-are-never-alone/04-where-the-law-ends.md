@@ -1,7 +1,7 @@
 ---
 title: Định luật dừng ở đâu
 source: content/P7-electrochemistry/03-ions-are-never-alone/04-where-the-law-ends.md
-source_hash: dcc75606
+source_hash: 1e6e071a
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ $\gamma_\pm$ của hydrochloric acid ở 0,10 mol/kg là bao nhiêu?
 
 *Với cỡ 0,50 nm.* $\ln\gamma = -0{,}715/(2\times1{,}463) = -0{,}244$, nên $\gamma = 0{,}783$.
 
-*Quy tắc Davies* (@eq:act-davies). $\lg\gamma = -0{,}509\,(0{,}316/1{,}316 - 0{,}030) = -0{,}107$, nên $\gamma = 0{,}782$.
+*Quy tắc Davies* @eq:act-davies. $\lg\gamma = -0{,}509\,(0{,}316/1{,}316 - 0{,}030) = -0{,}107$, nên $\gamma = 0{,}782$.
 
 *Bảng.* 0,797 [@hamer1972]. Cái pin ở đầu chương cho $\mathrm{e}^{-11{,}67/51{,}39} = 0{,}797$, cũng số ấy.
 

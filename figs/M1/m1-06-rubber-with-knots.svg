@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.41pt" height="176.47pt" viewBox="0 0 368.41 176.47">
 <!-- figure m1-06-rubber-with-knots from figs/M1/m1-06-rubber-with-knots.py, function rubber_with_knots; fig:gel-rubber-with-knots -->
-<metadata id="m3-figure">{"name": "m1-06-rubber-with-knots", "source": "figs/M1/m1-06-rubber-with-knots.py", "function": "rubber_with_knots", "labels": ["fig:gel-rubber-with-knots"], "sha256": "4beb7054f377f9f8406157489911f56ba056356291173084b46516eeeff6f4e5", "kind": "particles", "alt": "Three panels with wavy chains that run from left to right. Left: no bridges, raw rubber. Middle: six short bridges, a rubber band. Right: thirty short bridges, a hard ball."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-rubber-with-knots", "source": "figs/M1/m1-06-rubber-with-knots.py", "function": "rubber_with_knots", "labels": ["fig:gel-rubber-with-knots"], "sha256": "768f9aab65af3b67c97704519dd154129f38f654dd0c075d56a7d7361a5e65cd", "kind": "particles", "alt": "Three panels with wavy chains that run from left to right. Left: no bridges, raw rubber. Middle: six short bridges, a rubber band. Right: thirty short bridges, a hard ball."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,7 +5,7 @@ title: Small Disturbances
 On a dry winter day a child has rubbed a balloon on her hair. Now the balloon comes down over some bits of paper on the table. Nobody has touched the paper, and nobody has given it a charge. The bits stir, stand up on their edges, and jump.
 
 ::: figure fig:nud-opening {fig=q1-09-opening-paper-that-jumps width=1}
-A rubbed balloon over bits of paper. The balloon has a charge, the paper has none, and still the bits jump. No step for this is on this page: the lab with its safety box is in S13, @lab:ray-paper-jumps.
+A rubbed balloon over bits of paper. The balloon has a charge, the paper has none, and still the bits jump. No step for this is on this page: the lab with its safety box is in @lab:ray-paper-jumps.
 :::
 
 The paper is made of atoms, and each atom has as much minus as plus. So think of the smallest case. One hydrogen atom, round, with one electron and one proton, comes near the balloon. What does it do?

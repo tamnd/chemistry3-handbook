@@ -9,4 +9,5 @@ open: true
 note: "Read in parts."
 uses:
   B3/01: "The length of chromosome 11, about 135 million pairs."
+  B3/02: "The length of chromosome 11, for the size of its loose ball."
   B3/04: "The length of chromosome 11, about 135 million pairs."

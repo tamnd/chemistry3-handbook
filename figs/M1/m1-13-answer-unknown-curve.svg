@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.2pt" height="206.47pt" viewBox="0 0 366.2 206.47">
 <!-- figure m1-13-answer-unknown-curve from figs/M1/m1-13-answer-unknown-curve.py, function answer; fig:hrd-answer-unknown-curve -->
-<metadata id="m3-figure">{"name": "m1-13-answer-unknown-curve", "source": "figs/M1/m1-13-answer-unknown-curve.py", "function": "answer", "labels": ["fig:hrd-answer-unknown-curve"], "sha256": "baa3a2e5cfa194f953b5b55ff8da0d2f90d306d6d0719f0a81fdbde01009fec9", "kind": "graph", "alt": "Two heat-flow curves from 0 to 200 degrees Celsius. Above, the first piece: a step at 60, a peak downwards at 105 and a peak upwards at 165. Below, the piece that was kept warm: a smaller step, no peak downwards, and the same peak upwards."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-answer-unknown-curve", "source": "figs/M1/m1-13-answer-unknown-curve.py", "function": "answer", "labels": ["fig:hrd-answer-unknown-curve"], "sha256": "7e4d25cde61d7dc6bbba686482edaab66d1f6b0985a75c3bcb6f361d7b1620f6", "kind": "graph", "alt": "Two heat-flow curves from 0 to 200 degrees Celsius. Above, the first piece: a step at 60, a peak downwards at 105 and a peak upwards at 165. Below, the piece that was kept warm: a smaller step, no peak downwards, and the same peak upwards."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

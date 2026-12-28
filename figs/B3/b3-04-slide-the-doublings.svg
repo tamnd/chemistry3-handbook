@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="205.27pt" viewBox="0 0 378.1 205.27">
 <!-- figure b3-04-slide-the-doublings from figs/B3/b3-04-slide-the-doublings.py, function slide; fig:rpl-slide -->
-<metadata id="m3-figure">{"name": "b3-04-slide-the-doublings", "source": "figs/B3/b3-04-slide-the-doublings.py", "function": "slide", "labels": ["fig:rpl-slide"], "sha256": "6abe24879c50a64dbe936a686c4e8ed40c94b4c84d699fbf5223dfc4bd33d2ef", "kind": "graph", "alt": "Three curves against 0 to 5 generations. Heavy falls from 100 percent to nothing at one generation. The middle kind climbs to 100 percent at one generation and then falls to a half with each further one. Light begins at one and climbs. Beside the graph a tube shows the two bands at 1.5 generations."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-slide-the-doublings", "source": "figs/B3/b3-04-slide-the-doublings.py", "function": "slide", "labels": ["fig:rpl-slide"], "sha256": "bb416e1d901ca45a7fe6aa49dff97798dfd3b09237ddf5146700ecdd5c1020ec", "kind": "graph", "alt": "Three curves against 0 to 5 generations. Heavy falls from 100 percent to nothing at one generation. The middle kind climbs to 100 percent at one generation and then falls to a half with each further one. Light begins at one and climbs. Beside the graph a tube shows the two bands at 1.5 generations."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

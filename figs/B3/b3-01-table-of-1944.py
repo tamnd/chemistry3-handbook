@@ -5,12 +5,12 @@ from _b3_01 import words
 from chb.figlib import FULL, figure
 
 ROWS = (("enzymes that cut protein", "+", "the liquid still works", "protein is out"), ("an enzyme that cuts RNA", "+", "the liquid still works", "RNA is out"),
-        ("an extract that cuts DNA", "-", "the liquid is dead", "DNA is needed"), ("shares of C, H, N and P", "", "as in DNA", "points at DNA"),
+        ("an extract that cuts DNA", "-", "the liquid is dead", "points at DNA"), ("shares of C, H, N and P", "", "as in DNA", "points at DNA"),
         ("search for protein, fat, sugars", "", "none found", "not much of them"))
 
 
 @figure("b3-01-table-of-1944", size=(FULL, 2.2), aspect="auto", kind="drawing",
-        alt="A table with five tests. Enzymes for protein and for RNA leave the liquid at work, so protein and RNA are out. An extract that cuts DNA kills it, so DNA is needed. The shares of the elements are as in DNA. A search for protein, fat and sugars finds none.")
+        alt="A table with five tests. Enzymes for protein and for RNA leave the liquid at work, so protein and RNA are out. An extract that cuts DNA kills it, and this points at DNA. The shares of the elements are as in DNA. A search for protein, fat and sugars finds none.")
 def table_of_1944(c):
     page(c, FULL, 2.2)
     top, line = 5.35, 0.85

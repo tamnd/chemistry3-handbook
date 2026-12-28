@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure b3-04-why-only-three-prime from figs/B3/b3-04-why-only-three-prime.py, function why_only; fig:rpl-why-three-prime -->
-<metadata id="m3-figure">{"name": "b3-04-why-only-three-prime", "source": "figs/B3/b3-04-why-only-three-prime.py", "function": "why_only", "labels": ["fig:rpl-why-three-prime"], "sha256": "b59d8c767e8cfa0c2fb4b35fc3c1e280f019a15a5054e4e2f172515dfe86b97f", "kind": "structure", "alt": "Two rows. Above, a strand with its 3 prime end at the right loses a wrong letter. The end has an OH group, and the next letter brings three phosphates. Below, a strand with its 5 prime end at the right has the three phosphates at its last letter. When this letter is cut off they go with it, and the next letter finds no phosphates."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-why-only-three-prime", "source": "figs/B3/b3-04-why-only-three-prime.py", "function": "why_only", "labels": ["fig:rpl-why-three-prime"], "sha256": "64c017e0a0527a2d9d440d31e73917af8b8cdaf0c8280c469b5791d6d262869f", "kind": "structure", "alt": "Two rows. Above, a strand with its 3 prime end at the right loses a wrong letter. The end has an OH group, and the next letter brings three phosphates. Below, a strand with its 5 prime end at the right has the three phosphates at its last letter. When this letter is cut off they go with it, and the next letter finds no phosphates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

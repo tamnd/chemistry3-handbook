@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.12pt" height="111.67pt" viewBox="0 0 358.12 111.67">
 <!-- figure m1-01-history-of-a-triangle from figs/M1/m1-01-history-of-a-triangle.py, function years; fig:btl-history-of-a-triangle -->
-<metadata id="m3-figure">{"name": "m1-01-history-of-a-triangle", "source": "figs/M1/m1-01-history-of-a-triangle.py", "function": "years", "labels": ["fig:btl-history-of-a-triangle"], "sha256": "e6d495dad51050a763cbaf4c38b47d5bbbecff7b42508c4caa262a6db01abca6", "kind": "story", "alt": "A line with three years. 1988: a triangle of three arrows with the number 5; the trade group of the makers starts the code. 2008: the same sign; ASTM International takes over the rules. 2013: a plain triangle with the number 5; the arrows go."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-history-of-a-triangle", "source": "figs/M1/m1-01-history-of-a-triangle.py", "function": "years", "labels": ["fig:btl-history-of-a-triangle"], "sha256": "d8df74f78b157afd56704e8def0d783a9c8e04525d1305e617c21658e41bac66", "kind": "story", "alt": "A line with three years. 1988: a triangle of three arrows with the number 5; the trade group of the makers starts the code. 2008: the same sign; ASTM International takes over the rules. 2013: a plain triangle with the number 5; the arrows go."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

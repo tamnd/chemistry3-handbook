@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure b3-04-right-and-wrong-in-the-pocket from figs/B3/b3-04-right-and-wrong-in-the-pocket.py, function right_and_wrong; fig:rpl-right-and-wrong -->
-<metadata id="m3-figure">{"name": "b3-04-right-and-wrong-in-the-pocket", "source": "figs/B3/b3-04-right-and-wrong-in-the-pocket.py", "function": "right_and_wrong", "labels": ["fig:rpl-right-and-wrong"], "sha256": "2b70f4a0d1c18ff05b65a4c16777d6a62ede4491618e476638c79d1673526a4f", "kind": "structure", "alt": "Two flat pairs in the same grey outline. On the left A and T fill it, with two broken lines between them. On the right G and T: T is shifted up, a part of it lies outside the outline above, and below it the outline is empty."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-right-and-wrong-in-the-pocket", "source": "figs/B3/b3-04-right-and-wrong-in-the-pocket.py", "function": "right_and_wrong", "labels": ["fig:rpl-right-and-wrong"], "sha256": "c68f84e30513e9fa93e70b657e3425f856a9571c25af6f07188e6009b470a2b6", "kind": "structure", "alt": "Two flat pairs in the same grey outline. On the left A and T fill it, with two broken lines between them. On the right G and T: T is shifted up, a part of it lies outside the outline above, and below it the outline is empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

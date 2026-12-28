@@ -64,10 +64,14 @@ The same loop without a purge and with one that takes 1 part of 40 in each round
 
 Why does the second curve in @fig:rec-purge-opens bend? At the beginning there is little argon, so little of it leaves, and the argon grows by nearly 1 mol in each round. The more there is, the more leaves. In the end 1 part of 40 of the argon is exactly the 1 mol that comes in. Then there are 40 mol, and it stays so. *This* is something that pushes back.
 
-::: theorem thm:rec-inert (What does not react leaves with the purge) {lean="none: the text applies the balance of one substance, stored = in - out + made - used up, to a line round the plant"}
+::: theorem thm:rec-inert (What does not react leaves with the purge)
 A loop is steady and has a purge that is larger than zero. A substance comes in with the feed, does not react and is not in the product. Then all of it leaves with the purge, and
 $$ \text{purge} = \frac{\text{the substance in the feed}}{\text{its share in the purge}} . $$ {#eq:rec-inert}
 Without a purge the loop has no steady state for this substance.
+:::
+
+::: lean thm:rec-inert
+**A computer checked this.** Lean checked the quotient of @eq:rec-inert. It also followed a loop from round to round. If a fixed share of what is there leaves in each round, the loop has exactly one steady amount for each share that is not zero, and none when the share is zero. Without a purge the substance grows by the same amount in each round and goes over every bound. That the substance has no other way out went in as it is.
 :::
 
 In our loop this is $1.00/0.10 = 10.0$ mol, the first of the nine lines. In the sugar mill it is the row "other": 1 t comes in, and it is a quarter of the molasses, so there are 4 t of molasses. The same sum works for argon, for dirt and for salt.

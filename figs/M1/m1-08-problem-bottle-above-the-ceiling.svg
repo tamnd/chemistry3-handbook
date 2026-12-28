@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.89pt" height="147.67pt" viewBox="0 0 364.89 147.67">
 <!-- figure m1-08-problem-bottle-above-the-ceiling from figs/M1/m1-08-problem-bottle-above-the-ceiling.py, function f; fig:cei-problem-tubes -->
-<metadata id="m3-figure">{"name": "m1-08-problem-bottle-above-the-ceiling", "source": "figs/M1/m1-08-problem-bottle-above-the-ceiling.py", "function": "f", "labels": ["fig:cei-problem-tubes"], "sha256": "71158bcb72fa91a9608c13b5c859e67d24047e17f982fddf1c88c3a8c67384b0", "kind": "particles", "alt": "Three closed tubes at 25, 60 and 100 degrees Celsius. The first holds two chains with 17 units together and three free monomers. The two others are empty."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-problem-bottle-above-the-ceiling", "source": "figs/M1/m1-08-problem-bottle-above-the-ceiling.py", "function": "f", "labels": ["fig:cei-problem-tubes"], "sha256": "4313f8e6019e7323c22b8d5bad7420ba9d018b4885b4ba55c188c762301a78b1", "kind": "particles", "alt": "Three closed tubes at 25, 60 and 100 degrees Celsius. The first holds two chains with 17 units together and three free monomers. The two others are empty."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

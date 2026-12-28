@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.81pt" height="140.47pt" viewBox="0 0 363.81 140.47">
 <!-- figure m1-08-growth-against-reversal from figs/M1/m1-08-growth-against-reversal.py, function f; fig:cei-growth-against-reversal -->
-<metadata id="m3-figure">{"name": "m1-08-growth-against-reversal", "source": "figs/M1/m1-08-growth-against-reversal.py", "function": "f", "labels": ["fig:cei-growth-against-reversal"], "sha256": "eae45725a5af7affd4ea7c9113c3ae47e3475f4f3324ec45a64ed79d9d0fb4e1", "kind": "particles", "alt": "Three panels at 380, 400 and 420 degrees Celsius. In each a chain ends in a living end, with free monomer to its right. An arrow points to the end and another one away from it. At 380 degrees the arrow to the end is wider, at 400 degrees both are the same, at 420 degrees the arrow away is wider."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-growth-against-reversal", "source": "figs/M1/m1-08-growth-against-reversal.py", "function": "f", "labels": ["fig:cei-growth-against-reversal"], "sha256": "ba8218deed3191656c94cec3cf7941ff096fd6dc66ea2a4bd6c0663d2c82d6bc", "kind": "particles", "alt": "Three panels at 380, 400 and 420 degrees Celsius. In each a chain ends in a living end, with free monomer to its right. An arrow points to the end and another one away from it. At 380 degrees the arrow to the end is wider, at 400 degrees both are the same, at 420 degrees the arrow away is wider."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

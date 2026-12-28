@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="198.07pt" viewBox="0 0 378.1 198.07">
 <!-- figure m1-03-from-steps-to-strips from figs/M1/m1-03-from-steps-to-strips.py, function steps; fig:avg-strips -->
-<metadata id="m3-figure">{"name": "m1-03-from-steps-to-strips", "source": "figs/M1/m1-03-from-steps-to-strips.py", "function": "steps", "labels": ["fig:avg-strips"], "sha256": "393af14b97b2ff01fe358540e697737dc217a5a869cb459f4ac40708d5eb4498", "kind": "graph", "alt": "Left: seven points of the climbing curve between log M 4.29 and 4.61. Between 4.400 and 4.454 the climb from 43.4 to 48.5 percent is marked, 5.1 percent. Right: strips over the same range, and the one between 4.400 and 4.454 is dark and has the area 5.1 percent."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-from-steps-to-strips", "source": "figs/M1/m1-03-from-steps-to-strips.py", "function": "steps", "labels": ["fig:avg-strips"], "sha256": "1ef50b8119753ffd5373a29535ba9b59fc321739205ea20d866fffa0dc400bb4", "kind": "graph", "alt": "Left: seven points of the climbing curve between log M 4.29 and 4.61. Between 4.400 and 4.454 the climb from 43.4 to 48.5 percent is marked, 5.1 percent. Right: strips over the same range, and the one between 4.400 and 4.454 is dark and has the area 5.1 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

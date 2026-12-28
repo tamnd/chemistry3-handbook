@@ -29,7 +29,7 @@ Each set stands in `data/P6` with a script that gets or makes it, the licence th
 | `small-grids` | all ways of small sheets of squares | our own count |
 | `water-oo-2019` | the shells of water | [@benmorewater2019] |
 
-A few sets come from other volumes: flashes of 1910 from F1, grains of Perrin from P1, the constants of small molecules from Q1, and the bulbs of Bodenstein from P4.
+A few sets come from other volumes: flashes of 1910 from F1, grains of Perrin from P1, the constants of small molecules from Q1, and the bulbs of Bodenstein from P4. The two roads to steam use the table of ice and water from P2, and Chapter 13 the constants of real gases from P3.
 
 A program read most of the old numbers from the scan of a page. They were typed twice and compared by a program, and no person has compared them with the paper yet. If you like old tables, this is a good way to help.
 

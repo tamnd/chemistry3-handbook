@@ -1,7 +1,7 @@
 ---
 title: Hai hộp và cả nhà máy
 source: content/T1-chemical-engineering-principles/03-the-balance/05-two-boxes-and-the-whole.md
-source_hash: 24afe986
+source_hash: 34a57915
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -22,8 +22,12 @@ Bây giờ cộng hai vế trái với nhau và hai vế phải với nhau. Dòn
 $$ \dot m_1 = \dot m_2 + \dot m_4 + \dot m_5 . $$
 Đó chính là phép cân bằng của đường bao quanh cả hai hộp.
 
-::: theorem thm:mbl-lines-add (Các đường bao cộng được với nhau) {lean="none: phần lời cộng hai phương trình ngắn, còn trường hợp tổng quát là một bài tập của chương có lời giải đầy đủ"}
+::: theorem thm:mbl-lines-add (Các đường bao cộng được với nhau)
 Phép cân bằng của đường bao quanh hai hộp là tổng các phép cân bằng của hai hộp. Dòng đi từ hộp này sang hộp kia bị triệt tiêu, vì nó là *ra* với hộp thứ nhất và là *vào* với hộp thứ hai.
+:::
+
+::: lean thm:mbl-lines-add
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho số hộp và số dòng bất kì, không chỉ cho hai hộp. Hãy cộng hiệu vào trừ ra của tất cả các hộp nằm trong một đường bao. Phần còn lại là những gì đi vào qua đường bao, trừ những gì đi ra qua đường bao. Mỗi dòng nối hai hộp ở bên trong đều triệt tiêu.
 :::
 
 ::: figure fig:mbl-cancelled-stream {fig=t1-03-cancelled-stream width=1}

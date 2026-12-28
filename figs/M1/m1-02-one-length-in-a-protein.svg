@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.81pt" height="169.27pt" viewBox="0 0 368.81 169.27">
 <!-- figure m1-02-one-length-in-a-protein from figs/M1/m1-02-one-length-in-a-protein.py, function one; fig:gnt-one-length -->
-<metadata id="m3-figure">{"name": "m1-02-one-length-in-a-protein", "source": "figs/M1/m1-02-one-length-in-a-protein.py", "function": "one", "labels": ["fig:gnt-one-length"], "sha256": "f53a9360d63f5be32bfbe433a01a12a4d9ea3f4ae9723a2fa26f119f2cf5c180", "kind": "graph", "alt": "A graph of the number of molecules against the molar mass on a logarithmic axis from 1000 to 1,000,000. A blue line stands at 68,000 grams per mole, haemoglobin. An orange hill, a polymer made by people, reaches from 2000 to 500,000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-one-length-in-a-protein", "source": "figs/M1/m1-02-one-length-in-a-protein.py", "function": "one", "labels": ["fig:gnt-one-length"], "sha256": "b169bfe2e93a35977c9b752573b0b46223fd108aba122673894c29049c98aa14", "kind": "graph", "alt": "A graph of the number of molecules against the molar mass on a logarithmic axis from 1000 to 1,000,000. A blue line stands at 68,000 grams per mole, haemoglobin. An orange hill, a polymer made by people, reaches from 2000 to 500,000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

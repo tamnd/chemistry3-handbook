@@ -68,7 +68,7 @@ Không phải may rủi. Hãy đếm xem có thể vẽ bao nhiêu lá cỏ có 
 Hai lá cỏ có thuỳ nằm trên trục, một lá trong mặt phẳng của x và z, một lá trong mặt phẳng của y và z. Cộng lại, chúng cho đám mây có cái vòng. Lá nào cũng có hai thuỳ trên z, nên hai thuỳ ấy cộng dồn; trên x và y mỗi lá chỉ có một cặp thuỳ, và các cặp ấy nối với nhau thành vòng.
 :::
 
-Ba lá nằm trên trục không độc lập với nhau. Hình dạng của chúng là các hàm $x^2-y^2$, $y^2-z^2$ và $z^2-x^2$. Cộng cả ba, bạn được số không. Vậy biết hai cái là biết cái thứ ba, và chỉ có chỗ cho hai cái. Theo thói quen, người ta lấy $x^2-y^2$ như nó vốn có, và lấy *tổng* của hai cái kia làm bạn của nó:
+Ba lá nằm trên trục không độc lập với nhau. Hình dạng của chúng là các hàm $x^2-y^2$, $y^2-z^2$ và $z^2-x^2$. Cộng cả ba, bạn được số 0. Vậy biết hai cái là biết cái thứ ba, và chỉ có chỗ cho hai cái. Theo thói quen, người ta lấy $x^2-y^2$ như nó vốn có, và lấy *tổng* của hai cái kia làm bạn của nó:
 
 $$(z^2 - x^2) + (z^2 - y^2) = 2z^2 - x^2 - y^2.$$
 

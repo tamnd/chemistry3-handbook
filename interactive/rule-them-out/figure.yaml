@@ -1,0 +1,63 @@
+# A3, chapter 14. Eight samples and five questions. Each question throws out some of the fourteen rows. The still picture is figs/A3/a3-14-first-question-first.py.
+# The list of the rows was made by the writer with one reason for each row, and the chapter gives the reasons for the three cases.
+inputs:
+  - key: sample
+    label: {en: "Sample", vi: "Mẫu"}
+    min: 1
+    max: 8
+    step: 1
+    start: 1
+  - key: asked
+    label: {en: "Questions asked", vi: "Số câu đã hỏi"}
+    min: 0
+    max: 5
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label: {en: "Rows that are left", vi: "Số hàng còn lại"}
+    digits: 0
+  - key: now
+    label: {en: "Rows that the last question throws out", vi: "Số hàng bị câu cuối loại"}
+    digits: 0
+say:
+  start:
+    en: "Fourteen rows. Before you ask, write down which one you would take."
+    vi: "Mười bốn hàng. Trước khi hỏi, hãy ghi lại bạn sẽ chọn hàng nào."
+  many:
+    en: "Say the reason for each row that fell. A row without a reason comes back."
+    vi: "Hãy nói lí do cho mỗi hàng bị loại. Hàng nào không có lí do thì quay lại."
+  few:
+    en: "Two or three rows are left. If this was the last question, take the cheaper one first."
+    vi: "Còn hai hoặc ba hàng. Nếu đây là câu cuối, hãy thử hàng rẻ hơn trước."
+  none:
+    en: "This question throws out nothing here. For another sample it can be the one that decides."
+    vi: "Ở đây câu này không loại hàng nào. Với mẫu khác, nó có thể là câu quyết định."
+  one:
+    en: "One row is left. What would the next cheaper row have answered?"
+    vi: "Còn một hàng. Hàng rẻ hơn kế tiếp sẽ trả lời thế nào?"
+checks:
+  - in: {sample: 1, asked: 0}
+    out: {left: 14, now: 0, say: start}
+  - in: {sample: 1, asked: 1}
+    out: {left: 8, now: 6, say: many}
+  - in: {sample: 1, asked: 3}
+    out: {left: 7, now: 0, say: none}
+  - in: {sample: 1, asked: 5}
+    out: {left: 1, now: 3, say: one}
+  - in: {sample: 2, asked: 3}
+    out: {left: 2, now: 3, say: few}
+  - in: {sample: 2, asked: 4}
+    out: {left: 1, now: 1, say: one}
+  - in: {sample: 3, asked: 5}
+    out: {left: 1, now: 3, say: one}
+  - in: {sample: 4, asked: 4}
+    out: {left: 3, now: 2, say: few}
+  - in: {sample: 5, asked: 2}
+    out: {left: 8, now: 2, say: many}
+  - in: {sample: 6, asked: 4}
+    out: {left: 2, now: 1, say: few}
+  - in: {sample: 7, asked: 5}
+    out: {left: 1, now: 1, say: one}
+  - in: {sample: 8, asked: 5}
+    out: {left: 2, now: 0, say: none}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.93pt" height="206.18pt" viewBox="0 0 370.93 206.18">
 <!-- figure m1-06-balance-of-a-glue from figs/M1/m1-06-balance-of-a-glue.py, function balance_of_a_glue; fig:gel-balance-of-a-glue -->
-<metadata id="m3-figure">{"name": "m1-06-balance-of-a-glue", "source": "figs/M1/m1-06-balance-of-a-glue.py", "function": "balance_of_a_glue", "labels": ["fig:gel-balance-of-a-glue"], "sha256": "70128d2dd811a09e8f7ba47796373f9fe6a79dc0ebffa935b716bed5d7c9f694", "kind": "graph", "alt": "Conversion of the scarce arms at the gel point against the balance s from 0.2 to 1. With three arms the curve falls from 1 at s = 0.5 to 0.71 at s = 1. With four arms it falls from 1 at s = 0.33 to 0.58."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-balance-of-a-glue", "source": "figs/M1/m1-06-balance-of-a-glue.py", "function": "balance_of_a_glue", "labels": ["fig:gel-balance-of-a-glue"], "sha256": "9925478b459e72325d4a89b0d65a1799009e3bee63c3cb212ec2ac63876ac31f", "kind": "graph", "alt": "Conversion of the scarce arms at the gel point against the balance s from 0.2 to 1. With three arms the curve falls from 1 at s = 0.5 to 0.71 at s = 1. With four arms it falls from 1 at s = 0.33 to 0.58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

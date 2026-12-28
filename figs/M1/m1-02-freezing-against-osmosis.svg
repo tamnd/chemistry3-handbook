@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.81pt" height="212.47pt" viewBox="0 0 367.81 212.47">
 <!-- figure m1-02-freezing-against-osmosis from figs/M1/m1-02-freezing-against-osmosis.py, function signals; fig:gnt-freezing -->
-<metadata id="m3-figure">{"name": "m1-02-freezing-against-osmosis", "source": "figs/M1/m1-02-freezing-against-osmosis.py", "function": "signals", "labels": ["fig:gnt-freezing"], "sha256": "ac7cdac9675ecdc087d7ae6b173d15efa46b783e508914147fb1212ca8a70e86", "kind": "graph", "alt": "A graph with two logarithmic axes: the signal in readable steps against the molar mass. Two parallel lines fall. The upper one, the osmotic pressure, stays above 1 up to a million grams per mole. The lower one, the freezing point, goes under 1 at 19,000 grams per mole. The field below 1 is grey."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-freezing-against-osmosis", "source": "figs/M1/m1-02-freezing-against-osmosis.py", "function": "signals", "labels": ["fig:gnt-freezing"], "sha256": "b4b45db2df899139dcecad9969b44541c25cd994720de3a22b142e545ca153dd", "kind": "graph", "alt": "A graph with two logarithmic axes: the signal in readable steps against the molar mass. Two parallel lines fall. The upper one, the osmotic pressure, stays above 1 up to a million grams per mole. The lower one, the freezing point, goes under 1 at 19,000 grams per mole. The field below 1 is grey."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

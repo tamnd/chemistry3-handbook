@@ -1,0 +1,5 @@
+- Added: the front pages of Volume E2, with a preface, four ways through the book, the list of things for the home labs and twelve questions to see if you are ready.
+- Added: the back pages of Volume E2, with the answers, a card for checking a sentence, tables, signs, words, open questions and the sources of the data.
+- Changed: the page budget of E2 is counted in the draft of the whole volume: 763 pages, of which 654 are the fourteen chapters, 38 the front and back matter, 1 the index and 70 the solutions.
+- Fixed: one formula in the solutions of E2 Chapter 9 has the letter µ as text, because the book font has no letter for the old form.
+- Fixed: the bubble lab of E2 Chapter 8 has its two clear plastic cups in the list of things.

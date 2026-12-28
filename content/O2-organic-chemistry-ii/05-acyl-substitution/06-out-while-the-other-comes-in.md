@@ -17,7 +17,7 @@ Left, crossed out: two arrows, and the C=O only looks on. Right, move A: the sec
 ::: misconception mis:acy-stable-is-uphill (Stable means that it would go uphill)
 Wool lies in a drawer for forty years. So must energy be put in to open its links?
 
-No. Opening a link in water *sets free* 8 to 16 kJ/mol [@wikipediapeptide2026]. The wool stays because the pass is high (@sec:acy-high-pass). "It does not react" can mean "it cannot go down" or "it does not get over". Only the second one can be changed with a catalyst. An enzyme that opens proteins shows which one it is here: it helps, and a helper cannot make anything go uphill. The same mix-up of far and fast stands in Volume P2, @sec:cat-one-side.
+No. Opening a link in water *sets free* 8 to 16 kJ/mol [@wikipediapeptide2026]. The wool stays because the pass is high (@sec:acy-high-pass). "It does not react" can mean "it cannot go down" or "it does not get over". Only the second one can be changed with a catalyst. An enzyme that opens proteins shows which one it is here: it helps, and a helper cannot make anything go uphill. The same mix-up of far and fast stands in @sec:cat-one-side.
 :::
 
 ::: misconception mis:acy-acid-is-used-up (The acid is used up)

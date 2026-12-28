@@ -1,0 +1,11 @@
+key: wikipediareynolds2026
+type: web
+title: "Osborne Reynolds"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Osborne_Reynolds
+accessed: 2026-12-26
+open: true
+note: "We read the page, not the papers that it names."
+uses:
+  T2/02: "The thread of dye in a glass pipe, 1883."

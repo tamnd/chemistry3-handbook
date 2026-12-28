@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure m1-03-table-of-eight-strips from figs/M1/m1-03-table-of-eight-strips.py, function eight; fig:avg-eight-strips -->
-<metadata id="m3-figure">{"name": "m1-03-table-of-eight-strips", "source": "figs/M1/m1-03-table-of-eight-strips.py", "function": "eight", "labels": ["fig:avg-eight-strips"], "sha256": "50fa53eff16a435c4ef12edc68dcd6fc2184d4cc6df887c333362ff300e3fda2", "kind": "drawing", "alt": "A table of eight strips with the range of log M, the share of the mass in percent, the molar mass in the middle, w over M and w times M. Bars in the last two columns show the size of the entries. In the column w over M the third strip is largest, in the column w times M the last one."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-table-of-eight-strips", "source": "figs/M1/m1-03-table-of-eight-strips.py", "function": "eight", "labels": ["fig:avg-eight-strips"], "sha256": "db2cdd4de5abd53fba5be2c215199afdd465d49043267407aaa010cfe245c5dc", "kind": "drawing", "alt": "A table of eight strips with the range of log M, the share of the mass in percent, the molar mass in the middle, w over M and w times M. Bars in the last two columns show the size of the entries. In the column w over M the third strip is largest, in the column w times M the last one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

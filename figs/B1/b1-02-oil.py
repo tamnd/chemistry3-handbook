@@ -32,7 +32,7 @@ def joined(n, seed=5):
 
 @figure("b1-02-opening-drops-join", size=(FULL, 1.75), kind="drawing",
         alt="Four square pictures of water from above with yellow drops of oil. From left to right there are 16, 7, 3 and 1 drops. The drops get "
-            "larger, and the length of all edges together falls from 100 to 27 percent.")
+            "larger, and the length of all edges together falls from 100 to 25 percent.")
 def opening(c):
     page(c, FULL, 1.75)
     side, step, y = 2.95, 3.48, 1.05

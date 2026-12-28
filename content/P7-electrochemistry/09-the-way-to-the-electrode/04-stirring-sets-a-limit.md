@@ -112,7 +112,7 @@ The dots lie on lines through zero, within 8 percent for these three. Between th
 
 Below the ceiling both things count, the way and the crossing. They follow each other, as two doors in one corridor.
 
-::: derivation der:way-two-waits (Two waits add up) {lean="none: a balance of two streams"}
+::: derivation der:way-two-waits (Two waits add up)
 *The crossing.* Far from rest the way back does not count. The current is proportional to the concentration at the metal. Call it $j_\mathrm{k}$ when this concentration is the full one: $j = j_\mathrm{k}\,c_\mathrm{s}/c^*$.
 
 *The way.* From @eq:way-straight and @eq:way-limit, $j = j_\mathrm{lim}(1 - c_\mathrm{s}/c^*)$.
@@ -143,7 +143,7 @@ Left: partners come to a wide plate from one direction. Right: partners come to 
 
 A wide plate empties the liquid in front of it, farther and farther. A tiny disc collects from a half ball, and there is always enough at the next shell.
 
-::: derivation der:way-sphere (The steady stream to a ball) {lean="none: a count on shells; the whole law is an exercise"}
+::: derivation der:way-sphere (The steady stream to a ball)
 *Shells.* Take a small ball with the radius $r_0$ that eats all partners. In a steady state the same amount $S$ passes each shell in a second, whatever its radius $r$:
 $$ S = 4\pi r^2\,D\,\frac{\mathrm{d}c}{\mathrm{d}r}. $$
 
@@ -152,6 +152,10 @@ $$ S = 4\pi r^2\,D\,\frac{\mathrm{d}c}{\mathrm{d}r}. $$
 *At the ball.* $c = 0$ at $r_0$ gives $S = 4\pi Dr_0c^*$. For one square metre of the ball that is $Dc^*/r_0$.
 
 *The layer.* Compare with @eq:way-limit: the thickness is $\delta = r_0$.
+:::
+
+::: lean der:way-sphere
+**A computer checked this.** Lean checked that the same stream through each shell, the concentration zero at the ball and $c^*$ far away leave room for one answer only: $S = 4\pi Dr_0c^*$ and $c = c^*(1 - r_0/r)$. This answer has all these properties. Lean also checked the algebra of @der:way-two-waits, in both directions. The law of Fick, the steady state and the two straight lines of the two waits went in as they are.
 :::
 
 At the beginning the layer is thin, the ball looks flat, and Cottrell's law holds. Later the steady part remains. For a ball the two parts simply add up (@exr:way-ball-in-time):

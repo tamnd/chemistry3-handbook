@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="136.87pt" viewBox="0 0 378.1 136.87">
 <!-- figure m1-03-check-can-it-be-0-9 from figs/M1/m1-03-check-can-it-be-0-9.py, function claims; fig:avg-check-can-it-be -->
-<metadata id="m3-figure">{"name": "m1-03-check-can-it-be-0-9", "source": "figs/M1/m1-03-check-can-it-be-0-9.py", "function": "claims", "labels": ["fig:avg-check-can-it-be"], "sha256": "40ba8aaa299c6d327f77bc511d5ba6595419618a47d25aa03e9351cdd9a0c2ae", "kind": "drawing", "alt": "Three cards. Claim 1: one run on one column gave a dispersity of 0.90. Claim 2: light gave a mass average of 49,400 and osmotic pressure a number average of 49,700 grams per mole, so the dispersity is 0.99. Claim 3: one run on one column gave a dispersity of 12."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-check-can-it-be-0-9", "source": "figs/M1/m1-03-check-can-it-be-0-9.py", "function": "claims", "labels": ["fig:avg-check-can-it-be"], "sha256": "e9740e7be2ae2b9690d4a6dc8fd2927f3515e194b425ef9aa858177d5f19e02f", "kind": "drawing", "alt": "Three cards. Claim 1: one run on one column gave a dispersity of 0.90. Claim 2: light gave a mass average of 49,400 and osmotic pressure a number average of 49,700 grams per mole, so the dispersity is 0.99. Claim 3: one run on one column gave a dispersity of 12."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

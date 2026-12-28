@@ -85,7 +85,7 @@ Into sentence 3 went the trihalomethanes in the water of 26 countries and the ra
 
 ::: solution exr:tap-ten-microns
 1. $v = 9.0\times 10^{-5}$ m/s, because ten times the size gives a hundred times the speed of @ex:tap-clay. For 3 m it needs $3/9.0\times 10^{-5} = 33\,000$ s, or 9.3 hours. That is too long.
-2. It must have $3/12\,960 = 2.3\times 10^{-4}$ m/s. The size goes with the square root of the speed: $10\ \mathrm{\mu m} \times \sqrt{2.3/0.90} = 16$ µm.
+2. It must have $3/12\,960 = 2.3\times 10^{-4}$ m/s. The size goes with the square root of the speed: $10\ \text{µm} \times \sqrt{2.3/0.90} = 16$ µm.
 3. $v = 9.0\times 10^{-9}$ m/s, and in 86,400 s this is 0.78 mm.
 4. $x = \sqrt{2 \times 4.3\times 10^{-12} \times 86\,400} = 8.6\times 10^{-4}$ m, or 0.86 mm. The two are equally large. But sinking goes only down, and the pushes go up as often as down.
 5. It sinks 78 mm in a day, and the pushes move it by 0.27 mm. Now the sinking wins by far. The border between the two lies near 0.1 µm for a day.

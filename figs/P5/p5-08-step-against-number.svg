@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.72pt" height="220.44pt" viewBox="0 0 361.72 220.44">
 <!-- figure p5-08-step-against-number from figs/P5/p5-08-step-against-number.py, function draw; fig:fcp-step-line -->
-<metadata id="m3-figure">{"name": "p5-08-step-against-number", "source": "figs/P5/p5-08-step-against-number.py", "function": "draw", "labels": ["fig:fcp-step-line"], "sha256": "5ea0da38a1ea65d50c13ff14863b3714d083a24497c9b4c139fd14ec69b8f9fa", "kind": "graph", "alt": "The step between two bands against the number of the upper one. 32 measured points fall from 95 per centimetre at number 19 to 31 at number 50. A straight line goes through them and on to the axis, which it meets at 64.9. The triangle between 50.5 and 64.9 is shaded, and its area is 212 per centimetre."}</metadata>
+<metadata id="m3-figure">{"name": "p5-08-step-against-number", "source": "figs/P5/p5-08-step-against-number.py", "function": "draw", "labels": ["fig:fcp-step-line"], "sha256": "8c2613c4703d0d56c497d0dbb789749334fe480b8a64842a5944ddea03fe6692", "kind": "graph", "alt": "The step between two bands against the number of the upper one. 32 measured points fall from 95 per centimetre at number 19 to 31 at number 50. A straight line goes through them and on to the axis, which it meets at 64.9. The triangle between 50.5 and 64.9 is shaded, and its area is 212 per centimetre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -29,7 +29,7 @@ The formulas are those of F3 (@eq:fit-slope, @der:fit-slope-error, @eq:fit-const
 - Factor: $\ln(A\,\mathrm{s}) = 31.5 \pm 0.4$. So $A$ is $\qty{4.8e13}{s^{-1}}$, but anything from 3.3 to 7.2 in place of 4.8 is as good.
 - Tie: the errors of the two go together. The number that measures this, the correlation, is $-0.999$ between the slope of the line and its height at the edge. If the true barrier is one kilojoule higher, the true $\ln A$ is 0.38 higher, almost for certain.
 
-Each ± here is one standard uncertainty from five points. With three free distances, a range that should catch the truth 95 times in a hundred is 3.2 times as wide (F3, @sec:fit-n-minus-two).
+Each ± here is one standard uncertainty from five points. With three free distances, a range that should catch the truth 95 times in a hundred is 3.2 times as wide (@sec:fit-n-minus-two).
 :::
 
 ::: figure fig:war-tied {fig=p4-05-tied-slope-and-factor width=0.85}

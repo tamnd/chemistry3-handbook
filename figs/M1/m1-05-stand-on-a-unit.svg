@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.53pt" height="122.47pt" viewBox="0 0 360.53 122.47">
 <!-- figure m1-05-stand-on-a-unit from figs/M1/m1-05-stand-on-a-unit.py, function stand; fig:flr-stand-on-a-unit -->
-<metadata id="m3-figure">{"name": "m1-05-stand-on-a-unit", "source": "figs/M1/m1-05-stand-on-a-unit.py", "function": "stand", "labels": ["fig:flr-stand-on-a-unit"], "sha256": "8c9ec60d2df90eb6591f18438f839b403aaf94073431b2a6afc7ff7260fea012", "kind": "particles", "alt": "A chain of 24 squares. One square, the ninth from the left, is marked. An arrow goes from it to the right end over 16 units, and another one to the left end over 9 units, each with the marked one. Below stands 9 plus 16 minus 1 is 24."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-stand-on-a-unit", "source": "figs/M1/m1-05-stand-on-a-unit.py", "function": "stand", "labels": ["fig:flr-stand-on-a-unit"], "sha256": "ddf0d4a5d43b7f436faa3fd4a2e5cf536e35570d8c2dc079717dfbc84e294746", "kind": "particles", "alt": "A chain of 24 squares. One square, the ninth from the left, is marked. An arrow goes from it to the right end over 16 units, and another one to the left end over 9 units, each with the marked one. Below stands 9 plus 16 minus 1 is 24."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

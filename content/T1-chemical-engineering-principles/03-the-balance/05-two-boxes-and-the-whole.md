@@ -18,8 +18,12 @@ Now add the two left sides and the two right sides. Stream 3 stands on both side
 $$ \dot m_1 = \dot m_2 + \dot m_4 + \dot m_5 . $$
 This is the balance of the line round both.
 
-::: theorem thm:mbl-lines-add (Lines add up) {lean="none: the text adds two short equations, and the general case is a problem of this chapter with a full answer"}
+::: theorem thm:mbl-lines-add (Lines add up)
 The balance of a line round two boxes is the sum of the balances of the two boxes. A stream that goes from one box to the other cancels, because it is *out* for the first and *in* for the second.
+:::
+
+::: lean thm:mbl-lines-add
+**A computer checked this.** Lean checked this for any number of boxes and streams, and not only for two. Add up in minus out for all boxes inside a line. What is left is what comes in through the line, minus what goes out through it. Each stream between two of the boxes cancels.
 :::
 
 ::: figure fig:mbl-cancelled-stream {fig=t1-03-cancelled-stream width=1}

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.48pt" height="194.47pt" viewBox="0 0 369.48 194.47">
 <!-- figure b3-04-three-tests from figs/B3/b3-04-three-tests.py, function three_tests; fig:rpl-three-tests -->
-<metadata id="m3-figure">{"name": "b3-04-three-tests", "source": "figs/B3/b3-04-three-tests.py", "function": "three_tests", "labels": ["fig:rpl-three-tests"], "sha256": "8b28d2c06e98a6ef735f055e198c466fe35fda12dfedd0c2a658185ee7f73eb0", "kind": "drawing", "alt": "Three gates in a row. Behind the first one stands a field of 1000 red dots, behind the second one 10 dots, and behind the third one a single pale dot with a broken edge."}</metadata>
+<metadata id="m3-figure">{"name": "b3-04-three-tests", "source": "figs/B3/b3-04-three-tests.py", "function": "three_tests", "labels": ["fig:rpl-three-tests"], "sha256": "b93f7cebfa80af49c0ab7dfb0c8448135c79dda3f374f72375f98270d1e5c504", "kind": "drawing", "alt": "Three gates in a row. Behind the first one stands a field of 1000 red dots, behind the second one 10 dots, and behind the third one a single pale dot with a broken edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

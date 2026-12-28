@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="242.72pt" viewBox="0 0 386.72 242.72">
 <!-- figure m1-06-count-the-arms from figs/M1/m1-06-count-the-arms.py, function count_the_arms; fig:gel-count-the-arms -->
-<metadata id="m3-figure">{"name": "m1-06-count-the-arms", "source": "figs/M1/m1-06-count-the-arms.py", "function": "count_the_arms", "labels": ["fig:gel-count-the-arms"], "sha256": "fb7b62822d3f87759156f4fbca8729be05c5fdce93a7f76425ed84167178b159", "kind": "structure", "alt": "Six skeletal formulas with dots at the places that react. Ethane-1,2-diol with an acid: two. Glycerol with an acid: three. Citric acid with an alcohol: three, one at each acid group. Methanol with an acid: one. Ethane-1,2-diamine with an epoxide: four, two at each nitrogen atom. Styrene, when its double bond opens: two."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-count-the-arms", "source": "figs/M1/m1-06-count-the-arms.py", "function": "count_the_arms", "labels": ["fig:gel-count-the-arms"], "sha256": "1797eb5ea127564128c3e261a632be901e0239b5000ce4d598270cf4153029f0", "kind": "structure", "alt": "Six skeletal formulas with dots at the places that react. Ethane-1,2-diol with an acid: two. Glycerol with an acid: three. Citric acid with an alcohol: three, one at each acid group. Methanol with an acid: one. Ethane-1,2-diamine with an epoxide: four, two at each nitrogen atom. Styrene, when its double bond opens: two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

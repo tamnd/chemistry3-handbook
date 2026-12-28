@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
 <!-- figure m1-12-two-acids-one-ring from figs/M1/m1-12-two-acids-one-ring.py, function f; fig:rop-two-acids -->
-<metadata id="m3-figure">{"name": "m1-12-two-acids-one-ring", "source": "figs/M1/m1-12-two-acids-one-ring.py", "function": "f", "labels": ["fig:rop-two-acids"], "sha256": "340b0053616182bab0b6533e1eda89aaabe895c59994c37e4b32019de847192d", "kind": "mechanism", "alt": "Left, two molecules of lactic acid face each other. The OH group of each acid group stands before an OH group of the other molecule. Middle, an arrow. Right, the ring of lactide with six atoms, and two molecules of water. The oxygen atoms of the first acid are blue, those of the second are orange."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-two-acids-one-ring", "source": "figs/M1/m1-12-two-acids-one-ring.py", "function": "f", "labels": ["fig:rop-two-acids"], "sha256": "f1c7d344c0b897e771c053ae055c49a26d563d63c3533e993fffffe5558f7845", "kind": "mechanism", "alt": "Left, two molecules of lactic acid face each other. The OH group of each acid group stands before an OH group of the other molecule. Middle, an arrow. Right, the ring of lactide with six atoms, and two molecules of water. The oxygen atoms of the first acid are blue, those of the second are orange."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

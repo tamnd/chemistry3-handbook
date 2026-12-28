@@ -1,7 +1,7 @@
 ---
 title: Một cái bể được rửa sạch dần
 source: content/T1-chemical-engineering-principles/10-balances-in-time/02-a-tank-that-washes-out.md
-source_hash: 8f89c8be
+source_hash: 06d5ac42
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -50,6 +50,10 @@ Với cái bể của ta, đó là $100/5 = 20$ min. Vậy bạn của bạn kh�
 ::: theorem thm:tim-washout (Rửa sạch dần một bể khuấy đều)
 Một cái bể được khuấy đều và giữ nguyên thể tích. Nước sạch chảy vào. Lúc đầu nồng độ là $c_0$. Khi đó
 $$ c = c_0\,\mathrm{e}^{-t/\tau} , \qquad \tau = \frac{V}{\dot V} . $$ {#eq:tim-washout}
+:::
+
+::: lean thm:tim-washout
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng sổ cân bằng của muối và đường cong ở @eq:tim-washout nói cùng một điều ở mọi thời điểm kể từ lúc đầu. Vậy không có đường cong nào khác làm được như thế. Việc bể được khuấy đều và giữ nguyên thể tích thì đưa vào làm giả thiết.
 :::
 
 *Vì sao như vậy?* Chia @eq:tim-wash cho $V$. Bạn được $\mathrm{d}c/\mathrm{d}t = -c/\tau$. Đây là quy tắc của phản ứng bậc nhất với $k = 1/\tau$, và Tập F1 đã giải nó trong năm bước (@der:req-first). Bạn cũng có thể kiểm tra bằng cách thay ngược vào. Độ dốc của $c_0\,\mathrm{e}^{-t/\tau}$ là $-\frac{1}{\tau}\,c_0\,\mathrm{e}^{-t/\tau}$, tức là $-c/\tau$, đúng như phép cân bằng đòi hỏi. Còn tại $t = 0$ nó cho $c_0$. Không đường cong nào khác làm được cả hai việc (@der:req-one-solution).

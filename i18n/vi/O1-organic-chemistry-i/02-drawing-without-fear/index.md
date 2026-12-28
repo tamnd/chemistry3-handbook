@@ -1,7 +1,7 @@
 ---
 title: Không sợ hình vẽ
 source: content/O1-organic-chemistry-i/02-drawing-without-fear/index.md
-source_hash: 805ed356
+source_hash: 94736021
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Học xong chương này, bạn có thể:
 3. Phân tử nào tạo được liên kết hydrogen với đồng loại của nó: ethanol, propane, hay methoxymethane?
 4. Cái gì giữ các phân tử xăng lại với nhau, để xăng là chất lỏng chứ không phải chất khí?
 
-Đáp án là: mười; một; chỉ có ethanol; lực hút yếu giữa những đám mây electron cùng nghiêng, và lực hút này lớn dần theo độ dài của phân tử. Nếu câu 1 hay câu 2 khó, hãy trở lại Tập F4, Chương 5 (@law:ske-hidden-hydrogens). Nếu câu 3 hay câu 4 khó, hãy đọc Tập P1, @sec:the-hydrogen-bond và @sec:clouds-that-lean. Mọi điều trong chương này đứng trên bốn câu trả lời ấy.
+Đáp án là: mười; một; chỉ có ethanol; lực hút yếu giữa những đám mây electron cùng nghiêng, và lực hút này lớn dần theo độ dài của phân tử. Nếu câu 1 hay câu 2 khó, hãy trở lại Tập F4, Chương 5 (@law:ske-hidden-hydrogens). Nếu câu 3 hay câu 4 khó, hãy đọc @sec:the-hydrogen-bond và @sec:clouds-that-lean. Mọi điều trong chương này đứng trên bốn câu trả lời ấy.
 
 ## Dự đoán
 

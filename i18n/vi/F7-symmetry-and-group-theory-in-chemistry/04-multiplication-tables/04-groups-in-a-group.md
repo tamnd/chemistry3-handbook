@@ -1,7 +1,7 @@
 ---
 title: Nhóm nằm trong nhóm
 source: content/F7-symmetry-and-group-theory-in-chemistry/04-multiplication-tables/04-groups-in-a-group.md
-source_hash: e8b9cd2f
+source_hash: e0fb368f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -57,6 +57,10 @@ Cho nhóm có $h$ phép và nhóm con có $g$ phép.
 
 *Tiếp tục cho đến khi không còn gì.* Cuối cùng cả $h$ phép nằm trong những hàng đầy, dài $g$, và không phép nào có hai lần. Nếu có $m$ hàng thì
 $$ h = m\,g . $$
+:::
+
+::: lean der:mtb-lagrange
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra điều này cho mọi nhóm hữu hạn, không chỉ cho các phép của một phân tử. Mỗi hàng có số phép bằng số phép của nhóm con. Hai hàng có chung một phép thì là cùng một hàng. Bậc của nhóm bằng một số nguyên nhân với bậc của nhóm con. Việc các phép của phân tử của bạn làm thành một nhóm thì đưa vào làm giả thiết.
 :::
 
 Bước gánh sức nặng nằm ở chữ *đầy*. Không có định luật tự nhiên nào cấm bốn thứ nằm trong sáu thứ. Nhưng hễ bốn thứ ấy khép kín thì chúng kéo theo một hàng bốn thứ nữa, và không còn chỗ cho hàng ấy.

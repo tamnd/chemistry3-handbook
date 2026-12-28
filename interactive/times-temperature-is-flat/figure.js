@@ -20,7 +20,7 @@ chbFigure("times-temperature-is-flat", (function () {
         [0, 100, 200, 300].forEach(function (c) { out.push(wire([[across(g, c), FOOT], [across(g, c), FOOT + 4]], axis), word(across(g, c), FOOT + 19, String(c), "middle")); });
         out.push(word(LEFT[g] + WIDE / 2, FOOT + 42, vi ? "nhiệt độ, K" : "temperature, K", "middle"));
       });
-      [0, 30000, 60000, 90000].forEach(function (c) { out.push(wire([[LEFT[0] - 4, up(c / 90000)], [LEFT[0], up(c / 90000)]], axis), word(LEFT[0] - 7, up(c / 90000) + 4, String(c / 1e6), "end")); });
+      [0, 30000, 60000, 90000].forEach(function (c) { out.push(wire([[LEFT[0] - 4, up(c / 90000)], [LEFT[0], up(c / 90000)]], axis), word(LEFT[0] - 7, up(c / 90000) + 4, vi ? String(c / 1e6).replace(".", ",") : String(c / 1e6), "end")); });
       [0, 1, 2, 3, 4, 5].forEach(function (c) { out.push(wire([[LEFT[1] - 4, up(c / 5)], [LEFT[1], up(c / 5)]], axis), word(LEFT[1] - 7, up(c / 5) + 4, String(c), "end")); });
       out.push(word(8, 22, vi ? "lực kéo trên một mol, cm³/mol" : "pull on a mole, cm³/mol", "start"), word(LEFT[1] - 18, 22, vi ? "nhân nhiệt độ, cm³ K/mol" : "times temperature", "start"));
       out.push(wire(bend, "stroke:" + HUE[0] + ";stroke-width:2"), wire([[across(1, 50), up(m.product / 5)], [across(1, 300), up(m.product / 5)]], "stroke:" + HUE[1] + ";stroke-width:2"));

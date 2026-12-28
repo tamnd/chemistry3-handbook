@@ -30,7 +30,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-You need the *best line* of Volume F3. It is the line that makes the sum of the squares of the vertical distances as small as possible. What is left of each point is its *residual*, the measured height minus the height of the line (F3, @sec:fit-votes). Two formulas from there come back here, the scatter $s$ of the points around the line (@eq:fit-scatter) and the uncertainty of a value read back (@eq:fit-read-back).
+You need the *best line* of Volume F3. It is the line that makes the sum of the squares of the vertical distances as small as possible. What is left of each point is its *residual*, the measured height minus the height of the line (@sec:fit-votes). Two formulas from there come back here, the scatter $s$ of the points around the line (@eq:fit-scatter) and the uncertainty of a value read back (@eq:fit-read-back).
 
 From Volume P2 you need the *absorbance* $A$ of a coloured solution. It is proportional to the concentration and to the length of the way through the liquid: $A = \varepsilon c l$ (@def:sol-absorbance, @eq:sol-beer-lambert). Chapter 10 of this volume has more about it, but this is enough here.
 

@@ -6,7 +6,7 @@ Yeast eats sugar. Does it eat everything that looks like sugar to a chemist? And
 
 **Not yet tested by a person.** An AI agent wrote this lab from sources and from sums. What we expect does not come from a kitchen. No person has done this lab yet.
 
-::::: lab lab:fer-four-cups (Four open cups) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 500 mL, yeast 20 g, sugar 20 g, starch 10 g, salt 5 g, thermometer 1 piece, safety-glasses 2 pieces, paper 4 pieces"}
+::::: lab lab:fer-four-cups (Four open cups) {kind=home kit=kitchen,pharmacy,measuring adult=true materials="water, warm-water 500 mL, plastic-cup 4 pieces, yeast 20 g, sugar 20 g, starch 10 g, salt 5 g, thermometer 1 piece, safety-glasses 2 pieces, paper 4 pieces"}
 
 *The question.* What does yeast do with sugar, with starch, and with sugar and salt? Write down your guess first: which cup has the highest foam after an hour, and which one the lowest?
 
@@ -58,7 +58,7 @@ Do your own work first. Draw the heights into one graph with four lines, like th
 
 If your cups say something else, believe the cups, and look for the reason.
 
-*Now the scale.* Water goes into the air from all the cups. So take the loss of cup 2 *minus* the loss of cup 1. The difference is the gas that came from the sugar.
+*Now the scale.* Water goes into the air from all the cups. So take the loss of cup 2 *minus* the loss of cup 1. The difference is the gas that came from the sugar. It is a gram or two, and four readings are in it. A scale that shows only whole grams can miss by as much as that, so take one that shows 0.1 g if you can.
 
 *And the law.* Table sugar has 12 carbon atoms and 48 electrons. If all of them end in ethanol, four ethanol take the 48 electrons and 8 carbon atoms. Four carbon atoms are left for the gas. From 10 g of sugar this is 5.1 g of CO₂. If all your sugar had been fermented and you had found 7 g, then the books would be broken. Somebody would have had to take electrons away from the sugar. That would be oxygen, and your cup would have burned a part of it.
 

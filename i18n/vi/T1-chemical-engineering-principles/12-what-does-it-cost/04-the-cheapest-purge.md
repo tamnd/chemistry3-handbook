@@ -1,7 +1,7 @@
 ---
 title: Dòng xả rẻ nhất
 source: content/T1-chemical-engineering-principles/12-what-does-it-cost/04-the-cheapest-purge.md
-source_hash: ae1cde89
+source_hash: 4098a421
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -46,8 +46,12 @@ Hãy nhìn lại hàng có tổng nhỏ nhất. Ở đó tiền khí mất là 2
 
 Hãy đi một bước nhỏ sang phải, từ 25 đến 33 phần trăm. Bạn tiết kiệm 0,97 tiền khí và trả thêm 0,68 tiền bơm. Bước ấy đáng đi. Đi bước tiếp, từ 33 đến 41 phần trăm. Bạn chỉ tiết kiệm 0,59 mà phải trả 0,83. Bước này là bước thừa. Giữa hai bước ấy có một chỗ mà thêm một bước nhỏ nữa thì tiết kiệm đúng bằng số phải trả. Bạn dừng ở đó.
 
-::: theorem thm:cos-best (Điểm tốt nhất) {lean="none: bài đưa ra lập luận bằng một bước nhỏ, và một bài tập của chương suy ra nó bằng độ dốc"}
+::: theorem thm:cos-best (Điểm tốt nhất)
 Hai khoản chi phụ thuộc vào cùng một lựa chọn. Một khoản tăng theo nó, khoản kia giảm, cả hai đều không có bước nhảy hay chỗ gãy. Nếu tổng của chúng đạt giá trị nhỏ nhất ở một điểm không nằm ở đầu mút, thì tại điểm ấy, phần thêm cuối cùng mà khoản này tiết kiệm lớn bằng phần thêm cuối cùng mà khoản kia phải trả. Độ dốc của hai đường cong bằng nhau về độ lớn và ngược dấu.
+:::
+
+::: lean thm:cos-best
+**Máy tính đã kiểm tra điều này.** Lean kiểm tra rằng tại một điểm thấp nhất của tổng, khi mỗi đường cong có một độ dốc ở đó, hai độ dốc bằng nhau về độ lớn và ngược dấu. Nó không kiểm tra chiều ngược lại. Hai độ dốc cân bằng nhau cũng có thể thuộc về một điểm cao nhất.
 :::
 
 *Vì sao phải như thế.* Giả sử một bước nhỏ sang phải tiết kiệm nhiều hơn số phải trả. Vậy thì cứ đi, và bạn trả ít hơn. Nghĩa là chỗ bạn vừa đứng chưa phải chỗ tốt nhất. Nếu bước ấy tiết kiệm ít hơn, hãy bước sang trái. Chỉ ở nơi hai phần bằng nhau thì không bước nào có ích.

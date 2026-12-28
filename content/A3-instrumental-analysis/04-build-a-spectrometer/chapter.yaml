@@ -1,5 +1,5 @@
 title: "Build a Spectrometer"
-budget: 46
+budget: 48
 concepts: [diffraction-grating, slit, spectral-bandwidth, monochromator, spectrometer]
 figures:
   - a3-04-opening-three-lamps

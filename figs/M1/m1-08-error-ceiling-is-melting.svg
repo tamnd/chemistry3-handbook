@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.92pt" height="147.67pt" viewBox="0 0 364.92 147.67">
 <!-- figure m1-08-error-ceiling-is-melting from figs/M1/m1-08-error-ceiling-is-melting.py, function f; fig:cei-error-melting -->
-<metadata id="m3-figure">{"name": "m1-08-error-ceiling-is-melting", "source": "figs/M1/m1-08-error-ceiling-is-melting.py", "function": "f", "labels": ["fig:cei-error-melting"], "sha256": "53a9a1040a55521ff48373919c22ade80d5883156b7962e913d63489e2f4beea", "kind": "graph", "alt": "Three rows on one scale of temperature. Polystyrene gets soft at 95 and its monomer has the ceiling 395 degrees Celsius. Acrylic glass: soft at 105, ceiling 198. Polyethylene: melts at 132, ceiling 610."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-error-ceiling-is-melting", "source": "figs/M1/m1-08-error-ceiling-is-melting.py", "function": "f", "labels": ["fig:cei-error-melting"], "sha256": "909ff86ed700c3425cea5cbbbae589c0455e9fc1c0de619df890c7e56ff359cb", "kind": "graph", "alt": "Three rows on one scale of temperature. Polystyrene gets soft at 95 and its monomer has the ceiling 395 degrees Celsius. Acrylic glass: soft at 105, ceiling 198. Polyethylene: melts at 132, ceiling 610."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

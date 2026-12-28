@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure b1-05-small-balance from figs/B1/b1-05-small-balance.py, function draw; fig:fld-balance -->
-<metadata id="m3-figure">{"name": "b1-05-small-balance", "source": "figs/B1/b1-05-small-balance.py", "function": "draw", "labels": ["fig:fld-balance"], "sha256": "2a63f432e018d31878a0b11b041e65d05f206842e0abe3f559a6bcf560428479", "kind": "graph", "sidecar": "13c99ab4353aa8df7c57328123eebd20e829069b3523ce8d65fb8f2086a103cb", "alt": "A scale of Gibbs energy from minus 800 to plus 800 kilojoules per mole with three bars. Lost freedom of the chain, plus 710, to the right. Oily surface that is hidden, minus 690, to the left. Below them the measured rest, minus 42, a thin mark beside zero."}</metadata>
+<metadata id="m3-figure">{"name": "b1-05-small-balance", "source": "figs/B1/b1-05-small-balance.py", "function": "draw", "labels": ["fig:fld-balance"], "sha256": "2a63f432e018d31878a0b11b041e65d05f206842e0abe3f559a6bcf560428479", "kind": "graph", "sidecar": "57cb96b345c7a7d352bda72e3816fe3c97bd93993cae4cf88f86c0049a995db9", "alt": "A scale of Gibbs energy from minus 800 to plus 800 kilojoules per mole with three bars. Lost freedom of the chain, plus 710, to the right. Oily surface that is hidden, minus 690, to the left. Below them the measured rest, minus 42, a thin mark beside zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

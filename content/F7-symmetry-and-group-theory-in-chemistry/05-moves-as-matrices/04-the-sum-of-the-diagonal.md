@@ -14,7 +14,7 @@ The same mirror, written with other axes. The four numbers wander, and the sum o
 
 It would be a poor book that only said "look". What happens to a matrix when you change the axes? Let $\mathsf{Q}$ be the matrix that makes the new numbers of a point from its old numbers. Somebody gives you a point in new numbers. First go back to the old ones, with $\mathsf{Q}^{-1}$. Then do the move, with $\mathsf{D}$. Then go to the new numbers again, with $\mathsf{Q}$. Read from the right, this is $\mathsf{Q}\mathsf{D}\mathsf{Q}^{-1}$. You know this form: it is the walk round the model of @sec:mtb-walk-round.
 
-::: derivation der:mtx-trace-stays (The sum of the diagonal stays) {lean="none: four products of letters, and one exchange"}
+::: derivation der:mtx-trace-stays (The sum of the diagonal stays)
 *First a small fact on two matrices.* Multiply two squares with letters, and look only at the diagonal:
 $$ \begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} p & q \\ r & s \end{pmatrix} = \begin{pmatrix} ap + br & \cdot \\ \cdot & cq + ds \end{pmatrix}, \qquad \begin{pmatrix} p & q \\ r & s \end{pmatrix}\begin{pmatrix} a & b \\ c & d \end{pmatrix} = \begin{pmatrix} pa + qc & \cdot \\ \cdot & rb + sd \end{pmatrix} . $$
 Both sums hold the same four products, $ap$, $br$, $cq$ and $ds$. So $\operatorname{tr}(\mathsf{A}\mathsf{B}) = \operatorname{tr}(\mathsf{B}\mathsf{A})$, also when $\mathsf{A}\mathsf{B}$ and $\mathsf{B}\mathsf{A}$ are different matrices.
@@ -23,6 +23,10 @@ Both sums hold the same four products, $ap$, $br$, $cq$ and $ds$. So $\operatorn
 $$ \operatorname{tr}(\mathsf{Q}\,\mathsf{D}\mathsf{Q}^{-1}) = \operatorname{tr}(\mathsf{D}\mathsf{Q}^{-1}\,\mathsf{Q}) = \operatorname{tr}\mathsf{D} . $$ {#eq:mtx-trace}
 
 For larger squares the first step is the same with more letters. You do it in @exr:mtx-trace-product.
+:::
+
+::: lean der:mtx-trace-stays
+**A computer checked this.** Lean checked this for square matrices of any size. The two matrices may change places under the sum of the diagonal, and $\mathsf{Q}\mathsf{D}\mathsf{Q}^{-1}$ has the same sum as $\mathsf{D}$, for each $\mathsf{Q}$ that can be undone.
 :::
 
 ::: definition def:mtx-character (Character of a move) {lean="none: a definition, with nothing to prove"}

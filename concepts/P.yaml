@@ -1574,7 +1574,7 @@
   term:
     en: thermal radiation
     vi: bức xạ nhiệt
-  home: P5/13-air-and-stars
+  home: P5/13-air-and-stars/01-the-light-of-a-warm-earth
   prerequisites: [photon, spontaneous-emission]
 - id: brightness-temperature
   term:
@@ -1582,7 +1582,7 @@
     vi: nhiệt độ sáng
   forms:
     en: [brightness temperatures]
-  home: P5/13-air-and-stars
+  home: P5/13-air-and-stars/01-the-light-of-a-warm-earth
   prerequisites: [thermal-radiation]
 - id: optical-depth
   term:
@@ -1590,7 +1590,7 @@
     vi: độ sâu quang học
   forms:
     en: [optical depths]
-  home: P5/13-air-and-stars
+  home: P5/13-air-and-stars/03-the-bite
   prerequisites: [absorption-cross-section]
 
 # P7 Electrochemistry

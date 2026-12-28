@@ -69,7 +69,7 @@ A ruler from β to α. The left end is pure β at +18.7, and the right end is pu
 **The shares of glucose.** *Fresh α turns by +112.2, fresh β by +18.7, and both end at +52.7. What is in the glass at the end?*
 
 *Solution.* With @eq:sug-share,
-$$ x = \frac{52.7 - 18.7}{112.2 - 18.7} = \frac{34.0}{93.5} = 0.364. $$
+$$ x = \frac{\qty{52.7}{} - \qty{18.7}{}}{\qty{112.2}{} - \qty{18.7}{}} = \frac{\qty{34.0}{}}{\qty{93.5}{}} = \qty{0.364}{}. $$
 So 36.4 % is α and 63.6 % is β. Neither one half nor all: β leads, with nearly two thirds.
 
 *Check.* Isbell and Pigman had a second way. Bromine in water attacks β much faster than α, so they could count the two by their speed. They found 37.4 % of α, in the cold at 0 °C [@isbell1937]. Two methods that have nothing in common agree to one percent.
@@ -84,10 +84,10 @@ What was your guess at the beginning of the chapter? Most people expect half and
 
 *Solution.* The constant for α going to β is
 <!-- chb:allow N007 the constant is the measured ratio of the shares, not a value from a table of the volume -->
-$$ K = \frac{63.6}{36.4} = 1.75, $$
+$$ K = \frac{\qty{63.6}{}}{\qty{36.4}{}} = \qty{1.75}{}, $$
 and
 <!-- chb:allow N007 the constant is the measured ratio of the shares, not a value from a table of the volume -->
-$$ \Delta G^\circ = -RT \ln K = -2.437 \times 0.560 = -1.36 \text{ kJ/mol.} $$
+$$ \Delta G^\circ = -RT \ln K = -\qty{2.437}{} \times \qty{0.560}{} = \qty{-1.36}{kJ/mol}. $$
 
 *Check.* The sum in the other direction must give the shares back: $e^{1.36/2.437} = 1.75$. The energy is less than a tenth of what one hydrogen bond in water is worth, and still the dial moves by sixty degrees. Shares are a sharp instrument for small energies.
 :::
@@ -99,7 +99,7 @@ Choose how much α you put into the glass, and slide the time. The dial and the 
 ## The dial stands still, and the molecules do not {#sec:sug-still}
 
 In the evening the dial has stopped. Have the molecules stopped as well? Let us count. The dial nears its end with the constant 0.0146 per minute. This is the sum of two constants, one for α to β and one for the way back, as for every reaction that goes both ways. Their ratio is 1.75. So
-$$ k_{\alpha\to\beta} = 0.636 \times 0.0146 = \qty{0.0093}{min^{-1}}, \qquad k_{\beta\to\alpha} = 0.364 \times 0.0146 = \qty{0.0053}{min^{-1}}. $$
+$$ k_{\alpha\to\beta} = \qty{0.636}{} \times \qty{0.0146}{} = \qty{0.0093}{min^{-1}}, \qquad k_{\beta\to\alpha} = \qty{0.364}{} \times \qty{0.0146}{} = \qty{0.0053}{min^{-1}}. $$
 An α molecule stays α for 108 minutes on average, and a β molecule stays β for 189. In the evening, at midnight and next week they go on like this. There are just as many that go as come.
 
 You can see it with a trick. An enzyme from a mould, glucose oxidase, takes only the β form. It has no use for α. If the forms were fixed, it would leave 36 % of the glucose behind. It leaves none [@wikipediaglucoseoxidase2026]. Whenever β is taken away, some α opens and closes again as β, until all is gone.

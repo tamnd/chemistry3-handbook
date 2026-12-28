@@ -1,0 +1,2 @@
+- Added: the frame of Volume E3, Food Chemistry, with fourteen chapters, 41 concepts, the signs and the quantities.
+- Added: Vietnamese terms for the concepts and the quantities of E3. They are choices of this project.

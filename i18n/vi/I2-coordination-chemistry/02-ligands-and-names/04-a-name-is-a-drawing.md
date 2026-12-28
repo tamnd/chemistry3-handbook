@@ -58,7 +58,7 @@ Nếu có tên, điểm 2 của quy tắc cho bạn ngay con số của kim lo�
 
 *Chất thứ ba.* Hai chloride mang đến −2, hai ammonia không mang gì, và cả phân tử không có điện tích. Vậy platinum tính là $0 - (-2) = +2$: platinum(II).
 
-*Nhìn lại.* Lần nào kim loại cũng mang dấu cộng. Cả ion thì hai lần mang dấu trừ và một lần là số không. Còn số tay thì không hề có mặt trong phép tính: edta giữ bằng sáu nguyên tử mà mang đến bốn điện tích.
+*Nhìn lại.* Lần nào kim loại cũng mang dấu cộng. Cả ion thì hai lần mang dấu trừ và một lần là số 0. Còn số tay thì không hề có mặt trong phép tính: edta giữ bằng sáu nguyên tử mà mang đến bốn điện tích.
 :::
 
 ## κ nói giữ ở đâu {#sec:lig-kappa}

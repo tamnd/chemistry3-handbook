@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.36pt" height="195.67pt" viewBox="0 0 363.36 195.67">
 <!-- figure m1-08-two-lines-cross from figs/M1/m1-08-two-lines-cross.py, function f; fig:cei-two-lines-cross -->
-<metadata id="m3-figure">{"name": "m1-08-two-lines-cross", "source": "figs/M1/m1-08-two-lines-cross.py", "function": "f", "labels": ["fig:cei-two-lines-cross"], "sha256": "1abd43748286f9f63f19d78573035b0cb3509a3f4f3892f4baf48c4cf7858423", "kind": "graph", "alt": "Energy against temperature from 0 to 600 degrees Celsius. A flat line at 70 kilojoules is the heat that is given off. A line that climbs from 28 to 91 is the price of the lost freedom. They cross at 400 degrees. Left of the crossing the chain grows, right of it the chain opens."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-two-lines-cross", "source": "figs/M1/m1-08-two-lines-cross.py", "function": "f", "labels": ["fig:cei-two-lines-cross"], "sha256": "1fc64dc1f2e07a04c44e15d69ebd2fa29938d3c4ccedcc3d019e24c1e3f7eafb", "kind": "graph", "alt": "Energy against temperature from 0 to 600 degrees Celsius. A flat line at 70 kilojoules is the heat that is given off. A line that climbs from 28 to 91 is the price of the lost freedom. They cross at 400 degrees. Left of the crossing the chain grows, right of it the chain opens."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

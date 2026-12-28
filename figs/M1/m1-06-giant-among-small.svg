@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.77pt" height="190.87pt" viewBox="0 0 369.77 190.87">
 <!-- figure m1-06-giant-among-small from figs/M1/m1-06-giant-among-small.py, function giant_among_small; fig:gel-giant-among-small -->
-<metadata id="m3-figure">{"name": "m1-06-giant-among-small", "source": "figs/M1/m1-06-giant-among-small.py", "function": "giant_among_small", "labels": ["fig:gel-giant-among-small"], "sha256": "c696559617398e9a96dc69d5290853d01ef7ca6c60f78b75fba5f27e7a8b1186", "kind": "graph", "alt": "Three rows of ten squares. The area of a square is the number of units. At 0.40 the largest molecule has 43 units, at 0.50 it has 157. At 0.55 the first square has 1399 units and is far larger than all others, and the second one has 35."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-giant-among-small", "source": "figs/M1/m1-06-giant-among-small.py", "function": "giant_among_small", "labels": ["fig:gel-giant-among-small"], "sha256": "de79edbfb54136368f45fdf7dd8d4220ea6b563491eb0942edaa5fe3a83d7ef4", "kind": "graph", "alt": "Three rows of ten squares. The area of a square is the number of units. At 0.40 the largest molecule has 43 units, at 0.50 it has 157. At 0.55 the first square has 1399 units and is far larger than all others, and the second one has 35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

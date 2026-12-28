@@ -9,18 +9,21 @@ STUFF = materials()
 PLAIN = {"water"}
 ROWS = [("squared paper", ("paper",), "1 to 7 sheets"), ("paper bag or envelope", ("paper-bag",), "1"), ("coin", ("coin",), "1"), ("die", ("dice",), "1"),
         ("beads of one size", ("beads",), "200"), ("table salt, new packet", ("salt",), "175 g"), ("pocket scale", ("pocket-scale",), "1"),
-        ("thermometer, no mercury", ("thermometer",), "1"), ("cloth", ("cloth",), "1")]
+        ("thermometer, no mercury", ("thermometer",), "1"), ("cloth", ("cloth",), "1"), ("safety glasses", ("glasses",), "1 pair"), ("plastic cups", ("cups",), "2"),
+        ("box with a tight lid", ("box",), "1")]
+BESIDE = {"glasses", "cups", "box"}                  # named in the text of the salt lab, not in its material line
 SHOWN = {name for _, names, _ in ROWS for name in names}
-assert SHOWN | PLAIN == set(STUFF), (SHOWN | PLAIN) ^ set(STUFF)
+assert (SHOWN - BESIDE) | PLAIN == set(STUFF), (SHOWN | PLAIN) ^ set(STUFF)
+STUFF.update({name: {8} for name in BESIDE})
 assert STUFF["paper"] == {1, 2, 3, 4, 7, 9, 10, 11, 12, 13} and STUFF["paper-bag"] == {1, 2} and STUFF["coin"] == {9, 12} and STUFF["dice"] == {13}
 assert STUFF["beads"] == {11} and STUFF["salt"] == STUFF["pocket-scale"] == STUFF["thermometer"] == {8} and STUFF["cloth"] == {8, 11}
 assert set().union(*STUFF.values()) == set(range(1, 15)) - {5, 6, 14}
 DX, DY = 0.48, 0.46
 
 
-@figure("p6-00-kit-matrix", size=(FULL, 2.1), aspect="auto", kind="map",
-        alt="A table of dots with nine rows of things against the fourteen chapters. Paper serves in ten chapters: 1, 2, 3, 4, 7 and 9 to 13. A paper bag serves in 1 and 2, a coin in 9 and 12, a die in 13, beads in 11, "
-            "a cloth in 8 and 11, and salt, a pocket scale and a thermometer in 8. Chapters 5, 6 and 14 need nothing.")
+@figure("p6-00-kit-matrix", size=(FULL, 2.62), aspect="auto", kind="map",
+        alt="A table of dots with twelve rows of things against the fourteen chapters. Paper serves in ten chapters: 1, 2, 3, 4, 7 and 9 to 13. A paper bag serves in 1 and 2, a coin in 9 and 12, a die in 13, beads in 11, "
+            "a cloth in 8 and 11. Salt, a pocket scale, a thermometer, safety glasses, two cups and a box with a lid serve in 8. Chapters 5, 6 and 14 need nothing.")
 def matrix(c):
     for ch in range(1, 15):
         c.text((ch * DX, 0.08), STRUT + str(ch), size="small")

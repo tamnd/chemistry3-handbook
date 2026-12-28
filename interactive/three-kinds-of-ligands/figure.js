@@ -45,7 +45,7 @@ chbFigure("three-kinds-of-ligands", (function () {
       if (Math.abs(v.pi) > 250) out.push(rise(X + 120, Y, low, hue));
       out.push(line(X - 90, up, X - 90, low, "stroke:var(--ink, #1a1a1a);stroke-width:1.4"));
       [[up, 6], [low, -6]].forEach(function (q) { out.push('<path d="M' + (X - 94) + " " + (q[0] + q[1]).toFixed(1) + "L" + (X - 90) + " " + q[0].toFixed(1) + "L" + (X - 86) + " " + (q[0] + q[1]).toFixed(1) + '" style="fill:none;stroke:var(--ink, #1a1a1a);stroke-width:1.4"/>'); });
-      out.push(word(X, 30, (vi ? "độ tách " : "gap ") + t.num(m.gap, 0) + " cm⁻¹", "middle"));
+      out.push(word(X, 30, (vi ? "khe " : "gap ") + t.num(m.gap, 0) + " cm⁻¹", "middle"));
       return out.join("");
     },
   };

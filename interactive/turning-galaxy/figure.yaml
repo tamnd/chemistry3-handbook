@@ -1,0 +1,58 @@
+# P5, chapter 13. A turning ring of gas and its line, for a speed and a tilt that the reader chooses. The still picture is figs/P5/p5-13-turning-galaxy.py.
+inputs:
+  - key: v
+    label: {en: "Speed of the gas, km/s", vi: "Tốc độ của khí, km/s"}
+    min: 0
+    max: 300
+    step: 10
+    start: 200
+  - key: tilt
+    label: {en: "Tilt, degrees (0: from above, 90: from the edge)", vi: "Độ nghiêng, độ (0: nhìn từ trên, 90: nhìn từ cạnh)"}
+    min: 0
+    max: 90
+    step: 1
+    start: 60
+readout:
+  - key: speed
+    label: {en: "Largest speed along our line", vi: "Tốc độ lớn nhất dọc theo hướng nhìn"}
+    unit: "km/s"
+    digits: 0
+  - key: shift
+    label: {en: "Shift of the two ends", vi: "Độ dịch của hai đầu"}
+    unit: "MHz"
+    digits: 0
+  - key: dip
+    label: {en: "Middle of the line, compared with its top", vi: "Giữa vạch so với đỉnh vạch"}
+    unit: "%"
+    digits: 0
+say:
+  still:
+    en: "Nothing turns, so there is one hill. The clouds in the ring have a small spread of speeds, and it gives the hill its width."
+    vi: "Không có gì quay nên chỉ có một ngọn đồi. Các đám mây trong vòng có tốc độ hơi khác nhau, vì thế ngọn đồi có bề rộng."
+  one:
+    en: "One hill: the gas has little or no speed along our line. A ring seen from above looks like this, however fast it turns."
+    vi: "Một ngọn đồi: khí gần như không có tốc độ dọc theo hướng nhìn. Vòng khí nhìn từ trên luôn như thế, dù quay nhanh đến đâu."
+  slant:
+    en: "We see only a part of the speed, the part along our line. To find the real speed, one must know the tilt."
+    vi: "Ta chỉ thấy một phần của tốc độ, phần dọc theo hướng nhìn. Muốn biết tốc độ thật phải biết độ nghiêng."
+  edge:
+    en: "Seen from the edge, the ends of the ring show nearly the full speed. The two horns stand as far apart as they can."
+    vi: "Nhìn từ cạnh, hai đầu của vòng cho thấy gần như toàn bộ tốc độ. Hai sừng cách nhau xa nhất."
+# From a second program in Python that adds the whole ring.
+checks:
+  - in: {v: 200, tilt: 60}
+    out: {speed: 173.20508076, shift: 66.59793228, dip: 36.04305071, say: slant}
+  - in: {v: 200, tilt: 90}
+    out: {speed: 200.00000000, shift: 76.90066826, dip: 33.61868608, say: edge}
+  - in: {v: 200, tilt: 0}
+    out: {speed: 0.00000000, shift: 0.00000000, dip: 100.00000000, say: one}
+  - in: {v: 0, tilt: 45}
+    out: {speed: 0.00000000, shift: 0.00000000, dip: 100.00000000, say: still}
+  - in: {v: 100, tilt: 30}
+    out: {speed: 50.00000000, shift: 19.22516707, dip: 66.59611543, say: slant}
+  - in: {v: 300, tilt: 90}
+    out: {speed: 300.00000000, shift: 115.35100239, dip: 27.52181231, say: edge}
+  - in: {v: 300, tilt: 3}
+    out: {speed: 15.70078687, shift: 6.03700501, dip: 100.00000000, say: one}
+  - in: {v: 300, tilt: 75}
+    out: {speed: 289.77774789, shift: 111.42051230, dip: 27.98817797, say: slant}

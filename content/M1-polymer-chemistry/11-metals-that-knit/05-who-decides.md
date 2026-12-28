@@ -123,7 +123,7 @@ Compare this with the 21 % and 17 % of pieces of five that are not $mmmm$. One w
 
 ## One kind of site or many? {#sec:tac-one-kind}
 
-There is a second way to look at the metal, and you know it already. If all sites are alike, and each chain comes off by chance, then the law of Flory holds, and the dispersity is 2 (Chapter 4). If there are many kinds of sites, and each kind has its own mean length, the mixture is broader.
+There is a second way to look at the metal, and you know it already. If all sites are alike, and each chain comes off by chance, then the law of Flory holds, and the dispersity is 2 (Chapter 5). If there are many kinds of sites, and each kind has its own mean length, the mixture is broader.
 
 ::: figure fig:tac-dispersity {fig=m1-11-dispersity-of-one-site width=1}
 Dispersity of samples from three papers. The dashed line is one kind of site and nothing but chance.

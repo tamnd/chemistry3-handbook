@@ -1,0 +1,15 @@
+key: markevich2023
+type: article
+authors: [Nikolay I. Markevich, Lubov N. Markevich]
+title: "Computational Modeling Analysis of Kinetics of Fumarate Reductase Activity and ROS Production during Reverse Electron Transfer in Mitochondrial Respiratory Complex II"
+journal: International Journal of Molecular Sciences
+volume: 24
+issue: 9
+pages: "8291"
+year: 2023
+doi: 10.3390/ijms24098291
+accessed: 2026-12-26
+open: true
+note: "A computed model. Its table gives -79 mV at pH 7 for the pair FAD/FADH2 in Complex II, taken from an older paper that we did not open. CC BY. Only the table and its notes were read."
+uses:
+  B2/04: "The potential of the flavin of Complex II."

@@ -30,7 +30,7 @@ The degree of polymerisation is on the data sheet of nearly every plastic, as a 
 
 ## Where it goes
 
-Volume M1 tells what the giants are and how one counts them, and M2 follows the threads and the plastics. How a new medicine is tested, and what penicillin does to a wall of bacteria, belongs to the B-shelf. In the next chapter we count. Who is in this volume, and who is missing in it?
+Volume M1 tells what the giants are and how one counts them, and T11 follows the threads and the plastics. How a new medicine is tested, and what penicillin does to a wall of bacteria, belongs to the B-shelf. In the next chapter we count. Who is in this volume, and who is missing in it?
 
 ## Read on
 
