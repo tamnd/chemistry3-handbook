@@ -61,7 +61,7 @@ Two things are worth a second look.
 - *The start is not the steady state.* The first rounds look too good. A real plant also needs a while before its numbers mean anything, and until then nobody should judge it.
 - *The solvent leaves rich.* It takes 83 or 84 counters out of the last bowl. In the first way the three parts took 36, 22 and 13. It was the same litre.
 
-Why does each bowl hold more than the bowl after it, by the factor 3 or a little less? In bowl 3 the water agrees with solvent that came in fresh. In bowl 1 the solvent has already gathered the acid of the two others. That is the wash of @thm:abx-kremser, laid on a table.
+Why does each bowl hold more than the bowl after it, by a factor between 2 and 3? In bowl 3 the water agrees with solvent that came in fresh. In bowl 1 the solvent has already gathered the acid of the two others. That is the wash of @thm:abx-kremser, laid on a table.
 
 ## Change one thing {#sec:abx-bowls-change}
 

@@ -10,12 +10,12 @@ The two still films of @sec:mfx-two-films lie on every wet ring. Now both sides 
 $$ \frac{1}{k_\mathrm{o}} = \frac{1}{k_\mathrm{g}} + \frac{1}{s\,k_\mathrm{w}} . $$ {#eq:abx-overall}
 On the left stands the whole resistance, seen from the gas. On the right stand the resistance of the gas film and the resistance of the liquid film. The solubility ratio $s$ is in the second one. A gas that water holds firmly has a large $s$, and then the liquid film hardly counts.
 
-How does $s$ go with the $K$ of the picture? Both say the same thing, one in concentrations and one in shares. A cubic metre of water has 55,300 mol, and a cubic metre of gas at 25 °C and 1 bar has 40.3 mol. So $s = 1370/K$ there. The $K$ of 1.2 is an $s$ of 1,140.
+How does $s$ go with the $K$ of the picture? Both say the same thing, one in concentrations and one in shares. A cubic metre of water has 55,300 mol, and a cubic metre of gas at 25 °C and 1 bar has 40.3 mol. So $s = 1370/K$ there. The $K$ of 1.2 is an $s$ of 1140.
 
 ## Three gases, one tower {#sec:abx-three-gases}
 
 ::: example ex:abx-side (Ammonia, carbon dioxide and oxygen)
-In a tower with rings let $k_\mathrm{g}$ = 0.02 m/s and $k_\mathrm{w}$ = 1.0 × 10⁻⁴ m/s. These are our round numbers, the same for all three gases. At 25 °C $s$ is 1,460 for ammonia, 0.84 for carbon dioxide and 0.032 for oxygen [@sander2023]. Which film holds back?
+In a tower with rings let $k_\mathrm{g}$ = 0.02 m/s and $k_\mathrm{w}$ = 1.0 × 10⁻⁴ m/s. These are our round numbers, the same for all three gases. At 25 °C $s$ is 1460 for ammonia, 0.84 for carbon dioxide and 0.032 for oxygen [@sander2023]. Which film holds back?
 
 *The film of gas* has the resistance $1/0.02 = 50$ s/m for each of the three.
 
@@ -23,7 +23,7 @@ In a tower with rings let $k_\mathrm{g}$ = 0.02 m/s and $k_\mathrm{w}$ = 1.0 × 
 
 | Gas | $s$ | $1/(s\,k_\mathrm{w})$ in s/m | Share of the water |
 | --- | ---: | ---: | ---: |
-| ammonia | 1,460 | 6.8 | 12 percent |
+| ammonia | 1460 | 6.8 | 12 percent |
 | carbon dioxide | 0.84 | 11,900 | 99.6 percent |
 | oxygen | 0.032 | 310,000 | 99.98 percent |
 
@@ -55,7 +55,7 @@ There is one more way to help the water film. Give the water something that *rea
 Whatever the side is, more surface helps, because $a_\mathrm{p}$ counts for both. Smaller rings have more surface. Why not fill the tower with sand, then? Section 10.6 has the answer.
 
 ::: check chk:which-side-holds-back
-1. In a tower the resistance of the gas film is 50 s/m and that of the water film is 5,000 s/m. By how many percent does the flux grow if the gas flows so fast that its film gets half as thick?
-2. A gas has $s$ = 5,000. Would you use a spray or bubbles?
+1. In a tower the resistance of the gas film is 50 s/m and that of the water film is 5000 s/m. By how many percent does the flux grow if the gas flows so fast that its film gets half as thick?
+2. A gas has $s$ = 5000. Would you use a spray or bubbles?
 3. For carbon dioxide $k_\mathrm{o}$ is two hundred times smaller than for ammonia. Name two ways to keep the tower from being two hundred times as high.
 :::
