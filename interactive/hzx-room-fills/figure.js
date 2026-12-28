@@ -32,7 +32,7 @@ chbFigure("hzx-room-fills", (function () {
       y = t.f2(py(LIMIT));
       out.push('<line class="ref" x1="' + L + '" y1="' + y + '" x2="' + R + '" y2="' + y + '"/>');
       x = px(Math.min(END, m.ninety));
-      out.push('<circle class="dot" cx="' + t.f2(x) + '" cy="' + t.f2(py(air(v, Math.min(END, m.ninety)))) + '" r="4"/>');
+      out.push('<circle class="dot-a" cx="' + t.f2(x) + '" cy="' + t.f2(py(air(v, Math.min(END, m.ninety)))) + '" r="4"/>');
       out.push('<text class="lab" x="8" y="18" text-anchor="start">' + (vi ? "mg trong một mét khối (nét đứt: giới hạn 25; chấm: 90 %)" : "mg in a cubic metre (broken line: the limit, 25; dot: 90 %)") + "</text>");
       out.push('<text class="lab" x="' + t.f2((L + R) / 2) + '" y="' + (FOOT + 38) + '" text-anchor="middle">' + (vi ? "giờ từ đầu ca" : "hours since the start of the shift") + "</text>");
       return out.join("");
