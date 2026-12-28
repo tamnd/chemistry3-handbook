@@ -4,7 +4,7 @@ title: Summary
 
 A phone knows which way is up because a small weight moves by some nanometres between two plates. It feels a finger because the finger takes a part of a field away. Both times a circuit counts the charge on two pieces of metal. What lies between them decides how much there is to count.
 
-Take out your prediction. A shift of 28 millionths of a millimetre is *easy* to notice. It moves 77 000 electrons at one volt, and even a hundredth of it moves hundreds.
+Take out your prediction. A shift of 28 millionths of a millimetre is *easy* to notice. It moves 77,000 electrons at one volt, and even a hundredth of it moves hundreds.
 
 ::: figure fig:fie-summary {fig=m3-07-summary-field width=1}
 The chapter on one page: lean, press, choose.

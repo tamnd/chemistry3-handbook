@@ -84,7 +84,7 @@ Polyethylene 2.25, diamond 5.5 to 10, sapphire 8.9 to 11.1, strontium titanate 3
 :::
 
 ::: solution exr:fie-cloud
-1. Many people guess a farad, because the cloud is so large. But the distance is large too.
+1. A farad is an easy guess, because the cloud is so large. But the distance is large too.
 2. $C = 8.854 \times 10^{-12} \times 4 \times 10^{6}/1000 = 3.5 \times 10^{-8}$ F.
 3. $U = Q/C = 10/(3.54 \times 10^{-8}) = 2.8 \times 10^{8}$ V. The field is this over 1000 m, 0.28 MV/m.
 4. A tenth of the field that breaks air. The charge of a cloud is not spread evenly, and near towers, trees and people the field is squeezed together and much larger. This is one more reason to be inside a house or a car.
