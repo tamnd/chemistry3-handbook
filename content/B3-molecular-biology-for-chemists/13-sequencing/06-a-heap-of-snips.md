@@ -45,7 +45,7 @@ The spaces are only for your eyes. Do not write them on the strips.
 :::
 
 ::: figure fig:sqc-heap-lab {fig=b3-13-paper-snips width=1}
-Two of the six strips, with their cuts, and a place where the snips share letters. The die gave 3, 6, 1 and 4 for the first strip.
+Two of the six strips, with their cuts, and a place where the snips share letters. The die gave 3, 6, 1, 4 and 2 for the first strip, and the last snip is the rest.
 :::
 
 ## Compare {#sec:sqc-heap-compare}
