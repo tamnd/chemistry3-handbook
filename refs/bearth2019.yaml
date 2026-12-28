@@ -11,3 +11,4 @@ open: false
 note: "A survey of 5631 people in eight European countries. Large gaps in the knowledge of the principles of toxicology, and a lack of knowledge goes together with more fear of chemicals. Only the abstract was read, at Europe PMC."
 uses:
   T3/02: "Many people do not know the principles of toxicology, above all that the dose decides, and that natural and synthetic substances can be compared."
+  E3/13: "Gaps in the knowledge of dose and effect."

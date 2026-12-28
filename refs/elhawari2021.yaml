@@ -1,0 +1,15 @@
+key: elhawari2021
+type: article
+authors: [K. El Hawari, M. Al Iskandarani, F. Jaber, R. Ezzeddine, L. Ziller, M. Perini, L. Bontempo, M. Pellegrini, F. Camin]
+title: "Evaluation of honey authenticity in Lebanon by analysis of carbon stable isotope ratio using elemental analyzer and liquid chromatography coupled to isotope ratio mass spectrometry"
+journal: "Journal of Mass Spectrometry"
+year: 2021
+volume: 56
+number: "6"
+pages: "e4730"
+doi: 10.1002/jms.4730
+accessed: 2026-12-28
+open: true
+note: "Table 1, the method and the uncertainties were read in the open copy (PMC8244054). CC BY 4.0."
+uses:
+  E3/13: "The isotope values of 33 honeys and of their protein, and how the share of a second sugar is computed."
