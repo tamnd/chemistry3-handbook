@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/P8-surface-and-colloid-chemistry/09-shape-from-packing/exercises.md
-source_hash: 292dec8e
+source_hash: 66d9fc0f
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Bạn phải chọn một chất hoạt động bề mặt để có quả cầu
 
 - *(a)* Cái đầu phải lớn bao nhiêu khi có một đuôi, và lớn bao nhiêu khi có hai đuôi?
 - *(b)* Trong hai loại, loại nào dễ tìm hơn? Hãy nghĩ đến cỡ của một nhóm sulfate, một nhóm phosphate hay một phân tử đường.
-- *(c)* Một lipid của tường tế bào mất một trong hai đuôi. Phần còn lại thích tạo thành gì, và vì sao nó làm tế bào gặp nguy hiểm?
+- *(c)* Một lipid của màng tế bào mất một trong hai đuôi. Phần còn lại thích tạo thành gì, và vì sao nó làm tế bào gặp nguy hiểm?
 - *(d)* Vì sao chiều dài của đuôi không có mặt ở đâu trong các câu trả lời của bạn?
 :::
 
