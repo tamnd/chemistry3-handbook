@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
 <!-- figure i3-14-check-build-from-pieces from figs/I3/i3-14-pieces.py, function build; fig:cbl-check-build -->
-<metadata id="m3-figure">{"name": "i3-14-check-build-from-pieces", "source": "figs/I3/i3-14-pieces.py", "function": "build", "labels": ["fig:cbl-check-build"], "sha256": "9d28d515e9319cde97b9fa396748830fa7d05d378bedcc68f66a28411aed54a6", "kind": "structure", "alt": "Six pieces with open places: A CH3 with one, B CH2 with two, C Co(CO)3 with three, D Re(CO)5 with one, E Os(CO)4 with two, F Fe(CO)5 with a plus sign and one."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-check-build-from-pieces", "source": "figs/I3/i3-14-pieces.py", "function": "build", "labels": ["fig:cbl-check-build"], "sha256": "8fcb9b3d1f8932f84d0133cd427dbc35f84d0526e254b57b1ece43f851c2aba3", "kind": "structure", "alt": "Six pieces with open places: A CH3 with one, B CH2 with two, C Co(CO)3 with three, D Re(CO)5 with one, E Os(CO)4 with two, F Fe(CO)5 with a plus sign and one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

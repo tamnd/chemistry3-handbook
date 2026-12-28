@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="176.67pt" viewBox="0 0 378.1 176.67">
 <!-- figure i3-14-chlorides-in-line from figs/I3/i3-14-metal-pairs.py, function line; fig:cbl-in-line -->
-<metadata id="m3-figure">{"name": "i3-14-chlorides-in-line", "source": "figs/I3/i3-14-metal-pairs.py", "function": "line", "labels": ["fig:cbl-in-line"], "sha256": "58d9bed92094cf86eea368c6668ec3508d615cedea25660db81b2ec9a2bb62ad", "kind": "structure", "alt": "Two views along the line of the two metals. Left: four chlorine atoms in front hide four behind, and the four leaves of the front orbital lie on those of the back orbital with the same colour. Right: the back end is turned by 45 degrees, and each front leaf lies half on a leaf of its own colour and half on one of the other."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-chlorides-in-line", "source": "figs/I3/i3-14-metal-pairs.py", "function": "line", "labels": ["fig:cbl-in-line"], "sha256": "1e45329839fc8b248e594f95bf0eff9d8be549f3dde15dfe04e45a1a9e336d76", "kind": "structure", "alt": "Two views along the line of the two metals. Left: four chlorine atoms in front hide four behind, and the four leaves of the front orbital lie on those of the back orbital with the same colour. Right: the back end is turned by 45 degrees, and each front leaf lies half on a leaf of its own colour and half on one of the other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

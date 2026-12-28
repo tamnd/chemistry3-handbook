@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="194.47pt" viewBox="0 0 378.1 194.47">
 <!-- figure i3-14-summary-of-the-volume from figs/I3/i3-14-open.py, function four; fig:cbl-summary -->
-<metadata id="m3-figure">{"name": "i3-14-summary-of-the-volume", "source": "figs/I3/i3-14-open.py", "function": "four", "labels": ["fig:cbl-summary"], "sha256": "7faa077cf9fa1c1f91f7e8122ac310b71026b3936f736fa0066c167f895af162", "kind": "story", "alt": "Four panels around methylcobalamin. How many electrons: 9 and 7 and 2 and 1, less 1, are 18. Where is an empty place: none, until the bond opens. Which step can come next: the bond opens in halves or to one side. What was measured: 131 kilojoules per mole in water, 198 pm."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-summary-of-the-volume", "source": "figs/I3/i3-14-open.py", "function": "four", "labels": ["fig:cbl-summary"], "sha256": "1ca99650a504f0f51563f264f0f028fc43812b84ee332f8750a6d2b1129107a2", "kind": "story", "alt": "Four panels around methylcobalamin. How many electrons: 9 and 7 and 2 and 1, less 1, are 18. Where is an empty place: none, until the bond opens. Which step can come next: the bond opens in halves or to one side. What was measured: 131 kilojoules per mole in water, 198 pm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

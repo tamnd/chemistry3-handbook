@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-14-hodgkin-and-the-maps from figs/I3/i3-14-red-crystal.py, function maps; fig:cbl-hodgkin -->
-<metadata id="m3-figure">{"name": "i3-14-hodgkin-and-the-maps", "source": "figs/I3/i3-14-red-crystal.py", "function": "maps", "labels": ["fig:cbl-hodgkin"], "sha256": "8bb8215e26e8834f64871c2b1cf2502f01284d0e5139df4c40501e79c395f6db", "kind": "drawing", "alt": "Four pictures in a row with arrows between them. A field of dark spots of different size. A map with blurred lines round one high hill and a few low ones. A map with sharp round hills at the corners of a ring. The ring with its atoms and cobalt in the middle."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-hodgkin-and-the-maps", "source": "figs/I3/i3-14-red-crystal.py", "function": "maps", "labels": ["fig:cbl-hodgkin"], "sha256": "82ab23c77f55d69cb7dfb96808ee3edf7344b0d5813c8e5442b8120c8bd9ae24", "kind": "drawing", "alt": "Four pictures in a row with arrows between them. A field of dark spots of different size. A map with blurred lines round one high hill and a few low ones. A map with sharp round hills at the corners of a ring. The ring with its atoms and cobalt in the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

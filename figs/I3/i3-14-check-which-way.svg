@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure i3-14-check-which-way from figs/I3/i3-14-ways-to-break.py, function which; fig:cbl-check-way -->
-<metadata id="m3-figure">{"name": "i3-14-check-which-way", "source": "figs/I3/i3-14-ways-to-break.py", "function": "which", "labels": ["fig:cbl-check-way"], "sha256": "29a60f2b15064f87996c340e3bf3a79009a345c72e582086605587863a873620", "kind": "mechanism", "alt": "Three breaks A, B and C of a bond between a metal +3 and a methyl group. In A one half arrow goes to each partner, and a methyl radical is left. In B the arrow goes to the metal, and a methyl group with an empty cloud is left. In C the arrow goes to carbon, and a methyl group with a pair is left. The number of the metal afterwards is a question mark."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-check-which-way", "source": "figs/I3/i3-14-ways-to-break.py", "function": "which", "labels": ["fig:cbl-check-way"], "sha256": "34d45e3f8f215293094e0009ffdd8f70ced39aa09fc959bc64c634e872f91842", "kind": "mechanism", "alt": "Three breaks A, B and C of a bond between a metal +3 and a methyl group. In A one half arrow goes to each partner, and a methyl radical is left. In B the arrow goes to the metal, and a methyl group with an empty cloud is left. In C the arrow goes to carbon, and a methyl group with a pair is left. The number of the metal afterwards is a question mark."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

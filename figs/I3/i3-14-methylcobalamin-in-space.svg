@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.31pt" height="183.67pt" viewBox="0 0 355.31 183.67">
 <!-- figure i3-14-methylcobalamin-in-space from figs/I3/i3-14-red-crystal.py, function in_space; fig:cbl-in-space -->
-<metadata id="m3-figure">{"name": "i3-14-methylcobalamin-in-space", "source": "figs/I3/i3-14-red-crystal.py", "function": "in_space", "labels": ["fig:cbl-in-space"], "sha256": "b5f894f797ef49a3a17e5a862ad08cccf6f6f205ea4ccdb17ebbc80965d060b8", "kind": "molecule-3d", "alt": "A cobalt atom in the middle of a flat ring of carbon atoms, held by four blue nitrogen atoms. A red line goes up to one carbon atom, the methyl group. A grey line goes down to a nitrogen atom of a flat double ring, the base."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-methylcobalamin-in-space", "source": "figs/I3/i3-14-red-crystal.py", "function": "in_space", "labels": ["fig:cbl-in-space"], "sha256": "82ab23c77f55d69cb7dfb96808ee3edf7344b0d5813c8e5442b8120c8bd9ae24", "kind": "molecule-3d", "alt": "A cobalt atom in the middle of a flat ring of carbon atoms, held by four blue nitrogen atoms. A red line goes up to one carbon atom, the methyl group. A grey line goes down to a nitrogen atom of a flat double ring, the base."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

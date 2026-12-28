@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-14-problem-missing-corner from figs/I3/i3-14-pieces.py, function missing; fig:cbl-missing-corner -->
-<metadata id="m3-figure">{"name": "i3-14-problem-missing-corner", "source": "figs/I3/i3-14-pieces.py", "function": "missing", "labels": ["fig:cbl-missing-corner"], "sha256": "9d28d515e9319cde97b9fa396748830fa7d05d378bedcc68f66a28411aed54a6", "kind": "structure", "alt": "A cage with three corners of cobalt with three carbon monoxide each. The fourth corner is an open square with three broken lines to it. Beside it six pieces: CH, CH2, P, Fe(CO)3, C5H5 W(CO)2 and Ni(CO)3."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-problem-missing-corner", "source": "figs/I3/i3-14-pieces.py", "function": "missing", "labels": ["fig:cbl-missing-corner"], "sha256": "8fcb9b3d1f8932f84d0133cd427dbc35f84d0526e254b57b1ece43f851c2aba3", "kind": "structure", "alt": "A cage with three corners of cobalt with three carbon monoxide each. The fourth corner is an open square with three broken lines to it. Beside it six pieces: CH, CH2, P, Fe(CO)3, C5H5 W(CO)2 and Ni(CO)3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

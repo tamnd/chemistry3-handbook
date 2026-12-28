@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.13pt" height="122.47pt" viewBox="0 0 366.13 122.47">
 <!-- figure i3-14-short-is-not-strong from figs/I3/i3-14-metal-pairs.py, function short; fig:cbl-short -->
-<metadata id="m3-figure">{"name": "i3-14-short-is-not-strong", "source": "figs/I3/i3-14-metal-pairs.py", "function": "short", "labels": ["fig:cbl-short"], "sha256": "58d9bed92094cf86eea368c6668ec3508d615cedea25660db81b2ec9a2bb62ad", "kind": "graph", "alt": "Two pairs of bare atoms. Chromium: 168 pm, six pairs, 148 kilojoules per mole. Copper: 222 pm, one pair, 201 kilojoules per mole. The shorter one with more pairs is the weaker one."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-short-is-not-strong", "source": "figs/I3/i3-14-metal-pairs.py", "function": "short", "labels": ["fig:cbl-short"], "sha256": "1e45329839fc8b248e594f95bf0eff9d8be549f3dde15dfe04e45a1a9e336d76", "kind": "graph", "alt": "Two pairs of bare atoms. Chromium: 168 pm, six pairs, 148 kilojoules per mole. Copper: 222 pm, one pair, 201 kilojoules per mole. The shorter one with more pairs is the weaker one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

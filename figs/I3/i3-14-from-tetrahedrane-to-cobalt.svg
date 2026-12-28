@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="122.47pt" viewBox="0 0 378.1 122.47">
 <!-- figure i3-14-from-tetrahedrane-to-cobalt from figs/I3/i3-14-pieces.py, function cages; fig:cbl-tetrahedrane -->
-<metadata id="m3-figure">{"name": "i3-14-from-tetrahedrane-to-cobalt", "source": "figs/I3/i3-14-pieces.py", "function": "cages", "labels": ["fig:cbl-tetrahedrane"], "sha256": "9d28d515e9319cde97b9fa396748830fa7d05d378bedcc68f66a28411aed54a6", "kind": "structure", "alt": "Five cages, each with four corners that all hold each other. The first has four corners CH, then three CH and one cobalt, two and two, one CH and three cobalt, and the last has four cobalt corners."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-from-tetrahedrane-to-cobalt", "source": "figs/I3/i3-14-pieces.py", "function": "cages", "labels": ["fig:cbl-tetrahedrane"], "sha256": "8fcb9b3d1f8932f84d0133cd427dbc35f84d0526e254b57b1ece43f851c2aba3", "kind": "structure", "alt": "Five cages, each with four corners that all hold each other. The first has four corners CH, then three CH and one cobalt, two and two, one CH and three cobalt, and the last has four cobalt corners."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

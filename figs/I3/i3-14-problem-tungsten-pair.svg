@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="345.39pt" height="183.67pt" viewBox="0 0 345.39 183.67">
 <!-- figure i3-14-problem-tungsten-pair from figs/I3/i3-14-open.py, function empty_ladders; fig:cbl-tungsten-pairs -->
-<metadata id="m3-figure">{"name": "i3-14-problem-tungsten-pair", "source": "figs/I3/i3-14-open.py", "function": "empty_ladders", "labels": ["fig:cbl-tungsten-pairs"], "sha256": "e21bb5eea82d9b7c4b22ea06f7583529bff58d5b7c487675941b24eb200afb59", "kind": "energy-profile", "alt": "Three empty ladders with the levels sigma, two pi, delta, delta star, two pi star and sigma star, for pairs of tungsten five, tungsten three and tungsten two."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-problem-tungsten-pair", "source": "figs/I3/i3-14-open.py", "function": "empty_ladders", "labels": ["fig:cbl-tungsten-pairs"], "sha256": "1ca99650a504f0f51563f264f0f028fc43812b84ee332f8750a6d2b1129107a2", "kind": "energy-profile", "alt": "Three empty ladders with the levels sigma, two pi, delta, delta star, two pi star and sigma star, for pairs of tungsten five, tungsten three and tungsten two."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

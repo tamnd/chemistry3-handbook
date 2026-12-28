@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.53pt" height="194.47pt" viewBox="0 0 377.53 194.47">
 <!-- figure i3-14-ladder-of-the-pair from figs/I3/i3-14-metal-pairs.py, function levels; fig:cbl-ladder-of-the-pair -->
-<metadata id="m3-figure">{"name": "i3-14-ladder-of-the-pair", "source": "figs/I3/i3-14-metal-pairs.py", "function": "levels", "labels": ["fig:cbl-ladder-of-the-pair"], "sha256": "58d9bed92094cf86eea368c6668ec3508d615cedea25660db81b2ec9a2bb62ad", "kind": "energy-profile", "alt": "Two ladders of the same eight levels: sigma, two pi, delta, delta star, two pi star, sigma star. On the left eight electrons fill sigma, pi and delta: order 4. On the right two more stand in delta star: order 3."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-ladder-of-the-pair", "source": "figs/I3/i3-14-metal-pairs.py", "function": "levels", "labels": ["fig:cbl-ladder-of-the-pair"], "sha256": "1e45329839fc8b248e594f95bf0eff9d8be549f3dde15dfe04e45a1a9e336d76", "kind": "energy-profile", "alt": "Two ladders of the same eight levels: sigma, two pi, delta, delta star, two pi star, sigma star. On the left eight electrons fill sigma, pi and delta: order 4. On the right two more stand in delta star: order 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

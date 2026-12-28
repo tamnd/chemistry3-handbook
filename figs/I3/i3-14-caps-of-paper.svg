@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-14-caps-of-paper from figs/I3/i3-14-pieces.py, function caps; fig:cbl-caps -->
-<metadata id="m3-figure">{"name": "i3-14-caps-of-paper", "source": "figs/I3/i3-14-pieces.py", "function": "caps", "labels": ["fig:cbl-caps"], "sha256": "9d28d515e9319cde97b9fa396748830fa7d05d378bedcc68f66a28411aed54a6", "kind": "apparatus", "alt": "Three slips of paper: CH3 with one corner folded over, CH2 with two, CH with three. Below, two slips with one folded corner each move together, and then the two corners sit hooked into each other."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-caps-of-paper", "source": "figs/I3/i3-14-pieces.py", "function": "caps", "labels": ["fig:cbl-caps"], "sha256": "8fcb9b3d1f8932f84d0133cd427dbc35f84d0526e254b57b1ece43f851c2aba3", "kind": "apparatus", "alt": "Three slips of paper: CH3 with one corner folded over, CH2 with two, CH with three. Below, two slips with one folded corner each move together, and then the two corners sit hooked into each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

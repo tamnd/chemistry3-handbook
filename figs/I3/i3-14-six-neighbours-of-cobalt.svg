@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="172.87pt" viewBox="0 0 378.1 172.87">
 <!-- figure i3-14-six-neighbours-of-cobalt from figs/I3/i3-14-red-crystal.py, function neighbours; fig:cbl-neighbours -->
-<metadata id="m3-figure">{"name": "i3-14-six-neighbours-of-cobalt", "source": "figs/I3/i3-14-red-crystal.py", "function": "neighbours", "labels": ["fig:cbl-neighbours"], "sha256": "8bb8215e26e8834f64871c2b1cf2502f01284d0e5139df4c40501e79c395f6db", "kind": "structure", "alt": "Cobalt with six neighbours. Four nitrogen atoms in a flat ring at 187.4, 187.7, 191.8 and 192.1 picometres, a methyl group above at 197.9 and a nitrogen atom of the base below at 216.3. Beside it a count card: cobalt 9, ring 7, base 2, methyl group 1, charge minus 1, total 18."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-six-neighbours-of-cobalt", "source": "figs/I3/i3-14-red-crystal.py", "function": "neighbours", "labels": ["fig:cbl-neighbours"], "sha256": "82ab23c77f55d69cb7dfb96808ee3edf7344b0d5813c8e5442b8120c8bd9ae24", "kind": "structure", "alt": "Cobalt with six neighbours. Four nitrogen atoms in a flat ring at 187.4, 187.7, 191.8 and 192.1 picometres, a methyl group above at 197.9 and a nitrogen atom of the base below at 216.3. Beside it a count card: cobalt 9, ring 7, base 2, methyl group 1, charge minus 1, total 18."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

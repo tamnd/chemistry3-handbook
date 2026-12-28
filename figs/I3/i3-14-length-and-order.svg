@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="104.47pt" viewBox="0 0 378.1 104.47">
 <!-- figure i3-14-length-and-order from figs/I3/i3-14-metal-pairs.py, function order; fig:cbl-length-order -->
-<metadata id="m3-figure">{"name": "i3-14-length-and-order", "source": "figs/I3/i3-14-metal-pairs.py", "function": "order", "labels": ["fig:cbl-length-order"], "sha256": "49f55e451c94dae2eb68c01c879a8ced26102192ee447d6c4c06f026261281c1", "kind": "graph", "alt": "An axis of length from 170 to 340 pm with ten marks, from J at 183.5 pm through I, H, G, F, E and D to C, B and A at 324.7 pm. The marks carry letters and no names."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-length-and-order", "source": "figs/I3/i3-14-metal-pairs.py", "function": "order", "labels": ["fig:cbl-length-order"], "sha256": "1e45329839fc8b248e594f95bf0eff9d8be549f3dde15dfe04e45a1a9e336d76", "kind": "graph", "alt": "An axis of length from 170 to 340 pm with ten marks, from J at 183.5 pm through I, H, G, F, E and D to C, B and A at 324.7 pm. The marks carry letters and no names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

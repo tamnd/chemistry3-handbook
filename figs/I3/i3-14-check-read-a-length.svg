@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.76pt" height="166.1pt" viewBox="0 0 373.76 166.1">
 <!-- figure i3-14-check-read-a-length from figs/I3/i3-14-metal-pairs.py, function read; fig:cbl-check-length -->
-<metadata id="m3-figure">{"name": "i3-14-check-read-a-length", "source": "figs/I3/i3-14-metal-pairs.py", "function": "read", "labels": ["fig:cbl-check-length"], "sha256": "49f55e451c94dae2eb68c01c879a8ced26102192ee447d6c4c06f026261281c1", "kind": "graph", "alt": "An axis of length from 220 to 238 pm with four marks. A, rhenium, 223.7 pm, four pairs, no bridge. B, tungsten, 223.4 pm, three pairs, three bridges. C, tungsten, 227.4 pm, four pairs, no bridge. D, chromium, 234.8 pm, four pairs, four bridges."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-check-read-a-length", "source": "figs/I3/i3-14-metal-pairs.py", "function": "read", "labels": ["fig:cbl-check-length"], "sha256": "1e45329839fc8b248e594f95bf0eff9d8be549f3dde15dfe04e45a1a9e336d76", "kind": "graph", "alt": "An axis of length from 220 to 238 pm with four marks. A, rhenium, 223.7 pm, four pairs, no bridge. B, tungsten, 223.4 pm, three pairs, three bridges. C, tungsten, 227.4 pm, four pairs, no bridge. D, chromium, 234.8 pm, four pairs, four bridges."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure i3-14-map-of-four-steps from figs/I3/i3-14-open.py, function atlas; fig:cbl-map -->
-<metadata id="m3-figure">{"name": "i3-14-map-of-four-steps", "source": "figs/I3/i3-14-open.py", "function": "atlas", "labels": ["fig:cbl-map"], "sha256": "e21bb5eea82d9b7c4b22ea06f7583529bff58d5b7c487675941b24eb200afb59", "kind": "story", "alt": "A table of wheels and steps. Hydrogen and carbon monoxide use four steps: a neighbour leaves or comes, oxidative addition, reductive elimination, insertion. Chains use the first and insertion. Coupling uses the first three and the hand from metal to metal. Exchange uses the first and a ring of four."}</metadata>
+<metadata id="m3-figure">{"name": "i3-14-map-of-four-steps", "source": "figs/I3/i3-14-open.py", "function": "atlas", "labels": ["fig:cbl-map"], "sha256": "1ca99650a504f0f51563f264f0f028fc43812b84ee332f8750a6d2b1129107a2", "kind": "story", "alt": "A table of wheels and steps. Hydrogen and carbon monoxide use four steps: a neighbour leaves or comes, oxidative addition, reductive elimination, insertion. Chains use the first and insertion. Coupling uses the first three and the hand from metal to metal. Exchange uses the first and a ring of four."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
