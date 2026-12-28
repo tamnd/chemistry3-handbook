@@ -70,7 +70,7 @@ The oxidation number is the charge plus 1 for each X, and the group minus this n
 5. Benzene brings pairs only, so there is no X: 0, and $6 - 0 = 6$.
 6. Six X: 6, and $6 - 6 = 0$.
 
-Does it follow that the metal has given all its electrons away? No. "No d electron\" is a line in the ionic count. It says that all electrons of the metal stand in pairs that we have written on the side of the neighbours. In a bond of tungsten to a methyl group the pair is shared, and tungsten has its part in each of the six.
+Does it follow that the metal has given all its electrons away? No. "No d electron" is a line in the ionic count. It says that all electrons of the metal stand in pairs that we have written on the side of the neighbours. In a bond of tungsten to a methyl group the pair is shared, and tungsten has its part in each of the six.
 :::
 
 ::: answer exr:ctn-which-charge
@@ -130,6 +130,10 @@ The neutral pieces 2, 3 and 5 are one short. Each could share a pair with a copy
 3. $e = 40 + 32 = 72$, $b = (90 - 72)/2 = 9$.
 4. The pyramid on a square has $4 + 4 = 8$ edges. Two tetrahedra with a common face have $6 + 6 - 3 = 9$. The sum chooses the second. We have not opened a crystal of this molecule for this book, so take it as a forecast that you can test.
 5. Each hydrogen atom brings one, wherever it sits, and the charge takes away $q$. With the group $g$ of the metal and $c$ carbon monoxide, $e = ng + 2c + h - q$. So $b = (18n - ng - 2c - h + q)/2$. If $b$ comes out as a half, the molecule has a single electron or the formula is wrong.
+:::
+
+::: figure fig:ctn-answer-cluster {fig=i3-02-answer-cluster width=1}
+For @exr:ctn-three-clusters, question 4. Two ways to put five atoms together.
 :::
 
 ::: answer exr:ctn-two-chlorides
@@ -202,7 +206,7 @@ Compute one row first: the mass of the metal, the mass of carbon, the mass of ox
 | $\ce{Os2(CO)9}$ | 632.6 | 60.1 | 17.1 | 4.5 |
 | $\ce{Os3(CO)12}$ | 906.8 | 62.9 | 15.9 | 4 |
 
-*Question 1* is the table. *Question 2.* For rhodium the difference is 0.75 points. With an error of 0.4 on each side the two bars almost touch, so one analysis says little, and several good ones could decide. For osmium the difference is 2.8 points, and the analysis can tell.
+*Question 1* is the table. *Question 2.* For rhodium the difference is 0.75 points. With an error of 0.4 on each side the two bars overlap a little, so one analysis says little, and several good ones could decide. For osmium the difference is 2.8 points, and the analysis can tell.
 
 *Question 3.* For rhodium 0.32 points: no. For osmium 1.2 points: yes. (So why did the wrong osmium formula stand in the books for so long? We do not know. We have read the titles of the two papers and not the papers.)
 
