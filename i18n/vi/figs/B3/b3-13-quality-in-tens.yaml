@@ -1,0 +1,4 @@
+"quality of each letter": "chất lượng của mỗi chữ"
+"reads without a fault, percent": "số đoạn đọc không có lỗi, phần trăm"
+"reads of 150 letters": "đoạn đọc 150 chữ"
+"A curve in the form of an S. It gives the percent of reads without a fault against the quality from 10 to 50. At Q10 it is zero, at Q20 it is 22, at Q30 it is 86 and at Q40 it is 99 percent.": "Một đường cong hình chữ S. Nó cho số phần trăm các đoạn đọc không có lỗi theo chất lượng từ 10 đến 50. Ở Q10 nó bằng không, ở Q20 là 22, ở Q30 là 86 và ở Q40 là 99 phần trăm."

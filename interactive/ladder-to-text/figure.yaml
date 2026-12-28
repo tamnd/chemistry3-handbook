@@ -1,7 +1,7 @@
 # B3, chapter 13. The ladder of the 18 letters after the right primer. The still picture is figs/B3/b3-13-ladder-to-text.py.
 inputs:
   - key: rung
-    label: {en: "Rungs read, from below", vi: "Số bậc đã đọc, tính từ dưới"}
+    label: {en: "Rungs read, from below", vi: "Số nấc đã đọc, tính từ dưới"}
     min: 0
     max: 18
     step: 1
@@ -11,12 +11,12 @@ readout:
     label: {en: "Letters written", vi: "Số chữ đã viết"}
     digits: 0
   - key: left
-    label: {en: "Rungs left", vi: "Số bậc còn lại"}
+    label: {en: "Rungs left", vi: "Số nấc còn lại"}
     digits: 0
 say:
   start:
     en: "Begin at the bottom. The shortest chain stopped at the first letter after the primer."
-    vi: "Hãy bắt đầu từ dưới cùng. Chuỗi ngắn nhất dừng ở chữ đầu tiên sau mồi."
+    vi: "Hãy bắt đầu từ dưới cùng. Chuỗi ngắn nhất dừng ở chữ đầu tiên sau đoạn mồi."
   lane-a:
     en: "The next stripe lies in lane A. So the next letter is A."
     vi: "Vạch kế tiếp nằm ở làn A. Vậy chữ tiếp theo là A."
@@ -31,7 +31,7 @@ say:
     vi: "Vạch kế tiếp nằm ở làn T. Vậy chữ tiếp theo là T."
   done:
     en: "All 18 letters, from 5′ to 3′. This is the new strand, and the pattern has the partner letters."
-    vi: "Đủ 18 chữ, từ 5′ đến 3′. Đây là mạch mới, còn mạch khuôn mang các chữ bắt cặp với nó."
+    vi: "Đủ 18 chữ, từ 5′ đến 3′. Đây là mạch mới, còn mạch khuôn mang các chữ bạn."
 # The letters TGTGCGGCTCACACCTGG were counted by hand from the left.
 checks:
   - in: {rung: 0}
