@@ -1,0 +1,11 @@
+key: wikipediaembodiedenergy2026
+type: web
+title: "Embodied energy"
+publisher: Wikipedia
+year: 2026
+url: https://en.wikipedia.org/wiki/Embodied_energy
+accessed: 2026-12-28
+open: true
+note: "The table that the page takes from the Inventory of Carbon and Energy of the University of Bath: steel 20.1, timber 8.5, aluminium with 33 percent of recycled metal 155, glass 15, PVC 77.2 MJ/kg and more. We did not open the inventory itself."
+uses:
+  M3/14: "Energy of one kilogram of materials as they are sold."

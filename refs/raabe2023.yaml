@@ -1,0 +1,15 @@
+key: raabe2023
+type: article
+authors: [Dierk Raabe]
+title: "The Materials Science behind Sustainable Metals and Alloys"
+journal: Chemical Reviews
+year: 2023
+volume: 123
+number: 5
+pages: 2436-2608
+doi: 10.1021/acs.chemrev.2c00799
+accessed: 2026-12-28
+open: true
+note: "A long review, CC BY 4.0. Read in parts: copper and tin in recycled steel, iron in recycled aluminium, and the mixed scrap of old things."
+uses:
+  M3/14: "Why copper stays in steel, and what it does there."

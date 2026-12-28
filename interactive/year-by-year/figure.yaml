@@ -1,0 +1,58 @@
+# M3, chapter 14. Carbon dioxide of one year with a phone: (48 + 3) / years + use of a year. 48 kg for making and 3 kg for transport come from a study of one phone,
+# data/M3/embodied-energy; its use is 7 kg in three years, 2.3 kg a year. The still picture is figs/M3/m3-14-year-by-year.py.
+inputs:
+  - key: years
+    label: {en: "Years of use", vi: "Số năm sử dụng"}
+    min: 1
+    max: 10
+    step: 1
+    start: 3
+  - key: use
+    label: {en: "Carbon dioxide of the use, kg each year", vi: "Carbon dioxide do sử dụng, kg mỗi năm"}
+    min: 0
+    max: 20
+    step: 0.1
+    start: 2.3
+readout:
+  - key: year
+    label: {en: "One year, all together", vi: "Một năm, tính tất cả"}
+    unit: "kg"
+    digits: 1
+  - key: making
+    label: {en: "Making and transport in one year", vi: "Phần làm ra và vận chuyển mỗi năm"}
+    unit: "kg"
+    digits: 1
+  - key: next
+    label: {en: "Saved for each year by one more year", vi: "Mỗi năm bớt được nếu dùng thêm một năm"}
+    unit: "kg"
+    digits: 1
+say:
+  making:
+    en: "The making is the larger part. One more year spreads it thinner."
+    vi: "Phần làm ra lớn hơn. Dùng thêm một năm thì phần này được chia mỏng hơn."
+  use:
+    en: "Now the use is the larger part, as in an old refrigerator. A long life helps less, and a thriftier thing may win."
+    vi: "Lúc này phần sử dụng lớn hơn, như ở một tủ lạnh cũ. Dùng lâu giúp ích ít hơn, và một món đồ tiết kiệm điện hơn có thể thắng."
+checks:
+  - in: {years: 3, use: 2.3}
+    out: {year: 19.3, making: 17, next: 4.25, say: making}
+  - in: {years: 5, use: 2.3}
+    out: {year: 12.5, making: 10.2, next: 1.7, say: making}
+  - in: {years: 1, use: 2.3}
+    out: {year: 53.3, making: 51, next: 25.5, say: making}
+  - in: {years: 10, use: 2.3}
+    out: {year: 7.4, making: 5.1, next: 0.463636363636, say: making}
+  - in: {years: 1, use: 20}
+    out: {year: 71, making: 51, next: 25.5, say: making}
+  - in: {years: 10, use: 20}
+    out: {year: 25.1, making: 5.1, next: 0.463636363636, say: use}
+  - in: {years: 10, use: 0}
+    out: {year: 5.1, making: 5.1, next: 0.463636363636, say: making}
+  - in: {years: 3, use: 17}
+    out: {year: 34, making: 17, next: 4.25, say: making}
+  - in: {years: 3, use: 17.5}
+    out: {year: 34.5, making: 17, next: 4.25, say: use}
+  - in: {years: 5, use: 10}
+    out: {year: 20.2, making: 10.2, next: 1.7, say: making}
+  - in: {years: 6, use: 8.5}
+    out: {year: 17, making: 8.5, next: 1.21428571429, say: making}
