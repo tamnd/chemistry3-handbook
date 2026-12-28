@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.62pt" height="248.47pt" viewBox="0 0 373.62 248.47">
 <!-- figure t4-12-chain-grows-by-one from figs/T4/t4-12-chain-grows-by-one.py, function way; fig:mtl-chain-grows-by-one -->
-<metadata id="m3-figure">{"name": "t4-12-chain-grows-by-one", "source": "figs/T4/t4-12-chain-grows-by-one.py", "function": "way", "labels": ["fig:mtl-chain-grows-by-one"], "sha256": "f125a1e1375b6cd21c6e1e47b8b03ba43ce978c47573a59a6c717f2ad2522d7f", "kind": "graph", "alt": "Above, chains of one, two, three and four carbon atoms lie on a metal. An arrow with alpha leads from each to the next, and an arrow with one minus alpha leads up and away. Below, a bar graph of the share by number for lengths of 1 to 12 carbon atoms at alpha 0.76: 24 percent, then 18, 14, 11 and so on, each bar 0.76 times as high as the one before."}</metadata>
+<metadata id="m3-figure">{"name": "t4-12-chain-grows-by-one", "source": "figs/T4/t4-12-chain-grows-by-one.py", "function": "way", "labels": ["fig:mtl-chain-grows-by-one"], "sha256": "ed8235f97c60b33ec4d5ef797a922ffac8ef44fa604a4305779798bd23ee877c", "kind": "graph", "alt": "Above, chains of one, two, three and four carbon atoms lie on a metal. An arrow with alpha leads from each to the next, and an arrow with one minus alpha leads up and away. Below, a bar graph of the share by number for lengths of 1 to 12 carbon atoms at alpha 0.76: 24 percent, then 18, 14, 11 and so on, each bar 0.76 times as high as the one before."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

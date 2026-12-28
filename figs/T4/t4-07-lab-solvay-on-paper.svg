@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure t4-07-lab-solvay-on-paper from figs/T4/t4-07-lab-solvay-on-paper.py, function f; fig:brn-lab-ring -->
-<metadata id="m3-figure">{"name": "t4-07-lab-solvay-on-paper", "source": "figs/T4/t4-07-lab-solvay-on-paper.py", "function": "f", "labels": ["fig:brn-lab-ring"], "sha256": "26df3cbd50c2f2096bee1d9ed45d418f671582b1aeaf62e83a31b021837c2872", "kind": "graph", "alt": "Left: how many grams of four salts dissolve in 100 g of water from 0 to 40 degrees Celsius, with a dashed line at 20. Right: five cards for kiln, tower two times, drum, slaker and still, each with an empty field in and an empty field out."}</metadata>
+<metadata id="m3-figure">{"name": "t4-07-lab-solvay-on-paper", "source": "figs/T4/t4-07-lab-solvay-on-paper.py", "function": "f", "labels": ["fig:brn-lab-ring"], "sha256": "d6bc75c3915c031507e05ad92ee7399584a6dea22a4b47300e0d7eb121b35f12", "kind": "graph", "alt": "Left: how many grams of four salts dissolve in 100 g of water from 0 to 40 degrees Celsius, with a dashed line at 20. Right: five cards for kiln, tower two times, drum, slaker and still, each with an empty field in and an empty field out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

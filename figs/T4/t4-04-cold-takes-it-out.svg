@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
-<!-- figure t4-04-cold-takes-it-out from figs/T4/t4-04-cold-takes-it-out.py, function way; no label -->
-<metadata id="m3-figure">{"name": "t4-04-cold-takes-it-out", "source": "figs/T4/t4-04-cold-takes-it-out.py", "function": "way", "labels": [], "sha256": "595a8a3f4adab2a857c377e5bb87162ae8fffad5c281015c72fd614868ca6024", "kind": "particles", "alt": "Three boxes. First, hot gas after the converter with a few ammonia molecules between hydrogen and nitrogen. Second, in the cold the ammonia molecules come together in drops. Third, the liquid ammonia lies below and leaves, and hydrogen and nitrogen go back."}</metadata>
+<!-- figure t4-04-cold-takes-it-out from figs/T4/t4-04-cold-takes-it-out.py, function way; fig:hab-cold -->
+<metadata id="m3-figure">{"name": "t4-04-cold-takes-it-out", "source": "figs/T4/t4-04-cold-takes-it-out.py", "function": "way", "labels": ["fig:hab-cold"], "sha256": "458f81a3544b31b890e25f80c66dcb05585ec43cd8b51b3835735030ccef4253", "kind": "particles", "alt": "Three boxes. First, hot gas after the converter with a few ammonia molecules between hydrogen and nitrogen. Second, in the cold the ammonia molecules come together in drops. Third, the liquid ammonia lies below and leaves, and hydrogen and nitrogen go back."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

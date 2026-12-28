@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.35pt" height="200.03pt" viewBox="0 0 361.35 200.03">
 <!-- figure t4-03-fire-inside from figs/T4/t4-03-fire-inside.py, function way; fig:rfm-fire-inside -->
-<metadata id="m3-figure">{"name": "t4-03-fire-inside", "source": "figs/T4/t4-03-fire-inside.py", "function": "way", "labels": ["fig:rfm-fire-inside"], "sha256": "da571ba273f6714c6737ba3498527978b006392584402a54a257207a01db5d6c", "kind": "apparatus", "alt": "A tall vessel cut open. Methane, steam and oxygen come in at the top and burn in part in an empty room. Below it lies a bed of rings with nickel, where the rest of the methane reacts with steam. The gas leaves at the bottom. A thick lining keeps the heat inside. No fire is outside."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-fire-inside", "source": "figs/T4/t4-03-fire-inside.py", "function": "way", "labels": ["fig:rfm-fire-inside"], "sha256": "b5c17f7880d5fc366c278c83b2ac9342c88508da3b28ebc11b374365afebd9a5", "kind": "apparatus", "alt": "A tall vessel cut open. Methane, steam and oxygen come in at the top and burn in part in an empty room. Below it lies a bed of rings with nickel, where the rest of the methane reacts with steam. The gas leaves at the bottom. A thick lining keeps the heat inside. No fire is outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

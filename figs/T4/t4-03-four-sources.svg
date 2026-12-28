@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.05pt" height="194.47pt" viewBox="0 0 370.05 194.47">
 <!-- figure t4-03-four-sources from figs/T4/t4-03-four-sources.py, function way; fig:rfm-four-sources -->
-<metadata id="m3-figure">{"name": "t4-03-four-sources", "source": "figs/T4/t4-03-four-sources.py", "function": "way", "labels": ["fig:rfm-four-sources"], "sha256": "c8f233c24d80a496194b94f2fab3993e686958c14e2c35922c355ce9f8cbe7c5", "kind": "drawing", "alt": "A table of four sources of hydrogen. Natural gas has four hydrogen atoms for one carbon atom and gives 5.5 tonnes of carbon dioxide for one tonne of hydrogen by the equation. Oil residue with 1.5 gives 7.9 tonnes. Coal, taken as pure carbon, gives 10.9 tonnes. Water has no carbon, and the carbon dioxide depends on how the electricity was made."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-four-sources", "source": "figs/T4/t4-03-four-sources.py", "function": "way", "labels": ["fig:rfm-four-sources"], "sha256": "81d80f597b0c457709ab3fe6bd9f23f0bc9defc8b2641b6aa1062506b7e983f3", "kind": "drawing", "alt": "A table of four sources of hydrogen. Natural gas has four hydrogen atoms for one carbon atom and gives 5.5 tonnes of carbon dioxide for one tonne of hydrogen by the equation. Oil residue with 1.5 gives 7.9 tonnes. Coal, taken as pure carbon, gives 10.9 tonnes. Water has no carbon, and the carbon dioxide depends on how the electricity was made."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

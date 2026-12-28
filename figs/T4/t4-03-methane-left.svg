@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.47pt" height="212.47pt" viewBox="0 0 371.47 212.47">
 <!-- figure t4-03-methane-left from figs/T4/t4-03-methane-left.py, function way; fig:rfm-methane-left -->
-<metadata id="m3-figure">{"name": "t4-03-methane-left", "source": "figs/T4/t4-03-methane-left.py", "function": "way", "labels": ["fig:rfm-methane-left"], "sha256": "91a53183e54f76c9c398ddcf119aed01f671a02a558797d75752bb75f9650d2b", "kind": "graph", "alt": "A graph of the share of methane that has reacted at equilibrium, in percent, against the temperature from 400 to 1000 degrees Celsius, with three moles of steam for each mole of methane. Three rising curves. At 850 degrees they stand at nearly 100 percent for 1 bar, 94 percent for 10 bar and 80 percent for 25 bar. At 600 degrees they stand at 77, 36 and 26 percent."}</metadata>
+<metadata id="m3-figure">{"name": "t4-03-methane-left", "source": "figs/T4/t4-03-methane-left.py", "function": "way", "labels": ["fig:rfm-methane-left"], "sha256": "d340c7a1d74ec9235499483b59636083738b677ff0a626ed38362d4b2d9bcde7", "kind": "graph", "alt": "A graph of the share of methane that has reacted at equilibrium, in percent, against the temperature from 400 to 1000 degrees Celsius, with three moles of steam for each mole of methane. Three rising curves. At 850 degrees they stand at nearly 100 percent for 1 bar, 94 percent for 10 bar and 80 percent for 25 bar. At 600 degrees they stand at 77, 36 and 26 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

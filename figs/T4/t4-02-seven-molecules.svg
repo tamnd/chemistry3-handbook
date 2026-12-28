@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="145.52pt" viewBox="0 0 386.72 145.52">
-<!-- figure t4-02-seven-molecules from figs/T4/t4-02-seven-molecules.py, function views; no label -->
-<metadata id="m3-figure">{"name": "t4-02-seven-molecules", "source": "figs/T4/t4-02-seven-molecules.py", "function": "views", "labels": [], "sha256": "072bffa21bdc57b41aa4d603ac5d0c77196105a87a708278898730517c89bded", "kind": "molecule-3d", "alt": "Five molecules side by side as balls and sticks. Ammonia is a low pyramid. Methanol has one carbon atom with an OH group. Ethene and propene have a double bond. Benzene is a flat ring of six carbon atoms."}</metadata>
+<!-- figure t4-02-seven-molecules from figs/T4/t4-02-seven-molecules.py, function views; fig:fed-seven-molecules -->
+<metadata id="m3-figure">{"name": "t4-02-seven-molecules", "source": "figs/T4/t4-02-seven-molecules.py", "function": "views", "labels": ["fig:fed-seven-molecules"], "sha256": "62a2b9e7d2a4607257660dcf39acea0609c038b2f2c5b2fd5e64beff232c8596", "kind": "molecule-3d", "alt": "Five molecules side by side as balls and sticks. Ammonia is a low pyramid. Methanol has one carbon atom with an OH group. Ethene and propene have a double bond. Benzene is a flat ring of six carbon atoms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
