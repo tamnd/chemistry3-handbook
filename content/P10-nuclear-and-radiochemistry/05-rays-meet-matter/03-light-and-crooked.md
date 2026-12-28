@@ -7,7 +7,7 @@ Now throw a table-tennis ball into the crowd of table-tennis balls. It does not 
 ## A way and a depth {#sec:rys-way-and-depth}
 
 ::: figure fig:rys-zigzag {fig=p10-05-beta-goes-zigzag width=1}
-The ways of six electrons of the same energy in water, computed by chance as a model. Each way has the same length when you stretch it. The depths are all different.
+The ways of six electrons of the same energy in water, computed by chance as a model. We chose six that stay apart on the page. Each way has the same length when you stretch it. The depths are all different.
 :::
 
 @fig:rys-zigzag shows what comes of it. All six electrons spend the same energy, so all six ways are equally long. But they are crooked. *The length of the way is one thing, and how deep it reaches is another.* The range is the deepest that any of them can get, and most stop long before it.

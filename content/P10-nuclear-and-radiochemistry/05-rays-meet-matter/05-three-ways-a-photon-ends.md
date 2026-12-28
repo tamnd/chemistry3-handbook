@@ -56,7 +56,7 @@ The third way needs a rich photon. Close to a nucleus it can vanish and leave an
 ## Who rules where {#sec:rys-who-rules}
 
 ::: figure fig:rys-who-rules {fig=p10-05-who-rules-where width=1 interactive=rys-who-rules-where}
-The attenuation coefficient for each gram of lead and of water, against the energy of the photon, both in steps of ten. The thin lines are the shares of the three endings. Curves through single values of the database [@nistxcom2026].
+The attenuation coefficient for each gram of lead and of water, against the energy of the photon, both in steps of ten. The thin lines are the shares of the three endings. A photon that only changes its direction and keeps its energy is counted in the thick line and has no thin one. Curves through single values of the database [@nistxcom2026].
 :::
 
 In water one ending rules nearly the whole picture. From 30 keV to more than 10,000 it is the partial hit. A body is mostly water, so in hospital pictures the photons are mostly *scattered* and not taken.
@@ -71,7 +71,7 @@ The attenuation coefficient for each gram against the number of protons, for nin
 
 ## Peak and slope {#sec:rys-peak-and-slope}
 
-Now you can read the picture of Section 4.6 from the inside. A counter that measures energies does not see the photon. It sees what the *electron* leaves in the crystal, and it writes a stroke at this energy (@fig:rys-peak).
+Now you can read the picture of @sec:sur-three-features from the inside. A counter that measures energies does not see the photon. It sees what the *electron* leaves in the crystal, and it writes a stroke at this energy (@fig:rys-peak).
 
 ::: figure fig:rys-peak {fig=p10-05-peak-and-edge-explained width=1}
 The strokes of a crystal for photons of 662 keV, a model computed from the law of the partial hit and smeared as a real counter smears. Three endings make three parts.

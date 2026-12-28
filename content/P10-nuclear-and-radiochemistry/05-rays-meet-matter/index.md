@@ -37,7 +37,7 @@ After this chapter you can:
 4. What is the difference between "irradiated" and "contaminated"?
 5. A solution lets a tenth of the light through. You put a second cell with the same solution behind it. How much comes through both?
 
-In question 1 it is $1.602\times10^{-19}$ J, and the green photon has a little more than 2 eV (@law:lin-photon). In question 2 it is 16 eV: molecules hold their electrons with prices of about ten electronvolts (@sec:pul-ladder). In question 3 they are $1000\times0.9^3 = 729$. The same *share* goes in each hour, and not the same number (Section 3.2). In question 4, an irradiated thing was reached by rays, and a contaminated one has the radioactive material on it or in it (@def:dec-contamination). In question 5 it is a hundredth (@law:bee-beer-lambert). If you wrote 700 in question 3, or a twentieth in question 5, read one of the two laws again. This chapter stands on them.
+In question 1 it is $1.602\times10^{-19}$ J, and the green photon has a little more than 2 eV (@law:lin-photon). In question 2 it is 16 eV: molecules hold their electrons with prices of about ten electronvolts (@sec:pul-ladder). In question 3 they are $1000\times0.9^3 = 729$. The same *share* goes in each hour, and not the same number (@law:clk-exponential). In question 4, an irradiated thing was reached by rays, and a contaminated one has the radioactive material on it or in it (@def:dec-contamination). In question 5 it is a hundredth (@law:bee-beer-lambert). If you wrote 700 in question 3, or a twentieth in question 5, read one of the two laws again. This chapter stands on them.
 
 ## Predict
 

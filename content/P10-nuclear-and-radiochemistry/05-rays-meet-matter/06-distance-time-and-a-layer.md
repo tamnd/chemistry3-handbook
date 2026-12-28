@@ -27,7 +27,7 @@ The same nine rays at one, two and three metres. They fall on one tile, on four 
 *What it means.* Two steps back take away eight ninths. No shield is so cheap. But the law asks for a *small* source and an empty room. Beside a large thing, a floor or a wall that sends out rays itself, two steps back help far less.
 :::
 
-Read the law the other way round, too. From one metre to ten centimetres the number grows *hundredfold*. This is why nobody who works with a source takes it in the fingers. The tool in their hand is not there for its strength, but for its length.
+Read the law the other way round, too. From one metre to ten centimetres the number grows *hundredfold*.
 
 ## Three ways to get less {#sec:rys-three-ways}
 
@@ -45,7 +45,7 @@ What is left of a dose, in percent, in one computed case with photons of 662 keV
 
 At three metres it is a ninth. With twenty minutes it is a third. Behind one centimetre of lead it is 29 percent, or in truth a little more, because of the scattered photons (@sec:rys-narrow-and-broad). All three together leave about one percent. *They multiply, for each works on what the others have left.*
 
-You see why people at work think of all three, and in this order. Going away is free. Being quick is free, if one has practised without the source. A layer costs money, weighs much and can be of the wrong kind, as with lead against beta rays. And a fourth way comes before all of them: not to have the source there at all, if the question can be answered without it. Our labs are made in this way.
+You see why people at work think of all three, and in this order. Going away is free. Being quick is free as well. A layer costs money, weighs much and can be of the wrong kind, as with lead against beta rays. And a fourth way comes before all of them: not to have the source there at all, if the question can be answered without it. Our labs are made in this way.
 
 ## And afterwards? {#sec:rys-afterwards}
 

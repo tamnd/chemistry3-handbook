@@ -97,7 +97,7 @@ Four photons of 662 keV in one crystal, for @exr:rys-four-photons. The numbers a
 
 - *(a)* At which energy does the counter write a stroke for each?
 - *(b)* Which stroke lies in the gap between the edge and the peak? Why does the rule of the edge not forbid it?
-- *(c)* Which two of the four would be told apart by their paths, and not by their strokes?
+- *(c)* Are there two of the four that only their paths tell apart, and not their strokes?
 - *(d)* The crystal is made twice as wide. For which of the four can the stroke move, and to where?
 :::
 

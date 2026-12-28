@@ -62,7 +62,7 @@ $$ \frac{v}{c} = \sqrt{1-\frac{1}{\left(1+E/mc^2\right)^2}} . $$ {#eq:rys-speed}
 
 In the end everything is warmth. The ions find their electrons again, the shaken molecules come to rest, and the air is a little warmer than before. How much warmer? A gram of water needs 4.2 J for one degree. One alpha particle brings $8.8\times10^{-13}$ J. It takes five million million of them.
 
-A sip of warm tea brings some hundred joules into your body. The doses of Chapter 6 are mostly thousandths of a joule for each kilogram, and they count all the same. The tea spreads its energy out, less than a tenth of an electronvolt for each molecule, and no bond notices. A ray hands out packets that break things. *It is not the amount that makes a ray different, but the size of the packet.* You know this thought from light, where a weak violet lamp does what a strong red one cannot do (@sec:lin-weak-lamp-wins). Chapter 6 turns it into a dose.
+A sip of warm tea brings about a thousand joules into your body. The doses of Chapter 6 are mostly thousandths of a joule for each kilogram, and they count all the same. The tea spreads its energy out, less than a tenth of an electronvolt for each molecule, and no bond notices. A ray hands out packets that break things. *It is not the amount that makes a ray different, but the size of the packet.* You know this thought from light, where a weak violet lamp does what a strong red one cannot do (@sec:lin-weak-lamp-wins). Chapter 6 turns it into a dose (@ex:dse-warming).
 
 ## And the photon? {#sec:rys-and-the-photon}
 

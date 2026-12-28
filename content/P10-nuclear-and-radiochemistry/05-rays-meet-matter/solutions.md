@@ -36,7 +36,7 @@ title: Solutions
 1. 100 keV in water: a partial hit. 100 keV in lead: one electron takes all. 1000 keV in lead: a partial hit. 10,000 keV in lead: a pair.
 2. No. A pair costs 1022 keV.
 3. At 60 keV many photons are still taken whole, and calcium with its 20 protons is much better at this than oxygen with 8. At 600 keV only the number of electrons counts, and this is nearly the same in each gram.
-4. $2\times1461/511 = 5.72$, and $1461\times5.72/6.72 = 1243$ keV.
+4. $2\times1461/511 = 5.72$, and $1461\times5.72/6.72 = 1244$ keV.
 :::
 
 ::: answer chk:rys-three-ways

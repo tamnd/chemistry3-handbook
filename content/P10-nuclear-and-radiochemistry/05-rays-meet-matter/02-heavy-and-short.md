@@ -26,7 +26,7 @@ The alpha particle of radon-222 has a range of 4.2 cm in air, of 43 µm in water
 | :-- | ---: | ---: | ---: |
 | air | 4.15 cm | 0.001205 | 5.0 |
 | water | 43 µm | 1.00 | 4.3 |
-| aluminium | 24 µm | 2.70 | 6.6 |
+| aluminium | 24.4 µm | 2.70 | 6.6 |
 
 Table: The same alpha particle, 5.49 MeV, in three materials [@niststar2026].
 
@@ -42,7 +42,7 @@ How are the 161,000 pairs spread over the way? You might think evenly, as a car 
 Pairs of ions on each millimetre of the way of a 5.49 MeV alpha particle in air. The curve is a model: we added up the way from tables of the loss [@niststar2026], at 34 eV for each pair.
 :::
 
-At the start the particle makes about 2,500 pairs on a millimetre. After 3 cm there are 4,700, and shortly before its end 7,200. Then it is over within three millimetres. The reason is @sec:rys-pull-in-passing. *A slower particle stays longer beside each electron, tugs longer, and takes away more.* So it gets slower still. Only at the last, when it is slow enough to catch electrons and keep them, does its charge fall, and the tug with it.
+At the start the particle makes about 2,500 pairs on a millimetre. After 3 cm there are 4,700, and shortly before its end 7,200. Then it is over within about four millimetres. The reason is @sec:rys-pull-in-passing. *A slower particle stays longer beside each electron, tugs longer, and takes away more.* So it gets slower still. Only at the last, when it is slow enough to catch electrons and keep them, does its charge fall, and the tug with it.
 
 And then? With two electrons it is an atom of helium, at rest among the others. Nearly all the helium in party balloons began in this way, as alpha particles that were stopped in rock.
 
@@ -64,7 +64,7 @@ Is an alpha particle dangerous? Ask first where it comes from (@fig:rys-skin).
 Three layers on one scale, with the range of a 5.49 MeV alpha particle. Left, skin. In the middle, the wet lining of the lung, where no dead layer lies on the cells. Right, a sheet of paper.
 :::
 
-Your skin ends in a layer of dead cells, 10 to 40 µm thick over most of the body, and thicker on the palms [@wikipediastratumcorneum2026]. The law of the United States counts a dose to the skin at a depth of 70 µm [@cfr201003]. An alpha particle of radon-222 that comes from outside ends at 43 µm in something like water, and before that it has to cross the air and the shirt. Most of its energy goes into cells that are dead already. *From outside it can do next to nothing.*
+Your skin ends in a layer of dead cells, 10 to 40 µm thick over most of the body, and thicker on the palms [@wikipediastratumcorneum2026]. The law of the United States counts a dose to the skin at a depth of 70 µm [@cfr201003]. An alpha particle of radon-222 that comes from outside ends at 43 µm in something like water, and before that it has to cross the air and the shirt. Much of its energy goes into cells that are dead already. *From outside it can do next to nothing.*
 
 From inside all this turns round. In the lung no dead layer is in the way. The particle spends its whole energy within a few living cells, thousands of pairs in each step of a thousandth of a millimetre. What stopped it so well outside, that it pays at each atom, now makes it the worst of the three. In Chapter 6 it counts twenty times as much as a photon with the same energy.
 

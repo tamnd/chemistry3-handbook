@@ -6,7 +6,7 @@ Send a hundred photons of 662 keV into water, all along one line. After one cent
 
 ## A lottery in centimetres {#sec:rys-lottery}
 
-A nucleus has no age (@sec:dec-no-age). It decays in the next second with a fixed chance, and nothing that was before matters. From this one sentence Section 3.2 makes the whole law of decay. A photon in water is in the same case. It has no fuel that runs down and no wound that gets worse. In each thin layer it has the same small chance to meet its end, and until then nothing has happened to it at all.
+A nucleus has no age (@sec:dec-no-age). It decays in the next second with a fixed chance, and nothing that was before matters. From this one sentence comes the whole law of decay (@law:clk-exponential). A photon in water is in the same case. It has no fuel that runs down and no wound that gets worse. In each thin layer it has the same small chance to meet its end, and until then nothing has happened to it at all.
 
 So take the law and change one letter. In place of the seconds stand centimetres.
 
