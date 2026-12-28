@@ -1,0 +1,15 @@
+key: eichler2007
+type: article
+authors: [R Eichler, N V Aksenov, A V Belozerov, G A Bozhikov, V I Chepigin, S N Dmitriev, R Dressler, H W Gäggeler, V A Gorshkov, F Haenssler, M G Itkis, A Laube, V Ya Lebedev, O N Malyshev, Yu Ts Oganessian, O V Petrushkin, D Piguet, P Rasmussen, S V Shishkin, A V Shutov, A I Svirikhin, E E Tereshatov, G K Vostokin, M Wegrzecki, A V Yeremin]
+title: "Chemical characterization of element 112"
+journal: "Nature"
+year: 2007
+volume: "447"
+number: "7140"
+pages: "72-75"
+doi: "10.1038/nature05761"
+accessed: 2026-12-28
+open: false
+note: "Only the abstract was read, in Europe PMC."
+uses:
+  P10/12: "Two atoms of element 112 on gold."
