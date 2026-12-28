@@ -1,0 +1,11 @@
+key: oecdlas2005
+type: report
+title: "Linear alkylbenzene sulfonate (LAS)"
+publisher: "OECD, Screening Information Dataset"
+year: 2005
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=5b837fb0-350c-4742-914e-5f6513df120a"
+accessed: 2026-12-28
+open: true
+note: "Report for a meeting in April 2005, written with the makers of the substance. Read in parts: the lines on degradation."
+uses:
+  T3/08: "Table 4 with the ready tests of the straight tail, the pieces on the way, and the stop without air."

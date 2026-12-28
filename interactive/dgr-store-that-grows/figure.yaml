@@ -1,0 +1,60 @@
+# T3, chapter 8. The store for a steady input of 1 kg a day over two years (figs/T3/_t3_08.py: store). On the chosen day the input stops. The
+# dashed curve shows the store with no stop. The still picture is figs/T3/t3-08-dgr-store-that-grows.py.
+inputs:
+  - key: half
+    label: {en: "Half-life, in days", vi: "Thời gian bán hủy, tính bằng ngày"}
+    min: 5
+    max: 365
+    step: 5
+    start: 180
+  - key: stop
+    label: {en: "Day when the input stops", vi: "Ngày ngừng thải"}
+    min: 30
+    max: 730
+    step: 10
+    start: 400
+readout:
+  - key: top
+    label: {en: "Store on the last day of the input, in kg", vi: "Lượng tồn vào ngày thải cuối cùng, kg"}
+    digits: 1
+  - key: last
+    label: {en: "Store after two years, in kg", vi: "Lượng tồn sau hai năm, kg"}
+    digits: 1
+  - key: end
+    label: {en: "Store in the end if the input never stops, in kg", vi: "Lượng tồn cuối cùng nếu không bao giờ ngừng thải, kg"}
+    digits: 1
+say:
+  "on":
+    en: "The input goes on for the whole two years."
+    vi: "Việc thải kéo dài suốt hai năm."
+  gone:
+    en: "After two years less than one hundredth of the highest store is left."
+    vi: "Sau hai năm, chưa tới một phần trăm của lượng tồn cao nhất còn lại."
+  some:
+    en: "The input has stopped, and a part of the store is still there after two years."
+    vi: "Việc thải đã ngừng, nhưng sau hai năm một phần lượng tồn vẫn còn."
+  long:
+    en: "The input has stopped, and after two years more than half of the highest store is still there."
+    vi: "Việc thải đã ngừng, nhưng sau hai năm vẫn còn hơn một nửa lượng tồn cao nhất."
+# From Python (_t3_08.py: store and left).
+checks:
+  - in: {half: 180, stop: 400}
+    out: {top: 204.03173343, last: 57.2544693564, end: 259.68510736, say: some}
+  - in: {half: 5, stop: 30}
+    out: {top: 7.10076465438, last: 5.09454879012e-42, end: 7.21347520444, say: gone}
+  - in: {half: 5, stop: 730}
+    out: {top: 7.21347520444, last: 7.21347520444, end: 7.21347520444, say: "on"}
+  - in: {half: 30, stop: 730}
+    out: {top: 43.2808491791, last: 43.2808491791, end: 43.2808512267, say: "on"}
+  - in: {half: 30, stop: 400}
+    out: {top: 43.2766578631, last: 0.0211311805972, end: 43.2808512267, say: gone}
+  - in: {half: 365, stop: 730}
+    out: {top: 394.937767443, last: 394.937767443, end: 526.583689924, say: "on"}
+  - in: {half: 365, stop: 30}
+    out: {top: 29.1614349284, last: 7.71775682224, end: 526.583689924, say: some}
+  - in: {half: 180, stop: 730}
+    out: {top: 244.067907336, last: 244.067907336, end: 259.68510736, say: "on"}
+  - in: {half: 180, stop: 640}
+    out: {top: 237.599051279, last: 168.007900363, end: 259.68510736, say: long}
+  - in: {half: 365, stop: 400}
+    out: {top: 280.22293981, last: 149.740603544, end: 526.583689924, say: long}

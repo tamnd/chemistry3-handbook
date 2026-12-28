@@ -1,0 +1,11 @@
+key: oecdbenzoates2001
+type: report
+title: "Benzoates category"
+publisher: "OECD, Screening Information Dataset"
+year: 2001
+url: "https://hpvchemicals.oecd.org/ui/handler.axd?id=2732A3BD-293D-445C-A143-26EB92D487E0"
+accessed: 2026-12-28
+open: true
+note: "Profile of the meeting of November 2001. Read in parts: the lines on degradation."
+uses:
+  T3/08: "Benzoic acid is readily biodegradable."
