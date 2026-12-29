@@ -74,7 +74,7 @@ $$ d = \sqrt{\frac{18\,\eta s}{\Delta\rho\,g\,t}} . $$
 Suppose the edge in S fell 3.0 cm in 10 min, in water of 20 °C. How wide are the grains at the edge?
 
 *Numbers.* Water at 20 °C has $\eta = 1.00\times10^{-3}$ Pa s and 998 kg/m³, and dry starch has about 1500 kg/m³. So
-$$ d = \sqrt{\frac{18 \times 1.00\times10^{-3} \times 0.030}{502 \times 9.81 \times 600}} = 1.35\times10^{-5}\ \mathrm{m} . $$
+$$ d = \sqrt{\frac{18 \times \qty{1.00}{}\times10^{-3} \times \qty{0.030}{}}{502 \times \qty{9.81}{} \times 600}} = \qty{1.35}{}\times10^{-5}\ \mathrm{m} . $$
 
 *Look back.* 14 µm lies inside the range of maize. But starch takes up water and swells, so that a wet grain is wider and less dense than a dry one. The clock gives the width that a *dry and hard* ball would need. The order of size is right, and still it is no measured size.
 :::

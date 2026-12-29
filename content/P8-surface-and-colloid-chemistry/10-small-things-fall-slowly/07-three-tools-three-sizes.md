@@ -64,14 +64,14 @@ The rule for a data sheet has three questions. *Which tool? Which mean? How broa
 The laws of this chapter hold in a gas as well. Air is fifty times less viscous than water, and it lifts nothing. So everything falls faster, and everything dances more.
 
 But the smallest grains need one more idea. To a large ball the air is a smooth stuff. To a ball of 0.1 µm it is a crowd of molecules with much empty space, because a molecule of air flies 67 nm before it hits another one. Such a ball slips through. The drag is divided by
-$$ C = 1 + K\left(1.165 + 0.483\,\mathrm{e}^{-0.997/K}\right) , \qquad K = \frac{2\ell}{d} , $$ {#eq:stl-slip}
+$$ C = 1 + K\left(\qty{1.165}{} + \qty{0.483}{}\,\mathrm{e}^{-\qty{0.997}{}/K}\right) , \qquad K = \frac{2\ell}{d} , $$ {#eq:stl-slip}
 with $\ell = 67.3$ nm for air in a room. The numbers were measured with balls of latex [@kim2005slip].
 
 ::: example ex:stl-air (From the ceiling to the floor)
 The air in a closed room stands still. A ball with the density of water begins 2 m over the floor. How long does it stay in the air when it is 10, 2.5 or 1 µm wide? The viscosity is $1.83\times10^{-5}$ Pa s.
 
 *For 1 µm.* $K = 0.135$, and $C = 1.16$. So
-$$ u = 1.16 \times \frac{1000 \times 9.81 \times (1.0\times10^{-6})^2}{18 \times 1.83\times10^{-5}} = 3.4\times10^{-5}\ \mathrm{m/s} , $$
+$$ u = \qty{1.16}{} \times \frac{1000 \times \qty{9.81}{} \times (\qty{1.0}{}\times10^{-6})^2}{18 \times \qty{1.83}{}\times10^{-5}} = \qty{3.4}{}\times10^{-5}\ \mathrm{m/s} , $$
 and $2.0/(3.4\times10^{-5}) = 5.8\times10^{4}$ s, about 16 h.
 
 *For the others.* 2.5 µm needs 2.8 h and 10 µm needs 11 min.
