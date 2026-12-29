@@ -309,5 +309,5 @@ Ask each of them: how pure, how much, how many products, and does the rate fall 
 
 *(d)* Some that count. *Waterworks:* does the colour come from one substance or from many, some fast and some slow? *Soap maker:* does the soap give much heat when it is made? *Farm:* how fast do the microbes double, and how fast does the mud run through?
 
-*Look back.* There is no list of right answers here. There is a list of good questions, and Chapter 14 makes a whole plant from them.
+*Look back.* There is no list of right answers here. There is a list of good questions, and each later chapter adds one to it.
 :::
