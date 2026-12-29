@@ -106,7 +106,7 @@ jobs:
         run: chb release "$TAG" --repo "$GITHUB_REPOSITORY"
       - name: Keep the built books when the release failed
         if: failure() && steps.look.outputs.chapter == 'yes' && env.TAG != ''
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: books-${{ env.TAG }}
           path: .cache/release # the PDF and EPUB files and the notes of the release
