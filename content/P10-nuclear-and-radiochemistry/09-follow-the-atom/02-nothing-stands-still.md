@@ -47,7 +47,7 @@ A pulse of 20 days, then food without a mark. Broken: a piece that only grows. N
 :::
 
 One more thing falls too, and it has nothing to do with the bone. The mark itself decays. After 98 days, the length of one of Hevesy's experiments with rats, only
-$$ 2^{-98/14.266} = 0.0086 , $$
+$$ 2^{-98/\qty{14.266}{}} = \qty{0.0086}{} , $$
 less than one percent, of the phosphorus-32 is left. So each count is divided by the share that is still there. People say that it is *corrected for the decay*. After this correction a curve shows only what the body does. In those rats, 92 percent of the phosphorus-32 that was still in the animal sat in the skeleton after 98 days [@hevesy1944].
 
 ## Atoms that write the year {#sec:fol-year}
