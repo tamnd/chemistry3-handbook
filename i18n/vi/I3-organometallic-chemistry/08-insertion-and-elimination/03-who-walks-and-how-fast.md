@@ -10,7 +10,7 @@ Ta đã biết ai bước đi. Bây giờ ta hỏi nhanh đến đâu, và tốc
 
 ## Nhóm ấy không bao giờ buông tay {#sec:mig-never-free}
 
-Nhóm methyl có bay từ kim loại sang nguyên tử carbon không? Nếu thế, trong một khoảnh khắc nó sẽ là một mảnh riêng, có một electron. Để đến được đó, liên kết giữa mangan và carbon phải đứt trước, và việc này tốn 44 kcal/mol, hay 184 kJ/mol. Năng lượng hoạt hoá của cả bước đã được đo năm 1962 [@calderazzocotton1962]. Nó là 14,8 kcal/mol, hay 62 kJ/mol [@weberkirchner2022].
+Nhóm methyl có bay từ kim loại sang nguyên tử carbon không? Nếu thế, trong một khoảnh khắc nó sẽ là một mảnh riêng, có một electron. Để đến được đó, liên kết giữa manganese và carbon phải đứt trước, và việc này tốn 44 kcal/mol, hay 184 kJ/mol. Năng lượng hoạt hoá của cả bước đã được đo năm 1962 [@calderazzocotton1962]. Nó là 14,8 kcal/mol, hay 62 kJ/mol [@weberkirchner2022].
 
 Một phản ứng không thể vượt qua một ngọn núi cao 184 khi trong túi chỉ có 62. Vậy nhóm methyl không bao giờ tự do. Trong khi liên kết cũ mở ra, liên kết mới hình thành, và ở mọi lúc trên đường đi, nhóm ấy đều được giữ. Nó bước đi với một chân trên mặt đất.
 
@@ -19,7 +19,7 @@ Hãy nhìn xem đây là loại lập luận gì. Ta chưa thấy con đường.
 ## Kẻ đi nhanh và kẻ đi chậm {#sec:mig-order}
 
 ::: figure fig:mig-order {fig=i3-08-order-of-the-walkers width=1}
-Sáu nhóm trên mangan với năm carbon monoxide, xếp theo tốc độ [@weberkirchner2022]. Ở đó chỉ công bố thứ tự. Chiều dài các thanh là của chúng tôi và không có nghĩa gì hơn là "nhanh hơn" và "chậm hơn".
+Sáu nhóm trên manganese với năm carbon monoxide, xếp theo tốc độ [@weberkirchner2022]. Ở đó chỉ công bố thứ tự. Chiều dài các thanh là của chúng tôi và không có nghĩa gì hơn là "nhanh hơn" và "chậm hơn".
 :::
 
 Hãy đặt một nhóm khác vào chỗ của nhóm methyl rồi đo lại. Propyl nhanh nhất trong sáu nhóm, còn trifluoromethyl chậm hơn hẳn mọi nhóm khác.

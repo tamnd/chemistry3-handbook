@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: figure fig:mig-opening {fig=i3-08-opening-one-arrow-three-stories width=1}
-Một nhóm methyl trên mangan trở thành một nhóm acetyl, và ba câu chuyện có thể kể điều đó đã xảy ra ra sao. Đây là hình vẽ để xem. Carbon monoxide không có mùi và làm chết người [@nhscarbonmonoxide2025]. Với phức mangan này, chúng tôi không tìm thấy dòng cảnh báo chính thức nào. Hãy coi nó là một chất độc có thể nhả ra carbon monoxide.
+Một nhóm methyl trên manganese trở thành một nhóm acetyl, và ba câu chuyện có thể kể điều đó đã xảy ra ra sao. Đây là hình vẽ để xem. Carbon monoxide không có mùi và làm chết người [@nhscarbonmonoxide2025]. Với phức manganese này, chúng tôi không tìm thấy dòng cảnh báo chính thức nào. Hãy coi nó là một chất độc có thể nhả ra carbon monoxide.
 :::
 
 Hãy đọc mối nguy hiểm trong chú thích trước đã. Mọi việc trong chương này được làm bằng công thức, bằng giấy và bằng những con số người khác đã đo.
@@ -40,7 +40,7 @@ Sau chương này, bạn có thể:
 
 Bạn cần bốn điều.
 
-*Phép đếm.* Một nhóm methyl, một nhóm acetyl và một nguyên tử hydrogen mang đến 1; carbon monoxide, ethene và một phosphine mang đến 2. Kim loại mang đến số nhóm của nó, với mangan là 7 (@sec:ctn-assigned).
+*Phép đếm.* Một nhóm methyl, một nhóm acetyl và một nguyên tử hydrogen mang đến 1; carbon monoxide, ethene và một phosphine mang đến 2. Kim loại mang đến số nhóm của nó, với manganese là 7 (@sec:ctn-assigned).
 
 *Vị trí trống.* Một phức có vị trí trống khi một láng giềng mới có cặp electron có thể đến mà không láng giềng nào phải ra đi trước (@def:ctn-empty-place).
 
@@ -57,7 +57,7 @@ Các câu trả lời là: $7 + 1 + 10 = 18$; bốn và một; $k_2/(k_{-1} + k_
 
 ## Dự đoán
 
-Năm carbon monoxide trên mangan đều thuộc loại thường. Phân tử đến từ bên ngoài mang một nguyên tử carbon nặng.
+Năm carbon monoxide trên manganese đều thuộc loại thường. Phân tử đến từ bên ngoài mang một nguyên tử carbon nặng.
 
 1. Cuối cùng nguyên tử carbon nặng sẽ ở đâu: *bên trong* nhóm acetyl, hay ở *bên cạnh* nhóm ấy, trên kim loại?
 2. Bạn chắc đến mức nào, từ 0 đến 100?

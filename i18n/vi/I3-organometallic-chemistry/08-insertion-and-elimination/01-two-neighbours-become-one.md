@@ -14,7 +14,7 @@ Trước hết ta nhìn phân tử mà từ đó mọi chuyện bắt đầu, r�
 $\ce{CH3Mn(CO)5}$, vẽ với các độ dài thường gặp chứ không theo một tinh thể. Bốn láng giềng ở bên cạnh vuông góc với nhóm methyl. Láng giềng thứ năm đứng ở phía bên kia của kim loại.
 :::
 
-Mangan có sáu láng giềng, và chúng đứng ở các đỉnh của một hình bát diện. Một là nhóm methyl. Bốn carbon monoxide đứng bên cạnh nhóm ấy, theo góc vuông. Chúng ở vị trí *cis* so với nó. Phân tử cuối cùng đứng đối diện, và nó ở vị trí *trans*.
+Manganese có sáu láng giềng, và chúng đứng ở các đỉnh của một hình bát diện. Một là nhóm methyl. Bốn carbon monoxide đứng bên cạnh nhóm ấy, theo góc vuông. Chúng ở vị trí *cis* so với nó. Phân tử cuối cùng đứng đối diện, và nó ở vị trí *trans*.
 
 Đó là toàn bộ hình học bạn cần cho chương này. Nhưng lần nào bạn cũng sẽ cần đến, vậy hãy tự tay vẽ một lần: một dấu thập trong mặt phẳng, một nét lên, một nét xuống.
 
@@ -65,7 +65,7 @@ Bây giờ đến các electron. Trong câu chuyện 1 và 2 có một lúc ở 
 ::: example ex:mig-count-the-step (Đếm bước này)
 *Câu hỏi.* Số đếm và số oxi hoá trước, ở giữa và sau là bao nhiêu?
 
-*Trước.* $\ce{CH3Mn(CO)5}$: $7 + 1 + 5 \times 2 = 18$. Với các ion: mangan(I) có 6 electron d, và $6 + 2 + 10 = 18$.
+*Trước.* $\ce{CH3Mn(CO)5}$: $7 + 1 + 5 \times 2 = 18$. Với các ion: manganese(I) có 6 electron d, và $6 + 2 + 10 = 18$.
 
 *Ở giữa.* Nhóm acetyl mang đến 1, như nhóm methyl trước đó. Trên kim loại còn bốn carbon monoxide. $7 + 1 + 4 \times 2 = 16$. Với các ion: $6 + 2 + 8 = 16$. Số oxi hoá vẫn là 1 như trước, vì một X đã trở thành một X khác.
 
@@ -85,7 +85,7 @@ Chữ "di chuyển" nói rằng có ai đó bước đi, còn chữ "chèn" nói
 Trong định nghĩa còn ẩn một câu nữa: *cis*. Carbon monoxide đối diện với nhóm methyl nằm ở phía xa của kim loại, và nó ở quá xa để nhóm methyl với tới trong một chuyển động. Nếu điều này đúng, láng giềng thứ năm không bao giờ tham gia. Hãy nhớ điều này, vì phép đếm của mục sau dựa trên nó.
 
 ::: figure fig:mig-check-empty {fig=i3-08-check-what-is-empty width=1}
-Dùng cho @chk:mig-what-is-empty. Ba phức có mangan.
+Dùng cho @chk:mig-what-is-empty. Ba phức có manganese.
 :::
 
 ::: check chk:mig-what-is-empty
