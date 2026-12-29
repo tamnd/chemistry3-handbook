@@ -22,7 +22,7 @@ inputs:
     start: 2
 readout:
   - key: count
-    label: {en: "Electron count", vi: "Tổng số electron"}
+    label: {en: "Electron count", vi: "Số đếm electron"}
     unit: ""
     digits: 0
   - key: near
