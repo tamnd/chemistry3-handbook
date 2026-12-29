@@ -42,7 +42,7 @@ Now to our question. How does the chain "know" after 650 pm that it must begin a
 
 It does not have to know anything. The screw is what a chain does by itself when all its units have the *same* hand. Each unit has the same trouble with its neighbour, and each one solves it by the same turn. A staircase in which every step is made in the same way closes the circle without a plan.
 
-So the question moves one place back. The 650 pm come from the hands of the units, and the hands were fixed while the chain grew. Melt the plastic, and the screws are gone. Cool it, and they come back, with the same 650 pm. The crystal does not make the order. It *shows* it.
+So the question moves one place back. The 650 pm come from the hands of the units, and the hands were fixed while the chain grew. When the plastic melts, the screws are gone. When it cools, they come back, with the same 650 pm. The crystal does not make the order. It *shows* it.
 
 ::: remark rem:zng-where-order-comes-from (Three storeys)
 *The hand* of each unit is made when it goes in, and no turn about a bond can change it (@sec:tac-turn). *The screw* follows from equal hands. *The crystal* follows from equal screws side by side. Whoever wants to know where the order comes from has to look at the lowest storey, and there stands a metal atom.
