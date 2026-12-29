@@ -88,7 +88,7 @@ Tấm bản đồ lúc chạy. Đang mở là con đường từ glycogen đi xu
 
 1. Đường nào là phosphocreatine, đường nào là oxygen, và đường nào là lactate?
 2. Lúc nào thì phosphocreatine và oxygen trả phần bằng nhau?
-3. Tim của người này chậm hơn hay nhanh hơn của người ta đã xét? Bạn thấy điều đó ở đâu?
+3. Tim của người này chậm hơn hay nhanh hơn tim của người chạy trong mô hình của ta? Bạn thấy điều đó ở đâu?
 :::
 
 ::: figure fig:bdy-check-run {fig=b2-14-check-run width=1}

@@ -1,0 +1,2 @@
+- Fixed: Numbers in formulas have a decimal comma, as in the rest of the text (B2 in Vietnamese, Chapters 13 and 14).
+- Fixed: One question of a check in B2 Chapter 14, Section 3, says clearly in Vietnamese whose heart is compared.

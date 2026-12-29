@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B2-metabolism-and-bioenergetics/13-traffic-lights/solutions.md
-source_hash: bb6d4d4e
+source_hash: 67d387d7
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -100,7 +100,7 @@ Hai alanine cho hai pyruvate, với $2 \times 3 = 6$ nguyên tử carbon, và gl
 
 ::: solution exr:trf-more-of-one
 Lấy tổng trở lực là 1. Khi ấy enzyme này có phần $C$, và với enzyme gấp mười thì phần ấy là $C/10$. Thông lượng mới là
-$$ \frac{1}{1 - C + C/10} = \frac{1}{1 - \qty{0.9}{}\,C} = 1.22. $$
+$$ \frac{1}{1 - C + C/10} = \frac{1}{1 - \qty{0.9}{}\,C} = \qty{1.22}{}. $$
 Vậy $0{,}9\,C = 1 - 1/1{,}22 = 0{,}180$ và $C = 0{,}20$. Thông lượng lớn nhất là $1/(1 - 0{,}20) = 1{,}25$ lần thông lượng cũ. Gần hết phần được thêm ấy đã đạt rồi. Bây giờ hệ số là $0{,}020/0{,}820 = 0{,}024$.
 :::
 
