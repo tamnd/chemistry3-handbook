@@ -1,1 +1,0 @@
-- Added: the front pages and the back pages of P10 in Vietnamese ("Hoá học hạt nhân và hoá phóng xạ"), with five figures. The kit page comes in its own pull request, because it needs its own safety reading.
