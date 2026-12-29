@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="230.47pt" viewBox="0 0 378.1 230.47">
 <!-- figure e4-04-waves-say-solid from figs/E4/e4-04-opening.py, function waves; fig:fdr-waves -->
-<metadata id="m3-figure">{"name": "e4-04-waves-say-solid", "source": "figs/E4/e4-04-opening.py", "function": "waves", "labels": ["fig:fdr-waves"], "sha256": "1dbbfbcbbdeb39a24c1257a15f532f0d3a5ee1fce5e6ca96838af7f9df5cb15a", "kind": "drawing", "alt": "The Earth cut in two. A thick black line at the outside is the crust. Then the green mantle, solid, 2890 km deep, the violet outer core, liquid, and a small inner core. A red wave with small arrows to both sides runs through the mantle and stops at the outer core."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-waves-say-solid", "source": "figs/E4/e4-04-opening.py", "function": "waves", "labels": ["fig:fdr-waves"], "sha256": "f52361cdb3d853a65dc6cf957e2d5a9d7a483773893608a139b4018bb205dded", "kind": "drawing", "alt": "The Earth cut in two. A thick black line at the outside is the crust. Then the green mantle, solid, 2890 km deep, the violet outer core, liquid, and a small inner core. A red wave with small arrows to both sides runs through the mantle and stops at the outer core."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

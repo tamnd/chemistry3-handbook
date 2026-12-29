@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="252.07pt" viewBox="0 0 378.1 252.07">
 <!-- figure e4-04-pressure-holds-it-solid from figs/E4/e4-04-fire.py, function holds; fig:fdr-pressure -->
-<metadata id="m3-figure">{"name": "e4-04-pressure-holds-it-solid", "source": "figs/E4/e4-04-fire.py", "function": "holds", "labels": ["fig:fdr-pressure"], "sha256": "ab8e400df68c5a8afe4c70caf9af767984419bb7e4a01894082692f3fc4fe8d0", "kind": "phase-map", "alt": "Depth downwards from 0 to 120 km against the temperature. The start of melting goes from 1121 °C at the top to about 1560 °C at 120 km. The way of a rising rock is steeper: 1410 °C at 120 km. The two lines cross at about 67 km and 1383 °C, and there melting begins. Above it the way is dashed: if it did not melt."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-pressure-holds-it-solid", "source": "figs/E4/e4-04-fire.py", "function": "holds", "labels": ["fig:fdr-pressure"], "sha256": "f9815893224d2f2e78c19951c6a0f178dbb71e62e3391837767a78b19e44d4bf", "kind": "phase-map", "alt": "Depth downwards from 0 to 120 km against the temperature. The start of melting goes from 1121 °C at the top to about 1560 °C at 120 km. The way of a rising rock is steeper: 1410 °C at 120 km. The two lines cross at about 67 km and 1383 °C, and there melting begins. Above it the way is dashed: if it did not melt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -145,7 +145,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 338.18 -170.11 L 340.39 -170.11 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
 <path fill="#1f2328" stroke-width="0.598" stroke="#1f2328" stroke-miterlimit="10" d="M 197.49 -134.14 L 201.91 -134.14 L 201.91 -129.74 L 197.49 -129.74 Z M 197.49 -134.14 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 203.59 -130.57 L 224.56 -117.69 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
-<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 124.84 -134.02 L 181.39 -119.42 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
+<path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 137.31 -133.29 L 181.39 -119.42 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 170.56 -188.08 L 208.74 -192.45 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
 <path fill="none" stroke-width="0.598" stroke="#6b7280" stroke-miterlimit="10" d="M 231.51 -56.61 L 188.2 -58.05 " transform="matrix(0.996, 0, 0, -0.996, -1.496, 2.547)"/>
 <g fill="#1f2328">

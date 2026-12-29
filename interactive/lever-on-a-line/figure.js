@@ -55,7 +55,7 @@ chbFigure("lever-on-a-line", (function () {
       out += '<rect x="' + X + '" y="' + (top + high * (1 - f)).toFixed(1) + '" width="36" height="' + (high * f).toFixed(1) + '" style="fill:' + ink(ME) + ';fill-opacity:.8"/>';
       out += '<rect x="' + X + '" y="' + top + '" width="36" height="' + high + '" style="fill:none;stroke:var(--ink, #1a1a1a);stroke-width:1.2"/>';
       out += text("lab", X + 18, top - 8, vi ? "tinh thể" : "crystals") + text("lab", X + 18, top + high + 16, f > 0 ? (vi ? "nóng chảy" : "melt") : (vi ? "chưa nóng chảy" : "no melt"));
-      return out + text("num", X + 41, Math.min(top + high - 2, Math.max(top + 10, top + high * (1 - f) + 4)), f.toFixed(2), "start");
+      return out + text("num", X + 41, Math.min(top + high - 2, Math.max(top + 10, top + high * (1 - f) + 4)), vi ? f.toFixed(2).replace(".", ",") : f.toFixed(2), "start");
     }
   };
 })());

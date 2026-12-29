@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="144.07pt" viewBox="0 0 378.1 144.07">
 <!-- figure e4-04-check-what-is-left from figs/E4/e4-04-leave.py, function check; fig:fdr-check-left -->
-<metadata id="m3-figure">{"name": "e4-04-check-what-is-left", "source": "figs/E4/e4-04-leave.py", "function": "check", "labels": ["fig:fdr-check-left"], "sha256": "f7ae411a07204d27311c3c5aaf92372115b137c7a47dc4ac9b4984374fc27041", "kind": "drawing", "alt": "A table with five oxides in percent, first in the melt, then in the plagioclase: SiO2 49.9 and 49.6, Al2O3 17.8 and 32.3, CaO 13.3 and 15.1, MgO 6.7 and 0, FeO 7.8 and 0."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-check-what-is-left", "source": "figs/E4/e4-04-leave.py", "function": "check", "labels": ["fig:fdr-check-left"], "sha256": "98d3adab1f5aacd87cfeae2154bec523d15f119a350e1ed3761618edd9b6349c", "kind": "drawing", "alt": "A table with five oxides in percent, first in the melt, then in the plagioclase: SiO2 49.9 and 49.6, Al2O3 17.8 and 32.3, CaO 13.3 and 15.1, MgO 6.7 and 0, FeO 7.8 and 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

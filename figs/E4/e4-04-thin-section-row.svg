@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-04-thin-section-row from figs/E4/e4-04-map.py, function slices; fig:fdr-slices -->
-<metadata id="m3-figure">{"name": "e4-04-thin-section-row", "source": "figs/E4/e4-04-map.py", "function": "slices", "labels": ["fig:fdr-slices"], "sha256": "c74ea1e24cf576c0f50e2ee310ac81c3736e6199c17c196479b157eeb08136be", "kind": "drawing", "alt": "Four round slices of one rock. At 1300 degrees only brown grains of diopside and blue grains of anorthite. At 1337 degrees more than half is orange melt, and only diopside is left. At 1355 degrees three quarters are melt and the grains are small. At 1370 degrees all is melt."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-thin-section-row", "source": "figs/E4/e4-04-map.py", "function": "slices", "labels": ["fig:fdr-slices"], "sha256": "5421946b1458e3bc0a482694ce8b9abf8b17f20d0f28f8fffd8f6a513348e970", "kind": "drawing", "alt": "Four round slices of one rock. At 1300 degrees only brown grains of diopside and blue grains of anorthite. At 1337 degrees more than half is orange melt, and only diopside is left. At 1355 degrees three quarters are melt and the grains are small. At 1370 degrees all is melt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

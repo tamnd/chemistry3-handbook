@@ -21,22 +21,22 @@ readout:
     label: {en: "Share of melt", vi: "Phần nóng chảy"}
     digits: 2
   - key: melt
-    label: {en: "Anorthite in the melt", vi: "Anorthite trong phần nóng chảy"}
+    label: {en: "Anorthite in the melt", vi: "Anorthite trong chất nóng chảy"}
     unit: "%"
     digits: 1
 say:
   solid:
     en: "All of the rock is solid. No recipe melts below 1337 °C."
-    vi: "Toàn bộ đá còn rắn. Không công thức nào nóng chảy dưới 1337 °C."
+    vi: "Toàn bộ đá còn rắn. Dưới 1337 °C, không thành phần nào nóng chảy."
   diopside:
     en: "Crystals of diopside stand beside the melt. The melt has more anorthite than the rock."
-    vi: "Tinh thể diopside nằm cạnh phần nóng chảy. Phần nóng chảy có nhiều anorthite hơn đá."
+    vi: "Tinh thể diopside đứng cạnh chất nóng chảy. Chất nóng chảy có nhiều anorthite hơn đá."
   anorthite:
     en: "Crystals of anorthite stand beside the melt. The melt has less anorthite than the rock."
-    vi: "Tinh thể anorthite nằm cạnh phần nóng chảy. Phần nóng chảy có ít anorthite hơn đá."
+    vi: "Tinh thể anorthite đứng cạnh chất nóng chảy. Chất nóng chảy có ít anorthite hơn đá."
   liquid:
     en: "The last crystal is gone. The melt has the recipe of the rock."
-    vi: "Tinh thể cuối cùng đã biến mất. Phần nóng chảy có đúng công thức của đá."
+    vi: "Tinh thể cuối cùng đã biến mất. Chất nóng chảy có đúng thành phần của đá."
 # By hand: at 1350 °C the melt beside diopside has 28.9 percent of anorthite. A rock with 20 percent has the share 20 / 28.9 = 0.69.
 checks:
   - in: {temperature: 1300, rock: 20}

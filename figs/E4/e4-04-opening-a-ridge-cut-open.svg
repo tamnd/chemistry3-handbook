@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="212.47pt" viewBox="0 0 378.1 212.47">
 <!-- figure e4-04-opening-a-ridge-cut-open from figs/E4/e4-04-opening.py, function opening; fig:fdr-opening -->
-<metadata id="m3-figure">{"name": "e4-04-opening-a-ridge-cut-open", "source": "figs/E4/e4-04-opening.py", "function": "opening", "labels": ["fig:fdr-opening"], "sha256": "1dbbfbcbbdeb39a24c1257a15f532f0d3a5ee1fce5e6ca96838af7f9df5cb15a", "kind": "drawing", "alt": "A ridge in the ocean, cut open. Under the blue sea a thin brown crust, highest in the middle. Below it the green solid mantle, with arrows upwards. Under the ridge a pale triangle with orange dots: here a small part melts. Two arrows show the plates moving apart."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-opening-a-ridge-cut-open", "source": "figs/E4/e4-04-opening.py", "function": "opening", "labels": ["fig:fdr-opening"], "sha256": "f52361cdb3d853a65dc6cf957e2d5a9d7a483773893608a139b4018bb205dded", "kind": "drawing", "alt": "A ridge in the ocean, cut open. Under the blue sea a thin brown crust, highest in the middle. Below it the green solid mantle, with arrows upwards. Under the ridge a pale triangle with orange dots: here a small part melts. Two arrows show the plates moving apart."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

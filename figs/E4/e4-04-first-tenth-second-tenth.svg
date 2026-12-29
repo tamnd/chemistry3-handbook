@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="219.67pt" viewBox="0 0 378.1 219.67">
 <!-- figure e4-04-first-tenth-second-tenth from figs/E4/e4-04-drops.py, function tenths; fig:fdr-tenths -->
-<metadata id="m3-figure">{"name": "e4-04-first-tenth-second-tenth", "source": "figs/E4/e4-04-drops.py", "function": "tenths", "labels": ["fig:fdr-tenths"], "sha256": "6efc1f168a543c7344172e4d6de13a0fe0fd46c9bfb51fc664c45958546c7f7b", "kind": "graph", "alt": "Ten columns, one for each tenth of the melt, with the salt in percent: 10, 5, 2.5, 1.25, 0.63 and so on, each half of the one before. A dashed line at 2 percent is the whole cup. Under the first five columns is an empty box for your own numbers."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-first-tenth-second-tenth", "source": "figs/E4/e4-04-drops.py", "function": "tenths", "labels": ["fig:fdr-tenths"], "sha256": "329c20c4a671a763730b5b6deb2116763de39774403e3eee519aee627528651d", "kind": "graph", "alt": "Ten columns, one for each tenth of the melt, with the salt in percent: 10, 5, 2.5, 1.25, 0.63 and so on, each half of the one before. A dashed line at 2 percent is the whole cup. Under the first five columns is an empty box for your own numbers."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -218,7 +218,7 @@
 <use xlink:href="#glyph-0-0" x="184.972" y="135.88"/>
 <use xlink:href="#glyph-0-17" x="189.132" y="135.88"/>
 <use xlink:href="#glyph-0-3" x="191.1" y="135.88"/>
-<use xlink:href="#glyph-0-1" x="195.259" y="135.88"/>
+<use xlink:href="#glyph-0-18" x="195.259" y="135.88"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="190.116" y="156.892"/>

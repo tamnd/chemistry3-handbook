@@ -181,7 +181,7 @@ def order(c):
     c.segment((8.55, y), (9.2, y), width=1.2)
     arrow(c, (left_x, hot - step * 3.5 - 0.38), (left_x, y + 0.4), width=1.4)
     arrow(c, (right_x, low + 0.18), (right_x, y + 0.4), width=1.4)
-    words(c, 6.8, 5.35, ["an order,", "no law"], colour="mutedtext")
+    words(c, 6.55, 5.35, ["an order,", "no law"], colour="mutedtext")
     says(c, 13.35, 0.45, "drawn after an encyclopedia")
 
 

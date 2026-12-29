@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="248.47pt" viewBox="0 0 378.1 248.47">
 <!-- figure e4-04-loop-of-a-solid-solution from figs/E4/e4-04-drops.py, function loop; fig:fdr-loop -->
-<metadata id="m3-figure">{"name": "e4-04-loop-of-a-solid-solution", "source": "figs/E4/e4-04-drops.py", "function": "loop", "labels": ["fig:fdr-loop"], "sha256": "6efc1f168a543c7344172e4d6de13a0fe0fd46c9bfb51fc664c45958546c7f7b", "kind": "graph", "alt": "The melting map of plagioclase. Both lines begin at 1118 degrees at albite and end at 1553 degrees at anorthite. The upper line is the liquidus, the melt; the lower one is the solidus, the crystals. At 1350 degrees a level line has the melt at 23 percent of anorthite and the crystals at 64 percent. The rock has 40 percent."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-loop-of-a-solid-solution", "source": "figs/E4/e4-04-drops.py", "function": "loop", "labels": ["fig:fdr-loop"], "sha256": "329c20c4a671a763730b5b6deb2116763de39774403e3eee519aee627528651d", "kind": "graph", "alt": "The melting map of plagioclase. Both lines begin at 1118 degrees at albite and end at 1553 degrees at anorthite. The upper line is the liquidus, the melt; the lower one is the solidus, the crystals. At 1350 degrees a level line has the melt at 23 percent of anorthite and the crystals at 64 percent. The rock has 40 percent."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

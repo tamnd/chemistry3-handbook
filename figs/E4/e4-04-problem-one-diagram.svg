@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="234.07pt" viewBox="0 0 378.1 234.07">
 <!-- figure e4-04-problem-one-diagram from figs/E4/e4-04-map.py, function problem; fig:fdr-problem-map -->
-<metadata id="m3-figure">{"name": "e4-04-problem-one-diagram", "source": "figs/E4/e4-04-map.py", "function": "problem", "labels": ["fig:fdr-problem-map"], "sha256": "c74ea1e24cf576c0f50e2ee310ac81c3736e6199c17c196479b157eeb08136be", "kind": "graph", "alt": "The melting map with three open rings. P at 30 percent and 1340 degrees, Q at 80 percent and 1450 degrees, R at 20 percent and 1300 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "e4-04-problem-one-diagram", "source": "figs/E4/e4-04-map.py", "function": "problem", "labels": ["fig:fdr-problem-map"], "sha256": "5421946b1458e3bc0a482694ce8b9abf8b17f20d0f28f8fffd8f6a513348e970", "kind": "graph", "alt": "The melting map with three open rings. P at 30 percent and 1340 degrees, Q at 80 percent and 1450 degrees, R at 20 percent and 1300 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

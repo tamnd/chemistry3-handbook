@@ -158,7 +158,7 @@ def tenths(c):
         v = 20 * k ** (n - 1) * (1 - k)
         a, b = at(n - 0.33, 0), at(n + 0.33, v)
         rect(c, *a, *b, colour=DYE, width=0.9, fill=tint(DYE, min(0.9, 0.2 + 0.11 * n)), layer=FILL)
-        words(c, at(n, 0)[0], b[1] + (0.24 if n != 4 else 0.62), f"{v:g}" if n < 5 else f"{v:.2f}")
+        words(c, at(n, 0)[0], b[1] + (0.24 if n != 4 else 0.62), f"{v:g}" if n < 5 else f"{v + 1e-9:.2f}")
         words(c, at(n, 0)[0], y0 - 0.32, str(n))
         if n < 6:
             rect(c, at(n - 0.36, 0)[0], 1.0, at(n + 0.36, 0)[0], 1.55, colour=GREY, width=1.0)
