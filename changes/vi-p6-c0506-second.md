@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese Chapters 4, 5 and 6 of P6 say "gần 0 K" where they said "gần không độ", and some sentences are clearer after the second reading.

@@ -1,1 +1,0 @@
-- Fixed: Chapter 1 of E3, Water: seven small repairs after the second reading, among them the liquid water of ice cream at −12 °C by the second way (13 g, not 12 g) and the water in a bag of crisps.

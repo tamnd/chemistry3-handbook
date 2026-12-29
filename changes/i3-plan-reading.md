@@ -1,2 +1,0 @@
-- Safety: The plan of I3 names the danger of hexamethyltungsten, and the opening of Chapter 5 no longer says that its crystals keep.
-- Fixed: The plan of I3 has the right half-life for the cobalt-carbon bond, the right number of neighbours of a carbon atom in the lithium cube, and the names of the pentads beside their ratios.

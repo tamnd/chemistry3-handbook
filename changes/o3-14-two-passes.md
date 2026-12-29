@@ -1,2 +1,0 @@
-- Fixed: O3 Chapter 14: the energies of the ion at the two passes now add up as in the paper of 1997 (36.8 less 5.4 is 31.4 kJ/mol), and the picture text of "cool it down" names 24 K like the picture.
-- Fixed: O3 Chapter 14 in Vietnamese: *exo* is 15 and 475 times as fast as the two rings, and not more than 15 and 475 times.

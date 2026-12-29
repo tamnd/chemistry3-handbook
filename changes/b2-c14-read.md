@@ -1,2 +1,0 @@
-- Fixed: B2 Chapter 14, the map after a meal now has a wide arrow from fatty acids up to fat, as its caption says. It pointed down.
-- Fixed: B2 Chapter 14, some numbers now have the digits that their results need: the gas of the nine runners, the ATP for each oxygen, and two solutions.

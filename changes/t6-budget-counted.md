@@ -1,2 +1,0 @@
-- Changed: The page budget of T6 is counted in a built draft of the whole volume, 626 pages in place of 640.
-- Fixed: In the back matter of T6 one answer ran into the next line, and ten places in T6 named the same section twice.

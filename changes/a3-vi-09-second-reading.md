@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese text of Instrumental Analysis, Chapter 9: a moving figure that said distance instead of resolution, a ratio with a wrong unit, and clearer names for the normal curve and the two kinds of columns.

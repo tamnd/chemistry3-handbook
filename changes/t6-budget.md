@@ -1,1 +1,0 @@
-- Changed: The page budget of T6 is 640 pages in place of 420. It comes from the drafts of Chapters 1, 4, 7 and 9, and it now has the solutions in it.

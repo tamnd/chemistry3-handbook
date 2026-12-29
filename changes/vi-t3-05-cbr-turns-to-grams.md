@@ -1,1 +1,0 @@
-- Fixed: The numbers of the axis in the drawing of the turns of a catalyst (T3, Chapter 5) print without a wide gap after the comma.

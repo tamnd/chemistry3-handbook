@@ -1,1 +1,0 @@
-- Fixed: Computational Chemistry, Chapter 7: the sign of the best energy of the second shape of alanine, in the data, in a figure and in the text of Section 5.

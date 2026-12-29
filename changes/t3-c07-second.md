@@ -1,1 +1,0 @@
-- Fixed: In T3 Chapter 7 the land of the plastics from plants stands with its source of 2020, the loss of carbon under cane names the pasture before it, and two numbers of the table of yields are rounded with the factor of the page.

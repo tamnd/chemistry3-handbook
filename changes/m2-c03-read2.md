@@ -1,1 +1,0 @@
-- Fixed: M2 Chapter 3 has two small sums and one share corrected, writes large numbers with a comma, and says in the notes that the two cuts through piles are our own simulation.

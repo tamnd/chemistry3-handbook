@@ -1,1 +1,0 @@
-- Fixed: P10 Chapter 3 after its second reading: the molar mass is told apart from the mass number, the rare side way of protactinium-234 is in the notes, and the radium of old rocks has its condition.

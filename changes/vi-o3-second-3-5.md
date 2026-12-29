@@ -1,1 +1,0 @@
-- Fixed: Wording in the Vietnamese Chapters 3, 4 and 5 of O3, and the labels or descriptions of 21 drawings.

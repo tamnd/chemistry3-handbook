@@ -1,1 +1,0 @@
-- Changed: T6 Chapter 9 after the second reading: how far a group of walkers lands from the mean is said with a number, the reaction of the enzyme is seven hundred times slower than the invented one, and nobody tastes a potato.

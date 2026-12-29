@@ -1,1 +1,0 @@
-- Fixed: Fourteen small places in the Vietnamese text of Symmetry and Group Theory in Chemistry, in Chapters 13 and 14 and the preface.

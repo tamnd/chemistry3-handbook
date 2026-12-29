@@ -1,1 +1,0 @@
-- Fixed: P9 Chapter 4 in Vietnamese says that the pictures write đơn bội for singlet and tam bội for triplet, one count of shakes agrees with the English text, and two files name the English text that they follow.

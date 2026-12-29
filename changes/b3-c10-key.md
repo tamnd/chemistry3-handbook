@@ -1,1 +1,0 @@
-- Fixed: B3 Chapter 10 names the authors of a fit in the text. Before, the page showed the key of the citation.

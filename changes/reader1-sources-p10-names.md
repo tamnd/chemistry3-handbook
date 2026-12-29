@@ -1,2 +1,0 @@
-- Fixed: B1 Chapter 13, M1 Chapter 4 and T4 Chapter 11 list the source for how long to rinse an eye.
-- Added: Two quantities of P10 have a Vietnamese name.

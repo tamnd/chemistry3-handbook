@@ -1,1 +1,0 @@
-- Added: Chapter 7 of P6, Equilibrium from Spectra, in Vietnamese, with its figures.

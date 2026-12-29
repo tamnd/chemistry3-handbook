@@ -1,1 +1,0 @@
-- Safety: The kit page of P9 gives a source for the first aid at a small cut, in the order of that source, and says which part of the advice on the eyes is our own.

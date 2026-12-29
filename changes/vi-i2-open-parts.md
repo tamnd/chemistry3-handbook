@@ -1,1 +1,0 @@
-- Fixed: I2 in Vietnamese, the words for "expect" and "moment", the titles of the exercises that return in each chapter, and some wordings in Chapter 13.

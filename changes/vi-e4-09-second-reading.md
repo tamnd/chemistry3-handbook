@@ -1,2 +1,0 @@
-- Fixed: E4 Chapter 9 gives both causes of a doubled chloride in its solutions, says why the church step is rough, and names diopside as a pyroxene with calcium.
-- Fixed: E4 Chapter 9 in Vietnamese asks the same question as the English in the problem of the charges, and some sentences read more naturally.

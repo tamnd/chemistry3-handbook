@@ -1,1 +1,0 @@
-- Changed: Volume T2, Chapter 9: three points that rested on encyclopedia pages now have better sources, and the azeotropes that move with the pressure have numbers. The rule for a tower without a mesh still rests on such a page, and the text says so. English and Vietnamese.

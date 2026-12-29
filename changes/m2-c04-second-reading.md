@@ -1,2 +1,0 @@
-- Safety: M2 Chapter 4: in the lab with balls of clay all eleven balls are counted, not only the five small ones.
-- Fixed: M2 Chapter 4: small repairs after the second reading (the large holes stand in columns, a distance in corundum, two meanings of one letter, a longer stack in the record of cadmium iodide, words about ions).

@@ -1,3 +1,0 @@
-- Added: M3, Materials Chemistry, has its front pages (preface, how to use the book, the kit and its rules, four ideas from two volumes, a test with twelve questions) and its back pages (answers, ten jobs and what to compare, nine tables, which instrument answers which question, symbols, words, ten open questions, pictures and data).
-- Fixed: M3 writes numbers from 10,000 on with a comma in its text and in ten figures.
-- Fixed: An equation that is named in the text of M3 stands in one pair of brackets and no longer in two.

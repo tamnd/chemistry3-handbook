@@ -1,1 +1,0 @@
-- Fixed: E2 Chapter 8 in Vietnamese, ten wordings after the second reading.

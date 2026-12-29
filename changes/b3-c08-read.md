@@ -1,3 +1,0 @@
-- Fixed: B3 Chapter 8, the count of tables of chance is now the one that the program in the data folder gives, 3011 in a million. The first text had 3210 from an older run.
-- Fixed: B3 Chapter 8 says for which part of insulin the list of amino acids comes from the protein itself, and for which part from a gene.
-- Fixed: B3 Chapter 8, one figure showed a transfer RNA for phenylalanine with the letters AAA. It now has AAG, read from 3′ to 5′, as in the other figures.

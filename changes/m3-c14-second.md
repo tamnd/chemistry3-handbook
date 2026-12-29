@@ -1,3 +1,0 @@
-- Fixed: M3 Chapter 14, the energy of gold, silver and palladium is that of the metal as it is sold, with old metal in it, and the number for neodymium is that of its oxide; the text said "new metal" for all.
-- Fixed: M3 Chapter 14, more than half of the gold comes back worldwide from all uses, but only about 5 of 100 old phones in Germany were collected in 2007.
-- Added: M3 Chapter 14, a second way to live with iron in old aluminium, two numbers for aluminium from scrap, eight rows of data, and links to Chapter 13.

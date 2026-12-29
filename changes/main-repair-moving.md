@@ -1,1 +1,0 @@
-- Fixed: In I3 Chapter 10, the moving figure on free phosphine always shows its marker line and the outlines of its two bars.

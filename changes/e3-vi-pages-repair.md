@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese front and back pages of Volume E3 quote the questions of the chapters word for word, and use the words of the chapters for the oven and for antioxidants.

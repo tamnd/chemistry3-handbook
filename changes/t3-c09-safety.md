@@ -1,1 +1,0 @@
-- Safety: T3 Chapter 9: the dice lab has its safety box (small parts and children) and a printed list of a hundred rounds for a reader without dice. The opening page, the first section and the summary say that a burn, or a fine dust in the lung, needs no uptake, so the second gate does not help there.

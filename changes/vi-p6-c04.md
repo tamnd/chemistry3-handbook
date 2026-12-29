@@ -1,2 +1,0 @@
-- Added: Chapter 4 of P6, A gas from its mass, in Vietnamese, with its figures.
-- Fixed: The labs of Chapters 2 and 3 of P6 in Vietnamese name the emergency numbers of Viet Nam in their help line, and an expected number has one word in all chapters.

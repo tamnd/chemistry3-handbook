@@ -1,2 +1,0 @@
-- Added: The front and back pages of T3 in Vietnamese. With them, every page of the volume has its Vietnamese text.
-- Fixed: A heading and seven wordings in the Vietnamese Chapter 12 of T3, after its second reading. The heading of a wrong idea could be read as its opposite.

@@ -1,1 +1,0 @@
-- Fixed: T3 Chapter 12: each sentence on a law or a guide names its source, its date and its country, and says what the text says; the lab tells you to open no pack.

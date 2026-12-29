@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese front and back pages of B3 say "chữ thứ 147" for the place of a letter, for "chữ số" also means a digit. Four names in the Vietnamese table of quantities now agree with the text of B3.

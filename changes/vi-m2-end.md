@@ -1,3 +1,0 @@
-- Added: Volume M2 in Vietnamese, the five front pages with their six figures and the eight back pages.
-- Fixed: M2 Chapter 10 in Vietnamese, the percent signs in two figures stand after a space, as in the text.
-- Fixed: M2 Chapters 6 to 9, repairs of the readings: two sums, one picture of copper and one of blue salt are described as they are, and some Vietnamese sentences sound less translated.

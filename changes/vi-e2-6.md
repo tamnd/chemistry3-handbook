@@ -1,1 +1,0 @@
-- Added: Chapter 6 of E2, "Greenhouse Gases", in Vietnamese ("Khí nhà kính"), with its figures.

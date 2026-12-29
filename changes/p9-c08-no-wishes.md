@@ -1,1 +1,0 @@
-- Changed: P9 Chapter 8 no longer says that a molecule wants something. The dark molecule holds its proton firmly, and the excited one has other partners.

@@ -1,1 +1,0 @@
-- Fixed: Computational Chemistry, Chapter 8: two numbers in the lab on the four ions, and the answer to its question on the range of a rule.

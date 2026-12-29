@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese Chapter 9 of P6 speaks of the ice of the freezer, not of the fridge, and Chapter 8 has one better word after the second reading.

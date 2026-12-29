@@ -1,2 +1,0 @@
-- Changed: Three equations of Chapter 4 of P5 write their numbers so that each language can print them its own way.
-- Changed: In the picture "two steps at once" of Chapter 4 of P5 the lower arrow is shorter and no longer touches the word beside it.

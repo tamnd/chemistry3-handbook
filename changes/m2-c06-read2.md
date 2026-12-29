@@ -1,1 +1,0 @@
-- Fixed: M2 Chapter 6 says how its minus sign goes with the lattice enthalpy of I1, has one energy corrected to 47 kJ/mol, and its first moving figure keeps the bars in the picture at every slider position.

@@ -1,1 +1,0 @@
-- Fixed: Photochemistry, front and back matter: the preface describes the milestone as it stands in Chapter 14, the kit page names the new newspaper of Chapter 10, and the unit of the absorbed light counts each litre.

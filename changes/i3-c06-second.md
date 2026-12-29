@@ -1,2 +1,0 @@
-- Fixed: In I3 Chapter 6 the text on computed cone angles, a row of the summary table and an angle in the paper lab.
-- Changed: The paper lab of I3 Chapter 6 lists its materials, and Chapter 6 says where its numbers of Tolman come from.

@@ -1,1 +1,0 @@
-- Fixed: P5 in Vietnamese, Chapter 1: wording after the second reading, and five labels of drawings.

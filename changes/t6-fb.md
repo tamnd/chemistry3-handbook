@@ -1,3 +1,0 @@
-- Added: T6, the front matter and the back matter: a preface, a guide with four ways through the volume, the kit and its rules, four ideas from other volumes, twelve questions with answers, one test for all vessels, seven tables, the symbols, three reports side by side, the words in English and Vietnamese, nine open questions and the credits. It has six figures.
-- Safety: T6, the kit page has the rules for the six home labs and first aid on one page, and it says why no reaction that gives heat is among them.
-- Fixed: T6 Chapters 12 and 13 now point to the right volumes for cells at work, for whole plants and for the places on a metal.

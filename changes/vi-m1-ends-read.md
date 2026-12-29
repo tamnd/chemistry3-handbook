@@ -1,2 +1,0 @@
-- Changed: The Vietnamese M1 and P6 use one word for the uncertainty of a measurement, the word of the glossary.
-- Fixed: The Vietnamese description of M1 counts 20 units, not 20 repeat units, at 95 percent.

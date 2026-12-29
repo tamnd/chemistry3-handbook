@@ -1,1 +1,0 @@
-- Fixed: Five wordings in the Vietnamese texts of Q1 Chapter 14 and the kit page of Q1, and the numbers and one label in the Vietnamese moving figure of the hydrogen molecule that is pulled apart.

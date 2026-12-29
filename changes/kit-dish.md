@@ -1,3 +1,0 @@
-- Fixed: the kit pictures of A1, F2, I1 and S15 could not be drawn any more since a home lab of each volume lists the wide plastic dish. A1, I1 and S15 have a row for it now, and the kit page of F2 names it beside the picture, in English and Vietnamese.
-- Fixed: the drop of oil in air in P8 Chapter 3 (oil under water) is drawn as its program says, so the name of the angle no longer lies on the edge of the box.
-- Changed: the records of old pictures, among them M2 Chapter 12, have the hash of today. Their drawings are the same.

@@ -1,3 +1,0 @@
-- Fixed: T4 Chapter 9 counts the balance of ethane, ethene and hydrogen with heat capacities that follow the temperature. At 850 °C and 2 bar 73 percent of the ethane can react and not 80, the reaction turns near 800 °C, and the best moment in the tube is at 0.21 s with 65 ethene from 100 ethane. The text, the figures, the problems and two moving figures have the new numbers.
-- Fixed: The moving figure of the chain in T4 Chapter 9 no longer cuts the first mark at the left edge.
-- Safety: T4 Chapter 10 names the harm of benzene where benzene first comes up.

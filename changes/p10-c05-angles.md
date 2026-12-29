@@ -1,1 +1,0 @@
-- Fixed: P10 Chapter 5, the caption of the crystal with four photons says that the angles are drawn flatter than they are.

@@ -1,1 +1,0 @@
-- Fixed: M1 Chapter 5, small repairs in the Vietnamese text, and the description of the figure with the three lines, in English too.

@@ -1,1 +1,0 @@
-- Changed: T3 Chapter 5 gives the measured loss of palladium of three solid catalysts at 30 and 90 °C, from the full paper instead of its summary.

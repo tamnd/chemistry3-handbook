@@ -1,1 +1,0 @@
-- Fixed: Chapter 2 of P8: the first problem asks about a bubble and a drop with the same number of faces, the count of critical nuclei agrees with itself, and eleven Vietnamese sentences read better or say what the English says.

@@ -1,3 +1,0 @@
-- Fixed: E3 Chapter 5: the drawn times to equal brown, the time of the pan with less water, two questions and two solutions, the lowest amount of the smells in bagels, a "sweet potato" that is a potato from the cold, and the spelling of a Vietnamese word in the moving figure.
-- Fixed: E3 Chapter 12: the note on what was left out names the one temperature that the chapter gives.
-- Changed: E3 plan: the figures, the factor of the potatoes and the wrong ideas of Chapter 5 are those of the chapter.

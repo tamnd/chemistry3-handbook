@@ -1,1 +1,0 @@
-- Fixed: In Chapter 7 of Materials Chemistry the moment of one CH2 group in a field agrees with the number of groups that the text prints, large numbers have a comma, and one sentence about what people guess is gone.

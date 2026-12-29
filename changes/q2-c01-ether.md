@@ -1,1 +1,0 @@
-- Added: Chapter 1 of Computational Chemistry now has a table and two pictures that show how the errors of two total energies cancel, and an example that goes from the energies of ethanol and dimethyl ether to a heat.

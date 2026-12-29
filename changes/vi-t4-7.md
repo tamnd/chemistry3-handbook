@@ -1,1 +1,0 @@
-- Added: Chapter 7 of T4, "Salt, Chlorine and Soda", in Vietnamese ("Muối, chlorine và soda"), with its figures. A small repair in English as well, in Section 7.1. A LaTeX draft of the chapter (41 pages) was built and every page was looked at.

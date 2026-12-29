@@ -1,3 +1,0 @@
-- Added: T4, Industrial Chemistry, has its front pages (preface, how to use the book, the kit and its rules, one page of what you need from T1, I1 and O2, a test with twelve questions) and its back pages (answers, all boxes "One tonne of" side by side, tables with source and year, a time line from 1746 to 2026, symbols, words, ten open questions, credits).
-- Safety: the safety box of the home lab in Chapter 2 of T4 says whom to call when something goes wrong.
-- Fixed: the notes of eight chapters of T4 point to the right volumes and to the right chapters, and Chapter 10 explains why two counts of ethylene oxide differ.

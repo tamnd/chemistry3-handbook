@@ -1,1 +1,0 @@
-- Fixed: Two moving figures of Volume I2 no longer draw a frame or a curve across a label: the sorting of the salts, and the shares against free ammonia.

@@ -1,1 +1,0 @@
-- Fixed: B3 Chapter 14 names all four amino acids that were changed for the crystal of Cas9, gives the true ratio of our genome to that of *E. coli*, and quotes one statement in its own words.

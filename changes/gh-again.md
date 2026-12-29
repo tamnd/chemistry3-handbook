@@ -1,1 +1,0 @@
-- Fixed: the workflows Books and Release call GitHub again when the network of the runner fails for some minutes. Such a failure stopped v0.1.17 after all its books were built. When Books fails at its end, the run now keeps the built files for three days.

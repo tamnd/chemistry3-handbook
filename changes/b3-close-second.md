@@ -1,2 +1,0 @@
-- Fixed: Molecular Biology for Chemists (B3): the list of the kit names all that the paper labs need and tells which labs need a second person.
-- Fixed: Molecular Biology for Chemists (B3): seven lines of the tables lead to the section that has the number or the year, and answer 6 of the milestone multiplies to the printed result.

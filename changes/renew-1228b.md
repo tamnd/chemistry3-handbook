@@ -1,2 +1,0 @@
-- Changed: 279 picture records of B3, E2, E3, F6, I2, P8, Q1 and S13 carry the hashes of today's programs; their drawings are the same.
-- Fixed: Six pictures of B3 Chapter 11 and E2 Chapter 4 (Vietnamese) are drawn again from today's programs and labels.

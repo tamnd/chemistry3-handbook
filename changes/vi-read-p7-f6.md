@@ -1,1 +1,0 @@
-- Fixed: P7 and F6 in Vietnamese: zero is written as 0 in Chapter 8 of P7, one axis label and two captions with colour letters are clearer, and sodium has its Vietnamese name in Chapter 8 of F6.

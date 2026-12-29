@@ -1,4 +1,0 @@
-- Fixed: P10 Chapter 2 compares helium with hydrogen-2 by the right factor and names what the 0.76 percent refers to.
-- Fixed: P10 Chapter 2 gives the half-life that a line through twelve polonium nuclides predicts for polonium-210 as about four days.
-- Fixed: P10 Chapter 2 gives the exact limit in the answer to the problem on two stable nuclides of one mass number.
-- Changed: The plan of P10 has 46 pages for Chapter 7.

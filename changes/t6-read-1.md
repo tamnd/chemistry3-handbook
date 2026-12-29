@@ -1,2 +1,0 @@
-- Fixed: T6 Chapter 2 now says plainly how far our activation energies of the fading dye lie from the one that the paper prints, what we know about the cause, and what a reader may conclude.
-- Fixed: T6 Chapter 7 now tells that the outlet of the measured vessel lies at its base, corrects a few numbers of the text and the figure on inlets and walls, and shows what the bent calibration changes.

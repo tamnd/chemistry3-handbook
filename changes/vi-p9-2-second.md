@@ -1,1 +1,0 @@
-- Fixed: P9 Chapter 2 in Vietnamese after its second reading: "xác suất" for a chance and "độ phân tán" for scatter as in the word list, "đặc hơn" for the stronger acid, and about thirty sentences in plainer Vietnamese.

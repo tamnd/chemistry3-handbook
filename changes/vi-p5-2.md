@@ -1,1 +1,0 @@
-- Added: Chapter 2 of P5, "Who May Jump?", in Vietnamese ("Ai được phép nhảy?"), with its figures.

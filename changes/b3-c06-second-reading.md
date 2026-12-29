@@ -1,2 +1,0 @@
-- Fixed: B3 Chapter 6: the sums of two boxes and of the helix in the machine (16.6, 43.1 and 42 kJ/mol), the length of the helix that Martin and Tinoco measured, the age rule of the lab, the kit row, and four pictures.
-- Fixed: B3 Chapters 2, 3 and 5 send the reader to the right chapter for the boxes before a gene and for the methyl group on C, and the labs of the volume state one rule for children and animals.

@@ -1,2 +1,0 @@
-- Fixed: P10 Chapter 1, the table of the first separation uses the names of its picture, the story of the first burns and of the bent alpha ray follows the sources, and three solutions say more exactly what is known.
-- Added: P10 Chapter 1 tells that one uranium oxide in the table of the thesis was a little more active than the metal.

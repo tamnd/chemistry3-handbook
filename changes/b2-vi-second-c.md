@@ -1,4 +1,0 @@
-- Fixed: B2 vi Chapter 6, "mỗi thứ hai" read as "every Monday"; now "mỗi loại hai cái" for the English "two of each".
-- Fixed: B2 vi Chapter 6, "chuỗi sáu" made "chuỗi sáu carbon" so the cut chain is plainly the carbon chain.
-- Fixed: B2 vi Chapter 6, "H⁺ đã bị bỏ ra" made "H⁺ đã được lược đi" for "The H⁺ are left out".
-- Fixed: B2 vi Chapter 6, the weighing scale caption said "thước" (ruler); now "cân" for the English "scale".

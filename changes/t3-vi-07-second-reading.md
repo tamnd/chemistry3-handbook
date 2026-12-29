@@ -1,1 +1,0 @@
-- Fixed: Nine small places in the Vietnamese text of Green Chemistry, Chapter 7.

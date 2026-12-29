@@ -1,1 +1,0 @@
-- Fixed: The page of symbols of B3 gives the letters of Chapters 2, 3, 5, 8 and 9 with the meaning that they have there, the text of the insulin gene stands in rows of 50 letters that fit the page, and three records of sources read well.

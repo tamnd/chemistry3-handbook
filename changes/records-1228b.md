@@ -1,1 +1,0 @@
-- Fixed: 214 pictures of nine volumes have a new record of their programs, and the drawings are the same. Two Vietnamese pictures of A3 Chapter 3 are drawn again: the label "5 phần trăm" had an older size.

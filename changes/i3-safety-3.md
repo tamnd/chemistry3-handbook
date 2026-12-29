@@ -1,2 +1,0 @@
-- Safety: I3 Chapters 2 and 3 now say that nickel carbonyl may harm an unborn child and is suspected of causing cancer.
-- Fixed: the paper lab of I3 Chapter 3 lists the scissors in its materials.

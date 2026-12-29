@@ -1,2 +1,0 @@
-- Changed: I3 Chapter 7. The page about a number that does not fit now says only what the reader can check: the printed value, the values that follow from the other numbers of the same authors, and that a slip in printing is the simplest reading and is not confirmed by them. The summary of a printed paper of the same group stands beside it.
-- Added: a third moving figure in I3 Chapter 7, iodomethane that comes from behind.

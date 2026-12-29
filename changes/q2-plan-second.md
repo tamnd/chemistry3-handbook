@@ -1,1 +1,0 @@
-- Fixed: The plan of Q2 has four numbers, several chapter references and the order of its chapters repaired, and it lists the numbers that figures need and that no run makes yet.

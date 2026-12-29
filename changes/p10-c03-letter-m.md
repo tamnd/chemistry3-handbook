@@ -1,1 +1,0 @@
-- Fixed: P10 Chapter 3 names the two chapters in which $M$ is the mass number. In Chapters 7 and 12 the letter has other meanings.

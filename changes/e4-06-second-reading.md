@@ -1,2 +1,0 @@
-- Fixed: E4 Chapter 6 gives the line between graphite and diamond at 950 °C as 3.67 GPa, and says why measurements put it near 4.2 GPa.
-- Changed: E4 Chapter 6 says at the triple point, at the trade of iron and magnesium and at the slopes of the five reactions more exactly what the figures show.

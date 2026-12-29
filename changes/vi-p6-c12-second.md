@@ -1,1 +1,0 @@
-- Fixed: Chapters 11 and 12 of P6 in Vietnamese use the same headings for their problems as the other chapters. In both languages, Chapter 12 names the rows of its table of pulls correctly.

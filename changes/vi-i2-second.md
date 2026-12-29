@@ -1,2 +1,0 @@
-- Fixed: The Vietnamese texts of I2 write nitơ for the element everywhere, also in the drawings and the moving figures.
-- Changed: Several sentences of I2 Chapters 7 and 10 to 13 and of the front and back pages in Vietnamese read more naturally, and lists of decimal numbers are separated by semicolons.

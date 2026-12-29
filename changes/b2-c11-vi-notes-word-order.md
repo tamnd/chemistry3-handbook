@@ -1,1 +1,0 @@
-- Fixed: the Vietnamese notes of B2 Chapter 11 have the words of one sentence about the wheel in a leaf in the right order.

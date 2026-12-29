@@ -1,1 +1,0 @@
-- Fixed: P8 Chapter 3, the table of expected drops has two widths right in the last digit, 10.2 mm and 5.5 mm.

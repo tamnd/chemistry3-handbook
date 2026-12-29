@@ -1,1 +1,0 @@
-- Changed: The page budget of P5 is counted in the draft of the whole volume: 682 pages, of which the fourteen chapters have 588.

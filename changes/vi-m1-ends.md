@@ -1,2 +1,0 @@
-- Added: The front and back pages of M1 are there in Vietnamese, so M1 is complete in Vietnamese.
-- Fixed: An answer in the back of M1 now shows pascal and kilopascal in the right places.

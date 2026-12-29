@@ -1,1 +1,0 @@
-- Fixed: In P8 Chapter 6 the story of the first count follows what Emmett wrote, the tile from the density of liquid nitrogen is 0.162 nm², and one sentence on the holes of the silica no longer goes against another one.

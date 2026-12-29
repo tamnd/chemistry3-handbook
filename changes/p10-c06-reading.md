@@ -1,1 +1,0 @@
-- Fixed: P10 Chapter 6 after a second reading. The tea example says why warmth is the wrong measure, the study of workers stands with its doses and its interval, the wrong ideas are marked as such and have their sources, and six numbers and words in the solutions, the summary, two pictures and two moving figures agree with each other.

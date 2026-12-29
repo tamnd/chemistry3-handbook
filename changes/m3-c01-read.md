@@ -1,1 +1,0 @@
-- Fixed: M3 Chapter 1 has the comma in large numbers, keeps the word gap for the band gap, and three problems now use figures of the chapter.

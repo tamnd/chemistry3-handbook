@@ -1,1 +1,0 @@
-- Changed: O3 Chapters 11 and 12 in Vietnamese: some words after the second reading.

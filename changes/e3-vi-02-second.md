@@ -1,1 +1,0 @@
-- Changed: E3 in Vietnamese, Chapter 2, Sugars and Starch: two sentences, on stale bread and on honey, are easier to read.

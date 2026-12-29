@@ -1,2 +1,0 @@
-- Added: Chapter 8 of T3, "Designed to Disappear", in Vietnamese ("Thiết kế để biến mất"), with its figures.
-- Fixed: Two moving figures of T3 Chapter 8 now use the word of the glossary for the half-life in Vietnamese.

@@ -1,2 +1,0 @@
-- Added: Chapter 5 of P6, Spinning and Shaking, in Vietnamese, with its figures.
-- Fixed: The Vietnamese text of Chapters 1, 3 and 4 of P6 uses the element name nitơ everywhere, one spelling of the United States, and a plain word for data that we made up.

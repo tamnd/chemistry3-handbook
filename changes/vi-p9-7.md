@@ -1,1 +1,0 @@
-- Added: Chapter 7 of P9, "Energy That Jumps", in Vietnamese ("Năng lượng biết nhảy"), with its figures.

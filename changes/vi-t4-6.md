@@ -1,1 +1,0 @@
-- Added: Chapter 6 of T4, "Sulfuric Acid", in Vietnamese ("Sulfuric acid"), with its figures. Small repairs in English as well: Sections 6.5 and 6.6; the lab with paper now lists the scissors and has a safety box. A LaTeX draft of the chapter (38 pages) was built and every page was looked at.

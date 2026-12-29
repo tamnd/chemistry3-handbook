@@ -1,1 +1,0 @@
-- Fixed: Computational Chemistry, Chapter 13: the energy at rest of the second shape of alanine has the right sign, with the shares, two figures and the check that rest on it.

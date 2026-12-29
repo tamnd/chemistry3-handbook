@@ -1,1 +1,0 @@
-- Fixed: P10 Chapter 12 says that one atom of nihonium passed the quartz, and that a milligram of flerovium still has some 2000 atoms after two minutes.

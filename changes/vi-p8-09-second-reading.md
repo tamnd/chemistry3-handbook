@@ -1,2 +1,0 @@
-- Fixed: P8 Chapter 9 in Vietnamese: two goals of the chapter now say what the English says, six sentences and labels read better, and labels no longer cross a line in two figures.
-- Fixed: P8 Chapter 9 calls the sheet of two-tailed lipids round a cell the cell membrane, not the cell wall.

@@ -1,2 +1,0 @@
-- Safety: The plan of M3 has the four conditions of its safety reading in the text: oily paper goes wet into a closed bag, a hot battery cell is touched by nobody, only an adult uses the office punch, and the lens is put away covered.
-- Fixed: The plan of M3 after a second reading: the homes of eleven more ideas, no second concept for freezing, seven corrected or completed worked numbers, and one table of hazards that did not fit to its lab.

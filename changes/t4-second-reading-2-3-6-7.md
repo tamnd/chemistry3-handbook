@@ -1,4 +1,0 @@
-- Fixed: In T4 Chapter 6 the text and the notes say which heat capacities the numbers of the second step use, and how much this changes them.
-- Fixed: In T4 Chapter 7 the answers of the lab name the month of the new walls, and some small sentences are put right.
-- Fixed: In T4 Chapter 2 the molecules of the moving figure no longer cover each other, one label moved, and three rounded numbers in the solutions are corrected.
-- Fixed: In T4 Chapter 3 the electricity of the world has a source and a year, large numbers have a comma, one source in the notes is the right one, and two labels of moving figures are moved.

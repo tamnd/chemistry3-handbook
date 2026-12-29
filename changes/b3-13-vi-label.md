@@ -1,2 +1,0 @@
-- Fixed: In the Vietnamese figure of the check about two orders (B3, Chapter 13) the labels say "văn bản 1" and "văn bản 2", as the questions do. "Bản" stands for a copy of the piece R there.
-- Fixed: Q2, Chapter 6: the short answer about neon and argon has the same last digits as its solution.

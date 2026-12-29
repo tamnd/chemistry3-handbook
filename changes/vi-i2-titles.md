@@ -1,1 +1,0 @@
-- Fixed: the Vietnamese edition of I2 prints the titles of Chapters 9 to 13 in Vietnamese; the five files with the titles were missing.

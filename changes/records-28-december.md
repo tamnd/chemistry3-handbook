@@ -1,1 +1,0 @@
-- Changed: The records of 1587 pictures of A2, B1, E2, I2, O1, O2, O3, S14 and others are current again. No drawing has changed.

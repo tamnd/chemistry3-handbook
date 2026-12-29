@@ -1,1 +1,0 @@
-- Fixed: in the Vietnamese text of A3, F2, F3, F5, O2, P2, P4, P6 and P7, 33 small places have a better word. Most of them said "wait for" where the English says "expect"; one answer of O2 Chapter 8 said "ring" for "act", and one sentence of A3 Chapter 5 was broken.

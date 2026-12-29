@@ -1,1 +1,0 @@
-- Fixed: The Vietnamese book of F5 can be built again: one letter in Chapter 1 stood in a font that does not have it.

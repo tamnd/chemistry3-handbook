@@ -1,1 +1,0 @@
-- Fixed: B2 Chapter 11 keeps lost work and heat apart in two sentences, on the 56 percent of a glucose and on what a leak gives.

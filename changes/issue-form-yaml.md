@@ -1,1 +1,0 @@
-- Fixed: the form for an issue about a chapter reads as YAML again.

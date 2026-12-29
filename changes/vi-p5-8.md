@@ -1,1 +1,0 @@
-- Added: Chapter 8 of P5, "Frozen Nuclei", in Vietnamese ("Các hạt nhân đứng yên"), with its figures.

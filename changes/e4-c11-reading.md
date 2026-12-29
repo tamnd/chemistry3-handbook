@@ -1,1 +1,0 @@
-- Fixed: E4 Chapter 11 after its second reading: the page of wrong ideas names the study that counted the lake under the ground, the summary gives the same speeds of ground water as the text, the example of the gypsum spring says where its ionic strength comes from, and the name of the water table no longer lies on a well in a figure.

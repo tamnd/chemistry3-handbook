@@ -1,3 +1,0 @@
-- Fixed: In M3 Chapter 9 the clearer film of tin oxide has no antimony in it, as its source says. The text had called both films "tin oxide with antimony".
-- Fixed: In a problem of M3 Chapter 9 the fibres of wood pulp are 26 µm wide. The number before, 19 µm, belongs to the softened fibres of the same study.
-- Fixed: In M3 Chapter 9 the formula for fused silica gives no index at all at 9 µm. Three rounded numbers (a face between paper and water, a stack of faces, a window with argon) are right in the last digit now.

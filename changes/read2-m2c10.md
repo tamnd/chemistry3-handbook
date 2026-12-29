@@ -1,1 +1,0 @@
-- Fixed: Two small numbers in a solution of M2 Chapter 10 (the pair of sodium and potassium chloride) are now rounded correctly.

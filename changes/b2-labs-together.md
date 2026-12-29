@@ -1,1 +1,0 @@
-- Safety: The kit page of B2 now names all that each lab needs, with the safety glasses for the cups of Chapter 6, and the paper labs of Chapters 1, 12, 13 and 14 have the same lines on choking and on the poison centre as the others.

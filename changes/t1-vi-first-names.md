@@ -1,1 +1,0 @@
-- Changed: The front pages of T1 in Vietnamese give the older names of oxygen and hydrogen beside the first use.

@@ -1,1 +1,0 @@
-- Changed: The moving figure "four shapes" of P5 writes "moment" in Vietnamese as the text does.

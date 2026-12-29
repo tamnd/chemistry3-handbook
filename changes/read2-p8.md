@@ -1,1 +1,0 @@
-- Fixed: P8 Chapter 5 says how far the last points of butane lie above the power law, and that this law is four times better than the one of Langmuir. Four small numbers and one question of the summary now fit their sums.

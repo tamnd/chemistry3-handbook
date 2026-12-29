@@ -1,1 +1,0 @@
-- Fixed: P10, front and back matter: the list of symbols names the chapters and letters that the chapters use, each of the four ways says what it leans on, and two sentences in the book of nuclei have the right factor.

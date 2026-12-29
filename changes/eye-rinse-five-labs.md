@@ -1,1 +1,0 @@
-- Safety: five labs (P8 2, P8 4, E2 1, E2 5, E3 6) said to rinse an eye with water but not how long; they now say to rinse until the poison centre says stop, or at least 15 to 20 minutes when nobody can call.

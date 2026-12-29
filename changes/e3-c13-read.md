@@ -1,2 +1,0 @@
-- Fixed: E3 Chapter 13, the check of the aflatoxin sum counted too few atoms in a gram of flour; it now compares atoms with atoms.
-- Changed: E3 Chapter 13 tells how few samples stand behind the maize of two districts, and that most people of a survey believed that all additives do harm.

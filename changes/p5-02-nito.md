@@ -1,1 +1,0 @@
-- Fixed: The moving figure of the swinging charge names nitrogen on the Vietnamese page as the text does.
