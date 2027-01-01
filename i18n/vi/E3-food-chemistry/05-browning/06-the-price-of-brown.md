@@ -51,14 +51,14 @@ Củ khoai trong hai cái kho. Ở chỗ lạnh, nó phân giải tinh bột, v�
 
 *Tính.* Khoai A: $29\,414 - 11\,138 \times 1 = 18\,300$ µg/kg. Nó đứng ở bên trái chỗ gãy, nơi asparagine là bên khan hiếm. Khoai B: 4279 µg/kg. Với một nửa lượng asparagine, nó có $x = 2$, và nó vừa mới bước qua chỗ gãy.
 
-*Kiểm tra.* Ở chỗ gãy, đường thứ nhất cho $29\,414 - 11\,138 \times 2{,}257 = 4\,276$. Hai đường gặp nhau, đúng như phải thế.
+*Kiểm tra.* Ở chỗ gãy, đường thứ nhất cho $29\,414 - 11\,138 \times 2{,}257 = 4276$. Hai đường gặp nhau, đúng như phải thế.
 
 *Điều đó nghĩa là gì.* Ở bên trái chỗ gãy, mỗi asparagine có nhiều đường. Ở đó cả hai bên đều quan trọng, và ít asparagine hơn có thể làm acrylamide giảm. Ở bên phải, asparagine dư dả, và chỉ có đường quyết định. Vậy một nửa lượng asparagine chẳng làm được gì cho khoai B, và chỉ có ít đường hơn mới giúp. Nhưng với đường thẳng ấy cần cẩn thận. Nó được khớp qua những điểm nằm tản mát và giải thích 59,7 phần trăm sự tản mát của chúng. Và đừng đọc nó như lời dự báo cho một củ khoai mà ai đó đã thay đổi. Với ít asparagine hơn, $x$ nhỏ đi, và đường thẳng đi *lên*. Đó là vì các củ khoai ở bên trái của hình phần lớn là những củ có nhiều đường.
 :::
 
 Lời cảnh báo cuối cùng này đúng cho nhiều chỗ khác. Một đường thẳng đi qua nhiều thứ khác nhau cho bạn biết *chúng* khác nhau ra sao. Nó không cho bạn biết điều gì xảy ra với một thứ trong đó khi bạn thay đổi thứ ấy.
 
-Điều gì làm lượng ấy giảm? Cơ quan an toàn thực phẩm châu Âu nêu ra, trong số những điều khác, việc cất ở chỗ không quá lạnh, ngâm khoai đã cắt trong nước trước khi chiên, bớt nóng và bớt lâu. Bánh mì nướng lại năm phút có đến 118 µg/kg, và nướng ba phút có 31 µg/kg [@efsaacrylamide2026]. Các nhà tạo giống đã làm ra một loại lúa mì có ít asparagine tự do hơn, và nó đã đứng trên một cánh đồng [@kaur2024]. Và đây là một cái bẫy: cà phê rang nhạt phần lớn có *nhiều* acrylamide hơn cà phê rang đậm, là loại được rang lâu hơn. Vậy trên đường đến màu đậm, một phần của nó hẳn lại mất đi. *Màu là một chiếc đồng hồ cho sự hoá nâu. Nó không phải là cái cốc đong cho acrylamide.*
+Điều gì làm lượng ấy giảm? Cơ quan an toàn thực phẩm châu Âu nêu ra, trong số những điều khác, việc cất ở chỗ không quá lạnh, ngâm khoai đã cắt trong nước trước khi chiên, bớt nóng và bớt lâu. Bánh mì nướng lại năm phút có đến 118 µg/kg, và nướng ba phút có 31 µg/kg [@efsaacrylamide2026]. Các nhà tạo giống đã làm ra một loại lúa mì có ít asparagine tự do hơn, và nó đã được trồng thử trên một cánh đồng [@kaur2024]. Và đây là một cái bẫy: cà phê rang nhạt phần lớn có *nhiều* acrylamide hơn cà phê rang đậm, là loại được rang lâu hơn. Vậy trên đường đến màu đậm, một phần của nó hẳn lại mất đi. *Màu là một chiếc đồng hồ cho sự hoá nâu. Nó không phải là cái cốc đong cho acrylamide.*
 
 ## Bằng chứng mạnh đến đâu? {#sec:mad-evidence}
 

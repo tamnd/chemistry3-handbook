@@ -21,7 +21,7 @@ Bên trái, gạch bỏ: những sinh vật nhỏ ăn dầu. Bên phải: oxygen
 ::: misconception mis:oil-slower (Chất chống oxi hoá làm dầu bị ôi chậm hơn)
 Chất chống oxi hoá nhiều gấp đôi, tốc độ còn một nửa. Đường cong khi ấy trông ra sao?
 
-Hai đường cong có phần dốc như nhau, và đường thứ hai đến muộn hơn. Khi chất chống oxi hoá còn đó, gần như không có gì xảy ra. Khi nó hết, dầu đi nhanh đúng như khi không có nó. Chất chống oxi hoá làm cho việc ấy *muộn hơn* (@fig:oil-twice). Trong ý nghĩ sai này có một chút sự thật. Những chất chống oxi hoá yếu, chỉ nhận một phần các gốc tự do, thì đúng là làm cho độ dốc thấp hơn và không cho quãng chờ rõ ràng (@sec:oil-lag-law).
+Hai đường cong có phần dốc như nhau, và đường thứ hai đến muộn hơn. Khi chất chống oxi hoá còn đó, gần như không có gì xảy ra. Khi nó hết, dầu hỏng nhanh đúng như khi không có nó. Chất chống oxi hoá làm cho việc ấy *muộn hơn* (@fig:oil-twice). Trong ý nghĩ sai này có một chút sự thật. Những chất chống oxi hoá yếu, chỉ nhận một phần các gốc tự do, thì đúng là làm cho độ dốc thấp hơn và không cho quãng chờ rõ ràng (@sec:oil-lag-law).
 :::
 
 ::: figure fig:oil-error-slower {fig=e3-07-error-antioxidant-slows width=1}
@@ -31,7 +31,7 @@ Bên trái, gạch bỏ: dốc bằng một nửa ngay từ ngày đầu. Bên p
 ::: misconception mis:oil-natural (Dầu tự nhiên thì không bị oxi hoá)
 Trên chai ghi "tinh khiết và tự nhiên", và không ai thêm gì vào. Vậy cái gì có thể hỏng?
 
-Những nguyên tử hydrogen dễ mất là phần tự nhiên nhất của dầu. Cây đã làm ra chúng. Dầu hạt lanh đến từ một cái hạt, và nó nhanh nhất trong tất cả các loại ở @fig:oil-four-oils (@sec:oil-four-oils). Sự che chở cũng là tự nhiên, vì vitamin E cũng đến từ hạt. Chữ trên nhãn không cho bạn biết gì về bánh xe. Hãy hỏi dầu có bao nhiêu chỗ yếu, bao nhiêu người gác, gặp bao nhiêu ánh sáng và bao nhiêu không khí.
+Những nguyên tử hydrogen dễ mất là phần tự nhiên nhất của dầu. Cây đã làm ra chúng. Dầu hạt lanh đến từ một cái hạt, và nó nhanh nhất trong tất cả các loại ở @fig:oil-four-oils (@sec:oil-four-oils). Sự bảo vệ cũng là tự nhiên, vì vitamin E cũng đến từ hạt. Chữ trên nhãn không cho bạn biết gì về bánh xe. Hãy hỏi dầu có bao nhiêu chỗ yếu, bao nhiêu người gác, gặp bao nhiêu ánh sáng và bao nhiêu không khí.
 :::
 
 ::: misconception mis:oil-low-value (Chỉ số peroxide thấp chứng tỏ dầu còn tươi)

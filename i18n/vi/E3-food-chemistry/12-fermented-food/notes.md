@@ -12,7 +12,7 @@ reviewed_by: ""
 
 **Chưa đọc hết.** Bảng về cồn bắt nguồn từ một bài báo năm 1992 và từ một bảng của một cơ quan ở Hoa Kỳ [@augustin1992]. Chúng tôi không mở được cả hai. Báo cáo về hai người trong bồn và nghiên cứu về vi khuẩn bỏ lại galactose thì chúng tôi chỉ đọc phần tóm tắt [@kettner2013; @lugli2025]. Với báo cáo năm 1982, chúng tôi chỉ thấy nhan đề [@pedersen1982].
 
-**Do tính.** Mọi lượng đường, acid, cồn và khí đều từ một phương trình cân bằng mà ra. Các khí ở 25 °C và 1 bar, nếu không nói gì khác. Phần chưa tách bỏ qua việc các ion của sữa hơi quấy nhau, nên phần thật khác đi một chút.
+**Do tính.** Mọi lượng đường, acid, cồn và khí đều từ một phương trình cân bằng mà ra. Các khí ở 25 °C và 1 bar, nếu không nói gì khác. Phần chưa tách bỏ qua việc các ion của sữa hơi ảnh hưởng đến nhau, nên phần thật khác đi một chút.
 
 **Mô hình.** Bốn đường cong là mô hình: đường pH qua ba điểm, khả năng đệm của sữa, sự hoá nâu ở hai nhiệt độ, và phần của ba nhóm trong bắp cải. Lời chú thích của hình nào cũng nói điều đó.
 
@@ -20,12 +20,12 @@ reviewed_by: ""
 
 **Không tìm thấy.** Một bản ghi mở có nhiều điểm về pH trong sữa bò, một đường cong mở của sữa với acid, một nghiên cứu với người học về những ý nghĩ này, và bài báo đầu tiên về cồn trong món ăn ở dạng mở.
 
-**Cố ý bỏ ra ngoài.** Chương này không có công thức nấu ăn nào. Vài nhiệt độ, vài thời gian và lượng muối của nước muối trong nhà máy có mặt ở đây như những sự kiện về nhà máy và phòng thí nghiệm. Nhưng chương không cho một bộ lượng chất, độ ấm và số ngày nào mà ai đó có thể làm theo ở nhà. Con số 42 °C ở Mục 12.2 lấy từ báo cáo của một phòng thí nghiệm. Với bắp cải, chúng tôi nói điều đó ngay trong bài.
+**Cố ý bỏ ra ngoài.** Chương này không có công thức nấu ăn nào. Vài nhiệt độ, vài thời gian và lượng muối của nước muối trong nhà máy có mặt ở đây như những số liệu về nhà máy và phòng thí nghiệm. Nhưng chương không cho một bộ lượng chất, độ ấm và số ngày nào mà ai đó có thể làm theo ở nhà. Con số 42 °C ở Mục 12.2 lấy từ báo cáo của một phòng thí nghiệm. Với bắp cải, chúng tôi nói điều đó ngay trong bài.
 
 ## Ai đã nghĩ ra điều này?
 
 ::: note {for=history}
-Người ta đã làm bia, bánh mì và phô mai suốt mấy nghìn năm mà không biết rằng trong đó có thứ gì sống. Vào nửa đầu thế kỉ 19, Theodor Schwann đun sôi nước nho, và sự lên men không đến cho tới khi ông cho nấm men tươi vào. Năm 1857, Louis Pasteur cho thấy rằng sinh vật sống cũng làm ra lactic acid. Rồi nhiều người đi tìm enzyme ấy mà không lấy được nó ra khỏi nấm men. Năm 1897, Eduard Buchner nghiền nấm men và ép lấy nước. Trong nước ấy không có gì sống, vậy mà nó vẫn biến đường thành khí và cồn [@wikipediafermentationgeneral2026]. Vậy cần tế bào để *làm ra* các enzyme, chứ không cần cho chính phản ứng. Nước tương trong nước muối cho thấy cả hai điều ấy. Nấm mốc đã chết, và các enzyme của nó vẫn làm việc.
+Người ta đã làm bia, bánh mì và phô mai suốt mấy nghìn năm mà không biết rằng trong đó có thứ gì sống. Vào nửa đầu thế kỉ 19, Theodor Schwann đun sôi nước nho, và sự lên men không xảy ra cho đến khi ông cho nấm men tươi vào. Năm 1857, Louis Pasteur cho thấy rằng sinh vật sống cũng làm ra lactic acid. Rồi nhiều người đi tìm enzyme ấy mà không lấy được nó ra khỏi nấm men. Năm 1897, Eduard Buchner nghiền nấm men và ép lấy nước. Trong nước ấy không có gì sống, vậy mà nó vẫn biến đường thành khí và cồn [@wikipediafermentationgeneral2026]. Vậy cần tế bào để *làm ra* các enzyme, chứ không cần cho chính phản ứng. Nước tương trong nước muối cho thấy cả hai điều ấy. Nấm mốc đã chết, và các enzyme của nó vẫn làm việc.
 :::
 
 ## Một câu hỏi còn để ngỏ
@@ -42,11 +42,11 @@ Không lớp học nào làm sữa chua, dưa bắp cải hay bia cho chương n
 
 ## Chương này dẫn đến đâu
 
-Sự lên men có nhà ở Tập B1 (@def:nrg-fermentation), và con đường của glucose qua tế bào được kể ở Tập B2. Các viên casein ở Chương 4, sự hoá nâu ở Chương 5, và các giới hạn của sự mọc ở Chương 11 (@sec:jam-dry-in-a-wet-place). Chương 13 có những chất độc mà vài loài nấm mốc làm ra trong ngũ cốc, và Chương 14 hỏi người ta biết gì về những lời quảng cáo cho thực phẩm lên men.
+Sự lên men được định nghĩa ở Tập B1 (@def:nrg-fermentation), và con đường của glucose qua tế bào được kể ở Tập B2. Các viên casein ở Chương 4, sự hoá nâu ở Chương 5, và các giới hạn của sự mọc ở Chương 11 (@sec:jam-dry-in-a-wet-place). Chương 13 có những chất độc mà vài loài nấm mốc làm ra trong ngũ cốc, và Chương 14 hỏi người ta biết gì về những lời quảng cáo cho thực phẩm lên men.
 
 ## Hãy trò chuyện
 
-1. Một nhà sản xuất bán một loại nước tương cắt bằng acid trong ba ngày, và một loại nước tương khác mất sáu tháng. Trên nhãn phải ghi gì, và bạn muốn biết điều gì?
+1. Một nhà sản xuất bán một loại nước tương phân giải bằng acid trong ba ngày, và một loại nước tương khác mất sáu tháng. Trên nhãn phải ghi gì, và bạn muốn biết điều gì?
 2. Một giống sữa chua được truyền tay suốt một trăm năm. Nó có còn là giống ấy không?
 3. "Đầy vi khuẩn sống" và "không có vi khuẩn" đều được ghi trên thức ăn như lời khen. Mỗi câu trong hai câu ấy cho bạn biết gì, và không cho biết gì?
 

@@ -12,14 +12,14 @@ Bạn không thể ngồi xem một tế bào riêng lẻ chết đi. Nhưng b�
 
 ::: lab lab:hur-crossed-squares (Những ô bị gạch) {kind=activity}
 
-**Câu hỏi.** Có hai trăm tế bào, và ở mỗi vòng, mỗi tế bào có một nửa khả năng là chết. Tế bào cuối cùng mất ở vòng nào? Tôi đoán là vòng ______.
+**Câu hỏi.** Có hai trăm tế bào, và ở mỗi vòng, xác suất chết của mỗi tế bào là một phần hai. Tế bào cuối cùng chết ở vòng nào? Tôi đoán là vòng ______.
 
 Bạn cần một tờ giấy kẻ ô, một cây bút chì và các chữ số in ở đây. Bài này mất khoảng 30 phút.
 
 1. Vẽ một khung 10 nhân 20 ô vuông. Đó là 200 tế bào của bạn.
 2. Chọn một chỗ trong các chữ số đã in, chỗ nào cũng được. Từ đó bạn đọc sang phải, và khi đến cuối thì đọc tiếp từ đầu.
 3. *Một vòng.* Đi qua tất cả các ô chưa bị gạch, từng hàng một. Mỗi ô đọc một chữ số. Nếu là 0, 1, 2, 3 hoặc 4 thì gạch bỏ ô ấy. Nếu là từ 5 đến 9 thì ô ấy ở lại.
-4. Đếm số ô còn lại, và ghi con số ấy kèm số của vòng.
+4. Đếm số ô còn lại, và ghi con số ấy kèm số thứ tự của vòng.
 5. Làm tiếp cho đến khi không còn ô nào.
 6. Vẽ hai đồ thị theo số vòng. Trong đồ thị thứ nhất, số ô nằm trên thang thường. Trong đồ thị kia, nó nằm trên thang luỹ thừa của mười, hoặc bạn vẽ logarit của nó.
 

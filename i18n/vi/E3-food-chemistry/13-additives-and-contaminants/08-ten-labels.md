@@ -13,10 +13,10 @@ Nhãn thức ăn là một văn bản ngắn có ngữ pháp chặt chẽ. Trong
 | Thức ăn | Trên nhãn ghi gì |
 | ------------------ | ------------------------------------------------------ |
 | A, nước chanh | nước, đường, acid E330, chất bảo quản E211, phẩm màu E160a |
-| B, bánh mì để nướng lát | bột mì, nước, nấm men, dầu hạt cải, muối, chất bảo quản E282, chất chống oxy hoá E300 |
+| B, bánh mì để nướng lát | bột mì, nước, nấm men, dầu hạt cải, muối, chất bảo quản E282, chất chống oxi hoá E300 |
 | C, sữa chua không đường | sữa, giống khởi động |
 | D, mứt dâu tây | dâu tây, đường, chất tạo gel pectin, acid: citric acid |
-| E, giăm bông | thịt lợn, muối, dextrose, chất chống oxy hoá E301, chất bảo quản E250 |
+| E, giăm bông | thịt lợn, muối, dextrose, chất chống oxi hoá E301, chất bảo quản E250 |
 | F, muối ăn | muối, chất chống đông vón E535 |
 | G, đồ uống không đường | nước, acid E330, chất tạo ngọt E951 và E950, chất bảo quản E202. Có chứa một nguồn phenylalanine |
 | H, thanh sô cô la | khối cacao, đường, bơ cacao, chất nhũ hoá: lecithin đậu nành |
@@ -44,12 +44,12 @@ Bạn cần mười cái nhãn, một tờ giấy và một cây bút chì. Mấ
 Hãy làm phần của bạn trước.
 
 - **Tìm.** Tám trong mười thức ăn có phụ gia. C và J không có. Ba chất không có con số là pectin và citric acid trong D, và lecithin đậu nành trong H.
-- **Phân loại.** Acid: E330, citric acid, trong A, D và G. Chất bảo quản: E211, một muối của benzoic acid, trong A; E202, một muối của sorbic acid, trong G; E282, một muối của propionic acid, trong B; E250, một nitrite, trong E. Chất chống oxy hoá: E300, vitamin C, trong B; E301, một muối của nó, trong E. Phẩm màu: E160a, carotene, trong A; E160d, lycopene, trong I. Chất tạo ngọt: E951, aspartame, và E950, acesulfame K, trong G. Chất làm đặc: pectin, E440, trong D; E415, xanthan, trong I. Chất nhũ hoá: lecithin, E322, trong H. E535 giữ cho muối tơi. E621 là muối của một amino acid, glutamic acid, và làm cho vị của súp đậm hơn (@sec:nos-five).
+- **Phân loại.** Acid: E330, citric acid, trong A, D và G. Chất bảo quản: E211, một muối của benzoic acid, trong A; E202, một muối của sorbic acid, trong G; E282, một muối của propionic acid, trong B; E250, một nitrite, trong E. Chất chống oxi hoá: E300, vitamin C, trong B; E301, một muối của nó, trong E. Phẩm màu: E160a, carotene, trong A; E160d, lycopene, trong I. Chất tạo ngọt: E951, aspartame, và E950, acesulfame K, trong G. Chất làm đặc: pectin, E440, trong D; E415, xanthan, trong I. Chất nhũ hoá: lecithin, E322, trong H. E535 giữ cho muối tơi. E621 là muối của một amino acid, glutamic acid, và làm cho vị của súp đậm hơn (@sec:nos-five).
 - **Bỏ nó ra.** A trông như nước, và sau khi mở chai thì một loại nấm men có thể bắt đầu trong đó. B mốc sớm hơn vài ngày. F thành một cục, và vẫn là muối ấy. Với H, khối sô cô la chảy lỏng khó chảy hơn, nên nhà máy cần nhiều bơ cacao hơn, còn bạn thì khó mà thấy được.
 - **Cặp đôi.** A và G. Trong cả hai, acid giữ cho chất bảo quản còn nguyên, và chỉ phần còn nguyên mới vào được tế bào (@sec:enm-needs-the-acid). Bánh mì không có acid nào đứng cạnh, và nó dùng thứ acid có $\mathrm{p}K_\mathrm{a}$ cao nhất.
 - **Dành cho ai?** Dòng ghi ở G là cho những người mắc phenylketonuria (@sec:enm-no-cliff).
 - **Còn thiếu gì?** Trên nhãn không có gì nói về chất nhiễm bẩn. Với J, chỉ một mẫu lớn, đã xay, và một phòng thí nghiệm mới trả lời được (@sec:enm-one-bad-grain).
 
-**Các nhãn này không cho biết gì.** Mỗi phụ gia có *bao nhiêu*. Nhãn xếp các thành phần theo thứ tự khối lượng (@law:cla-order), và không ghi số miligam của phụ gia. Nhãn cũng không thể cho bạn biết thức ăn ấy có tốt cho bạn không.
+**Điều các nhãn này không cho biết.** Đó là mỗi phụ gia có *bao nhiêu*. Nhãn xếp các thành phần theo thứ tự khối lượng (@law:cla-order), và không ghi số miligam của phụ gia. Nhãn cũng không thể cho bạn biết thức ăn ấy có tốt cho bạn không.
 
 Chưa có người nào làm bài thực hành này với chương sách trong tay.

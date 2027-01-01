@@ -22,7 +22,7 @@ Vậy cùng một chuyện xảy ra hai lần. Theo thời gian, cứ những b�
 **Giá trị z**, kí hiệu $z$, của một vi sinh vật là số độ nhiệt độ phải tăng thêm để $D$ của nó nhỏ đi mười lần.
 :::
 
-Đừng lẫn hai thứ ấy. $D$ là một *thời gian* và gắn với một nhiệt độ. $z$ là một *hiệu của hai nhiệt độ* và không gắn với nhiệt độ nào cả. Từ các đường của chúng tôi đọc được $z = 10{,}7$ °C cho *Salmonella* và 10,8 °C cho *Listeria*. Các tác giả in 11,3 °C cho *Listeria*. Ở @lab:hur-line-of-the-dead bạn tự vẽ các đường ấy và đi tìm lí do.
+Đừng lẫn hai thứ ấy. $D$ là một *thời gian* và gắn với một nhiệt độ. $z$ là một *hiệu của hai nhiệt độ* và không gắn với nhiệt độ nào cả. Từ các đường của chúng tôi đọc được $z = 10{,}7$ °C cho *Salmonella* và 10,8 °C cho *Listeria*. Các tác giả ghi 11,3 °C cho *Listeria*. Ở @lab:hur-line-of-the-dead bạn tự vẽ các đường ấy và đi tìm lí do.
 
 Như thế là dốc đến mức nào? Một phản ứng có năng lượng hoạt hoá 50 kJ/mol nhanh lên 1,7 lần khi đi từ 60 đến 70 °C. Còn $z$ bằng 10,7 °C nghĩa là nhanh lên 8,6 lần cũng trong mười độ ấy. Nó hợp với một năng lượng hoạt hoá gần 200 kJ/mol. Nhiệt không đốt cháy tế bào. Nhiệt làm mở ra những phân tử lớn, và một phân tử lớn phải buông ra ở nhiều chỗ cùng một lúc (@def:fld-denaturation).
 
@@ -98,7 +98,7 @@ Một bài tổng quan đã gom những con số như thế [@aamir2013]. Sự m
 Hai chuyện nhanh lên bao nhiêu khi nóng hơn, cả hai lấy bằng 1 ở 120 °C. Một bào tử có $z = 10$ °C, và sự mất vitamin C trong nấm với 48 kJ/mol [@aamir2013]. Tính ra.
 :::
 
-Hãy đi từ 120 lên 140 °C. Bào tử chết nhanh hơn 100 lần, nên một phần trăm thời gian là đủ. Trong một phần trăm thời gian ấy vitamin mất nhanh hơn 2,0 lần. Vậy chỉ còn khoảng 2 phần trăm của sự mất cũ. *Nóng hơn và ngắn hơn thì nhẹ nhàng hơn*, chừng nào độ dốc của thứ bạn muốn giết còn lớn hơn độ dốc của thứ bạn muốn giữ.
+Hãy đi từ 120 lên 140 °C. Bào tử chết nhanh hơn 100 lần, nên một phần trăm thời gian là đủ. Trong một phần trăm thời gian ấy vitamin mất nhanh hơn 2,0 lần. Vậy lượng vitamin mất đi chỉ còn khoảng 2 phần trăm so với trước. *Nóng hơn và ngắn hơn thì nhẹ nhàng hơn*, chừng nào độ dốc của thứ bạn muốn giết còn lớn hơn độ dốc của thứ bạn muốn giữ.
 
 Sữa ở kệ ấm được làm như thế. Người ta đun nó đến khoảng 135 °C trong vài giây, làm lạnh ngay rồi rót vào hộp sạch, không để vi trùng nào từ không khí lọt vào [@wikipediapasteurization2026]. Một nhóm khác tính ra rằng 10 giây ở 135 °C lấy đi chín bậc mười bào tử của những vi khuẩn ưa nóng [@deeth2017]. Hộp sữa thứ nhất ở phần mở đầu được xử lí nhẹ hơn, và trong đó vẫn còn vài bào tử và vài tế bào khó giết. Cái lạnh phải giữ chúng lại.
 

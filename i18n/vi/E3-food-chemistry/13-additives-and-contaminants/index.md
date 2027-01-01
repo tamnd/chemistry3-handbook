@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Bạn đọc chậm mặt sau của một gói súp và gặp ba kẻ lạ: E300, E160d, E330. Nghe như tên máy móc, hay như một thứ mà phòng thí nghiệm nào đó muốn giấu bạn. Nhiều người đặt gói súp ấy trở lại lên kệ.
+Bạn đọc chậm mặt sau của một gói súp và gặp ba kẻ lạ: E300, E160d, E330. Nghe như tên máy móc, hay như một thứ mà phòng thí nghiệm nào đó muốn giấu bạn. Nhiều người trả gói súp ấy lại lên kệ.
 
 Bây giờ ba kẻ lạ bỏ mặt nạ ra. E300 là vitamin C. E160d là màu đỏ của quả cà chua. E330 là acid của quả chanh.
 

@@ -56,7 +56,7 @@ Các hạt xấu là 214, 376, 432, 626, 632, 683, 898, 902, 966, 984.
 
 *Mẫu gộp.* Nó có một hạt xấu trong 200 hạt, nên cho 10 µg/kg, một nửa sự thật. Như thế gần hơn nhiều so với mọi mẫu nhỏ, và nó nằm trên giới hạn 4 µg/kg. Nhưng cứ khoảng tám lần chơi thì có một lần cả mẫu 200 hạt cũng không tìm thấy gì. Nếu mẫu của bạn như thế, bạn đã thấy một bao xấu nhận được một tờ giấy tốt bằng cách nào.
 
-*Trò chơi bỏ qua điều gì.* Những hạt xấu thật không giống nhau. Có hạt giữ một ít chất độc và vài hạt giữ rất nhiều, và chúng nằm cạnh nhau ở một góc của bao, vì nấm mốc lan sang hạt bên cạnh. Cả hai điều ấy làm cho việc này khó hơn. Phòng thí nghiệm tự giúp mình bằng hai cách: họ lấy nhiều phần nhỏ từ mọi chỗ của lô hàng, và xay cả mẫu trước khi cân ra một thìa.
+*Những gì trò chơi bỏ qua.* Những hạt xấu thật không giống nhau. Có hạt giữ một ít chất độc và vài hạt giữ rất nhiều, và chúng nằm cạnh nhau ở một góc của bao, vì nấm mốc lan sang hạt bên cạnh. Cả hai điều ấy làm cho việc này khó hơn. Phòng thí nghiệm tự giúp mình bằng hai cách: họ lấy nhiều phần nhỏ từ mọi chỗ của lô hàng, và xay cả mẫu trước khi cân ra một thìa.
 
 ::: check chk:enm-the-sack
 1. Một bao có cũng mười hạt xấu ấy trong 1000 hạt, và bạn thử tất cả các hạt. Bạn tìm thấy gì?

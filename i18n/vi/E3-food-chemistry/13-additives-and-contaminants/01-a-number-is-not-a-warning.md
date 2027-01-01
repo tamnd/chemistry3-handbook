@@ -10,7 +10,7 @@ Ai cho một chất một con số? Và chất ấy phải làm gì để có đ
 
 ## Một danh sách có cửa chính {#sec:enm-front-door}
 
-Chữ *E* là chữ đầu của Europe, châu Âu. Năm 1962, các nước của Cộng đồng châu Âu thống nhất một danh sách chung về những phẩm màu được cho vào thức ăn. Các chất bảo quản theo sau vào năm 1964, các chất chống oxy hoá vào năm 1970, còn các chất nhũ hoá và chất làm đặc vào năm 1974 [@wikipediaenumber2026]. Trước đó mỗi nước có một danh sách riêng, và một cái kẹo hợp pháp ở nước này có thể phạm luật ở bên kia biên giới.
+Chữ *E* là chữ đầu của Europe, châu Âu. Năm 1962, các nước của Cộng đồng châu Âu thống nhất một danh sách chung về những phẩm màu được cho vào thức ăn. Các chất bảo quản theo sau vào năm 1964, các chất chống oxi hoá vào năm 1970, còn các chất nhũ hoá và chất làm đặc vào năm 1974 [@wikipediaenumber2026]. Trước đó mỗi nước có một danh sách riêng, và một cái kẹo hợp pháp ở nước này có thể phạm luật ở bên kia biên giới.
 
 Con số có một lợi thế lớn so với cái tên. Nó giống nhau trong tiếng Phần Lan, tiếng Hi Lạp và tiếng Bồ Đào Nha. Những nơi khác trên thế giới dùng cũng những con số ấy mà bỏ chữ E.
 
@@ -34,14 +34,14 @@ Mũi tên nét đứt không phải để trang trí. Mọi phụ gia có trong 
 Các hàng trăm và công việc thường gặp của chúng, mỗi hàng một ví dụ. Các ranh giới không chặt chẽ: có chất làm hai công việc mà chỉ đứng ở một chỗ. Theo [@wikipediaenumber2026].
 :::
 
-Chữ số đầu cho biết đại khái công việc. Từ 100 là phẩm màu, từ 200 là chất bảo quản, từ 300 phần lớn là chất chống oxy hoá và acid, từ 400 là những chất làm đặc và kết dính. Từ 500 có những muối điều chỉnh pH hay giữ cho bột tơi. Từ 600 là những chất làm vị đậm hơn, và từ 900 là sáp, các chất khí và các chất tạo ngọt.
+Chữ số đầu cho biết đại khái công việc. Từ 100 là phẩm màu, từ 200 là chất bảo quản, từ 300 phần lớn là chất chống oxi hoá và acid, từ 400 là những chất làm đặc và kết dính. Từ 500 có những muối điều chỉnh pH hay giữ cho bột tơi. Từ 600 là những chất làm vị đậm hơn, và từ 900 là sáp, các chất khí và các chất tạo ngọt.
 
 Hãy tìm trong danh sách này những người quen cũ. E140 là màu xanh lục của lá cây, và E160a là màu cam của cà rốt (@def:rgo-chlorophyll, @def:rgo-carotenoid). E322 là lecithin của lòng đỏ trứng, chất giữ cho các giọt của Chương 10 rời nhau. E440 là pectin của quả táo. E500 là muối nở (baking soda). E290 là chất khí trong nước khoáng của bạn, và E948 là oxygen. Nếu con số là lời cảnh báo thì bạn phải ngừng thở.
 
 Trên nhãn, *công việc* đứng trước, rồi mới đến cái tên hay con số. Vậy "phẩm màu: lycopene" và "phẩm màu: E160d" đều đúng, và cả hai có cùng một nghĩa [@euregulation1169]. Nhà máy được chọn, và phần lớn nhà máy biết khách hàng nghĩ gì về các con số. Một cái nhãn không có chữ E nào vẫn có thể có đúng mười phụ gia như gói bên cạnh, với các tên viết đầy đủ.
 
 ::: example ex:enm-read-a-label (Một dòng trên nhãn)
-**Trong đồ uống này có gì, và để làm gì?** *Nhãn của một chai nước chanh tự nghĩ ra viết: nước, đường, nước cốt chanh 3 %, acid E330, chất chống oxy hoá E300, chất bảo quản E202, phẩm màu E160a.*
+**Trong đồ uống này có gì, và để làm gì?** *Nhãn của một chai nước chanh tự nghĩ ra viết: nước, đường, nước cốt chanh 3 %, acid E330, chất chống oxi hoá E300, chất bảo quản E202, phẩm màu E160a.*
 
 *Lời giải.* Nước, đường và nước cốt chanh là thức ăn, không phải phụ gia. E330 là citric acid. Nó làm đồ uống chua và giữ pH thấp. E300 là vitamin C, và ở đây nó gặp oxygen trước khi màu và mùi thơm gặp. E202 là một muối của sorbic acid (axit sorbic). Trong đồ uống chua, nó biến thành acid, và acid này kìm nấm mốc và nấm men lại (@sec:hur-acid). E160a là carotene, một chất màu.
 
@@ -56,9 +56,9 @@ Bây giờ đến việc mà phần lớn chúng ta vẫn làm trong cửa hàng
 Nguồn gốc và tác hại là hai câu hỏi, nên chúng cần hai trục. Không góc nào trống. Trục đứng cho thấy người ta biết đến tác hại nhiều đến đâu từ những lượng *nhỏ*. Các vị trí là vẽ để thấy ý, không phải số đo.
 :::
 
-Ở dưới bên trái là citric acid và vitamin C, từ cây cỏ. Ở trên bên trái là aflatoxin, chất độc của một loại nấm mốc trên ngô. Không nhà máy nào nhúng tay vào đó, và nó là một trong những lí do để chương này có nửa thứ hai. Ở dưới bên phải là sucralose, một chất tạo ngọt mà không cây nào làm ra. Còn ở trên bên phải? Ta đặt acrylamide vào đó. Các nhà máy làm ra nó hàng tấn để dùng cho chất dẻo. Nhưng nó cũng sinh ra trong chảo của bạn khi khoai tây ngả nâu (@sec:mad-asparagine), và chẳng cần nhà máy nào. Nó ngồi ở cả hai bên, và vậy là nó phá đường thẳng theo một cách khác.
+Ở dưới bên trái là citric acid và vitamin C, từ cây cỏ. Ở trên bên trái là aflatoxin, chất độc của một loại nấm mốc trên ngô. Không nhà máy nào nhúng tay vào đó, và nó là một trong những lí do để chương này có nửa thứ hai. Ở dưới bên phải là sucralose, một chất tạo ngọt mà không cây nào làm ra. Còn ở trên bên phải? Ta đặt acrylamide vào đó. Các nhà máy làm ra nó hàng tấn để dùng cho chất dẻo. Nhưng nó cũng sinh ra trong chảo của bạn khi khoai tây ngả nâu (@sec:mad-asparagine), và chẳng cần nhà máy nào. Nó nằm ở cả hai bên, và như vậy nó phá đường thẳng theo một cách khác.
 
-Citric acid cũng ngồi ở cả hai bên. Bạn nghĩ đến quả chanh, nhưng thứ bột trắng trong một đồ uống chua rất có thể chưa hề thấy quả chanh nào. Từ năm 1919, người ta làm ra nó trong những thùng lớn, nhờ một loại nấm mốc được nuôi bằng đường, và năm 2018 hơn hai triệu tấn đã được làm ra theo cách này [@wikipediacitricacid2026]. Vậy nó là tự nhiên hay nhân tạo? Bạn có thể tranh luận về điều này cả một buổi tối. Điều bạn không làm được là tìm câu trả lời trong phân tử.
+Citric acid cũng nằm ở cả hai bên. Bạn nghĩ đến quả chanh, nhưng thứ bột trắng trong một đồ uống chua rất có thể chưa hề thấy quả chanh nào. Từ năm 1919, người ta làm ra nó trong những thùng lớn, nhờ một loại nấm mốc được nuôi bằng đường, và năm 2018 hơn hai triệu tấn đã được làm ra theo cách này [@wikipediacitricacid2026]. Vậy nó là tự nhiên hay nhân tạo? Bạn có thể tranh luận về điều này cả một buổi tối. Điều bạn không làm được là tìm câu trả lời trong phân tử.
 
 ::: check chk:enm-same-molecule
 @fig:enm-check-same cho thấy hai phân tử vitamin C. Một phân tử đến từ quả tầm xuân. Phân tử kia do một nhà máy làm ra.

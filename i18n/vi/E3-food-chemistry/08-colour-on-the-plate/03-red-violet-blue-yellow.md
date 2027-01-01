@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Lá bắp cải tím có màu tím. Giấm làm nó đỏ. Nước máy cứng làm nước luộc có màu xanh lam. Trong tiếng Đức, cùng một cái bắp cải có hai tên, bắp cải đỏ và bắp cải xanh, và ở trong nồi thì cả hai đều có thể đúng [@wikipediaredcabbage2026]. Điều đó tuỳ vào việc có ai cho một quả táo vào không. Làm sao một sắc tố lại có nhiều màu đến thế?
+Lá bắp cải tím có màu tím. Giấm làm nó đỏ. Nước máy cứng làm nước luộc có màu xanh lam. Trong tiếng Đức, cùng một cái bắp cải có hai tên, bắp cải đỏ và bắp cải xanh lam, và ở trong nồi thì cả hai đều có thể đúng [@wikipediaredcabbage2026]. Điều đó tuỳ vào việc có ai cho một quả táo vào không. Làm sao một sắc tố lại có nhiều màu đến thế?
 
 ## Một cái vòng có điện tích {#sec:rgo-ring-with-a-charge}
 
@@ -14,7 +14,7 @@ Lá bắp cải tím có màu tím. Giấm làm nó đỏ. Nước máy cứng l
 **Anthocyanin** là sắc tố của các quả, hoa và lá màu đỏ, tím và xanh lam. Nó có ba vòng chung nhau một dãy dài các liên kết đôi, và ít nhất một phân tử đường. Nó tan trong nước và đổi màu theo pH.
 :::
 
-Các anthocyanin bơi trong nước của không bào, phần lớn ở những tế bào ngoài cùng của quả hay lá [@wikipediaanthocyanin2026]. Chính đường làm cho chúng tan. Không có đường thì phần còn lại gọi là anthocyanidin, và loại thường gặp nhất là cyanidin.
+Các anthocyanin tan trong nước của không bào, phần lớn ở những tế bào ngoài cùng của quả hay lá [@wikipediaanthocyanin2026]. Chính đường làm cho chúng tan. Không có đường thì phần còn lại gọi là anthocyanidin, và loại thường gặp nhất là cyanidin.
 
 Trong một acid mạnh, vòng ở giữa có một nguyên tử oxygen mang điện dương. Dạng này tên là *ion flavylium*, và nó màu đỏ. Điện tích trải ra trên cả ba vòng. Và đây là chìa khoá của cả mục này. Phân tử có vài nhóm OH, và mỗi nhóm có thể cho đi một ion hydrogen. Còn cái vòng mang điện tích có một chỗ yếu, là nguyên tử carbon cạnh oxygen, nơi một phân tử nước có thể gắn vào.
 
@@ -36,31 +36,31 @@ Bắp cải tím cho thấy tất cả những điều này trong một dải. M
 Màu của nước bắp cải tím theo pH, dựa vào một bài tổng quan [@abedifiroozjah2022]. Các màu được chọn bằng tay cho hợp với chữ. Một dải thật trông hơi khác đi với mỗi cái bắp cải.
 :::
 
-Màu xanh lục từ đâu ra? Không dạng nào một mình nó có màu xanh lục. Ở pH 9 đến 11, có cả những phân tử xanh lam lẫn những phân tử vàng đã mở vòng. Xanh lam và vàng trong một cốc thì trông thành xanh lục. Sau một ngày, các phân tử xanh lam cũng đã mở vòng, và màu xanh lục thành màu vàng. Dải màu là bức ảnh của một khoảnh khắc.
+Màu xanh lục từ đâu ra? Không dạng nào tự nó có màu xanh lục. Ở pH 9 đến 11, có cả những phân tử xanh lam lẫn những phân tử vàng đã mở vòng. Xanh lam và vàng trong một cốc thì trông thành xanh lục. Sau một ngày, các phân tử xanh lam cũng đã mở vòng, và màu xanh lục thành màu vàng. Dải màu là bức ảnh của một khoảnh khắc.
 
-Một lớp sơn biết được pH thì có ích. Người ta đang thử các lớp màng có chất màu của bắp cải tím cho các gói cá và thịt [@abedifiroozjah2022]. Khi vi sinh vật làm ra những chất có tính kiềm, lớp màng đi từ tím sang xanh lam hoặc xanh lục. Một lớp màng như vậy báo pH. Nó không đếm vi sinh vật, và nó không nói rằng thức ăn an toàn.
+Một lớp màu báo được pH thì có ích. Người ta đang thử các lớp màng có chất màu của bắp cải tím cho các gói cá và thịt [@abedifiroozjah2022]. Khi vi sinh vật làm ra những chất có tính kiềm, lớp màng đi từ tím sang xanh lam hoặc xanh lục. Một lớp màng như vậy báo pH. Nó không đếm vi sinh vật, và nó không nói rằng thức ăn an toàn.
 
 ## Vì sao phần lớn nước quả lại nhạt màu {#sec:rgo-pale}
 
-Đây là một câu đố. Dâu tây, anh đào và lí chua đen (blackcurrant) có những anthocyanin ít trang trí. Hãy lấy một anthocyanin trơn như vậy và đưa nó đến pH 4 hoặc 5. Nó gần như không màu. Nước bắp cải tím ở cùng pH ấy lại tím đậm. Khác nhau ở đâu?
+Đây là một câu đố. Dâu tây, anh đào và lí chua đen (blackcurrant) có những anthocyanin ít nhóm gắn thêm. Hãy lấy một anthocyanin trơn như vậy và đưa nó đến pH 4 hoặc 5. Nó gần như không màu. Nước bắp cải tím ở cùng pH ấy lại tím đậm. Khác nhau ở đâu?
 
-Khác ở phân tử nước gắn vào. Bao nhiêu phần sắc tố còn ở dạng có màu là do một hằng số cho biết, $\mathrm{p}K'_\mathrm{h}$. Đó là pH mà ở đó một nửa dạng đỏ đã nhận nước:
+Khác ở phân tử nước gắn vào. Một hằng số, $\mathrm{p}K'_\mathrm{h}$, cho biết bao nhiêu phần sắc tố còn ở dạng có màu. Đó là pH mà ở đó một nửa dạng đỏ đã nhận nước:
 $$ \frac{\text{đỏ}}{\text{tất cả}} = \frac{1}{1 + 10^{\,\mathrm{pH} - \mathrm{p}K'_\mathrm{h}}}. $$ {#eq:rgo-hydration}
-Bạn đã biết hình dạng này từ các acid (@eq:buf-ratio). Với anthocyanin trơn của bắp cải tím, hằng số ấy là 2,1. Với một người họ hàng của nó có thêm một nhóm phẳng, giống dầu, gắn ở đường, hằng số là 4,4 [@denish2021]. Nhóm phẳng gập lại trên vòng như một cái nắp và giữ nước ở ngoài.
+Bạn đã biết hình dạng này từ các acid (@eq:buf-ratio). Với anthocyanin trơn của bắp cải tím, hằng số ấy là 2,1. Với một chất họ hàng của nó, có thêm một nhóm phẳng, giống dầu, gắn ở đường, hằng số là 4,4 [@denish2021]. Nhóm phẳng gập lại trên vòng như một cái nắp và giữ nước ở ngoài.
 
 ::: figure fig:rgo-forms {fig=e3-08-forms-against-ph width=1}
 Phần chưa nhận nước, tính từ hai hằng số đã công bố [@denish2021]. Việc mất một ion hydrogen, vốn cho màu tím, không được tính vào đây.
 :::
 
 ::: example ex:rgo-lid (Một cái nắp đáng giá bao nhiêu)
-**Hai sắc tố ở pH 3.** *Anthocyanin trơn có $\mathrm{p}K'_\mathrm{h} = 2{,}1$, loại có nắp có 4,4. Ở pH 3, mỗi loại còn bao nhiêu phần màu đỏ? Chúng khác nhau bao nhiêu lần?*
+**Hai sắc tố ở pH 3.** *Anthocyanin trơn có $\mathrm{p}K'_\mathrm{h} = 2{,}1$, loại có nắp là 4,4. Ở pH 3, mỗi loại còn bao nhiêu phần màu đỏ? Chúng khác nhau bao nhiêu lần?*
 
 *Lời giải.* Với loại trơn, $10^{3{,}0 - 2{,}1} = 7{,}9$, và phần còn lại là $1/8{,}9 = 0{,}11$. Với loại kia, $10^{3{,}0 - 4{,}4} = 0{,}040$, và phần còn lại là $1/1{,}04 = 0{,}96$. Hệ số là 8,6.
 
 *Kiểm tra.* Mỗi bước 1 đơn vị pH phải làm tỉ số giữa phần không màu và phần đỏ đổi mười lần. Hai hằng số lệch nhau 2,3 đơn vị, nên hai tỉ số khác nhau $10^{2{,}3} = 200$ lần. Đúng thế: $7{,}9/0{,}040 = 200$. Các phần còn lại khác nhau ít hơn, vì không phần nào lớn hơn 1 được.
 :::
 
-Điều này cũng cho biết vì sao mứt và nước uống màu đỏ có pH chua. Trong một thứ nước uống ở pH 3, sắc tố màu đỏ, còn ở pH 6 thì cùng lượng sắc tố ấy sẽ tím xỉn hoặc không có màu gì.
+Điều này cũng cho biết vì sao mứt và nước uống màu đỏ thì chua, tức là có pH thấp. Trong một thứ nước uống ở pH 3, sắc tố màu đỏ, còn ở pH 6 thì cùng lượng sắc tố ấy sẽ tím xỉn hoặc không có màu gì.
 
 ## Màu xanh lam không bền {#sec:rgo-blue-does-not-last}
 
@@ -68,7 +68,7 @@ Hãy lấy tờ giấy của phần Dự đoán. Ngay lúc đầu, cốc nước
 
 Năm 1919, nhà thực vật học Keita Shibata đã ghi lại đúng điều này. Trong một dung dịch kiềm, sắc tố lúc đầu xanh lam rồi chẳng bao lâu thì hoá nâu [@yoshida2024]. Sự thay đổi tức thì là một ion hydrogen rời đi, và một ít acid đảo ngược được nó. Sự thay đổi chậm là một phản ứng khác. Vòng mở ra, oxygen của không khí tấn công mảnh đã mở, và sắc tố tan rã. Không acid nào đưa nó trở lại.
 
-Vậy pH làm hai việc. Nó chọn *màu* trong giây đầu tiên, và nó chọn *tốc độ* mà màu ấy mất đi. Một thứ nước uống có màu của ngô tím cho thấy điều này đáng kể đến đâu. Trong bóng tối ở nhiệt độ phòng, chu kì bán huỷ của màu là 286 tuần ở pH 2, 7,6 tuần ở pH 4,5, và 2,6 tuần ở pH 7 [@ali2026]. Bản thân phép thử kéo dài sáu đến bảy tuần. Vậy con số 286 tuần là một cái nhìn rất xa về phía trước, và chưa ai chờ hết ngần ấy tuần.
+Vậy pH làm hai việc. Nó chọn *màu* trong giây đầu tiên, và nó chọn *tốc độ* mà màu ấy mất đi. Một thứ nước uống có màu của ngô tím cho thấy điều này đáng kể đến đâu. Trong bóng tối ở nhiệt độ phòng, chu kì bán huỷ của màu là 286 tuần ở pH 2, 7,6 tuần ở pH 4,5, và 2,6 tuần ở pH 7 [@ali2026]. Bản thân phép thử kéo dài sáu đến bảy tuần. Vậy con số 286 tuần là một lời dự báo rất xa, và chưa ai chờ hết ngần ấy tuần.
 
 ## Một kim loại làm nó xanh lam, và lần này màu ở lại {#sec:rgo-metal}
 

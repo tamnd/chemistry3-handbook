@@ -17,7 +17,7 @@ from _e3_12 import (
 
 
 @figure("e3-12-holes-in-cheese", size=(FULL, 2.6), aspect="auto", kind="story",
-        alt="Three panels from left to right. First, rods of bacteria sit among violet balls of lactate. Then the same place has "
+        alt="Three panels from left to right. First, only violet balls of lactate. Then the same place has rods of bacteria, "
             "other balls and small rings of gas. Last, the rings have moved to a dark speck and blown one large round hole.")
 def holes_in_cheese(c):
     page(c, FULL, 2.6)

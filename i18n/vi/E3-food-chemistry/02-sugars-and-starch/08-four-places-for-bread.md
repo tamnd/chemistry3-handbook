@@ -47,7 +47,7 @@ Tám tốc độ dưới dạng cột, với một độ lệch chuẩn về ph�
 
 **Số liệu nói điều gì.** Trong túi kín, bánh mì cứng ở 8 °C nhanh hơn ở 22 °C. Nước không thể là lí do. Đây là sườn bên phải của quả đồi trong @fig:sta-seed.
 
-**Số liệu không nói điều gì.** Trong nghiên cứu không có ngăn đá, nên ở đây không có gì cho thấy sườn bên trái của quả đồi. Về phần ấy ta chỉ có các báo cáo trong bài tổng quan: ở −18 °C, trật tự trong tinh bột hầu như không tăng nữa sau ngày thứ ba [@loncaric2026]. Cái tủ lạnh cũng hơi ấm. Ở 4 °C, chênh lệch có thể lớn hơn.
+**Những điều số liệu không nói.** Trong nghiên cứu không có ngăn đá, nên ở đây không có gì cho thấy sườn bên trái của quả đồi. Về phần ấy ta chỉ có các báo cáo trong bài tổng quan: ở −18 °C, trật tự trong tinh bột hầu như không tăng nữa sau ngày thứ ba [@loncaric2026]. Cái tủ lạnh cũng hơi ấm. Ở 4 °C, chênh lệch có thể lớn hơn.
 
 **Một cái bẫy.** Tốc độ ở đây là độ dốc của một đường thẳng kẻ qua mười ngày. Với hộp bánh mì và bánh mì bột mì, đường thẳng ấy khớp kém: nó chỉ giải thích được 61 phần trăm độ phân tán. Các tác giả nói rằng bánh này đã rời khỏi đường thẳng sau ngày thứ năm. Vậy một con số duy nhất, 0,27, che khuất cả một đường cong.
 

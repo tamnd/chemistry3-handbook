@@ -25,7 +25,7 @@ reviewed_by: ""
 ## Ai đã nghĩ ra?
 
 ::: note {for=history}
-Maillard công bố công trình của mình năm 1912. Năm 1953, nhà hoá học John Hodge dựng một cơ chế cho phản ứng ấy. Ông làm việc cho Bộ Nông nghiệp Hoa Kì [@wikipediamaillard2026]. Giữa hai bài báo là bốn mươi năm, và hàng triệu ổ bánh mì vẫn được nướng bằng phản ứng này như thường. Những hình vẽ về sau của mạng lưới, chẳng hạn bản đồ của chúng ta, đứng trên những công trình như của ông.
+Maillard công bố công trình của mình năm 1912. Năm 1953, nhà hoá học John Hodge dựng một cơ chế cho phản ứng ấy. Ông làm việc cho Bộ Nông nghiệp Hoa Kì [@wikipediamaillard2026]. Giữa hai bài báo là bốn mươi năm, và hàng triệu ổ bánh mì vẫn được nướng bằng phản ứng này như thường. Những hình vẽ về sau của mạng lưới, chẳng hạn bản đồ của chúng ta, dựa trên những công trình như của ông.
 :::
 
 Acrylamide có một câu chuyện với một chỗ rẽ. Người ta biết nó như một chất của công nghiệp. Rồi tháng 4 năm 2002, người ta tìm thấy nó trong thức ăn, và rất có thể nó đã ở đó từ khi con người bắt đầu nấu nướng [@efsaacrylamide2026].

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Hai người cùng nhìn một bông hoa xanh lam và giải thích nó theo hai cách. Năm 1915, Richard Willstätter đã tìm ra rằng hoa hồng đỏ và hoa xa cúc xanh lam có cùng một sắc tố, và ông cho rằng chỗ khác nhau là do acid trong nhựa cây. Keita Shibata, một nhà thực vật học ở Tokyo, biết rằng màu xanh lam trong kiềm không bền, và nhựa cây không có tính kiềm. Năm 1919, ông và em trai là Yuji, một nhà hoá học về kim loại, đề xuất một ion kim loại [@yoshida2024]. Câu trả lời đến cùng với các tinh thể. Sắc tố xanh lam của hoa thài lài được lấy ra ở dạng tinh thể năm 1959, và cấu trúc đầy đủ của nó được giải năm 1992: sáu sắc tố, sáu bạn ghép nhạt màu, hai ion magnesium. Hai anh em Shibata đã đúng về bông hoa này. Willstätter không hẳn là sai, vì ở hoa bìm bìm thì rốt cuộc đúng là pH. Khi hai ý hay chống nhau, có khi hoá ra chúng nói về những bông hoa khác nhau.
+Hai người cùng nhìn một bông hoa xanh lam và giải thích nó theo hai cách. Năm 1915, Richard Willstätter đã tìm ra rằng hoa hồng đỏ và hoa xa cúc xanh lam có cùng một sắc tố, và ông cho rằng chỗ khác nhau là do acid trong nhựa cây. Keita Shibata, một nhà thực vật học ở Tokyo, biết rằng màu xanh lam trong kiềm không bền, và nhựa cây không có tính kiềm. Năm 1919, ông và em trai là Yuji, một nhà hoá học về kim loại, đề xuất một ion kim loại [@yoshida2024]. Câu trả lời đến cùng với các tinh thể. Sắc tố xanh lam của hoa thài lài được lấy ra ở dạng tinh thể năm 1959, và cấu trúc đầy đủ của nó được giải năm 1992: sáu sắc tố, sáu bạn ghép nhạt màu, hai ion magnesium. Hai anh em Shibata đã đúng về bông hoa này. Willstätter không hẳn là sai, vì ở hoa bìm bìm thì rốt cuộc đúng là pH. Khi hai ý hay trái ngược nhau, có khi hoá ra chúng nói về những bông hoa khác nhau.
 :::
 
 Protein đầu tiên mà có người nhìn thấy trong ba chiều là màu đỏ của thịt. John Kendrew và nhóm của ông làm mô hình đầu tiên năm 1958 [@kendrew1958]. Các tinh thể của @fig:rgo-in-space là myoglobin của cá nhà táng [@phillips1980]. Một con vật lặn lâu thì có nhiều myoglobin trong cơ [@wikipediamyoglobin2026].
@@ -26,7 +26,7 @@ Chương 11 nhìn các gói thực phẩm từ phía vi sinh vật, và xem nitr
 
 ## Những cuốn sách khác
 
-Bài tổng quan về nấu và sấy của Aamir và cộng sự có những bảng dài về điều mà nhiệt làm với các sắc tố của rau, và nó được đọc miễn phí [@aamir2013]. Lịch sử các loài hoa xanh lam của Kumi Yoshida đọc như một câu chuyện, có ảnh của những con người và của các tinh thể xanh lam [@yoshida2024]. Ai muốn xem người ta đã dựng nên một màu xanh lam tự nhiên như thế nào thì có thể đọc bài báo của Denish và cộng sự [@denish2021].
+Bài tổng quan về nấu và sấy của Aamir và cộng sự có những bảng dài về điều mà nhiệt làm với các sắc tố của rau, và ai cũng đọc được miễn phí [@aamir2013]. Lịch sử các loài hoa xanh lam của Kumi Yoshida đọc như một câu chuyện, có ảnh của những con người và của các tinh thể xanh lam [@yoshida2024]. Ai muốn xem người ta đã dựng nên một màu xanh lam tự nhiên như thế nào thì có thể đọc bài báo của Denish và cộng sự [@denish2021].
 
 ## Hãy trò chuyện
 

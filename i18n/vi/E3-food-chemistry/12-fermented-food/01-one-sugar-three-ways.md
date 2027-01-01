@@ -42,7 +42,7 @@ Bạn đang thở ra chất khí của con đường thứ ba này trong lúc đ
 
 ## Hãy đếm carbon {#sec:mbc-count-carbon}
 
-Một glucose có sáu nguyên tử carbon, và không nguyên tử nào mất đi. Vậy chỉ một câu hỏi hay là đủ xếp mọi con đường vào chỗ. Sáu nguyên tử ấy ở đâu?
+Một glucose có sáu nguyên tử carbon, và không nguyên tử nào mất đi. Vậy chỉ một câu hỏi hay là đủ để phân loại mọi con đường. Sáu nguyên tử ấy ở đâu?
 
 ::: figure fig:mbc-carbon-count {fig=e3-12-carbon-count width=1}
 Sáu nguyên tử carbon, và chỗ của chúng ở cuối mỗi con đường. Chấm đen ở lại trong chất lỏng. Vòng tròn rỗng bay đi dưới dạng khí.
@@ -82,7 +82,7 @@ Hai ATP cho mỗi glucose là ít. Khi có oxygen, tế bào được khoảng 3
 Năng lượng của một mol glucose, 2883 kJ, đi về đâu. Phần đậm được giữ lại trong ATP. Phần nhạt đã tiêu mất mà tế bào không giữ được. Phần chỉ có viền vẫn còn nằm trong lactic acid hay trong cồn. Tính với năng lượng Gibbs ở điều kiện chuẩn, và với 30,5 kJ cho mỗi mol ATP.
 :::
 
-Trong @fig:mbc-energy, hai thanh đầu trông thật nghèo. Hơn chín phần mười năng lượng lại đi ra khỏi tế bào, nằm trong acid hay trong cồn. Để làm cùng một việc, một tế bào như thế phải lấy vào lượng đường nhiều gấp khoảng mười lăm lần (@ex:fer-fifteen-times).
+Trong @fig:mbc-energy, hai thanh đầu cho thấy tế bào giữ được rất ít. Hơn chín phần mười năng lượng lại đi ra khỏi tế bào, nằm trong acid hay trong cồn. Để làm cùng một việc, một tế bào như thế phải lấy vào lượng đường nhiều gấp khoảng mười lăm lần (@ex:fer-fifteen-times).
 
 Với thức ăn của ta, đây là điểm chính. Vi sinh vật nào kiếm được ít từ mỗi phân tử thì phải xử lí rất nhiều phân tử. Một số ít tế bào làm đổi khác cả một thùng sữa trong một đêm. Nếu chúng có oxygen và đủ enzyme cho nó, thì sẽ có ít sản phẩm hơn và nhiều tế bào hơn.
 
@@ -92,9 +92,9 @@ Chúng được lợi gì? Chúng sống được ở nơi không có không kh�
 
 Trong sinh học của tế bào, *lên men* là một cách lấy năng lượng mà không cần oxygen. Thức ăn nhường electron, và chính các mẩu của thức ăn ấy nhận chúng (@def:nrg-fermentation). Theo nghĩa này, chỉ hai con đường đầu là sự lên men.
 
-Trong bếp và trong nhà máy, từ này rộng hơn. Năm 2021, một nhóm nhà nghiên cứu làm việc với những thức ăn như thế đã viết nó ra. Thực phẩm lên men là "thực phẩm được làm ra nhờ sự phát triển mong muốn của vi sinh vật và nhờ enzyme biến đổi các thành phần của thực phẩm" [@marco2021]. Theo nghĩa này thì giấm là đồ lên men, dù vi khuẩn của nó cần nhiều oxygen. Bước đầu tiên của nước tương cũng thế, ở đó nấm mốc mọc giữa không khí.
+Trong bếp và trong nhà máy, từ này rộng hơn. Năm 2021, một nhóm nhà nghiên cứu làm việc với những thức ăn như thế đã viết ra định nghĩa. Thực phẩm lên men là "thực phẩm được làm ra nhờ sự phát triển mong muốn của vi sinh vật và nhờ enzyme biến đổi các thành phần của thực phẩm" [@marco2021]. Theo nghĩa này thì giấm là đồ lên men, dù vi khuẩn của nó cần nhiều oxygen. Bước đầu tiên của nước tương cũng thế, ở đó nấm mốc mọc giữa không khí.
 
-Chữ *mong muốn* trong câu ấy không phải là hoá học. Cùng một acid trong cùng một thứ sữa, nhà này gọi là sữa chua, nhà kia tiếc của. Điều đó không có nghĩa là với cơ thể thì hai thứ như nhau. Loài vi sinh vật nào đã mọc mới là khác biệt đáng kể, và không ai nhìn thấy nó.
+Chữ *mong muốn* trong câu ấy không phải là hoá học. Cùng một acid trong cùng một thứ sữa, nhà này gọi là sữa chua, nhà kia coi là sữa hỏng. Điều đó không có nghĩa là với cơ thể thì hai thứ như nhau. Loài vi sinh vật nào đã mọc mới là khác biệt đáng kể, và không ai nhìn thấy nó.
 
 Sách này dùng nghĩa rộng trong tên của chương. Khi cần phân biệt, chúng tôi viết "không có oxygen" hoặc "có oxygen".
 

@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Liều không có tác động là một ý còn trẻ. Năm 1961, một uỷ ban của Hội đồng châu Âu viết ra *lượng ăn vào hằng ngày chấp nhận được* đầu tiên, và không lâu sau, uỷ ban của Tổ chức Y tế Thế giới và tổ chức lương thực của Liên Hợp Quốc dùng nó cho cả thế giới [@wikipediaadi2026]. Một năm trước đó, đàn gà tây ở Anh đã chết. Vậy trong cùng hai năm ấy, người ta học cách đặt một con số lên thứ mình cho thêm, và gặp một chất độc không ai cho thêm. Danh sách chung của châu Âu bắt đầu năm 1962 với các phẩm màu. Chúng đứng đầu không phải là tình cờ: màu là phụ gia mà người mua nhìn thấy, và là thứ dễ dùng nhất để làm hàng cũ trông như mới.
+Liều không có tác động là một ý còn mới. Năm 1961, một uỷ ban của Hội đồng châu Âu viết ra *lượng ăn vào hằng ngày chấp nhận được* đầu tiên, và không lâu sau, uỷ ban của Tổ chức Y tế Thế giới và tổ chức lương thực của Liên Hợp Quốc dùng nó cho cả thế giới [@wikipediaadi2026]. Một năm trước đó, đàn gà tây ở Anh đã chết. Vậy trong cùng hai năm ấy, người ta học cách đặt một con số lên thứ mình cho thêm, và gặp một chất độc không ai cho thêm. Danh sách chung của châu Âu bắt đầu năm 1962 với các phẩm màu. Chúng đứng đầu không phải là tình cờ: màu là phụ gia mà người mua nhìn thấy, và là thứ dễ dùng nhất để làm hàng cũ trông như mới.
 :::
 
 ## Các con số của chúng tôi chắc đến đâu?
@@ -28,7 +28,7 @@ Một hỗn hợp gây ra điều gì? Mỗi giới hạn được đặt ra cho
 
 ## Chương này dẫn đến đâu
 
-Chương 11 có các acid và muối làm rào cản, và Chương 8 có các màu mang con số. Chương 7 có các chất chống oxy hoá và những gì chúng làm trong dầu. Chương 14 hỏi các nghiên cứu trên người nói được gì về thức ăn chế biến và về thịt chế biến. Một chất độc tác động trong cơ thể thế nào thì được kể ở Tập E2, và người ta tranh luận về một giới hạn ra sao thì ở Tập E2 Chương 14 (@sec:jdg-two-roads). Các thuốc phun ngoài đồng có một tập riêng. Một đồng vị kể được gì về một phản ứng thì có ở Tập O3 Chương 8 (@sec:kie-natural), và phép đo những lượng rất nhỏ ở Tập E2 Chương 13 (@sec:trc-hills).
+Chương 11 có các acid và muối làm rào cản, và Chương 8 có các màu mang con số. Chương 7 có các chất chống oxi hoá và những gì chúng làm trong dầu. Chương 14 hỏi các nghiên cứu trên người nói được gì về thức ăn chế biến và về thịt chế biến. Một chất độc tác động trong cơ thể thế nào thì được kể ở Tập E2, và người ta tranh luận về một giới hạn ra sao thì ở Tập E2 Chương 14 (@sec:jdg-two-roads). Các thuốc phun ngoài đồng có một tập riêng. Một đồng vị kể được gì về một phản ứng thì có ở Tập O3 Chương 8 (@sec:kie-natural), và phép đo những lượng rất nhỏ ở Tập E2 Chương 13 (@sec:trc-hills).
 
 ## Những cuốn sách khác
 

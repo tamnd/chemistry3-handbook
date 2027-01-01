@@ -51,7 +51,7 @@ Một sao là bước đầu tiên. Hai sao cần hai ý, hoặc một đồ th�
 ::: exercise exr:mad-milk-powder {level=2 kind=computation views=true}
 **Sữa bột ở hai căn phòng.** Một loại sữa bột có hoạt độ nước 0,5 ngả vàng sau 24 tháng ở 20 °C (thời gian tự nghĩ ra). Năng lượng hoạt hoá của nó là 125 kJ/mol.
 
-- *(a)* Bạn *thấy* gì trong một hộp đã đứng ở 30 °C, và sau bao nhiêu tháng?
+- *(a)* Bạn *thấy* gì trong một hộp để ở 30 °C, và sau bao nhiêu tháng?
 - *(b)* Còn ở 10 °C?
 - *(c)* Hãy vẽ các hạt gặp nhau: một protein với các mạch bên lysine, lactose, và vài phân tử nước. Hơi ấm thay đổi điều gì trong hình của bạn?
 - *(d)* Hãy viết phương trình cho bước đầu tiên, với $\ce{R-NH2}$ thay cho protein.

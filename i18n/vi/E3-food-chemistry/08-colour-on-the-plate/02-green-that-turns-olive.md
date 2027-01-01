@@ -35,7 +35,7 @@ Hai ion hydrogen đến, và magnesium ra đi. Cái vòng được vẽ thành m
 $$ \qty{893.5}{} - \qty{24.3}{} + 2 \times \qty{1.008}{} = \qty{871.2}{g/mol}. $$
 Magnesium chiếm $24{,}3/893{,}5 = 2{,}7$ phần trăm sắc tố. Với 100 mg, đó là 2,7 mg.
 
-*Kiểm tra.* Sắc tố chỉ mất $22{,}3/893{,}5 = 2{,}5$ phần trăm khối lượng, vậy mà màu khác hẳn. Màu không hỏi bao nhiêu phần của phân tử đã đổi. Nó hỏi phần nào đã đổi. Magnesium của sắc tố cũng chỉ là một phần nhỏ trong toàn bộ magnesium của quả đậu, nên đậu không vì thế mà nghèo magnesium.
+*Kiểm tra.* Sắc tố chỉ mất $22{,}3/893{,}5 = 2{,}5$ phần trăm khối lượng, vậy mà màu khác hẳn. Điều đáng kể không phải là phân tử đã đổi nhiều hay ít, mà là phần nào đã đổi. Magnesium của sắc tố cũng chỉ là một phần nhỏ trong toàn bộ magnesium của quả đậu, nên đậu không vì thế mà nghèo magnesium.
 :::
 
 Acid ấy từ đâu ra? Từ chính quả đậu. Một tế bào sống giữ các acid của nó trong một cái túi riêng, gọi là không bào. Nhiệt làm vỡ thành của những cái túi, và các acid gặp chlorophyll lần đầu tiên. Một quả đậu có pH khoảng 6 [@aamir2013]. Nước xốt cà chua có pH khoảng 4, nên đậu nấu trong xốt cà chua ngả màu ô liu sớm hơn nhiều.
@@ -44,7 +44,7 @@ Acid ấy từ đâu ra? Từ chính quả đậu. Một tế bào sống giữ 
 
 Sự mất màu này có bậc nhất theo sắc tố. Mỗi phút, cùng một phần của lượng còn lại mất đi. Với đậu cô ve, một bài tổng quan nêu hai giá trị đo được. Sau một phút trong nước ở 100 °C, đậu giữ được 94,4 phần trăm chlorophyll, và sau năm phút là 75,5 phần trăm [@aamir2013]. Cả hai cho gần như cùng một hằng số, 0,058 và 0,056 mỗi phút. Vậy màu xanh của quả đậu có chu kì bán huỷ khoảng 12 phút trong nước sôi.
 
-Còn acid thì sao? Với một thứ lá rau mùi xay nhuyễn màu xanh, cũng bài tổng quan ấy cho các hằng số ở những pH khác nhau. Ở 100 °C, chúng là 0,023 mỗi phút ở pH 4,5 và 0,0042 mỗi phút ở pH 5,5 [@aamir2013]. Con số thứ hai do chúng tôi tự tính, từ các hằng số ở 105 °C đến 145 °C.
+Còn acid thì sao? Với lá rau mùi xanh xay nhuyễn, cũng bài tổng quan ấy cho các hằng số ở những pH khác nhau. Ở 100 °C, chúng là 0,023 mỗi phút ở pH 4,5 và 0,0042 mỗi phút ở pH 5,5 [@aamir2013]. Con số thứ hai do chúng tôi tự tính, từ các hằng số ở 105 °C đến 145 °C.
 
 Một đơn vị pH là số ion hydrogen gấp mười lần, và ở đây nó cho tốc độ gấp khoảng 5,5 lần. Đó là một ảnh hưởng mạnh, và nó nhỏ hơn mức mười lần mà một bước đơn giản với một ion hydrogen sẽ cho.
 
@@ -52,9 +52,9 @@ Một đơn vị pH là số ion hydrogen gấp mười lần, và ở đây nó
 Phần màu xanh còn lại ở 100 °C. Hai chấm được đo trên đậu cô ve, và đường gạch đứt kéo dài chúng. Các đường khác được tính bằng những hằng số đã công bố cho rau mùi xay nhuyễn [@aamir2013].
 :::
 
-Hãy đọc @fig:rgo-beans từ trái sang phải. Sau 5 phút, còn lại ba phần tư màu xanh của đậu. Nếu đường ấy cứ đi tiếp như vậy thì sau 30 phút còn chưa đến một phần năm, và đậu có màu ô liu. Rau xay thì chậm hơn nhiều. Sau 30 phút, nó mất một nửa màu xanh ở pH 4,5, và một phần tám ở pH 5,5. Vậy từ rau xay, hãy chỉ lấy điều mà *acid* làm, còn *thời gian* thì lấy từ đậu. Vì sao đậu mất màu xanh nhanh hơn rau xay nhiều đến thế, bài tổng quan không nói. Với cả hai, thời gian ngắn là cách che chở tốt nhất. Một quả đậu đã mềm sau 6 phút thì chẳng có lí do gì ở trong nồi 20 phút.
+Hãy đọc @fig:rgo-beans từ trái sang phải. Sau 5 phút, còn lại ba phần tư màu xanh của đậu. Nếu đường ấy cứ đi tiếp như vậy thì sau 30 phút còn chưa đến một phần năm, và đậu có màu ô liu. Rau xay thì chậm hơn nhiều. Sau 30 phút, nó mất một nửa màu xanh ở pH 4,5, và một phần tám ở pH 5,5. Vậy từ rau xay, hãy chỉ lấy điều mà *acid* làm, còn *thời gian* thì lấy từ đậu. Vì sao đậu mất màu xanh nhanh hơn rau xay nhiều đến thế, bài tổng quan không nói. Với cả hai, thời gian ngắn là cách bảo vệ tốt nhất. Một quả đậu đã mềm sau 6 phút thì chẳng có lí do gì ở trong nồi 20 phút.
 
-Trên pH 5,5, bài tổng quan không cho thấy lợi thêm rõ rệt nào. Vì vậy đừng kéo dài đường của mô hình đến pH 8. Trong bếp có một mẹo cũ là cho baking soda vào nước. Nó giữ cho đậu xanh thật, vì nó lấy đi các ion hydrogen. Nhưng nước có tính kiềm cũng làm đứt pectin đang giữ các tế bào với nhau, và đậu trở nên mềm nhũn và nhớt. Bao nhiêu soda, bao lâu và ấm đến đâu quyết định cả hai điều, mà chúng tôi không có con số tốt nào cho việc đó. Hãy coi đây là một mẩu hoá học chứ không phải là lời khuyên.
+Trên pH 5,5, bài tổng quan không cho thấy lợi thêm rõ rệt nào. Vì vậy đừng kéo dài đường của mô hình đến pH 8. Trong bếp có một mẹo cũ là cho baking soda vào nước. Nó giữ cho đậu xanh thật, vì nó lấy đi các ion hydrogen. Nhưng nước có tính kiềm cũng làm đứt pectin đang giữ các tế bào với nhau, và đậu trở nên mềm nhũn và nhớt. Lượng soda, thời gian và nhiệt độ quyết định cả hai điều, mà chúng tôi không có con số tốt nào cho việc đó. Hãy coi đây là một mẩu hoá học chứ không phải là lời khuyên.
 
 ::: pitfall pit:rgo-green-is-raw (Màu ô liu không phải là cũ, và xanh không phải là sống)
 Đậu màu ô liu có thể mới hái sáng nay và đã nấu nửa giờ. Đậu Hà Lan xanh tươi có thể đã một năm tuổi, lấy từ ngăn đá. Màu cho biết thời gian ở trong nhiệt, và cho biết acid. Với đậu cô ve còn một điều nữa quan trọng. Quả và hạt sống của cây này chứa một protein độc, nhiều nhất ở những hạt đỏ đã chín già [@wikipediakidneybean2026], và nhiệt phá huỷ nó. Màu xanh tươi không nói gì về việc đó đã xong hay chưa. Hãy theo thời gian nấu ghi trên gói, và đừng xét bằng màu.

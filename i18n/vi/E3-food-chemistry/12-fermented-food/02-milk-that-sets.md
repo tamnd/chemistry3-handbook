@@ -28,7 +28,7 @@ $$ \ce{C12H22O11 + H2O -> 4 C3H6O3} $$ {#eq:mbc-lactose}
 pH của sữa có giống khởi động, theo thời gian. Các chấm đặc là ba điểm đã công bố, đo với sữa cừu [@carboni2026]. Đường cong là một mô hình: một đường trơn mà chúng tôi vẽ qua ba điểm ấy. Trong dải xám, sữa đông lại. Vòng tròn bên phải cho biết phần lactic acid chưa tách thành ion lúc bốn giờ. Trong bản chuyển động, bạn chọn thời điểm.
 :::
 
-Hãy đọc @fig:mbc-ph-of-setting-milk từ bên trái. Trong giờ đầu hầu như không có gì xảy ra. Vi khuẩn còn ít, và chúng phải nhân lên đã. Sau đó pH giảm nhanh. Trong phép đo, nó giảm nhiều nhất là 0,02 mỗi phút [@carboni2026]. Đường cong đã vẽ chỉ biết ba điểm nên kém dốc hơn. Sau khoảng năm giờ, đường cong uốn lại và nằm ngang dần. Lúc này vi khuẩn ngồi trong chính acid của mình, và acid làm chúng chậm lại.
+Hãy đọc @fig:mbc-ph-of-setting-milk từ bên trái. Trong giờ đầu hầu như không có gì xảy ra. Vi khuẩn còn ít, và chúng phải nhân lên đã. Sau đó pH giảm nhanh. Trong phép đo, nó giảm nhiều nhất là 0,02 mỗi phút [@carboni2026]. Đường cong đã vẽ chỉ biết ba điểm nên kém dốc hơn. Sau khoảng năm giờ, đường cong uốn lại và nằm ngang dần. Lúc này vi khuẩn sống giữa chính acid của mình, và acid làm chúng chậm lại.
 
 Số giờ tuỳ vào sữa, vào vi khuẩn và vào độ ấm. Ở một phòng thí nghiệm khác, sữa bò mất 6 giờ 20 phút để xuống pH 4,6 ở 42 °C, và người ta thấy sữa bắt đầu đông sau 2 giờ 47 phút [@karwacka2024].
 
@@ -84,13 +84,13 @@ pH theo lượng lactic acid đã làm ra. Đường của nước là do tính.
 
 ## Các viên thôi đẩy nhau {#sec:mbc-loses-its-hair}
 
-Bây giờ đến độ đặc. Casein bơi trong sữa thành từng viên, và mỗi viên có một lớp lông là những đầu chuỗi lỏng lẻo mang điện tích âm (@def:egg-casein-micelle). Các lớp lông đẩy nhau ra xa.
+Bây giờ đến độ đặc. Casein lơ lửng trong sữa thành từng viên, và mỗi viên có một lớp lông là những đầu chuỗi lỏng lẻo mang điện tích âm (@def:egg-casein-micelle). Các lớp lông đẩy nhau ra xa.
 
 ::: figure fig:mbc-loses-hair {fig=e3-12-casein-loses-its-hair width=1}
 Các viên casein ở ba giá trị pH. Bên trái là sữa tươi: lớp lông có điện tích âm, và các viên đẩy nhau. Ở giữa, điện tích nhỏ dần và lớp lông rạp xuống. Bên phải, ở pH 4,6: tính tổng thì không còn điện tích, và các viên bám vào nhau thành một tấm lưới. Vẽ để thấy ý, không theo tỉ lệ.
 :::
 
-H⁺ của acid ngồi vào các nhóm mang điện âm. Ở pH 4,6, casein có số điện tích dương bằng số điện tích âm [@wikipediacasein2026]. Lúc đó không còn gì đẩy nữa. Các viên dính vào nhau, viên này sang viên kia, thành chuỗi, và cuối cùng thành một tấm lưới duy nhất khắp cả lọ. Nước không đi đâu cả. Nó mắc trong tấm lưới, như trong một miếng bọt biển có những lỗ nhỏ đến mức không nhìn thấy.
+H⁺ của acid gắn vào các nhóm mang điện âm. Ở pH 4,6, casein có số điện tích dương bằng số điện tích âm [@wikipediacasein2026]. Lúc đó không còn gì đẩy nữa. Các viên dính vào nhau, viên này sang viên kia, thành chuỗi, và cuối cùng thành một tấm lưới duy nhất khắp cả lọ. Nước không đi đâu cả. Nó mắc trong tấm lưới, như trong một miếng bọt biển có những lỗ nhỏ đến mức không nhìn thấy.
 
 Tấm lưới không đợi đến đúng 4,6. Sữa đã đun mười phút ở 80 °C bắt đầu đông ở pH 5,13, còn sữa không đun thì ở pH 4,66 [@ahmadi2024]. Đó là dải xám trong @fig:mbc-ph-of-setting-milk.
 
@@ -114,7 +114,7 @@ Có những loại phô mai có lỗ. Trong các loại ấy, một nhóm vi khu
 
 $$ \ce{3 C3H6O3 -> 2 C3H6O2 + C2H4O2 + CO2 + H2O} $$ {#eq:mbc-holes}
 
-Ba lactic acid thành hai propionic acid (axit propionic), một acetic acid (axit axetic), một carbon dioxide và một phân tử nước. Kẻ làm việc này là *Propionibacterium freudenreichii* [@wikipediapropionibacterium2026].
+Ba lactic acid thành hai propionic acid (axit propionic), một acetic acid (axit axetic), một carbon dioxide và một phân tử nước. Loài làm việc này là *Propionibacterium freudenreichii* [@wikipediapropionibacterium2026].
 
 ::: figure fig:mbc-holes {fig=e3-12-holes-in-cheese width=1}
 Cái lỗ vào trong phô mai như thế nào. Nhóm vi khuẩn thứ nhất làm ra lactate. Nhóm thứ hai biến lactate thành hai acid khác và một chất khí. Khí đi qua khối phô mai chắc đến một chỗ yếu và thổi lên một bọt khí ở đó.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-12-holes-in-cheese from figs/E3/e3-12-holes-in-cheese.py, function holes_in_cheese; fig:mbc-holes -->
-<metadata id="m3-figure">{"name": "e3-12-holes-in-cheese", "source": "figs/E3/e3-12-holes-in-cheese.py", "function": "holes_in_cheese", "labels": ["fig:mbc-holes"], "sha256": "09a9a74eb9b8311fcc06535c27b8326c735b73ad9d410fa267e53e2a6d09cf17", "kind": "story", "alt": "Three panels from left to right. First, rods of bacteria sit among violet balls of lactate. Then the same place has other balls and small rings of gas. Last, the rings have moved to a dark speck and blown one large round hole."}</metadata>
+<metadata id="m3-figure">{"name": "e3-12-holes-in-cheese", "source": "figs/E3/e3-12-holes-in-cheese.py", "function": "holes_in_cheese", "labels": ["fig:mbc-holes"], "sha256": "912226af4f9d811762d37c79ca11bcecb540e499623c270798656c2d03598855", "kind": "story", "alt": "Three panels from left to right. First, only violet balls of lactate. Then the same place has rods of bacteria, other balls and small rings of gas. Last, the rings have moved to a dark speck and blown one large round hole."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -6,7 +6,7 @@ translator: agent:vi-2026-12
 reviewed_by: ""
 ---
 
-Năm 1960, gà tây chết hàng loạt ở các trang trại nước Anh, và không ai biết đó là bệnh gì. Người ta gọi nó là *Turkey X disease*, bệnh X của gà tây. Cuộc tìm kiếm dẫn đến thức ăn của gà, và ở đó nó dẫn đến một loại nấm mốc [@wikipediaaflatoxin2026]. Không nhà máy nào đã nhầm với một chất trong chai. Chất độc ấy đã tự mọc lên.
+Năm 1960, gà tây chết hàng loạt ở các trang trại nước Anh, và không ai biết đó là bệnh gì. Người ta gọi nó là *Turkey X disease*, bệnh X của gà tây. Cuộc tìm kiếm dẫn đến thức ăn của gà tây, và ở đó nó dẫn đến một loại nấm mốc [@wikipediaaflatoxin2026]. Không nhà máy nào đã nhầm với một chất trong chai. Chất độc ấy tự sinh ra, từ nấm mốc.
 
 ## Năm vòng trong một hàng {#sec:enm-five-rings}
 
@@ -26,7 +26,7 @@ Vì thế luật đặt ra những lượng cao nhất, và chúng nhỏ.
 | ngô và gạo còn sẽ được phân loại | 5 | 10 |
 | đậu phộng cho cửa hàng | 2 | 4 |
 | hạnh nhân và hạt dẻ cười cho cửa hàng | 8 | 10 |
-| thức ăn cho trẻ sơ sinh và trẻ nhỏ | 0,10 | không có giá trị |
+| thức ăn cho trẻ sơ sinh và trẻ nhỏ | 0,10 | không quy định |
 
 Các con số lấy từ văn bản tháng 4 năm 2023 [@euregulation915]. Các nước khác có những con số khác, phần lớn từ 4 đến 20 µg/kg cho tổng. Hãy nhìn dòng thứ hai. Ngô còn sẽ được phân loại thì được phép có nhiều hơn, vì phân loại lấy những hạt xấu ra. Đó là một lời báo trước cho điều sắp đến.
 
@@ -41,7 +41,7 @@ $$ \frac{\qty{4e-9}{g}}{\qty{312}{g/mol}} = \qty{1.28e-11}{mol}, \qquad \qty{1.2
 
 ## Một hạt xấu {#sec:enm-one-bad-grain}
 
-Bây giờ đến phần làm cho chất độc này khó xử đến thế. Citric acid trong một đồ uống thì ở đâu cũng như nhau. Hãy lấy một giọt ở trên hay ở dưới, đó vẫn là cùng một giọt. Nấm mốc không làm như vậy. Nó ngồi trên hạt này mà không ngồi trên hạt kia.
+Bây giờ đến phần làm cho chất độc này khó xử đến thế. Citric acid trong một đồ uống thì ở đâu cũng như nhau. Hãy lấy một giọt ở trên hay ở dưới, đó vẫn là cùng một giọt. Nấm mốc không làm như vậy. Nó mọc trên hạt này mà không mọc trên hạt kia.
 
 ::: figure fig:enm-bad-grain {fig=e3-13-one-bad-grain width=1}
 Mười nghìn hạt, vẽ bằng các chấm. Một hạt trong đó giữ toàn bộ chất độc. Bạn có tìm ra nó không? Và với một nắm hạt, bạn có gặp nó không?

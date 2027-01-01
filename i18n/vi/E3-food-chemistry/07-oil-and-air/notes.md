@@ -9,14 +9,14 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Những chất chống oxi hoá đầu tiên được tìm ra trong một cuộc chiến tranh. Trong Chiến tranh thế giới thứ nhất, Charles Moureu điều hành ở Paris những phòng thí nghiệm làm việc về khí độc. Một trong các chất ấy, một thứ hơi cay, bị hỏng ngay trong bình đựng. Ông và Charles Dufraisse thấy rằng oxygen của không khí mở đầu sự thay đổi, và một lượng nhỏ của một số chất khác chặn nó lại [@collegedefrance2011]. Hai ông công bố điều này năm 1922, và gọi những chất như thế là "chất kháng oxygen" [@wikipediacharlesmoureu2026]. Sau chiến tranh, cũng ý ấy che chở cao su, dầu và thực phẩm. Biết cả hai nửa của câu chuyện là điều nên làm. Hiểu biết giữ cho quả hạch được tươi lúc đầu lại được tìm kiếm để giữ cho một vũ khí còn dùng được.
+Những chất chống oxi hoá đầu tiên được tìm ra trong một cuộc chiến tranh. Trong Chiến tranh thế giới thứ nhất, Charles Moureu điều hành ở Paris những phòng thí nghiệm làm việc về khí độc. Một trong các chất ấy, một thứ hơi cay, bị hỏng ngay trong bình đựng. Ông và Charles Dufraisse thấy rằng oxygen của không khí mở đầu sự thay đổi, và một lượng nhỏ của một số chất khác chặn nó lại [@collegedefrance2011]. Hai ông công bố điều này năm 1922, và gọi những chất như thế là "chất kháng oxygen" [@wikipediacharlesmoureu2026]. Sau chiến tranh, cũng ý ấy bảo vệ cao su, dầu và thực phẩm. Biết cả hai nửa của câu chuyện là điều nên làm. Hiểu biết giữ cho quả hạch được tươi lúc đầu lại được tìm kiếm để giữ cho một vũ khí còn dùng được.
 :::
 
 Các hoạ sĩ đã biết dầu hạt lanh khô đi từ nhiều thế kỉ trước khi có ai nói đến gốc tự do. Họ không biết vì sao nó khô, và họ ghi lại những gì giúp được. Chúng tôi chưa đi tìm những công thức lâu đời nhất.
 
 ## Một câu hỏi còn để ngỏ
 
-Làm sao đi từ một phép thử nóng đến một cái kệ mát? Phòng thí nghiệm chờ được vài ngày, còn người bán muốn biết điều gì xảy ra trong hai năm. Trong nghiên cứu về dầu hạt cải, một mô hình có nhiều bước, đo từ 20 đến 60 °C, đến rất gần số liệu, vậy mà sau 580 ngày, dầu ở 20 °C vẫn chạy xa khỏi nó [@boerkamp2025]. Trong các mẫu ấm, lượng hydroperoxide tới hạn không bao giờ đạt đến, vì chúng vỡ quá nhanh. Vậy phép thử ấm không thể cho thấy điều xảy ra trong phép thử mát. Chưa ai có một phép thử ngắn mà chắc chắn nói đúng về một thời gian dài.
+Làm sao đi từ một phép thử nóng đến một cái kệ mát? Phòng thí nghiệm chờ được vài ngày, còn người bán muốn biết điều gì xảy ra trong hai năm. Trong nghiên cứu về dầu hạt cải, một mô hình có nhiều bước, đo từ 20 đến 60 °C, khớp gần với số liệu, vậy mà sau 580 ngày, dầu ở 20 °C vẫn lệch xa mô hình [@boerkamp2025]. Trong các mẫu ấm, lượng hydroperoxide tới hạn không bao giờ đạt đến, vì chúng vỡ quá nhanh. Vậy phép thử ấm không thể cho thấy điều xảy ra trong phép thử mát. Chưa ai có một phép thử ngắn mà chắc chắn nói đúng về một thời gian dài.
 
 ## Chương này dẫn đến đâu
 

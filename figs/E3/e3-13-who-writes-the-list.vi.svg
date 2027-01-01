@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="183.67pt" viewBox="0 0 378.1 183.67">
 <!-- figure e3-13-who-writes-the-list from figs/E3/e3-13-front-door.py, function who_writes; fig:enm-who-writes -->
-<metadata id="m3-figure">{"name": "e3-13-who-writes-the-list", "source": "figs/E3/e3-13-front-door.py", "function": "who_writes", "labels": ["fig:enm-who-writes"], "sha256": "86c05db4fcc978be8addba91a0ae1ae3a5df98ccc1842ea63c918fe206021695", "kind": "story", "sidecar": "690a60cbe57ac45fa5adcfb9fd5173cd86cb93b0a24cc738cf5913c7da26454d", "alt": "Four boxes in a row with arrows from left to right: a factory asks and brings studies; a committee of scientists judges them; governments and the parliament write the law; the label repeats job and number. A dashed arrow goes back from the law to the committee with the words old numbers are looked at again."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-who-writes-the-list", "source": "figs/E3/e3-13-front-door.py", "function": "who_writes", "labels": ["fig:enm-who-writes"], "sha256": "86c05db4fcc978be8addba91a0ae1ae3a5df98ccc1842ea63c918fe206021695", "kind": "story", "sidecar": "91f0a3cf8aad7f8b6f7b7bd693b3661d18c332c061921d89720ae5d0cf654412", "alt": "Four boxes in a row with arrows from left to right: a factory asks and brings studies; a committee of scientists judges them; governments and the parliament write the law; the label repeats job and number. A dashed arrow goes back from the law to the committee with the words old numbers are looked at again."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -45,6 +45,6 @@ $$E_\mathrm{a} = \frac{\qty{8.314}{} \times \qty{403.15}{} \times \qty{413.15}{}
 
 *Mắt nhìn tốt được đến đâu?* Giả sử ở 130 °C bạn lệch nửa ô. Ở đó độ nâu tăng khoảng 0,11 ô mỗi phút, nên thời gian lệch 4,5 phút, tức là 13 phần trăm. Với thương của hai hàng cạnh nhau, điều này làm năng lượng lệch khoảng 17 phần trăm. Bây giờ hãy dùng hàng đầu và hàng cuối cùng nhau. Bước là 20 độ chứ không phải 10, và cùng một chỗ lệch ấy chỉ gây ra một nửa sai số. *Vậy hãy đo trên một khoảng rộng.* Việc ấy không tốn gì và có ích hơn đôi mắt tinh.
 
-**Bài thực hành không nói gì.** Những lát bánh thật không đến từ một mô hình có một năng lượng. Chúng khô ở rìa, chúng nở lên, và ánh sáng trên chúng không bao giờ đều. Và một ô xám che mất sự khác nhau giữa nâu vàng và nâu đỏ.
+**Những điều bài thực hành không nói.** Những lát bánh thật không đến từ một mô hình có một năng lượng. Chúng khô ở rìa, chúng nở lên, và ánh sáng trên chúng không bao giờ đều. Và một ô xám che mất sự khác nhau giữa nâu vàng và nâu đỏ.
 
 **Thay đổi một điều.** Đặt một tờ giấy vàng quanh một ô xám, rồi một tờ giấy đen. Ô ấy trông có như nhau không? Người làm nghề so màu dùng những bức tường màu xám.

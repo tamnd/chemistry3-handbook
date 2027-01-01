@@ -126,7 +126,7 @@ Không có oxygen, tế bào lấy được bao nhiêu phần năng lượng c�
 :::
 
 ::: exercise exr:mbc-brown-after-two-years {level=3 kind=data views=true}
-Hai mẫu của cùng một thứ nước tương mới đứng trong phòng thí nghiệm, một mẫu ở 30 °C và một mẫu ở 15 °C. Bảng cho biết màu, tính bằng phần của màu sẫm nhất. Các con số là tự nghĩ ra.
+Hai mẫu của cùng một thứ nước tương mới được để trong phòng thí nghiệm, một mẫu ở 30 °C và một mẫu ở 15 °C. Bảng cho biết màu, tính bằng phần của màu sẫm nhất. Các con số là tự nghĩ ra.
 
 | Tháng | 3 | 6 | 12 | 24 |
 | ------------ | ------ | ------ | ------ | ------ |

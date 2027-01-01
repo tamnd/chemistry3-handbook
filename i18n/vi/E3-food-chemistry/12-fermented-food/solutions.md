@@ -219,7 +219,7 @@ Trong một phân tử không có điện tích, tất cả các số oxi hoá c
 
 Bây giờ hãy thử chỉ với ethanal và $\ce{CO2}$. Chỉ ethanal có hydrogen, nên mười hai H của glucose cần ba ethanal. Ba phân tử ấy lấy hết sáu C, và không còn carbon nào cho $\ce{CO2}$. Mà chúng chỉ giữ ba trong sáu O. Vậy không có bộ số nào hợp cả.
 
-Con đường của nấm men lấy một $\ce{CO2}$ ra khỏi mỗi nửa của glucose. Với $\ce{2 C2H4O + 2 CO2}$, tổng là $2 \times (2 - 4) + 2 \times 4 = +4$, mà glucose có 0. Thừa ra bốn electron, và cùng với chúng là bốn H. Đó là hydrogen nằm trên các chất mang. Nó phải đi đâu đó, và khi ethanal nhận nó thì ethanal thành ethanol. Vậy bước cuối của nấm men không phải để làm ra cồn. Bước ấy dỡ hàng cho các chất mang.
+Con đường của nấm men lấy một $\ce{CO2}$ ra khỏi mỗi nửa của glucose. Với $\ce{2 C2H4O + 2 CO2}$, tổng là $2 \times (2 - 4) + 2 \times 4 = +4$, mà glucose có 0. Thừa ra bốn electron, và cùng với chúng là bốn H. Đó là hydrogen nằm trên các chất mang. Nó phải đi đâu đó, và khi ethanal nhận nó thì ethanal thành ethanol. Vậy bước cuối của nấm men không phải để làm ra cồn. Bước ấy lấy hydrogen ra khỏi các chất mang.
 
 *(d)* Từ 0 đến +24, vậy là 24 electron. Mỗi $\ce{O2}$ nhận bốn, và cần sáu phân tử. Đó là số 6 trong @eq:mbc-all-the-way.
 :::

@@ -87,7 +87,7 @@ Nên có hai người đọc các tấm ảnh, mỗi người tự đọc một 
 5. Hãy nhìn chỗ khác nhau giữa cốc 5 và cốc 6. Sự thay đổi trong một giờ có lớn hơn thế không?
 
 ::: figure fig:rgo-lab-hour {fig=e3-08-lab-an-hour-in-soda width=1}
-Một bảng ghi có thể trông như thế nào. Mọi điểm đều tự nghĩ ra, và chúng đứng đây để cho thấy cách vẽ một đồ thị như vậy. Các cốc của bạn có thể làm khác.
+Một bảng ghi có thể trông như thế nào. Mọi điểm đều tự nghĩ ra, và chúng có ở đây để cho thấy cách vẽ một đồ thị như vậy. Các cốc của bạn có thể làm khác.
 :::
 
 ## So sánh
@@ -100,7 +100,7 @@ Hãy viết câu trả lời của bạn trước.
 
 *Soda.* Xanh lam đến lục ngả lam ngay lập tức. Trong một giờ, màu xanh lam sẽ yếu đi, và sắc sẽ dời về phía xanh lục. Chúng tôi không biết dời bao xa. Baking soda chỉ làm nước có tính kiềm yếu, pH hơn 8 một chút, và những sự mất màu đã công bố ở pH 8 diễn ra trong nhiều ngày chứ không phải nhiều phút (@sec:rgo-metal). Đó là một sắc tố tinh khiết trong si-rô đặc, còn của bạn là một dung dịch loãng có nhiều không khí. Nếu bạn không thấy thay đổi nào, hãy viết "không có thay đổi nào mà tấm thẻ của tôi cho thấy được trong một giờ". Đó là một kết quả tốt, vì nó cho một giới hạn.
 
-**Số liệu loại bỏ được điều gì.** "Sự đổi màu với soda là một phản ứng, và nó xong ngay lập tức." Để loại bỏ câu này, chỉ cần cốc 5 và cốc 6 giảm rõ một lần, trong khi cốc 3 và cốc 4 đứng yên.
+**Số liệu loại bỏ được điều gì.** "Sự đổi màu với soda là một phản ứng, và nó xong ngay lập tức." Để loại bỏ câu này, chỉ cần cốc 5 và cốc 6 giảm rõ rệt, trong khi cốc 3 và cốc 4 không đổi.
 
 **Số liệu không nói được điều gì.** Đó là phản ứng nào. Vòng có thể mở ra, hoặc oxygen có thể tấn công, hoặc cả hai. Muốn biết thì cần một cái cốc không có không khí, và đó là việc của phòng thí nghiệm. Và độ đậm từ 0 đến 4 của bạn không phải là nồng độ. Một bậc từ 4 xuống 3 có thể là một sự mất mát lớn hơn một bậc từ 2 xuống 1.
 

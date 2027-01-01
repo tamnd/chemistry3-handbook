@@ -39,7 +39,7 @@ Học xong chương này, bạn có thể:
 3. Hằng số tốc độ của một phản ứng lớn lên khi ấm hơn. Đại lượng nào trong phương trình Arrhenius nói nó lớn lên bao nhiêu?
 4. Trên bàn có một cái bánh quy giòn và một quả dưa chuột. Hoạt độ nước ở thứ nào gần 1?
 
-Ở câu 1, chúng tạo ra một liên kết C=N, một *imine*, và một phân tử nước rời đi (@def:imi-imine). Ở câu 2, bạn thấy một nhóm aldehyde, và mỗi lúc chỉ khoảng một trong 10 000 phân tử đang mở (@sec:swe-open-end). Ở câu 3, đó là năng lượng hoạt hoá $E_\mathrm{a}$ (@law:fas-arrhenius). Ở câu 4, đó là quả dưa chuột (@def:jam-water-activity). Nếu câu 3 còn mới với bạn, hãy đọc định luật ấy trước, vì Mục 5.4 đứng trên nó.
+Ở câu 1, chúng tạo ra một liên kết C=N, một *imine*, và một phân tử nước rời đi (@def:imi-imine). Ở câu 2, bạn thấy một nhóm aldehyde, và mỗi lúc chỉ khoảng một trong 10 000 phân tử đang mở (@sec:swe-open-end). Ở câu 3, đó là năng lượng hoạt hoá $E_\mathrm{a}$ (@law:fas-arrhenius). Ở câu 4, đó là quả dưa chuột (@def:jam-water-activity). Nếu câu 3 còn mới với bạn, hãy đọc định luật ấy trước, vì Mục 5.4 dựa vào nó.
 
 ## Dự đoán
 

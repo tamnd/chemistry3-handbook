@@ -22,7 +22,7 @@ Hãy nhìn các điểm. Phần lớn các lọ mật ong nằm giữa −24 và
 
 ## Một nhân chứng trong lọ {#sec:enm-witness}
 
-Ở đây có một ý hay giúp ta. Mật ong có một ít protein, và protein ấy đến từ con ong. Ong dựng nên protein của mình từ những gì nó ăn, nên protein có carbon của những bông hoa nó đến. Ai về sau đổ si-rô vào mật ong thì thay đổi đường mà không thay đổi protein. Nhân chứng ngồi ngay trong lọ.
+Ở đây có một ý hay giúp ta. Mật ong có một ít protein, và protein ấy đến từ con ong. Ong dựng nên protein của mình từ những gì nó ăn, nên protein có carbon của những bông hoa nó đến. Ai về sau đổ si-rô vào mật ong thì thay đổi đường mà không thay đổi protein. Nhân chứng ở ngay trong lọ.
 
 ::: derivation der:enm-honey (Phần của thứ đường thứ hai) {lean="none: cân bằng của một hỗn hợp, hai dòng đại số"}
 Gọi $x$ là phần carbon đến từ si-rô, có giá trị $\delta_\mathrm{s}$. Phần còn lại, $1 - x$, đến từ hoa, có giá trị $\delta_\mathrm{p}$ của protein. Trong một hỗn hợp, các nguyên tử nặng cộng lại với nhau. Với những giá trị gần nhau đến thế, các số delta cũng cộng theo cùng một cách:

@@ -24,7 +24,7 @@ Một giờ thì ngắn, và một tấm thẻ chỉ có năm bậc. Phòng thí
 | P4 | ethanol | tối, không có không khí | 4 | 116,9 | 110,4 | 107,7 | 76,0 |
 | P8 | ethanol | tối, không có không khí | 25 | 116,5 | 97,2 | 91,9 | 26,4 |
 
-"Ethanol" là hỗn hợp có hai phần bằng nhau. Bài báo không cho thanh sai số cho những giá trị này.
+"Ethanol" là hỗn hợp nước và ethanol, mỗi thứ một nửa. Bài báo không cho thanh sai số cho những giá trị này.
 
 **Phần việc của bạn.**
 
@@ -56,7 +56,7 @@ Vì sao sự mất màu chậm dần? Số liệu không nói. Bắp cải tím 
 
 Bây giờ đến các cặp. P13 và P14 chỉ khác nhau ở ánh sáng, và chu kì bán huỷ trong tối dài gấp 1,6 lần. P9 và P13 khác nhau ở độ ấm, 4 °C và 25 °C, và màu mất nhanh gấp 1,7 lần. Đó là hệ số chỉ 1,3 cho 10 °C. P2 và P4 chỉ khác nhau ở không khí, 60 và 76 ngày. Không cặp nào cho bạn nói được sự khác nhau chắc đến đâu, vì không có thanh sai số.
 
-**Số liệu loại bỏ điều gì.** Ý cho rằng màu trong những chai này giảm theo một phản ứng bậc nhất với một hằng số. Bảy trong bảy mẫu cong về cùng một phía.
+**Số liệu loại bỏ điều gì.** Ý cho rằng màu trong những chai này giảm theo một phản ứng bậc nhất với một hằng số. Cả bảy mẫu đều cong về cùng một phía.
 
 **Số liệu không nói được điều gì.** Một gói bắp cải trong tủ lạnh thì ra sao, dịch chiết ở một pH khác thì ra sao, và sau ngày 10 có gì xảy ra. Chúng cũng không nói gì về việc có thứ nào trong các chai ăn hay uống được không. Người ta làm ra chúng cho một lớp màng báo pH.
 

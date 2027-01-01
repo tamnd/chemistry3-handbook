@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="386.72pt" height="177.92pt" viewBox="0 0 386.72 177.92">
 <!-- figure e3-13-check-same-molecule from figs/E3/e3-13-front-door.py, function same; fig:enm-check-same -->
-<metadata id="m3-figure">{"name": "e3-13-check-same-molecule", "source": "figs/E3/e3-13-front-door.py", "function": "same", "labels": ["fig:enm-check-same"], "sha256": "86c05db4fcc978be8addba91a0ae1ae3a5df98ccc1842ea63c918fe206021695", "kind": "structure", "sidecar": "690a60cbe57ac45fa5adcfb9fd5173cd86cb93b0a24cc738cf5913c7da26454d", "alt": "Two boxes with the same skeletal formula of vitamin C, a ring of five with four OH groups and a double bond in the ring. Under the left one stands from a rose hip and under the right one from works. The drawings do not differ."}</metadata>
+<metadata id="m3-figure">{"name": "e3-13-check-same-molecule", "source": "figs/E3/e3-13-front-door.py", "function": "same", "labels": ["fig:enm-check-same"], "sha256": "86c05db4fcc978be8addba91a0ae1ae3a5df98ccc1842ea63c918fe206021695", "kind": "structure", "sidecar": "91f0a3cf8aad7f8b6f7b7bd693b3661d18c332c061921d89720ae5d0cf654412", "alt": "Two boxes with the same skeletal formula of vitamin C, a ring of five with four OH groups and a double bond in the ring. Under the left one stands from a rose hip and under the right one from works. The drawings do not differ."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

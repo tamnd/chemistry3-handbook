@@ -23,7 +23,7 @@ Myoglobin có oxygen, mỗi quả cầu là một mắt xích của chuỗi. Cá
 Chuỗi này có khoảng 154 amino acid, và nó là protein đầu tiên mà có người nhìn thấy hình dạng. John Kendrew và nhóm của ông công bố điều đó năm 1958, nhờ tia X mà một tinh thể đã làm tán xạ [@kendrew1958]. Một chuỗi có một chỗ. Vì vậy myoglobin không có kiểu chuyển đột ngột của haemoglobin, nơi bốn chỗ giúp nhau (@sec:hbn-half-full). Nó chỉ giữ chặt, thế thôi. Một nửa số chỗ của nó đã có khách ở áp suất oxygen 0,31 kPa [@seiyama2006]. Trong không khí, oxygen có 21 kPa, gấp khoảng 70 lần.
 
 ::: example ex:rgo-iron (Trong màu đỏ có bao nhiêu sắt?)
-**Một gam thịt bò.** *Lấy 8 mg myoglobin trong 1 g thịt, một lượng tự nghĩ ra nhưng thường gặp ở thịt bò, và khối lượng mol 17 000 g/mol. Trong 100 g thịt có bao nhiêu sắt như vậy? Ở 25 °C và 1 bar, myoglobin của 1 g thịt giữ được thể tích oxygen là bao nhiêu?*
+**Một gam thịt bò.** *Lấy 8 mg myoglobin trong 1 g thịt, một lượng tự nghĩ ra nhưng thường gặp ở thịt bò, và khối lượng mol 17 000 g/mol. Số myoglobin trong 100 g thịt ấy chứa bao nhiêu sắt? Ở 25 °C và 1 bar, myoglobin của 1 g thịt giữ được thể tích oxygen là bao nhiêu?*
 
 *Lời giải.* Lượng chất là
 $$ n = \frac{\qty{8e-3}{g}}{\qty{17000}{g/mol}} = \qty{4.7e-7}{mol} = \qty{0.47}{µmol}. $$
@@ -48,7 +48,7 @@ Cùng một cái vòng nhìn từ bên cạnh, bốn lần. Dưới sắt là hi
 
 Đi từ tím sang đỏ rồi trở lại thì dễ. Oxygen đến, và oxygen đi. Đi sang nâu là chuyện khác. Ở đây có một electron rời khỏi sắt, và cùng với nó là khả năng gắn oxygen. Trong cơ còn sống, một enzyme cứ đưa electron ấy trở lại, hết lần này đến lần khác. Vì vậy trong đó hầu như không có metmyoglobin. Trong thịt, việc sửa chữa này chậm dần từng ngày, vì các chất nuôi nó cạn đi [@wikipediametmyoglobin2026].
 
-Trạng thái thứ tư là của giăm bông. Khi thịt được ướp để làm giăm bông, một muối tên là nitrite sinh ra một phân tử nhỏ, nitrogen monoxide, $\ce{NO}$. Phân tử này chiếm chỗ thứ sáu và giữ chỗ ấy chặt hơn oxygen. Khi đun nóng, protein quanh cái vòng mở ra, nhưng $\ce{NO}$ ở lại với sắt, và ta có một màu hồng bền [@wikipediacuring2026]. Vì vậy giăm bông màu hồng dù đã nấu chín. Đó là một điều về sản phẩm của nhà máy hoặc của người làm thịt. Đó không phải là kế hoạch cho một gian bếp, vì nitrite là chất độc ngay ở lượng nhỏ. Nó có những giới hạn nào, và vì sao có chúng, là chuyện của Chương 13.
+Trạng thái thứ tư là của giăm bông. Khi thịt được ướp để làm giăm bông, một muối tên là nitrite sinh ra một phân tử nhỏ, nitrogen monoxide, $\ce{NO}$. Phân tử này chiếm chỗ thứ sáu và giữ chỗ ấy chặt hơn oxygen. Khi đun nóng, protein quanh cái vòng mở ra, nhưng $\ce{NO}$ ở lại với sắt, và ta có một màu hồng bền [@wikipediacuring2026]. Vì vậy giăm bông màu hồng dù đã nấu chín. Đó là một điều về sản phẩm của nhà máy hoặc của người làm thịt. Đó không phải là việc để làm trong bếp nhà, vì nitrite là chất độc ngay ở lượng nhỏ. Nó có những giới hạn nào, và vì sao có chúng, là chuyện của Chương 13.
 
 Còn một phân tử nữa vừa với chỗ thứ sáu, và đó là carbon monoxide. Đó là khí của một cái bếp hỏng hay một đám cháy trong phòng kín. Không ai nhìn thấy hay ngửi thấy nó, nó gây chết người, và nhà nào có đốt thứ gì thì cũng nên có một máy báo [@nhscarbonmonoxide2025]. Trong máu bạn, nó làm với haemoglobin đúng điều nó làm với myoglobin, như @rem:hbn-carbon-monoxide đã nói.
 
@@ -60,7 +60,7 @@ Vì sao bạn ghép lại làm đổi màu? Bạn ghép dời các mức năng l
 Ba dạng hấp thụ ánh sáng như thế nào. Các đỉnh nằm ở những chỗ đã công bố [@palanisamy2024]. Chiều cao và bề rộng thì vẽ cho ý tưởng.
 :::
 
-Hãy nhìn đầu đỏ của @fig:rgo-spectra, ở phía ngoài 600 nm. Oxymyoglobin hầu như không hấp thụ gì ở đó. Toàn bộ ánh sáng đỏ quay trở lại, và thịt đỏ tươi. Metmyoglobin có dải nhỏ của nó ở đó, nên thiếu mất một phần màu đỏ. Một màu đỏ thiếu một phần đỏ thì ta thấy là nâu. Trong cầu vồng không có ánh sáng nâu. Nâu là một màu cam tối đứng cạnh những thứ sáng hơn.
+Hãy nhìn đầu đỏ của @fig:rgo-spectra, ở phía ngoài 600 nm. Oxymyoglobin hầu như không hấp thụ gì ở đó. Toàn bộ ánh sáng đỏ quay trở lại, và thịt đỏ tươi. Metmyoglobin có dải nhỏ của nó ở đó, nên thiếu mất một phần màu đỏ. Một màu đỏ thiếu một phần đỏ thì ta thấy là nâu. Trong cầu vồng không có ánh sáng nâu. Màu nâu là màu cam tối khi ở cạnh những thứ sáng hơn.
 
 ## Đường biên bên trong miếng thịt {#sec:rgo-border}
 
@@ -70,15 +70,15 @@ Oxygen đi vào từ bề mặt, và thịt dùng hết nó dọc đường. Nga
 $$ x = \sqrt{\frac{2 D c_0}{r}}, $$ {#eq:rgo-depth}
 với $D$ là hệ số khuếch tán của oxygen trong thịt. Bạn không cần biết $D$ hay $r$ để thử công thức này. Một gói có 80 phần trăm oxygen thì ở bề mặt có oxygen nhiều gấp $80/21 = 3{,}8$ lần so với không khí. Vậy lớp đỏ phải sâu gấp $\sqrt{3{,}8} = 1{,}95$ lần.
 
-Một nhóm ở Đại học bang Utah đã đo điều này trên thịt bò ở 4 °C [@lu2025]. Sau 4 ngày, lớp đỏ ở thịt của những con vật non sâu 2,10 mm dưới một lớp màng cho không khí đi qua, và 3,33 mm trong gói có 80 phần trăm oxygen. Như vậy là sâu gấp 1,59 lần, còn ở những con vật già hơn là 1,29 lần. Vậy chiều thay đổi thì đúng, còn độ lớn thì không.
+Một nhóm ở Đại học bang Utah đã đo điều này trên thịt bò ở 4 °C [@lu2025]. Sau 4 ngày, lớp đỏ trong thịt của bò ít tuổi sâu 2,10 mm dưới một lớp màng cho không khí đi qua, và 3,33 mm trong gói có 80 phần trăm oxygen. Như vậy là sâu gấp 1,59 lần, còn ở bò nhiều tuổi hơn là 1,29 lần. Vậy chiều thay đổi thì đúng, còn độ lớn thì không.
 
 ::: figure fig:rgo-border {fig=e3-08-border-of-the-air width=1}
-Bên trái, một mặt cắt qua miếng thịt. Bên phải, độ sâu đo được của lớp đỏ trong thịt bò non ở 4 °C [@lu2025]. Đến ngày 14, dưới lớp màng không còn lớp đỏ nào.
+Bên trái, một mặt cắt qua miếng thịt. Bên phải, độ sâu đo được của lớp đỏ trong thịt của bò ít tuổi ở 4 °C [@lu2025]. Đến ngày 14, dưới lớp màng không còn lớp đỏ nào.
 :::
 
-Hãy nhìn lại các điểm. Lớp ấy lớn lên trong vài ngày, rồi nó co lại. @eq:rgo-depth không biết gì về chuyện này. Nó chỉ biết một đường biên giữa đỏ và tím. Nhưng mép dưới của lớp đỏ là một chỗ có *ít* oxygen, và ở đó myoglobin hoá nâu nhanh nhất. Khi có nhiều oxygen, sắt được vị khách của nó che chở. Khi không có oxygen, chẳng có gì để lấy electron. Ở khoảng giữa, cả hai điều cùng xảy ra. Vì vậy vạch nâu bắt đầu ở sâu trong thịt, nơi không ai thấy. Nó dày lên và đi dần lên bề mặt [@lu2025]. Khi mắt thấy màu nâu trên miếng thịt thì câu chuyện đã diễn ra nhiều ngày rồi.
+Hãy nhìn lại các điểm. Lớp ấy lớn lên trong vài ngày, rồi nó co lại. @eq:rgo-depth không nói gì về chuyện này. Nó chỉ mô tả một đường biên giữa đỏ và tím. Nhưng mép dưới của lớp đỏ là một chỗ có *ít* oxygen, và ở đó myoglobin hoá nâu nhanh nhất. Khi có nhiều oxygen, vị khách bảo vệ sắt. Khi không có oxygen, chẳng có gì để lấy electron. Ở khoảng giữa, cả hai điều cùng xảy ra. Vì vậy vạch nâu bắt đầu ở sâu trong thịt, nơi không ai thấy. Nó dày lên và đi dần lên bề mặt [@lu2025]. Khi mắt thấy màu nâu trên miếng thịt thì câu chuyện đã diễn ra nhiều ngày rồi.
 
-::: pitfall pit:rgo-red-is-fresh (Đỏ là một chất khí, không phải một ngày tháng)
+::: pitfall pit:rgo-red-is-fresh (Màu đỏ nói về chất khí, không nói về ngày tháng)
 Trong các gói thịt đỏ thường có 80 đến 85 phần trăm oxygen [@wikipediamodifiedatmosphere2026]. Khi ấy lớp oxymyoglobin dày, và thịt giữ màu đỏ lâu hơn. Điều này nói lên chất khí ở trong gói. Nó nói rất ít về số ngày kể từ khi con vật bị giết, và không nói gì về vi sinh vật. Ngày tháng trên gói và nhiệt độ của tủ lạnh mới là những thứ cần đọc.
 :::
 

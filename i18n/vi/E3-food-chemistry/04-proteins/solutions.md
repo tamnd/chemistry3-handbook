@@ -182,7 +182,7 @@ Cả hai cách cho $t = \text{một số} \times d^2/\alpha$. Đơn vị và b�
 ::: solution exr:egg-derive-the-square
 *Đơn vị.* $d^a \alpha^b$ có đơn vị $\text{m}^{a + 2b}\ \text{s}^{-b}$. Nó phải là một thời gian, nên $-b = 1$ và $a + 2b = 0$. Từ đó $b = -1$ và $a = 2$, vậy $t = C\,d^2/\alpha$ với một số $C$. Không có số mũ nào khác được.
 
-*Bức tranh.* Trong một bước ngẫu nhiên, các bước sang trái và sang phải phần lớn bù trừ cho nhau. Sau $N$ bước, khoảng cách thường gặp là $\sqrt{N}\,\ell$. Để đến khoảng cách $L$ cần $N = (L/\ell)^2$ bước và thời gian $t = N t_1 = L^2 t_1/\ell^2$. Đại lượng $\ell^2/t_1$ có đơn vị m²/s. Chỉ sai khác một con số, nó là hệ số khuếch tán. Vậy $t$ đi theo $L^2$. Với một người cứ đi thẳng, nó sẽ đi theo $L$.
+*Bức tranh.* Trong một chuyến đi ngẫu nhiên, các bước sang trái và sang phải phần lớn bù trừ cho nhau. Sau $N$ bước, khoảng cách thường gặp là $\sqrt{N}\,\ell$. Để đến khoảng cách $L$ cần $N = (L/\ell)^2$ bước và thời gian $t = N t_1 = L^2 t_1/\ell^2$. Đại lượng $\ell^2/t_1$ có đơn vị m²/s. Chỉ sai khác một con số, nó là hệ số khuếch tán. Vậy $t$ đi theo $L^2$. Với một người cứ đi thẳng, nó sẽ đi theo $L$.
 
 *Điều còn để ngỏ.* Con số $C$. Nó tuỳ vào hình dạng và vào nghĩa của chữ "đã đến". Trong miếng phẳng nóng ở cả hai mặt, nhiệt phải đi $L = d/2$, và $L^2 = d^2/4$. Số 4 từ đó mà ra, nếu ta nói "đã đến" sau $t = L^2/\alpha$. Nghiệm đầy đủ cho thấy khi ấy phần giữa đã đi 89 phần trăm quãng đường. Với quả cầu thì là một con số khác, và với "nửa quãng đường" cũng thế.
 

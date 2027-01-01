@@ -45,7 +45,7 @@ The fatty acids with two and with three double bonds in four fats, in grams for 
 
 | Oil | oleic, × 1 | linoleic, × 40 | linolenic, × 100 | sum |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
-| olive | 71 | 390 | 76 | 540 |
+| olive | 71 | 392 | 80 | 540 |
 | sunflower | 20 | 2628 | 0 | 2650 |
 | linseed | 21 | 624 | 5350 | 6000 |
 

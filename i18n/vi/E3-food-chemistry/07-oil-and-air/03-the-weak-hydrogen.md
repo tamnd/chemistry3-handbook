@@ -1,7 +1,7 @@
 ---
 title: Nguyên tử hydrogen dễ mất
 source: content/E3-food-chemistry/07-oil-and-air/03-the-weak-hydrogen.md
-source_hash: 69291baf
+source_hash: fe762dc9
 translator: agent:vi-2026-12
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Việc dời chỗ này là món quà cho phòng thí nghiệm. Hai liên kết 
 
 ## Bốn loại dầu trong một hàng {#sec:oil-four-oils}
 
-Một acid có chỗ yếu phản ứng nhanh hơn bao nhiêu? Một bài tổng quan dành cho điều đó một dòng. Oleic, linoleic và linolenic acid nhận oxygen theo tỉ lệ 1 : 40 : 100 [@laverdura2020]. Từ acid thứ hai sang acid thứ ba là 2,5 lần, nhiều hơn một chút so với điều mà số chỗ yếu nói. Từ acid thứ nhất sang acid thứ hai là một bước lớn, từ chỗ không có chỗ yếu nào đến chỗ có một.
+Một acid có chỗ yếu phản ứng nhanh hơn bao nhiêu? Một bài tổng quan nói về điều đó trong một dòng. Oleic, linoleic và linolenic acid nhận oxygen theo tỉ lệ 1 : 40 : 100 [@laverdura2020]. Từ acid thứ hai sang acid thứ ba là 2,5 lần, nhiều hơn một chút so với điều mà số chỗ yếu nói. Từ acid thứ nhất sang acid thứ hai là một bước lớn, từ chỗ không có chỗ yếu nào đến chỗ có một.
 
 ::: figure fig:oil-four-oils {fig=e3-07-four-oils width=1}
 Các acid béo có hai và ba liên kết đôi trong bốn chất béo, tính bằng gam trong 100 g. Bơ, dầu ô liu và dầu hướng dương lấy từ một bảng thực phẩm [@usdafdc2025]. Dầu hạt lanh lấy ở giữa các khoảng ghi trên một trang bách khoa [@wikipedialinseedoil2026].
@@ -49,7 +49,7 @@ Các acid béo có hai và ba liên kết đôi trong bốn chất béo, tính b
 
 | Dầu | oleic, × 1 | linoleic, × 40 | linolenic, × 100 | tổng |
 | ------------ | ------------ | ------------ | ------------ | ------------ |
-| ô liu | 71 | 390 | 76 | 540 |
+| ô liu | 71 | 392 | 80 | 540 |
 | hướng dương | 20 | 2628 | 0 | 2650 |
 | hạt lanh | 21 | 624 | 5350 | 6000 |
 
@@ -58,7 +58,7 @@ Vậy dầu hướng dương nhận oxygen nhanh gấp khoảng 5 lần dầu ô
 *Kiểm tra.* Hãy nhìn cột linoleic acid ở hàng dầu ô liu. Acid này là một phần mười của dầu mà làm ra ba phần tư của tổng. Một phần nhỏ có chỗ yếu quyết định cả phần còn lại. Cái chai trong cửa hàng vẫn có thể khác. Dầu ô liu có những phenol khác trong nó, dầu hướng dương có nhiều vitamin E hơn, mà tỉ lệ này thì không biết gì về chúng.
 :::
 
-Mỡ động vật có ít chỗ yếu. Bơ có 1,8 g linoleic và 1,2 g linolenic acid trong 100 g [@usdafdc2025]. Điều này không giống với "tốt" hay "xấu" cho bạn, và ở đây chúng tôi không đi vào câu hỏi ấy. Nó chỉ cho bạn biết không khí bám vào nhanh đến mức nào.
+Mỡ động vật có ít chỗ yếu. Bơ có 1,8 g linoleic và 1,2 g linolenic acid trong 100 g [@usdafdc2025]. Điều này không có nghĩa là "tốt" hay "xấu" cho bạn, và ở đây chúng tôi không đi vào câu hỏi ấy. Nó chỉ cho bạn biết không khí bám vào nhanh đến mức nào.
 
 Bạn có thể hỏi vì sao cây và cá lại làm ra những acid yếu như thế, nếu chúng hỏng nhanh vậy. Liên kết đôi làm mạch gập lại, và mạch gập thì vẫn lỏng khi trời lạnh (Chương 3). Chiếc lá trong sương giá và con cá dưới biển lạnh cần những lớp màng còn chuyển động được. Chúng trả giá bằng vitamin E.
 
@@ -74,19 +74,19 @@ Hoá học thực phẩm và hoá học của sơn là cùng một thứ hoá h�
 
 Mỗi vòng quay của bánh xe toả ra nhiệt. Trong một cái chai, hoặc trong một lớp mỏng trên bàn, không ai nhận ra điều ấy. Một miếng giẻ thì khác. Nó trải dầu ra trên một bề mặt lớn, nên bánh xe chạy được trong cả miếng giẻ. Nếu miếng giẻ bị vò lại và nằm thành đống, nhiệt không thoát ra được. Bên trong ấm lên, bánh xe chạy nhanh hơn, rồi bên trong lại ấm hơn nữa. Một đống giẻ dính dầu hạt lanh có thể bốc cháy sau vài giờ, không cần que diêm, không cần tia lửa nào [@wikipediadryingoil2026]. @sec:air-heap giải thích vì sao cỡ của đống giẻ là điều quyết định.
 
-Những quy tắc sau đây dành cho những thứ dính dầu khô, như dầu hạt lanh hoặc dầu lau gỗ. Chúng đến từ phòng an toàn của một trường đại học [@woolington2018].
+Những quy tắc sau đây dành cho những thứ dính loại dầu tự khô cứng trong không khí, như dầu hạt lanh hoặc dầu lau gỗ. Chúng đến từ phòng an toàn của một trường đại học [@woolington2018].
 
 - Khi miếng giẻ như vậy còn ướt dầu, không bao giờ để nó thành đống, trong góc nhà, trong giỏ hay trong thùng rác chung với rác khác.
 - Một người lớn trải phẳng nó ra, từng miếng một, ở ngoài trời, trên nền bê tông hoặc trên giá kim loại, và không để ngoài nắng.
 - Khi nó đã khô và cứng, có thể vứt nó đi.
 
-Một tờ giấy bếp có dính một ít dầu ăn thì đi đường khác. Hãy làm nó ướt bằng nước, buộc kín nó trong một cái túi, rồi bỏ vào thùng rác, xa mọi thứ nóng. Dầu ăn có ít chỗ yếu hơn dầu hạt lanh, nhưng ít hơn không có nghĩa là không có.
+Một tờ giấy bếp có dính một ít dầu ăn thì bỏ theo cách khác. Hãy làm nó ướt bằng nước, buộc kín nó trong một cái túi, rồi bỏ vào thùng rác, xa mọi thứ nóng. Dầu ăn có ít chỗ yếu hơn dầu hạt lanh, nhưng ít hơn không có nghĩa là không có.
 
 Chương này không có bài thực hành nào với dầu ở nhà. Dầu cần nhiều tuần mới cũ đi, và cuối cùng bạn có một thứ rác dính dầu, có mùi, mà bạn phải tìm cách bỏ. Ở đây số liệu của người khác tốt hơn.
 
 ::: check chk:the-weak-hydrogen
 1. Một acid có 20 nguyên tử carbon và bốn liên kết đôi, giữa hai liên kết đôi liền nhau có một nhóm $\ce{CH2}$. Nó có bao nhiêu chỗ yếu?
 2. Vì sao người ta thấy oxygen ở carbon 9 hoặc 13 của linoleic acid, dù nguyên tử hydrogen đã rời khỏi carbon 11?
-3. Mỡ lợn có 41 g oleic, 10 g linoleic và 1 g linolenic acid trong 100 g. Nó đứng ở đâu giữa bơ và dầu hướng dương?
+3. Mỡ lợn có 41 g oleic, 10 g linoleic và 1 g linolenic acid trong 100 g. Nó nằm ở đâu giữa bơ và dầu hướng dương?
 4. Vì sao dầu hạt lanh trở nên cứng, còn nước khi khô chỉ bay đi?
 :::

@@ -63,11 +63,11 @@ Phần yên tăng 0,4 trong 10 ngày, nên đường của nó là $y = 0{,}04\,
 :::
 
 ::: answer exr:oil-three-sheets
-2, 10 và 18 mmol/kg. Một kilôgam thứ dầu thứ ba đã nhận ít nhất 446 mL oxygen, bằng lượng có trong khoảng 2,1 L không khí.
+2, 10 và 18 mmol/kg. Một kilôgam dầu thứ ba đã nhận ít nhất 446 mL oxygen, bằng lượng có trong khoảng 2,1 L không khí.
 :::
 
 ::: solution exr:oil-three-sheets
-Chia cho hai: 2, 10 và 18 mmol. Mỗi $\ce{ROOH}$ giữ một $\ce{O2}$. Với thứ dầu thứ ba, $18 \times 24{,}79 = \qty{446}{mL}$. Không khí có 21 phần trăm oxygen, nên $446/0{,}21 = \qty{2120}{mL}$.
+Chia cho hai: 2, 10 và 18 mmol. Mỗi $\ce{ROOH}$ giữ một $\ce{O2}$. Với dầu thứ ba, $18 \times 24{,}79 = \qty{446}{mL}$. Không khí có 21 phần trăm oxygen, nên $446/0{,}21 = \qty{2120}{mL}$.
 
 Nói "ít nhất" vì những hydroperoxide đã vỡ thì không còn được đếm, và oxygen của chúng bây giờ nằm trong những chất khác. Nếu bạn được 36 mmol thì bạn đã quên rằng một milimol được tính là hai mili đương lượng.
 :::
@@ -91,7 +91,7 @@ C có hai liên kết đôi, nhưng chúng đứng cạnh nhau, và không có n
 ::: solution exr:oil-half-the-guard
 Theo @law:oil-lag, quãng chờ tỉ lệ thuận với lượng chất và tỉ lệ nghịch với số lần khởi đầu. Một nửa lượng chất cho 18 ngày. Một nửa lượng chất và số lần khởi đầu gấp hai cho 9 ngày. Lượng chất gấp một trăm lần sẽ cho 3600 ngày, gần mười năm.
 
-Ở đó định luật đã rời khỏi nhà của nó. Với nhiều chất chống oxi hoá như thế, gốc trầm lặng của nó hiếm khi gặp bạn ghép, và nó bắt đầu nối tiếp dây chuyền (@sec:oil-law-breaks). Trong dầu óc chó, 0,2 phần trăm vitamin E thêm vào đã làm quãng chờ ngắn đi chứ không dài ra. Và cũng không có thứ gì khác trong dầu giữ nguyên suốt mười năm.
+Ở đó định luật đã ra ngoài phạm vi của nó. Với nhiều chất chống oxi hoá như thế, gốc trầm lặng của nó hiếm khi gặp bạn ghép, và nó bắt đầu nối tiếp dây chuyền (@sec:oil-law-breaks). Trong dầu óc chó, 0,2 phần trăm vitamin E thêm vào đã làm quãng chờ ngắn đi chứ không dài ra. Và cũng không có thứ gì khác trong dầu giữ nguyên suốt mười năm.
 :::
 
 ::: answer exr:oil-crisps
@@ -135,15 +135,15 @@ Vitamin E nhận $2 \times 0{,}5 = \qty{1.0}{mmol/L}$ gốc tự do. Mỗi phân
 
 Trong hình vẽ, chất thứ hai giảm trước, theo một đường thẳng, còn vitamin E nằm ngang. Khi chất thứ hai hết, vitamin E giảm. Rồi đến chỗ gãy.
 
-*Từ phía vitamin E:* "Tôi cho đi nguyên tử hydrogen của mình rồi lại được một nguyên tử khác, hết lần này đến lần khác. Về sau không ai đem đến cho tôi nữa." *Từ phía chất thứ hai:* "Tôi không bao giờ gặp một gốc peroxyl nào, vậy mà tôi là kẻ bị dùng hết." *Từ phía bánh xe:* cứ mỗi cặp hydrogen thì mất hai gốc tự do, và ai trả tiền cũng vậy thôi. Phân tử không có mong muốn, nên hai câu chuyện đầu chỉ giúp cho dễ nhớ. Câu chuyện thứ ba là một phép đếm. Nếu chỉ đo quãng chờ, bạn sẽ thấy $n = 4$ cho vitamin E và lấy làm lạ.
+*Từ phía vitamin E:* "Tôi cho đi nguyên tử hydrogen của mình rồi lại được một nguyên tử khác, hết lần này đến lần khác. Về sau không ai đem đến cho tôi nữa." *Từ phía chất thứ hai:* "Tôi không bao giờ gặp một gốc peroxyl nào, vậy mà tôi là kẻ bị dùng hết." *Từ phía bánh xe:* cứ mỗi cặp hydrogen thì mất hai gốc tự do, và chất nào bị tiêu hao cũng vậy thôi. Phân tử không có mong muốn, nên hai câu chuyện đầu chỉ giúp cho dễ nhớ. Câu chuyện thứ ba là một phép đếm. Nếu chỉ đo quãng chờ, bạn sẽ thấy $n = 4$ cho vitamin E và lấy làm lạ.
 :::
 
 ::: answer exr:oil-copper-and-iron
-Vết đồng hoặc vết sắt làm vỡ hydroperoxide thành gốc tự do mà không bị dùng hết. Chúng làm $R_\mathrm{i}$ lớn hơn, nên quãng chờ ngắn đi.
+Những lượng đồng hoặc sắt rất nhỏ làm vỡ hydroperoxide thành gốc tự do mà không bị dùng hết. Chúng làm $R_\mathrm{i}$ lớn hơn, nên quãng chờ ngắn đi.
 :::
 
 ::: solution exr:oil-copper-and-iron
-$\ce{ROOH + Fe^2+ -> RO^. + OH- + Fe^3+}$, và một hydroperoxide khác làm ra $\ce{Fe^2+}$ trở lại. Đồng cũng làm như vậy với $\ce{Cu+}$ và $\ce{Cu^2+}$. Từ đồng để trần và từ gỉ sắt, một ít kim loại đi vào dầu. Một vết là đủ, vì mỗi ion làm việc nhiều lần. Men là một loại thuỷ tinh và không thả ra những ion ấy. Thép không gỉ có một lớp da oxide kín.
+$\ce{ROOH + Fe^2+ -> RO^. + OH- + Fe^3+}$, và một hydroperoxide khác làm ra $\ce{Fe^2+}$ trở lại. Đồng cũng làm như vậy với $\ce{Cu+}$ và $\ce{Cu^2+}$. Từ đồng để trần và từ gỉ sắt, một ít kim loại đi vào dầu. Một lượng rất nhỏ là đủ, vì mỗi ion làm việc nhiều lần. Men là một loại thuỷ tinh và không thả ra những ion ấy. Thép không gỉ có một lớp màng oxide kín.
 
 Trong công thức quãng chờ, kim loại đứng ở dưới gạch phân số, trong $R_\mathrm{i}$. Với số lần khởi đầu nhiều gấp mười, cùng lượng chất chống oxi hoá ấy chỉ giữ được một phần mười thời gian. Người hoạ sĩ muốn có mạng lưới các mạch thật sớm, nên với họ chính điều đó lại có ích. Ở đó người ta cố ý thêm kim loại vào, và gọi nó là chất làm khô.
 :::
@@ -221,7 +221,7 @@ Trước hết là diện tích, rồi một năm, rồi số milimol.
 ::: solution exr:oil-plastic-wall
 Mặt bên của chai có $\pi \times 0{,}08 \times 0{,}26 = \qty{0.065}{m^2}$, đỉnh và đáy cộng lại là 0,010. Tổng là 0,075 m². Trong một năm, $0{,}075 \times 0{,}5 \times 365 = \qty{14}{mL}$ oxygen đi vào, tức 0,55 mmol. Với 0,92 kg dầu, đó là 0,6 mmol/kg, tức 1,2 meq/kg.
 
-Một chai vơi một nửa có 500 mL không khí với 4,2 mmol oxygen, nhiều gấp gần 8 lần. Vậy với thành chai này, cái chai không ai mở được che chở tốt trong một năm, còn cái chai đã mở thì phải lo vì không khí của chính nó hơn.
+Một chai vơi một nửa có 500 mL không khí với 4,2 mmol oxygen, nhiều gấp gần 8 lần. Vậy với thành chai này, cái chai không ai mở được bảo vệ tốt trong một năm, còn cái chai đã mở thì phải lo vì không khí của chính nó hơn.
 
 Một túi quả hạch nhỏ có nhiều thành mà ít thức ăn. Hãy lấy $\qty{0.04}{m^2}$ cho 100 g có 60 g chất béo. Với cùng loại thành ấy, mỗi năm có 7 mL đi vào, tức 0,3 mmol, và đó là 5 mmol cho một kilôgam chất béo, gấp 8 lần ở cái chai. Hơn nữa, một màng mỏng cho qua nhiều hơn một cái chai dày. Vậy với một túi nhỏ, thành bao bì là điều chính, và nó thường có thêm một lớp kim loại. Tất cả các con số này dựa trên con số 0,5 mà chúng tôi tự nghĩ ra.
 :::
